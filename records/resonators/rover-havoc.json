@@ -1,0 +1,6931 @@
+{
+ "ids": [
+  1604,
+  1605
+ ],
+ "slug": "rover-havoc",
+ "names": {
+  "en": "Rover: Havoc",
+  "zh-tw": "漂泊者·湮滅",
+  "zh-cn": "漂泊者·湮灭",
+  "ja": "漂泊者・消滅",
+  "ko": "방랑자 · 인멸"
+ },
+ "rarity": 5,
+ "forms": [
+  {
+   "id": 1604,
+   "body": "FemaleM",
+   "names": {
+    "en": "Rover: Havoc",
+    "zh-tw": "漂泊者·湮滅",
+    "zh-cn": "漂泊者·湮灭",
+    "ja": "漂泊者・消滅",
+    "ko": "방랑자 · 인멸"
+   }
+  },
+  {
+   "id": 1605,
+   "body": "MaleM",
+   "names": {
+    "en": "Rover: Havoc",
+    "zh-tw": "漂泊者·湮滅",
+    "zh-cn": "漂泊者·湮灭",
+    "ja": "漂泊者・消滅",
+    "ko": "방랑자 · 인멸"
+   }
+  }
+ ],
+ "attribute": {
+  "id": 6,
+  "names": {
+   "en": "Havoc",
+   "zh-tw": "湮滅",
+   "zh-cn": "湮灭",
+   "ja": "消滅",
+   "ko": "인멸"
+  }
+ },
+ "weaponType": {
+  "id": 2,
+  "names": {
+   "en": "Sword",
+   "zh-tw": "迅刀",
+   "zh-cn": "迅刀",
+   "ja": "迅刀",
+   "ko": "직검"
+  }
+ },
+ "tags": [
+  {
+   "id": 2,
+   "names": {
+    "en": "Main Damage Dealer",
+    "zh-tw": "主力輸出",
+    "zh-cn": "主力输出",
+    "ja": "メインアタッカー",
+    "ko": "메인 딜러"
+   },
+   "descriptions": {
+    "en": "Powerful damage dealer",
+    "zh-tw": "擁有較強的輸出能力",
+    "zh-cn": "拥有较强的输出能力",
+    "ja": "高いダメージを出せる",
+    "ko": "비교적 강한 피해 부여 가능"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 866,
+      "shown": "866"
+     },
+     "Atk": {
+      "value": 33,
+      "shown": "33"
+     },
+     "Def": {
+      "value": 103,
+      "shown": "103"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 2252.5526,
+      "shown": "2252"
+     },
+     "Atk": {
+      "value": 85.8363,
+      "shown": "85"
+     },
+     "Def": {
+      "value": 264.2465,
+      "shown": "264"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 2829.8282,
+      "shown": "2829"
+     },
+     "Atk": {
+      "value": 110.5863,
+      "shown": "110"
+     },
+     "Def": {
+      "value": 331.0008,
+      "shown": "331"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 4289.3846,
+      "shown": "4289"
+     },
+     "Atk": {
+      "value": 166.2045,
+      "shown": "166"
+     },
+     "Def": {
+      "value": 500.7448,
+      "shown": "500"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 4866.7468,
+      "shown": "4866"
+     },
+     "Atk": {
+      "value": 190.9545,
+      "shown": "190"
+     },
+     "Def": {
+      "value": 567.4991,
+      "shown": "567"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 5596.525,
+      "shown": "5596"
+     },
+     "Atk": {
+      "value": 218.7636,
+      "shown": "218"
+     },
+     "Def": {
+      "value": 652.3711,
+      "shown": "652"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6173.8872,
+      "shown": "6173"
+     },
+     "Atk": {
+      "value": 243.5136,
+      "shown": "243"
+     },
+     "Def": {
+      "value": 719.1254,
+      "shown": "719"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6903.6654,
+      "shown": "6903"
+     },
+     "Atk": {
+      "value": 271.3227,
+      "shown": "271"
+     },
+     "Def": {
+      "value": 803.9974,
+      "shown": "803"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 7480.941,
+      "shown": "7480"
+     },
+     "Atk": {
+      "value": 296.0727,
+      "shown": "296"
+     },
+     "Def": {
+      "value": 870.762,
+      "shown": "870"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 8210.7192,
+      "shown": "8210"
+     },
+     "Atk": {
+      "value": 323.8818,
+      "shown": "323"
+     },
+     "Def": {
+      "value": 955.6237,
+      "shown": "955"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 8788.0814,
+      "shown": "8788"
+     },
+     "Atk": {
+      "value": 340.3818,
+      "shown": "340"
+     },
+     "Def": {
+      "value": 1022.3883,
+      "shown": "1022"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 9517.8596,
+      "shown": "9517"
+     },
+     "Atk": {
+      "value": 368.1909,
+      "shown": "368"
+     },
+     "Def": {
+      "value": 1107.2603,
+      "shown": "1107"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 10095.2218,
+      "shown": "10095"
+     },
+     "Atk": {
+      "value": 384.6909,
+      "shown": "384"
+     },
+     "Def": {
+      "value": 1174.0146,
+      "shown": "1174"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 10825,
+      "shown": "10825"
+     },
+     "Atk": {
+      "value": 412.5,
+      "shown": "412"
+     },
+     "Def": {
+      "value": 1258.8866,
+      "shown": "1258"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100011,
+     "names": {
+      "en": "LF Whisperin Core",
+      "zh-tw": "低頻囈語聲核",
+      "zh-cn": "低频呓语声核",
+      "ja": "低音・唸り音核",
+      "ko": "저주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41300005,
+     "names": {
+      "en": "Mysterious Code",
+      "zh-tw": "神秘密碼",
+      "zh-cn": "神秘密码",
+      "ja": "謎の暗号",
+      "ko": "신비한 암호"
+     },
+     "count": 1
+    },
+    {
+     "id": 42300060,
+     "names": {
+      "en": "Pecok Flower",
+      "zh-tw": "金陽鳳",
+      "zh-cn": "金阳凤",
+      "ja": "金陽鳳（オオゴチョウ）",
+      "ko": "공작화"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100012,
+     "names": {
+      "en": "MF Whisperin Core",
+      "zh-tw": "中頻囈語聲核",
+      "zh-cn": "中频呓语声核",
+      "ja": "中音・唸り音核",
+      "ko": "중주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41300005,
+     "names": {
+      "en": "Mysterious Code",
+      "zh-tw": "神秘密碼",
+      "zh-cn": "神秘密码",
+      "ja": "謎の暗号",
+      "ko": "신비한 암호"
+     },
+     "count": 1
+    },
+    {
+     "id": 42300060,
+     "names": {
+      "en": "Pecok Flower",
+      "zh-tw": "金陽鳳",
+      "zh-cn": "金阳凤",
+      "ja": "金陽鳳（オオゴチョウ）",
+      "ko": "공작화"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100012,
+     "names": {
+      "en": "MF Whisperin Core",
+      "zh-tw": "中頻囈語聲核",
+      "zh-cn": "中频呓语声核",
+      "ja": "中音・唸り音核",
+      "ko": "중주파수 의음 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41300005,
+     "names": {
+      "en": "Mysterious Code",
+      "zh-tw": "神秘密碼",
+      "zh-cn": "神秘密码",
+      "ja": "謎の暗号",
+      "ko": "신비한 암호"
+     },
+     "count": 1
+    },
+    {
+     "id": 42300060,
+     "names": {
+      "en": "Pecok Flower",
+      "zh-tw": "金陽鳳",
+      "zh-cn": "金阳凤",
+      "ja": "金陽鳳（オオゴチョウ）",
+      "ko": "공작화"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41300005,
+     "names": {
+      "en": "Mysterious Code",
+      "zh-tw": "神秘密碼",
+      "zh-cn": "神秘密码",
+      "ja": "謎の暗号",
+      "ko": "신비한 암호"
+     },
+     "count": 1
+    },
+    {
+     "id": 42300060,
+     "names": {
+      "en": "Pecok Flower",
+      "zh-tw": "金陽鳳",
+      "zh-cn": "金阳凤",
+      "ja": "金陽鳳（オオゴチョウ）",
+      "ko": "공작화"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41300005,
+     "names": {
+      "en": "Mysterious Code",
+      "zh-tw": "神秘密碼",
+      "zh-cn": "神秘密码",
+      "ja": "謎の暗号",
+      "ko": "신비한 암호"
+     },
+     "count": 1
+    },
+    {
+     "id": 42300060,
+     "names": {
+      "en": "Pecok Flower",
+      "zh-tw": "金陽鳳",
+      "zh-cn": "金阳凤",
+      "ja": "金陽鳳（オオゴチョウ）",
+      "ko": "공작화"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1001701,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Tuneslayer",
+    "zh-tw": "裁羽弑音",
+    "zh-cn": "裁羽弑音",
+    "ja": "音の末路",
+    "ko": "깃털의 소리"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nRover-Havoc performs up to 5 consecutive attacks, dealing Havoc DMG.\n\nHeavy Attack\nRover-Havoc consumes STA to attack, dealing Havoc DMG.\nUse Basic Attack after casting Heavy Attack to cast Basic Attack 4.\n\nMid-air Attack\nRover-Havoc consumes STA to cast a Mid-Air Plunging Attack, dealing Havoc DMG.\n\nDodge Counter\nUse Basic Attack after a successful Dodge to attack the target, dealing Havoc DMG.",
+    "zh-tw": "普攻\n進行最多5段的連續攻擊，造成湮滅傷害。\n\n重擊\n消耗耐力攻擊目標，造成湮滅傷害。\n施放重擊後一定時間內短按普攻，將會施放第4段普攻。\n\n空中攻擊\n消耗耐力進行空中下落攻擊，造成湮滅傷害。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成湮滅傷害。",
+    "zh-cn": "普攻\n进行最多5段的连续攻击，造成湮灭伤害。\n\n重击\n消耗耐力攻击目标，造成湮灭伤害。\n施放重击后一定时间内短按普攻，将会施放第4段普攻。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成湮灭伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成湮灭伤害。",
+    "ja": "通常攻撃\n最大5段で消滅ダメージを与える。\n\n重撃\nスタミナを消費して敵を攻撃し、消滅ダメージを与える。\n重撃使用直後に通常攻撃を使うと、通常攻撃4段目が発動される。\n\n空中攻撃\nスタミナを消費して落下攻撃を行い、消滅ダメージを与える。\n\n回避反撃\n回避直後に通常攻撃を使うと、敵を攻撃し、消滅ダメージを与える。",
+    "ko": "일반 공격\n최대 5단까지의 연속 공격을 가하여 인멸 피해를 입힌다.\n\n강공격\n스테미나를 소모하여 목표를 공격하여 인멸 피해를 입힌다.\n강공격 발동 후 일정 시간 내에 일반 공격을 짧게 누르면 일반 공격 4단이 발동된다.\n\n공중 공격\n스테미나를 소모하여 목표에게 공중 낙하 공격을 가하고 인멸 피해를 입힌다.\n\n회피 반격\n회피 성공 후 일정 시간 내에 일반 공격을 짧게 누르면 목표를 공격하여 인멸 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Havoc DMG.\n\nHeavy Attack\nConsume STA to deal Havoc DMG.\nUse Basic Attack after casting a Heavy Attack to cast Basic Attack 4.\n\nMid-air Attack\nConsume STA to deal Havoc DMG.\n\nDodge Counter\nDeal Havoc DMG.",
+    "zh-tw": "普攻\n造成湮滅傷害。\n\n重擊\n消耗耐力，造成湮滅傷害。\n施放重擊後一定時間內短按普攻，將會施放第4段普攻。\n\n空中攻擊\n消耗耐力，造成湮滅傷害。\n\n閃避反擊\n造成湮滅傷害。",
+    "zh-cn": "普攻\n造成湮灭伤害。\n\n重击\n消耗耐力，造成湮灭伤害。\n施放重击后一定时间内短按普攻，将会施放第4段普攻。\n\n空中攻击\n消耗耐力，造成湮灭伤害。\n\n闪避反击\n造成湮灭伤害。",
+    "ja": "通常攻撃\n消滅ダメージを与える。\n\n重撃\nスタミナを消費し、消滅ダメージを与える。\n重撃発動直後に通常攻撃を使うと、通常攻撃4段目が発動される。\n\n空中攻撃\nスタミナを消費し、消滅ダメージを与える。\n\n回避反撃\n消滅ダメージを与える。",
+    "ko": "일반 공격\n인멸 피해를 입힌다.\n\n강공격\n스태미나를 소모하여 인멸 피해를 입힌다.\n강공격 발동 후 일정 시간 내에 일반 공격을 짧게 누르면 일반 공격 4단이 발동된다.\n\n공중 공격\n스태미나를 소모하여 인멸 피해를 입힌다.\n\n회피 반격\n인멸 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "28.50%",
+      "30.84%",
+      "33.18%",
+      "36.45%",
+      "38.79%",
+      "41.48%",
+      "45.21%",
+      "48.95%",
+      "52.69%",
+      "56.67%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "28.50%*2",
+      "30.84%*2",
+      "33.18%*2",
+      "36.45%*2",
+      "38.79%*2",
+      "41.48%*2",
+      "45.21%*2",
+      "48.95%*2",
+      "52.69%*2",
+      "56.67%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "42.75%",
+      "46.26%",
+      "49.77%",
+      "54.67%",
+      "58.18%",
+      "62.21%",
+      "67.82%",
+      "73.43%",
+      "79.04%",
+      "85.00%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 4 DMG",
+      "zh-tw": "第四段傷害",
+      "zh-cn": "第四段伤害",
+      "ja": "4段目ダメージ",
+      "ko": "4단 피해"
+     },
+     "values": [
+      "20.27%*3",
+      "21.93%*3",
+      "23.60%*3",
+      "25.92%*3",
+      "27.58%*3",
+      "29.50%*3",
+      "32.15%*3",
+      "34.81%*3",
+      "37.47%*3",
+      "40.30%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 5 DMG",
+      "zh-tw": "第五段傷害",
+      "zh-cn": "第五段伤害",
+      "ja": "5段目ダメージ",
+      "ko": "5단 피해"
+     },
+     "values": [
+      "47.50%*2",
+      "51.40%*2",
+      "55.29%*2",
+      "60.75%*2",
+      "64.64%*2",
+      "69.12%*2",
+      "75.35%*2",
+      "81.59%*2",
+      "87.82%*2",
+      "94.44%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "48.00%",
+      "51.94%",
+      "55.88%",
+      "61.39%",
+      "65.32%",
+      "69.85%",
+      "76.15%",
+      "82.44%",
+      "88.74%",
+      "95.43%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack DMG",
+      "zh-tw": "空中攻擊傷害",
+      "zh-cn": "空中攻击伤害",
+      "ja": "空中攻撃ダメージ",
+      "ko": "공중 공격 피해"
+     },
+     "values": [
+      "58.90%",
+      "63.73%",
+      "68.56%",
+      "75.33%",
+      "80.16%",
+      "85.71%",
+      "93.44%",
+      "101.17%",
+      "108.89%",
+      "117.10%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "90.25%",
+      "97.66%",
+      "105.06%",
+      "115.42%",
+      "122.82%",
+      "131.33%",
+      "143.17%",
+      "155.01%",
+      "166.85%",
+      "179.43%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack STA Cost",
+      "zh-tw": "重擊耐力消耗",
+      "zh-cn": "重击耐力消耗",
+      "ja": "重撃スタミナ消費",
+      "ko": "강공격 스태미나 소모"
+     },
+     "values": [
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊耐力消耗",
+      "zh-cn": "空中攻击耐力消耗",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001702,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Wingblade",
+    "zh-tw": "行刃",
+    "zh-cn": "行刃",
+    "ja": "音の翼",
+    "ko": "평정의 칼날"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Transform sound into feathers, dealing Havoc DMG.",
+    "zh-tw": "化音成羽造成湮滅傷害。",
+    "zh-cn": "化音成羽造成湮灭伤害。",
+    "ja": "音の黒羽は消滅ダメージを与える。",
+    "ko": "음률의 날개로 인멸 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Transform sound into feathers, dealing Havoc DMG.",
+    "zh-tw": "化音成羽造成湮滅傷害。",
+    "zh-cn": "化音成羽造成湮灭伤害。",
+    "ja": "音の黒羽を使って消滅ダメージを与える。",
+    "ko": "음률의 날개로 인멸 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "144.00%*2",
+      "155.81%*2",
+      "167.62%*2",
+      "184.15%*2",
+      "195.96%*2",
+      "209.54%*2",
+      "228.43%*2",
+      "247.32%*2",
+      "266.22%*2",
+      "286.29%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001703,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Deadening Abyss",
+    "zh-tw": "臨淵死寂",
+    "zh-cn": "临渊死寂",
+    "ja": "淵の静寂",
+    "ko": "임연사적"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Rover gathers resonating sounds to attack targets, dealing Havoc DMG.",
+    "zh-tw": "聚攏迴響於掌間，攻擊前方的目標，造成湮滅傷害。",
+    "zh-cn": "聚拢回响于掌间，攻击前方的目标，造成湮灭伤害。",
+    "ja": "反響を手のひらに集めて前方の敵に放出し、消滅ダメージを与える。",
+    "ko": "울림이 손에 모이며 전방 목표를 공격하여 인멸 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Gather resonating sounds to attack targets ahead, dealing Havoc DMG.",
+    "zh-tw": "聚攏迴響於掌間，攻擊前方的目標，造成湮滅傷害。",
+    "zh-cn": "聚拢回响于掌间，攻击前方的目标，造成湮灭伤害。",
+    "ja": "反響を手のひらに集めて前方の敵に放出し、消滅ダメージを与える。",
+    "ko": "울림이 손에 모이며 전방 목표를 공격하여 인멸 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "격비 피해"
+     },
+     "values": [
+      "765.00%",
+      "827.73%",
+      "890.46%",
+      "978.29%",
+      "1041.02%",
+      "1113.16%",
+      "1213.52%",
+      "1313.89%",
+      "1414.26%",
+      "1520.90%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001704,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Metamorph",
+    "zh-tw": "變格",
+    "zh-cn": "变格",
+    "ja": "変格",
+    "ko": "변격"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "In the Dark Surge state, gain 20% Havoc DMG Bonus.",
+    "zh-tw": "處於暗湧狀態時，湮滅傷害加成提升20%。",
+    "zh-cn": "处于暗涌状态时，湮灭伤害加成提升20%。",
+    "ja": "暗湧状態中、消滅ダメージが20%アップ。",
+    "ko": "다크 서지 상태일 경우, 인멸 피해 보너스가 20% 증가된다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001705,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Bleak Crescendo",
+    "zh-tw": "攏音",
+    "zh-cn": "拢音",
+    "ja": "集約",
+    "ko": "음향 전달 효과"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "While in the Dark Surge state, Basic Attack recovers 1 extra Resonance Energy when it hits a target. This effect can be triggered 1 time per second.",
+    "zh-tw": "處於暗湧狀態時，普攻命中目標時額外回復1點共鳴能量，該效果每秒可觸發1次。",
+    "zh-cn": "处于暗涌状态时，普攻命中目标时额外回复1点共鸣能量，该效果每秒可触发1次。",
+    "ja": "暗湧状態中、通常攻撃で敵に命中すると、共鳴エネルギーを1Pt獲得し、1秒ごとに1回発動可能。",
+    "ko": "다크 서지 상태일 경우, 일반 공격으로 목표 명중 시 추가로 공명 에너지 1pt가 회복되며, 해당 효과는 초당 1회 발생할 수 있다"
+   },
+   "summary": {
+    "en": "While in the Dark Surge state, Basic Attack recovers 1 extra Resonance Energy when it hits a target. This effect can be triggered once every second.",
+    "zh-tw": "處於暗湧狀態時，普攻命中目標時額外回復1點共鳴能量，該效果每秒可觸發1次。",
+    "zh-cn": "处于暗涌状态时，普攻命中目标时额外回复1点共鸣能量，该效果每秒可触发1次。",
+    "ja": "暗湧状態中、通常攻撃で敵に命中すると、共鳴エネルギーを1Pt獲得し、1秒ごとに1回発動可能。",
+    "ko": "다크 서지 상태일 경우, 일반 공격으로 목표 명중 시 추가로 공명 에너지 1pt가 회복되며, 해당 효과는 초당 1회 발생할 수 있다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001706,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Instant of Annihilation",
+    "zh-tw": "化刹",
+    "zh-cn": "化刹",
+    "ja": "抑止",
+    "ko": "화찰"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Attack the target, dealing Havoc DMG.",
+    "zh-tw": "攻擊目標，造成湮滅傷害。",
+    "zh-cn": "攻击目标，造成湮灭伤害。",
+    "ja": "敵を攻撃して消滅ダメージを与える。",
+    "ko": "목표를 공격하여  인멸 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Deal Havoc DMG.",
+    "zh-tw": "造成湮滅傷害。",
+    "zh-cn": "造成湮灭伤害。",
+    "ja": "消滅ダメージを与える。",
+    "ko": "인멸 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "100.00%",
+      "108.20%",
+      "116.40%",
+      "127.88%",
+      "136.08%",
+      "145.51%",
+      "158.63%",
+      "171.75%",
+      "184.87%",
+      "198.81%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001707,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Umbra Eclipse",
+    "zh-tw": "永夜開明",
+    "zh-cn": "永夜开明",
+    "ja": "明るき永夜",
+    "ko": "영야개명"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Devastation\nWhen \"Umbra\" is full, hold Basic Attack to cast Devastation to attack the target, dealing Havoc DMG, considered as Heavy Attack DMG.\n\nDark Surge\nAfter casting Devastation, Rover enters the Dark Surge state. In this state:\n-Basic Attack is replaced with Enhanced Basic Attack, which performs up to 5 consecutive attacks, dealing Havoc DMG.\n-Heavy Attack is replaced with Enhanced Heavy Attack;\n-Use Basic Attack after casting Enhanced Heavy Attack to cast Heavy Attack Thwackblade to attack the target, dealing Havoc DMG, considered as Heavy Attack DMG.\n-Use Basic Attack after casting Heavy Attack Thwackblade to cast Enhanced Basic Attack 3 to attack the target, dealing Havoc DMG;\n-Resonance Skill Wingblade is replaced with Resonance Skill Lifetaker, transforming sounds into blades to attack the target, dealing Havoc DMG.\n\nUmbra\nRover can hold up to 100 points of Umbra.\nNormal Attack Tuneslayer recovers Umbra on hit.\nResonance Skill Wingblade recovers Umbra when cast.\nResonance Skill Lifetaker recovers Umbra when cast.\nIntro Skill Instant of Annihilation recovers Umbra when cast.",
+    "zh-tw": "滅音\n【暗流】充滿時，長按普攻將會施放滅音攻擊目標，造成湮滅傷害，此次傷害為重擊傷害。\n\n暗湧狀態\n施放滅音後，進入暗湧狀態，在該狀態下：\n·普攻替換為强化普攻，可進行最多5段的連續攻擊，造成湮滅傷害；\n·重擊替換為强化重擊；\n·施放强化重擊後短按普攻，將會施放重擊鳴刃攻擊目標，造成湮滅傷害，此次傷害為重擊傷害；\n·施放重擊鳴刃後短按普攻，將會施放第3段强化普攻攻擊目標，造成湮滅傷害；\n·共鳴技能行刃替換為共鳴技能破命，化音為刃攻擊目標，造成湮滅傷害。\n\n暗流獲取規則\n【暗流】上限100點。\n常態攻擊裁羽弑音命中目標時，可積攢【暗流】。\n施放共鳴技能行刃時，可積攢【暗流】。\n施放共鳴技能破命時，可積攢【暗流】。\n施放變奏技能化刹時，可積攢【暗流】。",
+    "zh-cn": "灭音\n【暗流】充满时，长按普攻将会施放灭音攻击目标，造成湮灭伤害，此次伤害为重击伤害。\n\n暗涌状态\n施放灭音后，进入暗涌状态，在该状态下：\n·普攻替换为强化普攻，可进行最多5段的连续攻击，造成湮灭伤害；\n·重击替换为强化重击；\n·施放强化重击后短按普攻，将会施放重击鸣刃攻击目标，造成湮灭伤害，此次伤害为重击伤害；\n·施放重击鸣刃后短按普攻，将会施放第3段强化普攻攻击目标，造成湮灭伤害；\n·共鸣技能行刃替换为共鸣技能破命，化音为刃攻击目标，造成湮灭伤害。\n\n暗流获取规则\n【暗流】上限100点。\n常态攻击裁羽弑音命中目标时，可积攒【暗流】。\n施放共鸣技能行刃时，可积攒【暗流】。\n施放共鸣技能破命时，可积攒【暗流】。\n施放变奏技能化刹时，可积攒【暗流】。",
+    "ja": "滅びの音\n【暗流】満タン時、通常攻撃を長押しすると、滅びの音を使って敵を攻撃し、消滅ダメージを与える。このダメージは重撃ダメージと見なされる。\n\n暗湧\n滅びの音発動後、暗湧状態になる。暗湧状態では：\n·通常攻撃は強化通常攻撃に代わる。最大5段の連続攻撃で、消滅ダメージを与える。\n·重撃は強化重撃に代わる。\n·強化重撃発動後、通常攻撃を使うと、重撃刃鳴らしを使って敵を攻撃し、消滅ダメージを与えるこのダメージは重撃ダメージと見なされる。\n·重撃刃鳴らし発動後、通常攻撃を使うと、強化通常攻撃3段目を使って敵を攻撃し、消滅ダメージを与える。\n·共鳴スキル音の翼が共鳴スキル命刈りに代わり、音を刃にして敵を攻撃し、消滅ダメージを与える。\n\n暗流の獲得方法\n【暗流】は最大100Pt。\n基本攻撃音の末路で敵に命中すると、【暗流】を獲得。\n共鳴スキル音の翼発動で【暗流】を獲得。\n共鳴スキル命刈り発動で【暗流】を獲得。\n変奏スキル抑止発動で【暗流】を獲得。",
+    "ko": "멸음\n「어둠의 흐름」이 가득 찰 시, 일반 공격을 길게 누르면 멸음을 발동하여 목표에게 인멸 피해를 가하며, 해당 피해는 강공격 피해로 적용된다.\n\n다크 서지 상태\n멸음 발동 후, 다크 서지 상태가 되며, 해당 상태에서는 다음과 같은 효과를 얻을 수 있다.\n· 일반 공격이 강화된 일반 공격으로 전환되며, 최대 5단까지 연속 공격이 가능하고, 인멸 피해를 입힌다.\n· 강공격이 강화된 강공격으로 전환된다.\n· 강화된 강공격 발동 후, 일반 공격을 짧게 누르면 우짖는 칼날을 발동하여 목표에게 인멸 피해를 입히며, 해당 피해는 강공격 피해로 적용된다.\n· 강공격 우짖는 칼날 발동 후, 일반 공격을 짧게 누르면 강화된 일반 공격 3단을 발동하여 목표에게 인멸 피해를 입힌다.\n· 공명 스킬 평정의 칼날이 공명 스킬 격살로 전환되며, 음률을 칼날로 변화시켜 목표를 공격하여 인멸 피해를 입힌다.\n\n어둠의 흐름 획득 규칙\n「어둠의 흐름」 최대 누적 가능: 100pt\n기본 공격 깃털의 소리로 목표 명중 시, 「어둠의 흐름」 축적 가능\n공명 스킬 평정의 칼날 발동 시, 「어둠의 흐름」 축적 가능\n공명 스킬 격살 발동 시, 「어둠의 흐름」 축적 가능\n변주 스킬 화찰 발동 시, 「어둠의 흐름」 축적 가능"
+   },
+   "summary": {
+    "en": "Devastation\nWhen Umbra is full, hold Basic Attack to cast Devastation, dealing Havoc DMG.\n\nDark Surge\nAfter casting Devastation, Rover enters the Dark Surge state. In this state:\n- Basic Attack becomes Enhanced Basic Attack.\n- Heavy Attack becomes Enhanced Heavy Attack.\n- Use Basic Attack after Enhanced Heavy Attack to perform Heavy Attack Thwackblade, dealing Havoc DMG.\n- Use Basic Attack after Heavy Attack Thwackblade to perform Enhanced Basic Attack 3, dealing Havoc DMG.\n- Resonance Skill Wingblade becomes Resonance Skill Lifetaker, dealing Havoc DMG.\n\nUmbra\nRover can hold up to 100 points of Umbra.\nRover gains Umbra through Normal Attack, Resonance Skill, and Intro Skill.",
+    "zh-tw": "滅音\n【暗流】充滿時，長按普攻將會施放滅音，造成湮滅傷害。\n\n暗湧狀態\n施放滅音後，進入暗湧狀態，在該狀態下：\n·普攻替換為強化普攻；\n·重擊替換為強化重擊；\n·施放強化重擊後短按普攻，將會施放重擊鳴刃攻擊目標，造成湮滅傷害；\n·施放重擊鳴刃後短按普攻，將會施放第3段強化普攻，造成湮滅傷害；\n·共鳴技能行刃替換為共鳴技能破命，造成湮滅傷害。\n\n暗流獲取規則\n【暗流】上限100點。\n【暗流】獲取途徑：常態攻擊、共鳴技能、變奏技能。",
+    "zh-cn": "灭音\n【暗流】充满时，长按普攻将会施放灭音，造成湮灭伤害。\n\n暗涌状态\n施放灭音后，进入暗涌状态，在该状态下：\n·普攻替换为强化普攻；\n·重击替换为强化重击；\n·施放强化重击后短按普攻，将会施放重击鸣刃攻击目标，造成湮灭伤害；\n·施放重击鸣刃后短按普攻，将会施放第3段强化普攻，造成湮灭伤害；\n·共鸣技能行刃替换为共鸣技能破命，造成湮灭伤害。\n\n暗流获取规则\n【暗流】上限100点。\n【暗流】获取途径：常态攻击、共鸣技能、变奏技能。",
+    "ja": "滅びの音\n【暗流】満タン時、通常攻撃を長押しすると、滅びの音を使って敵を攻撃し、消滅ダメージを与える。\n\n暗湧状態\n滅びの音発動後、暗湧状態になる。暗湧状態では：\n·通常攻撃は強化通常攻撃に代わる。\n·重撃は強化重撃に代わる。\n·強化重撃発動後、通常攻撃を使うと、重撃刃鳴らしを使って敵を攻撃し、消滅ダメージを与える。\n·重撃刃鳴らし発動後、通常攻撃を使うと、強化通常攻撃3段目を使って敵を攻撃し、消滅ダメージを与える。\n·共鳴スキル音の翼が共鳴スキル命刈りに代わり、消滅ダメージを与える。\n\n【暗流】の獲得について\n【暗流】は最大100Pt。\n【暗流】の獲得方法：基本攻撃、共鳴スキル、変奏スキル。",
+    "ko": "멸음\n「어둠의 흐름」이 가득 찰 시, 일반 공격을 길게 누르면 멸음을 발동하여 목표에게 인멸 피해를 입힌다.\n\n다크 서지 상태\n멸음 발동 후, 다크 서지 상태가 되며, 해당 상태에서는 다음과 같은 효과를 얻을 수 있다.\n· 일반 공격이 강화된 일반 공격으로 대체된다.\n· 강공격이 강화된 강공격으로 대체된다.\n· 강화된 강공격 발동 후, 일반 공격을 짧게 누르면 우짖는 칼날을 발동하여 목표를 공격하고 인멸 피해를 입힌다.\n· 강공격 우짖는 칼날 발동 후 일반 공격을 짧게 누르면 강화된 일반 공격 3단을 발동하여 인멸 피해를 입힌다.\n· 공명 스킬 평정의 칼날을 공명 스킬 격살로 대체되어 인멸 피해를 입힌다.\n\n어둠의 흐름 획득 규칙\n「어둠의 흐름」 최대 누적 가능: 100pt\n「어둠의 흐름」 획득 방법: 기본 공격, 공명 스킬, 변주 스킬"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Devastation Damage",
+      "zh-tw": "滅音傷害",
+      "zh-cn": "灭音伤害",
+      "ja": "滅びの音ダメージ",
+      "ko": "멸음 피해"
+     },
+     "values": [
+      "114.75%",
+      "124.16%",
+      "133.57%",
+      "146.75%",
+      "156.16%",
+      "166.98%",
+      "182.03%",
+      "197.09%",
+      "212.14%",
+      "228.14%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Umbra: Basic Attack Stage 1 DMG",
+      "zh-tw": "暗流·普攻第一段傷害",
+      "zh-cn": "暗流·普攻第一段伤害",
+      "ja": "暗流・通常攻撃1段目ダメージ",
+      "ko": "어둠의 흐름 · 일반 공격 1단 피해"
+     },
+     "values": [
+      "28.35%",
+      "30.68%",
+      "33.00%",
+      "36.26%",
+      "38.58%",
+      "41.26%",
+      "44.98%",
+      "48.70%",
+      "52.42%",
+      "56.37%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Umbra: Basic Attack Stage 2 DMG",
+      "zh-tw": "暗流·普攻第二段傷害",
+      "zh-cn": "暗流·普攻第二段伤害",
+      "ja": "暗流・通常攻撃2段目ダメージ",
+      "ko": "어둠의 흐름 · 일반 공격 2단 피해"
+     },
+     "values": [
+      "47.25%",
+      "51.13%",
+      "55.00%",
+      "60.43%",
+      "64.30%",
+      "68.76%",
+      "74.96%",
+      "81.16%",
+      "87.36%",
+      "93.94%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Umbra: Basic Attack Stage 3 DMG",
+      "zh-tw": "暗流·普攻第三段傷害",
+      "zh-cn": "暗流·普攻第三段伤害",
+      "ja": "暗流・通常攻撃3段目ダメージ",
+      "ko": "어둠의 흐름 · 일반 공격 3단 피해"
+     },
+     "values": [
+      "78.30%",
+      "84.73%",
+      "91.15%",
+      "100.14%",
+      "106.56%",
+      "113.94%",
+      "124.21%",
+      "134.49%",
+      "144.76%",
+      "155.67%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Umbra: Basic Attack Stage 4 DMG",
+      "zh-tw": "暗流·普攻第四段傷害",
+      "zh-cn": "暗流·普攻第四段伤害",
+      "ja": "暗流・通常攻撃4段目ダメージ",
+      "ko": "어둠의 흐름 · 일반 공격 4단 피해"
+     },
+     "values": [
+      "18.68%*3+56.03%",
+      "20.21%*3+60.62%",
+      "21.74%*3+65.22%",
+      "23.89%*3+71.65%",
+      "25.42%*3+76.24%",
+      "27.18%*3+81.53%",
+      "29.63%*3+88.88%",
+      "32.08%*3+96.23%",
+      "34.53%*3+103.58%",
+      "37.13%*3+111.39%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Umbra: Basic Attack Stage 5 DMG",
+      "zh-tw": "暗流·普攻第五段傷害",
+      "zh-cn": "暗流·普攻第五段伤害",
+      "ja": "暗流・通常攻撃5段目ダメージ",
+      "ko": "어둠의 흐름 · 일반 공격 5단 피해"
+     },
+     "values": [
+      "14.35%*4+57.38%",
+      "15.52%*4+62.08%",
+      "16.70%*4+66.79%",
+      "18.35%*4+73.38%",
+      "19.52%*4+78.08%",
+      "20.88%*4+83.49%",
+      "22.76%*4+91.02%",
+      "24.64%*4+98.55%",
+      "26.52%*4+106.07%",
+      "28.52%*4+114.07%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Umbra: Heavy Attack DMG",
+      "zh-tw": "暗流·重擊傷害",
+      "zh-cn": "暗流·重击伤害",
+      "ja": "暗流・重撃ダメージ",
+      "ko": "어둠의 흐름 · 강공격 피해"
+     },
+     "values": [
+      "64.80%",
+      "70.12%",
+      "75.43%",
+      "82.87%",
+      "88.18%",
+      "94.30%",
+      "102.80%",
+      "111.30%",
+      "119.80%",
+      "128.83%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Umbra: Thwackblade Damage",
+      "zh-tw": "暗流·鳴刃傷害",
+      "zh-cn": "暗流·鸣刃伤害",
+      "ja": "暗流・刃鳴らしダメージ",
+      "ko": "어둠의 흐름 · 우짖는 칼날 피해"
+     },
+     "values": [
+      "63.70%+5.00%*4",
+      "68.93%+5.41%*4",
+      "74.15%+5.82%*4",
+      "81.46%+6.40%*4",
+      "86.69%+6.81%*4",
+      "92.69%+7.28%*4",
+      "101.05%+7.94%*4",
+      "109.41%+8.59%*4",
+      "117.77%+9.25%*4",
+      "126.65%+9.95%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Umbra: Plunging Attack DMG",
+      "zh-tw": "暗流·下落攻擊傷害",
+      "zh-cn": "暗流·下落攻击伤害",
+      "ja": "暗流・落下攻撃ダメージ",
+      "ko": "어둠의 흐름 · 낙하 공격 피해"
+     },
+     "values": [
+      "62.00%",
+      "67.09%",
+      "72.17%",
+      "79.29%",
+      "84.37%",
+      "90.22%",
+      "98.36%",
+      "106.49%",
+      "114.62%",
+      "123.27%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Umbra: Dodge Counter DMG",
+      "zh-tw": "暗流·閃避反擊傷害",
+      "zh-cn": "暗流·闪避反击伤害",
+      "ja": "暗流・回避反撃ダメージ",
+      "ko": "어둠의 흐름 · 회피 반격 피해"
+     },
+     "values": [
+      "159.30%",
+      "172.37%",
+      "185.43%",
+      "203.72%",
+      "216.78%",
+      "231.80%",
+      "252.70%",
+      "273.60%",
+      "294.50%",
+      "316.71%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Umbra: Heavy Attack STA Cost",
+      "zh-tw": "暗流·重擊耐力消耗",
+      "zh-cn": "暗流·重击耐力消耗",
+      "ja": "暗流・重撃スタミナ消費",
+      "ko": "어둠의 흐름 · 강공격 스태미나 소모량"
+     },
+     "values": [
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25"
+     ]
+    },
+    {
+     "label": {
+      "en": "Umbra: Plunging STA Cost",
+      "zh-tw": "暗流·下落耐力消耗",
+      "zh-cn": "暗流·下落耐力消耗",
+      "ja": "暗流・落下攻撃スタミナ消費",
+      "ko": "어둠의 흐름 · 낙하 스태미나 소모량"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "Umbra: Lifetaker Damage",
+      "zh-tw": "暗流·破命傷害",
+      "zh-cn": "暗流·破命伤害",
+      "ja": "暗流・命刈りダメージ",
+      "ko": "어둠의 흐름 · 격살 피해"
+     },
+     "values": [
+      "139.00%*2+5.00%*4",
+      "150.40%*2+5.41%*4",
+      "161.80%*2+5.82%*4",
+      "177.76%*2+6.40%*4",
+      "189.16%*2+6.81%*4",
+      "202.26%*2+7.28%*4",
+      "220.50%*2+7.94%*4",
+      "238.74%*2+8.59%*4",
+      "256.97%*2+9.25%*4",
+      "276.35%*2+9.95%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Umbra: Lifetaker Cooldown",
+      "zh-tw": "暗流·破命冷卻時間",
+      "zh-cn": "暗流·破命冷却时间",
+      "ja": "暗流・命刈りクールタイム",
+      "ko": "어둠의 흐름 · 격살 쿨타임"
+     },
+     "values": [
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Lifetaker Concerto Regen",
+      "zh-tw": "破命回復協奏能量",
+      "zh-cn": "破命回复协奏能量",
+      "ja": "命刈り協奏エネルギー獲得",
+      "ko": "격살로 협주 에너지 회복"
+     },
+     "values": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001709,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Soundweaver",
+    "zh-tw": "喚聲",
+    "zh-cn": "唤声",
+    "ja": "慟哭",
+    "ko": "소리의 부름"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Rover summons a Havoc Field, dealing Havoc DMG of 143.3% of Rover's ATK to all targets within the range every 2s for 6s.",
+    "zh-tw": "召喚湮滅場攻擊目標，每2秒對湮滅場範圍內的目標造成143.3%攻擊的湮滅傷害，持續6秒。",
+    "zh-cn": "召唤湮灭场攻击目标，每2秒对湮灭场范围内的目标造成143.3%攻击的湮灭伤害，持续6秒。",
+    "ja": "消滅フィールドを召喚して敵を攻撃する。2秒对ごとに消滅フィールド範囲内の敵に143.3%の消滅ダメージを与える。6秒間持続。",
+    "ko": "인멸 필드를 소환하여 목표를 공격하고, 2초마다 인멸 필드 범위 내의 목표에게 공격력의 143.3%에 해당하는 인멸 피해를 입히며, 6초간 지속된다"
+   },
+   "summary": {
+    "en": "Summon a Havoc Field, dealing Havoc DMG equal to 143.3% of Rover's ATK every 2s to all targets within range for 6s.",
+    "zh-tw": "召喚湮滅場攻擊目標，每2秒造成143.3%攻擊的湮滅傷害，持續6秒。",
+    "zh-cn": "召唤湮灭场攻击目标，每2秒造成143.3%攻击的湮灭伤害，持续6秒。",
+    "ja": "消滅フィールドを召喚して敵を攻撃する。消滅フィールドは2秒ごとに範囲内にいる敵に攻撃力143.3%の消滅ダメージを与える。この効果は6秒間持続。",
+    "ko": "인멸 필드를 소환하여 목표를 공격하고, 2초마다 공격력의 143.3%에 해당하는 인멸 피해를 입히며, 6초간 지속된다"
+   },
+   "coopText": {
+    "en": "Summon a Havoc Field to attack the targets, dealing Havoc DMG equal to 143.3% of Rover's ATK every 2s to all targets within the range for 6s.",
+    "zh-tw": "召喚湮滅場攻擊目標，每2秒對湮滅場範圍內的目標造成143.3%攻擊的湮滅傷害，持續6秒。",
+    "zh-cn": "召唤湮灭场攻击目标，每2秒对湮灭场范围内的目标造成143.3%攻击的湮灭伤害，持续6秒。",
+    "ja": "消滅フィールドを召喚して敵に攻撃する。消滅フィールドは2秒ごとに範囲内にいる敵に攻撃力143.3%の消滅ダメージを与える。この効果は6秒間持続。",
+    "ko": "인멸 필드를 소환하여 목표를 공격하고, 2초마다 인멸 필드 범위 내의 목표에게 공격력의 143.3%에 해당하는 인멸 피해를 입히며, 6초간 지속된다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1001710,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Sword",
+    "zh-tw": "諧度破壞·迅刀",
+    "zh-cn": "谐度破坏·迅刀",
+    "ja": "協和破壊・迅刀",
+    "ko": "조화도 파괴 · 직검"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Havoc DMG Bonus+",
+    "zh-tw": "湮滅傷害加成提升",
+    "zh-cn": "湮灭伤害加成提升",
+    "ja": "消滅ダメージアップ",
+    "ko": "인멸 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Havoc DMG Bonus increased by 1.80%.",
+    "zh-tw": "湮滅傷害加成提升1.80%",
+    "zh-cn": "湮灭伤害加成提升1.80%",
+    "ja": "消滅ダメージ1.80%アップ",
+    "ko": "인멸 피해 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 27,
+    "key": "DamageChangeElement6",
+    "names": {
+     "en": "Havoc DMG Bonus",
+     "zh-tw": "湮滅傷害加成",
+     "zh-cn": "湮灭伤害加成",
+     "ja": "消滅ダメージアップ",
+     "ko": "인멸 피해 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Havoc DMG Bonus+",
+    "zh-tw": "湮滅傷害加成提升",
+    "zh-cn": "湮灭伤害加成提升",
+    "ja": "消滅ダメージアップ",
+    "ko": "인멸 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Havoc DMG Bonus increased by 1.80%.",
+    "zh-tw": "湮滅傷害加成提升1.80%",
+    "zh-cn": "湮灭伤害加成提升1.80%",
+    "ja": "消滅ダメージ1.80%アップ",
+    "ko": "인멸 피해 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 27,
+    "key": "DamageChangeElement6",
+    "names": {
+     "en": "Havoc DMG Bonus",
+     "zh-tw": "湮滅傷害加成",
+     "zh-cn": "湮灭伤害加成",
+     "ja": "消滅ダメージアップ",
+     "ko": "인멸 피해 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Havoc DMG Bonus+",
+    "zh-tw": "湮滅傷害加成提升",
+    "zh-cn": "湮灭伤害加成提升",
+    "ja": "消滅ダメージアップ",
+    "ko": "인멸 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Havoc DMG Bonus increased by 4.20%.",
+    "zh-tw": "湮滅傷害加成提升4.20%",
+    "zh-cn": "湮灭伤害加成提升4.20%",
+    "ja": "消滅ダメージ4.20%アップ",
+    "ko": "인멸 피해 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 27,
+    "key": "DamageChangeElement6",
+    "names": {
+     "en": "Havoc DMG Bonus",
+     "zh-tw": "湮滅傷害加成",
+     "zh-cn": "湮灭伤害加成",
+     "ja": "消滅ダメージアップ",
+     "ko": "인멸 피해 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400124,
+     "names": {
+      "en": "Dreamless Feather",
+      "zh-tw": "無妄之羽",
+      "zh-cn": "无妄之羽",
+      "ja": "無妄の羽",
+      "ko": "무망의 깃털"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400124,
+     "names": {
+      "en": "Dreamless Feather",
+      "zh-tw": "無妄之羽",
+      "zh-cn": "无妄之羽",
+      "ja": "無妄の羽",
+      "ko": "무망의 깃털"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400124,
+     "names": {
+      "en": "Dreamless Feather",
+      "zh-tw": "無妄之羽",
+      "zh-cn": "无妄之羽",
+      "ja": "無妄の羽",
+      "ko": "무망의 깃털"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Havoc DMG Bonus+",
+    "zh-tw": "湮滅傷害加成提升",
+    "zh-cn": "湮灭伤害加成提升",
+    "ja": "消滅ダメージアップ",
+    "ko": "인멸 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Havoc DMG Bonus increased by 4.20%.",
+    "zh-tw": "湮滅傷害加成提升4.20%",
+    "zh-cn": "湮灭伤害加成提升4.20%",
+    "ja": "消滅ダメージ4.20%アップ",
+    "ko": "인멸 피해 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 27,
+    "key": "DamageChangeElement6",
+    "names": {
+     "en": "Havoc DMG Bonus",
+     "zh-tw": "湮滅傷害加成",
+     "zh-cn": "湮灭伤害加成",
+     "ja": "消滅ダメージアップ",
+     "ko": "인멸 피해 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400124,
+     "names": {
+      "en": "Dreamless Feather",
+      "zh-tw": "無妄之羽",
+      "zh-cn": "无妄之羽",
+      "ja": "無妄の羽",
+      "ko": "무망의 깃털"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Cryptic Insight",
+    "zh-tw": "弦外知機",
+    "zh-cn": "弦外知机",
+    "ja": "弦外の秘音",
+    "ko": "현의 여운"
+   },
+   "text": {
+    "en": "Resonance Skill DMG Bonus is increased by 30%.",
+    "zh-tw": "共鳴技能傷害加成提升30%。",
+    "zh-cn": "共鸣技能伤害加成提升30%。",
+    "ja": "共鳴スキルダメージ30%アップ。",
+    "ko": "공명 스킬 피해 보너스 30% 증가"
+   },
+   "materials": [
+    {
+     "id": 10001604,
+     "names": {
+      "en": "Rover's Waveband",
+      "zh-tw": "漂泊者·湮滅的回音頻段",
+      "zh-cn": "漂泊者·湮灭的回音频段",
+      "ja": "漂泊者・消滅の反響の周波帯",
+      "ko": "방랑자·인멸의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Waning Crescent",
+    "zh-tw": "晦明如朔",
+    "zh-cn": "晦明如朔",
+    "ja": "明滅不定",
+    "ko": "낮과 밤"
+   },
+   "text": {
+    "en": "Reset Resonance Skill's Cooldown when Rover enters the Dark Surge state by casting Heavy Attack Devastation.",
+    "zh-tw": "施放重擊滅音進入暗湧狀態時，重置共鳴技能的冷卻時間。",
+    "zh-cn": "施放重击灭音进入暗涌状态时，重置共鸣技能的冷却时间。",
+    "ja": "重撃滅びの音で暗湧状態になる時、共鳴スキルのクールタイムをリセット。",
+    "ko": "강공격 멸음을 발동하여 다크 서지 상태 진입 시, 공명 스킬의 쿨타임이 리셋된다"
+   },
+   "materials": [
+    {
+     "id": 10001604,
+     "names": {
+      "en": "Rover's Waveband",
+      "zh-tw": "漂泊者·湮滅的回音頻段",
+      "zh-cn": "漂泊者·湮灭的回音频段",
+      "ja": "漂泊者・消滅の反響の周波帯",
+      "ko": "방랑자·인멸의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Surging Resonance",
+    "zh-tw": "聲息湧動",
+    "zh-cn": "声息涌动",
+    "ja": "蠢く音の息吹",
+    "ko": "만물의 울림"
+   },
+   "text": {
+    "en": "In the Dark Surge state, Basic Attack 5 restores HP equal to 10% of total HP lost on hit.",
+    "zh-tw": "處於暗湧狀態時，第5段普攻命中敵人時，可回復已損失生命值10%的生命值。",
+    "zh-cn": "处于暗涌状态时，第5段普攻命中敌人时，可回复已损失生命值10%的生命值。",
+    "ja": "暗湧状態中、通常攻撃5段目が命中した時、失ったHPの10%相当のHPを回復する。",
+    "ko": "다크 서지 상태일 경우, 일반 공격 5단으로 적 명중 시, 손실된 HP의 10%에 해당하는 HP를 회복할 수 있다"
+   },
+   "materials": [
+    {
+     "id": 10001604,
+     "names": {
+      "en": "Rover's Waveband",
+      "zh-tw": "漂泊者·湮滅的回音頻段",
+      "zh-cn": "漂泊者·湮灭的回音频段",
+      "ja": "漂泊者・消滅の反響の周波帯",
+      "ko": "방랑자·인멸의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Annihilated Silence",
+    "zh-tw": "塵聲湮滅",
+    "zh-cn": "尘声湮灭",
+    "ja": "滅ぶ塵の鳴き",
+    "ko": "인멸의 먼지 소리"
+   },
+   "text": {
+    "en": "Heavy Attack Devastation and Resonance Liberation Deadening Abyss reduces enemy's Havoc RES by 10% for 20s on hit.",
+    "zh-tw": "重擊滅音、共鳴解放臨淵死寂命中目標時，目標的湮滅抗性降低10%，持續20秒。",
+    "zh-cn": "重击灭音、共鸣解放临渊死寂命中目标时，目标的湮灭抗性降低10%，持续20秒。",
+    "ja": "重撃滅びの音、共鳴解放淵の静寂が敵に命中した時、敵の消滅耐性が10%ダウン。20秒間持続する。",
+    "ko": "강공격 멸음, 공명 해방 임연사적을 사용하여 목표에 명중 시, 목표의 인멸 저항이 10% 감소하며, 20초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001604,
+     "names": {
+      "en": "Rover's Waveband",
+      "zh-tw": "漂泊者·湮滅的回音頻段",
+      "zh-cn": "漂泊者·湮灭的回音频段",
+      "ja": "漂泊者・消滅の反響の周波帯",
+      "ko": "방랑자·인멸의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "Aeon Symphony",
+    "zh-tw": "萬物寂聽",
+    "zh-cn": "万物寂听",
+    "ja": "静まる万象",
+    "ko": "만물의 경청"
+   },
+   "text": {
+    "en": "In the Dark Surge state, Basic Attack 5 deals an additional Havoc DMG equal to 50% of Basic Attack 5 DMG.",
+    "zh-tw": "處於暗湧狀態時第5段普攻可額外造成一次湮滅傷害，此次傷害為第5段普攻傷害的50%。",
+    "zh-cn": "处于暗涌状态时第5段普攻可额外造成一次湮灭伤害，此次伤害为第5段普攻伤害的50%。",
+    "ja": "暗湧状態中、通常攻撃5段目は、追加で1回消滅ダメージを与える。このダメージは通常攻撃5段目のダメージの50%。",
+    "ko": "다크 서지 상태일 경우 일반 공격 5단은 추가로 1회의 인멸 피해를 입히며, 피해량은 일반 공격 5단 피해의 50%에 해당한다"
+   },
+   "materials": [
+    {
+     "id": 10001604,
+     "names": {
+      "en": "Rover's Waveband",
+      "zh-tw": "漂泊者·湮滅的回音頻段",
+      "zh-cn": "漂泊者·湮灭的回音频段",
+      "ja": "漂泊者・消滅の反響の周波帯",
+      "ko": "방랑자·인멸의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "Ebbing Undercurrent",
+    "zh-tw": "暗湧潮升",
+    "zh-cn": "暗涌潮升",
+    "ja": "昇る闇潮",
+    "ko": "다크 서지 상승"
+   },
+   "text": {
+    "en": "In the Dark Surge state, Rover's Crit. Rate is increased by 25%.",
+    "zh-tw": "處於暗湧狀態時，漂泊者的暴擊提升25%。",
+    "zh-cn": "处于暗涌状态时，漂泊者的暴击提升25%。",
+    "ja": "暗湧状態中、漂泊者のクリティカル率が25%アップ。",
+    "ko": "다크 서지 상태일 경우, 방랑자의 크리티컬이 25% 증가된다"
+   },
+   "materials": [
+    {
+     "id": 10001604,
+     "names": {
+      "en": "Rover's Waveband",
+      "zh-tw": "漂泊者·湮滅的回音頻段",
+      "zh-cn": "漂泊者·湮灭的回音频段",
+      "ja": "漂泊者・消滅の反響の周波帯",
+      "ko": "방랑자·인멸의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1604,
+   "profile": {
+    "birthday": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알 수 없음"
+    },
+    "gender": {
+     "en": "Female",
+     "zh-tw": "女",
+     "zh-cn": "女",
+     "ja": "女",
+     "ko": "여성"
+    },
+    "birthplace": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알 수 없음"
+    },
+    "affiliation": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알 수 없음"
+    },
+    "introduction": {
+     "en": "A mysterious Resonator with the power to absorb all sounds. Currently journeying to find their lost memories.",
+     "zh-tw": "身世不明的共鳴者，擁有吸收一切聲音的力量。\n為了尋回記憶而踏上旅途。",
+     "zh-cn": "身世不明的共鸣者，拥有吸收一切声音的力量。\n为了寻回记忆而踏上旅途。",
+     "ja": "出自不明、失くした記憶を求めて世界を旅している共鳴者、あらゆる「音」を吸収する能力を持つ。",
+     "ko": "정체불명의 공명자, 모든 소리를 흡수할 수 있는 힘을 가지고 있다.\n기억을 되찾기 위해 여행을 떠난다"
+    },
+    "resonanceAbility": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알 수 없음"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알 수 없음"
+    },
+    "overclockDiagnosticReport": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알 수 없음"
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Zhang Ruoyu",
+      "zh-tw": "張若瑜",
+      "zh-cn": "张若瑜",
+      "ja": "Zhang Ruoyu",
+      "ko": "Zhang Ruoyu"
+     },
+     "ja": {
+      "en": "Tanaka Minami",
+      "zh-tw": "田中美海",
+      "zh-cn": "田中美海",
+      "ja": "田中美海",
+      "ko": "Tanaka Minami"
+     },
+     "ko": {
+      "en": "Song Ha Rim",
+      "zh-tw": "Song Ha Rim",
+      "zh-cn": "Song Ha Rim",
+      "ja": "Song Ha Rim",
+      "ko": "송하림"
+     },
+     "en": {
+      "en": "Jane Jackson",
+      "zh-tw": "Jane Jackson",
+      "zh-cn": "Jane Jackson",
+      "ja": "Jane Jackson",
+      "ko": "Jane Jackson"
+     }
+    }
+   },
+   "stories": [],
+   "cherishedItems": [],
+   "voiceLines": [
+    {
+     "id": 160401,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "(Hmm...)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "……よし。",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160402,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "This is a testament to my connection with the world around me, and it's very much my companion now, bearing witness to everything I've experienced on this journey.",
+      "zh-tw": "它是我與這世界的連結，見證我所經歷的一切。",
+      "zh-cn": "它是我与这世界的连结，见证我所经历的一切。",
+      "ja": "旅を共にしてきたこれが、私と世界の繋がりを証明してくれる。",
+      "ko": "이건 나와 이 세상의 연결고리이자 내가 겪은 모든 것의 증명이야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160403,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "(Contemplating)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160404,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "We still have a long journey ahead of us. Let's press on.",
+      "zh-tw": "路途還很遙遠，繼續前進吧。",
+      "zh-cn": "路途还很遥远，继续前进吧。",
+      "ja": "先は長い。急ごう。",
+      "ko": "갈 길이 아직 멀었으니 걸음을 멈추지 마세요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160405,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "Will there be new discoveries?",
+      "zh-tw": "新的發現嗎？",
+      "zh-cn": "新的发现吗？",
+      "ja": "見つけに行こう。まだ見ぬ世界へ。",
+      "ko": "새로운 발견이 있다고요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160406,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "Let me be there for everyone... As we head toward our shared future, leaving the past behind.",
+      "zh-tw": "我想留在大家身邊……從過去，一同邁向明天。",
+      "zh-cn": "我想留在大家身边……从过去，一同迈向明天。",
+      "ja": "皆と一緒に居たい……これからも。",
+      "ko": "저는 여러분 곁에 있고 싶어요... 언제까지나..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160407,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "The world around me... I can hear it clearer now.",
+      "zh-tw": "世界……似乎變得更加清晰。",
+      "zh-cn": "世界……似乎变得更加清晰。",
+      "ja": "世界が……より鮮明に聞こえた。",
+      "ko": "세상이... 더 선명해진 것 같아요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160408,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "This power... it's mysterious, yet reassuring nonetheless.",
+      "zh-tw": "這股力量雖有些不可思議，卻讓我感到十分的安心。",
+      "zh-cn": "这股力量虽有些不可思议，却让我感到十分的安心。",
+      "ja": "不思議な力のはずだが……何故か、親近感がある。",
+      "ko": "이 힘은 다소 불가사의하지만, 저를 매우 안심 시켜주네요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160409,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "I still need more time to acquaint myself with this unfamiliar world.",
+      "zh-tw": "我還需要更多的時間去了解、熟悉這陌生的世界。",
+      "zh-cn": "我还需要更多的时间去了解、熟悉这陌生的世界。",
+      "ja": "この世界を理解するには……まだ時間が必要だ。",
+      "ko": "이 낯선 세상을 이해하고 익숙해지는 데 확실히 더 많은 시간이 필요할 거 같아요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160410,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "A new journey awaits? Brimming with novel sounds, stories, and... fragmented memories.",
+      "zh-tw": "又是新的旅途嗎？新的聲音，新的故事，還有……碎片般的記憶。",
+      "zh-cn": "又是新的旅途吗？新的声音，新的故事，还有……碎片般的记忆。",
+      "ja": "旅に向かうのか？新しい音、新しい物語……そして、記憶の欠片が、待っている。",
+      "ko": "또 새로운 여정인가요? 새로운 목소리, 새로운 이야기, 그리고 기억의 조각들까지..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160411,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "The place where the land ends is where the ocean begins. Our journey is far from ending.",
+      "zh-tw": "陸止於此，海始於斯，我們的旅途還遠未結束。",
+      "zh-cn": "陆止于此，海始于斯，我们的旅途还远未结束。",
+      "ja": "目の前に広がる、果てしない海……旅は、まだまだ終わらない。",
+      "ko": "육지의 끝에는 늘 바다가 있고, 바다를 건너면 또 다른 육지가 있듯 우리의 여정은 아직 끝나지 않았어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160412,
+     "title": {
+      "en": "Heavy Attack: I",
+      "zh-tw": "重擊·一",
+      "zh-cn": "重击·一",
+      "ja": "重撃・1",
+      "ko": "강공격 · Ⅰ"
+     },
+     "text": {
+      "en": "The show begins.",
+      "zh-tw": "揭開帷幕。",
+      "zh-cn": "揭开帷幕。",
+      "ja": "幕開けよ！",
+      "ko": "막을 올려라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160413,
+     "title": {
+      "en": "Heavy Attack: II",
+      "zh-tw": "重擊·二",
+      "zh-cn": "重击·二",
+      "ja": "重撃・2",
+      "ko": "강공격 · Ⅱ"
+     },
+     "text": {
+      "en": "Begone!",
+      "zh-tw": "就此消失！",
+      "zh-cn": "就此消失！",
+      "ja": "消え去れ！",
+      "ko": "사라져라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160414,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Break!",
+      "zh-tw": "破！",
+      "zh-cn": "破！",
+      "ja": "はっ！",
+      "ko": "부서져라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160415,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Disperse.",
+      "zh-tw": "消散吧。",
+      "zh-cn": "消散吧。",
+      "ja": "消えろ。",
+      "ko": "흩어져라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160416,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "Sounds, come forth.",
+      "zh-tw": "聲形回束。",
+      "zh-cn": "声形回束。",
+      "ja": "この手に集え！",
+      "ko": "빛의 형태로!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160417,
+     "title": {
+      "en": "Resonance Skill: IV",
+      "zh-tw": "共鳴技能·四",
+      "zh-cn": "共鸣技能·四",
+      "ja": "共鳴スキル・4",
+      "ko": "공명 스킬 · IV"
+     },
+     "text": {
+      "en": "I sense your weakness.",
+      "zh-tw": "破綻百出。",
+      "zh-cn": "破绽百出。",
+      "ja": "隙だらけね。",
+      "ko": "허점이군"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160418,
+     "title": {
+      "en": "Resonance Skill: V",
+      "zh-tw": "共鳴技能·五",
+      "zh-cn": "共鸣技能·五",
+      "ja": "共鳴スキル・5",
+      "ko": "공명 스킬 · V"
+     },
+     "text": {
+      "en": "No hesitation.",
+      "zh-tw": "不要猶豫。",
+      "zh-cn": "不要犹豫。",
+      "ja": "一気にいくよ！",
+      "ko": "집중해"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160419,
+     "title": {
+      "en": "Resonance Skill: VI",
+      "zh-tw": "共鳴技能·六",
+      "zh-cn": "共鸣技能·六",
+      "ja": "共鳴スキル・6",
+      "ko": "공명 스킬 · VI"
+     },
+     "text": {
+      "en": "Strike from the shadows.",
+      "zh-tw": "和光塵影。",
+      "zh-cn": "和光尘影。",
+      "ja": "光よ、舞え！",
+      "ko": "빛에 이끌려"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160420,
+     "title": {
+      "en": "Resonance Skill: VII",
+      "zh-tw": "共鳴技能·七",
+      "zh-cn": "共鸣技能·七",
+      "ja": "共鳴スキル・7",
+      "ko": "공명 스킬 · VII"
+     },
+     "text": {
+      "en": "Shadow follows.",
+      "zh-tw": "隨影而來。",
+      "zh-cn": "随影而来。",
+      "ja": "影を纏う……",
+      "ko": "어둠의 강림"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160421,
+     "title": {
+      "en": "Resonance Skill: VIII",
+      "zh-tw": "共鳴技能·八",
+      "zh-cn": "共鸣技能·八",
+      "ja": "共鳴スキル・8",
+      "ko": "공명 스킬 · VIII"
+     },
+     "text": {
+      "en": "Checkmate.",
+      "zh-tw": "勝負已定。",
+      "zh-cn": "胜负已定。",
+      "ja": "勝負よ！",
+      "ko": "다 끝났다"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160422,
+     "title": {
+      "en": "Resonance Skill: IX",
+      "zh-tw": "共鳴技能·九",
+      "zh-cn": "共鸣技能·九",
+      "ja": "共鳴スキル・9",
+      "ko": "공명 스킬 · IX"
+     },
+     "text": {
+      "en": "No hesitation!",
+      "zh-tw": "不再猶豫！",
+      "zh-cn": "不再犹豫！",
+      "ja": "私が決める！",
+      "ko": "거침없이!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160423,
+     "title": {
+      "en": "Resonance Skill: X",
+      "zh-tw": "共鳴技能·十",
+      "zh-cn": "共鸣技能·十",
+      "ja": "共鳴スキル・10",
+      "ko": "공명 스킬 · X"
+     },
+     "text": {
+      "en": "Nowhere to hide.",
+      "zh-tw": "無所遁形。",
+      "zh-cn": "无所遁形。",
+      "ja": "逃がさない！",
+      "ko": "도망치려고?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160424,
+     "title": {
+      "en": "Resonance Skill: XI",
+      "zh-tw": "共鳴技能·十一",
+      "zh-cn": "共鸣技能·十一",
+      "ja": "共鳴スキル・11",
+      "ko": "공명 스킬 · XII"
+     },
+     "text": {
+      "en": "Endure and defy.",
+      "zh-tw": "從未破滅。",
+      "zh-cn": "从未破灭。",
+      "ja": "未来のために……！",
+      "ko": "뒤틀린 파멸"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160425,
+     "title": {
+      "en": "Resonance Skill: XII",
+      "zh-tw": "共鳴技能·十二",
+      "zh-cn": "共鸣技能·十二",
+      "ja": "共鳴スキル・12",
+      "ko": "공명 스킬 · XII"
+     },
+     "text": {
+      "en": "Shadow descends.",
+      "zh-tw": "隨影而去。",
+      "zh-cn": "随影而去。",
+      "ja": "影に溶ける！",
+      "ko": "그림자의 인도"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160426,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "Moment of resonance.",
+      "zh-tw": "回聲，於此共鳴。",
+      "zh-cn": "回声，于此共鸣。",
+      "ja": "響け！",
+      "ko": "메아리, 울려 퍼져라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160427,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "The hour is upon us.",
+      "zh-tw": "彌光之際。",
+      "zh-cn": "弥光之际。",
+      "ja": "この光で……！",
+      "ko": "빛과 함께 사라져라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160428,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "The end has come.",
+      "zh-tw": "已至終時。",
+      "zh-cn": "已至终时。",
+      "ja": "これで終わりよ！",
+      "ko": "이제 끝낼 때가 왔어"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160429,
+     "title": {
+      "en": "Resonance Liberation: IV",
+      "zh-tw": "共鳴解放·四",
+      "zh-cn": "共鸣解放·四",
+      "ja": "共鳴解放・4",
+      "ko": "공명 해방 · IV"
+     },
+     "text": {
+      "en": "None shall whisper.",
+      "zh-tw": "化羽，湮滅萬律。",
+      "zh-cn": "化羽，湮灭万律。",
+      "ja": "静まれ。",
+      "ko": "파멸의 날개"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160430,
+     "title": {
+      "en": "Resonance Liberation: V",
+      "zh-tw": "共鳴解放·五",
+      "zh-cn": "共鸣解放·五",
+      "ja": "共鳴解放・5",
+      "ko": "공명 해방 · V"
+     },
+     "text": {
+      "en": "You will obey.",
+      "zh-tw": "為我所用。",
+      "zh-cn": "为我所用。",
+      "ja": "その力、使わせてもらう！",
+      "ko": "내가 곧 길이다"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160431,
+     "title": {
+      "en": "Resonance Liberation: VI",
+      "zh-tw": "共鳴解放·六",
+      "zh-cn": "共鸣解放·六",
+      "ja": "共鳴解放・6",
+      "ko": "공명 해방 · VI"
+     },
+     "text": {
+      "en": "Down with the curtain.",
+      "zh-tw": "熄滅，殘響之音。",
+      "zh-cn": "熄灭，残响之音。",
+      "ja": "静寂に沈め！",
+      "ko": "소멸! 잔향의 울림"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160432,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "うっ、しまった。",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160433,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "Ugh... Bad timing.",
+      "zh-tw": "唔……找準時機。",
+      "zh-cn": "唔……找准时机。",
+      "ja": "くっ……油断した……",
+      "ko": "음... 기회를 잘 잡아야 해"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160434,
+     "title": {
+      "en": "Hit: III",
+      "zh-tw": "受擊·三",
+      "zh-cn": "受击·三",
+      "ja": "ダメージ・3",
+      "ko": "피격 · Ⅲ"
+     },
+     "text": {
+      "en": "One more time.",
+      "zh-tw": "再來一次。",
+      "zh-cn": "再来一次。",
+      "ja": "これからよ。",
+      "ko": "윽… 한 번더!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160435,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "*Exhale*",
+      "zh-tw": "呼……",
+      "zh-cn": "呼……",
+      "ja": "台詞なし",
+      "ko": "휴..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160436,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "Keep it together.",
+      "zh-tw": "保持冷靜。",
+      "zh-cn": "保持冷静。",
+      "ja": "ここは冷静に……",
+      "ko": "괜찮아... 침착하게"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160437,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "Last chance...",
+      "zh-tw": "最後的機會……",
+      "zh-cn": "最后的机会……",
+      "ja": "チャンスはあるはず……",
+      "ko": "마지막 기회..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160438,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "I must not... falter.",
+      "zh-tw": "還不能……結束",
+      "zh-cn": "还不能……结束",
+      "ja": "まだ負ける訳には……",
+      "ko": "아직 끝낼 수 없어..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160439,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "Is this the end...",
+      "zh-tw": "到極限了嗎……",
+      "zh-cn": "到极限了吗……",
+      "ja": "ここまで……か……",
+      "ko": "나의 한계인건가"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160440,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "Sounds... are fading...",
+      "zh-tw": "聲音在消逝……",
+      "zh-cn": "声音在消逝……",
+      "ja": "音が……薄れてゆく……",
+      "ko": "소리가 사라지고 있어..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160441,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "Hopefully this helps.",
+      "zh-tw": "希望這個有用。",
+      "zh-cn": "希望这个有用。",
+      "ja": "聞いてみよう。",
+      "ko": "효과가 있었으면..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160442,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "One with the sounds.",
+      "zh-tw": "聲形合一。",
+      "zh-cn": "声形合一。",
+      "ja": "これも音の力ね。",
+      "ko": "소리의 형태와 일치해!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160443,
+     "title": {
+      "en": "Intro Skill",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Swift and resolute.",
+      "zh-tw": "速戰速決。",
+      "zh-cn": "速战速决。",
+      "ja": "いくよ。",
+      "ko": "속전속결"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160444,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "Leave it to me.",
+      "zh-tw": "交給我吧。",
+      "zh-cn": "交给我吧。",
+      "ja": "任せて。",
+      "ko": "내게 맡겨줘"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160445,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "Wind guide me.",
+      "zh-tw": "跟隨風的方向。",
+      "zh-cn": "跟随风的方向。",
+      "ja": "風の導きのままに……",
+      "ko": "바람의 방향에 따라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160446,
+     "title": {
+      "en": "Grapple",
+      "zh-tw": "鉤索",
+      "zh-cn": "钩索",
+      "ja": "鉤縄",
+      "ko": "로프"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160447,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Seems like a new discovery.",
+      "zh-tw": "旅途中總是充滿驚喜。",
+      "zh-cn": "旅途中总是充满惊喜。",
+      "ja": "旅の醍醐味……それは未知との出会い。",
+      "ko": "여행 중에는 서프라이즈가 많네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160448,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "行こう。",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160449,
+     "title": {
+      "en": "Wall Dash",
+      "zh-tw": "疾跑",
+      "zh-cn": "纵跑",
+      "ja": "壁走り",
+      "ko": "암벽 질주"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "はっ。",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160450,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "An unexpected discovery.",
+      "zh-tw": "意外的發現。",
+      "zh-cn": "意外的发现。",
+      "ja": "これは……予想外ね。",
+      "ko": "뜻밖의 발견이네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160451,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "Remnants of the past.",
+      "zh-tw": "過去留存的證明。",
+      "zh-cn": "过去留存的证明。",
+      "ja": "歴史を感じるね。",
+      "ko": "오... 과거가 남겨진 증표"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160452,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "Cherish every gain.",
+      "zh-tw": "珍惜好旅途中每一份收獲。",
+      "zh-cn": "珍惜好旅途中每一份收获。",
+      "ja": "大事にしないとね。",
+      "ko": "여행에서 얻은 모든 건 소중히 여겨야죠"
+     },
+     "type": "battle"
+    }
+   ]
+  },
+  {
+   "roleId": 1605,
+   "profile": {
+    "birthday": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알 수 없음"
+    },
+    "gender": {
+     "en": "Male",
+     "zh-tw": "男",
+     "zh-cn": "男",
+     "ja": "男",
+     "ko": "남성"
+    },
+    "birthplace": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알 수 없음"
+    },
+    "affiliation": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알 수 없음"
+    },
+    "introduction": {
+     "en": "A mysterious Resonator with the power to absorb all sounds. Currently journeying to find their lost memories.",
+     "zh-tw": "身世不明的共鳴者，擁有吸收一切聲音的力量。\n為了尋回記憶而踏上旅途。",
+     "zh-cn": "身世不明的共鸣者，拥有吸收一切声音的力量。\n为了寻回记忆而踏上旅途。",
+     "ja": "出自不明、失くした記憶を求めて世界を旅している共鳴者、あらゆる「音」を吸収する能力を持つ。",
+     "ko": "정체불명의 공명자, 모든 소리를 흡수할 수 있는 힘을 가지고 있다.\n기억을 되찾기 위해 여행을 떠난다"
+    },
+    "resonanceAbility": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알 수 없음"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알 수 없음"
+    },
+    "overclockDiagnosticReport": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알 수 없음"
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Ma Yang",
+      "zh-tw": "馬洋",
+      "zh-cn": "马洋",
+      "ja": "Ma Yang",
+      "ko": "Ma Yang"
+     },
+     "ja": {
+      "en": "Toshiki Masuda",
+      "zh-tw": "増田俊樹",
+      "zh-cn": "増田俊树",
+      "ja": "増田俊樹",
+      "ko": "Toshiki Masuda"
+     },
+     "ko": {
+      "en": "Kim Sin Woo",
+      "zh-tw": "Kim Sin Woo",
+      "zh-cn": "Kim Sin Woo",
+      "ja": "Kim Sin Woo",
+      "ko": "김신우"
+     },
+     "en": {
+      "en": "Chase Brown",
+      "zh-tw": "Chase Brown",
+      "zh-cn": "Chase Brown",
+      "ja": "Chase Brown",
+      "ko": "Chase Brown"
+     }
+    }
+   },
+   "stories": [],
+   "cherishedItems": [],
+   "voiceLines": [
+    {
+     "id": 160501,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "(Hmm...)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "……よし。",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160502,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "This is a testament to my connection with the world around me, and it's very much my companion now, bearing witness to everything I've experienced on this journey.",
+      "zh-tw": "它是我與這世界的連結，見證我所經歷的一切。",
+      "zh-cn": "它是我与这世界的连结，见证我所经历的一切。",
+      "ja": "共に旅をしてきたこいつが、世界との繋がりを証明してくれる。",
+      "ko": "이건 나와 이 세상의 연결고리이자 내가 겪은 모든 것의 증명이야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160503,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "It is natural to feel dreadful of the unknown, yet... there are times when the unknown harbors hope, like how I can never know what else this power has to offer.",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160504,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "We still have a long journey ahead of us. Let's press on.",
+      "zh-tw": "路途還很遙遠，繼續前進吧。",
+      "zh-cn": "路途还很遥远，继续前进吧。",
+      "ja": "先は長い。急ごう。",
+      "ko": "갈 길이 아직 멀었으니 걸음을 멈추지 마세요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160505,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "Will there be new discoveries?",
+      "zh-tw": "新的發現嗎？",
+      "zh-cn": "新的发现吗？",
+      "ja": "見つけに行こう。まだ見ぬ世界へ。",
+      "ko": "새로운 발견이 있다고요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160506,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "I will be there for everyone... As we head toward our shared future, leaving the past behind.",
+      "zh-tw": "我想留在大家身邊……從過去，一同邁向明天。",
+      "zh-cn": "我想留在大家身边……从过去，一同迈向明天。",
+      "ja": "皆と一緒に居たい……これからも。",
+      "ko": "저는 여러분 곁에 있고 싶어요... 언제까지나..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160507,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "The world around me... I can hear it clearer now.",
+      "zh-tw": "世界……似乎變得更加清晰。",
+      "zh-cn": "世界……似乎变得更加清晰。",
+      "ja": "世界が……より鮮明に聞こえた。",
+      "ko": "세상이... 더 선명해진 것 같아요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160508,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "This power... it's mysterious, yet reassuring nonetheless.",
+      "zh-tw": "這股力量雖有些不可思議，卻讓我感到十分的安心。",
+      "zh-cn": "这股力量虽有些不可思议，却让我感到十分的安心。",
+      "ja": "不思議な力……だけど何故か、親近感がある。",
+      "ko": "이 힘은 다소 불가사의하지만, 저를 매우 안심 시켜주네요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160509,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "I still need more time to acquaint myself with this unfamiliar world.",
+      "zh-tw": "我還需要更多的時間去了解、熟悉這陌生的世界。",
+      "zh-cn": "我还需要更多的时间去了解、熟悉这陌生的世界。",
+      "ja": "この世界を理解するには……まだ時間が必要だ。",
+      "ko": "이 낯선 세상을 이해하고 익숙해지는 데 확실히 더 많은 시간이 필요할 거 같아요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160510,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "A new journey awaits? Brimming with novel sounds, stories, and... fragmented memories.",
+      "zh-tw": "又是新的旅途嗎？新的聲音，新的故事，還有……碎片般的記憶。",
+      "zh-cn": "又是新的旅途吗？新的声音，新的故事，还有……碎片般的记忆。",
+      "ja": "新たな旅に出よう。新しい音、新しい物語……\nそして、記憶の欠片が、待っている。",
+      "ko": "또 새로운 여정인가요? 새로운 목소리, 새로운 이야기, 그리고 기억의 조각들까지..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160511,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "The place where the land ends is where the ocean begins. Our journey is far from ending.",
+      "zh-tw": "陸止於此，海始於斯，我們的旅途還遠未結束。",
+      "zh-cn": "陆止于此，海始于斯，我们的旅途还远未结束。",
+      "ja": "目の前に広がる、果てしない海……旅は、まだまだ終わらない。",
+      "ko": "육지의 끝에는 늘 바다가 있고, 바다를 건너면 또 다른 육지가 있듯 우리의 여정은 아직 끝나지 않았어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160512,
+     "title": {
+      "en": "Heavy Attack: I",
+      "zh-tw": "重擊·一",
+      "zh-cn": "重击·一",
+      "ja": "重撃・1",
+      "ko": "강공격 · Ⅰ"
+     },
+     "text": {
+      "en": "The show begins.",
+      "zh-tw": "揭開帷幕。",
+      "zh-cn": "揭开帷幕。",
+      "ja": "幕開けだ！",
+      "ko": "막을 올려라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160513,
+     "title": {
+      "en": "Heavy Attack: II",
+      "zh-tw": "重擊·二",
+      "zh-cn": "重击·二",
+      "ja": "重撃・2",
+      "ko": "강공격 · Ⅱ"
+     },
+     "text": {
+      "en": "Begone!",
+      "zh-tw": "就此消失！",
+      "zh-cn": "就此消失！",
+      "ja": "消え去れ！",
+      "ko": "사라져라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160514,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Break!",
+      "zh-tw": "破！",
+      "zh-cn": "破！",
+      "ja": "くらえ！",
+      "ko": "부서져라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160515,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Disperse.",
+      "zh-tw": "消散吧。",
+      "zh-cn": "消散吧。",
+      "ja": "消えろ！",
+      "ko": "흩어져라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160516,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "Sounds, come forth.",
+      "zh-tw": "聲形回束。",
+      "zh-cn": "声形回束。",
+      "ja": "集え！",
+      "ko": "빛의 형태로!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160517,
+     "title": {
+      "en": "Resonance Skill: IV",
+      "zh-tw": "共鳴技能·四",
+      "zh-cn": "共鸣技能·四",
+      "ja": "共鳴スキル・4",
+      "ko": "공명 스킬 · IV"
+     },
+     "text": {
+      "en": "I sense your weakness.",
+      "zh-tw": "破綻百出。",
+      "zh-cn": "破绽百出。",
+      "ja": "隙だらけだ。",
+      "ko": "허점이군"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160518,
+     "title": {
+      "en": "Resonance Skill: V",
+      "zh-tw": "共鳴技能·五",
+      "zh-cn": "共鸣技能·五",
+      "ja": "共鳴スキル・5",
+      "ko": "공명 스킬 · V"
+     },
+     "text": {
+      "en": "No hesitation.",
+      "zh-tw": "不要猶豫。",
+      "zh-cn": "不要犹豫。",
+      "ja": "一気にいくぞ！",
+      "ko": "집중해"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160519,
+     "title": {
+      "en": "Resonance Skill: VI",
+      "zh-tw": "共鳴技能·六",
+      "zh-cn": "共鸣技能·六",
+      "ja": "共鳴スキル・6",
+      "ko": "공명 스킬 · VI"
+     },
+     "text": {
+      "en": "Strike from the shadows.",
+      "zh-tw": "和光塵影。",
+      "zh-cn": "和光尘影。",
+      "ja": "光よ、舞え！",
+      "ko": "빛에 이끌려"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160520,
+     "title": {
+      "en": "Resonance Skill: VII",
+      "zh-tw": "共鳴技能·七",
+      "zh-cn": "共鸣技能·七",
+      "ja": "共鳴スキル・7",
+      "ko": "공명 스킬 · VII"
+     },
+     "text": {
+      "en": "Shadow follows.",
+      "zh-tw": "隨影而來。",
+      "zh-cn": "随影而来。",
+      "ja": "影を纏う……",
+      "ko": "어둠의 강림"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160521,
+     "title": {
+      "en": "Resonance Skill: VIII",
+      "zh-tw": "共鳴技能·八",
+      "zh-cn": "共鸣技能·八",
+      "ja": "共鳴スキル・8",
+      "ko": "공명 스킬 · VIII"
+     },
+     "text": {
+      "en": "Checkmate.",
+      "zh-tw": "勝負已定。",
+      "zh-cn": "胜负已定。",
+      "ja": "勝負だ。",
+      "ko": "다 끝났다"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160522,
+     "title": {
+      "en": "Resonance Skill: IX",
+      "zh-tw": "共鳴技能·九",
+      "zh-cn": "共鸣技能·九",
+      "ja": "共鳴スキル・9",
+      "ko": "공명 스킬 · IX"
+     },
+     "text": {
+      "en": "No hesitation!",
+      "zh-tw": "不再猶豫！",
+      "zh-cn": "不再犹豫！",
+      "ja": "俺が決める！",
+      "ko": "거침없이!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160523,
+     "title": {
+      "en": "Resonance Skill: X",
+      "zh-tw": "共鳴技能·十",
+      "zh-cn": "共鸣技能·十",
+      "ja": "共鳴スキル・10",
+      "ko": "공명 스킬 · X"
+     },
+     "text": {
+      "en": "Nowhere to hide.",
+      "zh-tw": "無所遁形。",
+      "zh-cn": "无所遁形。",
+      "ja": "逃がさない。",
+      "ko": "도망치려고?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160524,
+     "title": {
+      "en": "Resonance Skill: XI",
+      "zh-tw": "共鳴技能·十一",
+      "zh-cn": "共鸣技能·十一",
+      "ja": "共鳴スキル・11",
+      "ko": "공명 스킬 · XII"
+     },
+     "text": {
+      "en": "Endure and defy.",
+      "zh-tw": "從未破滅。",
+      "zh-cn": "从未破灭。",
+      "ja": "未来のために……！",
+      "ko": "뒤틀린 파멸"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160525,
+     "title": {
+      "en": "Resonance Skill: XII",
+      "zh-tw": "共鳴技能·十二",
+      "zh-cn": "共鸣技能·十二",
+      "ja": "共鳴スキル・12",
+      "ko": "공명 스킬 · XII"
+     },
+     "text": {
+      "en": "Shadow descends.",
+      "zh-tw": "隨影而去。",
+      "zh-cn": "随影而去。",
+      "ja": "影に溶ける！",
+      "ko": "그림자의 인도"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160526,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "Moment of resonance.",
+      "zh-tw": "回聲，於此共鳴。",
+      "zh-cn": "回声，于此共鸣。",
+      "ja": "響け！",
+      "ko": "메아리, 울려 퍼져라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160527,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "The hour is upon us.",
+      "zh-tw": "彌光之際。",
+      "zh-cn": "弥光之际。",
+      "ja": "この光で……！",
+      "ko": "빛과 함께 사라져라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160528,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "The end has come.",
+      "zh-tw": "已至終時。",
+      "zh-cn": "已至终时。",
+      "ja": "これで終わりだ！",
+      "ko": "이제 끝낼 때가 왔어"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160529,
+     "title": {
+      "en": "Resonance Liberation: IV",
+      "zh-tw": "共鳴解放·四",
+      "zh-cn": "共鸣解放·四",
+      "ja": "共鳴解放・4",
+      "ko": "공명 해방 · IV"
+     },
+     "text": {
+      "en": "None shall whisper.",
+      "zh-tw": "化羽，湮滅萬律。",
+      "zh-cn": "化羽，湮灭万律。",
+      "ja": "静まれ。",
+      "ko": "파멸의 날개"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160530,
+     "title": {
+      "en": "Resonance Liberation: V",
+      "zh-tw": "共鳴解放·五",
+      "zh-cn": "共鸣解放·五",
+      "ja": "共鳴解放・5",
+      "ko": "공명 해방 · V"
+     },
+     "text": {
+      "en": "You will obey.",
+      "zh-tw": "為我所用。",
+      "zh-cn": "为我所用。",
+      "ja": "その力、使わせてもらう！",
+      "ko": "내가 곧 길이다"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160531,
+     "title": {
+      "en": "Resonance Liberation: VI",
+      "zh-tw": "共鳴解放·六",
+      "zh-cn": "共鸣解放·六",
+      "ja": "共鳴解放・6",
+      "ko": "공명 해방 · VI"
+     },
+     "text": {
+      "en": "Down with the curtain.",
+      "zh-tw": "熄滅，殘響之音。",
+      "zh-cn": "熄灭，残响之音。",
+      "ja": "静寂に沈め！",
+      "ko": "소멸! 잔향의 울림"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160532,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "うっ……しまった。",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160533,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "Ugh... Bad timing.",
+      "zh-tw": "唔……找準時機。",
+      "zh-cn": "唔……找准时机。",
+      "ja": "くっ……油断した……",
+      "ko": "음... 기회를 잘 잡아야 해"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160534,
+     "title": {
+      "en": "Hit: III",
+      "zh-tw": "受擊·三",
+      "zh-cn": "受击·三",
+      "ja": "ダメージ・3",
+      "ko": "피격 · Ⅲ"
+     },
+     "text": {
+      "en": "One more time.",
+      "zh-tw": "再來一次。",
+      "zh-cn": "再来一次。",
+      "ja": "これからだ。",
+      "ko": "윽… 한 번더!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160535,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "*Exhale*",
+      "zh-tw": "呼……",
+      "zh-cn": "呼……",
+      "ja": "台詞なし",
+      "ko": "휴..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160536,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "Keep it together.",
+      "zh-tw": "保持冷靜。",
+      "zh-cn": "保持冷静。",
+      "ja": "ここは冷静に……",
+      "ko": "괜찮아... 침착하게"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160537,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "Last chance...",
+      "zh-tw": "最後的機會……",
+      "zh-cn": "最后的机会……",
+      "ja": "チャンスはあるはず……",
+      "ko": "마지막 기회..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160538,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "I must not... falter.",
+      "zh-tw": "還不能……結束",
+      "zh-cn": "还不能……结束",
+      "ja": "まだ負ける訳には……",
+      "ko": "아직 끝낼 수 없어..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160539,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "Is this the end...",
+      "zh-tw": "到極限了嗎……",
+      "zh-cn": "到极限了吗……",
+      "ja": "ここまで……か……",
+      "ko": "나의 한계인건가"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160540,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "Sounds... are fading...",
+      "zh-tw": "聲音在消逝……",
+      "zh-cn": "声音在消逝……",
+      "ja": "音が……薄れてゆく……",
+      "ko": "소리가 사라지고 있어..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160541,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "Hopefully this helps.",
+      "zh-tw": "希望這個有用。",
+      "zh-cn": "希望这个有用。",
+      "ja": "聞いてみよう。",
+      "ko": "효과가 있었으면..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160542,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "One with the sounds.",
+      "zh-tw": "聲形合一。",
+      "zh-cn": "声形合一。",
+      "ja": "これも音の力だ。",
+      "ko": "소리의 형태와 일치해!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160543,
+     "title": {
+      "en": "Intro Skill",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Swift and resolute.",
+      "zh-tw": "速戰速決。",
+      "zh-cn": "速战速决。",
+      "ja": "いくぞ。",
+      "ko": "속전속결"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160544,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "Leave it to me.",
+      "zh-tw": "交給我吧。",
+      "zh-cn": "交给我吧。",
+      "ja": "任せろ。",
+      "ko": "나에게 맡겨줘요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160545,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "Wind guide me.",
+      "zh-tw": "跟隨風的方向。",
+      "zh-cn": "跟随风的方向。",
+      "ja": "風の導きのままに……",
+      "ko": "바람의 방향에 따라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160546,
+     "title": {
+      "en": "Grapple",
+      "zh-tw": "鉤索",
+      "zh-cn": "钩索",
+      "ja": "鉤縄",
+      "ko": "로프"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160547,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Seems like a new discovery.",
+      "zh-tw": "旅途中總是充滿驚喜。",
+      "zh-cn": "旅途中总是充满惊喜。",
+      "ja": "旅の醍醐味……それは未知との出会い。",
+      "ko": "여행 중에는 서프라이즈가 많네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160548,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "行こう。",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160549,
+     "title": {
+      "en": "Wall Dash",
+      "zh-tw": "疾跑",
+      "zh-cn": "纵跑",
+      "ja": "壁走り",
+      "ko": "암벽 질주"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160550,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "An unexpected discovery.",
+      "zh-tw": "意外的發現。",
+      "zh-cn": "意外的发现。",
+      "ja": "これは……予想外。",
+      "ko": "뜻밖의 발견이네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160551,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "Remnants of the past.",
+      "zh-tw": "過去留存的證明。",
+      "zh-cn": "过去留存的证明。",
+      "ja": "歴史を感じる。",
+      "ko": "오... 과거가 남겨진 증표"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160552,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "Cherish every gain.",
+      "zh-tw": "珍惜好旅途中每一份收獲。",
+      "zh-cn": "珍惜好旅途中每一份收获。",
+      "ja": "大事にしないと。",
+      "ko": "여행에서 얻은 모든 건 소중히 여겨야죠"
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

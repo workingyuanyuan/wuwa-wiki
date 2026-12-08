@@ -1,0 +1,5948 @@
+{
+ "ids": [
+  1606
+ ],
+ "slug": "roccia",
+ "names": {
+  "en": "Roccia",
+  "zh-tw": "洛可可",
+  "zh-cn": "洛可可",
+  "ja": "ロココ",
+  "ko": "로코코"
+ },
+ "rarity": 5,
+ "attribute": {
+  "id": 6,
+  "names": {
+   "en": "Havoc",
+   "zh-tw": "湮滅",
+   "zh-cn": "湮灭",
+   "ja": "消滅",
+   "ko": "인멸"
+  }
+ },
+ "weaponType": {
+  "id": 4,
+  "names": {
+   "en": "Gauntlets",
+   "zh-tw": "臂鎧",
+   "zh-cn": "臂铠",
+   "ja": "手甲",
+   "ko": "권갑"
+  }
+ },
+ "tags": [
+  {
+   "id": 3,
+   "names": {
+    "en": "Concerto Efficiency",
+    "zh-tw": "快速協奏",
+    "zh-cn": "快速协奏",
+    "ja": "協奏効率",
+    "ko": "빠른 협주"
+   },
+   "descriptions": {
+    "en": "Quick concerto energy regeneration",
+    "zh-tw": "擁有較高的協奏效率",
+    "zh-cn": "拥有较高的协奏效率",
+    "ja": "高い協奏効率を持つ",
+    "ko": "짧은 시간에 비교적 높은 협주 효율 보유"
+   }
+  },
+  {
+   "id": 5,
+   "names": {
+    "en": "Heavy Attack DMG",
+    "zh-tw": "重擊傷害",
+    "zh-cn": "重击伤害",
+    "ja": "重撃ダメージ",
+    "ko": "강공격 피해"
+   },
+   "descriptions": {
+    "en": "Deals higher Heavy Attack DMG",
+    "zh-tw": "重擊傷害較高",
+    "zh-cn": "重击伤害较高",
+    "ja": "重撃のダメージが高い",
+    "ko": "비교적 높은 강공격 피해"
+   }
+  },
+  {
+   "id": 8,
+   "names": {
+    "en": "Traction",
+    "zh-tw": "牽引",
+    "zh-cn": "牵引",
+    "ja": "牽引",
+    "ko": "견인"
+   },
+   "descriptions": {
+    "en": "Pulls targets within range towards a specific position",
+    "zh-tw": "可以將一定範圍內的目標牽引至特定位置",
+    "zh-cn": "可以将一定范围内的目标牵引至特定位置",
+    "ja": "一定範囲内の敵を特定の位置まで牽引できる",
+    "ko": "일정 범위 내의 목표를 특정 위치로 끌어당기기 가능"
+   }
+  },
+  {
+   "id": 14,
+   "names": {
+    "en": "Havoc DMG Amplification",
+    "zh-tw": "湮滅傷害加深",
+    "zh-cn": "湮灭伤害加深",
+    "ja": "消滅ダメージブースト",
+    "ko": "인멸 피해 부스트"
+   },
+   "descriptions": {
+    "en": "Provides Havoc DMG Amplification for a specific Resonator in the team",
+    "zh-tw": "可以使隊伍中特定角色湮滅傷害加深",
+    "zh-cn": "可以使队伍中特定角色湮灭伤害加深",
+    "ja": "特定のチームメイトに消滅ダメージブースト効果を付与する",
+    "ko": "파티 내 특정 캐릭터의 인멸 피해 부스트 가능"
+   }
+  },
+  {
+   "id": 20,
+   "names": {
+    "en": "Basic Attack DMG Amplification",
+    "zh-tw": "普攻傷害加深",
+    "zh-cn": "普攻伤害加深",
+    "ja": "通常攻撃ダメージブースト",
+    "ko": "일반 공격 피해 부스트"
+   },
+   "descriptions": {
+    "en": "Provides Basic Attack DMG Amplification for a specific Resonator in the team",
+    "zh-tw": "可以使隊伍中特定角色普攻傷害加深",
+    "zh-cn": "可以使队伍中特定角色普攻伤害加深",
+    "ja": "特定のチームメイトに通常攻撃ダメージブースト効果を付与する",
+    "ko": "파티 내 특정 캐릭터의 일반 공격 피해 부스트 가능"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 980,
+      "shown": "980"
+     },
+     "Atk": {
+      "value": 30,
+      "shown": "30"
+     },
+     "Def": {
+      "value": 98,
+      "shown": "98"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 2549.078,
+      "shown": "2549"
+     },
+     "Atk": {
+      "value": 78.033,
+      "shown": "78"
+     },
+     "Def": {
+      "value": 251.419,
+      "shown": "251"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 3202.346,
+      "shown": "3202"
+     },
+     "Atk": {
+      "value": 100.533,
+      "shown": "100"
+     },
+     "Def": {
+      "value": 314.9328,
+      "shown": "314"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 4854.038,
+      "shown": "4854"
+     },
+     "Atk": {
+      "value": 151.095,
+      "shown": "151"
+     },
+     "Def": {
+      "value": 476.4368,
+      "shown": "476"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 5507.404,
+      "shown": "5507"
+     },
+     "Atk": {
+      "value": 173.595,
+      "shown": "173"
+     },
+     "Def": {
+      "value": 539.9506,
+      "shown": "539"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 6333.25,
+      "shown": "6333"
+     },
+     "Atk": {
+      "value": 198.876,
+      "shown": "198"
+     },
+     "Def": {
+      "value": 620.7026,
+      "shown": "620"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6986.616,
+      "shown": "6986"
+     },
+     "Atk": {
+      "value": 221.376,
+      "shown": "221"
+     },
+     "Def": {
+      "value": 684.2164,
+      "shown": "684"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 7812.462,
+      "shown": "7812"
+     },
+     "Atk": {
+      "value": 246.657,
+      "shown": "246"
+     },
+     "Def": {
+      "value": 764.9684,
+      "shown": "764"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 8465.73,
+      "shown": "8465"
+     },
+     "Atk": {
+      "value": 269.157,
+      "shown": "269"
+     },
+     "Def": {
+      "value": 828.492,
+      "shown": "828"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 9291.576,
+      "shown": "9291"
+     },
+     "Atk": {
+      "value": 294.438,
+      "shown": "294"
+     },
+     "Def": {
+      "value": 909.2342,
+      "shown": "909"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 9944.942,
+      "shown": "9944"
+     },
+     "Atk": {
+      "value": 309.438,
+      "shown": "309"
+     },
+     "Def": {
+      "value": 972.7578,
+      "shown": "972"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 10770.788,
+      "shown": "10770"
+     },
+     "Atk": {
+      "value": 334.719,
+      "shown": "334"
+     },
+     "Def": {
+      "value": 1053.5098,
+      "shown": "1053"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 11424.154,
+      "shown": "11424"
+     },
+     "Atk": {
+      "value": 349.719,
+      "shown": "349"
+     },
+     "Def": {
+      "value": 1117.0236,
+      "shown": "1117"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 12250,
+      "shown": "12250"
+     },
+     "Atk": {
+      "value": 375,
+      "shown": "375"
+     },
+     "Def": {
+      "value": 1197.7756,
+      "shown": "1197"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100051,
+     "names": {
+      "en": "LF Tidal Residuum",
+      "zh-tw": "低頻潮蝕帆核",
+      "zh-cn": "低频潮蚀帆核",
+      "ja": "低音・侵食セイル",
+      "ko": "저주파수 침식 선형 구조물"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400164,
+     "names": {
+      "en": "Cleansing Conch",
+      "zh-tw": "滌罪音螺",
+      "zh-cn": "涤罪音螺",
+      "ja": "罪を清めるコンク",
+      "ko": "속죄의 소라"
+     },
+     "count": 3
+    },
+    {
+     "id": 42601160,
+     "names": {
+      "en": "Firecracker Jewelweed",
+      "zh-tw": "禮花蒴",
+      "zh-cn": "礼花蒴",
+      "ja": "スパークジュエルウィード",
+      "ko": "폭죽 봉선화"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100052,
+     "names": {
+      "en": "MF Tidal Residuum",
+      "zh-tw": "中頻潮蝕帆核",
+      "zh-cn": "中频潮蚀帆核",
+      "ja": "中音・侵食セイル",
+      "ko": "중주파수 침식 선형 구조물"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400164,
+     "names": {
+      "en": "Cleansing Conch",
+      "zh-tw": "滌罪音螺",
+      "zh-cn": "涤罪音螺",
+      "ja": "罪を清めるコンク",
+      "ko": "속죄의 소라"
+     },
+     "count": 6
+    },
+    {
+     "id": 42601160,
+     "names": {
+      "en": "Firecracker Jewelweed",
+      "zh-tw": "禮花蒴",
+      "zh-cn": "礼花蒴",
+      "ja": "スパークジュエルウィード",
+      "ko": "폭죽 봉선화"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100052,
+     "names": {
+      "en": "MF Tidal Residuum",
+      "zh-tw": "中頻潮蝕帆核",
+      "zh-cn": "中频潮蚀帆核",
+      "ja": "中音・侵食セイル",
+      "ko": "중주파수 침식 선형 구조물"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400164,
+     "names": {
+      "en": "Cleansing Conch",
+      "zh-tw": "滌罪音螺",
+      "zh-cn": "涤罪音螺",
+      "ja": "罪を清めるコンク",
+      "ko": "속죄의 소라"
+     },
+     "count": 9
+    },
+    {
+     "id": 42601160,
+     "names": {
+      "en": "Firecracker Jewelweed",
+      "zh-tw": "禮花蒴",
+      "zh-cn": "礼花蒴",
+      "ja": "スパークジュエルウィード",
+      "ko": "폭죽 봉선화"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100053,
+     "names": {
+      "en": "HF Tidal Residuum",
+      "zh-tw": "高頻潮蝕帆核",
+      "zh-cn": "高频潮蚀帆核",
+      "ja": "高音・侵食セイル",
+      "ko": "고주파수 침식 선형 구조물"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400164,
+     "names": {
+      "en": "Cleansing Conch",
+      "zh-tw": "滌罪音螺",
+      "zh-cn": "涤罪音螺",
+      "ja": "罪を清めるコンク",
+      "ko": "속죄의 소라"
+     },
+     "count": 12
+    },
+    {
+     "id": 42601160,
+     "names": {
+      "en": "Firecracker Jewelweed",
+      "zh-tw": "禮花蒴",
+      "zh-cn": "礼花蒴",
+      "ja": "スパークジュエルウィード",
+      "ko": "폭죽 봉선화"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100053,
+     "names": {
+      "en": "HF Tidal Residuum",
+      "zh-tw": "高頻潮蝕帆核",
+      "zh-cn": "高频潮蚀帆核",
+      "ja": "高音・侵食セイル",
+      "ko": "고주파수 침식 선형 구조물"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400164,
+     "names": {
+      "en": "Cleansing Conch",
+      "zh-tw": "滌罪音螺",
+      "zh-cn": "涤罪音螺",
+      "ja": "罪を清めるコンク",
+      "ko": "속죄의 소라"
+     },
+     "count": 16
+    },
+    {
+     "id": 42601160,
+     "names": {
+      "en": "Firecracker Jewelweed",
+      "zh-tw": "禮花蒴",
+      "zh-cn": "礼花蒴",
+      "ja": "スパークジュエルウィード",
+      "ko": "폭죽 봉선화"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100054,
+     "names": {
+      "en": "FF Tidal Residuum",
+      "zh-tw": "全頻潮蝕帆核",
+      "zh-cn": "全频潮蚀帆核",
+      "ja": "広域・侵食セイル",
+      "ko": "전주파수 침식 선형 구조물"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1002701,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Pero, Easy",
+    "zh-tw": "佩洛，悠著點",
+    "zh-cn": "佩洛，悠着点",
+    "ja": "ペロ、はしゃぎすぎよ",
+    "ko": "펠로, 천천히"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nPerform up to 4 consecutive attacks, dealing Havoc DMG.\n\nHeavy Attack\nConsume STA to attack, dealing Havoc DMG. Hitting a target with at least 100 Imagination sends Roccia into mid-air and activates the Beyond Imagination state. The longer you hold the Basic Attack button, the more Imagination Roccia gains. In this state, Roccia can continue to charge the attack even when her STA depletes. Heavy Attack will be automatically cast when you release the Basic Attack button while charging or when Imagination reaches the max limit.\n\nMid-air Attack\nConsume STA to perform a Plunging Attack, dealing Havoc DMG.\n\nDodge Counter\nUse Basic Attack right after a successful Dodge to attack the target, dealing Havoc DMG.",
+    "zh-tw": "普攻\n進行最多4段的連續攻擊，造成湮滅傷害。\n\n重擊\n消耗耐力，攻擊目標，造成湮滅傷害，命中目標時若【想像力】至少有100點，則將洛可可送上空中，進入飛躍幻想狀態。可通過持續按住普攻進行蓄力，蓄力越久能獲得越多的【想像力】，蓄力期間若耐力耗盡亦可繼續蓄力。蓄力中途鬆開普攻，或者達到蓄力的最大時間時，會自動施放重擊。\n\n空中攻擊\n消耗耐力進行空中下落攻擊，造成湮滅傷害。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成湮滅傷害。",
+    "zh-cn": "普攻\n进行最多4段的连续攻击，造成湮灭伤害。\n\n重击\n消耗耐力，攻击目标，造成湮灭伤害，命中目标时若【想象力】至少有100点，则将洛可可送上空中，进入飞跃幻想状态。可通过持续按住普攻进行蓄力，蓄力越久能获得越多的【想象力】，蓄力期间若耐力耗尽亦可继续蓄力。蓄力中途松开普攻，或者达到蓄力的最大时间时，会自动施放重击。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成湮灭伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成湮灭伤害。",
+    "ja": "通常攻撃\n最大4段の連続攻撃を行い、消滅ダメージを与える。\n\n重撃\nスタミナを消費して目標を攻撃し、消滅ダメージを与える。目標に命中時、【想像力】を100Pt以上所持している場合、ロココはスーツケースに乗って空中へと舞い上がり、幻想浮遊状態に入る。\n通常攻撃を長押しすると溜め状態に入る。溜め時間が長いほど、獲得する【想像力】が多くなる（スタミナが尽きても引き続き溜め可能）。溜め中に通常攻撃を離すか、最大溜め時間に達すると、重撃が自動的に発動する。\n\n空中攻撃\nスタミナを消費して空中から落下攻撃を行い、消滅ダメージを与える。\n\n回避反撃\n回避成功直後に通常攻撃を行うと、目標を攻撃して消滅ダメージを与える。",
+    "ko": "일반 공격\n최대 4단의 연속 공격을 가하여 인멸 피해를 입힌다.\n\n강공격\n스태미나를 소모하여 목표를 공격하고 인멸 피해를 입힌다. 목표 명중 시 「상상력」이 100pt 이상일 경우, 로코코를 공중으로 띄워 비약의 환상 상태에 진입한다. 일반 공격을 길게 누르면 차지를 진행할 수 있으며, 차지 시간이 길수록 더 많은 「상상력」을 획득할 수 있고, 차지 기간 동안 모든 스태미나가 소진되어도 계속 차지할 수 있다. 차지 도중 일반 공격에서 손을 떼거나 최대 차지 시간에 도달할 때 자동으로 강공격을 발동한다.\n\n공중 공격\n스태미나를 소모하여 공중 낙하 공격을 가하고 인멸 피해를 입힌다.\n\n회피 반격\n회피 성공 후, 일정 기간 내에 일반 공격을 짧게 누르면 목표를 공격하여 인멸 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Havoc DMG.\n\nHeavy Attack\nConsume STA to deal Havoc DMG. Hitting a target with at least 100 Imagination sends Roccia into mid-air and activates Beyond Imagination. The longer you hold Basic Attack, the more Imagination Roccia gains. Heavy Attack will be automatically cast when you release the Basic Attack button while charging or when Imagination reaches the max limit.\n\nMid-air Attack\nConsume STA to deal Havoc DMG.\n\nDodge Counter\nDeal Havoc DMG.",
+    "zh-tw": "普攻\n造成湮滅傷害。\n\n重擊\n消耗耐力，造成湮滅傷害。命中目標時若【想像力】至少有100點，則將洛可可送上空中，進入飛躍幻想狀態。可通過持續按住普攻進行蓄力，蓄力越久能獲得越多的【想像力】。蓄力中途鬆開普攻，或者達到蓄力的最大時間時，會自動施放重擊。\n\n空中攻擊\n消耗耐力，造成湮滅傷害。\n\n閃避反擊\n造成湮滅傷害。",
+    "zh-cn": "普攻\n造成湮灭伤害。\n\n重击\n消耗耐力，造成湮灭伤害。命中目标时若【想象力】至少有100点，则将洛可可送上空中，进入飞跃幻想状态。可通过持续按住普攻进行蓄力，蓄力越久能获得越多的【想象力】。蓄力中途松开普攻，或者达到蓄力的最大时间时，会自动施放重击。\n\n空中攻击\n消耗耐力，造成湮灭伤害。\n\n闪避反击\n造成湮灭伤害。",
+    "ja": "通常攻撃\n消滅ダメージを与える。\n\n重撃\nスタミナを消費して消滅ダメージを与える。目標に命中時、【想像力】を100Pt以上所持している場合、ロココはスーツケースに乗って空中へと舞い上がり、幻想浮遊状態に入る。重撃は通常攻撃を長押しで溜め可能。溜め中に通常攻撃を離すか、最大溜め時間に達すると、自動的に発動する。\n\n空中攻撃\nスタミナを消費して消滅ダメージを与える。\n\n回避反撃\n消滅ダメージを与える。",
+    "ko": "일반 공격\n인멸 피해를 입힌다.\n\n강공격\n스태미나를 소모하여 인멸 피해를 입힌다. 목표 명중 시 「상상력」이 100pt 이상일 경우, 로코코를 공중으로 띄워 비약의 환상 상태에 진입한다. 일반 공격을 길게 누르면 차지를 진행할 수 있으며, 차지 시간이 길수록 더 많은 「상상력」을 획득할 수 있다. 차지 도중 일반 공격에서 손을 떼거나 최대 차지 시간에 도달할 때 자동으로 강공격을 발동한다.\n\n공중 공격\n스태미나를 소모하여 인멸 피해를 입힌다.\n\n회피 반격\n인멸 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "36.81%",
+      "39.83%",
+      "42.85%",
+      "47.07%",
+      "50.09%",
+      "53.56%",
+      "58.39%",
+      "63.22%",
+      "68.05%",
+      "73.18%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "19.19%*3",
+      "20.76%*3",
+      "22.33%*3",
+      "24.53%*3",
+      "26.11%*3",
+      "27.92%*3",
+      "30.43%*3",
+      "32.95%*3",
+      "35.47%*3",
+      "38.14%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "17.00%*2+51.00%",
+      "18.40%*2+55.19%",
+      "19.79%*2+59.37%",
+      "21.74%*2+65.22%",
+      "23.14%*2+69.41%",
+      "24.74%*2+74.22%",
+      "26.97%*2+80.91%",
+      "29.20%*2+87.60%",
+      "31.43%*2+94.29%",
+      "33.80%*2+101.40%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 4 DMG",
+      "zh-tw": "第四段傷害",
+      "zh-cn": "第四段伤害",
+      "ja": "4段目ダメージ",
+      "ko": "4단 피해"
+     },
+     "values": [
+      "52.41%*2",
+      "56.70%*2",
+      "61.00%*2",
+      "67.02%*2",
+      "71.31%*2",
+      "76.26%*2",
+      "83.13%*2",
+      "90.01%*2",
+      "96.88%*2",
+      "104.19%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "85.00%",
+      "91.97%",
+      "98.94%",
+      "108.70%",
+      "115.67%",
+      "123.69%",
+      "134.84%",
+      "145.99%",
+      "157.14%",
+      "168.99%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack DMG",
+      "zh-tw": "空中攻擊傷害",
+      "zh-cn": "空中攻击伤害",
+      "ja": "空中攻撃ダメージ",
+      "ko": "공중 공격 피해"
+     },
+     "values": [
+      "52.70%",
+      "57.03%",
+      "61.35%",
+      "67.40%",
+      "71.72%",
+      "76.69%",
+      "83.60%",
+      "90.52%",
+      "97.43%",
+      "104.78%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "34.66%*3",
+      "37.50%*3",
+      "40.34%*3",
+      "44.32%*3",
+      "47.16%*3",
+      "50.43%*3",
+      "54.97%*3",
+      "59.52%*3",
+      "64.07%*3",
+      "68.90%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack STA Cost",
+      "zh-tw": "重擊耐力消耗",
+      "zh-cn": "重击耐力消耗",
+      "ja": "重撃スタミナ消費",
+      "ko": "강공격 스태미나 소모"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    },
+    {
+     "label": {
+      "en": "STA Cost per Second while Charging",
+      "zh-tw": "重擊蓄力時每秒耐力消耗",
+      "zh-cn": "重击蓄力时每秒耐力消耗",
+      "ja": "重撃溜め時のスタミナ毎秒消費",
+      "ko": "강공격 차지 시 스태미나 소모(초당)"
+     },
+     "values": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊耐力消耗",
+      "zh-cn": "空中攻击耐力消耗",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002702,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Acrobatic Trick",
+    "zh-tw": "高難度設計",
+    "zh-cn": "高难度设计",
+    "ja": "至難の芸",
+    "ko": "고난이도 설정"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Roccia projects her creativity into reality, pulling in nearby targets and dealing Havoc DMG. She then launches into mid-air and activates the Beyond Imagination state.",
+    "zh-tw": "洛可可投影出自己腦中的思維風暴，牽引附近目標，造成湮滅傷害，並且把洛可可送上空中，進入飛躍幻想狀態。",
+    "zh-cn": "洛可可投影出自己脑中的思维风暴，牵引附近目标，造成湮灭伤害，并且把洛可可送上空中，进入飞跃幻想状态。",
+    "ja": "ロココは頭の中でイメージした旋風を投影し、近くの目標を牽引し消滅ダメージを与える他、それに乗って空中へと舞い上がり、幻想浮遊状態に入る。",
+    "ko": "로코코는 자신의 머릿속 폭풍의 사고력을 투영하고, 주변 목표를 끌어당겨 인멸 피해를 입힌다. 동시에 로코코를 공중으로 띄워 비약의 환상 상태에 진입한다"
+   },
+   "summary": {
+    "en": "Pull in nearby targets, dealing Havoc DMG, and send Roccia into mid-air, activating Beyond Imagination.",
+    "zh-tw": "牽引附近目標，造成湮滅傷害，並且把洛可可送上空中，進入飛躍幻想狀態。",
+    "zh-cn": "牵引附近目标，造成湮灭伤害，并且把洛可可送上空中，进入飞跃幻想状态。",
+    "ja": "近くの目標を牽引し消滅ダメージを与える他、ロココは空中へと舞い上がり、幻想浮遊状態に入る。",
+    "ko": "주변 목표를 끌어당겨 인멸 피해를 입힌다. 동시에 로코코를 공중으로 띄워 비약의 환상 상태에 진입한다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "30.92%*8",
+      "33.46%*8",
+      "35.99%*8",
+      "39.54%*8",
+      "42.07%*8",
+      "44.99%*8",
+      "49.05%*8",
+      "53.10%*8",
+      "57.16%*8",
+      "61.47%*8"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002703,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Commedia Improvviso!",
+    "zh-tw": "即興喜劇，開場",
+    "zh-cn": "即兴喜剧，开场",
+    "ja": "即興喜劇、開幕",
+    "ko": "즉흥 공연, 시작"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Roccia's improvised comedy begins! Deal Havoc DMG to the target, considered Heavy Attack DMG. For every 0.1% of Roccia's Crit. Rate over 50%, this skill increases the ATK of all Resonators in the team by 1 point for 30s, up to 200 points.",
+    "zh-tw": "洛可可的即興喜劇開場！對目標造成湮滅傷害，此次傷害為重擊傷害。洛可可暴擊高於50%時，每多出0.1%暴擊，施放該技能時，隊伍中的角色攻擊提升1點，持續30秒。最高可提升200點。",
+    "zh-cn": "洛可可的即兴喜剧开场！对目标造成湮灭伤害，此次伤害为重击伤害。洛可可暴击高于50%时，每多出0.1%暴击，施放该技能时，使队伍中的角色攻击提升1点，持续30秒。最高可提升200点。",
+    "ja": "ロココの即興喜劇が開幕！目標に消滅ダメージを与え、このダメージは重撃ダメージと見なされる。このスキル発動時、ロココのクリティカル率が50%を上回る場合、超過分0.1%につき、チーム内全員の攻撃力を1アップ、30秒間持続、最大200アップ可能。",
+    "ko": "로코코의 즉흥 공연, 시작! 목표에게 인멸 피해를 입히며, 해당 피해는 강공격 피해로 적용된다. 해당 스킬 발동 시, 로코코의 크리티컬이 50%를 초과할 경우, 초과한 크리티컬 0.1% 당, 파티 내 캐릭터의 공격력을 1pt 증가시키고, 30초간 지속되며, 최대 200pt까지 증가시킬 수 있다"
+   },
+   "summary": {
+    "en": "Deal Havoc DMG. For every 0.1% of Roccia's Crit. Rate over 50%, this skill increases ATK of all Resonators in the team by 1 point for 30s, up to 200 points.",
+    "zh-tw": "造成湮滅傷害。洛可可暴擊高於50%時，每多出0.1%暴擊，施放該技能時，使隊伍中的角色攻擊提升1點，持續30秒。最高可提升200點。",
+    "zh-cn": "造成湮灭伤害。洛可可暴击高于50%时，每多出0.1%暴击，施放该技能时，使队伍中的角色攻击提升1点，持续30秒。最高可提升200点。",
+    "ja": "消滅ダメージを与える。このスキル発動時、ロココのクリティカル率が50%を上回る場合、超過分0.1%につき、チーム内全員の攻撃力を1アップ、30秒間持続、最大200アップ可能。",
+    "ko": "인멸 피해를 입힌다. 해당 스킬 발동 시, 로코코의 크리티컬이 50%를 초과할 경우, 초과한 크리티컬 0.1% 당, 파티 내 캐릭터의 공격력을 1pt 증가시키고, 30초간 지속되며, 최대 200pt까지 증가시킬 수 있다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "140.00%*3",
+      "151.48%*3",
+      "162.96%*3",
+      "179.04%*3",
+      "190.52%*3",
+      "203.72%*3",
+      "222.09%*3",
+      "240.45%*3",
+      "258.82%*3",
+      "278.34%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002704,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Immersive Performance",
+    "zh-tw": "沉浸式演出",
+    "zh-cn": "沉浸式演出",
+    "ja": "イマーシブシアター",
+    "ko": "몰입형 공연"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Casting Resonance Skill or Heavy Attack increases Roccia's ATK by 20% for 12s.",
+    "zh-tw": "施放共鳴技能或重擊時，洛可可攻擊提升20%，持續12秒。",
+    "zh-cn": "施放共鸣技能或重击时，洛可可攻击提升20%，持续12秒。",
+    "ja": "共鳴スキルまたは重撃発動時、ロココの攻撃力が20%アップ、12秒間持続。",
+    "ko": "공명 스킬 혹은 강공격 발동 시, 로코코의 공격력이 20% 증가되며, 12초간 지속된다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002705,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Super Attractive Magic Box",
+    "zh-tw": "無盡引力珍奇箱",
+    "zh-cn": "无尽引力珍奇箱",
+    "ja": "超引力・不思議ケース",
+    "ko": "끌리는 진기한 상자"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "After casting Outro Skill, the Utility of the incoming Resonator is replaced with Magic Box.\n\nMagic Box\n- Upon use, pull nearby targets toward the Magic Box, dealing 100 points of Havoc DMG. This skill is considered Echo Skill that deals Utility DMG.\n- The Magic Box lasts for 14s or until the Resonator is switched out.",
+    "zh-tw": "施放延奏技能後，下一個登場角色的探索工具，替換為【珍奇箱】。\n\n【珍奇箱】\n·使用後以【珍奇箱】為中心牽引周圍目標，造成共計100點的湮滅傷害，此次傷害為探索工具傷害。該技能施放時，視為施放聲骸技能。\n·【珍奇箱】持續14秒，若切換至其他角色則【珍奇箱】提前消失。",
+    "zh-cn": "施放延奏技能后，下一个登场角色的探索工具，替换为【珍奇箱】。\n\n【珍奇箱】\n·使用后以【珍奇箱】为中心牵引周围目标，造成共计100点的湮灭伤害，此次伤害为探索工具伤害。该技能施放时，视为施放声骸技能。\n·【珍奇箱】持续14秒，若切换至其他角色则【珍奇箱】提前消失。",
+    "ja": "終奏スキル発動後、次の登場キャラの探索モジュールが【不思議ケース】に置き換わる。\n\n【不思議ケース】\n· 使用後、【不思議ケース】を中心に近くの目標を牽引し、合計100の消滅ダメージを与える。このダメージは探索モジュールダメージと見なされる。このスキルの発動は、音骸スキルの発動と見なされる。\n·【不思議ケース】は存在時間が14秒、他のキャラに切り替えると消える。",
+    "ko": "반주 스킬 발동 후, 다음 등장 캐릭터의 탐색 도구는 「진기한 상자」로 대체된다.\n\n「진기한 상자」\n· 사용 후 「진기한 상자」를 중심으로 주변 목표를 끌어당기고, 총 100pt의 인멸 피해를 입히며, 해당 피해는 탐색 도구 피해로 적용된다. 해당 스킬 발동 시, 에코 어빌리티를 발동한 것으로 간주된다.\n· 「진기한 상자」는 14초간 지속된다. 다른 캐릭터로 전환하면 「진기한 상자」는 즉시 사라진다"
+   },
+   "summary": {
+    "en": "After casting Outro Skill, the Utility of the incoming Resonator is switched to Magic box.\n\nMagic Box\n- Upon use, pull nearby targets toward the Magic Box, dealing Havoc DMG\n- The Magic Box lasts for 14s or until the Resonator is switched out.",
+    "zh-tw": "施放延奏技能後，下一個登場角色的探索工具，替換為【珍奇箱】。\n\n【珍奇箱】\n·使用後以【珍奇箱】為中心牽引周圍目標，造成湮滅傷害。\n·【珍奇箱】持續14秒，若切換至其他角色則【珍奇箱】提前消失。",
+    "zh-cn": "施放延奏技能后，下一个登场角色的探索工具，替换为【珍奇箱】。\n\n【珍奇箱】\n·使用后以【珍奇箱】为中心牵引周围目标，造成湮灭伤害。\n·【珍奇箱】持续14秒，若切换至其他角色则【珍奇箱】提前消失。",
+    "ja": "終奏スキル発動後、次の登場キャラの探索モジュールが【不思議ケース】に入置き換わる。\n\n【不思議ケース】\n· 使用後、【不思議ケース】を中心に近くの目標を牽引し、消滅ダメージを与える。\n·【不思議ケース】は存在時間が14秒、他のキャラに切り替えると消える。",
+    "ko": "반주 스킬 발동 후, 다음 등장 캐릭터의 탐색 도구는 「진기한 상자」로 대체된다.\n\n「진기한 상자」\n· 사용 후 「진기한 상자」를 중심으로 주변 목표를 끌어당기고, 인멸 피해를 입힌다.\n· 「진기한 상자」는 14초간 지속된다. 다른 캐릭터로 전환하면 「진기한 상자」는 즉시 사라진다"
+   },
+   "coopText": {
+    "en": "After casting Outro Skill, the Utility of the nearby Resonators in the team who activates Roccia's Outro Skill is replaced with Magic Box.\n\nMagic Box\n- Upon use, pull nearby targets toward the Magic Box, dealing 100 points of Havoc DMG. This skill is considered Echo Skill that deals Utility DMG.\n- The Magic Box lasts for 14s or until the Resonator is switched out.",
+    "zh-tw": "施放延奏技能後，附近隊伍中啟用洛可可延奏技能角色的探索工具，替換為【珍奇箱】。\n\n【珍奇箱】\n·使用後以【珍奇箱】為中心牽引周圍目標，造成共計100點的湮滅傷害，此次傷害為探索工具傷害。該技能施放時，視為施放聲骸技能。\n·【珍奇箱】持續14秒，若切換至其他角色則【珍奇箱】提前消失。",
+    "zh-cn": "施放延奏技能后，附近队伍中激活洛可可延奏技能角色的探索工具，替换为【珍奇箱】。\n\n【珍奇箱】\n·使用后以【珍奇箱】为中心牵引周围目标，造成共计100点的湮灭伤害，此次伤害为探索工具伤害。该技能施放时，视为施放声骸技能。\n·【珍奇箱】持续14秒，若切换至其他角色则【珍奇箱】提前消失。",
+    "ja": "終奏スキル発動後、ロココの終奏スキルを発動させた、近くにいるキャラの探索モジュールが【不思議ケース】に置き換わる。\n\n【不思議ケース】\n· 使用後、【不思議ケース】を中心に近くの目標を牽引し、合計100の消滅ダメージを与える。このダメージは探索モジュールダメージと見なされる。このスキルの発動は音骸スキルの発動と見なされる。\n·【不思議ケース】は存在時間が14秒、他のキャラに切り替えると消える。",
+    "ko": "반주 스킬 발동 후, 근처 파티 내에서 로코코의 반주 스킬을 활성화시킨 캐릭터의 탐색 도구는 「진기한 상자」로 대체된다.\n\n「진기한 상자」\n· 사용 후 「진기한 상자」를 중심으로 주변 목표를 끌어당기고, 총 100pt의 인멸 피해를 입히며, 해당 피해는 탐색 도구 피해로 적용된다. 해당 스킬 발동 시, 에코 어빌리티를 발동한 것으로 간주된다.\n· 「진기한 상자」는 14초 지속되며, 다른 캐릭터로 교체하면 「진기한 상자」는 즉시 사라진다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002706,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Pero, Help",
+    "zh-tw": "佩洛，來幫忙",
+    "zh-cn": "佩洛，来帮忙",
+    "ja": "ペロ、手伝って",
+    "ko": "펠로, 도와줘"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Attack the target, dealing Havoc DMG. Use Basic Attack right after casting this skill to cast Basic Attack Stage 4.",
+    "zh-tw": "攻擊目標，造成湮滅傷害。施放該技能後在一定時間內短按普攻，將會施放普攻第4段。",
+    "zh-cn": "攻击目标，造成湮灭伤害。施放该技能后在一定时间内短按普攻，将会施放普攻第4段。",
+    "ja": "目標を攻撃して消滅ダメージを与える。その直後に通常攻撃を一回押しすると、通常攻撃4段目を発動する。",
+    "ko": "목표를 공격하여 인멸 피해를 입힌다. 해당 스킬 발동 후 일정 시간 내에 일반 공격을 짧게 누르면 일반 공격 4단을 발동한다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "85.00%",
+      "91.97%",
+      "98.94%",
+      "108.70%",
+      "115.67%",
+      "123.69%",
+      "134.84%",
+      "145.99%",
+      "157.14%",
+      "168.99%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002707,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "A Prop Master Prepares",
+    "zh-tw": "道具師的自我修養",
+    "zh-cn": "道具师的自我修养",
+    "ja": "道具係の修業",
+    "ko": "소품 담당자의 자체 수양"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Beyond Imagination\n- When Roccia is in Beyond Imagination with at least 100 Imagination, press the Basic Attack button to consume 100 Imagination to cast Basic Attack Real Fantasy.\n- Roccia exits this state when she is not airborne or when switched off the field.\n\nBasic Attack - Real Fantasy\n- Perform up to 3 consecutive attacks, dealing Havoc DMG, considered Heavy Attack DMG. When Roccia lands after Stage 1 and Stage 2 attacks with over 100 Imagination, she will launch into mid-air and activate Beyond Imagination.\n\nImagination\nRoccia can hold up to 300 Imagination.\n- Dealing DMG with Normal Attacks restores Imagination.\n- Hold Normal Attack to charge the next attack while restoring Imagination.\n- Casting Resonance Skill Acrobatic Trick restores 100 Imagination.\n- Casting Intro Skill Pero, Help restores 100 Imagination.",
+    "zh-tw": "飛躍幻想\n·洛可可處於飛躍幻想狀態時，若至少擁有100點【想像力】，可短按普攻，消耗100點【想像力】施放普攻幻想照進現實。\n·該狀態會在洛可可不處於空中狀態、或處於後台時解除。\n\n普攻·幻想照進現實\n·進行最多3段的連續攻擊，造成湮滅傷害，此次傷害為重擊傷害。第1段、第2段攻擊落地後，若【想像力】大於100點，會將洛可可送上空中，進入飛躍幻想狀態。\n\n【想像力】獲取規則\n·【想像力】上限300點\n·常態攻擊造成傷害可回復【想像力】。\n·持續按住普攻進行蓄力可獲得【想像力】。\n·施放共鳴技能高難度設計時，回復100點【想像力】\n·施放變奏技能佩洛，來幫忙時，回復100點【想像力】。",
+    "zh-cn": "飞跃幻想\n·洛可可处于飞跃幻想状态时，若至少拥有100点【想象力】，可短按普攻，消耗100点【想象力】施放普攻幻想照进现实。\n·该状态会在洛可可不处于空中状态、或处于后台时解除。\n\n普攻·幻想照进现实\n·进行最多3段的连续攻击，造成湮灭伤害，此次伤害为重击伤害。第1段、第2段攻击落地后，若【想象力】大于100点，会将洛可可送上空中，进入飞跃幻想状态。\n\n【想象力】获取规则\n·【想象力】上限300点\n·常态攻击造成伤害可回复【想象力】。\n·持续按住普攻进行蓄力可获得【想象力】。\n·施放共鸣技能高难度设计时，回复100点【想象力】\n·施放变奏技能佩洛，来帮忙时，回复100点【想象力】。",
+    "ja": "幻想浮遊\n·幻想浮遊状態中、【想像力】を100Pt以上所持している場合、通常攻撃を一回押しすることで、【想像力】を100Pt消費して通常攻撃幻想具現を発動できる。\n·この状態は、ロココが空中状態解除時または退場時に解除される。\n\n通常攻撃・幻想具現\n·最大3段の連続攻撃を行い、消滅ダメージを与える。このダメージは重撃ダメージと見なされる。1段目と2段目攻撃着地後、【想像力】を100Pt以上所持している場合、ロココは再び空中へと飛び上がり、幻想浮遊状態に入る。\n\n【想像力】の獲得方法\n·【想像力】は最大300Pt。\n·基本攻撃でダメージを与える時に【想像力】を獲得。\n·通常攻撃長押しで溜める時に【想像力】を獲得。\n·共鳴スキル至難の芸発動時、【想像力】を100Pt獲得。\n·変奏スキルペロ、手伝って発動時、【想像力】を100Pt獲得。",
+    "ko": "비약의 환상\n· 로코코가 비약의 환상 상태에서, 100pt 이상의 「상상력」을 보유할 경우, 일반 공격을 짧게 누르면 100pt의 「상상력」을 소모하여 일반 공격 현실에 비추는 환상을 발동할 수 있다.\n· 해당 상태는 로코코가 공중 상태에 있지 않거나 미출전 상태에 있을 시 해제된다.\n\n일반 공격 · 현실에 비추는 환상\n· 최대 3단의 연속 공격을 가하여 인멸 피해를 입히며, 해당 피해는 강공격 피해로 적용된다. 공격 1단, 2단을 가하고 착지 후, 「상상력」이 100pt 이상일 경우, 로코코를 공중으로 띄워 비약의 환상 상태에 진입한다.\n\n「상상력」 획득 규칙\n· 「상상력」 최대 누적 가능: 300pt\n· 기본 공격으로 피해를 입힐 시 「상상력」을 회복할 수 있다.\n· 일반 공격을 길게 눌러 차지하면 「상상력」을 회복할 수 있다.\n· 공명 스킬 고난이도 설정 발동 시, 「상상력」 100pt를 회복한다.\n· 변주 스킬 펠로, 도와줘 발동 시, 「상상력」 100pt를 회복한다"
+   },
+   "summary": {
+    "en": "Beyond Imagination\n- When Roccia is in Beyond Imagination with at least 100 Imagination, press the Basic Attack button to consume 100 Imagination to cast Basic Attack Real Fantasy.\n- Roccia exits this state when she is not airborne or when switched off the field.\n\nBasic Attack - Real Fantasy\n- Perform up to 3 consecutive attacks, dealing Havoc DMG. When Roccia lands after Stage 1 and Stage 2 attacks, she will launch into mid-air and activate Beyond Imagination.\n\nImagination\nRoccia can hold up to 300 Imagination.\n- Obtain Imagination through Normal Attacks, Resonance Skill Acrobatic Trick, and Intro Skill Pero, Help.",
+    "zh-tw": "飛躍幻想\n·洛可可處於飛躍幻想狀態時，若至少擁有100點【想像力】，可短按普攻，消耗100點【想像力】施放普攻幻想照進現實。\n·該狀態會在洛可可不處於空中狀態、或處於後台時解除。\n\n普攻·幻想照進現實\n·進行最多3段的連續攻擊，造成湮滅傷害。第1段、第2段攻擊落地後會將洛可可送上空中，進入飛躍幻想狀態。\n\n【想像力】獲取規則\n·【想像力】上限300點\n·【想像力】獲取途徑：常態攻擊、共鳴技能高難度設計、變奏技能佩洛，來幫忙。",
+    "zh-cn": "飞跃幻想\n·洛可可处于飞跃幻想状态时，若至少拥有100点【想象力】，可短按普攻，消耗100点【想象力】施放普攻幻想照进现实。\n·该状态会在洛可可不处于空中状态、或处于后台时解除。\n\n普攻·幻想照进现实\n·进行最多3段的连续攻击，造成湮灭伤害。第1段、第2段攻击落地后会将洛可可送上空中，进入飞跃幻想状态。\n\n【想象力】获取规则\n·【想象力】上限300点\n·【想象力】获取途径：常态攻击、共鸣技能高难度设计、变奏技能佩洛，来帮忙。",
+    "ja": "幻想浮遊\n·幻想浮遊状態中、【想像力】を100Pt以上所持している場合、通常攻撃を一回押しすることで、【想像力】を100Pt消費して通常攻撃幻想具現を発動できる。\n·この状態は、ロココが空中状態解除時または退場時に解除される。\n\n通常攻撃・幻想具現\n·最大3段の連続攻撃を行い、消滅ダメージを与える。1段目と2段目攻撃着地後、ロココは再び空中へと飛び上がり、幻想浮遊状態に入る。\n\n【想像力】の獲得について\n·【想像力】は最大300Pt。\n·【想像力】の獲得方法：基本攻撃、共鳴スキル至難の芸、変奏スキルペロ、手伝って。",
+    "ko": "비약의 환상\n · 로코코가 비약의 환상 상태에서, 100pt 이상의 「상상력」을 보유할 경우, 일반 공격을 짧게 눌러 100pt의 「상상력」을 소모하여 일반 공격 현실에 비추는 환상을 발동할 수 있다.\n · 해당 상태는 로코코가 공중 상태에 있지 않거나 미출전 상태에 있을 시 해제된다.\n\n 일반 공격 · 현실에 비추는 환상\n · 최대 3단의 연속 공격을 가하여 인멸 피해를 입힌다. 공격 1단, 2단을 가하고 착지 후 로코코를 공중으로 띄워 비약의 환상 상태에 진입한다.\n\n 「상상력」 획득 규칙\n · 「상상력」 최대 누적 가능: 300pt\n · 「상상력」 획득 방법: 기본 공격, 공명 스킬 고난이도 설정, 변주 스킬 펠로, 도와줘"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "162.00%",
+      "175.29%",
+      "188.57%",
+      "207.17%",
+      "220.45%",
+      "235.73%",
+      "256.99%",
+      "278.24%",
+      "299.49%",
+      "322.08%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "171.00%",
+      "185.03%",
+      "199.05%",
+      "218.68%",
+      "232.70%",
+      "248.83%",
+      "271.26%",
+      "293.70%",
+      "316.13%",
+      "339.97%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "180.00%",
+      "194.76%",
+      "209.52%",
+      "230.19%",
+      "244.95%",
+      "261.92%",
+      "285.54%",
+      "309.15%",
+      "332.77%",
+      "357.86%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 1 Concerto Regen",
+      "zh-tw": "第一段回復協奏能量",
+      "zh-cn": "第一段回复协奏能量",
+      "ja": "1段目協奏エネルギー獲得",
+      "ko": "1단으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 Concerto Regen",
+      "zh-tw": "第二段回復協奏能量",
+      "zh-cn": "第二段回复协奏能量",
+      "ja": "2段目協奏エネルギー獲得",
+      "ko": "2단으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "16",
+      "16",
+      "16",
+      "16",
+      "16",
+      "16",
+      "16",
+      "16",
+      "16",
+      "16"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 Concerto Regen",
+      "zh-tw": "第三段回復協奏能量",
+      "zh-cn": "第三段回复协奏能量",
+      "ja": "3段目協奏エネルギー獲得",
+      "ko": "3단으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400194,
+       "names": {
+        "en": "The Netherworld's Stare",
+        "zh-tw": "冥扉的歡覷",
+        "zh-cn": "冥扉的欢觑",
+        "ja": "冥府へのグリンプス",
+        "ko": "저편 세계의 눈빛"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002708,
+   "type": 7,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Skillful Cooking",
+    "zh-tw": "巧手烹調",
+    "zh-cn": "巧手烹调",
+    "ja": "調理の達人",
+    "ko": "요리의 달인"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Has a chance to produce special dishes when cooking.",
+    "zh-tw": "當前角色烹飪時有機率產出特色料理",
+    "zh-cn": "当前角色烹饪时有概率产出特色料理",
+    "ja": "料理を作成する時、一定の確率で特別な料理を獲得できる",
+    "ko": "현재 캐릭터가 요리할 때 일정 확률로 특색 요리를 획득할 수 있다"
+   }
+  },
+  {
+   "id": 1002709,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Applause, Please!",
+    "zh-tw": "掌聲鼓勵",
+    "zh-cn": "掌声鼓励",
+    "ja": "拍手お願い",
+    "ko": "뜨거운 박수"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "The incoming Resonator has their Havoc DMG Amplified by 20% and Basic Attack DMG Amplified by 25% for 14s or until the Resonator is switched out.",
+    "zh-tw": "下一位登場角色湮滅傷害加深20%，普攻傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "下一位登场角色湮灭伤害加深20%，普攻伤害加深25%，效果持续14秒，若切换至其他角色则该效果提前结束。",
+    "ja": "次の登場キャラに20%の消滅ダメージブースト、25%の通常攻撃ダメージブーストを付与する、14秒間持続。他のキャラに切り替えると、この効果は消える。",
+    "ko": "다음 등장 캐릭터의 인멸 피해가 20% 부스트되고, 일반 공격 피해가 25% 부스트되며, 해당 효과는 14초간 지속된다. 다른 캐릭터로 전환하면 효과는 즉시 종료된다"
+   },
+   "summary": {
+    "en": "The incoming Resonator has their Havoc DMG Amplified by 20% and Basic Attack DMG Amplified by 25%. Switching out the Resonator ends the effect.",
+    "zh-tw": "下一位登場角色湮滅傷害加深20%，普攻傷害加深25%，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "下一位登场角色湮灭伤害加深20%，普攻伤害加深25%，若切换至其他角色则该效果提前结束。",
+    "ja": "次の登場キャラに20%の消滅ダメージブースト、25%の通常攻撃ダメージブーストを付与する。他のキャラに切り替えると、この効果は消える。",
+    "ko": "다음 등장 캐릭터의 인멸 피해가 20% 부스트하고, 일반 공격 피해가 25% 부스트한다. 다른 캐릭터로 전환하면 효과는 즉시 종료된다"
+   },
+   "coopText": {
+    "en": "When a nearby Resonator in the team activates Roccia's Outro Skill, their Havoc DMG is Amplified by 20% and Basic Attack DMG Amplified by 25% for 14s or until they are switched out.",
+    "zh-tw": "附近隊伍中啟用洛可可延奏技能角色的湮滅傷害加深20%，普攻傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "附近队伍中激活洛可可延奏技能角色的湮灭伤害加深20%，普攻伤害加深25%，效果持续14秒，若切换至其他角色则该效果提前结束。",
+    "ja": "ロココの終奏スキルを発動させた、近くにいるキャラに20%の消滅ダメージブーストと25%の通常攻撃ダメージブーストを付与する、14秒間持続。他のキャラに切り替えると、この効果は消える。",
+    "ko": "로코코 반주 스킬을 활성화하는 근처 파티 내 캐릭터의 인멸 피해가 20% 부스트되고, 일반 공격 피해가 25% 부스트되며, 해당 효과는 14초간 지속된다. 다른 캐릭터로 전환하면 해당 효과는 즉시 종료된다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1002710,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Gauntlets",
+    "zh-tw": "諧度破壞·臂鎧",
+    "zh-cn": "谐度破坏·臂铠",
+    "ja": "協和破壊・手甲",
+    "ko": "조화도 파괴 · 권갑"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 2.40%.",
+    "zh-tw": "暴擊傷害提升2.40%",
+    "zh-cn": "暴击伤害提升2.40%",
+    "ja": "クリティカルダメージ2.40%アップ",
+    "ko": "크리티컬 피해가 2.40% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 240,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020053,
+     "names": {
+      "en": "Cadence Leaf",
+      "zh-tw": "聲律新葉",
+      "zh-cn": "声律新叶",
+      "ja": "声律の葉",
+      "ko": "음률의 새잎"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100053,
+     "names": {
+      "en": "HF Tidal Residuum",
+      "zh-tw": "高頻潮蝕帆核",
+      "zh-cn": "高频潮蚀帆核",
+      "ja": "高音・侵食セイル",
+      "ko": "고주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020053,
+     "names": {
+      "en": "Cadence Leaf",
+      "zh-tw": "聲律新葉",
+      "zh-cn": "声律新叶",
+      "ja": "声律の葉",
+      "ko": "음률의 새잎"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100053,
+     "names": {
+      "en": "HF Tidal Residuum",
+      "zh-tw": "高頻潮蝕帆核",
+      "zh-cn": "高频潮蚀帆核",
+      "ja": "高音・侵食セイル",
+      "ko": "고주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020053,
+     "names": {
+      "en": "Cadence Leaf",
+      "zh-tw": "聲律新葉",
+      "zh-cn": "声律新叶",
+      "ja": "声律の葉",
+      "ko": "음률의 새잎"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100053,
+     "names": {
+      "en": "HF Tidal Residuum",
+      "zh-tw": "高頻潮蝕帆核",
+      "zh-cn": "高频潮蚀帆核",
+      "ja": "高音・侵食セイル",
+      "ko": "고주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 2.40%.",
+    "zh-tw": "暴擊傷害提升2.40%",
+    "zh-cn": "暴击伤害提升2.40%",
+    "ja": "クリティカルダメージ2.40%アップ",
+    "ko": "크리티컬 피해가 2.40% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 240,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020053,
+     "names": {
+      "en": "Cadence Leaf",
+      "zh-tw": "聲律新葉",
+      "zh-cn": "声律新叶",
+      "ja": "声律の葉",
+      "ko": "음률의 새잎"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100053,
+     "names": {
+      "en": "HF Tidal Residuum",
+      "zh-tw": "高頻潮蝕帆核",
+      "zh-cn": "高频潮蚀帆核",
+      "ja": "高音・侵食セイル",
+      "ko": "고주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 5.60%.",
+    "zh-tw": "暴擊傷害提升5.60%",
+    "zh-cn": "暴击伤害提升5.60%",
+    "ja": "クリティカルダメージ5.60%アップ",
+    "ko": "크리티컬 피해가 5.60% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 560,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020054,
+     "names": {
+      "en": "Cadence Blossom",
+      "zh-tw": "聲律花蕾",
+      "zh-cn": "声律花蕾",
+      "ja": "声律の蕾",
+      "ko": "음률의 꽃망울"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100054,
+     "names": {
+      "en": "FF Tidal Residuum",
+      "zh-tw": "全頻潮蝕帆核",
+      "zh-cn": "全频潮蚀帆核",
+      "ja": "広域・侵食セイル",
+      "ko": "전주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400194,
+     "names": {
+      "en": "The Netherworld's Stare",
+      "zh-tw": "冥扉的歡覷",
+      "zh-cn": "冥扉的欢觑",
+      "ja": "冥府へのグリンプス",
+      "ko": "저편 세계의 눈빛"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020054,
+     "names": {
+      "en": "Cadence Blossom",
+      "zh-tw": "聲律花蕾",
+      "zh-cn": "声律花蕾",
+      "ja": "声律の蕾",
+      "ko": "음률의 꽃망울"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100054,
+     "names": {
+      "en": "FF Tidal Residuum",
+      "zh-tw": "全頻潮蝕帆核",
+      "zh-cn": "全频潮蚀帆核",
+      "ja": "広域・侵食セイル",
+      "ko": "전주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400194,
+     "names": {
+      "en": "The Netherworld's Stare",
+      "zh-tw": "冥扉的歡覷",
+      "zh-cn": "冥扉的欢觑",
+      "ja": "冥府へのグリンプス",
+      "ko": "저편 세계의 눈빛"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020054,
+     "names": {
+      "en": "Cadence Blossom",
+      "zh-tw": "聲律花蕾",
+      "zh-cn": "声律花蕾",
+      "ja": "声律の蕾",
+      "ko": "음률의 꽃망울"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100054,
+     "names": {
+      "en": "FF Tidal Residuum",
+      "zh-tw": "全頻潮蝕帆核",
+      "zh-cn": "全频潮蚀帆核",
+      "ja": "広域・侵食セイル",
+      "ko": "전주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400194,
+     "names": {
+      "en": "The Netherworld's Stare",
+      "zh-tw": "冥扉的歡覷",
+      "zh-cn": "冥扉的欢觑",
+      "ja": "冥府へのグリンプス",
+      "ko": "저편 세계의 눈빛"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 5.60%.",
+    "zh-tw": "暴擊傷害提升5.60%",
+    "zh-cn": "暴击伤害提升5.60%",
+    "ja": "クリティカルダメージ5.60%アップ",
+    "ko": "크리티컬 피해가 5.60% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 560,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020054,
+     "names": {
+      "en": "Cadence Blossom",
+      "zh-tw": "聲律花蕾",
+      "zh-cn": "声律花蕾",
+      "ja": "声律の蕾",
+      "ko": "음률의 꽃망울"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100054,
+     "names": {
+      "en": "FF Tidal Residuum",
+      "zh-tw": "全頻潮蝕帆核",
+      "zh-cn": "全频潮蚀帆核",
+      "ja": "広域・侵食セイル",
+      "ko": "전주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400194,
+     "names": {
+      "en": "The Netherworld's Stare",
+      "zh-tw": "冥扉的歡覷",
+      "zh-cn": "冥扉的欢觑",
+      "ja": "冥府へのグリンプス",
+      "ko": "저편 세계의 눈빛"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "When Shadows Engulf the Hull",
+    "zh-tw": "沉悶的灰暗湧進船艙",
+    "zh-cn": "沉闷的灰暗涌进船舱",
+    "ja": "憂鬱の仄暗さに浸される船倉",
+    "ko": "선실로 몰려오는 캄캄한 어둠"
+   },
+   "text": {
+    "en": "Casting Resonance Skill Acrobatic Trick grants 100 additional Imagination and 10 Concerto Energy.\nImmune to interruptions when casting Basic Attack Real Fantasy",
+    "zh-tw": "施放共鳴技能高難度設計時，額外回復100點【想像力】與10點協奏能量。\n普攻幻想照進現實免疫打斷。",
+    "zh-cn": "施放共鸣技能高难度设计时，额外回复100点【想象力】与10点协奏能量。\n普攻幻想照进现实免疫打断。",
+    "ja": "共鳴スキル至難の芸発動時、追加で【想像力】を100Pt、協奏エネルギーを10Pt獲得。\n通常攻撃幻想具現は中断されない。",
+    "ko": "공명 스킬 고난이도 설정 발동 시, 추가로 100pt의 「상상력」과 10pt의 협주 에너지를 회복한다.\n일반 공격 현실에 비추는 환상 상태는 적의 공격에 의해 중단되지 않는다"
+   },
+   "materials": [
+    {
+     "id": 10001606,
+     "names": {
+      "en": "Roccia's Waveband",
+      "zh-tw": "洛可可的回音頻段",
+      "zh-cn": "洛可可的回音频段",
+      "ja": "ロココの反響の周波帯",
+      "ko": "로코코의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "When the Luceanite Gleams",
+    "zh-tw": "海螢石閃爍著微弱光芒",
+    "zh-cn": "海萤石闪烁着微弱光芒",
+    "ja": "かすかに瞬くルーシャンナイト",
+    "ko": "미약하게 반짝이는 바다반디석"
+   },
+   "text": {
+    "en": "Casting Basic Attack Real Fantasy grants all Resonators in the team 10% Havoc DMG Bonus for 30s, stacking up to 3 times. Upon reaching the max stacks, it grants all Resonators in the team 10% additional Havoc DMG Bonus for 30s.",
+    "zh-tw": "施放普攻幻想照進現實時，隊伍中的角色湮滅傷害加成提升10%，可疊加3層，持續30秒。滿層時，隊伍中的角色湮滅傷害加成額外提升10%，持續30秒。",
+    "zh-cn": "施放普攻幻想照进现实时，队伍中的角色湮灭伤害加成提升10%，可叠加3层，持续30秒。满层时，队伍中的角色湮灭伤害加成额外提升10%，持续30秒。",
+    "ja": "通常攻撃幻想具現発動時、チーム内全員の消滅ダメージが10%アップ、最大3スタック、30秒間持続。最大スタック到達時、チーム内全員の消滅ダメージが追加で10%アップ、30秒間持続。",
+    "ko": "일반 공격 현실에 비추는 환상 발동 시, 파티 내 캐릭터의 인멸 피해 보너스가 10% 증가되고, 최대 3스택 중첩이 가능하며, 30초간 지속된다. 스택 최대치까지 중첩 시, 파티 내 캐릭터의 인멸 피해 보너스가 추가로 10% 증가되며, 30초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001606,
+     "names": {
+      "en": "Roccia's Waveband",
+      "zh-tw": "洛可可的回音頻段",
+      "zh-cn": "洛可可的回音频段",
+      "ja": "ロココの反響の周波帯",
+      "ko": "로코코의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "When the Heart Sees and Hands Feel",
+    "zh-tw": "用心觀察，以手丈量",
+    "zh-cn": "用心观察，以手丈量",
+    "ja": "探究の目と模索の手",
+    "ko": "마음으로 보고, 손으로 측정하기"
+   },
+   "text": {
+    "en": "Casting Intro Skill Pero, Help increases Roccia's Crit. Rate by 10% and Crit. DMG by 30% for 15s.",
+    "zh-tw": "施放變奏技能佩洛，來幫忙時，洛可可暴擊提升10%，暴擊傷害提升30%，持續15秒。",
+    "zh-cn": "施放变奏技能佩洛，来帮忙时，洛可可暴击提升10%，暴击伤害提升30%，持续15秒。",
+    "ja": "変奏スキルペロ、手伝って発動時、ロココのクリティカル率が10%アップ、クリティカルダメージが30%アップ、15秒間持続。",
+    "ko": "변주 스킬 펠로, 도와줘 발동 시, 로코코의 크리티컬이 10% 증가되고, 크리티컬 피해가 30% 증가되며, 15초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001606,
+     "names": {
+      "en": "Roccia's Waveband",
+      "zh-tw": "洛可可的回音頻段",
+      "zh-cn": "洛可可的回音频段",
+      "ja": "ロココの反響の周波帯",
+      "ko": "로코코의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "When Wonders Gather in the Box",
+    "zh-tw": "千萬「奇藏」於箱中匯聚",
+    "zh-cn": "千万“奇藏”于箱中汇聚",
+    "ja": "ケース・オブ・トレジャー",
+    "ko": "수많은 「보물」로 가득 찬 상자"
+   },
+   "text": {
+    "en": "Casting Resonance Skill Acrobatic Trick increases Basic Attack Real Fantasy's DMG Multiplier by 60% for 12s.",
+    "zh-tw": "施放共鳴技能高難度設計時，普攻幻想照進現實傷害倍率提升60%，持續12秒。",
+    "zh-cn": "施放共鸣技能高难度设计时，普攻幻想照进现实伤害倍率提升60%，持续12秒。",
+    "ja": "共鳴スキル至難の芸発動時、通常攻撃幻想具現のダメージ倍率が60%アップ、12秒間持続。",
+    "ko": "공명 스킬 고난이도 설정 발동 시, 일반 공격 현실에 비추는 환상의 피해 배율이 60% 상승되며, 12초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001606,
+     "names": {
+      "en": "Roccia's Waveband",
+      "zh-tw": "洛可可的回音頻段",
+      "zh-cn": "洛可可的回音频段",
+      "ja": "ロココの反響の周波帯",
+      "ko": "로코코의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "When Dreams Are Reborn on Stage",
+    "zh-tw": "重建樂土，在舞台上",
+    "zh-cn": "重建乐土，在舞台上",
+    "ja": "舞台上のパラダイス",
+    "ko": "무대 위의 낙원 재건"
+   },
+   "text": {
+    "en": "Increase Resonance Liberation Commedia Improvviso!'s DMG Multiplier by 20% and Heavy Attack's DMG Multiplier by 80%.",
+    "zh-tw": "共鳴解放即興喜劇，開場傷害倍率提升20%，重擊傷害倍率提升80%。",
+    "zh-cn": "共鸣解放即兴喜剧，开场伤害倍率提升20%，重击伤害倍率提升80%。",
+    "ja": "共鳴解放即興喜劇、開幕のダメージ倍率が20%、重撃ダメージ倍率が80%アップ。",
+    "ko": "공명 해방 즉흥 공연, 시작의 피해 배율이 20% 상승되며, 강공격의 피해 배율이 80% 상승된다"
+   },
+   "materials": [
+    {
+     "id": 10001606,
+     "names": {
+      "en": "Roccia's Waveband",
+      "zh-tw": "洛可可的回音頻段",
+      "zh-cn": "洛可可的回音频段",
+      "ja": "ロココの反響の周波帯",
+      "ko": "로코코의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "When the Golden Wings Fly",
+    "zh-tw": "飛吧，乘著金色的翅膀",
+    "zh-cn": "飞吧，乘着金色的翅膀",
+    "ja": "飛べ、金のツバサに乗って",
+    "ko": "금빛 날개 타고 비상"
+   },
+   "text": {
+    "en": "Casting Resonance Liberation Commedia Improvviso! grants the following effects for 12s:\n- Basic Attack Real Fantasy ignores enemies' DEF by 60%.\n- When Roccia lands after performing Basic Attack Real Fantasy Stage 3, she is launched into mid-air, activating Beyond Imagination. In this state, Basic Attack becomes Basic Attack Reality Recreation, dealing DMG equal to 100% of Basic Attack Real Fantasy Stage 3 DMG, considered Heavy Attack DMG. Roccia is immune to interruptions while casting Basic Attack Reality Recreation.\n- When Roccia lands after performing Basic Attack Reality Recreation, she is launched into mid-air, activating Beyond Imagination. Basic Attack Reality Recreation is only available in the Beyond Imagination state.",
+    "zh-tw": "施放共鳴解放即興喜劇，開場時，獲得如下效果，12秒內：\n·普攻幻想照進現實攻擊目標時，無視對方60%的防禦。\n·普攻幻想照進現實第3段落地後，會將洛可可送上空中，進入飛躍幻想狀態，此時短按普攻，將會施放普攻構築現實，普攻構築現實免疫打斷，造成普攻幻想照進現實第3段100%的傷害，此次傷害為重擊傷害。\n·普攻構築現實落地後，會將洛可可送上空中，進入飛躍幻想狀態。普攻構築現實需要在處於飛躍幻想狀態時才可施放。",
+    "zh-cn": "施放共鸣解放即兴喜剧，开场时，获得如下效果，12秒内：\n·普攻幻想照进现实攻击目标时，无视对方60%的防御。\n·普攻幻想照进现实第3段落地后，会将洛可可送上空中，进入飞跃幻想状态，此时短按普攻，将会施放普攻构筑现实，普攻构筑现实免疫打断，造成普攻幻想照进现实第3段100%的伤害，此次伤害为重击伤害。\n·普攻构筑现实落地后，会将洛可可送上空中，进入飞跃幻想状态。普攻构筑现实需要在处于飞跃幻想状态时才可施放。",
+    "ja": "共鳴解放即興喜劇、開幕発動時、12秒間持続する以下の効果を獲得：\n·通常攻撃幻想具現が目標の60%の防御力を無視。\n·通常攻撃幻想具現3段目着地後、ロココは空中へと飛び上がり、幻想浮遊状態に入る。その時に通常攻撃を一回押しすると、中断されない通常攻撃現実構築を発動して、通常攻撃幻想具現3段目の100%のダメージを与える。このダメージは重撃ダメージと見なされる。\n·通常攻撃現実構築着地後、ロココは空中へと飛び上がり、幻想浮遊状態に入る。通常攻撃現実構築は幻想浮遊状態でのみ発動可能。",
+    "ko": "공명 해방 즉흥 공연, 시작 발동 시, 12초 내에 다음과 같은 효과를 획득한다.\n· 일반 공격 현실에 비추는 환상으로 목표 공격 시, 목표의 60% 방어력을 무시한다.\n· 일반 공격 현실에 비추는 환상 3단 착지 후, 로코코를 공중으로 띄워 비약의 환상 상태에 진입하고, 이때 일반 공격을 짧게 누르면 일반 공격 현실 구축을 발동하여, 일반 공격 현실 구축 상태는 적의 공격에 의해 중단되지 않는다. 일반 공격 현실에 비추는 환상 3단 피해량의 100%에 해당하는 피해를 입힐 수 있으며, 해당 피해는 강공격 피해로 적용된다.\n· 일반 공격 현실 구축 착지 후, 로코코를 공중으로 띄워 비약의 환상 상태에 진입한다. 일반 공격 현실 구축은 비약의 환상 상태일 때만 발동할 수 있다"
+   },
+   "materials": [
+    {
+     "id": 10001606,
+     "names": {
+      "en": "Roccia's Waveband",
+      "zh-tw": "洛可可的回音頻段",
+      "zh-cn": "洛可可的回音频段",
+      "ja": "ロココの反響の周波帯",
+      "ko": "로코코의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1606,
+   "profile": {
+    "birthday": {
+     "en": "January 31",
+     "zh-tw": "1月31日",
+     "zh-cn": "1月31日",
+     "ja": "1月31日",
+     "ko": "1월 31일"
+    },
+    "gender": {
+     "en": "Female",
+     "zh-tw": "女",
+     "zh-cn": "女",
+     "ja": "女",
+     "ko": "여성"
+    },
+    "birthplace": {
+     "en": "Rinascita",
+     "zh-tw": "黎那汐塔",
+     "zh-cn": "黎那汐塔",
+     "ja": "リナシータ",
+     "ko": "리나시타"
+    },
+    "affiliation": {
+     "en": "Troupe of Fools",
+     "zh-tw": "愚人劇團",
+     "zh-cn": "愚人剧团",
+     "ja": "愚者の劇団",
+     "ko": "우인 극단"
+    },
+    "introduction": {
+     "en": "Assistant, prop master, and improv comedian, Roccia is always there to make sure the Troupe of Fools is at the ready.\n\nThe Magic Box she carries appears to hold the world, or perhaps she had recreated a world inside the box.",
+     "zh-tw": "愚人劇團副手、萬能道具師兼即興喜劇演員洛可可將劇團打理得井井有條。\n她隨身攜帶的珍奇箱似乎裝有整個世界，又或者，是她用箱子構建了一個世界。",
+     "zh-cn": "愚人剧团副手、万能道具师兼即兴喜剧演员洛可可将剧团打理得井井有条。\n她随身携带的珍奇箱似乎装有整个世界，又或者，是她用箱子构建了一个世界。",
+     "ja": "愚者の劇団の二番手、万能の小道具師兼即興コメディアンであり、劇団内のあらゆることをきちんと管理している。\n彼女が常に持ち歩いているその奇妙なスーツケースには、まるで世界が詰め込まれているかのようだ。それとも、彼女自身がスーツケースの中に一つの世界を創り上げたのだろうか。",
+     "ko": "우인 극단 조수, 만능 소품 담당자와 즉흥 연극배우를 겸하고 있는 로코코는 극단을 질서정연하게 잘 운영한다.\n로코코가 항상 가지고 다니는, 온 세상을 담은 듯한 진기한 상자는 그녀에 의해 만들어진 또 다른 세상 같기도 하다"
+    },
+    "resonanceAbility": {
+     "en": "Stage in the Box",
+     "zh-tw": "箱中舞台",
+     "zh-cn": "箱中舞台",
+     "ja": "リトルビッグスーツケース",
+     "ko": "상자 속 펼쳐지는 무대"
+    },
+    "resonanceEvaluationReport": {
+     "en": "[Troupe Medic Benir's Notes - R103]\n\nAfter watching Roccia on a few occasions and studying her behaviors, it seems like our first mate has a way of communicating with that strange creature, Pero. With Pero acting as a translator, Roccia can even talk to other Echoes. What's interesting is that her ability seems to be growing—at first, she needed to speak with the Echoes, but now it looks like she can communicate through frequencies.\n\nThis only started after she joined the troupe and met Pero, so I'm guessing it's some sort of resonance between them, something she picked up along the way. We'd probably call her a Non-congenital Resonator.\n\nP.S. All this is just my best guess, though. With the tools I have, I can't pin down exactly what type she might be. There's a small chance Roccia isn't actually a Resonator, but just so happens to be able to sync up with certain frequencies. Wouldn't that still count as being a Resonator? I'll have to think on it.",
+     "zh-tw": "「劇團游醫貝尼爾的筆記- R103」\n\n經過多次現場觀察以及行為分析，洛可可大副擁有和謎之生物「佩洛」溝通的能力。通過「佩洛」的翻譯，進而擁有和其他聲骸溝通的能力。該能力擁有一定的成長性，開始必須通過話語溝通，現在似乎已經可以通過頻率溝通了。\n\n洛可可大副加入劇團、遇到「佩洛」後才開始逐步顯現相應能力，應該是與「佩洛」共鳴所致，為後天型共鳴者。\n\n備註：以上結論均為推斷，受限於當前醫療條件，無法再進一步細分類型。有極低機率大副並非共鳴者，只是擁有與特定頻率溝通的能力。欸？不過能與特定頻率溝通應該也算共鳴者吧……？唔，我還得好好想想……",
+     "zh-cn": "「剧团游医贝尼尔的笔记- R103」\n\n经过多次现场观察以及行为分析，洛可可大副拥有和迷之生物「佩洛」沟通的能力。通过「佩洛」的翻译，进而拥有和其他声骸沟通的能力。该能力拥有一定的成长性，开始必须通过话语沟通，现在似乎已经可以通过频率沟通了。\n\n洛可可大副加入剧团、遇到「佩洛」后才开始逐步显现相应能力，应该是与「佩洛」共鸣所致，为后天型共鸣者。\n\n备注：以上结论均为推断，受限于当前医疗条件，无法再进一步细分类型。有极小概率大副并非共鸣者，只是拥有与特定频率沟通的能力。诶？不过能与特定频率沟通应该也算共鸣者吧……？唔，我还得好好想想……",
+     "ja": "「劇団医師ベルニエのノート―R103」\n\n数回に渡る実地観察及び行動分析により、ロココ副キャプテンは、謎の生物「ペロ」とコミュニケーションを取れることが分かった。彼女は「ペロ」を通じて、他の音骸ともコミュニケーションを取ることが可能である。初めのうちは言語でコミュニケーションを取らなければならなかったが、現在は周波数のみで可能。どうやら、この能力には一定の伸びしろがあったようだ。\n\nロココ副キャプテンは劇団に入り、「ペロ」に出会ってから当能力を使えるようになった。したがって、「ペロ」と共鳴したことによる、後天型共鳴者であることを推定。\n\n備考：以上の結論は全て推論である。現在の医療技術により、これ以上の分類はできない。極めて低い確率ではあるが、副キャプテンは共鳴者ではなく、特定の周波数とコミュニケーションを取る能力を持っている可能性もある。おやっ？特定の周波数とコミュニケーションが取れるということは共鳴者なのでは……？うーん……まだ検討が必要だ……",
+     "ko": "「극단 떠돌이 의사 베니르의 노트 - R103」\n\n몇 차례의 현장 관찰 및 행위 분석 끝에, 로코코 일등 항해사가 신비한 생물 「펠로」와 소통할 수 있는 능력을 가졌다는 결론을 얻게 되었다. 「펠로」의 번역을 통해, 이 능력은 더 나아가 다른 에코와 소통할 수 있는 능력으로 발전되었다. 해당 능력은 어느 정도의 성장성을 보여줬다. 처음에는 말로만 소통이 가능했지만, 지금은 그럴 필요 없이 직접 주파수를 통해 소통할 수 있다.\n\n로코코 일등 항해사가 극단에 가입하고, 「펠로」를 만나고 나서야 점차적으로 그 능력을 드러내는 것으로 보아 「펠로」와 공명한 후천적 공명자일 것으로 추정된다.\n\n비고: 위의 결론은 모두 추론이며, 현재 의료 여건상 더 이상의 유형은 세분화할 수 없었다. 극소수의 확률로 추론해 보면, 일등 항해사는 공명자가 아니라, 단지 특정 주파수와 소통할 수 있는 능력을 가졌을 뿐일 수도 있다. 어? 하지만 특정 주파수랑 소통할 수 있다는 건... 공명자로 간주되어야 하지 않을까...? 음, 시간을 두고 더 생각해 봐야겠다..."
+    },
+    "overclockDiagnosticReport": {
+     "en": "[Troupe Medic Benir's Notes - R103]\n\nDuring the examination, Roccia chose white clams, seaweed, pink salt, and filtered water to make a pot of clam soup. It turned out nice and clear, with the shells intact. Right when it was done, the clams and seaweed looked a bit like a tiny island—or maybe even a little box.\n\nFrom the way the soup came together, it's clear Roccia's senses are sharp, her mind is calm, and that she has a strong bond with the troupe. No sign of Overclocking here.\n\nP.S. Roccia had the brilliant idea of replacing the teacup assessment with a soup assessment. After all, soup is more filling, and after the examination, there's enough for everyone to have a meal. It doesn't taste too bad, either.",
+     "zh-tw": "「劇團游醫貝尼爾的筆記- R103」\n\n檢查時，洛可可大副選取了白貝、海藻、玫瑰鹽、過濾水，煮了一鍋貝殼湯。\n湯汁色澤澄澈、貝類外殼完整。剛煮好時，貝殼與海藻看起來有點像一座島嶼，又有點像一個箱子。\n從湯底形狀可以看出，洛可可大副五感敏銳、精神平和、心繫劇團，沒有超頻風險。\n\n備註：發明燉湯療法替代茶杯療法的洛可可大副簡直是個天才！燉湯多填肚子，做完檢查還夠大伙吃一頓。還別說，味道真不錯。",
+     "zh-cn": "「剧团游医贝尼尔的笔记- R103」\n\n检查时，洛可可大副选取了白贝、海藻、玫瑰盐、过滤水，煮了一锅贝壳汤。\n汤汁色泽澄澈、贝类外壳完整。刚煮好时，贝壳与海藻看起来有点像一座岛屿，又有点像一个箱子。\n从汤底形状可以看出，洛可可大副五感敏锐、精神平和、心系剧团，没有超频风险。\n\n备注：发明炖汤疗法替代茶杯疗法的洛可可大副简直是个天才！炖汤多填肚子，做完检查还够大伙吃一顿。还别说，味道真不错。",
+     "ja": "「劇団医師ベルニエのノート―R103」\n\n検査時、ロココ副キャプテンはカガミガイや海藻、ピンクソルト、ろ過水などからスープを作っていた。\n貝と海藻がごろっと入ったスープは澄んでいて、具は海に浮かぶ島にも、スーツケースにも見えた。\nスープから分析するに、ロココ副キャプテンは五感が鋭く、心も穏やかで、劇団のメンバーの面倒見もいい。オーバークロックのリスク無し。\n\n備考：ティー療法に代わってスープ療法を考案したロココ副キャプテンはまさに天才！スープは量が多いし、検査が終わったらみんなで食べられる。それに、味も悪くない。",
+     "ko": "「극단 떠돌이 의사 베니르의 노트 - R103」\n\n검사할 때 로코코 일등 항해사는 흰 조개, 해초, 장미 소금, 여과수로 조개 스프를 끓였다.\n스프의 색은 깔끔했고, 조개껍질도 온전했다. 막 익었을 때, 조개와 해초는 하나의 섬과 상자처럼 보였다.\n스프의 모양을 보아, 로코코 일등 항해사의 오감은 예민하고, 정신도 평화로웠으며, 극단을 마음에 두고 있으며, 오버클럭의 위험은 없다.\n\n비고: 스프 치료법을 발명해 찻잔 치료법을 대체한 로코코 일등 항해사는 그야말로 천재라 할 수 있다! 스프의 양이 많아 검사가 끝나고, 모두가 배부르게 한 끼를 먹는데도 충분했으며, 맛도 정말 끝내줬다"
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Shen Huasang",
+      "zh-tw": "沈話桑",
+      "zh-cn": "沈话桑",
+      "ja": "Shen Huasang",
+      "ko": "Shen Huasang"
+     },
+     "ja": {
+      "en": "Kohara Konomi",
+      "zh-tw": "小原好美",
+      "zh-cn": "小原好美",
+      "ja": "小原好美",
+      "ko": "Kohara Konomi"
+     },
+     "ko": {
+      "en": "Jang Mi",
+      "zh-tw": "Jang Mi",
+      "zh-cn": "Jang Mi",
+      "ja": "Jang Mi",
+      "ko": "장미"
+     },
+     "en": {
+      "en": "Holly Earl",
+      "zh-tw": "Holly Earl",
+      "zh-cn": "Holly Earl",
+      "ja": "Holly Earl",
+      "ko": "Holly Earl"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 160601,
+     "title": {
+      "en": "Golden Harpoon",
+      "zh-tw": "金魚叉",
+      "zh-cn": "金鱼叉",
+      "ja": "金の銛",
+      "ko": "황금 작살"
+     },
+     "text": {
+      "en": "Battier, the Fool's Troupe's best fisherman, ran into trouble one day on what was supposed to be an ordinary fishing trip. With only his trusted harpoon, he fought against an aquatic Tacet Discord so ferocious that it soon dragged him beneath the waves. Luckily, Roccia sensed something was off when Battier didn't return as expected and quickly rallied troupe members to form a small rescue team. They searched the nearby waters and finally pulled a drenched, beleaguered Battier ashore. However, his well-worn harpoon hadn't fared as well—it was wedged tight in the Tacet Discord's side, and both were swallowed by a whirlpool in the sea.\n\nWithout his harpoon, Battier felt like he'd lost part of his spirit. He'd spend hours baiting traps and coming up empty, as if the fish sensed his missing piece, too. Some days, he'd just lie in the black sand of the Strand, staring at the dim sky. Even the clouds seemed to taunt him, shaping themselves into fish that drifted further and further away.\n\n\"Aaaaah—!\" he shouted at the sky in helpless frustration.\n\nAs if to ease his mind, the clouds began to part, layer by layer, and beams of light spilled down, turning the sky into a shimmering sea. Right in the center, his lost harpoon appeared, descending like a divine gift from the heavens, gleaming in golden sunlight. It landed straight into his hand as if it had never left. In the meantime, fish swarmed to him once more, dancing through the air and across the water.\n\nHeartened by this wonder, Battier hauled in a full net to bring back to the troupe. Roccia and Pero used the catch to whip up a feast—roasted squid, creamy clam chowder, peppered fish steaks, and so on. The air was filled with the rich aroma of seafood as everyone gathered by the fire, laughing and eating together. Someone even wielded a fish skewer as a sword, putting on a little show that had people in stitches. Looking at the jolly crowd, Battier felt a warm feeling inside—it's the simple joy of being needed and the thrill of fishing for those who truly appreciated him.\n\nWhile the others were enjoying the feast, Roccia exchanged a quick smile with Pero before hiding the Cloudcaster they'd used earlier in a haystack. As a prop master, she knew how much meaning certain objects held for people. No matter how difficult, she'd always find a way to retrieve what was lost—whether from the sea or the sky. After giving them a good polish, she'd plan a heartwarming, dramatic reunion, just as she'd done with Battier's golden harpoon.\n\nFrom that day on, the troupe had a new show: Battier and the Golden Harpoon. The crew enjoyed re-enacting this enchanting story with grilled fish in hand and hearts full of laughter.",
+      "zh-tw": "捕魚能手巴蒂爾，在一次日常捕魚中遇到了危險，靠著一把魚叉和水生殘象搏鬥，但還是被殘象拖入水中。幸好洛可可細心地發現了這次捕魚的耗時異常，緊急啟動了救援方案，率領愚人劇團的救援小分隊在附近海域中搜尋，將渾身濕漉漉的巴蒂爾及時撈上了岸。但那柄身經百戰的魚叉就沒這麼好運了，它死死叉住那隻凶猛的殘象——隨著一聲清脆的聲響，魚叉和殘象一同被海中的漩渦吞沒。\n巴蒂爾沒了魚叉，就像失去了靈魂。不知道是心理暗示還是別的什麼原因，魚兒不再游向失去魚叉的巴蒂爾。有時候打窩一上午，甚至沒辦法捕到一條魚。巴蒂爾只能無所事事地躺在船葬灘黑乎乎的沙子上，望著灰撲撲的天空。就連天上的雲霧都幻化成了魚的形狀，一邊嘲笑自己，一邊向遠處游去。\n\n「啊————」他忍無可忍、又無可奈何地大喊了一聲。\n這一喊可不得了，層層疊疊的雲朵像是回應他的呼喚，從灰色的天空中慢慢散開，朦朧的光束從縫隙中透出來，整個天空恍然一片粼光之海。在波光粼粼的天空之海中央，他朝思暮想的老夥伴，那柄魚叉，披著金色的陽光從天而降，就那樣直挺挺地重新回到了他的手中。而空中和海上的魚群，也隨著那柄魚叉一起游向了他。\n\n巴蒂爾灰撲撲的臉上恢復了神采，他立刻打起精神，捕了滿滿一網魚帶回劇團。洛可可和佩洛嫻熟地接過魚，三兩下，蒸炸煎煮烤——炭燒魷魚、奶油蛤蜊湯、椒香魚排……形形色色的海鮮料理擺了滿滿一桌。大家圍著篝火大口吃魚，嘖嘖稱讚。有人吃到興頭上，還將烤魚當作利劍，當場表演起新奇的戲劇。人們的歡笑和烤魚上氤氳著的炭火氣一起在據點內升騰——巴蒂爾又一次感受到了被需要，從而在這種需要中延續著捕魚的樂趣。\n\n洛可可和佩洛相視一笑，把下午用過的造雲機往草垛裡推了推。身為道具師，洛可可知道，物品上往往承載著人們寄託的情感和念想。所以不管有多困難，她都會用盡一切辦法把遺落的重要物品撿回來——無論是從海裡，還是從天上。她會先仔細修復物品，然後安排一場別出心裁、激動人心的戲劇般的重逢——巴蒂爾的金魚叉正是如此。\n\n從那天起，劇團裡多了一場即興喜劇《金魚叉巴蒂爾》。大家往往一邊大口吃著新鮮的烤魚，一邊手舞足蹈地即興表演。",
+      "zh-cn": "捕鱼能手巴蒂尔，在一次日常捕鱼中遇到了危险，靠着一把鱼叉和水生残象搏斗，但还是被残象拖入水中。幸好洛可可细心地发现了这次捕鱼的耗时异常，紧急启动了救援方案，率领愚人剧团的救援小分队在附近海域中搜寻，将浑身湿漉漉的巴蒂尔及时捞上了岸。但那柄身经百战的鱼叉就没这么好运了，它死死叉住那只凶猛的残象——随着一声清脆的声响，鱼叉和残象一同被海中的漩涡吞没。\n巴蒂尔没了鱼叉，就像失去了灵魂。不知道是心理暗示还是别的什么原因，鱼儿不再游向失去鱼叉的巴蒂尔。有时候打窝一上午，甚至没法捕到一条鱼。巴蒂尔只能无所事事地躺在船葬滩黑乎乎的沙子上，望着灰扑扑的天空。就连天上的云雾都幻化成了鱼的形状，一边嘲笑自己，一边向远处游去。\n\n“啊————”他忍无可忍、又无可奈何地大喊了一声。\n这一喊可不得了，层层叠叠的云朵像是回应他的呼唤，从灰色的天空中慢慢散开，朦胧的光束从缝隙中透出来，整个天空恍然一片粼光之海。在波光粼粼的天空之海中央，他朝思暮想的老伙计，那柄鱼叉，披着金色的阳光从天而降，就那样直挺挺地重新回到了他的手中。而空中和海上的鱼群，也随着那柄鱼叉一起游向了他。\n\n巴蒂尔灰扑扑的脸上恢复了神采，他立刻打起精神，捕了满满一网鱼带回剧团。洛可可和佩洛娴熟地接过鱼，三下五除二，蒸炸煎煮烤——炭烧鱿鱼、奶油蛤蜊汤、椒香鱼排……形形色色的海鲜料理摆了满满一桌。大家围着篝火大口吃鱼，啧啧称赞。有人吃到兴头上，还将烤鱼当作利剑，当场表演起新奇的戏剧。人们的欢笑和烤鱼上氤氲着的炭火气一起在据点内升腾——巴蒂尔又一次感受到了被需要，从而在这种需要中延续着捕鱼的乐趣。\n\n洛可可和佩洛相视一笑，把下午用过的造云机往草垛里推了推。身为道具师，洛可可知道，物品上往往承载着人们寄托的情感和念想。所以不管有多困难，她都会用尽一切办法把遗落的重要物品捡回来——无论是从海里，还是从天上。她会先仔细修复物品，然后安排一场别出心裁、激动人心的戏剧般的重逢——巴蒂尔的金鱼叉正是如此。\n\n从那天起，剧团里多了一场即兴喜剧《金鱼叉巴蒂尔》。大家往往一边大口吃着新鲜的烤鱼，一边手舞足蹈地即兴表演。",
+      "ja": "魚捕りの達人バティエ。ある時彼は水生残像と出くわし銛一本で立ち向かったが、結局海へ引きずり込まれてしまった。幸いなことに、ロココが中々戻らない彼を心配し、すぐ愚者の劇団の救援小隊を連れて近くの海域で捜索を始め、びしょ濡れになったバティエを海から救出することができた。しかし、バティエの愛用していた銛は不運に見舞われた。銛は獰猛な残像に噛み付かれ、ぽきんと何かが折れる音と共に、渦に呑まれてしまったのだ。\n銛はバティエの魂。もはや魂を失くした彼に、魚は近づこうともしない。魚一匹捕れない日もあった。バティエにできるのは、ただストランドの黒い砂の上に横たわり、灰色の空を眺めることだけ。しかし、雲まで魚の形になり、バティエを嘲笑いながら、遠くへ泳ぎ去っていった。\n\n「ああ――――」ついに我慢の限界を迎えたバティエ。\nその叫び声に応えるように、灰色の雲がゆっくりと晴れていき、光がその隙間から漏れてくる。いつの間にか空は光り輝く海に変わっていた。そして、バティエが夢にまで見た相棒の銛が、金色の光を纏いながら空から降りてきたのだ。そして、空の魚たちも、海の魚たちも、あの銛とともにバティエの元へ帰ってきた。\n\nバティエはようやく笑顔を取り戻し、網いっぱいの魚を捕って劇団へ帰った。ロココとペロは慣れた手つきでその魚たちを調理する。イカの炭火焼、クラムチャウダー、魚のサンショウフライ……机に並べられた色んなシーフード料理を劇団のみんなで食べた。食事中、焼き魚を剣代わりに、面白い劇を演じ始める人もいた。劇団のアジトを包むみんなの笑い声と焼き魚を纏う炭火の煙――バティエはもう一度、自分がみんなに必要とされていると感じられた。そして、魚を捕る喜びを取り戻したのだ。\n\nロココとペロは午後に使っていた雲生成機をわらぐまの中に隠した。舞台装置の達人として、ロココは知っている。どんな物にも、感情と思いが秘められている。だから、どんなに難しくても、ロココはあらゆる手を使って、みんなが無くした大切な物を見つけ出す――たとえそれが、海や空にあろうとも。見つけたら、ロココはまずそれを念入りに修復し、胸躍らせるような劇を用意し、持ち主に自分の物を返す――バティエの金の銛もそうだった。\n\nあの日から、劇団にはコメディア・デラルテが一つ増えた。『金の銛のバティエ』。みんないつものように、新鮮な焼き魚を食べながら、身振り手振りで劇を演じている。",
+      "ko": "낚시꾼 바티르는 어느 날 낚시를 하던 중 위험에 직면했다. 갑자기 수생 잔상이 나타나 작살을 잡고 맞서 싸웠지만, 결국 잔상에 의해 물속으로 끌려가게 되었다. 다행히 로코코가 낚시 시간이 평소보다 너무 오래 걸린다는 것을 알아차리고 긴급 구조를 요청했고, 우인 극단의 구조 소대를 이끌고 인근 해역을 수색한 끝에 온몸이 물에 젖은 바티르를 발견해 건져 올렸다.\n하지만 바티르와 함께 전투를 치렀던 그 작살은 그렇지 못했다. 작살은 마지막까지 사나운 잔상을 찌른 채, 맑은 소리와 함께 작살과 잔상 모두 바다의 소용돌이에 집어삼켜져 버렸다.\n작살을 잃어버린 바티르는 마치 영혼을 잃어버린 듯 보였다. 심리적 이유인지 다른 이유 때문인지는 알 수 없지만, 작살이 없는 바티르에게는 물고기들도 더 이상 다가오지 않았다. 때로는 오전 내내 자리를 잡고 낚시를 해 봤지만 허탕을 칠 때도 더러 있었다. 바티르는 아무 일도 하지 않은 채 어두운 해변의 모래 위에 누워 잿빛 하늘을 바라볼 수밖에 없었다. 하늘의 구름과 안개마저 물고기 모양으로 변해 자신을 비웃는 듯 멀리 헤엄쳐 갔다.\n\n「아~!」 답답함을 참다못해 그는 크게 소리를 질렀다.\n이에 대답하듯, 겹겹이 쌓인 구름들이 서서히 흩어지며 틈새 사이로 몽롱한 햇빛이 새어 나와 온 하늘이 반짝이는 바다처럼 보였다. 그때 반짝이는 하늘의 바다 한가운데서, 그가 그리워하던 오랜 친구인 자신의 작살이 금빛 햇살로 뒤덮인 채 하늘에서 내려와, 마침내 그의 손아귀로 돌아왔다. 하늘과 바다의 물고기 떼도 작살과 함께 그에게 헤엄쳐 왔다.\n\n바티르의 잿빛 얼굴에 생기가 돌았다. 그는 즉시 정신을 차리고 물고기를 잔뜩 잡아 극단으로 돌아갔다. 로코코와 펠로는 능숙하게 생선을 받아, 재빠르게 각양각색의 해산물 요리를 한상 가득 요리했다. 숯불 오징어, 크림 바지락탕, 매운맛 생선 스테이크... 모두들 모닥불을 에워싸고 생선을 먹어치우며 칭찬을 하였다. 누군가는 신나서 생선구이를 칼처럼 들고 현장에서 즉석으로 새로운 희극 공연을 하기도 했다. 사람들의 웃음은 극단 안에서 모락모락 피어오르는 생선구이의 연기와 함께 피어올랐다. 바티르는 다시 자신의 존재감을 되찾았고, 그 속에서 낚시의 즐거움을 이어갔다.\n\n로코코와 펠로는 서로 마주 보며 웃더니 오후에 썼던 구름 제조기를 몰래 풀더미 속으로 밀어 넣었다. 물건에는 종종 사람들의 감정과 생각이 담긴다는 것을 소품 담당자인 로코코는 잘 알고 있었다. 그래서 그녀는 그곳이 바다 한가운데든 하늘 위든, 아무리 힘들어도 갖은 방법을 다해 잃어버린 물건들을 찾아온다. 로코코는 물건을 먼저 꼼꼼히 수리한 뒤, 기발한 방법으로 마치 흥분되는 희극 같은 재회를 위한 준비를 한다. 사실 바티르의 황금 작살이 그랬다.\n\n그날부터 극단에는 즉흥 희극 『황금 작살 바티르』가 새롭게 생겨났다. 모두들 싱싱한 생선구이를 신나게 먹으며, 춤을 추며 즉흥 공연을 시작한다"
+     }
+    },
+    {
+     "id": 160602,
+     "title": {
+      "en": "Safe Voyage",
+      "zh-tw": "單航道",
+      "zh-cn": "单航道",
+      "ja": "一方通行の海路",
+      "ko": "하나의 항로"
+     },
+     "text": {
+      "en": "To become the troupe's first mate, one must prove they can face down any storm the sea can throw at them. That's why every first mate must pass a trial—a perilous voyage led by the troupe's best helmsperson. For Roccia, her helmsperson was none other than Tina.\n\nEven with young Roccia onboard, Tina held firm, steering the ship straight into the heart of a brewing storm with steady hands, unflinching as she faced the dark, roiling waves.\n\nRoccia didn't seem fazed at first. She calmly pulled out one of Pero's scripts, reading as if she were back under the troupe's tent instead of on a ship pitching wildly in the storm. She dabbed seawater from her face, reading plays prepared by Pero as though it were all a practiced routine. Years of crafting props and performing on stage had made her adaptable, and her time with Pero had taught her to understand and respond to the subtle frequencies of the Echo ship.\n\nBut as they reached the depths of the storm, faint, glowing eyes began to surface in the dark waters, and ominous whispers carried on the wind. Roccia's steady demeanor seemed to falter—her hand wavered as she tucked the script away and gripped the edge of the cabin. Eventually, even the hardened Tina noticed Roccia's trembling. At a loss on how to comfort her, Tina instead raised her voice in song, her voice strong and steady, resonating with the Echo ship. All she could do in this situation was to hold the ship steady through the rough waters, which required absolute focus.\n\nThen, a softer voice joined her. Tina looked back to see Roccia huddled near the cabin, singing along with a light quaver in her voice. Though fear glinted in her eyes, Roccia hadn't forgotten her duty. She took out her telescope, scanning the dark horizon for their course. Tina's voice rose stronger, blending with Roccia's softer notes, overpowering the ominous whispers around them. Catching the right current, the ship surged forward, breaking through the storm into the first light of dawn.\n\nBack on shore, Roccia's face was as calm and collected as ever. From that day on, First Mate Roccia guided every voyage with a steady hand, always bringing people safely home.\n\n\"Roccia?\" Tina, known for her blunt honesty, was asked later. She grinned, a glint of pride in her eyes. \"She's tough and dependable—a good girl who deserves love and care. As for her pitch… well, let's just say it may not be perfect, but it's got heart.\"",
+      "zh-tw": "要成為劇團的大副，平穩應對各種極端的海上狀況是必要條件。所以每一任大副，都要接受一次極端航行的考驗。由於路途遙遠且危險，極端航行通常需要一名最有經驗的舵手來掌舵，而蒂娜，正好是洛可可的舵手。\n蒂娜駕起船來十分認真，就算船上載著的是個孩子，也不會放一點水。她架著船只迎著風浪攀爬而上，橫衝直撞地駛入風暴盤踞的暗黑海域，並在黑漆漆的海域中洄游航行。\n\n開始倒還好，無論風浪多大，洛可可的表情都一如既往地平靜，甚至悠閒地拿出佩洛給的劇本來讀。她在上下顛簸、三不五時360°空中迴旋的船隻上平穩安坐，三不五時冷靜地擦去濺到臉上的海水。好像她不是坐在一條激烈翻滾的聲骸船上，而是坐在劇團的帳篷裡。作為劇團道具師兼即興喜劇演員，洛可可有著良好的身體素質和極高的適應能力。更重要的是，長年累月和佩洛的相處，讓洛可可能聽懂一些聲骸的頻率，也知道應該如何與聲骸船溝通。\n\n直到船隻駛入海域的最深處，無數雙放光的眼睛從黑暗中冒出，盯著來回跳躍的小船，幽暗詭異的聲音從四面八方傳來——洛可可的表情還是很平靜，但她收起了劇本，手緊緊握住船艙的邊沿，細看的話，還會發現她那緊繃的手指在微微發抖。後來，即便是豪放粗獷的蒂娜也能發現洛可可的顫抖。不善於安慰人的蒂娜有點不知所措，只能繼續大聲歌唱，企圖穩住聲骸船。她知道，在這種情況下，想要駕駛聲骸船，可不能單純依靠蠻力，更重要的是和聲骸產生共鳴。現在的她無暇顧及洛可可，只能一心一意大聲歌唱。\n\n蒂娜唱著唱著，耳邊傳來一陣輕柔和緩的哼唱，還夾帶著一點點不易察覺的哭腔——她用眼角的餘光向洛可可那邊瞥了瞥，只見洛可可緊緊靠著船艙，一邊附和著蒂娜的旋律哼唱，一邊不忘大副的職責，摸索著掏出提前準備的望遠鏡，努力尋找著正確的方向。在洛可可的和聲和指揮下，蒂娜越唱越大聲，高音終於壓過所有蠢蠢欲動的嘈雜，而小船也駛上正確的航道，沖破黑暗，迎來曙光。\n船只順利回到劇團，洛可可的神色一如既往的平靜。此後，洛可可大副經常馭船出海，每次都很順利。\n\n「洛可可？她是個認真負責的好大副，也是個需要關愛的小女孩……哦對了，她唱歌的音準確實不怎麼樣，不過還怪有效的。」\n劇團遠近聞名的直性子蒂娜女士如此評價道。",
+      "zh-cn": "要成为剧团的大副，平稳应对各种极端的海上状况是必要条件。所以每一任大副，都要接受一次极端航行的考验。由于路途遥远且危险，极端航行通常需要一名最有经验的舵手来掌舵，而蒂娜，正好是洛可可的舵手。\n蒂娜驾起船来十分认真，就算船上载着的是个孩子，也不会放一点水。她架着船只迎着风浪攀爬而上，横冲直撞地驶入风暴盘踞的暗黑海域，并在黑漆漆的海域中洄游航行。\n\n开始倒还好，无论风浪多大，洛可可的表情都一如既往地平静，甚至悠闲地拿出佩洛给的剧本来读。她在上下颠簸、时不时360°空中回旋的船只上平稳安坐，时不时淡定地擦去溅到脸上的海水。好像她不是坐在一条激烈翻滚的声骸船上，而是坐在剧团的帐篷里。作为剧团道具师兼即兴喜剧演员，洛可可有着良好的身体素质和极高的适应能力。更重要的是，长年累月和佩洛的相处，让洛可可能听懂一些声骸的频率，也知道应该如何与声骸船沟通。\n\n直到船只驶入海域的最深处，无数双放光的眼睛从黑暗中冒出，盯着来回跳跃的小船，幽暗诡异的声音从四面八方传来——洛可可的表情还是很平静，但她收起了剧本，手紧紧握住船舱的边沿，细看的话，还会发现她那紧绷的手指在微微发抖。后来，即便是豪放粗犷的蒂娜也能发现洛可可的颤抖。不善于安慰人的蒂娜有点不知所措，只能继续大声歌唱，企图稳住声骸船。她知道，在这种情况下，想要驾驶声骸船，可不能单纯依靠蛮力，更重要的是和声骸产生共鸣。现在的她无暇顾及洛可可，只能一心一意大声歌唱。\n\n蒂娜唱着唱着，耳边传来一阵轻柔和缓的哼唱，还夹带着一点点不易察觉的哭腔——她用眼角的余光向洛可可那边瞥了瞥，只见洛可可紧紧靠着船舱，一边附和着蒂娜的旋律哼唱，一边不忘大副的职责，摸索着掏出提前准备的望远镜，努力寻找着正确的方向。在洛可可的和声和指挥下，蒂娜越唱越响，高音终于压过所有蠢蠢欲动的嘈杂，而小船也驶上正确的航道，冲破黑暗，迎来曙光。\n船只顺利回到剧团，洛可可的神色一如既往的平静。此后，洛可可大副经常驭船出海，每次都很顺利。\n\n“洛可可？她是个认真负责的好大副，也是个需要关爱的小女孩……哦对了，她唱歌的音准确实不怎么样，不过还怪有效的。”\n剧团远近闻名的直性子蒂娜女士如此评价道。",
+      "ja": "劇団の副キャプテンには、様々な海の危険に冷静に対処することが求められる。従って、副キャプテンを目指す者は一度、危険な航海に出る試練に参加しなければならない。それは遠く危険な道のり。経験豊富な舵手に舵を取らせる必要がある。ロココはティナに舵手をお願いしていた。\n舵を取っている間のティナはとても真面目である。たとえ船に乗っている者が子どもであっても、手を抜いたりはしない。彼女は船を巧みに操縦し荒波を切り、嵐の巣くう暗闇の海域へと自由に繰り出すのだ。\n\nロココはどんなに荒い波風の中でも、いつも通り穏やかな顔のまま、ペロが用意した台本を読んでいた。彼女はひどく揺れる船の上でも一切バランスを崩さず、顔にかかった海水を冷静に拭く。まるで、揺れている船に乗っているのではなく、劇団の天幕の下に座っているかのようだ。ロココは劇団の舞台装置の達人であり、コメディア・デラルテの役者。彼女には高い身体能力と適応力がある。そして何より、長年ペロと一緒にいるお陰で、ロココは少しだけ音骸の周波数を理解することが可能で、音骸船とどう話せばいいのかも分かっている。\n\nやがて船は海域の最奥へと辿り着いた。無数の目が闇の中で光り、ロココたちの船を睨み付ける。仄暗く異質な声が周囲から聞こえてくる。それでも、ロココは相変わらず穏やかな顔をしていた。しかしよく見ると、その手に台本はない。微かに震える彼女の手は強く船縁を掴んでいた。その大きな不安は、おおらかなティナであっても容易に気づくことができるものだ。しかし、人を慰めることが苦手なティナは、歌を歌うことで音骸船をなだめようとしていた。彼女は知っているのだ。こういう時ほど、力ではなく、音骸と共鳴することが大切なのだと。今の彼女はロココに構ってなどいられない、歌わなければならなかった。\n\nティナが歌っていると、耳元から少し震えた柔らかな歌が聞こえてきた――横目でちらっとロココのほうを見てみると、彼女は船倉にもたれながら、ティナに合わせて歌を歌っていたのだ。そして、副キャプテンとしての役目を全うするため、前もって用意してあった望遠鏡を取り出し、正しい針路を探し始めた。ロココのハーモニーと指揮のおかげで、ティナの歌声はますます大きくなり、やがて蠢くすべての雑音を覆う。そうして、船は正しい道を辿って闇から抜け出し、光を迎えたのだった。\n二人の乗った船は無事劇団に戻り、ロココはいつもの平静な顔に戻った。それ以来、副キャプテンロココはよく船を出すようになったが、毎回無事帰還している。\n\n「ロココ？あの子は真面目でいい副キャプテンさ。でも、たまにはちゃんと構ってあげて、まだ小さい女の子だから……あっ、そういえば、副キャプテンってあんまり歌が上手くないんだ。でも、あの時は中々に効果的だったよ」\n率直なことで有名なティナはそう語る。",
+      "ko": "극단의 일등 항해사가 되기 위해서는 여러 극단적인 해상 상황에 안정적으로 대처하는 것이 필수 조건이다. 그래서 모든 일등 항해사는 극단적인 항해에 대한 시험을 치르게 된다. 항해 거리와 위험 수위로 인해, 이러한 항해의 경우 보통 가장 경험이 풍부한 조타수가 키를 잡게 되는데, 티나는 로코코와 가장 잘 맞는 조타수였다. 설령 배 안에 아이 한 명 밖에 없더라도, 티나는 열심히 배를 운행했다. 그녀가 운행하는 배는 풍랑을 헤치며, 폭풍이 도사리는 어두운 바닷속으로 종횡무진 나아갔고, 캄캄한 바다를 누비며 항해했다.\n\n시작은 괜찮았다. 아무리 거센 파도에도 로코코의 표정은 한결같이 담담했고, 심지어 펠로가 준 시나리오를 꺼내 여유롭게 읽기까지 했다. 위아래로 흔들리고 때로는 공중을 360도 선회하는 배 위에 로코코는 편안히 앉은 채, 얼굴에 튀는 바닷물을 담담하게 닦아냈다. 마치 격렬히 나뒹구는 에코선이 아닌 극단 텐트에 앉아 있는 듯 보였다. 극단의 소품 담당자이자 즉흥 연극배우인 로코코는 신체 조건과 적응력이 뛰어났다. 게다가 오랜 세월 펠로와 함께 지내며 로코코는 에코의 주파수를 어느 정도 알아들을 수 있었고, 자연히 에코선과 어떻게 소통할지도 알 수 있게 되었다.\n\n배가 해역의 가장 깊은 곳으로 진입하자 상황은 조금 더 악화되어, 수많은 빛나는 두 눈이 어둠 속에서 솟아올랐다. 이들은 이리저리 뛰어다니는 작은 배를 노려보았고, 어둡고 기괴한 소리가 사방에서 들려왔다. 로코코의 표정은 여전히 평온했지만, 이내 시나리오를 집어넣었고, 선실 가장자리를 꼭 잡은 손은 자세히 보면 손가락이 가늘게 떨리고 있었다. 호탕하고 거친 티나조차 로코코의 떨림을 느낄 수 있었고, 위로가 서툰 티나는 어쩔 줄 몰라 큰 소리로 계속 노래하며 에코선을 진정시키려는 게 전부였다. 이런 상황에서 에코선을 조종하려면 단순히 힘에만 의존하기보다 에코와 공명하는 것이 중요하다는 것을 그녀 역시 알고 있었다. 하지만 지금은 로코코를 돌볼 겨를이 없어 큰 소리로 노래만 부를 수밖에 없었다.\n\n티나가 노래를 부르던 중 귓가에 가볍고 부드러운 흥얼거림이 들려왔고, 그 소리에는 알아채기 어려운 울음소리도 섞여 있었다. 그녀가 곁눈질로 로코코 쪽을 힐끗 바라보니 로코코는 선실에 바짝 기댄 채 티나의 선율에 맞추고 있었다. 그녀는 흥얼거리면서도 일등 항해사로서의 책무를 잊지 않고, 미리 준비한 망원경을 꺼내 올바른 방향을 찾으려고 애썼다. 로코코의 화음과 지휘 아래 티나가 더 크게 노래하자 고음은 마침내 불길한 소음을 압도했고, 작은 배도 다시 정확한 항로에 올라 어둠을 뚫고 새벽을 맞이했다.\n배는 무사히 극단으로 돌아왔고 로코코의 표정은 한결같이 평온했다. 그 후 로코코 일등 항해사는 자주 배를 몰고 바다로 나갔고, 매번 순조로웠다.\n\n「로코코? 그녀는 책임감 있는 일등 항해사이자 사랑이 필요한 소녀죠... 아 참, 좀 음치긴 하지만, 그래도 노래가 나쁘진 않아요.」\n극단에서 특유의 솔직한 성격으로 명성이 자자한 티나는 그녀를 이렇게 평가했다"
+     }
+    },
+    {
+     "id": 160603,
+     "title": {
+      "en": "Old Ticket",
+      "zh-tw": "舊船票",
+      "zh-cn": "旧船票",
+      "ja": "古い切符",
+      "ko": "낡은 배표"
+     },
+     "text": {
+      "en": "Besides the twinkling star, little Luca's most cherished item is an old ticket.\n\nLuca remembers the day Roccia handed it to her after she'd been rescued from the Strand. Roccia was calm and steady, even though she couldn't have been much older than Luca herself. She could handle anything—helping lost pilgrims who drifted ashore, cooking meals for the troupe, recording funny moments, collecting seashells and Luceanites, even refilling the confetti pistol. And of course, cheering up homesick little newcomers like Luca was all part of her role.\n\nOne day, Luca looked up at Roccia with a sniffle, holding the ticket tightly in her little hand. \"I miss my Mama, Roccia… I want to go home and see her. But I only have a one-way ticket, and I lost it…\"\n\nThe ticket in his hand read, \"One-Way Ticket to Wonderland,\" written in beautiful handwriting with tiny flowers around the edges.\n\nRoccia knew right away what this was about. The Order, always busy banishing anyone who challenged them, would never be so kind as to make such a heartwarming ticket. She was sure Luca's mother had made it herself, hoping to give her a bit of comfort. Roccia wanted to reveal the truth to her. \"The Order didn't make these tickets, Luca. From the handwriting, it looks like a kind lady made it… someone who loves you.\" \"They were made by your mother, Luca. They can't really bring you home, so it doesn't matter if they're lost.\"\n\nBut she knew saying that might only make Luca cry more.\n\nRoccia thought for a moment, then left and returned with a new ticket—a \"Return Ticket,\" decorated with painted flowers, seashells, and a hand-drawn stamp that read, \"Arrived at Wonderland.\"\n\nLuca's face lit up as she took it, clutching it tightly with a huge smile.\n\nAs the troupe's prop master, Roccia could easily make something like that, but there was more to it than just crafting. She remembered when Pero had done the same for her when she first arrived on the island. Sometimes, a little piece of paper was all it took to hold a whole lot of hope.",
+      "zh-tw": "除了星星，小盧卡最寶貝的是一張舊船票。\n小盧卡還記得，那是她在船葬灘被救起的那天，洛可可姐姐給她的。\n\n洛可可姐姐明明比她大不了多少，看起來也還是個小孩子，但卻沉穩、冷靜、能夠井井有條地處理一切事情——救助漂流而至的朝聖者、準備劇團的伙食、記錄船艙裡發生的趣事、收集海灘邊的貝殼和海螢石、補充道具槍的彩帶……安慰新來劇團、思念家鄉而掉眼淚的孩子。\n\n「盧卡想媽媽了，想回去看看媽媽……可是盧卡只有去程的船票，返程的船票不小心弄丟了……」\n小盧卡手裡捏著一張船票，上面用秀雅的筆觸寫著「前往夢幻島」，還畫著一些可愛的小花。\n修會忙著捕風捉影，將有可能動搖他們權威的人統統流放，連孩子都不放過。他們沒有空閒繪製這種可愛的船票，也沒有善心編織這份溫暖的鼓勵。\n洛可可立刻就明白了是怎麼回事，但她一下子沒想到應該怎麼開口……「唔，修會不會做這種船票。從上面的筆跡來看，應該是一名溫柔的女性手繪的。」「去程的船票，和返程的船票一樣，都是你媽媽為了哄你做的。根本沒有這種船票，所以即使丟了也不用擔心。」\n如果這樣說的話，就算是洛可可，也知道會惹小盧卡掉眼淚的。\n\n洛可可思考了一會，兀自走開了。\n沒過多久，洛可可回來了，手裡拿著一張「返程的船票」。上面畫著可愛的小花和貝殼，還有一個手繪的章——「已到達夢幻島」的蓋章。小盧卡握緊船票，臉上又露出了笑容。\n\n作為劇團道具師的洛可可，當然能在短時間內迅速模仿出一張相似的船票……更重要的是，洛可可剛上島的時候，佩洛也曾經做過類似的船票。洛可可對此記憶猶新——她知道這樣小小的紙片中，蘊含著希望的力量。",
+      "zh-cn": "除了星星，小卢卡最宝贝的是一张旧船票。\n小卢卡还记得，那是她在船葬滩被救起的那天，洛可可姐姐给她的。\n\n洛可可姐姐明明比她大不了多少，看起来也还是个小孩子，但却沉稳、冷静、能够井井有条地处理一切事情——救助漂流而至的朝圣者、准备剧团的伙食、记录船舱里发生的趣事、收集海滩边的贝壳和海萤石、补充道具枪的彩带……安慰新来剧团、思念家乡而哭鼻子的孩子。\n\n“卢卡想妈妈了，想回去看看妈妈……可是卢卡只有去程的船票，返程的船票不小心弄丢了……”\n小卢卡手里捏着一张船票，上面用秀雅的笔触写着“前往梦幻岛”，还画着一些可爱的小花。\n修会忙着捕风捉影，将有可能动摇他们权威的人统统流放，连孩子都不放过。他们没有空闲绘制这种可爱的船票，也没有善心编织这份温暖的鼓励。\n洛可可立刻就明白了是怎么回事，但她一下子没想到应该怎么开口……“唔，修会不会做这种船票。从上面的笔迹来看，应该是一名温柔的女性手绘的。”“去程的船票，和返程的船票一样，都是你妈妈为了哄你做的。根本没有这种船票，所以即使丢了也不用担心。”\n如果这样说的话，就算是洛可可，也知道会惹小卢卡哭鼻子的。\n\n洛可可思考了一会儿，兀自走开了。\n没过多久，洛可可回来了，手里拿着一张“返程的船票”。上面画着可爱的小花和贝壳，还有一个手绘的章——“已到达梦幻岛”的盖章。小卢卡握紧船票，脸上又露出了笑容。\n\n作为剧团道具师的洛可可，当然能在短时间内迅速模仿出一张相似的船票……更重要的是，洛可可刚上岛的时候，佩洛也曾经做过类似的船票。洛可可对此记忆犹新——她知道这样小小的纸片中，蕴含着希望的力量。",
+      "ja": "「星」ともう一つのルカの宝物、それは古い船の切符だ。\n\nルカはまだ覚えている。その切符はストランドで助けられた時、ロココ姉ちゃんがくれたものだと。\n\nロココ姉ちゃんは自分とそこまで歳は離れてないし、まだまだ子どもにも見える。でも、いつも穏やかで冷静で、しっかりしてる――流れ着いてきた巡礼者たちを助けたり、劇団の食事を用意したり、船で起こった面白い出来事を書き残したり、海辺で貝やルーシャンナイトを集めたり、バブルガンのリボンを補充したり……それに、新しく劇団に入って、故郷が恋しくて泣いている子どもをあやしたり……\n\n「ルカ、お母さんに会いたい、おうちに帰りたい……でも、もうこの切符しかない、帰りの切符を失くしちゃった……」\nルカの手には船の切符が一枚。そこには上品な筆跡で書かれた「ドリームランド行き」の文字と、可愛いお花の絵。\n教団は今忙しいはずだ。彼らは権威を揺さぶる可能性をすべて潰そうとしている。たとえ子どもであっても例外はない。だから、こんな可愛い切符を作ったりしないし、巡礼者を優しく励ましたりもしない。\nロココはそれを見てすぐに理解した。でも、どうやってルカに伝えたらいいのかは分からない……「ん……教団はそんな切符、作らないよ。それは多分、優しい女性が書いたもの」「行きの切符も帰りの切符も、全部お母さんがルカを喜ばせるために作ったもの。みんな本当の切符じゃないから、失くしても大丈夫だよ」\nそんな言葉はただルカを泣かせるだけだ。\n\nロココは少し考え込んだ後、その場を離れた。\nしばらくすると、ロココは「帰りの切符」を持って、ルカのところへ戻ってきた。そこには可愛いお花と貝が描かれていて、手描きの印鑑も描かれている――「ドリームランドへ到着」。ルカはその切符を握り締めながら微笑んだ。\n\n短時間でそっくりな切符を作るぐらい、劇団の小道具担当でもあるロココにとって造作もないこと……でも、それよりも大切なのは、ロココも昔、似たような切符をもらった思い出があるということだ。それはロココが島に来て間もない頃にペロが作ってくれたもの。ロココは今もそのことを覚えている――そして、ロココは知っている。紙きれ一枚にも、希望の力が秘められていると。",
+      "ko": "루카에게 가장 소중한 것이 있다면 낡은 배표이다. 밤하늘의 별은 빼고 말이다.\n루카는 자신이 어둠의 해변에서 구조되던 날, 로코코 언니가 자신에게 준 것을 기억한다.\n\n로코코 언니는 자신보다 그리 크지도 않고 어린아이처럼 보였지만, 차분하고 일사불란하게 모든 일을 처리할 수 있었다. 표류한 순례자 구조하기, 극단의 식사 준비하기, 선실에서 벌어지는 에피소드 기록하기, 해변의 조개껍데기와 바다반디석 수집하기, 소품 총에 리본 달기 등... 언니는 극단에 새로 들어와 고향을 그리워하며 울고 있는 아이들을 위로하기도 했다.\n\n「루카는 엄마가 보고 싶어, 엄마 보러 갈래... 하지만 가는 배표만 있고 돌아오는 배표는 실수로 잃어버렸어...」\n루카의 손에는 아름다운 필체로 「환상의 섬으로」라고 적힌 배표가 쥐어져 있었고, 거기엔 귀여운 작은 꽃들이 그려져 있었다.\n수도회는 자신들의 권위를 흔들 수 있는 사람들을 모조리 추방하려 했고, 아이들조차 가차 없이 쫓아냈다. 그들에게 이런 귀여운 배표를 만들 만큼의 여유도, 따뜻한 인정도 있을리 없었다.\n로코코는 배표의 정체를 금방 알아차렸지만, 어떻게 말해야 할지 조금 고민했다... 「수도회는 이런 배표를 만들지 않아. 필체로 보니 어떤 여성이 손으로 직접 그린 것 같아」 「가는 배표처럼, 돌아오는 배표도 네 엄마가 널 달래려고 만든 걸 거야. 이런 배표는 진짜 표가 아니라서 잃어버렸다고 걱정할 필요 없어」...라고 말한다면, 루카는 엉엉 울어버릴 거라는 걸 로코코 역시 알고 있었다.\n\n로코코는 잠시 생각하다가 그대로 가버렸다.\n얼마 지나지 않아 로코코는 「돌아오는 배표」를 손에 들고 돌아왔다. 아기자기한 꽃과 조개껍데기가 그려져 있고, 「환상의 섬에 도착하였습니다」라는 도장도 찍혀 있었다. 루카는 배표를 움켜쥔 채 글썽이던 눈물을 멈추고 얼굴에 다시금 웃음을 지었다.\n\n극단의 소품 담당자인 로코코는 재빨리 비슷한 배표 한 장을 만들 수 있었다... 로코코가 처음 섬에 왔을 때 펠로 역시 비슷한 배표를 만들어준 적이 있었고 그녀는 그 일을 생생히 기억하고 있었다. 그렇기에 그녀는 이런 작은 종이 조각에도 희망의 힘이 담겨 있다는 것을 잘 알고 있었다"
+     }
+    },
+    {
+     "id": 160604,
+     "title": {
+      "en": "Peculiar Box",
+      "zh-tw": "珍奇箱",
+      "zh-cn": "珍奇箱",
+      "ja": "トレジャーケース",
+      "ko": "진기한 상자"
+     },
+     "text": {
+      "en": "Little Roccia lay weak on the Strand, with the wreckage of her pilgrim ship battered to pieces by the waves behind her. Her fading eyes caught glimpses of Tacet Discords scattered across the water. So this would be the end of her \"pilgrimage\"... She closed her eyes, bracing herself for what she thought would be \"divine judgment.\"\n\nHowever, death didn't come as she expected. All she could hear was wind and faint cries in the air. When she opened her eyes, she found herself face-to-face with a peculiar box and a long arm reaching out to her—a hand offering her a second chance at life.\n\nAt first, Roccia felt lost after joining the troupe, for the little world she once knew had shattered. She soon realized she had been banished simply for singing songs from forbidden plays. The Ragunna she remembered—alive with plays, flowers, and freedom—had faded, leaving only the Order's lies and the hollow shell of her memories. The pilgrimage she once believed in was a ruse, wrapped in false promises, with a so-called \"return ticket\" meant only to fool children like her. Overnight, everything she held dear crumbled. Roccia began to question her love for theater—was it even worth anything anymore? But stranded on a desolate island, she found nothing else to rebuild her world.\n\n\"Pero! Pero!\" The odd box handed her a small, hand-drawn ticket with \"Return Trip\" written on it, decorated with painted seashells.\n\n\"Pero! Pero!\" It passed her a yellowed play script, filled with tales of Ragunna and lyrics of freedom.\n\n\"Pero! Pero!\" Out came a beautifully crafted mask, painted with intricate patterns and adorned with pearls and shells.\n\n\"Pero! Pero!\" The box reached out to her once more, inviting her to join the troupe's next performance. Tina's bright voice rang out, Bardolino flew in the air with balloons and tossed petals, Brant swung down on a rope holding a massive welcome banner, and Pero fired the confetti pistol, inviting her to the stage. This lively, chaotic welcome was Roccia's first taste of a different kind of play—a play filled with nothing but pure joy.\n\nFrom that moment on, Roccia began to rebuild her world through the plays held within Pero's box. She saw that Ragunna's grand stage had been a place of strict control, where only songs that conformed to the Order's tenets were permitted. But here, among her fellow \"Fools,\" she could finally express everything—joy, anger, and sorrow—freely. Together, they were all building a new home.\n\nNow, Roccia works confidently between the troupe's base and the Strand, calmly coordinating the rescue of new pilgrims and keeping this safe harbor running. Each task, no matter how small, is a piece of the home she's building—a place where she can finally belong, busy and content.",
+      "zh-tw": "年幼的洛可可奄奄一息地趴在船葬灘上，身後的朝聖船被海浪拍打得支離破碎。\n她即將失去光彩的眼眸中倒映出數不清的殘象，「朝聖」的終點竟是如此……她閉上眼睛，等待「神罰」的降臨。\n周圍閃過幾聲呼嘯，哀嚎劃過她的耳膜，死亡並沒有如預期那般降臨。\n她再次睜開眼，面前是一個怪模怪樣的箱子，伸出長長的手，向她發出邀請——重生的邀請。\n\n剛進入劇團的洛可可經歷過一段長時間的消沉，因為構築起她的小小世界的一切都崩塌了。\n她後知後覺自己是因為歌唱不被允許的戲劇而被放逐。曾經自由奔放的拉古那一去不返，遍布全城的鮮花已如被焚燒的戲劇一般枯萎。所謂朝聖是潦草包裝的謊言，回程的隨口許諾也就只能騙騙她這樣的小孩子。\n她信賴的一切在朝夕之間全部崩塌，她開始懷疑自己單純的喜好是否「正確」……而且，流落在荒島，她暫時尋不到別的什麼，去重新構築自己的世界。\n\n「佩洛佩洛！」怪模怪樣的手提箱遞過來一張精美的船票，上面寫著「返程」，還畫著一些可愛的小貝殼。\n「佩洛佩洛！」怪模怪樣的手提箱遞過來一卷泛黃的劇本，裡面詳細描繪了拉古那的過往，歌頌著無罪的自由。\n「佩洛佩洛！」怪模怪樣的手提箱遞過來一張精緻的面具，用顏料仔細描繪紋路，用珍珠和白貝母精心裝點。\n「佩洛佩洛！」怪模怪樣的手提箱再次伸出手邀請——邀請洛可可一起參加劇團的演出。蒂娜高音開嗓，巴多里奧繫著氣球拋灑花瓣，布蘭特吊著鉤索從空中飛來，拉開大大的歡迎橫幅，佩洛乘機叩響彩帶槍，手舞足蹈地邀請洛可可上台。這場荒誕隨意、熱鬧非凡的迎新戲劇讓洛可可第一次知道，原來戲劇可以這麼開心。\n從此，洛可可開始逐漸用箱中的戲劇重新構築起自己的世界。她知道拉古那光輝的舞台上整齊劃一歌頌著的是名為規訓的陰影，而她將和所有被放逐的愚人一起在真正的戲劇中無所顧忌地表達喜怒哀樂，開闢另一處樂土，建立自己的家園。\n\n如今的洛可可面容平靜地乘著箱子在劇團和船葬灘之間來回穿梭，鎮定自若地指揮大家救助新的朝聖者，將這座來之不易的港灣打理得井井有條。那些看似細碎的繁雜瑣事，於她而言，卻是構築家園的一磚一瓦。她身形忙碌、樂在其中。",
+      "zh-cn": "年幼的洛可可奄奄一息地趴在船葬滩上，身后的朝圣船被海浪拍打得支离破碎。\n她即将失去光彩的眼眸中倒映出数不清的残象，“朝圣”的终点竟是如此……她闭上眼睛，等待“神罚”的降临。\n周围闪过几声呼啸，哀嚎划过她的耳膜，死亡并没有如预期那般降临。\n她再次睁开眼，面前是一个怪模怪样的箱子，伸出长长的手，向她发出邀请——重生的邀请。\n\n刚进入剧团的洛可可经历过一段长时间的消沉，因为构筑起她的小小世界的一切都崩塌了。\n她后知后觉自己是因为歌唱不被允许的戏剧而被放逐。曾经自由奔放的拉古那一去不返，遍布全城的鲜花已如被焚烧的戏剧一般枯萎。所谓朝圣是潦草包装的谎言，回程的随口许诺也就只能骗骗她这样的小孩子。\n她信赖的一切在朝夕之间全部崩塌，她开始怀疑自己单纯的喜好是否“正确”……而且，流落在荒岛，她暂时寻不到别的什么，去重新构筑自己的世界。\n\n“佩洛佩洛！”怪模怪样的手提箱递过来一张精美的船票，上面写着“返程”，还画着一些可爱的小贝壳。\n“佩洛佩洛！”怪模怪样的手提箱递过来一卷泛黄的剧本，里面详细描绘了拉古那的过往，歌颂着无罪的自由。\n“佩洛佩洛！”怪模怪样的手提箱递过来一张精致的面具，用颜料仔细描绘纹路，用珍珠和白贝母精心装点。\n“佩洛佩洛！”怪模怪样的手提箱再次伸出手邀请——邀请洛可可一起参加剧团的演出。蒂娜高音开嗓，巴多里奥系着气球抛洒花瓣，布兰特吊着钩索从空中飞来，拉开大大的欢迎横幅，佩洛乘机叩响彩带枪，手舞足蹈地邀请洛可可上台。这场荒诞随意、热闹非凡的迎新戏剧让洛可可第一次知道，原来戏剧可以这么开心。\n从此，洛可可开始逐渐用箱中的戏剧重新构筑起自己的世界。她知道拉古那光辉的舞台上整齐划一歌颂着的是名为规训的阴影，而她将和所有被放逐的愚人一起在真正的戏剧中无所顾忌地表达喜怒哀乐，开辟另一处乐土，建立自己的家园。\n\n如今的洛可可面容平静地乘着箱子在剧团和船葬滩之间来回穿梭，镇定自若地指挥大家救助新的朝圣者，将这座来之不易的港湾打理得井井有条。那些看似细碎的繁杂琐事，于她而言，却是构筑家园的一砖一瓦。她身形忙碌、乐在其中。",
+      "ja": "ストランドの砂浜で幼いロココは倒れていた。バラバラになった巡礼船の残骸と共に。\n\n輝きが失われていくその目に映るのは、無数の残像。「巡礼」の終着点がこんな場所だったなんて……彼女は目をつぶり、「神罰」が下りるのを静かに待った。\nしかし、突如周りの残像たちから鋭い悲鳴の声が聞こえた。死は、ロココが思っていたように訪れなかったようだ。\nもう一度目を開けると、そこにあったのは変わったスーツケース。スーツケースからは長い手が伸び、ロココに向け差し伸べられている。まるで、ロココを誘うかのように――「生きて」と励ますかのように。\n\n劇団に入ったばかりの頃のロココは、ずっと落ち込んでいた。今までのロココの世界を築いていた物がすべて崩れてしまったから。\nロココは後になって理解した。自分は許されざる劇を演じたから追放されたのだと。自由なラグーナにはもう帰れない、町中を彩る花々も炎に包まれたようにすべて枯れてしまった。巡礼なんてただの聞こえのいい嘘、約束された帰り道もただの子供だまし。\n信じて疑わなかった物が、一夜にしてすべて崩れてしまった。自分のしてきたことの「正しさ」も、もう分からない……それに、このような何もない島に流されて、何をもってして自分の壊れた世界を再構築すればいいというのか。\n\n\n「ペロペ！」変なスーツケースが素敵な切符を渡してくる。そこには「帰り」の文字が書かれていて、可愛い貝も描かれていた。\n「ペロぺ！」変なスーツケースが日焼けした台本を渡してくる。それにはラグーナの歴史が詳しく記されていて、罪のない自由が謳われている。\n「ペロぺ！」変なスーツケースがもう一度手を差し伸べてきた――一緒に劇団の公演に参加しようとロココを誘ったのだ。ティナは高音で発声練習をし、バルドリーノは風船で飾り付け、花びらを撒いている。ブラントは吊られたロープを掴み宙を駆け、歓迎の横断幕を大きく張った。ペロは隙を見てリボンガンを撃ち、楽しそうにロココを舞台へ上がるように誘う。でたらめで、賑やかで、自由な歓迎劇を経験したロココ。劇がこんなにも幸せに満ちたものなのか、彼女はそれを初めて知ったのだった。\n\nそれから、ロココはスーツケースの中の劇を使って自分の世界を再構築し始めた。ラグーナの輝かしい舞台で歌われているのは、規制という名の闇だけ。ロココは追放された愚者全員と本当の劇を歌い、その劇で自分の感情を自由に表し、ラグーナと違う別の楽園を、自分たちの家を築くと決めたのだった。\n\n今のロココはいつも穏やかな顔つきでスーツケースに乗って、劇団とストランドを行き来し、新しい巡礼者を救うべく、冷静に劇団のみんなを指揮している。そして、みんなが築き上げたこの「故郷」を切り盛りしている。面倒そうに見える雑用も、ロココにとっては「故郷」を築くために必要な素材。彼女は喜んで色んなことを引き受けている。",
+      "ko": "어린 로코코가 어둠의 해변에 맥없이 엎드려 있고, 그 뒤의 순례선은 파도에 부딪혀 산산조각이 나 있었다.\n빛을 잃어가는 그녀의 눈동자에 수많은 잔상들이 비쳤다. 「순례」의 끝은 여기일까... 그녀는 눈을 감고 「신의 징벌」이 내리기를 기다렸다.\n주위에 속삭이는 소리가 그녀의 고막을 스치고 지나갔지만, 예상한 죽음은 오지 않았다.\n다시 눈을 뜬 그녀 앞에는 기괴한 모양의 상자가 있었고, 긴 손을 뻗더니 그녀를 새로운 삶으로 초대했다.\n\n막 극단에 들어온 로코코는 오랜 시간 동안 의기소침한 상태였다. 그녀의 작은 세계를 구성했던 모든 것이 무너져 내렸기 때문이었다. 그녀는 자신이 금지된 내용의 연극을 공연했기 때문에 추방되었다는 것을 뒤늦게 깨닫게 되었다. 자유분방했던 라군나는 사라졌고, 온 성에 가득 피었던 꽃들은 불타버린 연극처럼 시들어 버렸다. 순례라는 것은 허술하게 포장된 거짓말일 뿐, 다시 돌아온다는 약속을 믿을 사람은 로코코와 같은 어린아이들뿐이었다. 그녀가 신뢰하던 모든 것이 하루아침에 무너졌고, 그녀는 자신의 순수한 취향이 정말 「옳은 것」인지까지도 의심하기 시작했다... 그리고 무인도에 떨어진 그녀는 당분간 자신의 세계를 재구성할 다른 무언가를 찾을 수 없었다.\n\n「펠로펠로!」 이상한 모양의 캐리어는 「돌아오는 배표」라는 글귀와 함께 귀여운 조개껍데기 그림이 그려진 예쁜 배표를 가지고 왔다.\n「펠로펠로!」 이상한 모양의 캐리어는 노랗게 색이 바랜 시나리오 한 권 건네주었고, 그 시나리오는 라군나의 과거를 자세히 묘사하며 무죄의 자유를 찬미하고 있었다.\n「펠로펠로!」 이상한 모양의 캐리어는 정교한 가면을 건네주며, 가면의 무늬를 물감으로 꼼꼼히 그린 후 진주와 흰 조개껍데기로 정성껏 장식했다.\n「펠로펠로!」 이상한 모양의 캐리어는 다시 손을 내밀어 로코코를 극단의 공연에 초대했다. 티나는 고음으로 목을 풀었고, 바도리오는 풍선을 매달며 꽃잎을 던졌다. 브렌트는 로프를 타고 공중에서 날아와 커다란 환영 현수막을 펼쳤고, 펠로는 타이밍을 맞춰 리본 총을 터뜨리고 덩실덩실 춤추며 로코코를 무대로 초대했다. 이 허술하지만 떠들썩한 환영식 연극은 로코코에게 연극이 이렇게 즐거울 수 있다는 것을 처음으로 알려주었다.\n이때부터 로코코는 상자 속의 연극으로 자신만의 세계를 다시 만들기 시작했다. 이제 라군나의 빛나는 무대 위에는 하나같이 규율이라는 이름의 그림자를 노래하고 있다는 것을 알게 된 그녀는, 추방된 모든 우인들과 함께 진정한 연극을 통해 거침없이 희로애락을 표현하며 또 다른 낙원을 개척하고 보금자리를 마련하였다.\n\n이제 로코코는 차분한 얼굴로 상자를 타고 극단과 어둠의 해변을 오가며 새로운 순례자들의 구조를 지휘하고, 어렵게 얻은 이 항만의 질서를 관리한다. 겉보기에는 사소해 보이는 이 잡다한 일들은, 그녀에게는 이 집을 짓기 위한 벽돌과 지붕과도 같다. 그녀는 늘 매우 바빠 보이지만, 그 바쁨 속에 그녀의 즐거움이 있다"
+     }
+    },
+    {
+     "id": 160605,
+     "title": {
+      "en": "New Stage",
+      "zh-tw": "新舞台",
+      "zh-cn": "新舞台",
+      "ja": "ニューステージ",
+      "ko": "새로운 무대"
+     },
+     "text": {
+      "en": "People came and went in the Troupe of Fools, each one inspiring Roccia's lively performances. Shows like \"Battier and the Golden Harpoon,\" \"Tina the Soprano Navigator,\" \"Brant the Maverick Captain,\" and \"Pero the Peculiar Box\" became legends of their own. By now, she and the crew had put on over two hundred performances, lighting up every corner of Penitent's End.\n\nThe troupe didn't have much, so as the prop master, Roccia became a master of turning everyday items into theater magic. Battier's golden harpoon, for instance, had played the part of a Primus's scepter, a wandering knight's sword, and even the La Guardia's dagger. The Echo ship had starred as everything from a lifeboat to a windmill giant's boot and even the eye of a sea monster.\n\nFor years, Roccia and Pero explored every inch of the Troupe's home base, every stretch of the island shore. They collected countless Luceanites from the Strand and watched thousands of sunrises. Like the others, they had been confined to this place for too long. The troupe was a warm haven for every member, but inevitably, some still dreamed of distant horizons while others longed for the homes they had left behind.\n\nWhen the long-awaited music of the Carnevale drifted across the sea from Ragunna, along with petals celebrating the crowned Laureate, the Troupe of Fools felt the undeniable pull of a homeward wind.\n\nChildhood memories were hazy for Roccia, but as she followed Brant and the crew into Ragunna's streets, the familiar smell of Trattoria Margherita's fresh-baked pizza and the songs spilling from the Odyssey Opera House stirred something deep within her, just like it did everyone else.\n\nUnder a golden sun in a clear sky, the city streets stretched out like a stage waiting for her. A soft breeze seemed to nudge open the box she had always hidden herself in, inviting her to step into a broader world. With open arms and a steady heart, Roccia took her first steps into Ragunna, welcoming a better tomorrow.\n\nNow, as the Troupe of Fools' reliable first mate, Roccia stands ready to fill Ragunna's streets with laughter and joy once more.",
+      "zh-tw": "劇團中的人們來來往往，絡繹不絕。洛可可則以船員們為靈感，即興表演了很多有趣的戲劇。比如《金魚叉巴蒂爾》《馭水玫瑰蒂娜》《不羈船長布蘭特》《怪奇百寶箱佩洛》……時至今日，她和船員們已在悲嘆墓島及周邊海域開了兩百多場巡迴演出，演遍了附近每一個角落。\n劇團並不寬裕，作為道具師，洛可可十分擅長將大家的日常生活用品製成道具，靈活運用到戲劇中。巴蒂爾的金魚叉已經扮演過主座的權杖、巡遊騎士的利劍、衛冕節使的刺刀……聲骸船也已經扮演過逃生的小皮艇、風車巨人的靴子、海底鯨怪的眼睛……\n這些年來，洛可可和佩洛涉足過劇團裡每一寸土地，環遊過墓島周邊每一厘海域，在船葬灘上撿了幾百顆海螢石，看過數千次日升日落。她們和劇團裡的其他人一樣，已經在這一方天地中待了太久。劇團的洞窟溫暖明亮，但不免有人暢想遠方，有人懷念家鄉。\n\n當狂歡節久違的歌聲在拉古那響起，摘得桂冠的花瓣重新鋪滿街道……漂泊在外的愚人劇團也盼來了揚帆返程的信風。\n\n儘管幼年的記憶已經模糊，但當洛可可跟著船長，和劇團眾人重新大大方方踏上拉古那的街道，聞到瑪格烈特傳出的現烤披薩香味，聽到奧德賽劇院中飄揚出的宏偉唱腔……她幾乎和所有人一同瞬間回想起深埋記憶中的悠遠懷念。\n金色的太陽高懸於明淨的天空，寬闊的城市街道一覽無餘——嶄新的舞台已在她眼前鋪展開。\n信風吹開了緊閉的箱門，內向的女孩不再沉湎於箱中世界——她舒展肢體，踏出箱門，和整個拉古那一起向著更好的明天走去。\n愚人劇團大副洛可可，勢必讓歡愉的即興喜劇重新在拉古那的大街小巷綻放。",
+      "zh-cn": "剧团中的人们来来往往，络绎不绝。洛可可则以船员们为灵感，即兴表演了很多有趣的戏剧。比如《金鱼叉巴蒂尔》《驭水玫瑰蒂娜》《不羁船长布兰特》《怪奇百宝箱佩洛》……时至今日，她和船员们已在悲叹墓岛及周边海域开了两百多场巡回演出，演遍了附近每一个角落。\n剧团并不宽裕，作为道具师，洛可可十分擅长将大家的日常生活用品制成道具，灵活运用到戏剧中。巴蒂尔的金鱼叉已经扮演过主座的权杖、巡游骑士的利剑、卫冕节使的刺刀……声骸船也已经扮演过逃生的小皮艇、风车巨人的靴子、海底鲸怪的眼睛……\n这些年来，洛可可和佩洛涉足过剧团里每一寸土地，环游过墓岛周边每一厘海域，在船葬滩上捡了几百颗海萤石，看过数千次日升日落。她们和剧团里的其他人一样，已经在这一方天地中待了太久。剧团的洞窟温暖明亮，但不免有人畅想远方，有人怀念家乡。\n\n当狂欢节久违的歌声在拉古那响起，摘得桂冠的花瓣重新铺满街道……漂泊在外的愚人剧团也盼来了扬帆返程的信风。\n\n尽管幼年的记忆已经模糊，但当洛可可跟着船长，和剧团众人重新大大方方踏上拉古那的街道，闻到玛格烈特传出的现烤披萨香味，听到奥德赛剧院中飘扬出的宏伟唱腔……她几乎和所有人一同瞬间回想起深埋记忆中的悠远怀念。\n金色的太阳高悬于明净的天空，宽阔的城市街道一览无余——崭新的舞台已在她眼前铺展开。\n信风吹开了紧闭的箱门，内向的女孩不再沉湎于箱中世界——她舒展肢体，踏出箱门，和整个拉古那一起向着更好的明天走去。\n愚人剧团大副洛可可，势必让欢愉的即兴喜剧重新在拉古那的大街小巷绽放。",
+      "ja": "劇団にはいろんな人がいる。ロココはそんな人たちからインスピレーションを得て、面白い即興劇をたくさん演じてきた。例えば、『金の銛のバティエ』『水の御者ティナ』『自由なる船長ブラント』『へんてこ宝箱のペロ』……今やロココは船員たちと一緒に、ペニテントの吹き溜まりとその近くで二百あまりの巡回公演をこなしている。\n劇団は決して裕福ではない。だから小道具担当のロココは、みんなの日常用品を道具に変えて劇に用いる。バティエの金の銛を主座の王笏に、回歴の騎士やガルディアの剣に……音骸船も避難用のボートや風車の巨人の靴、海底のクジラの化け物の目に変わる。\nここ数年間、ロココとペロは劇団の回遊の中で様々な場所に足を踏み入れ、吹き溜まり周辺のすべての海域を渡った。そして、ストランドで何百個ものルーシャンナイトを拾い、何千回もの日の出と日の入りを見た。ロココも劇団のみんなと同じように、ここに長く住んでいる。劇団の洞窟はとても明るくて暖かい。でもやはり、遠くの地に焦がれる人、故郷を懐かしむ人もいる。\n\nカルネヴァーレの歌声が久しぶりにラグーナで鳴り響き、月桂冠が授けられると共に街道が花びらで埋め尽くされる……愚者の劇団にも、帰郷の風が吹き込んできた。\n\n幼い頃の記憶はもう曖昧になっている。でも、キャプテンと共に、劇団のみんなと共に、ラグーナの街を歩く感覚、トラットリア・マルゲリータの焼きたてのピザの匂い、オデュッセイア劇場から聞こえてくる厳かな歌声……どれも、記憶の奥深くに埋もれた思いを蘇らせるものばかり。\n金色の太陽が明るい空に高く上がり、広い街をその肌で感じる――新しい舞台が、目の前に広がっている。\n貿易風がスーツケースの中へ吹き込んだ、内気な女の子が閉じこもっていたスーツケースの中から出てくる時が来た――彼女は背伸びをして、ラグーナとともに、よりよい明日へと歩み出したのだった。\n愚者の劇団副キャプテンロココは、楽しいコメディア・デラルテを、もう一度ラグーナに花開かせるだろう。",
+      "ko": "극단 내 사람들은 끊임없이 왕래한다. 로코코는 선원들에게 영감을 받아 재미있는 즉흥 연극을 많이 선보인다. 『황금 작살 바티르』, 『물의 지배자 장미 티나』, 『자유로운 브렌트 선장』, 『신비한 보물 상자 펠로』 등... 지금까지 그녀와 선원들은 탄식 무덤의 섬과 그 주변 해역에서 200여 차례의 순회공연을 펼치며 구석구석을 누볐다.\n극단 사정이 넉넉하지는 못했지만, 소품 담당자로서 로코코는 모두의 일상용품을 소품으로 만들어 연극에 써먹는 데 재주가 있었다. 바티르의 황금 작살은 이미 수좌의 권력을 상징하는 지팡이, 방랑 기사의 날카로운 검, 라 과디어의 총검 역할을 해냈고... 에코선 역시 탈출하는 작은 카약, 풍차 거인의 부츠, 해저 고래의 눈 역할을 맡기도 했다...\n수년간, 로코코는 펠로와 함께 극단 곳곳에 발자취를 남기고, 무덤의 섬 주변의 해역 곳곳을 돌아다닌데다가, 어둠의 해변에서 수백 개의 바다반디석을 줍고, 수천 번의 일출과 일몰을 지켜보았다. 그들은 극단의 다른 사람들처럼 이미 이 세상에 너무 오래 있었다. 극단의 동굴은 밝고 따뜻했지만, 바깥 세상과 고향을 그리워하는 이들이 있을 수 밖에 없었다.\n\n오랫동안 잊혔던 카니발 노래가 라군나에 울려 퍼지며, 월계관 쟁취를 축하하는 꽃잎이 거리를 뒤덮었고... 밖에서 떠돌던 우인 극단도 돛을 올려 귀환할 바람을 기다렸다.\n\n어린 시절의 기억은 희미해졌음에도, 로코코는 선장을 따라 극단 사람들과 함께 다시 한번 라군나 거리에 당당히 발을 내디뎠다.\n마거리트의 식당에서 흘러나오는 갓 구운 피자 냄새, 오디세이 극장에서 울려 퍼지는 웅장한 노랫소리... 그녀는 자신과 함께 했던 사람들에 대한 흐릿해진 기억과 그리움을 떠올렸다. 맑은 하늘에는 금빛 태양이 높이 떠 있었고, 넓은 성안의 거리가 한눈에 들어오며 새로운 무대가 그녀의 눈앞에 펼쳐졌다.\n바람이 불어와 닫힌 상자 문을 열자, 내성적인 소녀는 더 이상 상자 속에 숨지 않고 기지개를 켜며 상자 문을 열고 나왔다. 그녀는 라군나 전체와 함께 더 나은 내일을 향해 걸어 나갔다.\n우인 극단의 일등 항해사 로코코의 유쾌한 즉흥 연극은 라군나 거리 곳곳에서 반드시 다시 피어날 것이다"
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 160601,
+     "title": {
+      "en": "Portable Confetti Pistol",
+      "zh-tw": "攜帶式禮花道具",
+      "zh-cn": "便携式礼花道具",
+      "ja": "ポータブル花火装置",
+      "ko": "휴대용 불꽃 소품"
+     },
+     "text": {
+      "en": "A confetti pistol crafted from recycled materials by Roccia. Despite her reserved nature, she never forgets to add a burst of confetti for those cheerful, dramatic moments in life—a little surprise, a quick-witted remark from a troupe member, and so on, each deserving its own small celebration.",
+      "zh-tw": "洛可可用自己收集的各種舊物重新改造出來的禮花裝置。平時不常開口的她會為生活中的精彩瞬間或者夥伴們的妙語連珠而突然放花，為她喜歡的戲劇性瞬間增加應有的歡樂氛圍。",
+      "zh-cn": "洛可可用自己收集的各种旧物重新改造出来的礼花装置。平时不常开口的她会为生活中的精彩瞬间或者伙伴们的妙语连珠而突然放花，为她喜欢的戏剧性瞬间增加应有的欢乐氛围。",
+      "ja": "ロココが収集した様々なガラクタを改造して作った花火装置。普段は無口な彼女は、日々の生活や仲間たちが語る面白い物語に打ち上げ花火を添え、ドラマチックな雰囲気を一層盛り上げる。",
+      "ko": "로코코는 자신이 수집한 버려진 물건들을 개조하여 불꽃놀이 장치를 만들었다.\n평소 말수가 적은 편인 그녀는 흥미로운 일이 벌어지거나 동료들이 재미있는 말을 할 때면 불꽃놀이를 펼쳐 그녀가 좋아하는 드라마틱한 순간에 즐거운 분위기를 더하곤 한다"
+     }
+    },
+    {
+     "id": 160602,
+     "title": {
+      "en": "Pero's Peculiar Box",
+      "zh-tw": "佩洛道具箱",
+      "zh-cn": "佩洛道具箱",
+      "ja": "ペロのスーツケース",
+      "ko": "펠로의 소품함"
+     },
+     "text": {
+      "en": "Ever since Pero saved Roccia, they've been close friends with a shared love for theater. Years of reading plays stored in Pero's box have shaped Roccia's taste for drama, just like how their time spent crafting props and performing together has deepened their bond. And for Pero, after a century of life, Roccia's presence has brought warmth to her world. They've given each other a second life, both becoming better versions of themselves.",
+      "zh-tw": "救下洛可可的佩洛用箱子裡豐富的戲劇和情感陪伴她長大。在它的照顧下，洛可可對戲劇的興趣和佩洛逐漸趨同。他們是最好的夥伴，一起製作舞台道具、一起上台演出。漸漸地，佩洛也因為她出現了奇妙的變化，它那些凝聚了百年的情感變得更加柔和。佩洛給了洛可可生命、洛可可也給了佩洛生命。",
+      "zh-cn": "救下洛可可的佩洛用箱子里丰富的戏剧和情感陪伴她长大。在它的照顾下，洛可可对戏剧的兴趣和佩洛逐渐趋同。他们是最好的伙伴，一起制作舞台道具、一起上台演出。渐渐地，佩洛也因为她出现了奇妙的变化，它那些凝聚了百年的情感变得更加柔和。佩洛给了洛可可生命、洛可可也给了佩洛生命。",
+      "ja": "ロココを救ったペロは、スーツケースの中に秘められた劇や感情と共に、彼女に寄り添う。そんな時間が長いせいか、ロココの劇に対する興味もペロに寄ってきた。ペロとロココはお互いを信じあう仲間。いつも一緒に舞台装置を作ったり、劇を演じたりしている。それに、ペロにも不思議な変化が現れた。何百年も内にため込んできた感情が、柔らかくなっている。ペロがロココの命を救ったように、ロココもまた、ペロに命を吹き込んだのだ。",
+      "ko": "로코코를 구했던 펠로는 상자 속 풍부한 연극과 그것이 주는 감정들을 통해 그녀를 성장시켰다.\n펠로의 보살핌 아래, 연극에 대한 로코코의 관심은 펠로만큼이나 풍부해졌다. 그들은 함께 무대 소품을 만들고 무대에 올라 공연하는 최고의 파트너이다. 펠로 역시 그녀의 확연한 변화 덕분에, 백여 년 동안 단단히 굳어 있던 감정이 한결 부드러워졌다. 펠로는 로코코에게 생명을, 로코코 또한 펠로에게 생명을 선사해 준 것이다"
+     }
+    },
+    {
+     "id": 160603,
+     "title": {
+      "en": "Luceanite Prop Set",
+      "zh-tw": "海螢石舞台道具",
+      "zh-cn": "海萤石舞台道具",
+      "ja": "ルーシャンナイトの舞台装置",
+      "ko": "바다반디석 무대 소품"
+     },
+     "text": {
+      "en": "A unique prop set crafted by Roccia, made from Luceanites that hold the emotions and memories of those long departed. When brought onto the stage, these lingering feelings glimmer within each line and monologue, casting a light that, as Roccia believes, allows their original keepers to shine once more.",
+      "zh-tw": "海螢石蘊含著人們思想和情感的光輝，它們經由洛可可的手，在舞台布景上大放異彩。物品上的情緒經由戲劇再次傳達給世人，物品上的思想經由戲劇再次煥發生機。洛可可認為，這樣那些離去的人們彷彿還生動地在大家身邊。",
+      "zh-cn": "海萤石蕴含着人们思想和情感的光辉，它们经由洛可可的手，在舞台布景上大放异彩。物品上的情绪经由戏剧再次传达给世人，物品上的思想经由戏剧再次焕发生机。洛可可认为，这样那些离去的人们仿佛还生动的在大家身边。",
+      "ja": "ルーシャンナイトには、人々の思想と感情の輝きが秘められている。ロココはその力を借りて、舞台を盛大に飾り立てる。舞台に秘められた感情は劇を通じて再び人々の元へと届き、思想は劇によって新たな生気を取り戻す。これで、先に散っていった人々も再び皆の隣に戻ってくると、ロココは信じている。",
+      "ko": "바다반디석은 사람들의 생각과 감정의 빛을 담고 있다. 그것은 로코코의 손을 거쳐 무대 소품이 되어 빛을 발한다. 소품의 감정은 연극을 통해 세상 사람들에게 전달되고, 소품의 사상은 연극을 통해 다시 살아난다. 로코코는 이를 통해 떠난 사람들이 여전히 생생하게 곁에 있는 것 같다고 여긴다"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 160601,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "I'm always on the go, collecting treasures, helping my friends, making costumes, and repairing stage props... It's a busy routine, but seeing everyone smiling makes it all worth it.",
+      "zh-tw": "收集「寶藏」、幫助大家、做舞台布景、縫製戲服、維修裝置……洛可可每天有很多事要做，但洛可可不累，因為能看到大家開心的笑容，是最讓人快樂的事情。",
+      "zh-cn": "收集“宝藏”、帮助大家、做舞台布景、缝制戏服、维修装置……洛可可每天有很多事要做，但洛可可不累，因为能看到大家开心的笑容，是最让人快乐的事情。",
+      "ja": "宝探し、劇団の手伝い、ステージの飾り付け、衣装の仕立て、舞台装置の修理……毎日やることがいっぱい。でも、みんなの笑顔を見られるから、これくらいじゃちっとも疲れないよ。",
+      "ko": "「보물」 찾기, 어려운 사람 돕기, 무대 꾸미기, 의상 만들기, 무대장치 정비하기... 매일 할 일은 많지만 하나도 힘들지 않아요. 여러분을 기쁘게 해드리는 게 가장 행복한 일이니까"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160602,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "Pero's box is more than just a treasure trove. It's my private lounge as well. It's bigger than you might think, and I've stashed all my nifty gadgets inside. Would you like a tour? Knock, knock—open up, Pero.",
+      "zh-tw": "這個箱子是百寶箱，也是休息室，裡面很寬敞。除了保存收集到的寶貝，洛可可還在裡面做了很多有趣的東西。我想邀請你進去參觀。佩洛開門，佩洛開門。",
+      "zh-cn": "这个箱子是百宝箱，也是休息室，里面很宽敞。除了保存收集到的宝贝，洛可可还在里面做了很多有趣的东西。我想邀请你进去参观。佩洛开门，佩洛开门。",
+      "ja": "このスーツケースは収納スペースとしても休憩室としても使える。意外と広いから快適。宝物も保管してるけど、私が作った面白い発明もいっぱいあるよ。良かったら見てく？ペロ、開けて。",
+      "ko": "이 상자는 보물 상자이기도 하지만 제가 쉬는 공간이기도 해요. 보이는 것보다 안이 더 넓거든요. 수집한 보물들을 보관하기도 하지만, 로코코가 그 밖에도 재밌는 것들을 많이 만들어 놨어요. 방랑자도 들어와 보세요. 펠로, 문 좀 열어 봐... 펠로, 문 좀 열어 봐"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160603,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "Apparently, the mix of my over-the-top gestures and stoic face is hilarious to people. See? Just like that. Oh, did I actually get a chuckle out of you? Guess I'll keep this style going, then.",
+      "zh-tw": "大家說，洛可可表演時一臉平靜地做出誇張動作形成的反差，特別容易讓觀眾發笑，就像這樣。欸？你也笑了。嗯，洛可可會把這個風格保持下去的。",
+      "zh-cn": "大家说，洛可可表演时一脸平静地做出夸张动作形成的反差，特别容易让观众发笑，就像这样。诶？你也笑了。嗯，洛可可会把这个风格保持下去的。",
+      "ja": "みんな言うの。私の無表情と大胆な演技のギャップが面白いって……こんな風に。ほら、あなたも笑った。もうしばらく、この演技を続けてみようかな。",
+      "ko": "사람들이 그러는데, 로코코가 아무 표정 없이 오버해서 연기를 하면 관객분들이 엄청나게 좋아한대요. 이렇게요. 어때요? 방랑자도 웃으셨네요. 그럼, 앞으로도 계속 이렇게 할게요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160604,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "Our troupe never lets anyone feel left out. We accept everyone, chasing away their worries and inviting them to be a part of the performance. If you ever feel down or sad, come see us. I'd really like to see you smile.",
+      "zh-tw": "劇團的戲劇可以讓所有人都參與進來，讓人們不再恐懼和悲傷，快速融入劇團，重燃生活的希望。如果你感到疲憊或失落了，不妨來看看演出，洛可可希望你可以快樂。",
+      "zh-cn": "剧团的戏剧可以让所有人都参与进来，让人们不再恐惧和悲伤，快速融入剧团，重燃生活的希望。如果你感到疲惫或失落了，不妨来看看演出，洛可可希望你可以快乐。",
+      "ja": "劇団の演目は、新人も参加しやすいものを選んでるの。そうすれば、恐怖や悲しみを忘れて劇団に溶け込んで、生きる希望を取り戻せるはずだから。もし疲れたり落ち込んだりしたら、あなたのことも笑顔にしてあげる。",
+      "ko": "극단의 연극은 모든 사람들이 참여해서, 슬픔도 두려움도 잊어버리고 삶의 희망을 되찾게 해 줘요. 슬프고 힘든 일이 있다면 한 번 보러 오세요. 로코코는 방랑자이(가) 행복하길 바라니까요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160605,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "People say family is about helping and comforting each other. I feel safe and warm around you... So, maybe you count as family after all?",
+      "zh-tw": "大家說，真正的家人就是可以在一起互幫互助、互相療癒的人。洛可可覺得，能讓我感到溫暖和安全的你，也是家人。",
+      "zh-cn": "大家说，真正的家人就是可以在一起互帮互助，互相疗愈的人。洛可可觉得，能让我感到温暖和安全的你，也是家人。",
+      "ja": "みんな言うの。本当の家族は助け合って支える関係性だって。温かい安心感をくれるあなたも、私にとって大切な家族。",
+      "ko": "사람들이 그러는데, 진정한 가족은 서로 돕고 치유해 줄 수 있는 존재래요. 방랑자는 따뜻하고 편안한 사람이니까, 로코코한테는 가족처럼 느껴져요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160606,
+     "title": {
+      "en": "Roccia's Hobby",
+      "zh-tw": "洛可可的喜好",
+      "zh-cn": "洛可可的喜好",
+      "ja": "好きなこと",
+      "ko": "로코코의 취미"
+     },
+     "text": {
+      "en": "I like turning the things I collect into stage props. They might not look fancy at first, but each one has its own special story. On stage, the ordinary becomes extraordinary, and I think that's worth something.",
+      "zh-tw": "我喜歡把收集起來的物品重新改造，製作成舞台道具。它們可以在戲劇中煥發新的生機，雖然看起來不夠華麗，但每一個物品背後都曾擁有非常獨特的故事，值得珍惜。",
+      "zh-cn": "我喜欢把收集起来的物品重新改造，制作成舞台道具。它们可以在戏剧中焕发新的生机，虽然看起来不够华丽，但每一个物品背后，都曾拥有非常独特的故事，值得珍惜。",
+      "ja": "集めた道具を舞台で使えるように改造するのが好き。ガラクタも劇のなかでは大事なマクガフィンとして生まれ変わる。見た目は地味でも、一つひとつに物語があるから、どれも大切にするべき。",
+      "ko": "수집한 물건들로 무대 소품을 만드는 게 좋아요. 화려하진 않지만... 소품 하나하나가 각자의 이야기를 가지고 극 중에서 다시 소중한 존재로 새로 태어나거든요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160607,
+     "title": {
+      "en": "Roccia's Trouble",
+      "zh-tw": "洛可可的煩惱",
+      "zh-cn": "洛可可的烦恼",
+      "ja": "悩み",
+      "ko": "로코코의 고민"
+     },
+     "text": {
+      "en": "Cleaning up the ship is always a headache. There's algae, sewage spills, and torn canvas everywhere... And of course, there's always that person who conveniently disappears when it's time to pitch in. Pft, not like a good living and performance space is important or anything. You agree, right?",
+      "zh-tw": "船上大掃除的時候最讓人頭痛。附著的藻類、打翻的汙水、破損的帆布……還有每當這個時候，總有人會莫名其妙突然忙起來，找不到人影。明明良好的生活環境、表演環境也很重要，對不對！",
+      "zh-cn": "船上大扫除的时候最让人头痛。附着的藻类、打翻的污水、破损的帆布……还有每当这个时候，总有人会莫名其妙突然忙起来，找不到人影。明明良好的生活环境、表演环境也很重要，对不对！",
+      "ja": "船の大掃除が一番大変。こびりついた藻やこぼれた汚水の処理に破れた帆の修理……しかも、忙しい時に限って急な仕事が入ってきて、手が回らなくなる。けど、快適な環境を保つことが大切なのは、あなたも分かってくれるでしょ！",
+      "ko": "배 위에서 제일 머리 아픈 일은 대청소예요. 여기저기 붙어 있는 해조류랑, 사방에 튄 더러운 물이랑, 갈기갈기 찢어진 돛천이랑... 그럴 때마다 꼭 급한 일이 생긴 것처럼 갑자기 사라지는 누구누구까지... 쾌적한 생활공간과 무대공간이 얼마나 중요한데요. 제 말 맞죠?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160608,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "Spaghetti Bolognese is great on its own, but it's even better when shared. Maybe... it's the company that makes it taste better?",
+      "zh-tw": "肉醬燴麵好吃，大家圍在一起吃的時候它會變得更加好吃，或許……飯就是要大家一起吃才香？",
+      "zh-cn": "肉酱烩面好吃，大家围在一起吃的时候它会变得更加好吃，或许……饭就是要大家一起吃才香？",
+      "ja": "ヌヴォラ・パスタは普通に食べても美味しいけど、みんなと一緒ならもっと美味しくなる……もしかしたら、みんなと食べることが最高の調味料なのかも。",
+      "ko": "미트소스 파스타는 정말 맛있어요. 다 함께 모여서 먹으면 더 맛있고요... 식사는 다 같이 해야 더 맛있어서가 아닐까요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160609,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "Every time I see the mess those drunkards leave behind... Ugh, I just want to dump all the booze into the ocean.",
+      "zh-tw": "每次看到劇團裡醉倒的傢伙留下一片狼藉，洛可可就想把剩下幾箱沒開封的劇團烈度全部倒進海裡。",
+      "zh-cn": "每次看到剧团里醉倒的家伙留下一片狼藉，洛可可就想把剩下几箱没开封的剧团烈度全部倒进海里。",
+      "ja": "劇団の酔っ払いたちが後片付けもせずに伸びてると、未開封の「トゥループストレングス」を全部海に流したくなっちゃう。",
+      "ko": "매번 극단에서 술에 취해 곯아떨어진 사람들이 벌여 놓은 난장판을 볼 때마다, 로코코는 남은 술들을 전부 다 바다에 버려버리고 싶어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160610,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "One day, the streets of Ragunna will be alive with the spirit of freedom. Until then, I want it to grow within our troupe. We'll make the sad smile, help the hopeless dream again, give courage to the fearful, and remind everyone of who we really are.",
+      "zh-tw": "我相信，自由的戲劇終將重新傳遍拉古那的街頭。在那一天到來之前，我想讓它在劇團裡一直肆意生長，讓悲慟者歡笑，讓失落者重燃希望，讓恐懼者獲得生的勇氣，讓我們記起，何為我們。",
+      "zh-cn": "我相信，自由的戏剧终将重新传遍拉古那的街头。在那一天到来之前，我想让它在剧团里一直肆意生长，让悲恸者欢笑，让失落者重燃希望，让恐惧者获得生的勇气，让我们记起，何为我们。",
+      "ja": "いつか、きっとラグーナでも自由に演劇ができるって信じてる。その日が来るまでに、劇団を少しずつ大きくしたい。悲しんでる人を笑顔に、落ち込んでる人に希望の火を灯して生きる勇気を与えるの。そして、自分たちが何者なのか思い出させる。",
+      "ko": "전 언젠가 자유의 연극이 다시 라군나에서 유행할 거라고 믿어요. 그날이 올 때까지 극단에서 자유의 분위기를 한껏 끌어 올려서, 슬픈 사람들한테는 웃음을 주고, 포기한 사람들한테는 희망을 주고, 두려워하는 사람들한테는 삶의 용기를 줘서 우리가 존재하는 이유를 떠올리게 해주고 싶어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160611,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "Pero is my best friend. She's amazing. She can detect special frequencies on objects, carry all my stuff, and even absorb good and bad feelings and inspirations. But don't worry, she won't gobble up anything harmful, dangerous, or anything that belongs to someone.",
+      "zh-tw": "佩洛是我最好的夥伴，它很厲害。它可以分辨物品上的獨特頻率，並裝下我收集的所有東西，甚至還能吞噬惡意、情緒、和靈感，但請放心，它絕對不會把有毒、危險、或者有主的物品吞進肚子裡的。",
+      "zh-cn": "佩洛是我最好的伙伴，它很厉害。它可以分辨物品上的独特频率，并装下我收集的所有东西，甚至还能吞噬恶意、情绪、和灵感，但请放心，它绝对不会把有毒、危险、或者有主的物品吞进肚子里的。",
+      "ja": "ペロは私の最高の相棒。周波数を見分けたり、集めたものを収納したり、感情やひらめきを覚えてくれる偉い子。でも安心して。毒や危険物、誰かの持ち物までは絶対に飲み込まないから。",
+      "ko": "펠로는 저의 가장 친한 친구이자 대단한 친구예요. 물건들이 가지고 있는 특유의 주파수를 구분할 수도 있고, 제가 수집한 물건들이랑 나쁜 감정, 스트레스, 그리고 영감까지 전부 삼켜서 저장할 수 있거든요. 걱정 마세요. 독이 있거나 위험한 물건, 주인이 있는 물건 같은 건 절대 삼키지 않으니까"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160612,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "Luceanite pebbles, if not collected in time, will lose their glow and turn to dust. I used to be one of those lost pebbles, until the Troupe of Fools came along and saved me. Now, I can help other lost souls with my own little light.",
+      "zh-tw": "囿於船葬灘的「海螢石」如果不及時撿回去，終會失去光芒、歸於塵土。曾經困於危難的那顆小小「海螢石」被愚人劇團的眾人呵護著保存了下來，如今也有足以照耀其他「海螢石」的輝光了。",
+      "zh-cn": "囿于船葬滩的“海萤石”如果不及时捡回去，终会失去光芒、归于尘土。曾经困于危难的那颗小小“海萤石”被愚人剧团的众人呵护着保存了下来，如今也有足以照耀其他“海萤石”的辉光了。",
+      "ja": "ストランドの「ルーシャンナイト」はすぐ拾わないと光を失って塵になっちゃう。昔、そうなりかけてた小さな子を、劇団のみんなで守ったんだ。その子は今、ほかの「ルーシャンナイト」を照らすほどの光を放ってるよ。",
+      "ko": "해변가에만 있는 「바다반디석」은 제때 줍지 않으면 언젠가 그 빛을 잃고 모래 속에 묻혀버리지만... 곤경에 빠졌던 작고 나약한 「바다반디석」은, 우인 극단 사람들의 보살핌으로 이제는 다른 「바다반디석」을 빛낼 수 있는 존재가 됐어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160613,
+     "title": {
+      "en": "About Brant",
+      "zh-tw": "關於布蘭特",
+      "zh-cn": "关于布兰特",
+      "ja": "ブラントについて",
+      "ko": "브렌트에 관하여"
+     },
+     "text": {
+      "en": "Brant is the greatest captain in all of Solaris. At least, that's what he insists I say. But it's true, having him around really does bring out the best in us. His passion is infectious, and his belief in freedom is like the mast that keeps us all steady.",
+      "zh-tw": "布蘭特是這個世界上最偉大的船長。他說向別人介紹他的時候一定要這麼說……不過在他的引領下，劇團確實做到了很多不可思議的事情。只要有他在，大家總是可以被激發出更大的潛力。他極具感染力的張揚恣意和堅定的自由信念，是船員們心裡那根永遠屹立不倒的桅杆。",
+      "zh-cn": "布兰特是这个世界上最伟大的船长。他说向别人介绍他的时候一定要这么说……不过在他的引领下，剧团确实做到了很多不可思议的事情。只要有他在，大家总是可以被激发出更大的潜力。他极具感染力的张扬恣意和坚定的自由信念，是船员们心里那根永远屹立不倒的桅杆。",
+      "ja": "ブラントは世界で一番偉いキャプテン……って紹介するように言われた。あの指揮のおかげで、劇団が色々なことを成し遂げてこられたのは事実。ブラントがいると、なぜかみんないつも以上の力を発揮できるの。自由を求める姿勢とカリスマ性が、私たちの船を支えるマストになってるんだと思う。",
+      "ko": "「이 세상에서 가장 위대한 선장」. 브렌트가 다른 사람들한테 자기소개를 할 때면 항상 이렇게 말하라고 했어요. 하지만 정말로, 브렌트가 이끌어준 덕분에 저희 극단은 상상할 수도 없을 만큼 많은 일을 해냈어요. 브렌트가 있는 것만으로도 사람들의 잠재력을 이끌어낼 수 있었으니까요. 사람들의 마음에 스미는 자유분방한 생각이나, 자유롭고 확고한 신념은 선원들의 마음속에 늘 우뚝 솟아있는 돛대와도 같거든요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160614,
+     "title": {
+      "en": "About Carlotta",
+      "zh-tw": "關於珂萊塔",
+      "zh-cn": "关于珂莱塔",
+      "ja": "カルロッタについて",
+      "ko": "카를로타에 관하여"
+     },
+     "text": {
+      "en": "Leading a large family is like steering a massive ship. It requires immense effort to keep it on course. I have firsthand experience in managing a vessel, and I admire her energy and bravery in navigating this journey.",
+      "zh-tw": "龐大的家族就像一艘沉重的巨輪，如果要成為掌舵人讓這艘船平穩航行下去，需要付出更多的努力。洛可可知道管理好一艘船要面對很多，所以敬佩她的能量和勇氣。",
+      "zh-cn": "庞大的家族就像一艘沉重的巨轮，如果要成为掌舵人，让这艘船平稳航行下去，需要付出更多的努力。洛可可知道管理好一艘船要面对很多，所以敬佩她的能量和勇气。",
+      "ja": "あのファミリーは巨船のようなもの。その分、船体を安定させながら舵取りをして進むのは、とても難しい。その大変さは私にもよく分かるから、彼女の度胸や行動力はすごいと思う。",
+      "ko": "대가족이란 커다란 배 같은 거예요. 조타수로서 안정적인 항해를 하려면 더 많은 노력이 필요하겠죠. 로코코도 배를 관리하는 일이 얼마나 힘든지 아니까, 카를로타 아가씨의 능력과 용기를 존경하고 있어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160615,
+     "title": {
+      "en": "About Zani",
+      "zh-tw": "關於贊妮",
+      "zh-cn": "关于赞妮",
+      "ja": "ザンニーについて",
+      "ko": "젠니에 관하여"
+     },
+     "text": {
+      "en": "Zani is the definition of a proper adult. Working with her is so easy, so comfortable, and I never have to worry about anything going wrong...",
+      "zh-tw": "贊妮是洛可可心中大人應該有的樣子，和她合作好輕鬆、好愉快、好有安全感，完全不用擔心出意外……",
+      "zh-cn": "赞妮是洛可可心中大人应该有的样子，和她合作好轻松、好愉快、好有安全感，完全不用担心出意外……",
+      "ja": "ザンニーは、まさに理想の大人。彼女と一緒の仕事は、動きやすくて楽しくて、安心感がある。予想外の事態が起きても、的確に対処してくれるお姉さん。",
+      "ko": "젠니는 로코코의 마음속에서 가장 어른스러운 존재예요. 함께 있으면 편하고 유쾌한 데다가 든든하기까지 해서, 아무 걱정 할 필요도 없거든요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160616,
+     "title": {
+      "en": "About Phoebe",
+      "zh-tw": "關於菲比",
+      "zh-cn": "关于菲比",
+      "ja": "フィービーについて",
+      "ko": "페비에 관하여"
+     },
+     "text": {
+      "en": "She's from the Order of the Deep. I don't know her very well, but… she was the first Acolyte to touch the box without getting bitten by Pero.",
+      "zh-tw": "隱海修會的人，洛可可不熟。但，她是第一個輕輕敲完箱子，佩洛沒有一口咬上去的教士。",
+      "zh-cn": "隐海修会的人，洛可可不熟。但，她是第一个轻轻敲完箱子，佩洛没有一口咬上去的教士。",
+      "ja": "隠海教団の人たちはあまり知らない。でもフィービーは、スーツケースをノックしてもペロが噛み付かなかった初めての聖職者。",
+      "ko": "깊은 바다 수도회에 대해서 로코코는 아는 게 많이 없지만... 페비는 상자에 노크를 하고도 펠로한테 물리지 않은 첫 번째 성직자예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160617,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "There's a new show in the works, a little something we've been rehearsing. Come check it out if you have the time. Spoiler alert... It's kind of important you're there for the show to work. Why? Because you're the main character! Happy birthday!",
+      "zh-tw": "我和劇團排演了一齣新戲，有時間可以來看看喔。悄悄劇透一下，你的出現是互動中不可或缺的一環，因為……我寫的這場戲的真正主角是你，生日快樂！",
+      "zh-cn": "我和剧团排演了一出新戏，有时间可以来看看哦。悄悄剧透一下，你的出现是互动中不可或缺的一环，因为……我写的这场戏的真正主角是你，生日快乐！",
+      "ja": "最近、劇団で新しい劇の稽古をしてるの。時間があったら観に来てほしい……というより、劇の主役はあなただから来てね。肝心の主役が不在だったら、劇が成り立たなくなっちゃうでしょ？じゃん、誕生日おめでとう！",
+      "ko": "저희 극단에서 새로운 연극을 만들었는데, 시간이 나시면 꼭 보러오셨으면 좋겠어요. 조금만 내용을 알려 드리면... 방랑자이(가) 극 중 꼭 필요한 존재로 나와요. 왜냐하면... 이번 연극은 제가 쓴 건데, 진짜 주인공은 방랑자(이)거든요. 생일 축하해요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160618,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "The show begins.\n\"Pero!\"",
+      "zh-tw": "表演開始。*佩洛！*",
+      "zh-cn": "表演开始。*佩洛！*",
+      "ja": "幕開けだよ。*ペロ！*",
+      "ko": "공연 시작 *펠로!*"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160619,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "(Effort sound)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし。",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160620,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "(Effort sound)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし。",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160621,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "Hello, name's Roccia. Besides being the Troupe of Fools' first mate, I am also a stage mechanic and an improv performer. If you ever stumble upon something interesting, I'm a really good listener. Pero stores all that inspiration, and I'll spin it into a new improv act.",
+      "zh-tw": "洛可可不只是愚人劇團的大副，還是舞台機械師和即興喜劇演員。如果你在生活中遇到了有趣的事，可以分享給我，佩洛會把靈感吞進肚子裡，我會用它們編織出新的即興喜劇。",
+      "zh-cn": "洛可可不只是愚人剧团的大副，还是舞台机械师和即兴喜剧演员。如果你在生活中遇到了有趣的事，可以分享给我，佩洛会把灵感吞进肚子里，我会用它们编织出新的即兴喜剧。",
+      "ja": "私は副キャプテンと舞台装置の調整師、コメディア・デラルテの役者を兼任してるよ。もし面白そうなことがあったら教えて。ペロがインスピレーションとして蓄えるから。それを使って、私は次の物語を紡ぐの。",
+      "ko": "로코코는 우인 극단의 부선장이자, 무대 장치 디자이너, 그리고 즉흥 코미디언 역할까지 다 맡고 있어요. 평소에 방랑자한테 재미있는 일이 생기면 저한테도 꼭 알려주세요. 펠로가 방랑자의 영감을 삼키면, 제가 재밌는 연극을 만들 수 있을 거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160622,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "All the world's a stage, and we are mere players.",
+      "zh-tw": "世界是個舞台，你我都是演員。",
+      "zh-cn": "世界是个舞台，你我都是演员。",
+      "ja": "私たちはみんな、世界を舞台に踊る役者に過ぎない。",
+      "ko": "세상이란 무대에, 우리는... 연기자예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160623,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "Pero's tummy is rumbling. Inspiration, don't be shy!",
+      "zh-tw": "佩洛肚皮空空，靈感快來快來。",
+      "zh-cn": "佩洛肚皮空空，灵感快来快来。",
+      "ja": "ペロは腹ペコ、インスピレーションが足りない。",
+      "ko": "펠로 배가 꼬르르, 아이디어는 스르르"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160624,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "Tornado makers, dimension-warping lamps... I've got all kinds of props if you're interested.",
+      "zh-tw": "旋風製造機、空間轉換燈……洛可可有很多道具可以幫忙。",
+      "zh-cn": "旋风制造机、空间转换灯……洛可可有很多道具可以帮忙。",
+      "ja": "竜巻生成機や空間転移ライト……ほかにも役立つ道具がいっぱい。",
+      "ko": "폭풍 제조기, 공간 전환 등불... 로코코한테 좋은 도구가 많아요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160625,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "Time for a little laugh.",
+      "zh-tw": "該笑一笑囉。",
+      "zh-cn": "该笑一笑咯。",
+      "ja": "はい、笑って。",
+      "ko": "웃음을 잃지 말아요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160626,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "Pero said she's feeling good. Get ready for her happy dance!",
+      "zh-tw": "佩洛說，它很開心，它想給你跳一段歡快的舞。",
+      "zh-cn": "佩洛说，它很开心，它想给你跳一段欢快的舞。",
+      "ja": "ペロ、嬉しそう。あなたのために愉快なダンスを踊りたいみたい。",
+      "ko": "펠로가 그러는데, 지금 기분이 너무 좋아서, 방랑자을(를) 위해 기쁨의 춤을 추고 싶대요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160627,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "Pero said she's feeling like she can take out a hundred foes with one punch!",
+      "zh-tw": "佩洛說，它現在非常強大，可以一拳打倒一百個敵人了。",
+      "zh-cn": "佩洛说，它现在非常强大，可以一拳打倒一百个敌人了。",
+      "ja": "今なら100人来ても倒せるって、ペロが言ってるよ。",
+      "ko": "펠로가 그러는데, 지금 엄청나게 세져서 한 번에 백 명도 쓰러뜨릴 수 있을 것 같대요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160628,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "Pero said she likes you even more now. Seems her strength and confidence are growing fast.",
+      "zh-tw": "佩洛說，它更喜歡你了，它感覺自己的力量和信心在膨脹。",
+      "zh-cn": "佩洛说，它更喜欢你了，它感觉自己的力量和信心在膨胀。",
+      "ja": "ペロがあなたのことをもっと好きになったみたいだよ。力と自信が溢れそうだって。",
+      "ko": "펠로가 그러는데, 방랑자이(가) 전보다 더 마음에 드는 것 같대요. 그리고 힘도 자신감도 훨씬 더 세지고 더 커졌대요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160629,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "Pero said she finally has the power to protect everyone she cares about.",
+      "zh-tw": "佩洛說，它終於有能力保護好所有人了。",
+      "zh-cn": "佩洛说，它终于有能力保护好所有人了。",
+      "ja": "みんなを守れる力がやっと手に入ったって、ペロが言ってる。",
+      "ko": "펠로가 그러는데, 드디어 모두를 보호할 수 있게 됐대요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160630,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "Pero said she's grateful for how far she's come, thanks to you... Ahem. Sorry, scratch that. Pero never actually said any of that. It's all me, Roccia. Those are the things I've been wanting to tell you.",
+      "zh-tw": "佩洛說，它很高興自己能成長為今天的樣子，這都要多謝你……咳，對不起，其實，佩洛一直什麼都沒說，這些話，都是洛可可想說的。",
+      "zh-cn": "佩洛说，它很高兴自己能成长为今天的样子，这都要多谢你……咳，对不起，其实，佩洛一直什么都没说，这些话，都是洛可可想说的。",
+      "ja": "ペロは、今の自分になれて嬉しいんだって。そして、それは全部あなたのおかげ……コホン、ごめんね。実はペロは何も言ってない、全部私が言いたかったことなんだ。",
+      "ko": "펠로가 그러는데, 이렇게 성장할 수 있어서 너무너무 기쁘고, 방랑자한테도 정말 감사하대요... 우우... 죄송해요. 사실 펠로는 여태까지 아무 말도 안 했어요. 전부 로코코가 하고 싶던 말이었어요..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160631,
+     "title": {
+      "en": "Basic Attack",
+      "zh-tw": "普攻",
+      "zh-cn": "普攻",
+      "ja": "通常攻撃",
+      "ko": "일반 공격"
+     },
+     "text": {
+      "en": "PERO: Pero!",
+      "zh-tw": "*佩洛！*",
+      "zh-cn": "*佩洛！*",
+      "ja": "*ペロ！*",
+      "ko": "*펠로!*"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160632,
+     "title": {
+      "en": "Heavy Attack",
+      "zh-tw": "重擊",
+      "zh-cn": "重击",
+      "ja": "重撃",
+      "ko": "강공격"
+     },
+     "text": {
+      "en": "Surprise!",
+      "zh-tw": "驚喜道具。",
+      "zh-cn": "惊喜道具。",
+      "ja": "サプライズ。",
+      "ko": "깜짝 놀랐지"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160633,
+     "title": {
+      "en": "Aerial Attack: I",
+      "zh-tw": "空中攻擊·一",
+      "zh-cn": "空中攻击·一",
+      "ja": "空中攻撃・1",
+      "ko": "공중 공격 · Ⅰ"
+     },
+     "text": {
+      "en": "Mamma mia!",
+      "zh-tw": "接受。",
+      "zh-cn": "接受。",
+      "ja": "イエス。",
+      "ko": "받아라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160634,
+     "title": {
+      "en": "Aerial Attack: II",
+      "zh-tw": "空中攻擊·二",
+      "zh-cn": "空中攻击·二",
+      "ja": "空中攻撃・2",
+      "ko": "공중 공격 · Ⅱ"
+     },
+     "text": {
+      "en": "Avanti!",
+      "zh-tw": "增加。",
+      "zh-cn": "增加。",
+      "ja": "アンド。",
+      "ko": "더 많이"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160635,
+     "title": {
+      "en": "Aerial Attack: III",
+      "zh-tw": "空中攻擊·三",
+      "zh-cn": "空中攻击·三",
+      "ja": "空中攻撃・3",
+      "ko": "공중 공격 · Ⅲ"
+     },
+     "text": {
+      "en": "Figurati!",
+      "zh-tw": "別提問。",
+      "zh-cn": "别提问。",
+      "ja": "詮索はしないよ。",
+      "ko": "질문 금지"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160636,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Tempest show.\nPERO: PEROOO!",
+      "zh-tw": "戲劇風暴。\n *佩——洛——*",
+      "zh-cn": "戏剧风暴。\n*佩——洛——*",
+      "ja": "オペラの嵐。\n*ペーロー*",
+      "ko": "기묘한 폭풍\n *펠~ 로~*"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160637,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Tornado maker.\nPERO: Whoosh—Whoosh—",
+      "zh-tw": "旋風製造機。\n *呼——呼——*",
+      "zh-cn": "旋风制造机。\n*呼——呼——*",
+      "ja": "嵐を巻き起こす。\n*フーフー*",
+      "ko": "폭풍 제조기\n *휘~ 휘~*"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160638,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "Up we go, Pero.\nPERO: Haah!",
+      "zh-tw": "佩洛加油。\n*哈啊——*",
+      "zh-cn": "佩洛加油。\n*哈啊——*",
+      "ja": "ペロ、頑張って。\n*ハー*",
+      "ko": "펠로, 힘내\n\n*하잇~*"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160639,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "All the world's a stage.\nPERO: Pero! Hmph!",
+      "zh-tw": "舞台無處不在。\n*佩洛！哼！*",
+      "zh-cn": "舞台无处不在。\n*佩洛！哼！*",
+      "ja": "どこだってステージになる。\n*ペロー、ペロ！*",
+      "ko": "제가 있는 곳이, 무대죠\n\n*펠로! 흥!*"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160640,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "Time for some crowd work.\nPERO: Pero! Rawrrr!",
+      "zh-tw": "互動時間到。\n*佩洛！吼！*",
+      "zh-cn": "互动时间到。\n*佩洛！吼！*",
+      "ja": "ファンサービスの時間。\n*ペロー、フー！*",
+      "ko": "소통할 시간이야\n\n*펠로! 후!*"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160641,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Improv performance.\nPERO: Pero! Pero!",
+      "zh-tw": "現在是即興發揮囉。\n*佩洛！佩洛！*",
+      "zh-cn": "现在是即兴发挥咯。\n*佩洛！佩洛！*",
+      "ja": "アドリブも任せて。\n*ペロー、ペロペ！*",
+      "ko": "여기부터는 애드리브예요\n\n*펠로! 펠로!*"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160642,
+     "title": {
+      "en": "Intro Skill",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Aerial stunt.",
+      "zh-tw": "空中動作。",
+      "zh-cn": "空中动作。",
+      "ja": "空中アクロバット。",
+      "ko": "화려하게"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160643,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "Can't lose the rhythm.",
+      "zh-tw": "氣氛不能掉。",
+      "zh-cn": "气氛不能掉。",
+      "ja": "舞台は終わってない。",
+      "ko": "윽, 분위기를 망치면..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160644,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "Every story needs drama.",
+      "zh-tw": "必要的戲劇衝突。",
+      "zh-cn": "必要的戏剧冲突。",
+      "ja": "演じ切ってみせる。",
+      "ko": "이런 장면도 필요하죠..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160645,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "Unexpected plot twist.",
+      "zh-tw": "意外的劇情。",
+      "zh-cn": "意外的剧情。",
+      "ja": "予想外の展開。",
+      "ko": "뜻밖의 전개..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160646,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "A turn of events.",
+      "zh-tw": "轉折橋段。",
+      "zh-cn": "转折桥段。",
+      "ja": "どんでん返し。",
+      "ko": "흐름을 바꿔야..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160647,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "Time for a comeback.",
+      "zh-tw": "該翻番了。",
+      "zh-cn": "该翻番了。",
+      "ja": "逆転劇の開幕。",
+      "ko": "두 배로 갚자"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160648,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "Better stay behind the scenes…",
+      "zh-tw": "要回歸幕後了。",
+      "zh-cn": "要回归幕后了。",
+      "ja": "舞台裏に帰る。",
+      "ko": "포기해야 할 때인가..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160649,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "The curtain's drawn.",
+      "zh-tw": "表演中止。",
+      "zh-cn": "表演中止。",
+      "ja": "公演中止。",
+      "ko": "공연 중단..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160650,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "The spark fades...",
+      "zh-tw": "靈感枯竭。",
+      "zh-cn": "灵感枯竭。",
+      "ja": "インスピレーションが……",
+      "ko": "영감이 사라져요..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160651,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "A supporting actor.",
+      "zh-tw": "來助演吧。",
+      "zh-cn": "来助演吧。",
+      "ja": "脇役の登場。",
+      "ko": "조연 차례네"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160652,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "I'll warm up the crowd.",
+      "zh-tw": "暖場遊戲。",
+      "zh-cn": "暖场游戏。",
+      "ja": "場を盛り上げて。",
+      "ko": "분위기를 띄워 줘"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160653,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "We'll improvise.",
+      "zh-tw": "即興開場。",
+      "zh-cn": "即兴开场。",
+      "ja": "開演、アドリブで行くよ。",
+      "ko": "잇츠 쇼 타임"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160654,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Looks like we've found something.",
+      "zh-tw": "好像找到了什麼。",
+      "zh-cn": "好像找到了什么。",
+      "ja": "何か見つかったみたい。",
+      "ko": "뭔가 있는 것 같아요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160655,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "This should come in handy.",
+      "zh-tw": "嗯，一定會有用的。",
+      "zh-cn": "嗯，一定会有用的。",
+      "ja": "うん、きっと役に立つ。",
+      "ko": "꼭 필요한 데 쓸게요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160656,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "No, Pero. That's not for you.",
+      "zh-tw": "佩洛，這個不能吃。",
+      "zh-cn": "佩洛，这个不能吃。",
+      "ja": "ペロ、これは食べちゃダメ。",
+      "ko": "펠로, 먹는 거 아니야"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160657,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "Shiny stuff.",
+      "zh-tw": "是閃閃發光的東西。",
+      "zh-cn": "是闪闪发光的东西。",
+      "ja": "キラキラしてる、きれい。",
+      "ko": "예쁘게 반짝이고 있어요"
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

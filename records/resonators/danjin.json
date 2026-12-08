@@ -1,0 +1,6180 @@
+{
+ "ids": [
+  1602
+ ],
+ "slug": "danjin",
+ "names": {
+  "en": "Danjin",
+  "zh-tw": "丹瑾",
+  "zh-cn": "丹瑾",
+  "ja": "丹瑾",
+  "ko": "단근"
+ },
+ "rarity": 4,
+ "attribute": {
+  "id": 6,
+  "names": {
+   "en": "Havoc",
+   "zh-tw": "湮滅",
+   "zh-cn": "湮灭",
+   "ja": "消滅",
+   "ko": "인멸"
+  }
+ },
+ "weaponType": {
+  "id": 2,
+  "names": {
+   "en": "Sword",
+   "zh-tw": "迅刀",
+   "zh-cn": "迅刀",
+   "ja": "迅刀",
+   "ko": "직검"
+  }
+ },
+ "tags": [
+  {
+   "id": 3,
+   "names": {
+    "en": "Concerto Efficiency",
+    "zh-tw": "快速協奏",
+    "zh-cn": "快速协奏",
+    "ja": "協奏効率",
+    "ko": "빠른 협주"
+   },
+   "descriptions": {
+    "en": "Quick concerto energy regeneration",
+    "zh-tw": "擁有較高的協奏效率",
+    "zh-cn": "拥有较高的协奏效率",
+    "ja": "高い協奏効率を持つ",
+    "ko": "짧은 시간에 비교적 높은 협주 효율 보유"
+   }
+  },
+  {
+   "id": 14,
+   "names": {
+    "en": "Havoc DMG Amplification",
+    "zh-tw": "湮滅傷害加深",
+    "zh-cn": "湮灭伤害加深",
+    "ja": "消滅ダメージブースト",
+    "ko": "인멸 피해 부스트"
+   },
+   "descriptions": {
+    "en": "Provides Havoc DMG Amplification for a specific Resonator in the team",
+    "zh-tw": "可以使隊伍中特定角色湮滅傷害加深",
+    "zh-cn": "可以使队伍中特定角色湮灭伤害加深",
+    "ja": "特定のチームメイトに消滅ダメージブースト効果を付与する",
+    "ko": "파티 내 특정 캐릭터의 인멸 피해 부스트 가능"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 755,
+      "shown": "755"
+     },
+     "Atk": {
+      "value": 21,
+      "shown": "21"
+     },
+     "Def": {
+      "value": 94,
+      "shown": "94"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 1963.8305,
+      "shown": "1963"
+     },
+     "Atk": {
+      "value": 54.6231,
+      "shown": "54"
+     },
+     "Def": {
+      "value": 241.157,
+      "shown": "241"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 2467.1135,
+      "shown": "2467"
+     },
+     "Atk": {
+      "value": 70.3731,
+      "shown": "70"
+     },
+     "Def": {
+      "value": 302.0784,
+      "shown": "302"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 3739.5905,
+      "shown": "3739"
+     },
+     "Atk": {
+      "value": 105.7665,
+      "shown": "105"
+     },
+     "Def": {
+      "value": 456.9904,
+      "shown": "456"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 4242.949,
+      "shown": "4242"
+     },
+     "Atk": {
+      "value": 121.5165,
+      "shown": "121"
+     },
+     "Def": {
+      "value": 517.9118,
+      "shown": "517"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 4879.1875,
+      "shown": "4879"
+     },
+     "Atk": {
+      "value": 139.2132,
+      "shown": "139"
+     },
+     "Def": {
+      "value": 595.3678,
+      "shown": "595"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 5382.546,
+      "shown": "5382"
+     },
+     "Atk": {
+      "value": 154.9632,
+      "shown": "154"
+     },
+     "Def": {
+      "value": 656.2892,
+      "shown": "656"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6018.7845,
+      "shown": "6018"
+     },
+     "Atk": {
+      "value": 172.6599,
+      "shown": "172"
+     },
+     "Def": {
+      "value": 733.7452,
+      "shown": "733"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 6522.0675,
+      "shown": "6522"
+     },
+     "Atk": {
+      "value": 188.4099,
+      "shown": "188"
+     },
+     "Def": {
+      "value": 794.676,
+      "shown": "794"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 7158.306,
+      "shown": "7158"
+     },
+     "Atk": {
+      "value": 206.1066,
+      "shown": "206"
+     },
+     "Def": {
+      "value": 872.1226,
+      "shown": "872"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 7661.6645,
+      "shown": "7661"
+     },
+     "Atk": {
+      "value": 216.6066,
+      "shown": "216"
+     },
+     "Def": {
+      "value": 933.0534,
+      "shown": "933"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 8297.903,
+      "shown": "8297"
+     },
+     "Atk": {
+      "value": 234.3033,
+      "shown": "234"
+     },
+     "Def": {
+      "value": 1010.5094,
+      "shown": "1010"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 8801.2615,
+      "shown": "8801"
+     },
+     "Atk": {
+      "value": 244.8033,
+      "shown": "244"
+     },
+     "Def": {
+      "value": 1071.4308,
+      "shown": "1071"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 9437.5,
+      "shown": "9437"
+     },
+     "Atk": {
+      "value": 262.5,
+      "shown": "262"
+     },
+     "Def": {
+      "value": 1148.8868,
+      "shown": "1148"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100031,
+     "names": {
+      "en": "Crude Ring",
+      "zh-tw": "簡陋鐐環",
+      "zh-cn": "简陋镣环",
+      "ja": "簡単な手かせ",
+      "ko": "낡은 구속팔찌"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400014,
+     "names": {
+      "en": "Strife Tacet Core",
+      "zh-tw": "紛爭聲核",
+      "zh-cn": "纷争声核",
+      "ja": "闘争音核",
+      "ko": "분쟁의 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 42300070,
+     "names": {
+      "en": "Belle Poppy",
+      "zh-tw": "妙弋花",
+      "zh-cn": "妙弋花",
+      "ja": "妙姿花（グビジン）",
+      "ko": "개양귀비"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100032,
+     "names": {
+      "en": "Basic Ring",
+      "zh-tw": "基準鐐環",
+      "zh-cn": "基准镣环",
+      "ja": "普通の手かせ",
+      "ko": "보통 구속팔찌"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400014,
+     "names": {
+      "en": "Strife Tacet Core",
+      "zh-tw": "紛爭聲核",
+      "zh-cn": "纷争声核",
+      "ja": "闘争音核",
+      "ko": "분쟁의 성핵"
+     },
+     "count": 6
+    },
+    {
+     "id": 42300070,
+     "names": {
+      "en": "Belle Poppy",
+      "zh-tw": "妙弋花",
+      "zh-cn": "妙弋花",
+      "ja": "妙姿花（グビジン）",
+      "ko": "개양귀비"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100032,
+     "names": {
+      "en": "Basic Ring",
+      "zh-tw": "基準鐐環",
+      "zh-cn": "基准镣环",
+      "ja": "普通の手かせ",
+      "ko": "보통 구속팔찌"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400014,
+     "names": {
+      "en": "Strife Tacet Core",
+      "zh-tw": "紛爭聲核",
+      "zh-cn": "纷争声核",
+      "ja": "闘争音核",
+      "ko": "분쟁의 성핵"
+     },
+     "count": 9
+    },
+    {
+     "id": 42300070,
+     "names": {
+      "en": "Belle Poppy",
+      "zh-tw": "妙弋花",
+      "zh-cn": "妙弋花",
+      "ja": "妙姿花（グビジン）",
+      "ko": "개양귀비"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400014,
+     "names": {
+      "en": "Strife Tacet Core",
+      "zh-tw": "紛爭聲核",
+      "zh-cn": "纷争声核",
+      "ja": "闘争音核",
+      "ko": "분쟁의 성핵"
+     },
+     "count": 12
+    },
+    {
+     "id": 42300070,
+     "names": {
+      "en": "Belle Poppy",
+      "zh-tw": "妙弋花",
+      "zh-cn": "妙弋花",
+      "ja": "妙姿花（グビジン）",
+      "ko": "개양귀비"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400014,
+     "names": {
+      "en": "Strife Tacet Core",
+      "zh-tw": "紛爭聲核",
+      "zh-cn": "纷争声核",
+      "ja": "闘争音核",
+      "ko": "분쟁의 성핵"
+     },
+     "count": 16
+    },
+    {
+     "id": 42300070,
+     "names": {
+      "en": "Belle Poppy",
+      "zh-tw": "妙弋花",
+      "zh-cn": "妙弋花",
+      "ja": "妙姿花（グビジン）",
+      "ko": "개양귀비"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100034,
+     "names": {
+      "en": "Tailored Ring",
+      "zh-tw": "特製鐐環",
+      "zh-cn": "特制镣环",
+      "ja": "特注品の手かせ",
+      "ko": "특제 구속팔찌"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1000801,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Execution",
+    "zh-tw": "執刃",
+    "zh-cn": "执刃",
+    "ja": "剣法",
+    "ko": "검 휘두르기"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nDanjin performs up to 3 consecutive attacks, dealing Havoc DMG.\n\nHeavy Attack\nDanjin consumes STA to launch consecutive attacks, dealing Havoc DMG.\n\nMid-air Attack\nConsume STA to perform a Mid-air Plunging Attack, dealing Havoc DMG.\n\nDodge Counter\nUse Basic Attack after a successful Dodge to launch an attack, dealing Havoc DMG.\n\nDodge Counter: Ruby Shades\nAfter a successful Dodge Counter, Danjin can use Resonance Skill Crimson Fragment to perform Resonance Skill: Crimson Erosion.",
+    "zh-tw": "普攻\n進行最多3段的連續攻擊，造成湮滅傷害。\n\n重擊\n消耗耐力攻擊目標，發動連續攻擊，造成湮滅傷害。\n\n空中攻擊\n消耗耐力進行空中下落攻擊，造成湮滅傷害。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成湮滅傷害。\n\n閃避反擊·逐影\n閃避反擊成功後，丹瑾可使用共鳴技能朱華殘章，施放共鳴技能朱蝕。",
+    "zh-cn": "普攻\n进行最多3段的连续攻击，造成湮灭伤害。\n\n重击\n消耗耐力攻击目标，发动连续攻击，造成湮灭伤害。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成湮灭伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成湮灭伤害。\n\n闪避反击·逐影\n闪避反击成功后，丹瑾可使用共鸣技能朱华残章，施放共鸣技能朱蚀。",
+    "ja": "通常攻撃\n古剣譜・飛花落葉の型を使い、最大3段の連続攻撃で、消滅ダメージを与える。\n\n重撃\n共鳴能力を武器に施し、スタミナを消費し連続攻撃を行い、消滅ダメージを与える。\n\n空中攻撃\nスタミナを消費し、落下攻撃を行い、消滅ダメージを与える。\n\n回避反撃\n回避成功直後、通常攻撃を使うと、剣譜の型で攻撃を行い、消滅ダメージを与える。\n\n【回避反撃・影追】\n回避反撃成功後、共鳴スキル【朱華残章】を使うと、共鳴スキル【朱蝕】が発動される。",
+    "ko": "일반 공격\n최대 3단 연속 공격을 가하여 인멸 피해를 가한다.\n\n강공격\n스태미나를 소모하고 연속 공격을 가하여 인멸 피해를 가한다.\n\n공중 공격\n스태미나를 소모하여 공중 낙하 공격을 가하여 인멸 피해를 가한다.\n\n회피 반격\n회피 성공 후 일정 시간 내에 일반 공격을 짧게 누르면 목표를 공격하여 인멸 피해를 가한다.\n\n회피 반격·그림자 추격\n회피 반격 성공 후 단근은 공명 스킬 주화잔장을 사용하여 공명 스킬 주식을 발동한다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Havoc DMG.\n\nHeavy Attack\nConsume STA to deal Havoc DMG.\n\nMid-air Attack\nConsume STA to deal Havoc DMG.\n\nDodge Counter\nDeal Havoc DMG.\n\nDodge Counter: Ruby Shades\nAfter a successful Dodge Counter, Danjin can use Resonance Skill\nCrimson Fragment to cast Resonance Skill Crimson Erosion.",
+    "zh-tw": "普攻\n造成湮滅傷害。\n\n重擊\n消耗耐力，造成湮滅傷害。\n\n空中攻擊\n消耗耐力，造成湮滅傷害。\n\n閃避反擊\n造成湮滅傷害。\n\n閃避反擊·逐影\n閃避反擊成功後，丹瑾可使用共鳴技能朱華殘章，施放共鳴技能朱蝕。",
+    "zh-cn": "普攻\n造成湮灭伤害。\n\n重击\n消耗耐力，造成湮灭伤害。\n\n空中攻击\n消耗耐力，造成湮灭伤害。\n\n闪避反击\n造成湮灭伤害。\n\n闪避反击·逐影\n闪避反击成功后，丹瑾可使用共鸣技能朱华残章，施放共鸣技能朱蚀。",
+    "ja": "通常攻撃\n消滅ダメージを与える。\n\n重撃\nスタミナを消費し、消滅ダメージを与える。\n\n空中攻撃\nスタミナを消費し、消滅ダメージを与える。\n\n回避反撃\n消滅ダメージを与える。\n\n回避反撃：影追\n回避反撃成功後、共鳴スキル朱華残章を使うと、共鳴スキル朱蝕が発動される。",
+    "ko": "일반 공격\n인멸 피해를 입힌다.\n\n강공격\n스태미나를 소모하여 인멸 피해를 입힌다.\n\n공중 공격\n스태미나를 소모하여 인멸 피해를 입힌다.\n\n회피 반격\n인멸 피해를 입힌다.\n\n회피 반격·그림자 추격\n회피 반격 성공 후, 단근은 공명 스킬주화잔장을 사용하여 공명 스킬주식을 발동한다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "28.80%",
+      "31.17%",
+      "33.53%",
+      "36.83%",
+      "39.20%",
+      "41.91%",
+      "45.69%",
+      "49.47%",
+      "53.25%",
+      "57.26%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "29.60%",
+      "32.03%",
+      "34.46%",
+      "37.86%",
+      "40.28%",
+      "43.08%",
+      "46.96%",
+      "50.84%",
+      "54.73%",
+      "58.85%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "40.00%",
+      "43.28%",
+      "46.56%",
+      "51.16%",
+      "54.44%",
+      "58.21%",
+      "63.46%",
+      "68.70%",
+      "73.95%",
+      "79.53%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "18.67%*3",
+      "20.20%*3",
+      "21.73%*3",
+      "23.88%*3",
+      "25.41%*3",
+      "27.17%*3",
+      "29.62%*3",
+      "32.06%*3",
+      "34.51%*3",
+      "37.12%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack DMG",
+      "zh-tw": "空中攻擊傷害",
+      "zh-cn": "空中攻击伤害",
+      "ja": "空中攻撃ダメージ",
+      "ko": "공중 공격 피해"
+     },
+     "values": [
+      "49.60%",
+      "53.67%",
+      "57.74%",
+      "63.43%",
+      "67.50%",
+      "72.18%",
+      "78.69%",
+      "85.19%",
+      "91.70%",
+      "98.61%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "32.00%*3",
+      "34.63%*3",
+      "37.25%*3",
+      "40.93%*3",
+      "43.55%*3",
+      "46.57%*3",
+      "50.77%*3",
+      "54.96%*3",
+      "59.16%*3",
+      "63.62%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack STA Cost",
+      "zh-tw": "重擊耐力消耗",
+      "zh-cn": "重击耐力消耗",
+      "ja": "重撃スタミナ消費",
+      "ko": "강공격 스태미나 소모"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊耐力消耗",
+      "zh-cn": "空中攻击耐力消耗",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000802,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Crimson Fragment",
+    "zh-tw": "朱華殘章",
+    "zh-cn": "朱华残章",
+    "ja": "朱華残章",
+    "ko": "주화잔장"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "When casting Crimson Fragment, each attack consumes 3% of Danjin's max HP. When Danjin's HP is less than 1%, this no longer consumes HP.\n\nCarmine Gleam\nDanjin attacks the target, dealing Havoc DMG.\n\nCrimson Erosion\nAfter Basic Attack 2, Dodge Counter or Intro Skill Vindication, use Resonance Skill to perform up to 2 consecutive strikes, dealing Havoc DMG.\nWhen Crimson Erosion 2 hits a target, apply Incinerating Will to it.\n\nIncinerating Will\nDanjin's damage dealt to targets marked with Incinerating Will is increased by 20%.\n\nSanguine Pulse\nUse Resonance Skill after Basic Attack 3 to perform up to 3 consecutive attacks, dealing Havoc DMG.",
+    "zh-tw": "施放朱華殘章時，每次攻擊消耗丹瑾生命上限3%的生命值； 當丹瑾生命低於1%時，不消耗生命值。\n\n赤華\n攻擊目標，造成湮滅傷害。\n\n朱蝕\n在第2段普攻、閃避反擊或變奏技能擊讎施放後，短按共鳴技能，可進行最多2段的連續攻擊，造成湮滅傷害。第2段朱蝕命中目標時，對目標附加朱蝕之刻。\n\n朱蝕之刻\n丹瑾攻擊攜帶朱蝕之刻的目標時，造成的傷害提升20%。\n\n燼滅\n在第3段普攻後短按共鳴技能，可進行最多3段的連續攻擊，造成湮滅傷害。",
+    "zh-cn": "施放朱华残章时，每次攻击消耗丹瑾生命上限3%的生命值；当丹瑾生命低于1%时，不消耗生命值。\n\n赤华\n攻击目标，造成湮灭伤害。\n\n朱蚀\n在第2段普攻、闪避反击或变奏技能击雠施放后，短按共鸣技能，可进行最多2段的连续攻击，造成湮灭伤害。\n第2段朱蚀命中时目标时，对目标附加朱蚀之刻。\n\n朱蚀之刻\n丹瑾攻击携带朱蚀之刻的目标时，造成的伤害提升20%。\n\n烬灭\n在第3段普攻后短按共鸣技能，可进行最多3段的连续攻击，造成湮灭伤害。",
+    "ja": "朱華残章を使うと、毎回の攻撃で丹瑾HP上限の3%に相当するHPが削られる。HPが1%以下はHPを削られなくなる。\n\n赤華\n敵を攻撃し、消滅ダメージを与える。\n\n朱蝕\n通常攻撃2段目、変奏スキル仇討または回避反撃発動後、共鳴スキルを使うと、消滅ダメージを与える最大2段の攻撃を発動可能。\n朱蝕の2段目で敵に命中すると、その敵に朱蝕の刻印が付与される。\n\n朱蝕の刻印\n丹瑾の朱蝕の刻印の付いた敵への与ダメージが20%アップ。\n\n燼滅\n通常攻撃3段目を使った後に共鳴スキルを使うと、最大3段の連続攻撃を発動可能。燼滅は消滅ダメージを与える。",
+    "ko": "주화잔장을 발동할 시, 공격할 때마다 단근 HP 최대치의 3%에 해당하는 HP를 소모하게 된다. HP가 1% 미만일 경우 더 이상 HP를 소모하지 않는다.\n\n적화\n목표를 공격하여 인멸 피해를 가한다.\n\n주식\n2단 일반 공격, 회피 반격 혹은 변주 스킬 격수 발동 후 공명 스킬을 짧게 누르면 최대 2단 연속 공격을 가하여 인멸 피해를 가한다.\n2단 주식으로 목표 명중 시, 목표에게 주식의 각인를 추가한다.\n\n주식의 각인\n단근이 주식의 각인을 보유한 목표를 공격할 시, 입히는 피해가 20% 증가한다.\n\n신멸\n3단 일반 공격을 발동한 후, 공명 스킬을 짧게 누르면 최대 3단 연속 공격을 가하여 인멸 피해를 가한다"
+   },
+   "summary": {
+    "en": "When Danjin casts Crimson Fragment, each attack consumes 3% of her max HP. When her HP is less than 1%, casting this skill no longer consumes HP.\n\nCarmine Gleam\nAttack the target, dealing Havoc DMG.\n\nCrimson Erosion\nAfter Basic Attack 2, Dodge Counter or Intro Skill, use Resonance Skill multiple times to perform consecutive strikes, dealing Havoc DMG.\nWhen Crimson Erosion 2 hits a target, apply Incinerating Will to it.\n\nIncinerating Will\nDamage dealt to targets marked with Incinerating Will is increased by 20%.\n\nSanguine Pulse\nUse Resonance Skill multiple times after Basic Attack 3 to perform consecutive attacks, dealing Havoc DMG.",
+    "zh-tw": "施放朱華殘章時，每次攻擊消耗丹瑾生命上限3%的生命值；當丹瑾生命低於1%時，不消耗生命值。\n\n赤華\n攻擊目標，造成湮滅傷害。\n\n朱蝕\n在第2段普攻、閃避反擊或變奏技能施放後，連續短按共鳴技能，造成湮滅傷害。\n第2段朱蝕命中目標時，對目標附加朱蝕之刻。\n\n朱蝕之刻\n丹瑾攻擊攜帶朱蝕之刻的目標時，造成的傷害提升20%。\n\n燼滅\n在第3段普攻後連續短按共鳴技能，造成湮滅傷害。",
+    "zh-cn": "施放朱华残章时，每次攻击消耗丹瑾生命上限3%的生命值；当丹瑾生命低于1%时，不消耗生命值。\n\n赤华\n攻击目标，造成湮灭伤害。\n\n朱蚀\n在第2段普攻、闪避反击或变奏技能施放后，连续短按共鸣技能，造成湮灭伤害。\n第2段朱蚀命中时目标时，对目标附加朱蚀之刻。\n\n朱蚀之刻\n丹瑾攻击携带朱蚀之刻的目标时，造成的伤害提升20%。\n\n烬灭\n在第3段普攻后连续短按共鸣技能，造成湮灭伤害。",
+    "ja": "朱華残章を使うと、毎回の攻撃で丹瑾HP上限の3%に相当するHPが削られる。HPが1%以下はHPを削られなくなる。\n\n赤華\n敵を攻撃し、消滅ダメージを与える。\n\n朱蝕\n通常攻撃2段目、回避反撃または変奏スキル発動後、共鳴スキルを連続で使うと、消滅ダメージを与える。\n朱蝕の2段目で敵に命中すると、その敵に朱蝕の刻印が付与される。\n\n朱蝕の刻印\n丹瑾の朱蝕の刻印の付いた敵へのダメージが20%アップ。\n\n燼滅\n通常攻撃3段目を使った後に共鳴スキルを連続で使うと、消滅ダメージを与える。",
+    "ko": "주화잔장을 발동할 시, 공격을 가할 때마다 단근의 HP 최대치의 3%에 해당하는 HP를 소모하게 되며, HP가 1% 미만일 경우 더 이상 HP를 소모하지 않는다.\n\n적화\n목표를 공격하여 인멸 피해를 입힌다.\n\n주식\n일반 공격 2단, 회피 반격 혹은 변주 스킬 발동 후, 공명 스킬을 연속으로 짧게 누르면 인멸 피해를 입힌다.\n주식 2단으로 목표 명중 시 목표에게 주식의 각인이 추가된다.\n\n주식의 각인\n단근이 주식의 각인이 있는 목표를 공격할 시, 입히는 피해가 20% 증가된다.\n\n신멸\n일반 공격 3단 후 공명 스킬을 연속으로 짧게 누르면 인멸 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Carmine Gleam Damage",
+      "zh-tw": "赤華傷害",
+      "zh-cn": "赤华伤害",
+      "ja": "赤華ダメージ",
+      "ko": "적화 피해"
+     },
+     "values": [
+      "19.20%*2",
+      "20.78%*2",
+      "22.35%*2",
+      "24.56%*2",
+      "26.13%*2",
+      "27.94%*2",
+      "30.46%*2",
+      "32.98%*2",
+      "35.50%*2",
+      "38.18%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Crimson Erosion Stage 1 DMG",
+      "zh-tw": "朱蝕一段傷害",
+      "zh-cn": "朱蚀一段伤害",
+      "ja": "朱蝕1段目ダメージ",
+      "ko": "주식 1단 피해"
+     },
+     "values": [
+      "32.40%*2",
+      "35.06%*2",
+      "37.72%*2",
+      "41.44%*2",
+      "44.09%*2",
+      "47.15%*2",
+      "51.40%*2",
+      "55.65%*2",
+      "59.90%*2",
+      "64.42%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Crimson Erosion Stage 2 DMG",
+      "zh-tw": "朱蝕二段傷害",
+      "zh-cn": "朱蚀二段伤害",
+      "ja": "朱蝕2段目ダメージ",
+      "ko": "주식 2단 피해"
+     },
+     "values": [
+      "30.00%*2",
+      "32.46%*2",
+      "34.92%*2",
+      "38.37%*2",
+      "40.83%*2",
+      "43.66%*2",
+      "47.59%*2",
+      "51.53%*2",
+      "55.47%*2",
+      "59.65%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Sanguine Pulse Stage 1 DMG",
+      "zh-tw": "燼滅第一段傷害",
+      "zh-cn": "烬灭第一段伤害",
+      "ja": "燼滅1段目ダメージ",
+      "ko": "신멸 1단 피해"
+     },
+     "values": [
+      "28.20%*2",
+      "30.52%*2",
+      "32.83%*2",
+      "36.07%*2",
+      "38.38%*2",
+      "41.04%*2",
+      "44.74%*2",
+      "48.44%*2",
+      "52.14%*2",
+      "56.07%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Sanguine Pulse Stage 2 DMG",
+      "zh-tw": "燼滅第二段傷害",
+      "zh-cn": "烬灭第二段伤害",
+      "ja": "燼滅2段目ダメージ",
+      "ko": "신멸 2단 피해"
+     },
+     "values": [
+      "21.60%*3",
+      "23.38%*3",
+      "25.15%*3",
+      "27.63%*3",
+      "29.40%*3",
+      "31.44%*3",
+      "34.27%*3",
+      "37.10%*3",
+      "39.94%*3",
+      "42.95%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Sanguine Pulse Stage 3 DMG",
+      "zh-tw": "燼滅第三段傷害",
+      "zh-cn": "烬灭第三段伤害",
+      "ja": "燼滅3段目ダメージ",
+      "ko": "신멸 3단 피해"
+     },
+     "values": [
+      "32.40%*3",
+      "35.06%*3",
+      "37.72%*3",
+      "41.44%*3",
+      "44.09%*3",
+      "47.15%*3",
+      "51.40%*3",
+      "55.65%*3",
+      "59.90%*3",
+      "64.42%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Incinerating Will Duration",
+      "zh-tw": "朱蝕之刻持續時長",
+      "zh-cn": "朱蚀之刻持续时长",
+      "ja": "朱蝕の刻印持続時間",
+      "ko": "주식의 각인 지속 시간"
+     },
+     "values": [
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "0s",
+       "zh-tw": "0秒",
+       "zh-cn": "0秒",
+       "ja": "0秒",
+       "ko": "0초"
+      },
+      {
+       "en": "0s",
+       "zh-tw": "0秒",
+       "zh-cn": "0秒",
+       "ja": "0秒",
+       "ko": "0초"
+      },
+      {
+       "en": "0s",
+       "zh-tw": "0秒",
+       "zh-cn": "0秒",
+       "ja": "0秒",
+       "ko": "0초"
+      },
+      {
+       "en": "0s",
+       "zh-tw": "0秒",
+       "zh-cn": "0秒",
+       "ja": "0秒",
+       "ko": "0초"
+      },
+      {
+       "en": "0s",
+       "zh-tw": "0秒",
+       "zh-cn": "0秒",
+       "ja": "0秒",
+       "ko": "0초"
+      },
+      {
+       "en": "0s",
+       "zh-tw": "0秒",
+       "zh-cn": "0秒",
+       "ja": "0秒",
+       "ko": "0초"
+      },
+      {
+       "en": "0s",
+       "zh-tw": "0秒",
+       "zh-cn": "0秒",
+       "ja": "0秒",
+       "ko": "0초"
+      },
+      {
+       "en": "0s",
+       "zh-tw": "0秒",
+       "zh-cn": "0秒",
+       "ja": "0秒",
+       "ko": "0초"
+      },
+      {
+       "en": "0s",
+       "zh-tw": "0秒",
+       "zh-cn": "0秒",
+       "ja": "0秒",
+       "ko": "0초"
+      },
+      {
+       "en": "0s",
+       "zh-tw": "0秒",
+       "zh-cn": "0秒",
+       "ja": "0秒",
+       "ko": "0초"
+      }
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000803,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Crimson Bloom",
+    "zh-tw": "緋紅綻放",
+    "zh-cn": "绯红绽放",
+    "ja": "緋色狂咲",
+    "ko": "피어나는 주홍"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Danjin's anger intensifies as she frantically swings her dual blades, performing multiple rapid consecutive attacks, and 1 Scarlet Burst attack(s), dealing Havoc DMG.",
+    "zh-tw": "對目標的敵意激增，狂亂中對目標揮舞雙刃，進行多段快速連續攻擊，及1段緋刹爆發攻擊，造成湮滅傷害。",
+    "zh-cn": "对目标的敌意激增，狂乱中对目标挥舞双刃，进行多段快速连续攻击，及1段绯刹爆发攻击，造成湮灭伤害。",
+    "ja": "憎しみの焔を灯らせ、敵に狂乱の双刃を振りかざし、連続の斬撃を仕掛てから緋色の刹爆発を1段放ち、消滅ダメージを与える。",
+    "ko": "목표에 대한 적의가 급증하며, 무장한 쌍날로 목표에게 빠른 다단 연속 공격을 가하고, 1단의 혈빛 폭발 공격을 가하여, 인멸 피해를 가한다"
+   },
+   "summary": {
+    "en": "Perform rapid consecutive attacks, and 1 Scarlet Burst attack(s), dealing Havoc DMG.",
+    "zh-tw": "進行多段快速連續攻擊，及1段緋剎爆發攻擊，造成湮滅傷害。",
+    "zh-cn": "进行多段快速连续攻击，及1段绯刹爆发攻击，造成湮灭伤害。",
+    "ja": "連続の斬撃を仕掛てから緋色の刹爆発を1段放ち、消滅ダメージを与える。",
+    "ko": "다단 빠른 연속 공격 및 혈빛 폭발 1단 공격을 가하여 인멸 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Consecutive Attack DMG",
+      "zh-tw": "連續攻擊傷害",
+      "zh-cn": "连续攻击伤害",
+      "ja": "連続攻撃ダメージ",
+      "ko": "연속 공격 피해"
+     },
+     "values": [
+      "24.69%*8",
+      "26.72%*8",
+      "28.74%*8",
+      "31.58%*8",
+      "33.60%*8",
+      "35.93%*8",
+      "39.17%*8",
+      "42.41%*8",
+      "45.64%*8",
+      "49.09%*8"
+     ]
+    },
+    {
+     "label": {
+      "en": "Scarlet Burst Damage",
+      "zh-tw": "緋刹爆發傷害",
+      "zh-cn": "绯刹爆发伤害",
+      "ja": "緋色の刹爆発ダメージ",
+      "ko": "혈빛 폭발 피해"
+     },
+     "values": [
+      "197.50%",
+      "213.70%",
+      "229.89%",
+      "252.57%",
+      "268.76%",
+      "287.39%",
+      "313.30%",
+      "339.21%",
+      "365.12%",
+      "392.65%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "100",
+      "100",
+      "100",
+      "100",
+      "100",
+      "100",
+      "100",
+      "100",
+      "100",
+      "100"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000804,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Crimson Light",
+    "zh-tw": "緋光",
+    "zh-cn": "绯光",
+    "ja": "緋光",
+    "ko": "칼날의 빛"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Damage of Resonance Skill Crimson Erosion triggered by Dodge Counter: Ruby Shades is increased by 20%. The HP cost and stacks of Ruby Blossom recovered are doubled.",
+    "zh-tw": "以閃避反擊·逐影觸發的共鳴技能朱蝕傷害提升20%，且其消耗的生命值和回復的【彤華】翻倍。",
+    "zh-cn": "以闪避反击·逐影触发的共鸣技能朱蚀伤害提升20%，且其消耗的生命值和回复的【彤华】翻倍。",
+    "ja": "回避反撃：影追で発動した共鳴スキル朱蝕のダメージが20%アップ。それにより消費されるHPと【心紅】の回復量が2倍になる。",
+    "ko": "회피 반격·그림자 추격을 통해 발생한 공명 스킬 주식의 피해가 20% 증가되며, 그에 따른 HP 소모량과 회복되는 「단화」가 두 배가 된다"
+   },
+   "summary": {
+    "en": "Damage from Resonance Skill Crimson Erosion triggered by Dodge Counter: Ruby Shades is increased by 20%. The HP consumed and Ruby Blossom recovered are doubled.",
+    "zh-tw": "以閃避反擊·逐影觸發的共鳴技能朱蝕傷害提升20%，且其消耗的生命值和回復的【彤華】翻倍。",
+    "zh-cn": "以闪避反击·逐影触发的共鸣技能朱蚀伤害提升20%，且其消耗的生命值和回复的【彤华】翻倍。",
+    "ja": "回避反撃：影追で発動した共鳴スキル朱蝕のダメージが20%アップ。それにより消費されるHPと【心紅】の回復量が2倍になる。",
+    "ko": "회피 반격·그림자 추격을 통해 발생한 공명 스킬주식의 피해가 20% 증가되고, 그에 따른 HP 소모량과 회복되는 「단화」가 두 배가 된다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000805,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Overflow",
+    "zh-tw": "盈溢",
+    "zh-cn": "盈溢",
+    "ja": "満溢",
+    "ko": "영예"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "After casting the Resonance Skill Sanguine Pulse, Danjin's Heavy Attack DMG is increased by 30% for 5s.",
+    "zh-tw": "施放共鳴技能燼滅後，丹瑾的重擊傷害提升30%，效果持續5秒。",
+    "zh-cn": "施放共鸣技能烬灭后，丹瑾的重击伤害提升30%，效果持续5秒。",
+    "ja": "共鳴スキル燼滅発動後、丹瑾の重撃ダメージが30%アップ、5秒間持続。",
+    "ko": "공명 스킬 신멸 발동 후, 단근의 강공격 피해가 30% 증가하며, 효과는 5초간 지속된다"
+   },
+   "summary": {
+    "en": "After casting Resonance Skill Sanguine Pulse, Danjin's Heavy Attack DMG is increased by 30% for 5s.",
+    "zh-tw": "施放共鳴技能燼滅後，丹瑾的重擊傷害提升30%，效果持續5秒。",
+    "zh-cn": "施放共鸣技能烬灭后，丹瑾的重击伤害提升30%，效果持续5秒。",
+    "ja": "共鳴スキル燼滅発動後、丹瑾の重撃ダメージが30%アップ、5秒間持続。",
+    "ko": "공명 스킬 신멸 발동 후, 단근의 강공격 피해가 30% 증가되며, 효과는 5초간 지속된다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000806,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Vindication",
+    "zh-tw": "擊讎",
+    "zh-cn": "击雠",
+    "ja": "仇討",
+    "ko": "격수"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "With unwavering determination, Danjin unleashes a strike, dealing Havoc DMG.",
+    "zh-tw": "將戰意托於刃上，發動攻擊，造成湮滅傷害。",
+    "zh-cn": "将战意托于刃上，发动攻击，造成湮灭伤害。",
+    "ja": "復讐の意思と剣を一体化し、消滅ダメージを与える。",
+    "ko": "칼날에 전투의 의지를 걸고 공격하여 인멸 피해를 가한다"
+   },
+   "summary": {
+    "en": "Deal Havoc DMG.",
+    "zh-tw": "造成湮滅傷害。",
+    "zh-cn": "造成湮灭伤害。",
+    "ja": "消滅ダメージを与える。",
+    "ko": "인멸 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "25.00%*4",
+      "27.05%*4",
+      "29.10%*4",
+      "31.97%*4",
+      "34.02%*4",
+      "36.38%*4",
+      "39.66%*4",
+      "42.94%*4",
+      "46.22%*4",
+      "49.71%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000807,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Serene Vigil",
+    "zh-tw": "丹心昭瑾",
+    "zh-cn": "丹心昭瑾",
+    "ja": "碧玉赤心",
+    "ko": "단심소근"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Heavy Attack: Chaoscleave\nAfter accumulating 60 \"Ruby Blossom\", long press Basic Attack to consume all \"Ruby Blossom\" to cast Chaoscleave, dealing Havoc DMG, considered as Heavy Attack DMG, and healing Danjin.\nIf current \"Ruby Blossom\" reaches over 120, 120 \"Ruby Blossom\" is consumed instead to increase the DMG multiplier of Chaoscleave and Scatterbloom performed this time.\n\nHeavy Attack: Scatterbloom\nUse Basic Attack after Heavy Attack Chaoscleave to cast Scatterbloom to attack the target, dealing Havoc DMG, considered as Heavy Attack DMG.\n\nRuby Blossom\nDanjin can hold up to 120 Ruby Blossom.\nDanjin obtains \"Ruby Blossom\" when using Resonance Skill Crimson Fragment.",
+    "zh-tw": "重擊·繚亂\n【彤華】積攢60點以上時，長按普攻，將會消耗所有【彤華】施放繚亂攻擊目標，造成湮滅傷害，此次傷害為重擊傷害，並回復自身生命值。\n若【彤華】積攢至120點時，則消耗120點【彤華】，此次繚亂和紛落的傷害倍率提升。\n\n重擊·紛落\n重擊繚亂後一定時間內短按普攻，將會施放紛落攻擊目標，造成湮滅傷害，此次傷害為重擊傷害。\n\n彤華獲取規則\n【彤華】上限120點。\n施放共鳴技能朱華殘章時，回復【彤華】。",
+    "zh-cn": "重击·缭乱\n【彤华】积攒60点以上时，长按普攻，将会消耗所有【彤华】施放缭乱攻击目标，造成湮灭伤害，此次伤害为重击伤害，并回复自身生命值。\n若【彤华】积攒至120点时，则消耗120点【彤华】，此次缭乱和纷落的伤害倍率提升。\n\n重击·纷落\n重击缭乱后一定时间内短按普攻，将会施放纷落攻击目标，造成湮灭伤害，此次伤害为重击伤害。\n\n彤华获取规则\n【彤华】上限120点。\n施放共鸣技能朱华残章时，回复【彤华】。",
+    "ja": "重撃・繚乱\n【心紅】が60Pt以上溜まった場合、通常攻撃を長押しすると、全ての【心紅】を消費して繚乱で敵を攻撃し、消滅ダメージを与え、自身のHPを回復。このダメージは重撃ダメージと見なされる。\n【心紅】が120Pt以上溜まった場合、【心紅】を120Pt消費してさらに繚乱と零れ華のダメージ倍率を上げる。\n\n重撃・零れ華\n重撃・繚乱発動後、一定時間内に通常攻撃を使うと、零れ華を発動し、消滅ダメージを与える。零れ華は重撃ダメージと見なされる。\n\n\n【心紅】獲得方法\n【心紅】は最大120Pt。\n共鳴スキル朱華残章を使うたびに、【心紅】を獲得。",
+    "ko": "강공격 · 혼란\n「단화」 60pt 이상 축적 시, 일반 공격을 길게 누르면 모든 「단화」가 소진되고 혼란을 발동하여 목표에게 인멸 피해를 입히며, 해당 피해는 강공격 피해로 적용된다. 동시에 자신의 HP를 회복시킨다.\n「단화」 120pt까지 축적 시, 120pt가 소모되며, 이번 혼란과 분락의 피해 배율이 상승한다.\n\n강공격 · 분락\n강공격 혼란 발동 후, 일정 시간 내에 일반 공격을 짧게 누르면 분락이 발동하여 목표에게 인멸 피해를 입히며, 해당 피해는 강공격 피해로 적용된다.\n\n「단화」 획득 규칙\n「단화」 최대 누적 가능: 120pt\n공명 스킬 주화잔장 발동 시, 「단화」가 회복된다"
+   },
+   "summary": {
+    "en": "Heavy Attack: Chaoscleave\nAfter accumulating 60 Ruby Blossoms, hold Basic Attack to consume all Ruby Blossoms to cast Chaoscleave, dealing Havoc DMG and healing Danjin.\nIf there are more than 120 Ruby Blossoms, 120 Ruby Blossoms are consumed to increase the DMG Multiplier of Chaoscleave and Scatterbloom.\n\nHeavy Attack: Scatterbloom\nUse Basic Attack after Heavy Attack Chaoscleave to cast Scatterbloom, dealing Havoc DMG.\n\nRuby Blossom\nDanjin can hold up to 120 Ruby Blossoms.\nDanjin gains Ruby Blossoms through Resonance Skill Crimson Fragment.",
+    "zh-tw": "重擊·繚亂\n【彤華】積攢60點以上時，長按普攻，將會消耗所有【彤華】施放繚亂攻擊目標，造成湮滅傷害，並回復自身生命值。\n若【彤華】積攢至120點時，則消耗120點【彤華】，此次繚亂和紛落的傷害倍率提升。\n\n重擊·紛落\n重擊繚亂後一定時間內短按普攻，將會施放紛落，造成湮滅傷害。\n\n彤華獲取規則\n【彤華】上限120點。\n施放共鳴技能朱華殘章時，回復【彤華】。",
+    "zh-cn": "重击·缭乱\n【彤华】积攒60点以上时，长按普攻，将会消耗所有【彤华】施放缭乱攻击目标，造成湮灭伤害，并回复自身生命值。\n若【彤华】积攒至120点时，则消耗120点【彤华】，此次缭乱和纷落的伤害倍率提升。\n\n重击·纷落\n重击缭乱后一定时间内短按普攻，将会施放纷落，造成湮灭伤害。\n\n彤华获取规则\n【彤华】上限120点。\n施放共鸣技能朱华残章时，回复【彤华】。",
+    "ja": "重撃・繚乱\n【心紅】が60Pt以上溜まった場合、通常攻撃を長押しすると、全ての【心紅】を消費して繚乱で敵を攻撃し、消滅ダメージを与え、自身のHPを回復。\n【心紅】が120Pt以上溜まった場合、【心紅】を120Pt消費して、さらに繚乱と零れ華のダメージ倍率を上げる。\n\n重撃・零れ華\n重撃・繚乱発動後、一定時間内に通常攻撃を使うと、零れ華を発動し、消滅ダメージを与える。\n\n【心紅】の獲得について\n【心紅】は最大120Pt。\n共鳴スキル朱華残章を使うたびに、【心紅】を獲得。",
+    "ko": "강공격 · 혼란\n「단화」 60pt 이상 축적 시, 일반 공격을 길게 누르면 모든 「단화」가 소진되고 혼란을 발동하여 공격 목표를 공격하고, 인멸 피해를 입히며, 자신의 HP를 회복한다.\n「단화」 120pt까지 축적 시, 120pt가 소모되며, 이번 혼란과 분락의 피해 배율이 상승된다.\n\n강공격 · 분락\n강공격 혼란 발동 후, 일정 시간 내에 일반 공격을 짧게 누르면 분락이 발동하여 인멸 피해를 입힌다.\n\n단화 획득 규칙\n「단화」 최대 누적 가능: 120pt\n공명 스킬주화잔장 발동 시, 「단화」가 회복된다"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Chaoscleave Damage",
+      "zh-tw": "繚亂傷害",
+      "zh-cn": "缭乱伤害",
+      "ja": "繚乱ダメージ",
+      "ko": "혼란 피해"
+     },
+     "values": [
+      "30.00%*7",
+      "32.46%*7",
+      "34.92%*7",
+      "38.37%*7",
+      "40.83%*7",
+      "43.66%*7",
+      "47.59%*7",
+      "51.53%*7",
+      "55.47%*7",
+      "59.65%*7"
+     ]
+    },
+    {
+     "label": {
+      "en": "Scatterbloom Damage",
+      "zh-tw": "紛落傷害",
+      "zh-cn": "纷落伤害",
+      "ja": "零れ華ダメージ",
+      "ko": "분락 피해"
+     },
+     "values": [
+      "90.00%",
+      "97.38%",
+      "104.76%",
+      "115.10%",
+      "122.48%",
+      "130.96%",
+      "142.77%",
+      "154.58%",
+      "166.39%",
+      "178.93%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Full Energy Chaoscleave Damage",
+      "zh-tw": "滿能繚亂傷害",
+      "zh-cn": "满能缭乱伤害",
+      "ja": "満タン状態繚乱ダメージ",
+      "ko": "풀 에너지 혼란 피해"
+     },
+     "values": [
+      "72.00%*7",
+      "77.91%*7",
+      "83.81%*7",
+      "92.08%*7",
+      "97.98%*7",
+      "104.77%*7",
+      "114.22%*7",
+      "123.66%*7",
+      "133.11%*7",
+      "143.15%*7"
+     ]
+    },
+    {
+     "label": {
+      "en": "Full Energy Scatterbloom Damage",
+      "zh-tw": "滿能紛落傷害",
+      "zh-cn": "满能纷落伤害",
+      "ja": "満タン状態零れ華ダメージ",
+      "ko": "풀 에너지 분락 피해"
+     },
+     "values": [
+      "216.00%",
+      "233.72%",
+      "251.43%",
+      "276.23%",
+      "293.94%",
+      "314.31%",
+      "342.65%",
+      "370.98%",
+      "399.32%",
+      "429.43%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Chaoscleave Healing",
+      "zh-tw": "繚亂治療量",
+      "zh-cn": "缭乱治疗量",
+      "ja": "繚乱HP回復量",
+      "ko": "혼란 치료량"
+     },
+     "values": [
+      {
+       "en": "36% HP",
+       "zh-tw": "36%生命",
+       "zh-cn": "36%生命",
+       "ja": "36%HP",
+       "ko": "36% HP"
+      },
+      {
+       "en": "36% HP",
+       "zh-tw": "36%生命",
+       "zh-cn": "36%生命",
+       "ja": "36%HP",
+       "ko": "36% HP"
+      },
+      {
+       "en": "36% HP",
+       "zh-tw": "36%生命",
+       "zh-cn": "36%生命",
+       "ja": "36%HP",
+       "ko": "36% HP"
+      },
+      {
+       "en": "36% HP",
+       "zh-tw": "36%生命",
+       "zh-cn": "36%生命",
+       "ja": "36%HP",
+       "ko": "36% HP"
+      },
+      {
+       "en": "36% HP",
+       "zh-tw": "36%生命",
+       "zh-cn": "36%生命",
+       "ja": "36%HP",
+       "ko": "36% HP"
+      },
+      {
+       "en": "36% HP",
+       "zh-tw": "36%生命",
+       "zh-cn": "36%生命",
+       "ja": "36%HP",
+       "ko": "36% HP"
+      },
+      {
+       "en": "36% HP",
+       "zh-tw": "36%生命",
+       "zh-cn": "36%生命",
+       "ja": "36%HP",
+       "ko": "36% HP"
+      },
+      {
+       "en": "36% HP",
+       "zh-tw": "36%生命",
+       "zh-cn": "36%生命",
+       "ja": "36%HP",
+       "ko": "36% HP"
+      },
+      {
+       "en": "36% HP",
+       "zh-tw": "36%生命",
+       "zh-cn": "36%生命",
+       "ja": "36%HP",
+       "ko": "36% HP"
+      },
+      {
+       "en": "36% HP",
+       "zh-tw": "36%生命",
+       "zh-cn": "36%生命",
+       "ja": "36%HP",
+       "ko": "36% HP"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Chaoscleave Concerto Regen",
+      "zh-tw": "繚亂恢復協奏能量",
+      "zh-cn": "缭乱恢复协奏能量",
+      "ja": "繚乱協奏エネルギー獲得",
+      "ko": "혼란으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "50",
+      "50",
+      "50",
+      "50",
+      "50",
+      "50",
+      "50",
+      "50",
+      "50",
+      "50"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000808,
+   "type": 7,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Skillful Cooking",
+    "zh-tw": "巧手烹調",
+    "zh-cn": "巧手烹调",
+    "ja": "調理の達人",
+    "ko": "요리의 달인"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Has a chance to produce special dishes when cooking.",
+    "zh-tw": "當前角色烹飪時有機率產出特色料理",
+    "zh-cn": "当前角色烹饪时有概率产出特色料理",
+    "ja": "料理を作成する時、一定の確率で特別な料理を獲得できる。",
+    "ko": "현재 캐릭터가 요리할 때 일정 확률로 특색 요리를 획득할 수 있다"
+   }
+  },
+  {
+   "id": 1000809,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Duality",
+    "zh-tw": "明晦",
+    "zh-cn": "明晦",
+    "ja": "晦冥",
+    "ko": "소신의 해답"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "The incoming Resonator has their Havoc DMG Amplified by 23% for 14s or until they are switched out.",
+    "zh-tw": "下一位登場角色湮滅傷害加深23%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "下一位登场角色湮灭伤害加深23%，效果持续14秒，若切换至其他角色则该效果提前结束。",
+    "ja": "次の登場キャラに23%の消滅ダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。",
+    "ko": "다음 등장 캐릭터의 인멸 피해가 23% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "summary": {
+    "en": "The incoming Resonator has their Havoc Attack DMG Amplified by 23%. Switching Resonators ends the effect.",
+    "zh-tw": "下一位登場角色湮滅傷害加深23%，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "下一位登场角色湮灭伤害加深23%，若切换至其他角色则该效果提前结束。",
+    "ja": "次の登場キャラに23%の消滅ダメージブーストを付与する。他のキャラに切り替えると、この効果は消える。",
+    "ko": "다음 등장 캐릭터의 인멸 피해를 23% 부스트한다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "coopText": {
+    "en": "The Resonator on a nearby team that activates Danjin's Outro Skill has their Havoc DMG Amplified by 23% for 14s or until they are switched out.",
+    "zh-tw": "附近隊伍中啟動丹瑾延奏技能的角色湮滅傷害加深23%，效果持續14秒，若切換至其他角色則該效果提前結束",
+    "zh-cn": "附近队伍中激活丹瑾延奏技能的角色湮灭伤害加深23%，效果持续14秒，若切换至其他角色则该效果提前结束",
+    "ja": "近くにいる丹瑾の終奏スキルを発動させたキャラに23%の消滅ダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。",
+    "ko": "단근 반주 스킬을 활성화하는 근처 파티 내 캐릭터의 인멸 피해가 23% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1000810,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Sword",
+    "zh-tw": "諧度破壞·迅刀",
+    "zh-cn": "谐度破坏·迅刀",
+    "ja": "協和破壊・迅刀",
+    "ko": "조화도 파괴 · 직검"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Havoc DMG Bonus+",
+    "zh-tw": "湮滅傷害加成提升",
+    "zh-cn": "湮灭伤害加成提升",
+    "ja": "消滅ダメージアップ",
+    "ko": "인멸 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Havoc DMG Bonus increased by 1.80%.",
+    "zh-tw": "湮滅傷害加成提升1.80%",
+    "zh-cn": "湮灭伤害加成提升1.80%",
+    "ja": "消滅ダメージ1.80%アップ",
+    "ko": "인멸 피해 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 27,
+    "key": "DamageChangeElement6",
+    "names": {
+     "en": "Havoc DMG Bonus",
+     "zh-tw": "湮滅傷害加成",
+     "zh-cn": "湮灭伤害加成",
+     "ja": "消滅ダメージアップ",
+     "ko": "인멸 피해 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Havoc DMG Bonus+",
+    "zh-tw": "湮滅傷害加成提升",
+    "zh-cn": "湮灭伤害加成提升",
+    "ja": "消滅ダメージアップ",
+    "ko": "인멸 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Havoc DMG Bonus increased by 1.80%.",
+    "zh-tw": "湮滅傷害加成提升1.80%",
+    "zh-cn": "湮灭伤害加成提升1.80%",
+    "ja": "消滅ダメージ1.80%アップ",
+    "ko": "인멸 피해 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 27,
+    "key": "DamageChangeElement6",
+    "names": {
+     "en": "Havoc DMG Bonus",
+     "zh-tw": "湮滅傷害加成",
+     "zh-cn": "湮灭伤害加成",
+     "ja": "消滅ダメージアップ",
+     "ko": "인멸 피해 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Havoc DMG Bonus+",
+    "zh-tw": "湮滅傷害加成提升",
+    "zh-cn": "湮灭伤害加成提升",
+    "ja": "消滅ダメージアップ",
+    "ko": "인멸 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Havoc DMG Bonus increased by 4.20%.",
+    "zh-tw": "湮滅傷害加成提升4.20%",
+    "zh-cn": "湮灭伤害加成提升4.20%",
+    "ja": "消滅ダメージ4.20%アップ",
+    "ko": "인멸 피해 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 27,
+    "key": "DamageChangeElement6",
+    "names": {
+     "en": "Havoc DMG Bonus",
+     "zh-tw": "湮滅傷害加成",
+     "zh-cn": "湮灭伤害加成",
+     "ja": "消滅ダメージアップ",
+     "ko": "인멸 피해 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100034,
+     "names": {
+      "en": "Tailored Ring",
+      "zh-tw": "特製鐐環",
+      "zh-cn": "特制镣环",
+      "ja": "特注品の手かせ",
+      "ko": "특제 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400124,
+     "names": {
+      "en": "Dreamless Feather",
+      "zh-tw": "無妄之羽",
+      "zh-cn": "无妄之羽",
+      "ja": "無妄の羽",
+      "ko": "무망의 깃털"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100034,
+     "names": {
+      "en": "Tailored Ring",
+      "zh-tw": "特製鐐環",
+      "zh-cn": "特制镣环",
+      "ja": "特注品の手かせ",
+      "ko": "특제 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400124,
+     "names": {
+      "en": "Dreamless Feather",
+      "zh-tw": "無妄之羽",
+      "zh-cn": "无妄之羽",
+      "ja": "無妄の羽",
+      "ko": "무망의 깃털"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100034,
+     "names": {
+      "en": "Tailored Ring",
+      "zh-tw": "特製鐐環",
+      "zh-cn": "特制镣环",
+      "ja": "特注品の手かせ",
+      "ko": "특제 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400124,
+     "names": {
+      "en": "Dreamless Feather",
+      "zh-tw": "無妄之羽",
+      "zh-cn": "无妄之羽",
+      "ja": "無妄の羽",
+      "ko": "무망의 깃털"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Havoc DMG Bonus+",
+    "zh-tw": "湮滅傷害加成提升",
+    "zh-cn": "湮灭伤害加成提升",
+    "ja": "消滅ダメージアップ",
+    "ko": "인멸 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Havoc DMG Bonus increased by 4.20%.",
+    "zh-tw": "湮滅傷害加成提升4.20%",
+    "zh-cn": "湮灭伤害加成提升4.20%",
+    "ja": "消滅ダメージ4.20%アップ",
+    "ko": "인멸 피해 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 27,
+    "key": "DamageChangeElement6",
+    "names": {
+     "en": "Havoc DMG Bonus",
+     "zh-tw": "湮滅傷害加成",
+     "zh-cn": "湮灭伤害加成",
+     "ja": "消滅ダメージアップ",
+     "ko": "인멸 피해 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100034,
+     "names": {
+      "en": "Tailored Ring",
+      "zh-tw": "特製鐐環",
+      "zh-cn": "特制镣环",
+      "ja": "特注品の手かせ",
+      "ko": "특제 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400124,
+     "names": {
+      "en": "Dreamless Feather",
+      "zh-tw": "無妄之羽",
+      "zh-cn": "无妄之羽",
+      "ja": "無妄の羽",
+      "ko": "무망의 깃털"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Crimson Heart of Justice",
+    "zh-tw": "丹心本如鑒",
+    "zh-cn": "丹心本如鉴",
+    "ja": "透き通る赤き心",
+    "ko": "일편단심"
+   },
+   "text": {
+    "en": "When Danjin attacks a target with Resonance Skill's Incinerating Will, her ATK is increased by 5% for 6s, stacking up to 6 times. Danjin loses 1 stacks of this effect each time she takes damage.",
+    "zh-tw": "丹瑾攻擊攜帶共鳴技能朱蝕之刻的目標時，自身的攻擊提升5%，持續6秒，可疊加6層，每次受到傷害時減少1層。",
+    "zh-cn": "丹瑾攻击携带共鸣技能朱蚀之刻的目标时，自身的攻击提升5%，持续6秒，可叠加6层，每次受到伤害时减少1层。",
+    "ja": "丹瑾が共鳴スキル朱蝕の刻印の付いた敵を攻撃する場合、自身の攻撃力が5%アップ、6秒間持続。最大6スタック。ダメージを受けるたびに1スタック減少。",
+    "ko": "단근이 공명 스킬 주식의 각인을 가지고 있는 목표를 공격할 경우 자신의 공격력이 5% 증가되며, 6초간 지속된다. 최대 6스택 중첩이 가능하며, 피해를 입을 때마다 1스택 감소한다"
+   },
+   "materials": [
+    {
+     "id": 10001602,
+     "names": {
+      "en": "Danjin's Waveband",
+      "zh-tw": "丹瑾的回音頻段",
+      "zh-cn": "丹瑾的回音频段",
+      "ja": "丹瑾の反響の周波帯",
+      "ko": "단근의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Dusted Mirror",
+    "zh-tw": "明鏡卻蒙塵",
+    "zh-cn": "明镜却蒙尘",
+    "ja": "明鏡につく埃",
+    "ko": "먼지 묻은 거울"
+   },
+   "text": {
+    "en": "When Danjin attacks a target with Resonance Skill's Incinerating Will, her damage dealt is increased by 20%.",
+    "zh-tw": "丹瑾攻擊攜帶共鳴技能朱蝕之刻的目標時，造成的傷害額外提升20%。",
+    "zh-cn": "丹瑾攻击携带共鸣技能朱蚀之刻的目标时，造成的伤害额外提升20%。",
+    "ja": "丹瑾が共鳴スキル朱蝕の刻印の付いた敵を攻撃する場合、ダメージが20%アップ。",
+    "ko": "단근이 공명 스킬 주식의 각인을 가지고 있는 목표를 공격할 경우, 목표에게 가한 피해가 추가로 20% 증가된다"
+   },
+   "materials": [
+    {
+     "id": 10001602,
+     "names": {
+      "en": "Danjin's Waveband",
+      "zh-tw": "丹瑾的回音頻段",
+      "zh-cn": "丹瑾的回音频段",
+      "ja": "丹瑾の反響の周波帯",
+      "ko": "단근의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Fleeting Blossom",
+    "zh-tw": "刹那芳華不長久",
+    "zh-cn": "刹那芳华不长久",
+    "ja": "一瞬だけの狂咲",
+    "ko": "찰나의 적화"
+   },
+   "text": {
+    "en": "Resonance Liberation DMG Bonus is increased by 30%.",
+    "zh-tw": "共鳴解放傷害加成提升30%。",
+    "zh-cn": "共鸣解放伤害加成提升30%。",
+    "ja": "共鳴解放ダメージ30%アップ。",
+    "ko": "공명 해방 피해 보너스가 30% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001602,
+     "names": {
+      "en": "Danjin's Waveband",
+      "zh-tw": "丹瑾的回音頻段",
+      "zh-cn": "丹瑾的回音频段",
+      "ja": "丹瑾の反響の周波帯",
+      "ko": "단근의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Solitary Carnation",
+    "zh-tw": "孤豔難紅",
+    "zh-cn": "孤艳难红",
+    "ja": "寂れた一輪",
+    "ko": "고독한 붉은 칼날"
+   },
+   "text": {
+    "en": "When Danjin has more than 60 \"Ruby Blossom\", her Crit. Rate is increased by 15%.\nThis effect lasts until the end of Heavy Attack: Scatterbloom even after all \"Ruby Blossom\" is consumed when casting Heavy Attack: Chaoscleave.",
+    "zh-tw": "【彤華】積攢60點以上時，丹瑾的暴擊提升15%。\n施放重擊·繚亂消耗所有【彤華】後，此效果會被延續至重擊·紛落結束。",
+    "zh-cn": "【彤华】积攒60点以上时，丹瑾的暴击提升15%。\n施放重击·缭乱消耗所有【彤华】后，此效果会被延续至重击·纷落结束。",
+    "ja": "【心紅】が60以上所有する時、丹瑾のクリティカル率が15%アップ。重撃・繚乱ですべての【心紅】を消費した後でも、この効果は重撃・零れ華終了まで持続する。",
+    "ko": "「단화」 60pt 이상 적립 시, 단근의 크리티컬이 15% 증가한다.\n강공격 · 혼란 발동 시, 모든 「단화」를 소모하고 해당 효과는 강공격 · 분락 때까지 이어진 후 사라진다"
+   },
+   "materials": [
+    {
+     "id": 10001602,
+     "names": {
+      "en": "Danjin's Waveband",
+      "zh-tw": "丹瑾的回音頻段",
+      "zh-cn": "丹瑾的回音频段",
+      "ja": "丹瑾の反響の周波帯",
+      "ko": "단근의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "Reigning Blade",
+    "zh-tw": "劍掃春秋",
+    "zh-cn": "剑扫春秋",
+    "ja": "剣に捧げた歳月",
+    "ko": "멈추지 않는 검객"
+   },
+   "text": {
+    "en": "Danjin's Havoc DMG Bonus is increased by 15%, and further increased by another 15% when her HP is lower than 60%.",
+    "zh-tw": "丹瑾的湮滅傷害加成提升15%，生命低於60%時湮滅傷害加成額外提升15%。",
+    "zh-cn": "丹瑾的湮灭伤害加成提升15%，生命低于60%时湮灭伤害加成额外提升15%。",
+    "ja": "丹瑾の消滅ダメージが15%アップ、HPが60%より下回る時、効果が15%強化される。",
+    "ko": "단근의 인멸 피해 보너스가 15% 증가한다. HP가 60% 미만인 경우 인멸 피해 보너스가 추가로 15% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001602,
+     "names": {
+      "en": "Danjin's Waveband",
+      "zh-tw": "丹瑾的回音頻段",
+      "zh-cn": "丹瑾的回音频段",
+      "ja": "丹瑾の反響の周波帯",
+      "ko": "단근의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "Bloodied Jade",
+    "zh-tw": "緋染碧玉豈堪留",
+    "zh-cn": "绯染碧玉岂堪留",
+    "ja": "赤く染められた玉",
+    "ko": "남겨진 붉은빛 옥패"
+   },
+   "text": {
+    "en": "Heavy Attack Chaoscleave increases the ATK of all team members by 20% for 20s.",
+    "zh-tw": "施放重擊繚亂時，隊伍中的角色的攻擊提升20%，持續20秒。",
+    "zh-cn": "施放重击缭乱时，队伍中的角色的攻击提升20%，持续20秒。",
+    "ja": "重撃繚乱を行うと、チーム内全員の攻撃力が20%アップ、20秒間持続。",
+    "ko": "강공격 혼란을 발동 후 파티 내 캐릭터의 공격력이 20% 증가하며, 20초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001602,
+     "names": {
+      "en": "Danjin's Waveband",
+      "zh-tw": "丹瑾的回音頻段",
+      "zh-cn": "丹瑾的回音频段",
+      "ja": "丹瑾の反響の周波帯",
+      "ko": "단근의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1602,
+   "profile": {
+    "birthday": {
+     "en": "August 31st",
+     "zh-tw": "8月31日",
+     "zh-cn": "8月31日",
+     "ja": "8月31日",
+     "ko": "8월 31일"
+    },
+    "gender": {
+     "en": "Female",
+     "zh-tw": "女",
+     "zh-cn": "女",
+     "ja": "女",
+     "ko": "여성"
+    },
+    "birthplace": {
+     "en": "Huanglong",
+     "zh-tw": "瑝瓏",
+     "zh-cn": "瑝珑",
+     "ja": "瑝瓏",
+     "ko": "황룡"
+    },
+    "affiliation": {
+     "en": "Jinzhou",
+     "zh-tw": "今州",
+     "zh-cn": "今州",
+     "ja": "今州",
+     "ko": "금주"
+    },
+    "introduction": {
+     "en": "With a vengeful blade of condensed blood in hand, Ranger Danjin hunts down thieves and bandits for retribution.\nShe journeys to distant lands in pursuit of justice.",
+     "zh-tw": "游俠丹瑾，能將自身血液凝結成緋色的復仇之刃。\n執緋刃，明是非，滅賊寇，走天涯。",
+     "zh-cn": "游侠丹瑾，能将自身血液凝结成绯色的复仇之刃。\n执绯刃，明是非，灭贼寇，走天涯。",
+     "ja": "自身の血液を操り、緋色の復讐の剣を作り出せる侠客。\n緋色刃を手に、悪を絶ち、善を成す。",
+     "ko": "협객 단근은 자신의 혈액을 응고시켜 붉은 빛 복수의 칼날을 만든다.\n붉은 빛 칼날을 휘두르며, 옳고 그름을 분별하고, 적을 소멸하며, 세상을 유랑한다"
+    },
+    "resonanceAbility": {
+     "en": "Scarlet Shade",
+     "zh-tw": "緋光劍影",
+     "zh-cn": "绯光剑影",
+     "ja": "緋色の剣影",
+     "ko": "붉은 빛 칼날"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Evaluation Basis: [Resonance Assessment 1856-G]\n\nThe exact time of Resonator Danjin's Awakening remains uncertain. Notably, during Resonator Danjin's Awakening event, she exhibited an uncontrollable state of emotional outburst. It is speculated that overwhelming emotions may have catalyzed her awakening.\n\nA Tacet Mark is located on Danjin's upper left arm. Observations have revealed distinct alterations in her physical characteristics after her Awakening. A noteworthy alteration is the reddening of her pupils after exerting her Forte to a certain threshold.\n\nResonator Danjin's frequency fluctuations are stronger than usual, displaying uncommon instantaneous changes that may result in physical damage to her surroundings and any living beings therein when left unattended.\n\nEmpirical testing has revealed that Danjin's destructive potential surpasses normal people by 78.94%.\nResonance Spectrum Pattern of this Resonator matches that of the human blood. Tests reveal strong Syntony Responses, yet the cause of Danjin's Awakening remains unclear.\n\n\nAnalysis of test samples has revealed a non-convergent Rabelle's Curve with a steep rise in its middle section. Therefore, Danjin is classified as a Mutant Resonator.",
+     "zh-tw": "鑒定依據：【頻譜檢驗報告RA1856-G】\n無明確共鳴時間，共鳴時曾處於爆發的狀態，推測主訴當時被強烈的情感裹挾。\n對象聲痕位於左上臂，共鳴後部分體徵產生輕微變化，使用共鳴能力到一定程度時，瞳孔會呈現紅色。\n頻率波動性較一般共鳴者更大，並呈現出罕見的瞬時躍變性。若不加以控制，頻率躍變時，主訴會對周圍環境以及生物生理造成破壞。\n測試結論：躍變破壞力高於均值78.94%。\n\n共鳴頻譜檢驗圖與已知人體血液頻率波動區間接近，測試有較強的諧振反應，但無法完全確認共鳴源。\n受試樣本拉貝爾曲線不具收斂性，中段出現陡升變化，檢測結果判斷為突變型共鳴者。",
+     "zh-cn": "鉴定依据：【频谱检验报告RA1856-G】\n无明确共鸣时间，共鸣时曾处于爆发的状态，推测主诉当时被强烈的情感裹挟。\n对象声痕位于左上臂，共鸣后部分体征产生轻微变化，使用共鸣能力到一定程度时，瞳孔会呈现红色。\n频率波动性较一般共鸣者更大，并呈现出罕见的瞬时跃变性。若不加以控制，频率跃变时，主诉会对周围环境以及生物生理造成破坏。\n测试结论：跃变破坏力高于均值78.94%。\n\n共鸣频谱检验图与已知人体血液频率波动区间接近，测试有较强的谐振反应，但无法完全确认共鸣源。\n受试样本拉贝尔曲线不具收敛性，中段出现陡升变化，检测结果判断为突变型共鸣者。",
+     "ja": "測定材料：【周波数スペクトル報告RA1856-G】\n明確な共鳴時間は不明だが、共鳴時は暴走状態にあった。当時の強い感情に影響されたと推測。\n音痕は左上腕にある。共鳴後、身体にわずかな物理的変化が生じ、共鳴能力をある程度使用すると瞳孔が赤く変化するようになった。\n一般的な共鳴者よりも周波数変動性が大きく、まれに瞬間的な飛躍性を示す。急激な周波数変動は周辺環境へ甚大な被害を引き起こす可能性が極めて高いため、徹底的な制御が求められる。\n結論：急激な周波数変動時の破壊力は平均値より78.94％高い。\n\n共鳴周波数スペクトルは既知の人体の血液が持つ周波数変動範囲に近い。しかし、テストでは強い共振反応を観測したが、共鳴源の完全特定には至っていない。\nラベル曲線に収束がなく、中段では急上昇を見せたため、突然変異型共鳴者と認定する。",
+     "ko": "감정 결과: 「공명 리포트 RA1856-G」\n명확한 공명 시간이 없으며, 공명 시 이미 폭주한 상태였다. 대상의 진술에 의하면 당시 강렬한 감정에 사로잡힌 것으로 추정된다.\n대상의 성흔은 왼쪽 어깨 상단에 위치하며, 공명 후 일부 체질에 약간의 변화가 생기며 공명 어빌리티를 어느 정도 사용할 경우 동공이 붉은색을 띠게 된다.\n주파수의 변동성은 일반 공명자보다 더 크며, 보기 드문 일시적인 비약적 현상을 보인다.\n대상의 진술에 의하면 제어하지 않아 주파수가 비약할 시, 주변 환경과 생물 환경에 손상을 준다고 한다.\n테스트 결론: 도약 파괴력이 평균값인 78.94%보다 높다.\n\n공명 주파수 스펙트럼 테스트 그래프는 이미 알려진 인체 혈액 주파수 변동 범위에 가깝고 테스트 시 강력한 공진 반응을 나타내지만 정확한 공명의 기원을 완전히 파악할 수는 없었다.\n라벨 곡선 그래프에 수렴성이 없고 중간 부분에서 급상승 변화가 나타난 것으로 보아 돌연변이형 공명자로 판단된다"
+    },
+    "overclockDiagnosticReport": {
+     "en": "Resonator Danjin's waveform graph shows zigzag fluctuations. The pattern of Time Domain is irregular. Both the upper and lower peak values are high and manifest proximity to the Criticality level. The waveform displays segments of partial fuzziness and abnormal waveform can be seen.\n\nResonant Criticality: Low, with low stability. Risk of Overclocking remains.\n\nResonator Danjin has no recorded history of Overclocking. However, during her first Awakening, she was on the verge of reaching her Resonant Criticality. This caused her blood to exhibit an explosive state and a highly sensitive Frequency Fluctuation reaction. Danjin lost control of her behavior, resulting in the spilling of part of her Frequency Energy. No casualties were reported, but the incident was classified as a Class 2 hazard (code EX61453).\n\nDiagnostic analysis reveals that her frequency fluctuation stemmed from a huge provocation in a short time. Noticeable aftereffect persists. As a result, there is still a small chance for Resonator Danjin to enter a state of fury during violent mood swings.\n\nFurther assessment reveals that the risk of Overclocking for Danjin is closely linked to her emotional state, posing a high risk. It is recommended to closely monitor her psychological and physical condition, and conduct routine counseling and examinations.",
+     "zh-tw": "波形檢驗圖呈鋸齒形波動，時域表示無序，上下峰值較高，且峰值可接近臨界點，波形呈現部分模糊狀態，可見異常波形。\n診斷結果：超頻臨界值較低，穩定性較低，存在潛在超頻風險。\n無過往超頻史，但首次共鳴時的狀態接近臨界值。首次共鳴時，對象血液呈爆發狀態，頻率波動反應較高，幾乎無法控制自身行為，有部分頻率能量外溢。所幸未造成人員傷亡，事件歸檔編號EX61453，定義為二級危害事件。\n診斷原因：短時間內受到巨大刺激而引起的頻率波動。出現輕微後遺症，對象情緒波動劇烈時仍有極低機率出現類似狂暴狀態。\n判斷臨近超頻原因與對象情緒狀態呈較大相關性，存在較高超頻風險，建議密切關注情況，進行定期檢查以及心理輔導。",
+     "zh-cn": "波形检验图呈锯齿形波动，时域表示无序，上下峰值较高，且峰值可接近临界点，波形呈现部分模糊状态，可见异常波形。\n诊断结果：超频临界值较低，稳定性较低，存在潜在超频风险。\n无过往超频史，但首次共鸣时的状态接近临界值。首次共鸣时，对象血液呈爆发状态，频率波动反应较高，几乎无法控制自身行为，有部分频率能量外溢。所幸未造成人员伤亡，事件归档编号EX61453，定义为二级危害事件。\n诊断原因：短时间内受到巨大刺激而引起的频率波动。出现轻微后遗症，对象情绪波动剧烈时仍有极小概率出现类似狂暴状态。\n判断临近超频原因与对象情绪状态呈较大相关性，存在较高超频风险，建议密切关注情况，进行定期检查以及心理辅导。",
+     "ja": "波形はジグザグ状、時間領域表示に規則性なし。波高値が高く、オーバークロック域の臨界値に近い。波形の一部がぼやけた状態であり、異常波形を確認した。\n診断結果：オーバークロック域は狭く、安定性に欠ける。オーバークロックリスクあり。\nオーバークロック歴なし。初回共鳴時に臨界値近くまで達し、血液が暴走、周波数に激しい変動が見られた。また、自身の行動をほぼ制御できなくなり、一部の周波数エナジーが外部に溢れた。幸いなことに、人員傷害は確認されていない。これをレベル２事件としてEX61453に収録した。\n診断理由：短時間で大きな刺激を受けると、周波数変動が引き起こされる。激しい感情変動が上記の狂暴状態をもたらす可能性があり、軽度ではあるがこれは初回共鳴時の後遺症であると考えられる。\nオーバークロック原因は情緒と大きく関連し、オーバークロックリスクが高いため、心身の状態に留意し、定期検診及びメンタルケアを推奨する。",
+     "ko": "파형 패턴은 톱니 모양의 파동을 나타내며, 시간 영역 특성이 무질서하여 위아래 피크가 높아 임계치에 가까울 수 있으며 파형이 부분적으로 흐릿한 상태를 나타내며 비정상적인 파형을 볼 수 있다.\n진단 결과 : 오버클럭 임계치는 낮으며 안정성이 비교적 낮으며, 오버클럭 위험이 잠재되어 있다.\n오버클럭 기록 없음. 첫 공명 시의 상태는 임계치에 근접함.\n첫 공명 시기 대상의 혈액이 폭주하고 주파수 변동 반응이 높아져 자신의 행동을 거의 제어하지 못해 일부 주파수 에너지가 유출되었지만 다행히 인명 피해는 생기지 않았다.\n이 일련의 사건은 파일 번호 EX61453으로 분류되었으며, 2단계 위험 사건으로 정의되었다.\n진단 원인: 짧은 시간에 큰 자극을 받아 발생한 주파수 변동으로 경미한 후유증이 있다.\n대상의 감정 변동이 심해진다고 하여도 유사 폭주 상태가 나타날 확률은 경미하다.\n오버클럭의 원인은 대상의 정서 상태와 큰 상관관계가 있으며, 현재에도 오버클럭 발생 위험이 높은 것으로 판단되니, 상황을 면밀히 관찰하고 정기적인 검사 및 심리 상담을 받을 것을 권장한다"
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Yi KouJing",
+      "zh-tw": "一口井",
+      "zh-cn": "一口井",
+      "ja": "Yi KouJing",
+      "ko": "Yi KouJing"
+     },
+     "ja": {
+      "en": "Okasaki Miho",
+      "zh-tw": "岡咲美保",
+      "zh-cn": "冈咲美保",
+      "ja": "岡咲美保",
+      "ko": "Okasaki Miho"
+     },
+     "ko": {
+      "en": "Lee Hyun Jin",
+      "zh-tw": "Lee Hyun Jin",
+      "zh-cn": "Lee Hyun Jin",
+      "ja": "Lee Hyun Jin",
+      "ko": "이현진"
+     },
+     "en": {
+      "en": "Sophie Colquhoun",
+      "zh-tw": "Sophie Colquhoun",
+      "zh-cn": "Sophie Colquhoun",
+      "ja": "Sophie Colquhoun",
+      "ko": "Sophie Colquhoun"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 160201,
+     "title": {
+      "en": "Crimson Shade in the Wild",
+      "zh-tw": "蠻荒之地的緋色",
+      "zh-cn": "蛮荒之地的绯色",
+      "ja": "緋の少女",
+      "ko": "미개척지의 저녁노을"
+     },
+     "text": {
+      "en": "There are many dangerous areas near Jinzhou — the Dim Forest cloaked in towering trees; the Whining Aix's Mire shrouded in unending fog; and the Wasted Metropolis, where shadows hide unknown dangers.\n\nGenerally speaking, people would always steer clear of such dangerous places. Even on those rare occasions when they have to pass through these places, they do so carefully and try their best to hide themselves.\n\nHowever, there was one girl who didn't follow this unspoken rule. The girl, clothed in vivid red, strolled through dangerous streets with an air of ease. The bright jade pendant she wore danced to the tune of her light footsteps.\n\nNaturally, this alluring appearance made her a prime target for predators.\n\nA bandit approached her under the guise of offering help, and asked why she was wandering alone in this desolate and treacherous place.\n\n\"I'm looking for someone,\" the girl answered.\n\n\"Wow, small world! I hardly see anyone around here. Funny enough, I actually saved someone recently and they're at my place. Maybe it's the person you're looking for? Want me to take you there?\" The bandit eagerly offered.\n\nThe girl studied him thoughtfully, pondering for a moment before finally giving a timid nod.\n\nPleased with this response, the bandit immediately led the girl to his camp.\n\nThey veered off the main roads and soon found themselves in a desolate place, shrouded in dense fog and overgrown with vegetation. Eerie cries echoed from the depths of the forest — was it a child's wail or a cat's scream? No one knew the answer.\n\nThe bandit, stealing a glance at the girl, worried that his prey may be scared off by the bloodcurdling ambiance.\n\nHowever, she still wore a calm expression with no trace of fear on her beautiful face.\n\n\"Stupid chick,\" the bandit snickered to himself.\n\nAs they approached an old iron door at the end of the path, intermittent whimpers could be heard from behind it. The girl pushed the door open and inside, they found a trembling and battered little girl.\n\n\"Is this the one you're looking for?\" asked several bandits with wicked grins, surrounding the girl.\n\n\"Exactly!\" replied the girl with a bright smile.\n\nAmidst deafening screams and agonized moans, crimson blood splattered everywhere... And so began a brutal slaughter that hushed even the evening glow.",
+      "zh-tw": "今州有很多危險的區域。巨木遮天的無光之森，迷霧氤氳的怨鳥澤，危機四伏的無明灣。\n一般來說，人們對這種危險區域避之不及。就算有事不得不經過這些地方，也會小心翼翼，瞻前顧後，注意隱藏遮蔽自己。\n但有一個少女，穿著一身扎眼的緋色，大大方方若無其事地行走在這些險象環生的地方，不躲也不藏。\n那塊垂於胸前，青翠欲滴的玉佩，隨著少女輕盈的步伐，一跳一躍，漫不經心地搖搖晃晃。\n這麼醒目又毫無防備的美玉，自然會被很多不懷好意的人盯上。\n有流寇假裝好意上前關切，詢問少女來此蠻荒之地所為何事。\n少女答，為了尋人。\n流寇聲稱此地不常有人來，前兩天剛救了個生面孔，如今正在自己家中。或許就是少女所尋之人，可以帶少女前去辨認。\n少女上下左右仔細打量他一番，思忖了一會，點點頭。\n流寇竊喜，領著少女拐進通往營地的小路。\n路越走越偏，四周霧氣瀰漫，雜草叢生，林子深處還傳來一兩聲幽幽的嗚咽，不知是小孩哭，還是野貓叫。\n流寇瞥了一眼，生怕這般幽深恐怖的景象驚擾了到手的肥羊。\n少女卻還是一副泰然自若的表情，姣好的臉上不見任何懼色。\n真是天真，流寇暗自嗤笑。\n一扇斑駁的鐵門出現在小路盡頭，斷斷續續的嗚咽聲從門內飄出。\n推開門，一個渾身是傷的女孩縮在角落，瑟瑟發抖。\n「看看，這是不是你要找的人？」幾個流寇不懷好意地圍上來。\n少女嫣然一笑：「是啊。」\n緋色伴隨著幾聲哀嚎迸濺而出，天邊的晚霞都紅了幾分。",
+      "zh-cn": "今州有很多危险的区域。巨木遮天的无光之森，迷雾氤氲的怨鸟泽，危机四伏的无明湾。\n一般来说，人们对这种危险区域避之不及。就算有事不得不经过这些地方，也会小心翼翼，瞻前顾后，注意隐藏遮蔽自己。\n但有一个少女，穿着一身扎眼的绯色，大大方方若无其事地行走在这些险象环生的地方，不躲也不藏。\n那块垂于胸前，青翠欲滴的玉佩，随着少女轻盈的步伐，一跳一跃，漫不经心地晃晃悠悠。\n这么醒目又毫无防备的美玉，自然会被很多不怀好意的人盯上。\n有流寇假装好意上前关切，询问少女来此蛮荒之地所为何事。\n少女答，为了寻人。\n流寇声称此地不常有人来，前两天刚救了个生面孔，如今正在自己家中。或许就是少女所寻之人，可以带少女前去辨认。\n少女上下左右仔细打量他一番，思忖了一会儿，点点头。\n流寇窃喜，领着少女拐进通往营地的小路。\n路越走越偏，四周雾气弥漫，杂草丛生，林子深处还传来一两声幽幽的呜咽，不知是小孩哭，还是野猫叫。\n流寇瞥了一眼，生怕这般幽深恐怖的景象惊扰了到手的肥羊。\n少女却还是一副泰然自若的表情，姣好的脸上不见任何惧色。\n真是天真，流寇暗自嗤笑。\n一扇斑驳的铁门出现在小路尽头，断断续续的呜咽声从门内飘出。\n推开门，一个浑身是伤的女孩缩在角落，瑟瑟发抖。\n“看看，这是不是你要找的人？”几个流寇不怀好意地围上来。\n少女嫣然一笑：“是啊。”\n绯色伴随着几声哀嚎迸溅而出，天边的晚霞都红了几分。",
+      "ja": "平和な今州城の外には、危険な場所がたくさんある。\n巨木に日差しが断たれた「光なき森」、霧が視界を遮る「怨鳥沼」、ごろつきどもが屯する「無明の湾岸」。\n普通、こんな場所を選んで通る人はいない。\n仕方なく通るとしてもこそこそと隠れて、目立たないように移動するはずだ。\nしかし今日は、緋色の服を纏った少女が、平然と道の真ん中を歩いている。\nあの胸辺りにぶら下げた澄み切った宝玉も、無防備に揺れている。\nまさしく絶好の的だ。嚙みつく輩がいない訳がない。\n\nならず者たちに声を掛けられた少女は、\n「人探しです。」とだけ返事をした。\n「こりゃあ奇遇だな。ちょっと前に知らない子供を見つけたんだ。\n今から俺ん家に来て、そいつに会ってみないか？嬢ちゃんの探し人って可能性もあるぜ？」\n少し見定めるような視線を掛けた後、少女は頷いた。\n\n曲がりくねった道を進む途中、霧が出始めた。\nそれに茂みの中から何故か猫のような声が聞こえる。\nこんな状況に怯えているだろうと追放者は得意げに振り返ったが、\n少女は顔色一つ変えずにただ付いてくるだけだった。\n「甘い奴だな。たっぷり痛い目見せてやるぜ。」錆び付いた鉄門を開けると、むせび泣く声が聞えてきた。声の主は、部屋の一角で怯えている満身創痍の娘。「どうだ。探し人は見つけられたか？」歩み寄ってきた追放者たちに、少女は笑顔を見せながら：「ええ、お陰様で。」断末魔と共に飛び散った鮮血が、沈みゆく夕日を緋色に染めた。",
+      "ko": "금주에는 위험한 지역이 많이 존재한다.\n거목이 하늘을 가리는 암흑 밀림, 안개가 자욱한 울음새늪, 위험이 도처에 깔려 있는 어둠의 만 등.\n일반적으로 사람들은 이러한 위험 지역을 피할 수밖에 없다.\n일이 생겨 어쩔 수 없이 이런 곳을 지나쳐야 한다고 해도 안전에 만반을 준비를 하고, 조심 또 조심 앞뒤를 살피며 자신을 숨기는 데 신경을 쓴다.\n그런데 한 소녀가 시선을 끄는 짙은 색의 옷을 입고 위험천만한 곳을 아무렇지도 않게 걸어 다닌다.\n가슴에 달고 다니는 푸른 옥패는 소녀의 가벼운 발걸음과 함께 통통 튀며 자유롭게 흔들린다.\n이렇게 눈에 띄고 무방비 상태였던 단근은 당연히 많은 사람들의 시선을 받게 된다.\n도적이 호의를 가장하며 다가와 소녀에게 이곳에 온 이유를 묻자 소녀는 사람을 찾기 위해서라고 답한다.\n\n도적은 이곳은 사람이 자주 오지 않는다고 말하며, 엊그제 한 낯선 사람을 구해주었는데 지금 자기 집에 있다고 말한다.\n아마도 소녀가 찾는 사람일 수도 있으니 같이 가서 확인해 보자고 하니, 소녀는 그의 전신을 훑어보더니 잠시 생각하다 고개를 끄덕인다.\n도적은 기뻐하며 소녀를 데리고 캠프에 가는 오솔길로 들어간다.\n길은 갈수록 험해졌고 사방에는 안개가 자욱하게 껴있었으며 잡초가 무성했다.\n숲속 깊은 곳에서 한두 번 흐느끼는 소리가 들려왔는데 어린아이가 우는 건지 아니면 길고양이의 울음인지 파악이 되지 않았다.\n도적은 깊숙하고 무서운 환경 때문에 손아귀에 들어온 호구가 불안해하지 않을까 얼굴을 돌려 소녀를 한 번 흘끗 보았다.\n소녀는 여전히 태연한 표정을 지었고, 아름다운 얼굴에는 두려운 기색 따윈 없었다.\n정말 순진한 모습에 도적이 몰래 비웃는다.\n얼룩진 철문이 오솔길 끝에 나타나며 흐느끼는 소리가 뚝뚝 끊기듯 문안에서 흘러나왔다.\n문을 밀어서 열자 상처투성이가 된 여자아이가 구석에서 웅크리며 벌벌 떨고 있었다.\n「어이 꼬마, 이 사람이 네가 찾는 사람이냐?」 도적 몇 명이 퉁명스럽게 몰려왔다.\n소녀가 빙그레 웃으며 답한다 .「그렇네요.」\n붉은빛이 울부짖는 소리를 덮어주듯, 하늘의 저녁노을이 붉게 물들기 시작한다."
+     }
+    },
+    {
+     "id": 160202,
+     "title": {
+      "en": "A Strange Customer",
+      "zh-tw": "奇怪的客人",
+      "zh-cn": "奇怪的客人",
+      "ja": "奇怪な客",
+      "ko": "기이한 손님"
+     },
+     "text": {
+      "en": "Uncle Wei the blacksmith had a strange customer one day.\n\nIt was a young girl, who looked puny and quiet. Her request, however, was rather unusual: she asked him to repair a broken sword.\n\n\"What happened to it?\" Uncle Wei furrowed his brow and inquired. He was no stranger to repairing all kinds of damaged weapons; still, he couldn't help but wonder what could have caused such significant wear on this blade.\n\nIn his mind's eye, Uncle Wei conjured up an image of a formidable big man wielding the sword with immense power, slashing through whatever stood in his way without mercy. By no means could he relate this image to a slender girl like her.\n\n\"Sorry, I may have hit them a bit too hard... I didn't mean it...\" the girl answered, her embarrassment evident. \"Is it difficult to repair?\"\n\nUncle Wei stared at her in disbelief. He examined the rolled edge with his callused finger and replied, \"...No worries. I'll give it a go.\"\n\nWith precision and skill, Uncle Wei heated the blade until it glowed and struck it forcefully with his hammer. Sparks flew, but the blade remained unyielding. Years of expertise guided him as he inspected and stroked the damaged metal, contemplating each blow. In a moment of clarity, he discovered the problem.\n\n\"The blade is exceptionally hard but lacks toughness. Its center of mass is off now, and it has a special frequency. It's difficult to repair and sharpen with traditional tools.\"\n\n\"If you wanna get it repaired,\" Uncle Wei continued, \"you'll need some really hard gray chalks with a good amount of Tacetite. But they're not easy to get, only found in a dangerous place, with a lot of rock cliffs! Don't get your hopes up, kid.\"\n\n\"You mean the Desorock Highland, right? Please give me some time. I'll be back soon.\"\n\nWith those words, the girl dashed out like the wind, leaving Uncle Wei confused and the rolled blade forgotten.\n\nShe returned shortly after, carrying a big piece of gray chalk with ease.\n\n\"Is this enough?\" she asked, surprising Uncle Wei with her quick return from the dangerous Desorock Highland.\n\n\"Absolutely!\" he stammered, amazed at her speed. How did she make it back so quickly?\n\nThe girl smiled, and cute dimples appeared on her face — a faint red spot could be vaguely seen on one of her dimples. Was it a mole? Or was it... something else?",
+      "zh-tw": "鐵匠鋪的偉叔迎來了一位奇怪的客人。\n是一個年紀不大的姑娘，長得文文靜靜的，拿著一把卷了刃的迅刀上他這修。\n「這刀怎麼成這樣了？」修慣了武器的偉叔看到狗啃般的刀刃，都不禁皺起眉頭。\n偉叔眼前浮現出一幅景象，一個力大無窮的巨漢拎著這把可憐的刀，毫不憐惜地日夜揮砍。\n這種痕跡，絕不是眼前這個手腕纖細的小姑娘可以做到的。\n「對不起，是我太不小心了……」姑娘臉上露出不好意思的神情，「……會不會太難修了？」\n偉叔不可置信地盯著姑娘，佈滿老繭的手指輕輕按了按卷起的刀刃。\n「……罷了，先試試。」\n偉叔將刀身回火加熱，掄起鐵匠錘，砸向卷起的刀刃。一錘下去，迸出幾點鮮紅的火星，卷刃的部分卻絲毫未平。\n偉叔到底是熟手鐵匠，他一邊撫摸著卷刃，一邊回味著敲下去回震的手感，很快發現了特殊之處。\n「硬度太強，韌性不夠，質心偏移，頻率也挺特殊。普通的錘子砸不平，普通的磨刀石磨不了。」\n「得要硬度高、黑石含量高的灰堊岩才行。那玩意兒可不好找，在一個挺危險的石崖上才有。」\n「荒石高地對吧？您稍等一下，我去去就來。」\n少女像一陣風一樣消失了，留下風中凌亂的偉叔和那柄卷了刃的刀。\n\n半晌，少女回來了，徒手拎著一塊碩大的灰堊岩。\n「夠嗎？」\n「夠，夠了……」\n偉叔看著眼前的少女陷入了沉思。這麼短時間內，她是怎麼從那麼危險的地方安然無恙回來的？\n少女笑了笑，臉頰泛起的小小酒窩上，隱約多了一顆紅色的朱砂痣。",
+      "zh-cn": "铁匠铺的伟叔迎来了一位奇怪的客人。\n是一个年纪不大的姑娘，长得文文静静的，拿着一把卷了刃的迅刀上他这修。\n“这刀怎么成这样了？”修惯了武器的伟叔看到狗啃般的刀刃，都不禁皱起眉头。\n伟叔眼前浮现出一幅景象，一个力大无穷的巨汉拎着这把可怜的刀，毫不怜惜地日夜挥砍。\n这种痕迹，绝不是眼前这个手腕纤细的小姑娘可以做到的。\n“对不起，是我太不小心了……”姑娘脸上露出不好意思的神情，“……会不会太难修了？”\n伟叔不可置信地盯着姑娘，布满老茧的手指轻轻按了按卷起的刀刃。\n“……罢了，先试试。”\n伟叔将刀身回火加热，抡起铁匠锤，砸向卷起的刀刃。一锤下去，迸出几点鲜红的火星，卷刃的部分却丝毫未平。\n伟叔到底是熟手铁匠，他一边抚摸着卷刃，一边回味着敲下去回震的手感，很快发现了特殊之处。\n“硬度太强，韧性不够，质心偏移，频率也挺特殊。普通的锤子砸不平，普通的磨刀石磨不了。”\n“得要硬度高、黑石含量高的灰垩岩才行。那玩意儿可不好找，在一个挺危险的石崖上才有。”\n“荒石高地对吧？您稍等一下，我去去就来。”\n少女像一阵风一样消失了，留下风中凌乱的伟叔和那柄卷了刃的刀。\n\n半晌，少女回来了，徒手拎着一块硕大的灰垩岩。\n“够吗？”\n“够，够了……”\n伟叔看着眼前的少女陷入了沉思。这么短时间内，她是怎么从那么危险的地方安然无恙回来的？\n少女笑了笑，脸颊泛起的小小酒窝上，隐约多了一颗红色的朱砂痣。",
+      "ja": "鍛冶屋の偉じいのもとに、変な客が来た。\n酷く刃こぼれした迅刀の修理を頼んでくる、年端のいかない少女だ。\n「こいつは……酷ぇな。」長年この仕事をしてきた偉じいでも、流石に眉をひそめた。\n2メートルを超すような巨漢が、何か月もの間これで大岩を叩かない限り、\nこんな状態になる訳がない。\nましてや、こんなロクに懸垂もできるかも分からない貧相な小娘だ。\n「ごめんなさい、使い方が悪くて……」疑問に満ちた視線に、少女は頬を赤らめたた。\n「無理ですよね？そうですよね……」\n「……一応、やってみるけどよ。」\n刃を軽く火に通した後、偉じいのハンマーで叩きつけた。\nしかし火花だけが散るだけで、直る気配は一切ない。\n不思議に思った偉じいは、少し刃を撫でて確認すると、すぐに問題を見つけた。\n「強度は高いが靱性が足りねぇ。それに周波数異常のせいか刀の重心がずれてやがる。\n並みの砥石じゃとてもじゃないが直せん。\nそうだな……黒石の比率が大きい、灰亞岩があれば。しかしあれは希少品で……高い崖でしか見つからない、確か……」\n「じゃ、石崩れの高地で見つけられますよね？少々お待ちください、すぐ戻りますので！」\n話が終わるや否や、少女は城外へ走り出した。\n\n半日経った後、少女が頭ぐらいの灰亞岩を片手で持ちながら帰ってきた。\n「これで合ってますか？」\n「あ……ああ、充分だ……」\n偉じいはこんな短時間で平然と物を取ってきた事実に混乱した。\nそして少女の笑顔に一縷の血痕があることには気が付かなかった。",
+      "ko": "대장간의 위숙은 이상한 손님을 맞이하게 된다.\n나이가 많아 보이지 않는 얌전하게 생긴 소녀가 파손된 직검을 들고 찾아왔다.\n\"칼을 어떻게 사용했길래 이런 상태 된 거냐?\" 무기 수리에 익숙한 위숙은 개가 물어뜯은 듯 보이는 칼날을 보며, 눈살을 찌푸리지 않을 수 없었다.\n위숙의 눈앞에는 힘이 센 거한이 이 불쌍한 칼을 들고 밤낮으로 휘두르는 한 폭의 광경이 묘사되었다.\n이런 흔적은 결코 눈앞에 있는 손목이 가녀린 소녀가 할 수 없는 것이 아니기 때문이다.\n\"죄송해요... 제가 부주의해서... \"소녀의 얼굴에는 쑥스러워 하는 기색이 역력했다.\" \"...수리하기 어려울까요?\"\n위숙은 믿을 수 없다는 듯이 소녀를 쳐다보았고 굳은살이 가득 박힌 손가락으로 칼날을 지그시 눌러보았다.\n\"...할 수 없군. 일단 시도해볼 수밖에.\"\n\n위숙은 칼날을 불에 달군 뒤 대장장이의 망치를 휘두르며 말아 올라간 칼날을 내리치기 시작한다.\n담금질을 하자 새빨간 불꽃이 튀었지만, 칼날의 휘감긴 부분은 전혀 평평해지지 않았다.\n숙련된 대장장이였던 위숙은 칼날 부위를 어루만지고 두드리며 감촉을 되새기더니 금방 특이점을 발견하게 된다.\n\"강도가 너무 강해서 인성은 부족하고 질량 중심이 이탈한데다 주파수 또한 매우 특수하군. 일반 망치로는 평평하게 만들 수 없고, 일반 숫돌로는 갈 수가 없을 것 같다.\"\n\"강도가 너무 강해서 흑석 함량이 높은 석회암을 사용해야 하는데, 그 물건이 찾기는 또 쉽지 않아... 아주 위험한 절벽 위에서만 구할 수 있지.\"\n\"잡석 고지 맞죠? 조금만 기다리세요~ 금방 다녀올게요!\"\n소녀는 마치 바람처럼 사라졌고, 그 자리에는 바람에 머리가 헝클어진 위숙과 칼 한 자루만 남겨졌다.\n\n반나절만에 소녀는 커다란 석회암을 맨손으로 들고 돌아왔다.\n\"이 정도면 충분하겠죠?\"\n\"충... 충분하네...\"\n위숙은 눈앞에 있는 소녀를 보며 생각에 잠겼다.\n이렇게 짧은 시간에, 소녀가 어떻게 그렇게 위험한 곳에서 무사히 돌아왔을까?\n소녀는 웃었고, 뺨에 맺힌 작은 보조개에는 희미한 붉은 점이 생겨났다."
+     }
+    },
+    {
+     "id": 160203,
+     "title": {
+      "en": "Special Loong Whisker Crisps",
+      "zh-tw": "特製龍鬚酥",
+      "zh-cn": "特制龙须酥",
+      "ja": "特製龍髭パイ",
+      "ko": "특제 용수염 사탕"
+     },
+     "text": {
+      "en": "Every food vendor in Jinzhou knows Danjin. After the rain, when the sun peeks through and the air is thick with humidity, they all set up their stalls. It's a symphony of clanging pots and sweet smelling syrup. That's when Danjin shows up, handing over a neat stack of Shell Credits for her favorite snack: two pieces of Loong Whiskers Crisp. She always puts one in her pocket first, and then eagerly breaks apart the other, savoring each piece like it's a precious gem.\n\nA food vendor lady noticed Danjin always came alone and couldn't help but feel sorry for her: Even the cheapest snacks in Jinzhou, like Loong Whiskers Crisps, seemed so precious to this girl. Wanting to spread some kindness, the lady started giving Danjin extra snacks popular with girls her age — from pretty Rock Sugar to fluffy Dreamy Floss, and more. At first, Danjin would always refuse, because she felt uncomfortable accepting someone's generosity without a good reason, and because her wallet was running on empty from constantly repairing her weapons.\n\nHowever, the lady insisted it wouldn't be trouble to let Danjin have some more sweets for free, as she always prepared extra snacks for her sweets-loving younger sister back home, who was approximately Danjin's age. Touched by this genuine kindness, Danjin eventually nodded and accepted the extra snacks.\n\nFrom that day on, every time the vendor lady gave Danjin extra snacks, a mysterious gift appeared on her stall. Rock sugar brought a Pearl Leaf, while Dreamy Floss resulted in a Caltrop. These herbs were crucial in easing her younger sister's panic disorder, which she hadn't even told Danjin about.\n\nMaybe sooner or later, her younger sister would be able to leave the house by herself, and enjoy the freshly made Loong Whiskers Crisps with Danjin.",
+      "zh-tw": "今州城裡賣甜食點心的小攤販幾乎都認識丹瑾。\n有時是一個剛下過雨的午後，淡淡的陽光穿過濕潤的水氣，攤販們躲過雨，將將把攤位支出來，燒起火，熬起一大鍋咕嘟冒泡的糖漿。空氣中都是甜絲絲的味道，有飴糖的清甜，還有一絲若有似無的，帶著一點點腥氣的甜膩味。\n丹瑾會在這時候出現，遞過碼得整整齊齊的貝幣，買兩個龍鬚酥。\n她會把一個裝進口袋，另一個則用手長長地拉開，再掰成一小塊一小塊塞進嘴裡，細細咀嚼。\n有個攤位的攤主姐姐看她總是一個人來，又吃得那麼意猶未盡，心裡泛起些許憐愛，總會在龍鬚酥裡加一些女孩子都喜歡的小東西，晶瑩剔透的琥珀糖啦，軟綿綿的雲頂棉花啦。剛開始丹瑾總是不好意思地推脫，她不擅長接受平白無故的好意，也沒有什麼余錢勻給甜食。頻繁的武器修繕早就將她的錢包清洗一空。\n但攤主姐姐說自己妹妹和丹瑾差不多大，正是愛吃糖的年紀。她每天都要打包糖果帶回家給妹妹，做多了的分些給丹瑾，也不差什麼事。眼看攤主盛情難卻，丹瑾點點頭，接下了。\n每次給丹瑾多加了料，收攤前總會收到回禮。一眨眼，那回禮就跟憑空變出來一樣出現在桌上。\n加了琥珀糖，就會收到珍珠草，加了雲頂棉花，就會收到白花菱。而這兩味，正是治療驚恐症的藥材。\n或許不久之後，妹妹就能走出門，親自到攤位前，和丹瑾一起吃剛出鍋的龍鬚酥了吧。",
+      "zh-cn": "今州城里卖甜食点心的小摊贩几乎都认识丹瑾。\n有时是一个刚下过雨的午后，淡淡的阳光穿过湿润的水气，摊贩们躲过雨，将将把摊位支出来，烧起火，熬起一大锅咕嘟冒泡的糖浆。空气中都是甜丝丝的味道，有饴糖的清甜，还有一丝若有似无的，带着一点点腥气的甜腻味。\n丹瑾会在这时候出现，递过码得整整齐齐的贝币，买两个龙须酥。\n她会把一个装进口袋，另一个则用手长长地拉开，再掰成一小块一小块塞进嘴里，细细咀嚼。\n有个摊位的摊主姐姐看她总是一个人来，又吃得那么意犹未尽，心里泛起些许怜爱，总会在龙须酥里加一些女孩子都喜欢的小玩意，晶莹剔透的琥珀糖啦，软绵绵的云顶棉花啦。刚开始丹瑾总是不好意思地推脱，她不擅长接受平白无故的好意，也没有什么余钱匀给甜食。频繁的武器修缮早就将她的钱包清洗一空。\n但摊主姐姐说自己妹妹和丹瑾差不多大，正是爱吃糖的年纪。她每天都要打包糖果带回家给妹妹，做多了的分些给丹瑾，也不差什么事儿。眼看摊主盛情难却，丹瑾点点头，接下了。\n每次给丹瑾多加了料，收摊前总会收到回礼。一眨眼，那回礼就跟凭空变出来似的出现在桌上。\n加了琥珀糖，就会收到珍珠草，加了云顶棉花，就会收到白花菱。而这两味，正是治疗惊恐症的药材。\n或许不久之后，妹妹就能走出门，亲自到摊位前，和丹瑾一起吃刚出锅的龙须酥了吧。",
+      "ja": "今州城でお菓子を売ってる商売人なら、皆丹瑾の事を覚えている。\nどこにでもある、雨上がりの普通の午後。露天商たちが火を起こし、飴を作り始めた。\n甘い匂いが漂い始めると、彼女は姿を現して龍髭パイをちょうど二個買っていく。\n一つは懐にしまい、もう一つは細く千切った後に、ゆっくりと味わうのだ。\n\n屋台を出すあるお姉さんは、そんな一人で甘いものを楽しむ丹瑾を可愛がり、\nよく彼女の龍髭パイにキラキラ輝く琥珀飴やふわふわの雲マシュマロなどのおまけのを添えてくれる。\n人の好意に不慣れな、そして何より武器の修繕に殆どの資金を使い果たした丹瑾は\nそれを頑なに遠慮していた。\nしかし、自分も年が近い妹が居て、余りはどうせ全部妹にあげるから\n少しくらい大丈夫と説得してくる店主に、彼女は少し考えた後頷いた。\n\nそれから、丹瑾に龍髭パイを売った日の\n店じまいの際に、屋台の裏に必ず何かしらの生薬が置いてあることに店主は気づいた。\n琥珀飴をくれた日には真珠草、雲マシュマロをくれた日には白花菱が置いてあった。いずれも、妹の病気に効く薬。\nもうしばらくしたら、妹も屋台で出来立ての龍髭パイを、あの赤い少女と一緒に楽しめるのだろう。",
+      "ko": "금주성 내에서 디저트를 파는 노점상들은 모두가 단근을 알고 있다.\n간혹 비가 막 내린 오후 옅은 햇살이 촉촉한 물기를 뚫고 지나가면 노점상들은 비를 피하여 임시 노점을 세우고 불을 지펴 큰 냄비에 거품이 이는 시럽을 끓인다.\n공기 중에는 달콤함과 고소함을 듬뿍 먹은 용수염 사탕 냄새가 퍼지기 시작한다.\n단근은 이때 나타나 가지런히 쌓아 올린 클램 코인을 건네며 용수염 사탕 2개를 사 간다.\n그녀는 한 개는 주머니에 넣고 다른 한 개는 손으로 길게 펴서 작은 조각을 쪼개어 입에 넣고 달콤함을 느낀다.\n어떤 노점상 언니는 그녀가 항상 혼자 와서 맛있게 먹는 것을 보고 마음속으로 약간의 연민을 느끼며, 여자라면 누구나 좋아할 만한 맑고 투명한 호박사탕과 말랑말랑한 구름솜사탕을 항상 첨가해 준다.\n단근은 처음에는 미안한 마음에 거절하였는데, 그녀는 이유 없는 호의를 받아들이는 데 서투른 데다 단 음식을 즐길만한 여윳돈이 부족했기 때문이다.\n잦은 무기 수리는 진작에 그녀의 지갑을 깨끗하게 비워졌다.\n하지만 노점상 언니는 자신의 여동생이 단근과 나이 또래가 비슷하며 단것을 좋아하는 나이라고 말한다.\n그녀는 매일 사탕을 싸서 여동생에게 가져다주기 때문에 많이 만들어야 해서 단근에게 나눠주는 건 별거 아니라고 하였다.\n노점상 언니의 정성을 거절하기 어려워지자, 단근은 고개를 끄덕이며 그녀의 성의를 받는다.\n매번 단근에게 재료를 더 첨가해 주면, 노점 장사를 끝내기 전에 항상 답례를 받는다.\n눈 깜짝할 사이에 답례를 책상에 놓고 가는데, 호박 사탕을 추가하면 진주풀을 답례로 받게 되고 구름솜사탕을 추가하면 백화릉을 답례로 받게 된다.\n이 두 가지 맛은 공황장애를 치료하는 약재로 쓰인다.\n아마 곧 여동생은 문을 나서서 직접 노점에 가서 단근과 함께 갓 뽑은 용수염 사탕을 먹을 수 있을 지도 모른다"
+     }
+    },
+    {
+     "id": 160204,
+     "title": {
+      "en": "Prey or the Hunter?",
+      "zh-tw": "獵者為獵",
+      "zh-cn": "猎者为猎",
+      "ja": "悪を絶つ狩人",
+      "ko": "사냥꾼의 사냥법"
+     },
+     "text": {
+      "en": "Danjin is indeed traveling in the wild to look for someone.\n\nShe is looking for revenge.\n\nOne vicious group of bandits was kidnapping children for sinister purposes. Years ago, they slaughtered Danjin's entire family. Her younger sister, a girl with a kind soul, opened the door for them out of sympathy, only to welcome the bloodthirsty blades that claimed her family's lives.\n\nThe culprits already met the wrath of Danjin's sword, but even after many years, similar tragedies continued to occur. The evil persisted. It seemed like an impenetrable barrier, preventing anyone from escaping their grasp. Day after day, month after month, new tragedies emerged as other evildoers continued their reign of terror. Danjin knew she had to find the root and eradicate it once and for all to stop the cycle of pain and suffering inflicted upon the innocent. She would not rest until justice was served and peace was restored.\n\nDanjin decided to make herself the bait. She travelled through treacherous terrain looking all innocent and defenseless, wiping out one hideout after another while hunting for more clues.\n\nHidden throughout the wilderness were these camps, blending into the natural surroundings. With precision and thoroughness, she scoured every inch of each campsite, uncovering vital details amidst the blood-stained haystacks and dilapidated structures.\n\nHer efforts paid off when she discovered that all the camp vehicles had passed through a specific location: where the bandits had been ambushing innocent victims.\n\nHiding in the tall weeds, Danjin nibbled on a Loong Whiskers Crisp, her eyes glued to the foggy crossroad.\n\nFor seven days she had been waiting at this crossroad, stopping any suspicious vehicles that passed by. She refused to give up hope of catching those bandits, no matter what.\n\nFinally, eerie headlights and crunching wheels broke through the dense fog. The wheels' creaking almost drowned out a faint whimper, but it didn't escape Danjin's ears.\n\nEmerging from her hiding place, Danjin approached the vehicle.\n\nShe recited the lines she prepared with a perfectly practiced timid voice: \"Excuse me... I'm lost. Could you please give me a ride?\"",
+      "zh-tw": "丹瑾在外遊歷，確實是為了尋人。\n她是在尋找仇人。一伙匪徒強拐孩童，威逼利誘，企圖瞞天過海，行不軌之事。多年前，丹瑾的親人也是被這種手法所害，一向善良的妹妹懷著溫柔的同情打開門，卻招來刺向家人的利刃。\n當年的匪徒早已逝於憤怒的緋刃之下。但多年過去，似曾相識的罪惡還是像那除不盡的荊棘一般，緊緊攀扯著歲月的年輪，除完一茬又生一茬。丹瑾明白，對付這種盤根錯節的惡，得一點一點找到苗頭，順著脈絡揪出根莖，一刀斬之，方可根除。\n\n於是，丹瑾以自己為餌，流連於危險地帶，清繳營地，搜尋線索。\n每個區域都有一兩處流寇營地，它們往往借助自然環境的掩護，隱蔽在樹木郊野之中。染血的乾草堆，斑駁的中控室，生鏽的倉庫……丹瑾檢查了每一片浸染著罪惡的寸土，不放過每一個細微之處。終於，她在營地車輛的行駛記錄中發現了端倪。車輛的行駛路線如蛛網般織密複雜，並在某處形成一個明晃晃的交匯——正是捕獵的中心。\n\n丹瑾蹲在草叢裡，低頭抿了一口龍鬚酥，眼睛緊緊盯著霧氣瀰漫的路面。\n這是她在交匯點附近蹲守的第七日。雖然之前攔錯了幾次，但她還是不想放過任何一絲可能。\n不一會，霧氣中透出兩盞陰慘慘的車燈，車輪碾過崎嶇的路面，發出吱吱嘎嘎的聲響，蓋過了低弱的嗚咽。\n\n少女從草叢中緩緩走出，用恰到好處的虛弱聲音說出了在心中默念過數遍的台詞。\n「抱歉，我迷路了，可否搭上一程？」",
+      "zh-cn": "丹瑾在外游历，确实是为了寻人。\n她是在寻找仇人。一伙匪徒强拐孩童，威逼利诱，企图瞒天过海，行不轨之事。多年前，丹瑾的亲人也是被这种手法所害，一向善良的妹妹怀着温柔的同情打开门，却招来刺向家人的利刃。\n当年的匪徒早已逝于愤怒的绯刃之下。但多年过去，似曾相识的罪恶还是像那除不尽的荆棘一般，紧紧攀扯着岁月的年轮，除完一茬又生一茬。丹瑾明白，对付这种盘根错节的恶，得一点一点找到苗头，顺着脉络揪出根茎，一刀斩之，方可根除。\n\n于是，丹瑾以自己为饵，流连于危险地带，清缴营地，搜寻线索。\n每个区域都有一两处流寇营地，它们往往借助自然环境的掩护，隐蔽在树木郊野之中。染血的干草堆，斑驳的中控室，生锈的仓库……丹瑾检查了每一片浸染着罪恶的寸土，不放过每一个细微之处。终于，她在营地车辆的行驶记录中发现了端倪。车辆的行驶路线如蛛网般织密复杂，并在某处形成一个明晃晃的交汇——正是捕猎的中心。\n\n丹瑾蹲在草丛里，低头抿了一口龙须酥，眼睛紧紧盯着雾气弥漫的路面。\n这是她在交汇点附近蹲守的第七日。虽然之前拦错了几次，但她还是不想放过任何一丝可能。\n不一会儿，雾气中透出两盏阴惨惨的车灯，车轮碾过崎岖的路面，发出吱吱嘎嘎的声响，盖过了低弱的呜咽。\n\n少女从草丛中缓缓走出，用恰到好处的虚弱声音说出了在心中默念过数遍的台词。\n“抱歉，我迷路了，可否搭上一程？”",
+      "ja": "丹瑾の旅は、人探しの旅。\nいや、正確に言うと、「仇」を探す旅だ。子供をさらって悪事を強いる、救いようのない者たちを。\n弱者を装い心優しい妹に門を開けさせ、家族を皆殺しにした賊を……彼女は絶対に許さない。\nしかしあの連中は既に殺されている。だが似たような手口の犯行は一向に減らない。\nつまり、悪の根源を辿り、完全に断ち切らなければ、また悲劇を繰り返してしまう。\n\nこうして丹瑾は、危険地域をあちこち回って情報を探していた。\n追放者たちのキャンプは各地に点在するが、場所に関してある程度決まった法則性がある。\n血痕が残された藁束、人気のない制御室、錆び付いた倉庫……\n「見つけました。」\n丹瑾が発見したのは車両の運転記録。そして彼女は全ての運転ルートがある場所に集約していることに気が付いた……狩場だ。\n\n草むらに身を潜める丹瑾は視線を逸らさずに龍髭パイを一口齧った。\n今日で七日目。視界を奪う霧のせいで彼女は何度も違う車を呼び止めてしまったが、\nそれでも目標を逃すわけにはいかないという気概だけは損なわない。\n\nしばらくして、また車が来た。\n暗いライトと車輪が軋む音の中で、微かな咳が聞こえる。\n次の瞬間、一人の少女がよろめきながら道端から姿を現し、弱弱しい声を上げた。\n「ごめんなさい……道に迷ってしまいました。乗せてもらってもいいですか？」",
+      "ko": "단근이 밖으로 돌아다니는 이유는 확실히 사람을 찾기 위해서이다.\n그녀는 복수를 위해 원수를 찾고 있다.\n한 무리의 비적들이 아이들을 강제로 유괴하고, 속이며, 나쁜 짓을 하려고 한다.\n몇 년 전 단근의 가족들도 이런 수법에 의해 피해를 입었는데, 착한 여동생은 어린아이의 동심을 품고 문을 열었지만 그것은 가족을 향해 날아오는 차가운 칼날을 초래하였다.\n당시의 비적들은 이미 분노의 칼날 아래 사라졌다.\n그러나 몇 년이 지나도 알 것 같은 죄악은 여전히 가시덤불처럼 세월의 연륜을 잡고 기어오르듯 또 한 그루를 낳는다.\n단근은 이런 얽히고설킨 악에 대처하려면 조금씩 그 낌새를 찾고 맥락을 따라 뿌리줄기를 잡아내도 단 칼에 잘라야 근절할 수 있다는 것을 알고 있다.\n\n그래서, 단근은 자신을 미끼로 위험지대를 돌아다니며 캠프를 소탕하고 다니며 단서를 찾아나갔다.\n각 지역에는 1~2개의 도적 캠프가 있으며, 그들은 종종 자연환경을 엄폐 삼아 나무나 들판 사이에 숨어있는다.\n피 묻은 건초더미, 어지럽혀진 중앙통제실, 녹슨 창고... 단근은 죄악으로 얼룩진 땅이라면 사소한 것 하나 놓치지 않고 조사하였다.\n마침내 그녀는 캠프 차량의 주행 기록에서 실마리를 발견하였다.\n차량의 주행 경로는 거미줄처럼 촘촘하고 복잡하며 짜여 있었으며, 어디선가 반짝이는 합류지점을 이루고 있었다.\n그곳이 단근이 찾아갈 사냥의 중심이었다.\n\n단근은 풀숲에 쪼그리고 앉아 고개를 숙이고 용수염 사탕을 한 입 먹고는 안개가 자욱한 길바닥을 응시했다.\n이것은 그녀가 합류지점 부근에서 쭈그리고 앉은 지 7일째 되는 날이다.\n전에 몇 번의 실수가 있었지만 그녀는 여전히 어떤 가능성도 놓치지 않으려고 한다.\n이윽고 안개 사이로 두 개의 어두운 불빛이 새어 나오며, 바퀴가 험한 길을 헤치며 삐걱삐걱 소리를 나며, 오열하는 소리가 낮게 깔리기 시작한다.\n\n소녀는 풀숲에서 천천히 걸어 나오며 마음속으로 몇 번이고 되새겼던 대사를 또박또박 허약한 목소리로 내뱉었다.\n「죄송한데, 길을 잃어서 그런데 같이 동행해도 될까요?」"
+     }
+    },
+    {
+     "id": 160205,
+     "title": {
+      "en": "Moonlit Determination",
+      "zh-tw": "心燈月影",
+      "zh-cn": "心灯月影",
+      "ja": "心灯月影",
+      "ko": "마음을 담은 등이 달을 향하여 날아오르다"
+     },
+     "text": {
+      "en": "Eliminating all evil is a daunting task. That foggy crossroad had turned out to be merely a transit point, but Danjin wasn't discouraged. Small progress is still progress, and besides, she had rescued some kidnapped children along the way. After escorting the children to the Patrol Station, Danjin sighed in relief and decided to return to the city for some much-needed rest.\n\nShe strolled down the decorated street illuminated by vibrant festival lanterns and warm lights. The moon shone brightly above, adding to the enchanting atmosphere of the night.\n\nMany years ago, on a similar moonlit night, her family shared precious moments together. Her mother had prepared a table full of mouth-watering dishes, whereas Danjin's younger sister happily presented two pieces of Loong Whiskers Crisp, one for herself, and one for Danjin.\n\n\"B-Big sister, this is for you...\"\n\nHer reminiscing was interrupted by a small voice. A younger girl held out a piece of Loong Whiskers Crisp, speaking to Danjin timidly. The treat was sprinkled with Dreamy Floss and colorful candies that fitted the festive vibe perfectly. The vendor lady, wearing a warm smile, gestured for Danjin to take it.\n\nDanjin's legs took her closer to the stall, and it seems there is a new face working at the stall today.\n\n\"Thanks to your herbs, Xinxin can leave our house now. Since it's been safer recently, I decided to take her out to get some fresh air.\"\n\n\"It's the first time she ever dared to talk to a stranger since her recovery. Maybe this is the blessing of fate?\"\n\nIndeed, Danjin thought to herself. This little girl named Xinxin was one of the children she had rescued during one of her raids. The girl seemed to recognize Danjin, too. She took off a lantern decorating the stall and shoved it into Danjin's hand.\n\n\"C-can we... set it off together?\"\n\nDanjin nodded, and the three of them set off the lantern into the night sky. The lantern soared, carrying their wishes along with it, joining the thousands of other floating lights in the velvety night.",
+      "zh-tw": "仇人沒有那麼好找，霧氣中的交匯處只是個中轉點。丹瑾並不沮喪，無論如何，她都向著目標前進了那麼一點點。\n何況，她還順手解救了一大批被拐的孩子。將孩子送去治安所後，丹瑾稍稍鬆了口氣，準備在今州城中稍作休整。\n走進熟悉的街道，花燈裝點著形形色色的攤位，氤氳的燈光將夜色照得分外朦朧，襯得高懸在空中的明月更加透亮。\n多年前，也是這樣一個明月高懸的日子，一家人難得聚在一起。媽媽忙裡忙外準備了滿滿一桌飯菜，妹妹則獻寶似的拿出兩塊龍鬚酥，自己一塊，丹瑾一塊。\n\n「姐，姐姐，這個給你……」\n怯怯的聲音打斷了回憶，一個年紀稍小的女孩拿著龍鬚酥，吞吞吐吐地向丹瑾搭話。龍鬚酥上撒著白白軟軟的雲頂棉花，還有應景的彩條糖。攤主姐姐笑意盈盈地站在一旁，示意丹瑾接下。\n丹瑾不知不覺走到了熟悉的攤位前，而今天的攤位上似乎多了一位小攤主。\n「多虧你的藥，欣欣可以出門了。最近治安也好了不少，我就想著帶她出來逛一逛，透透氣。」\n「她病好後第一次敢跟陌生人說話，看來你們有緣。」\n確實有緣。眼前這個叫欣欣的孩子，正是丹瑾第一次清繳流寇營地時救出的那個。女孩似乎也認出了丹瑾，感激地摘下一盞裝飾攤位的花燈，胡亂塞到丹瑾手裡。\n「一，一起放吧？」\n丹瑾點點頭，三人一起點燃了花燈。花燈悠悠飛遠，化為萬千燈火中的一盞。",
+      "zh-cn": "仇人没有那么好找，雾气中的交汇处只是个中转点。丹瑾并不沮丧，无论如何，她都向着目标前进了那么一点点。\n何况，她还顺手解救了一大批被拐的孩子。将孩子送去治安所后，丹瑾稍稍松了口气，准备在今州城中稍作休整。\n走进熟悉的街道，花灯装点着形形色色的摊位，氤氲的灯光将夜色照得分外朦胧，衬得高悬在空中的明月更加透亮。\n多年前，也是这样一个明月高悬的日子，一家人难得聚在一起。妈妈忙里忙外准备了满满一桌饭菜，妹妹则献宝似的拿出两块龙须酥，自己一块，丹瑾一块。\n\n“姐，姐姐，这个给你……”\n怯怯的声音打断了回忆，一个年纪稍小的女孩拿着龙须酥，吞吞吐吐地向丹瑾搭话。龙须酥上撒着白白软软的云顶棉花，还有应景的彩条糖。摊主姐姐笑意盈盈地站在一旁，示意丹瑾接下。\n丹瑾不知不觉走到了熟悉的摊位前，而今天的摊位上似乎多了一位小摊主。\n“多亏你的药，欣欣可以出门了。最近治安也好了不少，我就想着带她出来逛一逛，透透气。”\n“她病好后第一次敢跟陌生人说话，看来你们有缘。”\n确实有缘。眼前这个叫欣欣的孩子，正是丹瑾第一次清缴流寇营地时救出的那个。女孩似乎也认出了丹瑾，感激地摘下一盏装饰摊位的花灯，胡乱塞到丹瑾手里。\n“一，一起放吧？”\n丹瑾点点头，三人一起点燃了花灯。花灯悠悠飞远，化为万千灯火中的一盏。",
+      "ja": "何事も上手くいかないのが世の常。霧に隠されたあそこも、ゴールではなかった。\nそれでも一歩前進です、と彼女は自分にそう言い聞かせる。\nそれに、子供たちも解放できたから良しとしよう。\n\n治安署に子供たちを預けると、すっかり夜になっていた。\n今日の今州城は、いつもより月がよく見える。\n「あの夜も……月が綺麗な夜でしたね。楽しかった、家族団らんの夜。\n母さんは次々と料理を並べていた。\n妹は手品みたく龍髭パイを二つ取り出して、一つを私にくれたんだっけ。」\n\n「お……お姉さん。こ、これ……あげる。」\n急に話しかけてきたのは、少し年下の少女。渡された龍髭パイには、雲マシュマロと虹色飴が乗せられていた。\nどうやら、思い出に浸っているうちに馴染みの店に来てしまったらしい。\nしかし店を覗くと今日は店主一人だけではなかった。\n「あなたの薬のおかげで、ついに完治しました。」いつものお姉さんが満面の笑みで説明してくれた。\n「少し外の空気を吸わせてあげたくて、今日は一緒に来たんです。」\n「でも、治ってから初めて話しかけたのがあなたというのも、何だか縁がありますね？」\n不思議なものだ。この子が、最初に追放者のキャンプで助けたあの子。\n「い、一緒に上げてもいい？」\n恥ずかしそうに笑う少女は屋台から飾り燈籠を一つ手を取って、おずおずと丹瑾に尋ねる。\n「一緒にね。」\n三人に見送られながら、燈籠は高く高く天に上り、星たちを追いかけて行った。",
+      "ko": "원수는 찾기 쉽지 않았으며 안갯속 교차점은 중간 지점일 뿐이었다.\n하지만 단근은 낙담하지 않고, 자신의 목표를 향해 조금씩 전진해 나아가며, 많은 유괴된 아이들을 구해냈다.\n아이들을 보안서로 보낸 후, 단근은 잠시 안도의 한숨을 내쉬고 금주성에서 잠시 휴식을 취할 준비를 한다.\n낯익은 친숙한 거리에 들어서면 형형색색의 노점들이 꽃등을 장식하고, 자욱한 불빛은 어두운 밤빛을 분산시키며 하늘 높이 떠 있는 밝은 달이 더욱 밝게 빛나게 한다.\n몇 년 전에도 이렇게 달이 밝게 빛나는 날이 있었는데, 그날은 온 가족이 오랜만에 모인 날이었다.\n어머니는 바쁜 와중에도 한 상 가득 음식을 준비하셨고, 여동생은 보물을 주듯이 두 조각의 용수염 사탕을 꺼내서 단근과 한 개씩 나누었다.\n\n「언니, 언니, 이거 여기...」\n쭈뼛쭈뼛 수줍은 듯한 목소리가 단근의 추억을 멈춰 세운다.\n어린 소녀 아이가 용수염 사탕을 들고 우물쭈물 단근에게 말을 건넨다. 용수염 사탕에는 하얗고 말랑말랑한 구름솜사탕과 제철에 맞는 무지개 사탕이 뿌려져 있었다.\n노점상 언니는 싱글벙글 웃으며 옆에 서서 단근에게 받아달라고 부탁한다.\n단근이는 어느새 낯익은 노점 앞으로 다가섰고, 오늘의 노점에는 작은 주인이 한 명 더 있는 듯했다.\n「단근이가 준 약 덕분에 희희가 외출할 수 있게 되었어! 최근에 주변의 치안도 많이 좋아져서, 희희를 데리고 나가서 바람 좀 쐬려고 해!」\n「희희가 병이 나은 후 처음으로 낯선 사람에게 말을 건넨 걸 보니 인연이 있나 보다.」\n확실히 인연이 있었다. 눈앞에 있는 이 희희라는 아이는 단근이 처음 도적 캠프를 처리할 때 구출한 아이였다.\n희희도 단근을 알아보았는지 고맙다는 듯이 노점에 장식한 꽃등을 하나 따서 단근의 손에 쥐여 주었다.\n「하나, 같이 넣을래요?」\n단근이 고개를 끄덕이자 세 사람은 함께 꽃등에 불을 붙인다.\n꽃등이 유유히 떠오르며 수많은 등불 중 하나가 되어 날아간다"
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 160201,
+     "title": {
+      "en": "Silky Reveries",
+      "zh-tw": "雲頂龍鬚酥",
+      "zh-cn": "云顶龙须酥",
+      "ja": "マシュマロ龍髭パイ",
+      "ko": "운봉 용수염 사탕"
+     },
+     "text": {
+      "en": "Danjin has a sweet tooth. In her youth, during those rare and cherished family reunions, her mother would always buy two pieces of Loong Whiskers Crisp, one for Danjin and the other for her younger sister. This delicate sweetness brought great happiness to her life.\nAs Danjin set out on a journey on her own, she always carries a few pieces of Loong Whiskers Crisp with her as this sugary delight provides a timely energy boost for her whenever fatigue sets in. Besides, the delicate sweetness also serves as a reminder. It reminds her of her goal to help more people live a happy life and pushes her to keep moving forward.",
+      "zh-tw": "丹瑾最喜歡的甜食。\n幼年時，難得一家團圓的節假日，媽媽總會買來兩個龍鬚酥，分給丹瑾和妹妹。這份清甜綿密，滲透進每一個美好的日子。\n後來，丹瑾獨自一人在野外遊歷時，也總會備上幾個龍鬚酥。糖分可以及時補充消耗過度的體力，那清甜綿密的口感也可以提醒她，為了讓更多人過上美好的日子，自己要不斷前行。",
+      "zh-cn": "丹瑾最喜欢的甜食。\n幼年时，难得一家团圆的节假日，妈妈总会买来两个龙须酥，分给丹瑾和妹妹。这份清甜绵密，渗透进每一个美好的日子。\n后来，丹瑾独自一人在野外游历时，也总会备上几个龙须酥。糖分可以及时补充消耗过度的体力，那清甜绵密的口感也可以提醒她，为了让更多人过上美好的日子，自己要不断前行。",
+      "ja": "丹瑾が一番好きなおやつ。\n幼い頃、家族が揃う日には、母親が必ず龍髭パイを2つ買って、丹瑾と彼女の妹に分けてくれた。そのさっぱりした食感とふんわりとした甘さは、彼女の幸せな日常を彩っていた。\nその後各地を一人で旅し始めた丹瑾だが、今でもよく龍髭パイを何個か持ち歩いている。糖分は消耗した体力を補充し、その美味しさはより多くの人々が平和な日々を享受できるよう尽くせと彼女を奮い立たせる。",
+      "ko": "단근이 가장 좋아하는 단 간식.\n단근이 어렸을 때, 오랜만에 가족 모두가 모이는 명절이 되면 어머니는 늘 용수염 사탕 두 개를 사서 단근과 여동생에게 나누어 주곤 했다. 이 달콤함은 모든 아름다운 날들에 스며들었다.\n나중에 단근은 혼자 야외에서 여행을 할 때면 항상 용수염 사탕 몇 개를 준비하곤 했다. 설탕은 빠른 당 보충으로 소모된 체력을 보충해 줄 수 있고, 달콤한 맛은 더 많은 사람들이 더 나은 삶을 살 수 있도록 계속해서 전진해야 한다는 점을 일깨워 주기도 한다"
+     }
+    },
+    {
+     "id": 160202,
+     "title": {
+      "en": "Hand Mirror",
+      "zh-tw": "手鏡",
+      "zh-cn": "手镜",
+      "ja": "手鏡",
+      "ko": "손거울"
+     },
+     "text": {
+      "en": "Danjin's master had gifted her a hand mirror. For years, as she practiced her sword skills, Danjin would see her reflection drenched in scarlet and try to stay calm. With time, she mastered the technique and the scarlet blade became obedient. But sometimes, a faint blush of crimson would still stain her cheeks, and Danjin would gently wipe it away with her hand mirror. It was a reminder of her journey from a young girl to a skilled warrior, always striving for perfection.",
+      "zh-tw": "師傅贈予丹瑾的手鏡。\n以前丹瑾經常對鏡練劍，當她見到鏡中被緋色浸染的自己，便會努力冷靜下來。\n後來丹瑾掌握了劍法，緋刃也變得聽話服帖，但偶爾仍有那麼一兩朵緋紅染上臉頰。這時，少女就會掏出手鏡，對著鏡子將不慎染上臉頰的緋紅輕輕拭去。",
+      "zh-cn": "师傅赠予丹瑾的手镜。\n以前丹瑾经常对镜练剑，当她见到镜中被绯色浸染的自己，便会努力冷静下来。\n后来丹瑾掌握了剑法，绯刃也变得听话服帖，但偶尔仍有那么一两朵绯红染上脸颊。这时，少女就会掏出手镜，对着镜子将不慎染上脸颊的绯红轻轻拭去。",
+      "ja": "師匠からもらった手鏡。\n丹瑾には鏡を見ながら剣術の練習をする習慣があった。緋色に染まった自分を見ると、昂ぶる感情を極力鎮めようとしていた。\n剣術が上達し、緋刃も大部安定させた今の丹瑾だが、未だに緋色に頬が染まる時はある。その時、鏡を見てその染まった緋色をそっと拭き取る。",
+      "ko": "스승이 단근에게 선물한 손거울이다.\n이전에 단근은 거울을 통해 자주 검을 연습했었고, 자신이 붉은 색에 물든 거울 속의 모습을 보게 되면, 냉정해지려고 노력했다.\n후에 단근은 검법을 터득하고, 붉은 검은 더욱 순종하게 되었지만, 가끔씩은 두 세 개의 붉은 빛이 뺨에 물들었다. 이때, 소녀는 손거울을 꺼내어, 뺨에 물든 붉은 빛을 거울을 통해 가볍게 닦아냈다"
+     }
+    },
+    {
+     "id": 160203,
+     "title": {
+      "en": "Jade Pendant",
+      "zh-tw": "懷瑾之玉",
+      "zh-cn": "怀瑾之玉",
+      "ja": "胸元を灯す玉佩",
+      "ko": "회진의 옥"
+     },
+     "text": {
+      "en": "Danjin's jade pendant, a symbol of a pure world bestowed upon her by her father. As a child, she couldn't comprehend its significance. But after tragedy struck and her family was killed, she wears it constantly as she roams the wild. The precious jewel attracts unsavory individuals who seek to take it from her. However, they soon learn that those who covet the pendant will face severe consequences at her hands.",
+      "zh-tw": "父親交給丹瑾的玉佩，蘊含著清正天下的理想。\n幼年的丹瑾不懂這般宏大的理想，直到緋色浸染她的衣衫。\n現在這塊玉佩經常毫無防備地出現在野外，成了很多不法分子眼中的肥羊。\n而這些妄圖染指美玉的人，都會受到應有的懲罰。",
+      "zh-cn": "父亲交给丹瑾的玉佩，蕴含着清正天下的理想。\n幼年的丹瑾不懂这般宏大的理想，直到绯色浸染她的衣衫。\n现在这块玉佩经常毫无防备地出现在野外，成了很多不法分子眼中的肥羊。\n而这些妄图染指美玉的人，都会受到应有的惩罚。",
+      "ja": "父親に渡された玉佩。中には世の中を清しく正しくする理想が込められている。\n幼い丹瑾には、その理想がわからなかった。服が緋色に染まったあの日まで……\n無防備の姿を餌に不逞の輩を釣ろうとして野外を徘徊するのは丹瑾の「趣味」である。それを叶えるのに、連中にとって一番美味しいのはやはりこの玉佩だ。\nそして、汚らわしい指でこの美玉を触ろうとする者に、罰が必ず下される。",
+      "ko": "아버지가 단근에게 넘겨준 옥편에는 청정한 세상을 꿈꾸는 이상이 담겨 있다.\n어릴 적의 단근은 이런 거대한 이상을 이해하지 못했는데, 그것은 그녀의 옷을 붉게 물들이기 시작했을 때였다.\n이제 이 옥편은 자주 방어 없이 야외에 나타나, 많은 불법 분자들의 눈에는 살찐 양이 되었다.\n그리고 이 아름다운 옥을 노리는 이들은 모두 그에 맞는 처벌을 받게 된다"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 160201,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "Greetings, Rover whom I've come across in my journey. What are you travelling for? You can't quite recall? Hmm, no worries. I'm sure you will rediscover it along the way.",
+      "zh-tw": "你好，旅途中相遇的漂泊者。你是為什麼而旅行的？不記得了？唔，沒關係，旅行的意義，一定能從旅途中再次找到。",
+      "zh-cn": "你好，旅途中相遇的漂泊者。你是为什么而旅行的？不记得了？唔，没关系，旅行的意义，一定能从旅途中再次找到。",
+      "ja": "こんにちは、旅の漂泊者さん。あなたは何のために旅をしていますか？\n覚えていない？それでも大丈夫です。\n旅の途中で、きっと見つかりますから。",
+      "ko": "안녕하세요. 여행 중에 만난 방랑자라니 반가워요! 여행은 왜 하게 된 거죠? 기억이 안 나는 건가요? 음... 괜찮아요 여행의 의미는 반드시 여행 중 다시 찾게 될 거예요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160202,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "I was scared, too, when I first started travelling alone. Especially at night, I had this constant feeling of being followed. That's when I'd start chanting to myself, 'Keep going, don't look back'. Master always said that if I kept pushing forward, I'd eventually reach the light of dawn.",
+      "zh-tw": "剛開始獨自旅行的時候我也會害怕。特別是晚上，總覺得有什麼看不見的東西在身後追趕著。這時我就會默念「不回頭，向前走」。師傅說過，只要向前走，總能看見黎明的曙光。",
+      "zh-cn": "刚开始独自旅行的时候我也会害怕。特别是晚上，总觉得有什么看不见的东西在身后追赶着。这时我就会默念“不回头，向前走”。师傅说过，只要向前走，总能看见黎明的曙光。",
+      "ja": "一人で旅を始めた頃は、私も怖かったです。\n特に夜なんかは、何かが後ろから見ているような気がして。\nでも、そんな時は、振り向かずに歩いていけばいいって、師匠から教わりました。\n前に進んでいれば、いずれは朝日を迎えられます。",
+      "ko": "처음으로 혼자 여행할 때 저도 많이 무서웠어요. 특히 밤에는 뭔가 보이지 않는 것이 뒤를 쫓아오는 것 같은 느낌도 들고, 그럴 때마다 저는 '뒤돌아보지 말고 앞으로만 가'라고 혼자 마음 속으로 되새겼죠! 사부님께서 말씀하셨어요. 꾸준히 앞으로 걸어가다 보면 여명의 새벽을 볼 수 있을 거라고요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160203,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "I've gotten used to walking in the dark, braving the ever-changing weather and rugged roads in the wilderness. That doesn't mean I'm letting my guard down. I'll always keep an eye on the shadows—I won't let them hurt anyone in my reach ever again.",
+      "zh-tw": "現在的我已經習慣了黑夜，習慣了野外陰晴不定的天氣，崎嶇不平的路面。但還是會時刻繃緊神經，盯緊黑暗……我不會再讓潛藏在黑暗中的惡意傷害身邊任何一個人。",
+      "zh-cn": "现在的我已经习惯了黑夜，习惯了野外阴晴不定的天气，崎岖不平的路面。但还是会时刻绷紧神经，盯紧黑暗……我不会再让潜藏在黑暗中的恶意伤害身边任何一个人。",
+      "ja": "夜には……もう慣れてしまいました。\nでも、闇の中から湧き出る「悪」には、ちっとも油断出来ません。\n二度と……皆を傷つけさせない。",
+      "ko": "지금의 저는 어두운 밤과 변덕스러운 날씨, 울퉁불퉁한 도로에도 익숙해졌어요. 그래도 항상 신경을 곤두세운 채 어둠을 주시하고 있죠... 나의 사람이 더 이상 어둠 속에 숨어 있는 악의로 인해 피해 받게 두지 않을 거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160204,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "The path of vengeance that I seek is destined to be filled with darkness and peril, like trudging alone through an endless night. Fortunately, with you around, I won't lose myself so easily.",
+      "zh-tw": "復仇的旅程註定是黑暗而漫長的，就像孤身走一條沒有盡頭的夜路。幸好有你在，我才不至於那麼容易迷失自己。",
+      "zh-cn": "复仇的旅程注定是黑暗而漫长的，就像孤身走一条没有尽头的夜路。幸好有你在，我才不至于那么容易迷失自己。",
+      "ja": "復讐の旅は……そうですね。\n一人で歩む果てしない夜道と似ています。\nでもあなたは……その夜道を照らす、明かりとなってくれました。",
+      "ko": "복수의 여정은 마치 끝이 없는 밤길을 홀로 걷는 것과 같아요. 당신이 있어서 다행이에요. 저는 그렇게 쉽게 자신을 잃어버릴 정도는 아니에요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160205,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "With you by my side, I can fight without worry... Even if the crimson haze momentarily clouds my sight, you'll be there to help me break free from it, right?",
+      "zh-tw": "有你在身旁，我便可盡情揮劍……就算緋色暫時遮蔽了我的視線，你也會幫我拂拭乾淨的吧？",
+      "zh-cn": "有你在身旁，我便可尽情挥剑……就算绯色暂时遮蔽了我的视线，你也会帮我拂拭干净的吧？",
+      "ja": "あなたがいてくれる限り、この剣に迷いが生じることなど一切ありません。\n例え、渋く緋色がこの目を遮ろうとも、あなたならきっと、拭ってくれますよね？",
+      "ko": "당신이 곁에 있으면, 나는 마음껏 검을 휘두를 수 있어요... 붉은빛이 저의 시야를 가린다면 저를 도와 깨끗이 닦아주실 거죠?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160206,
+     "title": {
+      "en": "Danjin's Hobby",
+      "zh-tw": "丹瑾的喜好",
+      "zh-cn": "丹瑾的喜好",
+      "ja": "好きなこと",
+      "ko": "단근의 취미"
+     },
+     "text": {
+      "en": "I enjoy releasing lanterns into the sky, watching as the solitary lantern in my hand joins the beautiful sea of many lights, setting them free one by one. That sight always fills me with a nostalgic warmth.",
+      "zh-tw": "放花燈的時候，看著手裡那盞孤伶伶的花燈悠悠飛遠，融進無數個亮晶晶的光點之中，心裡就會湧起一陣久違的暖意。",
+      "zh-cn": "放花灯的时候，看着手里那盏孤伶伶的花灯悠悠飞远，融进无数个亮晶晶的光点之中，心里就会涌起一阵久违的暖意。",
+      "ja": "飾り灯籠を放つ時……\n遠くに消えてゆくその姿を見ると、何だかほっとします。",
+      "ko": "손에 들고 있던 꽃등을 내려놓으면 어느샌가 외로운 꽃등은 유유히 날아가 수많은 반짝이는 빛 속에 녹아들어요. 보고 있으니 오랜만에 마음이 따뜻해지네요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160207,
+     "title": {
+      "en": "Danjin's Trouble",
+      "zh-tw": "丹瑾的煩惱",
+      "zh-cn": "丹瑾的烦恼",
+      "ja": "悩み",
+      "ko": "단근의 고민"
+     },
+     "text": {
+      "en": "Sometimes I get a little carried away in battles... I didn't startle you, did I?",
+      "zh-tw": "有時太過投入，下手失了輕重……沒嚇著你吧？",
+      "zh-cn": "有时太过投入，下手失了轻重……没吓着你吧？",
+      "ja": "戦いに夢中になり過ぎると、手加減ができなくなります……\nあなたは、怖がったりしませんよね？",
+      "ko": "때로는 너무 몰입해서 손에 힘 조절이 안돼요... 놀라게 한 거 아니죠?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160208,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "Will there ever be Loong Whiskers Crisps that are as loooong as a real loong's whiskers? Aww, I really want to give them a try!",
+      "zh-tw": "會有龍鬚那——麼長的龍鬚酥嗎？好想嚐嚐看啊。",
+      "zh-cn": "会有龙须那——么长的龙须酥吗？好想尝尝看啊。",
+      "ja": "龍の髭くらい長～い龍髭パイがあるのなら、一度食べてみたいです。",
+      "ko": "용수염만큼 긴 용수염 사탕이 있을까요? 한번 먹어보고 싶네요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160209,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "Star Flakes are pretty, but they're a pain to keep fresh. I once packed a pouchful of them to enjoy while I was out in the wild, and they quickly turned soggy and lost their crunch.",
+      "zh-tw": "星星酥雖然很漂亮，但也太不容易保存了……上次我裝了一兜子帶去野外吃，不一會兒就受了潮，一點都不脆了。",
+      "zh-cn": "星星酥虽然很漂亮，但也太不容易保存了……上次我装了一兜子带去野外吃，不一会儿就受了潮，一点都不脆了。",
+      "ja": "星ナゲットは見た目が綺麗ですけど、保存が効きません。\n温度差が激しい野外では、すぐ湿気て不味くなります。",
+      "ko": "별튀김은 예쁘지만 보관이 너무 어려워요... 지난번에 포장해 야외에서 먹었는데 금방 눅눅해져서 바삭거리지 않았어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160210,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "Wherever I go, I swear to vanquish evil, whether it's out in the daylight or hiding in the dark.",
+      "zh-tw": "希望我所到之處的罪惡通通消失。明裡沒有，暗裡也不許有。",
+      "zh-cn": "希望我所到之处的罪恶通通消失。明里没有，暗里也不许有。",
+      "ja": "目に見える悪も、見えない邪も、全て絶え、滅びますように……",
+      "ko": "제 발길이 닿는 곳마다 죄악이 모두 사라지길 바래요. 밝은 곳에도 어둠 속에서도"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160211,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "No matter what happens, no matter what I've been through, this jade pendant will forever stay clear and bright.",
+      "zh-tw": "無論發生什麼事，無論遭受什麼事，這塊玉佩都會永遠清澈透亮。",
+      "zh-cn": "无论发生什么事，无论遭受什么事，这块玉佩都会永远清澈透亮。",
+      "ja": "例えどんな事が起ころうとも……この玉だけは、常に澄み切っています。",
+      "ko": "무슨 일이 있어도, 어떤 일을 당해도, 이 옥패는 영원히 맑고 투명할 거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160212,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "It's easy to cut down my enemies with a sword swing, but eradicating evil is not as simple. One oversight and it silently regenerates, ready to make a comeback... That's why I must uproot and shatter every trace of evil I see.",
+      "zh-tw": "揮刀斬擊是很容易的事，但那些盤根錯節的惡並不那麼容易被斬斷。如果清除得不徹底，很快就會偷偷滋生、捲土重來……所以，得把所有的罪惡都連根拔起、削成碎片才行。",
+      "zh-cn": "挥刀斩击是很容易的事，但那些盘根错节的恶并不那么容易被斩断。如果清除得不彻底，很快就会偷偷滋生、卷土重来……所以，得把所有的罪恶都连根拔起、削成碎片才行。",
+      "ja": "悪人を斬る事自体は難しくありません。でも、それだけじゃ足りないんです。\n綺麗に片付けないと、すぐに甦り、また罪を重ねます。\nだから……全ての悪を、根本から抉り出し、消し去る必要があるんです。",
+      "ko": "칼을 휘두르며 적을 베는 것은 쉬운 일이지만, 얽히고설킨 악은 그렇게 쉽게 끊어지지 않아요. 깨끗이 제거하지 않으면 머지않아 몰래 자라서 분명히 다시 일어나죠... 그러니 모든 죄악을 뿌리까지 뽑아 산산 조각내야 해요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160248,
+     "title": {
+      "en": "About Mortefi",
+      "zh-tw": "關於莫特斐",
+      "zh-cn": "关于莫特斐",
+      "ja": "モルトフィーについて",
+      "ko": "모르테피에 관하여"
+     },
+     "text": {
+      "en": "Mortefi may seem a bit intimidating, but he's actually quite nice. Once my blade got really worn out, and Mortefi repaired it for me. To repay his kindness, that week I wiped out several groups of bandits eyeing the Tacetite weapons he developed... He ended up having to repair it for me again.",
+      "zh-tw": "看起來有點凶，但其實人還不錯。上次我的劍使用過度卷刃了，就是莫特斐幫我修好的。作為報酬，我在一周之內剿滅了數伙惦記黑石武器的流寇……他不得不又修了一次。",
+      "zh-cn": "看起来有点凶，但其实人还不错。上次我的剑使用过度卷刃了，就是莫特斐帮我修好的。作为报酬，我在一周之内剿灭了数伙惦记黑石武器的流寇……他不得不又修了一次。",
+      "ja": "確かに怖い人に見えますけど、案外優しいですよ。\n前に私の剣が刃こぼれしちゃった時なんかは、彼に修理して貰いました。\nそのお礼に、黒石武器を盗もうとするヤカラを片っ端から倒してあげたんですよ。\n……そのせいで、結局、また刃こぼれしちゃったんですけどね。",
+      "ko": "보기에는 좀 사나워 보이지만 사람은 좋아요. 지난번에 제 검이 많이 손상됐는데 모르테피가 수리해 줬어요. 그 보답으로, 호시탐탐 흑석 무기를 노리는 여러 무리의 도적들을 일주일만에 깔끔히 청소했는데... 무기가 또... 그는 어쩔 수 없이 또 수리를 해야만 했어요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160249,
+     "title": {
+      "en": "About Chixia",
+      "zh-tw": "關於熾霞",
+      "zh-cn": "关于炽霞",
+      "ja": "熾霞について",
+      "ko": "치샤에 관하여"
+     },
+     "text": {
+      "en": "You can never go wrong by taking lost children to Chixia. While some kids may find me scary, they would never be scared of her.",
+      "zh-tw": "如果在野外遇到迷惘的孩子，交給熾霞準沒錯。總有孩子會怕我，但沒有孩子會怕她。",
+      "zh-cn": "如果在野外遇到迷惘的孩子，交给炽霞准没错。总有孩子会怕我，但没有孩子会怕她。",
+      "ja": "迷子の子供を見つけたら、彼女に任せるといいですよ。\n私を怖がる子はいますけど、彼女に怯える子は一人もいません。",
+      "ko": "만약 야외에서 길 잃은 아이를 만난다면 치샤에게 맡기는 게 좋아요. 저를 두려워하는 아이는 있지만 그녀를 두려워하는 아이는 없거든요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160250,
+     "title": {
+      "en": "About Yinlin",
+      "zh-tw": "關於吟霖",
+      "zh-cn": "关于吟霖",
+      "ja": "吟霖について",
+      "ko": "음림에 관하여"
+     },
+     "text": {
+      "en": "The familiar sight of Yinlin's thunder always reassures me that the upcoming battle will be a breeze.\nThough, I must admit, it took me until at least our tenth collaboration to finally learn her name... Embarrassingly so.",
+      "zh-tw": "每次看到熟悉的雷光一閃，我就知道，這次清剿行動會輕鬆不少。說來慚愧，至少見過十次這種雷光後，才獲悉吟霖的大名。",
+      "zh-cn": "每次看到熟悉的雷光一闪，我就知道，这次清剿行动会轻松不少。说来惭愧，至少见过十次这种雷光后，才获悉吟霖的大名。",
+      "ja": "行く先で敵を討ち滅ぼす雷光を見つけた時は、少し気が楽になります。\n……お恥ずかしながら、「吟霖」というのも、ずっと後になってから知った名前ですね。",
+      "ko": "익숙한 천둥을 볼 때마다 저는 알아요. 이번 소탕 작전은 훨씬 수월할 거라는 것을요. 부끄럽지만 이런 천둥을 열 번 정도 본 뒤에야 음림의 이름을 알게 됐죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160251,
+     "title": {
+      "en": "About Yangyang",
+      "zh-tw": "關於秧秧",
+      "zh-cn": "关于秧秧",
+      "ja": "秧秧について",
+      "ko": "양양에 관하여"
+     },
+     "text": {
+      "en": "When I just met Yangyang, I had been curious how someone could always be such a sweetheart. Later, I finally learned how gentleness with boundary has a powerful strength of its own.",
+      "zh-tw": "剛認識秧秧的時候我很好奇，為什麼會有人那麼溫柔呢？後來我才知道，有底線的溫柔，也是一種銳利。",
+      "zh-cn": "刚认识秧秧的时候我很好奇，为什么会有人那么温柔呢？后来我才知道，有底线的温柔，也是一种锐利。",
+      "ja": "秧秧さんの第一印象は、「軟弱な人」でした。\nでも……あのような芯のある優しさは、何よりも鋭い刃となりえます。",
+      "ko": "처음 양양을 알게 됐을 때 어떻게 이렇게 부드러운 사람이 있을까 하고 궁금했어요! 저는 나중에야 양양의 부드러움 속엔 예리함도 있다는 것을 알게 됐죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160252,
+     "title": {
+      "en": "About Rover",
+      "zh-tw": "關於漂泊者",
+      "zh-cn": "关于漂泊者",
+      "ja": "漂泊者について",
+      "ko": "방랑자에 관하여"
+     },
+     "text": {
+      "en": "You always act first in the face of injustice, despite having lost all memories... You must always have been a righteous person, right? I'd be very troubled if it turned out otherwise.",
+      "zh-tw": "就算沒有記憶，遇到不平之事，身體也會先一步行動……你一定是好人吧？如果不是的話，我會很困擾。",
+      "zh-cn": "就算没有记忆，遇到不平之事，身体也会先一步行动……你一定是好人吧？如果不是的话，我会很困扰。",
+      "ja": "記憶を失っても、人のために全力を尽くす……\nそんな方は良い人に違いありません。どうやら……あなたを切ることが無さそうです。",
+      "ko": "기억이 없더라도, 불공평한 일을 당하면 몸이 먼저 움직이게 돼있죠... 당신은 분명 좋은 사람이겠죠? 그렇지 않다면 제가 매우 곤란할 거 같은데..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160213,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "Happy Birthday, Rover! I made these Loong Whiskers Crisps to be as long as those of our great Sentinel. They say eating something long on your birthday makes you live long and prosper. Enjoy!",
+      "zh-tw": "漂泊者，生日快樂！這份龍鬚酥，我特意做得像歲主的鬍子那麼長。據說在生日這天吃了長長的東西，就會長命百歲，快吃吧。",
+      "zh-cn": "漂泊者，生日快乐！这份龙须酥，我特意做得像岁主的胡子那么长。据说在生日这天吃了长长的东西，就会长命百岁，快吃吧。",
+      "ja": "漂泊者さん、お誕生日おめでとうございます！\nこれは、歳主の髭くらい長～い龍髭パイです。\n誕生日で長い物を食べると長寿になれますよ。どうか、早めに召し上がってくださいね。",
+      "ko": "방랑자! 생일 축하해요! 이 용수염 사탕은 제가 특별히 수호신의 수염처럼 길게 만들었어요. 생일날 길쭉한 음식을 먹으면 장수한데요! 어서 먹어봐요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160214,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "May the moonlight attest my steadfast will.",
+      "zh-tw": "丹心照明月，玉影見真彰。",
+      "zh-cn": "丹心照明月，玉影见真彰。",
+      "ja": "月光を受けたこの玉は、全ての悪を照らし出す。",
+      "ko": "진심이 밝은 달을 비추니, 옥패가 아름답게 빛나네"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160215,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160216,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160217,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "Greetings, my name is Danjin. I'm currently patrolling the lands as a ranger. Tell me about any injustice you've encountered, and I'll get it dealt with. You can't think of any? That's good.",
+      "zh-tw": "你好，我叫丹瑾，正在遊歷四方。如果你遇到了什麼不平之事，可以告訴我。沒有遇到？那最好。",
+      "zh-cn": "你好，我叫丹瑾，正在游历四方。如果你遇到了什么不平之事，可以告诉我。没有遇到？那最好。",
+      "ja": "こんにちは。丹瑾です。今は……各地を旅しています。\n身の周りで事件などがあれば、私に教えてください。\nでも……ない方が、いいですよね。それが一番です。",
+      "ko": "반가워요 단근이라고 해요. 여러 곳을 여행 다니고 있죠. 만약 당신이 불공평한 일을 당했다면 저에게 말하세요. 그런적이 없다고요? 그게 제일 좋은 거예요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160253,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "Ranger, Danjin. Worry not, my Crimson Blade will not harm you as long as you haven't done anything bad.",
+      "zh-tw": "刀劍有眼，只要你沒做什麼虧心事，緋刃就不會把你怎麼樣。",
+      "zh-cn": "刀剑有眼，只要你没做什么亏心事，绯刃就不会把你怎么样。",
+      "ja": "あなたが悪事に手を染めない限り、この刃と相対することはないでしょう。",
+      "ko": "제 칼날은, 양심에 어긋난 행동을, 절대 용서치 않아요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160218,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "Hopefully my patience will pay off this time.",
+      "zh-tw": "希望這次不要撲個空。",
+      "zh-cn": "希望这次不要扑个空。",
+      "ja": "今度こそ見つける！",
+      "ko": "이번에는 허탕 치지 않았으면 좋겠다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160219,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "Where to? I can lead the way for you.",
+      "zh-tw": "要去哪裡呢？我可以帶路。",
+      "zh-cn": "要去哪里呢？我可以带路。",
+      "ja": "どこへ向かいますか？私が案内しますよ。",
+      "ko": "어디로 가고 싶나요? 제가 안내해 줄 수 있어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160220,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "We should get going.",
+      "zh-tw": "快出發吧。",
+      "zh-cn": "快出发吧。",
+      "ja": "行きましょう！",
+      "ko": "어서 출발하죠!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160221,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "Now that my blade is faster, I should be able to make cleaner cuts.",
+      "zh-tw": "呼，劍更快了，斬起東西來也會更方便吧。",
+      "zh-cn": "呼，剑更快了，斩起东西来也会更方便吧。",
+      "ja": "ふぅ……いい感じです。一層、鋭くなりました。",
+      "ko": "와, 검이 더 빨라졌어요~ 이제 무엇이든 더 잘 벨 수 있을거 같아요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160222,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "My Crimson Blades are lasting longer, and my whole body feels so light... I never knew this sword could feel so light in my hands.",
+      "zh-tw": "緋刃凝久而不散，身體竟也如此輕盈……原來揮劍並不是那麼沉重的事。",
+      "zh-cn": "绯刃凝久而不散，身体竟也如此轻盈……原来挥剑并不是那么沉重的事。",
+      "ja": "人が軽く感じます。\nこれは、予想外の体験ですね。",
+      "ko": "붉은 칼날이 오래도록 무뎌지지 않고 몸도 이렇게 가볍다니... 검을 휘두르기가 더 수월해 졌어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160223,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "Vengeance is not mindless killing. It is about identifying the root of malice, and hitting where it truly hurts. Thank you, the move you've taught me has been very useful.",
+      "zh-tw": "復仇不是一昧的斬殺，而是要看準惡意交錯的核心，一劍破之。謝謝，你教我的這招很管用。",
+      "zh-cn": "复仇不是一昧的斩杀，而是要看准恶意交错的核心，一剑破之。谢谢，你教我的这招很管用。",
+      "ja": "復讐とは、むやみに斬ることではなく、張り巡らされた悪の根を辿り、破ることです。\nありがとうございます。この技、大事にします。",
+      "ko": "복수는 일격에 참살이 아니라 악의가 교차하는 핵심을 정확히 파악하여 일검에 파괴시키는 거예요. 감사합니다. 당신이 가르쳐 준 이 수법은 매우 효과적이에요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160224,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "For many years, a crimson rage of vengence had been consuming me, devouring me from within. Now... I can feel it fading away, gradually drown out by the warmth of your kindness.\nWith you by my side, I won't have to journey alone... not anymore.",
+      "zh-tw": "至真至純的善意撫平了眼中的血痕，目之所及的光明中有你的身影。看來，今後的旅途不會孤單了。",
+      "zh-cn": "至真至纯的善意抚平了眼中的血痕，目之所及的光明中有你的身影。看来，今后的旅途不会孤单了。",
+      "ja": "血に迷い、正気を失いそうな時でも、\nあなたはいつもそばにいてくれました。\nこれからの旅も……よろしく、お願いします。",
+      "ko": "진실하고 순수한 선의는 눈 속의 핏자국을 어루만지고, 눈에 닿는 광명에 당신의 모습이 있어요. 앞으로의 여행은 외롭지 않을 것 같아요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160254,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "My eyes have been opened... I'm starting to realize how there's so much more to the world than just fighting for justice. There are countless amazing things waiting to be discovered, and the best part is having you by my side.",
+      "zh-tw": "眼界開闊了起來——原來世間不僅有刀光劍影，是非黑白，還有這麼多美好的事。最美好的是，你在我身旁……",
+      "zh-cn": "眼界开阔了起来——原来世间不仅有刀光剑影，是非黑白，还有这么多美好的事。最美好的是，你在我身旁……",
+      "ja": "この世界には、罪と殺戮だけではなく……楽しい事がたくさんあるのですね。\nでも私は……あなたが傍にいてくれさえすれば、それで十分です。",
+      "ko": "시야가 넓어진 것 같아요. 세상에는 비극적인 전쟁도, 옳고 그름에 얽매인 일도 많지만 아름다운 일들도 많네요! 그 중 가장 아름다운 일은 지금 제 옆에 방랑자가 있다는 거고요..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 160225,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Upswing!",
+      "zh-tw": "劍起！",
+      "zh-cn": "剑起！",
+      "ja": "いくよ！",
+      "ko": "발검!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160226,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Strike!",
+      "zh-tw": "迅疾！",
+      "zh-cn": "迅疾！",
+      "ja": "確実に！",
+      "ko": "찰나의 틈!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160227,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "Repose!",
+      "zh-tw": "芒重！",
+      "zh-cn": "芒重！",
+      "ja": "倒す！",
+      "ko": "필격!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160255,
+     "title": {
+      "en": "Resonance Skill: IV",
+      "zh-tw": "共鳴技能·四",
+      "zh-cn": "共鸣技能·四",
+      "ja": "共鳴スキル・4",
+      "ko": "공명 스킬 · IV"
+     },
+     "text": {
+      "en": "Harmonize!",
+      "zh-tw": "緋光！",
+      "zh-cn": "绯光！",
+      "ja": "緋色よ……",
+      "ko": "칼날의 빛!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160256,
+     "title": {
+      "en": "Resonance Skill: V",
+      "zh-tw": "共鳴技能·五",
+      "zh-cn": "共鸣技能·五",
+      "ja": "共鳴スキル・5",
+      "ko": "공명 스킬 · V"
+     },
+     "text": {
+      "en": "Vanquish!",
+      "zh-tw": "落花！",
+      "zh-cn": "落花！",
+      "ja": "砕け！",
+      "ko": "불빛의 난무!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160257,
+     "title": {
+      "en": "Resonance Skill: VI",
+      "zh-tw": "共鳴技能·六",
+      "zh-cn": "共鸣技能·六",
+      "ja": "共鳴スキル・6",
+      "ko": "공명 스킬 · VI"
+     },
+     "text": {
+      "en": "Oblivion!",
+      "zh-tw": "掠影！",
+      "zh-cn": "掠影！",
+      "ja": "散れ！",
+      "ko": "화려한 환영!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160228,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "Judgement!",
+      "zh-tw": "明斷！",
+      "zh-cn": "明断！",
+      "ja": "悔い改めろ！",
+      "ko": "결단!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160229,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "Eradicate!",
+      "zh-tw": "斬絕！",
+      "zh-cn": "斩绝！",
+      "ja": "切り伏せる！",
+      "ko": "격살!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160230,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "No mercy!",
+      "zh-tw": "絕不輕饒！",
+      "zh-cn": "绝不轻饶！",
+      "ja": "許さない！",
+      "ko": "용서 따위는 절대 없어!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160231,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160232,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "*startled sound*. Gotta be careful.",
+      "zh-tw": "一不小心。",
+      "zh-cn": "一不小心。",
+      "ja": "……油断した",
+      "ko": "너무 방심했어"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160233,
+     "title": {
+      "en": "Hit: III",
+      "zh-tw": "受擊·三",
+      "zh-cn": "受击·三",
+      "ja": "ダメージ・3",
+      "ko": "피격 · Ⅲ"
+     },
+     "text": {
+      "en": "*Grunts*. Again!",
+      "zh-tw": "再來。",
+      "zh-cn": "再来。",
+      "ja": "まだ！",
+      "ko": "읏... 다시!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160234,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160235,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "Let's get this over with.",
+      "zh-tw": "速戰速決。",
+      "zh-cn": "速战速决。",
+      "ja": "早めに片付けよう。",
+      "ko": "속전속결"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160258,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "Scarlet... perfuse.",
+      "zh-tw": "赤華，浸染……",
+      "zh-cn": "赤华，浸染……",
+      "ja": "世界が、赤く……",
+      "ko": "적화에 적셔지리..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160236,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160237,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "Darkness falls...",
+      "zh-tw": "黑暗蔓延……",
+      "zh-cn": "黑暗蔓延……",
+      "ja": "闇が……広がって……",
+      "ko": "어둠이 번져..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160238,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "Light... is fading.",
+      "zh-tw": "最後的……光明。",
+      "zh-cn": "最后的……光明。",
+      "ja": "最後の……光……",
+      "ko": "희망의 빛이 사라진다…"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160239,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "行って！",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160240,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "これでどう？",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160241,
+     "title": {
+      "en": "Intro Skill",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Guide my blade.",
+      "zh-tw": "拔刀相助。",
+      "zh-cn": "拔刀相助。",
+      "ja": "私の出番。",
+      "ko": "저도 칼을 거들겠어요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160259,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "The hunt is on.",
+      "zh-tw": "清剿開始。",
+      "zh-cn": "清剿开始。",
+      "ja": "粛清の時間ね。",
+      "ko": "소탕 시작!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160242,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "Wiggle-wobble...",
+      "zh-tw": "晃晃悠悠~",
+      "zh-cn": "晃晃悠悠~",
+      "ja": "のらりくらり～",
+      "ko": "흔들흔들~ 하핫"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160243,
+     "title": {
+      "en": "Grapple",
+      "zh-tw": "鉤索",
+      "zh-cn": "钩索",
+      "ja": "鉤縄",
+      "ko": "로프"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160262,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Oh?",
+      "zh-tw": "嗯？意外發現。",
+      "zh-cn": "嗯？意外发现。",
+      "ja": "お？思わぬ発見。",
+      "ko": "음? 생각지 못한 걸 발견했네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160244,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160245,
+     "title": {
+      "en": "Wall Dash",
+      "zh-tw": "疾跑",
+      "zh-cn": "纵跑",
+      "ja": "壁走り",
+      "ko": "암벽 질주"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160247,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "Hmm, this is a nice find.",
+      "zh-tw": "唔，發現了不錯的東西呢。",
+      "zh-cn": "唔，发现了不错的东西呢。",
+      "ja": "はい、いいもの出ましたね。",
+      "ko": "음, 괜찮은 걸 발견했네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160260,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "These'll last a while.",
+      "zh-tw": "夠用好一陣子了。",
+      "zh-cn": "够用好一阵子了。",
+      "ja": "しばらくはこれで凌げそう。",
+      "ko": "이 정도면 충분히 오래 사용하겠어요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 160261,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "Some Loong Whiskers Crisps would be great…",
+      "zh-tw": "能開出龍鬚酥就好了……",
+      "zh-cn": "能开出龙须酥就好了……",
+      "ja": "龍髭パイが入ってたらいいのに……",
+      "ko": "용수염 사탕이 나왔으면 좋겠는데..."
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

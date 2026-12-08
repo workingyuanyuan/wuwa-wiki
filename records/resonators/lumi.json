@@ -1,0 +1,5884 @@
+{
+ "ids": [
+  1504
+ ],
+ "slug": "lumi",
+ "names": {
+  "en": "Lumi",
+  "zh-tw": "燈燈",
+  "zh-cn": "灯灯",
+  "ja": "灯灯",
+  "ko": "루미"
+ },
+ "rarity": 4,
+ "attribute": {
+  "id": 3,
+  "names": {
+   "en": "Electro",
+   "zh-tw": "導電",
+   "zh-cn": "导电",
+   "ja": "電導",
+   "ko": "전도"
+  }
+ },
+ "weaponType": {
+  "id": 1,
+  "names": {
+   "en": "Broadblade",
+   "zh-tw": "長刃",
+   "zh-cn": "长刃",
+   "ja": "長刃",
+   "ko": "대검"
+  }
+ },
+ "tags": [
+  {
+   "id": 2,
+   "names": {
+    "en": "Main Damage Dealer",
+    "zh-tw": "主力輸出",
+    "zh-cn": "主力输出",
+    "ja": "メインアタッカー",
+    "ko": "메인 딜러"
+   },
+   "descriptions": {
+    "en": "Powerful damage dealer",
+    "zh-tw": "擁有較強的輸出能力",
+    "zh-cn": "拥有较强的输出能力",
+    "ja": "高いダメージを出せる",
+    "ko": "비교적 강한 피해 부여 가능"
+   }
+  },
+  {
+   "id": 4,
+   "names": {
+    "en": "Basic Attack DMG",
+    "zh-tw": "普攻傷害",
+    "zh-cn": "普攻伤害",
+    "ja": "通常攻撃ダメージ",
+    "ko": "일반 공격 피해"
+   },
+   "descriptions": {
+    "en": "Deals higher Basic Attack DMG",
+    "zh-tw": "普攻傷害較高",
+    "zh-cn": "普攻伤害较高",
+    "ja": "通常攻撃のダメージが高い",
+    "ko": "비교적 높은 일반 공격 피해"
+   }
+  },
+  {
+   "id": 22,
+   "names": {
+    "en": "Resonance Skill DMG Amplification",
+    "zh-tw": "共鳴技能傷害加深",
+    "zh-cn": "共鸣技能伤害加深",
+    "ja": "共鳴スキルダメージブースト",
+    "ko": "공명 스킬 피해 부스트"
+   },
+   "descriptions": {
+    "en": "Provides Resonance Skill DMG Amplification for a specific Resonator in the team",
+    "zh-tw": "可以使隊伍中特定角色共鳴技能傷害加深",
+    "zh-cn": "可以使队伍中特定角色共鸣技能伤害加深",
+    "ja": "特定のチームメイトに共鳴スキルダメージブースト効果を付与する",
+    "ko": "파티 내 특정 캐릭터의 공명 스킬 피해 부스트 가능"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 680,
+      "shown": "680"
+     },
+     "Atk": {
+      "value": 27,
+      "shown": "27"
+     },
+     "Def": {
+      "value": 72,
+      "shown": "72"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 1768.748,
+      "shown": "1768"
+     },
+     "Atk": {
+      "value": 70.2297,
+      "shown": "70"
+     },
+     "Def": {
+      "value": 184.716,
+      "shown": "184"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 2222.036,
+      "shown": "2222"
+     },
+     "Atk": {
+      "value": 90.4797,
+      "shown": "90"
+     },
+     "Def": {
+      "value": 231.3792,
+      "shown": "231"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 3368.108,
+      "shown": "3368"
+     },
+     "Atk": {
+      "value": 135.9855,
+      "shown": "135"
+     },
+     "Def": {
+      "value": 350.0352,
+      "shown": "350"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 3821.464,
+      "shown": "3821"
+     },
+     "Atk": {
+      "value": 156.2355,
+      "shown": "156"
+     },
+     "Def": {
+      "value": 396.6984,
+      "shown": "396"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 4394.5,
+      "shown": "4394"
+     },
+     "Atk": {
+      "value": 178.9884,
+      "shown": "178"
+     },
+     "Def": {
+      "value": 456.0264,
+      "shown": "456"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 4847.856,
+      "shown": "4847"
+     },
+     "Atk": {
+      "value": 199.2384,
+      "shown": "199"
+     },
+     "Def": {
+      "value": 502.6896,
+      "shown": "502"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 5420.892,
+      "shown": "5420"
+     },
+     "Atk": {
+      "value": 221.9913,
+      "shown": "221"
+     },
+     "Def": {
+      "value": 562.0176,
+      "shown": "562"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 5874.18,
+      "shown": "5874"
+     },
+     "Atk": {
+      "value": 242.2413,
+      "shown": "242"
+     },
+     "Def": {
+      "value": 608.688,
+      "shown": "608"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 6447.216,
+      "shown": "6447"
+     },
+     "Atk": {
+      "value": 264.9942,
+      "shown": "264"
+     },
+     "Def": {
+      "value": 668.0088,
+      "shown": "668"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 6900.572,
+      "shown": "6900"
+     },
+     "Atk": {
+      "value": 278.4942,
+      "shown": "278"
+     },
+     "Def": {
+      "value": 714.6792,
+      "shown": "714"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 7473.608,
+      "shown": "7473"
+     },
+     "Atk": {
+      "value": 301.2471,
+      "shown": "301"
+     },
+     "Def": {
+      "value": 774.0072,
+      "shown": "774"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 7926.964,
+      "shown": "7926"
+     },
+     "Atk": {
+      "value": 314.7471,
+      "shown": "314"
+     },
+     "Def": {
+      "value": 820.6704,
+      "shown": "820"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 8500,
+      "shown": "8500"
+     },
+     "Atk": {
+      "value": 337.5,
+      "shown": "337"
+     },
+     "Def": {
+      "value": 879.9984,
+      "shown": "879"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100021,
+     "names": {
+      "en": "LF Howler Core",
+      "zh-tw": "低頻嘯叫聲核",
+      "zh-cn": "低频啸叫声核",
+      "ja": "低音・叫び音核",
+      "ko": "저주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400024,
+     "names": {
+      "en": "Thundering Tacet Core",
+      "zh-tw": "霍閃聲核",
+      "zh-cn": "霍闪声核",
+      "ja": "雲閃音核",
+      "ko": "번개의 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 42300040,
+     "names": {
+      "en": "Terraspawn Fungus",
+      "zh-tw": "地湧蓮",
+      "zh-cn": "地涌莲",
+      "ja": "黒野荒蓮（チユウキンレン）",
+      "ko": "검은 연꽃"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100022,
+     "names": {
+      "en": "MF Howler Core",
+      "zh-tw": "中頻嘯叫聲核",
+      "zh-cn": "中频啸叫声核",
+      "ja": "中音・叫び音核",
+      "ko": "중주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400024,
+     "names": {
+      "en": "Thundering Tacet Core",
+      "zh-tw": "霍閃聲核",
+      "zh-cn": "霍闪声核",
+      "ja": "雲閃音核",
+      "ko": "번개의 성핵"
+     },
+     "count": 6
+    },
+    {
+     "id": 42300040,
+     "names": {
+      "en": "Terraspawn Fungus",
+      "zh-tw": "地湧蓮",
+      "zh-cn": "地涌莲",
+      "ja": "黒野荒蓮（チユウキンレン）",
+      "ko": "검은 연꽃"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100022,
+     "names": {
+      "en": "MF Howler Core",
+      "zh-tw": "中頻嘯叫聲核",
+      "zh-cn": "中频啸叫声核",
+      "ja": "中音・叫び音核",
+      "ko": "중주파수 포효 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400024,
+     "names": {
+      "en": "Thundering Tacet Core",
+      "zh-tw": "霍閃聲核",
+      "zh-cn": "霍闪声核",
+      "ja": "雲閃音核",
+      "ko": "번개의 성핵"
+     },
+     "count": 9
+    },
+    {
+     "id": 42300040,
+     "names": {
+      "en": "Terraspawn Fungus",
+      "zh-tw": "地湧蓮",
+      "zh-cn": "地涌莲",
+      "ja": "黒野荒蓮（チユウキンレン）",
+      "ko": "검은 연꽃"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400024,
+     "names": {
+      "en": "Thundering Tacet Core",
+      "zh-tw": "霍閃聲核",
+      "zh-cn": "霍闪声核",
+      "ja": "雲閃音核",
+      "ko": "번개의 성핵"
+     },
+     "count": 12
+    },
+    {
+     "id": 42300040,
+     "names": {
+      "en": "Terraspawn Fungus",
+      "zh-tw": "地湧蓮",
+      "zh-cn": "地涌莲",
+      "ja": "黒野荒蓮（チユウキンレン）",
+      "ko": "검은 연꽃"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400024,
+     "names": {
+      "en": "Thundering Tacet Core",
+      "zh-tw": "霍閃聲核",
+      "zh-cn": "霍闪声核",
+      "ja": "雲閃音核",
+      "ko": "번개의 성핵"
+     },
+     "count": 16
+    },
+    {
+     "id": 42300040,
+     "names": {
+      "en": "Terraspawn Fungus",
+      "zh-tw": "地湧蓮",
+      "zh-cn": "地涌莲",
+      "ja": "黒野荒蓮（チユウキンレン）",
+      "ko": "검은 연꽃"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1002601,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Navigation Support",
+    "zh-tw": "前路領航",
+    "zh-cn": "前路领航",
+    "ja": "道案内",
+    "ko": "전방 인도"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Yellow Light: Basic Attack\nSummon Squeakie to shoot three shots in a row, dealing Electro DMG.\n\nYellow Light: Sprint\nDodge to perform Sprint and enter Zoom Mode. Lumi is unable to Dodge when performing Sprint.\n\nYellow Light: Zoom\nWhen in this state, automatically shoot Glitters at a locked-on target and deal Electro DMG, considered Basic Attack DMG.\n\nYellow Light: Plunging Attack\nConsume STA to perform a Plunging Attack, dealing Electro DMG.\n\nRed Light: Basic Attack\nPerform up to 3 consecutive attacks, dealing Electro DMG.\n\nRed Light: Heavy Attack\nConsume STA to strike the ground with Squeakie, causing an impact dealing Electro DMG, considered Basic Attack DMG.\n\nRed Light: Plunging Attack\nConsume STA to perform a Plunging Attack, dealing Electro DMG.\n\nRed Light: Dodge Counter\nUse Basic Attack right after a successful Dodge to attack the target, dealing Electro DMG.",
+    "zh-tw": "黃燈·普攻\n召喚啾啾進行三連射擊，造成導電傷害。\n\n黃燈·加速\n短按閃避，可施放加速，並進入疾奔狀態，加速無法成功閃避敵人的攻擊。\n\n黃燈·疾奔\n該狀態下，自動釋放飛星攻擊被鎖定的敵人，造成導電傷害，此次傷害為普攻傷害。\n\n黃燈·下落攻擊\n消耗耐力進行空中下落攻擊，造成導電傷害。\n\n紅燈·普攻\n進行最多3段的連續攻擊，造成導電傷害。\n\n紅燈·重擊\n消耗耐力，啾啾和燈燈一同下砸，攻擊目標，造成導電傷害，此次傷害為普攻傷害。\n\n紅燈·下落攻擊\n消耗耐力進行空中下落攻擊，造成導電傷害。\n\n紅燈·閃避反擊\n成功閃避後一定時間內短按普攻，攻擊目標，造成導電傷害。",
+    "zh-cn": "黄灯·普攻\n召唤啾啾进行三连射击，造成导电伤害。\n\n黄灯·加速\n短按闪避，可施放加速，并进入疾奔状态，加速无法成功闪避敌人的攻击。\n\n黄灯·疾奔\n该状态下，自动释放飞星攻击被锁定的敌人，造成导电伤害，此次伤害为普攻伤害。\n\n黄灯·下落攻击\n消耗耐力进行空中下落攻击，造成导电伤害。\n\n红灯·普攻\n进行最多3段的连续攻击，造成导电伤害。\n\n红灯·重击\n消耗耐力，啾啾和灯灯一同下砸，攻击目标，造成导电伤害，此次伤害为普攻伤害。\n\n红灯·下落攻击\n消耗耐力进行空中下落攻击，造成导电伤害。\n\n红灯·闪避反击\n成功闪避后一定时间内短按普攻，攻击目标，造成导电伤害。",
+    "ja": "黄色灯・通常攻撃\nキュキュを召喚して三連射撃を行い、電導ダメージを与える。\n\n黄色灯・加速\n回避を一回押しすると加速を発動し、疾走状態に入る。加速は敵の攻撃を回避できない。\n\n黄色灯・疾走\n疾走状態中、自動的に飛星を発射してロックオンされた敵を攻撃し、電導ダメージを与える。このダメージは通常攻撃ダメージと見なされる。\n\n黄色灯・空中攻撃\nスタミナを消費して空中から落下攻撃を行い、電導ダメージを与える。\n\n赤色灯・通常攻撃\n最大3段の連続攻撃を行い、電導ダメージを与える。\n\n赤色灯・重撃\nスタミナを消費し、キュキュと灯灯が共に落下して敵を攻撃し、電導ダメージを与える。このダメージは通常攻撃ダメージと見なされる。\n\n赤色灯・空中攻撃\nスタミナを消費して空中から落下攻撃を行い、電導ダメージを与える。\n\n赤色灯・回避反撃\n回避成功直後に通常攻撃を行うと、敵を攻撃して電導ダメージを与える。",
+    "ko": "노란 불 · 일반 공격\n찍찍을 소환하여 3연속 사격을 진행하여 전도 피해를 입힌다.\n\n노란 불 · 가속\n회피를 짧게 눌러, 가속을 발동하고, 질주 상태에 진입한다. 가속 시, 적의 공격은 「회피 성공」을 할 수 없다.\n\n노란 불 · 질주\n해당 상태에서 자동으로 비성을 발동하여 타겟팅된 적에게 공격하여, 전도 피해를 입힌다. 해당 피해는 일반 공격 피해로 적용된다.\n\n노란 불 · 낙하 공격\n스태미나를 소모하여, 공중 낙하 공격으로 전도 피해를 입힌다.\n\n빨간 불 · 일반 공격\n최대 3단 연속 공격을 진행하여 전도 피해를 입힌다.\n\n빨간 불 · 강공격\n스태미나를 소모하여, 찍찍과 루미가 함께 내리치기로 목표를 공격하여 전도 피해를 입힌다. 해당 피해는 일반 공격 피해로 적용된다.\n\n빨간 불 · 낙하 공격\n스태미나를 소모하여, 공중 낙하 공격으로 전도 피해를 입힌다.\n\n빨간 불 · 회피 반격\n회피 성공 후 일정 시간 내에 일반 공격을 짧게 누르면, 목표를 공격하여, 전도 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Yellow Light: Basic Attack\nDeal Electro DMG.\n\nYellow Light: Sprint\nUse Dodge to perform Sprint and enter Zoom Mode. Lumi is unable to Dodge when performing Sprint.\n\nYellow Light: Zoom\nWhen in this state, automatically shoot Glitters on a locked-on target and deal Electro DMG.\n\nYellow Light: Plunging Attack\nConsume STA to deal Electro DMG.\n\nRed Light: Basic Attack\nDeal Electro DMG.\n\nRed Light: Heavy Attack\nConsume STA to deal Electro DMG.\n\nRed Light: Plunging Attack\nConsume STA to deal Electro DMG.\n\nRed Light: Dodge Counter\nDeal Electro DMG.",
+    "zh-tw": "黃燈·普攻\n造成導電傷害。\n\n黃燈·加速\n短按閃避，可施放加速，並進入疾奔狀態，加速無法成功閃避敵人的攻擊。\n\n黃燈·疾奔\n該狀態下，自動釋放飛星攻擊被鎖定的敵人，造成導電傷害。\n\n黃燈·下落攻擊\n消耗耐力，造成導電傷害。\n\n紅燈·普攻\n造成導電傷害。\n\n紅燈·重擊\n消耗耐力，造成導電傷害。\n\n紅燈·下落攻擊\n消耗耐力，造成導電傷害。\n\n紅燈·閃避反擊\n造成導電傷害。",
+    "zh-cn": "黄灯·普攻\n造成导电伤害。\n\n黄灯·加速\n短按闪避，可施放加速，并进入疾奔状态，加速无法成功闪避敌人的攻击。\n\n黄灯·疾奔\n该状态下，自动释放飞星攻击被锁定的敌人，造成导电伤害。\n\n黄灯·下落攻击\n消耗耐力，造成导电伤害。\n\n红灯·普攻\n造成导电伤害。\n\n红灯·重击\n消耗耐力，造成导电伤害。\n\n红灯·下落攻击\n消耗耐力，造成导电伤害。\n\n红灯·闪避反击\n造成导电伤害。",
+    "ja": "黄色灯・通常攻撃\n電導ダメージを与える。\n\n黄色灯・加速\n回避を一回押しすると加速を発動し、疾走状態に入る。加速は敵の攻撃を回避できない。\n\n黄色灯・疾走\n疾走状態中、自動的に飛星を発射してロックオンされた敵を攻撃し、電導ダメージを与える。\n\n黄色灯・空中攻撃\nスタミナを消費して電導ダメージを与える。\n\n赤色灯・通常攻撃\n電導ダメージを与える。\n\n赤色灯・重撃\nスタミナを消費して電導ダメージを与える。\n\n赤色灯・空中攻撃\nスタミナを消費して電導ダメージを与える。\n\n赤色灯・回避反撃\n電導ダメージを与える。",
+    "ko": "노란 불 · 일반 공격\n전도 피해를 입힌다.\n\n노란 불 · 가속\n회피를 짧게 눌러, 가속을 발동하고, 질주 상태에 진입한다. 가속 시, 적의 공격은 「회피 성공」을 할 수 없다.\n\n노란 불 · 질주\n해당 상태에서 자동으로 비성을 발동하여 타겟팅된 적에게 공격하여, 전도 피해를 입힌다.\n\n노란 불 · 낙하 공격\n스태미나를 소모하여, 전도 피해를 입힌다.\n\n빨간 불 · 일반 공격\n전도 피해를 입힌다.\n\n빨간 불 · 강공격\n스태미나를 소모하여, 전도 피해를 입힌다.\n\n빨간 불 · 낙하 공격\n스태미나를 소모하여, 전도 피해를 입힌다.\n\n빨간 불 · 회피 반격\n전도 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Yellow Light: Basic Attack",
+      "zh-tw": "黃燈·普攻",
+      "zh-cn": "黄灯·普攻",
+      "ja": "黄色灯・通常攻撃",
+      "ko": "노란 불 · 일반 공격"
+     },
+     "values": [
+      "16.00%*3",
+      "17.32%*3",
+      "18.63%*3",
+      "20.47%*3",
+      "21.78%*3",
+      "23.29%*3",
+      "25.39%*3",
+      "27.48%*3",
+      "29.58%*3",
+      "31.81%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Glitter",
+      "zh-tw": "飛星",
+      "zh-cn": "飞星",
+      "ja": "飛星",
+      "ko": "비성"
+     },
+     "values": [
+      "32.00%",
+      "34.63%",
+      "37.25%",
+      "40.93%",
+      "43.55%",
+      "46.57%",
+      "50.77%",
+      "54.96%",
+      "59.16%",
+      "63.62%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Yellow Light: Plunging Attack",
+      "zh-tw": "黃燈·下落攻擊",
+      "zh-cn": "黄灯·下落攻击",
+      "ja": "黄色灯・空中攻撃",
+      "ko": "노란 불 · 낙하 공격"
+     },
+     "values": [
+      "48.00%",
+      "51.94%",
+      "55.88%",
+      "61.39%",
+      "65.32%",
+      "69.85%",
+      "76.15%",
+      "82.44%",
+      "88.74%",
+      "95.43%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Red Light: Basic Attack 1 DMG",
+      "zh-tw": "紅燈·普攻一段傷害",
+      "zh-cn": "红灯·普攻一段伤害",
+      "ja": "赤色灯・通常攻撃1段目ダメージ",
+      "ko": "빨간 불 · 일반 공격 1단 피해"
+     },
+     "values": [
+      "45.60%",
+      "49.34%",
+      "53.08%",
+      "58.32%",
+      "62.06%",
+      "66.36%",
+      "72.34%",
+      "78.32%",
+      "84.31%",
+      "90.66%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Red Light: Basic Attack 2 DMG",
+      "zh-tw": "紅燈·普攻二段傷害",
+      "zh-cn": "红灯·普攻二段伤害",
+      "ja": "赤色灯・通常攻撃2段目ダメージ",
+      "ko": "빨간 불 · 일반 공격 2단 피해"
+     },
+     "values": [
+      "54.15%+10.83%*5",
+      "58.60%+11.72%*5",
+      "63.04%+12.61%*5",
+      "69.25%+13.85%*5",
+      "73.69%+14.74%*5",
+      "78.80%+15.76%*5",
+      "85.90%+17.18%*5",
+      "93.01%+18.61%*5",
+      "100.11%+20.03%*5",
+      "107.66%+21.54%*5"
+     ]
+    },
+    {
+     "label": {
+      "en": "Red Light: Basic Attack 3 DMG",
+      "zh-tw": "紅燈·普攻三段傷害",
+      "zh-cn": "红灯·普攻三段伤害",
+      "ja": "赤色灯・通常攻撃3段目ダメージ",
+      "ko": "빨간 불 · 일반 공격 3단 피해"
+     },
+     "values": [
+      "32.49%+75.81%",
+      "35.16%+82.03%",
+      "37.82%+88.25%",
+      "41.55%+96.95%",
+      "44.22%+103.17%",
+      "47.28%+110.32%",
+      "51.54%+120.26%",
+      "55.81%+130.21%",
+      "60.07%+140.15%",
+      "64.60%+150.72%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Red Light: Heavy Attack DMG",
+      "zh-tw": "紅燈·重擊傷害",
+      "zh-cn": "红灯·重击伤害",
+      "ja": "赤色灯・重撃ダメージ",
+      "ko": "빨간 불 · 강공격"
+     },
+     "values": [
+      "33.25%*2",
+      "35.98%*2",
+      "38.71%*2",
+      "42.53%*2",
+      "45.25%*2",
+      "48.39%*2",
+      "52.75%*2",
+      "57.11%*2",
+      "61.47%*2",
+      "66.11%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Red Light: Plunging Attack DMG",
+      "zh-tw": "紅燈·下落攻擊傷害",
+      "zh-cn": "红灯·下落攻击伤害",
+      "ja": "赤色灯・空中攻撃ダメージ",
+      "ko": "빨간 불 · 낙하 공격 피해"
+     },
+     "values": [
+      "57.00%",
+      "61.68%",
+      "66.35%",
+      "72.90%",
+      "77.57%",
+      "82.95%",
+      "90.42%",
+      "97.90%",
+      "105.38%",
+      "113.33%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Red Light: Dodge Counter DMG",
+      "zh-tw": "紅燈·閃避反擊傷害",
+      "zh-cn": "红灯·闪避反击伤害",
+      "ja": "赤色灯・回避反撃ダメージ",
+      "ko": "빨간 불 · 회피 반격 피해"
+     },
+     "values": [
+      "84.15%+16.83%*5",
+      "91.06%+18.22%*5",
+      "97.96%+19.60%*5",
+      "107.62%+21.53%*5",
+      "114.52%+22.91%*5",
+      "122.45%+24.49%*5",
+      "133.49%+26.70%*5",
+      "144.53%+28.91%*5",
+      "155.57%+31.12%*5",
+      "167.30%+33.46%*5"
+     ]
+    },
+    {
+     "label": {
+      "en": "Yellow Light: Plunging Attack STA Cost",
+      "zh-tw": "黃燈·下落攻擊耐力消耗",
+      "zh-cn": "黄灯·下落攻击耐力消耗",
+      "ja": "黄色灯・空中攻撃スタミナ消費",
+      "ko": "노란 불 · 낙하 공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "Red Light: Heavy Attack STA Cost",
+      "zh-tw": "紅燈·重擊耐力消耗",
+      "zh-cn": "红灯·重击耐力消耗",
+      "ja": "赤色灯・重撃スタミナ消費",
+      "ko": "빨간 불 · 강공격 스태미나 소모"
+     },
+     "values": [
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25"
+     ]
+    },
+    {
+     "label": {
+      "en": "Red Light: Plunging Attack STA Cost",
+      "zh-tw": "紅燈·下落攻擊耐力消耗",
+      "zh-cn": "红灯·下落攻击耐力消耗",
+      "ja": "赤色灯・空中攻撃スタミナ消費",
+      "ko": "빨간 불 · 낙하 공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002602,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Searchlight Service",
+    "zh-tw": "燈光探照",
+    "zh-cn": "灯光探照",
+    "ja": "サーチライト",
+    "ko": "불빛 탐색"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Pounce\nWhen in Yellow Light Mode, use Resonance Skill to perform Pounce, which consumes STA to pounce on the target before switching to Red Light Mode.\nLumi will perform a Pounce without STA cost when switched onto the field.\n\nRebound\nWhen in Red Light Mode, use Resonance Skill to perform Rebound, which consumes STA to leap backward and attack the target before switching to Yellow Light Mode.\n\nYellow Light Mode\nPerform ranged attacks when in Yellow Light Mode.\n\nRed Light Mode\nPerform melee attacks when in Red Light Mode.",
+    "zh-tw": "前撲\n黃燈模式期間，共鳴技能轉換為前撲，消耗耐力，燈燈朝技能目標位置進行前衝爪擊，並切換為紅燈模式。\n燈燈登場時會施放一次不消耗耐力的前撲。\n\n後撤\n紅燈模式期間，共鳴技能轉換為後撤，消耗耐力，燈燈朝後方撤退，攻擊目標，並切換為黃燈模式。\n\n黃燈模式\n黃燈模式期間，進行遠程攻擊。\n\n紅燈模式\n紅燈模式期間，進行近戰攻擊。",
+    "zh-cn": "前扑\n黄灯模式期间，共鸣技能转换为前扑，消耗耐力，灯灯朝技能目标位置进行前冲爪击，并切换为红灯模式。\n灯灯登场时会施放一次不消耗耐力的前扑。\n\n后撤\n红灯模式期间，共鸣技能转换为后撤，消耗耐力，灯灯朝后方撤退，攻击目标，并切换为黄灯模式。\n\n黄灯模式\n黄灯模式期间，进行远程攻击。\n\n红灯模式\n红灯模式期间，进行近战攻击。",
+    "ja": "飛びかかり\n黄色灯モード期間中、共鳴スキルは飛びかかりに代わる。発動すると灯灯はスタミナを消費し、スキル目標の位置へダッシュして引っ搔き攻撃をする他、赤色灯モードに切り替える。\n灯灯登場時、飛びかかりがスタミナ消費なしで1回発動する。\n\nバックジャンプ\n赤色灯モード期間中、共鳴スキルはバックジャンプに代わる。発動すると灯灯はスタミナを消費し、バックジャンプして敵に攻撃する他、黄色灯モードに切り替える。\n\n黄色灯モード\n黄色灯モード期間中、遠距離攻撃に切り替える。\n\n赤色灯モード\n赤色灯モード期間中、近距離攻撃に切り替える。",
+    "ko": "덮치기\n노란 불 모드 기간, 공명 스킬은 「덮치기」로 전환되고, 스태미나를 소모하여, 루미가 목표의 위치로 덮쳐 발톱 공격 후 빨간 불 모드로 전환된다.\n루미가 등장 시 스태미나를 소모하지 않는 덮치기를 1회 발동한다.\n\n후퇴\n빨간 불 모드 기간, 공명 스킬은 「후퇴」로 전환되고, 스태미나를 소모하여, 루미가 뒤쪽으로 후퇴하고, 목표를 공격 후 노란 불 모드로 전환된다.\n\n노란 불 모드\n「노란 불 모드」 기간, 원거리 공격을 진행한다.\n\n빨간 불 모드\n「빨간 불 모드」 기간, 근거리 공격을 진행한다"
+   },
+   "summary": {
+    "en": "Pounce\nWhen in Yellow Light Mode, use Resonance Skill to perform Pounce, which consumes STA to pounce on the target before switching to Red Light Mode.\nLumi will Pounce without STA cost when she is switched onto the field.\n\nRebound\nWhen in Red Light Mode, use Resonance Skill to perform Rebound, which consumes STA to backflip and attack the target before switching to Yellow Light Mode.\n\nYellow Light Mode\nPerform ranged attacks when in Yellow Light Mode.\n\nRed Light Mode\nPerform melee attacks when in Red Light Mode.",
+    "zh-tw": "前撲\n黃燈模式期間，共鳴技能轉換為前撲，消耗耐力，前衝爪擊，並切換為紅燈模式。\n燈燈登場時會施放一次不消耗耐力的前撲。\n\n後撤\n紅燈模式期間，共鳴技能轉換為後撤，消耗耐力，攻擊目標，並切換為黃燈模式。\n\n黃燈模式\n黃燈模式期間，進行遠程攻擊。\n\n紅燈模式\n紅燈模式期間，進行近戰攻擊。",
+    "zh-cn": "前扑\n黄灯模式期间，共鸣技能转换为前扑，消耗耐力，前冲爪击，并切换为红灯模式。\n灯灯登场时会施放一次不消耗耐力的前扑。\n\n后撤\n红灯模式期间，共鸣技能转换为后撤，消耗耐力，攻击目标，并切换为黄灯模式。\n\n黄灯模式\n黄灯模式期间，进行远程攻击。\n\n红灯模式\n红灯模式期间，进行近战攻击。",
+    "ja": "飛びかかり\n黄色灯モード期間中、共鳴スキルは飛びかかりに代わる。発動するとスタミナを消費し、敵へダッシュして引っ搔き攻撃をする他、赤色灯モードに切り替える。\n灯灯登場時、飛びかかりがスタミナ消費なしで1回発動する。\n\nバックジャンプ\n赤色灯モード期間中、共鳴スキルはバックジャンプに代わる。発動するとスタミナを消費して敵に攻撃する他、黄色灯モードに切り替える。\n\n黄色灯モード\n黄色灯モード期間中、遠距離攻撃に切り替える。\n\n赤色灯モード\n赤色灯モード期間中、近距離攻撃に切り替える。",
+    "ko": "덮치기\n노란 불 모드 기간, 공명 스킬은 「덮치기」로 전환되고, 스태미나를 소모하여 전방으로 덮쳐 발톱 공격 후 빨간 불 모드로 전환된다.\n루미가 등장 시 스태미나를 소모하지 않는 덮치기를 1회 발동한다.\n\n후퇴\n빨간 불 모드 기간, 공명 스킬은 「후퇴」로 전환되고, 스태미나를 소모하여 목표를 공격 후 노란 불 모드로 전환된다.\n\n노란 불 모드\n「노란 불 모드」 기간, 원거리 공격을 진행한다.\n\n빨간 불 모드\n「빨간 불 모드」 기간, 근거리 공격을 진행한다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Pounce DMG",
+      "zh-tw": "前撲傷害",
+      "zh-cn": "前扑伤害",
+      "ja": "飛びかかりダメージ",
+      "ko": "덮치기 피해"
+     },
+     "values": [
+      "91.20%",
+      "98.68%",
+      "106.16%",
+      "116.63%",
+      "124.11%",
+      "132.71%",
+      "144.68%",
+      "156.64%",
+      "168.61%",
+      "181.32%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Rebound DMG",
+      "zh-tw": "後撤傷害",
+      "zh-cn": "后撤伤害",
+      "ja": "バックジャンプのダメージ",
+      "ko": "후퇴 피해"
+     },
+     "values": [
+      "87.40%",
+      "94.57%",
+      "101.74%",
+      "111.77%",
+      "118.94%",
+      "127.18%",
+      "138.65%",
+      "150.11%",
+      "161.58%",
+      "173.76%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Pounce STA Cost",
+      "zh-tw": "前撲耐力消耗",
+      "zh-cn": "前扑耐力消耗",
+      "ja": "飛びかかりスタミナ消費",
+      "ko": "덮치기 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "Rebound STA Cost",
+      "zh-tw": "後撤耐力消耗",
+      "zh-cn": "后撤耐力消耗",
+      "ja": "バックジャンプのスタミナ消費",
+      "ko": "후퇴 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002603,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Squeakie Express",
+    "zh-tw": "啾啾專送",
+    "zh-cn": "啾啾专送",
+    "ja": "キュキュ配達",
+    "ko": "찍찍 특송"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Throw the giant Squeakie at the target, dealing Electro DMG.",
+    "zh-tw": "燈燈將啾啾巨大化之後投擲出去，攻擊目標，造成導電傷害。",
+    "zh-cn": "灯灯将啾啾巨大化之后投掷出去，攻击目标，造成导电伤害。",
+    "ja": "灯灯は巨大化したキュキュを投げ出して敵を攻撃し、電導ダメージを与える。",
+    "ko": "루미가 찍찍을 거대화 시킨 뒤 던져, 목표를 공격하여 전도 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Deal Electro DMG.",
+    "zh-tw": "造成導電傷害。",
+    "zh-cn": "造成导电伤害。",
+    "ja": "電導ダメージを与える。",
+    "ko": "전도 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "480.00%",
+      "519.36%",
+      "558.72%",
+      "613.83%",
+      "653.19%",
+      "698.45%",
+      "761.43%",
+      "824.40%",
+      "887.38%",
+      "954.29%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "技能冷卻",
+      "zh-cn": "技能冷却",
+      "ja": "スキルクールタイム",
+      "ko": "스킬 쿨타임"
+     },
+     "values": [
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002604,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Pathfinding",
+    "zh-tw": "尋路",
+    "zh-cn": "寻路",
+    "ja": "道探し",
+    "ko": "길 찾기"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Gain 10% Electro DMG Bonus when in Red Light Mode.",
+    "zh-tw": "紅燈模式期間，燈燈導電傷害加成提升10%。",
+    "zh-cn": "红灯模式期间，灯灯导电伤害加成提升10%。",
+    "ja": "赤色灯モード期間中、灯灯の電導ダメージが10%アップ。",
+    "ko": "「빨간 불 모드」 기간, 루미의 전도 피해 보너스가 10% 증가된다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002605,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Expediting",
+    "zh-tw": "奔赴",
+    "zh-cn": "奔赴",
+    "ja": "急行",
+    "ko": "달리기"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Casting Energized Pounce or Energized Rebound increases ATK by 10% for 5s.",
+    "zh-tw": "施放強化·前撲或強化·後撤時，5秒內燈燈攻擊力提升10%。",
+    "zh-cn": "施放强化·前扑或强化·后撤时，5秒内灯灯攻击力提升10%。",
+    "ja": "強化・飛びかかりまたは強化・バックジャンプを発動すると、灯灯の攻撃力が10%アップ、5秒間持続。",
+    "ko": "강화 · 덮치기 혹은 강화 · 후퇴 발동 시, 5초 내에 루미의 공격력이 10% 증가된다"
+   },
+   "summary": {
+    "en": "When performing Energized Pounce or Energized Rebound, ATK is increased by 10% for 5s.",
+    "zh-tw": "施放強化·前撲或強化·後撤時，5秒內燈燈攻擊力提升10%。",
+    "zh-cn": "施放强化·前扑或强化·后撤时，5秒内灯灯攻击力提升10%。",
+    "ja": "強化・飛びかかりまたは強化・バックジャンプ発動時、灯灯は攻撃力が10%アップ、5秒間持続。",
+    "ko": "강화 · 덮치기 혹은 강화 · 후퇴 발동 시, 5초 내에 루미의 공격력이 10% 증가된다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002606,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Special Delivery",
+    "zh-tw": "專項派送",
+    "zh-cn": "专项派送",
+    "ja": "専任配達",
+    "ko": "전문 배송"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Enter Yellow Light Mode and attack the target, dealing Electro DMG.",
+    "zh-tw": "進入黃燈模式，攻擊目標，造成導電傷害。",
+    "zh-cn": "进入黄灯模式，攻击目标，造成导电伤害。",
+    "ja": "黄色灯モードに切り替え、敵を攻撃して電導ダメージを与える。",
+    "ko": "노란 불 모드에 진입하여 목표를 공격하여, 전도 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Enter Yellow Light Mode and deal Electro DMG.",
+    "zh-tw": "進入黃燈模式，造成導電傷害。",
+    "zh-cn": "进入黄灯模式，造成导电伤害。",
+    "ja": "黄色灯モードに切り替え、電導ダメージを与える。",
+    "ko": "노란 불 모드에 진입하여 전도 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "28.34%*3",
+      "30.66%*3",
+      "32.98%*3",
+      "36.24%*3",
+      "38.56%*3",
+      "41.23%*3",
+      "44.95%*3",
+      "48.67%*3",
+      "52.38%*3",
+      "56.33%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002607,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Signal Light",
+    "zh-tw": "信號閃耀",
+    "zh-cn": "信号闪耀",
+    "ja": "シャインガール",
+    "ko": "반짝이는 신호"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Energized Pounce\nWhen Yellow Light Spark is fully recovered, replace Resonance Skill with Resonance Skill Energized Pounce that deals Electro DMG and enter Red Spotlight Mode. The DMG dealt is considered Basic Attack DMG.\nWhen in Red Spotlight Mode, the DMG Multiplier of Red Light: Basic Attack and Red Light: Heavy Attack is increased, with an extra amount of Sparks recovered.\nRed Spotlight Mode ends after performing altogether 4 Basic Attacks and/or Heavy Attacks.\n\nEnergized Rebound\nWhen Red Light Spark is fully recovered, replace Resonance Skill with Resonance Skill Energized Rebound that deals Electro DMG and enter Yellow Spotlight Mode. The DMG dealt is considered Basic Attack DMG.\nWhen in Yellow Spotlight Mode, Glitter is replaced by Glare, with an increased DMG Multiplier and an extra amount of Sparks recovered.\nYellow Spotlight Mode ends after shooting 6 Glares.\n\nLaser\nCasting Outro Skill consumes all Sparks obtained in the current mode.\nLaser can be cast when the amount of consumed Sparks is greater than or equal to 25, dealing Electro DMG.  The DMG dealt is considered Basic Attack DMG.\nEvery 25 Sparks consumed generates 1 extra Laser beam, up to 4 Laser beams.\n\nYellow Light Spark\nLumi can hold up to 100 Yellow Light Sparks.\nLumi obtains Yellow Light Spark under the following conditions:\nWhen Yellow Light: Basic Attack hits the target;\nWhen Glitter hits the target;\nWhen Glare hits the target;\nWhen Resonance Skill Energized Rebound hits the target;\nWhen casting Intro Skill Special Delivery.\n\nRed Light Spark\nLumi can hold up to 100 Red Light Sparks.\nLumi obtains Red Light Spark under the following conditions:\nWhen Normal Attack Navigation Support hits the target in Red Light Mode or Red Spotlight Mode.",
+    "zh-tw": "強化·前撲\n當【黃燈光能】滿時，共鳴技能替換為強化·前撲，造成導電傷害，並進入紅燈聚光模式，此次傷害為普攻傷害。\n紅燈聚光模式期間，紅燈·普攻和紅燈·重擊造成傷害的倍率提升，回復的【光能】增加。\n施放4次普攻或重擊後，退出紅燈聚光模式。\n\n強化·後撤\n當【紅燈光能】滿時，共鳴技能替換為強化·後撤，造成導電傷害，並進入黃燈聚光模式，此次傷害為普攻傷害。\n黃燈聚光模式期間，飛星替換為強光，造成傷害的倍率提升，回復的【光能】增加。\n施放6次強光後，退出黃燈聚光模式。\n\n強光穿射\n燈燈施放延奏技能時，消耗當前模式的全部【光能】。\n消耗的【光能】大於等於25點時，可施放強光穿射，造成導電傷害，此次傷害為普攻傷害。\n每25點【光能】可使強光穿射的傷害段數加1，最多4段。\n\n黃燈光能獲取規則\n上限100點。\n黃燈·普攻命中目標，可獲得【黃燈光能】。\n飛星命中目標，可獲得【黃燈光能】。\n強光命中目標，可獲得【黃燈光能】。\n共鳴技能強化·後撤命中目標，可獲得【黃燈光能】。\n施放變奏技能專項派送時，可獲得【黃燈光能】。\n\n紅燈光能獲取規則\n上限100點。\n紅燈或紅燈聚光模式期間，常態攻擊前路領航命中目標，可獲得【紅燈光能】。",
+    "zh-cn": "强化·前扑\n当【黄灯光能】满时，共鸣技能替换为强化·前扑，造成导电伤害，并进入红灯聚光模式，此次伤害为普攻伤害。\n红灯聚光模式期间，红灯·普攻和红灯·重击造成伤害的倍率提升，回复的【光能】增加。\n施放4次普攻或重击后，退出红灯聚光模式。\n\n强化·后撤\n当【红灯光能】满时，共鸣技能替换为强化·后撤，造成导电伤害，并进入黄灯聚光模式，此次伤害为普攻伤害。\n黄灯聚光模式期间，飞星替换为强光，造成伤害的倍率提升，回复的【光能】增加。\n施放6次强光后，退出黄灯聚光模式。\n\n强光穿射\n灯灯施放延奏技能时，消耗当前模式的全部【光能】。\n消耗的【光能】大于等于25点时，可施放强光穿射，造成导电伤害，此次伤害为普攻伤害。\n每25点【光能】可使强光穿射的伤害段数加1，最多4段。\n\n黄灯光能获取规则\n上限100点。\n黄灯·普攻命中目标，可获得【黄灯光能】。\n飞星命中目标，可获得【黄灯光能】。\n强光命中目标，可获得【黄灯光能】。\n共鸣技能强化·后撤命中目标，可获得【黄灯光能】。\n施放变奏技能专项派送时，可获得【黄灯光能】。\n\n红灯光能获取规则\n上限100点。\n红灯或红灯聚光模式期间，常态攻击前路领航命中目标，可获得【红灯光能】。",
+    "ja": "強化・飛びかかり\n【黄光エネルギー】満タン時、共鳴スキルは強化・飛びかかりに代わる。発動すると電導ダメージを与える他、赤色灯・高出力モードに切り替える。このダメージは通常攻撃ダメージと見なされる。\n赤色灯・高出力モード期間中、赤色灯・通常攻撃と赤色灯・重撃はダメージ倍率がアップし、獲得できる【光エネルギー】が増加。\n通常攻撃または重撃を4回行うと、赤色灯・高出力モードは解除される。\n\n強化・バックジャンプ\n【赤光エネルギー】満タン時、共鳴スキルは強化・バックジャンプに代わる。発動すると電導ダメージを与える他、黄色灯・高出力モードに切り替える。このダメージは通常攻撃ダメージと見なされる。\n黄色灯・高出力モード期間中、飛星はより高いダメージ倍率と【光エネルギー】獲得効率を持つ貫通ビームに代わる。\n貫通ビームを6回発動すると、黄色灯・高出力モードは解除される。\n\n貫通ビーム爆撃\n灯灯が終奏スキルを発動すると、現行モードの【光エネルギー】をすべて消費する。\n【光エネルギー】を25Pt以上消費する場合、電導ダメージを与える貫通ビーム爆撃を発動できる。このダメージは通常攻撃ダメージと見なされる。\n消費される【光エネルギー】の25Ptにつき、貫通ビームの発数が1発増え、最大4発。\n\n黄光エネルギー獲得方法\n最大100Pt。\n黄色灯・通常攻撃が敵に命中すると、【黄光エネルギー】を獲得。\n飛星が敵に命中すると、【黄光エネルギー】を獲得。\n貫通ビームが敵に命中すると、【黄光エネルギー】を獲得。\n共鳴スキル強化・バックジャンプが敵に命中すると、【黄光エネルギー】を獲得。\n変奏スキル専任配達を発動すると、【黄光エネルギー】を獲得。\n\n赤光エネルギー獲得方法\n最大100Pt。\n赤色灯または赤色灯・高出力モード期間中、基本攻撃道案内が敵に命中すると、【赤光エネルギー】を獲得。",
+    "ko": "강화 · 덮치기\n「노란 불빛 에너지」가 가득 찰 시, 공명 스킬은 강화 · 덮치기로 대체되어, 전도 피해를 입히고, 빨간 불 스포트라이트 모드에 진입한다. 해당 피해는 일반 공격 피해로 적용된다.\n빨간 불 스포트라이트 모드 기간, 빨간 불 · 일반 공격과 빨간 불 · 강공격의 피해 배율이 상승하고, 「빛 에너지」 회복량이 증가한다.\n일반 공격 혹은 강공격을 4회 발동 후, 빨간 불 스포트라이트 모드가 종료된다.\n\n강화 · 후퇴\n「빨간 불빛 에너지」가 가득 찰 시, 공명 스킬은 강화 · 후퇴로 대체되어, 전도 피해를 입히고, 노란 불 스포트라이트 모드에 진입하고, 해당 피해는 일반 공격 피해로 적용된다.\n노란 불 스포트라이트 모드 기간, 비성은 강한 빛으로 대체되고, 피해 배율이 상승하며, 「빛 에너지」 회복량이 증가한다.\n강한 빛 6회 발동 후, 노란 불 스포트라이트 모드가 종료된다.\n\n강한 빛의 투사\n루미가 반주 스킬을 발동 시, 현재 모드의 모든 「빛 에너지」를 소모한다.\n소모한 「빛 에너지」가 25pt보다 많거나 같을 경우, 「강한 빛의 투사」를 발동하여 전도 피해를 입히고, 해당 피해는 일반 공격 피해로 적용된다.\n「빛 에너지」 25pt를 소모할 때마다 「강한 빛의 투사」 피해 단수를 1씩 추가하고, 최대 4단까지 중첩이 가능하다.\n\n「노란 불빛 에너지」 획득 규칙\n「노란 불빛 에너지」 최대 누적 가능: 100pt\n노란 불 · 일반 공격으로 목표 명중 시, 「노란 불빛 에너지」를 획득한다.\n비성으로 목표 명중 시, 「노란 불빛 에너지」를 획득한다.\n강한 빛으로 목표 명중 시, 「노란 불빛 에너지」를 획득한다.\n공명 스킬 강화 · 후퇴로 목표 명중 시, 「노란 불빛 에너지」를 획득한다.\n변주 스킬 전문 배송 발동 시 , 「노란 불빛 에너지」를 획득한다.\n\n「빨간 불빛 에너지」 획득 규칙\n「빨간 불빛 에너지」 최대 누적 가능: 100pt\n빨간 불 혹은 빨간 불 스포트라이트 모드 기간, 기본 공격 전방 인도로 목표 명중 시, 「빨간 불빛 에너지」를 획득한다"
+   },
+   "summary": {
+    "en": "Energized Pounce\nWhen Yellow Light Spark is full, Resonance Skill becomes Energized Pounce which deals Electro DMG, and Lumi enters Red Spotlight Mode (the evolved version of Red Light Mode).\n\nEnergized Rebound\nWhen Red Light Spark is full, Resonance Skill becomes Energized Rebound which deals Electro DMG, and Lumi enters Yellow Spotlight Mode (the evolved version of Yellow Light Mode).\n\nLaser\nCasting Outro Skill consumes all Sparks gained in the current mode.\nLaser can be cast when the amount of Sparks consumed is greater than or equal to 25, dealing Electro DMG. Consuming more Sparks generates more Laser beams.\n\nYellow Light Spark\nLumi can hold up to 100 Sparks.\nLumi gains Yellow Light Spark when Yellow Light: Basic Attack, Glitter, Glare, or Energized Rebound hits the target.\nLumi gains Yellow Light Spark when casting Intro Skill.\n\nRed Light Spark\nLumi can hold up to 100 Sparks.\nLumi gains Red Light Spark when Normal Attack hits the target in Red Light Mode or Red Spotlight Mode.",
+    "zh-tw": "強化·前撲\n當【黃燈光能】滿時，共鳴技能替換為強化·前撲，造成導電傷害，並進入強化版的紅燈模式：紅燈聚光模式。\n\n強化·後撤\n當【紅燈光能】滿時，共鳴技能替換為強化·後撤，造成導電傷害，並進入強化版的黃燈模式：黃燈聚光模式。\n\n強光穿射\n燈燈施放延奏技能時，消耗當前模式的全部【光能】。\n消耗的【光能】大於等於25點時，可施放強光穿射，造成導電傷害，並且消耗的【光能】越多，傷害段數越高。\n\n黃燈光能獲取規則\n上限100點。\n黃燈·普攻、飛星、強光、強化·後撤命中目標；施放變奏技能，可獲得【黃燈光能】。\n\n紅燈光能獲取規則\n上限100點。\n紅燈或紅燈聚光模式期間，常態攻擊命中目標，可獲得【紅燈光能】。",
+    "zh-cn": "强化·前扑\n当【黄灯光能】满时，共鸣技能替换为强化·前扑，造成导电伤害，并进入强化版的红灯模式：红灯聚光模式。\n\n强化·后撤\n当【红灯光能】满时，共鸣技能替换为强化·后撤，造成导电伤害，并进入强化版的黄灯模式：黄灯聚光模式。\n\n强光穿射\n灯灯施放延奏技能时，消耗当前模式的全部【光能】。\n消耗的【光能】大于等于25点时，可施放强光穿射，造成导电伤害，并且消耗的【光能】越多，伤害段数越高。\n\n黄灯光能获取规则\n上限100点。\n黄灯·普攻、飞星、强光、强化·后撤命中目标；施放变奏技能，可获得【黄灯光能】。\n\n红灯光能获取规则\n上限100点。\n红灯或红灯聚光模式期间，常态攻击命中目标，可获得【红灯光能】。",
+    "ja": "強化・飛びかかり\n【黄光エネルギー】満タン時、共鳴スキルは強化・飛びかかりに代わる。発動すると電導ダメージを与える他、赤色灯モードの強化版――赤色灯・高出力モードに切り替える。\n\n強化・バックジャンプ\n【赤光エネルギー】満タン時、共鳴スキルは強化・バックジャンプに代わる。発動すると電導ダメージを与える他、黄色灯モードの強化版――黄色灯・高出力モードに切り替える。\n\n貫通ビーム爆撃\n灯灯が終奏スキルを発動すると、現行モードの【光エネルギー】をすべて消費する。\n【光エネルギー】を25Pt以上消費する場合、電導ダメージを与える貫通ビームを発動できる。消費される【光エネルギー】が多いほど、貫通ビームの発数が増える。\n\n黄光エネルギー獲得方法\n最大100Pt。\n黄色灯・通常攻撃、飛星、貫通ビームと強化・バックジャンプが敵に命中すると、【黄光エネルギー】を獲得。\n変奏スキルを発動すると、【黄光エネルギー】を獲得。\n\n赤光エネルギー獲得方法\n最大100Pt。\n赤色灯または赤色灯・高出力モード期間中、基本攻撃が敵に命中すると、【赤光エネルギー】を獲得。",
+    "ko": "강화 · 덮치기\n「노란 불빛 에너지」가 가득 찰 시, 공명 스킬은 강화 · 덮치기로 대체되어, 전도 피해를 입히고, 강화 버전 빨간 불 모드: 빨간 불 스포트라이트 모드에 진입한다.\n\n강화 · 후퇴\n「빨간 불빛 에너지」가 가득 찰 시, 공명 스킬은 강화 · 후퇴로 대체되어, 전도 피해를 입히고, 강화 버전 노란 불 모드: 노란 불 스포트라이트 모드에 진입한다.\n\n강한 빛의 투사\n루미가 반주 스킬을 발동 시, 현재 모드의 모든 「빛 에너지」를 소모한다.\n소모한 「빛 에너지」가 25pt보다 많거나 같을 경우, 「강한 빛의 투사」를 발동하여 전도 피해를 입히고, 소모한 「빛 에너지」가 많을수록 피해 단수가 많아진다.\n\n「노란 불빛 에너지」 획득 규칙\n「노란 불빛 에너지」 최대 누적 가능: 100pt\n노란 불 · 일반 공격, 비성, 강한 빛, 강화 · 후퇴로 목표 명중 혹은 변주 스킬 발동 시 「노란 불빛 에너지」를 획득한다.\n\n「빨간 불빛 에너지」 획득 규칙\n「빨간 불빛 에너지」 최대 누적 가능: 100pt\n빨간 불 혹은 빨간 불 스포트라이트 모드 기간, 기본 공격으로 목표 명중 시, 「빨간 불빛 에너지」를 획득한다"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Glare DMG",
+      "zh-tw": "強光傷害",
+      "zh-cn": "强光伤害",
+      "ja": "貫通ビームダメージ",
+      "ko": "강한 빛 피해"
+     },
+     "values": [
+      "41.00%",
+      "44.37%",
+      "47.73%",
+      "52.44%",
+      "55.80%",
+      "59.66%",
+      "65.04%",
+      "70.42%",
+      "75.80%",
+      "81.52%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Red Spotlight: Basic Attack 1 DMG",
+      "zh-tw": "紅燈聚光·普攻一段傷害",
+      "zh-cn": "红灯聚光·普攻一段伤害",
+      "ja": "赤色灯・高出力の通常攻撃1段目ダメージ",
+      "ko": "빨간 불 스포트라이트 · 일반 공격 1단 피해"
+     },
+     "values": [
+      "60.48%",
+      "65.44%",
+      "70.40%",
+      "77.35%",
+      "82.31%",
+      "88.01%",
+      "95.94%",
+      "103.88%",
+      "111.81%",
+      "120.25%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Red Spotlight: Basic Attack 2 DMG",
+      "zh-tw": "紅燈聚光·普攻二段傷害",
+      "zh-cn": "红灯聚光·普攻二段伤害",
+      "ja": "赤色灯・高出力の通常攻撃2段目ダメージ",
+      "ko": "빨간 불 스포트라이트 · 일반 공격 2단 피해"
+     },
+     "values": [
+      "69.57%+13.92%*5",
+      "75.28%+15.06%*5",
+      "80.98%+16.20%*5",
+      "88.97%+17.80%*5",
+      "94.68%+18.94%*5",
+      "101.24%+20.25%*5",
+      "110.36%+22.08%*5",
+      "119.49%+23.90%*5",
+      "128.62%+25.73%*5",
+      "138.32%+27.67%*5"
+     ]
+    },
+    {
+     "label": {
+      "en": "Red Spotlight: Basic Attack 3 DMG",
+      "zh-tw": "紅燈聚光·普攻三段傷害",
+      "zh-cn": "红灯聚光·普攻三段伤害",
+      "ja": "赤色灯・高出力の通常攻撃3段目ダメージ",
+      "ko": "빨간 불 스포트라이트 · 일반 공격 3단 피해"
+     },
+     "values": [
+      "47.15%+110.00%",
+      "51.01%+119.02%",
+      "54.88%+128.04%",
+      "60.29%+140.67%",
+      "64.16%+149.69%",
+      "68.60%+160.06%",
+      "74.79%+174.49%",
+      "80.97%+188.93%",
+      "87.16%+203.36%",
+      "93.73%+218.69%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Red Spotlight: Heavy Attack DMG",
+      "zh-tw": "紅燈聚光·重擊傷害",
+      "zh-cn": "红灯聚光·重击伤害",
+      "ja": "赤色灯・高出力の重撃ダメージ",
+      "ko": "빨간 불 스포트라이트 · 강공격 피해"
+     },
+     "values": [
+      "44.35%*2",
+      "47.99%*2",
+      "51.63%*2",
+      "56.72%*2",
+      "60.36%*2",
+      "64.54%*2",
+      "70.36%*2",
+      "76.18%*2",
+      "81.99%*2",
+      "88.18%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Energized Pounce DMG",
+      "zh-tw": "強化前撲傷害",
+      "zh-cn": "强化前扑伤害",
+      "ja": "強化・飛びかかりダメージ",
+      "ko": "강화 · 덮치기 피해"
+     },
+     "values": [
+      "92.20%*2",
+      "99.77%*2",
+      "107.33%*2",
+      "117.91%*2",
+      "125.47%*2",
+      "134.17%*2",
+      "146.26%*2",
+      "158.36%*2",
+      "170.46%*2",
+      "183.31%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Energized Rebound DMG",
+      "zh-tw": "強化後撤傷害",
+      "zh-cn": "强化后撤伤害",
+      "ja": "強化・バックジャンプのダメージ",
+      "ko": "강화 · 후퇴 피해"
+     },
+     "values": [
+      "126.60%",
+      "136.99%",
+      "147.37%",
+      "161.90%",
+      "172.28%",
+      "184.22%",
+      "200.83%",
+      "217.44%",
+      "234.05%",
+      "251.70%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Single Laser Beam DMG",
+      "zh-tw": "強光穿射每段傷害",
+      "zh-cn": "强光穿射每段伤害",
+      "ja": "貫通ビーム爆撃の1発ごとのダメージ",
+      "ko": "강한 빛 투사 단계별 피해"
+     },
+     "values": [
+      "37.50%",
+      "40.58%",
+      "43.65%",
+      "47.96%",
+      "51.03%",
+      "54.57%",
+      "59.49%",
+      "64.41%",
+      "69.33%",
+      "74.56%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Energized Pounce Concerto Regen",
+      "zh-tw": "強化前撲回復協奏能量",
+      "zh-cn": "强化前扑回复协奏能量",
+      "ja": "強化・飛びかかり協奏エネルギー獲得",
+      "ko": "강화 · 덮치기로 협주 에너지 회복"
+     },
+     "values": [
+      "12",
+      "12",
+      "12",
+      "12",
+      "12",
+      "12",
+      "12",
+      "12",
+      "12",
+      "12"
+     ]
+    },
+    {
+     "label": {
+      "en": "Energized Rebound Concerto Regen",
+      "zh-tw": "強化後撤回復協奏能量",
+      "zh-cn": "强化后撤回复协奏能量",
+      "ja": "強化・バックジャンプ協奏エネルギー獲得",
+      "ko": "강화 · 후퇴로 협주 에너지 회복"
+     },
+     "values": [
+      "12",
+      "12",
+      "12",
+      "12",
+      "12",
+      "12",
+      "12",
+      "12",
+      "12",
+      "12"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400144,
+       "names": {
+        "en": "Sentinel's Dagger",
+        "zh-tw": "歲時之角刃",
+        "zh-cn": "岁时之角刃",
+        "ja": "時を司る匕首",
+        "ko": "사계의 단검"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002608,
+   "type": 7,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Skillful Cooking",
+    "zh-tw": "巧手烹調",
+    "zh-cn": "巧手烹调",
+    "ja": "調理の達人",
+    "ko": "요리의 달인"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Has a chance to produce special dishes when cooking.",
+    "zh-tw": "當前角色烹飪時有機率產出特色料理",
+    "zh-cn": "当前角色烹饪时有概率产出特色料理",
+    "ja": "料理を作成する時、一定の確率で特別な料理を獲得できる。",
+    "ko": "현재 캐릭터가 요리할 때 일정 확률로 특색 요리를 획득할 수 있다"
+   }
+  },
+  {
+   "id": 1002609,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Escorting",
+    "zh-tw": "護航",
+    "zh-cn": "护航",
+    "ja": "護送",
+    "ko": "호송"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "The incoming Resonator has their Resonance Skill DMG Amplified by 38% for 10s or until they are switched out.",
+    "zh-tw": "下一位登場角色共鳴技能傷害加深38%，效果持續10秒，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "下一位登场角色共鸣技能伤害加深38%，效果持续10秒，若切换至其他角色则该效果提前结束。",
+    "ja": "次の登場キャラに38%の共鳴スキルダメージブーストが付与される、10秒間持続。他のキャラに切り替えるとこの効果は消える。",
+    "ko": "다음 등장 캐릭터의 공명 스킬 피해가 38% 부스트 되고, 10초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "summary": {
+    "en": "The incoming Resonator has their Resonance Skill DMG Amplified by 38%. Switching Resonators ends the effect early.",
+    "zh-tw": "下一位登場角色共鳴技能傷害加深38%，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "下一位登场角色共鸣技能伤害加深38%，若切换至其他角色则该效果提前结束。",
+    "ja": "次の登場キャラに38%の共鳴スキルダメージブーストを付与する。他のキャラに切り替えると、この効果は消える。",
+    "ko": "다음 등장 캐릭터의 공명 스킬 피해가 38% 부스트 된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "coopText": {
+    "en": "The nearby party member that activates Lumi's Outro Skill has their Resonance Skill DMG Amplified by 38% for 10s or until they are switched out.",
+    "zh-tw": "附近隊伍中啟用燈燈延奏技能的角色共鳴技能傷害加深38%，效果持續10秒，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "附近队伍中激活灯灯延奏技能的角色共鸣技能伤害加深38%，效果持续10秒，若切换至其他角色则该效果提前结束。",
+    "ja": "灯灯の終奏スキルを発動させた近くにいるキャラに、38%の共鳴スキルダメージブーストを付与する、10秒間持続。他のキャラに切り替えると、この効果は消える。",
+    "ko": "루미 반주 스킬을 활성화하는 근처 파티 내 캐릭터의 공명 스킬 피해가 38% 부스트하며, 10초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1002610,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Broadblade",
+    "zh-tw": "諧度破壞·長刃",
+    "zh-cn": "谐度破坏·长刃",
+    "ja": "協和破壊・長刃",
+    "ko": "조화도 파괴 · 대검"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 1.20%.",
+    "zh-tw": "暴擊提升1.20%",
+    "zh-cn": "暴击提升1.20%",
+    "ja": "クリティカル率1.20%アップ",
+    "ko": "크리티컬이 1.20% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 120,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020043,
+     "names": {
+      "en": "Waveworn Residue 235",
+      "zh-tw": "海蝕嵌合體235",
+      "zh-cn": "海蚀嵌合体235",
+      "ja": "海蝕キメラ235",
+      "ko": "비명 이상 키메라 235"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020043,
+     "names": {
+      "en": "Waveworn Residue 235",
+      "zh-tw": "海蝕嵌合體235",
+      "zh-cn": "海蚀嵌合体235",
+      "ja": "海蝕キメラ235",
+      "ko": "비명 이상 키메라 235"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020043,
+     "names": {
+      "en": "Waveworn Residue 235",
+      "zh-tw": "海蝕嵌合體235",
+      "zh-cn": "海蚀嵌合体235",
+      "ja": "海蝕キメラ235",
+      "ko": "비명 이상 키메라 235"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 1.20%.",
+    "zh-tw": "暴擊提升1.20%",
+    "zh-cn": "暴击提升1.20%",
+    "ja": "クリティカル率1.20%アップ",
+    "ko": "크리티컬이 1.20% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 120,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020043,
+     "names": {
+      "en": "Waveworn Residue 235",
+      "zh-tw": "海蝕嵌合體235",
+      "zh-cn": "海蚀嵌合体235",
+      "ja": "海蝕キメラ235",
+      "ko": "비명 이상 키메라 235"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 2.80%.",
+    "zh-tw": "暴擊提升2.80%",
+    "zh-cn": "暴击提升2.80%",
+    "ja": "クリティカル率2.80%アップ",
+    "ko": "크리티컬이 2.80% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 280,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020044,
+     "names": {
+      "en": "Waveworn Residue 239",
+      "zh-tw": "海蝕嵌合體239",
+      "zh-cn": "海蚀嵌合体239",
+      "ja": "海蝕キメラ239",
+      "ko": "비명 이상 키메라 239"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400144,
+     "names": {
+      "en": "Sentinel's Dagger",
+      "zh-tw": "歲時之角刃",
+      "zh-cn": "岁时之角刃",
+      "ja": "時を司る匕首",
+      "ko": "사계의 단검"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020044,
+     "names": {
+      "en": "Waveworn Residue 239",
+      "zh-tw": "海蝕嵌合體239",
+      "zh-cn": "海蚀嵌合体239",
+      "ja": "海蝕キメラ239",
+      "ko": "비명 이상 키메라 239"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400144,
+     "names": {
+      "en": "Sentinel's Dagger",
+      "zh-tw": "歲時之角刃",
+      "zh-cn": "岁时之角刃",
+      "ja": "時を司る匕首",
+      "ko": "사계의 단검"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020044,
+     "names": {
+      "en": "Waveworn Residue 239",
+      "zh-tw": "海蝕嵌合體239",
+      "zh-cn": "海蚀嵌合体239",
+      "ja": "海蝕キメラ239",
+      "ko": "비명 이상 키메라 239"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400144,
+     "names": {
+      "en": "Sentinel's Dagger",
+      "zh-tw": "歲時之角刃",
+      "zh-cn": "岁时之角刃",
+      "ja": "時を司る匕首",
+      "ko": "사계의 단검"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 2.80%.",
+    "zh-tw": "暴擊提升2.80%",
+    "zh-cn": "暴击提升2.80%",
+    "ja": "クリティカル率2.80%アップ",
+    "ko": "크리티컬이 2.80% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 280,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020044,
+     "names": {
+      "en": "Waveworn Residue 239",
+      "zh-tw": "海蝕嵌合體239",
+      "zh-cn": "海蚀嵌合体239",
+      "ja": "海蝕キメラ239",
+      "ko": "비명 이상 키메라 239"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400144,
+     "names": {
+      "en": "Sentinel's Dagger",
+      "zh-tw": "歲時之角刃",
+      "zh-cn": "岁时之角刃",
+      "ja": "時を司る匕首",
+      "ko": "사계의 단검"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Parcel To Be Delivered",
+    "zh-tw": "包裹正等待攬收",
+    "zh-cn": "包裹正等待揽收",
+    "ja": "お荷物集荷待ち",
+    "ko": "소포 픽업 대기 중"
+   },
+   "text": {
+    "en": "After casting Energized Rebound, additionally recovers 60 STA within 3s.",
+    "zh-tw": "施放強化·後撤後3秒內，逐漸回復60點耐力。",
+    "zh-cn": "施放强化·后撤后3秒内，逐渐回复60点耐力。",
+    "ja": "強化・バックジャンプ発動後3秒間、徐々にスタミナを60回復。",
+    "ko": "강화 · 후퇴 발동 후 3초 내에, 점차적으로 스태미나를 60pt 회복한다"
+   },
+   "materials": [
+    {
+     "id": 10001504,
+     "names": {
+      "en": "Lumi's Waveband",
+      "zh-tw": "燈燈的回音頻段",
+      "zh-cn": "灯灯的回音频段",
+      "ja": "灯灯の反響の周波帯",
+      "ko": "루미의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Lollo Logistics, Ready to Help",
+    "zh-tw": "嗚嗚物流已收件",
+    "zh-cn": "呜呜物流已收件",
+    "ja": "お荷物集荷済み",
+    "ko": "무무물류 픽업 완료"
+   },
+   "text": {
+    "en": "Energized Pounce and Energized Rebound ignore 20% of the target's DEF.",
+    "zh-tw": "強化·前撲和強化·後撤攻擊敵人時，無視對方20%的防禦。",
+    "zh-cn": "强化·前扑和强化·后撤攻击敌人时，无视对方20%的防御。",
+    "ja": "強化・飛びかかりと強化・バックジャンプのダメージは敵の防御力の20%を無視できる。",
+    "ko": "강화 · 덮치기와 강화 · 후퇴로 적 공격 시 , 적의 20% 방어력을 무시한다"
+   },
+   "materials": [
+    {
+     "id": 10001504,
+     "names": {
+      "en": "Lumi's Waveband",
+      "zh-tw": "燈燈的回音頻段",
+      "zh-cn": "灯灯的回音频段",
+      "ja": "灯灯の反響の周波帯",
+      "ko": "루미의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Priority Parcel In Transit",
+    "zh-tw": "特快專遞運輸中",
+    "zh-cn": "特快专递运输中",
+    "ja": "特急便で輸送中",
+    "ko": "빠른 배송 진행 중"
+   },
+   "text": {
+    "en": "The DMG of Resonance Liberation Squeakie Express is increased by 30%.",
+    "zh-tw": "共鳴解放啾啾專送造成的傷害提升30%。",
+    "zh-cn": "共鸣解放啾啾专送造成的伤害提升30%。",
+    "ja": "共鳴解放キュキュ配達のダメージが30%アップ。",
+    "ko": "공명 해방 찍찍 특송으로 입히는 피해가 30% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001504,
+     "names": {
+      "en": "Lumi's Waveband",
+      "zh-tw": "燈燈的回音頻段",
+      "zh-cn": "灯灯的回音频段",
+      "ja": "灯灯の反響の周波帯",
+      "ko": "루미의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Captain Lumi, At Your Service",
+    "zh-tw": "燈燈正為您派送",
+    "zh-cn": "灯灯正为您派送",
+    "ja": "配達員灯灯が全力配達中",
+    "ko": "루미가 배송 진행 중"
+   },
+   "text": {
+    "en": "Gain 30% Basic Attack DMG Bonus.",
+    "zh-tw": "燈燈普攻傷害加成提升30%。",
+    "zh-cn": "灯灯普攻伤害加成提升30%。",
+    "ja": "灯灯の通常攻撃ダメージが30%アップ。",
+    "ko": "루미의 일반 공격 피해 보너스가 30% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001504,
+     "names": {
+      "en": "Lumi's Waveband",
+      "zh-tw": "燈燈的回音頻段",
+      "zh-cn": "灯灯的回音频段",
+      "ja": "灯灯の反響の周波帯",
+      "ko": "루미의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "Parcel Collected On Time",
+    "zh-tw": "快件已順利簽收",
+    "zh-cn": "快件已顺利签收",
+    "ja": "お荷物配達完了",
+    "ko": "무사히 배송 완료"
+   },
+   "text": {
+    "en": "When Spark is fully recovered, Laser DMG Multiplier is increased by 100%.",
+    "zh-tw": "【光能】充滿時，強光穿射造成的傷害倍率提升100%。",
+    "zh-cn": "【光能】充满时，强光穿射造成的伤害倍率提升100%。",
+    "ja": "【光エネルギー】満タン時、貫通ビーム爆撃のダメージ倍率が100%アップ。",
+    "ko": "「불빛 에너지」가 가득 찰 시, 강한 빛의 투사로 입히는 피해 배율이 100% 상승된다"
+   },
+   "materials": [
+    {
+     "id": 10001504,
+     "names": {
+      "en": "Lumi's Waveband",
+      "zh-tw": "燈燈的回音頻段",
+      "zh-cn": "灯灯的回音频段",
+      "ja": "灯灯の反響の周波帯",
+      "ko": "루미의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "Give Me A Five-star Rating",
+    "zh-tw": "給個五星好評喔",
+    "zh-cn": "给个五星好评哦",
+    "ja": "高評価お願いしますね",
+    "ko": "별점 5개 꼭이요"
+   },
+   "text": {
+    "en": "Casting Resonance Liberation Squeakie Express increases all team members' ATK by 20% for 20s.",
+    "zh-tw": "施放共鳴解放啾啾專送時，隊伍中的角色的攻擊提升20%，持續20秒。",
+    "zh-cn": "施放共鸣解放啾啾专送时，队伍中的角色的攻击提升20%，持续20秒。",
+    "ja": "共鳴解放キュキュ配達発動時、チーム内全員の攻撃力が20%アップ、20秒間持続。",
+    "ko": "공명 해방 찍찍 특송 발동 시, 파티 내 캐릭터의 공격력이 20% 증가하고, 20초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001504,
+     "names": {
+      "en": "Lumi's Waveband",
+      "zh-tw": "燈燈的回音頻段",
+      "zh-cn": "灯灯的回音频段",
+      "ja": "灯灯の反響の周波帯",
+      "ko": "루미의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1504,
+   "profile": {
+    "birthday": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알 수 없음"
+    },
+    "gender": {
+     "en": "Female",
+     "zh-tw": "女",
+     "zh-cn": "女",
+     "ja": "女",
+     "ko": "여성"
+    },
+    "birthplace": {
+     "en": "Huanglong",
+     "zh-tw": "瑝瓏",
+     "zh-cn": "瑝珑",
+     "ja": "瑝瓏",
+     "ko": "황룡"
+    },
+    "affiliation": {
+     "en": "Lollo Logistics",
+     "zh-tw": "嗚嗚物流",
+     "zh-cn": "呜呜物流",
+     "ja": "ブブ物流",
+     "ko": "무무물류"
+    },
+    "introduction": {
+     "en": "Navigator at Lollo Logistics and leader of a transport squad.\nBorn in a mountain village in Yuezhou, Lumi's sincere and caring nature brings warmth to everyone around her.",
+     "zh-tw": "嗚嗚物流的領航員，運輸隊的小組長。\n出身越州的山中村落，真誠熱情，如小太陽般照耀著他人的質樸少女。",
+     "zh-cn": "呜呜物流的领航员，运输队的小组长。\n出身越州的山中村落，真诚热情，如小太阳般照耀着他人的质朴少女。",
+     "ja": "ブブ物流でナビゲーターを務める物流チームの班長。\n越州の山村出身。太陽のように人々を照らす誠実で親切な少女。",
+     "ko": "무무물류의 내비게이터이자 운송팀의 팀장.\n월주 산속 마을 출신이며, 성실하고 열정적이다. 작은 태양처럼 타인을 밝게 비춰주는 순박한 소녀이다"
+    },
+    "resonanceAbility": {
+     "en": "Kaleido Refraction",
+     "zh-tw": "光彩流離",
+     "zh-cn": "光彩流离",
+     "ja": "光輝燦然",
+     "ko": "유동의 광채"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Evaluation Basis: [Resonance Assessment 1159-G]\n\nThe exact timing of Resonator Lumi's Awakening is unclear. Spontaneous luminescence was observed since her childhood, and she gradually gained control over light.\n\nResonator Lumi's Tacet Mark is located on her right leg. Post-Awakening observations have not found any significant physical changes.\n\nLumi's Resonance Spectrum Pattern mirrors the characteristics of light. When she utilizes her Forte, she can convert light into Electro energy and supply it to specific materials.\n\nAnalysis of test samples has revealed a non-convergent Rabelle's Curve with a noticeable periodic waveform. Therefore, Lumi is classified as a Congenital Resonator.",
+     "zh-tw": "鑒定依據：【頻譜檢驗報告RA1159-G】\n對象無明確共鳴時間，幼年時期已有軀體自發光的現象出現，後逐漸掌握對光源的控制能力。\n對象聲痕位於右腿，共鳴後體徵未發現明顯變化。\n共鳴頻譜檢驗圖與已知多種光源接近，在主訴使用共鳴能力時，可嚮導電能量進行轉化，並使轉化能量為特定物質進行供能。\n受試樣本拉貝爾曲線不具收斂性,具有顯著週期性特徵,檢測結果判斷為先天型共鳴者。",
+     "zh-cn": "鉴定依据：【频谱检验报告RA1159-G】\n对象无明确共鸣时间，幼年时期已有躯体自发光的现象出现，后逐渐掌握对光源的控制能力。\n对象声痕位于右腿，共鸣后体征未发现明显变化。\n共鸣频谱检验图与已知多种光源接近，在主诉使用共鸣能力时，可向导电能量进行转化，并使转化能量为特定物质进行供能。\n受试样本拉贝尔曲线不具收敛性,具有显著周期性特征,检测结果判断为先天型共鸣者。",
+     "ja": "測定材料：【周波数スペクトル報告RA1159-G】\n共鳴時間の特定に失敗。幼少期に体から光を放つことが確認された。後に光源を制御する能力も判明。\n音痕は右の大腿部に位置する。共鳴発生後、体に変化は見られない。\n周波数スペクトルグラフは、多数の既知光源と類似していた。共鳴能力使用時、その光を電導エナジーに変換することで、特定の物質にエネルギーを供給できる。\n被検体のラベル曲線は収束する様子が見られず、特徴的な周期性を持つ。検査結果から、先天型共鳴者と判断した。",
+     "ko": "감정 결과: 「주파수 그래프 리포트 RA1159-G」\n명확한 공명 시간은 없고 유년 시기에 이미 자체 발광하는 현상이 나타났으며, 빛에 대한 제어 능력을 점차 가지게 되었다.\n대상의 성흔은 오른쪽 다리에 위치해 있으며, 공명 후 신체적 변화는 보이지 않았다.\n공명 스펙트럼 테스트 그래프는 이미 알려진 여러 가지 광원과 가깝다. 대상이 공명 어빌리티를 사용 시, 전도 에너지로 전환이 가능하며, 전환한 에너지는 특정 물질의 에너지 공급에 사용된다.\n테스트 샘플의 라벨 곡선 그래프 그래프는 수렴성이 없고, 눈에 띄게 주기적 특징을 가지고 있는 것으로 보아 선천성 공명자로 판단된다"
+    },
+    "overclockDiagnosticReport": {
+     "en": "Resonator Lumi's waveform graph shows elliptical fluctuations. The Time Domain pattern is regular, and no abnormal waveforms are observed.\n\nResonant Criticality: High. Resonator Lumi possesses high stability with minimal risk of Overclocking.\n\nRecords indicate no history of Overclocking.\n\nRoutine examinations are advised, with no current need for psychological counseling.",
+     "zh-tw": "受試樣本波形檢測呈現橢圓形波動，時域表示穩定，未見異常波形。\n診斷結果：超頻臨界值高，穩定性高，無超頻風險。\n無過往超頻史。\n建議按時進行身體檢查，暫無需心理輔導。",
+     "zh-cn": "受试样本波形检测呈现椭圆形波动，时域表示稳定，未见异常波形。\n诊断结果：超频临界值高，稳定性高，无超频风险。\n无过往超频史。\n建议按时进行身体检查，暂无需心理辅导。",
+     "ja": "波形は楕円状、異常なし。時間領域も安定。\n診断結果：オーバークロックの閾値は高い数値で安定しており、リスクはない。\nオーバークロック歴なし。\n定期検診を推奨。メンタルケアの必要なし。",
+     "ko": "파형 테스트 그래프는 타원형 파동을 나타내며, 시간 영역은 안정적이며 비정상적인 파형은 보이지 않는다.\n진단 결과: 오버클럭 임계치는 높으며, 안정성도 높은 편이어서 오버클럭 위험이 없다.\n오버클럭 기록 없음.\n심리 상담은 필요치 않으나, 규정된 시간 내 신체검사를 받을 것을 권장한다"
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Jing Chen",
+      "zh-tw": "靜宸",
+      "zh-cn": "静宸",
+      "ja": "Jing Chen",
+      "ko": "Jing Chen"
+     },
+     "ja": {
+      "en": "Suzuki Minori",
+      "zh-tw": "鈴木實里",
+      "zh-cn": "铃木实里",
+      "ja": "鈴木みのり",
+      "ko": "Suzuki Minori"
+     },
+     "ko": {
+      "en": "Jeong Hae Eun",
+      "zh-tw": "Jeong Hae Eun",
+      "zh-cn": "Jeong Hae Eun",
+      "ja": "Jeong Hae Eun",
+      "ko": "정해은"
+     },
+     "en": {
+      "en": "Emily Cass",
+      "zh-tw": "Emily Cass",
+      "zh-cn": "Emily Cass",
+      "ja": "Emily Cass",
+      "ko": "Emily Cass"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 150401,
+     "title": {
+      "en": "Mountain Memories",
+      "zh-tw": "山野記事",
+      "zh-cn": "山野记事",
+      "ja": "山野記",
+      "ko": "산속 일기"
+     },
+     "text": {
+      "en": "Outside an old house in Yuezhou lies a patch of reeds beside a lake. To the north, the water narrows; to the south, it widens, resembling a sliced pear, with the surface shimmering under the night sky.\n\nThe summer air hung thick with heat, lulling the world into a drowsy stupor.\n\nIn the quiet of the evening, Lumi nestled in her mother's arms on a rocking chair by the window. Her eyelids drooped as she gazed out sleepily. The soft breeze from a fan brushed her skin, making her squint with contentment. The chorus of insects filled the yard, and Lumi curled even closer to her mother, lulled by the comforting sounds of the village.\n\nThis small place was Changzhuang. No one could quite remember why it was called that, but they grew accustomed to this name over time.\n\nThe disasters following the Lament had spread across all of Huanglong. Even here, deep in the mountains of Yuezhou, they had left their indelible mark by cutting the village off from the outside world—technology crumbled, and the villagers returned to the old ways—farming, hunting, surviving as their ancestors once had. Life was dictated by the rising and setting sun. Over time, people in Changzhuang became used to the peace and simplicity of this lifestyle.\n\nThe day Lumi was born, the whole house lit up. The swaddled infant glowed softly, catching the eye of every villager. They gathered in the yard, curious to see the newborn who shone like a small beacon. Resonators were rare here, and ones like Lumi, with such innate power, were even rarer. But in a village as tranquil as Changzhuang, there were no grand challenges that even needed a child Resonator to solve. Therefore, Lumi grew up carefree, just like other ordinary children in the village. She learned the ways of the mountains and fields—how to track wild animal traces and how to distinguish which plants might sate a hungry belly.\n\nPeople in Changzhuang enjoyed cooling off under the shade of a tree. As Lumi ran through the trees with her friends, her inborn light flickered as if performing a cheerful dance. The village elders lovingly called her \"Sunshine,\" while her friends dubbed her \"Lumi the Firefly.\" Yet Lumi often wondered about her strange gift, unsure of its purpose. More often than not, it was a nuisance. On hunting trips, her light would flash uncontrollably, startling prey.\n\nAfter being asked to temporarily sit out from the hunts, Lumi's heart sank with a pang of frustration. Alone, she wandered to the marshes by the reeds and sat down. Her glow flickered, dimmed, and then brightened again as she practiced, trying to control the light. Finally, exhaustion set in, and she drifted off to sleep. Despite her struggles, Lumi never felt rushed.\n\nLife in Changzhuang was slow, and there was always time to grow and to learn.\n\nThe shimmering surface of the lake returned to darkness. The night breeze ferried the croaks of frogs away. Tomorrow was another day.",
+      "zh-tw": "越州老屋窗外是一片蘆葦蕩，湖面北窄南寬，形如一瓣切開的梨，湖面在夜色裡閃著粼粼波光。\n夏日暑氣蒸騰，叫人昏昏欲睡。\n傍晚時分，燈燈被母親抱在懷裡坐在窗邊的搖椅上，耷拉著眼皮，滿眼睏倦地朝外看。蒲扇輕輕搖動，絲絲縷縷的涼風讓女孩愜意地眯起眼睛，院裡的樹上蟲鳴唱和，她往母親的懷抱裡又蜷了蜷。\n這個小村落叫長莊，為什麼叫這個名字，村裡人現在也說不出個所以然，只是都叫慣了。\n悲鳴帶來的災害在瑝瓏各地蔓延，位於越州大山中的這個小地方，也因為災害斷了和外界的通路。科技陷入停滯，乃至於進入了倒退，為求謀生，人們重新深入山林打獵、捕魚，依靠農耕維持生活。天長日久，長莊人便也習慣於日出而作日入而息的生活，過著平凡、寧靜而質樸的日子。\n燈燈誕生的那天，整間屋子都被照亮，襁褓中的嬰兒散發著柔軟朦朧的光，猶如一盞明燈。\n所有人都來到院子裡，好奇地注視著熟睡的孩子，這裡的共鳴者很少，如燈燈這樣先天便有特殊之處的就更少。但在這裡，沒有什麼困難非得要小孩子去解決，燈燈也和其他孩子一樣，在山野間快樂地長大，懂得如何辨識林中野獸的痕跡，也了解哪些植株能夠填飽飢餓的肚腹。\n長莊的人們喜愛聚集在樹下乘涼，燈燈總會在這時歡呼著跑來跑去和夥伴們玩耍，那與生俱來的光點也隨著她晃動閃爍。叔公阿婆們笑著叫她小太陽，年紀相仿的朋友們也興奮地說她像一隻螢火蟲，但燈燈從未感受過自己掌中的光亮意義為何——倒是在隨著村民打獵時會因尚不熟悉光芒的控制，而將那些警惕的獸類驚走。\n從狩獵的隊伍中暫時除名後，年幼的女孩不禁感到了一絲挫敗。\n她獨自來到蘆葦蕩邊，嘆了口氣，坐了下來。灼目的光芒亮起，又搖晃著黯淡，燈燈便這樣一遍遍練習如何將光收攏，最終因疲憊而陷入沉睡。\n她並不焦急，長莊的一切生活都如此悠然，沒有什麼是急於去完成的。\n閃爍著微光的湖面重歸黑暗，隻餘下夜風蛙鳴。",
+      "zh-cn": "越州老屋窗外是一片芦苇荡，湖面北窄南宽，形如一瓣切开的梨，湖面在夜色里闪着粼粼波光。\n夏日暑气蒸腾，叫人昏昏欲睡。\n傍晚时分，灯灯被母亲抱在怀里坐在窗边的摇椅上，耷拉着眼皮，满眼困倦地朝外看。蒲扇轻轻摇动，丝丝缕缕的凉风让女孩惬意地眯起眼睛，院里的树上虫鸣唱和，她往母亲的怀抱里又蜷了蜷。\n这个小村落叫长庄，为什么叫这个名字，村里人现在也说不出个所以然，只是都叫惯了。\n悲鸣带来的灾害在瑝珑各地蔓延，位于越州大山中的这个小地方，也因为灾害断了和外界的通路。科技陷入停滞，乃至于进入了倒退，为求谋生，人们重新深入山林打猎、捕鱼，依靠农耕维持生活。天长日久，长庄人便也习惯于日出而作日入而息的生活，过着平凡、宁静而质朴的日子。\n灯灯诞生的那天，整间屋子都被照亮，襁褓中的婴儿散发着柔软朦胧的光，犹如一盏明灯。\n所有人都来到院子里，好奇地注视着熟睡的孩子，这里的共鸣者很少，如灯灯这样先天便有特殊之处的就更少。但在这里，没有什么困难非得要小孩子去解决，灯灯也和其他孩子一样，在山野间快乐地长大，懂得如何辨识林中野兽的痕迹，也了解哪些植株能够填饱饥饿的肚腹。\n长庄的人们喜爱聚集在树下乘凉，灯灯总会在这时欢呼着跑来跑去和伙伴们玩耍，那与生俱来的光点也随着她晃动闪烁。叔公阿婆们笑着叫她小太阳，年纪相仿的朋友们也兴奋地说她像一只萤火虫，但灯灯从未感受过自己掌中的光亮意义为何——倒是在随着村民打猎时会因尚不熟悉光芒的控制，而将那些警惕的兽类惊走。\n从狩猎的队伍中暂时除名后，年幼的女孩不禁感到了一丝挫败。\n她独自来到芦苇荡边，叹了口气，坐了下来。灼目的光芒亮起，又摇晃着黯淡，灯灯便这样一遍遍练习如何将光收拢，最终因疲惫而陷入沉睡。\n她并不焦急，长庄的一切生活都如此悠然，没有什么是急于去完成的。\n闪烁着微光的湖面重归黑暗，只余下夜风蛙鸣。",
+      "ja": "灯灯の実家・越州には、芦が生い茂っている湖が存在する。北側が狭く、南側が広い形状は、半分にカットした梨と似ている。その湖は、夜になると月の光で水面がきらきらと輝く。\n決まって夏頃は蒸し暑くなり、眠気を誘う。\nある日の夕方、窓辺の揺り椅子に座る母に抱かれた灯灯は、眠そうに外を眺めていた。葵扇で扇がれ気持ち良さそうに目を細める。そうして木の上で鳴く虫の声を聞きながら、母の懐で縮こまった。\nこの村は「長庄」と呼ばれているが、名の由来はとうに忘れられ、ただ名前だけがそこに存在する。\n悲鳴は瑝瓏の各地に災いをもたらし、越州の山奥にあるこの村もまた、災害により通行路が塞がれてしまった。その影響で技術の進歩が停滞すると、人々は生き延びるために山の暮らしを再開する。狩りや漁、田畑の耕作をしながら、長庄の人々は日の出とともに働き、日の入りとともに休む平凡で静かな生活を営む。\n灯灯が生まれたその日、部屋中が光で満たされた。生まれたての赤ん坊が放つ柔らかい光は、まるで村を照らす灯りのようだった。\n村人は部屋に集まり、眠っている灯灯を不思議そうに見守る。この村には共鳴者が少なかった。特に生まれつきの共鳴者は、めったに現れない。子どもを働き手にせずとも、村の生活は回っていた。故に灯灯も、周りの子どもたちと同じように山で伸び伸び過ごせた。次第に灯灯は、森の獣が残した痕跡を発見したり、食べられる植物を見分けられるようになった。\n長庄の大人たちが木陰で休んでいる時も、灯灯は友達と元気にはしゃいでいた。きらきら輝く生まれ持った灯りを見て、大人たちは灯灯のことを「お日様のようだ」と笑みを浮かべる。友達は皆、「蛍みたい」と言う。だが、当時の灯灯には、自分の灯りの意味が分からなかった。大人と狩りに出かけた時、光をうまく制御できず、獲物を驚かせ逃がしてしまう。その結果、狩りからしばらく外された灯灯は、とても悔しい思いを味わった。\n芦の生い茂る湖で彼女は一人、ため息をつきながら座り込む。眩しい灯りが浮かび上がっては、また消える。灯灯は自分の力を操れるように、何度も練習を繰り返した。やがて、疲れ切った彼女はそのまま眠りに落ちてしまう。\nしかし、灯灯は焦らなかった。なぜなら、長庄の暮らしは穏やかに時間が進んでいくからだ。急ぐ必要なんてない。\nきらきらと光っていた水面が、再び闇に染まる。遠くから風の音や蛙の鳴き声が聞こえてきた。",
+      "ko": "월주의 낡은 초가집 창밖으로는 갈대밭이 있었다. 이 밭은 북쪽은 좁고 남쪽이 넓어 마치 쪼개진 조롱박 모양새로, 밤에는 저녁 달빛에 비추어 반짝거렸다.\n여름의 무더위는 사람을 졸리게 만들곤 했다.\n저녁 무렵, 루미는 어머니에게 안긴 채 창가의 흔들의자에 앉아 졸린 눈으로 밖을 바라보고 있었다. 마당의 나무에서는 새와 벌레들이 노래하고 있었고, 선선한 부채질과 시원한 산들바람에 만족하며 아이는 어머니의 품속으로 더 파고들었다.\n이 작은 마을의 이름은 장장 마을. 왜 그렇게 불리는지는 마을 사람들도 모르고 이제는 그냥 익숙해진 듯했다.\n비명으로 인한 피해는 황룡 곳곳에 퍼지고, 월주의 깊은 산속에 자리 잡은 이 작은 마을에선 외부와 연결된 통로도 부득이하게 막혀 버렸다. 과학 기술은 멈추기는커녕 퇴보하기에 이르렀다. 생계를 위한 사람들의 삶은 농경시대로 돌아간 듯, 다시 깊은 산속으로 들어가 사냥을 하고 낚시를 했다. 날이 갈수록 장장 마을 사람들은 이런 생활에 적응하게 되었고 평범하고 소박한 삶을 살아갔다.\n루미가 태어나던 그날, 온 방이 빛으로 가득 찼다. 포대기 속의 아기는 부드럽고 밝은 빛을 뿜어내 한 잔의 등불과도 같았다.\n마을 사람들은 마당에 모여 호기심 어린 눈으로 단잠을 자는 아이를 지켜보았다. 여긴 공명자가 적은 편이고, 루미처럼 태어나서부터 특별한 재능을 가진 사람은 더욱 없었다. 하지만 이곳에는 굳이 아이들까지 나설만한 일도 딱히 없었다. 이런 산속에서, 루미도 다른 아이들처럼 무럭무럭 자라며 숲속 야수의 흔적은 어떻게 분간하며, 배를 채울 수 있는 식물은 어떤 것인지 등을 알아 갔다.\n장장 마을 사람들은 모두 나무 그늘을 찾아 모이곤 했고, 루미는 이럴 때마다 환호를 지르며 아이들과 여기저기를 뛰어다녔다. 그리고 태어날 때부터 그녀와 함께한 불빛은 그녀의 몸놀림을 따라 흔들거렸다. 마을의 노인들은 웃으며 그녀를 작은 태양이라고 불렀고 같은 나이대의 아이들도 이를 좋아하며 루미를 반딧불이라고 불렀지만, 루미는 자신이 가진 이 불빛이 어떤 의미인지 한 번도 느끼지 못했다. 마을 사람들과 함께 사냥할 때는 빛의 제어가 미숙해 경계심이 강한 짐승을 놀래켜 달아나게 하기 일쑤였다.\n사냥팀에서 제명당하고 이 어린아이는 좌절을 맛보게 되었다.\n홀로 갈대밭 구석에 온 아이는 한숨을 쉬며 주저앉았다. 그러고는 눈부신 불빛이 밝아지며 잠시 흔들리다 다시 어두워졌다. 이렇게 루미는 계속 빛의 제어 능력을 연습하다 결국 피곤에 지쳐 깊은 잠에 빠지곤 했다.\n그녀는 초조하지 않았다. 장장 마을의 모든 생활은 이토록 한가로웠으며 급할 것이 없었으니까.\n반짝이던 물가의 불빛이 다시 어두워졌다. 밤바람과 개구리 울음소리만을 남기고..."
+     }
+    },
+    {
+     "id": 150402,
+     "title": {
+      "en": "Towards the Horizon",
+      "zh-tw": "向遠方",
+      "zh-cn": "向远方",
+      "ja": "遠くへ",
+      "ko": "멀리멀리"
+     },
+     "text": {
+      "en": "\"Tuesday, clear skies. I watched the sunset from Caidong Peak! But Zhangzhang didn't come… She seems to have lost interest in this kind of thing...\"\n\nLumi paused and closed her notebook in the golden light of the setting sun.\n\nIt was a thick hardcover notebook—a birthday gift from her parents, one she had chosen herself. Once a diary, it had transformed into an exploration journal as she grew older. As a child, Lumi was content wandering the pebble paths of Changzhuang, but now, those paths felt too small. Her curiosity stretched beyond the borders of the village. She longed for the roads that led to the world outside.\n\nThe only problem was—no one had found those roads in a long, long time.\n\nHer father once told her about the many failed attempts. Over the years, many had tried to find a way beyond the mountains, but all had returned empty-handed, lost, or worse. Eventually, the villagers gave up, their focus shifting to more immediate concerns. Life in Changzhuang was demanding—farming from spring to autumn, then bracing for the long winter when the mountains would disappear under a blanket of silver frost, making exploration impossible.\n\nLumi understood the demands of life, yet her curiosity and yearning for adventure burned even brighter. She quickly gathered a group of friends and formed a small exploration team, determined to find a way out. But despite their excitement, failure kicked in—the aftermath of the Lament had seemingly twisted the terrain, eliminating every possible way out, just like it had their forebears.\n\nAt first, the setbacks didn't bother them. They were kids, after all, full of energy and hope. But as time passed, they drifted away. The older ones joined the labor teams, others lost interest. Lumi's once lively group dwindled, and today, her exploration ended earlier than planned as everyone was eager to hurry home before dusk settled in.\n\nLumi sighed.\n\nShe knew that for most of her friends, this was just a way to pass the time.\n\nShe stood up, cupped her hands around her mouth, and shouted toward the mountains, her voice echoing against the rocks and trees before fading into the evening air.\n\nThe sunset blazed across the sky, casting the horizon in shades of red and gold before melting into the soft kiss of the night.\n\nLumi smiled, patting her cheeks lightly. It didn't matter. The thrill of discovering something new, something unknown, still filled her with excitement.\n\n\"…Oh! I'll tell Zhangzhang all about the view when we meet for ice pops tonight. And Beihai, Ming…\"\n\nShe whispered the names of her friends as she waved goodbye to the mountains, then turned and made her way down the hill, alone but content.",
+      "zh-tw": "「星期二，天氣晴。今天在彩洞峰上看見了夕陽！不過，章章沒來，她好像不太想繼續參加活動了……」\n燈燈停下筆，在鎏金般的夕陽中合上了手中的本子。\n這是一個厚封皮筆記本，是父母在她生日時讓她自己選的禮物。\n她以前寫日記，現在就變成了寫探索筆記，這是她十多歲時培養出的愛好——當她奔跑的速度越來越快後，燈燈就不再滿足於徘徊於村中的石子小路，她渴望更開闊的道路，渴望去往外界。\n但在長莊，人們已經很久沒有找到去往外界的路了。\n燈燈聽父親說，過往嘗試尋路的人並不少，但總是以迷途和失敗告終。而為了生活，總是有更要緊的事得忙。\n忙完春，便忙夏，忙完秋，茫茫銀霜便已落滿了山麓。\n女孩理解生活的忙碌，但小小的胸膛中蓬勃好奇心與冒險精神，卻無法就此止息。\n長莊與她共同長大的夥伴們並不少，燈燈很快組織出了一支小小的探索隊，仔仔細細搜尋村莊向外界的道路。然而，或許是因為悲鳴帶來的法則改變，又或者是自然地形的構造被衝擊扭曲，他們遭遇了和自己的父輩一樣的失敗和挫折。\n最初，挫折沒什麼大不了的，孩子們的精力和新鮮勁彷彿無窮無盡，總要有一個出口。但隨著時間的增長，一些年紀稍長的孩子要加入成人的勞作隊伍，不再有空閒；還有一些則是對這項活動失去了興趣，逐漸不再來了。燈燈的隊伍成員越來越少，而今天的活動也因為大家想早點回去而草草結束。\n女孩嘆了口氣。\n這本就是無關緊要的事，她當然知道。\n燈燈站起來，頓了頓，將雙手在嘴側微微攏起，對著綿延無盡的群山發出長長的喊聲。清亮的聲音迴盪著，在山石與深林中碰撞、減弱。\n金紅色的火燒雲在天際燃燒千里，與即將到來的夜色相銜相吻。\n燈燈拍了拍自己的臉頰，露出笑容。\n沒關係，能因探索看到他人未曾見過的景色，就已經非常非常快樂了！\n「……對了！今晚吃冰棒的時候，再把這裡風景特別好看的事告訴章章吧。還有北海，還有阿明……」燈燈低聲數著夥伴們的名字，與群山道別，獨自朝山下走去。",
+      "zh-cn": "“星期二，天气晴。今天在彩洞峰上看见了夕阳！不过，章章没来，她好像不太想继续参加活动了……”\n灯灯停下笔，在鎏金般的夕阳中合上了手中的本子。\n这是一个厚封皮笔记本，是父母在她生日时让她自己选的礼物。\n她以前写日记，现在就变成了写探索笔记，这是她十多岁时培养出的爱好——当她奔跑的速度越来越快后，灯灯就不再满足于徘徊于村中的石子小路，她渴望更开阔的道路，渴望去往外界。\n但在长庄，人们已经很久没有找到去往外界的路了。\n灯灯听父亲说，过往尝试寻路的人并不少，但总是以迷途和失败告终。而为了生活，总是有更要紧的事得忙。\n忙完春，便忙夏，忙完秋，茫茫银霜便已落满了山麓。\n女孩理解生活的忙碌，但小小的胸膛中蓬勃好奇心与冒险精神，却无法就此止息。\n长庄与她共同长大的伙伴们并不少，灯灯很快组织出了一支小小的探索队，仔仔细细搜寻村庄向外界的道路。然而，或许是因为悲鸣带来的法则改变，又或者是自然地形的构造被冲击扭曲，他们遭遇了和自己的父辈一样的失败和挫折。\n最初，挫折没什么大不了的，孩子们的精力和新鲜劲仿佛无穷无尽，总要有一个出口。但随着时间的增长，一些年纪稍长的孩子要加入成人的劳作队伍，不再有空闲；还有一些则是对这项活动失去了兴趣，逐渐不再来了。灯灯的队伍成员越来越少，而今天的活动也因为大家想早点回去而草草结束。\n女孩叹了口气。\n这本就是无关紧要的事，她当然知道。\n灯灯站起来，顿了顿，将双手在嘴侧微微拢起，对着绵延无尽的群山发出长长的喊声。清亮的声音回荡着，在山石与深林中碰撞、减弱。\n金红色的火烧云在天际燃烧千里，与即将到来的夜色相衔相吻。\n灯灯拍了拍自己的脸颊，露出笑容。\n没关系，能因探索看到他人未曾见过的景色，就已经非常非常快乐了！\n“……对了！今晚吃冰棍的时候，再把这里风景特别好看的事告诉章章吧。还有北海，还有阿明……”灯灯低声数着伙伴们的名字，与群山道别，独自朝山下走去。",
+      "ja": "「火曜日、晴れ。今日は彩洞峰で夕日を見た！でも、章ちゃんは一緒に来てくれなかったの。もう探検したくないみたい……」\n書き終えた灯灯は、黄金色の夕日に照らされたノートを閉じる。\nそのノートは、誕生日に両親がくれたプレゼントだった。\n昔は日記をつけていたが、今は探検メモを書いている。十歳の頃から続けてきた。どんどん早く走れるようになった灯灯は、村の小道だけでは満足できなくなった。外に飛び出して、もっと広い世界を見たい気持ちが日に日に強まる。\nしかし長庄から町に繋がる道は、どこに存在するのか分からなくなっていた。\n昔は道を探す人もいたが、誰も発見できなかったのだと灯灯の父は語る。生活のためには、限られた時間を有効に使う必要があったのだ。\nどの季節にも、やらなければならないことがいくつもある。\n灯灯も暮らしの大変さは分かっていた。しかし、日々膨らんでいく好奇心や冒険心は抑えきれなくなっていく。\n長庄には、灯灯と同い年の子どもが少なくなかった。そこで、仲間を集め探検隊を結成した。皆で村中くまなく道を探してみたが、悲鳴が地形を——あるいは世界の法則そのものを変えた影響か、外に繋がる道は一向に見つからない。\nそれでも挫けず、無尽蔵の好奇心で探索を続けた。けれど、歳を重ねるごとに大人の仕事を手伝うことになった者、探検自体に飽きた者などが現れ、仲間は減っていく一方。この日も誰かが帰ろうと言い出し、少し探検しただけで解散になった。\n灯灯はため息をつく。\nでも、これくらいどうってことない。\n立ち上がり両手を口元に当てると、山に向かって大きく叫んだ。木霊した声は、段々と弱まっていく。\n夕焼けが空を赤く染め、夜の帳の訪れを知らせる。\n灯灯は自分の頬を軽く叩き、笑顔を見せた。\n新しい景色を見られただけでも、彼女にとって嬉しい出来事だった。\n「……そうだ！今夜アイスを食べながら、ここで見た景色を章ちゃんに教えてあげよう！北海や明ちゃん、それと……」\n灯灯は仲間の名前を順番に挙げながら、一人で山を下りていった。",
+      "ko": "「화요일, 맑음. 오늘은 채동봉에서 노을을 봤다! 하지만 장장이 안 왔어. 활동을 계속하고 싶지 않나 봐...」\n루미는 펜을 멈추고 황금빛 노을을 바라보며 손에 들고 있던 노트를 덮었다.\n두터운 표지를 가진 노트였다. 어머니와 아버지에게 생일선물로 받은, 루미 자신이 고른 선물이었다.\n이전에는 일기였지만 지금은 탐색 일지가 되어버렸다. 이는 그녀가 어려서부터 계속해온 취미이기도 했다. 달리기 속도가 점점 빨라진 뒤로, 루미는 마을의 자갈길로는 만족하지 못했다. 그녀는 보다 넓은 길을 원했고 바깥세상으로 나가길 갈망했다.\n하지만 사람들은 장장 마을에서 밖으로 통하는 길을 찾지 못한지 오래였다.\n아버지의 얘기를 들어 보면, 이전에도 적지 않은 사람들이 통로를 찾고자 떠났지만 모두 길을 잃거나 실패로 끝났다고 했다. 삶을 사는 데에는 더 급하고 중요한 일이 많기도 했다.\n바쁜 봄이 지나고, 바쁜 여름이 지나고, 가을에도 바쁘고 나면 산골짜기에는 이미 서리가 내리고 있었다.\n살아가는 일은 생각보다 바쁘단 걸 루미 또한 이해했지만, 작은 몸에서 매일같이 커지는 호기심과 모험심의 불씨는 꺼지지 않았다.\n마을에서 루미와 함께 자란 수많은 친구들 덕분에 탐색 소대의 결성은 순조로웠고, 그들은 마을 밖으로 통하는 길을 샅샅이 탐색하기 시작했다. 하지만 비명으로 인한 어떤 규칙의 변화 때문인지, 아니면 자연 지형의 구조가 충격으로 왜곡된 건지, 그들은 어른들이 겪었던 실패와 좌절을 똑같이 겪고 말았다.\n처음 맛봤던 좌절은 별거 없었다. 아이들의 에너지와 호기심은 끝이 없어 해소할 곳이 필요했다. 그러나, 시간이 지나고 점점 성숙해진 아이들은 어른들의 노동에 함께하기 시작했고 여유가 없어졌다. 또 어떤 아이들은 탐색 활동 자체에 흥미를 잃어 다시는 오지 않게 되었다. 루미의 소대 구성원들은 점점 적어졌고, 오늘의 탐색도 모두가 빨리 귀가를 원하는 눈치라 대강 끝나버렸던 것이다.\n소녀는 한숨을 쉬었다.\n원래부터 이 일은 그다지 중요한 것이 아니란 걸 소녀는 누구보다 잘 알고 있었다.\n루미는 자리에서 일어서다 잠시 멈추고는, 두 손을 입 앞에 모아 끝이 보이지 않는 산을 향해 큰 소리로 외쳤다. 청아하고 맑은 목소리는 산속, 숲속에서 울려 퍼지다, 점점 작아졌다.\n붉은색으로 물든 황금빛 구름은 불타오르듯 하늘을 태우며 먼 끝에서 다가오는 밤과 마주치게 되었다.\n루미는 자신의 뺨을 가볍게 두드리며 미소를 지었다.\n괜찮아. 탐색으로 사람들이 보지 못한 경치를 볼 수 있다면 그것으로 충분히 행복해해도 되는 거야!\n「아! 맞다! 여기서 끝내주는 경치를 봤는데, 오늘 밤에 빙수 먹을 때 장장에게 알려줘야지. 그리고 북이랑 명이도...」 루미는 작은 소리로 친구들의 이름을 세며 경치를 등지고는 홀로 산을 내려갔다"
+     }
+    },
+    {
+     "id": 150403,
+     "title": {
+      "en": "Neon City",
+      "zh-tw": "霓虹都市",
+      "zh-cn": "霓虹都市",
+      "ja": "華やかな町で",
+      "ko": "화려한 도시"
+     },
+     "text": {
+      "en": "\"You're awake? Here, drink this.\"\n\nAs her eyes fluttered open, her parched lips met the cool, sweet droplets of water. Her hand instinctively gripped the container, and she eagerly gulped it down.\n\n\"Easy now, don't rush,\" the voice urged, gentle and concerned. \"You'll choke if you drink too fast.\"\n\nAs the last drop slipped down her throat, Lumi blinked, her mind finally clearing. She looked up at the faces of her rescuers—a small squad, three of them, dressed in similar clothing. Their leader, a girl with a kind smile, helped her sit up.\n\n\"Are you from around here? That's a surprise. We were told there's no one living in these parts,\" the girl said, a hint of curiosity in her voice. \"Guess we'll need to update our map.\"\n\n\"Thank you… for saving me,\" Lumi whispered, her words faltering. The world she knew was small, confined to the mountains and the narrow boundaries of Changzhuang. \"A-are you from the outside?\"\n\nThe squad exchanged glances, and it was then that Lumi noticed the emblem on their uniforms—a chubby hamster wearing a straw hat, grinning adorably.\n\nA hand reached out, helping Lumi to her feet.\n\n\"Sorry for the late introduction. We're from Lollo Logistics, a delivery squad.\"\n\nMonths later, Chengxiao smiled, setting down the comb and patting Lumi's shoulder.\n\n\"Take a look. How do you feel?\"\n\nLumi stared at her reflection, stunned by the unfamiliar face in the mirror. The girl staring back at her had neat curls and wore a clean, fitted Lollo Logistics uniform—looking every bit the city dweller she had become.\n\nChengxiao, the leader of the squad that had rescued her, had taken Lumi from the quiet of Changzhuang to the bustling city and taken her under her wing. She was quick-witted, reliable, and now Lumi's mentor at Lollo Logistics.\n\n\"I look… different,\" Lumi muttered, scratching her head shyly. \"Thank you, Chengxiao.\"\n\n\"None of that formality now,\" Chengxiao laughed. \"I'm off to deliver some documents. Cafeteria later?\"\n\n\"Sure!\"\n\nAs the door closed, Lumi returned to stare at the mirror, her gaze lingering on her reflection for a while.\n\nHaving just passed the Lollo Logistics assessment, she was still adjusting to city life. The city was a whirlwind compared to the quiet village she had left behind. The streets buzzed with life, day and night. Even in the dead of night, lights flickered, and voices filled the air. Walls and doors were everywhere, and restrictions at every corner. In Changzhuang, she could run free, straight through the open land for as long as she wanted. Here, every step had to be measured carefully. The crowded markets left her both energized and overwhelmed.\n\n\"Take it slow, Lumi,\" she murmured to herself. \"No rush. No rush…\"\n\nGrabbing her straw hat, Lumi took a deep breath and opened the door, ready to face the city once more.",
+      "zh-tw": "「你醒了？來，先喝口水。」\n她艱難地睜開眼，乾澀的嘴唇便接觸到甘甜冰涼的水珠。燈燈在本能中接住了手中的東西，急不可耐地吞嚥起來。\n那個聲音帶著擔憂與關切：「慢點，慢點……別嗆著啦……」\n燈燈飲盡了水，才終於定下神，看向搭救她的人們。\n他們一共三人，穿著相似的服裝，看起來是一支小隊。為首的女孩正扶著她，朝她微笑：「你是住在附近的山民？我之前聽其他同事說，這片區域沒有住民。看起來，咱們系統裡的地圖標識得更新了。」\n「謝謝你們……你、你們是……外頭的人？」燈燈努力斟酌詞語，但還是沒能找到一個恰當的形容。山裡，山外，她所知的世界並不大。\n幾人對視一眼，就在這時，藉由他們手中的照明設備，燈燈看到了他們裝備上的圖樣。\n那是一隻圓滾滾的倉鼠，正戴著斗笠，露出憨態可掬的笑容。\n一隻手伸過來，將燈燈從地上拉起，讓她得以站穩。\n「我們，是嗚嗚物流的運輸小隊。」\n\n「好了。你看看，怎麼樣？」澄霄放下梳子，笑著拍了拍她的肩膀。\n燈燈看著鏡子裡的自己，怔愣住，感覺那張面孔有些陌生。\n澄霄是救下她的那支嗚嗚物流小隊的組長，也是後來帶著她離開長莊來到繁華城區的人。她口才極佳，手也很巧，燈燈作為新加入嗚嗚物流的成員，正跟著對方學習。\n鏡子裡的她扎著兩個俏皮的圓形髮捲，穿著嗚嗚物流新發的制服，看起來完完全全是個都市人了。\n「蠻好的喔……」燈燈有點不好意思地撓撓頭，「謝謝你，澄霄姐。」\n「客氣什麼。我先去把資料送過去，晚點在食堂見？」\n「好哇好哇！」\n宿舍房間重歸安靜，燈燈又對著鏡子發了會兒呆，這才用力拍了拍自己的面頰。\n剛通過嗚嗚物流的新人考核，她還在適應這座城市。\n與長莊的寧靜不同，這裡極為喧鬧，不管走到哪裡都有人聲交談，即便在深夜也有燈火和遊人。到處都橫恆著許多的牆、許多的門、許多禁止通行的地方……在山野和村莊中，燈燈能沿著直線飛奔很久，現在就只能謹慎地前行。她在市集中行走著，感到熱鬧，也感到拘束。\n「呼……慢慢來，不著急，不著急……」\n燈燈又小聲念了幾次，拿上斗笠，推開門。",
+      "zh-cn": "“你醒了？来，先喝口水。”\n她艰难地睁开眼，干涩的嘴唇便接触到甘甜冰凉的水珠。灯灯在本能中接住了手中的东西，急不可耐地吞咽起来。\n那个声音带着担忧与关切：“慢点儿，慢点儿……别呛着啦……”\n灯灯饮尽了水，才终于定下神，看向搭救她的人们。\n他们一共三人，穿着相似的服装，看起来是一支小队。为首的女孩正扶着她，朝她微笑：“你是住在附近的山民？我之前听其他同事说，这片区域没有住民。看起来，咱们系统里的地图标识得更新了。”\n“谢谢你们……你、你们是……外头的人？”灯灯努力斟酌词语，但还是没能找到一个恰当的形容。山里，山外，她所知的世界并不大。\n几人对视一眼，就在这时，藉由他们手中的照明设备，灯灯看到了他们装备上的图样。\n那是一只圆滚滚的仓鼠，正戴着斗笠，露出憨态可掬的笑容。\n一只手伸过来，将灯灯从地上拉起，让她得以站稳。\n“我们，是呜呜物流的运输小队。”\n\n“好了。你看看，怎么样？”澄霄放下梳子，笑着拍了拍她的肩膀。\n灯灯看着镜子里的自己，怔愣住，感觉那张面孔有些陌生。\n澄霄是救下她的那支呜呜物流小队的组长，也是后来带着她离开长庄来到繁华城区的人。她口才极佳，手也很巧，灯灯作为新加入呜呜物流的成员，正跟着对方学习。\n镜子里的她扎着两个俏皮的圆形发卷，穿着呜呜物流新发的制服，看起来完完全全是个都市人了。\n“蛮好的喔……”灯灯有点儿不好意思地挠挠头，“谢谢你，澄霄姐。”\n“客气啥。我先去把资料送过去，晚点在食堂见？”\n“好哇好哇！”\n宿舍房间重归安静，灯灯又对着镜子发了会儿呆，这才用力拍了拍自己的面颊。\n刚通过呜呜物流的新人考核，她还在适应这座城市。\n与长庄的宁静不同，这里极为喧闹，不管走到哪里都有人声交谈，即便在深夜也有灯火和游人。到处都横恒着许多的墙、许多的门、许多禁止通行的地方……在山野和村庄中，灯灯能沿着直线飞奔很久，现在就只能谨慎地前行。她在市集中行走着，感到热闹，也感到拘束。\n“呼……慢慢来，不着急，不着急……”\n灯灯又小声念了几次，拿上斗笠，推开门。",
+      "ja": "「良かった、目が覚めたみたいだね」\n彼女は目を開けると、美味しそうな水を見た瞬間、本能的に手を伸ばし勢いよく飲み始めた。\n「むせちゃうよ、もっとゆっくり……」と、心配される。\n水を飲み終えた灯灯は、ようやく自分を助けてくれた人たちの顔を見る。\n彼女たち三人は、似たような服を着ていた。\nリーダーと思しき女性が灯灯を支えながら、笑顔で話しかけてくる。「近くの村に住んでるの？このエリアには村なんて存在しないって、同僚から聞いたんだけど……帰ったらマップをアップデートしてもらわなくちゃ」\n「助けてくれてありがとう。あ、あなたたちは……外の人？」いくら考えを巡らしても、灯灯は適切な表現が浮かばなかった。山の中だけが、彼女の知る世界だからだ。\n不思議に思った三人がどう反応するか考えている間に、灯灯は彼女たちの持っている装備に、初めて見る印があることに気づく。\nそれは笠を被って可愛く笑う、まん丸なハムスターだった。\n灯灯は支えてもらいながら立ち上がる。\n「私たちは、ブブ物流だよ」\n\n「はい、これでバッチリだね」澄霄が櫛を下ろし、灯灯の肩を笑顔で叩いた。\n灯灯は鏡に映る自分の姿を見て驚く。まるで、知らない誰かを見ているような気がしたからだ。\n物流チームの班長を務めている澄霄は、灯灯を助けてから町に連れて行ってくれた。話し上手で器用な彼女に習いながら、灯灯はブブ物流で過ごしている。\n鏡に映る灯灯は髪を可愛く結い上げ、ブブ物流の制服に身を包んでいた。もうすっかり、都市部で過ごす人たちと変わらない。\n「よく似合ってるね」灯灯は恥ずかしがりながら頭をかき、「……ありがとう、澄霄さん」とお礼を言う。\n「どういたしまして。私は先に資料を届けてくるから、また食堂で会おうね」\n「はい！」\n寮は再び静かになった。灯灯は鏡の自分をしばらく見つめてから、力強く頬を叩いた。\nブブ物流の新人試験をパスしたばかりの灯灯は、まだまだこの町に馴染む努力をしている段階だ。\n静かな長庄と違い、ここは賑やかだった。どこに行っても人の声が聞こえてくる。深夜になっても灯りがついている。至る所に壁やドア、通行止めの道がある。村では自由に走れたが、ここでは気をつけなくてはならなくなった。賑やかさを感じる一方、窮屈にも感じる。\n「ふぅ……大丈夫、少しずつ慣れていこう」\nそう呟くと、灯灯は笠を手にドアを押し開けた。",
+      "ko": "「일어났네요. 여기, 일단 물 좀 마셔요.」\n힘겹게 눈을 뜨며 그녀의 마른 입술에는 차갑지만 촉촉한 촉감이 느껴졌다. 루미는 본능적으로 손에 쥐고 있던 것을 입에 대며 급하게 마시려 했다.\n다시 들리는 목소리에 걱정이 가득하다. 「천천히, 천천히 마셔요... 사레들려요.」\n양껏 마신 루미는 이제야 정신을 차리고는, 그녀를 구해준 사람들을 바라보았다.\n비슷한 복장의 세 사람은 보아하니 같은 소대인 듯했다. 그중 한 소녀가 그녀를 부축하며 미소를 지었다. 「혹시 이 근처에 살고 있나요? 하지만 이 지역엔 주민이 없다고 동료에게 들었는데... 저희 시스템의 지도 표시도 업데이트가 필요하겠네요.」\n「고마워요. 당... 당신들... 바깥사람이죠?」 루미는 아무리 머리를 짜내도 지금 이 순간에 사용할 만한 알맞은 단어가 생각나지 않았다. 안쪽, 그리고 바깥. 그녀가 아는 세상은 그리 크지 않았기 때문이다.\n그 사람들이 서로 마주 보는 그때, 그들이 들고 있던 조명에 비춰 루미는 그들의 장비에 그려진 그림을 보게 되었다.\n그것은 통통한 몸통에 삿갓을 쓰고 있으며, 천진난만하고 귀여운 웃음을 짓고 있는 한 마리의 햄스터였다.\n한 명이 손을 뻗어 루미가 일어날 수 있도록 그녀를 부축했다.\n「저희는, 무무물류 운송팀입니다.」\n\n「끝났어. 이제 봐봐. 어때?」 청운은 빗을 놓고 웃으면서 그녀의 어깨를 쳤다.\n거울 속의 자신을 보게 된 루미는 넋을 잃었다. 거울 속의 얼굴이 낯설었다.\n청운은 그녀를 구해준 무무 물류 운송팀의 팀장이자, 그녀를 장장 마을에서부터 번화한 도시로 데려다준 사람이었다. 그녀는 말재주와 솜씨가 좋아, 무무 물류의 신입인 루미는 그녀 밑에서 배우고 있었다.\n거울 속 루미는 귀여운 머리를 꼬아 묶고, 무무 물류에서 지급된 새 제복을 입고 있어 이제는 완전히 도시 사람처럼 보였다.\n「괜찮네요...」 루미는 쑥스러운 듯 머리를 긁적긁적하였다.「고마워요. 청운 언니.」\n「뭐라는 거야~ 빨리 자료를 보내줘야 해서 먼저 갈게. 이따 식당에서 볼까?」\n「네네!」\n기숙사는 다시 조용해졌다. 루미는 거울을 보며 멍 때리다 두 뺨에 힘을 줘 두드렸다.\n이제야 무무 물류 신입 평가를 통과한 루미는 아직까지 이 도시에 적응 중이었다.\n장장 마을의 고요함과 달리 여긴 극도로 떠들썩했다. 어디에 가든 사람들의 이야기 소리가 들렸고, 늦은 밤에도 밝은 등불에 행인들이 있었다. 곳곳에 늘어선 벽, 셀 수조차 없는 문, 수많은 통행금지 구역... 산속 마을 시절 루미는 길을 따라 줄곧 달려도 괜찮았지만, 지금은 차근차근 나아갈 수밖에 없었다. 떠들썩한 시장 사이를 걷던 그녀는 약간의 답답함을 느꼈다.\n「후... 천천히. 다급할 필요 없어...」\n루미는 또 작은 소리로 몇 마디를 내뱉고는 삿갓을 들고 문을 나섰다"
+     }
+    },
+    {
+     "id": 150404,
+     "title": {
+      "en": "Through Waters and Mountains",
+      "zh-tw": "萬水千山",
+      "zh-cn": "万水千山",
+      "ja": "千山万水",
+      "ko": "수많은 강과 산"
+     },
+     "text": {
+      "en": "\"Squeakie, I'm feeling dizzy…\"\n\nLumi murmured, leaning against the edge of the bed as the ship rocked beneath her. The waves crashed against the hull with a roar, and the violent turbulence made one feel like it might drag them into the depths. She clutched her hamster plushie tightly, closing her eyes, waiting for this torturous journey to end.\n\nDays later, the port finally came into view, where the sea met the sky. Seagulls squawked in the distance, and Lumi exhaled a breath of relief as she stepped onto solid ground. \"Thank goodness,\" she muttered. Her two companions, Tangtang and Fulei, staggered behind her, still pale from seasickness.\n\n\"You two okay?\" Lumi ran her fingers through her curls and led them to a nearby bench for rest.\n\n\"Lumi, was it this bad when you first came to Rinascita?\" Tangtang, his head still drooping, asked.\n\nLumi chuckled. \"Oh yeah! That's why I told you to stay fit. There are places way harder to reach than this.\"\n\nTangtang groaned, nodding. \"Why did you recover so quickly? You were just as seasick as us a moment ago...\"\n\nLumi grinned, remembering her first trip here with Chengxiao. \"Trust me, I was just as bad. My legs felt weak, I wanted to throw up, and I almost swore never to set foot on a ship again!\"\n\nFulei nodded in agreement, \"The ship did rock hard. It was terrifying…\"\n\nTangtang and Fulei were newbies who just joined Lollo Logistics and were assigned to Lumi's team for training. Lollo Logistics had entrusted her with guiding them through the ropes, but leading a team? Lumi wasn't so sure she was ready for that kind of responsibility. It wasn't because she hated caring for others; she was just worried that she might not meet these hopeful newcomers' expectations. Chengxiao had always made it look easy—could she really do the same?\n\n\"Lumi,\" Tangtang said, interrupting her thoughts, \"You always talk about Chengxiao, but I've never seen her at the branch. Where is she?\"\n\n\"She doesn't work in the field anymore,\" Lumi replied softly.\n\n\"What? But didn't you say she was an 'Outstanding Navigator' every year? Why would she quit?\" Fulei asked, wide-eyed.\n\nLumi gazed up at the blue sky, the expanse above Ragunna remarkably clear.\n\n\"Because... of life,\" she explained, as she had once before in her childhood. \"Sometimes life leads you down different paths. Solaris is huge, and being in Lollo Logistics means traveling year-round. Chengxiao wanted something more stable, so she moved on.\"\n\nTangtang tilted her head. \"And what about you? Did your family mind you doing this?\"\n\n\"They had their concerns,\" Lumi admitted. \"But this is my life, and I love it—traveling, seeing new things, connecting people across Solaris. That's what Lollo Logistics is all about. Chengxiao taught me a lot, and I'll do my best to pass it on to you both.\"\n\nHer words hung in the air as the two newcomers considered them.\n\nLumi smiled. \"Life is full of comings and goings,\" she continued. \"Some people get off the ship, others get on. But as long as there are those willing to carry the torch, our 'We Promise, We Deliver' motto will keep going strong.\"\n\nLumi stood up and gave a good stretch. Squeakie perched on her shoulder, nuzzling her cheek. \"Rest for another ten minutes, then we're off. Oh, you want some famous Ragunna's triple scoop ice cream? My treat!\"\n\n\"Yes!\"\n\n\"Please!\"",
+      "zh-tw": "「啾啾，我頭暈得厲害……」\n燈燈依靠在床沿，透過窗戶向外看去。大海的波濤呼嘯著拍擊船身，顛簸之劇烈總讓人以為下一瞬便要沉入水中。\n她抱緊懷中的倉鼠玩偶，閉上眼睛，等待著靠岸。\n又過了數天，海鳥聲縈繞的港口才終於出現了水天相接的盡頭。\n燈燈迫不及待地重新踩上土地，呼出一口氣，轉身問和她一樣出現了暈船症狀的兩名同行者，「塘塘，扶磊，你倆還好嗎？」\n兩個年輕人虛弱地點了點頭，燈燈撓了撓髮捲，帶著他們先到港口的長椅上休息。\n「燈燈組長，你以前來黎那汐塔，也要坐這麼久時間的船啊？」塘塘耷拉著腦袋問道。\n「是囉！所以我和你倆說啦，得多鍛鍊，保持體力，好多地方比這裡過去還困難！」\n「為什麼你剛才還那麼暈，這會兒就好了……」\n「嘿嘿，我第一次和澄霄姐來的時候，也和你們一樣。腿軟，想吐，差點就想說再不來了！」\n扶磊深以為然地點頭：「船晃那麼厲害，就是很嚇人……」\n扶磊和塘塘是加入不久的新人，被分到了燈燈的手下。嗚嗚物流想讓她試著帶隊，培養新人。小組長……燈燈在心裡砸吧這個詞，我也要當組長了？她倒不覺得照顧人累，因為她自己就是這樣被照顧著成長的，只是擔心自己做得不好，讓新人對物流工作失去信心。\n希望我也能像澄霄姐那樣做得好。\n「燈燈組長，總是聽你說起澄霄姐，但我卻沒有在支部裡見過她？」塘塘好奇道。\n「她已經不做這行了。」\n「啊？燈燈姐你之前不是說，她年年都被評上了優秀領航員嘛！這是為什麼？」撫磊也插話道。\n燈燈仰天，拉古那上方的天穹格外澄澈、格外藍。\n「因為……生活哇。」她如兒時那樣向周遭的人解釋道，「生活就是有很多要顧慮的事，索拉里斯這麼大，嗚嗚物流就是得一年到頭到處跑，澄霄姐後面想安穩些，就不幹咧。」\n「燈燈姐呢？家裡沒提過意見嗎？」\n「他們還好，意見是有過，但這是我的人生。我挺喜歡到處跑的，能看到很多新鮮的東西。而且……就因為索拉里斯這麼大，不是每個人都能時時啟程，才需要我們嗚嗚物流把大家連接在一起！澄霄姐教了我很多，之後我也會教給你們。」\n兩名新人露出若有所思的表情。\n「生活都是來來去去啦，有人上車，有人下車，但總會有人願意繼承咱們「使命必達」的理念，這就夠咧！」燈燈站起身，伸了個懶腰。啾啾順勢爬到她的肩膀上，她摸了摸倉鼠的腦袋，「再休息十分鐘，咱們就出發。對了，你們想不想吃拉古那特產的三球冰淇淋哇？我請你們！」\n「要！」\n「我也要！」",
+      "zh-cn": "“啾啾，我头晕得厉害……”\n灯灯依靠在床沿，透过窗户向外看去。大海的波涛呼啸着拍击船身，颠簸之剧烈总让人以为下一瞬便要沉入水中。\n她抱紧怀中的仓鼠玩偶，闭上眼睛，等待着靠岸。\n又过了数天，海鸟声萦绕的港口才终于出现了水天相接的尽头。\n灯灯迫不及待地重新踩上土地，呼出一口气，转身问和她一样出现了晕船症状的两名同行者，“塘塘，扶磊，你俩还好不？”\n两个年轻人虚弱地点了点头，灯灯挠了挠发卷，带着他们先到港口的长椅上休息。\n“灯灯组长，你以前来黎那汐塔，也要坐这么久时间的船啊？”塘塘耷拉着脑袋问道。\n“是啰！所以我和你俩说啦，得多锻炼，保持体力，好多地方比这里过去还困难！”\n“为什么你刚才还那么晕，这会儿就好了……”\n“嘿嘿，我第一次和澄霄姐来的时候，也和你们一样。腿软，想吐，差点就想说再不来了！”\n扶磊深以为然地点头：“船晃那么厉害，就是很吓人……”\n扶磊和塘塘是加入不久的新人，被分到了灯灯的手下。呜呜物流想让她试着带队，培养新人。小组长……灯灯在心里砸吧这个词，我也要当组长了？她倒不觉得照顾人累，因为她自己就是这样被照顾着成长的，只是担心自己干得不好，让新人对物流工作失去信心。\n希望我也能像澄霄姐那样做得好。\n“灯灯组长，总是听你说起澄霄姐，但我却没有在支部里见过她？”塘塘好奇道。\n“她已经不做这行了。”\n“啊？灯灯姐你之前不是说，她年年都被评上了优秀领航员嘛！这是为啥？”抚磊也插话道。\n灯灯仰天，拉古那上方的天穹格外澄澈、格外蓝。\n“因为……生活哇。”她如儿时那样向周遭的人解释道，“生活就是有很多要顾虑的事，索拉里斯这么大，呜呜物流就是得一年到头到处跑，澄霄姐后面想安稳些，就不干咧。”\n“灯灯姐呢？家里没提过意见吗？”\n“他们还好，意见是有过，但这是我的人生。我挺喜欢到处跑的，能看到很多新鲜的东西。而且……就因为索拉里斯这么大，不是每个人都能时时启程，才需要我们呜呜物流把大家连接在一起！澄霄姐教了我很多，之后我也会教给你们。”\n两名新人露出若有所思的表情。\n“生活都是来来去去啦，有人上车，有人下车，但总会有人愿意继承咱们「使命必达」的理念，这就够咧！”灯灯站起身，伸了个懒腰。啾啾顺势爬到她的肩膀上，她摸了摸仓鼠的脑袋，“再休息十分钟，咱们就出发。对了，你们想不想吃拉古那特产的三球冰淇淋哇？我请你们！”\n“要！”\n“我也要！”",
+      "ja": "「キュキュ、めまいが……」\nベッドに座りながら、灯灯は窓越しに海を眺めていた。波が船を沈める勢いで押し寄せてくる。\n彼女はハムスターのぬいぐるみを抱きしめ、目を閉じながら船が無事に着くよう願う。\n数日後、ウミネコの鳴き声とともに港が見えてきた。\nいても立ってもいられず、灯灯はすぐに船を降りた。そして、同じく船酔いをしていた二人に声をかける。「塘塘、扶磊、大丈夫？」\n若い二人は弱々しく頷く。灯灯は髪をかきあげながら、二人を近くのベンチまで連れていった。\n「灯灯班長、前にリナシータに来た時も、こんな長旅だったんですか？」塘塘は疲れた様子で聞く。\n「そうだよ！だから言ったでしょ？もっと鍛錬しなくちゃって。リナシータよりも大変な場所もいっぱいあるよ！」\n「さっきまで班長もつらそうだったのに、どうしてそんな……」\n「へへ、初めて澄霄さんと来た時、わたしも一緒だったの。足がふらついて、吐き気がすごかったから、もう二度と来ないって思ったんだ！」\n扶磊は心から同意しているような表情を浮かべながら頷く。「あんな大きい揺れ、怖くて当然ですよ……」\n二人は灯灯のチームに配属された新人だった。\nブブ物流は灯灯を班長に命じ、新人育成を任せた。灯灯は「班長」の響きを噛みしめる。「いよいよ自分も班長になるんだ。育ててもらった分、わたしも頑張らないと」しかし、自分のせいで新人が挫けてしまったらと思うと怖かった。\nいつか、澄霄さんのようになりたい。\n「灯灯班長、いつも澄霄さんの名前を口にしますけど、支店で一度も見かけないのはどうしてですか……？」と、塘塘は不思議そうに聞く。「澄霄さんは、辞めちゃったの」\n「えっ……でも、前に言ってませんでしたか？澄霄さんは毎年優秀なナビゲーターとして評価されていたって。なのに……」扶磊は疑問を浮かべる。\n灯灯は空を見上げる。ラグーナの空は、青く澄み渡っていた。\n「……生活のため、かな」灯灯は昔を思い出しながら、二人に説明する。「生きてると、問題がいっぱいあるでしょ？ブブ物流は一年中、ソラリスをあちこち駆け回る。けど澄霄さんは、たぶん落ち着いた暮らしがしたかったんだと思うよ」\n「灯灯さんは、家族に何か言われないんですか？」\n「言われるよ、もちろん。でも、これは私の人生だから。各地に足を運んで、いろんなものを見て回るのが好きなんだ。それに、ソラリスの誰もが旅に出られるわけじゃない。だからこそ、わたしたちブブ物流がみんなを繋ぐの！澄霄さんから学んだこと、二人にもいっぱい教えるよ」\n二人の新人は、少し考えるような仕草を見せた。\n「生活も大事。旅に出る人もいれば、安定した暮らしがしたい人もいる。だから、その分わたしたちが「届けるまでが配送」を理念に、みんなを繋げばいいと思うんだ！」灯灯が立ち上がり腰を伸ばすと、キュキュは肩に乗った。優しくキュキュの頭を撫でた灯灯は、二人に声をかける。「10分くらい休んだら出発するよ。そうだ、ラグーナのトリプルアイスを食べにいこう。わたしがおごるよ！」\n「食べたいです！」\n「私も！」",
+      "ko": "「찍찍, 너무 어지러워...」\n루미는 침대의 가장자리에 기댄 채 창밖을 바라보았다. 거센 파도가 배에 부딪치며, 선실은 사람을 바닷속으로 내던지듯 격렬하게 흔들거렸다.\n그녀는 품속의 햄스터 인형을 꼭 끌어안으며 눈을 감고 도착을 기다렸다.\n또 며칠의 시간이 지나, 바닷새가 맴도는 항구가 이제야 수평선 끝에서 모습을 드러냈다.\n참기 힘들었던 루미는 재빨리 땅에 발을 디디고는 긴 숨을 내쉬었다. 그러고는 같은 배멀미로 고통받던 옆의 일행에게 물었다.「연이, 마레. 모두 괜찮아요?」\n두 젊은이는 나약하게 고래를 끄덕였다. 루미는 머리를 긁적거리고는 그들을 데리고 항구 주변의 벤치에 앉아 쉬게 했다.\n「루미 팀장님, 예전에 리나시타에 올 때도 이렇게 오래 배를 타야 했나요?」 연이가 머리를 숙인 채 물었다.\n「당연하죠! 그래서 제가 두 분에게 항상 하는 말이 단련! 그리고 체력 유지잖아요. 여기에 오는 것보다 더 힘든 곳도 엄청 많아요!」\n「팀장님은 처음에는 멀미를 그렇게 하더니... 어떻게 바로 괜찮아 지신 거죠?」\n「헤헤, 저도 청운 언니와 여기에 처음 왔을 때는 두 분과 같았어요. 다리에 힘 풀리고, 토하고 싶고... 다시는 안 올 거라고 말할 뻔했죠.」\n마레는 그녀의 말에 인정하듯이 고개를 끄덕였다. 「배가 흔들리는 게... 장난이 아니더라고요...」\n마레와 연이는 가입한 지 얼마 안 된, 루미 밑으로 들어온 신입이다. 무무물류는 루미에게 이 신입들을 교육하고 이끌어 주기를 원했다. 팀장... 자신도 이제 팀장이 되었다는 사실에 루미는 평소와 다른 기분을 느꼈다. 자신도 보살핌 아래에서 성장했으니, 다른 사람을 보살피는 것이 힘든 것보다 자신이 그 역할을 해내지 못할까 걱정인 것이었다. 또 신입이 그것으로 인해 물류 업무를 포기하게 되지는 않을까 걱정했다.\n자신 역시 청운 언니처럼 잘 해내기를 간절히 바랄 뿐이었다.\n「루미 팀장님. 청운 언니의 얘기를 자주 하시던데, 저는 아직 지부에서 보지 못했는데요...?」 연이가 물었다.\n「청운 언니는 이미 그만뒀어요.」\n「네? 그분이 매년 우수 내비게이터로 선정됐다고 알려 주셨잖아요. 대체 왜...」 마레도 끼어들어 말했다.\n루미는 고개를 들어 라군나의 구름 한 점 없는 맑고 짙푸른 하늘을 바라보았다.\n「삶... 때문이죠.」 그녀는 어릴 때처럼 주변 사람에게 말했다. 「삶이란 원래 고려해야 할 일이 많으니까요. 솔라리스는 드넓고, 무무 물류는 항상 떠돌아다녀야 하는 상황이니. 평범하게 살고 싶은 청운 언니는 그냥 그만두었죠.」\n「루미 팀장님은요? 집에서 뭐라 안 하세요?」\n「말 나온 적은 있죠. 하지만 이건 제 인생이잖아요. 전 사실 돌아다니는 게 좋아요. 새로운 것들을 많이 보게 되니까요. 그리고... 솔라리스는 정말 크지만 아무나 이렇게 시간 내서 여행을 떠날 수는 없잖아요. 그래서 우리 무무 물류가 여러분을 하나로 연결해 주는 거죠! 청운 언니도 저에게 많은 걸 알려줬으니, 그걸 나중에는 제가 두 분께 모두 가르쳐 드리죠.」\n신입들은 생각에 잠긴 듯한 표정을 지었다.\n「삶이란 오고 가고, 오는 사람이 있으면 가는 사람도 있는 거니까요. 하지만 우리는 '반드시 임무 완수!' 의 신념을 이어받는 사람이 계속 나타나는 것만으로 충분하죠!」 루미는 다시 일어서서 기지개를 폈다. 그리고 그녀 어깨에 기어오른 찍찍의 머리를 쓰다듬었다. 「그럼 10분만 더 쉬고 출발합시다. 아 맞다! 두 분 라군나 특산 스리볼 아이스크림 드셔볼래요? 제가 쏠게요!」\n「네! 잘 먹겠습니다!」\n「저도! 너무 좋아요!」"
+     }
+    },
+    {
+     "id": 150405,
+     "title": {
+      "en": "On the Road",
+      "zh-tw": "在路上",
+      "zh-cn": "在路上",
+      "ja": "旅の途中で",
+      "ko": "길 위에서"
+     },
+     "text": {
+      "male": {
+       "en": "Ever since its connection to the outside world resumed, Changzhuang had experienced a dramatic change. New buildings and amenities were everywhere, yet when Lumi returned home, she felt a deep wave of nostalgia.\n\nPerhaps those who longed for change had already departed, like Lumi once before, while those who remained had maintained their old habits and daily rhythms. The sun was dipping low, and as she walked through the village, smoke from cooking fires curled lazily into the sky, mingling with the sounds of laughter and the hum of evening insects.\n\nHer parents welcomed her home, placing a steaming bowl of noodles in front of her—the meat was generous, the broth rich, supplemented by a spoonful of fragrant chili oil.\n\nLumi dug in, the heat making her cheeks flush as she slurped the noodles eagerly. Her mother chuckled softly, passing her a glass of water.\n\n\"Slow down, Lumi, no one's going to steal your food,\" her mother teased.\n\nAfter a deep sip of water and broth, she leaned back, letting out a contented sigh.\n\nHer father, seated nearby, tapped his pipe. \"Been away for a long time, huh? How's your work?\"\n\nLumi smiled. \"It's been tough, but things are getting better. Someone really helped me out—a hero from Jinzhou, actually!\"\n\nHer mother raised an eyebrow, amused. \"Oh? Our little Lumi rubbing elbows with big shots now?\"\n\nLumi laughed, her eyes bright. \"It's true! I was struggling with some work stuff, but thanks to him, I turned it all around. Here's what happened…\"\n\nThe next morning, with the village still shrouded in the quiet calm of dawn, Lumi left home to enjoy the morning landscape of the fields. It hadn't changed beyond recognition. It still bore the vestiges of the place that had shaped her.\n\nShe wandered without aim, lost in thought until a gentle pat on the shoulder brought her back to the present.\n\n\"Lumi? What are you doing all the way out here?\"\n\nLumi blinked and turned to see Zhangzhang, her childhood friend, standing behind her, smiling.\n\n\"Oh, Zhangzhang! I was just… reminiscing. It's been a while.\" Lumi's gaze drifted to the newly paved road winding through the hills. \"I can't even tell where we are.\"\n\nZhangzhang laughed. \"Yeah, it just got finished recently—much smoother than before, huh? It was once your favorite place, you remember?\" She shifted her gaze to the road and continued, \"Not many people come through, though. But I hear your Lollo Logistics team visits regularly.\" Zhangzhang paused, intrigued, \"Speaking of which, have you been to any cool places lately? Anything to share? You see, I've been thinking about leaving to see the world for myself as well…\"\n\nLumi nodded and began recounting her latest adventures, sharing the tales of distant cities and unknown lands with her childhood friend.\n\nWhen they parted ways, Lumi found a stone by the road and sat on it, propping her chin up as she gazed at the sky. She knew that she had to move forward—only then would she see new things, bring about change, and make a difference for others.\n\nAs night faded, the first light of morning washed over the slumbering mountains.\n\nThere in the distance, where the mountain path met the sky, the familiar silhouette of a Lollo Logistics vehicle, glimmering in the sun, was approaching Changzhuang.",
+       "zh-tw": "長莊和外界再次連通後，村中逐步增加了不少基建和新興的設備，但在燈燈回鄉時，仍舊感到了一種極為懷念的熟悉感。\n或許是因為和燈燈一樣渴望向外走的人都已離開，而選擇留下的人已經習慣了這樣的生活，仍舊維持著往日的習慣和作息。到了太陽落山的時候，屋頂陸陸續續有炊煙升起來，蟲兒在草叢裡輕鳴，每家每戶都有傳來烹飪的聲響和笑聲。\n燈燈的父母把她迎回家，給她下了一碗熱騰騰的麵。肉切得很足，湯汁濃郁，還加了一勺極香的辣椒油。\n她把臉埋在碗裡，在白色的水氣中囫圇著，吃得臉上冒汗，兩頰都蒸得通紅。\n「慢點撒，又沒人搶你的。」母親遞了水過來。\n她喝了幾口，又吞了幾口麵湯，輕呼出一口氣。\n父親敲了敲菸袋，「在外面上工，最近遇到困難了嗎？好久都沒回一趟家。」\n「困難……有喔，但是已經解決咧！」燈燈撓了撓臉頰，露出笑容，「有人幫了我！那個人可厲害咧，是今州的大英雄喔！」\n「咱家燈燈還認識了這麼厲害的大人物？」母親笑著打趣道。\n「真的真的！」她比劃著手，「之前我不是說，工作上遇到了點困難嘛，心情也不太好，但現在已經不會了！我和你們說喔，事情是這樣……」\n\n次日，天際剛翻出魚肚白，燈燈便離開了家，開始享受清晨的田野風景。\n它並未變得與過去完全不同，仍舊是養育她長大的舊時模樣。\n她漫無目的地穿過土路，越過山崗，悠然前行。直到有人輕輕拍了一下她的肩膀，燈燈才驚叫一聲，從恍神中醒過來。\n「啊……章章！」她瞪大眼睛，看著眼前兒時的好友。\n章章用手掌在她眼前晃了晃：「回神啦？你怎麼走到這條路上了？」\n「剛才發呆，一不小心就……這裡是？」\n「新修的山路，這幾年都在弄這事呢，最近才剛修完，比之前平坦多咧。你以前老喜歡往這裡跑，你忘啦？」\n燈燈抬起眼，前方是熟悉的山色。與過去不同的是，一條白色的細線穿過了層層樹影。\n「雖然現在也還是沒多少人會來長莊……不過，你加入的那個什麼，嗚嗚物流？他們還是定時會來。」章章頓了頓，露出感興趣的表情，「對了，聽說你現在去過長莊外不少地方了？有沒有什麼有意思的事講來聽聽？這幾年，我也想著要不出去看看呢……」\n燈燈自然拍著胸脯答應了兒時玩伴。\n挑了幾段領航途中的小故事講了後，章章與她揮手道別，道路上又只剩下她一人。\n燈燈找了一塊路邊的石頭坐上去，撐著臉看向天穹。還是得往前，她想，往前……才會見到不一樣的東西，才能帶來改變，才能改變他人。\n夜色漸去，沉睡著的群山在蛋黃般流動的金色中逐漸甦醒。\n山路與天際相接的盡頭，一輛造型熟悉的物流車在朝陽的輝映下，慢悠悠地朝著長莊駛來。",
+       "zh-cn": "长庄和外界再次连通后，村中逐步增加了不少基建和新兴的设备，但在灯灯回乡时，仍旧感到了一种极为怀念的熟悉感。\n或许是因为和灯灯一样渴望向外走的人都已离开，而选择留下的人已经习惯了这样的生活，仍旧维持着往日的习惯和作息。到了太阳落山的时候，屋顶陆陆续续有炊烟升起来，虫儿在草丛里轻鸣，每家每户都有传来烹饪的声响和笑声。\n灯灯的父母把她迎回家，给她下了一碗热腾腾的面。肉切得很足，汤汁浓郁，还加了一勺极香的辣椒油。\n她把脸埋在碗里，在白色的水汽中囫囵着，吃得脸上冒汗，两颊都蒸得通红。\n“慢点儿撒，又没人抢你的。”母亲递了水过来。\n她喝了几口，又吞了几口面汤，轻呼出一口气。\n父亲敲了敲烟袋，“在外面上工，最近遇到困难了不？好久都没回一趟家。”\n“困难……有喔，但是已经解决咧！”灯灯挠了挠脸颊，露出笑容，“有人帮了我！那个人可厉害咧，是今州的大英雄喔！”\n“咱家灯灯还认识了这么厉害的大人物？”母亲笑着打趣道。\n“真的真的！”她比划着手，“之前我不是说，工作上遇到了点困难嘛，心情也不太好，但现在已经不会了！我和你们说喔，事情是这样……”\n\n次日，天际刚翻出鱼肚白，灯灯便离开了家，开始享受清晨的田野风景。\n它并未变得与过去完全不同，仍旧是养育她长大的旧时模样。\n她漫无目的地穿过土路，越过山岗，悠然前行。直到有人轻轻拍了一下她的肩膀，灯灯才惊叫一声，从恍神中醒过来。\n“啊……章章！”她瞪大眼睛，看着眼前儿时的好友。\n章章用手掌在她眼前晃了晃：“回神啦？你咋走到这条路上了？”\n“刚才发呆，一不小心就……这里是？”\n“新修的山路，这几年都在弄这事呢，最近才刚修完，比之前平坦多咧。你以前老喜欢往这里跑，你忘啦？”\n灯灯抬起眼，前方是熟悉的山色。与过去不同的是，一条白色的细线穿过了层层树影。\n“虽然现在也还是没多少人会来长庄……不过，你加入的那个什么，呜呜物流？他们还是定时会来。”章章顿了顿，露出感兴趣的表情，“对了，听说你现在去过长庄外不少地方了？有没有什么有意思的事讲来听听？这几年，我也想着要不出去看看呢……”\n灯灯自然拍着胸脯答应了儿时玩伴。\n挑了几段领航途中的小故事讲了后，章章与她挥手道别，道路上又只剩下她一人。\n灯灯找了一块路边的石头坐上去，撑着脸看向天穹。还是得往前，她想，往前……才会见到不一样的东西，才能带来改变，才能改变他人。\n夜色渐去，沉睡着的群山在蛋黄般流动的金色中逐渐苏醒。\n山路与天际相接的尽头，一辆造型熟悉的物流车在朝阳的辉映下，慢悠悠地朝着长庄驶来。",
+       "ja": "長庄が再び外と繋がるようになると、新しいインフラ設備が徐々に整ってきた。それでも灯灯は故郷に帰ると、変わらない懐かしさを感じる。\n灯灯と同じように、外に憧れを持つ人はもう村にいない。残った人たちは、このような生活にすっかり慣れているからか、昔と変わらない暮らしが営まれている。日が沈む頃になると炊事の煙が立ち上り、虫たちが草むらで鳴き、家の中から料理をする音や笑い声が聞こえてくる。\n灯灯が家に帰ると、両親は熱々の麺料理を作ってくれた。こってりしたスープに肉をたっぷり乗せ、香りの立つラー油を一匙加えて味を整えている。\n顔を丼に突っ込む勢いで灯灯は麺を頬張る。汗をかきながら顔が真っ赤になっても、食べる手を止めなかった。\n灯灯は水を飲んでから、もう一度スープを味わうと満足したように息をつく。\n父はキセルを吹かしながら、「うちに戻って来るのも久しぶりだな……仕事で大変なことでもあったのか？」と心配そうに聞く。\n「……うん。でも、もう解決したの！」灯灯は頬をかきながら、笑って言った。「助けてもらったんだ、今州の英雄に！すごい人なの！」\n「うちの灯灯が、そんなすごい人と知り合いなんてね」と母が笑みを浮かべる。\n「本当だよ！」と灯灯は身振り手振りをしながら続ける。「この前、仕事でちょっと大変なことがあったって言ったでしょ。あの時は落ち込んでたけど、今はもう全然大丈夫！実はね……」\n\n翌日、日が昇りきる前に灯灯は家を出て、朝の村を見て回る。\nちょっとした変化はあるが、ここは間違いなく思い出の故郷だった。\nあてもなく道を歩き丘を越えたところで、不意に肩を叩かれて灯灯は驚く。\n「あっ……章ちゃん！」灯灯は目を大きく開き、幼い頃の友達を見つめる。\nぼーっとした様子の灯灯を心配して、章ちゃんは顔の前で手を左右に振った。「どうしたの？」\n「えっと……ここ、知らない場所だなって」\n「新しくなっただけだよ。ずっと工事してたけど、最近終わったんだ。ほら、前よりずっと歩きやすくなったでしょ？灯灯、昔はよくここで遊んだよね……って、忘れちゃった？」\n灯灯は顔を上げて周囲を見渡す。昔と変わらない山の景色に、新しく白線のような道が奥まで続いている。\n「今も長庄まで来る人は少ないけど……あれ、何だっけ？灯灯が入った……そうだ、ブブ物流の人たちがたまに来るよ」章ちゃんは、少し考えた様子でこう続ける。「ねえ、灯灯は色々なところに行ったんだよね？何か面白いことあった？実は、私も外に出てみたいと思って……」\nもちろん、とばかりに灯灯は胸を叩いた。\nそして、ナビゲーターの仕事をいくつか話してから、章ちゃんと解散する。また一人になってしまった。\n灯灯は近くの石に腰をかけると、手で頭を支えながら空を見上げる。「やっぱり、前を向こう……そうすれば、きっと違う何かを見つけられる……自分も、人も変えられるはず」\n気づけば、夜はすっかり明けていた。眠っていた山々も、金色の光に照らされて目を覚ます。\n地平線から見慣れた形の配送車が、朝焼けに照らされながらゆっくりとこちらに向かってきていた。",
+       "ko": "장장 마을과 바깥세상이 다시 연결된 후, 마을에는 수많은 기초 시설들과 설비들이 들어왔다. 그럼에도, 루미가 다시 집으로 돌아갈 때는 여전히 극도로 익숙한 느낌이 들었다.\n이런 느낌이 드는 원인은 아마 루미처럼 바깥세상을 갈망하는 사람들이 떠나고, 여기에 남기로 한 사람들은 이미 이곳의 생활에 익숙해져서 이를 습관처럼 유지해서일지도 몰랐다. 해가 저물 때 이곳저곳의 지붕에선 연기가 모락모락 피어오르고, 벌레가 풀밭에서 가볍게 노래하며, 집집마다 요리하느라 바쁜 소리와 웃음소리가 들려왔다.\n루미의 어머니 아버지는 그녀를 반기며, 따끈한 면 한 그릇을 요리해 주었다. 수북이 썰어 넣은 고기에, 구수한 국물, 그리고 향이 가득 퍼지는 고추기름까지.\n그녀는 김이 피어오르는 그릇에 얼굴을 파묻고, 땀이 나는 줄도 모르고, 볼이 수증기에 벌겋게 데도록 마구 먹었다.\n「천천히 먹어! 누가 빼앗아 먹기라도 하니.」 어머니는 물을 건넸다.\n물을 몇 모금 마신 그녀는 또 국물을 몇 모금 마시고 숨을 내쉬었다.\n아버지가 담뱃대를 툭툭 털었다. 「일하는데 어려운 게 많아? 집에 한번 들를 시간도 없게.」\n「어렵다 라... 있었죠! 근데 이미 해결했어요!」 루미는 볼을 긁적긁적하며 웃었다. 「도와주신 분이 있었어요! 진짜 대단한 분이었는데, 알고보니 금주의 대영웅이더라고요.」\n「우리 루미 그렇게 대단한 분까지 만났었어?」 어머니가 웃으면서 놀렸다.\n「진짜예요!」 그녀의 두 손은 이미 춤을 추고 있었다. 「지난번에도 얘기해 주었잖아요. 업무에 일이 좀 생겼는데 기분도 안 좋고 했는데 지금은 안 그래요! 어떻게 된 일이냐면...」\n\n이튿날 날이 희부옇게 밝아지자 루미는 집을 떠나 이른 아침의 광야를 즐겼다.\n여기는 과거와 많이 달라지진 않았다. 여전히 그녀를 키운 그때 그 모습이었다.\n목적지 없이 흙길을 지나, 언덕을 넘어, 자유롭게 전진했다. 갑자기 누군가 그녀의 어깨를 두드릴 때서야 그녀는 깜짝 놀라 제정신을 차렸다.\n「아... 장장!」 그녀는 휘둥그레 눈을 뜨고 어릴 적 친구를 쳐다보았다.\n장장은 손을 들고 그녀의 눈앞에서 흔들거렸다. 「정신 들어?? 어떻게 이쪽 길로 온 거야?」\n「방금 멍 때리다 하마터면... 여긴 어디지?」\n「새로 닦은 산길이야. 몇 년간 계속 이 일을 했는데 최근에 완공됐어. 예전보다는 백배 좋지 않아? 예전에도 넌 여길 진짜 좋아했었잖아, 잊었어?」\n눈을 크게 뜨고 앞을 바라보니 역시 익숙한 산의 경치였다. 하지만 예전과 달리 흰 선 한갈래가 나무 사이를 뚫고 나갔다.\n「지금도 장장 마을에 오는 사람이 많은 편은 아니지만... 네가 그 무... 무무물류에 가입하고 나서 시간 될 때마다 오긴 했지.」 장장이 잠시 멈추더니 흥미로운 표정을 지었다. 「맞다. 너 장장 마을 밖에서 엄청 많은 곳을 돌아다녔다며? 재미있는 이야기 같은 거 없어? 나도 요즘 계속 나갈까 고민하고 있었는데...」\n루미는 내비게이터를 맡을 때의 이야기 몇 개를 들려주고 장장과 작별했다. 길에는 또 그녀 혼자만 남았다.\n루미는 길가에 있는 돌덩이를 찾아 앉으면서 얼굴을 받치고 하늘을 바라보았다. 나아가야만 했다. 앞으로... 나아가야만 다른 것을 만날 것이며, 그래야만 변화를 일으킬 수 있고, 타인을 바꿀 수 있었다.\n밤이 지나가고, 잠들어 있던 산은 계란 노른자처럼 유동하고 있는 금빛 속에서 깨어났다.\n산길이 하늘과 합쳐지는 저 먼 끝에서, 익숙한 물류차가 아침 햇빛을 받으며 유유히 장장 마을로 오고 있었다"
+      },
+      "female": {
+       "en": "Ever since its connection to the outside world resumed, Changzhuang had experienced a dramatic change. New buildings and amenities were everywhere, yet when Lumi returned home, she felt a deep wave of nostalgia.\n\nPerhaps those who longed for change had already departed, like Lumi once before, while those who remained had maintained their old habits and daily rhythms. The sun was dipping low, and as she walked through the village, smoke from cooking fires curled lazily into the sky, mingling with the sounds of laughter and the hum of evening insects.\n\nHer parents welcomed her home, placing a steaming bowl of noodles in front of her—the meat was generous, the broth rich, supplemented by a spoonful of fragrant chili oil.\n\nLumi dug in, the heat making her cheeks flush as she slurped the noodles eagerly. Her mother chuckled softly, passing her a glass of water.\n\n\"Slow down, Lumi, no one's going to steal your food,\" her mother teased.\n\nAfter a deep sip of water and broth, she leaned back, letting out a contented sigh.\n\nHer father, seated nearby, tapped his pipe. \"Been away for a long time, huh? How's your work?\"\n\nLumi smiled. \"It's been tough, but things are getting better. Someone really helped me out—a hero from Jinzhou, actually!\"\n\nHer mother raised an eyebrow, amused. \"Oh? Our little Lumi rubbing elbows with big shots now?\"\n\nLumi laughed, her eyes bright. \"It's true! I was struggling with some work stuff, but thanks to her, I turned it all around. Here's what happened…\"\n\nThe next morning, with the village still shrouded in the quiet calm of dawn, Lumi left home to enjoy the morning landscape of the fields. It hadn't changed beyond recognition. It still bore the vestiges of the place that had shaped her.\n\nShe wandered without aim, lost in thought until a gentle pat on the shoulder brought her back to the present.\n\n\"Lumi? What are you doing all the way out here?\"\n\nLumi blinked and turned to see Zhangzhang, her childhood friend, standing behind her, smiling.\n\n\"Oh, Zhangzhang! I was just… reminiscing. It's been a while.\" Lumi's gaze drifted to the newly paved road winding through the hills. \"I can't even tell where we are.\"\n\nZhangzhang laughed. \"Yeah, it just got finished recently—much smoother than before, huh? It was once your favorite place, you remember?\" She shifted her gaze to the road and continued, \"Not many people come through, though. But I hear your Lollo Logistics team visits regularly.\" Zhangzhang paused, intrigued, \"Speaking of which, have you been to any cool places lately? Anything to share? You see, I've been thinking about leaving to see the world for myself as well…\"\n\nLumi nodded and began recounting her latest adventures, sharing the tales of distant cities and unknown lands with her childhood friend.\n\nWhen they parted ways, Lumi found a stone by the road and sat on it, propping her chin up as she gazed at the sky. She knew that she had to move forward—only then would she see new things, bring about change, and make a difference for others.\n\nAs night faded, the first light of morning washed over the slumbering mountains.\n\nThere in the distance, where the mountain path met the sky, the familiar silhouette of a Lollo Logistics vehicle, glimmering in the sun, was approaching Changzhuang.",
+       "zh-tw": "長莊和外界再次連通後，村中逐步增加了不少基建和新興的設備，但在燈燈回鄉時，仍舊感到了一種極為懷念的熟悉感。\n或許是因為和燈燈一樣渴望向外走的人都已離開，而選擇留下的人已經習慣了這樣的生活，仍舊維持著往日的習慣和作息。到了太陽落山的時候，屋頂陸陸續續有炊煙升起來，蟲兒在草叢裡輕鳴，每家每戶都有傳來烹飪的聲響和笑聲。\n燈燈的父母把她迎回家，給她下了一碗熱騰騰的麵。肉切得很足，湯汁濃郁，還加了一勺極香的辣椒油。\n她把臉埋在碗裡，在白色的水氣中囫圇著，吃得臉上冒汗，兩頰都蒸得通紅。\n「慢點撒，又沒人搶你的。」母親遞了水過來。\n她喝了幾口，又吞了幾口麵湯，輕呼出一口氣。\n父親敲了敲菸袋，「在外面上工，最近遇到困難了嗎？好久都沒回一趟家。」\n「困難……有喔，但是已經解決咧！」燈燈撓了撓臉頰，露出笑容，「有人幫了我！那個人可厲害咧，是今州的大英雄喔！」\n「咱家燈燈還認識了這麼厲害的大人物？」母親笑著打趣道。\n「真的真的！」她比劃著手，「之前我不是說，工作上遇到了點困難嘛，心情也不太好，但現在已經不會了！我和你們說喔，事情是這樣……」\n\n次日，天際剛翻出魚肚白，燈燈便離開了家，開始享受清晨的田野風景。\n它並未變得與過去完全不同，仍舊是養育她長大的舊時模樣。\n她漫無目的地穿過土路，越過山崗，悠然前行。直到有人輕輕拍了一下她的肩膀，燈燈才驚叫一聲，從恍神中醒過來。\n「啊……章章！」她瞪大眼睛，看著眼前兒時的好友。\n章章用手掌在她眼前晃了晃：「回神啦？你怎麼走到這條路上了？」\n「剛才發呆，一不小心就……這裡是？」\n「新修的山路，這幾年都在弄這事呢，最近才剛修完，比之前平坦多咧。你以前老喜歡往這裡跑，你忘啦？」\n燈燈抬起眼，前方是熟悉的山色。與過去不同的是，一條白色的細線穿過了層層樹影。\n「雖然現在也還是沒多少人會來長莊……不過，你加入的那個什麼，嗚嗚物流？他們還是定時會來。」章章頓了頓，露出感興趣的表情，「對了，聽說你現在去過長莊外不少地方了？有沒有什麼有意思的事講來聽聽？這幾年，我也想著要不出去看看呢……」\n燈燈自然拍著胸脯答應了兒時玩伴。\n挑了幾段領航途中的小故事講了後，章章與她揮手道別，道路上又只剩下她一人。\n燈燈找了一塊路邊的石頭坐上去，撐著臉看向天穹。還是得往前，她想，往前……才會見到不一樣的東西，才能帶來改變，才能改變他人。\n夜色漸去，沉睡著的群山在蛋黃般流動的金色中逐漸甦醒。\n山路與天際相接的盡頭，一輛造型熟悉的物流車在朝陽的輝映下，慢悠悠地朝著長莊駛來。",
+       "zh-cn": "长庄和外界再次连通后，村中逐步增加了不少基建和新兴的设备，但在灯灯回乡时，仍旧感到了一种极为怀念的熟悉感。\n或许是因为和灯灯一样渴望向外走的人都已离开，而选择留下的人已经习惯了这样的生活，仍旧维持着往日的习惯和作息。到了太阳落山的时候，屋顶陆陆续续有炊烟升起来，虫儿在草丛里轻鸣，每家每户都有传来烹饪的声响和笑声。\n灯灯的父母把她迎回家，给她下了一碗热腾腾的面。肉切得很足，汤汁浓郁，还加了一勺极香的辣椒油。\n她把脸埋在碗里，在白色的水汽中囫囵着，吃得脸上冒汗，两颊都蒸得通红。\n“慢点儿撒，又没人抢你的。”母亲递了水过来。\n她喝了几口，又吞了几口面汤，轻呼出一口气。\n父亲敲了敲烟袋，“在外面上工，最近遇到困难了不？好久都没回一趟家。”\n“困难……有喔，但是已经解决咧！”灯灯挠了挠脸颊，露出笑容，“有人帮了我！那个人可厉害咧，是今州的大英雄喔！”\n“咱家灯灯还认识了这么厉害的大人物？”母亲笑着打趣道。\n“真的真的！”她比划着手，“之前我不是说，工作上遇到了点困难嘛，心情也不太好，但现在已经不会了！我和你们说喔，事情是这样……”\n\n次日，天际刚翻出鱼肚白，灯灯便离开了家，开始享受清晨的田野风景。\n它并未变得与过去完全不同，仍旧是养育她长大的旧时模样。\n她漫无目的地穿过土路，越过山岗，悠然前行。直到有人轻轻拍了一下她的肩膀，灯灯才惊叫一声，从恍神中醒过来。\n“啊……章章！”她瞪大眼睛，看着眼前儿时的好友。\n章章用手掌在她眼前晃了晃：“回神啦？你咋走到这条路上了？”\n“刚才发呆，一不小心就……这里是？”\n“新修的山路，这几年都在弄这事呢，最近才刚修完，比之前平坦多咧。你以前老喜欢往这里跑，你忘啦？”\n灯灯抬起眼，前方是熟悉的山色。与过去不同的是，一条白色的细线穿过了层层树影。\n“虽然现在也还是没多少人会来长庄……不过，你加入的那个什么，呜呜物流？他们还是定时会来。”章章顿了顿，露出感兴趣的表情，“对了，听说你现在去过长庄外不少地方了？有没有什么有意思的事讲来听听？这几年，我也想着要不出去看看呢……”\n灯灯自然拍着胸脯答应了儿时玩伴。\n挑了几段领航途中的小故事讲了后，章章与她挥手道别，道路上又只剩下她一人。\n灯灯找了一块路边的石头坐上去，撑着脸看向天穹。还是得往前，她想，往前……才会见到不一样的东西，才能带来改变，才能改变他人。\n夜色渐去，沉睡着的群山在蛋黄般流动的金色中逐渐苏醒。\n山路与天际相接的尽头，一辆造型熟悉的物流车在朝阳的辉映下，慢悠悠地朝着长庄驶来。",
+       "ja": "長庄が再び外と繋がるようになると、新しいインフラ設備が徐々に整ってきた。それでも灯灯は故郷に帰ると、変わらない懐かしさを感じる。\n灯灯と同じように、外に憧れを持つ人はもう村にいない。残った人たちは、このような生活にすっかり慣れているからか、昔と変わらない暮らしが営まれている。日が沈む頃になると炊事の煙が立ち上り、虫たちが草むらで鳴き、家の中から料理をする音や笑い声が聞こえてくる。\n灯灯が家に帰ると、両親は熱々の麺料理を作ってくれた。こってりしたスープに肉をたっぷり乗せ、香りの立つラー油を一匙加えて味を整えている。\n顔を丼に突っ込む勢いで灯灯は麺を頬張る。汗をかきながら顔が真っ赤になっても、食べる手を止めなかった。\n灯灯は水を飲んでから、もう一度スープを味わうと満足したように息をつく。\n父はキセルを吹かしながら、「うちに戻って来るのも久しぶりだな……仕事で大変なことでもあったのか？」と心配そうに聞く。\n「……うん。でも、もう解決したの！」灯灯は頬をかきながら、笑って言った。「助けてもらったんだ、今州の英雄に！すごい人なの！」\n「うちの灯灯が、そんなすごい人と知り合いなんてね」と母が笑みを浮かべる。\n「本当だよ！」と灯灯は身振り手振りをしながら続ける。「この前、仕事でちょっと大変なことがあったって言ったでしょ。あの時は落ち込んでたけど、今はもう全然大丈夫！実はね……」\n\n翌日、日が昇りきる前に灯灯は家を出て、朝の村を見て回る。\nちょっとした変化はあるが、ここは間違いなく思い出の故郷だった。\nあてもなく道を歩き丘を越えたところで、不意に肩を叩かれて灯灯は驚く。\n「あっ……章ちゃん！」灯灯は目を大きく開き、幼い頃の友達を見つめる。\nぼーっとした様子の灯灯を心配して、章ちゃんは顔の前で手を左右に振った。「どうしたの？」\n「えっと……ここ、知らない場所だなって」\n「新しくなっただけだよ。ずっと工事してたけど、最近終わったんだ。ほら、前よりずっと歩きやすくなったでしょ？灯灯、昔はよくここで遊んだよね……って、忘れちゃった？」\n灯灯は顔を上げて周囲を見渡す。昔と変わらない山の景色に、新しく白線のような道が奥まで続いている。\n「今も長庄まで来る人は少ないけど……あれ、何だっけ？灯灯が入った……そうだ、ブブ物流の人たちがたまに来るよ」章ちゃんは、少し考えた様子でこう続ける。「ねえ、灯灯は色々なところに行ったんだよね？何か面白いことあった？実は、私も外に出てみたいと思って……」\nもちろん、とばかりに灯灯は胸を叩いた。\nそして、ナビゲーターの仕事をいくつか話してから、章ちゃんと解散する。また一人になってしまった。\n灯灯は近くの石に腰をかけると、手で頭を支えながら空を見上げる。「やっぱり、前を向こう……そうすれば、きっと違う何かを見つけられる……自分も、人も変えられるはず」\n気づけば、夜はすっかり明けていた。眠っていた山々も、金色の光に照らされて目を覚ます。\n地平線から見慣れた形の配送車が、朝焼けに照らされながらゆっくりとこちらに向かってきていた。",
+       "ko": "장장 마을과 바깥세상이 다시 연결된 후, 마을에는 수많은 기초 시설들과 설비들이 들어왔다. 그럼에도, 루미가 다시 집으로 돌아갈 때는 여전히 극도로 익숙한 느낌이 들었다.\n이런 느낌이 드는 원인은 아마 루미처럼 바깥세상을 갈망하는 사람들이 떠나고, 여기에 남기로 한 사람들은 이미 이곳의 생활에 익숙해져서 이를 습관처럼 유지해서일지도 몰랐다. 해가 저물 때 이곳저곳의 지붕에선 연기가 모락모락 피어오르고, 벌레가 풀밭에서 가볍게 노래하며, 집집마다 요리하느라 바쁜 소리와 웃음소리가 들려왔다.\n루미의 어머니 아버지는 그녀를 반기며, 따끈한 면 한 그릇을 요리해 주었다. 수북이 썰어 넣은 고기에, 구수한 국물, 그리고 향이 가득 퍼지는 고추기름까지.\n그녀는 김이 피어오르는 그릇에 얼굴을 파묻고, 땀이 나는 줄도 모르고, 볼이 수증기에 벌겋게 데도록 마구 먹었다.\n「천천히 먹어! 누가 빼앗아 먹기라도 하니.」 어머니는 물을 건넸다.\n물을 몇 모금 마신 그녀는 또 국물을 몇 모금 마시고 숨을 내쉬었다.\n아버지가 담뱃대를 툭툭 털었다. 「일하는데 어려운 게 많아? 집에 한번 들를 시간도 없게.」\n「어렵다 라... 있었죠! 근데 이미 해결했어요!」 루미는 볼을 긁적긁적하며 웃었다. 「도와주신 분이 있었어요! 진짜 대단한 분이었는데, 알고보니 금주의 대영웅이더라고요.」\n「우리 루미 그렇게 대단한 분까지 만났었어?」 어머니가 웃으면서 놀렸다.\n「진짜예요!」 그녀의 두 손은 이미 춤을 추고 있었다. 「지난번에도 얘기해 주었잖아요. 업무에 일이 좀 생겼는데 기분도 안 좋고 했는데 지금은 안 그래요! 어떻게 된 일이냐면...」\n\n이튿날 날이 희부옇게 밝아지자 루미는 집을 떠나 이른 아침의 광야를 즐겼다.\n여기는 과거와 많이 달라지진 않았다. 여전히 그녀를 키운 그때 그 모습이었다.\n목적지 없이 흙길을 지나, 언덕을 넘어, 자유롭게 전진했다. 갑자기 누군가 그녀의 어깨를 두드릴 때서야 그녀는 깜짝 놀라 제정신을 차렸다.\n「아... 장장!」 그녀는 휘둥그레 눈을 뜨고 어릴 적 친구를 쳐다보았다.\n장장은 손을 들고 그녀의 눈앞에서 흔들거렸다. 「정신 들어?? 어떻게 이쪽 길로 온 거야?」\n「방금 멍 때리다 하마터면... 여긴 어디지?」\n「새로 닦은 산길이야. 몇 년간 계속 이 일을 했는데 최근에 완공됐어. 예전보다는 백배 좋지 않아? 예전에도 넌 여길 진짜 좋아했었잖아, 잊었어?」\n눈을 크게 뜨고 앞을 바라보니 역시 익숙한 산의 경치였다. 하지만 예전과 달리 흰 선 한갈래가 나무 사이를 뚫고 나갔다.\n「지금도 장장 마을에 오는 사람이 많은 편은 아니지만... 네가 그 무... 무무물류에 가입하고 나서 시간 될 때마다 오긴 했지.」 장장이 잠시 멈추더니 흥미로운 표정을 지었다. 「맞다. 너 장장 마을 밖에서 엄청 많은 곳을 돌아다녔다며? 재미있는 이야기 같은 거 없어? 나도 요즘 계속 나갈까 고민하고 있었는데...」\n루미는 내비게이터를 맡을 때의 이야기 몇 개를 들려주고 장장과 작별했다. 길에는 또 그녀 혼자만 남았다.\n루미는 길가에 있는 돌덩이를 찾아 앉으면서 얼굴을 받치고 하늘을 바라보았다. 나아가야만 했다. 앞으로... 나아가야만 다른 것을 만날 것이며, 그래야만 변화를 일으킬 수 있고, 타인을 바꿀 수 있었다.\n밤이 지나가고, 잠들어 있던 산은 계란 노른자처럼 유동하고 있는 금빛 속에서 깨어났다.\n산길이 하늘과 합쳐지는 저 먼 끝에서, 익숙한 물류차가 아침 햇빛을 받으며 유유히 장장 마을로 오고 있었다"
+      }
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 150401,
+     "title": {
+      "en": "Lollo Marker",
+      "zh-tw": "嗚嗚簽字筆",
+      "zh-cn": "呜呜签字笔",
+      "ja": "ブブサインペン",
+      "ko": "무무 네임펜"
+     },
+     "text": {
+      "en": "Crafted by Lollo Logistics, this pen has journeyed alongside Lumi throughout Solaris. She uses it to sign logistics documents and chronicle her adventures in her travel journal.\nIn her travels, Lumi has crossed paths with fascinating and kind-hearted strangers, savored local delicacies and quirky snacks, and documented bizarre Tacet Discords that remain uncharted... even the lighthearted anecdotes shared by her colleagues find their way into her travel journal, recorded with joy and enthusiasm.",
+      "zh-tw": "一支嗚嗚物流出品的簽字筆，跟隨燈燈走遍了大江南北，時而在物流單上簽下名字，時而用以撰寫她的旅行手帳。\n路途中遇到有趣而善良的陌生人、吃到的特色美味和口味古怪的小吃、山林間尚未被記錄過的奇異殘象……乃至於同事們講出來的趣事，都被領航員少女以真誠快樂的口吻，仔細地記錄在了紙面上。",
+      "zh-cn": "一支呜呜物流出品的签字笔，跟随灯灯走遍了大江南北，时而在物流单上签下名字，时而用以撰写她的旅行手帐。\n路途中遇到有趣而善良的陌生人、吃到的特色美味和口味古怪的小吃、山林间尚未被记录过的奇异残象……乃至于同事们讲出来的趣事，都被领航员少女以真诚快乐的口吻，仔细地记录在了纸面上。",
+      "ja": "ブブ物流製のサインペン。灯灯が肌身離さず持ち歩いている物。このペンで送り状にサインをしたり、旅行手帳に旅の経験を記したりしている。\n旅で出会った面白くて優しい人や、味わったおいしい食べ物、野外で遭遇した奇妙な残像を……それと、同僚たちが語り合った面白い話まで、全部、ナビゲーターであるこの少女が誠実に書き留めている。",
+      "ko": "무무물류에서 만든 네임펜. 루미와 함께 세상을 돌아다니며 때로는 물류 리스트에 사인을 하고, 때로는 그녀의 여행 일지를 기록하는 데 사용된다.\n여정에서 만난 낯설지만 재미있고 착한 사람들, 특이한 별미와 맛이 독특한 음식, 산야의 아직 기록되지 않은 기이한 잔상, 그리고 동료들이 알려준 이야기 등... 내비게이터 소녀는 성실하고 즐거운 말투로 상세하게 일지에 기록한다"
+     }
+    },
+    {
+     "id": 150402,
+     "title": {
+      "en": "Navigator Baton",
+      "zh-tw": "領航員指揮棒",
+      "zh-cn": "领航员指挥棒",
+      "ja": "ナビゲーターの誘導棒",
+      "ko": "내비게이터 지휘봉"
+     },
+     "text": {
+      "en": "When Lumi first joined Lollo Logistics, she faced challenges in mastering her Forte.\nUnder the guidance of a seasoned mentor, she fashioned this field command baton, which became her steadfast companion through her most anxious days. It witnessed her transformation from a trembling novice into a skilled navigator, and eventually, a trusted team leader.\nIn the dark of night, the baton's shimmering hue casts a reassuring glow, a symbol of Lumi's growth.",
+      "zh-tw": "剛加入嗚嗚物流不久時，燈燈還不能很好地使用自己的共鳴能力。\n但工作已經開始，她便在組內前輩的指導下，自己做了一個野外用指揮棒。它陪伴她度過了最為慌亂和不安的時期，見證了她成為了一名合格的領航員，在這之後，又成為了一名可靠的小組長。\n黑暗的夜色中，指揮棒上閃爍的顏色帶來了安心的信號。",
+      "zh-cn": "刚加入呜呜物流不久时，灯灯还不能很好地使用自己的共鸣能力。\n但工作已经开始，她便在组内前辈的指导下，自己做了一个野外用指挥棒。它陪伴她度过了最为慌乱和不安的时期，见证了她成为了一名合格的领航员，在这之后，又成为了一名可靠的小组长。\n黑暗的夜色中，指挥棒上闪烁的颜色带来了安心的信号。",
+      "ja": "ブブ物流に入ったばかりの頃の灯灯は、自分の共鳴能力をまだうまく使いこなせていなかった。\nそんな状態のまま仕事を始めた灯灯は、先輩からの提案で野外用の誘導棒を作った。不安も多く慌てふためく時期を彼女と共に過ごし、その後、灯灯は立派なナビゲーターになり、また頼りになる班長にもなった。\n暗闇の中でも、誘導棒が放つその光が、灯灯の心をなだめてくれる。",
+      "ko": "무무물류에 막 가입했던 시절의 루미는 아직 자신의 공명 어빌리티 제어에 능숙하지 못했다.\n하지만 업무에 투입되어야 했던, 그녀는 팀 선배의 도움으로 야외에서 사용하는 지휘봉을 만들었다.\n루미는 가장 불안하고 미숙했던 시절을 이 지휘봉과 함께 보냈다. 그녀가 당당한 내비게이터가 되고 믿음직한 팀장으로 성장하는 동안에도 마찬가지로 함께 했다.\n어두운 밤, 지휘봉의 반짝이는 불빛은 루미의 마음을 안심시키는 신호였다"
+     }
+    },
+    {
+     "id": 150403,
+     "title": {
+      "en": "Squeakie Plushie",
+      "zh-tw": "啾啾捏捏樂",
+      "zh-cn": "啾啾捏捏",
+      "ja": "握りキュキュ",
+      "ko": "찍찍말랑이"
+     },
+     "text": {
+      "en": "A stress-relief squeeze plushie, designed by Lumi in the likeness of her beloved companion, Squeakie.\nAs life unfolds, Lumi faces many unexpected challenges. While she adeptly navigates her own challenges, the struggles of others can be quite a handful—each person's wishes and expectations are as varied as the packages she manages.\nWhile she's alone, Lumi sometimes squeezes the plushie tightly, letting the weight of her worries dissipate with each squeeze.",
+      "zh-tw": "燈燈按照自己的夥伴啾啾的模樣，訂製的紓壓捏捏樂玩偶。\n隨著生活不斷向前，少女也遇到了不少過去不曾預料的困難。自己的困難好解決，但身邊人的並不總是那樣。每個人的願望和期許都各有不同，就像是那些大小不一的郵件，要一一滿足和解決，總是很難。\n獨處時，燈燈有時會用力擠壓手中的玩偶，讓煩惱的心情隨之消散。",
+      "zh-cn": "灯灯按照自己的伙伴啾啾的模样，定制的解压捏捏玩偶。\n随着生活不断向前，少女也遇到了不少过去不曾预料的困难。自己的困难好解决，但身边人的却并不总是那样。每个人的愿望和期许都各有不同，就像是那些大小不一的邮件，要一一满足和解决，总是很难。\n独处时，灯灯有时会用力挤压手中的捏捏玩偶，让烦恼的心情随之消散。",
+      "ja": "灯灯が仲間であるキュキュの様子に倣って作ったストレス発散用の握り人形。\n少女は日々の生活で、昔遭ったことのない困難にぶつかることも少なくない。自分のことだけだったらまだいいが、周りの人の悩みを解決したいとなると、一筋縄ではいかないこともある。みんなの願いや望みは、手元に届いているメールのように多く、それを一つ一つ解決するのが難しい。\n灯灯は一人でいると、時々力いっぱいこの握り人形を握ることで、悩む心をほぐしている。",
+      "ko": "루미는 자신의 파트너 찍찍이의 모양으로 스트레스 해소용 주물럭 인형을 주문 제작해 만들었다.\n무무 물류의 업무에는 예상치 못한 어려움도 많았다. 자신의 어려움은 해결하기 쉬워도, 주변 사람들의 곤란은 그렇지 않았다. 크기가 서로 다른 우편물 마냥 사람들에게는 제각각 다른 소원과 바람이 있었고, 그걸 만족시키는 일은 늘 쉽지 않았다.\n혼자 있을 때, 루미는 찍찍말랑이 주물럭 인형을 손에 꼭 쥐고는 고민과 스트레스를 해소하곤 한다"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 150401,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "Hey, I've been hearing about you for ages! How? Lollo Logistics has stations everywhere, so news travels fast! And, in case you don't know, you're the talk of Jinzhou!",
+      "zh-tw": "燈燈我好早前就聽說過你！從哪裡？很多地方都有我們嗚嗚物流的驛站，消息可靈通啦~大家送貨的時候也會聊新鮮事，你可是今州最熱門話題的主人翁！",
+      "zh-cn": "灯灯我好早前就听说过你！从哪里？很多地方都有我们呜呜物流的驿站，消息可灵通啦~大家送货的时候也会聊新鲜事，你可是今州最热门话题的主人翁！",
+      "ja": "わたしは、ずっと前からあなたのこと知ってるよ！なんで知ってるのかって？それはもちろん、ブブ物流が誇る数々の営業所や支店のおかげだよ。よく配達員同士で情報交換したりするから、情報の流通も速いんだ～。今、あなたは今州でいっちばんホットで熱い話題なんだよ！",
+      "ko": "아! 방랑자에 대한 얘기는 루미도 전부터 많이 들었어요! 어디서 들었냐고요? 우리 무무물류 취급국은 어디에나 있어서 소식 전달도 엄청 빠르거든요. 다들 배송 일을 하면서 새로운 소식이나 이야기를 나눠요. 방랑자는 지금 금주에서 가장 핫한 화제의 주인공이니까, 당연히 많이 들을 수밖에 없죠!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150402,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "This Terminal ringtone? Yeah, I made it! Thought it'd be a cool way to get the Lollo Logistics name out there… It's catchy, right? My colleagues thought so too and all started using it. Now it's ringing everywhere.",
+      "zh-tw": "這個終端的鈴聲是我做的。我想著要把嗚嗚物流的牌子打出去嘛……鈴聲一響，不就有更多人聽到了？好多同事聽了都覺得不錯，也換成了這個，就越傳越廣了。",
+      "zh-cn": "这个终端的铃声是我做的。我想着要把呜呜物流的牌子打出去嘛……铃声一响，不就有更多人听到了？好多同事听了都觉得不错，也换成了这个，就越传越广了。",
+      "ja": "このデバイスの通知音、わたしが自作したんだ。ブブ物流の宣伝にもなるし……何より聞いたらすぐわかる！同僚からもけっこう評判いいんだよね。",
+      "ko": "이 단말기의 벨소리는 제가 만든 거예요. 무무물류의 이름을 더 널리 알리고 싶었거든요... 벨소리가 울리면 더 많은 사람들이 들을 수 있으니까요. 동료들도 괜찮다고 칭찬해 줬고, 지금은 다들 이 벨소리를 쓰고 있어요. 그 덕분에 지금은 더 멀리 퍼졌죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150403,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "This is Squeakie, my plushie. Here, give it a squeeze—isn't it adorable? I made it when I first joined Lollo Logistics. Everything was new, I mean, scarily new… and I was super nervous about the job… So having Squeakie around was such a comfort!",
+      "zh-tw": "啾啾是我的玩偶，來，給你也抱抱——可愛吧？把它縫出來的時候，我剛加入嗚嗚物流，雖然知道了很多新鮮好玩的事，但心裡也有點慌張……要是做不好這份工作，該怎麼辦？所以……有個小傢伙能陪在身邊，也算是給自己鼓勁了吧！",
+      "zh-cn": "啾啾是我的玩偶，来，给你也抱抱——可爱吧？把它缝出来的时候，我刚加入呜呜物流，虽然知道了很多新鲜好玩的事，但心里也有点慌张……要是干不好这份工作，该怎么办？所以……有个小家伙能陪在身边，也算是给自己鼓劲儿了吧！",
+      "ja": "キュキュはわたしのぬいぐるみ。ほら、抱っこしてみて——可愛いでしょ？この子を作ったのはブブ物流に入ったばかりの頃なんだ。あの頃は初めてだらけで、もしかしたらこの仕事で失敗するかもしれないって不安もあった。だから、わたしに勇気と自信を与えてくれる仲間として、この子を作ったんだ。",
+      "ko": "이건 제 인형 찍찍이에요. 자, 한번 안아보실래요? 완전 귀엽죠! 찍찍이를 처음 만들었을 땐 제가 무무물류에 들어온 지 얼마 안 됐을 때였어요. 매일매일 새롭고 재밌는 이야기를 많이 들을 수 있었지만, 마음속으로는 「일을 망치면 어떡하지?」하고 좀 불안하기도 했죠. 그때 찍찍이가 곁에서 저한테 큰 힘이 돼 줬어요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150404,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "My nail polish is all chipped off… Time for a new color! When I first moved to the city, I tried all sorts of looks so I could fit in, but always ended up looking silly! Now… Now I've found my own style. So, what color d'you think I should go with?",
+      "zh-tw": "指甲油的顏色掉得差不多了……嗯！塗新的塗新的~剛從村裡出來的時候，燈燈我特別想快點變成一個不會丟臉的、合群的城市人，當時什麼裝扮都學過試過，鬧過好多笑話！現在嘛……當然已經找到了自己的節奏。所以，你覺得什麼顏色好看咧？",
+      "zh-cn": "指甲油的颜色掉得差不多了……嗯！涂新的涂新的~刚从村里出来的时候，灯灯我特别想快点变成一个不会丢脸的、合群的城市人，当时什么装扮都学过试过，闹过好多笑话！现在嘛……当然已经找到了自己的节奏。所以，你觉得什么颜色好看哇？",
+      "ja": "マニキュア、けっこう剥がれてきちゃってるなあ……よし、今から塗り直しちゃおう！村を出たばかりの頃は、悪目立ちしなくて、すぐ周りに馴染める都会っ子になろうとしてたんだ。色んなコーデを試して……それで、人に笑われて……。でも、今はもう大丈夫。わたしはわたしらしくあればいいってわかったから。ところで、マニキュアは何色がいいと思う？教えて教えて～。",
+      "ko": "매니큐어가 다 지워졌네... 응! 새로 칠해야겠다~ 처음 마을을 나섰을 땐, 하루라도 빨리 자신감 넘치고 친구들하고 잘 어울리는 세련된 사람이 되려고 엄청 노력했었어요. 화장법도 닥치는 대로 찾아보고... 그땐 진짜 웃겼었는데! 지금은... 당연히 저만의 스타일을 찾았지만요. 아! 그래서 말인데, 어떤 색이 더 나은 것 같으세요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150405,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "I never left my village growing up, but once I did, I became a restless traveler. Riding my bike with the wind in my ears just feels amazing. I keep meeting new people, and saying goodbye to them… it's all part of the journey, isn't it? I bet you're the same, always on the move. Great way of living, right? I think... we'll surely meet again somewhere down the road. And when we do, let's grab some local food and catch up on our adventures!",
+      "zh-tw": "可能是因為小時候一直沒出過村子，自從到了外界，我就很少留在一個地方太久了。在路上騎車的時候，風呼呼地吹過耳邊，很舒服、很快樂。在各種地方，認識很多人，又和他們道別……你也是這樣吧？要一直踏上旅途，一直向前。我覺得很好！我覺得……我們肯定還會在哪條路上遇到。到那個時候，我們再一起吃當地小吃，聊你經歷的新故事吧！",
+      "zh-cn": "可能是因为小时候一直没出过村子，自从到了外界，我就很少留在一个地方太久了。在路上骑车的时候，风呼呼地吹过耳边，很舒服、很快乐。在各种地方，认识很多人，又和他们道别……你也是这样吧？要一直踏上旅途，一直向前。我觉得很好！我觉得……我们肯定还会在哪条路上遇到。到那个时候，我们再一起吃当地小吃，聊你经历的新故事吧！",
+      "ja": "村を出て外の世界に来てから、一つの場所に留まることってなくなったなあ。やっぱりバイクを走らせて感じる風が気持ちいいからかな。色んな場所に行って、色んな人と出会って、そして別れる……あなたもこういう経験してるんだよね？できれば、これからも自分の旅路を真っすぐ進み続けてほしいな。そうすれば、わたしたち、どこかでばったり巡り合えるかも。その時が来たら、一緒にその土地の美味しい料理を食べながら、あなたの新しい冒険譚をたっぷり聞かせてね！",
+      "ko": "어릴 때 쭉 마을에서만 지내서 그런지, 밖에 나온 후로는 한곳에 오래 머무는 법이 없었던 것 같아요. 드라이브 할 때 바람이 귓가로 스쳐 가면 얼마나 기분이 좋고 상쾌한데요! 여러 곳에서 많은 사람을 만나고, 이별도 하고... 방랑자도 마찬가지겠죠? 여행은 계속되고, 망설임 없이 나아가는 건 정말 좋은 것 같아요! 어디서든 우린 꼭 다시 만나게 될 거라 믿고 있고요. 그때가 되면 같이 특산 요리를 먹으면서 어떤 일을 겪으셨는지 꼭 알려주시기에요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150406,
+     "title": {
+      "en": "Lumi's Hobby",
+      "zh-tw": "燈燈的喜好",
+      "zh-cn": "灯灯的喜好",
+      "ja": "好きなこと",
+      "ko": "루미의 취미"
+     },
+     "text": {
+      "en": "I jot down all the interesting sights, people, and events in my travel journal. If words don't cut it, I sketch it out. I've filled up so many journals since joining Lollo Logistics!",
+      "zh-tw": "沿途的風景、有趣的人和好玩兒的事，我都會記到隨身的旅行手帳上。有些東西寫不出來，就畫成圖畫。這樣的手帳本，從我加入嗚嗚物流以來，已經有很多很多本了~",
+      "zh-cn": "沿途的风景、有趣的人和好玩儿的事，我都会记到随身的旅行手账上。有些东西写不出来，就画成图画。这样的手账本，从我加入呜呜物流以来，已经有很多很多本了~",
+      "ja": "道すがらの風景とか、出会った面白い人とか記録するために、いつも旅行手帳を持ち歩いてるんだ。文章にできなければ、絵を描いてみたりなんかもしてるよ。ただ、そうやって色々と記録してるせいか、ブブ物流に入ってから、何冊使い切ったかわかんないんだよね……",
+      "ko": "여행하면서 만난 풍경, 아름다운 만남과 재밌는 일들... 그런 것들과 만날 때마다, 수시로 제 여행노트에 기록해 둬요. 글로 표현할 수 없으면 그림으로 남기기도 하고요. 무무물류에 들어오면서부터 지금까지 몇 권이나 만들었는지 몰라요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150407,
+     "title": {
+      "en": "Lumi's Trouble",
+      "zh-tw": "燈燈的煩惱",
+      "zh-cn": "灯灯的烦恼",
+      "ja": "悩み",
+      "ko": "루미의 고민"
+     },
+     "text": {
+      "en": "There's never enough time! Delivering packages, planning new routes, catching up with friends, keeping my journal... Oh I wish I could be in a million places at once！",
+      "zh-tw": "時間總是不夠用，愁死人哦。要送貨，要探新路線，要和朋友聊天，要寫手帳……要是燈燈我能分裂成好多好多個就好了——",
+      "zh-cn": "时间总是不够用，愁死人哦。要送货，要探新路线，要和朋友聊天，要写手账……要是灯灯我能分裂成好多好多个就好了——",
+      "ja": "時間が足りないことかな。配達、新ルートの開拓、友達とのお喋り、手帳への書き込み……わたしがもう何人か必要だ……",
+      "ko": "시간이 항상 부족해서 머리가 너무 아파요. 배송도 해야 하고, 새 노선도 탐색해야 하고, 친구랑 수다도 떨어야 되고, 여행노트도 적어야 되고... 으으, 벌써 어지럽네요. 나도 분신술을 할 줄 알았다면..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150408,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "Rice noodles are my absolute favorite! Spice it up with chili, a dash of vinegar, sprinkle some green onions... delicious! Next time you're in Yuezhou, I'll treat you!",
+      "zh-tw": "我很喜歡米粉！加點辣子，加點醋，加點蔥花……香得很！下次去越州玩，我請你吃好不好？",
+      "zh-cn": "我可喜欢米粉！加点辣子，加点醋，加点儿葱花……香得很！下次去越州玩，我请你吃好不好？",
+      "ja": "好きな食べ物？それはもちろん、米粉一択！唐辛子とお酢とネギを入れたら……もう最高！今度越州に行った時、ご馳走するね！",
+      "ko": "아! 저는 쌀국수를 엄청 좋아해요! 고춧가루랑 식초도 넣고, 잘게 썬 파까지 넣어주면... 진짜 끝내주거든요! 다음에 월주에서 만나면 제가 한턱 쏠게요. 어떠세요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150409,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "Hmm... What did they call it? Some local speciality noodle I tried during a delivery, with this golden fish broth and green veggies. Did NOT taste as good as it looked—ugh, it was so bitter! Never again!",
+      "zh-tw": "我也記不得名字咧……那次送貨，我饞嘴點了碗當地特色寬粉。金黃魚湯裡面加了綠綠的配菜葉子，看著鮮嫩美味，一口下去……苦苦苦，再不敢吃了！",
+      "zh-cn": "我也记不得名字咧……那次送货，我馋嘴点了碗当地特色宽粉。金黄鱼汤里面加了绿绿的配菜叶子，看着鲜嫩美味，一口下去……苦苦苦，再不敢吃了！",
+      "ja": "もう料理の名前も思い出したくないんだけど……配達の時、ご当地グルメだっておすすめされて頼んだ寛粉。黄金色に輝く魚スープに食欲を唆る緑野菜……見た目はすごく美味しそうだったのに、食べた瞬間……苦くて苦くて、全く食べれなかった！",
+      "ko": "이름은 기억이 잘 안 나지만... 한번은 배송 중에 배가 고파서, 황금어탕 국물에 그 지역 특산품인 납작 당면을 주문한 적이 있어요. 싱싱한 야채가 들어간 게 보기만 해도 군침이 돌더라고요. 그대로 크게 한 입 먹었는데... 으으으, 너무 쓴 거 있죠? 다시는 안 먹을 거예요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150410,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "Wow, ever since we got a road in our village, things have been crazy! We've built so much new stuff. I've been keeping an eye on my team, making sure everyone's good—some want promotions, some need more cash for their fams, and some wanna travel. Hehe, busy days, but it feels great to be needed... I should keep it up!",
+      "zh-tw": "要做的事可多！村裡和外面的路通了後，還有好多基建沒建完，得時常看著點。我手下的組員，想升職的，想加薪照顧家裡的，想多見識見識各地景色的……每個都要考慮到。嘿嘿，忙是忙了點，但被大家需要的感覺特別好……燈燈我會努力的！",
+      "zh-cn": "要做的事可多！村里和外面的路通了后，还有好多基建没建完，得时常看着点。我手下的组员，想升职的，想加薪照顾家里的，想多见识见识各地景色的……每个都要考虑到。嘿嘿，忙是忙了点，但被大家需要的感觉特别好……灯灯我会努力的！",
+      "ja": "やることがまだまだ山積みだ！村と外を繋ぐ道路は造れたけど、まだインフラは整いきってない。あと、うちのチームに昇進したい人とか、昇給して家への仕送りを増やしたい人、それに、色んな地域に出張して見聞を広めたい人……色んな人がいるから、一人一人に気を配らないと。えへへ、忙しいけど、みんなに必要とされているこの感じ……これだけでわたし、いくらでも頑張れちゃう！",
+      "ko": "할 일이 너무너무 많아요! 마을의 교통이랑 시설이 안 좋아서 신경 쓸 게 한두 개가 아니거든요. 제 팀원들도 신경써야 되고요. 승진하고 싶은 애도 있고, 연봉을 올리고 싶은 애도 있고, 여러 지역을 다니면서 경치를 구경하고 싶은 애도 있어서... 바라는 걸 다 들어주고 싶거든요. 헤헷... 좀 정신없고 바쁘긴 하지만, 많은 분들이 절 필요로 한다는 사실이 행복해요. 그래서, 저 루미는! 오늘도 최선을 다할 거예요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150411,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "This on my head? It's my employee ID badge. Clipped it to my hair to save myself the fumbling when I'm carrying stuff. Now everyone knows my name in a snap. Perfect!",
+      "zh-tw": "我頭上的這個？是我們嗚嗚物流的工卡。有時候手上拿著太多東西，不方便從包裡掏出來，乾脆就夾在頭髮上啦。同事一見，立刻就能叫出我的名字，多好！",
+      "zh-cn": "我头上的这个？是我们呜呜物流的工卡。有时候手上拿着太多东西，不方便从包里掏出来，干脆就夹在头发上啦。同事一见，立刻就能叫出我的名字，多好！",
+      "ja": "髪につけてるこれ？ブブ物流の社員証だよ。忙しい時なんか、鞄からいちいち取り出すのも面倒だし、髪についてた方が手っ取り早いかなって！こうしてれば、同僚たちもわたしがいるって一目で気づいてくれるしね。どう、便利でしょ？",
+      "ko": "제 머리에 단 이거요? 저희 무무물류 직원 카드예요. 가끔 손에 든 물건이 너무 많으면 가방에서 꺼내기가 불편해서 그냥 머리핀으로 만들게 됐죠. 동료들도 저를 만나면 바로 제 이름을 부를 수 있으니까, 완전 편하고 좋아요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150412,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "That day, I left my village, hiked over the mountain, farther than anyone else had gone before. I soon found myself in a vast field, the air fresh and damp with dew. I was so pumped that I started to glow, and the light attracted Tacet Discords... Did everything I could to fight them off, then I blacked out. Next thing I knew, a Lollo Logistics team saved me, their lights cutting through the darkness, the brightest I've ever seen.",
+      "zh-tw": "那天我獨自離開村子，翻過山頂，超越了之前大人們走到的最遠距離，來到了一片陌生的原野上。空氣涼絲絲的，露水讓手背和臉頰都變得濕潤。可能是因為太興奮，我身上發出的光引來了殘象……雖然解決了它們，但我也用盡力氣暈了過去。是嗚嗚物流的小隊救了我。我睜開眼，就看到她們手中的燈照亮了一小片黑暗，明亮無比。",
+      "zh-cn": "那天我独自离开村子，翻过山顶，超越了之前大人们走到的最远距离，来到了一片陌生的原野上。空气凉丝丝的，露水让手背和脸颊都变得湿润。可能是因为太兴奋，我身上发出的光引来了残象……虽然解决了它们，但我也用尽力气晕了过去。是呜呜物流的小队救了我。我睁开眼，就看到她们手中的灯照亮了一小片黑暗，明亮无比。",
+      "ja": "あの日、わたしは独りで村を離れ、山を越え、村の大人たちも行ったことのない見知らぬ荒野に辿り着いた。冷え切った空気が露になって、わたしの頬を濡らした。その時、わたしは不意に残像に襲われたんだ……なんとか倒せたけど、結局わたしは力尽きてその場で意識を失くしちゃった。そんなわたしを助けてくれたのがブブ物流。わたしが目を開けた時、隊員たちの光が差し込んできたんだ。暗闇を貫いて。",
+      "ko": "홀로 마을을 나선 날, 전 산을 넘고 마을 어른들이 가 본 가장 먼 곳까지 지나 낯선 황야에 도착했어요. 쌀쌀한 공기에, 손등이랑 얼굴은 이슬로 촉촉해졌죠. 너무 흥분했었는지, 제 몸에서 나오는 빛이 잔상을 끌어들였고... 다행히 모두 처리했지만, 저도 힘을 다 써서 기절하고 말았죠. 그때 절 구해준 건 무무물류 사람들이었어요. 제가 깨어났을 때 처음 눈에 들어온 건, 그분들이 손에 든 등불이 환하게 빛나면서 어둠을 밝히는 모습이었어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150413,
+     "title": {
+      "en": "About Jianxin",
+      "zh-tw": "關於鑒心",
+      "zh-cn": "关于鉴心",
+      "ja": "鑑心について",
+      "ko": "감심에 관하여"
+     },
+     "text": {
+      "en": "When I am out delivering packages, I can't always find a place to stay, so sometimes I rest outdoors. Once, I woke up to see Miss Jianxin napping on a boulder on the cliff edge! She seemed... so light, like a feather...",
+      "zh-tw": "送件的路上，不是每次都能找到住的地方，有時候也要在野外歇一會兒。那次我睡醒後，睜眼就看到鑒心姑娘正睡在遠處山崖的巨石上……輕飄飄的，就像一片雲……",
+      "zh-cn": "送件的路上，不是每次都能找到住的地方，有时候也要在野外歇一会儿。那次我睡醒后，睁眼就看到鉴心姑娘正睡在远处山崖的巨石上……轻飘飘的，就像一片云……",
+      "ja": "配達先を探す時、いつも簡単に見つけられるわけじゃないんだ。だから、仕方なく野外で休憩することがあるんだけど……鑑心さんが遠くの崖の岩の上で寝てるのを見たことがあるんだ。まるで、ふわふわと岩の上を漂う雲みたいだった……",
+      "ko": "배송 중에는 잠잘 곳을 찾기가 힘들어서, 가끔 밖에서 휴식을 취할 때가 있어요. 한번은 자다가 눈을 떴는데, 감심 수행자가 멀리 절벽 거암낭에서 자고 있더라고요... 굉장히 깨끗하고 가벼운 구름 같았어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150414,
+     "title": {
+      "en": "About Chixia",
+      "zh-tw": "關於熾霞",
+      "zh-cn": "关于炽霞",
+      "ja": "熾霞について",
+      "ko": "치샤에 관하여"
+     },
+     "text": {
+      "en": "Ma Xiao...oops, I mean Chixia, hehe! Ahem, Patroller Chixia's packages are mostly snacks and hero play merchs. She was so stoked last time she got one, she practically bounced out of the room!",
+      "zh-tw": "馬小……啊！又、又說錯了！是熾霞啦！咳，熾霞巡尉收的快件裡吃的比較多，還有一些英雄戲的周邊。上次她拿到的時候，笑得很開心，一下蹦可高！",
+      "zh-cn": "马小……啊！又、又说错了！是炽霞啦！咳，炽霞巡尉收的快件里吃的比较多，还有一些英雄戏的周边。上次她拿到的时候，笑得很开心，一下蹦可高！",
+      "ja": "馬小……あっ！じゃなくて熾霞さんね！コホン、熾霞巡尉の荷物は食べ物が多いんだ。それと、ヒーローショーのグッズなんかも多いかも。この前荷物を受け取った時の熾霞さん、嬉しそうだったな。すっごい笑顔でぴょんぴょん跳ね回ってたんだよ！",
+      "ko": "마소... 앗! 이, 이게 아니지! 치샤 말이죠! 크흠, 치샤 순찰관이 받는 택배는 거의 다 먹을 거였는데... 아! 나머지는 영웅극 굿즈였어요. 저번에 택배를 받았을 때 활짝 웃으면서 깡총깡총 뛰는 모습이 기억에 남더라고요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150415,
+     "title": {
+      "en": "About Youhu",
+      "zh-tw": "關於釉瑚",
+      "zh-cn": "关于釉瑚",
+      "ja": "釉瑚について",
+      "ko": "유호에 관하여"
+     },
+     "text": {
+      "en": "Youhu's packages always come with insurance, full of pricey antiques. I don't know much about these stuff, but the way she handles them, you can tell they're her treasures.",
+      "zh-tw": "釉瑚每次寄的東西好像都很值錢，都要上保價。嗯……燈燈我也不太懂古玩啦，但她特別嚴肅認真的樣子，我想肯定是對她來說很珍貴、很愛惜的東西吧。",
+      "zh-cn": "釉瑚每次寄的东西好像都很值钱，都要上保价。嗯……灯灯我也不太懂古玩啦，但她特别严肃认真的样子，我想肯定是对她来说很珍贵、很爱惜的东西吧。",
+      "ja": "釉瑚ちゃんが荷物を送る時は毎回必ず保険を掛けるんだよね。きっとすごく高いんだろうな……わたしは骨董品についてあんまり詳しくないけど、釉瑚ちゃんのあの顔つきを見るに、やっぱりよっぽど大事なものってことなんだろうね。",
+      "ko": "유호가 보내는 물건은 전부 다 비싸 보이더라고요. 항상 보증금까지 내고요. 음... 전 골동품은 잘 모르지만, 유호가 정말 진지한 태도로 다루는 걸 보면, 분명 유호한테는 아주 소중하고 아끼는 물건들인 건 확실해요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150416,
+     "title": {
+      "en": "About Baizhi",
+      "zh-tw": "關於白芷",
+      "zh-cn": "关于白芷",
+      "ja": "白芷について",
+      "ko": "설지에 관하여"
+     },
+     "text": {
+      "en": "Researcher Baizhi's packages weigh a ton! Mostly stacks of books, thick ones, and a bunch of other weird stuff. Said those are for research purposes...",
+      "zh-tw": "白研究員的包裹都好重好重！好像都是書？厚厚的，一大摞一大摞地寄過來，還有一些奇奇怪怪的東西，說是新的實驗材料什麼的……",
+      "zh-cn": "白研究员的包裹都好重好重！好像都是书？厚厚的，一大摞一大摞的寄过来，还有一些奇奇怪怪的东西，说是新的实验材料什么的……",
+      "ja": "白芷さんの荷物はいっつも重い！大体は本なんだけど、量が多すぎるよ。それに、新しい実験材料みたいな何かが混じってることもあるし……",
+      "ko": "설지 연구원의 택배는 항상 무거워요! 다 책인 것 같던데요? 두껍게 쌓인 책을 한 묶음씩 보내는데, 어떨 때는 좀 특이한 물건도 끼어 있었고요. 뭐였더라, 새로운 실험 재료라고 했었나..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150417,
+     "title": {
+      "en": "About Zhezhi",
+      "zh-tw": "關於折枝",
+      "zh-cn": "关于折枝",
+      "ja": "折枝について",
+      "ko": "절지에 관하여"
+     },
+     "text": {
+      "en": "Actually, I rarely get to meet Miss Zhezhi in person… She's a night owl, barely out during the day. So I've been dropping her paints and paper at her door.",
+      "zh-tw": "其實我沒見過幾次折枝本人……她的作息有些晝夜顛倒，總是晚上工作，白天睡覺。所以她買的那些顏料和紙，我都是放在門口她指定的位置啦。",
+      "zh-cn": "其实我没见过几次折枝本人……她的作息有些昼夜颠倒，总是晚上工作，白天睡觉。所以她买的那些颜料和纸，我都是放在门口她指定的位置啦。",
+      "ja": "折枝さんとはあんまり直接会ったことないんだよね。何でも、夜型人間だから、いつも夜に働いて昼に寝るような生活をしてるんだって。そのせいか、折枝さんに配達する絵の具とか紙は、いつも置き配指定になってるね。",
+      "ko": "사실 저도 절지를 만난 적은 거의 없어요. 절지는 항상 저녁에 일하고 낮에는 잠을 자서, 보통 사람들과는 생활 패턴이 완전 다르거든요. 그래서 절지가 주문한 물감이나 종이는 항상 정해진 곳에 넣어만 놓고 가요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150418,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "Auntie Panhua's letting me use her stove today. In my village, we celebrate birthdays with steaming longevity noodles like this, topped with two braised eggs! Hey, you gotta slurp it all in one go, no biting allowed! Hehe… Happy birthday! May your journey ahead always be bright.",
+      "zh-tw": "我和攀花飯館的老闆娘說好啦，今天的灶台她會借我一用。這是我們村裡的傳統，過生日的時候，就是要吃一碗熱騰騰的長壽麵，再放兩個香香的雞蛋哇。第一口不能咬斷麵條，要一口吸溜上去！嘿嘿……生日快樂，祝你未來的路途，總有光明相伴。",
+      "zh-cn": "我和攀花饭馆的老板娘说好啦，今天的灶台她会借我一用。这是我们村里的传统，过生日的时候，就是要吃一碗热腾腾的长寿面，再窝两个香香的鸡蛋哇。第一口不能咬断面条，要一口吸溜上去！嘿嘿……生日快乐，祝你未来的路途，总有光明相伴。",
+      "ja": "攀花食堂の女将さんに今日一日台所を貸してもらう約束をしたよ。誕生日を祝う時は卵を2つ入れたアツアツの「長寿麺」を食べるのがわたしの村の風習なんだ。あ、それと最初の一口目は麺を噛み切らずに、一気に吸い上げてね！えへへ……誕生日おめでとう！これからもあなたの旅路が明るいものになりますように。",
+      "ko": "오늘 하루는 주방을 빌려달라고 미리 판화반점 사장님한테 얘기해놨어요. 이건 우리 마을 전통인데요, 생일 때는 꼭 계란 두 개를 넣은 뜨끈뜨끈한 「장수면」을 먹는 거예요. 중간에 면을 끊으면 안 되고, 한 번에 후루룩! 끝까지 다 먹는 게 중요하죠. 헤헤... 생일 축하해요. 방랑자의 앞날에 항상 밝은 희망의 빛만 가득하기를!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150419,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "Not delivered yet?...Come on...",
+      "zh-tw": "已經這個時間了，還沒到嗎？……哎……",
+      "zh-cn": "已经这个时间了，还没到吗？……哎……",
+      "ja": "もうこんな時間なのに、まだ来ないの？……はぁー……",
+      "ko": "시간이 벌써 이렇게 됐는데, 아직인가? 휴..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150420,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150421,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "Squeakie! Enough playing with the letter!",
+      "zh-tw": "啾啾！把信交回來——",
+      "zh-cn": "啾啾！把信交回来——",
+      "ja": "こら、キュキュ！手紙返して——",
+      "ko": "찍찍아! 편지 이리 줘...!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150422,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "Greetings! Lumi here! Need to send some mail? I've got you covered as Lollo Logistics' professional navigator!",
+      "zh-tw": "我是……噔噔噔——燈燈！你有想寄出的郵件嗎？嗚嗚物流領航員燈燈，一定幫你平安送到！",
+      "zh-cn": "我是……噔噔噔——灯灯！你有想寄出的邮件吗？呜呜物流领航员灯灯，一定帮你平安送到！",
+      "ja": "わたしの名前は……てってれ——灯灯です！配達のご依頼ですか？ブブ物流のナビゲーターとして、安全かつ迅速にお届けするね！",
+      "ko": "저는... 룰루랄라~ 루미예요! 혹시 보내고 싶은 우편이 있나요? 무무물류의 내비게이터로서 꼭 안전하게 배송해 드릴게요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150423,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "Don't worry, my light's got you!",
+      "zh-tw": "別擔心，這束光會為你保駕護航！",
+      "zh-cn": "别担心，这束光会为你保驾护航！",
+      "ja": "もう大丈夫、この光であなたを守ってあげる！",
+      "ko": "걱정 마세요! 이 빛으로, 책임지고 인도할게요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150424,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "Right on time!",
+      "zh-tw": "準時到達！",
+      "zh-cn": "准时到达！",
+      "ja": "お届け物です！",
+      "ko": "정시 도착!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150425,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "A new page in my journal!",
+      "zh-tw": "記錄新風景~",
+      "zh-cn": "记录新风景~",
+      "ja": "新たな景色を求めて～",
+      "ko": "새로운 풍경을 기록해야지!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150426,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "Lighting up your way.",
+      "zh-tw": "為你照亮前路。",
+      "zh-cn": "为你照亮前路。",
+      "ja": "わたしが道を照らしてあげる。",
+      "ko": "앞길을 밝혀드릴게요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150427,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "Is it just me, or is the light bulb on my tail brighter than before?",
+      "zh-tw": "燈燈尾巴上的燈，好像變得更亮了？",
+      "zh-cn": "灯灯尾巴上的灯，好像变得更亮了？",
+      "ja": "尻尾の明かりが強くなったような……",
+      "ko": "꼬리에 있는 등불이 전보다 더 밝아진 것 같지 않나요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150428,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "To chart new routes for Lollo Logistics, physical training is a must.",
+      "zh-tw": "為了能順利開闢嗚嗚物流的新航線，體能的特訓是必不可少的。",
+      "zh-cn": "为了能顺利开辟呜呜物流的新航线，体能的特训是必不可少的。",
+      "ja": "新しいルートを開拓するには、トレーニングが必要不可欠！",
+      "ko": "무무물류의 신항로 개척을 위해, 특별 체력 훈련은 필수죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150429,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "You're an amazing teacher! Didya know? Squeakie's jumping higher and faster after your pointers!",
+      "zh-tw": "你真的好厲害！和你說哦，經過你之前的指導，啾啾都跳得更高更快啦！",
+      "zh-cn": "你真的好厉害！和你说噢，经过你之前的指导，啾啾都跳得更高更快啦！",
+      "ja": "すごいすごい！言われたとおりにやってみたら、キュキュがもっと素早くなったよ！",
+      "ko": "정말 대단해요! 방랑자가 가르쳐주시고 나니까 찍찍이가 더 높이, 더 빨리 뛸 수 있게 됐어요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150430,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "They used to call me Jolly Sun in my village. I prefer Lumi though! The sun sets at night, but I'm always ready to illuminate someone's way home!",
+      "zh-tw": "村裡人總叫我小太陽，但我覺得當燈燈就很好。太陽總會落山，但夜晚想點一盞燈時，隨時都可以！",
+      "zh-cn": "村里人总叫我小太阳，但我觉得当灯灯就很好。太阳总会落山，但夜晚想点一盏灯时，随时都可以！",
+      "ja": "村ではよく「太陽ちゃん」って呼ばれてたけど、やっぱり「灯灯」の方いいな。太陽はいつか山の向こうに沈んじゃうけど、「灯り」なら夜だって照らせるからね！",
+      "ko": "마을 사람들은 다 저를 「작은 태양」이라고 부르지만, 전 태양보다는 작은 등불이 더 좋아요. 해는 뜰 때도 있고 질 때도 있지만, 빛이 필요한 밤에 사람들이 찾는 건 태양이 아닌 등불이잖아요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150431,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "So, you are saying I'm already a top-notch navigator? Really?… No, no, don't get too comfortable, Lumi! There's still a long way to go, gotta keep it up!",
+      "zh-tw": "現在的我，算是一名優秀的領航員了嗎？呼……不行不行，不能得意！還要更努力才行！路還很長，燈燈我會挺起胸膛，一直走下去。",
+      "zh-cn": "现在的我，算是一名优秀的领航员了吗？呼……不行不行，不能得意！还要更努力才行！路还很长，灯灯我会挺起胸膛，一直走下去。",
+      "ja": "今のわたし、ナビゲーターとしてけっこう優秀なのでは……？ううん、調子に乗っちゃダメ！まだまだ道は長いんだし、もっと頑張らないと！わたしは、これからも胸を張って歩き続けるよ！",
+      "ko": "이젠 저도 우수한 내비게이터라고 할 수 있겠죠? 앗... 아냐 아냐, 정신 차려! 자만할 때가 아니라고! 전 더 노력할 거예요! 앞길은 아직 멀고 험하지만, 저 루미는 항상 떳떳하게 앞만 보고 나아갈 거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150432,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "Squeakie, get 'em baddies!",
+      "zh-tw": "啾啾，打倒壞蛋！",
+      "zh-cn": "啾啾，打倒坏蛋！",
+      "ja": "キュキュ、悪者をやっつけて！",
+      "ko": "찍찍아, 혼쭐 내 줘!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150433,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "Squeakie, protect the cargo!",
+      "zh-tw": "啾啾，保護貨箱！",
+      "zh-cn": "啾啾，保护货箱！",
+      "ja": "キュキュ、荷物を守って！",
+      "ko": "찍찍아, 상자 지켜!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150434,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Squeakie, clear the way!",
+      "zh-tw": "啾啾，清理道路！",
+      "zh-cn": "啾啾，清理道路！",
+      "ja": "キュキュ、道を拓いて！",
+      "ko": "찍찍아, 길을 열어줘!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150435,
+     "title": {
+      "en": "Intro Skill",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Together!",
+      "zh-tw": "一起上吧！",
+      "zh-cn": "一起上吧！",
+      "ja": "一緒に行こう！",
+      "ko": "같이 가자!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150436,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "Squeakie, watch out!",
+      "zh-tw": "啾啾小心！",
+      "zh-cn": "啾啾小心！",
+      "ja": "キュキュ、気を付けて！",
+      "ko": "찍찍아, 조심해!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150437,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "It's breaking!",
+      "zh-tw": "要碰壞啦！",
+      "zh-cn": "要碰坏啦！",
+      "ja": "荷物が……！",
+      "ko": "망가진다고!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150438,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "Time is ticking!",
+      "zh-tw": "不能誤時！",
+      "zh-cn": "不能误时！",
+      "ja": "遅れるわけには……！",
+      "ko": "늦으면 안 돼!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150439,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "Cargo damaged!",
+      "zh-tw": "貨箱裂啦！",
+      "zh-cn": "货箱裂啦！",
+      "ja": "配送ボックスが……！",
+      "ko": "상자가...!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150440,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "Squeakie, run...",
+      "zh-tw": "啾啾快跑……",
+      "zh-cn": "啾啾快跑……",
+      "ja": "キュキュ、逃げて……",
+      "ko": "찍찍아, 도망가..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150441,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "Navigation... failed...",
+      "zh-tw": "路線，探索失敗……",
+      "zh-cn": "路线，探索失败……",
+      "ja": "道間違えちゃったかも……",
+      "ko": "길 안내. 탐색 실패..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150442,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "Luminous no more...",
+      "zh-tw": "燈光黯淡……",
+      "zh-cn": "灯光黯淡……",
+      "ja": "光が、暗く……",
+      "ko": "불빛이 사라져..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150443,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "Awesome!",
+      "zh-tw": "好厲害！",
+      "zh-cn": "好厉害！",
+      "ja": "すごーい！",
+      "ko": "대단해!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150444,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "Watch this!",
+      "zh-tw": "看我的！",
+      "zh-cn": "看我的！",
+      "ja": "わたしの出番！",
+      "ko": "이건 어때?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150445,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "Squeakie, alert!",
+      "zh-tw": "啾啾，該醒了咧！",
+      "zh-cn": "啾啾，该醒咧！",
+      "ja": "キュキュ、仕事だよ！",
+      "ko": "찍찍아, 일어나!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150446,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "The higher, the better!",
+      "zh-tw": "升得高，看得遠！",
+      "zh-cn": "升得高，看得远！",
+      "ja": "わあ～いい景色！",
+      "ko": "높이 높이 날아봐요!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150447,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Here it is!",
+      "zh-tw": "找到啦！",
+      "zh-cn": "找到咧！",
+      "ja": "見ぃつけたっ！",
+      "ko": "힛, 찾았다!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150448,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "Woah, a great find!",
+      "zh-tw": "哇啊，是好東西！",
+      "zh-cn": "哇啊，是好东西！",
+      "ja": "わ～お！これ、なかなかいいね！",
+      "ko": "우와, 좋은 거네요!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150449,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "Lucky me!",
+      "zh-tw": "好幸運呢！",
+      "zh-cn": "好幸运哇！",
+      "ja": "ついてるね！",
+      "ko": "운이 좋네요!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150450,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "Check this out, Squeakie!",
+      "zh-tw": "啾啾，看這個！",
+      "zh-cn": "啾啾，看这个！",
+      "ja": "キュキュ、これ見て！",
+      "ko": "찍찍아, 이것 봐!"
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

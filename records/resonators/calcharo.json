@@ -1,0 +1,6404 @@
+{
+ "ids": [
+  1301
+ ],
+ "slug": "calcharo",
+ "names": {
+  "en": "Calcharo",
+  "zh-tw": "卡卡羅",
+  "zh-cn": "卡卡罗",
+  "ja": "カカロ",
+  "ko": "카카루"
+ },
+ "rarity": 5,
+ "attribute": {
+  "id": 3,
+  "names": {
+   "en": "Electro",
+   "zh-tw": "導電",
+   "zh-cn": "导电",
+   "ja": "電導",
+   "ko": "전도"
+  }
+ },
+ "weaponType": {
+  "id": 1,
+  "names": {
+   "en": "Broadblade",
+   "zh-tw": "長刃",
+   "zh-cn": "长刃",
+   "ja": "長刃",
+   "ko": "대검"
+  }
+ },
+ "tags": [
+  {
+   "id": 2,
+   "names": {
+    "en": "Main Damage Dealer",
+    "zh-tw": "主力輸出",
+    "zh-cn": "主力输出",
+    "ja": "メインアタッカー",
+    "ko": "메인 딜러"
+   },
+   "descriptions": {
+    "en": "Powerful damage dealer",
+    "zh-tw": "擁有較強的輸出能力",
+    "zh-cn": "拥有较强的输出能力",
+    "ja": "高いダメージを出せる",
+    "ko": "비교적 강한 피해 부여 가능"
+   }
+  },
+  {
+   "id": 7,
+   "names": {
+    "en": "Resonance Liberation Damage",
+    "zh-tw": "共鳴解放傷害",
+    "zh-cn": "共鸣解放伤害",
+    "ja": "共鳴解放ダメージ",
+    "ko": "공명 해방 피해"
+   },
+   "descriptions": {
+    "en": "Deals higher Resonance Liberation DMG",
+    "zh-tw": "共鳴解放傷害較高",
+    "zh-cn": "共鸣解放伤害较高",
+    "ja": "共鳴解放のダメージが高い",
+    "ko": "비교적 높은 공명 해방 피해"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 840,
+      "shown": "840"
+     },
+     "Atk": {
+      "value": 35,
+      "shown": "35"
+     },
+     "Def": {
+      "value": 97,
+      "shown": "97"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 2184.924,
+      "shown": "2184"
+     },
+     "Atk": {
+      "value": 91.0385,
+      "shown": "91"
+     },
+     "Def": {
+      "value": 248.8535,
+      "shown": "248"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 2744.868,
+      "shown": "2744"
+     },
+     "Atk": {
+      "value": 117.2885,
+      "shown": "117"
+     },
+     "Def": {
+      "value": 311.7192,
+      "shown": "311"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 4160.604,
+      "shown": "4160"
+     },
+     "Atk": {
+      "value": 176.2775,
+      "shown": "176"
+     },
+     "Def": {
+      "value": 471.5752,
+      "shown": "471"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 4720.632,
+      "shown": "4720"
+     },
+     "Atk": {
+      "value": 202.5275,
+      "shown": "202"
+     },
+     "Def": {
+      "value": 534.4409,
+      "shown": "534"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 5428.5,
+      "shown": "5428"
+     },
+     "Atk": {
+      "value": 232.022,
+      "shown": "232"
+     },
+     "Def": {
+      "value": 614.3689,
+      "shown": "614"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 5988.528,
+      "shown": "5988"
+     },
+     "Atk": {
+      "value": 258.272,
+      "shown": "258"
+     },
+     "Def": {
+      "value": 677.2346,
+      "shown": "677"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6696.396,
+      "shown": "6696"
+     },
+     "Atk": {
+      "value": 287.7665,
+      "shown": "287"
+     },
+     "Def": {
+      "value": 757.1626,
+      "shown": "757"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 7256.34,
+      "shown": "7256"
+     },
+     "Atk": {
+      "value": 314.0165,
+      "shown": "314"
+     },
+     "Def": {
+      "value": 820.038,
+      "shown": "820"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 7964.208,
+      "shown": "7964"
+     },
+     "Atk": {
+      "value": 343.511,
+      "shown": "343"
+     },
+     "Def": {
+      "value": 899.9563,
+      "shown": "899"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 8524.236,
+      "shown": "8524"
+     },
+     "Atk": {
+      "value": 361.011,
+      "shown": "361"
+     },
+     "Def": {
+      "value": 962.8317,
+      "shown": "962"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 9232.104,
+      "shown": "9232"
+     },
+     "Atk": {
+      "value": 390.5055,
+      "shown": "390"
+     },
+     "Def": {
+      "value": 1042.7597,
+      "shown": "1042"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 9792.132,
+      "shown": "9792"
+     },
+     "Atk": {
+      "value": 408.0055,
+      "shown": "408"
+     },
+     "Def": {
+      "value": 1105.6254,
+      "shown": "1105"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 10500,
+      "shown": "10500"
+     },
+     "Atk": {
+      "value": 437.5,
+      "shown": "437"
+     },
+     "Def": {
+      "value": 1185.5534,
+      "shown": "1185"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100031,
+     "names": {
+      "en": "Crude Ring",
+      "zh-tw": "簡陋鐐環",
+      "zh-cn": "简陋镣环",
+      "ja": "簡単な手かせ",
+      "ko": "낡은 구속팔찌"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400024,
+     "names": {
+      "en": "Thundering Tacet Core",
+      "zh-tw": "霍閃聲核",
+      "zh-cn": "霍闪声核",
+      "ja": "雲閃音核",
+      "ko": "번개의 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 42300030,
+     "names": {
+      "en": "Iris",
+      "zh-tw": "鳶尾花",
+      "zh-cn": "鸢尾花",
+      "ja": "鳶尾花（アヤメ）",
+      "ko": "붓꽃"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100032,
+     "names": {
+      "en": "Basic Ring",
+      "zh-tw": "基準鐐環",
+      "zh-cn": "基准镣环",
+      "ja": "普通の手かせ",
+      "ko": "보통 구속팔찌"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400024,
+     "names": {
+      "en": "Thundering Tacet Core",
+      "zh-tw": "霍閃聲核",
+      "zh-cn": "霍闪声核",
+      "ja": "雲閃音核",
+      "ko": "번개의 성핵"
+     },
+     "count": 6
+    },
+    {
+     "id": 42300030,
+     "names": {
+      "en": "Iris",
+      "zh-tw": "鳶尾花",
+      "zh-cn": "鸢尾花",
+      "ja": "鳶尾花（アヤメ）",
+      "ko": "붓꽃"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100032,
+     "names": {
+      "en": "Basic Ring",
+      "zh-tw": "基準鐐環",
+      "zh-cn": "基准镣环",
+      "ja": "普通の手かせ",
+      "ko": "보통 구속팔찌"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400024,
+     "names": {
+      "en": "Thundering Tacet Core",
+      "zh-tw": "霍閃聲核",
+      "zh-cn": "霍闪声核",
+      "ja": "雲閃音核",
+      "ko": "번개의 성핵"
+     },
+     "count": 9
+    },
+    {
+     "id": 42300030,
+     "names": {
+      "en": "Iris",
+      "zh-tw": "鳶尾花",
+      "zh-cn": "鸢尾花",
+      "ja": "鳶尾花（アヤメ）",
+      "ko": "붓꽃"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400024,
+     "names": {
+      "en": "Thundering Tacet Core",
+      "zh-tw": "霍閃聲核",
+      "zh-cn": "霍闪声核",
+      "ja": "雲閃音核",
+      "ko": "번개의 성핵"
+     },
+     "count": 12
+    },
+    {
+     "id": 42300030,
+     "names": {
+      "en": "Iris",
+      "zh-tw": "鳶尾花",
+      "zh-cn": "鸢尾花",
+      "ja": "鳶尾花（アヤメ）",
+      "ko": "붓꽃"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400024,
+     "names": {
+      "en": "Thundering Tacet Core",
+      "zh-tw": "霍閃聲核",
+      "zh-cn": "霍闪声核",
+      "ja": "雲閃音核",
+      "ko": "번개의 성핵"
+     },
+     "count": 16
+    },
+    {
+     "id": 42300030,
+     "names": {
+      "en": "Iris",
+      "zh-tw": "鳶尾花",
+      "zh-cn": "鸢尾花",
+      "ja": "鳶尾花（アヤメ）",
+      "ko": "붓꽃"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100034,
+     "names": {
+      "en": "Tailored Ring",
+      "zh-tw": "特製鐐環",
+      "zh-cn": "特制镣环",
+      "ja": "特注品の手かせ",
+      "ko": "특제 구속팔찌"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1001401,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Gnawing Fangs",
+    "zh-tw": "獵犬劍技·獠牙撕扯",
+    "zh-cn": "猎犬剑技·獠牙撕扯",
+    "ja": "猟犬剣術・千切り",
+    "ko": "사냥꾼의 검술·날카로운 이빨"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nCalcharo performs up to 4 consecutive attacks, dealing Electro DMG.\n\nHeavy Attack\nConsumes STA to attack the target, dealing Electro DMG.\n\nMid-air Attack\nConsumes STA to perform a Mid-Air Plunging Attack, dealing Electro DMG.\n\nDodge Counter\nUse Basic Attack after a successful Dodge to attack the target, dealing Electro DMG.",
+    "zh-tw": "普攻\n最多進行4段攻擊，造成導電傷害。\n\n重擊\n消耗耐力攻擊目標，造成導電傷害。\n\n空中攻擊\n消耗耐力進行空中下落攻擊，造成導電傷害。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成導電傷害。",
+    "zh-cn": "普攻\n最多进行4段攻击，造成导电伤害。\n\n重击\n消耗耐力攻击目标，造成导电伤害。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成导电伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。",
+    "ja": "通常攻撃\n最大4段の攻撃で、電導ダメージを与える。\n\n重撃\nスタミナを消費して敵を攻撃し、電導ダメージを与える。\n\n空中攻撃\nスタミナを消費し落下攻撃を行い、電導ダメージを与える。\n\n回避反撃\n回避成功後、一定時間内に通常攻撃を使うと、攻撃を発動し、敵に電導ダメージを与える。",
+    "ko": "일반 공격\n최대 4단 공격을 수행하여 전도 피해를 가한다.\n\n강공격\n스태미나를 소모하여 목표를 공격해 전도 피해를 가한다.\n\n공중 공격\n스태미나를 소모하여 공중 낙하 공격을 가하여 전도 피해를 가한다.\n\n회피 반격\n회피 성공 후 일정 시간 내에 일반 공격을 짧게 눌러 목표를 공격하면 전도 피해를 가한다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Electro DMG.\n\nHeavy Attack\nConsume STA to deal Electro DMG.\n\nMid-air Attack\nConsume STA to deal Electro DMG.\n\nDodge Counter\nDeal Electro DMG.",
+    "zh-tw": "普攻\n造成導電傷害。\n\n重擊\n消耗耐力，造成導電傷害。\n\n空中攻擊\n消耗耐力，造成導電傷害。\n\n閃避反擊\n造成導電傷害。",
+    "zh-cn": "普攻\n造成导电伤害。\n\n重击\n消耗耐力，造成导电伤害。\n\n空中攻击\n消耗耐力，造成导电伤害。\n\n闪避反击\n造成导电伤害。",
+    "ja": "通常攻撃\n電導ダメージを与える。\n\n重撃\nスタミナを消費して電導ダメージを与える。\n\n空中攻撃\nスタミナを消費して電導ダメージを与える。\n\n回避反撃\n電導ダメージを与える。",
+    "ko": "일반 공격\n전도 피해를 입힌다.\n\n강공격\n스태미나를 소모하여 전도 피해를 입힌다.\n\n공중 공격\n스태미나를 소모하여 전도 피해를 입힌다.\n\n회피 반격\n전도 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "23.00%*2",
+      "24.89%*2",
+      "26.78%*2",
+      "29.42%*2",
+      "31.30%*2",
+      "33.47%*2",
+      "36.49%*2",
+      "39.51%*2",
+      "42.53%*2",
+      "45.73%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "50.00%",
+      "54.10%",
+      "58.20%",
+      "63.94%",
+      "68.04%",
+      "72.76%",
+      "79.32%",
+      "85.88%",
+      "92.44%",
+      "99.41%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "42.84%+21.42%*3",
+      "46.36%+23.18%*3",
+      "49.87%+24.94%*3",
+      "54.79%+27.40%*3",
+      "58.30%+29.15%*3",
+      "62.34%+31.17%*3",
+      "67.96%+33.98%*3",
+      "73.58%+36.79%*3",
+      "79.20%+39.60%*3",
+      "85.18%+42.59%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 4 DMG",
+      "zh-tw": "第四段傷害",
+      "zh-cn": "第四段伤害",
+      "ja": "4段目ダメージ",
+      "ko": "4단 피해"
+     },
+     "values": [
+      "39.99%*2+53.32%",
+      "43.27%*2+57.70%",
+      "46.55%*2+62.07%",
+      "51.14%*2+68.19%",
+      "54.42%*2+72.56%",
+      "58.19%*2+77.59%",
+      "63.44%*2+84.59%",
+      "68.69%*2+91.58%",
+      "73.93%*2+98.58%",
+      "79.51%*2+106.01%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "20.80%*5",
+      "22.51%*5",
+      "24.22%*5",
+      "26.60%*5",
+      "28.31%*5",
+      "30.27%*5",
+      "33.00%*5",
+      "35.73%*5",
+      "38.46%*5",
+      "41.36%*5"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack DMG",
+      "zh-tw": "空中攻擊傷害",
+      "zh-cn": "空中攻击伤害",
+      "ja": "空中攻撃ダメージ",
+      "ko": "공중 공격 피해"
+     },
+     "values": [
+      "62.00%",
+      "67.09%",
+      "72.17%",
+      "79.29%",
+      "84.37%",
+      "90.22%",
+      "98.36%",
+      "106.49%",
+      "114.62%",
+      "123.27%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "33.44%*3+42.99%",
+      "36.18%*3+46.52%",
+      "38.93%*3+50.05%",
+      "42.76%*3+54.98%",
+      "45.51%*3+58.51%",
+      "48.66%*3+62.56%",
+      "53.05%*3+68.20%",
+      "57.43%*3+73.84%",
+      "61.82%*3+79.48%",
+      "66.48%*3+85.47%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack STA Cost",
+      "zh-tw": "重擊耐力消耗",
+      "zh-cn": "重击耐力消耗",
+      "ja": "重撃スタミナ消費",
+      "ko": "강공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊耐力消耗",
+      "zh-cn": "空中攻击耐力消耗",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001402,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Extermination Order",
+    "zh-tw": "滅殺指令",
+    "zh-cn": "灭杀指令",
+    "ja": "殲滅指令",
+    "ko": "척살 명령"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Calcharo performs up to 3 consecutive attacks, dealing Electro DMG.\nIf Calcharo is switched off field, or if Resonance Skill Extermination Order is not activated again in a while, this skill will enter Cooldown.\nResonance Skill Extermination Order does not interrupt Calcharo's Basic Attack cycle.",
+    "zh-tw": "進行最多3段攻擊，造成導電傷害。\n若切換至其他角色或者一定時間內沒有施放共鳴技能滅殺指令，則技能進入冷卻狀態。\n共鳴技能滅殺指令不會打斷普攻段數。",
+    "zh-cn": "进行最多3段攻击，造成导电伤害。\n若切换至其他角色或者一定时间内没有施放共鸣技能灭杀指令，则技能进入冷却状态。\n共鸣技能灭杀指令不会打断普攻段数。",
+    "ja": "最大3段の攻撃を行い、電導ダメージを与える。\n他のキャラに切替、または一定時間内に共鳴スキル殲滅指令を発動しなかった場合、スキルクールタイムに入る。\n一連の通常攻撃の中に共鳴スキル殲滅指令を発動しても、通常攻撃の段数カウントはリセットされない。",
+    "ko": "최대 3단 공격을 수행하여 전도 피해를 가한다.\n다른 캐릭터를 교체하거나 일정 시간 동안 공명 스킬 척살 명령을 시전하지 않으면 스킬이 쿨타임 상태로 들어간다.\n공명 스킬 척살 명령은 일반 공격의 단수를 중단하지 않는다"
+   },
+   "summary": {
+    "en": "Calcharo performs up to 3 consecutive attacks, dealing Electro DMG.\nThis skill will enter Cooldown if Calcharo is switched off the field, or if Resonance Skill Extermination Order is not activated for a while.\nResonance Skill Extermination Order does not interrupt Calcharo's Basic Attack cycle.",
+    "zh-tw": "進行最多3段攻擊，造成導電傷害。\n若切換至其他角色或者一定時間內沒有施放共鳴技能滅殺指令，則技能進入冷卻狀態。\n共鳴技能滅殺指令不會打斷普攻段數。",
+    "zh-cn": "进行最多3段攻击，造成导电伤害。\n若切换至其他角色或者一定时间内没有施放共鸣技能灭杀指令，则技能进入冷却状态。\n共鸣技能灭杀指令不会打断普攻段数。",
+    "ja": "最大3段の攻撃を行い、電導ダメージを与える。\n他のキャラに切替、または一定時間内に共鳴スキル殲滅指令を発動しなかった場合、スキルクールタイムに入る。\n共鳴スキル殲滅指令を挟んでも、通常攻撃の段数カウントはリセットされない。",
+    "ko": "최대 3단 공격을 진행하여 전도 피해를 입힌다.\n다른 캐릭터로 교체하거나 일정 시간 동안 공명 스킬 척살 명령을 발동하지 않을 경우 스킬이 쿨타임 상태로 들어간다.\n공명 스킬 척살 명령은 일반 공격 단수를 중단하지 않는다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Extermination Order Stage 1 DMG",
+      "zh-tw": "滅殺指令第一段傷害",
+      "zh-cn": "灭杀指令第一段伤害",
+      "ja": "殲滅指令1段目ダメージ",
+      "ko": "척살 명령 1단 피해"
+     },
+     "values": [
+      "25.94%*2+34.59%",
+      "28.07%*2+37.42%",
+      "30.20%*2+40.26%",
+      "33.17%*2+44.23%",
+      "35.30%*2+47.07%",
+      "37.75%*2+50.33%",
+      "41.15%*2+54.87%",
+      "44.55%*2+59.40%",
+      "47.96%*2+63.94%",
+      "51.57%*2+68.76%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Extermination Order Stage 2 DMG",
+      "zh-tw": "滅殺指令第二段傷害",
+      "zh-cn": "灭杀指令第二段伤害",
+      "ja": "殲滅指令2段目ダメージ",
+      "ko": "척살 명령 2단 피해"
+     },
+     "values": [
+      "38.91%*2+51.88%",
+      "42.10%*2+56.13%",
+      "45.29%*2+60.39%",
+      "49.76%*2+66.34%",
+      "52.95%*2+70.60%",
+      "56.62%*2+75.49%",
+      "61.72%*2+82.30%",
+      "66.83%*2+89.10%",
+      "71.93%*2+95.91%",
+      "77.36%*2+103.14%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Extermination Order Stage 3 DMG",
+      "zh-tw": "滅殺指令第三段傷害",
+      "zh-cn": "灭杀指令第三段伤害",
+      "ja": "殲滅指令3段目ダメージ",
+      "ko": "척살 명령 3단 피해"
+     },
+     "values": [
+      "108.08%*2",
+      "116.94%*2",
+      "125.80%*2",
+      "138.21%*2",
+      "147.07%*2",
+      "157.26%*2",
+      "171.44%*2",
+      "185.62%*2",
+      "199.80%*2",
+      "214.87%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Extermination Order Concerto Regen",
+      "zh-tw": "每段滅殺指令回復協奏能量",
+      "zh-cn": "每段灭杀指令回复协奏能量",
+      "ja": "殲滅指令毎段協奏エネルギー獲得量",
+      "ko": "단계 당 척살 명령으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "4",
+      "4",
+      "4",
+      "4",
+      "4",
+      "4",
+      "4",
+      "4",
+      "4",
+      "4"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001403,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Phantom Etching",
+    "zh-tw": "幻影蝕刻",
+    "zh-cn": "幻影蚀刻",
+    "ja": "幻影壊身",
+    "ko": "환영의 각인"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Calcharo attacks the target, dealing Electro DMG and enters Deathblade Gear state. After Deathblade Gear state ends, Calcharo's next Intro Skill is replaced with Intro Skill \"Necessary Means\", which deals Electro DMG, considered as Intro Skill DMG.\n\nDeathblade Gear\n-Basic Attack is replaced with Basic Attack Hounds Roar.\n-Heavy Attack deals increased DMG, considered as Resonance Liberation DMG.\n-Dodge Counter deals increased DMG, considered as Resonance Liberation DMG.\n\nBasic Attack: Hounds Roar\nCalcharo performs up to 5 consecutive attacks, dealing Electro DMG, considered as Basic Attack DMG.",
+    "zh-tw": "攻擊目標，造成導電傷害，並進入殺戮武裝狀態。 狀態結束後，卡卡羅下次變奏技能替換為變奏技能「必要的手段」，造成導電傷害，此次傷害為變奏技能傷害。\n\n殺戮武裝\n·普攻將變為普攻獵犬劍技·狂噬影獄；\n·重擊的傷害提升，此次傷害為共鳴解放傷害；·閃避反擊的傷害提升，此次傷害為共鳴解放傷害。\n\n普攻·獵犬劍技·狂噬影獄\n進行最多5段的連續攻擊，造成導電傷害，此次傷害為普攻傷害。",
+    "zh-cn": "攻击目标，造成导电伤害，并进入杀戮武装状态。状态结束后，卡卡罗下次变奏技能替换为变奏技能「必要的手段」，造成导电伤害，此次伤害为变奏技能伤害。\n\n杀戮武装\n·普攻将变为普攻猎犬剑技·狂噬影狱；\n·重击的伤害提升，此次伤害为共鸣解放伤害；\n·闪避反击的伤害提升，此次伤害为共鸣解放伤害。\n\n普攻·猎犬剑技·狂噬影狱\n进行最多5段的连续攻击，造成导电伤害，此次伤害为普攻伤害。",
+    "ja": "敵に電導ダメージを与え、同時に殺戮武装状態に入る。共鳴解放殺戮武装終了後、カカロの次の変奏スキルが変奏スキル「必要な手段」に代わり、敵に電導ダメージを与える。このダメージは変奏スキルダメージと見なされる。\n\n殺戮武装\n·通常攻撃は通常攻撃猟犬剣術・影の獄に代わる。\n·重撃ダメージアップ。このダメージは共鳴解放ダメージと見なされる。\n·回避反撃ダメージアップ。このダメージは共鳴解放ダメージと見なされる。\n\n通常攻撃・猟犬剣術・影の獄\n最大5段で、電導ダメージを与える。ダメージは通常攻撃ダメージと見なされる。",
+    "ko": "목표를 공격해 전도 피해를 가하고 살육의 무장 상태로 진입한다. 상태 종료 후, 카카루의 다음번 변주 스킬이 변주 스킬 「필요한 수단」으로 변하여 전도 피해를 가한다. 해당 피해는 변주 스킬 피해로 적용된다.\n\n살육의 무장\n·일반 공격은 일반 공격 사냥꾼의 검술·지옥의 그림자로 대체된다.\n·강공격의 피해가 증가하며, 해당 피해는 공명 해방 피해로 적용된다.\n·회피 반격의 피해가 증가하며, 해당 피해는 공명 해방 피해로 적용된다.\n\n일반 공격·사냥꾼의 검술·지옥의 그림자\n최대 5단의 연속 공격을 하여 전도 피해를 입히며, 해당 피해는 일반 공격 피해로 적용된다"
+   },
+   "summary": {
+    "en": "Calcharo attacks the target, dealing Electro DMG and enters the Deathblade Gear state. After Deathblade Gear ends, Calcharo's next Intro Skill becomes Intro Skill Necessary Means, which deals Electro DMG.\n\nDeathblade Gear\n-Basic Attack becomes Basic Attack Hounds Roar.\n-Heavy Attack and Dodge Counter deal increased DMG.\n\nBasic Attack: Hounds Roar\nDeal Electro DMG.",
+    "zh-tw": "造成導電傷害，並進入殺戮武裝狀態。狀態結束後，卡卡羅下次變奏技能替換為變奏技能「必要的手段」，造成導電傷害。\n\n殺戮武裝\n·普攻將變為普攻獵犬劍技·狂噬影獄\n·重擊、閃避反擊的傷害提升。\n\n普攻·獵犬劍技·狂噬影獄\n造成導電傷害。",
+    "zh-cn": "造成导电伤害，并进入杀戮武装状态。状态结束后，卡卡罗下次变奏技能替换为变奏技能「必要的手段」，造成导电伤害。\n\n杀戮武装\n·普攻将变为普攻猎犬剑技·狂噬影狱\n·重击、闪避反击的伤害提升。\n\n普攻·猎犬剑技·狂噬影狱\n造成导电伤害。",
+    "ja": "敵に電導ダメージを与え、同時に殺戮武装状態に入る。状態終了後、カカロの次の変奏スキルが変奏スキル「必要な手段」に代わり、敵に電導ダメージを与える。\n\n殺戮武装\n·通常攻撃が通常攻撃猟犬剣術・影の獄に代わる。\n·重撃、回避反撃ダメージアップ。\n\n通常攻撃・猟犬剣術・影の獄\n電導ダメージを与える。",
+    "ko": "전도 피해를 입히며 살육의 무장 상태로 진입한다. 상태가 끝난 후, 카카루의 다음번 변주 스킬이 변주 스킬 「필요한 수단」으로 대체되며 전도 피해를 입힌다.\n\n살육의 무장\n· 일반 공격이 일반 공격사냥꾼의 검술 · 지옥의 그림자로 대체된다.\n· 강공격, 회피 반격의 피해가 증가한다.\n\n일반 공격 · 사냥꾼의 검술 · 지옥의 그림자\n전도 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "300.00%",
+      "324.60%",
+      "349.20%",
+      "383.64%",
+      "408.24%",
+      "436.53%",
+      "475.89%",
+      "515.25%",
+      "554.61%",
+      "596.43%"
+     ]
+    },
+    {
+     "label": {
+      "en": "\"Necessary Means\" Damage",
+      "zh-tw": "「必要的手段」傷害",
+      "zh-cn": "「必要的手段」伤害",
+      "ja": "「必要な手段」ダメージ",
+      "ko": "「필요한 수단」 피해"
+     },
+     "values": [
+      "100.00%*2",
+      "108.20%*2",
+      "116.40%*2",
+      "127.88%*2",
+      "136.08%*2",
+      "145.51%*2",
+      "158.63%*2",
+      "171.75%*2",
+      "184.87%*2",
+      "198.81%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Hounds Roar Stage 1",
+      "zh-tw": "獵犬劍技·狂噬影獄第一段",
+      "zh-cn": "猎犬剑技·狂噬影狱第一段",
+      "ja": "猟犬剣術・影の獄1段目",
+      "ko": "사냥꾼의 검술·지옥의 그림자 1단"
+     },
+     "values": [
+      "44.30%",
+      "47.93%",
+      "51.56%",
+      "56.65%",
+      "60.28%",
+      "64.46%",
+      "70.27%",
+      "76.08%",
+      "81.89%",
+      "88.07%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Hounds Roar Stage 2",
+      "zh-tw": "獵犬劍技·狂噬影獄第二段",
+      "zh-cn": "猎犬剑技·狂噬影狱第二段",
+      "ja": "猟犬剣術・影の獄2段目",
+      "ko": "사냥꾼의 검술·지옥의 그림자 2단"
+     },
+     "values": [
+      "17.72%*2+26.58%*2",
+      "19.18%*2+28.76%*2",
+      "20.63%*2+30.94%*2",
+      "22.66%*2+33.99%*2",
+      "24.11%*2+36.17%*2",
+      "25.79%*2+38.68%*2",
+      "28.11%*2+42.16%*2",
+      "30.43%*2+45.65%*2",
+      "32.76%*2+49.14%*2",
+      "35.23%*2+52.84%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Hounds Roar Stage 3",
+      "zh-tw": "獵犬劍技·狂噬影獄第三段",
+      "zh-cn": "猎犬剑技·狂噬影狱第三段",
+      "ja": "猟犬剣術・影の獄3段目",
+      "ko": "사냥꾼의 검술·지옥의 그림자 3단"
+     },
+     "values": [
+      "82.41%",
+      "89.17%",
+      "95.93%",
+      "105.39%",
+      "112.14%",
+      "119.92%",
+      "130.73%",
+      "141.54%",
+      "152.35%",
+      "163.84%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Hounds Roar Stage 4",
+      "zh-tw": "獵犬劍技·狂噬影獄第四段",
+      "zh-cn": "猎犬剑技·狂噬影狱第四段",
+      "ja": "猟犬剣術・影の獄4段目",
+      "ko": "사냥꾼의 검술·지옥의 그림자 4단"
+     },
+     "values": [
+      "17.52%*6",
+      "18.95%*6",
+      "20.39%*6",
+      "22.40%*6",
+      "23.83%*6",
+      "25.49%*6",
+      "27.78%*6",
+      "30.08%*6",
+      "32.38%*6",
+      "34.82%*6"
+     ]
+    },
+    {
+     "label": {
+      "en": "Hounds Roar Stage 5",
+      "zh-tw": "獵犬劍技·狂噬影獄第五段",
+      "zh-cn": "猎犬剑技·狂噬影狱第五段",
+      "ja": "猟犬剣術・影の獄5段目",
+      "ko": "사냥꾼의 검술·지옥의 그림자 5단"
+     },
+     "values": [
+      "75.54%*2",
+      "81.74%*2",
+      "87.93%*2",
+      "96.61%*2",
+      "102.80%*2",
+      "109.92%*2",
+      "119.83%*2",
+      "129.74%*2",
+      "139.66%*2",
+      "150.19%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "31.20%*5",
+      "33.76%*5",
+      "36.32%*5",
+      "39.90%*5",
+      "42.46%*5",
+      "45.40%*5",
+      "49.50%*5",
+      "53.59%*5",
+      "57.68%*5",
+      "62.03%*5"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "28.67%*6",
+      "31.02%*6",
+      "33.37%*6",
+      "36.66%*6",
+      "39.01%*6",
+      "41.72%*6",
+      "45.48%*6",
+      "49.24%*6",
+      "53.00%*6",
+      "56.99%*6"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack STA Cost",
+      "zh-tw": "重擊耐力消耗",
+      "zh-cn": "重击耐力消耗",
+      "ja": "重撃スタミナ消費",
+      "ko": "강공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "Deathblade Gear Duration",
+      "zh-tw": "殺戮武裝持續時間",
+      "zh-cn": "杀戮武装持续时间",
+      "ja": "殺戮武装持続時間",
+      "ko": "살육의 무장 지속 시간"
+     },
+     "values": [
+      {
+       "en": "11s",
+       "zh-tw": "11秒",
+       "zh-cn": "11秒",
+       "ja": "11秒",
+       "ko": "11초"
+      },
+      {
+       "en": "11s",
+       "zh-tw": "11秒",
+       "zh-cn": "11秒",
+       "ja": "11秒",
+       "ko": "11초"
+      },
+      {
+       "en": "11s",
+       "zh-tw": "11秒",
+       "zh-cn": "11秒",
+       "ja": "11秒",
+       "ko": "11초"
+      },
+      {
+       "en": "11s",
+       "zh-tw": "11秒",
+       "zh-cn": "11秒",
+       "ja": "11秒",
+       "ko": "11초"
+      },
+      {
+       "en": "11s",
+       "zh-tw": "11秒",
+       "zh-cn": "11秒",
+       "ja": "11秒",
+       "ko": "11초"
+      },
+      {
+       "en": "11s",
+       "zh-tw": "11秒",
+       "zh-cn": "11秒",
+       "ja": "11秒",
+       "ko": "11초"
+      },
+      {
+       "en": "11s",
+       "zh-tw": "11秒",
+       "zh-cn": "11秒",
+       "ja": "11秒",
+       "ko": "11초"
+      },
+      {
+       "en": "11s",
+       "zh-tw": "11秒",
+       "zh-cn": "11秒",
+       "ja": "11秒",
+       "ko": "11초"
+      },
+      {
+       "en": "11s",
+       "zh-tw": "11秒",
+       "zh-cn": "11秒",
+       "ja": "11秒",
+       "ko": "11초"
+      },
+      {
+       "en": "11s",
+       "zh-tw": "11秒",
+       "zh-cn": "11秒",
+       "ja": "11秒",
+       "ko": "11초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001404,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Bloodshed Awaken",
+    "zh-tw": "喋血覺悟",
+    "zh-cn": "喋血觉悟",
+    "ja": "血を浴びる覚悟",
+    "ko": "핏빛의 각오"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Casting Heavy Attack Mercy gives Calcharo 10% Resonance Liberation DMG Bonus for 15s.",
+    "zh-tw": "施放重擊「仁慈」時，卡卡羅的共鳴解放傷害加成提升10%，持續15秒。",
+    "zh-cn": "施放重击「仁慈」时，卡卡罗的共鸣解放伤害加成提升10%，持续15秒。",
+    "ja": "重撃「仁慈」を使うと、カカロの共鳴解放ダメージが10%アップ、15秒間持続。",
+    "ko": "강공격 「자애」 발동 시, 카카루의 공명 해방 피해 보너스가 10% 증가하며, 15초간 지속된다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001405,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Revenant Rush",
+    "zh-tw": "無暇赴死",
+    "zh-cn": "无暇赴死",
+    "ja": "死ぬ暇はない",
+    "ko": "용감한 헌신"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When Heavy Attack \"Death Messenger\" hits the target, the damage taken by Calcharo is reduced by 15% for 5s.",
+    "zh-tw": "重擊「死告」命中目標時，卡卡羅受到傷害降低15%，持續5秒。",
+    "zh-cn": "重击「死告」命中目标时，卡卡罗受到伤害降低15%，持续5秒。",
+    "ja": "重撃「死告」で敵に命中すると、カカロの被ダメージが15%軽減、5秒間持続。",
+    "ko": "강공격 「사형 선고」로 목표 명중 시, 카카루가 받는 피해가 15% 감소하며, 5초간 지속된다"
+   },
+   "summary": {
+    "en": "When Heavy Attack Death Messenger hits the target, any damage taken by Calcharo is reduced by 15% for 5s.",
+    "zh-tw": "重擊「死告」命中目標時，卡卡羅受到傷害降低15%，持續5秒。",
+    "zh-cn": "重击「死告」命中目标时，卡卡罗受到伤害降低15%，持续5秒。",
+    "ja": "重撃「死告」で敵に命中すると、カカロの被ダメージが15%軽減、5秒間持続。",
+    "ko": "강공격 「사형 선고」로 목표 명중 시, 카카루가 받는 피해가 15% 감소하며, 5초간 지속된다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001406,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Wanted Outlaw",
+    "zh-tw": "全境通緝",
+    "zh-cn": "全境通缉",
+    "ja": "全域指名手配",
+    "ko": "전역 수배"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Attack the target, dealing Electro DMG.",
+    "zh-tw": "攻擊目標，造成導電傷害。",
+    "zh-cn": "攻击目标，造成导电伤害。",
+    "ja": "敵を攻撃し、電導ダメージを与える。",
+    "ko": "목표를 공격하여, 전도 피해를 가한다"
+   },
+   "summary": {
+    "en": "Deal Electro DMG.",
+    "zh-tw": "造成導電傷害。",
+    "zh-cn": "造成导电伤害。",
+    "ja": "電導ダメージを与える。",
+    "ko": "전도 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "20.00%*2+30.00%*2",
+      "21.64%*2+32.46%*2",
+      "23.28%*2+34.92%*2",
+      "25.58%*2+38.37%*2",
+      "27.22%*2+40.83%*2",
+      "29.11%*2+43.66%*2",
+      "31.73%*2+47.59%*2",
+      "34.35%*2+51.53%*2",
+      "36.98%*2+55.47%*2",
+      "39.77%*2+59.65%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001407,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Hunting Mission",
+    "zh-tw": "獵殺使命",
+    "zh-cn": "猎杀使命",
+    "ja": "殺戮の使命",
+    "ko": "사냥 임무"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Heavy Attack: \"Mercy\"\nWhen Calcharo has 3 \"Cruelty\", his Heavy Attack is replaced with Heavy Attack \"Mercy.\"\nWhen casting Heavy Attack \"Mercy\", Calcharo consumes 3 \"Cruelty\" to deal Electro DMG, considered as Heavy Attack DMG, and recovers Resonance Energy and Concerto Energy.\n\n\"Cruelty\"\nCalcharo can hold up to 3 \"Cruelty.\"\nIn Resonance Liberation Deathblade Gear state, \"Cruelty\" cannot be acquired.\nWhen Resonance Skill Extermination Order hits the target, gain 1 \"Cruelty.\"\n\nHeavy Attack: \"Death Messenger\"\nWhen Calcharo has 5 \"Killing Intent\", his Basic Attack is replaced with Heavy Attack \"Death Messenger.\"\nWhen casting Heavy Attack \"Death Messenger,\" Calcharo consumes 5 \"Killing Intent\" to deal Electro DMG, considered as Resonance Liberation DMG, and recovers Resonance Energy and Concerto Energy.\n\n\"Killing Intent\"\nIn Resonance Liberation Deathblade Gear state, Calcharo's Forte Gauge is replaced with \"Killing Intent\", stacking up to 5.\nWhen Basic Attack Hounds Roar hits the target, Calcharo gains 1 \"Killing Intent.\"",
+    "zh-tw": "重擊·「仁慈」\n持有3點【殘忍】時，重擊替換為重擊\n「仁慈」。\n施放重擊「仁慈」時，消耗3點【殘忍】，造成導電傷害，此次傷害為重擊傷害，並額外回復共鳴能量和協奏能量。\n\n殘忍的獲取規則\n【殘忍】上限3點。\n共鳴解放殺戮武裝狀態下，無法獲得【殘忍】。\n共鳴技能滅殺指令命中目標時，獲得1點【殘忍】。\n\n重擊·「死告」\n持有5點【殺意】時，普攻替換為重擊「死告」。\n施放重擊「死告」時，消耗5點【殺意】，造成導電傷害，此次傷害為共鳴解放傷害，並額外回復共鳴能量和協奏能量。\n\n【殺意】的獲取規則\n共鳴解放殺戮武裝狀態下，特殊能量替換為【殺意】。【殺意】上限5點。\n普攻獵犬劍技·狂噬影獄命中目標時，回復1點【殺意】。",
+    "zh-cn": "重击·「仁慈」\n持有3点【残忍】时，重击替换为重击「仁慈」。\n施放重击「仁慈」时，消耗3点【残忍】，造成导电伤害，此次伤害为重击伤害，并额外回复共鸣能量和协奏能量。\n\n残忍的获取规则\n【残忍】上限3点。\n共鸣解放杀戮武装状态下，无法获得【残忍】。\n共鸣技能灭杀指令命中目标时，获得1点【残忍】。\n\n重击·「死告」\n持有5点【杀意】时，普攻替换为重击「死告」。\n施放重击「死告」时，消耗5点【杀意】，造成导电伤害，此次伤害为共鸣解放伤害，并额外回复共鸣能量和协奏能量。\n\n【杀意】的获取规则\n共鸣解放杀戮武装状态下，特殊能量替换为【杀意】。\n【杀意】上限5点。\n普攻猎犬剑技·狂噬影狱命中目标时，回复1点【杀意】。",
+    "ja": "重撃・「仁慈」\n【残忍】を3Pt所持する場合、重撃は重撃・「仁慈」に代わる。\n重撃・「仁慈」を使うと、【残忍】を3Ptを消費して電導ダメージを与える。このダメージは重撃ダメージと見なされる。さらに共鳴エネルギーと協奏エネルギーを追加で獲得。\n\n残忍の獲得方法\n【残忍】は最大3Pt。\n共鳴解放殺戮武装発動中では、【残忍】を獲得できない。\n共鳴スキル殲滅指令で敵に命中すると、【残忍】を1Pt獲得。\n\n重撃・「死告」\n【殺意】を5Pt以上所持する場合、通常攻撃は重撃「死告」に代わる。\n重撃「死告」を使うと、【殺意】を5Pt消費して電導ダメージを与える。このダメージは共鳴解放ダメージと見なされる。さらに共鳴エネルギー協奏エネルギーを追加で獲得。\n\n殺意の獲得方法\n共鳴解放殺戮武装発動中、特殊エネルギーは【殺意】に代わる。\n【殺意】は最大5Pt。\n通常攻撃猟犬剣術・影の獄で敵に命中すると、【殺意】を1Pt獲得。",
+    "ko": "강공격·「자애」\n「잔인」 3pt 보유 시 강공격은 강공격 「자애」로 대체된다.\n강공격 「자애」 발동 시, 3pt의 「잔인」을 소모하여 전도 피해를 가한다. 해당 피해는 강공격 피해로 적용되며, 추가로 공명 에너지와 협주 에너지를 회복한다.\n\n「잔인」 획득 규칙\n「잔인」 최대 누적 가능: 3pt\n공명 해방 살육의 무장 상태에서는 「잔인」을 획득할 수 없다.\n공명 스킬 척살 명령이 목표를 명중시킬 시, 1pt의 「잔인」을 획득한다.\n\n강공격·「사형 선고」\n「살의」 5pt 보유 시, 일반 공격은 강공격 「사형 선고」로 대체된다.\n강공격 「사형 선고」 발동 시, 5pt의 「살의」를 소모하여 전도 피해를 입히고 해당 피해는 공명해방 피해로 적용되며 추가로 공명 에너지와 협주 에너지를 회복한다.\n\n「살의」 획득 규칙\n공명 해방 살육의 무장 상태에서 특수 에너지는 「살의」로 대체된다.\n「살의」 최대 누적 가능: 5pt\n일반 공격 사냥꾼의 검술·지옥의 그림자가 목표에 명중 시, 1pt의 「살의」를 회복한다"
+   },
+   "summary": {
+    "en": "Heavy Attack: Mercy\nWhen Calcharo has 3 Cruelty, his Heavy Attack becomes Heavy Attack Mercy.\nWhen casting Heavy Attack Mercy, Calcharo consumes 3 Cruelty to deal Electro DMG and recovers Resonance Energy and Concerto Energy.\n\nCruelty\nCalcharo can hold up to 3 Cruelty.\nCalcharo gains Cruelty through Resonance Skill.\nCruelty cannot be gained in the Resonance Liberation Deathblade Gear state.\n\nHeavy Attack: Death Messenger\nWhen Calcharo has 5 Killing Intent, his Basic Attack becomes Heavy Attack Death Messenger.\nWhen casting Heavy Attack Death Messenger, Calcharo consumes 5 Killing Intent to deal Electro DMG and recovers Resonance Energy and Concerto Energy.\n\nKilling Intent\nIn the Resonance Liberation Deathblade Gear state, Calcharo's Forte Gauge becomes Killing Intent, stacking up to 5.\nCalcharo gains Killing Intent through Basic Attack Hounds Roar.",
+    "zh-tw": "重擊·「仁慈」\n持有3點【殘忍】時，重擊替換為重擊「仁慈」。\n施放重擊「仁慈」時，消耗3點【殘忍】，造成導電傷害，並額外回復共鳴能量和協奏能量。\n\n殘忍的獲取規則\n【殘忍】上限3點。\n共鳴解放殺戮武裝狀態下，無法獲得【殘忍】。\n【殘忍】的獲取途徑：共鳴技能。\n\n重擊·「死告」\n持有5點【殺意】時，普攻替換為重擊「死告」。\n施放重擊「死告」時，消耗5點【殺意】，造成導電傷害，並額外回復共鳴能量和協奏能量。\n\n【殺意】的獲取規則\n殺戮武裝狀態下，特殊能量替換為【殺意】。\n【殺意】上限5點。\n【殺意】獲取途徑：普攻獵犬劍技·狂噬影獄。",
+    "zh-cn": "重击·「仁慈」\n持有3点【残忍】时，重击替换为重击「仁慈」。\n施放重击「仁慈」时，消耗3点【残忍】，造成导电伤害，并额外回复共鸣能量和协奏能量。\n\n残忍的获取规则\n【残忍】上限3点。\n共鸣解放杀戮武装状态下，无法获得【残忍】。\n【残忍】的获取途径：共鸣技能。\n\n重击·「死告」\n持有5点【杀意】时，普攻替换为重击「死告」。\n施放重击「死告」时，消耗5点【杀意】，造成导电伤害，并额外回复共鸣能量和协奏能量。\n\n【杀意】的获取规则\n杀戮武装状态下，特殊能量替换为【杀意】。\n【杀意】上限5点。\n【杀意】获取途径：普攻猎犬剑技·狂噬影狱。",
+    "ja": "重撃・「仁慈」\n【残忍】を3Pt所持する場合、重撃は重撃・「仁慈」に代わる。\n重撃・「仁慈」を使うと、【残忍】を3Ptを消費して電導ダメージを与え、さらに共鳴エネルギーと協奏エネルギーを追加で獲得。\n\n残忍の獲得について\n【残忍】は最大3Pt。\n共鳴解放殺戮武装発動中では、【残忍】を獲得できない。\n【残忍】の獲得方法：共鳴スキル。\n\n重撃・「死告」\n【殺意】を5Pt所持する場合、通常攻撃は重撃「死告」に代わる。\n重撃「死告」を使うと、【殺意】を5Pt消費して電導ダメージを与え、さらに共鳴エネルギーと協奏エネルギーを追加で獲得。\n\n殺意の獲得について\n共鳴解放殺戮武装発動中、特殊エネルギーは【殺意】に代わる。【殺意】は最大5Pt。\n【殺意】の獲得方法：通常攻撃猟犬剣術・影の獄。",
+    "ko": "강공격 · 「자애」\n「잔인」 3pt 보유 시, 강공격은 강공격 「자애」로 대체된다.\n강공격 「자애」 발동 시, 3pt의 「잔인」을 소모하여 전도 피해를 입히며, 추가로 공명 에너지와 협주 에너지를 회복한다.\n\n「잔인」 획득 규칙\n「잔인」 최대 누적 가능: 3pt\n공명 해방 살육의 무장 상태에서는 「잔인」을 획득할 수 없다.\n「잔인」 획득 방법: 공명 스킬\n\n강공격 · 「사형 선고」\n「살의」 5pt 보유 시, 일반 공격은 강공격 「사형 선고」로 대체된다.\n강공격 「사형 선고」 발동 시, 5pt의 「살의」를 소모하여 전도 피해를 입히며, 추가로 공명 에너지와 협주 에너지를 회복한다.\n\n「살의」 획득 규칙\n살육의 무장 상태에서 특수 에너지는 「살의」로 대체된다.\n「살의」 최대 누적 가능: 5pt\n「살의」 획득 방법: 일반 공격 사냥꾼의 검술 · 지옥의 그림자"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "\"Mercy\" Damage",
+      "zh-tw": "「仁慈」傷害",
+      "zh-cn": "「仁慈」伤害",
+      "ja": "「仁慈」ダメージ",
+      "ko": "「자애」피해"
+     },
+     "values": [
+      "19.67%*8+39.34%",
+      "21.29%*8+42.57%",
+      "22.90%*8+45.80%",
+      "25.16%*8+50.31%",
+      "26.77%*8+53.54%",
+      "28.63%*8+57.25%",
+      "31.21%*8+62.41%",
+      "33.79%*8+67.57%",
+      "36.37%*8+72.73%",
+      "39.11%*8+78.22%"
+     ]
+    },
+    {
+     "label": {
+      "en": "\"Death Messenger\" Damage",
+      "zh-tw": "「死告」傷害",
+      "zh-cn": "「死告」伤害",
+      "ja": "「死告」ダメージ",
+      "ko": "「사형 선고」피해"
+     },
+     "values": [
+      "49.18%*8+98.35%",
+      "53.21%*8+106.42%",
+      "57.24%*8+114.48%",
+      "62.89%*8+125.77%",
+      "66.92%*8+133.84%",
+      "71.56%*8+143.11%",
+      "78.01%*8+156.02%",
+      "84.46%*8+168.92%",
+      "90.91%*8+181.82%",
+      "97.77%*8+195.53%"
+     ]
+    },
+    {
+     "label": {
+      "en": "\"Mercy\" Concerto Regen",
+      "zh-tw": "「仁慈」額外回復協奏能量",
+      "zh-cn": "「仁慈」额外回复协奏能量",
+      "ja": "「仁慈」協奏エネルギー追加獲得",
+      "ko": "「자애」가 추가로 회복하는 협주 에너지"
+     },
+     "values": [
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6"
+     ]
+    },
+    {
+     "label": {
+      "en": "\"Death Messenger\" Concerto Regen",
+      "zh-tw": "「死告」額外回復協奏能量",
+      "zh-cn": "「死告」额外回复协奏能量",
+      "ja": "「死告」協奏エネルギー追加獲得",
+      "ko": "「사형 선고」가 추가로 회복하는 협주 에너지"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    },
+    {
+     "label": {
+      "en": "\"Mercy\" Resonance Regen",
+      "zh-tw": "「仁慈」額外回復共鳴能量",
+      "zh-cn": "「仁慈」额外回复共鸣能量",
+      "ja": "「仁慈」共鳴エネルギー追加獲得",
+      "ko": "「자애」가 추가로 회복하는 공명 에너지"
+     },
+     "values": [
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6",
+      "6"
+     ]
+    },
+    {
+     "label": {
+      "en": "\"Death Messenger\" Resonance Regen",
+      "zh-tw": "「死告」額外回復共鳴能量",
+      "zh-cn": "「死告」额外回复共鸣能量",
+      "ja": "「死告」共鳴エネルギー追加獲得",
+      "ko": "「사형 선고」가 추가로 회복하는 공명 에너지"
+     },
+     "values": [
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001408,
+   "type": 7,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Skillful Cooking",
+    "zh-tw": "巧手烹調",
+    "zh-cn": "巧手烹调",
+    "ja": "調理の達人",
+    "ko": "요리의 달인"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Has a chance to produce special dishes when cooking.",
+    "zh-tw": "當前角色烹飪時有機率產出特色料理",
+    "zh-cn": "当前角色烹饪时有概率产出特色料理",
+    "ja": "料理を作成する時、一定の確率で特別な料理を獲得できる。",
+    "ko": "현재 캐릭터가 요리할 때 일정 확률로 특색 요리를 획득할 수 있다"
+   }
+  },
+  {
+   "id": 1001409,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Shadowy Raid",
+    "zh-tw": "掠影奇襲",
+    "zh-cn": "掠影奇袭",
+    "ja": "残影奇襲",
+    "ko": "그림자의 기습"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Calcharo summons Phantom to support the active Resonator, clearing the targets in front with a slash. The Phantom's attack deals Electro DMG equal to 195.98%+391.96% of Calcharo's ATK.",
+    "zh-tw": "卡卡羅召喚獵殺影支援共鳴者，揮刀肅清前方的目標。獵殺影的攻擊將造成卡卡羅195.98%+391.96%攻擊的導電傷害。",
+    "zh-cn": "卡卡罗召唤猎杀影支援共鸣者，挥刀肃清前方的目标。猎杀影的攻击将造成卡卡罗195.98%+391.96%攻击的导电伤害。",
+    "ja": "カカロが狩殺影を召喚して前方の敵を薙ぎ払う。狩殺影の攻撃はカカロ攻撃力の195.98%+391.96%の電導ダメージを与える。",
+    "ko": "카카루는 사냥 그림자를 소환하여 공명자를 지원하고, 칼을 휘둘러 전방의 목표를 제거한다. 사냥 그림자의 공격은 카카루 공격력의 195.98%+391.96%에 해당하는 전도 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Summon Phantom to attack the enemy, dealing Electro DMG equal to 195.98%+391.96% of Calcharo's ATK.",
+    "zh-tw": "召喚獵殺影，造成卡卡羅195.98%+391.96%攻擊的導電傷害。",
+    "zh-cn": "召唤猎杀影，造成卡卡罗195.98%+391.96%攻击的导电伤害。",
+    "ja": "狩殺影を召喚してカカロ攻撃力の195.98%+391.96%の電導ダメージを与える。",
+    "ko": "사냥 그림자를 소환하여 카카루 공격력의 195.98%+391.96%에 해당하는 전도 피해를 입힌다"
+   },
+   "coopText": {
+    "en": "Calcharo summons Phantom to support the on-field Resonator, clearing the targets in front with a slash. The Phantom's attack deals Electro DMG equal to 195.98%+391.96% of Calcharo's ATK.",
+    "zh-tw": "卡卡羅召喚獵殺影支援共鳴者，揮刀肅清前方的目標。獵殺影的攻擊將造成卡卡羅195.98%+391.96%攻擊的導電傷害。",
+    "zh-cn": "卡卡罗召唤猎杀影支援共鸣者，挥刀肃清前方的目标。猎杀影的攻击将造成卡卡罗195.98%+391.96%攻击的导电伤害。",
+    "ja": "カカロが狩殺影を召喚してチームメイトを支援させ、狩殺影は刃を振りかざして敵を粛清する。狩殺影の攻撃はカカロ攻撃力195.98%+391.96%分の電導ダメージを与える。",
+    "ko": "카카루는 사냥 그림자를 소환하여 공명자를 지원하고, 칼을 휘둘러 전방의 목표를 제거한다. 사냥 그림자의 공격은 카카루 공격력의 195.98%+391.96%에 해당하는 전도 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1001410,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Broadblade",
+    "zh-tw": "諧度破壞·長刃",
+    "zh-cn": "谐度破坏·长刃",
+    "ja": "協和破壊・長刃",
+    "ko": "조화도 파괴 · 대검"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 2.40%.",
+    "zh-tw": "暴擊傷害提升2.40%",
+    "zh-cn": "暴击伤害提升2.40%",
+    "ja": "クリティカルダメージ2.40%アップ",
+    "ko": "크리티컬 피해가 2.40% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 240,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020043,
+     "names": {
+      "en": "Waveworn Residue 235",
+      "zh-tw": "海蝕嵌合體235",
+      "zh-cn": "海蚀嵌合体235",
+      "ja": "海蝕キメラ235",
+      "ko": "비명 이상 키메라 235"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020043,
+     "names": {
+      "en": "Waveworn Residue 235",
+      "zh-tw": "海蝕嵌合體235",
+      "zh-cn": "海蚀嵌合体235",
+      "ja": "海蝕キメラ235",
+      "ko": "비명 이상 키메라 235"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020043,
+     "names": {
+      "en": "Waveworn Residue 235",
+      "zh-tw": "海蝕嵌合體235",
+      "zh-cn": "海蚀嵌合体235",
+      "ja": "海蝕キメラ235",
+      "ko": "비명 이상 키메라 235"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 2.40%.",
+    "zh-tw": "暴擊傷害提升2.40%",
+    "zh-cn": "暴击伤害提升2.40%",
+    "ja": "クリティカルダメージ2.40%アップ",
+    "ko": "크리티컬 피해가 2.40% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 240,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020043,
+     "names": {
+      "en": "Waveworn Residue 235",
+      "zh-tw": "海蝕嵌合體235",
+      "zh-cn": "海蚀嵌合体235",
+      "ja": "海蝕キメラ235",
+      "ko": "비명 이상 키메라 235"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 5.60%.",
+    "zh-tw": "暴擊傷害提升5.60%",
+    "zh-cn": "暴击伤害提升5.60%",
+    "ja": "クリティカルダメージ5.60%アップ",
+    "ko": "크리티컬 피해가 5.60% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 560,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020044,
+     "names": {
+      "en": "Waveworn Residue 239",
+      "zh-tw": "海蝕嵌合體239",
+      "zh-cn": "海蚀嵌合体239",
+      "ja": "海蝕キメラ239",
+      "ko": "비명 이상 키메라 239"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100034,
+     "names": {
+      "en": "Tailored Ring",
+      "zh-tw": "特製鐐環",
+      "zh-cn": "特制镣环",
+      "ja": "特注品の手かせ",
+      "ko": "특제 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020044,
+     "names": {
+      "en": "Waveworn Residue 239",
+      "zh-tw": "海蝕嵌合體239",
+      "zh-cn": "海蚀嵌合体239",
+      "ja": "海蝕キメラ239",
+      "ko": "비명 이상 키메라 239"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100034,
+     "names": {
+      "en": "Tailored Ring",
+      "zh-tw": "特製鐐環",
+      "zh-cn": "特制镣环",
+      "ja": "特注品の手かせ",
+      "ko": "특제 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020044,
+     "names": {
+      "en": "Waveworn Residue 239",
+      "zh-tw": "海蝕嵌合體239",
+      "zh-cn": "海蚀嵌合体239",
+      "ja": "海蝕キメラ239",
+      "ko": "비명 이상 키메라 239"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100034,
+     "names": {
+      "en": "Tailored Ring",
+      "zh-tw": "特製鐐環",
+      "zh-cn": "特制镣环",
+      "ja": "特注品の手かせ",
+      "ko": "특제 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 5.60%.",
+    "zh-tw": "暴擊傷害提升5.60%",
+    "zh-cn": "暴击伤害提升5.60%",
+    "ja": "クリティカルダメージ5.60%アップ",
+    "ko": "크리티컬 피해가 5.60% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 560,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020044,
+     "names": {
+      "en": "Waveworn Residue 239",
+      "zh-tw": "海蝕嵌合體239",
+      "zh-cn": "海蚀嵌合体239",
+      "ja": "海蝕キメラ239",
+      "ko": "비명 이상 키메라 239"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100034,
+     "names": {
+      "en": "Tailored Ring",
+      "zh-tw": "特製鐐環",
+      "zh-cn": "特制镣环",
+      "ja": "特注品の手かせ",
+      "ko": "특제 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Covert Negotiation",
+    "zh-tw": "隱秘談判",
+    "zh-cn": "隐秘谈判",
+    "ja": "水面下の交渉",
+    "ko": "은밀한 담판"
+   },
+   "text": {
+    "en": "When Resonance Skill Extermination Order hits a target, it additionally recovers 10 Resonance Energy. This can be triggered once every 20s.",
+    "zh-tw": "共鳴技能滅殺指令命中目標時，額外回復10點共鳴能量，每20秒可觸發1次。",
+    "zh-cn": "共鸣技能灭杀指令命中目标时，额外回复10点共鸣能量，每20秒可触发1次。",
+    "ja": "共鳴スキル殲滅指令で敵に命中すると、共鳴エネルギーを追加で10Pt獲得し、20秒ごとに1回発動可能。",
+    "ko": "공명 스킬 척살 명령이 목표에 명중 시, 추가로 10pt의 공명 에너지를 회복하며, 20초마다 1회 발동된다"
+   },
+   "materials": [
+    {
+     "id": 10001301,
+     "names": {
+      "en": "Calcharo's Waveband",
+      "zh-tw": "卡卡羅的回音頻段",
+      "zh-cn": "卡卡罗的回音频段",
+      "ja": "カカロの反響の周波帯",
+      "ko": "카카루의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Zero-Sum Game",
+    "zh-tw": "零和博弈",
+    "zh-cn": "零和博弈",
+    "ja": "ゼロサムゲーム",
+    "ko": "제로섬 게임"
+   },
+   "text": {
+    "en": "After Calcharo casts Intro Skill Wanted Criminal or Intro Skill \"Necessary Means\", his Resonance Skill DMG Bonus is increased by 30% for 15s.",
+    "zh-tw": "施放變奏技能全境通緝或變奏技能「必要的手段」後，共鳴技能傷害加成提升30%，持續15秒。",
+    "zh-cn": "施放变奏技能全境通缉或变奏技能「必要的手段」后，共鸣技能伤害加成提升30%，持续15秒。",
+    "ja": "変奏スキル全域指名手配または変奏スキル「必要な手段」発動後、共鳴スキルダメージが30%アップ、15秒間持続。",
+    "ko": "변주 스킬 전역 수배 또는 변주 스킬 「필요한 수단」 발동 후, 공명 스킬 피해 보너스가 30% 증가하며, 15초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001301,
+     "names": {
+      "en": "Calcharo's Waveband",
+      "zh-tw": "卡卡羅的回音頻段",
+      "zh-cn": "卡卡罗的回音频段",
+      "ja": "カカロの反響の周波帯",
+      "ko": "카카루의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Iron Fist Diplomacy",
+    "zh-tw": "鐵腕外交",
+    "zh-cn": "铁腕外交",
+    "ja": "強面の威圧",
+    "ko": "강권 외교"
+   },
+   "text": {
+    "en": "During the Resonance Liberation Deathblade Gear state, Calcharo's Electro DMG Bonus is increased by 25%.",
+    "zh-tw": "共鳴解放殺戮武裝狀態持續期間，卡卡羅的導電傷害加成提升25%。",
+    "zh-cn": "共鸣解放杀戮武装状态持续期间，卡卡罗的导电伤害加成提升25%。",
+    "ja": "共鳴解放殺戮武装発動中、カカロの電導ダメージが25%アップ。",
+    "ko": "공명 해방 살육의 무장 상태가 지속되는 동안, 카카루의 전도 피해 보너스가 25% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001301,
+     "names": {
+      "en": "Calcharo's Waveband",
+      "zh-tw": "卡卡羅的回音頻段",
+      "zh-cn": "卡卡罗的回音频段",
+      "ja": "カカロの反響の周波帯",
+      "ko": "카카루의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Dark Alliance",
+    "zh-tw": "集群威脅",
+    "zh-cn": "集群威胁",
+    "ja": "数の暴力",
+    "ko": "무리의 위협"
+   },
+   "text": {
+    "en": "After casting Outro Skill Shadowy Raid, Electro DMG Bonus of all team members is increased by 20% for 30s.",
+    "zh-tw": "施放延奏技能掠影奇襲時，隊伍中的角色導電傷害加成提升20%，持續30秒。",
+    "zh-cn": "施放延奏技能掠影奇袭时，队伍中的角色导电伤害加成提升20%，持续30秒。",
+    "ja": "終奏スキル残影奇襲を発動すると、チーム内全員の電導ダメージが20%アップ、持続時間30秒。",
+    "ko": "반주 스킬 그림자의 기습 발동 시, 파티 내의 캐릭터의 전도 피해 보너스가 20% 증가하며, 30초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001301,
+     "names": {
+      "en": "Calcharo's Waveband",
+      "zh-tw": "卡卡羅的回音頻段",
+      "zh-cn": "卡卡罗的回音频段",
+      "ja": "カカロの反響の周波帯",
+      "ko": "카카루의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "Unconventional Compact",
+    "zh-tw": "替代協議",
+    "zh-cn": "替代协议",
+    "ja": "代替案",
+    "ko": "위탁 협상"
+   },
+   "text": {
+    "en": "Intro Skill Wanted Criminal and Intro Skill \"Necessary Means\" deal 50% more DMG.",
+    "zh-tw": "變奏技能全境通緝及變奏技能「必要的手段」的傷害提升50%。",
+    "zh-cn": "变奏技能全境通缉及变奏技能「必要的手段」的伤害提升50%。",
+    "ja": "変奏スキル全域指名手配および変奏スキル「必要な手段」のダメージが50%アップ。",
+    "ko": "변주 스킬 전역 수배 및 변주 스킬 「필요한 수단」의 피해가 50% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001301,
+     "names": {
+      "en": "Calcharo's Waveband",
+      "zh-tw": "卡卡羅的回音頻段",
+      "zh-cn": "卡卡罗的回音频段",
+      "ja": "カカロの反響の周波帯",
+      "ko": "카카루의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "The Ultimatum",
+    "zh-tw": "最後通牒",
+    "zh-cn": "最后通牒",
+    "ja": "最終警告",
+    "ko": "마지막 기회"
+   },
+   "text": {
+    "en": "When casting Resonance Liberation \"Death Messenger\", Calcharo will summon 2 Phantoms to perform Coordinated Attacks. Each Phantom deals Electro DMG equal to 100.00% of Calcharo's ATK, which is considered Resonance Liberation DMG.",
+    "zh-tw": "施放重擊「死告」時，卡卡羅將會召喚2個獵殺影進行協同攻擊，每個獵殺影可造成卡卡羅100.00%攻擊的導電傷害，此次傷害為共鳴解放傷害。",
+    "zh-cn": "施放重击「死告」时，卡卡罗将会召唤2个猎杀影进行协同攻击，每个猎杀影可造成卡卡罗100.00%攻击的导电伤害，此次伤害为共鸣解放伤害。",
+    "ja": "重撃「死告」を発動すると、狩殺影を2体召喚し、協同攻撃を行わせる。1体の狩殺の影は、カカロの攻撃力の100.00%分の電導ダメージを与える。これは共鳴解放ダメージと見なされる。",
+    "ko": "강공격 「사형 선고」 발동 시, 카카루는 2개의 사냥의 그림자를 소환하여 협동 공격을 진행한다. 사냥의 그림자마다 카카루 100.00% 공격의 전도 피해를 주며, 이번 피해는 공명 해방 피해로 적용된다"
+   },
+   "materials": [
+    {
+     "id": 10001301,
+     "names": {
+      "en": "Calcharo's Waveband",
+      "zh-tw": "卡卡羅的回音頻段",
+      "zh-cn": "卡卡罗的回音频段",
+      "ja": "カカロの反響の周波帯",
+      "ko": "카카루의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1301,
+   "profile": {
+    "birthday": {
+     "en": "July 8th",
+     "zh-tw": "7月8日",
+     "zh-cn": "7月8日",
+     "ja": "7月8日",
+     "ko": "7월 8일"
+    },
+    "gender": {
+     "en": "Male",
+     "zh-tw": "男",
+     "zh-cn": "男",
+     "ja": "男",
+     "ko": "남성"
+    },
+    "birthplace": {
+     "en": "New Federation",
+     "zh-tw": "新聯邦",
+     "zh-cn": "新联邦",
+     "ja": "ネオユニオン",
+     "ko": "신 연방"
+    },
+    "affiliation": {
+     "en": "\"Ghost Hounds\"",
+     "zh-tw": "幽靈獵犬傭兵團",
+     "zh-cn": "幽灵猎犬佣兵团",
+     "ja": "「幽霊猟犬」傭兵団",
+     "ko": "유령사냥단 용병단"
+    },
+    "introduction": {
+     "en": "Leader of the \"Ghost Hounds,\" an international mercenary group. Ruthless, vengeful, unforgiving. His Forte allows him to summon a special Tacet Discord to assist his assault on the targets.\nA potential client must be mindful of the price to pay before making him an offer.",
+     "zh-tw": "跨國獨立傭兵組織「幽靈獵犬」的團長，心狠手辣，睚眥必報。擁有召喚特殊殘象進行協同攻擊的手段。\n想要僱傭他，必須有付出相應代價的覺悟。",
+     "zh-cn": "跨国独立雇佣兵组织“幽灵猎犬”的团长，心狠手辣，睚眦必报。拥有召唤特殊残象进行协同攻击的手段。\n想要雇佣他，必须有付出相应代价的觉悟。",
+     "ja": "国際独立傭兵組織「幽霊猟犬」の団長。冷酷でやられたらやり返す主義。特別な残像を駆使して戦う独自の戦闘技術を持つ。彼を雇うのなら、それなりの覚悟が必要だ。",
+     "ko": "다국적 독립 용병 조직인 「유령사냥단」의 단장은 마음이 모질고 손속이 매서우며, 특수 잔상을 소환해 협동 공격을 펼친다.\n그를 고용하려면 그에 상응하는 대가를 치를 각오가 있어야 한다"
+    },
+    "resonanceAbility": {
+     "en": "Phantom Hunter",
+     "zh-tw": "幻影獵兵",
+     "zh-cn": "幻影猎兵",
+     "ja": "影を宿す猟兵",
+     "ko": "환영 헌터"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Evaluation Basis: [Resonance Assessment 2300-G]\n\nThe Time of Awakening for Resonator Calcharo remains unclear. According to Calcharo's report, he endured extended periods in hostile environments and faced numerous life-threatening situations. As a result, his Forte naturally awakened as a means of self-protection.\n\nResonator Calcharo's Tacet Mark is located on his forehead. When Calcharo activates his Forte, a golden core manifests on his chest. Concurrently, various parts of his body display characteristics of Tacet Discords, entangled with shadow-like thorns.\n\nNotably, Calcharo's body possesses a significantly higher amount of bioelectrical energy compared to the average human. He demonstrates exceptional awareness of and control over electric currents and magnetic forces.\n\nThe exact cause of Resonator Calcharo's Awakening cannot be identified at the moment, as his Spectrum Pattern does not show similarity to any known samples.\n\nAnalysis of test samples has revealed a non-convergent Rabelle's Curve with a gradual rise. Resonator Calcharo is thereby classified as a Natural Resonator.\n\n\n\"Actually... there is one strikingly similar Spectrum Pattern that we seem to have overlooked, or rather, we hesitated to entertain that possibility.\"\n\n\"Yes... It's the Tacet Discords.\"",
+     "zh-tw": "鑒定依據：【頻譜檢驗報告RA2300-G】\n無明確共鳴時間，主訴曾常年生存於險惡環境，生命安全多次受到威脅，異能為該環境下自然覺醒。\n對象聲痕位於前額，共鳴後胸口產生金色核心，部分軀體出現殘象化特徵，並伴有虛影構成的荊棘纏繞。\n對象所攜帶生物電遠高於正常人水平，對電流與磁力擁有極為精細的感知與控制能力。\n共鳴頻譜檢驗圖不與任何已知頻率波動區間相接近，無法確認其共鳴源。\n受試樣本拉貝爾曲線不具收斂性，整體呈緩慢上升態，鑑定為自然型共鳴者。\n\n「有一種已知事物的頻率波動區間，是與他的頻譜檢驗圖最為接近的。我們都漏掉了，或者說，是我們根本不敢想像這種可能。」\n「對……殘象。」",
+     "zh-cn": "鉴定依据：【频谱检验报告RA2300-G】\n无明确共鸣时间，主诉曾常年生存于险恶环境，生命安全多次受到威胁，异能为该环境下自然觉醒。\n对象声痕位于前额，共鸣后胸口产生金色核心，部分躯体出现残象化特征，并伴有虚影构成的荆棘缠绕。\n对象所携带生物电远高于正常人水平，对电流与磁力拥有极为精细的感知与控制能力。\n共鸣频谱检验图不与任何已知频率波动区间相接近，无法确认其共鸣源。\n受试样本拉贝尔曲线不具收敛性，整体呈缓慢上升态，鉴定为自然型共鸣者。\n\n“有一种已知事物的频率波动区间，是与他的频谱检验图最为接近的。我们都漏掉了，或者说，是我们根本不敢想象这种可能。”\n“对……残象。”",
+     "ja": "測定材料：【周波数スペクトル報告RA2300-G】\n劣悪な生育環境の中、命が危険に晒された際に自然と異能力に目覚めた。\n音痕が額にあり、共鳴後胸部に金色の「コア」が現れる。\n同時に身体の一部が残像化し、「茨」の形をした幻影に包まれる。\n体内の生体電流が通常より遥かに強く、電・磁共に高精度の感知と操作が可能となる。\n現存する資料と照合した結果、共鳴周波数スペクトルと近い共鳴源は発見できず。\nラベル曲線に収束がなく、緩慢上昇を見せたため、自然型共鳴者と認定する。\n\n「ただ一つ、我々の知っている周波数スペクトルと反応が近い物がある。見落とした……いや、想像したくないだけだ」\n「それが……残像そのもの」",
+     "ko": "감정 결과: 「공명 리포트 RA2300-G」\n명확한 공명 시간은 알 수 없으나, 대상의 진술에 의하면 1년 내내 위험한 환경에서 생존하면서 여러 번 안전의 위협을 받는 상태에서 자연적으로 각성되었다고 한다.\n대상의 성흔은 이마에 위치하며 공명 후 가슴에 금색 코어가 생성되며 일부 신체에는 잔상화 특성이 나타나면서 환영으로 구성된 가시덩굴이 몸을 감싼다.\n대상이 가진 생체전기는 정상인보다 훨씬 높으며, 전류와 자력에 대해 매우 미세한 감지 및 제어 능력을 가지고 있다.\n공명 주파수 스펙트럼 테스트 그래프에 따르면 이미 알려져 있는 주파수 변동 구간에 가깝지 않아 공명 기원을 확인할 수 없다고 한다.\n라벨 곡선 그래프 그래프는 수렴성이 없고, 전체적으로 천천히 상승한 자연형 공명자로 식별된다.\n「이미 알고 있는 사물의 주파수 변동 범위가 대상의 주파수 스펙트럼 테스트 그래프와 가장 가깝습니다. 우리 모두가 모두 놓쳤거나 우리가 아예 상상조차 할 수 없었던 것일 수도 있을 겁니다.」\n「맞아요... 잔상」"
+    },
+    "overclockDiagnosticReport": {
+     "en": "Resonator Calcharo's waveform graph shows zigzag fluctuations. The pattern of Time Domain is irregular. Both the upper and lower peak values are high and manifest proximity to the Criticality level. The waveform displays segments of partial fuzziness and an abnormal waveform can be seen.\n\nResonant Criticality: Relatively high, combined with extremely low stability. Risk of Overclocking is substantial.\n\nResonator Calcharo has a documented history of Overclocking. Maximum recorded Overclocking rating: Severe.\n\nDuring Overclocking, signs of Tacet Discord erosion spreads on Resonator Calcharo's body, and the golden Tacet Core on his chest flickers. It also significantly intensifies his Frequency fluctuations and conjures multiple phantom-like entities.\n\nNo major incidents of civilian injuries or property damage from Calcharo's Overclocking episodes have been found.\n\nResonator Calcharo possesses an extremely high risk of Overclocking with an unidentified trigger. It is advised to raise his risk assessment level and closely monitor his condition.",
+     "zh-tw": "波形檢驗圖呈鋸齒形波動，時域表示無序，上下峰值較高，且峰值可接近臨界點，波形呈現部分模糊狀態，可見異常波形。\n診斷結果：超頻臨界值較高，穩定性極低，超頻風險極大。\n存在過往超頻史，最高等級：重。\n超頻時對象軀體殘象化部分會大幅擴大，虛影荊棘環繞至全身，胸口金色核心發出頻閃，頻率波動反應極高，同時可觀測到多重幻影。\n暫未搜索到與對象相關聯的大範圍災害事件。\n無法判斷超頻原因，對象存在極高超頻風險，建議提高風險評估等級，並對其持續保持關注。",
+     "zh-cn": "波形检验图呈锯齿形波动，时域表示无序，上下峰值较高，且峰值可接近临界点，波形呈现部分模糊状态，可见异常波形。\n诊断结果：超频临界值较高，稳定性极低，超频风险极大。\n存在过往超频史，最高等级：重。\n超频时对象躯体残象化部分会大幅扩大，虚影荆棘环绕至全身，胸口金色核心发出频闪，频率波动反应极高，同时可观测到多重幻影。\n暂未搜索到与对象相关联的大范围灾害事件。\n无法判断超频原因，对象存在极高超频风险，建议提高风险评估等级，并对其持续保持关注。",
+     "ja": "波形はジグザグ状、時間領域表示不安定。波高値が高く、危険域に達する可能性あり。\n一部波形は薄れており、異常波形が見られる。\n診断結果：オーバークロック危険域が高く、安定性が極めて低い。\nオーバークロック歴あり。最高レベル：重度。\nオーバークロック時残像化した部分が大幅に肥大し、「茨」の幻影が全身に及ぶ。\n胸部の金色「コア」が点滅した際、強い周波数反応と共に三体の「人型幻影」が観測された。\n関連する災害及び事件はまだ確認されていない。\n異能力の現状とオーバークロック歴に基づいたオーバークロック可能性は「極めて高い」。危険性レベルを引き上げ、徹底的に監視を行う必要がある。",
+     "ko": "파형 패턴은 톱니 모양의 파동을 나타내며 시간 영역 특성이 무질서하여 위아래 피크가 높아 임계치에 가까울 수 있으며 파형이 부분적으로 흐릿한 상태를 나타내며 비정상적인 파형을 볼 수 있다.\n진단 결과: 오버클럭 임계치가 높지만, 안정성이 매우 낮아 오버클럭 위험이 극도로 크다.\n오버클럭 기록 있음. 최고 등급: 과부하\n오버클럭 시 대상에 신체의 잔상화 부분이 크게 확장되면서, 가시덤불이 온몸을 감싸고, 가슴에 금빛 코어가 번쩍이며, 주파수 변동 반응이 매우 높아짐과 동시에 다중 환영이 관찰된다.\n대상과 관련된 대규모 재해 사건은 검색되지 않는다.\n오버클럭 원인에 대해서는 정확히 판단할 수 없으며, 대상에게 오버클럭 위험이 존재하므로 위험 평가 수준을 높이고 지속적인 주의를 기울일 것을 권장한다."
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Xu Xiang",
+      "zh-tw": "徐翔",
+      "zh-cn": "徐翔",
+      "ja": "Xu Xiang",
+      "ko": "Xu Xiang"
+     },
+     "ja": {
+      "en": "Morikawa Toshiyuki",
+      "zh-tw": "森川智之",
+      "zh-cn": "森川智之",
+      "ja": "森川智之",
+      "ko": "Morikawa Toshiyuki"
+     },
+     "ko": {
+      "en": "Park Min Gi",
+      "zh-tw": "Park Min-gi",
+      "zh-cn": "Park Min-gi",
+      "ja": "Park Min Gi",
+      "ko": "박민기"
+     },
+     "en": {
+      "en": "Ben Cura",
+      "zh-tw": "Ben Cura",
+      "zh-cn": "Ben Cura",
+      "ja": "Ben Cura",
+      "ko": "Ben Cura"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 130101,
+     "title": {
+      "en": "\"Dogs of War\"",
+      "zh-tw": "惡犬傳說",
+      "zh-cn": "恶犬传说",
+      "ja": "猛犬の噂",
+      "ko": "맹견의 전설"
+     },
+     "text": {
+      "en": "Calcharo \"the Vicious\" was once one of the Exiles in the New Federation's Lawless Zone. He has long mastered all kinds of insidious strategies to survive. Nowadays, he has grown even more ruthless for his mercenary: Poisoning, assassination, bribery, kidnapping, bombs... He'd do whatever he found necessary to get the job done. Rumors of Calcharo's impossible feats circulated endlessly. Some spoke of him staying in the desert for 7 days without water for a planned ambush, others of him donning bombs all over his body during a past negotiation. There were even whispers of him hiring killers to fake his assassination in a scheme to garner trust.\n\nWhile potentially exaggerated, the rumors were not entirely unfathomable to those who knew Calcharo personally. However, the stories became even more outlandish as time passed...\n\n\"He single-handedly stopped a truck at 12; when he turned 15, his Forte made the whole New Federation shudder in fear. He even fought the entire country's cops at 18 and left unscathed...\"\n\n\"His chest is home to the dead spirits, and his forehead bears curses of the gods. Beneath his feet strikes thunder, and out of his eyes shoots flames. His rage will never be quenched until heaven burns down...\"\n\n\"He has been to hell and back, time and time again... He will always come as a lightning, a phantom, and reclaim everything he deserves...\"\n\nThe latest rumors about Calcharo have become one of the go-to topics among the mercenary members when off-duty.\n\nBut the man himself seems unfazed... He's either desensitized already or scheming to capitalize on the rumors.\n\nIn the Lawless Zone, friends can become enemies in an instant—as common as changing air currents. Change is constant, even in the most unexpected places. What once seemed harmful can instantly become a useful tool. It all depends on how we choose to use it.\n\nRumors sow prejudices. Prejudices grow into misconceptions. Misconceptions produce misjudgments.\n\nAnd in a cut-throat game, misjudgment of enemy strength is always a bane.",
+      "zh-tw": "「惡犬」卡卡羅，曾是「無法地帶」流放者的一員，為了生存，早已練就了極為陰險的戰鬥技巧，如今為維護傭兵團口碑，投毒、收買、綁架人質、預埋炸彈……更是各種手段無所不用其極。坊間一直流傳著關於卡卡羅的兇狠傳聞，諸如能在炎熱的沙漠中埋伏七天七夜滴水不喝，在身上綁滿定時炸彈前去談判，為騙取信任雇傭殺手刺殺自己……\n種種傳說雖含有誇大成分，卻並非無根之談，熟悉卡卡羅的人都不會懷疑——這些確實都是他能夠做出來的事情。\n然而，這類傳說卻隨著時間的推移又產生了愈演愈烈的趨勢……\n「12歲時他能夠單手截停運輸車，15歲時他的異能令整個新聯邦為之顫抖，18歲時一人對抗新聯邦全部警力，最後全身而退……」\n「他的胸口寄宿著鬼魂，額頭上是神明降下的詛咒。他的雙腳踏出閃電，他的雙眼燃著火焰，誓要將怒火燃向高天……」\n「歷盡死亡，幾度重生……無論多少次，他都會如幽靈般歸來，奪回他的一切……」\n關於卡卡羅今天又被造了什麼謠的話題，已經成為了團員們每天茶餘飯後必備的閒談甜點。\n至於卡卡羅本人，則顯得尤為淡然……要麼是早已見怪不怪，要麼，就是在盤算著如何利用這些謠言。\n在無法之地，讓朋友成為敵人，或是令敵人成為朋友，就像風改變它的流向那樣簡單……更何況是其他事物呢？\n一切事物都可以轉化，有利或不利，從不絕對。二者的區別，只在於如何使用。\n謠言帶來偏見，偏見帶來誤解，誤解帶來錯判。\n而錯判對手的實力，永遠是博弈的大忌。",
+      "zh-cn": "“恶犬”卡卡罗，曾是“无法地带”流放者的一员，为了生存，早已练就了极为阴险的战斗技巧，如今为维护佣兵团口碑，投毒、收买、绑架人质、预埋炸弹……更是各种手段无所不用其极。坊间一直流传着关于卡卡罗的凶狠传闻，诸如能在炎热的沙漠中埋伏七天七夜滴水不喝，在身上绑满定时炸弹前去谈判，为骗取信任雇佣杀手刺杀自己……\n种种传说虽含有夸大成分，却并非无根之谈，熟悉卡卡罗的人都不会怀疑——这些确实都是他能够做出来的事情。\n然而，这类传说却随着时间的推移又产生了愈演愈烈的趋势……\n“12岁时他能够单手截停运输车，15岁时他的异能令整个新联邦为之颤抖，18岁时一人对抗新联邦全部警力，最后全身而退……”\n“他的胸口寄宿着鬼魂，额头上是神明降下的诅咒。他的双脚踏出闪电，他的双眼燃着火焰，誓要将怒火燃向高天……”\n“历尽死亡，几度重生……无论多少次，他都会如幽灵般归来，夺回他的一切……”\n关于卡卡罗今天又被造了什么谣的话题，已经成为了团员们每天茶余饭后必备的闲谈甜点。\n至于卡卡罗本人，则显得尤为淡然……要么是早已见怪不怪，要么，就是在盘算着如何利用这些谣言。\n在无法之地，让朋友成为敌人，或是令敌人成为朋友，就像风改变它的流向那样简单……更何况是其他事物呢？\n一切事物都可以转化，有利或不利，从不绝对。二者的区别，只在于如何使用。\n谣言带来偏见，偏见带来误解，误解带来错判。\n而错判对手的实力，永远是博弈的大忌。",
+      "ja": "「猛犬」カカロ。生き残るためなら陰湿な戦い方も厭わない、無法地帯の追放者。\n傭兵団の任務を遂行するためであれば、毒や買収、挙句に人質や爆弾など、どんな手段も躊躇しない残忍な男。\nそんな彼にまつわる逸話は多い。\n砂漠での丸7日に及ぶ待ち伏せ、爆薬を身に纏い交渉を行う、殺し屋に自分の暗殺依頼をする……\n様々な噂が飛び交う中、その内容も段々と過激になっていく……\n「12歳で装甲車を片手で抑え、15歳でネオユニオンの指名手配犯！\n18歳の時は何と、ネオユニオン警察の全面戦争して、無事に逃げ切ったってよ！」\n「胸に宿す幽霊、額には神の呪い。地を踏みしめれば雷電を轟かせ、両目に映る火は煉獄の如し。\n彼が目指すのは、天国（ヘブン）への復讐か……ぷぷっ」\n「死を味わい、またもや蘇った男……\n無くした全てを取り戻そうと、何度でも立ち上がる……これいいね！」\n団員たちにとっては、彼のゴシップこそ絶好の暇つぶしだが、\nご本人はそれほど関心を示さない様子。\nこんな無法地帯じゃ、敵か友かなんて、風のように簡単に変わる。\nそして噂話が偏見を生み、偏見により誤解が根付き、\nやがて先入観に囚われる。\nこれこそが、最高のカモフラージュだ。",
+      "ko": "「맹견」 카카루, 무법지대 추방자의 일원이었던 그는 일찍이 생존을 위해 잔인한 전투 기술을 익혔으며, 지금은 용병단의 명성을 지키기 위해, 독극물 투하, 매수, 인질 납치, 폭탄 매설같은... 잔인함의 끝을 보여주는 온갖 수단을 다 동원하고 있다.\n항간에는 카카루에 대한 흉악한 소문이 나도는데, 자세한 내용을 들어보면 뜨거운 사막에서 7일 밤낮으로 물 한 방울도 마시지 않으며, 시한 폭탄을 몸에 두른 채 협상에 대한 담판을 짓고, 신뢰를 사기 위해 킬러를 고용해 자신을 암살... 등, 온갖 소문은 과장된 내용을 담고 있지만 근거 없는 이야기는 아니며 카카루를 잘 아는 사람들은 이러한 소문에 대해 일절 의심하지 않는다.\n하지만 이런 소문은 시간이 지날수록 더욱 거세지는 추세...\n「12살 때 한 손으로 수송차를 멈춰 세울 수 있었고, 15살 때 그의 어빌리티는 신 연방을 덜덜 떨게 했으며, 18살 때 신 연방 전체 경찰과 맞섰고, 혼자 힘으로 모두를 밀어붙여...」\n「그의 가슴에는 귀신이 깃들었고,  이마에는 신이 내린 저주가 있다. 그의 두 발에는 번개가 치고, 그의 두 눈은 불타오르며, 그의 분노는 하늘 높이 치솟아...」\n「죽음을 겪으며, 몇번이고... 다시 태어나 유령처럼 돌아와 자신의 모든 것을 되찾아 갈 것...」\n\n카카루에 대해 오늘 또 어떤 소문이 났는지에 대해 이야기하는 일은 단원들이 매일 티타임 후 꼭 챙겨야 할 잡담 디저트가 되었다.\n카카루 자신은 별관심이 없는 듯 담담해 보이는데...습관이 된 것이거나 아니면 이런 루머를 어떻게 활용할 지에 계산하고 있는 것일수도 있다.\n\n무법지대에서는 친구가 적으로 적이 친구로 변하는 것은 바람의 흐름이 바뀌는 것처럼 쉽게 변화한다...이런 곳에서 하물며 다른 사물은?\n모든 사물은 유리하거나 불리하게 변형될 수 있으며 절대적이지 않다.\n이 둘의 차이점은 단지 어떻게 사용하느냐에 달려있다.\n루머는 편견을, 편견은 오해를, 오해는 오판을 가져오게 된다.\n상대의 실력을 오판하는 것은 언제나 게임의 금기사항이다"
+     }
+    },
+    {
+     "id": 130102,
+     "title": {
+      "en": "Quid Pro Quo",
+      "zh-tw": "價值交換",
+      "zh-cn": "价值交换",
+      "ja": "等価交換",
+      "ko": "가치 교환"
+     },
+     "text": {
+      "en": "Calcharo started from scratch but made his reputation in only a few short years. His success stemmed from two factors: One, he was willing to take on dangerous but lucrative jobs others didn't dare to tackle. Two, he had a flexible moral code that allowed him to work with all types of people.\n\nHe took the cash, he did the job. He promised, he delivered.\n\nFrom armed protection to disposal of hazardous materials, he always got the job done flawlessly. But if his clients reneged on their end, they were in for a lifetime of being hunted by Calcharo.\n\nSuch \"impartiality\" earned him fear and acquiescence from other powers in the area.\n\nCalcharo sees business as a mere exchange of values, where no job is too immoral, and no secrets are kept. Every transaction is fair game.\n\nNevertheless, value is not always weighed in terms of money. When faced with desperate, impoverished people begging for help, Calcharo would charge a symbolic fee of one Shell Credit in his own name. The grateful beneficiaries were unaware that this gift became their binding contract with Calcharo, and favors are never easy to repay.\n\nNever accept a deal that brings no benefits. That's Calcharo's core principle.\n\nThis approach allowed Calcharo to cultivate many eyes and ears among the common folk, creating a formidable intelligence network that spans all walks of life.\n\nVenal, merciless, and vengeful—these are just some of the words others used to describe Calcharo. Yet even his critics admit that his network has prevented much unnecessary bloodshed. No one can be sure if a lady selling street food in an alley is one of Calcharo's informants. Any bully aiming to harm the common people must consider that before acting.",
+      "zh-tw": "白手起家的卡卡羅，之所以能在短短幾年之內打出名聲，一方面源於卡卡羅總是敢於接取那些出生入死，一般人完成不了的高價委託，另一方面，則源於他那與任何人都可以達成合作的模糊道德觀。\n拿錢辦事，天經地義。契約既定，使命必達。\n武裝押運，涉險奪人，無音區清理……又或是其他隱秘的業務，只要拿到酬金，卡卡羅便一定會將事情辦妥。\n若是雇主失信，那就需要做好被卡卡羅追殺到天涯海角的準備。\n如此「公正信譽」，自然是為卡卡羅換來了各方勢力的忌憚與默許。\n沒有什麼不道德的委託，沒有什麼不可告人的買賣，一切只是「價值交換」，這便是卡卡羅所認為的交易的本質。\n只是很多時候，價值，並不總以金錢來衡量。\n在面對那些付不起高額酬勞的底層民眾時，卡卡羅往往只會以個人的名義，象徵性地收取一枚貝幣。\n在受惠者感恩戴義之時，殊不知這份禮物，早已成為了卡卡羅與他們所簽訂的契約……人情，可是最難以還清的債務。\n絕不接受沒有利益的委託，永遠是卡卡羅的第一原則。\n憑藉這一理念，卡卡羅將不少市井小民都收歸為了眼線，積累起強大的情報與人脈關係網，滲透進了各個境域。\n唯利是圖，心狠手辣，睚眥必報。這即是外界對於卡卡羅的評價。\n但外界也不得不承認，卡卡羅以其手段所建立的秩序，的確避免了許多不必要的廝殺——畢竟誰也不知道，那個巷子裡賣小吃的阿姨是否是卡卡羅的線人。\n任何欺軟怕硬的傢伙，在想對這些平民百姓出手時，也都要因為這一點而先退讓三分。",
+      "zh-cn": "白手起家的卡卡罗，之所以能在短短几年之内打出名声，一方面源于卡卡罗总是敢于接取那些出生入死，一般人完成不了的高价委托，另一方面，则源于他那与任何人都可以达成合作的模糊道德观。\n拿钱办事，天经地义。契约既定，使命必达。\n武装押运，涉险夺人，无音区清理……又或是其他隐秘的业务，只要拿到酬金，卡卡罗便一定会将事情办妥。\n若是雇主失信，那就需要做好被卡卡罗追杀到天涯海角的准备。\n如此“公正信誉”，自然是为卡卡罗换来了各方势力的忌惮与默许。\n没有什么不道德的委托，没有什么不可告人的买卖，一切只是“价值交换”，这便是卡卡罗所认为的交易的本质。\n只是很多时候，价值，并不总以金钱来衡量。\n在面对那些付不起高额酬劳的底层民众时，卡卡罗往往只会以个人的名义，象征性地收取一枚贝币。\n在受惠者感恩戴义之时，殊不知这份礼物，早已成为了卡卡罗与他们所签订的契约……人情，可是最难以还清的债务。\n绝不接受没有利益的委托，永远是卡卡罗的第一原则。\n凭借这一理念，卡卡罗将不少市井小民都收归为了眼线，积累起强大的情报与人脉关系网，渗透进了各个境域。\n唯利是图，心狠手辣，睚眦必报。这即是外界对于卡卡罗的评价。\n但外界也不得不承认，卡卡罗以其手段所建立的秩序，的确避免了许多不必要的厮杀——毕竟谁也不知道，那个巷子里卖小吃的阿姨是否是卡卡罗的线人。\n任何欺软怕硬的家伙，在想对这些平民百姓出手时，也都要因为这一点而先退让三分。",
+      "ja": "彼の傭兵団が僅か数年でここまで発展できたのは、\n同業者も引き受けないハイリスクハイリターンな依頼ばかりこなしてきたからだ。\nだが「儲かるならやってやる」という商売方針もその大きな要因である。\n一度前金を受け取ったら、最後まで仕事を遂行する。\n輸送、救援、無音区の浄化……きちんと払えば、カカロはどんな仕事も綺麗にやってくれる。\n逆に、もし雇い主が契約に反することをすれば、世界の果てまで彼から逃げ惑う羽目になる。\nこんな「しっかりした」やり方に、文句や苦言を呈する人間は勿論いるが、\nカカロは「等価交換」こそが生の本質と確信している。商売に、「モラル」も「裏」もない。\nしかし、金だけが「価値」ではない事も、彼はよく知っている。\n一般民衆の依頼をシェルコイン1枚でこなすのも、別にボランティア活動をしているというわけではない。\n恩を受けるとは、つまりカカロと契約を結ぶということ。こうしてできた「借り」は、いずれ高くつくこととなる。\n儲かるならやってやる。だが、儲からない依頼はやらない。\nこれで彼は、大勢の一般市民という「目」を手に入れ、\n各地の貴重な情報を多く抑えた。性根腐ったギャング野郎が一般人をいたぶってやろうとした時も、\n彼がバックにいる可能性を考慮して、中々手を出せなかったとか。\n結果として、秩序は確かに守られた。",
+      "ko": "자수성가한 카카루가 불과 몇 년 만에 명성을 날릴 수 있었던 이유는 한편으로는 생사를 넘나들며 일반인이 할 수 없는 고가의 의뢰를 과감히 받아들였기 때문이며, 다른 한편으로는 누구와도 협력할 수 있다는 그의 모호덕 도덕관에서 비롯되었다.\n돈을 위해 일을 하는 것은 불변의 진리이며, 계약이 체결되면 최선을 다해 반드시 완수한다.\n무기 호송, 인질구출, 무음구역 청소... 그외에 다른 은밀한 업무까지 보수를 받으면 카카루는 반드시 일을 처리한다.\n고용주가 약속을 어긴다면 카카루는 그곳이 지옥 끝이라고 하여도 쫓아가 응징 할 것이다.\n이러한 「공정하고 믿을만하다」는 저절로 카카루를 위해 각 세력의 두려움과 묵인을 불러오게 된다.\n부도덕한 의뢰도, 남에게 알릴 수 없는 거래도, 모든 것이 「가치 교환」일 뿐, 이것이 바로 카카루가 생각하는 거래의 본질이다.\n다만 가치가 항상 돈으로 측정되는 것이 아닐 때가 많이 있다.\n높은 대가를 치르지 못하는 일반인들을 상대할 때 카카루는 종종 개인의 이름으로써, 대충 클램 코인 하나만 받는다.\n다만 이러한 은혜를 입은 자들은 이 선물이 사람과의 정이라는 명목하에 이루어진 계약이며, 그 정이라는 것이 얼마나 갚기 힘든 빚인지 알지 못한다.\n\n이익이 없는 의뢰는 절대 받아들이지 않는 것이 카카루의 첫 번째 원칙이다.\n이 이념을 기반으로 카카루는 많은 도시 서민들은 눈여겨보고 강력한 정보와 인맥을 축적하며 다양한 지역에 침투하였다.\n오직 이익만 추구하며, 마음이 독하고 하는 짓이 악랄하며, 하찮은 원한이라도 반드시 갚다. 이것이 카카루에 대한 세간의 평가이다.\n그러나 카카루에 의해 만들어진 질서는 외부에서도 인정하지 않을 수 없었으며, 이로인해 많은 불필요한 싸움이 일어나지 않았다.\n\n예를 들면 골목에서 간식을 파는 아주머니가 카카루의 정보원인지 아닌지 아무도 모른다는 것이다.\n가끔 힘있는 자가 일반인에게 손을 대려고 할 때도 이러한 이유에서 함부로 건들지 못하였다."
+     }
+    },
+    {
+     "id": 130103,
+     "title": {
+      "en": "Beast Instict",
+      "zh-tw": "動物兇猛",
+      "zh-cn": "动物凶猛",
+      "ja": "冷たい手",
+      "ko": "동물은 사납다"
+     },
+     "text": {
+      "en": "Many Exiles were blocked from finding legitimate work in the New Federation, facing endless discrimination and prejudice.\n\nThey resorted to building camps in the country's outskirts, and the place where they gathered became the \"Lawless Zone\".\n\nTo better survive, Exiles in the Lawless Zone formed various gangs.\n\nBack then, a gang named the \"Underdogs\" quickly rose to fame.\n\nThe first members of the Underdogs were just a bunch of children around the age of 12. As children, they were bullied and ousted, until one fearless boy united them. He observed those who were bullied and invited them to join. With strategic planning and unwavering bravery, the Underdogs gained notoriety among rival gangs.\n\nIn this gang, there was no hierarchy or politics—only a primal need for survival and freedom.\n\nHowever, the members died one after another: murdered by rivaling gangs, betrayed by those they trusted, or trapped by deceitful patrons.\n\nTime showed them no mercy in the Lawless Zone. It was every man for himself.\n\nIn the end, the leader boy decided to take fate into his own hands once again, risking it all in a daring gamble for power.\n\n...\n\nYears later, the New Federation waged war against \"the Underdogs,\" the last gang in the Lawless Zone. In a sudden twist, a new mercenary group known as \"Ghost Hounds\" annexed the \"Underdogs\" overnight and put an end to the chaos.\n\nOnly then did people discover that the mercenary group's leader shared a name with the former head boy of the \"Underdogs.\"\n\nHe had returned in a horrific figure, almost like a ghost. He was surrounded by shadowy thorns, and accompanied by fearsome phantoms.\n\nThis time, he would reach the top of the ladder, and finish what he once failed to accomplish due to naivety, sympathy, and indecisiveness.\n\nBut despite all the time that had passed, he couldn't shake off the memory of that one afternoon. The sun was shining down on them as they established the Underdog in a desolate dump site.\n\nIt was a rare moment of tenderness in his life.",
+      "zh-tw": "在過去的新聯邦，歧視與偏見，曾是流放者們尋求合法工作的最大阻礙。\n位於新聯邦周邊的流放者聚集地，也曾因此被稱作「無法地帶」。\n幫派，則是無法地帶的流放者們獨特的生存方式。\n在那個幫派橫行的年代，曾有一支「惡狗幫」名噪一時。\n惡狗幫最初的成員，是一批不過12歲左右的少年。\n為首的少年不甘於其他幫派的壓迫，暗中跟隨所有被欺辱過的孩子，向他們發出邀請。\n少年展現出驚人的手段與魄力，令惡狗幫在幾年內迅速崛起。\n幫派內沒有等級，沒有壓迫，有的，只是少年們對生存與自由的渴望。\n可成員們最終卻接連死於其他幫派的窺視覬覦，死於合作者的陰謀暗算，死於金主的歸順變節。\n時代並沒有善待他們。在無法地帶，相互背叛就是宿命，不向上攀登，便只能任人宰割。\n醒悟的少年，向命運發起了一場賭博。\n……\n許久之後，新聯邦對無法地帶最後的幫派「惡狗幫」展開大規模清剿行動，引發了慘烈的戰爭。\n於時，一支秘密組建，名為「幽靈獵犬」的傭兵團，在一夜之間便將「惡狗幫」吞併，終結了這場混亂。\n浩劫過後，人們才注意到，該傭兵團首領的名字，竟與惡狗幫曾經的首領如出一轍。\n荊棘環繞，幻影加身。\n他以一種宛如幽靈般可怖的形象，再次回到了這裡。\n這一次，他會站在頂點，完成那些因自己的天真、惻隱、遊移而未能完成的事情。\n只是……多年以後，他仍會想起，在垃圾場中，他與同伴成立「惡狗幫」的那個午後——那卻是他生命中為數不多的溫存。",
+      "zh-cn": "在过去的新联邦，歧视与偏见，曾是流放者们寻求合法工作的最大阻碍。\n位于新联邦外围的流放者聚集地，也曾因此被称作“无法地带”。\n帮派，则是无法地带的流放者们独特的生存方式。\n在那个帮派横行的年代，曾有一支“恶狗帮”名噪一时。\n恶狗帮最初的成员，是一批不过12岁左右的少年。\n为首的少年不甘于其他帮派的压迫，暗中跟随所有被欺辱过的孩子，向他们发出邀请。\n少年展现出惊人的手段与魄力，令恶狗帮在几年内迅速崛起。\n帮派内没有等级，没有压迫，有的，只是少年们对生存与自由的渴望。\n可成员们最终却接连死于其他帮派的窥视觊觎，死于合作者的阴谋暗算，死于金主的归顺变节。\n时代并没有善待他们。在无法地带，相互背叛就是宿命，不向上攀登，便只能任人宰割。\n醒悟的少年，向命运发起了一场赌博。\n……\n许久之后，新联邦对无法地带最后的帮派“恶狗帮”展开大规模清剿行动，引发了惨烈的战争。\n于时，一支秘密组建，名为“幽灵猎犬”的佣兵团，在一夜之间便将“恶狗帮”吞并，终结了这场混乱。\n浩劫过后，人们才注意到，该佣兵团首领的名字，竟与恶狗帮曾经的首领如出一辙。\n荆棘环绕，幻影加身。\n他以一种宛如幽灵般可怖的形象，再次回到了这里。\n这一次，他会站在顶点，完成那些因自己的天真、恻隐、游移而未能完成的事情。\n只是……多年以后，他仍会想起，在垃圾场中，他与同伴成立“恶狗帮”的那个午后——那却是他生命中为数不多的温存。",
+      "ja": "かつてのネオユニオンでは、格差と偏見こそ追放者たちが普通の生活から遠ざけられる最大の原因。\n外部に位置する追放者の生活圏もこうして「無法地帯」と名付けられた。\nギャングは互いに手を組まなければ、とても生きてはいけない。\n昔、「ストレイ」という名を轟かせたギャングがあった。\n最初のメンバーは、12歳ぐらいの少年だけ。\n彼はこんな生活に反抗心を燃やし、同じような境遇の子供たちを誘い手を組んだ。\nそして驚異的な手腕と豪勇で、「ストレイ」は目を見張るような発展を遂げた。\nあそこには上下も、圧迫もない。ただあるのは自由と未来への渇望のみ。\nしかしこんな物語は、美しい終わりを迎える訳がなかった。\n他のギャングとの抗争、クライアントの裏切り、協力者の陰謀。\n最初のメンバーたちは次々と死んでいった。\n時代はそんなに甘くなかったのだ。ここでは、食うか食われるかが唯一のルール。\nようやく目を覚ました少年は、最後の悪ふざけを決心した。\n\n数年後、ネオユニオンが地方戦力を集結させ、\n無法地帯最後のギャング「ストレイ」に一斉攻撃を仕掛ける、大規模な掃討作戦が始まった。\nだが秘密裏に設立された傭兵団「幽霊猟犬」が一夜にして「ストレイ」を制圧し、この混乱を収めた。\nその傭兵団のリーダーこそ、かつて「ストレイ」で指揮を取ったカカロである。\n茨を纏いながら、生きる死霊は戻ってきた。今度こそ頂点に上り詰めて、軟弱で、無力で、甘ったれな自分が為しえなかった夢を掴む。ただ……やはり、ゴミ捨て場で仲間たちと一緒に「ストレイ」を結成したあの生ぬるい午後は……生涯忘れられないだろう。",
+      "ko": "과거 신 연방의 차별과 편견은 추방자들이 합법적인 일자리를 찾는 데 가장 큰 걸림돌이었다.\n이로 인해 신 연방 외곽에 있는 추방자 집결지는 \"무법지대\"로 불리기도 했다.\n조직을 구성하는 것은 무법지대의 추방자들의 독특한 생존 방식이다.\n조직들이 횡행하던 시기, \"맹견파\"라는 이름의 조직이 유명세를 탔다.\n맹견파의 최초 멤버는 12세 전후의 소년들로 구성되어 있다.\n선두의 소년은 다른 조직들의 압박에 못 이겨 괴롭힘을 당한 모든 아이들을 몰래 따라다니며 러브콜을 보낸다.\n소년은 놀라운 수단과 패기를 보여주며 몇 년 만에 맹견파를 급부상하게 만들었다.\n조직 내에는 위계도, 압박도 없으며, 오직 소년들의 생존과 자유에 대한 열망만 있을 뿐이였다.\n그러나 조직원들은 결국 다른 조직들의 노림수, 협력자의 음모, 고용주의 변절 등의 사건들로 하나하나 죽음을 맞이했다.\n시대는 결코 그들의 편이 아니였다.\n무법지대에서는 서로 배신하는 것이 숙명이며, 위로 올라가지 않으면 도태되어 사라질 운명이였다.\n이러한 시대의 법칙을 깨달은 소년은 운명을 건 도박을 하게된다.\n......\n그 후, 신 연방은 무법지대 최후의 조직인 \"맹견파\"에 대한 대대적인 소탕작전에 나서면서 처절한 전쟁이 벌어진다.\n이때 비밀리에 조직된 \"유령사냥단\"이라는 용병단이 하루아침에 \"맹견파\"를 병합하며 혼란을 종식시켰다.\n혼란이 끝난 후에야 사람들은 용병단 단장의 이름과 기존 맹견파의 두목이 똑같다는 것을 알아차렸다.\n가시덤불에 싸여 팬텀이 덧씌워진다.\n그는 마치 유령처럼 무서운 모습으로 다시 이곳으로 돌아왔다.\n이번에야 말로 그는 정점에 올라서 자신의 순진함, 측은함, 유유부단함으로 인해 이루어 내지 못한 일들을 해 내려한다.\n몇 년이 지난 후에도 그는 여전히 쓰레기장에서 동료들과 함께 \"맹견파\"를 조직했던 오후를 떠올릴 것이다.\n그것은 그의 인생에 있어 몇 안되는 위안거리이다."
+     }
+    },
+    {
+     "id": 130104,
+     "title": {
+      "en": "Let Sleeping Dogs Lie",
+      "zh-tw": "睡犬勿擾",
+      "zh-cn": "睡犬勿扰",
+      "ja": "静かな脅威",
+      "ko": "잠자는 맹견은 건들면 안된다."
+     },
+     "text": {
+      "en": "\"Always count your ammo, check your weapons, wear your protective gears, and make sure your Terminals are online...\"\n\nThough fully aware of the inherent danger in their profession, Calcharo still finds himself going over safety reminders before missions, or silently observing his team as they take on quests or report back. It's a fatherly instinct he can't shake, always worrying about their well-being despite the inevitable bloodshed.\n\nTo ensure their safety, Calcharo made a set of rules:\n\n\"Team formation is free, but members must be informed and not coerced.\"\n\n\"Job details must be kept secret to external parties.\"\n\n\"Observe local laws and regulations.\"\n\n\"Betrayal is forbidden, punishable by execution.\"\n\n...\n\nBehind the rules lies Calcharo's deep care for his group.\n\nCalcharo has always known that the abyss looks back. Staying in this kill-or-be-killed business is never the best solution.\n\nTherefore, Calcharo decided to keep a low profile and start looking for legal business ventures.\n\nHowever, his caution drew threats as some new rivals attempted to replace Ghost Hounds. In an act of provocation, they severely injured a Ghost Hound recruit, breaking one of the \"unstated rules\" of the underworld.\n\nThe group thought they had gotten away with their actions against Calcharo, but the following day they were wiped out from the surface of the planet. The incident was dismissed as an accidental fire. No one spoke out, though everyone knew the truth.\n\nBarking dogs do not bite, but if you cross the sleeping dog's line, it will be too late to run when it wakes and shows its teeth.",
+      "zh-tw": "「出發前一定要清點彈藥，檢查武器損耗，確認防護裝備穿戴整齊，小隊行動必須確保彼此終端連線正常……」\n儘管像雇傭兵這種刀尖舔血，九死一生的工作免不了傷亡，團員們也早有覺悟，但卡卡羅還是會在成員出戰時，事無巨細不厭其煩地進行叮囑，在成員交接任務時默默在背後注視一切，對自家人總是有操不完的心……像是一位天生的操勞命苦當家。\n為此，卡卡羅曾為傭兵團定下十餘條守則：\n「成員享有自由組隊的權利，但必須提前告知風險，不得以任何方式強迫其他成員……」\n「委託內容對外必須保密……」\n「成員必須遵守各城邦基本法律規定……」\n「嚴禁任何形式的出賣與背叛行為，違者，死罪。」\n……\n縝密的條文之下，盡是卡卡羅的一片苦心。\n卡卡羅始終明白，行走於黑暗邊緣，必會被黑暗浸染。賣命生意，終不是長久之計。\n為此，卡卡羅選擇了低調行事，開始為傭兵團招攬各類合法生意，尋求更多的機會與可能。\n長久的收斂為傭兵團招來了外部的覬覦，其中不乏一些妄圖取而代之的新興勢力，他們曾無視「規矩」，將一名傭兵團新人打至重傷作為挑釁。\n就在對方認為卡卡羅選擇了忍氣吞聲之時，在一個夜晚，這支勢力，於爆燃的火光中，徹底從這顆星球的歷史上消失了。\n這一事件在後來被包裝成了一起「意外火災」，相關機構均保持了沉默——儘管他們全部心知肚明。\n狂吠的野狗往往不會咬人，而一旦觸碰到了那頭沉睡惡犬的底線，待他醒來，展露獠牙時再想逃跑……早已為時過晚。",
+      "zh-cn": "“出发前一定要清点弹药，检查武器损耗，确认防护装备穿戴整齐，小队行动必须确保彼此终端连接正常……“\n尽管像雇佣兵这种刀尖舔血，九死一生的工作免不了伤亡，团员们也早有觉悟，但卡卡罗还是会在成员出战时，事无巨细不厌其烦地进行叮嘱，在成员交接任务时默默在背后注视一切，对自家人总是有操不完的心……像是一位天生的操劳命苦当家。\n为此，卡卡罗曾为佣兵团定下十余条守则：\n“成员享有自由组队的权利，但必须提前告知风险，不得以任何方式强迫其他成员……”\n“委托内容对外必须保密……”\n“成员必须遵守各城邦基本法律规定……”\n“严禁任何形式的出卖与背叛行为，违者，死罪。”\n……\n缜密的条文之下，尽是卡卡罗的一片苦心。\n卡卡罗始终明白，行走于黑暗边缘，必会被黑暗浸染。卖命生意，终不是长久之计。\n为此，卡卡罗选择了低调行事，开始为佣兵团招揽各类合法生意，寻求更多的机会与可能。\n长久的收敛为佣兵团招来了外部的觊觎，其中不乏一些妄图取而代之的新兴势力，他们曾无视“规矩”，将一名佣兵团新人打至重伤作为挑衅。\n就在对方认为卡卡罗选择了忍气吞声之时，在一个夜晚，这支势力，于爆燃的火光中，彻底从这颗星球的历史上消失了。\n这一事件在后来被包装成了一起“意外火灾“，相关机构均保持了沉默——尽管他们全部心知肚明。\n狂吠的野狗往往不会咬人，而一旦触碰到了那头沉睡恶犬的底线，待他醒来，展露獠牙时再想逃跑……早已为时过晚。",
+      "ja": "「弾薬と武器の状態をよく点検しろ。防護装備もちゃんと着ておけ。\nいいか、連絡用デバイスは作戦の要。いざという時は……」\n元々は危険すぎる傭兵団の仕事に死傷などは当然付き物で、団員たちもそれは覚悟している。\nそれでも一々注意し、可能であれば任務に向かうチームを必ず見送りに行くカカロは、\n他人から見るとただの心配を隠せない若い親だろう。\nそのため、「幽霊猟犬」には彼が自ら定めたルールがいくつかある：\n「団員間で自由に作戦チームを組む権利がある。ただし任務情報を事前に告知する義務があり、\n脅迫は認められない……」\n「依頼内容を外部に漏らす事は禁止……」\n「各地域の法律を最優先に守り、身の安全を第一とし……」\n「裏切り者には、絶対的な死を。」\n\n汚い仕事だけする人は、いずれ闇に飲まれる。\nそれを身をもって知らされたカカロは合法的な商売を大量に引き受け始めた。\nだがこの行動を「軟弱」とみなした他の勢力が「幽霊猟犬」に取って代わるように動き始めた。\n\nある組織が、名を上げるために新入りの「幽霊猟犬」団員をきつく「躾けた」。\n自分の名声を大事にするカカロなら報復はしないはずと踏んだのだ。\nだがある静かな夜、、彼らは轟音と共に表舞台から姿を消した。\n「火災事件」とされたこの事件に対し、上層部とメディアはただ口を噤んだ。\n「嚙まない犬ほどよく吠える。それに、眠った我々に石を投げて、\n簡単に逃げ切れるとでも思ったのか？」",
+      "ko": "「출발하기 전에 반드시 탄약 점검, 무기 상태, 보호 장비 착용 상태, 그리고 소대는 서로 단말기가 제대로 연결되어 있는지 철저히 확인하도록」\n생명이 보장되지 않는 피를 흘릴 수 밖에 없다는 것을 단원들도 모두 깨닫고 각오한뒤 출정한다.\n그러나 카카루는 단원의 출전에 대해 매번 사소한 것 하나 싫증 내지 않고 신신당부하고, 단원들이 임무를 교대할 때는 뒤에서 묵묵히 모든 것을 지켜보며 자기 식구들을 끝없이 걱정하는... 천성적으로 고생을 사서 하는 사람 같다.\n이 때문에 카카루는 용병단을 위해 10가지 이상의 규칙을 정하게 된다.\n「단원은 자유롭게 팀을 구성할 수 있는 권리가 있으나, 임무 진행의 위험에 대해 미리 알려야 하며, 어떤 식으로든 다른 단원에게 강요를 해서는 안된다.」\n「의뢰 내용은 대외적으로 비밀에 부쳐야 한다.」\n「단원들은 반드시 각 국가의 기본 법률을 준수해야 한다.」\n「어떤한 형태든 배신 행위, 위반자는 사형에 처한다.」\n……\n주도면밀한 규칙에는 온통 카카루의 고뇌가 담겨있다.\n카카루는 어둠의 가장자리를 걸으면 반드시 어둠에 물들 것이라는 것을 잘 알고 있다.\n목숨을 건 장사는 결코 장기적인 계획이 아니다.\n이를 위해 카카루는 조용히 행동하며 용병단을 위한 다양한 합법적인 사업을 유치하기 시작하였고, 더 많은 기회와 가능성을 모색했다.\n오랫동안 용병단이라는 단체에 얽매이면서 외부에서는 노림수가 찾아왔고, 그 중에는 그 자리를 대신하려는 신흥 세력들도 있었다.\n이들은 「규칙」을 무시한 채 용병단 신입단원 한 명에게 중상을 입히며 도발해왔다.\n\n상대방이 카카루가 어쩔 수 없이 화를 참고 있다고 생각할 때, 어느 날 밤 이 세력은 타오르는 불빛과 함께 역사 속으로 사라지게 되었다.\n이 사건은 나중에 「예상치 못한 화재」로 포장되었으며, 관련 기관은 모두 알고 있었지만 침묵할 수 밖에 없었다.\n맹견은 사람을 물지 않다가도 인내심의 한계를 건들게 된다면 그 맹견은 이빨을 보일 것이다. 그때는 살고자 하는 의지를 포기하는 것이 속 편할 것이다."
+     }
+    },
+    {
+     "id": 130105,
+     "title": {
+      "en": "Domestication",
+      "zh-tw": "入鄉隨俗",
+      "zh-cn": "入乡随俗",
+      "ja": "郷に入れば",
+      "ko": "황룡에 가면 황룡의 법을 따른다"
+     },
+     "text": {
+      "en": "When in Huanglong, you have to do as the Huanglong people do.\n\nBecause of reasons unspecified, Calcharo stumbled upon Jiyan's troops inside the borders of Huanglong.\n\nAs a seasoned mercenary, Calcharo recognized the strategic value of Jinzhou and the threats it faced. He then proposed a deal: He would assist the Midnight Rangers in their \"war\" against Tacet Discords, and in return, Jinzhou would collaborate with him.\n\nAfter careful consideration, Jiyan accepted this mutually beneficial deal.\n\nJiyan advised against Calcharo wearing his previous uniform while in Jinzhou city. Instead, he suggested adapting his attire to blend in and potentially stay for a long time due to the situation.\n\nFollowing diplomatic etiquette and for practicality's sake, Calcharo followed Jiyan's advice and adopted Huanglong colloquialisms and attire. While his new combat uniform was functional and flexible, the decorative ribbons and patterns perplexed him. Likewise, the Jinzhou people's unwarranted kindness left him bewildered.\n\nFamiliar with human cruelty, Calcharo could not help but suspect that this was all part of Jiyan's secret plot against him. But Jiyan simply assured him that he'd become used to it.\n\nNow, as the deal progressed, Calcharo has grown comfortable with the culture shock the Huanglong people brought him.\n\nOn the Loong-rising Day, one of the most celebrated festivals in Huanglong, Calcharo sat on a roof alone, watching over this \"defenseless\" city.\n\nPeople danced in costumes of Lions and Loongs. The air was filled with joy and festivity.\n\nDespite having endured countless battles and sacrifices, they still tried to live every day to the fullest.\n\nThese people showed him how grief is not the only way to honor the fallen. Celebrating life is another powerful way to say goodbye.\n\nIt wouldn't be bad to permanently base the Ghost Hounds in this city, Calcharo thought.\n\nThen something unusual interrupted his mulling.\n\nClouds were gathering, and thunder was crackling... Those were the omens of a forming Tacet Field.\n\nIf he and his people were to eventually go live under the sun one day, then his mission was to dispel the darkness, as much as he could, before that shift eventually happened.\n\nCalcharo unsheathed his blade and walked into the dark night. Behind him, the city's lights glimmered with liveliness and prosperity.",
+      "zh-tw": "身在異鄉為異客，入鄉難免要隨俗。\n出於某些原因，卡卡羅在瑝瓏境內與忌炎相遇了。\n卡卡羅洞察到了今州的地理價值與其面臨的威脅，趁機向忌炎提出了一筆交易——他將協助夜歸解決「戰爭」的危機，以換取同今州合作的機會。\n深思之下，忌炎答應了這筆各取所需的交易。\n不過，忌炎個人並不建議卡卡羅以這般行頭招搖過市，就目前戰況而言，卡卡羅估計還會在瑝瓏停留許久，多少需要適應著「入境隨俗」。\n出於一些基本的外交禮儀，也是為了更自然地融入當地開展行動，卡卡羅聽取了忌炎的建議，開始學習瑝瓏的俗話俚語，換上了一身瑝瓏風格的作戰服……雖不減實用，但諸如飄帶印花這類對美觀與儀式感的設計追求，只令卡卡羅感到不解。\n同樣令卡卡羅費解的，是今州人種種淳樸無端的善意。\n早已見慣了人情冷暖的卡卡羅不禁如此懷疑：這莫不是忌炎用以收買人心的詭計？\n而忌炎卻聲稱，卡卡羅終會習慣這些。\n如今，隨著交易的深入，卡卡羅也逐漸克服了瑝瓏人帶給他的種種文化衝擊——\n龍抬頭，瑝瓏最為重要的節日之一。\n卡卡羅獨自坐在高簷之上，望著這座「不設防」的城市。\n南獅騰躍，魚龍共舞。\n即使經歷了無數戰役與犧牲，這裡的人們，還是在認真過好每一天。\n沉重並非悼念的唯一方式，幸福的活著，也是一種告別。\n讓傭兵團生活在這裡……未嘗不是一個選項。\n就在卡卡羅如此思考時，遠處的異象打斷了他的思緒。\n烏雲滾滾，天雷響動……這是無音區誕生的徵兆。\n他們遲早需要適應陽光，而卡卡羅能做的，就是盡可能地驅散那些黑暗。\n背後是萬家燈火通明如晝，卡卡羅抽刀向前，孤身走入長夜。",
+      "zh-cn": "身在异乡为异客，入乡难免要随俗。\n出于某些原因，卡卡罗在瑝珑境内与忌炎相遇了。\n卡卡罗洞察到了今州的地理价值与其面临的威胁，趁机向忌炎提出了一笔交易——他将协助夜归解决“战争”的危机，以换取同今州合作的机会。\n深思之下，忌炎答应了这笔各取所需的交易。\n不过，忌炎个人并不建议卡卡罗以这般行头招摇过市，就目前战况而言，卡卡罗估计还会在瑝珑停留许久，多少需要适应着“入乡随俗”。\n出于一些基本的外交礼仪，也是为了更自然地融入当地开展行动，卡卡罗听取了忌炎的建议，开始学习瑝珑的俗话俚语，换上了一身瑝珑风格的作战服……虽不减实用，但诸如飘带印花这类对美观与仪式感的设计追求，只令卡卡罗感到不解。\n同样令卡卡罗费解的，是今州人种种淳朴无端的善意。\n早已见惯了人情冷暖的卡卡罗不禁如此怀疑：这莫不是忌炎用以收买人心的诡计？\n而忌炎却声称，卡卡罗终会习惯这些。\n如今，随着交易的深入，卡卡罗也逐渐克服了瑝珑人带给他的种种文化冲击——\n龙抬头，瑝珑最为重要的节日之一。\n卡卡罗独自坐在高檐之上，望着这座“不设防”的城市。\n南狮腾跃，鱼龙共舞。\n即使经历了无数战役与牺牲，这里的人们，还是在认真过好每一天。\n沉重并非悼念的唯一方式，幸福的活着，也是一种告别。\n让佣兵团生活在这里……未尝不是一个选项。\n就在卡卡罗如此思考时，远处的异象打断了他的思绪。\n乌云滚滚，天雷响动……这是无音区诞生的征兆。\n他们迟早需要适应阳光，而卡卡罗能做的，就是尽可能地驱散那些黑暗。\n背后是万家灯火通明如昼，卡卡罗抽刀向前，孤身走入长夜。",
+      "ja": "ちょっとしたことから、カカロは瑝瓏領内で忌炎と出会った。\n彼は今州の価値と直面すべき危機に気付き、とびっきりの商談を持ち掛けた——\n夜帰の「戦争」を手伝うのと引き換えに、\n彼らの「協力」を得るという商談だ。\n熟考の末、忌炎が条件を飲んだ。ただし一つだけ「これからは少し、身なりを気にする方がいい。\n戦いはまだまだ続く。今の装いではここの者たちに警戒されてしまうだろう。」と助言した。\n商売相手に対する基本的な礼儀と、地域に溶け込むことは情報収集に役立つという考えのもと、\n忌炎の意見に従ったカカロ。彼は瑝瓏の言葉を勉強し始め、服装も瑝瓏のものに変えた。\nだが実用性は保たれているものの、服に付いたリボンや模様など美への拘りをいまいち掴めない彼には、\n今州住民が示してくる無条件な善意の方がよほど難解である。\nそして裏切りと建前に慣れ親しんできたカカロに、\n忌炎は「君もいずれ馴染むのだろう」と添えた。\n\n「龍が頭を上げる日」、それは瑝瓏では最も重要な祝日の一つ。\nここの文化にも段々慣れてきたカカロは屋上で腰を下ろし、\nこの「来る者を拒まない」街を見渡す。\n獅子が踊り、龍が舞う。\nどれだけの犠牲と戦いがあっても、ここの人たちは日々の幸せを噛み締めて生きている。\n暗い顔をすることは弔いではない。歩き出すことこそが、弔いなのではないか。\nここで皆と一緒に暮らせば……その考えを遮ったのは、遠方に見えた異変の兆し。黒雲が幾重も重なり、雷鳴が唸っている……無音区が、現れた。「あいつらは、いずれ日の当たる場所でも生きていけるだろう。その前に、俺が綺麗な空を作らなきゃな。」瑝瓏の賑やかな明かりを背に、カカロは身を翻して闇に飛び込んだ。",
+      "ko": "타향에서 살다보면 그곳의 법을 따르기 마련이다.\n어떤 이유로 인해 카카루는 황룡 구역에서 기염과 만나게 된다.\n카카루는 금주의 지리적 가치와 당면한 위험을 꿰뚫어보고, 기회를 틈타 기염에게 거래를 제안하였다.\n그는 금주와 협력할 수 있는 기회를 얻기 위해 「전쟁」의 위기를 해결하는데 야귀에 일조하는 것을 토대로 거래를 요청하였고, 기염은 심사숙고 끝에 서로에게 필요한 거래라고 판단하여 카카루의 제안을 받아들이게 된다.\n다만, 기염은 카카루가 이번 거래에 대해 소문내는 것을 원치 않았다.\n현재 전황으로 볼 때 카카루는 황룡에 오래 머물것으로 보이며, 여러 방면에서 「입향수속」에 적용해야 할 것으로 보인다.\n기본적인 외교의례부터 시작하여 보다 자연스럽게 현지에 녹아들어 행동하기 위해서라도, 카카루는 기염의 조언에 따라 황룡의 속담과 이언을 배우기 시작하고, 황룡풍의 전투복으로 갈아입었지만... 카카루는 여전히 리본이나 띠 같은 실용성이 떨어지는 미관과 의식감에 중점을 두는 디자인 추구에 대해 이해할 수 없었다.\n마찬가지로 카카루는 금주 사람들의 순박하고 이유 없는 선의에 대해서도 이해하기 어려워했다.\n일찍이 세상인심의 변화에 대해 깨달은 카카루는 이런 부분에 있어 의심하지 않을 수가 없었다.\n「혹시나 해서 묻는건데 기염 당신 나의 마음을 매수하려는 술책을 부리는 건가?」\n그러나 기염은 카카루가 빠르게 이곳에 환경에 익숙해질 것이라고 주장한다.\n여러차례 거래를 진행하면서 카카루는 조금씩 황룡인들이 그에게 준 다양한 문화적 충격을 극복하게 된다.\n음력 2월 2일, 춘용절은, 황룡에서 가장 중요하게 생각하는 명절 중 하나이다.\n카카루는 높은 처마에 위에 홀로 앉아 이 무방비 도시를 바라고 있다.\n사자가 뛰어올라 용과 함께 춤을 춘다.\n수많은 전투와 희생을 치르고도 이곳 사람들은 여전히 하루하루를 열심히 살고 있다.\n무거운 분위기가 애도의 유일한 방법은 아니다. 행복하게 사는 것도 일종의 작별의 방법이다.\n용병단을 이곳에서 생활하게 하는 것도... 하나의 선택이 될수도 있다.\n카카루가 그렇게 생각하고 있을 때, 먼 곳의 비정상적인 기상이 그의 생각을 멈추게 했다.\n먹구름이 몰려오고 하늘에 천둥번개가 내릴 듯한 것을 보니... 무음구역이 생성될 조짐이였다.\n그들은 조만간 햇빛에 적응해야 할 것이고 카카루가 할 수 있는 일은 가능한 한 어둠을 몰아내는 것이였다.\n등 뒤에 불이 환하게 켜져 있고 카카루가 칼을 빼들고 긴밤을 홀로 걸어나간다."
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 130101,
+     "title": {
+      "en": "The Underdog's Nameplate",
+      "zh-tw": "惡狗的徽記",
+      "zh-cn": "恶狗的徽记",
+      "ja": "猛犬のドッグタグ",
+      "ko": "악견의 휘장"
+     },
+     "text": {
+      "en": "Calcharo's nameplate from his childhood. It has lost its original color due to rust, all that remains visible are the rusty carvings of a dog. The markings appear to have been crudely drawn by a child.",
+      "zh-tw": "卡卡羅從兒時保留至今的銘牌，銹蝕的痕跡早已令其失去了原有的色彩，只能隱約看出其上刻有的惡犬形象。\n筆跡稚嫩，似是孩童所刻。",
+      "zh-cn": "卡卡罗从儿时保留至今的铭牌，锈蚀的痕迹早已令其失去了原有的色彩，只能隐约看出其上刻有的恶犬形象。\n笔迹稚嫩，似是孩童所刻。",
+      "ja": "カカロが子供の頃から所有してきた認識票。錆びて色褪せており、刻まれている猛犬も輪郭がぼやけている。\n稚拙な形から、子供が刻んだものと推測される。",
+      "ko": "카카루가 어린 시절부터 간직해 온 명패다. 녹슨 자국이 가득한 이 명패는 원래의 색깔을 잃었지만, 희미하게 맹견의 이미지를 확인할 수 있다.\n필체로 보았을 때, 마치 어린아이가 새긴 느낌이 든다"
+     }
+    },
+    {
+     "id": 130102,
+     "title": {
+      "en": "Military Rations",
+      "zh-tw": "軍用口糧",
+      "zh-cn": "军用口粮",
+      "ja": "配給食",
+      "ko": "전투식량"
+     },
+     "text": {
+      "en": "For Calcharo, it's a life-saving treasure.\nIt's rough, but it's good for the stomach.\nIn the case of extreme hunger, no matter what flavor you eat, it will feel like a heavenly delicacy.\nPungent, braised, spicy... According to him, the canned rations produced in Huanglong are a bit tastier than the ones from other regions.",
+      "zh-tw": "對於卡卡羅而言，這可是能夠救命的寶貝。\n雖然粗糙，但勝在果腹。\n在極度飢餓的情況下，無論吃到何種風味，都會感覺是天賜的美味。\n辛香、紅燒、麻辣……卡卡羅還是覺得，瑝瓏生產的罐頭，要比其他地區生產的都要好吃一些。",
+      "zh-cn": "对于卡卡罗而言，这可是能够救命的宝贝。\n虽然粗糙，但胜在果腹。\n在极度饥饿的情况下，无论吃到何种风味，都会感觉是天赐的美味。\n辛香、红烧、麻辣……卡卡罗还是觉得，瑝珑生产的罐头，要比其他地区生产的都要好吃一些。",
+      "ja": "カカロにとって、これは命の糧だ。\n味はともかく、これがあれば餓死する憂いはない。\n空腹は最高の調味料だ。その調味料されあれば、どんなまずいものでも最高のグルメになれる。\n五香味、蒸し煮味、麻辣味……選り好みするわけではないが、カカロは瑝瓏産の缶詰は、他の地域より美味しく感じている。",
+      "ko": "카카루에게 이건 목숨을 살릴 수 있는 보물이다.\n비록 맛있지 않지만, 야외에서 배를 채울 수 있다는 장점이 있다.\n극도로 배가 고픈 상황에서는 어떤 맛이든, 다 최고의 맛이라고 느껴질 수밖에 없다.\n매콤한 맛, 달고 짠 맛, 마라 맛... 카카루는 그래도 황룡에서 만든 비상용 식량이 다른 지역 것보다 더 맛있다고 생각한다"
+     }
+    },
+    {
+     "id": 130103,
+     "title": {
+      "en": "Broken Fang",
+      "zh-tw": "斷裂的獠牙",
+      "zh-cn": "断裂的獠牙",
+      "ja": "折れた「牙」",
+      "ko": "부러진 뻐드렁니"
+     },
+     "text": {
+      "en": "A short sword that Calcharo has carried since childhood.\nIt was there when he first rose to fame as the vicious Underdog.\nUnfortunately, it was broken in an unknown encounter.\nCalcharo doesn't like to talk about the battle, but sometimes you can catch him touching the broken blade as a way to remember those who died and a time that has passed.",
+      "zh-tw": "與卡卡羅一同出生入死，攜帶至今的短刀。\n曾與卡卡羅一齊被冠以了「惡犬」的威名。\n遺憾的是，擁有如此盛名的獠牙，\n最終卻折斷於一場不為人知的交鋒裡。\n那場戰鬥的細節，卡卡羅想必不願輕易提及，只是偶爾能看見他輕柔撫拭著斷裂的獠牙，好像在祭奠某位消逝的故人，又好像在祭奠某段消逝的過去。",
+      "zh-cn": "与卡卡罗一同出生入死，携带至今的短刀。\n曾与卡卡罗一齐被冠以了“恶犬”的威名。\n遗憾的是，拥有如此盛名的獠牙，\n最终却折断于一场不为人知的交锋里。\n那场战斗的细节，卡卡罗想必不愿轻易提及，只是偶尔能看见他轻柔抚拭着断裂的獠牙，好像在祭奠某位消逝的故人，又好像在祭奠某段消逝的过去。",
+      "ja": "カカロと一緒に数多の修羅場をくぐってきた短刀。\nこの「牙」があるこそ、カカロは「猛犬」と呼ばれている。\n残念ながら、彼の一部となったこの「牙」は……\n知られざる戦闘で折れてしまったのだ。\nカカロはあの戦いについてあまり言及したくない。ただ、時に彼が「牙」を優しく撫でる姿は見かける。それは故人を偲ぶのか、それとも自身の過去の思い出に耽るのか。",
+      "ko": "카카루와 함께 태어나고 죽음을 함께하며 지금까지 가지고 있는 단도\n카카루와 함께 「맹견」이라는 위명을 얻었던 적이 있다\n아쉽게도, 이렇게 유명한 이빨은\n결국 알려지지 않은 대결에서 부러졌다\n그 전투의 세부 사항은, 카카루는 가볍게 언급하고 싶지 않을 것이다, 가끔 그의 부러진 이빨을 부드럽게 닦는 것을 볼 수 있는데, 마치 사라진 친구를 추모하고 있는 것처럼, 마치 사라진 과거를 추모하고 있는 것처럼 보인다"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 130101,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "Misconceptions about us abound. Violence is just one tool in our arsenal, not our sole means to an end. Cooperation is our usual aim, but in a world of betrayal and deception, we must make sure backstabbing us is never worth the risk. To maintain efficient cooperation, we demand an ironclad contract with consequences... and that's where necessary violence comes in play.",
+      "zh-tw": "大部分人都對我們存在一些誤解，暴力對我們而言永遠只是一種手段。大部分情況下，我們都會尋求正規合作……但背叛，卻是博弈中再常見不過的另一種策略。所以，有些手段，是不可或缺的。保證合作順利的必要條件，就是讓對方覺得，背叛我們毫無利益可言——帶劍的契約，往往更具效力。",
+      "zh-cn": "大部分人都对我们存在一些误解，暴力对我们而言永远只是一种手段。大部分情况下，我们都会寻求正规合作……但背叛，却是博弈中再常见不过的另一种策略。所以，有些手段，是不可或缺的。保证合作顺利的必要条件，就是让对方觉得，背叛我们毫无利益可言——带剑的契约，往往更具效力。",
+      "ja": "ほとんどの人は俺たちに対して誤解を抱いている。俺たちにとって暴力は手段の一つに過ぎない。できれば相手と正式な協力関係を築きたいと思っている。……だが、この仕事に裏切りは付き物……俺たちのやり方はそれに対する保険だ。信頼関係を築き、俺たちを裏切れば仕事に支障が出ると思わせる……要は、契約書とナイフを同時に見せるということだ。",
+      "ko": "사람들은 우리에 대해 오해를 갖고 있더군. 사실 우리에게 폭력은 그저 수단일 뿐, 대부분의 경우에는 정식으로 협력을 구하고 있다... 하지만, 배신이라는 전략도 드물게 존재하지. 따라서 폭력은 없어서는 안 될 최후의 수단이다. 순조로운 협력을 보장하기 위한 조건은 상대에게 배신이란 결코 이득이 되지 않는다는 점을 각인시키는 것이지. 검을 들고 계약을 하는 것 또한 효과적인 방법이다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130102,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "You're quite good with your sword, but in a world like this, fighting alone will not suffice. Picture this: a single hound may not scare you, but what about a pack? Fear creeps in as you're trapped alone, with no one to guard your back, surrounded by enemies on all fronts. They aren't leaving without blood. Strength comes in numbers... Keep that in mind.",
+      "zh-tw": "你的實力不錯，但孤身一人在這個世界上很難存活下去。想想吧，一條獵犬或許並不可怕，但如果，你遇到的是一群獵犬……在那一刻，你所恐懼的是進退路窮，是腹背受敵。無論面對哪個方向，你的背後總會暴露出來……爪牙成群，骨肉在望。",
+      "zh-cn": "你的实力不错，但孤身一人在这个世界上很难存活下去。想想吧，一条猎犬或许并不可怕，但如果，你遇到的是一群猎犬……在那一刻，你所恐惧的是进退路穷，是腹背受敌。无论面对哪个方向，你的背后总会暴露出来……爪牙成群，骨肉在望。",
+      "ja": "たしかにお前は腕がいい。だがその腕をもってしても、一人でこの世を生き抜くのは難しい。考えてみてくれ。1匹の狼と群をなす猟犬、どちらがより恐ろしく聞こえる？猟犬は群れで獲物を囲み、弱点を捉え続け……どんなに強い相手でも爪と牙で引き裂き、あっという間に肉片へと変える。",
+      "ko": "실력은 괜찮지만, 혼자서는 이 세상에서 살아남기 힘들 거다. 생각해 봐라. 사냥개 한 마리는 무섭지 않을 수 있지만 만약 떼를 지어 만난다면... 퇴로가 막히고 사방으로 공격을 받을 수 있다는 공포를 느끼게 될 거다. 어떤 방향에서든, 네 뒤는 항상 위험에 노출될 수밖에 없지... 사냥개는 늘 무리를 지어 사냥감을 향해 다가오니까"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130103,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "As a leader, one must excel in the art of deception, projecting an image of unwavering composure and offering false reassurance... Every decision you make could change lives. If a day comes when you are in charge of other people, or even the entire world, what choices will you make? Will you bear the weight of their fate, or prioritize your own desires above all else?",
+      "zh-tw": "成為領袖，意味著你要學會欺騙，學會佯裝鎮定，學會偽造希望……你的每一個抉擇都有可能改變無數人的軌跡。若有一天，你可以操控他人乃至整個世界，那時的你，會做出何種選擇？是擔負起他人的命運，還是讓自己的意志凌駕於他人之上……",
+      "zh-cn": "成为领袖，意味着你要学会欺骗，学会佯装镇定，学会伪造希望……你的每一个抉择都有可能改变无数人的轨迹。若有一天，你可以操控他人乃至整个世界，那时的你，会做出何种选择？是担负起他人的命运，还是让自己的意志凌驾于他人之上……",
+      "ja": "欺くこと、平静を装うこと、希望を捏造すること……統率者である以上、これらを覚えねばならない。一つの決断で、沢山の人生の軌道が変わる。もし本当に他人や世界を操ることができる日が来るのなら、お前はどうする？他人の運命を背負うのか、それとも自分の意志に従うのか……",
+      "ko": "리더가 된다는 건 속이고, 침착한 척 굴고, 희망을 날조하는 법을 배운다는 뜻이다... 너의 선택에 따라 수많은 사람의 궤적이 바뀔 수 있지. 언젠가 네가 다른 사람뿐만 아니라 전 세계를 조종할 수 있다면, 그때의 넌 어떤 선택을 할 거지? 타인의 운명을 짊어질 것인가? 아니면 자신의 의지를 타인의 운명보다 우선시할 것인가?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130104,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "You've done your homework on us, it seems. As mercenaries, we take on any job and always deliver... The pay is our only concern. Wherever war and chaos go, the Ghost Hounds will follow. We exist, because there is always demand for our service. How do you perceive us? Though I couldn't care less about others' opinions... I'm open to your thoughts.",
+      "zh-tw": "你已經知曉了我們的底細。不錯，沒有我們不敢接受的委託，也沒有我們不能接受的委託……一切只取決於報酬高低。只要混亂與戰爭存在，幽靈獵犬就會存在，我們屹立於此，總有人趨之若鶩。依你之見，該如何評價我們？我們從不在乎外界的聲音……但你的想法，我會聽。",
+      "zh-cn": "你已经知晓了我们的底细。不错，没有我们不敢接受的委托，也没有我们不能接受的委托……一切只取决于报酬高低。只要混乱与战争存在，幽灵猎犬就会存在，我们屹立于此，总有人趋之若鹜。依你之见，该如何评价我们？我们从不在乎外界的声音……但你的想法，我会听。",
+      "ja": "いよいよお前も「幽霊猟犬」を理解してきたようだな。そう、見合った報酬さえ提供してくれれば、俺たちに受けられない依頼などない…… 戦争と混乱が止まない限り、「幽霊猟犬」はあり続ける。そして俺たちの存在は戦争と混乱を生み続ける。……お前なら、俺たちをどう評価する？他の連中からどうこう言われても気に留めないが、お前の考えだけはぜひ聞かせてもらおう。",
+      "ko": "우리의 내막은 이미 알고 있겠지. 그래, 우리는 보수만 높다면 어떤 의뢰든 받고 있다. 혼란과 전쟁이 존재하는 한 유령사냥단은 영원할 거고, 우리가 이곳에 우뚝 서 있다면 항상 사람들이 몰려올 테니까. 자, 넌 우리를 어떻게 생각하지? 외부의 목소리 따위는 듣지 않지만... 특별히 네 생각만큼은 들어주도록 하지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130105,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "Someday, I may need your aid. If my actions steer the Ghost Hounds off course, I'll count on you to right my wrongs... or put an end to my existence. For now, I am happy to enjoy our current alliance.",
+      "zh-tw": "他日，我或許也會需要你的幫助。也許我會帶領傭兵團步入黑暗，走上一條萬劫不復的道路。到時，記得來糾正，或是了結我的過錯……在此之前，還是先享受我們當下的合作關係吧。",
+      "zh-cn": "他日，我或许也会需要你的帮助。也许我会带领佣兵团步入黑暗，走上一条万劫不复的道路。到时，记得来纠正，或是了结我的过错……在此之前，还是先享受我们当下的合作关系吧。",
+      "ja": "お前の助けが必要になる日が来るかもしれない。俺の誤った判断で傭兵団を破滅へ導く日が来るかもしれない。その時は、俺の誤りを正してほしい、もしくは、終わりにしてほしい……まあ、先の話だがな。今はお互い、楽しくやろう。",
+      "ko": "언젠가 네 도움이 필요할지도 모르겠군. 내가 용병단을 이끌고 영원히 돌아오지 못할 어둠 속으로 들어설 날이 올지도 모른다. 그때가 되면, 잊지 말고 나의 잘못을 바로잡아줬으면 좋겠군... 그전까지는 협력 관계를 즐기는 게 우선이겠지만"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130106,
+     "title": {
+      "en": "Calcharo's Hobby",
+      "zh-tw": "卡卡羅的喜好",
+      "zh-cn": "卡卡罗的喜好",
+      "ja": "好きなこと",
+      "ko": "카카루의 취미"
+     },
+     "text": {
+      "en": "Search, rescue, transportation, recon, group combat... Dogs are loyal and skilled in many ways. Me? I don't keep dogs. It's too dangerous... for the dogs, that is.",
+      "zh-tw": "搜救、運輸、偵查、集群作戰……無論從哪種角度來看，狗都是非常忠誠善戰的生物……我？我不養狗，我的身邊……太危險了。",
+      "zh-cn": "搜救、运输、侦查、集群作战……无论从哪种角度来看，狗都是非常忠诚善战的生物……我？我不养狗，我的身边……太危险了。",
+      "ja": "捜索救助、輸送、偵察、連携作戦……忠実な猟犬は戦争において本領を発揮する……俺が犬を飼わない理由？危険すぎる俺の近辺には……不適切と判断しているからだ。",
+      "ko": "수색, 수송, 정찰, 단체 작전... 개는 어떤 각도로 봐도 충성스럽고 싸움을 잘하는 동물이지... 나? 난 개를 키우지 않는다. 내 곁은... 너무 위험하니까"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130107,
+     "title": {
+      "en": "Calcharo's Trouble",
+      "zh-tw": "卡卡羅的煩惱",
+      "zh-cn": "卡卡罗的烦恼",
+      "ja": "悩み",
+      "ko": "카카루의 고민"
+     },
+     "text": {
+      "en": "Hopefully, my guys aren't stirring up too much trouble back at the base...",
+      "zh-tw": "我不在的時候……傭兵團的孩子們沒闖什麼禍吧。",
+      "zh-cn": "我不在的时候……佣兵团的孩子们没闯什么祸吧。",
+      "ja": "俺の不在中、うちの団員に何か困ったことをされてないか？",
+      "ko": "내가 없을 때... 용병단 녀석들이 사고를 치지는 않았겠지."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130108,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "Huanglong's emergency rations. They taste slightly better than those made elsewhere.",
+      "zh-tw": "瑝瓏生產的應急罐頭，比其他地方生產的要好吃一些。",
+      "zh-cn": "瑝珑生产的应急罐头，比其他地方生产的要好吃一些。",
+      "ja": "瑝瓏産の缶詰は、他のところのと比べて味が幾分ましだ。",
+      "ko": "황룡에서 생산된 비상용 통조림은 다른 곳에서 생산된 통조림보다 맛이 훨씬 좋다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130109,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "...Out in the wild, food preferences don't matter. I only care about what's edible.",
+      "zh-tw": "……在野外，一切只分為能吃和不能吃兩種。",
+      "zh-cn": "……在野外，一切只分为能吃和不能吃两种。",
+      "ja": "……荒野ではえり好みなどしていられない。食べられるのであれば食べる。",
+      "ko": "야생에서는 먹을 수 있는 것과 먹을 수 없는 것 두 가지로 나뉜다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130110,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "Humans or Tacet Discords, I'll eradicate any danger to the Ghost Hounds. It is my sole focus to protect my people, and secure any form of momentary respite when I can.",
+      "zh-tw": "人也好，殘象也罷，無論是誰，只要威脅到了傭兵團……我都會將他們全部斬斷。保護好傭兵團，為他們尋得片刻安寧之所，是我現在唯一要做的事情。",
+      "zh-cn": "人也好，残象也罢，无论是谁，只要威胁到了佣兵团……我都会将他们全部斩断。保护好佣兵团，为他们寻得片刻安宁之所，是我现在唯一要做的事情。",
+      "ja": "人であれ、残像であれ、傭兵団の前に立ちはだかる邪魔な存在は、俺が残さず断ち切る。傭兵団を守って、みんなに安住の地を与えることが団長たるものの仕事だ。",
+      "ko": "사람이든 잔상이든, 용병단을 위협한다면 뭐든지... 세상에서 지워버릴 거다. 용병단을 보호하고 그들이 쉴 수 있는 편안한 곳을 찾는 것. 그것이 내가 해야 할 유일한 일이다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130111,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "The deaths of our kind are likely to go unnoticed. It's our destiny—fleeting, like dust in the wind. Each of us bears a dog tag with our name and story etched upon it, as a form of legacy... A symbol of our existence, no less than a declaration of it.",
+      "zh-tw": "像我們這種人，就算某天突然消失了也絲毫不奇怪，這反而更像是我們的宿命……就像一粒沙，飄散在風中。傭兵團的成員們，會用徽記來銘記彼此……這個徽記，記錄了我們的身份與過去，是我們曾經活過的證明。",
+      "zh-cn": "像我们这种人，就算某天突然消失了也丝毫不奇怪，这反而更像是我们的宿命……就像一粒沙，飘散在风中。佣兵团的成员们，会用徽记来铭记彼此……这个徽记，记录了我们的身份与过去，是我们曾经活过的证明。",
+      "ja": "俺たちはいつ消えてもおかしくない存在だ。これが傭兵の定め。頼りない一粒の砂が如く、なす術もなくただ風に舞う。この虚無感に対抗するべく、団員たちはドッグタグを持つ互いを信頼する。このドッグタグこそが、俺たちの身分と過去が刻まれた生きた証だ。",
+      "ko": "우리 같은 사람은 어느 날 갑자기 사라져도 전혀 이상하지 않다. 우리의 숙명은 마치... 바람에 흩날리는 모래알과도 같지. 용병단원들은, 휘장으로서 서로를 기억할 거다... 이 휘장은 우리의 신분과 과거를 기록하고, 우리가 살아 있었다는 것을 증명하지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130112,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "In the Underworld, it's all about survival of the fittest. Either you dominate as the apex predator, or you're doomed to be devoured by those above you. It's the brutal law of the land. In a world where might makes right, we must rise to the very top to remain free from others' schemes, and preserve our autonomy.",
+      "zh-tw": "小魚必須成為大魚，否則連蝦米都吃不上；大魚必須吞併小魚，否則就會被瓜分蠶食……這就是「地下世界」運轉的底層邏輯。弱肉強食的世界，我們必須要站到最頂端，才能不被他人利用，不被他人左右。",
+      "zh-cn": "小鱼必须成为大鱼，否则连虾米都吃不上；大鱼必须吞并小鱼，否则就会被瓜分蚕食……这就是“地下世界”运转的底层逻辑。弱肉强食的世界，我们必须要站到最顶端，才能不被他人利用，不被他人左右。",
+      "ja": "停滞も後退も許されない、俺たちは成長を続ける必要がある。さもないと他の連中の食べ残しにもありつけないまま、知らぬ間に自分自身が誰かの獲物になってしまう。それが闇の世界のルールだ。弱肉強食の世界で、他人に利用されたり、左右されたくないのであれば、最上位に君臨するしかない。",
+      "ko": "작은 물고기는 반드시 대어가 되어야 한다. 그렇지 않으면 새우조차도 삼킬 수가 없다. 대어는 작은 물고기를 사냥해야 한다. 그렇지 않으면 갈가리 찢겨 먹잇감이 될 거다... 이것이 바로 '지하 세계'를 돌아가게 하는 논리이자 법칙이다. 약육강식의 세계에서 우리는 반드시 최정상에 서야만 타인에게 이용당하거나 휘둘리지 않는다는 뜻이지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130113,
+     "title": {
+      "en": "About Jiyan",
+      "zh-tw": "關於忌炎",
+      "zh-cn": "关于忌炎",
+      "ja": "忌炎について",
+      "ko": "기염에 관하여"
+     },
+     "text": {
+      "en": "He's a capable leader. He once recommended me an ancient tome on the art of war from Huanglong, one that I regret not acquiring sooner—it could have saved me some effort. As for the deal between us... *scoff* It was merely an exchange of interests. Nothing more.",
+      "zh-tw": "出色的領袖。他曾向我推薦瑝瓏古時流傳下來的兵法，若能早點接觸，我也不需要走那麼多彎路了。至於我和他的交易……不過是各取所需罷了。",
+      "zh-cn": "出色的领袖。他曾向我推荐瑝珑古时流传下来的兵法，若能早点接触，我也不需要走那么多弯路了。至于我和他的交易……不过是各取所需罢了。",
+      "ja": "卓越した統率者だ。瑝瓏古代の兵学著作を薦められたことがあるのだが……もしもっと早く読んでいたら、こんなに回り道をせずに済んだだろう。彼はいい取引相手だ……この時節柄な。",
+      "ko": "기염은 뛰어난 지도자다. 나에게 황룡에 전해져 내려온 병법을 추천해 줬지. 만약 더 일찍 인연이 닿았다면 난 수많은 시행착오를 겪지 않았을지도 모른다. 그와의 거래에 관해서는... 각자에게 필요한 것을 취했을 뿐이라고 말해 두지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130114,
+     "title": {
+      "en": "About Mortefi",
+      "zh-tw": "關於莫特斐",
+      "zh-cn": "关于莫特斐",
+      "ja": "モルトフィーについて",
+      "ko": "모르테피에 관하여"
+     },
+     "text": {
+      "en": "Pretentious, arrogant, and self-absorbed... That man epitomizes every trait associated with those snooty New Federation nobles. That said, I cannot deny his talent in crafting Tacetite Weapons. I can arrange a meeting with our trusted arms dealer, if he's interested.",
+      "zh-tw": "講究，做作，目中無人……很符合我對新聯邦富家子弟們的刻板印象。但我也必須承認，在設計黑石武器這方面，他的確有足夠的實力。若是他有這方面的意願，我可以把他介紹給與我們合作的軍火商。",
+      "zh-cn": "讲究，做作，目中无人……很符合我对新联邦富家子弟们的刻板印象。但我也必须承认，在设计黑石武器这方面，他的确有足够的实力。若是他有这方面的意愿，我可以把他介绍给与我们合作的军火商。",
+      "ja": "実用性だけでなく、形式の重視、派手でわざとらしい振る舞い、他人を眼中に置かない傲慢さ。絵に描いたようなネオユニオンの若い貴族だが、黒石武器のデザインにおける実力だけは認めざるを得ないな。彼次第ではあるが、知り合いの武器ディーラーに紹介しようかとも考えている。",
+      "ko": "가식적이고, 안하무인이지... 신 연방 귀족 자제들에 대한 내 고정관념에 딱 들어맞는 자다. 하지만 흑석 무기를 설계하는 데 있어서 그의 실력만큼은 인정할 수밖에 없어. 만약 이쪽에 생각이 있다면, 우리와 협력 중인 무기상까지 소개해 줄 의향도 있다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130115,
+     "title": {
+      "en": "About Aalto",
+      "zh-tw": "關於秋水",
+      "zh-cn": "关于秋水",
+      "ja": "アールトについて",
+      "ko": "알토에 관하여"
+     },
+     "text": {
+      "en": "Need to reach Aalto? Here's his contact. Mention my name for a twenty percent discount.",
+      "zh-tw": "想找秋水？這是他的聯絡方式……報我的名字，可以打八折。",
+      "zh-cn": "想找秋水？这是他的联络方式……报我的名字，可以打八折。",
+      "ja": "アールトを探している？これが彼の連絡先だ。俺の紹介だと言えば2割引になるぞ。",
+      "ko": "알토를 찾고 싶은 건가? 여기, 연락처다... 내 이름을 대면 20% 정도는 할인해 줄 거다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130116,
+     "title": {
+      "en": "About Yinlin",
+      "zh-tw": "關於吟霖",
+      "zh-cn": "关于吟霖",
+      "ja": "吟霖について",
+      "ko": "음림에 관하여"
+     },
+     "text": {
+      "en": "Yinlin? That undercover agent who infiltrated my group? *huff* Easy there. I didn't give her a hard time, provided she always stayed in her lane.",
+      "zh-tw": "你說的，是那位臥底吧……呵，放心吧，我並沒有為難她。各為其主的道理，我還是明白的。",
+      "zh-cn": "你说的，是那位卧底吧……呵，放心吧，我并没有为难她。各为其主的道理，我还是明白的。",
+      "ja": "あの潜入捜査員のことか。ふん、安心しろ、別に彼女を困らせることはしていない。異なる志を抱き、異なる主に仕えているだけだ。",
+      "ko": "방금 말한 사람은 아마 스파이 신분이겠지... 훗, 그녀를 난처하게 할 생각 따윈 없으니까 걱정 마. 주인이 내린 명령에 따라 움직이는 건 나 역시 이해하고 있으니까"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130117,
+     "title": {
+      "en": "About Verina",
+      "zh-tw": "關於維里奈",
+      "zh-cn": "关于维里奈",
+      "ja": "ヴェリーナについて",
+      "ko": "벨리나에 관하여"
+     },
+     "text": {
+      "en": "I met her once. A prodigy in the field of botany at such a young age... Impressive.",
+      "zh-tw": "一面之緣。小小年紀，卻精通養花之道……心性難得。",
+      "zh-cn": "一面之缘。小小年纪，却精通养花之道……心性难得。",
+      "ja": "面識はある。この年頃で植物の習性と庭造りに精通しているとは……勤勉な子なのだろう。",
+      "ko": "일면식이 있는 아이지. 어리지만 꽃 가꾸기에 능숙한 데다가 보기 드물게 착한 심성을 가지고 있는 아이다..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130118,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "Happy birthday. Is there anyone or anything bothering you? On this special day, I can offer my services at a discounted price to help rid you of your problems.",
+      "zh-tw": "特殊的日子……生日快樂。有什麼煩心的人或事嗎？今天我都可以以優惠價，幫你……「解決」。",
+      "zh-cn": "特殊的日子……生日快乐。有什么烦心的人或事吗？今天我都可以以优惠价，帮你……“解决\"。",
+      "ja": "誕生日……特別な日だ。おめでとう。悩み事があれば、今日に限り、特別価格で「解決」してやってもいい。",
+      "ko": "특별한 날이군... 생일 축하한다... 최근에 귀찮은 일은 없었나? 오늘은 널 위해 특별히 할인된 가격으로 해결해 주도록 하지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130119,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "Keep your fangs sharp.",
+      "zh-tw": "時刻保持獠牙的鋒銳。",
+      "zh-cn": "时刻保持獠牙的锋锐。",
+      "ja": "牙を研げ。戦いに備えろ。",
+      "ko": "항상 예리하게 있어야 한다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130120,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "흠..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130121,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "...I see my way clear.",
+      "zh-tw": "……我看見我的路。",
+      "zh-cn": "……我看见我的路。",
+      "ja": "……俺の「道」が見える。",
+      "ko": "...이것이 나의 길."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130122,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "Calcharo, leader of the Ghost Hounds Mercenary Group. I suppose you've heard about what we do. Don't worry, your safety as my client will be guaranteed until the job is done.",
+      "zh-tw": "「幽靈獵犬」傭兵團團長，卡卡羅。聽說過我們所做的那些生意？不用害怕。在委託完成之前，我會保證雇主的安全。",
+      "zh-cn": "“幽灵猎犬”佣兵团团长，卡卡罗。听说过我们所做的那些生意？不用害怕。在委托完成之前，我会保证雇主的安全。",
+      "ja": "傭兵団「幽霊猟犬」の団長、カカロだ。俺たちの仕事について耳にしたことはあるか？なに、心配するな。依頼を完了するまで、雇い主の安全は保証しよう。",
+      "ko": "유령사냥단의 단장 카카루다. 우리가 하는 사업들에 대해선 들어봤겠지? 겁먹지 마라. 의뢰를 완수할 때까지 고용주의 안전은 우리가 보장한다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130123,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "I'll handle your commission, alone.",
+      "zh-tw": "你的委託，我一人足夠。",
+      "zh-cn": "你的委托，我一人足够。",
+      "ja": "こんな依頼、俺一人で十分だ。",
+      "ko": "네 의뢰는 나 하나로 충분하다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130124,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "You should have the payment ready by now.",
+      "zh-tw": "你應該已經準備好了相應的酬勞。",
+      "zh-cn": "你应该已经准备好了相应的酬劳。",
+      "ja": "報酬は用意できたか？",
+      "ko": "보수는 준비해 놓았겠지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130125,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "Curious you'd want me to join you in person...",
+      "zh-tw": "竟然要我親自出馬……",
+      "zh-cn": "竟然要我亲自出马……",
+      "ja": "俺の手を借りたいとはな……",
+      "ko": "흥, 내가 직접 나서야 하다니..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130126,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "Let's see if the gains will be worth the effort.",
+      "zh-tw": "希望回報能與風險相稱。",
+      "zh-cn": "希望回报能与风险相称。",
+      "ja": "リスクに合ったリターンを得られるだろうな？",
+      "ko": "보수는 리스크에 맞게 부탁한다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130127,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "This power you just gave me... Do you always trust others so easily?",
+      "zh-tw": "給我力量……？你一直都是這麼容易信任別人的嗎？",
+      "zh-cn": "给我力量……？你一直都是这么容易信任别人的吗？",
+      "ja": "俺に力を……？お前はそうやっていつも安直に他人を信じるのか？",
+      "ko": "나한테 힘을 준다고...? 넌 항상 이렇게 쉽게 다른 사람을 믿어 온건가?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130128,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "...Your kindness, I have certainly received. Naturally, I'll work for you in return.",
+      "zh-tw": "……受人恩惠，自當效力。",
+      "zh-cn": "……受人恩惠，自当效力。",
+      "ja": "……報酬をもらった身だ。ただ力を尽くそう。",
+      "ko": "...은혜를 입었으니 갚는 게 당연하겠지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130129,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "Follow our rules and never betray us. As long as I'm alive, the name \"Ghost Hounds\" should command enough respect to grant you free reign over the continent.",
+      "zh-tw": "守好規矩，同仇敵愾。只要我還活著，「幽靈獵犬」的名號，便足以允許你橫行大陸。",
+      "zh-cn": "守好规矩，同仇敌忾。只要我还活着，“幽灵猎犬”的名号，便足以允许你横行大陆。",
+      "ja": "契約書通りに、同盟を結ぶ。この俺が息をしている以上、「幽霊猟犬」の名をもって、この大陸を縦横無尽に通行できると保証する。",
+      "ko": "규칙을 준수하고, 공동의 적에 대한 적개심을 불태운다. 내가 살아있는 한, 유령사냥단이라는 이름은 네가 대륙을 횡단할 수 있게 해주기에 충분할 거다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130130,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "*amused huff* Impressive, you've got a much bigger ambition than I thought. The offer you made is too enticing to ignore... Very well. I will repay you with my unwavering loyalty.",
+      "zh-tw": "呵呵……好，你的野心，比我想像中還要龐大。你給出了令我無法拒絕的籌碼……那麼，我也會回報給你，絕對的忠誠。",
+      "zh-cn": "呵呵……好，你的野心，比我想象中还要庞大。你给出了令我无法拒绝的筹码……那么，我也会回报给你，绝对的忠诚。",
+      "ja": "あははっ……これがお前の野望か？思ってた以上に大きいな。よろしい、俺に断れない報酬を提案したお返しだ……俺も絶対的な忠誠を誓おう。",
+      "ko": "후후... 좋아, 네 야망은 내가 생각했던 것보다 더 방대하군. 거절할 수 없는 카드를 내밀었으니... 나 또한 너에게 절대적인 충성으로 보답하도록 하지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130131,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "I owe you a debt that cannot be easily repaid. The Ghost Hounds have their stance to maintain, and I cannot make decisions for my people lightly. However, I am willing to accept this \"contract\"... on my own terms. Speak, and your wish will be granted, no questions asked.",
+      "zh-tw": "這可不是一份容易還清的價碼。傭兵團有著屬於自己的立場，我無權替其他成員定奪。但我願意以個人的名義，接受這份……「契約」。只要你開口，我會無條件地，為你完成任何委託。",
+      "zh-cn": "这可不是一份容易还清的价码。佣兵团有着属于自己的立场，我无权替其他成员定夺。但我愿意以个人的名义，接受这份……“契约”。只要你开口，我会无条件地，为你完成任何委托。",
+      "ja": "容易く返せる借りではないな。傭兵団には自分の立場があり、団長と言えど、俺は他の団員に代わって決断することはできない。こうしよう。俺は個人名義でお前と「契約」を交わそう。お前の言うことなら、どんな依頼でも無条件で完遂する。",
+      "ko": "이건 쉽게 갚을 수 없겠군. 용병단은 용병단의 입장이 있어, 다른 멤버를 대신해 결정할 권리가 나에겐 없지만... 내 이름을 걸고 이 계약을 받아들이고 싶군. 네가 원하는 것이라면 어떤 조건도 없이 널 위해 반드시 모든 의뢰를 완수하겠다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130132,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Sever!",
+      "zh-tw": "斬。",
+      "zh-cn": "斩。",
+      "ja": "斬る。",
+      "ko": "참살!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130133,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Strike!",
+      "zh-tw": "閃。",
+      "zh-cn": "闪。",
+      "ja": "散れ。",
+      "ko": "회피!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130134,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "Exterminate!",
+      "zh-tw": "破。",
+      "zh-cn": "破。",
+      "ja": "壊れろ。",
+      "ko": "격파!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130135,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "War spares no one!",
+      "zh-tw": "放下憐憫。",
+      "zh-cn": "放下怜悯。",
+      "ja": "慈悲など無用。",
+      "ko": "자비 따윈 없다!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130136,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "Misery follows!",
+      "zh-tw": "苦痛，如影隨形。",
+      "zh-cn": "苦痛，如影随形。",
+      "ja": "痛みよ、我が身を纏え！",
+      "ko": "고통이여, 그림자가 되어라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130137,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Unleash the fangs!",
+      "zh-tw": "雷鳴，獠牙盡顯。",
+      "zh-cn": "雷鸣，獠牙尽显。",
+      "ja": "雷鳴よ、牙を剥け！",
+      "ko": "천둥이여, 힘을 끌어올려라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130138,
+     "title": {
+      "en": "Liberation: Intro Skill",
+      "zh-tw": "共鳴解放·變奏技能",
+      "zh-cn": "共鸣解放·变奏技能",
+      "ja": "変奏スキル",
+      "ko": "공명 해방 · 변주 스킬"
+     },
+     "text": {
+      "en": "Let slip the dogs of war!",
+      "zh-tw": "殲滅執行。",
+      "zh-cn": "歼灭执行。",
+      "ja": "殲滅の時間だ。",
+      "ko": "처형 집행."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130139,
+     "title": {
+      "en": "Dodge",
+      "zh-tw": "成功閃避",
+      "zh-cn": "成功闪避",
+      "ja": "回避",
+      "ko": "회피 성공"
+     },
+     "text": {
+      "en": "Saw that coming.",
+      "zh-tw": "看穿了。",
+      "zh-cn": "看穿了。",
+      "ja": "その程度か。",
+      "ko": "뻔해"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130140,
+     "title": {
+      "en": "Counterattack: I",
+      "zh-tw": "逆勢反擊·一",
+      "zh-cn": "逆势反击·一",
+      "ja": "パリィ・1",
+      "ko": "패링 · Ⅰ"
+     },
+     "text": {
+      "en": "Weaklings.",
+      "zh-tw": "孱弱無力。",
+      "zh-cn": "孱弱无力。",
+      "ja": "鈍い。",
+      "ko": "너무 약해"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130141,
+     "title": {
+      "en": "Counterattack: II",
+      "zh-tw": "逆勢反擊·二",
+      "zh-cn": "逆势反击·二",
+      "ja": "パリィ・2",
+      "ko": "패링 · Ⅱ"
+     },
+     "text": {
+      "en": "Do your worst.",
+      "zh-tw": "再試試。",
+      "zh-cn": "再试试。",
+      "ja": "やってみろ。",
+      "ko": "다시 해봐"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130142,
+     "title": {
+      "en": "Counterattack: III",
+      "zh-tw": "逆勢反擊·三",
+      "zh-cn": "逆势反击·三",
+      "ja": "パリィ・3",
+      "ko": "패링 · Ⅲ"
+     },
+     "text": {
+      "en": "Pointless.",
+      "zh-tw": "無謂的掙扎。",
+      "zh-cn": "无谓的挣扎。",
+      "ja": "無駄だ。",
+      "ko": "부질없다"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130143,
+     "title": {
+      "en": "Dodge Counter: I",
+      "zh-tw": "閃避反擊·一",
+      "zh-cn": "闪避反击·一",
+      "ja": "回避反撃・1",
+      "ko": "회피 반격 · Ⅰ"
+     },
+     "text": {
+      "en": "Caught you.",
+      "zh-tw": "抓住了。",
+      "zh-cn": "抓住了。",
+      "ja": "捉えた。",
+      "ko": "잡았다"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130144,
+     "title": {
+      "en": "Dodge Counter: II",
+      "zh-tw": "閃避反擊·二",
+      "zh-cn": "闪避反击·二",
+      "ja": "回避反撃・2",
+      "ko": "회피 반격 · Ⅱ"
+     },
+     "text": {
+      "en": "Too slow.",
+      "zh-tw": "太慢了。",
+      "zh-cn": "太慢了。",
+      "ja": "遅い。",
+      "ko": "느려"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130145,
+     "title": {
+      "en": "Dodge Counter: III",
+      "zh-tw": "閃避反擊·三",
+      "zh-cn": "闪避反击·三",
+      "ja": "回避反撃・3",
+      "ko": "회피 반격 · Ⅲ"
+     },
+     "text": {
+      "en": "Now!",
+      "zh-tw": "就是現在。",
+      "zh-cn": "就是现在。",
+      "ja": "今だ。",
+      "ko": "지금이다"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130146,
+     "title": {
+      "en": "Dodge Counter: IV",
+      "zh-tw": "閃避反擊·四",
+      "zh-cn": "闪避反击·四",
+      "ja": "回避反撃・4",
+      "ko": "회피 반격 · IV"
+     },
+     "text": {
+      "en": "Crush.",
+      "zh-tw": "絞殺。",
+      "zh-cn": "绞杀。",
+      "ja": "絞め殺す。",
+      "ko": "처리해"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130147,
+     "title": {
+      "en": "Dodge Counter: V",
+      "zh-tw": "閃避反擊·五",
+      "zh-cn": "闪避反击·五",
+      "ja": "回避反撃・5",
+      "ko": "회피 반격 · V"
+     },
+     "text": {
+      "en": "Shred.",
+      "zh-tw": "撕裂吧。",
+      "zh-cn": "撕裂吧。",
+      "ja": "引き裂く。",
+      "ko": "찢어버려!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130148,
+     "title": {
+      "en": "Dodge Counter: VI",
+      "zh-tw": "閃避反擊·六",
+      "zh-cn": "闪避反击·六",
+      "ja": "回避反撃・6",
+      "ko": "회피 반격 · VI"
+     },
+     "text": {
+      "en": "No escape.",
+      "zh-tw": "無處可逃。",
+      "zh-cn": "无处可逃。",
+      "ja": "逃げ場はない。",
+      "ko": "감히 어딜?!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130149,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "Stay put.",
+      "zh-tw": "切忌愚魯。",
+      "zh-cn": "切忌愚鲁。",
+      "ja": "軽率な判断だ。",
+      "ko": "크윽, 방심했군"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130150,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "Caution.",
+      "zh-tw": "小心行事。",
+      "zh-cn": "小心行事。",
+      "ja": "行動を慎め。",
+      "ko": "조심해야겠어"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130151,
+     "title": {
+      "en": "Hit: III",
+      "zh-tw": "受擊·三",
+      "zh-cn": "受击·三",
+      "ja": "ダメージ・3",
+      "ko": "피격 · Ⅲ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし。",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130152,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "Stay calm.",
+      "zh-tw": "保持冷靜。",
+      "zh-cn": "保持冷静。",
+      "ja": "冷静さを失うな。",
+      "ko": "침착하자..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130153,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "The dice is cast.",
+      "zh-tw": "骰子已然擲出。",
+      "zh-cn": "骰子已然掷出。",
+      "ja": "後戻りは許されない。",
+      "ko": "주사위는 던져졌다..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130154,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "Stand down.",
+      "zh-tw": "其他人，撤退。",
+      "zh-cn": "其他人，撤退。",
+      "ja": "ここは……俺に任せろ……",
+      "ko": "모두, 철수를 준비해라..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130155,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "Live... no matter what...",
+      "zh-tw": "活下去……",
+      "zh-cn": "活下去……",
+      "ja": "生き残れ……",
+      "ko": "이렇게는..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130156,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "My day... has come...",
+      "zh-tw": "這天……終會到來……",
+      "zh-cn": "这天……终会到来……",
+      "ja": "この日が……来たのか……",
+      "ko": "결국 이날이 오는구나..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130157,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "I can hear the... calling...",
+      "zh-tw": "我聽見了……呼喚……",
+      "zh-cn": "我听见了……呼唤……",
+      "ja": "友の声が……聞こえる……",
+      "ko": "이걸로... 끝인가..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130158,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "Fight for me.",
+      "zh-tw": "為我所用。",
+      "zh-cn": "为我所用。",
+      "ja": "力を見せろ。",
+      "ko": "응답하라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130159,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "\"All is fair in war.\"",
+      "zh-tw": "兵不厭詐。",
+      "zh-cn": "兵不厌诈。",
+      "ja": "詭計も戦争に不可欠だ。",
+      "ko": "속임수도 전략이지"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130160,
+     "title": {
+      "en": "Intro Skill",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Target confirmed.",
+      "zh-tw": "目標已確認。",
+      "zh-cn": "目标已确认。",
+      "ja": "ターゲット確認。",
+      "ko": "타깃 확인!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130161,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "Who's the prey now?",
+      "zh-tw": "現在……誰是獵物？",
+      "zh-cn": "现在……谁是猎物？",
+      "ja": "さて……獲物は誰だ？",
+      "ko": "자, 사냥을 시작해 볼까"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130162,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "Keep your eyes open.",
+      "zh-tw": "注意周圍。",
+      "zh-cn": "注意周围。",
+      "ja": "周囲に気をつけろ。",
+      "ko": "살펴보자"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130163,
+     "title": {
+      "en": "Grapple",
+      "zh-tw": "鉤索",
+      "zh-cn": "钩索",
+      "ja": "鉤縄",
+      "ko": "로프"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130164,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Nowhere to hide.",
+      "zh-tw": "無所遁形。",
+      "zh-cn": "无所遁形。",
+      "ja": "見つけたぞ。",
+      "ko": "나한테선 숨길 수 없지?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130165,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "It's time.",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130166,
+     "title": {
+      "en": "Wall Dash",
+      "zh-tw": "疾跑",
+      "zh-cn": "纵跑",
+      "ja": "壁走り",
+      "ko": "암벽 질주"
+     },
+     "text": {
+      "en": "Follow me.",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130167,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "The loot we find is not part of my pay. It's all yours.",
+      "zh-tw": "酬勞之外的收穫，歸你。",
+      "zh-cn": "酬劳之外的收获，归你。",
+      "ja": "報酬以上を求めるつもりはない。",
+      "ko": "보수 외 수입이군... 네가 챙겨라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130168,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "I trust you can use it to the full.",
+      "zh-tw": "物盡其用。",
+      "zh-cn": "物尽其用。",
+      "ja": "何かで使えるだろう。",
+      "ko": "유용하게 쓰도록"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130169,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "...This should come in handy.",
+      "zh-tw": "有機會派上用場。",
+      "zh-cn": "有机会派上用场。",
+      "ja": "……役立つといいが……。",
+      "ko": "쓸모가 있겠지..."
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

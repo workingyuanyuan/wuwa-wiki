@@ -1,0 +1,6434 @@
+{
+ "ids": [
+  1103
+ ],
+ "slug": "baizhi",
+ "names": {
+  "en": "Baizhi",
+  "zh-tw": "白芷",
+  "zh-cn": "白芷",
+  "ja": "白芷",
+  "ko": "설지"
+ },
+ "rarity": 4,
+ "attribute": {
+  "id": 1,
+  "names": {
+   "en": "Glacio",
+   "zh-tw": "冷凝",
+   "zh-cn": "冷凝",
+   "ja": "凝縮",
+   "ko": "응결"
+  }
+ },
+ "weaponType": {
+  "id": 5,
+  "names": {
+   "en": "Rectifier",
+   "zh-tw": "音感儀",
+   "zh-cn": "音感仪",
+   "ja": "増幅器",
+   "ko": "증폭기"
+  }
+ },
+ "tags": [
+  {
+   "id": 1,
+   "names": {
+    "en": "Support and Healer",
+    "zh-tw": "生存治療",
+    "zh-cn": "生存治疗",
+    "ja": "耐久・回復",
+    "ko": "생존 치료"
+   },
+   "descriptions": {
+    "en": "Improves team survivability",
+    "zh-tw": "可以提升隊伍的生存能力",
+    "zh-cn": "可以提升队伍的生存能力",
+    "ja": "チームの耐久力を向上させる",
+    "ko": "파티의 생존력 향상 가능"
+   }
+  },
+  {
+   "id": 9,
+   "names": {
+    "en": "Coordinated Attack",
+    "zh-tw": "協同攻擊",
+    "zh-cn": "协同攻击",
+    "ja": "協同攻撃",
+    "ko": "협동 공격"
+   },
+   "descriptions": {
+    "en": "Excels at Coordinated Attacks",
+    "zh-tw": "擁有較強的協同攻擊能力",
+    "zh-cn": "拥有较强的协同攻击能力",
+    "ja": "特定の状況で協同攻撃を行う",
+    "ko": "비교적 강한 협동 공격 능력 보유"
+   }
+  },
+  {
+   "id": 13,
+   "names": {
+    "en": "DMG Amplification",
+    "zh-tw": "傷害加深",
+    "zh-cn": "伤害加深",
+    "ja": "ダメージブースト",
+    "ko": "피해 부스트"
+   },
+   "descriptions": {
+    "en": "Provides DMG Amplification for a specific Resonator in the team",
+    "zh-tw": "可以使隊伍中特定角色傷害加深",
+    "zh-cn": "可以使队伍中特定角色伤害加深",
+    "ja": "特定のチームメイトにダメージブースト効果を付与する",
+    "ko": "파티 내 특정 캐릭터의 피해 부스트 가능"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 1025,
+      "shown": "1025"
+     },
+     "Atk": {
+      "value": 17,
+      "shown": "17"
+     },
+     "Def": {
+      "value": 82,
+      "shown": "82"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 2666.1275,
+      "shown": "2666"
+     },
+     "Atk": {
+      "value": 44.2187,
+      "shown": "44"
+     },
+     "Def": {
+      "value": 210.371,
+      "shown": "210"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 3349.3925,
+      "shown": "3349"
+     },
+     "Atk": {
+      "value": 56.9687,
+      "shown": "56"
+     },
+     "Def": {
+      "value": 263.5152,
+      "shown": "263"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 5076.9275,
+      "shown": "5076"
+     },
+     "Atk": {
+      "value": 85.6205,
+      "shown": "85"
+     },
+     "Def": {
+      "value": 398.6512,
+      "shown": "398"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 5760.295,
+      "shown": "5760"
+     },
+     "Atk": {
+      "value": 98.3705,
+      "shown": "98"
+     },
+     "Def": {
+      "value": 451.7954,
+      "shown": "451"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 6624.0625,
+      "shown": "6624"
+     },
+     "Atk": {
+      "value": 112.6964,
+      "shown": "112"
+     },
+     "Def": {
+      "value": 519.3634,
+      "shown": "519"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 7307.43,
+      "shown": "7307"
+     },
+     "Atk": {
+      "value": 125.4464,
+      "shown": "125"
+     },
+     "Def": {
+      "value": 572.5076,
+      "shown": "572"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 8171.1975,
+      "shown": "8171"
+     },
+     "Atk": {
+      "value": 139.7723,
+      "shown": "139"
+     },
+     "Def": {
+      "value": 640.0756,
+      "shown": "640"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 8854.4625,
+      "shown": "8854"
+     },
+     "Atk": {
+      "value": 152.5223,
+      "shown": "152"
+     },
+     "Def": {
+      "value": 693.228,
+      "shown": "693"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 9718.23,
+      "shown": "9718"
+     },
+     "Atk": {
+      "value": 166.8482,
+      "shown": "166"
+     },
+     "Def": {
+      "value": 760.7878,
+      "shown": "760"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 10401.5975,
+      "shown": "10401"
+     },
+     "Atk": {
+      "value": 175.3482,
+      "shown": "175"
+     },
+     "Def": {
+      "value": 813.9402,
+      "shown": "813"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 11265.365,
+      "shown": "11265"
+     },
+     "Atk": {
+      "value": 189.6741,
+      "shown": "189"
+     },
+     "Def": {
+      "value": 881.5082,
+      "shown": "881"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 11948.7325,
+      "shown": "11948"
+     },
+     "Atk": {
+      "value": 198.1741,
+      "shown": "198"
+     },
+     "Def": {
+      "value": 934.6524,
+      "shown": "934"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 12812.5,
+      "shown": "12812"
+     },
+     "Atk": {
+      "value": 212.5,
+      "shown": "212"
+     },
+     "Def": {
+      "value": 1002.2204,
+      "shown": "1002"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100021,
+     "names": {
+      "en": "LF Howler Core",
+      "zh-tw": "低頻嘯叫聲核",
+      "zh-cn": "低频啸叫声核",
+      "ja": "低音・叫び音核",
+      "ko": "저주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400074,
+     "names": {
+      "en": "Sound-Keeping Tacet Core",
+      "zh-tw": "留音聲核",
+      "zh-cn": "留音声核",
+      "ja": "留声音核",
+      "ko": "음향의 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 42300050,
+     "names": {
+      "en": "Lanternberry",
+      "zh-tw": "燈籠果",
+      "zh-cn": "灯笼果",
+      "ja": "灯籠菓（ブドウホオズキ）",
+      "ko": "등롱초"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100022,
+     "names": {
+      "en": "MF Howler Core",
+      "zh-tw": "中頻嘯叫聲核",
+      "zh-cn": "中频啸叫声核",
+      "ja": "中音・叫び音核",
+      "ko": "중주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400074,
+     "names": {
+      "en": "Sound-Keeping Tacet Core",
+      "zh-tw": "留音聲核",
+      "zh-cn": "留音声核",
+      "ja": "留声音核",
+      "ko": "음향의 성핵"
+     },
+     "count": 6
+    },
+    {
+     "id": 42300050,
+     "names": {
+      "en": "Lanternberry",
+      "zh-tw": "燈籠果",
+      "zh-cn": "灯笼果",
+      "ja": "灯籠菓（ブドウホオズキ）",
+      "ko": "등롱초"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100022,
+     "names": {
+      "en": "MF Howler Core",
+      "zh-tw": "中頻嘯叫聲核",
+      "zh-cn": "中频啸叫声核",
+      "ja": "中音・叫び音核",
+      "ko": "중주파수 포효 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400074,
+     "names": {
+      "en": "Sound-Keeping Tacet Core",
+      "zh-tw": "留音聲核",
+      "zh-cn": "留音声核",
+      "ja": "留声音核",
+      "ko": "음향의 성핵"
+     },
+     "count": 9
+    },
+    {
+     "id": 42300050,
+     "names": {
+      "en": "Lanternberry",
+      "zh-tw": "燈籠果",
+      "zh-cn": "灯笼果",
+      "ja": "灯籠菓（ブドウホオズキ）",
+      "ko": "등롱초"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400074,
+     "names": {
+      "en": "Sound-Keeping Tacet Core",
+      "zh-tw": "留音聲核",
+      "zh-cn": "留音声核",
+      "ja": "留声音核",
+      "ko": "음향의 성핵"
+     },
+     "count": 12
+    },
+    {
+     "id": 42300050,
+     "names": {
+      "en": "Lanternberry",
+      "zh-tw": "燈籠果",
+      "zh-cn": "灯笼果",
+      "ja": "灯籠菓（ブドウホオズキ）",
+      "ko": "등롱초"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400074,
+     "names": {
+      "en": "Sound-Keeping Tacet Core",
+      "zh-tw": "留音聲核",
+      "zh-cn": "留音声核",
+      "ja": "留声音核",
+      "ko": "음향의 성핵"
+     },
+     "count": 16
+    },
+    {
+     "id": 42300050,
+     "names": {
+      "en": "Lanternberry",
+      "zh-tw": "燈籠果",
+      "zh-cn": "灯笼果",
+      "ja": "灯籠菓（ブドウホオズキ）",
+      "ko": "등롱초"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1000401,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Destined Promise",
+    "zh-tw": "應許",
+    "zh-cn": "应许",
+    "ja": "約束",
+    "ko": "승낙"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nBaizhi instructs You'tan to perform up to 4 consecutive attacks, dealing Glacio DMG.\n\nHeavy Attack\nBaizhi continuously consumes STA to command You'tan to attack enemies, dealing Glacio DMG. During Heavy Attack, Baizhi can command You'tan to move.\n\nMid-air Attack\nBaizhi consumes STA and summons You'tan in mid-air to perform a Plunging Attack, dealing Glacio DMG.\n\nDodge Counter\nUse Basic Attack after a successful Dodge to attack the target, dealing Glacio DMG.",
+    "zh-tw": "普攻\n指揮憂曇進行最多4段的連續攻擊，造成冷凝傷害。\n\n重擊\n持續消耗耐力，牽引憂曇攻擊目標，造成冷凝傷害。 重擊期間可控制憂曇進行移動。\n\n空中攻擊\n消耗耐力，在空中召喚憂曇進行下落攻擊，造成冷凝傷害。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成冷凝傷害。",
+    "zh-cn": "普攻\n指挥忧昙进行最多4段的连续攻击，造成冷凝伤害。\n\n重击\n持续消耗耐力，牵引忧昙攻击目标，造成冷凝伤害。重击期间可控制忧昙进行移动。\n\n空中攻击\n消耗耐力，在空中召唤忧昙进行下落攻击，造成冷凝伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成冷凝伤害。",
+    "ja": "通常攻撃\n優曇に最大4段の連続攻撃をさせ、凝縮ダメージを与える。\n\n重撃\n継続的にスタミナを消費し、優曇を牽引しながら攻撃させ、凝縮ダメージを与える。重撃中は優曇を移動させることが可能。\n\n空中攻撃\nスタミナを消費し、空中から優曇を召喚し落下攻撃を行い、凝縮ダメージを与える。\n\n回避反撃\n回避に成功後一定の時間内に通常攻撃を押すと、敵を攻撃し、凝縮ダメージを与える。",
+    "ko": "일반 공격\n우담을 지휘하여 최대 4단 연속 공격을 가하여 응결 피해를 가한다.\n\n강공격\n스태미나를 소모하여, 우담을 끌어당겨 목표를 공격하면 응결 피해를 가한다. 강공격 기간 동안 우담의 움직임을 제어할 수 있다.\n\n공중 공격\n스태미나를 소모하여, 공중에서 우담을 소환한 뒤 낙하 공격을 가하여 응결 피해를 가한다.\n\n회피 반격\n회피 성공 후 일정 시간 내 일반 공격을 짧게 누르면 목표를 공격하고 응결 피해를 가한다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Glacio DMG.\n\nHeavy Attack\nContinuously consume STA to deal Glacio DMG.\n\nMid-air Attack\nConsume STA to deal Glacio DMG.\n\nDodge Counter\nDeal Glacio DMG.",
+    "zh-tw": "普攻\n造成冷凝傷害。\n\n重擊\n持續消耗耐力，造成冷凝傷害。\n\n空中攻擊\n消耗耐力，造成冷凝傷害。\n\n閃避反擊\n造成冷凝傷害。",
+    "zh-cn": "普攻\n造成冷凝伤害。\n\n重击\n持续消耗耐力，造成冷凝伤害。\n\n空中攻击\n消耗耐力，造成冷凝伤害。\n\n闪避反击\n造成冷凝伤害。",
+    "ja": "通常攻撃\n凝縮ダメージを与える。\n\n重撃\nスタミナを継続的に消費して凝縮ダメージを与える。\n\n空中攻撃\nスタミナを消費して凝縮ダメージを与える。\n\n回避反撃\n凝縮ダメージを与える。",
+    "ko": "일반 공격\n응결 피해를 입힌다.\n\n강공격\n지속적으로 스태미나를 소모하여 응결 피해를 입힌다.\n\n공중 공격\n스태미나를 소모하여 응결 피해를 입힌다.\n\n회피 반격\n응결 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "32.94%",
+      "35.64%",
+      "38.34%",
+      "42.12%",
+      "44.82%",
+      "47.93%",
+      "52.25%",
+      "56.57%",
+      "60.89%",
+      "65.48%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "39.52%",
+      "42.76%",
+      "46.01%",
+      "50.54%",
+      "53.78%",
+      "57.51%",
+      "62.69%",
+      "67.88%",
+      "73.06%",
+      "78.57%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "6.59%*7",
+      "7.13%*7",
+      "7.67%*7",
+      "8.43%*7",
+      "8.97%*7",
+      "9.59%*7",
+      "10.45%*7",
+      "11.32%*7",
+      "12.18%*7",
+      "13.10%*7"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 4 DMG",
+      "zh-tw": "第四段傷害",
+      "zh-cn": "第四段伤害",
+      "ja": "4段目ダメージ",
+      "ko": "4단 피해"
+     },
+     "values": [
+      "39.52%",
+      "42.76%",
+      "46.01%",
+      "50.54%",
+      "53.78%",
+      "57.51%",
+      "62.69%",
+      "67.88%",
+      "73.06%",
+      "78.57%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "24.58%",
+      "26.60%",
+      "28.61%",
+      "31.43%",
+      "33.45%",
+      "35.77%",
+      "38.99%",
+      "42.21%",
+      "45.44%",
+      "48.86%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack DMG",
+      "zh-tw": "空中攻擊傷害",
+      "zh-cn": "空中攻击伤害",
+      "ja": "空中攻撃ダメージ",
+      "ko": "공중 공격 피해"
+     },
+     "values": [
+      "39.68%",
+      "42.94%",
+      "46.19%",
+      "50.75%",
+      "54.00%",
+      "57.74%",
+      "62.95%",
+      "68.16%",
+      "73.36%",
+      "78.89%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "89.86%",
+      "97.23%",
+      "104.60%",
+      "114.91%",
+      "122.28%",
+      "130.75%",
+      "142.54%",
+      "154.33%",
+      "166.12%",
+      "178.65%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack STA Cost (per sec)",
+      "zh-tw": "重擊耐力消耗（每秒）",
+      "zh-cn": "重击耐力消耗（每秒）",
+      "ja": "重撃スタミナ消費（1秒ごと）",
+      "ko": "강공격 스태미나 소모(초당)"
+     },
+     "values": [
+      "12.5",
+      "12.5",
+      "12.5",
+      "12.5",
+      "12.5",
+      "12.5",
+      "12.5",
+      "12.5",
+      "12.5",
+      "12.5"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊耐力消耗",
+      "zh-cn": "空中攻击耐力消耗",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000402,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Emergency Plan",
+    "zh-tw": "應急預案",
+    "zh-cn": "应急预案",
+    "ja": "応急処置",
+    "ko": "응급대비책"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Baizhi calls You'tan to attack the target, dealing Glacio DMG while immediately healing all characters on nearby teams.",
+    "zh-tw": "呼喚憂曇攻擊目標，造成冷凝傷害，並立即為附近隊伍中所有角色回復生命值。",
+    "zh-cn": "呼唤忧昙攻击目标，造成冷凝伤害，并立即为附近队伍中所有角色回复生命值。",
+    "ja": "優曇を召喚し、凝縮ダメージを与え、即時近くにいるチーム内全員のHPを回復する。",
+    "ko": "우담을 불러와 목표를 공격하면 응결 피해를 입히며, 즉시 근처 파티 내 모든 캐릭터의 HP를 회복시킨다"
+   },
+   "summary": {
+    "en": "Deal Glacio DMG and heal all nearby party members.",
+    "zh-tw": "造成冷凝傷害，為附近隊伍中所有角色回復生命值。",
+    "zh-cn": "造成冷凝伤害，为附近队伍中所有角色回复生命值。",
+    "ja": "凝縮ダメージを与え、近くにいるチーム内全員のHPを回復する。",
+    "ko": "응결 피해를 입히며, 근처 파티 내 모든 캐릭터의 HP를 회복시킨다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      {
+       "en": "8.02% HP",
+       "zh-tw": "8.02%生命",
+       "zh-cn": "8.02%生命",
+       "ja": "8.02%HP",
+       "ko": "8.02%HP"
+      },
+      {
+       "en": "8.68% HP",
+       "zh-tw": "8.68%生命",
+       "zh-cn": "8.68%生命",
+       "ja": "8.68%HP",
+       "ko": "8.68%HP"
+      },
+      {
+       "en": "9.34% HP",
+       "zh-tw": "9.34%生命",
+       "zh-cn": "9.34%生命",
+       "ja": "9.34%HP",
+       "ko": "9.34%HP"
+      },
+      {
+       "en": "10.26% HP",
+       "zh-tw": "10.26%生命",
+       "zh-cn": "10.26%生命",
+       "ja": "10.26%HP",
+       "ko": "10.26%HP"
+      },
+      {
+       "en": "10.91% HP",
+       "zh-tw": "10.91%生命",
+       "zh-cn": "10.91%生命",
+       "ja": "10.91%HP",
+       "ko": "10.91%HP"
+      },
+      {
+       "en": "11.67% HP",
+       "zh-tw": "11.67%生命",
+       "zh-cn": "11.67%生命",
+       "ja": "11.67%HP",
+       "ko": "11.67%HP"
+      },
+      {
+       "en": "12.72% HP",
+       "zh-tw": "12.72%生命",
+       "zh-cn": "12.72%生命",
+       "ja": "12.72%HP",
+       "ko": "12.72%HP"
+      },
+      {
+       "en": "13.77% HP",
+       "zh-tw": "13.77%生命",
+       "zh-cn": "13.77%生命",
+       "ja": "13.77%HP",
+       "ko": "13.77%HP"
+      },
+      {
+       "en": "14.82% HP",
+       "zh-tw": "14.82%生命",
+       "zh-cn": "14.82%生命",
+       "ja": "14.82%HP",
+       "ko": "14.82%HP"
+      },
+      {
+       "en": "15.94% HP",
+       "zh-tw": "15.94%生命",
+       "zh-cn": "15.94%生命",
+       "ja": "15.94%HP",
+       "ko": "15.94%HP"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Healing",
+      "zh-tw": "治療量",
+      "zh-cn": "治疗量",
+      "ja": "HP回復量",
+      "ko": "치료량"
+     },
+     "values": [
+      {
+       "en": "575+2.90% HP",
+       "zh-tw": "575+2.90%生命",
+       "zh-cn": "575+2.90%生命",
+       "ja": "575+2.90%HP",
+       "ko": "575+2.90%HP"
+      },
+      {
+       "en": "623+3.14% HP",
+       "zh-tw": "623+3.14%生命",
+       "zh-cn": "623+3.14%生命",
+       "ja": "623+3.14%HP",
+       "ko": "623+3.14%HP"
+      },
+      {
+       "en": "670+3.37% HP",
+       "zh-tw": "670+3.37%生命",
+       "zh-cn": "670+3.37%生命",
+       "ja": "670+3.37%HP",
+       "ko": "670+3.37%HP"
+      },
+      {
+       "en": "736+3.71% HP",
+       "zh-tw": "736+3.71%生命",
+       "zh-cn": "736+3.71%生命",
+       "ja": "736+3.71%HP",
+       "ko": "736+3.71%HP"
+      },
+      {
+       "en": "783+3.94% HP",
+       "zh-tw": "783+3.94%生命",
+       "zh-cn": "783+3.94%生命",
+       "ja": "783+3.94%HP",
+       "ko": "783+3.94%HP"
+      },
+      {
+       "en": "837+4.22% HP",
+       "zh-tw": "837+4.22%生命",
+       "zh-cn": "837+4.22%生命",
+       "ja": "837+4.22%HP",
+       "ko": "837+4.22%HP"
+      },
+      {
+       "en": "913+4.60% HP",
+       "zh-tw": "913+4.60%生命",
+       "zh-cn": "913+4.60%生命",
+       "ja": "913+4.60%HP",
+       "ko": "913+4.60%HP"
+      },
+      {
+       "en": "988+4.98% HP",
+       "zh-tw": "988+4.98%生命",
+       "zh-cn": "988+4.98%生命",
+       "ja": "988+4.98%HP",
+       "ko": "988+4.98%HP"
+      },
+      {
+       "en": "1064+5.36% HP",
+       "zh-tw": "1064+5.36%生命",
+       "zh-cn": "1064+5.36%生命",
+       "ja": "1064+5.36%HP",
+       "ko": "1064+5.36%HP"
+      },
+      {
+       "en": "1144+5.76% HP",
+       "zh-tw": "1144+5.76%生命",
+       "zh-cn": "1144+5.76%生命",
+       "ja": "1144+5.76%HP",
+       "ko": "1144+5.76%HP"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000403,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Momentary Union",
+    "zh-tw": "刹那合彌",
+    "zh-cn": "刹那合弥",
+    "ja": "刹那の願い",
+    "ko": "찰나의 순간"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Baizhi summons You'tan to heal all characters on nearby teams, generating 4 stacks of Remnant Entities.\n\nRemnant Entities\nRemnant Entities follow the active team members. 1 stack(s) of Remnant Entities are automatically consumed to perform Coordinated Attacks every 2.5s, dealing Glacio DMG on hit while healing all characters of the team when the active character is within the range.",
+    "zh-tw": "召喚憂曇瞬間為附近隊伍中所有角色回復生命值，並依次產生4段頻隙迴響。\n\n頻隙迴響\n頻隙迴響會跟隨隊伍中登場角色，每2.5秒會消耗1段頻隙迴響進行協同攻擊，命中目標時造成冷凝傷害，並以命中點為中心，為附近隊伍中在場角色回復生命值。",
+    "zh-cn": "召唤忧昙瞬间为附近队伍中所有角色回复生命值，并依次产生4段频隙回响。\n\n频隙回响\n频隙回响会跟随队伍中登场角色，每2.5秒会消耗1段频隙回响进行协同攻击，命中目标时造成冷凝伤害，并以命中点为中心，为附近队伍中所有角色回复生命值。",
+    "ja": "優曇を召喚し、近くにいるチーム内全員のHPを回復し、願いの欠片を4つ生成する。\n\n願いの欠片\n願いの欠片はチームメンバーについていき、2.5秒ごとに願いの欠片を1つ消費して協同攻撃を行い、凝縮ダメージを与える。さらに、命中した敵を中心に、近くにいるチーム内全員のHPを回復する。",
+    "ko": "우담을 소환하여 근처 파티 내 모든 캐릭터의 HP를 순식간에 회복시켜주고, 4단의 빈틈의 울림이 차례로 발생한다.\n\n빈틈의 울림\n빈틈의 울림은 파티 내 등장 캐릭터를 따라다니며 2.5초마다 1단의 빈틈의 울림을 소모하여 협동 공격을 가하게 되며, 목표 명중 시 응결 피해를 입히고 명중 포인트를 중심으로 근처 파티 내 모든 캐릭터의 HP를 회복시킨다"
+   },
+   "summary": {
+    "en": "Heal all nearby party members, generating 4 stacks of Remnant Entities.\n\nRemnant Entities\nRemnant Entities follow the active team members. Remnant Entities are automatically consumed to attack targets, dealing Glacio DMG on hit while healing all nearby party members.",
+    "zh-tw": "為附近隊伍中所有角色回復生命值，並依次產生4段頻隙迴響。\n\n頻隙迴響\n頻隙迴響會跟隨隊伍中登場角色，持續消耗頻隙迴響攻擊目標，命中目標時造成冷凝傷害，並以命中點為中心，為附近隊伍中所有角色回復生命值。",
+    "zh-cn": "为附近队伍中所有角色回复生命值，并依次产生4段频隙回响。\n\n频隙回响\n频隙回响会跟随队伍中登场角色，持续消耗频隙回响攻击目标，命中目标时造成冷凝伤害，并以命中点为中心，为附近队伍中所有角色回复生命值。",
+    "ja": "近くにいるチーム内全員のHPを回復し、願いの欠片を4つ生成する。\n\n願いの欠片\n願いの欠片は登場キャラに付く。願いの欠片を消費して敵を攻撃し、凝縮ダメージを与える。さらに、命中した敵を中心に、近くにいるチーム内全員のHPを回復する。",
+    "ko": "근처 파티 내 모든 캐릭터의 HP를 회복시키며, 4단의 빈틈의 울림을 차례로 발생시킨다.\n\n빈틈의 울림\n빈틈의 울림은 파티 내 등장 캐릭터를 따라다니며, 빈틈의 울림을 지속적으로 소모하여 목표를 공격하고, 목표 명중 시 응결 피해를 입히며, 명중 포인트를 중심으로 근처 파티 내 모든 캐릭터의 HP를 회복시킨다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Remnant Entities Damage",
+      "zh-tw": "頻隙迴響傷害",
+      "zh-cn": "频隙回响伤害",
+      "ja": "願いの欠片ダメージ",
+      "ko": "빈틈의 울림 피해"
+     },
+     "values": [
+      {
+       "en": "2.05% HP",
+       "zh-tw": "2.05%生命",
+       "zh-cn": "2.05%生命",
+       "ja": "2.05%HP",
+       "ko": "2.05%HP"
+      },
+      {
+       "en": "2.22% HP",
+       "zh-tw": "2.22%生命",
+       "zh-cn": "2.22%生命",
+       "ja": "2.22%HP",
+       "ko": "2.22%HP"
+      },
+      {
+       "en": "2.39% HP",
+       "zh-tw": "2.39%生命",
+       "zh-cn": "2.39%生命",
+       "ja": "2.39%HP",
+       "ko": "2.39%HP"
+      },
+      {
+       "en": "2.62% HP",
+       "zh-tw": "2.62%生命",
+       "zh-cn": "2.62%生命",
+       "ja": "2.62%HP",
+       "ko": "2.62%HP"
+      },
+      {
+       "en": "2.79% HP",
+       "zh-tw": "2.79%生命",
+       "zh-cn": "2.79%生命",
+       "ja": "2.79%HP",
+       "ko": "2.79%HP"
+      },
+      {
+       "en": "2.98% HP",
+       "zh-tw": "2.98%生命",
+       "zh-cn": "2.98%生命",
+       "ja": "2.98%HP",
+       "ko": "2.98%HP"
+      },
+      {
+       "en": "3.25% HP",
+       "zh-tw": "3.25%生命",
+       "zh-cn": "3.25%生命",
+       "ja": "3.25%HP",
+       "ko": "3.25%HP"
+      },
+      {
+       "en": "3.52% HP",
+       "zh-tw": "3.52%生命",
+       "zh-cn": "3.52%生命",
+       "ja": "3.52%HP",
+       "ko": "3.52%HP"
+      },
+      {
+       "en": "3.79% HP",
+       "zh-tw": "3.79%生命",
+       "zh-cn": "3.79%生命",
+       "ja": "3.79%HP",
+       "ko": "3.79%HP"
+      },
+      {
+       "en": "4.07% HP",
+       "zh-tw": "4.07%生命",
+       "zh-cn": "4.07%生命",
+       "ja": "4.07%HP",
+       "ko": "4.07%HP"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Remnant Entities Healing",
+      "zh-tw": "頻隙迴響治療量",
+      "zh-cn": "频隙回响治疗量",
+      "ja": "願いの欠片HP回復量",
+      "ko": "빈틈의 울림 치료량"
+     },
+     "values": [
+      {
+       "en": "349+1.42% HP",
+       "zh-tw": "349+1.42%生命",
+       "zh-cn": "349+1.42%生命",
+       "ja": "349+1.42%HP",
+       "ko": "349+1.42%HP"
+      },
+      {
+       "en": "378+1.53% HP",
+       "zh-tw": "378+1.53%生命",
+       "zh-cn": "378+1.53%生命",
+       "ja": "378+1.53%HP",
+       "ko": "378+1.53%HP"
+      },
+      {
+       "en": "406+1.65% HP",
+       "zh-tw": "406+1.65%生命",
+       "zh-cn": "406+1.65%生命",
+       "ja": "406+1.65%HP",
+       "ko": "406+1.65%HP"
+      },
+      {
+       "en": "446+1.81% HP",
+       "zh-tw": "446+1.81%生命",
+       "zh-cn": "446+1.81%生命",
+       "ja": "446+1.81%HP",
+       "ko": "446+1.81%HP"
+      },
+      {
+       "en": "475+1.93% HP",
+       "zh-tw": "475+1.93%生命",
+       "zh-cn": "475+1.93%生命",
+       "ja": "475+1.93%HP",
+       "ko": "475+1.93%HP"
+      },
+      {
+       "en": "508+2.06% HP",
+       "zh-tw": "508+2.06%生命",
+       "zh-cn": "508+2.06%生命",
+       "ja": "508+2.06%HP",
+       "ko": "508+2.06%HP"
+      },
+      {
+       "en": "554+2.25% HP",
+       "zh-tw": "554+2.25%生命",
+       "zh-cn": "554+2.25%生命",
+       "ja": "554+2.25%HP",
+       "ko": "554+2.25%HP"
+      },
+      {
+       "en": "599+2.43% HP",
+       "zh-tw": "599+2.43%生命",
+       "zh-cn": "599+2.43%生命",
+       "ja": "599+2.43%HP",
+       "ko": "599+2.43%HP"
+      },
+      {
+       "en": "645+2.62% HP",
+       "zh-tw": "645+2.62%生命",
+       "zh-cn": "645+2.62%生命",
+       "ja": "645+2.62%HP",
+       "ko": "645+2.62%HP"
+      },
+      {
+       "en": "694+2.82% HP",
+       "zh-tw": "694+2.82%生命",
+       "zh-cn": "694+2.82%生命",
+       "ja": "694+2.82%HP",
+       "ko": "694+2.82%HP"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Momentary Union Healing",
+      "zh-tw": "刹那合彌治療量",
+      "zh-cn": "刹那合弥治疗量",
+      "ja": "刹那の願いHP回復量",
+      "ko": "찰나의 순간 치료량"
+     },
+     "values": [
+      {
+       "en": "310+1.26% HP",
+       "zh-tw": "310+1.26%生命",
+       "zh-cn": "310+1.26%生命",
+       "ja": "310+1.26%HP",
+       "ko": "310+1.26%HP"
+      },
+      {
+       "en": "336+1.36% HP",
+       "zh-tw": "336+1.36%生命",
+       "zh-cn": "336+1.36%生命",
+       "ja": "336+1.36%HP",
+       "ko": "336+1.36%HP"
+      },
+      {
+       "en": "361+1.47% HP",
+       "zh-tw": "361+1.47%生命",
+       "zh-cn": "361+1.47%生命",
+       "ja": "361+1.47%HP",
+       "ko": "361+1.47%HP"
+      },
+      {
+       "en": "397+1.61% HP",
+       "zh-tw": "397+1.61%生命",
+       "zh-cn": "397+1.61%生命",
+       "ja": "397+1.61%HP",
+       "ko": "397+1.61%HP"
+      },
+      {
+       "en": "422+1.71% HP",
+       "zh-tw": "422+1.71%生命",
+       "zh-cn": "422+1.71%生命",
+       "ja": "422+1.71%HP",
+       "ko": "422+1.71%HP"
+      },
+      {
+       "en": "452+1.83% HP",
+       "zh-tw": "452+1.83%生命",
+       "zh-cn": "452+1.83%生命",
+       "ja": "452+1.83%HP",
+       "ko": "452+1.83%HP"
+      },
+      {
+       "en": "492+2.00% HP",
+       "zh-tw": "492+2.00%生命",
+       "zh-cn": "492+2.00%生命",
+       "ja": "492+2.00%HP",
+       "ko": "492+2.00%HP"
+      },
+      {
+       "en": "533+2.16% HP",
+       "zh-tw": "533+2.16%生命",
+       "zh-cn": "533+2.16%生命",
+       "ja": "533+2.16%HP",
+       "ko": "533+2.16%HP"
+      },
+      {
+       "en": "574+2.33% HP",
+       "zh-tw": "574+2.33%生命",
+       "zh-cn": "574+2.33%生命",
+       "ja": "574+2.33%HP",
+       "ko": "574+2.33%HP"
+      },
+      {
+       "en": "617+2.51% HP",
+       "zh-tw": "617+2.51%生命",
+       "zh-cn": "617+2.51%生命",
+       "ja": "617+2.51%HP",
+       "ko": "617+2.51%HP"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "175",
+      "175",
+      "175",
+      "175",
+      "175",
+      "175",
+      "175",
+      "175",
+      "175",
+      "175"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000404,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Harmonic Range",
+    "zh-tw": "泛音區間",
+    "zh-cn": "泛音区间",
+    "ja": "不確かな音",
+    "ko": "하모닉 구간"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When Baizhi casts Resonance Skill Emergency Plan, You'tan generates a field of Euphonia that lasts for 15s.\n\nEuphonia\nATK of the Resonators who pick up Euphonia is increased by 15% for 20s.",
+    "zh-tw": "施放共鳴技能應急預案時，憂曇會留下一片天籟，存在時間15秒。\n\n天籟\n拾取天籟的角色攻擊提升15%，持續20秒。",
+    "zh-cn": "施放共鸣技能应急预案时，忧昙会留下一片天籁，存在时间15秒。\n\n天籁\n拾取天籁的角色攻击提升15%，持续20秒。",
+    "ja": "共鳴スキル応急処置発動後、優曇は15秒間存在する天の音を1枚残す。\n\n天の音\n天の音を拾うと、該当する共鳴者の攻撃力が15%アップ、20秒間持続。",
+    "ko": "공명 스킬 응급대비책 발동 시, 우담은 15초간 지속되는 천뢰 한 조각을 남긴다.\n\n천뢰\n천뢰를 줍는 캐릭터의 공격력이 15% 증가하며, 20초간 지속된다"
+   },
+   "summary": {
+    "en": "When Baizhi casts Resonance Skill Emergency Plan, You'tan generates a field of Euphonia that lasts for 15s.\n\nEuphonia\nATK of Resonators who pick up Euphonia is increased by 15% for 20s.",
+    "zh-tw": "施放共鳴技能應急預案時，憂曇會留下一片天籟，存在時間15秒。\n\n天籟\n拾取天籟的角色攻擊提升15%，持續20秒。",
+    "zh-cn": "施放共鸣技能应急预案时，忧昙会留下一片天籁，存在时间15秒。\n\n天籁\n拾取天籁的角色攻击提升15%，持续20秒。",
+    "ja": "共鳴スキル応急処置発動後、優曇は15秒間存在する天の音を1枚残す。\n\n天の音\n天の音を拾うと、該当する共鳴者の攻撃力が15%アップ、20秒間持続。",
+    "ko": "공명 스킬 응급대비책 발동 시, 우담은 천뢰 한 조각을 남기며 15초간 유지된다.\n\n천뢰\n천뢰를 줍는 캐릭터의 공격력이 15% 증가하며, 20초간 지속된다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000405,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Stimulus Feedback",
+    "zh-tw": "激策回饋",
+    "zh-cn": "激策回馈",
+    "ja": "激励",
+    "ko": "격려의 피드백"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Baizhi's Heavy Attack on hit heals the character with the lowest HP on a nearby team by 0.25% of her Max HP.",
+    "zh-tw": "重擊每次命中目標時，都能為附近隊伍中生命值最少的角色回復生命值，回復量為白芷自身0.25%生命上限。",
+    "zh-cn": "重击每次命中目标时，都能为附近队伍中生命值最少的角色回复生命值，回复量为白芷自身0.25%生命上限。",
+    "ja": "重撃で敵に命中するたびに、近くにいるチーム内キャラのうち、HPが最も低い1人のHPを回復する。回復量は白芷HP上限の0.25%に相当する。",
+    "ko": "강공격으로 목표 명중 시마다, 근처 파티 내의 HP가 가장 적은 캐릭터의 HP를 회복시키며, 회복량은 설지의 HP 최대치의 0.25%에 해당한다"
+   },
+   "summary": {
+    "en": "Heavy Attack on hit heals the nearby party member with the lowest HP by 0.25% of Baizhi's own Max HP.",
+    "zh-tw": "重擊每次命中目標時，都能為附近隊伍中生命值最少的角色回復生命值，回復量為白芷自身0.25%生命上限。",
+    "zh-cn": "重击每次命中目标时，都能为附近队伍中生命值最少的角色回复生命值，回复量为白芷自身0.25%生命上限。",
+    "ja": "重撃で敵に命中するたびに、近くにいるチーム内キャラのうち、HPが最も低い1人のHPを回復する。回復量は白芷HP上限の0.25%に相当する。",
+    "ko": "강공격으로 목표 명중 시마다, 근처 파티 내 HP가 가장 적은 캐릭터의 HP를 회복시키며, 회복량은 설지의 HP 최대치의 0.25%에 해당한다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000406,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Overflowing Frost",
+    "zh-tw": "覆雪流盈",
+    "zh-cn": "覆雪流盈",
+    "ja": "雪を覆う流れ",
+    "ko": "뒤덮인 눈꽃"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Baizhi calls You'tan to perform 1 plunging attack, dealing Glacio DMG while healing all characters on a nearby team.",
+    "zh-tw": "白芷召喚憂曇，進行1次俯衝攻擊，造成冷凝傷害，並為附近隊伍中所有角色回復生命值。",
+    "zh-cn": "白芷召唤忧昙，进行1次俯冲攻击，造成冷凝伤害，并为附近队伍中所有角色回复生命值。",
+    "ja": "優曇を召喚し、急降下攻撃を行なわせ、凝縮ダメージを与え、即時近くにいるチーム内全員のHPを回復する。",
+    "ko": "설지가 우담을 소환하여 1회의 급강하 공격으로 응결 피해를 입히고 근처 파티 내 모든 캐릭터의 HP를 회복시킨다"
+   },
+   "summary": {
+    "en": "Deal Glacio DMG and heal all nearby party members.",
+    "zh-tw": "造成冷凝傷害，並為附近隊伍中所有角色回復生命值。",
+    "zh-cn": "造成冷凝伤害，并为附近队伍中所有角色回复生命值。",
+    "ja": "凝縮ダメージを与え、近くにいるチーム内全員のHPを回復する。",
+    "ko": "응결 피해를 입히고, 근처 파티 내 모든 캐릭터의 HP를 회복시킨다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "40.00%",
+      "43.28%",
+      "46.56%",
+      "51.16%",
+      "54.44%",
+      "58.21%",
+      "63.46%",
+      "68.70%",
+      "73.95%",
+      "79.53%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Overflowing Frost Healing",
+      "zh-tw": "覆雪流盈治療量",
+      "zh-cn": "覆雪流盈治疗量",
+      "ja": "雪を覆う流れHP回復量",
+      "ko": "뒤덮인 눈꽃 치료량"
+     },
+     "values": [
+      {
+       "en": "75+0.38% HP",
+       "zh-tw": "75+0.38%生命",
+       "zh-cn": "75+0.38%生命",
+       "ja": "75+0.38%HP",
+       "ko": "75+0.38%HP"
+      },
+      {
+       "en": "82+0.41% HP",
+       "zh-tw": "82+0.41%生命",
+       "zh-cn": "82+0.41%生命",
+       "ja": "82+0.41%HP",
+       "ko": "82+0.41%HP"
+      },
+      {
+       "en": "88+0.44% HP",
+       "zh-tw": "88+0.44%生命",
+       "zh-cn": "88+0.44%生命",
+       "ja": "88+0.44%HP",
+       "ko": "88+0.44%HP"
+      },
+      {
+       "en": "96+0.48% HP",
+       "zh-tw": "96+0.48%生命",
+       "zh-cn": "96+0.48%生命",
+       "ja": "96+0.48%HP",
+       "ko": "96+0.48%HP"
+      },
+      {
+       "en": "103+0.51% HP",
+       "zh-tw": "103+0.51%生命",
+       "zh-cn": "103+0.51%生命",
+       "ja": "103+0.51%HP",
+       "ko": "103+0.51%HP"
+      },
+      {
+       "en": "110+0.55% HP",
+       "zh-tw": "110+0.55%生命",
+       "zh-cn": "110+0.55%生命",
+       "ja": "110+0.55%HP",
+       "ko": "110+0.55%HP"
+      },
+      {
+       "en": "119+0.60% HP",
+       "zh-tw": "119+0.60%生命",
+       "zh-cn": "119+0.60%生命",
+       "ja": "119+0.60%HP",
+       "ko": "119+0.60%HP"
+      },
+      {
+       "en": "129+0.65% HP",
+       "zh-tw": "129+0.65%生命",
+       "zh-cn": "129+0.65%生命",
+       "ja": "129+0.65%HP",
+       "ko": "129+0.65%HP"
+      },
+      {
+       "en": "139+0.70% HP",
+       "zh-tw": "139+0.70%生命",
+       "zh-cn": "139+0.70%生命",
+       "ja": "139+0.70%HP",
+       "ko": "139+0.70%HP"
+      },
+      {
+       "en": "150+0.75% HP",
+       "zh-tw": "150+0.75%生命",
+       "zh-cn": "150+0.75%生命",
+       "ja": "150+0.75%HP",
+       "ko": "150+0.75%HP"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000407,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Cycle of Life",
+    "zh-tw": "溯生環復",
+    "zh-cn": "溯生环复",
+    "ja": "命の循環",
+    "ko": "소생 순환"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "You'tan\nA Remnant Creature that answers to Baizhi's mind and desires while sharing all her stats. You'tan goes back to Baizhi when Baizhi dodges.\n\nConcentration\nBaizhi consumes all \"Concentration\" when casting Heavy Attack or Resonance Skill Emergency Plan to continuously heal all Resonators on nearby teams. Each 1 \"Concentration\" consumed provides 1 healing. The healing happens every 2s.\nWhen Baizhi consumes \"Concentration\" to cast Heavy Attack, Baizhi additionally restores Concerto Energy and Resonance Energy.\nWhen Baizhi consumes \"Concentration\" to cast Resonance Skill Emergency Plan, Baizhi additionally restores Concerto Energy.\n\nForte Gauge: Concentration\nBaizhi can hold up to 4 \"Concentration\".\nBaizhi obtains 1 \"Concentration\" for every Basic Attack on hit.",
+    "zh-tw": "憂曇\n與白芷存在精神連結、能響應其意願的回音生物，繼承白芷的全部屬性。 白芷閃避時，憂曇會回到白芷身邊。\n\n念意\n透過施放重擊或共鳴技能應急預案時，消耗所有【念意】，持續為附近隊伍中所有角色回復生命值，每消耗1點【念意】則回復1次生命值，每次回復間隔2秒。\n重擊消耗【念意】時，白芷額外回復協奏能量和共鳴能量。\n共鳴技能應急預案消耗【念意】時，白芷額外回復協奏能量。\n\n念意獲取規則\n【念意】上限4點。\n普攻命中目標時，獲得1點【念意】。",
+    "zh-cn": "忧昙\n与白芷存在精神连接、能响应其意愿的回音生物，继承白芷的全部属性。白芷闪避时，忧昙会回到白芷身边。\n\n念意\n通过施放重击或共鸣技能应急预案时，消耗所有【念意】，持续为附近队伍中所有角色回复生命值，每消耗1点【念意】则回复1次生命值，每次回复间隔2秒。\n重击消耗【念意】时，白芷额外回复协奏能量和共鸣能量。\n共鸣技能应急预案消耗【念意】时，白芷额外回复协奏能量。\n\n念意获取规则\n【念意】上限4点。\n普攻命中目标时，获得1点【念意】。",
+    "ja": "優曇\n白芷と共鳴できる反響生物であり、白芷と同様のステータスを有する。白芷が回避すると、優曇はその近くに戻る。\n\n思念\n重撃、共鳴スキル応急処置を使うと、すべての【思念】を消費し、近くにいるチーム内全員のHPを回復する。【思念】を1Pt消費するたびに、HPを1回回復する。回復の間隔は2秒。\n重撃で【思念】を消費した時、白芷は協奏エネルギーと共鳴エネルギーを追加で獲得する。\n共鳴スキル応急処置で【思念】を消費した時、白芷は協奏エネルギーを追加で獲得する。\n\n思念獲得方法\n【思念】は最大4Pt。\n通常攻撃で敵に命中する時、【思念】を1Pt獲得。",
+    "ko": "우담\n설지와 영적으로 연결되어 있고, 자신의 의사에 반응할 수 있는 울림 생물로서 설지의 모든 속성을 가지고 있다. 설지가 회피를 할 때 우담은 설지 곁으로 돌아간다.\n\n염원\n강공격과 공명 스킬 응급대비책을 발동하면, 모든 「염원」을 소모하며, 지속적으로 파티 내의 모든 캐릭터의 HP를 회복시킨다.\n「염원」 1pt 소모할 때마다 HP가 1회 회복되며 매회 회복 간격은 2초이다.\n강공격으로 「염원」을 소모할 때, 추가로 협주 에너지와 공명 에너지를 회복한다.\n공명 스킬 응급대비책으로 「염원」을 소모할 때, 추가로 협주 에너지를 회복한다.\n\n「염원」 획득 규칙\n「염원」 최대 누적 가능: 4pt\n일반 공격으로 목표를 명중 시 1pt의 「염원」을 획득한다"
+   },
+   "summary": {
+    "en": "You'tan\nYou'tan shares all of Baizhi's stats. You'tan goes back to Baizhi when Baizhi dodges.\n\nConcentration\nWhen casting Heavy Attack or Resonance Skill Emergency Plan, Baizhi consumes all Concentration and continuously heals nearby party members based on the number of Concentration consumed.\nWhen Baizhi consumes Concentration to cast Heavy Attack, she also regenerates Concerto Energy and Resonance Energy.\nWhen Baizhi consumes Concentration to cast Resonance Skill Emergency Plan, she also regenerates Concerto Energy.\n\nForte Gauge: Concentration\nBaizhi can hold up to 4 Concentration.\nBaizhi gains Concentration through Basic Attack.",
+    "zh-tw": "憂曇\n憂曇繼承白芷的全部屬性。白芷閃避時，憂曇會回到白芷身邊。\n\n念意\n施放重擊或共鳴技能應急預案時，消耗所有【念意】，根據消耗的數量，持續為附近隊伍的角色回復生命值。\n重擊消耗【念意】時，白芷額外回復協奏能量和共鳴能量。\n共鳴技能應急預案消耗【念意】時，白芷額外回復協奏能量。\n\n念意獲取規則\n【念意】上限4點。\n【念意】的獲取途徑：普攻。",
+    "zh-cn": "忧昙\n忧昙继承白芷的全部属性。白芷闪避时，忧昙会回到白芷身边。\n\n念意\n施放重击或共鸣技能应急预案时，消耗所有【念意】，根据消耗的数量，持续为附近队伍的角色回复生命值。\n重击消耗【念意】时，白芷额外回复协奏能量和共鸣能量。\n共鸣技能应急预案消耗【念意】时，白芷额外回复协奏能量。\n\n念意获取规则\n【念意】上限4点。\n【念意】的获取途径：普攻。",
+    "ja": "優曇\n白芷と同様のステータスを有する。白芷が回避すると、優曇はその近くに戻る。\n\n思念\n重撃、共鳴スキル応急処置を発動すると、すべての【思念】を消費する。消費した【思念】のPtに応じて、近くにいるチームメンバーのHPを回復する。\n重撃で【思念】を消費した時、白芷は協奏エネルギーと共鳴エネルギーを追加で獲得する。\n共鳴スキル応急処置で【思念】を消費した時、白芷は協奏エネルギーを追加で獲得する。\n\n思念の獲得について\n【思念】は最大4Pt。\n【思念】獲得方法：通常攻撃。",
+    "ko": "우담\n우담은 설지의 모든 속성을 계승한다. 설지가 회피 시, 우담은 설지 곁으로 돌아온다.\n\n염원\n강공격 혹은 공명 스킬 응급대비책 발동 시, 모든 「염원」을 소모하여, 소모된 양에 따라 근처 파티 내 캐릭터의 HP를 지속적으로 회복시킨다.\n강공격으로 「염원」을 소모할 시, 설지는 추가로 협주 에너지와 공명 에너지를 회복한다.\n공명 스킬 응급대비책으로 「염원」을 소모할 시, 설지는 추가로 협주 에너지를 회복한다.\n\n「염원」 획득 규칙\n「염원」 최대 누적 가능: 4pt\n「염원」 획득 방법: 일반 공격"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Concentration Healing",
+      "zh-tw": "念意治療量",
+      "zh-cn": "念意治疗量",
+      "ja": "思念HP回復量",
+      "ko": "염원 치료량"
+     },
+     "values": [
+      {
+       "en": "32+0.16% HP",
+       "zh-tw": "32+0.16%生命",
+       "zh-cn": "32+0.16%生命",
+       "ja": "32+0.16%HP",
+       "ko": "32+0.16%HP"
+      },
+      {
+       "en": "34+0.17% HP",
+       "zh-tw": "34+0.17%生命",
+       "zh-cn": "34+0.17%生命",
+       "ja": "34+0.17%HP",
+       "ko": "34+0.17%HP"
+      },
+      {
+       "en": "37+0.18% HP",
+       "zh-tw": "37+0.18%生命",
+       "zh-cn": "37+0.18%生命",
+       "ja": "37+0.18%HP",
+       "ko": "37+0.18%HP"
+      },
+      {
+       "en": "40+0.20% HP",
+       "zh-tw": "40+0.20%生命",
+       "zh-cn": "40+0.20%生命",
+       "ja": "40+0.20%HP",
+       "ko": "40+0.20%HP"
+      },
+      {
+       "en": "43+0.21% HP",
+       "zh-tw": "43+0.21%生命",
+       "zh-cn": "43+0.21%生命",
+       "ja": "43+0.21%HP",
+       "ko": "43+0.21%HP"
+      },
+      {
+       "en": "46+0.23% HP",
+       "zh-tw": "46+0.23%生命",
+       "zh-cn": "46+0.23%生命",
+       "ja": "46+0.23%HP",
+       "ko": "46+0.23%HP"
+      },
+      {
+       "en": "50+0.25% HP",
+       "zh-tw": "50+0.25%生命",
+       "zh-cn": "50+0.25%生命",
+       "ja": "50+0.25%HP",
+       "ko": "50+0.25%HP"
+      },
+      {
+       "en": "54+0.27% HP",
+       "zh-tw": "54+0.27%生命",
+       "zh-cn": "54+0.27%生命",
+       "ja": "54+0.27%HP",
+       "ko": "54+0.27%HP"
+      },
+      {
+       "en": "58+0.29% HP",
+       "zh-tw": "58+0.29%生命",
+       "zh-cn": "58+0.29%生命",
+       "ja": "58+0.29%HP",
+       "ko": "58+0.29%HP"
+      },
+      {
+       "en": "63+0.31% HP",
+       "zh-tw": "63+0.31%生命",
+       "zh-cn": "63+0.31%生命",
+       "ja": "63+0.31%HP",
+       "ko": "63+0.31%HP"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack with \"Concentration\" Concerto Regen",
+      "zh-tw": "重擊消耗【念意】額外回復協奏能量",
+      "zh-cn": "重击消耗【念意】额外回复协奏能量",
+      "ja": "重撃で【思念】を消費で協奏エネルギー追加獲得",
+      "ko": "강공격 발동 시 「염원」을 소모하여 추가로 회복하는 협주 에너지"
+     },
+     "values": [
+      "4",
+      "4",
+      "4",
+      "4",
+      "4",
+      "4",
+      "4",
+      "4",
+      "4",
+      "4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Skill with \"Concentration\" Concerto Regen",
+      "zh-tw": "共鳴技能消耗【念意】額外回復協奏能量",
+      "zh-cn": "共鸣技能消耗【念意】额外回复协奏能量",
+      "ja": "共鳴スキルで【思念】を消費で協奏エネルギー追加獲得",
+      "ko": "공명 스킬 발동 시 「염원」을 소모하여 추가로 회복하는 협주 에너지"
+     },
+     "values": [
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack \"Concentration\" Resonance Regen",
+      "zh-tw": "重擊消耗【念意】額外回復共鳴能量",
+      "zh-cn": "重击消耗【念意】额外回复共鸣能量",
+      "ja": "重撃で【思念】を消費で共鳴エネルギー追加獲得",
+      "ko": "강공격 발동 시 「염원」을 소모하여 추가로 회복하는 공명 에너지"
+     },
+     "values": [
+      "2.5",
+      "2.5",
+      "2.5",
+      "2.5",
+      "2.5",
+      "2.5",
+      "2.5",
+      "2.5",
+      "2.5",
+      "2.5"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000408,
+   "type": 7,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Skillful Cooking",
+    "zh-tw": "巧手烹調",
+    "zh-cn": "巧手烹调",
+    "ja": "調理の達人",
+    "ko": "요리의 달인"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Has a chance to produce special dishes when cooking.",
+    "zh-tw": "當前角色烹飪時有機率產出特色料理",
+    "zh-cn": "当前角色烹饪时有概率产出特色料理",
+    "ja": "料理を作成する時、一定の確率で特別な料理を獲得できる。",
+    "ko": "현재 캐릭터가 요리할 때 일정 확률로 특색 요리를 획득할 수 있다"
+   }
+  },
+  {
+   "id": 1000409,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Rejuvinating Flow",
+    "zh-tw": "命源輸送",
+    "zh-cn": "命源输送",
+    "ja": "生命活性化",
+    "ko": "자원 수송"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Heal the incoming Resonator by 1.54% of Baizhi's max HP every 3s for 30s. The healed Resonator has their DMG Amplified by 15% for 6s.",
+    "zh-tw": "持續為下一位登場角色回復生命值，每3秒回復白芷1.54%生命上限的生命值，持續30秒。 受到此治療效果時，角色全傷害加深15%，持續6秒。",
+    "zh-cn": "持续为下一位登场角色回复生命值，每3秒回复白芷1.54%生命上限的生命值，持续30秒。受到此治疗效果时，角色全伤害加深15%，持续6秒。",
+    "ja": "次の登場キャラのHPを継続的に回復する。3秒ごとに白芷HP上限1.54%分のHPを回復、30秒間持続。この回復効果を受けたキャラに15%の全ダメージブーストを付与、6秒間持続。",
+    "ko": "다음 등장 캐릭터의 HP를 지속적으로 회복시키고, 3초마다 설지 HP 최대치의 1.54%의 HP를 회복시키며, 30초간 지속된다. 이 치료 효과를 받을 시 캐릭터의 전체 피해가 15% 부스트하며, 6초간 지속된다"
+   },
+   "summary": {
+    "en": "Continuously heal the incoming Resonator. The healed Resonator has their DMG Amplified by 15%.",
+    "zh-tw": "持續為下一位登場角色回復生命值。受到此治療效果時，角色全傷害加深15%。",
+    "zh-cn": "持续为下一位登场角色回复生命值。受到此治疗效果时，角色全伤害加深15%。",
+    "ja": "次の登場キャラのHPを継続的に回復し、そのキャラに15%の全ダメージブーストを付与する。",
+    "ko": "다음 등장 캐릭터의 HP를 지속적으로 회복시킨다. 이 치료 효과를 받을 시, 캐릭터 전체 피해를 15% 부스트 한다"
+   },
+   "coopText": {
+    "en": "Heals the Resonator on a nearby team that activates Baizhi's Outro Skill by 1.54% of her Max HP every 3s for 30s. The healed Resonator also has their Attribute DMG Amplified by 15% for 6s.",
+    "zh-tw": "持續為附近隊伍中啟動白芷延奏技能的角色回復生命值，每3秒回復白芷1.54%生命上限的生命值，持續30秒。 受到此治療效果時，角色全傷害加深15%，持續6秒。",
+    "zh-cn": "持续为附近队伍中激活白芷延奏技能的角色回复生命值，每3秒回复白芷1.54%生命上限的生命值，持续30秒。受到此治疗效果时，角色全伤害加深15%，持续6秒。",
+    "ja": "近くにいる白芷の終奏スキルを発動させたキャラのHPを継続的に回復する。3秒ごとに白芷HP上限1.54%分のHPを回復、30秒間持続。この回復効果を受けたキャラに15%の全ダメージブーストを付与、6秒間持続。",
+    "ko": "설지 반주 스킬을 활성화하는 근처 파티 내 캐릭터의 HP를 지속적으로 회복시키고, 3초마다 설지 HP 최대치의 1.54%에 해당하는 HP를 회복시키며, 30초간 지속된다. 해당 치료 효과를 받을 시 캐릭터의 전체 피해가 15%  부스트하며, 6초간 지속된다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1000410,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Rectifier",
+    "zh-tw": "諧度破壞·音感儀",
+    "zh-cn": "谐度破坏·音感仪",
+    "ja": "協和破壊・増幅器",
+    "ko": "조화도 파괴 · 증폭기"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Healing Bonus+",
+    "zh-tw": "治療效果加成提升",
+    "zh-cn": "治疗效果加成提升",
+    "ja": "HP回復効果アップ",
+    "ko": "치료 효과 보너스 증가"
+   },
+   "text": {
+    "en": "Healing Bonus increased by 1.80%.",
+    "zh-tw": "治療效果加成提升1.80%",
+    "zh-cn": "治疗效果加成提升1.80%",
+    "ja": "HP回復効果1.80%アップ",
+    "ko": "치료 효과 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 35,
+    "key": "HealChange",
+    "names": {
+     "en": "Healing Bonus",
+     "zh-tw": "治療效果加成",
+     "zh-cn": "治疗效果加成",
+     "ja": "HP回復効果アップ",
+     "ko": "치료 효과 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "HP+",
+    "zh-tw": "生命提升",
+    "zh-cn": "生命提升",
+    "ja": "HP上限アップ",
+    "ko": "HP 증가"
+   },
+   "text": {
+    "en": "HP increased by 1.80%.",
+    "zh-tw": "生命提升1.80%",
+    "zh-cn": "生命提升1.80%",
+    "ja": "HP上限1.80%アップ",
+    "ko": "HP가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10002,
+    "key": "GreenLifeMax",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "HP+",
+    "zh-tw": "生命提升",
+    "zh-cn": "生命提升",
+    "ja": "HP上限アップ",
+    "ko": "HP 증가"
+   },
+   "text": {
+    "en": "HP increased by 1.80%.",
+    "zh-tw": "生命提升1.80%",
+    "zh-cn": "生命提升1.80%",
+    "ja": "HP上限1.80%アップ",
+    "ko": "HP가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10002,
+    "key": "GreenLifeMax",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Healing Bonus+",
+    "zh-tw": "治療效果加成提升",
+    "zh-cn": "治疗效果加成提升",
+    "ja": "HP回復効果アップ",
+    "ko": "치료 효과 보너스 증가"
+   },
+   "text": {
+    "en": "Healing Bonus increased by 1.80%.",
+    "zh-tw": "治療效果加成提升1.80%",
+    "zh-cn": "治疗效果加成提升1.80%",
+    "ja": "HP回復効果1.80%アップ",
+    "ko": "치료 효과 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 35,
+    "key": "HealChange",
+    "names": {
+     "en": "Healing Bonus",
+     "zh-tw": "治療效果加成",
+     "zh-cn": "治疗效果加成",
+     "ja": "HP回復効果アップ",
+     "ko": "치료 효과 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Healing Bonus+",
+    "zh-tw": "治療效果加成提升",
+    "zh-cn": "治疗效果加成提升",
+    "ja": "HP回復効果アップ",
+    "ko": "치료 효과 보너스 증가"
+   },
+   "text": {
+    "en": "Healing Bonus increased by 4.20%.",
+    "zh-tw": "治療效果加成提升4.20%",
+    "zh-cn": "治疗效果加成提升4.20%",
+    "ja": "HP回復効果4.20%アップ",
+    "ko": "치료 효과 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 35,
+    "key": "HealChange",
+    "names": {
+     "en": "Healing Bonus",
+     "zh-tw": "治療效果加成",
+     "zh-cn": "治疗效果加成",
+     "ja": "HP回復効果アップ",
+     "ko": "치료 효과 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "HP+",
+    "zh-tw": "生命提升",
+    "zh-cn": "生命提升",
+    "ja": "HP上限アップ",
+    "ko": "HP 증가"
+   },
+   "text": {
+    "en": "HP increased by 4.20%.",
+    "zh-tw": "生命提升4.20%",
+    "zh-cn": "生命提升4.20%",
+    "ja": "HP上限4.20%アップ",
+    "ko": "HP가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10002,
+    "key": "GreenLifeMax",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "HP+",
+    "zh-tw": "生命提升",
+    "zh-cn": "生命提升",
+    "ja": "HP上限アップ",
+    "ko": "HP 증가"
+   },
+   "text": {
+    "en": "HP increased by 4.20%.",
+    "zh-tw": "生命提升4.20%",
+    "zh-cn": "生命提升4.20%",
+    "ja": "HP上限4.20%アップ",
+    "ko": "HP가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10002,
+    "key": "GreenLifeMax",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Healing Bonus+",
+    "zh-tw": "治療效果加成提升",
+    "zh-cn": "治疗效果加成提升",
+    "ja": "HP回復効果アップ",
+    "ko": "치료 효과 보너스 증가"
+   },
+   "text": {
+    "en": "Healing Bonus increased by 4.20%.",
+    "zh-tw": "治療效果加成提升4.20%",
+    "zh-cn": "治疗效果加成提升4.20%",
+    "ja": "HP回復効果4.20%アップ",
+    "ko": "치료 효과 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 35,
+    "key": "HealChange",
+    "names": {
+     "en": "Healing Bonus",
+     "zh-tw": "治療效果加成",
+     "zh-cn": "治疗效果加成",
+     "ja": "HP回復効果アップ",
+     "ko": "치료 효과 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Complex Simplicity",
+    "zh-tw": "極簡與繁複",
+    "zh-cn": "极简与繁复",
+    "ja": "簡と繁",
+    "ko": "미니멀리즘 및 맥시멀리즘"
+   },
+   "text": {
+    "en": "Resonance Skill Emergency Plan additionally restores 2.5 Resonance Energy for every 1 Concentration consumed.",
+    "zh-tw": "施放共鳴技能應急預案時，每消耗1點【念意】，白芷額外回復2.5點共鳴能量。",
+    "zh-cn": "施放共鸣技能应急预案时，每消耗1点【念意】，白芷额外回复2.5点共鸣能量。",
+    "ja": "共鳴スキル応急処置発動時、【思念】を1消費するごとに、共鳴エネルギーを追加で2.5Pt獲得する。",
+    "ko": "공명 스킬 응급대비책 발동 시 「염원」 1pt를 소모할 때마다 설지는 2.5pt의 공명 에너지를 추가로 회복한다"
+   },
+   "materials": [
+    {
+     "id": 10001103,
+     "names": {
+      "en": "Baizhi's Waveband",
+      "zh-tw": "白芷的回音頻段",
+      "zh-cn": "白芷的回音频段",
+      "ja": "白芷の反響の周波帯",
+      "ko": "설지의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Silent Tundra",
+    "zh-tw": "沉默的冰原",
+    "zh-cn": "沉默的冰原",
+    "ja": "物言わぬ氷原",
+    "ko": "침묵의 빙원"
+   },
+   "text": {
+    "en": "Resonance Skill Emergency Plan increases Baizhi's Glacio DMG Bonus by 15% and her Healing by 15% if she has 4 Concentration. These effects last for 12s.",
+    "zh-tw": "施放共鳴技能應急預案時，若有4點【念意】，白芷的冷凝傷害加成提升15%，治療效果加成提升15%，持續12秒。",
+    "zh-cn": "施放共鸣技能应急预案时，若有4点【念意】，白芷的冷凝伤害加成提升15%，治疗效果加成提升15%，持续12秒。",
+    "ja": "共鳴スキル応急処置発動時、【思念】を4以上所有する時、白芷の凝縮ダメージが15%アップ、HP回復効果が15%アップ、12秒間持続。",
+    "ko": "공명 스킬 응급대비책 발동 시, 「염원」 4pt가 있을 경우, 설지의 응결 피해 보너스가 15% 증가되고, 치료 효과 보너스가 15% 증가되며, 12초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001103,
+     "names": {
+      "en": "Baizhi's Waveband",
+      "zh-tw": "白芷的回音頻段",
+      "zh-cn": "白芷的回音频段",
+      "ja": "白芷の反響の周波帯",
+      "ko": "설지의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Veritas Lux Mea",
+    "zh-tw": "真理的崇奉",
+    "zh-cn": "真理的崇奉",
+    "ja": "真理への崇拝",
+    "ko": "진리의 추구"
+   },
+   "text": {
+    "en": "Intro Skill Overflowing Frost increases Baizhi's Max HP by 12% for 10s.",
+    "zh-tw": "施放變奏技能覆雪流盈時，白芷的生命上限提升12%，持續10秒。",
+    "zh-cn": "施放变奏技能覆雪流盈时，白芷的生命上限提升12%，持续10秒。",
+    "ja": "変奏スキル雪を覆う流れ発動時、HP上限が12%アップ、持続時間10秒。",
+    "ko": "변주 스킬 뒤덮인 눈꽃 발동 시, 설지의 HP 최대치가 12% 증가한다 10초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001103,
+     "names": {
+      "en": "Baizhi's Waveband",
+      "zh-tw": "白芷的回音頻段",
+      "zh-cn": "白芷的回音频段",
+      "ja": "白芷の反響の周波帯",
+      "ko": "설지의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Eternal Verity",
+    "zh-tw": "被追溯的本源",
+    "zh-cn": "被追溯的本源",
+    "ja": "問われた根源",
+    "ko": "근원을 찾아서"
+   },
+   "text": {
+    "en": "Upon casting Resonance Liberation Momentary Union, Resonance Liberation Remnant Entities gains the following enhancements:\n\n-Remnant Entities can be performed 2 more time(s);\n\n-Healing multiplier of Remnant Entities is increased by 20%;\n\n-Remnant Entities deals additional Glacio DMG equal to 1.20% of Baizhi's Max HP.",
+    "zh-tw": "施放共鳴解放刹那合彌時，共鳴解放頻隙迴響獲得强化：\n·頻隙迴響增加2段；\n·頻隙迴響治療倍率提升20%；\n·頻隙迴響額外造成白芷1.20%生命值上限的冷凝傷害。",
+    "zh-cn": "施放共鸣解放刹那合弥时，共鸣解放频隙回响获得强化：\n·频隙回响增加2段；\n·频隙回响治疗倍率提升20%；\n·频隙回响额外造成白芷1.20%生命值上限的冷凝伤害。",
+    "ja": "共鳴解放刹那の願い発動時、共鳴解放願いの欠片が強化される：\n·願いの欠片回数+2、\n·願いの欠片回復倍率が20%アップ、\n·願いの欠片追加で白芷のHP上限1.20%の凝縮ダメージを与える。",
+    "ko": "공명 해방 찰나의 순간 발동 시, 공명 해방 빈틈의 울림이 강화된다.\n빈틈의 울림 2단 증가한다.\n빈틈의 울림 치료 배율 20% 상승한다.\n빈틈의 울림이 추가로 설지 HP 최대치 1.20%의 응결 피해를 가한다"
+   },
+   "materials": [
+    {
+     "id": 10001103,
+     "names": {
+      "en": "Baizhi's Waveband",
+      "zh-tw": "白芷的回音頻段",
+      "zh-cn": "白芷的回音频段",
+      "ja": "白芷の反響の周波帯",
+      "ko": "설지의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "A Wish Answered",
+    "zh-tw": "被回應的祈願",
+    "zh-cn": "被回应的祈愿",
+    "ja": "報われた祈り",
+    "ko": "기원에서 받은 응답"
+   },
+   "text": {
+    "en": "If a team member is knocked out when Baizhi is alive on the team, immediately revive them and restore 100% of their Max HP. This effect can be triggered once every 10 minute(s).",
+    "zh-tw": "隊伍中的白芷存活時，若隊伍中的角色（不包含白芷）失去意識，立刻為該角色恢復意識並回復該角色生命上限100%的生命值，該效果每10分鐘可觸發1次。",
+    "zh-cn": "队伍中的白芷存活时，若队伍中的角色（不包含白芷）失去意识，立刻为该角色恢复意识并回复该角色生命上限100%的生命值，该效果每10分钟可触发1次。",
+    "ja": "白芷がチーム内にいる、かつ行動可能な場合、チーム内キャラクター（白芷を除く）が戦闘不能になると、即蘇生させ、HP上限の100%分のHPを回復。この効果は10分ごとに1回発動可能。",
+    "ko": "설지가 파티에 있을 때, 파티의 캐릭터가 의식을 잃은 경우(설지 제외), 즉시 해당 캐릭터의 의식을 회복하고 해당 캐릭터 HP 최대치 100%의 HP를 회복시키며, 10분마다 1회 발동된다"
+   },
+   "materials": [
+    {
+     "id": 10001103,
+     "names": {
+      "en": "Baizhi's Waveband",
+      "zh-tw": "白芷的回音頻段",
+      "zh-cn": "白芷的回音频段",
+      "ja": "白芷の反響の周波帯",
+      "ko": "설지의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "Seeker's Devotion",
+    "zh-tw": "聞道者的覺悟",
+    "zh-cn": "闻道者的觉悟",
+    "ja": "探求者の覚悟",
+    "ko": "추구의 각오"
+   },
+   "text": {
+    "en": "When Euphonia is picked up, increase the Glacio DMG Bonus of all characters nearby by 12% for 20s.",
+    "zh-tw": "角色拾取固有技能天籟時，附近隊伍中所有角色的冷凝傷害加成提升12%，持續20秒。",
+    "zh-cn": "角色拾取固有技能天籁时，附近队伍中所有角色的冷凝伤害加成提升12%，持续20秒。",
+    "ja": "固有スキル天の音を拾うたびに、近くにいるチーム内全員の凝縮ダメージ12%アップ、20秒間持続。",
+    "ko": "캐릭터가 고유 스킬 천뢰를 주울 시, 근처 파티 내 모든 캐릭터의 응결 피해 보너스가 12% 증가되며, 20초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001103,
+     "names": {
+      "en": "Baizhi's Waveband",
+      "zh-tw": "白芷的回音頻段",
+      "zh-cn": "白芷的回音频段",
+      "ja": "白芷の反響の周波帯",
+      "ko": "설지의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1103,
+   "profile": {
+    "birthday": {
+     "en": "September 10th",
+     "zh-tw": "9月10日",
+     "zh-cn": "9月10日",
+     "ja": "9月10日",
+     "ko": "9월 10일"
+    },
+    "gender": {
+     "en": "Female",
+     "zh-tw": "女",
+     "zh-cn": "女",
+     "ja": "女",
+     "ko": "여성"
+    },
+    "birthplace": {
+     "en": "Huanglong",
+     "zh-tw": "瑝瓏",
+     "zh-cn": "瑝珑",
+     "ja": "瑝瓏",
+     "ko": "황룡"
+    },
+    "affiliation": {
+     "en": "Jinzhou",
+     "zh-tw": "今州",
+     "zh-cn": "今州",
+     "ja": "今州",
+     "ko": "금주"
+    },
+    "introduction": {
+     "en": "Baizhi is a researcher in Remnant Ecoacoustics.\nBaizhi's once unfulfilled wish has now manifested as her loyal companion. The Remnant Creature You'tan is her source of healing powers, and a lifelong research focus.",
+     "zh-tw": "白芷，主攻回音聲態的華胥研究員。\n未能實現的願望以另一種形式伴她左右，賦予她療癒生命的能力，也成為她窮極一生研究的課題。",
+     "zh-cn": "白芷，主攻回音声态的华胥研究员。\n未能实现的愿望以另一种形式伴她左右，赋予她疗愈生命的能力，也成为她穷极一生研究的课题。",
+     "ja": "反響声態を研究分野とする華胥所属研究員。\n返事のなかった願いは、異なる姿でその傍に現れた。それは人を救い治す力……そして、彼女が生涯かけて解き明かすべき「課題」。",
+     "ko": "설지는 화서연구원의 연구원으로 주로 울림 성태학을 연구한다.\n이루지 못한 소원이 또다른 형태로 남아 그녀를 지키고, 그녀에게 「치유「의 어빌리티를 부여했으며, 그녀가 평생 연구해야 하는 과제로 남았다"
+    },
+    "resonanceAbility": {
+     "en": "Healing You'tan",
+     "zh-tw": "憂曇愈生",
+     "zh-cn": "忧昙愈生",
+     "ja": "優曇回生",
+     "ko": "우담의 힐링"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Evaluation Basis: [Resonance Assessment 2190-G]\n\nResonator Baizhi experienced her Awakening four years ago, after being exposed to a strong Remnant Energy source one year prior. This exposure caused the activation of the corresponding Remnant frequencies within her. According to Baizhi's recounts, she experienced a strong urge to revive a teammate during her Awakening. As a result, the aforementioned frequencies manifested as a Remnant Creature that now serves as her companion.\n\nResonator Baizhi's Tacet Mark is located on the anterior side of her right thigh. No significant physical alterations after Awakening have been observed.\n\nHowever, when exerting her Forte, the Tacet Mark emits a faint white glow with the advent of the above Remnant Creature. The creature is translucent white in color and resembles the petals of Epiphyllum. It is unable to vocalize in human language, but can communicate with Baizhi through telepathy.\n\nResonator Baizhi cannot directly utilize her Forte, but she can leverage the extremely low temperature and her Remnant Creature's healing abilities to treat injuries in her vicinity.\n\nResonator Baizhi's Resonance Spectrum Pattern does not resemble any known frequencies. However, it shows a certain level of similarity with the fluctuations of Remnant Energy, and it possesses a strong Syntony Response with \"You'tan,\" her Remnant Creature. Despite these connections, the cause of Baizhi's Awakening remains unclear without adequate theoretical evidence.\n\nAnalysis of test samples has revealed a non-convergent Rabelle's Curve with a gradual increase followed by a steep rise in its middle section. Resonator Baizhi is thus classified as a Mutant Resonator with a Dormant Period.",
+     "zh-tw": "鑒定依據：【頻譜檢驗報告RA2190-G】\n共鳴史4年，但於異能覺醒前1年曾接觸高強度回音能量，並致使對應回音頻段顯形。主訴覺醒異能時，處在使隊友復生的強烈渴望中，因主訴接觸而顯形的回音頻段，以回音生物的形態回應主訴渴望，常伴其左右。\n對象聲痕位於右腿大腿前側，共鳴後未出現明顯體徵變化，但使用共鳴能力時，對象聲痕會散發瑩白色微光，身側必定伴隨出現上述回音生物。此回音生物通體瑩白形若曇花，不能人言，但能與主訴以精神感應的方式溝通。\n對象無法直接使用異能，但可借助臨近極限的低溫和回音生物治療傷勢、回復生命。\n共鳴頻譜檢驗圖未見已知相近頻率，但與已發現的回音能量波動規律相同，與名為「憂曇」的回音生物存在強諧振反應，但缺乏充足理論支撐，無法確認其共鳴源。\n受試樣本拉貝爾曲線不具收斂性，且出現初段緩慢積蓄和中段陡升的二度變化，檢測結果判斷為存在潛伏期的突變型共鳴者。",
+     "zh-cn": "鉴定依据：【频谱检验报告RA2190-G】\n共鸣史4年，但于异能觉醒前1年曾接触高强度回音能量，并致使对应回音频段显形。主诉觉醒异能时，处在使队友复生的强烈渴望中，因主诉接触而显形的回音频段，以回音生物的形态回应主诉渴望，常伴其左右。\n对象声痕位于右腿大腿前侧，共鸣后未出现明显体征变化，但使用共鸣能力时，对象声痕会散发莹白色微光，身侧必定伴随出现上述回音生物。此回音生物通体莹白形若昙花，不能人言，但能与主诉以精神感应的方式沟通。\n对象无法直接使用异能，但可借助临近极限的低温和回音生物治疗伤势、回复生命。\n共鸣频谱检验图未见已知相近频率，但与已发现的回音能量波动规律相同，与名为“忧昙”的回音生物存在强谐振反应，但缺乏充足理论支撑，无法确认其共鸣源。\n受试样本拉贝尔曲线不具收敛性，且出现初段缓慢积蓄和中段陡升的二度变化，检测结果判断为存在潜伏期的突变型共鸣者。",
+     "ja": "測定材料：【周波数スペクトル報告RA2190-G】\n共鳴歴4年。異能力に目覚めた1年前は強烈な反響エナジーを観測し、当該エナジーを確保した。共鳴当時、仲間を復活させたいという強い意思を抱いた事により、反響エナジーが反響生物へと変化した。その後、当該反響生物は被験者に随伴するようになる。\n音痕は右太股前方にある。共鳴後、身体における物理的な変化はないが、共鳴能力の発動と連動し、当該反響生物は必ず姿を現すようになった。花にも似た不定形の当該反響生物は言語能力を持たないが、「精神力による意思疎通が可能」と被験者は主張する。\n低温環境を作り出すと同時に、反響生物との連携で傷を治し、生命力を回復させる異能力を持つ。\n類似する共鳴周波数スペクトルの記録はないが、上述の反響エナジーと同じ波形を示した。\nそして「優曇」という反響生物とも強い共振反応を観測。過去に一切の前例がない事象であるため、共鳴源の特定には至っていない。\nラベル曲線に収束がなく、初段の穏やかな上昇と中段の急上昇を示したため、潜伏期間のある突然変異型共鳴者と認定する。",
+     "ko": "감정 결과: 「주파수 그래프 리포트 RA2190-G」\n공명 기간은 4년이며, 어빌리티 각성 1년 전에 고강도의 「울림」에너지에 노출되었고, 그 결과 대응하는 울림 주파수 구간의 실제 모습이 나타났다. 대상의 진술에 의하면 어빌리티 각성 시, 팀원들을 되살리고 싶은 강한 열망 속에서, 실제 모습의 울림 주파수 단계와 접촉하였고 울림 생물의 형태로 대상의 갈망에 응답하며, 늘 그 좌우를 따라다닌다고 한다.\n대상의 성흔은 오른쪽 다리의 허벅지 앞쪽에 위치해 있으며, 공명 후 뚜렷한 체질 변화는 없으나 공명 어빌리티를 사용하면 대상의 성흔이 투명하게 빛나며 몸에는 위에서 언급한 울림 생물이 반드시 동반된다. 이 울림 생물은 몸 전체가 하얗고 투명하게 빛난다. 사람의 말은 할 수 없으나 대상과는 정신 감응적인 방식으로 소통할 수 있다.\n대상은 직접적으로 어빌리티를 사용할 수 없지만, 극한에 가까운 저온과 울림 생물의 힘을 빌려 부상을 치료하고 HP를 회복시킬 수 있다.\n공명 스펙트럼 테스트 그래프는 알려진 유사한 주파수가 없지만 이미 발견된 울림 에너지의 파동 법칙과 동일하며 「우담」이라는 울림 생물과의 강한 공진 반응이 나타난다. 그러나 충분한 이론적 뒷받침이 부족하여 정확한 공명의 기원은 확인할 수 없었다.\n라벨 곡선 그래프 그래프에 수렴성이 없고 초기 단계의 느린 축적과 중간 단계의 급격한 상승의 2차 변화가 나타나는 것으로 보아 돌연변이형 공명자로 판단된다."
+    },
+    "overclockDiagnosticReport": {
+     "en": "The waveform graph of Baizhi illustrates an elliptical fluctuation with a stable Time Domain. No abnormal parameters are observed in the test sample.\nResonant Criticality: High. Resonator Baizhi's frequency displays high stability with currently no risk of Overclocking.\nBaizhi has no documented history of Overclocking which reduces the necessity for counseling. Due to the strong bond between Baizhi and her Remnant Creature, regular examinations on the Remnant Creature's status are recommended to mitigate any potential latent risks.",
+     "zh-tw": "受試樣本波形檢測圖呈橢圓形波動，時域表示穩定，未見任何異常波動傾向。檢測結果判斷為正常階段。\n當前超頻臨界值高，穩定性高，無超頻風險。\n無過往超頻史。\n無需心理輔導，但因對象異能與回音生物關係密切，需定期對回音生物的狀態進行檢測。",
+     "zh-cn": "受试样本波形检测图呈椭圆形波动，时域表示稳定，未见任何异常波动倾向。检测结果判断为正常阶段。\n当前超频临界值高，稳定性高，无超频风险。\n无过往超频史。\n无需心理辅导，但因对象异能与回音生物关系密切，需定期对回音生物的状态进行检测。",
+     "ja": "波形は楕円形、時間領域表示は安定。異常波形なし。\n診断結果：オーバークロック域が広く安定性は高い、オーバークロックリスクなし。\nオーバークロック歴なし。\nメンタルケアの必要なし。被験者の異能力と反響生物の関係を鑑みて、反響生物の状態を定期検査する必要あり。",
+     "ko": "테스트 샘플의 파형 테스트 그래프는 타원형 파동을 나타내며, 시간 영역은 안정적이며, 비정상적인 파형은 보이지 않는다. 진단 결과 정상 단계로 판단된다.\n진단 결과: 오버클럭 임계치는 높으며 안정성이 높아 오버클럭 위험이 없다.\n오버클럭 기록 없음.\n심리 상담은 필요 없으나 대상의 어빌리티와 울림 생물이 밀접한 관련이 있어 정기적으로 울림 생물의 상태를 테스트 해야 한다."
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Chen TingTing",
+      "zh-tw": "陳婷婷",
+      "zh-cn": "陈婷婷",
+      "ja": "Chen TingTing",
+      "ko": "Chen TingTing"
+     },
+     "ja": {
+      "en": "Seto Asami",
+      "zh-tw": "瀨戶麻沙美",
+      "zh-cn": "濑户麻沙美",
+      "ja": "瀬戸麻沙美",
+      "ko": "Seto Asami"
+     },
+     "ko": {
+      "en": "Sung Ye Won",
+      "zh-tw": "Sung Ye Won",
+      "zh-cn": "Sung Ye Won",
+      "ja": "Sung Ye Won",
+      "ko": "성예원"
+     },
+     "en": {
+      "en": "Samantha Dakin",
+      "zh-tw": "Samantha Dakin",
+      "zh-cn": "Samantha Dakin",
+      "ja": "Samantha Dakin",
+      "ko": "Samantha Dakin"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 110301,
+     "title": {
+      "en": "Principle of Simplicity",
+      "zh-tw": "簡單性原則",
+      "zh-cn": "简单性原则",
+      "ja": "簡単が一番",
+      "ko": "단순성의 원칙"
+     },
+     "text": {
+      "en": "When mentioning Baizhi, her colleagues in the Academy would often remark that she seemed cold and difficult to approach.\n\nDespite working in the same department, she was rarely seen engaging in casual conversation or joining in on shared frustrations or moments of levity. Instead, they would find her calmly and methodically analyzing data, seemingly lost in her own world of processing logic. She exuded a cool and collected aura, making it difficult for others to connect with her on a personal level.\n\nBaizhi's presence brings a quiet stillness, isolating her from the bustling crowd. This reflects her lazer focus and self-discipline in her research.\n\nBaizhi's schedule is meticulously planned: Mondays and Wednesdays are reserved for monitoring the artificial Sonoro Sphere, Fridays are dedicated to analyzing Remnant frequency bands, and the rest of her time is spent on field research, observing Remnant biology, and integrating cases. She adjusts her plan as needed, moving forward with precision and purpose.\n\nBaizhi remains composed and self-sufficient, unfazed by unfinished work or challenging problems. She diligently studies until she grasps them with ease. This sense of calm makes it hard for others to approach her. With a cold expression and a distant tone, she unintentionally creates a feeling of distance. People can't help but imagine themselves being pushed away.\n\n\"Your report for the previous week was not submitted before its designated deadline.\"\n\n\"Ah... Yes... I, uh... The original Echo samples were contaminated. I had to...\"\n\n\"Uhh, I'm sorry! No, I'm deeply sorry for my negligence! I... I'll make up for...\"\n\nSeeing Baizhi approaching closer and closer, the reporting researcher nervously clutched his clothes and subconsciously bowed his head even lower. But the next moment, a processed sample slice was handed to him.\n\n\"I presume samples from a Fission Junrock would suffice?\"\n\n\"But, that's your work...\"\n\n\"You may complete your report before the stasis-evolution. Having anticipated this potential scenario, I have allocated adequate time to mitigate any deviation.\"\n\n\"Please inform me ahead of time should any analogous scenarios occur in the future. You were... trembling intensively just now. May I suggest increasing the ambient temperature?\"\n\nHer pair of emerald eyes finally revealed a pure and unconcealed sense of confusion.\n\nThe researcher was stunned, then suddenly remembered the other half of the sentence about Baizhi that the other colleagues had added—She seems cold and difficult to approach, but that's just how she seems to be.",
+      "zh-tw": "提及白芷，華胥的同事往往會說，她看起來讓人難以接近。\n儘管就在同一個科室，大家卻鮮少見她主動發起話題。不僅如此，無論他們埋怨解析的失利，還是交換閒暇時的趣聞，視線掃及白芷，她也總是平靜無波，像沉浸在自身運轉邏輯中的模組那樣，有條不紊地處理著手頭的數據。\n靜默以白芷為圓心蔓延，無形間拉開她與人群的距離。\n與之保持一致的，是白芷在科研時展現出的條理性。\n週一和週三要觀測人造索諾拉，週五是回音頻段的解析，剩下的時間則留給野外科考、回音生物觀測和案例整合，機動置換。什麼階段做什麼事情，什麼時間在哪裡出現，白芷有著自己的規劃。她遵循規劃，也調整規劃，一步接一步，往下推進。\n有還未完成的事情，不要緊，繼續去做就好。\n有解決不掉的問題，沒關係，那就去了解更多，直到有充分的把握。\n這份從容自成一體，令他人難以找到和白芷更進一步的契機。而她清冷的面容、交談時客觀疏離的口吻，也讓人不由腦補更加不近人情的場景。\n「上週的報告你沒有按時交付。」\n「是的……那是因為，原先的聲骸樣本被汙染……」\n「嗚，對不起！不，是非、非常抱歉！我，我一定會盡快——「\n眼見白芷因自己的話語不斷靠近，匯報的研究員緊張地抓緊了衣襬，下意識將頭埋得更低，然而下一瞬，一份經過處理的樣本切片遞到他眼前。\n「裂變幼岩的應該就可以吧。」\n「但，那不是你的……」\n「靜置演化開始前，補全就好。考慮到這種可能，我提前預留了時間。」\n「再有類似的情況，你可以第一時間和我說。溫度要調高點嗎？你剛剛……怎麼抖得那麼厲害？」\n天青色的眼眸罕見地泛起波瀾，露出純粹而不加掩飾的困惑。\n研究員不由怔愣，然後倏地回想起同事們補充的關於白芷的後半句——但只是看起來而已。",
+      "zh-cn": "提及白芷，华胥的同事往往会说，她看起来让人难以接近。\n尽管就在同一个科室，大家却鲜少见她主动发起话题。不仅如此，无论他们埋怨解析的失利，还是交换闲暇时的趣闻，视线扫及白芷，她也总是平静无波，像沉浸在自身运转逻辑中的模组那样，有条不紊地处理着手头的数据。\n静默以白芷为圆心蔓延，无形间拉开她与人群的距离。\n与之保持一致的，是白芷在科研时展现出的条理性。\n周一和周三要观测人造索诺拉，周五是回音频段的解析，剩下的时间则留给野外科考、回音生物观测和案例整合，机动置换。什么阶段做什么事情，什么时间在哪里出现，白芷有着自己的规划。她遵循规划，也调整规划，一步接一步，往下推进。\n有还未完成的事情，不要紧，继续去做就好。\n有解决不掉的问题，没关系，那就去了解更多，直到有充分的把握。\n这份从容自成一体，令他人难以找到和白芷更进一步的契机。而她清冷的面容、交谈时客观疏离的口吻，也让人不由脑补更加不近人情的场景。\n“上周的报告你没有按时交付。”\n“是的……那是因为，原先的声骸样本被污染……”\n“呜，对不起！不，是非、非常抱歉！我，我一定会尽快——“\n眼见白芷因自己的话语不断靠近，汇报的研究员紧张地抓紧了衣摆，下意识将头埋得更低，然而下一瞬，一份经过处理的样本切片递到他眼前。\n“裂变幼岩的应该就可以吧。”\n“但，那不是你的……”\n“静置演化开始前，补全就好。考虑到这种可能，我提前预留了时间。”\n“再有类似的情况，你可以第一时间和我说。温度要调高点吗？你刚刚……怎么抖得那么厉害？”\n天青色的眼眸罕见地泛起波澜，露出纯粹而不加掩饰的困惑。\n研究员不由怔愣，然后倏地回想起同事们补充的关于白芷的后半句——但只是看起来而已。",
+      "ja": "「白芷か」華胥の研究員たちは口を揃った。「彼女は冷たいよね」\n同じ研究室に配属されたけど、彼女から話を持ち掛けた事は珍しい。それどころか、皆が解析の失敗に慰め合う時も、楽しい見聞を交流する時も、彼女は全く混じってこない。まるで運転中のコンピューター、ただ平然とデータを次々と処理していく。\n彼女が作った静寂の輪は、外の喧騒を隔絶したんだ。\nそして研究で見せた理性もまた、彼女らしい。\n月曜と水曜は人工ソノラの観測、金曜は反響周波帯の解析。残りの時間は野外調査、反響生物観測と案件管理に回す。いつ、どこで、何をするかについて、白芷には独自のスケジュールを持っている。それでいて、決してスケジュールに縛られない。大事なのは、進む事だ。\n締め切りを過ぎた仕事でも、ちゃんとやっていけばいい。今は手こずっている仕事でも、充分な情報を入手すれば大丈夫。\nこの余裕のおかげで、ますます彼女に話を掛けづらくなった。その何食わぬ顔も、無感情な口調も、いつ怒ってもおかしくないという圧を周りに掛けている。\n「先週の報告。遅くなったわね」\n「はいぃ……それは、最初の音骸サンプルが汚染され……」\n「うぐっ！ごめんなさ、いやも、申し訳ございませんっ！で、できる限り……」\n段々近づいた白芷に、研究員は緊張で裾を捻ってやった。無意識に視線を避け垂れた頭の、視線を遮ったのは処理されたサンプル。\n「壊れかけ岩塊のもので代用していいよ」\n「それは、あなたの……」\n「静置プロセスが始まる前に補充すればいい。意外の可能性もあり、時間を多めに用意した」\n「こういった状況は事前に教えてください。エアコン、少し上げる方がいい？あなた……震えがひどいね」\n空色の瞳に浮かぶのは、純粋な困惑。\n一瞬、返事に困る研究員はこの瞬間、同僚たちの補足を思い出した。「でも、実は見た目だけ」",
+      "ko": "설지에 대해 물어보면 화서연구원의 동료들은 종종 접근하기 어렵다고 말했다.\n비록 같은 과에 있지만 그녀가 먼저 말을 꺼내는 경우는 거의 없다.\n그녀의 동료들이 실험 실패를 한탄하거나 재미있는 이야기를 나눌 때, 가끔 시선을 돌려 관찰하면 설지는 언제나 차분하게 자기만의 생각에 빠져 일사불란하게 데이터를 처리하는 모습을 볼 수 있었다.\n설지의 주위에는 항상 침묵이 맴돌고, 어느새 그녀와 사람들 사이의 거리를 벌어지게 했다.\n설지가 과학 연구에서 항상 철저한 루틴이 있다.\n월요일과 수요일은 인공 소노라를 관찰해야 하며, 금요일은 울림 섹션의 분석, 나머지 시간은 야외 탐구, 울림 생물의 관찰 및 사례 통합, 기계 장치 교환을 해야 한다.\n어떤 단계에서 어떤 것을 하고 언제 어디서 무엇을 할지에 대해서 설지는 자신만의 규칙을 가지고 있다.\n그녀는 계획을 따르고 조정하며 차근차근 나아가고 있다\n아직 끝내지 못한 일이 있어도 괜찮다. 계속해서 나아가면 된다.\n해결할 수 없는 문제가 있어도 괜찮다. 그러면 충분한 확신이 들 때까지 더 많이 알아나가면 된다.\n이러한 묵묵함은 다른 사람으로 하여금 설지에게 다가가기 더 어렵게 만들었다.\n그녀의 새침한 얼굴과 대화할 때의 차가운 말투는 설지를 마치 감정이 없는 사람처럼 보이게 한다.\n「지난주의 보고서를 제때 제출하지 않았네요」\n「맞... 맞아요... 그게 왜냐하면, 에코 샘플이 오염됐기 때문...」\n「아, 죄송합니다. 아닙니다. 제가 잘못했습니다. 정말 죄송합니다!, 저, 최대한 빨리하겠습니다」\n자신의 대답을 듣고 설지가 계속 다가오는 것을 본 연구원은 긴장하여 옷자락을 움켜쥐고 머리를 더 낮게 숙였다.\n그러나 처리가 다 된 샘플 조각이 그의 눈앞에 불쑥 나타났다.\n「분열 암괴 정도면 될 것 같네요」\n「네? 그걸 왜 저한테...」\n「진화가 시작되기 전이니 보완만 하면 돼요. 이런 가능성을 염두에 두고, 미리 시간을 남겨 놓았어요」\n「만약 비슷한 상황이 또 온다면, 가장 먼저 저에게 말해주세요. 온도를 좀 올려야 하는 걸까요? 아, 방금.. 왜 그렇게 떨었어요?」\n푸른색의 눈동자는 보기 드문 물결을 일으키며, 눈빛에 의아함이 나타났다.\n연구원은 어리둥절하다가 갑자기 동료들이 덧붙인 설지에 대한 뒷말을 떠올렸다.\n설지는 겉으로만 차갑다"
+     }
+    },
+    {
+     "id": 110302,
+     "title": {
+      "en": "The Sphere and the Device",
+      "zh-tw": "小球與裝置",
+      "zh-cn": "小球与装置",
+      "ja": "球と装置",
+      "ko": "작은 공과 장치"
+     },
+     "text": {
+      "en": "A small sphere began to roll, then fell down a curve, and the end of the lever tilted upwards, showcasing the transmission of force.\n\n11-year-old Baizhi observed the sphere as it once again stopped at its predetermined spot. She concluded that no matter how complex it may appear, the sphere would always roll uncontrollably to its destined end according to the device's design. This brought to mind a theoretical hypothesis from a recent book: Throughout history, human civilizations have failed to break through the bottleneck of this apparatus and inevitably meet their downfall. No exception.\n\nIf the results are always consistent, then isn't everything that has ever happened only a predictable repetition? Is there truly a meaning to it all?\n\nBaizhi was consumed by this question, and her parents shared her concern for a different reason. While her passion for knowledge was admirable, Baizhi's obsession with theoretical concepts had distanced her from reality. She spent hours poring over esoteric texts and conducting simulations instead of enjoying life or making friends.\n\nSome days later, Baizhi received an invitation to the Huaxu Academy's scientific expedition base. That afternoon, she saw a device larger and more intricate than any before—components symbolizing different variables, intricately connected like a complex organic system. Yet, despite its grandeur, the device was still incomplete and too uncertain to become her \"sphere\" in what she was planning to achieve. With pensive eyes, Baizhi examined each part and formed hypotheses on how it functioned.\n\n\"How do you like it? Our team plans to finish building this someday.\"\n\nThe group's leader, who triumphantly returned from one of many grueling scientific expeditions he led, smiled warmly at Baizhi.\n\n\"Right there... If designed in such a way, the remaining energy will not be adequate to support the further distances, thus the information cannot be transmitted.\"\n\n\"Aah. So you've spotted its problem already... The Director was right about you. You really are talented! What say you? Do you want to join us?\"\n\n\"Any rolling sphere will only end up in one way: to ultimately stop at a certain location. But I fail to see where your design will end up in.\"\n\n\"I would say, it will be in a place... unknown now, but can be made known one day? I agree there must be an endpoint. As to where it should end up... Well, maybe you can join us to find the answer. Together.\"\n\nAs he finished speaking, the half-opened door suddenly burst open, revealing the rest of the team who had been hiding behind it. They stumbled into the room, their faces a mix of embarrassment and eagerness for Baizhi's response to join their mission.\n\nAt that moment, Baizhi thought she heard a faint crackling sound of a sphere being placed into its starting point.",
+      "zh-tw": "小球滾動，墜入彎道，杠杆的一端翹起，力被傳導。\n十一歲的白芷盯著再次停在指定位置的小球，得出了一個結論：無論看起來如何迂回複雜，小球總會遵從裝置的設計，不可遏制地滾向既定的終點，沒有例外。\n這讓她聯想起不久前在書上看到的理論假說，無論哪朝哪代，人類創造的文明無法突破機制的瓶頸，終究會走向既定的結局，衰亡。\n假設結果總是恒定，所做一切便只是過程的推演複現，是否還有意義？\n年幼的白芷苦惱於小球衍生的問題，她的父母同樣苦惱著關於女兒的問題。\n對知識充滿熱情是一件好事，但很顯然，白芷對理論的興趣超過現實生活太多。她總是泡在書房裡，閱讀他們叫不上名字的晦澀書籍或是利用樣本材料模擬信息頻段，一坐就是一整天，幾乎沒什麼「活著」的朋友。\n直到那個午後，白芷受邀來到華胥下設的科考行動基站，目睹到一個更為龐大、複雜的裝置——\n象徵不同變數的組件被納入其中，它們迂回但精准地串聯，模擬著某種有機的系統。\n然而這套裝置的缺陷，同樣不容忽視，太多步驟尚未補全，可能性導致的不確定，使它還不具備放上小球的資質。\n思緒發散，白芷將視線停留在已有的部分，試圖展開假想和模擬。\n「感興趣嗎？隊裡的大家會一起完成它。」\n領隊模樣的青年結束科考歸來，她衝白芷揚起一個大大的笑臉。\n「這裡……這麼設計，剩餘能量撐不了這麼遠的距離，訊息無法傳達。」\n「一下子就發現了問題……院長說的沒錯，你果然很有天賦！怎麼樣，要不要加入我們？」\n「小球的結局只有一個，在某處停下。但，我看不出你們設計的終點？」\n「某個……未知但可知的地方吧？總要有終點嘛，但作為裝置的構造者，想讓小球去哪裡、怎麼去，你可以和我們所有人一起，找到那份答案啊。」\n話音剛落，半掩著的門被嘭地撞開，不知何時起躲在門後的其他隊員以臉先著地的方式倒進來。他們狼狽卻不失友善地看向白芷，期待著她的回應，還有加入。\n喀拉喀拉，就在那個瞬間，白芷仿佛聽見了最開始小球被投入裝置中的輕響。",
+      "zh-cn": "小球滚动，坠入弯道，杠杆的一端翘起，力被传导。\n十一岁的白芷盯着再次停在指定位置的小球，得出了一个结论：无论看起来如何迂回复杂，小球总会遵从装置的设计，不可遏制地滚向既定的终点，没有例外。\n这让她联想起不久前在书上看到的理论假说，无论哪朝哪代，人类创造的文明无法突破机制的瓶颈，终究会走向既定的结局，衰亡。\n假设结果总是恒定，所做一切便只是过程的推演复现，是否还有意义？\n年幼的白芷苦恼于小球衍生的问题，她的父母同样苦恼着关于女儿的问题。\n对知识充满热情是一件好事，但很显然，白芷对理论的兴趣超过现实生活太多。她总是泡在书房里，阅读他们叫不上名字的晦涩书籍或是利用样本材料模拟信息频段，一坐就是一整天，几乎没什么“活着”的朋友。\n直到那个午后，白芷受邀来到华胥下设的科考行动基站，目睹到一个更为庞大、复杂的装置——\n象征不同变量的组件被纳入其中，它们迂回但精准地串联，模拟着某种有机的系统。\n然而这套装置的缺陷，同样不容忽视，太多步骤尚未补全，可能性导致的不确定，使它还不具备放上小球的资质。\n思绪发散，白芷将视线停留在已有的部分，试图展开假想和模拟。\n“感兴趣吗？队里的大家会一起完成它。”\n领队模样的青年结束科考归来，她冲白芷扬起一个大大的笑脸。\n“这里……这么设计，剩余能量撑不了这么远的距离，信息无法传达。”\n“一下子就发现了问题……院长说的没错，你果然很有天赋！怎么样，要不要加入我们？”\n“小球的结局只有一个，在某处停下。但，我看不出你们设计的终点？”\n“某个……未知但可知的地方吧？总要有终点嘛，但作为装置的构造者，想让小球去哪里、怎么去，你可以和我们所有人一起，找到那份答案啊。”\n话音刚落，半掩着的门被嘭地撞开，不知何时起躲在门后的其他队员以脸先着地的方式倒进来。他们狼狈却不失友善地看向白芷，期待着她的回应，还有加入。\n喀拉喀拉，就在那个瞬间，白芷仿佛听见了最开始小球被投入装置中的轻响。",
+      "ja": "転がる球は、曲がりに落ちた。すると梃子の一端が上がって、運動が続く。\n11歳の白芷はもう一度終点についた球を見て、結論を浮かべる。どんな複雑に組み込まれた構造でも、乗せられた球は既定の軌跡を沿って例外なく終点に向っていく。\n前の本で読んだ仮説と同じだ、と彼女は思う。どんな時代でも、人類の築いた文明は制度の限界を超える事なく、ゆくゆくは衰退を辿る。\n決められた結果に、どんな作業も過程の再現と証明に過ぎない。そこに、意味などあるのか？\n幼い白芷は球の問題に悩んだ。しかし、その両親はまた、白芷の現状に悩んでいた。\n知識に熱心なのはいいことだけど、あくまでは生活に支障を来さない程度の話。今は白芷はただ書斎に引き籠って、両親にも中々読めない難しい本を読んではサンプルで情報の周波帯の再現を試みて、生きる「友達」もないまま毎日を過ごしてた。\n\nそれはある午後の話。誘いを受け華胥の科学研究行動拠点に足を運んだ白芷は、複雑で膨大な装置を目にした——\n様々な変数を象徴したパーツは組められ、遠回りでも正確に作動し、有機的組織を真似て動いていた。\nしかし、装置の欠陥は何より明白。不確定要素が多く、結果を導き出す段取りも全然足りない。現状、球を乗せるようなものではない。\n既有の部分でどう作動しているのか、と白芷は考え始めた。\n「気に入った？これから皆で完成するつもりよ」\nリーダー風の若い女性が近づき、彼女にとびっきりの笑顔を見せた。\n「ここは……こうよ。余剰エネルギーでは、情報の伝導に不十分のはず」\n「いきなり問題を見つけたのね。院長の言う通り、あなた、才能あるよ！どう、一緒に働いてみない？」\n「転んだ球なら、いずれ終着点につく。しかし、この設計の終着点は見えない」\n「ふむ……今は知らなくても、いずれ辿り着ける場所？終着点はもちろんある。しかし、設計者として、どんな方法で、どんな方向に向かわせるのかは、皆で一緒に話し合おう！」\n話が終わるや否や、ドアが急に開く。後ろに隠れていた数人が倒れ込んだ姿で初対面を果たした。だが、その視線は期待に満ちていた。\nコロコロ。その瞬間、白芷は何故か球を装置に放り込んだ音を聞いた。",
+      "ko": "작은 공이 굴러 커브에 떨어지면서 레버의 한쪽 끝이 들리고 힘이 전달되었다.\n11살의 설지는 지정된 위치에 다시 한번 멈춰 선 공을 노려보며, 과정이 아무리 복잡하고 우회적이여도 작은 공은 항상 장치의 설계를 따르고 예외 없이 정해진 종점으로 굴러간다는 결론을 내렸다.\n이는 얼마 전 책에서 본 이론적인 가설을 연상시키지만, 어느 세대에나 인류가 창조한 문명은 메커니즘의 병목현상을 돌파하지 못하고 결국 정해진 결말과 쇠망으로 치닫게 되었다.\n결과가 항상 일정하고 모든 것이 과정의 반복일 뿐이라고 가정하는 것이 여전히 의미가 있는 걸까?\n어린 설지는 작은 공에서 파생된 문제를 고민했고, 그의 부모들도 역시 딸에 관한 문제를 고민했다.\n지식에 대한 열정이 넘치는 것은 좋은 일이지만, 설지가 현실 생활보다 이론에 너무 많은 관심을 가지고 있다는 것은 분명했다.\n그녀는 항상 서재에 틀어박혀 책 제목도 잘 이해하지 못하는 난해한 책을 읽거나 샘플 재료를 사용하여 정보 주파수 대역을 시뮬레이션하며 하루 종일 앉아만 있으며, \"또래의, 그리고 생명이 있는\" 친구는 거의 없었다.\n그 오후가 되어서야 설지는 화서에 설치된 과학 기지에 초대되어 더욱 방대하고 복잡한 장치를 목격하게 되었다.\n서로 다른 변수를 상징하는 구성 요소가 포함되어 우회하지만 정확하게 직렬로 연결되어 특정 유기 시스템을 시뮬레이션 한다.\n그러나 이 장치의 결점도 무시할 수 없었다. 너무 많은 단계가 불완전하고 불확실해서 작은 공 실험을 하기에 부족한 점이 보였다.\n설지는 기존의 부분에 시선을 둔 채 머릿속에서 가상 시뮬레이션을 시도한다.\n\"혹시 관심 있나요? 우리 팀 모두가 함께 그것을 완성할 거예요\"\n리더처럼 보이는 청년 여성이 과학 시험을 마치고 돌아와 설지를 향해 활짝 웃는다.\n\"여기... 이렇게 설계하면, 남은 에너지가 이렇게 먼 거리를 지탱할 수 없고, 정보를 전달할 수 없어요\"\n\"단번에 문제점을 발견했네요... 원장님 말씀이 맞았어요. 당신은 역시 재능이 있어요! 어때요? 우리와 함께 하지 않을래요?\"\n\"작은 공의 끝은 하나, 어딘가에서 멈춰야 해요. 하지만 저는 아직 당신들의 설계의 끝이 보이지 않아요\"\n\"어떤.... 미지의, 하지만 알 수 있는 곳이겠죠? 항상 종점이 있어야 하지만, 장치의 설계자로서 공이 어디로, 어떻게 가는지, 우리 모두 함께 그 답을 찾을 수 있어요\"\n말이 끝나게 무섭게 반쯤 닫혀 있던 문이 쾅 하고 열리더니 어느새 문 뒤에 숨어 있던 다른 동료들이 달려 나와 얼굴을 내밀었다.\n그들은 허둥대면서도 따뜻하게 설지를 바라보았고, 그녀의 호응과 합류를 기대하였다.\n카라카라, 바로 그 순간 설지는 작은 공이 장치에 투입되는 작은 소리를 들은 것 같았다"
+     }
+    },
+    {
+     "id": 110303,
+     "title": {
+      "en": "A Close Encounter",
+      "zh-tw": "第三類接觸",
+      "zh-cn": "第三类接触",
+      "ja": "未知との遭遇",
+      "ko": "제3종 접촉"
+     },
+     "text": {
+      "en": "In her fourth year on the scientific expedition, Baizhi encountered that piece of Remnant band for the first time.\n\nDuring that time, Baizhi's passion for research was at its peak. No longer isolated in her studies, she delved into every aspect of civilization with the rest of the scientific expedition team.\n\nAs she ventured out into the frigid environment, she came to realize that true cold cannot be defined by a simple temperature reading of \"-25°C.\" It was more accurately painted by endless blankets of white snow, the shivers that still crept through insulated gear, and the desperate knocking of frozen instruments. This theory was merely a skeleton, in need of real feelings and experiences for true understanding. Baizhi dutifully accompanied her team to other sites, not just ordinary ruins but surreal places filled with Remnant Energy—pure and complete information that remained elusive and intangible. Despite their advanced technology, they could not capture or analyze this powerful force.\n\nBaizhi's ninth Sonoro Sphere expedition revealed a breakthrough.\n\nThe buildings within were neither distorted nor a reflection of reality; their material remained unknown.\n\nFrom above, light flowed through a hole in the dome, casting a soft pearl shimmer upon them. Baizhi and her team's arrival seemed to have triggered a mechanism. The geometrical buildings, originally suspended, began to change in their arrangement rapidly, forming unique images of symbols and numbers.\n\nBaizhi was unable to decipher the purpose of the Sonoro Sphere or determine if she was witnessing a glimpse of the past, present, or an unknown future. But there was no time for wonder as her research instincts kicked in, pushing her to record every detail. This could be a breakthrough for a new theory—\n\nThe survey instruments displayed live fluctuation of frequencies. Baizhi cut off all distractions and focused on the displays. Her cumulated theories and feelings all came in handy for this exact moment.\n\nThe shorter the distance, the lower the energy consumption. Two points form a straight line, which leads to the source.\n\nJust like constructing a device channel, Baizhi selected the two ends of the extension, connected them into a line, and picked up the sampling device towards the center of the gathering—\n\nThe surging light responded to Baizhi's actions, condensing into a ball of pure white light.\n\nThe Remnant band was thus captured and manifested, full but like an empty shell, pure and free of impurities.\n\nLittle did Baizhi know back then, it would forever stay with her and shape her lifelong research.",
+      "zh-tw": "初次接觸那段回音，是白芷加入科考隊的第四年。\n彼時，白芷對資訊研究的熱情有增無減，但她不再溺於書房，而是和成為夥伴的科考隊員們一起，親身丈量文明的厚度。\n她開始明白，真正的嚴寒並不止簡單一句「零下25℃」，而是不見盡頭的銀裝素裹，是裝備了恆溫防護仍叫人忍不住打顫，是使用觀測儀器前不先手動敲上一敲，就凍得無法運轉。\n理論只是骨架，既成認知搭配上真切的感受，才算血肉豐滿。\n\n白芷隨科考隊輾轉各處，目標不是尋常遺跡，而是由回音能量構成的超現實空間，索諾拉。他們認為「回音」是純淨完整的資訊能量，但無形無相，他們無從捕獲，更談不上採樣與解析。\n突破源於白芷進入的第九個索諾拉。\n那並非是被侵蝕的扭曲異象，也絕不是已有時刻的如實映射。\n幾何狀的建築看不出材質，不知是什麼的光從穹頂的破洞處傾洩，為它們鍍上一層流動著的珠光瑩澤。\n白芷等人的到來如同觸發了某種開關，原本懸浮於空的建築開始快速變換排布，構成一個個介於符號和數理間的獨特圖像。\n白芷無法做出判斷，她不知道這個索諾拉傳達著怎樣的資訊，就像她不確定所見場景究竟映射著過去、現在，還是不可知的未來。但沒時間留給驚嘆，科研者的本能驅使包括白芷在內的所有人分秒必爭地記錄，或許它所指向是一種嶄新理論的可能性——\n觀測儀器即時顯示頻率的波動，白芷隔絕雜念，專注地沉浸在變換著的資訊圖像中，積攢的理論與感受，都在這一刻派上了用場。\n距離越短，能耗越低，兩點一線，即是源頭。\n就像是構造裝置通徑一般，白芷選取延展的兩端勾連成線，衝著匯聚的中心拿起了採樣設備——\n湧動的光華回應著白芷的舉動，凝成一團瑩白色的頻譜。\n回音的頻段由此捕獲顯形，盈盈一滿卻彷若空殼，純粹又不含雜質。\n那時的白芷也沒想到，它會以另一種形態陪伴在她左右，成為她終其一生探究的課題。",
+      "zh-cn": "初次接触那段回音，是白芷加入科考队的第四年。\n彼时，白芷对信息研究的热情有增无减，但她不再溺于书房，而是和成为伙伴的科考队员们一起，亲身丈量文明的厚度。\n她开始明白，真正的严寒并不止简单一句“零下25℃”，而是不见尽头的银装素裹，是装备了恒温防护仍叫人忍不住打颤，是使用观测仪器前不先手动敲上一敲，就冻得无法运转。\n理论只是骨架，既成认知搭配上真切的感受，才算血肉丰满。\n\n白芷随科考队辗转各处，目标不是寻常遗迹，而是由回音能量构成的超现实空间，索诺拉。他们认为“回音”是纯净完整的信息能量，但无形无相，他们无从捕获，更谈不上采样与解析。\n突破源于白芷进入的第九个索诺拉。\n那并非是被侵蚀的扭曲异象，也绝不是已有时刻的如实映射。\n几何状的建筑看不出材质，不知是什么的光从穹顶的破洞处倾泄，为它们镀上一层流动着的珠光莹泽。\n白芷等人的到来如同触发了某种开关，原本悬浮于空的建筑开始快速变换排布，构成一个个介于符号和数理间的独特图像。\n白芷无法做出判断，她不知道这个索诺拉传达着怎样的信息，就像她不确定所见场景究竟映射着过去、现在，还是不可知的未来。但没时间留给惊叹，科研者的本能驱使包括白芷在内的所有人争分夺秒地记录，或许它所指向是一种崭新理论的可能性——\n观测仪器实时显示频率的波动，白芷隔绝杂念，专注地沉浸在变换着的信息图像中，积攒的理论与感受，都在这一刻派上了用场。\n距离越短，能耗越低，两点一线，即是源头。\n就像是构造装置通径一般，白芷选取延展的两端勾连成线，冲着汇聚的中心拿起了采样设备——\n涌动的光华回应着白芷的举动，凝成一团莹白色的频谱。\n回音的频段由此捕获显形，盈盈一满却仿若空壳，纯粹又不含杂质。\n那时的白芷也没想到，它会以另一种形态陪伴在她左右，成为她终其一生探究的课题。",
+      "ja": "その反響との初対面は、科学考察チームに入る丁度四年目の出来事。\nあの時の白芷は、研究への情熱だけが誰にも負けい。しかし、それはもう書斎で実験する程度ではなく、仲間のチームメンバーと一緒に、探究の旅に出るくらいだ。\n本で読んだ寒さは、「零下25°」としか書いてなかった。こんな、見渡す限りの銀世界、防護装備をつけても耐え難い震え、観測機械を低温で起動させるための加熱は、決してなかった。\n理論はあくまで基本。そこに実践と認知を加えたこそ、価値が出る。\n\n科学考察チームの目標は、普通の遺跡ではない。求めるのは、反響エナジーにより構築された超現実空間——ソノラ。\n反響は純粋で完全な情報実体と皆は言うが、形のない相手に、サンプル抽出や解析はおろか、確保できるかどうかすら怪しい。\n変化は、九個目のソノラで起きた。\nそこは浸食された異常世界も、過去の投影空間でもない。\n建材が確認できない建築の破損から、奇妙な光が差し込んで……まるで流動している煌めきを映し出された。\n科学考察チームの到来は何らかのスイッチを入れたのか？元々空に浮かんだ建築は急に変形し始め、いくつか見たことのない符号やアイコンを見せた。\n白芷には、全てが理解できない。このソノラの伝いたい情報は、目の前にある景色のように不可知に満ちていた。それでも、驚嘆する時間も惜しい。研究員の本能に駆られ、全員は全力で感じ取った全てを記録し始めた。そこに、新しい可能性が秘められていたら……\n測定装置の数値に気づいた白芷はすぐ雑念を清め、この変化している羅列の識別に全身全霊を注いだ。今までの知識と経験を全て活かした。\nこの二つの変化に線を引くと、間違いなく……\n白芷は見えない中心部に抽出装置を掲げた。\nすると、見えないはずの「光」のスベクトルを測定できた。\n次の瞬間、特定された周波帯が形を取り、純白の光玉となった。\nさすがの白芷でも、この存在はいずれ別の形で自分と共にし、そして生涯の課題となる事を、知るはずはなかった。",
+      "ko": "그 울림을 처음 접한 것은 설지가 과학 조사대에 가입한 지 4년째 되는 해였다.\n정보 연구에 대한 열정은 식을 줄 몰랐지만 설지는 더 이상 서재에만 틀어박혀 있지 않고 파트너가 된 과학 조사대의 대원들과 함께 문명의 두께를 몸소 측정했다.\n그녀는 진정한 혹한이 단순히 「영하 25°C」가 아니라 끝이 보이지 않는 은빛임을 깨닫기 시작했다. 항온 보호 장비를 착용해도 여전히 떨리는 것을 멈출 수 없었으며, 관측 장비를 사용하기 전에 수동으로 두드리지 않으면 얼어서 작동하지 않았다.\n이론은 뼈대일 뿐이며, 기존의 인지가 진정한 감각과 결합되어야만 살과 피가 될 수 있었다.\n설지는 과학 조사대 팀을 따라 이곳저곳을 전전했지만 목표는 평범한 유적이 아니라 울림 에너지로 구성된 초현실적인 공간 소노라였다. 그들은 「울림」이 순수하고 완전한 정보 에너지이지만 형태가 없고 샘플링 및 분석은 고사하고 포획할 수도 없다고 믿었다.\n돌파는 설지가 들어간 아홉 번째 소노라에서 비롯되었다.\n그것은 침식된 뒤틀린 이상 현상이 아니었고, 시시각각 있는 그대로를 비친 것도 아니었다.\n기하학적인 건물들은 재질을 알아볼 수 없었고, 둥근 천장의 구멍에서 무엇인가 알 수 없는 빛이 쏟아져 나와 진줏빛처럼 반짝반짝 빛났다.\n설지와 대원들의 도착은 일종의 스위치를 촉발한 것과 같았고, 공중에 떠 있던 건물들은 빠르게 배열을 바꾸며 기호와 수리 사이에 있는 독특한 이미지를 구성하기 시작했다.\n설지는 판단할 수 없었다. 이 소노라가 과연 어떤 메시지를 전달하고 있는지, 자신이 보고 있는 장면이 과연 과거, 현재, 아니면 알 수 없는 미래를 비추고 있는지조차 확신하지 못했다.\n하지만 경탄할 시간이 없었다. 과학자들의 본능은 설지를 포함한 모든 사람들이 시간을 다투어 기록하게 만들었다. 아마도 그것이 가리키는 것은 새로운 이론의 가능성일 것이다.\n관측 기기는 실시간으로 주파수의 변동을 표시하고 설지는 잡념을 차단하고 변환된 정보 이미지에 집중하였고 축적된 이론과 감정은 이 시점에서 유용하게 사용되었다.\n거리가 짧을수록 에너지 소비는 낮아지고, 두 점에 하나의 선이 근원이었다.\n마치 장치의 통로를 구성하는 것처럼, 설지는 확장된 양쪽 끝을 선택하여 선을 만들었고, 집합의 중심을 향해 샘플링 장비를 집어 올렸다.\n솟구치는 빛은 설지의 움직임에 반응하여 영롱한 백색 스펙트럼으로 응축되었다.\n그 결과 울림의 주파수 대역이 포착되어 형태가 나타났고 빈 껍데기처럼 순수하고 불순물이 없었다.\n그때의 설지 역시 그것이 또 다른 형태로 그녀의 곁을 지키는 존재가 되고, 또한 평생을 탐구하는 과제가 될 줄은 몰랐다"
+     }
+    },
+    {
+     "id": 110304,
+     "title": {
+      "en": "Infinitely Close to Zero",
+      "zh-tw": "無限趨近於零",
+      "zh-cn": "无限趋近于零",
+      "ja": "限りなく0に近い",
+      "ko": "끝없이 무에 접근하다"
+     },
+     "text": {
+      "en": "To Baizhi, making a wish was a perplexing action.\n\n\"Knowing that wishes are unlikely to come true, what is the point of making them? This action does not even have a clear object. Once you make a wish, will it be answered? Who will answer it?\" Faced with Baizhi's sincere questions, her teammates were once again left speechless. Fortunately, after knowing her for a thousand days, they understood her seriousness and indirect tone as a means of seeking the truth and avoiding inconsistencies when judging or stating things.\n\nThough Baizhi never made a wish herself, she always stood beside her teammates, as they made wishes on candlelights, shooting stars, or anything else.\n\nThough confused, she still tried to understand them and be there for them, like what they did for her.\n\n\"Please, I hope we can completely unravel the mysteries of Remnant Creatures!\"\n\n\"It can be done, but unlikely within our generation.\"\n\n\"Ahh, it's true... yet disheartening nonetheless! No need to overthink it, making wishes and reality are two different things... Anyway, you'll understand when you have one!\"\n\nIn the dead silence of the icy field, that fateful day arrived.\n\nThe world collapsed without warning, as it often does. Vivid figures were dismantled by Tacet Discords, and eyes that once spoke of the future grew cold. Baizhi felt her pulse weaken and her thoughts spiral out of control. Why was this happening? So much had been lost in the search for the Sonoro Sphere. This couldn't be how it ends... She couldn't imagine a future without them.\n\n\"Please... I hope they can wake up again.\"\n\nShe finally made a wish of her own, but she didn't know who could grant it.\n\nAs the Sonoro Sphere collapsed, Tacet Discords swarmed towards her. A tumultuous mix of emotions churned inside her, unable to stop her burning desire for everyone to wake up and return to her. She longed for them to open their eyes like they used to...\n\nAt that moment, a Tacet Mark appeared on her body, and a Remnant Creature resembling an Epiphyllum appeared before her as if responding to her wish.\n\nNowadays, Baizhi still doesn't make wishes.\n\nWishes are not facts. She focuses on the tangible and what she can control instead.\n\nAs for the sole wish she has ever made, it was like a number infinitely close to zero, a longing buried deep inside her. It seems unattainable, yet it never fades away.",
+      "zh-tw": "對白芷來說，許願是一種使人困惑的行為。\n「明知願望高機率不會成真，還要堅持許願的意義是什麼？這一行為甚至不具備明確的作用對象，許了願望，就有回應嗎？誰來回應？」對上白芷真摯的追問，隊友們又一次敗下陣來。好在一千多個日夜的相處，他們早已懂得她那份總想要合乎邏輯的認真，也明白她判斷或陳述時繁複曲折的口吻，是為了盡可能貼近事實，避免偏差。\n所以，儘管白芷從不許願，但當隊裡的大家對著燭火、落星或其他什麼東西許願時，她總是陪在一旁，從未缺席。\n正如同他們對她所做的那樣，儘管困惑，但仍試圖理解，並懂得——\n「希望——我們能徹底解開回音的奧秘！」\n「這是可以做到的，但高機率不在我們這一代。」\n「啊啊啊，雖然是實話……但這也太讓人沮喪了！不要把你那拆解步驟的思維用在這裡，許願和事實完全是兩回事……總之，等你有願望的時候就明白了！」\n\n在一片死寂的冰原之下，那一天到來了。\n世界的崩塌往往毫無徵兆，鮮活的身影被殘象洞穿，那些談起明天就神采奕奕的眼眸黯淡下去，變得冰冷。\n白芷又一次摸到停跳的脈搏，心如擂鼓，無法克制的念頭在腦海中一遍遍叫囂，為什麼，為什麼會這樣，好不容易又找到相同的索諾拉，不，不該是這樣……她沒設想過沒有他們的以後。\n「希望大家醒過來。」\n她終於有了願望，卻不知向誰許願，也不知誰能實現。\n索諾拉扭曲著塌縮，越來越多的殘象向她逼近，恨意、悲痛、不甘……紛雜情緒挾裹，卻掩不去心底那份越來越強烈的渴望，想要大家醒過來，醒過來，像從前一樣睜開雙眼，回到她身邊——\n聲痕顯現，一隻形似曇花的回音生物，響應了白芷的願望，就此降臨。\n\n現如今，白芷還是不會許願。\n願望不是事實，她能真正把握的，只有自己能做到的部分。\n至於那唯一許過的願望，就像是無限趨近於零的數，被白芷藏在心間，無法實現，也不會消失。",
+      "zh-cn": "对白芷来说，许愿是一种使人困惑的行为。\n“明知愿望大概率不会成真，还要坚持许愿的意义是什么？这一行为甚至不具备明确的作用对象，许了愿望，就有回应吗？谁来回应？”对上白芷真挚的追问，队友们又一次败下阵来。好在一千多个日夜的相处，他们早已懂得她那份总想要合乎逻辑的认真，也明白她判断或陈述时繁复曲折的口吻，是为了尽可能贴近事实，避免偏差。\n所以，尽管白芷从不许愿，但当队里的大家对着烛火、落星或其他什么东西许愿时，她总是陪在一旁，从未缺席。\n正如同他们对她所做的那样，尽管困惑，但仍试图理解，并懂得——\n“希望——我们能彻底解开回音的奥秘！”\n“这是可以做到的，但大概率不在我们这一代。”\n“啊啊啊，虽然是实话……但这也太让人沮丧了！不要把你那拆解步骤的思维用在这里，许愿和事实完全是两回事……总之，等你有愿望的时候就明白了！”\n\n在一片死寂的冰原之下，那一天到来了。\n世界的崩塌往往毫无征兆，鲜活的身影被残象洞穿，那些谈起明天就神采奕奕的眼眸黯淡下去，变得冰冷。\n白芷又一次摸到停跳的脉搏，心如擂鼓，无法克制的念头在脑海中一遍遍叫嚣，为什么，为什么会这样，好不容易又找到相同的索诺拉，不，不该是这样……她没设想过没有他们的以后。\n“希望大家醒过来。”\n她终于有了愿望，却不知向谁许愿，也不知谁能实现。\n索诺拉扭曲着塌缩，越来越多的残象向她逼近，恨意、悲痛、不甘……纷杂情绪挟裹，却掩不去心底那份越发强烈的渴望，想要大家醒过来，醒过来，像从前一样睁开双眼，回到她身边——\n声痕显现，一只形似昙花的回音生物，响应了白芷的愿望，就此降临。\n\n现如今，白芷还是不会许愿。\n愿望不是事实，她能真正把握的，只有自己能做到的部分。\n至于那唯一许过的愿望，就像是无限趋近于零的数，被白芷藏在心间，无法实现，也不会消失。",
+      "ja": "白芷には「願い」の意味がわからなかった。\n「願うだけでは叶わないと知っても、願う理由はどこにある？そもそも行為自体は明確ではない。対象は？プロセスは？」こんな本気の質問に、答えられる仲間は一人もいなかった。数年間の付き合いで、彼女のロジックを基づいた思考も、普段の難解で複雑な言い方も、彼女なりの誤差を避け、事実だけ追求するやり方とわかっていても……\nだから、白芷は願わない。それでも、仲間たちは焚き火や流星、様々なものに願う時、彼女はただ何も言わず見守っている。\n完全の理解に至らなくても。互いを信じ、手を伸ばそうとしているのだ。\n「反響の真相を……今度こそ解明できるように！」\n「できるわよ。ただ、私たちにできる確率が低いだけ」\n「くぁ～！そいつは本当だとしてもね！気が滅入るよ！そんな、三段論法みたいに説明しなくても、願うと事実は別々だっつぅ……とにかくっ！あんたもいずれわかるさ。願うの意味をな」\n\nそれは、寒い氷原の平凡な一日のはずだった。\n彼女は何の前触れもなく、世界が一瞬に崩れ去る事だってあると知る。皆が残像に殺された。明日を夢見て輝かせた目も二度と開くことはなかった。\n鼓動がこれ以上ない程激しい。思考が制御不能になるのを感じる。どうして。どうしてこうなる。せっかく同じソノラを見つけたのに……皆のいない明日は、想像以上に怖い。\n「皆が帰ってくるように」\n初めての願いだった。しかし、誰に願えば叶うのかはわからない。\nソノラが歪んで崩壊し始め、更なる残像が迫ってきた。恨み、悲しみ、怒り……乱雑に散らばった感情の裏に、激しい渇望が湧き出る。皆が帰って来れば……昔のように、目を覚まして帰って来れば……\n急に音痕が光り始める。そして、花に見える何かが、その願いを答えて舞い降りた。\n\n白芷には「願い」の意味がわからない。\n願うだけでは叶わないのなら、自分のやれる事に全力を尽くす。\nそのたった一つの願いは、心に秘めたほうがいいだろう。",
+      "ko": "설지에게 소원을 비는 것은 사람을 곤혹스럽게 하는 행동이다.\n「소원이 이루어질 확률이 높지 않다는 것을 알면서도 소원을 빌어야 하는 의미가 무엇일까요? 명확한 역할 대상도 없이 소원을 빌면 응답이나 할 수 있을까요? 과연 누가 응답할까요?」 설지의 진지한 질문에 동료들은 또 한 번 고개를 절레절레 내저었다.\n다행히도, 그들은 그녀가 항상 논리적으로 파고든다는 것과 그녀가 판단하거나 진술할 때 다소 난해하게 말을 하는 것이 가능한 한 사실에 가깝게 표현하고 오해의 편차를 피하기 위해서라는 것을 알고 있다.\n그래서 설지는 결코 소원을 빌지 않는다. 하지만 팀의 모든 사람들이 촛불이나, 별똥별, 혹은 다른 무언가에 소원을 빌 때면 항상 옆에 빠지지 않고 서 있는다.\n그들이 그녀에게 했던 것처럼, 당혹스럽지만 이해하려 노력했다.\n「우리가 울림의 신비를 완전히 풀 수 있기를 바랍니다!」\n「할 수는 있지만 아마 우리 세대는 아닐 거예요」\n「아아아, 사실이지만... 그 말은 사람을 너무 우울하게 하네요. 그 해체 분석의 사고를 여기서는 사용하지 말아줘요. 소원을 비는 것과 사실은 완전히 다른 거라고요... 당신도 소망이 생긴다면 아마 이해할 수 있을 거예요」\n\n쥐 죽은 듯이 고요한 빙원 아래 그날이 왔다.\n세상의 붕괴는 종종 아무런 징후도 없이 일어나곤 한다. 살아 있는 신체가 잔상에게 꿰뚫리고, 내일을 이야기하며 생기발랄했던 눈동자가 어두워지고 차가워졌다.\n설지는 다시 한번 정지된 맥을 짚었고, 가슴이 쿵쾅쿵쾅 뛰며, 억제할 수 없는 생각이 머릿속에서 계속 떠들어댔다. 왜, 왜, 왜, 겨우 같은 소노라를 찾았는데, 아니, 이건 아니... 그녀는 그들이 없는 미래를 상상하지 못했다.\n「모두들 깨어나길 빌어요」\n그녀는 겨우 소원이 생겼지만 누구에게 빌어야 할지, 누가 이루어줄 수 있을지 몰랐다.\n소노라가 뒤틀려 움츠러들고, 점점 더 많은 잔상이 그녀에게 다가왔다. 증오, 슬픔, 회한... 여러 감정이 뒤섞였지만 마음속에는 모두가 깨어나길, 깨어나길, 예전처럼 두 눈을 뜨고 그녀에게 돌아오길 바라는 갈망이 더욱 커져갔다.\n성흔이 나타나고, 설지의 염원에 응답한 반짝이는 우담화 같은 울림 생물이 찾아왔다.\n\n지금까지도 설지는 소원을 빌지 않는다.\n소원은 사실이 아니다. 그녀가 진정으로 파악할 수 있는 것은 오직 자신이 할 수 있는 부분뿐이다.\n설지가 그토록 빌었던 유일한 소원은 마치 한없이 0에 가까운 숫자처럼, 마음속에 감춰진 채로 이루어지지도 사라지지도 않을 것이다"
+     }
+    },
+    {
+     "id": 110305,
+     "title": {
+      "en": "The Endpoint",
+      "zh-tw": "小球終會落下",
+      "zh-cn": "小球终会落下",
+      "ja": "いずれ辿り着ける",
+      "ko": "작은 공은 결국 떨어진다"
+     },
+     "text": {
+      "en": "Everything that happened under the glacier is already in the past.\n\nAs the only survivor, Baizhi never mentions it on her own accord.\n\nDespite attempts by nosy individuals to uncover her secrets, nothing was revealed. There was no shady secret that could not be revealed. Everyone did their best. The public could not assign blame, and even the most diligent researchers understood the inherent risks in scientific expeditions. They push themselves to the limit, sacrificing their bodies to discover the truth, while also recognizing death as a possible outcome.\n\nBaizhi's silence is rather more of her not knowing how to convey her thoughts.\n\nReflecting on the past is futile. Baizhi prioritized her time on crucial tasks, unique to her as the only survivor.\n\nSoon after joining the Academy, Baizhi was seen rushing between various labs in the Branch of Remnant Ecoacoustics, making countless innovations in the fields of Waveband Analysis, Applied Echo Studies, and simulated Sonoro Spheres.\n\nShe proposed that Remnant creatures are energy bodies derived from \"empty shells.\" They may be able to resonate with humans and be formed in a form beyond the band. By mastering the principle, humans may be able to develop artificial Sonoro Spheres and more Remnant creatures. These hypotheses shocked the academic community, but the Remnant creature that returned from a Sonoro Sphere with her perfectly proved her point.\n\nShe dubbed the Remnant creature You'tan after the udumbara, a mystical flower sometimes associated with the Epiphyllum. This night-blooming flower, like the elusive Dharma and ultimate truth, vanishes quickly after a brief blossom. Despite years of searching, researchers have only found glimpses of what they seek—a concept no more tangible than the ephemeral Epiphyllum blossom.\n\nPerhaps the name was a tribute to her lost comrades, or a constant reminder to keep pushing forward in her quest. So many answers await, and Baizhi knows she must find them all.\n\nBut she doesn't rush, for the destination lies ahead. She takes each step with patience as she journeys on before time runs out.\n\nAnd this is not a lonely journey, for Baizhi has found a partner along the way—someone who shares her path and purpose.\n\nOn the outskirts of Huanglong, Baizhi met the \"honored guest\" for the first time. Though she did not know where they came from, the moment Baizhi witnessed them absorbing the \"sound\" of an Echo, that tiny crackling of a sphere rang in her ears again.\n\nLook, she thought. The \"unknown now, but could be made known\" endpoint... It is within human's reach indeed.",
+      "zh-tw": "冰原下發生的一切，終究已成往事。\n作為唯一的倖存者，白芷也從不主動提及。\n曾有好事者試圖打探其中秘辛，但統統無功而返。沒什麼見不得光的陰私，每個人都盡了全力，除去運氣那種巧合的東西，大眾找不出任何一個可以責怪的具體對象。再者說，在探索的途中倒下，是每個踏上科考之路的研究者都假想過的結局。他們奔赴絕境，用身體丈量真實，但他們都知道，死亡也是真實的一部分。\n所以白芷保持緘默，更多是不知如何去講。\n事後的提及改變不了什麼，比起言語白芷更願意將時間花費在更為重要的事上——那些從成為僅剩的那一人開始，就僅她一人能完成的事情。\n\n新加入華胥的研究員奔波在回音聲態的各個科室，勢不可擋地在回音頻段解析、聲骸使用、索諾拉模擬等領域進行諸多建設。\n她提出，回音生物是一種由「空殼」衍生出的能量體，它們或許能與人類共感，以頻段外的形態降臨於世，掌握其中原理，人類或許能研製人造索諾拉和更多的回音生物。這些假設讓學術界震撼，但那隻與她一起從索諾拉歸來的回音生物，恰是最好的實例。\n她還給那隻回音生物取了名字，憂曇，對應優曇婆羅花，白色夜開，翌晨即萎。\n如曇花一現般難以求得何止佛法，還有攸關這世界的終極真理。但偏偏所有研究者尋覓一生，所求不過這麼一現。\n這名字或是對逝者的銘記，又或是在提點起名者自己，繼續走，不要停留，還有太多答案等著被找出。\n\n但白芷並不著急，終點一定就在某處，小球落下之前，她只需默默走好腳下的每一步。\n更何況，她所選並非一條獨行的路，在尋覓的過程中，白芷再次遇見了足以被稱為夥伴的人。\n瑝瓏野外，那位貴客不知從何而來，但目睹對方吸納「聲音」的瞬間，白芷耳畔彷彿再次浮現無形輕響。\n喀拉喀拉，一如當初小球落入裝置——\n看吧，那未知但可知的點，是可以被人類找到的。",
+      "zh-cn": "冰原下发生的一切，终究已成往事。\n作为唯一的幸存者，白芷也从不主动提及。\n曾有好事者试图打探其中秘辛，但统统无功而返。没什么见不得光的阴私，每个人都尽了全力，除去运气那种巧合的东西，大众找不出任何一个可以责怪的具体对象。再者说，在探索的途中倒下，是每个踏上科考之路的研究者都假想过的结局。他们奔赴绝境，用身体丈量真实，但他们都知道，死亡也是真实的一部分。\n所以白芷保持缄默，更多是不知如何去讲。\n事后的提及改变不了什么，比起言语白芷更愿意将时间花费在更为重要的事上——那些从成为仅剩的那一人开始，就仅她一人能完成的事情。\n\n新加入华胥的研究员奔波在回音声态的各个科室，势不可挡地在回音频段解析、声骸使用、索诺拉模拟等领域进行诸多建设。\n她提出，回音生物是一种由“空壳”衍生出的能量体，它们或许能与人类共感，以频段外的形态降临于世，掌握其中原理，人类或许能研制人造索诺拉和更多的回音生物。这些假设让学术界震撼，但那只与她一起从索诺拉归来的回音生物，恰是最好的实例。\n她还给那只回音生物起了名字，忧昙，对应优昙婆罗花，白色夜开，翌晨即萎。\n如昙花一现般难以求得何止佛法，还有关乎这世界的终极真理。但偏偏所有研究者寻觅一生，所求不过这么一现。\n这名字或是对逝者的铭记，又或是在提点起名者自己，继续走，不要停留，还有太多答案等着被找出。\n\n但白芷并不着急，终点一定就在某处，小球落下之前，她只需默默走好脚下的每一步。\n更何况，她所选并非一条独行的路，在寻觅的过程中，白芷再次遇见了足以被称为伙伴的人。\n瑝珑野外，那位贵客不知从何而来，但目睹对方吸纳“声音”的瞬间，白芷耳畔仿佛再次浮现无形轻响。\n喀拉喀拉，一如当初小球落入装置——\n看吧，那未知但可知的点，是可以被人类找到的。",
+      "ja": "氷原での一連は、もう過去のことだ。\n唯一の生存者である白芷自身も、一切口にしない。\nかつて好事家がその秘密を探ろうとしたが、無駄な事だった。隠された事実など何も無い。当事者全員がベストを尽くした。運という不確定な要素以外に、咎められるものは何もなかった。探索の途中で命を失うのは、出発の時点で誰もが覚悟していた末路。誰も見たことのない真実のために、自身を差し出すのも厭わない人たちだから。\n「口にしない」よりも、「言う意味がない」と白芷は思う。\n揺るぎない事実を粉飾するより、もっと重要な事に時間を使いたい……それは、一人残されたから、やらなくてはいけない事だ。\n\nとある華胥の新入研究員が反響声態の研究に全力を注ぎ、反響周波帯解析・音骸使用・ソノラのシミュレーションなどの分野に貢献したと注目され始めた。\n反響生物は「殻」から生み出されたエネルギー体。それらは人類と共感覚を持ち、周波帯以外の形を取り身を現す事もできる。その原理を掴めば、人造ソノラ、もしくは人造反響生物を生む事も可能だと彼女は説明した。学界を震撼させた仮説だが、彼女に付きまとう反響生物は何よりの証明。\nその反響生物にも名前はある。一夜だけ白い花を咲かせる、優曇華から取った「優曇」。\n真理は、一瞬で消えるもの。全ての研究者が生涯求めたのもまた、その一瞬に過ぎなかった。\n記念とも、決意とも受け取れるこの名前。歩け、もっと前へ。まだ見つけなければならない答えがある。\n\n終点に確信を持つ白芷は、特に急がない。\n球が落ちる前に、一歩一歩しっかり歩いて行けば大丈夫。何より、この道に歩いているのは自分だけではない。\n瑝瓏野外、あの来歴不明の客人が「残響」を体に納めた瞬間……過程を目撃した白芷の耳に、懐かしい音が聞こえた。\nコロコロ。球が装置に落ちる音……\nやはり。今は知らなくても、いずれ辿り着ける場所は、あるんだ。",
+      "ko": "빙원 아래에서 일어난 모든 일은 결국 옛일이 되었다.\n유일한 생존자인 설지도 결코 적극적으로 이 일에 대해 언급하지 않았다.\n한때 궁금증이 심한 누군가가 그 비밀을 캐내려 했지만 모두 허사였다.\n모든 사람들은 운과 같은 우연의 일치 외에는 비난할 만한 구체적인 대상을 찾을 수 없었다.\n또한, 탐색 도중 쓰러지는 것은 과학 조사대의 길에 오른 모든 연구자가 상상했던 결말이다. 그들은 사지로 달려가 진실을 몸으로 재지만 죽음도 진실의 일부라는 것을 알고 있다.\n그래서 설지는 어떻게 말해야 할지 몰라 침묵을 지켰다.\n무슨 말을 한다 해도 달라지는 것은 없었다. 설지는 말보다 더 중요한 일에 시간을 쏟았다. 그것은 혼자가 된 후부터 그녀 혼자만이 해낼 수 있는 일이었다.\n화서에 새로 합류한 연구원들은 울림 성태의 다양한 부서에서 바쁘게 뛰어다니며, 거침없이 울림 주파수 대역을 해석하고, 에코 사용 및 소노라 시뮬레이션 등의 영역에서 수많은 건설을 수행하였다.\n그녀는 울림 생물이 「빈 껍질」에서 파생된 에너지의 일부로서 인간과 공감하고 주파수 대역 밖의 형태로 세상에 태어날 수 있으며 그 원리를 마스터하면 인간이 인공 소노라와 더 많은 울림 생물을 개발할 수 있다고 제안했다.\n이런 가설들은 학계를 뒤흔들었고, 그녀와 함께 소노라에서 돌아온 울림 생물만이 좋은 사례였다.\n그녀는 그 울림 생물에게 우담이라는 이름을 지어주었다. 우담이라는 이름은 우담바라꽃에서 따온 것으로 밤에 피고 다음날 아침에 시드는 것을 의미한다.\n덧없는 불교의 도리를 찾는 것이 아니라 세상의 궁극적인 진리와도 관련이 있다.\n그런데 하필이면 모든 연구자들이 평생을 찾아 헤매도, 바라는 것은 이 정도밖에 되지 않았다.\n이 이름은 죽은 사람에 대한 기억일 수도 있고, 아니면은 이름을 지은 자신을 가리킬 수도 있다. 멈추지 말고 계속 나아가자. 아직도 찾지 못한 답들이 너무 많았다.\n하지만 설지는 서두르지 않았다. 종점은 어딘가에 있으며, 작은 공이 떨어질 때까지 묵묵히 발걸음을 내디디면 된다고 생각했다.\n더구나 그녀가 선택한 길은 외길도 아니었다. 찾아 헤매던 중 설지는 파트너라 불릴 만한 사람을 다시 만나게 되었다.\n황룡 야외, 그 귀한 손님은 어디서 왔는지 모르지만, 상대방이 「소리」를 받아들이는 것을 목격한 순간, 설지의 귓가에 보이지 않는 소리가 다시 떠오르는 것 같았다.\n카라카라, 처음처럼 작은 공이 장치에 떨어지는 소리였다.\n지켜보세요. 그 미지의 지점은 인간이 찾을 수 있을 거예요."
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 110301,
+     "title": {
+      "en": "Simplistic Rings",
+      "zh-tw": "簡指之環",
+      "zh-cn": "简指之环",
+      "ja": "素朴な指輪",
+      "ko": "소박한 반지"
+     },
+     "text": {
+      "en": "Baizhi's been preserving this pair of rings from her time at Huaxu Academy. They are identical in shape and style, with only slight differences in wear. Their origins are a mystery—some say they're a memento from a deceased family member, others claim they are some kind of Remnant technology device that Baizhi and her team created to strengthen her bond with You'tan.\nThough no one really knows why Baizhi cherishes these seemingly modest rings so much, and she has never cared to explain, only Baizhi understands their true significance. To her, they are the embodiment of her past team's efforts and a poignant reminder of her teammates and mentors who sacrificed themselves deep in the icebound plain. These rings represent the teachings and expectations they held for her, driving her to carry on their will and continue the research in Remnant Ecoacoustics.",
+      "zh-tw": "自白芷加入華胥後，就一直保存著的指環。兩枚指環造型款式完全相同，僅在磨損度上略微有異，提及指環的具體來歷，據說是白芷與曾經的團隊共同研發的特殊裝置，是某種回音技術的研究成果，能輔助白芷召喚憂曇，增強兩者的聯繫。\n儘管沒人知曉這個看起來極其簡樸的指環為何備受白芷青睞，白芷本人也從未想過要去主動解釋它們的來歷。\n但在白芷心中，指環裝置作為過去團隊留存下來的科研心血，既是在提醒自己，不要忘記葬身在冰原之上的先輩與隊友，不要忘記他們對自己的教導與期盼，也是在告誡自己，因她肩負著眾人的意志，絕不可停下探索回音領域的腳步。",
+      "zh-cn": "自白芷加入华胥后，就一直保存着的指环。两枚指环造型款式完全相同，仅在磨损度上略微有异，提及指环的具体来历，据说是白芷与曾经的团队共同研发的特殊装置，是某种回音技术的研究成果，能辅助白芷召唤忧昙，增强两者的联系。\n尽管没人知晓这个看起来极其简朴的指环为何备受白芷青睐，白芷本人也从未想过要去主动解释它们的来历。\n但在白芷心中，指环装置作为过去团队留存下来的科研心血，既是在提醒自己，不要忘记葬身在冰原之上的先辈与队友，不要忘记他们对自己的教导与期盼，也是在告诫自己，因她肩负着众人的意志，绝不可停下探索回音领域的脚步。",
+      "ja": "白芷が華胥研究院に入ってからずっと大事に保管している2つの指輪。形は完全に一致しており、1つは僅かに古びている。本人によれば、これは昔所属していた研究チームで開発した特殊デバイスらしい。反響テクノロジーの結晶で優曇の召喚に役立ち、繋がりを深めることができるとか。\n未だに何故か素朴な指輪が白芷に好かれる理由を知られてはいないし、白芷本人もそれを解釈しようとしていなかったが、白芷の中では、これは氷原で亡くなった先輩と同僚たちの事を結び付けるあの日々の証明である。彼らの教えと未完の願いを引き継ぎ、反響学の研究を進める。手向けの術は他にない。",
+      "ko": "설지가 화서연구원에 합류한 후 줄곧 보관하고 있던 반지다. 두 개의 반지는 마모된 정도만 약간 다를 뿐 완전히 동일하다. 반지의 구체적인 내력을 언급하면, 팀에서 공동 개발한 특수 장치이며, 일종의 울림 기술의 연구 성과이다. 설지가 우담을 소환하는 것을 돕고 둘의 관계를 강화할 수 있다.\n이 지극히 평범해 보이는 반지를 왜 설지가 유독 아끼는지 아무도 모르지만, 설지도 굳이 반지의 유래를 자발적으로 설명할 생각이 없었다.\n하지만, 설지 마음 속에서 이 반지 장치는 과거 팀원들이 피와 땀이 담긴 소중한 결과물이다. 게다가 반지를 보면 과학 연구를 위해 빙원에서 헌신한 고(故) 동료들의 가르침과 본인에 대한 큰 기대를 잊지 않고 떠올릴 수 있다. 그러니까 반지는 울림 영역에 관한 연구를 멈추지 않는 설지의 원동력이자 그녀가 어깨에 짊어진 기대의 무게를 상징한다고 볼 수 있다"
+     }
+    },
+    {
+     "id": 110302,
+     "title": {
+      "en": "Miniature You'tan",
+      "zh-tw": "擬態模型",
+      "zh-cn": "拟态模型",
+      "ja": "シミュレーションモデル",
+      "ko": "의태 모형"
+     },
+     "text": {
+      "en": "Baizhi meticulously studied the behavioral patterns of You'tan and recorded detailed data. But many mysteries still surround this Remnant Creature: What is its composition? How did it come into existence? And are there other similar creatures to be found? Inspired by her colleague's words, Baizhi embarked on a modeling project to recreate You'tan. The result is a complex model consisting of 205 components. It's said that Baizhi can assemble it flawlessly, even with her eyes closed. While not as intricate as the real You'tan, this model serves as a deconstruction and ambitious attempt to replicate the creature from frequencies to a physical form.",
+      "zh-tw": "白芷曾無數次觀察憂曇，分析它的行為模式、記錄它的各類數據，但她還是無法解答關於憂曇的諸多謎題：憂曇究竟由何構成，如何誕生，是否還有更多與它類似的回音生物……在研究院其他同事的啟發下，白芷嘗試用模型的方式模擬復現憂曇的實體。\n該模型現已製作完成，共計有205個組件，據說不管是按照何種順序，甚至是閉著眼睛，白芷都能完美復現出來。儘管該模型與真正的憂曇並不能相比，但至少是對回音生物的一種解構，是從資訊頻段到實體模擬的一種嘗試。",
+      "zh-cn": "白芷曾无数次观察忧昙，分析它的行为模式、记录它的各类数据，但她还是无法解答关于忧昙的诸多谜题：忧昙究竟由何构成，如何诞生，是否还有更多与它类似的回音生物……在研究院其他同事的启发下，白芷尝试用模型的方式模拟复现忧昙的实体。\n该模型现已制作完成，共计有205个组件，据说不管是按照何种顺序，甚至是闭着眼睛，白芷都能完美复现出来。尽管该模型与真正的忧昙并不能相比，但至少是对回音生物的一种解构，是从信息频段到实体模拟的一种尝试。",
+      "ja": "白芷は何度も優曇を観察した。行動パターンの分析、データの記録を含めて何度も。それでも、優曇に関する謎が多い。優曇は何に構成されたのか、どう生まれたか、他に類似する反響生物はあるのか……研究院の同僚にインスパイアされ、白芷は模型を作って優曇の構造を再現しようとしていた。\n完成された模型は合計205個のパーツがあり、白芷は模型の作りを丸ごと暗記しており、目を閉じてもパーツの順番問わずに再度作成できるという。この模型は本物の優曇とは比べ物にならないが、少なくとも反響生物の構造を解明するアプローチであり、情報である周波数を実物で再現する試みでもある。",
+      "ko": "설지는 수없이 우담을 관찰하고, 그의 행동을 분석하며, 그에 대한 각종 데이터를 기록했지만, 여전히 우담에 대한 많은 수수께끼를 풀 수 없었다. 과연 우담은 무엇으로 구성되어 있는지, 어떻게 탄생했는지, 그와 유사한 울림 생물이 더 있는지... 연구원의 다른 팀원들에게 영감을 받은 설지는 모형 방식으로 우담의 실체를 재현하려고 시도했다.\n총 205개의 부품이 들어간 이 모형은 현재 제작이 완성된 상태다. 설지는 어떤 순서로든, 심지어 눈을 감고서도 이 모형을 완벽하게 재현할 수 있다.\n모형은 실제 우담과 비교할 수 없지만 적어도 울림 생물에 대한 일종의 해부이며 주파수 연구에서 실제 모의실험으로 이어진 시도라고 할 수 있다"
+     }
+    },
+    {
+     "id": 110303,
+     "title": {
+      "en": "Medal of Honor",
+      "zh-tw": "榮譽勛章",
+      "zh-cn": "荣誉勋章",
+      "ja": "栄誉勲章",
+      "ko": "명예 훈장"
+     },
+     "text": {
+      "en": "Huanglong officials presented this Medal of Honor to the entire team for their contribution to the field of Remnant Ecoacoustics and for their courageous research spirit. As the only survivor of the team, Baizhi received the medal on their behalf and has kept it ever since.\nIt is a remembrance and an honor.\nThere are still many uncharted territories in the field of science waiting for explorers like them to enter and make their voices heard. Humans will respond positively to their voices, which is the meaning of their research on \"Remnant Energy.\"",
+      "zh-tw": "瑝瓏為參與冰原探索的科考隊全體頒發的榮譽勛章，一來為感謝其在回音聲態領域做出的貢獻，二來為表彰其勇敢無畏的科研精神。作為科考隊唯一的倖存者，白芷代領了這枚勛章，並一直悉心保存。\n這是一份緬懷，更是一種榮譽。\n科學領域中還有很多尚無人踏足新大陸，等待著他們這些探索者闖入，為其發出聲音，而人類也會積極回應他們的聲音，這就是他們研究「回音」的意義。",
+      "zh-cn": "瑝珑为参与冰原探索的科考队全体颁发的荣誉勋章，一来为感谢其在回音声态领域做出的贡献，二来为表彰其勇敢无畏的科研精神。作为科考队唯一的幸存者，白芷代领了这枚勋章，并一直悉心保存。\n这是一份缅怀，更是一种荣誉。\n科学领域中还有很多尚无人踏足新大陆，等待着他们这些探索者闯入，为其发出声音，而人类也会积极回应他们的声音，这就是他们研究“回音”的意义。",
+      "ja": "瑝瓏が氷原探索に参加した観測隊隊員全員に授与した勲章。反響学における卓越した貢献への感謝と、困難を恐れない科学への探求心に対する褒賞という二重の意味が込められている。唯一の生存者である白芷が代表者としてこの勲章を受け取り、大切に保管している。\n彼女にとって、これは偲びであり、誉れでもある。\n科学における未踏の地へ赴くこと、それが科学者の使命である。科学者の問いに、いつか答えは返ってくる、それこそが「反響」学だ。",
+      "ko": "황룡은 빙원 탐사에 참여한 모든 과학 연구팀에게 명예 훈장을 수여하여 울림 성태학 분야에 기여한 공로와 과학 연구 정신을 표창한다. 과학 연구팀의 유일한 생존자인 설지는 이 훈장을 대신 받아 정성껏 보관하고 있다.\n이것은 추모이자 영광이다.\n과학 분야 중 많은 부분이 아직 인류에 의해 발견되지 못한 채 남아있고, 그것들은 탐사선이 뛰어들어 소리를 내기를 기다리고 있다. 「울림」에 대한 연구는 인류가 그들의 소리에 적극적으로 응답할 수 있는 방법을 찾는 것에 그 의의가 있다."
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 110301,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "You possess special powers related to sound. By observing you... I may be able to find a breakthrough in Ecoacoustics studies. If this ever makes you uncomfortable, please do let me know. Maintaining interpersonal relationships is not my strong suit, but I want to keep a balance between satiating my desire for knowledge and respecting your boundaries.",
+      "zh-tw": "你的身上存在一些與「聲音」有關的特性，和你保持接觸……或許我能找到研究聲態的突破口。不過，如果我的接觸讓你不適，請直接說明。雖然不太擅長處理這個，但我還是希望在滿足求知欲的同時，也平衡好你的心情。",
+      "zh-cn": "你的身上存在一些与“声音”有关的特性，和你保持接触……或许我能找到研究声态的突破口。不过，如果我的接触让你不适，请直接说明。虽然不太擅长处理这个，但我还是希望在满足求知欲的同时，也平衡好你的心情。",
+      "ja": "あなたは「音」に関する特性をいくつか持っている。だから、あなたとの接触が研究の糸口になるかもしれない。でも、もし私と接触することに不快を覚えるのなら、包み隠さず教えて。私はそういうった気遣いに不向きだから。できればあなたの機嫌を損なうことなく、自分の探求心を満たしたいの。",
+      "ko": "당신 주변에는 「소리」와 관련된 특성이 있어 당신과의 접촉을 유지하고 있는거에요... 이를 통해 아마도 저는 성태학 연구의 돌파구를 찾을 수 있을 것 같아요. 하지만 제 접촉이 불편하시다면 언제든 말씀주세요. 비록 어떻게 해결해야 할지 잘 모르지만, 당신의 궁금증과 안 좋은 감정들을 해소해 드리고 싶어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110302,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "Some believe Remnant Creatures are embodiments of souls. Indeed, their frequencies are pure and clear—qualities commonly associated with the idea of a \"soul\". That said, I have a question... You'tan stays with me because it embodies my ideals. Then, all those Mutterflies that are attracted to you... What do they represent that is yours? Perhaps... the answer lies within your lost memories.",
+      "zh-tw": "有人說回音生物是「靈魂」的具象體現，的確，它們的頻段純粹潔淨，很符合人們對靈魂的想像。不過……憂曇是因回應我的願望而現形，那些被你吸引、在你途經的地方翩躚著的隙聲蝶，又是因為什麼？這個問題，或許只有等你恢復記憶才能知道了。",
+      "zh-cn": "有人说回音生物是“灵魂”的具象体现，的确，它们的频段纯粹洁净，很符合人们对灵魂的想象。不过……忧昙是因回应我的愿望而现形，那些被你吸引、在你途经的地方翩跹着的隙声蝶，又是因为什么？这个问题，或许只有等你恢复记忆才能知道了。",
+      "ja": "反響生物を「魂」の具現だと考える人もいる。確かに反響生物が持つ周波数帯は純粋無垢であり、人々の魂に対する想像に当てはまる。けれど……優曇は私の願いに応えるべく姿を現した。では、いつもあなたに惹かれ、あなたの足跡を追って羽ばたく走声蝶は、あなたの何を背負っているの？この質問に対する答えはあなたの記憶が回復するまで、きっとわからないのでしょう。",
+      "ko": "어떤 사람들은 울림 생물이 「영혼」의 구현이라고 말하는데, 맞아요. 그들이 지니고 있는 주파수 대역은 순수하고 깨끗하며 사람들의 영혼에 대한 상상에 매우 부합하죠. 하지만, 우담이 지니고 있는 건 나의 소원이죠. 항상 당신에게 끌려 당신 곁에 나타나는 축음나비는 당신의 무엇을 담고 있는 거죠? 이 문제는 아마도 당신이 기억을 회복해야만 알아낼 수 있을 것 같네요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110303,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "My doubt about the then universally accepted Ecoacoustic theories provoked me to direct my research accordingly. I questioned the long-held notion that Remnant Creatures are intangible, and I continued to explore the possibilities, chasing every clue I could find. Eventually, I received a response from You'tan in one of the ruins, disproving that theory. Now, I am posed with a variety of other questions that I'm attempting to answer. I believe a claim is always verifiable before it is discredited entirely, and I will keep striving to uncover the truth.",
+      "zh-tw": "會開始聲態相關的研究，不是因為相信，而是因為質疑。我質疑回音不可具象的既有結論，不斷調研……直至憂曇於冰原之中給我回應。現如今，那份質疑早已被新的質疑取代，但尚未證無就意味可能證有，直至……我再一次找出答案。",
+      "zh-cn": "会开始声态相关的研究，不是因为相信，而是因为质疑。我质疑回音不可具象的既有结论，不断调研……直至忧昙于冰原之中给我回应。现如今，那份质疑早已被新的质疑取代，但尚未证无就意味可能证有，直至……我再一次找出答案。",
+      "ja": "声態の研究を始めたのは、それを信じていたからではなく、疑っていたから。反響の具現が不可能という既存の結論に疑問を抱いて研究を続けた末に、優曇が氷原の中で私に答えを与えてくれたの。結局、その疑問は新しい疑問で上書きされてしまったけれど、“存在しない”と証明されていない限り、“存在する”可能性は否めない。その疑問は……私がもう一度答えを見つけるまで存在し続ける。",
+      "ko": "성태에 관한 연구를 시작하는 이유는 믿어서가 아니라 의혹 때문이에요. 저는 울림이 구상화될 수 없다는 기존의 결론에 의문을 제기하며, 끊임없이 연구해왔죠... 우담이 유적지에서 저에게 응답해줄 때까지.... 이제 그 의혹은 새로운 의혹으로 대체되어 결국 아무것도 증명할 수 없어져 버렸죠. 또 새로운... 답을 찾을 때까지요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110304,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "The world is constantly changing, but every action has its consequences. Like a Goldberg machine, it may seem unpredictable, but if you trace the steps carefully, you can find a rational outcome. Therefore, we should exercise caution in our decisions to avoid any unwanted outcomes. Even if it means sacrificing comfort, I'm willing to go through complex procedures for accuracy. Rover, between facts and feelings, which holds more weight for you?",
+      "zh-tw": "世界動態發展，卻不是無跡可循，就像戈德堡機械，看似難以預測，其實只要按步驟推導，就能得出順理成章的結果。所以，要想保證未來的小球不會脫出預期，我們能做的就是將每個步驟的不確定性降到最低。為了足夠精准，我不介意曲折迂回的過程。你呢，你是更在意事實的那類人，還是更在意感受的那類人？",
+      "zh-cn": "世界动态发展，却不是无迹可循，就像戈德堡机械，看似难以预测，其实只要按步骤推导，就能得出顺理成章的结果。所以，要想保证未来的小球不会脱出预期，我们能做的就是将每个步骤的不确定性降到最低。为了足够精准，我不介意曲折迂回的过程。你呢，你是更在意事实的那类人，还是更在意感受的那类人？",
+      "ja": "世界は瞬きする間もなく発展していくけれど、決してそれは規律のない渾沌ではない。ゴールドバーグ・マシンのように不規則で複雑であっても手順通りに行えば、筋道の通った結果を導き出せる。だから、玉の動きが予想を超えないよう、手順ごとの不確実性を最低限まで抑える必要があるの。精確さのためなら、私は紆余曲折を厭わない。あなたはどう？事実と感情、どちらが大事？",
+      "ko": "세계가 끊임없이 발전하는 것에 규칙이 없는 것은 아니에요. 그저 골드버그 기계처럼 예측하기 어려워 보이지만, 사실 단계별로 생각하면 합리적인 결과를 얻을 수 있거든요. 그래서, 미래의 결과가 예상에서 벗어나지 않도록 하려면 매 단계마다 불확실성을 최소화하는 것이 중요해요. 하지만 저는 우여곡절 끝에 목표를 이루어 내는 것도 상관없다고 생각하는데. 당신은 어떻게 생각해요? 단계가 중요한가요? 아니면 과정은 어땠든 결과가 중요한가요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110305,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "Strange. I was planning to study you as an observer, but now... I am the one opening up to you, telling you things I never thought I would. It feels almost as if... I want you to learn more about me, too. This isn't the plan I had, but somehow, I don't really mind. Perhaps... with more time together, I will deviate further from my usual self, and discover other unexpected feelings.",
+      "zh-tw": "很奇怪的一點是，我們之中，明明你才是那個會被深入了解的人。但不知不覺間，卻是我在向你敞開吐露，就像是……我也希望能被你了解到更多更多。這一點有些偏離我的初衷，不過意外的，我並不討厭。或許……再和你接觸下去，我還會有其他一反常態的表現，也會由此獲得更多預料之外的感受。",
+      "zh-cn": "很奇怪的一点是，我们之中，明明你才是那个会被深入了解的人。但不知不觉间，却是我在向你敞开吐露，就像是……我也希望能被你了解到更多更多。这一点有些偏离我的初衷，不过意外的，我并不讨厌。或许……再和你接触下去，我还会有其他一反常态的表现，也会由此获得更多预料之外的感受。",
+      "ja": "ずっと不思議に思っていることが一つある。私はあなたを知ろうとしていただけなのに、気づけばあなたに心を開き、感情と思考を共有していた。これは私が設計した軌道から逸脱する事だけれど……何故か不快には感じない。これ以上あなたと接していたら……きっと私らしからぬ言動がさらに増えて、今まで想像もしなかった体験をしていくのでしょうね。",
+      "ko": "이상한 점이 있어요! 제가 당신을 더 잘 알아야 하는 것 같은데 어느새 돌아보니 제가 당신에게 마음을 터놓고 모든 것을 얘기하고 있는게... 마치... 당신이 저를 알아줬으면 하는 마음인거 같아요! 이건 원래 의도에서 좀 벗어난 것 같지만, 가끔은 이런 색다른 느낌을 꽤 즐기는 편이에요. 만약 당신과 계속 접촉하게 된다면 어쩌면... 저도 모르는 저의 모습을 보여줄 수도 있겠죠? 그 순간이 쭉 이어지다 보면 알지 못했던 감정들을 더 많이 알게 될 거 같아요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110306,
+     "title": {
+      "en": "Baizhi's Hobby",
+      "zh-tw": "白芷的喜好",
+      "zh-cn": "白芷的喜好",
+      "ja": "好きなこと",
+      "ko": "설지의 취미"
+     },
+     "text": {
+      "en": "When I have the time, I travel around Huanglong to explore. I sample local delicacies, talk to people, and observe their daily lives. Theory alone cannot convey the full truth; to reach an accurate conclusion, I must experience it firsthand.",
+      "zh-tw": "研究之外的時間，我會盡可能去瑝瓏各地走走，品嘗當地人的食物，觀察當地人的生活……理論推導出的只有很小一部分，更多的必須實際體驗才能得出結論。",
+      "zh-cn": "研究之外的时间，我会尽可能去瑝珑各地走走，品尝当地人的食物，观察当地人的生活……理论推导出的只有很小一部分，更多的必须实际体验才能得出结论。",
+      "ja": "研究以外だと、瑝瓏のあらゆる場所を観光するのが好き。ご当地グルメを堪能して、地元の人々の営みを観察して…研究だけで賄えない部分は、そんな風に実体験で補う必要があるの。理論のみで構成された結果は不完全なものだから。",
+      "ko": "연구 이외의 시간에는 가능한 황룡의 곳곳을 돌아다니며 현지 음식을 맛보고 현지 사람들의 생활을 관찰하고 그래요. 이론적으로 확인할수 있는건 아주 작은 부분이여서, 결론을 도출하기 위해서는 실제로 경험하는 것이 더 효율적이죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110307,
+     "title": {
+      "en": "Baizhi's Trouble",
+      "zh-tw": "白芷的煩惱",
+      "zh-cn": "白芷的烦恼",
+      "ja": "悩み",
+      "ko": "설지의 고민"
+     },
+     "text": {
+      "en": "Two words with the same pronunciation do not make people laugh, but when used in certain contexts, people seem to automatically associate them with various meanings and burst into laughter... Puns and memes lack a clear definition. I find them difficult to understand.",
+      "zh-tw": "單純相同的讀音並不能讓人做出反應，但放到特定的情景中，就會被無端聯想成多種另類的含義，逗得人捧腹大笑。梗，這種缺乏準確劃分和清晰定義的概念……很難理解。",
+      "zh-cn": "单纯相同的读音并不能让人做出反应，但放到特定的情景中，就会被无端联想成多种另类的含义，逗得人捧腹大笑。梗，这种缺乏准确划分和清晰定义的概念……很难理解。",
+      "ja": "通常であれば何の反応も引き起こさないある発音が特定の場面に置かれると、なぜか特別な意味が連想され、笑いに繋がることがある。ネタ、というのかしら、このような正確な区分と厳密な定義に欠ける概念は…度し難い。",
+      "ko": "단순히 같은 발음으로만 읽으면 반응할 수 없지만 특정 시나리오에 넣으면 여러 가지 다른 의미로 연상되어 웃음을 자아내죠. 흠, 유머란... 정확한 구분과 명확한 정의가 결여된 개념이라... 난해하네요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110308,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "Vegetables served cold are less prone to moisture loss, and they have a sweeter taste. I recommend iced Perilla salad if you enjoy vegetables, too.",
+      "zh-tw": "冰鎮後的時蔬水分不易流失，口感鮮甜更甚。如果你也偏好時蔬，可以試試冰鎮香蘇，會是不錯的選擇。",
+      "zh-cn": "冰镇后的时蔬水分不易流失，口感鲜甜更甚。如果你也偏好时蔬，可以试试冰镇香苏，会是不错的选择。",
+      "ja": "旬の野菜を氷で冷やすと、その中にある水分を保つことができて、より甘みを味わえるようになる。もしあなたも野菜が好きなのであれば、香蘇をそのやり方で調理してみたら？良い結果が見込めるわ。",
+      "ko": "얼음으로 헹군 야채는 수분이 손실되지 않아 시원하고 달콤하죠. 만약 제철 음식을 좋아한다면 아이스 석잠풀을 먹어보는걸 추천드려요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110309,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "Though fried foods can be delicious, it's best to enjoy them in moderation, due to their potential health risks.",
+      "zh-tw": "油炸食品聞起來確實很香，但考慮到它們對健康帶來的負影響，還是儘量不吃為好。",
+      "zh-cn": "油炸食品闻起来确实很香，但考虑到它们对健康带来的负影响，还是尽量不吃为好。",
+      "ja": "揚げ物……香りはいいけれど、健康への悪影響を考慮すると……やはりできるだけ摂取しない方がいい。",
+      "ko": "튀김류 냄새는 확실히 후각을 자극하고 맛도 좋죠. 그러나 건강에 미치는 안 좋은 영향을 고려할 때 가능한 한 먹지 않는 것이 좋아요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110310,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "I wouldn't call the emergence of Waveworn Phenomena a \"disaster\" that overturned mankind's established knowledge of the world. I believe it has broadened our horizons, prompting us to rethink and reconstruct our system of knowledge. Though we haven't made much progress yet, our continued effort will bring us closer to understanding.",
+      "zh-tw": "海蝕現象的出現，與其說是顛覆了人類對世界的既有認知，不如說是延展了人類的視野，迫使我們不得不重新搭建一套認識世界的體系。雖然進展還很有限，但只要繼續下去，我們一定能找到全新的答案。",
+      "zh-cn": "海蚀现象的出现，与其说是颠覆了人类对世界的既有认知，不如说是延展了人类的视野，迫使我们不得不重新搭建一套认识世界的体系。虽然进展还很有限，但只要继续下去，我们一定能找到全新的答案。",
+      "ja": "海蝕現象は人類の世界観を覆したのではなく、人類の視野を広めたのだと、私は思う。だから私たちは、世界に対する認知を一から再構築し始めた。まだ今の進歩は限られているけれど、この道を歩み続ければ、いつかきっと新たな答えに出会えるはず。",
+      "ko": "비명 이상 현상의 출현은 세계에 대한 인간의 기존 인식을 뒤집기보다는 인간의 시야를 확장시켜 세계를 인식하는 시스템을 다시 구축하도록 강요한 것이라고 볼 수 있죠. 비록 진행 속도는 더디지만, 계속 진행한다면, 우리는 완전히 새로운 답을 찾을 수 있을 거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110311,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "I wear two rings on my hands. One of them is a reminder of what I should never forget, and the other is a symbol of what I should strive to achieve. My life is too short for trivial matters; I must carry on my pursuit in honor of our pioneers.",
+      "zh-tw": "手上的兩枚指環，一枚用來銘記，提醒我不能忘卻的，一枚用來展望，提醒我尚未抵達的。生命太過短暫，我必須帶著他們的份一起往前走，永不停歇。",
+      "zh-cn": "手上的两枚指环，一枚用来铭记，提醒我不能忘却的，一枚用来展望，提醒我尚未抵达的。生命太过短暂，我必须带着他们的份一起往前走，永不停歇。",
+      "ja": "手に指輪を2個つけているでしょう。一つは忘れられない過去を、もう一つは未だ見ぬ世界への憧れを心に刻むためのもの。命は短すぎる。だから、私は彼らの分まで、止まることなく前へ進むしかない。",
+      "ko": "제 손에 낀 두 개의 반지, 하나는 잊지 말아야 할 것을 기억하기 위한 것이고, 하나는 저의 연구를 기대하며 상기시키기 위한 것이죠. 인생은 너무 짧아요. 저는 모두를 위해 앞으로 더 나아가야 해요. 저는 끝까지 멈추지 않을 거예요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110312,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "Withdraw a portion of one's ego, then attach it to the existence of another being in the form of vibrating energy... sounds incredible, doesn't it? It was in this manner that You'tan came into existence. I am yet to uncover all the secrets of the Remnant Creatures, but perhaps that's why You'tan responded to my call—so I may devote my life in search of the answer.",
+      "zh-tw": "因感應到強烈而極致的渴望，憂曇以現在的形態呈現，來到我的身邊。但時至今日，我對它、對其他回音生物的理解依舊有限，它們與人類認知中其他生命體完全不同……或許這也是憂曇回應我的原因——給予我一個解開謎題的機會。",
+      "zh-cn": "因感应到强烈而极致的渴望，忧昙以现在的形态呈现，来到我的身边。但时至今日，我对它、对其他回音生物的理解依旧有限，它们与人类认知中其他生命体完全不同……或许这也是忧昙回应我的原因——给予我一个解开谜题的机会。",
+      "ja": "とてつもなく強烈な渇求を感じて、優曇は姿を現し、私のもとへ来た……とはいえ、今でも私にとって、優曇と他の反響生物は本当に謎に満ちた存在。今まで人類が出会ってきた他の命とは全く異なる存在と言ってもいい。けれど私が、人類がそれらにまつわる謎を解く機会を得ることができたとも言える——それこそ優曇が私の願望に応えて、私のそばにいてくれる理由なのかもしれない。",
+      "ko": "분리된 부분의 자아는 에너지의 형태로 다른 생명체의 존재에 덧붙여졌죠... 말도 안 되는 소리죠... 맞아요! 우담은 이런 방식으로 탄생했어요. 지금도 울림 생물에 대한 저의 이해는 완벽하지 않아요. 하지만 어쩌면 그것이 「우담」이 제게 대답한 이유일지도 모르죠. 전 이 수수께끼를 풀기 위해 평생을 바칠 예정이에요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110349,
+     "title": {
+      "en": "About Yangyang",
+      "zh-tw": "關於秧秧",
+      "zh-cn": "关于秧秧",
+      "ja": "秧秧について",
+      "ko": "양양에 관하여"
+     },
+     "text": {
+      "en": "Some people are good at listening, while some are good at counseling others. Yangyang is good at both. With her, you can just be yourself.",
+      "zh-tw": "有的人善於傾聽，有的人善於開解，秧秧則兩者兼備。和她相處，你用不著拘謹，只需要做你自己就好。",
+      "zh-cn": "有的人善于倾听，有的人善于开解，秧秧则两者兼备。和她相处，你用不着拘谨，只需要做你自己就好。",
+      "ja": "人から話を聞くのが得意な人もいれば、人の心を開かせるのが上手い人もいる。 秧秧はその両方が上手。彼女と一緒にいると堅苦しくならずに、ありのままでいられる。",
+      "ko": "어떤 사람은 잘 들어주고, 어떤 사람은 잘 이해하고 위로해 주죠. 양양은 그 두가지 모두 겸비했어요. 그녀와 함께 지낼 때면, 당신은 당신 스스로 솔직하기만 하면 돼요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110350,
+     "title": {
+      "en": "About Chixia",
+      "zh-tw": "關於熾霞",
+      "zh-cn": "关于炽霞",
+      "ja": "熾霞について",
+      "ko": "치샤에 관하여"
+     },
+     "text": {
+      "en": "When I first met Chixia, I was indeed a bit overwhelmed... She was always vibrant and lively, and her way of thinking was very different from mine. As our understanding of each other grew, we created a unique synergy. Our differences complemented each other perfectly.",
+      "zh-tw": "剛認識的時候，還有些不知所措……熾霞的情緒總是飽滿高漲，關注點也和我的截然不同。後來……逐漸明白了彼此的思考回路，行動起來反而有種別樣的默契。正因為不同，才剛好互補吧。",
+      "zh-cn": "刚认识的时候，还有些不知所措……炽霞的情绪总是饱满高涨，关注点也和我的截然不同。后来……逐渐明白了彼此的思考回路，行动起来反而有种别样的默契。正因为不同，才刚好互补吧。",
+      "ja": "出会った頃は、彼女との付き合い方がわからなかった。いつもテンションが高くて、物事に対する理解の仕方も全然違くて……でも、徐々にお互いの思考回路が理解できるようになり、一緒に行動する時には言葉にせずとも連携を取れるようになった。違いがあるからこそ、私たちは互いを補うことができる。",
+      "ko": "처음 알게 되었을 때, 매우 당황스러웠죠... 치샤는 언제나 활기차고 하이텐션이 유지되어 있는 데다 관심 분야도 저와 확연히 다르죠. 그러다가... 서로의 사고 회로를 조금씩 이해하게 되면서 함께 움직일 때 오히려 색다른 케미가 있죠. 다르기 때문에 서로 보완하는 거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110351,
+     "title": {
+      "en": "About Mortefi",
+      "zh-tw": "關於莫特斐",
+      "zh-cn": "关于莫特斐",
+      "ja": "モルトフィーについて",
+      "ko": "모르테피에 관하여"
+     },
+     "text": {
+      "en": "We didn't converse frequently, but our cooperation was always seamless. He may experience minor inflammation-related health issues because of his Resonance Ability, so I suggest bringing him Bittberry tea next time. A single cup can relieve his symptoms for a whole day.",
+      "zh-tw": "交集不多，但每次合作都很順暢。體質原因火氣比較旺盛，找他的話可以提前備點金鈴子茶，按之前的量來看，一杯下去應該夠他舒緩一天了。",
+      "zh-cn": "交集不多，但每次合作都很顺畅。体质原因火气比较旺盛，找他的话可以提前备点金铃子茶，按之前的量来看，一杯下去应该够他舒缓一天了。",
+      "ja": "関わりは少ないけれど、彼との共同作業は毎回スムーズに進行できている。でも彼、心肝火旺の症状があるせいか、少し短気ね。彼に用がある時は、前もって金鈴子茶を用意しておくのが身のためよ。彼が飲んでいた量から判断すると、一杯で一日くらいは持つはずだから。",
+      "ko": "교집합은 많지 않지만, 매번 협력은 원활해요. 체질적인 이유로 화기가 왕성하니, 그를 찾아갈 예정이라면 금령자 차를 미리 준비해 놓는 걸 추천해요. 이전 양으로 봤을 때 한 잔이면 하루를 달래기에 충분할 것 같네요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110352,
+     "title": {
+      "en": "About Xiangli Yao",
+      "zh-tw": "關於相里要",
+      "zh-cn": "关于相里要",
+      "ja": "相里要について",
+      "ko": "상리요에 관하여"
+     },
+     "text": {
+      "en": "His good temper is almost as impressive as the exceptional talent he has. I've never seen him raise his voice in anger at anyone. No matter how impossible the task sounds, he always delivers.",
+      "zh-tw": "和他的天賦一樣讓人印象深刻的，是他那好說話的脾氣。印象中，我還沒見他對誰發過火，不管是怎麼離譜的需求，他都能做到。",
+      "zh-cn": "和他的天赋一样让人印象深刻的，是他那好说话的脾气。印象中，我还没见他对谁发过火，不管是怎么离谱的需求，他都能做到。",
+      "ja": "彼の天才ぶりと同じくらい印象的な点は、そのお人好し具合。記憶では彼が怒ったことは一度もなく、どれほど常識外れな要望でも、彼なら満足いく形で応えてくれる。",
+      "ko": "그의 천부적인 재능만큼 인상적인 것은 그의 친절한 말투에요. 저는 아직 그가 누구에게 화를 내는 것을 본 적이 없어요. 아무리 터무니 없는 요구를 해도 해낼 수 있다는 인상을 받았죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110353,
+     "title": {
+      "en": "About Yuanwu",
+      "zh-tw": "關於淵武",
+      "zh-cn": "关于渊武",
+      "ja": "淵武について",
+      "ko": "연무에 관하여"
+     },
+     "text": {
+      "en": "The tea Mr. Yuanwu brews always tastes sweeter than those served in teahouses, even if the same recipe and ingredients were used. He told me it was only because he put his sincerity into it. Sincerity... How does it affect the flavor of tea?",
+      "zh-tw": "同樣的配比和用料，淵武泡的茶總是比店裡賣的更清甜。他和我說沒什麼訣竅，只是用了十成真心的緣故。用真心……就能有這種效果嗎？",
+      "zh-cn": "同样的配比和用料，渊武泡的茶总是比店里卖的更清甜。他和我说没什么诀窍，只是用了十成真心的缘故。用真心……就能有这种效果吗？",
+      "ja": "配合比と素材は同じなのに、淵武が淹れたお茶は店のものより甘みが強い。本人曰く、熱意を十分込めたから、とのことだけれど……まさか、本当にその行為には甘みを引き出す効果があるというの……？",
+      "ko": "같은 비율과 재료지만 연무가 끓인 차는 항상 가게에서 파는 것보다 더 달콤해요. 그는 저에게 아무런 요령도 없다고 단지 자신의 진심을 담았기 때문이라고 말했죠. 진심으로 한다면... 정말 이런 효과를 볼 수 있을까요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110313,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "You deserve preferential treatment on the day of your birth... Yes, please lean in closer, just like that... You'tan's embrace soothes the body. It has never embraced anyone other than me before today. Happy birthday, Rover. You'tan and I wanted to do something for you. We hope you like it.",
+      "zh-tw": "慶賀誕生的日子，應該要有些優待……嗯，你再靠過來些……憂曇的擁抱可以舒緩身體的疲憊，它還是第一次對我以外的人這樣做。生日快樂，漂泊者。這是它的心意，也是我的。",
+      "zh-cn": "庆贺诞生的日子，应该要有些优待……嗯，你再靠过来些……忧昙的拥抱可以舒缓身体的疲惫，它还是第一次对我以外的人这样做。生日快乐，漂泊者。这是它的心意，也是我的。",
+      "ja": "産声をあげた日だというのなら、今日だけは特別にお祝いしてあげる。ん……もっと……近づいていいわよ……優曇の抱擁は疲労緩和の効果があるけれど、私以外でそれを体験したのはあなたが初めて。お誕生日おめでとう、漂泊者。これは優曇と私からの、心ばかりの贈り物。",
+      "ko": "탄생을 축하하는 날인만큼 약간의 우대가 있어야 하는데... 응, 좀 더 가까이 기대봐요... 우담의 포옹은 몸의 피로를 풀어주는데, 그가 저 이외의 사람에게 이렇게 하는 것은 처음이네요. 생일 축하합니다. 방랑자! 이것은 「우담」의 마음이자 또한 제 마음이에요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110314,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "Why hesitate, if you know what you want?",
+      "zh-tw": "嗯……可能性的指向，並不唯一。",
+      "zh-cn": "嗯……可能性的指向，并不唯一。",
+      "ja": "そう……可能性は、一つではない。",
+      "ko": "음… 도출할 수 있는 가능성이 유일하지 않아요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110315,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "An unwavering faith will resonate with like-minded souls.",
+      "zh-tw": "念念不忘，會有迴響。",
+      "zh-cn": "念念不忘，会有回响。",
+      "ja": "心の声が届いたのなら、その反響は必ず返ってくる。",
+      "ko": "음... 늘 생각하면 울림이 있을 거예요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110316,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "I have the key to solving this question.",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110317,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "I am Baizhi, a researcher at the Huaxu Academy. I specialize in Ecoacoustic studies, and I'm always open to answering questions related to my field. Hmm... I don't mind other types of questions, but please note that I may not be able to answer all of them. It would be best to let me know what you are going to ask in advance, so I can prepare accordingly.",
+      "zh-tw": "白芷，華胥研究院研究員。主攻回音聲態，相關問題可以找我。嗯……其他方面的探討我也不介意，只是非我擅長的領域，不排除無法給出答案的可能，能提前告知準備是最好的。",
+      "zh-cn": "白芷，华胥研究院研究员。主攻回音声态，相关问题可以找我。嗯……其他方面的探讨我也不介意，只是非我擅长的领域，不排除无法给出答案的可能，能提前告知准备是最好的。",
+      "ja": "こちら白芷、華胥研究院の所属よ。反響声態が専攻だから、その分野のことなら遠慮なく聞いて。……他の分野も別に構わないけれど、私の得意分野ではない。答えられないこともたくさんあると思う。そういう場合は一定の準備が必要だから、事前に連絡して。",
+      "ko": "화서연구원 소속 설지라고 합니다. 울림 성태학을 전공하고 있으니. 관련 문제가 있으면 저에게 찾아오세요. 음... 다른 방면의 논의도 좋아요. 다만, 제가 잘 모르는 분야는 정확한 답을 줄수 없다는 가능성을 배제하지 마세요. 물어보기 전에 미리 분야를 알려주시는 게 가장 좋겠죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110354,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "I am Baizhi, a researcher at the Huaxu Academy. Let me witness where this encounter will take us.",
+      "zh-tw": "華胥研究員，白芷。讓我看看吧，由相遇推導出的必然性。",
+      "zh-cn": "华胥研究员，白芷。让我看看吧，由相遇推导出的必然性。",
+      "ja": "華胥研究院所属、白芷よ。この出会いの意味を見せてもらいましょう。",
+      "ko": "화서연구원의 설지예요. 모든 만남에는 이유가 있다는 걸 증명해 드릴게요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110318,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "Talk is cheap. Show me the action.",
+      "zh-tw": "多說無益，用行動檢驗結果吧。",
+      "zh-cn": "多说无益，用行动检验结果吧。",
+      "ja": "これ以上の言葉は不要。実践で結果を示す。",
+      "ko": "말이 아닌 행동으로 결과를 증명하죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110319,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "May this journey bring us closer to the truth.",
+      "zh-tw": "但願，我們能更接近答案。",
+      "zh-cn": "但愿，我们能更接近答案。",
+      "ja": "答えに近づくために。",
+      "ko": "우리가 답에 더 가까워지길 바래요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110320,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "You'tan and I will ensure your safety.",
+      "zh-tw": "這一次，我和憂曇會護大家周全。",
+      "zh-cn": "这一次，我和忧昙会护大家周全。",
+      "ja": "私と優曇の力で、皆を守る。",
+      "ko": "이번에는 저와 우담이 모두를 보호하겠어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110321,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "My thoughts are clearing up, and my resonance with You'tan is getting stronger… This is all because of your help, isn't it?",
+      "zh-tw": "思緒豁然開朗，和憂曇的共鳴也更加強烈……這種提升，是因為你的幫忙吧？",
+      "zh-cn": "思绪豁然开朗，和忧昙的共鸣也更加强烈……这种提升，是因为你的帮忙吧？",
+      "ja": "塞がれた思考回路が突然明るくなった。それに優曇との共鳴もより強く感じる……私に新たな風を吹かせたのは、あなた？",
+      "ko": "마음이 탁 트이고, 우담과의 공명도 더 강해지고... 지금 느끼는 기분은 당신의 도움 때문인 거겠죠?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110322,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "In this world, there are only those things which are not yet known, not those which cannot be known. I seem to be one step closer to the truth I seek.",
+      "zh-tw": "世間只有尚未認知之物，沒有不可認知之物。距離所求真理，我似乎更近了一步。",
+      "zh-cn": "世间只有尚未认知之物，没有不可认知之物。距离所求真理，我似乎更近了一步。",
+      "ja": "この世に不可知などない。あるのは未知のみ。求める真理へと、更に一歩、近づいた気がする。",
+      "ko": "세상에는 아직 인지하지 못한 것만이 있을 뿐, 인지할 수 없는 것은 없어요. 제가 추구하는 진리에 한 발짝 더 다가선 것 같네요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110323,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "Your help has opened up a world of potential for You'tan and me. It feels a bit foreign to me to be presented with many options, instead of one single truth... but I rather enjoy this feeling.",
+      "zh-tw": "能和憂曇做到的事，變得更多了。非唯一的可能性……原來我並不抗拒這樣的感受。",
+      "zh-cn": "能和忧昙做到的事，变得更多了。非唯一的可能性……原来我并不抗拒这样的感受。",
+      "ja": "優曇と一緒にできることが、以前よりも多くなった。それに、まだまだ未知の可能性があるようにも感じる……この感覚、嫌いじゃない。",
+      "ko": "우담과 함께 할 수 있는 일이 더 많아졌네요. 알고 보니 저는 이런 느낌을 싫어하지 않는군요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110324,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "You have helped me gain a previously unknown level of power; in return, I will use this power to its fullest extent for you.",
+      "zh-tw": "力量滿溢，超出了已知範疇。作為回饋，我會窮極這份由你賦予的未知。",
+      "zh-cn": "力量满溢，超出了已知范畴。作为回馈，我会穷极这份由你赋予的未知。",
+      "ja": "私の認知を上回る力がみなぎってくる。あなたは未知を与えてくれた。だから私は、余すことなくその未知を解き明かしてみせる。",
+      "ko": "힘이 이미 알려진 범위를 넘다 못해 넘쳐나네요. 그 보답으로 당신이 부여한 이 미지의 영역을 더 열심히 파악하겠어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110355,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "Once again, you have demonstrated an unimaginable feat. But compared with how it worked, I am now more curious about you as a person. What kind of new possibilities are you going to show me? I have never felt so much anticipation before... Clearly, you are special to me unlike anyone else.",
+      "zh-tw": "又一次，你向我展現了無法言說的「秘法」。但比起其中原理，我更好奇做出這一切的你。接下來，你還會創造什麼樣的可能？這種程度的期待……很顯然，你和其他所有人都不同，是例外的。",
+      "zh-cn": "又一次，你向我展现了无法言说的“秘法”。但比起其中原理，我更好奇做出这一切的你。接下来，你还会创造什么样的可能？这种程度的期待……很显然，你和其他所有人都不同，是例外的。",
+      "ja": "今回もまた、理を覆す「秘法」を見ることができた。でも、今は理論より……あなたの方が余程面白い。これからどんな奇想天外を成し遂げるのかしら？やはり世間の全てと一線を画すあなたは……特別な存在ね。",
+      "ko": "이번에도 말로 표현할 수 없는 '비법'을 보여주셨네요. 비법 속의 원리보다 이 모든 것을 해낸 방랑자에 대해 더 궁금해졌어요. 다음번엔 또 어떤 가능성을 만들 생각이죠? 제가 이 정도로 기대를 걸고 있다는 건... 방랑자를, 다른 사람들과는 다른 특별한 존재라고 생각하고 있다는 거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110325,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Commence healing.",
+      "zh-tw": "復愈。",
+      "zh-cn": "复愈。",
+      "ja": "癒合。",
+      "ko": "치유의 힘"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110326,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Transmiting frequency.",
+      "zh-tw": "傳頻。",
+      "zh-cn": "传频。",
+      "ja": "伝音。",
+      "ko": "주파수 전송"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110327,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "Administering first aid.",
+      "zh-tw": "彌合。",
+      "zh-cn": "弥合。",
+      "ja": "復元。",
+      "ko": "상처는 여기까지"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110328,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "Endless reverberation.",
+      "zh-tw": "彌生響徹。",
+      "zh-cn": "弥生响彻。",
+      "ja": "響き渡れ。",
+      "ko": "치유의 메아리 퍼져울려라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110329,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "Rejuvinating snow.",
+      "zh-tw": "融雪回春。",
+      "zh-cn": "融雪回春。",
+      "ja": "春よ、雪を融かせ。",
+      "ko": "만물 소생하리라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110330,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Verity shines.",
+      "zh-tw": "真理的通途。",
+      "zh-cn": "真理的通途。",
+      "ja": "真理へと至る道。",
+      "ko": "진리의 통로!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110356,
+     "title": {
+      "en": "Counterattack",
+      "zh-tw": "逆勢回擊",
+      "zh-cn": "逆势回击",
+      "ja": "パリィ",
+      "ko": "패링"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "弱點突破。",
+      "zh-cn": "弱点突破。",
+      "ja": "弱点ね。",
+      "ko": "약점 돌파!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110357,
+     "title": {
+      "en": "Summon You'tan",
+      "zh-tw": "召喚憂曇",
+      "zh-cn": "召唤忧昙",
+      "ja": "優曇を呼び出す",
+      "ko": "우담 소환"
+     },
+     "text": {
+      "en": "Conception.",
+      "zh-tw": "起念。",
+      "zh-cn": "起念。",
+      "ja": "灯れ。",
+      "ko": "이념의 구현"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110358,
+     "title": {
+      "en": "Call Back You'tan",
+      "zh-tw": "召回憂曇",
+      "zh-cn": "召回忧昙",
+      "ja": "優曇を呼び戻す",
+      "ko": "우담 리콜"
+     },
+     "text": {
+      "en": "Tranquility.",
+      "zh-tw": "俱寂。",
+      "zh-cn": "俱寂。",
+      "ja": "静かに。",
+      "ko": "적막!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110331,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "Tsk, an oversight.",
+      "zh-tw": "疏忽了。",
+      "zh-cn": "疏忽了。",
+      "ja": "うっ、何か見落としている……？",
+      "ko": "앗 소홀했네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110332,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "Ugh, such a nuisance.",
+      "zh-tw": "麻煩了。",
+      "zh-cn": "麻烦了。",
+      "ja": "くっ、理論に誤りが……？",
+      "ko": "번거롭네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110333,
+     "title": {
+      "en": "Hit: III",
+      "zh-tw": "受擊·三",
+      "zh-cn": "受击·三",
+      "ja": "ダメージ・3",
+      "ko": "피격 · Ⅲ"
+     },
+     "text": {
+      "en": "Stay vigilant.",
+      "zh-tw": "保持警惕。",
+      "zh-cn": "保持警惕。",
+      "ja": "油断は禁物。",
+      "ko": "경계심을 가져야 겠어요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110334,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "Acceptable damage.",
+      "zh-tw": "容錯區間內。",
+      "zh-cn": "容错区间内。",
+      "ja": "許容範囲内。",
+      "ko": "허용 오차 구간 내!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110335,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "I can... handle this.",
+      "zh-tw": "尚在…把握。",
+      "zh-cn": "尚在…把握。",
+      "ja": "想定通りよ……",
+      "ko": "아직... 파악 중이에요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110336,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "Strategic adjustment required.",
+      "zh-tw": "必須…轉換策略。",
+      "zh-cn": "必须…转换策略。",
+      "ja": "戦略の修正が必要よ……",
+      "ko": "전술을 바꿔야 겠어요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110337,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "Authentication failure.",
+      "zh-tw": "驗證失敗。",
+      "zh-cn": "验证失败。",
+      "ja": "検証失敗。",
+      "ko": "흐... 검증 실패..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110338,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "Inconclusive results...",
+      "zh-tw": "還沒得出結論…",
+      "zh-cn": "还没得出结论…",
+      "ja": "結論に至らなかった…",
+      "ko": "아직 결론이 나지 않았는데..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110339,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "It was... worth it...",
+      "zh-tw": "朝聞道，夕死可矣。",
+      "zh-cn": "朝闻道，夕死可矣。",
+      "ja": "朝聞夕死。",
+      "ko": "이미.. 목표는 완수하였으니... 후회는 없어요.."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110340,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "Appear before me!",
+      "zh-tw": "殘響復現。",
+      "zh-cn": "残响复现。",
+      "ja": "残響再現。",
+      "ko": "잔향이 되살아나줘요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110341,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "Embracing change.",
+      "zh-tw": "身載萬象。",
+      "zh-cn": "身载万象。",
+      "ja": "万象はこの身に。",
+      "ko": "만 가지의 모습으로"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110342,
+     "title": {
+      "en": "Intro Skill",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Leave it to me.",
+      "zh-tw": "由我處理。",
+      "zh-cn": "由我处理。",
+      "ja": "私に任せて。",
+      "ko": "제가 처리할게요!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110359,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "I stand ready.",
+      "zh-tw": "一切就緒。",
+      "zh-cn": "一切就绪。",
+      "ja": "準備完了。",
+      "ko": "준비는 모두 끝났어요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110343,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "Here we go.",
+      "zh-tw": "憑風。",
+      "zh-cn": "凭风。",
+      "ja": "風のまにまに。",
+      "ko": "바람에 의지하여"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110344,
+     "title": {
+      "en": "Grapple",
+      "zh-tw": "鉤索",
+      "zh-cn": "钩索",
+      "ja": "鉤縄",
+      "ko": "로프"
+     },
+     "text": {
+      "en": "Activating lift.",
+      "zh-tw": "借力。",
+      "zh-cn": "借力。",
+      "ja": "上昇。",
+      "ko": "힘 좀 빌릴게요!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110360,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "A new discovery.",
+      "zh-tw": "有新發現。",
+      "zh-cn": "有新发现。",
+      "ja": "新たな発見。",
+      "ko": "새로운 발견이네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110345,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110346,
+     "title": {
+      "en": "Wall Dash",
+      "zh-tw": "疾跑",
+      "zh-cn": "纵跑",
+      "ja": "壁走り",
+      "ko": "암벽 질주"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110348,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "A fruit of human civilization.",
+      "zh-tw": "收下吧，文明的饋贈。",
+      "zh-cn": "收下吧，文明的馈赠。",
+      "ja": "文明からの贈り物、ありがたくいただこう。",
+      "ko": "문명의 선물이니 받으세요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110361,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "A time well spent.",
+      "zh-tw": "也好，算是不虛此行。",
+      "zh-cn": "也好，算是不虚此行。",
+      "ja": "悪くはない。ここへ来た甲斐があった。",
+      "ko": "좋네요. 헛되지 않은 여행이에요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110362,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "You found it, and it's yours to keep.",
+      "zh-tw": "你的發現，交由你來處置。",
+      "zh-cn": "你的发现，交由你来处置。",
+      "ja": "見つけたのはあなた。私はとやかく言わないわ。",
+      "ko": "당신이 발견한 물건이니 당신것이죠."
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

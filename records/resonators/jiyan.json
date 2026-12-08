@@ -1,0 +1,6106 @@
+{
+ "ids": [
+  1404
+ ],
+ "slug": "jiyan",
+ "names": {
+  "en": "Jiyan",
+  "zh-tw": "忌炎",
+  "zh-cn": "忌炎",
+  "ja": "忌炎",
+  "ko": "기염"
+ },
+ "rarity": 5,
+ "attribute": {
+  "id": 4,
+  "names": {
+   "en": "Aero",
+   "zh-tw": "氣動",
+   "zh-cn": "气动",
+   "ja": "気動",
+   "ko": "기류"
+  }
+ },
+ "weaponType": {
+  "id": 1,
+  "names": {
+   "en": "Broadblade",
+   "zh-tw": "長刃",
+   "zh-cn": "长刃",
+   "ja": "長刃",
+   "ko": "대검"
+  }
+ },
+ "tags": [
+  {
+   "id": 2,
+   "names": {
+    "en": "Main Damage Dealer",
+    "zh-tw": "主力輸出",
+    "zh-cn": "主力输出",
+    "ja": "メインアタッカー",
+    "ko": "메인 딜러"
+   },
+   "descriptions": {
+    "en": "Powerful damage dealer",
+    "zh-tw": "擁有較強的輸出能力",
+    "zh-cn": "拥有较强的输出能力",
+    "ja": "高いダメージを出せる",
+    "ko": "비교적 강한 피해 부여 가능"
+   }
+  },
+  {
+   "id": 5,
+   "names": {
+    "en": "Heavy Attack DMG",
+    "zh-tw": "重擊傷害",
+    "zh-cn": "重击伤害",
+    "ja": "重撃ダメージ",
+    "ko": "강공격 피해"
+   },
+   "descriptions": {
+    "en": "Deals higher Heavy Attack DMG",
+    "zh-tw": "重擊傷害較高",
+    "zh-cn": "重击伤害较高",
+    "ja": "重撃のダメージが高い",
+    "ko": "비교적 높은 강공격 피해"
+   }
+  },
+  {
+   "id": 8,
+   "names": {
+    "en": "Traction",
+    "zh-tw": "牽引",
+    "zh-cn": "牵引",
+    "ja": "牽引",
+    "ko": "견인"
+   },
+   "descriptions": {
+    "en": "Pulls targets within range towards a specific position",
+    "zh-tw": "可以將一定範圍內的目標牽引至特定位置",
+    "zh-cn": "可以将一定范围内的目标牵引至特定位置",
+    "ja": "一定範囲内の敵を特定の位置まで牽引できる",
+    "ko": "일정 범위 내의 목표를 특정 위치로 끌어당기기 가능"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 839,
+      "shown": "839"
+     },
+     "Atk": {
+      "value": 35,
+      "shown": "35"
+     },
+     "Def": {
+      "value": 97,
+      "shown": "97"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 2182.3229,
+      "shown": "2182"
+     },
+     "Atk": {
+      "value": 91.0385,
+      "shown": "91"
+     },
+     "Def": {
+      "value": 248.8535,
+      "shown": "248"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 2741.6003,
+      "shown": "2741"
+     },
+     "Atk": {
+      "value": 117.2885,
+      "shown": "117"
+     },
+     "Def": {
+      "value": 311.7192,
+      "shown": "311"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 4155.6509,
+      "shown": "4155"
+     },
+     "Atk": {
+      "value": 176.2775,
+      "shown": "176"
+     },
+     "Def": {
+      "value": 471.5752,
+      "shown": "471"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 4715.0122,
+      "shown": "4715"
+     },
+     "Atk": {
+      "value": 202.5275,
+      "shown": "202"
+     },
+     "Def": {
+      "value": 534.4409,
+      "shown": "534"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 5422.0375,
+      "shown": "5422"
+     },
+     "Atk": {
+      "value": 232.022,
+      "shown": "232"
+     },
+     "Def": {
+      "value": 614.3689,
+      "shown": "614"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 5981.3988,
+      "shown": "5981"
+     },
+     "Atk": {
+      "value": 258.272,
+      "shown": "258"
+     },
+     "Def": {
+      "value": 677.2346,
+      "shown": "677"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6688.4241,
+      "shown": "6688"
+     },
+     "Atk": {
+      "value": 287.7665,
+      "shown": "287"
+     },
+     "Def": {
+      "value": 757.1626,
+      "shown": "757"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 7247.7015,
+      "shown": "7247"
+     },
+     "Atk": {
+      "value": 314.0165,
+      "shown": "314"
+     },
+     "Def": {
+      "value": 820.038,
+      "shown": "820"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 7954.7268,
+      "shown": "7954"
+     },
+     "Atk": {
+      "value": 343.511,
+      "shown": "343"
+     },
+     "Def": {
+      "value": 899.9563,
+      "shown": "899"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 8514.0881,
+      "shown": "8514"
+     },
+     "Atk": {
+      "value": 361.011,
+      "shown": "361"
+     },
+     "Def": {
+      "value": 962.8317,
+      "shown": "962"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 9221.1134,
+      "shown": "9221"
+     },
+     "Atk": {
+      "value": 390.5055,
+      "shown": "390"
+     },
+     "Def": {
+      "value": 1042.7597,
+      "shown": "1042"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 9780.4747,
+      "shown": "9780"
+     },
+     "Atk": {
+      "value": 408.0055,
+      "shown": "408"
+     },
+     "Def": {
+      "value": 1105.6254,
+      "shown": "1105"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 10487.5,
+      "shown": "10487"
+     },
+     "Atk": {
+      "value": 437.5,
+      "shown": "437"
+     },
+     "Def": {
+      "value": 1185.5534,
+      "shown": "1185"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100021,
+     "names": {
+      "en": "LF Howler Core",
+      "zh-tw": "低頻嘯叫聲核",
+      "zh-cn": "低频啸叫声核",
+      "ja": "低音・叫び音核",
+      "ko": "저주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400054,
+     "names": {
+      "en": "Roaring Rock Fist",
+      "zh-tw": "呼嘯岩拳",
+      "zh-cn": "呼啸岩拳",
+      "ja": "轟く岩拳",
+      "ko": "울부짖는 바위주먹"
+     },
+     "count": 3
+    },
+    {
+     "id": 42300060,
+     "names": {
+      "en": "Pecok Flower",
+      "zh-tw": "金陽鳳",
+      "zh-cn": "金阳凤",
+      "ja": "金陽鳳（オオゴチョウ）",
+      "ko": "공작화"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100022,
+     "names": {
+      "en": "MF Howler Core",
+      "zh-tw": "中頻嘯叫聲核",
+      "zh-cn": "中频啸叫声核",
+      "ja": "中音・叫び音核",
+      "ko": "중주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400054,
+     "names": {
+      "en": "Roaring Rock Fist",
+      "zh-tw": "呼嘯岩拳",
+      "zh-cn": "呼啸岩拳",
+      "ja": "轟く岩拳",
+      "ko": "울부짖는 바위주먹"
+     },
+     "count": 6
+    },
+    {
+     "id": 42300060,
+     "names": {
+      "en": "Pecok Flower",
+      "zh-tw": "金陽鳳",
+      "zh-cn": "金阳凤",
+      "ja": "金陽鳳（オオゴチョウ）",
+      "ko": "공작화"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100022,
+     "names": {
+      "en": "MF Howler Core",
+      "zh-tw": "中頻嘯叫聲核",
+      "zh-cn": "中频啸叫声核",
+      "ja": "中音・叫び音核",
+      "ko": "중주파수 포효 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400054,
+     "names": {
+      "en": "Roaring Rock Fist",
+      "zh-tw": "呼嘯岩拳",
+      "zh-cn": "呼啸岩拳",
+      "ja": "轟く岩拳",
+      "ko": "울부짖는 바위주먹"
+     },
+     "count": 9
+    },
+    {
+     "id": 42300060,
+     "names": {
+      "en": "Pecok Flower",
+      "zh-tw": "金陽鳳",
+      "zh-cn": "金阳凤",
+      "ja": "金陽鳳（オオゴチョウ）",
+      "ko": "공작화"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400054,
+     "names": {
+      "en": "Roaring Rock Fist",
+      "zh-tw": "呼嘯岩拳",
+      "zh-cn": "呼啸岩拳",
+      "ja": "轟く岩拳",
+      "ko": "울부짖는 바위주먹"
+     },
+     "count": 12
+    },
+    {
+     "id": 42300060,
+     "names": {
+      "en": "Pecok Flower",
+      "zh-tw": "金陽鳳",
+      "zh-cn": "金阳凤",
+      "ja": "金陽鳳（オオゴチョウ）",
+      "ko": "공작화"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400054,
+     "names": {
+      "en": "Roaring Rock Fist",
+      "zh-tw": "呼嘯岩拳",
+      "zh-cn": "呼啸岩拳",
+      "ja": "轟く岩拳",
+      "ko": "울부짖는 바위주먹"
+     },
+     "count": 16
+    },
+    {
+     "id": 42300060,
+     "names": {
+      "en": "Pecok Flower",
+      "zh-tw": "金陽鳳",
+      "zh-cn": "金阳凤",
+      "ja": "金陽鳳（オオゴチョウ）",
+      "ko": "공작화"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1001101,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Lone Lance",
+    "zh-tw": "孤槍止戈",
+    "zh-cn": "孤枪止戈",
+    "ja": "戈にて穿つ槍",
+    "ko": "고독한 창"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nPerform up to 5 consecutive attacks, dealing Aero DMG.\n\nHeavy Attack\nConsume Stamina to thrust forward, dealing Aero DMG.\n\nHeavy Attack: Windborne Strike\nHold Basic Attack during Heavy Attack to cast Windborne Strike after Heavy Attack ends, dealing Aero DMG.\n\nHeavy Attack: Abyssal Slash\nRelease Basic Attack during Heavy Attack to cast Abyssal Slash after Heavy Attack ends, dealing Aero DMG.\n\nMid-Air Attack\nConsume Stamina to perform a Plunging Attack while in mid-air, dealing Aero DMG.\nAfter performing the Plunging Attack, use Basic Attack to perform a follow-up attack, dealing Aero DMG.\n\nMid-Air Attack: Banner of Triumph\nAfter casting Heavy Attack Windborne Strike or Resonance Skill Windqueller in mid-air, Jiyan can perform a mid-air attack, dealing Aero DMG.\n\nDodge Counter\nUse Basic Attack after a successful Dodge to attack the target, dealing Aero DMG.",
+    "zh-tw": "普攻\n進行至多5段的連續攻擊，造成氣動傷害。\n\n重擊\n消耗耐力進行突刺攻擊，造成氣動傷害。\n\n重擊·凌空擊\n若在重擊期間按住普攻，\n會在重擊結束後施放凌空擊，造成氣動傷害。\n\n重擊·潛淵斬\n若在重擊期間鬆開普攻，\n會在重擊結束後施放潛淵斬，造成氣動傷害。\n\n空中攻擊\n消耗耐力進行空中下落攻擊，造成氣動傷害。\n在下落攻擊後一定時間內短按普攻，將會追擊目標，造成氣動傷害。\n\n空中攻擊·長空不墜\n施放重擊凌空擊或在空中施放共鳴技能槍掃風定後，可以進行浮空攻擊，造成氣動傷害。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成氣動傷害。",
+    "zh-cn": "普攻\n进行至多5段的连续攻击，造成气动伤害。\n\n重击\n消耗耐力进行突刺攻击，造成气动伤害。\n\n重击·凌空击\n若在重击期间按住普攻，会在重击结束后施放凌空击，造成气动伤害。\n\n重击·潜渊斩\n若在重击期间松开普攻，会在重击结束后施放潜渊斩，造成气动伤害。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成气动伤害。\n在下落攻击后一定时间内短按普攻，将会追击目标，造成气动伤害。\n\n空中攻击·长空不坠\n施放重击凌空击或在空中施放共鸣技能枪扫风定一定时间内，可以进行浮空攻击，造成气动伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成气动伤害。",
+    "ja": "通常攻撃\n最大5段で気動ダメージを与える。\n\n重撃\nスタミナを消費し突進攻撃を行い、気動ダメージを与える。\n\n重撃・凌空撃\n重撃中に通常攻撃ボタンを押したままにすると、重撃終了後に凌空撃が発動され、気動ダメージを与える。\n\n重撃・潜淵斬\n重撃中に通常攻撃ボタンを離すと、重撃終了後に潜淵斬が発動され、気動ダメージを与える。\n\n空中攻撃\nスタミナを消費し、空中から地面の敵に槍で刺して気動ダメージを与える。\n落下攻撃直後に、通常攻撃を使うと1段の追加攻撃を発動可能。追加攻撃は気動ダメージを与える。\n\n空中攻撃・不墜\n重撃凌空撃または共鳴スキル定風発動後は、空中で攻撃を行え、気動ダメージを与える。\n\n回避反撃\n回避成功直後に通常攻撃を使うと、攻撃を発動し、敵に気動ダメージを与える。",
+    "ko": "일반 공격\n최대 5단 연속 공격을 가하여 기류 피해를 가한다.\n\n강공격\n스태미나를 소모하여 돌진 공격을 가하여 기류 피해를 가한다.\n\n강공격·용의 승천\n강공격 기간 일반 공격을 누를 시 강공격 종료 후 용의 승천이 발동되며 기류 피해를 가한다.\n\n강공격·은신참\n강공격 기간 일반 공격을 뗄 시, 강공격 종료 후 은신참을 발동하여 기류 피해를 가한다.\n\n공중 공격\n스태미나을 소모하여 공중 낙하 공격을 하여 기류 피해를 가한다.\n낙하 공격 후 일정 시간 내에 일반 공격을 짧게 누르면 목표에게 추가 공격을 가하여 기류 피해를 입힌다.\n\n공중 공격·청룡의 낙하\n강공격 용의 승천 또는 공중에서 공명 스킬 돌진의 창 발동 후의 일정 시간 내에 공중 공격을 가하여 기류 피해를 입힐 수 있다.\n\n회피 반격\n회피 성공 후 일정 기간 내에 일반 공격을 짧게 누르면 목표에 공격을 가하여 기류 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Aero DMG.\n\nHeavy Attack\nConsume STA to deal Aero DMG.\n\nHeavy Attack: Windborne Strike\nHold Basic Attack during Heavy Attack to cast Windborne Strike, dealing Aero DMG after the Heavy Attack ends.\n\nHeavy Attack: Abyssal Slash\nRelease Basic Attack during Heavy Attack to cast Abyssal Slash, dealing Aero DMG after the Heavy Attack ends.\n\nMid-air Attack\nConsume STA to deal Aero DMG.\nUse Basic Attack after Plunging Attack to deal Aero DMG.\n\nMid-air Attack: Banner of Triumph\nAfter casting Heavy Attack Windborne Strike or Resonance Skill Windqueller in mid-air, use Basic Attack to deal Aero DMG.\n\nDodge Counter\nDeal Aero DMG.",
+    "zh-tw": "普攻\n造成氣動傷害。\n\n重擊\n造成氣動傷害。\n\n重擊·凌空擊\n若在重擊期間按住普攻，會在重擊結束後施放凌空擊，造成氣動傷害。\n\n重擊·潛淵斬\n若在重擊期間鬆開普攻，會在重擊結束後施放潛淵斬，造成氣動傷害。\n\n空中攻擊\n消耗耐力，造成氣動傷害。\n在下落攻擊後一定時間內短按普攻，造成氣動傷害。\n\n空中攻擊·長空不墜\n施放重擊凌空擊或在空中施放共鳴技能槍掃風定一定時間內，短按普攻，造成氣動傷害。\n\n閃避反擊\n造成氣動傷害。",
+    "zh-cn": "普攻\n造成气动伤害。\n\n重击\n造成气动伤害。\n\n重击·凌空击\n若在重击期间按住普攻，会在重击结束后施放凌空击，造成气动伤害。\n\n重击·潜渊斩\n若在重击期间松开普攻，会在重击结束后施放潜渊斩，造成气动伤害。\n\n空中攻击\n消耗耐力，造成气动伤害。\n在下落攻击后一定时间内短按普攻，造成气动伤害。\n\n空中攻击·长空不坠\n施放重击凌空击或在空中施放共鸣技能枪扫风定一定时间内，短按普攻，造成气动伤害。\n\n闪避反击\n造成气动伤害。",
+    "ja": "通常攻撃\n気動ダメージを与える。\n\n重撃\n気動ダメージを与える。\n\n重撃・凌空撃\n重撃中に通常攻撃ボタンを押したままにすると、重撃終了後に凌空撃が発動され、気動ダメージを与える。\n\n重撃・潜淵斬\n重撃中に通常攻撃ボタンを離すと、重撃終了後に潜淵斬が発動され、気動ダメージを与える。\n\n空中攻撃\nスタミナを消費し、気動ダメージを与える。\n落下攻撃直後に、通常攻撃を使うと、気動ダメージを与える。\n\n空中攻撃・不墜\n重撃凌空撃または共鳴スキル定風発動直後に、通常攻撃を使うと気動ダメージを与える。\n\n回避反撃\n気動ダメージを与える。",
+    "ko": "일반 공격\n기류 피해를 입힌다.\n\n강공격\n기류 피해를 입힌다.\n\n강공격 · 용의 승천\n강공격 기간 일반 공격을 누를 시 강공격 종료 후 용의 승천이 발동되며 기류 피해를 입힌다.\n\n강공격 · 은신참\n강공격 기간 일반 공격을 취소할 시, 강공격 종료 후 은신참을 발동하여 기류 피해를 입힌다.\n\n공중 공격\n스태미나를 소모하여 기류 피해를 입힌다.\n낙하 공격 후 일정 시간 내에일반 공격을 짧게 눌러 기류 피해를 입힌다.\n\n공중 공격 · 청룡의 낙하\n강공격 용의 승천 혹은 공중에서 공명 스킬 돌진의 창 발동 후 일정 시간 내에 일반 공격을 사용하여 기류 피해를 입힌다.\n\n회피 반격\n기류 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "36.80%",
+      "39.81%",
+      "42.83%",
+      "47.05%",
+      "50.07%",
+      "53.54%",
+      "58.37%",
+      "63.20%",
+      "68.03%",
+      "73.16%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "22.00%",
+      "23.80%",
+      "25.60%",
+      "28.13%",
+      "29.93%",
+      "32.01%",
+      "34.89%",
+      "37.78%",
+      "40.67%",
+      "43.73%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "18.30%*5",
+      "19.80%*5",
+      "21.30%*5",
+      "23.40%*5",
+      "24.90%*5",
+      "26.62%*5",
+      "29.02%*5",
+      "31.43%*5",
+      "33.83%*5",
+      "36.38%*5"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 4 DMG",
+      "zh-tw": "第四段傷害",
+      "zh-cn": "第四段伤害",
+      "ja": "4段目ダメージ",
+      "ko": "4단 피해"
+     },
+     "values": [
+      "33.30%*2",
+      "36.03%*2",
+      "38.76%*2",
+      "42.58%*2",
+      "45.31%*2",
+      "48.45%*2",
+      "52.82%*2",
+      "57.19%*2",
+      "61.56%*2",
+      "66.20%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 5 DMG",
+      "zh-tw": "第五段傷害",
+      "zh-cn": "第五段伤害",
+      "ja": "5段目ダメージ",
+      "ko": "5단 피해"
+     },
+     "values": [
+      "11.87%*7+77.18%*2",
+      "12.84%*7+83.51%*2",
+      "13.82%*7+89.84%*2",
+      "15.18%*7+98.70%*2",
+      "16.15%*7+105.03%*2",
+      "17.27%*7+112.31%*2",
+      "18.83%*7+122.44%*2",
+      "20.39%*7+132.56%*2",
+      "21.95%*7+142.69%*2",
+      "23.60%*7+153.45%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "11.16%*6",
+      "12.08%*6",
+      "12.99%*6",
+      "14.27%*6",
+      "15.19%*6",
+      "16.24%*6",
+      "17.71%*6",
+      "19.17%*6",
+      "20.64%*6",
+      "22.20%*6"
+     ]
+    },
+    {
+     "label": {
+      "en": "Windborne Strike Damage",
+      "zh-tw": "凌空擊傷害",
+      "zh-cn": "凌空击伤害",
+      "ja": "凌空撃ダメージ",
+      "ko": "용의 승천 피해"
+     },
+     "values": [
+      "53.30%",
+      "57.67%",
+      "62.04%",
+      "68.16%",
+      "72.53%",
+      "77.55%",
+      "84.54%",
+      "91.54%",
+      "98.53%",
+      "105.96%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Abyssal Slash Damage",
+      "zh-tw": "潛淵斬傷害",
+      "zh-cn": "潜渊斩伤害",
+      "ja": "潜淵斬ダメージ",
+      "ko": "은신참 피해"
+     },
+     "values": [
+      "41.10%",
+      "44.47%",
+      "47.84%",
+      "52.55%",
+      "55.92%",
+      "59.80%",
+      "65.19%",
+      "70.58%",
+      "75.98%",
+      "81.71%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack DMG",
+      "zh-tw": "空中攻擊傷害",
+      "zh-cn": "空中攻击伤害",
+      "ja": "空中攻撃ダメージ",
+      "ko": "공중 공격 피해"
+     },
+     "values": [
+      "62.00%",
+      "67.08%",
+      "72.16%",
+      "79.28%",
+      "84.36%",
+      "90.21%",
+      "98.35%",
+      "106.48%",
+      "114.61%",
+      "123.26%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Banner Of Triumph Damage",
+      "zh-tw": "長空不墜傷害",
+      "zh-cn": "长空不坠伤害",
+      "ja": "不墜ダメージ",
+      "ko": "청룡의 낙하 피해"
+     },
+     "values": [
+      "40.00%",
+      "43.28%",
+      "46.56%",
+      "51.15%",
+      "54.43%",
+      "58.20%",
+      "63.45%",
+      "68.70%",
+      "73.94%",
+      "79.52%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack Follow-Up DMG",
+      "zh-tw": "空中攻擊追擊傷害",
+      "zh-cn": "空中攻击追击伤害",
+      "ja": "空中攻撃追加攻撃ダメージ",
+      "ko": "공중 공격 추가 공격 피해"
+     },
+     "values": [
+      "78.30%",
+      "84.72%",
+      "91.14%",
+      "100.13%",
+      "106.55%",
+      "113.93%",
+      "124.20%",
+      "134.48%",
+      "144.75%",
+      "155.66%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "63.30%*2",
+      "68.49%*2",
+      "73.68%*2",
+      "80.94%*2",
+      "86.13%*2",
+      "92.10%*2",
+      "100.41%*2",
+      "108.71%*2",
+      "117.02%*2",
+      "125.84%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack STA Cost",
+      "zh-tw": "重擊耐力消耗",
+      "zh-cn": "重击耐力消耗",
+      "ja": "重撃スタミナ消費",
+      "ko": "강공격 스태미나 소모"
+     },
+     "values": [
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊耐力消耗",
+      "zh-cn": "空中攻击耐力消耗",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001102,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Windqueller",
+    "zh-tw": "槍掃風定",
+    "zh-cn": "枪扫风定",
+    "ja": "定風",
+    "ko": "돌진의 창"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Dash forward a certain distance, dealing Aero DMG.\n\nCan be cast in the air.",
+    "zh-tw": "向前突進一定距離，造成氣動傷害。\n\n可在空中施放。",
+    "zh-cn": "向前突进一定距离，造成气动伤害。\n\n可在空中施放。",
+    "ja": "前方へ突進し、気動ダメージを与える。\n\n空中で発動可能。",
+    "ko": "일정 거리를 앞으로 돌진하며 기류 피해를 가한다.\n\n공중에서 시전이 가능하다"
+   },
+   "summary": {
+    "en": "Deal Aero DMG.",
+    "zh-tw": "造成氣動傷害。",
+    "zh-cn": "造成气动伤害。",
+    "ja": "気動ダメージを与える。",
+    "ko": "기류 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "53.50%*4",
+      "57.88%*4",
+      "62.27%*4",
+      "68.41%*4",
+      "72.80%*4",
+      "77.84%*4",
+      "84.86%*4",
+      "91.88%*4",
+      "98.90%*4",
+      "106.36%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "16",
+      "16",
+      "16",
+      "16",
+      "16",
+      "16",
+      "16",
+      "16",
+      "16",
+      "16"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001103,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Emerald Storm - Prelude",
+    "zh-tw": "蒼躣八荒·謀定",
+    "zh-cn": "苍躣八荒·谋定",
+    "ja": "蒼渡八荒・謀定",
+    "ko": "승천하는 청룡·결정"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "After releasing Emerald Storm - Prelude, Jiyan enters Qingloong Mode.\n\nQingloong Mode\nJiyan has increased resistance to interruption.\nBasic Attack, Heavy Attack and Dodge Counter are replaced with Heavy Attack Lance of Qingloong.\n\nHeavy Attack: Lance of Qingloong\nPerform up to 3 consecutive attacks, dealing Aero DMG, considered as Heavy Attack DMG.",
+    "zh-tw": "施放蒼躣八荒·謀定後，忌炎進入破陣狀態。\n\n破陣狀態\n·忌炎的抗打斷能力提升；\n·普攻、重擊和閃避反擊替換為重擊破陣之槍。\n\n重擊·破陣之槍\n進行最多3段的連續攻擊，造成氣動傷害，此次傷害為重擊傷害。",
+    "zh-cn": "施放苍躣八荒·谋定后，忌炎进入破阵状态。\n\n破阵状态\n·忌炎的抗打断能力提升;\n·普攻、重击和闪避反击替换为重击破阵之枪。\n\n重击·破阵之枪\n进行最多3段的连续攻击，造成气动伤害，此次伤害为重击伤害。",
+    "ja": "蒼渡八荒・謀定発動後、忌炎は破陣状態に入る。\n\n破陣状態\n・忌炎の中断耐性アップ\n・通常攻撃、重撃および回避反撃が破陣の槍に代わる。\n\n重撃・破陣の槍\n最大3段の連続攻撃を行い、気動ダメージを与える。このダメージは重撃ダメージと見なされる。",
+    "ko": "승천하는 청룡·결정 발동 후, 기염은 파진 상태에 들어간다.\n\n파진 상태\n·기염의 경직 저항력이 향상된다.\n·일반 공격, 강공격 및 회피 반격이 강공격 파진의 창으로 전환된다.\n\n강공격 · 파진의 창\n최대 3단 연속 공격으로 기류 피해를 가하며, 해당 피해는 강공격 피해로 적용된다"
+   },
+   "summary": {
+    "en": "After Emerald Storm - Prelude, Jiyan enters Qingloong Mode.\n\nQingloong Mode\n- Jiyan's resistance to interruption increases.\n- Basic Attack, Heavy Attack, and Dodge Counter are replaced with Heavy Attack Lance of Qingloong.\n\nHeavy Attack: Lance of Qingloong\nDeal Aero DMG.",
+    "zh-tw": "施放蒼躣八荒·謀定後，忌炎進入破陣狀態。\n\n破陣狀態\n·忌炎的抗打斷能力提升;\n·普攻、重擊和閃避反擊替換為重擊破陣之槍。\n\n重擊·破陣之槍\n造成氣動傷害。",
+    "zh-cn": "施放苍躣八荒·谋定后，忌炎进入破阵状态。\n\n破阵状态\n·忌炎的抗打断能力提升;\n·普攻、重击和闪避反击替换为重击破阵之枪。\n\n重击·破阵之枪\n造成气动伤害。",
+    "ja": "蒼渡八荒・謀定発動後、忌炎は破陣状態に入る。\n\n破陣状態\n・忌炎の中断耐性アップ。\n・通常攻撃、重撃および回避反撃が重撃破陣の槍に代わる。\n\n重撃・破陣の槍\n気動ダメージを与える。",
+    "ko": "승천하는 청룡 · 결정 발동 후, 기염은 파진 상태에 진입한다.\n\n 파진 상태\n · 기염의 경직 저항력이 증가된다.\n · 일반 공격, 강공격 및 회피 반격이 강공격 파진의 창으로 대체된다.\n\n 강공격 · 파진의 창\n 기류 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Lance of Qingloong Stage 1 DMG",
+      "zh-tw": "破陣之槍第一段傷害",
+      "zh-cn": "破阵之枪第一段伤害",
+      "ja": "破陣の槍1段目ダメージ",
+      "ko": "파진의 창 1단 피해"
+     },
+     "values": [
+      "32.95%*8",
+      "35.66%*8",
+      "38.36%*8",
+      "42.14%*8",
+      "44.84%*8",
+      "47.95%*8",
+      "52.28%*8",
+      "56.60%*8",
+      "60.93%*8",
+      "65.52%*8"
+     ]
+    },
+    {
+     "label": {
+      "en": "Lance Of Qingloong Stage 2 DMG",
+      "zh-tw": "破陣之槍第二段傷害",
+      "zh-cn": "破阵之枪第二段伤害",
+      "ja": "破陣の槍2段目ダメージ",
+      "ko": "파진의 창 2단 피해"
+     },
+     "values": [
+      "30.96%*8",
+      "33.49%*8",
+      "36.03%*8",
+      "39.59%*8",
+      "42.13%*8",
+      "45.05%*8",
+      "49.11%*8",
+      "53.17%*8",
+      "57.23%*8",
+      "61.55%*8"
+     ]
+    },
+    {
+     "label": {
+      "en": "Lance Of Qingloong Stage 3 DMG",
+      "zh-tw": "破陣之槍第三段傷害",
+      "zh-cn": "破阵之枪第三段伤害",
+      "ja": "破陣の槍3段目ダメージ",
+      "ko": "파진의 창 3단 피해"
+     },
+     "values": [
+      "33.58%*8",
+      "36.33%*8",
+      "39.08%*8",
+      "42.94%*8",
+      "45.69%*8",
+      "48.86%*8",
+      "53.27%*8",
+      "57.67%*8",
+      "62.08%*8",
+      "66.76%*8"
+     ]
+    },
+    {
+     "label": {
+      "en": "Qingloong Mode Duration",
+      "zh-tw": "破陣狀態持續時間",
+      "zh-cn": "破阵状态持续时间",
+      "ja": "破陣状態持続時間",
+      "ko": "파진 상태 지속 시간"
+     },
+     "values": [
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001104,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Heavenly Balance",
+    "zh-tw": "垂天平瀾",
+    "zh-cn": "垂天平澜",
+    "ja": "波乱平定",
+    "ko": "수천평란"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "After casting the Intro Skill Tactical Strike, Jiyan's ATK is increased by 10% for 15s.",
+    "zh-tw": "施放變奏技能攻其不備後，忌炎的攻擊提升10%，持續15秒。",
+    "zh-cn": "施放变奏技能攻其不备后，忌炎的攻击提升10%，持续15秒。",
+    "ja": "変奏スキル不意打発動後、忌炎の攻撃力が10%アップ。15秒間持続。",
+    "ko": "변주 스킬 청룡의 습격 발동 후, 기염의 공격력이 10% 증가하며, 15초간 지속된다"
+   },
+   "summary": {
+    "en": "After casting Intro Skill Tactical Strike, Jiyan's ATK is increased by 10% for 15s.",
+    "zh-tw": "施放變奏技能攻其不備後，忌炎的攻擊提升10%，持續15秒。",
+    "zh-cn": "施放变奏技能攻其不备后，忌炎的攻击提升10%，持续15秒。",
+    "ja": "変奏スキル不意打発動後、忌炎の攻撃力が10%アップ。15秒間持続。",
+    "ko": "변주 스킬 청룡의 습격 발동 후, 기염의 공격력이 10% 증가하며, 15초간 지속된다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001105,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Tempest Taming",
+    "zh-tw": "蘊風集流",
+    "zh-cn": "蕴风集流",
+    "ja": "疾風招来",
+    "ko": "온풍집류"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When Jiyan's attacks hit a target, Jiyan's Crit. DMG is increased by 12% for 8s.",
+    "zh-tw": "攻擊命中目標時，忌炎的暴擊傷害提升12%，持續8秒。",
+    "zh-cn": "攻击命中目标时，忌炎的暴击伤害提升12%，持续8秒。",
+    "ja": "敵に命中した時、忌炎のクリティカルダメージが12%アップ、8秒間持続。",
+    "ko": "공격으로 목표 명중 시, 기염의 크리티컬 피해가 12% 증가하며, 8초간 지속된다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001106,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Tactical Strike",
+    "zh-tw": "攻其不備",
+    "zh-cn": "攻其不备",
+    "ja": "不意打",
+    "ko": "청룡의 습격"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Jiyan pierces the target in mid-air, dealing Aero DMG.",
+    "zh-tw": "忌炎手持長槍，自空中刺向目標，造成氣動傷害。",
+    "zh-cn": "忌炎手持长枪，自空中刺向目标，造成气动伤害。",
+    "ja": "忌炎が槍を手に取り、空から敵に攻撃を仕掛け、気動ダメージを与える。",
+    "ko": "기염이 창을 들고, 공중에서 목표를 찌르고, 기류 피해를 가한다"
+   },
+   "summary": {
+    "en": "Deal Aero DMG.",
+    "zh-tw": "造成氣動傷害。",
+    "zh-cn": "造成气动伤害。",
+    "ja": "気動ダメージを与える。",
+    "ko": "기류 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "100.00%",
+      "108.20%",
+      "116.40%",
+      "127.88%",
+      "136.08%",
+      "145.51%",
+      "158.63%",
+      "171.75%",
+      "184.87%",
+      "198.81%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001107,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Qingloong at War",
+    "zh-tw": "蒼龍破陣",
+    "zh-cn": "苍龙破阵",
+    "ja": "蒼龍破陣",
+    "ko": "청룡파진"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "When casting Resonance Skill Windqueller, if Jiyan has 30 or more \"Resolve\", he consumes 30 \"Resolve\" to increase the DMG of this Resonance Skill Windqueller by 20%.\nWhen Jiyan is in Qingloong Mode, DMG of Resonance Skill Windqueller is increased by 20% and no longer consumes \"Resolve\".\n\nResonance Liberation: Emerald Storm - Finale\nWhen casting Resonance Liberation Emerald Storm - Prelude, if Jiyan has 30 \"Resolve\" or more, he will consume 30 \"Resolve\" to cast Emerald Storm - Finale, dealing Aero DMG, considered as Heavy Attack DMG.\nEmerald Storm: Finale can be cast in mid-air at low altitude.\n\nResolve\nJiyan can hold up to 60 Resolve.\nJiyan gains \"Resolve\" when his Normal Attack Lone Lance hits the target.\nJiyan gains \"Resolve\" when the Intro Skill Tactical Strike hits the target.\n\"Resolve\" will gradually decrease if Jiyan does not hit a target within 15s.",
+    "zh-tw": "施放共鳴技能槍掃風定時，若積攢30點以上【破陣值】，則消耗30點【破陣值】，此次共鳴技能槍掃風定傷害提升20%。\n處於破陣狀態時，共鳴技能槍掃風定傷害提升20%，且不再消耗【破陣值】。\n\n共鳴解放·蒼躣八荒·後動\n施放共鳴解放蒼躣八荒·謀定時，若積攢30點以上【破陣值】，則消耗30點【破陣值】，施放蒼躣八荒·後動，造成氣動傷害，此次傷害為重擊傷害。\n可在低空中施放蒼躣八荒·後動。\n\n破陣值的獲取規則\n【破陣值】上限60點。\n常態攻擊孤槍止戈命中目標時積攢【破陣值】。\n變奏技能攻其不備命中目標時積攢【破陣值】。\n若在15秒內，忌炎沒有命中目標，【破陣值】會逐漸減少。",
+    "zh-cn": "施放共鸣技能枪扫风定时，若积攒30点以上【破阵值】，则消耗30点【破阵值】，此次共鸣技能枪扫风定伤害提升20%。\n处于破阵状态时，共鸣技能枪扫风定伤害提升20%，且不再消耗【破阵值】。\n\n共鸣解放·苍躣八荒·后动\n施放共鸣解放苍躣八荒·谋定时，若积攒30点以上【破阵值】，则消耗30点【破阵值】，施放苍躣八荒·后动，造成气动伤害，此次伤害为重击伤害。\n可在低空中施放苍躣八荒·后动。\n\n破阵值的获取规则\n【破阵值】上限60点。\n常态攻击孤枪止戈命中目标时积攒【破阵值】。\n变奏技能攻其不备命中目标时积攒【破阵值】。\n若在15秒内，忌炎没有命中目标，【破阵值】会逐渐减少。",
+    "ja": "共鳴スキル定風を使う時に【破陣値】が30Pt以上溜まった場合、【破陣値】を30Pt消費し、今回の共鳴スキル定風のダメージが20%アップ。\n破陣状態中は、共鳴スキル定風のダメージが20%アップ、さらに【破陣値】を消費せずに使用可能になる。\n\n共鳴解放・蒼渡八荒・後手\n共鳴解放蒼渡八荒・謀定を使う時に【破陣値】が30Pt以上溜まった場合、【破陣値】を30Pt消費し、蒼渡八荒・後手を発動し、気動ダメージを与える。このダメージは重撃ダメージと見なされる。  蒼渡八荒・後手は低空中でも発動可能。\n\n破陣値獲得方法\n破陣値は最大60Pt。\n基本攻撃戈にて穿つ槍で敵に命中すると【破陣値】を獲得する。\n変奏スキル不意打で敵に命中すると【破陣値】を獲得する。\n忌炎が15秒間敵に命中していない場合、【破陣値】は徐々に減少していく。",
+    "ko": "공명 스킬 돌진의 창 발동 시, 누적된 「파진치」가 30pt 이상일 시, 30pt의 「파진치」를 소모하여 이번 공명 스킬 돌진의 창의 피해를 20% 증가시킨다.\n파진 상태일 시, 공명 스킬 돌진의 창 피해가 20% 증가되며, 「파진치」는 더 이상 소모되지 않는다.\n\n공명 해방 · 승천하는 청룡 · 처형\n공명 해방 승천하는 청룡 · 결정 발동 시, 누적된 「파진치」가 30pt 이상일 시, 30pt의 「파진치」를 소모하여 승천하는 청룡 · 처형을 발동하고 기류 피해를 입힌다. 해당 피해는 강공격 피해로 적용된다.\n낮은 공중에서 승천하는 청룡 · 처형을 발동할 수 있다.\n\n「파진치」 획득 규칙\n「파진치」 최대 누적 가능: 60pt\n기본 공격 고독한 창이 목표에 명중 시 「파진치」를 누적한다.\n변주 스킬 청룡의 습격이 목표에 명중 시 「파진치」를 누적한다.\n15초 이내에 기염이 목표를 명중시키지 못할 시 「파진치」는 점차 감소된다"
+   },
+   "summary": {
+    "en": "When casting Resonance Skill Windqueller, if Jiyan has 30 or more Resolve, he consumes 30 Resolve to increase the damage of this Resonance Skill Windqueller by 20%.\nWhen Jiyan is in Qingloong Mode, damage from Resonance Skill Windqueller is increased by 20% and no longer consumes Resolve.\n\nResonance Liberation: Emerald Storm - Finale\nWhen casting Resonance Liberation Emerald Storm - Prelude, if Jiyan has 30 Resolve or more, he consumes 30 Resolve to cast Emerald Storm - Finale, dealing Aero DMG.\n\nResolve\nJiyan can hold up to 60 Resolve.\nJiyan gains Resolve through Normal Attack and Intro Skill.\nResolve will gradually decrease if Jiyan does not hit a target within 15s.",
+    "zh-tw": "施放共鳴技能槍掃風定時，若積攢30點以上【破陣值】，則消耗30點【破陣值】，此次共鳴技能槍掃風定傷害提升20%。\n處於破陣狀態時，共鳴技能槍掃風定傷害提升20%，且不再消耗【破陣值】。\n\n共鳴解放·蒼躣八荒·後動\n施放共鳴解放蒼躣八荒·謀定時，若積攢30點以上【破陣值】，則消耗30點【破陣值】，施放蒼躣八荒·後動，造成氣動傷害。\n\n破陣值獲取規則\n【破陣值】上限60點。\n【破陣值】的獲取途徑：常態攻擊、變奏技能\n若在15秒內，忌炎沒有命中目標，【破陣值】會逐漸減少。",
+    "zh-cn": "施放共鸣技能枪扫风定时，若积攒30点以上【破阵值】，则消耗30点【破阵值】，此次共鸣技能枪扫风定伤害提升20%。\n处于破阵状态时，共鸣技能枪扫风定伤害提升20%，且不再消耗【破阵值】。\n\n共鸣解放·苍躣八荒·后动\n施放共鸣解放苍躣八荒·谋定时，若积攒30点以上【破阵值】，则消耗30点【破阵值】，施放苍躣八荒·后动，造成气动伤害。\n\n破阵值获取规则\n【破阵值】上限60点。\n【破阵值】的获取途径：常态攻击、变奏技能\n若在15秒内，忌炎没有命中目标，【破阵值】会逐渐减少。",
+    "ja": "共鳴スキル定風を使う時に【破陣値】が30Pt以上溜まった場合、【破陣値】を30Pt消費し、今回の共鳴スキル定風のダメージが20%アップ。\n破陣状態中は、共鳴スキル定風のダメージが20%アップ、さらに【破陣値】を消費せずに使用可能になる。\n\n共鳴解放・蒼渡八荒・後手\n共鳴解放蒼渡八荒・謀定を使う時に【破陣値】が30Pt以上溜まった場合、【破陣値】を30Pt消費し、蒼渡八荒・後手を発動し、気動ダメージを与える。\n\n【破陣値】の獲得について\n破陣値は最大60Pt。\n【破陣値】の獲得方法：基本攻撃、変奏スキル\n15秒間敵に命中していない場合、【破陣値】は徐々に減少していく。",
+    "ko": "공명 스킬 돌진의 창 발동 시, 누적된 「파진치」가 30pt 이상일 경우, 30pt의 「파진치」를 소모하여 이번 공명 스킬 돌진의 창의 피해가 20% 증가된다.\n 파진 상태일 시, 공명 스킬 돌진의 창 피해가 20% 증가되며, 「파진치」는 더 이상 소모되지 않는다.\n\n 공명 해방 · 승천하는 청룡 · 처형\n 공명 해방 승천하는 청룡 · 결정 발동 시, 누적된 「파진치」가 30pt 이상이면, 30pt의 「파진치」를 소모하여 승천하는 청룡 · 처형을 발동하고 기류 피해를 입힌다.\n\n 「파진치」 획득 규칙\n 「파진치」 최대 누적 가능: 60pt\n 「파진치」 획득 방법: 기본 공격, 변주 스킬\n 15초 이내에 기염이 목표를 명중시키지 못할 시 「파진치」는 점차 감소된다"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Emerald Storm: Finale Damage",
+      "zh-tw": "蒼躣八荒·後動傷害",
+      "zh-cn": "苍躣八荒·后动伤害",
+      "ja": "蒼渡八荒・後手ダメージ",
+      "ko": "승천하는 청룡·처형 피해"
+     },
+     "values": [
+      "71.88%*2+215.64%",
+      "77.77%*2+233.33%",
+      "83.67%*2+251.01%",
+      "91.92%*2+275.77%",
+      "97.81%*2+293.45%",
+      "104.59%*2+313.78%",
+      "114.02%*2+342.08%",
+      "123.45%*2+370.37%",
+      "132.88%*2+398.66%",
+      "142.91%*2+428.73%"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020041,
+       "names": {
+        "en": "Waveworn Residue 210",
+        "zh-tw": "海蝕嵌合體210",
+        "zh-cn": "海蚀嵌合体210",
+        "ja": "海蝕キメラ210",
+        "ko": "비명 이상 키메라 210"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020042,
+       "names": {
+        "en": "Waveworn Residue 226",
+        "zh-tw": "海蝕嵌合體226",
+        "zh-cn": "海蚀嵌合体226",
+        "ja": "海蝕キメラ226",
+        "ko": "비명 이상 키메라 226"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020043,
+       "names": {
+        "en": "Waveworn Residue 235",
+        "zh-tw": "海蝕嵌合體235",
+        "zh-cn": "海蚀嵌合体235",
+        "ja": "海蝕キメラ235",
+        "ko": "비명 이상 키메라 235"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020044,
+       "names": {
+        "en": "Waveworn Residue 239",
+        "zh-tw": "海蝕嵌合體239",
+        "zh-cn": "海蚀嵌合体239",
+        "ja": "海蝕キメラ239",
+        "ko": "비명 이상 키메라 239"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001108,
+   "type": 7,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Skillful Cooking",
+    "zh-tw": "巧手烹調",
+    "zh-cn": "巧手烹调",
+    "ja": "調理の達人",
+    "ko": "요리의 달인"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Has a chance to produce special dishes when cooking.",
+    "zh-tw": "當前角色烹飪時有機率產出特色料理",
+    "zh-cn": "当前角色烹饪时有概率产出特色料理",
+    "ja": "料理を作成する時、一定の確率で特別な料理を獲得できる。",
+    "ko": "현재 캐릭터가 요리할 때 일정 확률로 특색 요리를 획득할 수 있다"
+   }
+  },
+  {
+   "id": 1001109,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Discipline",
+    "zh-tw": "克己",
+    "zh-cn": "克己",
+    "ja": "克己",
+    "ko": "극기의 각오"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the incoming Resonator's Heavy Attack hits a target, Jiyan will summon a lance to launch a coordinated attack, dealing Aero DMG equal to 313.40% of Jiyan's ATK. This attack lasts for 8s and can be triggered once every 1s, up to 2 times.",
+    "zh-tw": "下一位登場角色重擊命中目標時，忌炎將召喚長槍協同攻擊，造成忌炎313.40%攻擊的氣動傷害，該協同攻擊效果持續8秒，每1秒可觸發1次，最多可觸發2次。",
+    "zh-cn": "下一位登场角色重击命中目标时，忌炎将召唤长枪协同攻击，造成忌炎313.40%攻击的气动伤害，该协同攻击效果持续8秒，每1秒可触发1次，最多可触发2次。",
+    "ja": "次の登場キャラが重撃で敵に命中する時、忌炎による投槍の協同攻撃が発動し、忌炎攻撃力313.40%分の気動ダメージを与える。協同攻撃は8秒間持続、1秒ごとに1回発動し、最大2回まで発動可能。",
+    "ko": "다음 등장 캐릭터가 강공격으로 목표 명중 시, 기염은 장창을 소환하여 협동 공격을 하며, 기염 공격력의 313.40%에 해당하는 기류 피해를 입힌다. 해당 협동 공격 효과는 8초간 지속되고, 1초마다 1번 발생할 수 있으며, 최대 2번 발생할 수 있다"
+   },
+   "summary": {
+    "en": "When the incoming Resonator's Heavy Attack hits a target, Jiyan will launch a Coordinated Attack, dealing Aero DMG equal to 313.40% of Jiyan's ATK.",
+    "zh-tw": "下一位登場角色重擊命中目標時，忌炎將協同攻擊，造成忌炎313.40%攻擊的氣動傷害。",
+    "zh-cn": "下一位登场角色重击命中目标时，忌炎将协同攻击，造成忌炎313.40%攻击的气动伤害。",
+    "ja": "次の登場キャラが重撃で敵に命中する時、忌炎による協同攻撃が発動し、忌炎攻撃力313.40%分の気動ダメージを与える。",
+    "ko": "다음 등장 캐릭터가 강공격으로 목표 명중 시, 기염은 협동 공격을 하며, 기염 공격력의 313.40%에 해당하는 기류 피해를 입힌다"
+   },
+   "coopText": {
+    "en": "When the Resonator on a nearby team that activates Jiyan's Outro Skill hits a target with their Heavy Attack, Jiyan will summon a lance to launch a coordinated attack, dealing Aero DMG equal to 313.40% of Jiyan's ATK for 8s. This effect can be triggered 1 time every 1s, up to 2 times.",
+    "zh-tw": "附近隊伍中啟動忌炎延奏技能的角色重擊命中目標時，忌炎將召喚長槍協同攻擊，造成忌炎313.40%攻擊的氣動傷害，該協同攻擊效果持續8秒，每1秒可觸發1次，最多可觸發2次。",
+    "zh-cn": "附近队伍中激活忌炎延奏技能的角色重击命中目标时，忌炎将召唤长枪协同攻击，造成忌炎313.40%攻击的气动伤害，该协同攻击效果持续8秒，每1秒可触发1次，最多可触发2次。",
+    "ja": "近くにいる忌炎の終奏スキルを発動させたキャラが重撃で敵に命中する時、忌炎による投槍の協同攻撃が発動し、忌炎攻撃力313.40%分の気動ダメージを与える。協同攻撃は8秒間持続、1秒ごとに1回発動し、最大2回まで発動可能。",
+    "ko": "기염 반주 스킬을 활성화하는 근처 파티 내 캐릭터가 강공격으로 목표 명중 시, 기염이 장창을 소환하여 협동 공격을 가하며, 기염 공격력의 313.40%에 해당하는 기류 피해를 입힌다. 해당 협동 공격 효과는 8초간 지속되고, 1초마다 1번 발생할 수 있으며, 최대 2번 발생할 수 있다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1001110,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Broadblade",
+    "zh-tw": "諧度破壞·長刃",
+    "zh-cn": "谐度破坏·长刃",
+    "ja": "協和破壊・長刃",
+    "ko": "조화도 파괴 · 대검"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 1.20%.",
+    "zh-tw": "暴擊提升1.20%",
+    "zh-cn": "暴击提升1.20%",
+    "ja": "クリティカル率1.20%アップ",
+    "ko": "크리티컬이 1.20% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 120,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020043,
+     "names": {
+      "en": "Waveworn Residue 235",
+      "zh-tw": "海蝕嵌合體235",
+      "zh-cn": "海蚀嵌合体235",
+      "ja": "海蝕キメラ235",
+      "ko": "비명 이상 키메라 235"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020043,
+     "names": {
+      "en": "Waveworn Residue 235",
+      "zh-tw": "海蝕嵌合體235",
+      "zh-cn": "海蚀嵌合体235",
+      "ja": "海蝕キメラ235",
+      "ko": "비명 이상 키메라 235"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020043,
+     "names": {
+      "en": "Waveworn Residue 235",
+      "zh-tw": "海蝕嵌合體235",
+      "zh-cn": "海蚀嵌合体235",
+      "ja": "海蝕キメラ235",
+      "ko": "비명 이상 키메라 235"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 1.20%.",
+    "zh-tw": "暴擊提升1.20%",
+    "zh-cn": "暴击提升1.20%",
+    "ja": "クリティカル率1.20%アップ",
+    "ko": "크리티컬이 1.20% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 120,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020043,
+     "names": {
+      "en": "Waveworn Residue 235",
+      "zh-tw": "海蝕嵌合體235",
+      "zh-cn": "海蚀嵌合体235",
+      "ja": "海蝕キメラ235",
+      "ko": "비명 이상 키메라 235"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 2.80%.",
+    "zh-tw": "暴擊提升2.80%",
+    "zh-cn": "暴击提升2.80%",
+    "ja": "クリティカル率2.80%アップ",
+    "ko": "크리티컬이 2.80% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 280,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020044,
+     "names": {
+      "en": "Waveworn Residue 239",
+      "zh-tw": "海蝕嵌合體239",
+      "zh-cn": "海蚀嵌合体239",
+      "ja": "海蝕キメラ239",
+      "ko": "비명 이상 키메라 239"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020044,
+     "names": {
+      "en": "Waveworn Residue 239",
+      "zh-tw": "海蝕嵌合體239",
+      "zh-cn": "海蚀嵌合体239",
+      "ja": "海蝕キメラ239",
+      "ko": "비명 이상 키메라 239"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020044,
+     "names": {
+      "en": "Waveworn Residue 239",
+      "zh-tw": "海蝕嵌合體239",
+      "zh-cn": "海蚀嵌合体239",
+      "ja": "海蝕キメラ239",
+      "ko": "비명 이상 키메라 239"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 2.80%.",
+    "zh-tw": "暴擊提升2.80%",
+    "zh-cn": "暴击提升2.80%",
+    "ja": "クリティカル率2.80%アップ",
+    "ko": "크리티컬이 2.80% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 280,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020044,
+     "names": {
+      "en": "Waveworn Residue 239",
+      "zh-tw": "海蝕嵌合體239",
+      "zh-cn": "海蚀嵌合体239",
+      "ja": "海蝕キメラ239",
+      "ko": "비명 이상 키메라 239"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Benevolence",
+    "zh-tw": "濟世",
+    "zh-cn": "济世",
+    "ja": "済世",
+    "ko": "구원"
+   },
+   "text": {
+    "en": "Resonance Skill Windqueller can be used 1 more time.\n\nWhen casting Resonance Skill Windqueller, the Resolve cost is decreased by 15.",
+    "zh-tw": "共鳴技能槍掃風定可使用次數增加1次。\n施放共鳴技能槍掃風定時，消耗的【破陣值】減少15點。",
+    "zh-cn": "共鸣技能枪扫风定可使用次数增加1次。\n施放共鸣技能枪扫风定时，消耗的【破阵值】减少15点。",
+    "ja": "共鳴スキル定風の使用可能回数+1回。  共鳴スキル定風の消費【破陣値】が15減少。",
+    "ko": "공명 스킬 돌진의 창의 사용 횟수가 1회 증가한다.\n공명 스킬 돌진의 창 발동 시 소모하는 「파진치」가 15pt 감소한다"
+   },
+   "materials": [
+    {
+     "id": 10001404,
+     "names": {
+      "en": "Jiyan's Waveband",
+      "zh-tw": "忌炎的回音頻段",
+      "zh-cn": "忌炎的回音频段",
+      "ja": "忌炎の反響の周波帯",
+      "ko": "기염의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Versatility",
+    "zh-tw": "通變",
+    "zh-cn": "通变",
+    "ja": "常変",
+    "ko": "변통"
+   },
+   "text": {
+    "en": "After casting Intro Skill Tactical Strike, Jiyan gains 30 Resolve and his ATK is increased by 28% for 15s. This can be triggered once every 15s.",
+    "zh-tw": "施放變奏技能攻其不備後，忌炎積攢30點【破陣值】，忌炎的攻擊提升28%，持續15秒，每15秒可觸發1次。",
+    "zh-cn": "施放变奏技能攻其不备后，忌炎积攒30点【破阵值】，忌炎的攻击提升28%，持续15秒，每15秒可触发1次。",
+    "ja": "変奏スキル不意打を発動すると、【破陣値】を30獲得。さらに、忌炎の攻撃力が28%アップ、15秒間持続。15秒ごとに1回発動可能。",
+    "ko": "변주 스킬 청룡의 습격 발동 후, 기염은 30pt 「파진치」를 획득하는 동시에 공격력이 28% 증가되고, 15초간 지속되며, 15초마다 1회 발생할 수 있다"
+   },
+   "materials": [
+    {
+     "id": 10001404,
+     "names": {
+      "en": "Jiyan's Waveband",
+      "zh-tw": "忌炎的回音頻段",
+      "zh-cn": "忌炎的回音频段",
+      "ja": "忌炎の反響の周波帯",
+      "ko": "기염의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Spectation",
+    "zh-tw": "觀勢",
+    "zh-cn": "观势",
+    "ja": "通観",
+    "ko": "통찰"
+   },
+   "text": {
+    "en": "When casting Resonance Skill Windqueller, Resonance Liberation Emerald Storm: Prelude, Resonance Skill Emerald Storm: Finale or Intro Skill Tactical Strike, Jiyan's Crit. Rate is increased by 16% and Crit. DMG is increased by 32% for 8s.",
+    "zh-tw": "施放共鳴技能槍掃風定、共鳴解放蒼躣八荒·謀定、共鳴解放蒼躣八荒·後動或變奏技能攻其不備時，忌炎的暴擊提升16%、暴擊傷害提升32%，持續8秒。",
+    "zh-cn": "施放共鸣技能枪扫风定、共鸣解放苍躣八荒·谋定、共鸣解放苍躣八荒·后动或变奏技能攻其不备时，忌炎的暴击提升16%、暴击伤害提升32%，持续8秒。",
+    "ja": "共鳴スキル定風、共鳴解放蒼渡八荒・謀定、共鳴解放蒼渡八荒・後手、変奏スキル不意打を発動すると、忌炎のクリティカル率が16%、クリティカルダメージが32%アップ、8秒間持続。",
+    "ko": "공명 스킬 돌진의 창, 공명 해방 승천하는 청룡·결정, 공명 해방 승천하는 청룡·처형 또는 변주 스킬 청룡의 습격 발동 시, 기염의 크리티컬이 16% 증가하고, 크리티컬 피해가 32% 증가하며, 8초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001404,
+     "names": {
+      "en": "Jiyan's Waveband",
+      "zh-tw": "忌炎的回音頻段",
+      "zh-cn": "忌炎的回音频段",
+      "ja": "忌炎の反響の周波帯",
+      "ko": "기염의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Prudence",
+    "zh-tw": "奇正",
+    "zh-cn": "奇正",
+    "ja": "奇正",
+    "ko": "절묘"
+   },
+   "text": {
+    "en": "When casting Resonance Liberation Emerald Storm: Prelude or Resonance Liberation Emerald Storm: Finale, the Heavy Attack DMG Bonus of all team members is increased by 25% for 30s.",
+    "zh-tw": "施放共鳴解放蒼躣八荒·謀定或共鳴解放蒼躣八荒·後動時，隊伍中的角色重擊傷害加成提升25%，效果持續30秒。",
+    "zh-cn": "施放共鸣解放苍躣八荒·谋定或共鸣解放苍躣八荒·后动时，队伍中的角色重击伤害加成提升25%，效果持续30秒。",
+    "ja": "共鳴解放蒼渡八荒・謀定または共鳴解放蒼渡八荒・後手を発動すると、チーム内全員の重撃ダメージが25%アップ、30秒間持続。",
+    "ko": "공명 해방 승천하는 청룡 · 결정 혹은 공명 해방 승천하는 청룡 · 처형 발동 시, 파티 내 캐릭터의 강공격 피해 보너스가 25% 증가하며, 30초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001404,
+     "names": {
+      "en": "Jiyan's Waveband",
+      "zh-tw": "忌炎的回音頻段",
+      "zh-cn": "忌炎的回音频段",
+      "ja": "忌炎の反響の周波帯",
+      "ko": "기염의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "Resolution",
+    "zh-tw": "明斷",
+    "zh-cn": "明断",
+    "ja": "明断",
+    "ko": "과감"
+   },
+   "text": {
+    "en": "Outro Skill Discipline gains an additional DMG Multiplier of 120%.\nWhen Jiyan's attacks hit a target, his ATK is increased by 3% for 8s, stacking up to 15 times; this effect is immediately maxed after he casts Intro Skill Tactical Strike.",
+    "zh-tw": "延奏技能克己傷害倍率增加120%。\n攻擊命中目標時，忌炎的攻擊提升3%，效果持續8秒，可疊加15層； 施放變奏技能攻其不備後疊加至滿層。",
+    "zh-cn": "延奏技能克己伤害倍率增加120%。\n攻击命中目标时，忌炎的攻击提升3%，效果持续8秒，可叠加15层；施放变奏技能攻其不备后叠加至满层。",
+    "ja": "終奏スキル克己のダメージ倍率+120%。\n攻撃が敵に命中した時、忌炎の攻撃力が3%アップ、持続時間8秒、最大15スタック。変奏スキル不意打を発動すると、最大スタックになる。",
+    "ko": "반주 스킬 극기의 각오 피해 배율+120%.\n공격으로 목표 명중 시, 기염의 공격력이 3% 증가하고, 8초간 지속되며, 최대 15스택 중첩이 가능하다. 변주 스킬 청룡의 습격 발동 후, 스택 최대치까지 중첩된다"
+   },
+   "materials": [
+    {
+     "id": 10001404,
+     "names": {
+      "en": "Jiyan's Waveband",
+      "zh-tw": "忌炎的回音頻段",
+      "zh-cn": "忌炎的回音频段",
+      "ja": "忌炎の反響の周波帯",
+      "ko": "기염의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "Fortitude",
+    "zh-tw": "移山",
+    "zh-cn": "移山",
+    "ja": "移山",
+    "ko": "무적"
+   },
+   "text": {
+    "en": "Every time Heavy Attack, Intro Skill Tactical Strike or Resonance Skill Windqueller is used, Jiyan gains 1 stack(s) of \"Momentum\", stacking up to 2 times.\nResonance Liberation Emerald Storm: Finale will consume all \"Momentum\", and each stack consumed increases the DMG multiplier of Resonance Liberation Emerald Storm: Finale by 120%.",
+    "zh-tw": "每次使用重擊、變奏技能攻其不備或共鳴技能槍掃風定時，獲得1層【銳意之勢】，最多可疊加2層。\n施放共鳴解放蒼躣八荒·後動會消耗所有【銳意之勢】，每層【銳意之勢】使共鳴解放蒼躣八荒·後動的傷害倍率提升120%。",
+    "zh-cn": "每次使用重击、变奏技能攻其不备或共鸣技能枪扫风定时，获得1层【锐意之势】，最多可叠加2层。\n施放共鸣解放苍躣八荒·后动会消耗所有【锐意之势】，每层【锐意之势】使共鸣解放苍躣八荒·后动的伤害倍率提升120%。",
+    "ja": "重撃、変奏スキル不意打または共鳴スキル定風を発動すると、【鋭気】を1スタック獲得、最大2スタック。共鳴解放蒼渡八荒・後手は全ての【鋭気】を消費し、1スタックごとに蒼渡八荒・後手のダメージ倍率が120%アップ。",
+    "ko": "강공격, 변주 스킬 청룡의 습격 또는 공명 스킬 돌진의 창 사용할 때마다, 1스택의 「예리한 기세」를 획득하며 최대 2스택까지 중첩이 가능하다.\n공명 해방 승천하는 청룡·처형 발동 시, 모든 「예리한 기세」가 소모되며, 매 스택의 「예리한 기세」가 공명 해방 승천하는 청룡·처형의 피해 배율을 120% 상승시킨다"
+   },
+   "materials": [
+    {
+     "id": 10001404,
+     "names": {
+      "en": "Jiyan's Waveband",
+      "zh-tw": "忌炎的回音頻段",
+      "zh-cn": "忌炎的回音频段",
+      "ja": "忌炎の反響の周波帯",
+      "ko": "기염의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1404,
+   "profile": {
+    "birthday": {
+     "en": "December 14th",
+     "zh-tw": "12月14日",
+     "zh-cn": "12月14日",
+     "ja": "12月14日",
+     "ko": "12월 14일"
+    },
+    "gender": {
+     "en": "Male",
+     "zh-tw": "男",
+     "zh-cn": "男",
+     "ja": "男",
+     "ko": "남성"
+    },
+    "birthplace": {
+     "en": "Huanglong",
+     "zh-tw": "瑝瓏",
+     "zh-cn": "瑝珑",
+     "ja": "瑝瓏",
+     "ko": "황룡"
+    },
+    "affiliation": {
+     "en": "Jinzhou",
+     "zh-tw": "今州",
+     "zh-cn": "今州",
+     "ja": "今州",
+     "ko": "금주"
+    },
+    "introduction": {
+     "en": "Jiyan, leader of the Midnight Rangers, acts with swift and resolute righteousness. He possesses the formidable ability to conjure a powerful Qingloong from the winds, making him invincible on the battlefield.",
+     "zh-tw": "瑝瓏夜歸軍的領軍者，心藏正義，雷厲風行，具有將風場化為青龍的異能力，一人之力可抵萬軍。",
+     "zh-cn": "瑝珑夜归军的领军者，心藏正义，雷厉风行，具有将风场化为青龙的异能力，一人之力可抵万军。",
+     "ja": "正義感が強く行動力も高い。風を集め青龍に変える異能力を使いこなす、一騎当千の夜帰将軍。",
+     "ko": "정의를 품은 황룡 야귀의 리더. 번개처럼 맹렬하며, 바람처럼 신속하다.\n바람으로 청룡을 창조하는 어빌리티를 가지고 있으며, 만부부당의 무력을 가지고 있다"
+    },
+    "resonanceAbility": {
+     "en": "Windborne Rider",
+     "zh-tw": "凌風逐野",
+     "zh-cn": "凌风逐野",
+     "ja": "凌風逐野",
+     "ko": "바람의 질주!"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Evaluation Basis: [Resonance Assessment 2141-G]\n\nResonator Jiyan's Forte-Awakening was observed at Camp Overwatch located in Desorock Highland. This event was characterized by the accumulation of air currents around his body, forming a distinctive lance.\n\nJiyan bears a distinctive Tacet Mark situated atop his dorsal ridge. Post-Awakening observations found some growths that resemble Loong scale on his left jaw. No indications of progressive expansion have been detected.\n\nResonator Jiyan possesses the ability to manipulate wind energy, which he can channel into a \"Qingloong\" that aids him in battle. Additionally, he possesses exceptional perception and leadership skills, utilizing his connection to the winds to gather and analyze battlefield information with astonishing accuracy. Empirical testing has shown an impressive accuracy rate of 99.12% in evaluating dynamic situations.\nJiyan's Resonance Spectrum Pattern shows no resemblance to known samples. The cause of his Awakening remains unknown.\n\nAnalysis of test samples has revealed a non-convergent Rabelle's Curve with a steep rise in its middle section. Resonator Jiyan is thereby classified as a Mutant Resonator.",
+     "zh-tw": "鑒定依據：【頻譜檢驗報告RA2141-G】\n主訴共鳴於荒石高地遠望營地，共鳴時周遭風場被無形的力量牽引匯聚為龍吟長槍。\n對象聲痕位於後脊線頂部，共鳴後臉部體徵產生變化，左側下顎部位出現龍鱗狀皮膚異化，暫無擴大跡象。\n對象可將周圍風場凝聚為「青龍」附於長槍協助戰鬥。同時，對象具有極高的全局感知與引領能力，可通過流風感知並獲取戰場資訊，輔助判斷局勢，測試結論：資訊準確率達99.12%。\n\n暫未發現與該對像相似的共鳴頻譜檢測圖，暫時無法確認共鳴源。\n拉貝爾曲線圖不具有收斂性，於中期出現陡升變化，鑑定為突變型共鳴者。",
+     "zh-cn": "鉴定依据：【频谱检验报告RA2141-G】\n主诉共鸣于荒石高地远望营地，共鸣时周遭风场被无形的力量牵引汇聚为龙吟长枪。\n对象声痕位于后脊线顶部，共鸣后脸部体征产生变化，左侧下颚部位出现龙鳞状皮肤异化，暂无扩大迹象。\n对象可将周围风场凝聚为“青龙”附于长枪协助战斗。同时，对象具有极高的全局感知与引领能力，可通过流风感知并获取战场信息，辅助判断局势，测试结论：信息准确率达99.12%。\n\n暂未发现与该对象相似的共鸣频谱检测图，暂时无法确认共鸣源。\n拉贝尔曲线图不具有收敛性，于中期出现陡升变化，鉴定为突变型共鸣者。",
+     "ja": "測定材料：【周波数検査報告RA2141-G】\n共鳴地は石崩れの高地の遠望の嶺。共鳴時、周囲の風は見えない力に引き寄せられ、長槍へ変化。\n被検体の音痕は背中の上部にあり、共鳴後に顎の左下の皮膚が龍の鱗に変わる異常を確認、拡大の兆候なし。\n被検体は非常に高い俯瞰力とリーダーシップを持ち、周波数を通じて生み出した青龍を自在に操れる。テストの結果、局勢判断の正確率は99.12％。\n被検体と似た共鳴周波数検出図はまだ確認できず、共鳴源の特定は不可能。\nまた、ラベル曲線は収束性を持っておらず、中期に急激な変化が現れるため、突然変異型共鳴者と分析。",
+     "ko": "감정 결과: 「공명 리포트 RA2141-G」\n대상의 진술에 공명 장소는 잡석 고지의 원망 주둔지이며, 공명 시 주변에 바람이 보이지 않는 힘에 이끌려 용의 포효 창에 모여든다.\n등 척추 상단에 성흔이 있으며, 공명 후 얼굴 체형에 변화가 생긴다.\n왼쪽 아래턱에는 용비늘 모양의 피부 변이가 나타나며 현재로선 퍼질 징후는 없다.\n매우 뛰어난 형세 판단 능력과 리더십을 가지고 있으며, 주파수를 통해 청룡이 움직이는 방향을 인도할 수 있다.\n테스트 결론 : 상황 판단 정확도는 99.12%로 높은 편이다.\n\n대상과 유사한 공명 주파수 스펙트럼 그래프는 아직 발견되지 않아 공명의 기원을 파악할 수는 없었다.\n라벨 곡선 그래프 그래프에 수렴성이 없고 중기에 급상승 변화가 나타난 것으로 보아 돌연변이형 공명자로 식별된다"
+    },
+    "overclockDiagnosticReport": {
+     "en": "The waveform graph for Resonator Jiyan shows non-periodic rectangular pulse fluctuations, with sustained peak values during specific time intervals. These waveforms demonstrate rapid and substantial changes within a short temporal span. There are two distinct waveforms identified, each with exceptionally high peak values.\n\nResonant Criticality: Relatively high. Resonator Jiyan's frequency displays high stability with a low risk of Overclocking.\n\nNo history of Overclocking has been documented. Routine examinations and counseling are recommended.",
+     "zh-tw": "波形檢驗圖呈現非週期性矩形脈衝波動，峰值維持一定時間，上升與下降速度極快，有兩次峰值極高波形。\n診斷結果：超頻臨界值較高，穩定性較高，超頻風險較低。\n無過往超頻史。\n建議按時進行定期檢查及心理輔導。",
+     "zh-cn": "波形检验图呈现非周期性矩形脉冲波动，峰值维持一定时间，上升与下降速度极快，有两次峰值极高波形。\n诊断结果：超频临界值较高，稳定性较高，超频风险较低。\n无过往超频史。\n建议按时进行定期检查及心理辅导。",
+     "ja": "検査結果のグラフに周期性のない方形波インパルスを確認。一定時間最高値を維持、上昇と下降速度は極めて早い、ピーク波形は2回。オーバークロックの閾値も安定性も高い、オーバークロックリスクは低い。\nオーバークロック歴なし。\n定期健康診断とメンタルヘルスをおすすめします。",
+     "ko": "파형 테스트 그래프는 비주기적인 직사각형의 펄스 파동을 나타나며, 피크 값이 일정 시간 유지되고, 상승과 하락 속도가 매우 빠르며 피크 값이 극도로 높은 파형이 두 번 나타난다.\n진단 결과 : 오버클럭 임계치 높음, 안정성이 높으며 오버클럭 위험이 낮다.\n오버클럭 기록 없음.\n정기검진 및 심리 상담을 제때에 받을 것을 권장한다"
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Sun Ye",
+      "zh-tw": "孫曄",
+      "zh-cn": "孙晔",
+      "ja": "Sun Ye",
+      "ko": "Sun Ye"
+     },
+     "ja": {
+      "en": "Ono Yuki",
+      "zh-tw": "小野友樹",
+      "zh-cn": "小野友树",
+      "ja": "小野友樹",
+      "ko": "Ono Yuki"
+     },
+     "ko": {
+      "en": "Nam Doh Hyeong",
+      "zh-tw": "Nam Doh Hyeong",
+      "zh-cn": "Nam Doh Hyeong",
+      "ja": "Nam Doh Hyeong",
+      "ko": "남도형"
+     },
+     "en": {
+      "en": "Alex Jordan",
+      "zh-tw": "Alex Jordan",
+      "zh-cn": "Alex Jordan",
+      "ja": "Alex Jordan",
+      "ko": "Alex Jordan"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 140401,
+     "title": {
+      "en": "The Unyielding Will",
+      "zh-tw": "不墜黃沙之地",
+      "zh-cn": "不坠黄沙之地",
+      "ja": "砂漠に破りなし",
+      "ko": "쓰러지지 않은 청룡"
+     },
+     "text": {
+      "en": "Shortly after Jiyan's appointment as the Midnight Ranger's general, an unexpected Tacet Discord Outbreak occurred. It was during this battle that he suspected the Threnodian's resurrection.\n\nAs the weary soldiers recovered from a fierce battle on the frontline, they were greeted by an ominous sight: shadow ravens circling above and swarms of Tacet Discords charging towards their position at the Norfall Barrens and Desorock Highland pass.\n\nThe outnumbered army knew that failure to defend this stronghold could spell doom for the entire Huanglong.\n\nEven seasoned veterans had never faced a crisis as urgent as this one. Amidst the chaos, Jiyan alone remained composed.\n\n\"All of you. Prepare to fight.\"\n\n\"Absurd! If we lose now, it's truly over. We can still retreat and protect the city!\"\n\n\"Choose now: stand with courage, seize our chance. Or run and face defeat. For centuries, the Midnight Rangers have held this pass without retreat. Or do you prefer to go down in history as cowards?\"\n\nThe veterans left, their emotions ranging from disappointment to rage.\n\nJiyan's resolve remained unshaken. He carefully studied real-time images from monitoring devices and noticed a connection between the Tacet Discords and the shadow ravens above. Quickly summoning the other commanders in the military, Jiyan devised a plan and led their coordinated army to face the enemy head-on. With precision, they used Sound Emulators set in a narrow valley to emit the shadow raven's frequency. As he expected, the Tacet Discords were drawn towards the sound, allowing for their easy capture.\n\nMeanwhile, the Midnight Rangers stationed at Norfall Barrens were instructed to join hands with their comrades in the Desorock Highland, and carry out a pincer attack on the Tacet Discords. In the midst of a sandstorm, Jiyan bravely fought off hordes of enemies, paving the way for his fellow soldiers with unmatched strength.\n\nThe Tacet Mark on Jiyan's nape was flickering, a sign of Forte overexertion, but he pressed on. His Qingloong flew high in the sky like a proud banner of resolution, never once faltering to the ground.",
+      "zh-tw": "忌炎初任將軍之時，關外遭遇了一場規模空前的殘象潮，正是從那場戰役中，他推測「鳴式」有了異動的跡象。\n彼時，前線剛結束一場鏖戰，還未從疲乏傷病中緩過來。便見遠處赤流湧動，隱鴉盤旋於天際，蟻群般的殘象直直逼近北落野與荒石高地的交界關口，敵眾我寡，趁虛入侵。\n全軍皆知，此地若破，後方防線岌岌可危。一眾老將雖身經百戰，卻也從未面臨過如此困局，唯有忌炎鎮定如常。\n「全軍迎戰。」\n「不可！要是敗了，就真無挽回餘地了。我們身後可是今州！用斷尾之計捨棄整個關口還有機會！」\n「戰，仍有勝算。不戰，便是徹頭徹尾輸了。夜歸鎮戍關口幾百餘年，從未有過貪生怕死不戰自降的紀錄。諸位，是想'青史留名'嗎？「\n老將或是搖頭嘆息，或是憤然離席。\n忌炎並未因此動搖，而是冷靜地分析監測設備傳回來的即時畫面，他發現這批殘象的行動邏輯與空中盤旋的隱鴉群有相似之處。於是，立刻召集軍中其他將領排兵布陣，率兵親征。\n位於山谷中部的音波儀根據指示開始發出類隱鴉頻率，果然如忌炎所料，這些殘象對隱鴉的頻率有特殊偏好，全部循著聲源方向行進。如此一來，殘象完全被吸引到逼仄的山谷之中。\n與此同時，駐紮於北落野營地的夜歸也收到信號，與荒石高地的夜歸兵分兩路以鉗形攻勢包圍殘象。\n青色的背影在黃沙之中游動，所謂一人可抵萬軍並非虛言，他堅定地走在最前方為眾人開道。\n後脊的聲痕不斷閃爍，這是異能使用過度的信號，但青龍從始至終如夜歸的旌旗懸於戰場之上，從未墜落。",
+      "zh-cn": "忌炎初任将军之时，关外遭遇了一场规模空前的残象潮，正是从那场战役中，他推测“鸣式”有了异动的迹象。\n彼时，前线刚结束一场鏖战，还未从疲乏伤病中缓过来。便见远处赤流涌动，隐鸦盘旋于天际，蚁群般的残象直直逼近北落野与荒石高地的交界关口，敌众我寡，趁虚入侵。\n全军皆知，此地若破，后方防线岌岌可危。一众老将虽身经百战，却也从未面临过如此困局，唯有忌炎镇定如常。\n“全军迎战。”\n“不可！要是败了，就真无挽回余地了。我们身后可是今州！用断尾之计舍弃整个关口还有机会！”\n“战，仍有胜算。不战，便是彻头彻尾输了。夜归镇戍关口几百余年，从未有过贪生怕死不战自降的记录。诸位，是想'青史留名'吗？“\n老将或是摇头叹息，或是愤然离席。\n忌炎并未因此动摇，而是冷静地分析监测设备传回来的实时画面，他发现这批残象的行动逻辑与空中盘旋的隐鸦群有相似之处。于是，立刻召集军中其他将领排兵布阵，率兵亲征。\n位于山谷中部的音波仪根据指示开始发出类隐鸦频率，果然如忌炎所料，这些残象对隐鸦的频率有特殊偏好，全部循着声源方向行进。如此一来，残象完全被吸引到逼仄的山谷之中。\n与此同时，驻扎于北落野营地的夜归也收到信号，与荒石高地的夜归兵分两路以钳形攻势包围残象。\n青色的背影在黄沙之中游动，所谓一人可抵万军并非虚言，他坚定地走在最前方为众人开道。\n后脊的声痕不断闪烁，这是异能使用过度的信号，但青龙从始至终如夜归的旌旗悬于战场之上，从未坠落。",
+      "ja": "忌炎が将軍になってすぐ、関外に過去に例のない大規模残像潮が出現した。彼はすぐそれは鳴式が異変を起こしている兆候だと推測した。\n\nあの時、前線は激しい戦闘を終えたばかりで、疲労と負傷からまだ立ち直れていなかった。だが遠くに何かが蠢き、空には隠鴉が旋回している。蟻のような残像たちが、守備が薄い時を狙って北落野原と石崩れの高地間の関口に迫ってきたのだ。\n\nこの地が陥落すれば、後方の防衛線が危うくなることを誰もが知っていた。しかし幾度も修羅場をくぐり抜けてきた戦士たちでさえ、このような窮地に立ったことはない。ただ忌炎だけが変わらず冷静だった。\n\n「全軍、迎撃」\n\n「なりません！もし敗れたら、もう挽回することも叶いません。我々の後ろのは今州！ここを捨てればまだ希望があります！」\n\n「戦いに勝算あり。背を見せれば必ず負ける。夜帰は数百年間、この関所を守り続けてきたが、死を恐れて自ら降伏したことは一度もない。皆の者、『歴史に名を残さないか』？」\n戦士たちは首を横に振ってため息をついたり、或いは憤慨して場を離れた。忌炎はこれに動揺せず、冷静に監視装置の映像を分析しはじめた。そしてこの残像たちの動きと空中を旋回している隠れガラスの群れが何らかの関連性があることに気づき、即座に戦士たちを集めて陣形を整え、自らも兵を率いて出陣した。山谷の中部に位置する音波機は忌炎の指示通りに隠鴉の周波数に似た音を発した。案の定、これらの残像は偽の隠れガラスの周波数に誘い込まれ、音の発信源へ向かった。その結果、残像たちは狭い谷で完全に包囲されることとなった。同時に、北落野原に駐留していた夜帰も指示を受け、石崩れの高地からの夜帰と共に残像たちを挟撃した。砂漠の中で青い姿が戦っていた。それはまさに一騎当千、皆の前に立ち、道を拓いた。背中にある音痕が絶えず光り続けている。これは異能力を過度に使っている証拠だったが、青龍は常に夜帰の旗印として戦場に掲げられ、決して降りることはなかった。",
+      "ko": "기염이 막 장군이 되었을 때, 관문 밖에서 전례 없는 규모의 잔상들이 쳐들어왔다.\n바로 이 전투에서 그는 「명식」이 이상하다는 것을 느꼈다.\n당시 야귀군은 최전방에서 치열한 전투를 끝낸 지 얼마 안되어 피로와 부상을 완전히 회복하지 못한 상태였다.\n그때 멀리서 붉은 물결이 솟구치고, 까마귀 떼가 하늘 위를 맴돌더니, 개미 떼 같은 잔상들이 수적 우세를 앞세워 북락 광야와 잡석 고지 사이의 경계까지 진격해 왔다.\n이곳이 함락되면 후방 방어선이 위태롭다는 것을 전군 모두 알고 있었다. 많은 백전노장들도 이렇게 급박한 상황은 겪어본 적 없어 당황했지만, 기염은 유일하게 평소같이 침착한 모습을 유지하고 있었다.\n「전군 적을 맞이할 준비하라!」\n「안 됩니다! 만약 패배한다면 정말 돌이킬 수 없습니다. 우리 뒤에는 금주가 있습니다! 차라리 관문을 포기하면 금주를 지키고 후일을 도모할 수 있습니다.」\n「싸우고자 하면 승리가 따를 것이며, 싸우지 않으면 더 철저히 패할 것이다! 야귀는 수백 년 동안 관문을 지키고자 목숨을 걸고 싸웠고 결코 스스로 투항한 적 없다. 지금 그대들은 역사에 치욕스러운 이름으로 남기를 자처하는 것인가?」\n노장들은 고개를 저으며 탄식하거나 화를 내며 자리를 떴다.\n그러나 기염은 여전히 흔들림 없이 감시장치에서 실시간으로 전송되는 화면을 보면서 상황을 냉정하게 분석하였다.\n그는 이 잔상들의 행동이 공중을 맴도는 까마귀 떼와 비슷하다는 점을 발견하곤, 즉시 다른 장군들과 군사를 소집하여 그들을 이끌고 직접 출정하였다.\n협곡의 중간에 위치한 음파 장치가 지시에 따라 까마귀와 유사한 주파수를 방출해 잔상을 유인하기 시작했다.\n역시 기염이 예상한 대로, 이 잔상들은 이 주파수에 특별한 반응을 보이며, 모두 소리를 따라 좁은 골짜기로 진입하였다.\n이와 동시에 북락 광야 영지에 주둔하고 있던 야귀군도 공격 신호에 맞춰 잡석 고지의 야귀군과 두 갈래로 나뉘어 집중 공세를 퍼부으며 잔상을 포위하였다.\n푸른 뒷모습이 모래바람의 중심에서 회오리를 몰아치며, 한 사람이 만 명의 적에 맞설 수 있다는 말이 허언이 아니라는 것을 증명하듯 꿋꿋하게 최전선에서 모든 군사들이 나아갈 길을 열어주고 있다.\n등에 있는 성흔이 계속 반짝이며 어빌리티를 과도하게 사용한다는 신호를 보냈지만, 청룡은 처음부터 끝까지 야귀의 깃발처럼 전장의 중심에 굳건히 서서 쓰러지지 않았다"
+     }
+    },
+    {
+     "id": 140402,
+     "title": {
+      "en": "The Reason to Fight",
+      "zh-tw": "為何而戰？",
+      "zh-cn": "为何而战？",
+      "ja": "戦う理由",
+      "ko": "무엇을 위해 싸우는가?"
+     },
+     "text": {
+      "en": "Jiyan is the youngest general in the Midnight Rangers' history. He is the Qingloong that everyone looks up to, and the invincible warrior no enemy stands any chance against. However, at some point, Jiyan became haunted by a recurring nightmare.\n\nIn that dream, the city of Jinzhou was engulfed in flames and consumed by Tacet Discords. The monsters raged on, feeding on the frequencies of the dead. Chaotic sounds echoed throughout the city, creating a symphony of destruction.\n\nOn the flame-lit battlefield, a lone figure fought relentlessly with a lance in hand. Each swing tore through the air. One, two, three... Hundreds of thousands of Tacet Discords fell under his fierce and restless strikes.\n\nDespite his best efforts, the man could not quell the endless swarm of Tacet Discords ravaging the land. Day after day, year after year, he fought in vain until he was the sole survivor on a desolate battlefield. The Tacet Discords transformed into his fallen comrades, encircling and closing in on him.\n\n\"That's a clueless kid! How can we trust him with our lives?\"\n\n\"You said you would protect us... but why?\"\n\n\"Jiyan, what on earth are you fighting for?\"\n\nDespite being known for his calm and decisive nature, few were aware of the nightmares that would sometimes jolt him awake, haunted by the voices of the dead.\n\nAs the general, it was Jiyan's duty to safeguard not only the borders, but also the entirety of his nation. Every move he made and every plan he enacted carried immense responsibility and consequence.\n\nThis is why he seems to be always frowning, thinking, and planning ahead. One day, perhaps, he will finally turn around and answer those questions from the dead.\n\nHe fights for the living, and for the deceased.",
+      "zh-tw": "坊間都說忌炎是夜歸最年輕的將軍，是萬人敬仰的青龍，也是所向披靡的戰神，但不知從何時起，他會做一個夢。\n夢境中烽火狼煙席捲了整個今州，殘象不斷吞噬著戰場中逝者的頻率，混亂而詭譎的聲音充斥其間。\n火光照亮的原野之上，一人手持長槍苦戰。伴隨著長槍撕裂空氣的低鳴聲，一個，一百個，一萬個殘象湮滅消散。\n只是，殘象似乎無論如何都無法除盡，於是，他就這樣重複著殺戮，一次又一次，一遍又一遍，日復一日，年復一年。\n等他回過神時，周圍的隊友早已倒下，只剩他孤身一人。\n而那些湮滅的殘象竟化作人類的模樣，重新聚合在一起，向他湧來，包圍他，吞沒他。\n「乳臭未乾的小子，如何敢將性命交付與他？」\n「你說過會保護我們。」\n「忌炎，你究竟為何而戰？」\n沉著冷靜，果敢決斷是眾人對他評價，但無人知曉，他偶爾也會在這樣的質問聲中驚醒。\n將軍，守的不僅是眼中所見的邊境之地，更是身後的山河與家國。每一個抉擇，每一個策略，影響甚廣。\n所以他好像總是緊蹙著眉頭，思考著，未雨綢繆著，或許直到某天，他會轉過身回應那些質問。\n他為生者而戰，也為逝者而戰。",
+      "zh-cn": "坊间都说忌炎是夜归最年轻的将军，是万人敬仰的青龙，也是所向披靡的战神，但不知从何时起，他会做一个梦。\n梦境中烽火狼烟席卷了整个今州，残象不断吞噬着战场中逝者的频率，混乱而诡谲的声音充斥其间。\n火光照亮的原野之上，一人手持长枪苦战。伴随着长枪撕裂空气的低鸣声，一个，一百个，一万个残象湮灭消散。\n只是，残象似乎无论如何都无法除尽，于是，他就这样重复着杀戮，一次又一次，一遍又一遍，日复一日，年复一年。\n等他回过神时，周围的队友早已倒下，只剩他孤身一人。\n而那些湮灭的残象竟化作人类的模样，重新聚合在一起，向他涌来，包围他，吞没他。\n“乳臭未干的小子，如何敢将性命交付与他？”\n“你说过会保护我们。”\n“忌炎，你究竟为何而战？”\n沉着冷静，果敢决断是众人对他评价，但无人知晓，他偶尔也会在这样的质问声中惊醒。\n将军，守的不仅是眼中所见的边境之地，更是身后的山河与家国。每一个抉择，每一个策略，影响甚广。\n所以他好像总是紧蹙着眉头，思考着，未雨绸缪着，或许直到某天，他会转过身回应那些质问。\n他为生者而战，也为逝者而战。",
+      "ja": "忌炎は万人に尊敬される青龍であり、勇猛無敵の戦神でもある。しかし、いつからか彼は夢を見るようになった。\n夢の中では、今州全体に戦火が広がっていた。残像が戦場で亡者の周波数を飲み込み、混乱と不気味な声がその場を満たす。\n\n火の灯りに照らされた原野の上で、長槍を持って苦戦している人がいた。長槍が空気を裂く低い鳴り声と共に、何千何万もの残像が消された。ただ、どれほど戦っても残像を完全には駆逐できない。それでも彼は殺戮を繰り返す。いつまでも、いつまでも。\n\n気づいた時には、周囲の仲間はとっくに倒れ、彼一人だけが立っていた。そして、消えた残像が人間の姿に変わり、再び彼の周りに集まり、彼を取り囲み、飲み込んだ。\n\n「ただのガキに、自分の命を預けるか？」\n\n「私たちを守ると言ったのに。」\n\n「忌炎、君は一体何のために戦っているのか？」\n\n忌炎はその冷静さと果敢な決断力で知られている。しかし、そんな彼にもこのような問いかけから醒めてしまう夜があることを誰も知らない。\n\n将軍である彼は、見える辺境の土地だけでなく、背後の山河と祖国も守っている。そのため彼の決定や戦略は凄まじい影響力を持つ。\n\nだから彼はいつも眉をひそめて思考し、未来を見越して計画を立てている。いつか、彼は夢の中の問いかけに答える日が来るかもしれない。\n\n忌炎は生者のために戦う。そして救えなかった者たちのためにも。",
+      "ko": "기염은 야귀군 최연소 장군이자, 만인이 경배하는 청룡이며, 가는 곳마다 승리를 쟁취하는 전쟁의 신이었다.\n하지만 언젠가부터 그는 악몽을 꾸기 시작했다.\n악몽 속에선 전쟁의 화염이 금주를 휩쓸고, 잔상이 끊임없이 전사자들의 주파수를 삼키며, 사방은 혼란스럽고 괴상한 소리로 가득했다.\n화염이 일렁이는 들판에서 한 남자가 창을 들고 악전고투하고 있다.\n장창이 공기를 찢는 울음소리와 함께 한 개, 백 개, 그리고 만 개의 잔상이 소멸했다.\n하지만, 어떤 방법으로도 모든 잔상을 제거할 순 없었다. 그는 그저 쉬지 않고 창을 휘둘렀다. 한 번, 또 한 번, 몇 번이고 또다시, 하루 또 하루, 일년 또 일년. 해가 바뀌도록 계속 잔상을 소멸시켰다.\n그가 정신을 차렸을 때는 이미 주변의 동료들은 모두 쓰러져 오직 그 혼자만 남아있었다.\n소멸한 잔상들이 인간의 모습으로 변해, 다시 몰려와 그를 에워싸며 삼켜 버렸다.\n「젖비린내도 안 가신 꼬마한테, 어떻게 우리 목숨을 맡길 수 있겠어?」\n「우리를 지켜준다고 약속했잖아!」\n「기염, 당신은 도대체 무엇을 위해 싸웠습니까?」\n침착하고 냉철하며 결단력 있는 자. 사람들은 그를 이렇게 평가하지만, 그중 누구도 기염이 악몽 속 질문에 잠 못 이루는 것을 알지 못했다.\n장군이란, 눈 앞의 국경만 지키는 것이 아니라, 그 뒤에 있는 산과 강, 그리고 나라 전체를 지키는 자이기에, 그가 내리는 모든 결정, 모든 전략이 미칠 영향의 무게는 그 누구도 쉽게 가늠할 수 없다.\n그래서 그는 항상 미간을 찌푸리고 깊게 고민하며 수많은 변수를 대비한다.\n언젠가 그는 몸을 돌려 악몽 속 질문에 답할 것이다.\n그는 살아 있는 자를 위해, 그리고 떠나간 전우를 위해 싸운다"
+     }
+    },
+    {
+     "id": 140403,
+     "title": {
+      "en": "Silent Caretaker",
+      "zh-tw": "及時雨",
+      "zh-cn": "及时雨",
+      "ja": "先回り",
+      "ko": "때 맞춰 내리는 비"
+     },
+     "text": {
+      "en": "Strange things do happen in the Midnight Rangers' camps.\n\nA soldier with a knee injury received specialized pain relief patches from the medics each time the seasons changed, despite the fact that he never told anyone about it.\n\nAnother soldier, previously inattentive during training, learned a few days later that the Midnight Rangers' General Affairs Department had paid for his mother's surgery.\n\nWhen the logistics department was short on funds, it received a budget increase notice for the next quarter before any budget request was officially made.\n\nRegardless of the size or age of the problem, there is always someone present to provide timely solutions when they are needed most. Just as a gentle rain quenches parched soil, this person carefully orchestrates aid and ensures that no area goes without assistance.\n\n\"Team 3's captain obviously had difficulties using his left leg during the drill. I went through his operation records, and it seems to stem from his prolonged exposure to the swamp during one of the previous missions. Pass along this prescription to the medics. They'll know what to do.\"\n\n\"Transfer some money to this account in the name of the General Affairs Department. Debit my account for the funding.\"\n\n\"I remember there has been a 20% increase in the number of recruits this year. Verify this with the Logistics. If confirmed, adjust next quarter's budget accordingly.\"\n\nThis is Jiyan, whose ruthlessness is reserved for enemies, while his tenderness is shown to comrades.",
+      "zh-tw": "夜歸軍中有許多奇事。\n膝蓋有舊疾的人，總會在換季時收到醫療部送來的特製膏藥，即使他從未和其他人說過舊傷的事情。\n訓練時心不在焉的人，隔幾日就會收到家裡的消息，夜歸總務部捐助了母親的醫療費，手術很成功。\n後勤部苦於經費不足時，還未正式上報就會收到下季度預算增加的通知。\n大小事務，新愁舊憂，似乎總會在你最需要的時候立刻解決掉。\n就像一場恰到好處的及時雨，潤物細無聲地落下。\n背後的播雨之人，細膩地編織著雨幕，好讓它不錯過任何乾旱之地。\n「三隊的隊長，演習時左腿明顯使不上力，我查了他的出征記錄，應該是之前長時間在沼澤地蟄伏留下的舊疾，這份配藥清單送到醫療部，他們會知道怎麼做。」\n「幫我以夜歸總務部名義給這個帳戶轉一筆醫藥費，從我個人帳戶裡扣。」\n「沒記錯的話，今年的新兵人數上漲了20%？你和後勤部核對下，下季度預算可以適度提高。」\n及時雨總是把最凌冽的一面留給敵人，最柔軟的一面留給同伴。",
+      "zh-cn": "夜归军中有许多奇事。\n膝盖有旧疾的人，总会在换季时收到医疗部送来的特制膏药，即使他从未和其他人说过旧伤的事情。\n训练时心不在焉的人，隔几日就会收到家里的消息，夜归总务部捐助了母亲的医疗费，手术很成功。\n后勤部苦于经费不足时，还未正式上报就会收到下季度预算增加的通知。\n大小事务，新愁旧忧，似乎总会在你最需要的时候立马解决掉。\n就像一场恰到好处的及时雨，润物细无声地落下。\n背后的播雨之人，细腻地编织着雨幕，好让它不错过任何干旱之地。\n“三队的队长，演习时左腿明显使不上力，我查了他的出征记录，应该是之前长时间在沼泽地蛰伏留下的旧疾，这份配药清单送到医疗部，他们会知道怎么做。“\n“帮我以夜归总务部名义给这个账户转一笔医药费，从我个人账户里扣。”\n“没记错的话，今年的新兵人数上涨了20%？你和后勤部核对下，下季度预算可以适度提高。”\n及时雨总是把最凌冽的一面留给敌人，最柔软的一面留给同伴。",
+      "ja": "夜帰では、奇妙なことがたくさん起こる。膝の古傷を抱える人は、季節の変わり目になると医療部から特製の軟膏が届く。誰にも古傷のことを話してないのに。\n訓練に集中できない人は、数日後に家族からの連絡で、夜帰の総務部が母の医療費を寄付し、手術は成功したことを知った。\n後方勤務部が予算不足で悩んでいる時、正式に報告する前に次の四半期の予算増額の通知を受けた。\nどのような問題や悩みも、必要な時にすぐ解決された。\n\n「第三小隊の隊長、稽古中左足に力が入らないようだったから、出征記録を調べたところ、以前の沼地での長時間の待機が起因しているようだ。この処方箋を医療部に渡しておけば、彼らが何とかしてくれるだろう。」\n「夜帰総務部の名義で、この口座に医療費を振り込んでくれ。俺の口座からだ。」\n「たしか今年の新兵の数は20％増えたよな？次の四半期の予算を適度に増やせる、後方勤務部と確認してくれ。」\n彼は常に敵に厳しく、仲間に優しい。",
+      "ko": "야귀군에는 많은 기이한 일들이 있다.\n무릎에 고질병이 있는 사람은 환절기가 되면 의료부에서 보낸 특제 파스를 받는다. 그가 자신의 병에 대해 한 번도 이야기한 적이 없더라도.\n훈련 중 정신을 딴 곳에 두고 있던 사람은 며칠 뒤 집에서 연락을 받는다. 야귀 총무부에서 어머니의 병원비를 지원해 주어 잘 수술했다고.\n후방 지원부가 경비 부족으로 어려움을 겪을 때 다음 분기 예산이 증가할 것이라는 통지를 받게 된다. 아직 정식으로 보고하지 않았음에도.\n크고 작은 일들, 각종 근심 걱정들은 항상 당신이 가장 필요로 할 때 해결된다.\n가뭄 속 단비처럼, 조용히 마른 땅을 촉촉이 적신다.\n비를 뿌리는 사람은 빗방울이 모든 곳을 골고루 적실 수 있도록 세심하게 방향을 조절한다.\n「제3부대 부대장이 훈련할 때 왼쪽 다리에 힘이 많이 들어가지 않는다 해서 그의 출정 기록을 봤더니 오랫동안 늪지대에 근무하면서 고질병이 생긴 것 같더군. 이 처방전을 의료부로 보내면 그들이 알아서 처리할 거다.」\n「이 계좌에 야귀 총무부 명의로 병원비를 입금하고, 비용은 내 개인 계좌에서 처리하게.」\n「내 기억이 맞다면, 올해 입대한 신병 수가 20% 증가했던데, 자네가 후방 지원부에 확인해서 다음 분기 예산을 늘릴 수 있게 준비하도록.」\n빗방울은 가장 차가운 면을 적에게, 가장 부드러운 면을 동료에게 보낸다"
+     }
+    },
+    {
+     "id": 140404,
+     "title": {
+      "en": "What's Inside His Gourd?",
+      "zh-tw": "葫蘆裡賣的什麼藥？",
+      "zh-cn": "葫芦里卖的什么药？",
+      "ja": "瓢箪の中身は？",
+      "ko": "호리병 안에 무슨 약이 들었나요?"
+     },
+     "text": {
+      "en": "When asked about his childhood, Jiyan recalls a plethora of memories: the smell of medicine, the bright lights of the operating room, the sound of medical equipment clashing, and the hallway where many goodbyes were exchanged.\n\nBorn into a medical family, Jiyan became his mother's assistant at the age of 10. He excelled at medical skills and was popular among patients, not only for his expertise, but also for his great ability to soothe their upsets and cater to their needs.\n\nDespite his exceptional medical prowess, there were still some lives that Jiyan couldn't bring back from the jaws of death—the last patient he couldn't save was Beiwang, his friend and mentor, who was heavily injured by Tacet Discords.\n\nBeiwang was initially known to Jiyan as the latter's patient, among many other Midnight Rangers who had to visit a doctor after fighting the frequent Tacet Discord tides plaguing the land.\n\nBeiwang was impressed by Jiyan's intellect and intuition, leading him to share details of the Midnight Rangers' marches and provide military instruction. Conversely, Jiyan actively contributed his analytical skills to strategy discussions, despite never experiencing battle firsthand. His unique perspectives injected vitality into their conversations, invigorating Beiwang's perspectives with a fresh outlook.\n\nBeiwang's passing ignited a transformative spark in Jiyan—his wistfulness, frustration, and regret turned into his strength to wield the lance on the battlefield.\n\nJiyan began to realize that the Lament is such a deep-seated disease in the world's veins that not even the most sophisticated medical instrument or the most adept surgeon could remove it. This realization drove him to cure the world in another way—he took up arms and fought the Tacet Discords head-on, with unwavering resolve.\n\nNow, only the gourd-shaped pill case on his belt loop indicates that he was once a doctor. Speculations abound about the contents of the case, with some claiming he uses sugar pearls to comfort children and others saying he drinks from it after battles.\n\nIf someone asks Jiyan about it, he would answer frankly, \"Just some common medicines, in case someone needs them.\"",
+      "zh-tw": "如果詢問忌炎童年的回憶，他會想起的應該是各種藥物混雜的氣味，無影燈投射在瞳孔的炫目光線，以及醫療器械碰撞出的清脆聲響，還有充斥著生離死別的走廊。\n出生於醫學世家的忌炎，年僅十歲，就成為母親的助手，不僅醫術精湛，還能細膩地觀察到病人不安的情緒，他總是很體貼地安撫每一位患者，是眾人眼中的仁醫。\n但是，這樣醫術高超的他，也在自己的手中送走過無數生命，而他送走的最後一位是因殘象潮重傷的朋友北望。\n北望是朋友，也是導師。\n殘象潮頻發的大地之上，忌炎常常為夜歸的戰士診療，北望就是其中一位。\n北望看中了忌炎的聰慧與敏銳，有意無意就會向忌炎提起夜歸在外行軍的事跡，授予忌炎軍事知識，忌炎也會積極與他分析策略。忌炎雖未踏足前線，卻能從北望所述中提出新的見解，展現出不一樣的視野。\n忌炎明白，名為悲鳴的頑疾已是沉疴，再髙尖的醫學手段、再妙手回春的聖手都難以根治。\n做手術的柳葉刀與上戰場的重刃，都是治療這個世界的手段。\n如今，只有腰間懸掛的葫蘆藥壺還提醒著他曾經懸壺濟世的身分。關於葫蘆裡究竟有些什麼藥，眾說紛壇。\n曾有人看到忌炎從中取出糖丸哄小孩，也有人說曾看見忌炎戰後用葫蘆獨飲。\n倘若直接問忌炎，他會坦誠地答道：「不過是常備的基礎藥物，以備不時之需罷了。」",
+      "zh-cn": "如果询问忌炎童年的回忆，他会想起的应该是各种药物混杂的气味，无影灯投射在瞳孔的炫目光线，以及医疗器械碰撞出的清脆声响，还有充斥着生离死别的走廊。\n出生于医学世家的忌炎，年仅十岁，就成为母亲的助手，不仅医术精湛，还能细腻地观察到病人不安的情绪，他总是很体贴地安抚每一位患者，是众人眼中的仁医。\n但是，这样医术高超的他，也在自己的手中送走过无数生命，而他送走的最后一位是因残象潮重伤的朋友北望。\n北望是朋友，也是导师。\n残象潮频发的大地之上，忌炎常常为夜归的战士诊疗，北望就是其中一位。\n北望看中了忌炎的聪慧与敏锐，有意无意就会向忌炎提起夜归在外行军的事迹，授予忌炎军事知识，忌炎也会积极与他分析策略。忌炎虽未踏足前线，却能从北望所述中提出新的见解，展现出不一样的视野。\n忌炎明白，名为悲鸣的顽疾已是沉疴，再髙尖的医学手段、再妙手回春的圣手都难以根治。\n做手术的柳叶刀与上战场的重刃，都是治疗这个世界的手段。\n如今，只有腰间悬挂的葫芦药壶还提醒着他曾经悬壶济世的身份。关于葫芦里究竟有些什么药，众说纷坛。\n曾有人看到忌炎从中取出糖丸哄小孩，也有人说曾看见忌炎战后用葫芦独饮。\n倘若直接问忌炎，他会坦诚地答道：“不过是常备的基础药物，以备不时之需罢了。”",
+      "ja": "忌炎に幼少期の思い出について尋ねると、彼が思い出すのは様々な薬の混ざった匂いや、瞳孔に映る無影灯のまばゆい光線、そして医療器具がぶつかり合う音、そして生と死の別れに満ちた廊下。医学の家系に生まれた忌炎は、10歳で母親の助手となった。彼は医術が優れているだけでなく、患者の不安な感情も察知する。彼はいつも患者を思いやるように慰めることができ、人々からは仁医と見られている。\n\nしかし、このように卓越した医術を持つ彼であっても、数え切れないほどの命の終わりを見届けた。そして彼が最後に見送ったのは、残像潮によって重傷を負った友人の北望だった。\n\n北望は友人であり、師でもあった。\n残像潮が頻発するこの土地で、忌炎は夜帰の戦士たちの診療をしばしば行った。北望もその中の一人だ。\n北望は忌炎の聡明さと鋭敏さを気に入り、夜帰の軍事活動についてよく彼に話し、軍事知識を教えた。忌炎も積極的に自分の考えや分析を北望に話した。あの時の忌炎は前線に立ったことはないが、北望の話から新たな見解を述べ、異なる観点を示した。\n忌炎はわかっている。「悲鳴」という名の病はあまりにも深刻で、どんなに高度な医療手段や奇跡の治療法でも根本的な解決はできない。\n手術用のメスや戦闘用の長刃も、この世界を治療するための手段に変わりない。今では、彼の腰に下げている瓢箪の形をした薬箱は、かつて彼が医者であったことを思い出させてくれる。葫蘆に入っている薬は、子供にあげるための飴だとか、戦後に飲む酒だとか、様々な噂がある。忌炎に直接尋ねると、彼は率直に「必要な時のための常備薬だ」と答えてくれる。",
+      "ko": "기염에게 그의 어린 시절의 추억을 묻는다면, 그가 떠올리는 것은 각종 약물이 섞인 냄새, 눈부신 무영등의 빛, 의료기기가 부딪히는 맑은 소리, 그리고 이별의 통곡 소리로 가득 찬 복도일 것이다.\n의사 가문에서 태어난 기염은 10살에 어머니의 조수가 되었다. 그는 의술이 뛰어날 뿐만 아니라, 환자의 불안한 마음까지 세밀하게 관찰할 줄 알았고, 항상 모든 환자를 자상하게 다독여주어 많은 사람에게 선한 의사로 알려졌다.\n그러나 이렇게 뛰어난 의술을 가진 그도, 수많은 생명을 떠나보내야만 했다. 그리고 그가 마지막으로 떠나보낸 이는 잔상류로 중상을 입은 친구 북망이었다.\n북망은 기염의 친구이자 멘토였다.\n이 지역은 잔상류가 빈번하게 발생해서 야귀전사들은 자주 기염의 환자가 됐는데, 북망도 그중 한 명이었다.\n북망은 기염의 총명함과 예리함을 눈여겨보고, 약간의 의도를 가지고 기염에게 야귀군의 행적과 군사 지식을 전해주었다. 기염도 적극적으로 그와 함께 전략을 분석했다. 기염은 전선에 발을 들여놓지는 않았지만, 북망의 설명에 새로운 견해를 제시하고 다른 관점을 보여줄 수 있었다.\n이때 기염은 깨달았다. 비명이라는 불치병은 고도로 발달한 현대 의학으로도, 절세 명의가 살아나도 완벽히 치료할 수 없다는 것을... 수술장의 메스와 전쟁터의 대검은 모두 이 세상을 치료하는 수단이라는 것을...\n이제는, 그의 허리에 매달린 호리병 약통만이 그가 원래 의사였다는 것을 상기시킨다.\n호리병에 어떤 약이 들어 있는지에 대해서는 의견이 분분하다.\n어떤 사람들은 기염이 아이들을 달래기 위해 설탕 알약을 꺼내는 것을, 어떤 사람들은 기염이 전쟁 후에 호리병에 들은 술을 마시는 것을 보았다고 한다.\n기염에게 직접 묻는다면, 그는 「비상시에 대비한 상비약일 뿐.」이라고 솔직히 대답할 것이다"
+     }
+    },
+    {
+     "id": 140405,
+     "title": {
+      "en": "The Temporary Team",
+      "zh-tw": "臨時小隊",
+      "zh-cn": "临时小队",
+      "ja": "臨時小隊",
+      "ko": "임시 소대"
+     },
+     "text": {
+      "en": "Amidst the lively Jinzhou Riverside Games, a group of young men stood together.\n\n\"Here's the thing. Our captain's got an urgent matter to attend to, so we're one man short for the race. If you don't join us, we might have to forfeit.\"\n\n\"Please, please help us. We've been training so hard for the Gulpuff Relay. So please...\"\n\n\"Yeah, please, Jiyan!\" they chorused, their urgency palpable.\n\nStanding at the center was a bright-eyed young man. Meeting their sincere gaze, he nodded in agreement. Therefore, a temporary team was formed.\n\nThe young man asked about each teammate's conditions and the relay order. Then, he decided to adjust the strategy and take on the anchor leg himself.\n\nThe Games, initially held to relieve the tension of Jinzhou people after their first triumph over the Tacet Discord Outbreaks, had evolved into a major event in Jinzhou, in which the Gulpuff Relay was one of the biggest highlights.\n\nThe whistle blew. The relay racers charged forward, skillfully evading obstacles as they piloted their Gulpuffs. Crowds of cheering audience lined the banks.\n\nHowever, a mistake occurred during the baton exchange between the first and second runners, leading the temporary team to lag far behind.\n\n\"Oops, looks like this team's hit a little snag! As a temporary team, their teamwork might be a bit rusty. Pity for them!\"\n\nThe commentator then shifted his attention to the top three contenders.\n\nAmidst the cheers, the race reached its climax as the final runner of the temporary team swiftly closed the gap with their opponents, unnoticed by everyone.\n\n\"Oh man! Look at the temporary team! There was a hiccup earlier, but now the last runner is overtaking! There's a key curve ahead... Wha-what's happening? He's overtaking everyone on the curve! That's absolutely amazing!\"\n\nUndisturbed by the noise and excitement of the audience, he kept his eyes locked on the finish line. A single thought was driving him forward—faster, just a little faster. His heart pounded, drowning out the loud cheers.\n\nAs confetti descended with a loud bang, the cacophony of sounds once again poured into his ears.\n\nThey won!\n\n\"Who could've imagined this temporary team would break the record! Congratulations to the young lads!\"\n\nHis teammates swarmed him in excitement, surrounding the young man. Raising the weighty trophy, they vowed to team up again for the next Games.",
+      "zh-tw": "人頭攢動的夜歸競渡會現場，幾人圍聚在一起。\n「事情是這樣的，隊長臨時有事，我們隊還差一個人，要是再組不齊隊伍就只能棄權了。」\n「為了這次咕咕河豚接力賽，我們準備了好久，拜託了，幫幫我們。」\n「拜託了。」眾人齊聲附和著。\n位於中心的是個劍眉星目的少年，看著對面幾人誠懇的眼神，少年答應了請求，臨時小隊正式結成。\n少年詢問了成員們的情況，以及接力順序，重新調整策略，自己跑最後一棒。\n競渡會本是在第一次殘象潮勝利後，為了讓今州人民緊繃的心情放鬆些才舉辦的活動。\n如今已成為今州的盛事，其中的咕咕河豚接力賽則是最大的看點之一。\n哨令聲響起，夜歸戰士們操縱著咕咕河豚穿越河道障礙物向前衝鋒，河流兩側圍滿了加油助威的觀眾。\n臨時小隊在第一棒與第二棒交接時出現失誤，遠落後於大部隊。\n「哎呀，這支小隊好像出現了失誤，看來臨時組成的隊伍還是缺少磨合，可惜了。」\n解說員的目光很快就從臨時小隊投向位列前三的隊伍。\n此起彼伏的加油聲中比賽進入最終階段，沒有人注意到原本落後的臨時小隊最後一棒的少年正以極其迅猛且穩健的姿態一路趕超。\n「這是……這是剛才失誤的臨時小隊！最後一棒正在反超！！接下來的彎道是關鍵，如果……等等，剛才發生了什麼事？他在彎道超越了所有隊伍，這簡直！這簡直太不可思議了！」\n少年堅毅的目光鎖定著賽道的終點，身旁的風景與吶喊淹沒在被無限放大的心跳聲中，再接近一點，再快一點。\n嘣地一聲，終點的彩帶飄灑下來，周遭的聲音再次湧入耳中，贏了！\n「這支臨時小隊竟然創下了競渡會成立以來的最快紀錄！讓我們恭喜年輕的小伙子們！」\n隊友們張揚地跑來，簇擁著最後一棒的少年，少年們拿起沉甸甸的獎盃，約定好下次競渡會也要一起組隊。",
+      "zh-cn": "人头攒动的夜归竞渡会现场，几人围聚在一起。\n“事情是这样的，队长临时有事，我们队还差一个人，要是再组不齐队伍就只能弃权了。”\n“为了这次咕咕河豚接力赛，我们准备了好久，拜托了，帮帮我们。”\n“拜托了。”众人齐声附和着。\n位于中心的是个剑眉星目的少年，看着对面几人诚恳的眼神，少年答应了请求，临时小队正式结成。\n少年询问了成员们的情况，以及接力顺序，重新调整策略，自己跑最后一棒。\n竞渡会本是在第一次残象潮胜利后，为了让今州人民紧绷的心情放松些才举办的活动。\n如今已成为今州的盛事，其中的咕咕河豚接力赛则是最大的看点之一。\n哨令声响起，夜归战士们操纵着咕咕河豚穿越河道障碍物向前冲锋，河流两侧围满了加油助威的观众。\n临时小队在第一棒与第二棒交接时出现失误，远落后于大部队。\n“哎呀，这支小队好像出现了失误，看来临时组成的队伍还是缺少磨合，可惜了。”\n解说员的目光很快就从临时小队投向位列前三的队伍。\n此起彼伏的加油声中比赛进入最终阶段，没有人注意到原本落后的临时小队最后一棒的少年正以极其迅猛且稳健的姿态一路赶超。\n“这是……这是刚才失误的临时小队！最后一棒正在反超！！接下来的弯道是关键，如果……等等，刚才发生了什么？他在弯道超越了所有队伍，这简直！这简直太不可思议了！”\n少年坚毅的目光锁定着赛道的终点，身旁的风景与呐喊淹没在被无限放大的心跳声中，再接近一点，再快一点。\n嘣地一声，终点的彩带飘洒下来，周遭的声音再次涌入耳中，赢了！\n“这支临时小队竟然创下了竞渡会成立以来的最快纪录！让我们恭喜年轻的小伙子们！”\n队友们张扬地跑来，簇拥着最后一棒的少年，少年们拿起沉甸甸的奖杯，约定好下次竞渡会也要一起组队。",
+      "ja": "賑やかな夜帰の競渡会の会場で、数人が集まっていた。\n「つまり、隊長が急用で抜けることになっちゃって、チームに一人足りないんだ。人数が足りなかったら、棄権するしかない。」\n「このグルッポリレーのために、めちゃくちゃ準備したから。頼むよ、助けてくれ。」\n「助けてください。」と皆が声を合わせた。\n\nその中心にいる少年は、彼らの真剣な眼差しを見て、頷いた。こうして、臨時小隊は正式に結成された。\n少年はメンバーの状況やリレーの順番を尋ね、戦略を再調整し、自分を最終走者とした。\n元々競渡会というのは、第一次残像潮の勝利後、今州の人々の緊張した気分をほぐすために開催されたイベント。\n今や、今州のお祭りになり、その中でもグルッポリレーが最も注目されている。\n\nスタートの合図が鳴り響くと、夜帰の戦士たちはグルッポを操り、川や障害物を乗り越え突っ走った。川の両側には声援を送る観客たちで埋め尽くされている。\nだが臨時小隊は第一走者と第二走者の間にバトンミスがあり、他の集団よりも遅れを取ってしまった。\n「おっと、この小隊はミスを犯したみたいね。やっぱり臨時じゃチームワークが足りないかな。残念だ。」\n解説者の視線はすぐに上位3つの小隊に戻った。\n大歓声の中、リレーは最終段階に入った。だが誰も気づかないうちに、遅れていた臨時小隊の最終走者が迅速かつ着実に追いついていきた。\n「これは...これはさっきミスをした臨時小隊！最終走者が追い越している！次のカーブが鍵だ、いや...待って、何が起きた？カーブで全ての走者を抜いた、これは！信じられない！」\n少年は強い眼差しでゴールを見つめ、周りに広がる景色と声援は、無限に高まる鼓動の中に埋もれていった。もっと前へ、もっと速く。\nパンという音と共に、ゴールテープが舞い、周りの音が再び耳に入ってきた。勝った！「なんと、臨時小隊が競渡会の最速記録を更新した！この若者たちに拍手を！」チームメイトたちは元気に走ってきて、最終走者を囲んだ。少年たちは重いトロフィーを手に取り、次の競渡会でも一緒に小隊を組むと約束をした。",
+      "ko": "인파로 북적이는 야귀 레이스 대회 현장에서 몇몇 사람이 한자리에 모여있다.\n「대장이 잠시 일이 생겨서 지금 우리 팀에 한 명이 부족한데, 이대로라면 인원 미달로 자동 기권이야.」\n「이번 꾹꾹복어 계주 시합을 위해 정말 오랫동안 준비했는데 제발 도와주면 안 될까?」\n「부탁이야 제발!」 모두가 한 목소리로 말하고 있다.\n그들의 중심에 서 있는 사람은 날카로운 눈매의 검은 눈썹을 가진 소년이었다.\n간절한 눈빛을 바라보던 소년은 부탁에 응했고, 그렇게 임시 소대가 정식으로 결성되었다.\n소년은 팀원들의 상황과 릴레이 순서를 묻고 전략을 재정비하여 자신이 마지막 주자를 맡았다.\n원래 레이스 대회는 잔상류와의 싸움에서 첫 승리를 거둔 후 금주 사람들의 긴장을 풀어주기 위해 마련된 이벤트였는데 지금은 금주에서 큰 행사로 자리 잡았다. 그 중에서도 꾹꾹복어 계주 시합은 가장 큰 볼거리 중 하나였다.\n출발 소리와 함께 야귀 전사들이 꾹꾹복어를 조종하며 수로의 장애물을 뚫고 돌진하자 수로 양쪽은 응원하는 관중들로 가득 찼다.\n임시 소대의 1, 2번 주자가 교대 중 실수하는 바람에 다른 팀에 비해 크게 뒤처졌다\n「아이고! 저 팀 실수를 한 것 같군요! 갑자기 결성된 팀이라더니 역시 호흡이 잘 맞지 않는 듯합니다. 아쉽네요!」\n해설자의 시선은 곧 임시 소대에서 상위 3개 팀으로 향한다.\n여기저기서 쏟아지는 응원 속에 경기는 막바지에 접어들었고 뒤처져 있던 임시 소대의 마지막 주자인 소년이 침착한 모습으로 매우 빠른 속도로 선두를 따라잡는 것을 아직 아무도 눈치채지 못하고 있었다.\n「이건... 아까 실수를 했던 임시 소대입니다! 꼴찌를 탈출하고 맹렬히 전진하고 있습니다!! 다음 코너가 관건인데 만약에... 잠깐만요, 방금 도대체 무슨 일이 일어난 거죠? 그가 커브길에서 모든 팀을 추월하고 1등으로 치고 나왔습니다. 이건 정말로!! 기적 같은 일이 벌어졌군요!!」\n소년의 결연한 시선은 결승선만 보고 있었고 주변의 풍경과 외침은 폭발할 듯한 심장 박동소리에 묻혀버렸다.\n「조금만 더 따라잡아, 조금만 더 빨리.」\n펑 하는 소리와 함께 결승선 리본이 흘러내리며 주변의 소리가 다시 귓속으로 밀려들어 왔다. 이겼다!\n「임시 소대가 레이스 대회 창설 이래 가장 빠른 기록을 세웠습니다! 우승자를 향해 다 함께 소리 질러!!」\n팀원들은 소년에게 달려와 그를 감싸안았고, 소년은 묵직한 트로피를 들어 올리며 다음 레이스 대회에서도 같이 팀을 만들기로 약속했다."
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 140401,
+     "title": {
+      "en": "The Art of War",
+      "zh-tw": "用兵之道",
+      "zh-cn": "用兵之道",
+      "ja": "用兵の道",
+      "ko": "장군의 덕목"
+     },
+     "text": {
+      "en": "\"A general is a man of wisdom, faith, benevolence, courage, and discipline.\"\nOne needs more than invincible strength to lead an army. It's more about a good mind of leadership and careful planning. As a result, Jiyan's desk is always organized with books on warfare, which are filled with notes reflecting his own strategies.",
+      "zh-tw": "「將者，智、信、仁、勇、嚴也。」\n統率全軍，憑藉的不僅是一騎當千的實力，更需要用人治軍、謀篇佈局的思考。忌炎的辦公桌上，總是整整齊齊放置著各類兵法書籍，某些頁面用工整的筆跡備註了自己的看法與應變之策。",
+      "zh-cn": "“将者，智、信、仁、勇、严也。”\n统率全军，凭借的不仅是一骑当千的实力，更需要用人治军、谋篇布局的思考。忌炎的办公桌上，总是整整齐齐放置着各类兵法书籍，某些页面用工整的笔迹备注了自己的看法与应变之策。",
+      "ja": "「将とは、智・信・仁・勇・厳なり」\n全軍を率いるものとして、より大事なのは一騎当千の実力ではなく、適材適所の人材配置力と全局を見据える謀略のほうだ。忌炎の机には、いつも兵学に関する本が整然と並べられており、それらの本には彼自身の見解や対策がきちんとした字が注釈として書かれている。",
+      "ko": "「장군이란 모름지기 지혜, 신뢰, 인자, 용기, 엄격함을 갖춰야 한다.」\n군을 이끄는 데 필요한 것은 일당백의 실력보다도, 적재적소에 인재를 배치하고, 전략을 세울 줄 아는 지혜이다. 기염의 사무실 책상 위에는 항상 깔끔하게 다양한 병법서가 놓여 있었고, 일부 페이지에는 정갈한 글씨로 자신의 생각과 대응 전략이 적혀 있다"
+     }
+    },
+    {
+     "id": 140402,
+     "title": {
+      "en": "Medicine Box",
+      "zh-tw": "懸壺仁心",
+      "zh-cn": "悬壶仁心",
+      "ja": "瓢箪から流れる慈み",
+      "ko": "의사의 마음"
+     },
+     "text": {
+      "en": "Jiyan's enlistment in the army came with a gift from his mother—a medicine box shaped like a Terminal. She feared he would become a killer on the battlefield and reminded him of his role as a healer. He later used it to carry necessary medicines, just in case.",
+      "zh-tw": "外觀仿照終端製作的藥盒，是母親贈送給忌炎的入伍禮物。母親擔心忌炎被戰場浸泡後只剩殺伐之心，以此提醒忌炎莫要忘記醫者仁心。後來，忌炎常常用來放置基礎藥物，以備不時之需。",
+      "zh-cn": "外观仿照终端制作的药盒，是母亲赠送给忌炎的入伍礼物。母亲担心忌炎被战场浸泡后只剩杀伐之心，以此提醒忌炎莫要忘记医者仁心。后来，忌炎常常用来放置基础药物，以备不时之需。",
+      "ja": "デバイスの形を模した薬箱。忌炎が軍隊に入った際に母親から贈られたものである。母親は、忌炎が戦場の殺意に芯まで染まることを心配し、これで救済者の慈みも忘れてはいけないと念を押した。忌炎はいざというときのために、これに薬を入れてある。",
+      "ko": "단말기 형태의 약통이다. 어머니가 입대 선물로 기염에게 준 것이다. 어머니는 그가 전장에 물들어 살육의 마음만 남지 않도록, 의사의 자비심을 기억하길 바라며 이것을 주었다. 그날 이후로 기염은 이 약통에 상비약을 담아 다닌다"
+     }
+    },
+    {
+     "id": 140403,
+     "title": {
+      "en": "A Corner of Jinzhou",
+      "zh-tw": "今州一角",
+      "zh-cn": "今州一角",
+      "ja": "今州の片隅",
+      "ko": "금주의 모습"
+     },
+     "text": {
+      "en": "On an ordinary, everyday afternoon in Jinzhou, the sun was shining through the clear sky and spreading to thousands of homes, and Jiyan couldn't help but take pictures of the scene. The soldiers' sacrifices hold even greater significance against this tranquil backdrop.",
+      "zh-tw": "今州平凡而日常的午後，陽光透過清澈的天空，撒向千家萬戶。忌炎見到此情此景，不禁拍照記錄。戰士們的出生入死換來了今州的祥和，一切犧牲都更加具有意義。",
+      "zh-cn": "今州平凡而日常的午后，阳光透过清澈的天空，撒向千家万户。忌炎见到此情此景，不禁拍照记录。战士们的出生入死换来了今州的祥和，一切牺牲都更加具有意义。",
+      "ja": "ごく普通で、平凡な今州の昼が映った写真。陽の光が透き通った空から今州を優しく包む光景。これを見た忌炎は思わず記録した。戦士たちの犠牲により、このようなごく普通で、平凡な光景が実現できたのだ。それが戦いの意味である。",
+      "ko": "금주의 평범하고 일상적인 오후, 맑은 하늘의 햇빛이 수많은 집들을 비추고 있다. 이 풍경을 본 순간 기염은 무심코 사진을 찍었다. 전사들이 목숨을 바쳐 가져온 금주의 평화로운 풍경이기에, 그들의 희생이 의미 있다는 것을 말해 주는 것이었기에"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 140401,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "I have long been stationed in the borderlands, with little knowledge of entertainment or places of leisure. However, if you are looking for tactics against Tacet Discords or beautiful natural vistas, I can provide some suggestions.",
+      "zh-tw": "我久居關外，對趣聞逸事、玩樂場所知之甚少，若說殘象應對策略、絕景觀賞勝地，倒能為你提供些許。",
+      "zh-cn": "我久居关外，对趣闻逸事、玩乐场所知之甚少，若说残象应对策略、绝景观赏胜地，倒能为你提供些许。",
+      "ja": "俺は長年城外にいるから、面白い話や遊び場には疎い。対残像の策略や眺めの良い場所なら、少しは教えられるのだが……。",
+      "ko": "오랫동안 관외에서 생활하여 재미있는 일화나 오락 장소에 대해서는 아는 것이 많지 않네! 대신 잔상에 대한 대응책이나 절경이 뛰어난 명지에 관심 있다면 몇 가지 정보를 제공해 줄 수는 있을 것 같네!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140402,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "While the borderlands cannot rival the city's clamor and glamor, they do possess their unique charm. Should you find time, I suggest you come and witness the full moon and twinkling stars that grace the tranquil night skies. Rest assured, your safety will not be a concern; I will be there with you.",
+      "zh-tw": "關外雖不如城內繁華，卻也有獨屬於自己的景色。你若有空，不妨前來觀賞寂寥之地高懸的圓月與繁星，不用擔心安危，我會作陪。",
+      "zh-cn": "关外虽不如城内繁华，却也有独属于自己的景色。你若有空，不妨前来观赏寂寥之地高悬的圆月与繁星，不用担心安危，我会作陪。",
+      "ja": "城内ほど賑やかではないが、城外にも独自の景色が存在する。もし暇があれば、人が疎らな場所で星空を眺めるといい。身の危険については心配ない、俺がいる。",
+      "ko": "관외는 비록 성내만큼 번화하지는 않지만, 각자 개성있는 경치를 가지고 있지. 만약 시간이 있다면 적막의 땅에 떠 있는 둥근 달과 반짝이는 별들을 구경하러 와도 괜찮을 것 같다. 안전은 걱정하지 마라! 내가 함께 동행해줄 테니!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140403,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "The Midnight Rangers are a source of solace for many, while I see them as a scalpel, with the duty of eradicating maladies. Me? I am the hand that guides this scalpel, I suppose.",
+      "zh-tw": "許多人說夜歸就是關外的一顆定心丸。在我眼中，夜歸更像是一把手術刀，職責便是清除病灶。你問我是什麼？我想是執刀之人吧。",
+      "zh-cn": "许多人说夜归就是关外的一颗定心丸。在我眼中，夜归更像是一把手术刀，职责便是清除病灶。你问我是什么？我想是执刀之人吧。",
+      "ja": "夜帰の存在に勇気づけられると口にする者は多い。だが、俺にとっての夜帰は、不安の病巣を取り除くためのメスだ。俺か？俺はそのメスを扱う者だ。",
+      "ko": "많은 사람들이 야귀를 관외의 안정제라고 하지! 다만 내 눈에 야귀는 약이 아닌 수술용 메스칼과도 같다. 악성 종양을 제거하는 역할을 하지! 내가 누구냐고? 나는 내가 수술을 집도하는 의사라고 생각한다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140404,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "Soldiers of the Midnight Rangers have entrusted their lives to me. Therefore, every time I wield the scalpel, I must do so with absolute precision so as not to betray their trust. One day, this scalpel will eradicate all Tacet Discords, and when that moment arrives, I hope you can witness it with me.",
+      "zh-tw": "執刀意味著夜歸眾人將生死交付於我，因此每次落刀必須切中要害，否則有愧於這份信任。總有一天，這把刀能徹底消滅所有殘象。希望你能與我一起見證那天的到來。",
+      "zh-cn": "执刀意味着夜归众人将生死交付于我，因此每次落刀必须切中要害，否则有愧于这份信任。终有一日，这把刀能彻底消灭所有残象。希望你能与我一起见证那天的到来。",
+      "ja": "多くの夜帰たちはその身の生死を俺に委ねている。だから、俺はあいつらを的確に使ってやらないといけない。俺にはその信頼に応える義務がある。だが、いつか残像が完全に消滅する日が来るだろう。俺はその日の訪れを、お前と一緒に見届けたい。",
+      "ko": "칼을 손에 쥔다는 것은 야귀의 모든 사람이 나에게 생사를 맡긴다는 것을 의미하지!\n하여 나는 매번 일격에 상대방을 처치해 그들의 기대에 부흥하려고 노력한다네!\n언젠가는 손에 쥔 이 칼로 모든 잔상을 완전히 없앨 것이니, 너도 나와 함께 그날이 오는 것을 지켜봤으면 좋겠군!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140405,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "Flowers in the Knell Square are planted to honor the deceased. These flowers are of a unique variety, and they require significant attention. Here is a cultivation guide. If I fail to keep my promise of witnessing humanity's victory with you, please plant one of these flowers there for me.",
+      "zh-tw": "鳴鐘廣場的花海是為紀念逝者而種。倘若未來某日我失約，無法與你見證人類勝利的終章，還請在那裡親手為我種一株花。",
+      "zh-cn": "鸣钟广场的花海是为纪念逝者而种。倘若未来某日我失约，无法与你见证人类胜利的终章，还请在那里亲手为我种一株花。",
+      "ja": "鐘鳴広場の花畑は、死者を弔うために造られた。もし、俺が約束を果たせなかったら、人類が勝利するその日を見届けることが叶わなかったら……この花を植えてほしい。",
+      "ko": "타종 광장의 꽃바다는 전우들이 떠날 때 마다 그들을 기리기 위해 꽃 씨앗을 뿌려 만들어졌지. 많은 의미가 담긴 꽃이기에 그만큼 많은 노력도 기울이고 있네. 이건 꽃바다의 육성 가이드 북이라네. 만약 너와 약속한 인류의 승리를 함께 보지 못하게 된다면, 나를 위해 꽃바다에 씨앗을 뿌려 주겠나? 그럼 난 참 기쁠것 같군"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140406,
+     "title": {
+      "en": "Jiyan's Hobby",
+      "zh-tw": "忌炎的喜好",
+      "zh-cn": "忌炎的喜好",
+      "ja": "好きなこと",
+      "ko": "기염의 취미"
+     },
+     "text": {
+      "en": "Though I no longer practice medicine, I still discuss medical knowledge with my mother in my spare time. This gourd-shaped pill case is a gift from her the year I joined the Midnight Rangers.",
+      "zh-tw": "雖然我已不再從醫，閒暇時仍會與母親交流醫學知識，說起來，這個葫蘆藥盒還是加入夜歸那年她送我的禮物。",
+      "zh-cn": "虽然我已不再从医，闲暇时仍会与母亲交流医学知识，说起来，这个葫芦药盒还是加入夜归那年她送我的礼物。",
+      "ja": "医師は既に辞めたが、暇な時に母と医学の交流をすることがある。そういえば、この瓢箪形薬入れも、夜帰に入った年に貰った母からの贈り物だ。",
+      "ko": "더 이상 의술에 종사하지는 않지만, 한가할 때면 언제나 어머니와 의학적인 지식을 주고받곤 했지. 말하자면, 이 호리병 약통은 야귀에 들어오던 해에 어머니가 내게 준 선물이지!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140407,
+     "title": {
+      "en": "Jiyan's Trouble",
+      "zh-tw": "忌炎的煩惱",
+      "zh-cn": "忌炎的烦恼",
+      "ja": "悩み",
+      "ko": "기염의 고민"
+     },
+     "text": {
+      "en": "In just a few days, a thin layer of dust has collected on my desk. Cleaning is not a challenge, but consistency is.",
+      "zh-tw": "哎……不過離開幾日，辦公桌上又積了一層薄灰，好在清潔並非難事，難在堅持。",
+      "zh-cn": "哎……不过离开几日，办公桌上又积了一层薄灰，好在清洁并非难事，难在坚持。",
+      "ja": "ああ、たった数日離れただけで、机には埃が積もる。掃除は簡単な作業だが、続けるのはどうも難しい。",
+      "ko": "휴… 며칠 자리를 비운 사이에 책상 위에 엷은 먼지가 벌써 쌓였군! 청소는 힘들지 않지만 어려운게 있다면 그게 아마 꾸준함이겠지!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140408,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "Jinzhou Stew is renowned for its wide variety of ingredients and easy preparation, making it a beloved homemade dish in Jinzhou. Having been stationed in the borderlands for most of my time, I sometimes miss that taste.",
+      "zh-tw": "今州燴用料自由，製作簡單，是今州著名的家常菜。常年在外征戰，偶爾也會想念這種味道。",
+      "zh-cn": "今州烩用料自由，制作简单，是今州著名的家常菜。常年在外征战，偶尔也会想念这种味道。",
+      "ja": "これと言って決まった材料がない、そして調理法も簡単な今州シチューは家庭料理の定番だ。俺も外で戦い続けていると、時々この味を懐かしく思う。",
+      "ko": "금주 잡찜은 특별한 재료가 정해져 있지 않고 만들기가 쉬워서 금주 가정에서 많이 만들어 먹지! 일년 내내 외지에서 전쟁을 치루다보면 가끔은 그 맛이 그리워지지!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140409,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "In Jinzhou, there is a vegetable known as \"Bittberry\". It possesses a bitter and slightly astringent flavor, and is renowned for its detoxifying properties. When I was young, my mother was somehow convinced \"those who can endure bitterness will rise above others.\" She frequently incorporated this vegetable into our meals. I must confess that its taste was far from pleasant. However, now serving in the army, I have grown accustomed to its flavor. After all, resources are scarce, and it is crucial not to squander them.",
+      "zh-tw": "今州有種蔬菜名為金鈴子，味苦微澀，有清熱下火的功效，幼時母親不知從哪裡聽說清炒金鈴子寓意「吃得苦中苦方為人上人」，便隔三差五做這道菜，味道屬實難以恭維。如今在軍中卻也吃習慣了，畢竟物資來之不易，不能輕易浪費。",
+      "zh-cn": "今州有种蔬菜名为金铃子，味苦微涩，有清热下火的功效，幼时母亲不知从哪里听说清炒金铃子寓意“吃得苦中苦方为人上人”，便隔三差五做这道菜，味道属实难以恭维。如今在军中却也吃习惯了，毕竟物资来之不易，不能轻易浪费。",
+      "ja": "今州に金鈴子という有名な野菜がある。味は苦くて微かに渋みがあるが、解熱解毒の効果がある。幼い頃に母はよく、金鈴子の苦みは「苦労」、「人以上に苦労して、初めて人の上に立つことが出来る」と俺に言い聞かせながら、それを使った料理を作っていた。実際、それは美味いとは言い難い料理だったな。だが、もう軍の食事に慣れてしまった。それに、今は物資の入手が困難な時代だ。そういった食材であっても無駄にはできない。",
+      "ko": "금주에는 비터베리라는 채소가 있는데 쓴맛과 약간 떫은맛이 있고 열을 내리는 효과를 가지고 있다네.\n어린시절 어머니께서 비터베리 볶음 요리는 「쓰라린 과거를 바탕으로 밝은 미래를 만든다.」라는 의미가 있다하여 이 요리를 만들어 보았지만 맛은... 누군가에게 추천할 정도는 아니라고 생각하였지!\n지금은 군대에서 그 맛에 익숙해졌지만 그건 물자 문제로 인해 식량을 낭비할 수 없기 때문이라네!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140410,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "If one day, the borderlands no longer need a general, I suppose my wish will have come true.",
+      "zh-tw": "若是有日，關外不再需要一位將軍，我的願望便是實現了吧。",
+      "zh-cn": "若是有日，关外不再需要一位将军，我的愿望便是实现了吧。",
+      "ja": "いつの日か、この場所で「将軍」が必要とされなくなったのなら……それは俺の願いが叶った、ということだろう。",
+      "ko": "언젠가 관외에 더 이상 장군이 필요 없다면 그건 내 소원이 이루어졌다는 거겠지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140411,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "This spear was modeled after the weapon of Captain Beiwang, bearing the significance of quelling chaos and warding off external threats.",
+      "zh-tw": "這把長槍……凝聚了萬千夜歸將士的信念，給予了我再度啟程的力量。平定紛亂，抵禦外憂，即是這長槍的意義。",
+      "zh-cn": "这把长枪……凝聚了万千夜归将士的信念，给予了我再度启程的力量。平定纷乱，抵御外忧，即是这长枪的意义。",
+      "ja": "この長槍は…夜帰戦士たちの信念が込められていて、俺に勇気と力を与えてくれる。混乱を鎮め、外敵を防ぐ…それがこの長槍の意義だ。",
+      "ko": "이 장창에... 수천 수만의 야귀 장병들의 신념이 모여있어. 이 장창에는 혼란을 평정하고 외부의 문제에 저항한다는 뜻 깊은 의미가 담겨있지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140412,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "My family has been in the medical profession for generations. I once aspired to follow in their footsteps, saving lives and providing care. However, I soon realized that a doctor could never fully alleviate the pain caused by the Tacet Discords. It was this realization that led me to join the Midnight Rangers. Over the years, I have found my way of bringing solace to the world.",
+      "zh-tw": "家中世代行醫，我也曾想過和長輩一樣救死扶傷。後來我才明白，其實醫者並不能徹底根治殘象給這個世界帶來的傷病，因此我加入了夜歸。數年過去……我已經找到屬於自己的濟世之方。",
+      "zh-cn": "家中世代行医，我也曾想过和长辈一样救死扶伤。后来我才明白，其实医者并不能彻底根治残象给这个世界带来的伤病，因此我加入了夜归。数年过去……我已经找到属于自己的济世之方。",
+      "ja": "家が医師の家系で、昔は俺もそれに倣って医療に携わりたいと思っていた。だが、ある時悟った。医者にはこの世界に蔓延る病や傷を根絶させることはできない。だから、俺は夜帰に入った。それから数年経って、俺は俺なりの世を救う方法を見出す事ができたんだ。",
+      "ko": "집안 대대로 의술을 펼쳐왔고, 나 또한 윗사람과 마찬가지로 죽음에 처한 사람을 구조하고 부상자를 돌보았다.\n나중에야 나는 사실 의사는 잔상이 이 세상에 가져온 상처를 완전히 치료할 수 없다는 것을 깨달았고, 그렇게 야귀군에 들어가게 되었지. 몇 년이 지난 지금... 나는 세상을 구제할 나만의 방법을 찾았어"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140452,
+     "title": {
+      "en": "About Mortefi",
+      "zh-tw": "關於莫特斐",
+      "zh-cn": "关于莫特斐",
+      "ja": "モルトフィーについて",
+      "ko": "모르테피에 관하여"
+     },
+     "text": {
+      "en": "Others often perceive Mortefi as arrogant and unapproachable, but, in fact, he is not that hard to talk to. Remember to be direct with him, as trying to be overly polite and subtle may only lead to misunderstandings.",
+      "zh-tw": "旁人總覺得莫特斐高傲自負難以溝通，其實與他相處並不複雜，任何事情直話直說便好，若是過於委婉反倒徒增誤會。",
+      "zh-cn": "旁人总觉得莫特斐高傲自负难以沟通，其实与他相处并不复杂，任何事情直话直说便好，若是过于委婉反倒徒增误会。",
+      "ja": "モルトフィーは傲慢で人の話を聞かないとよく言われるが、実際は違う。何事も率直に話した方が、気を遣った言い回しをするよりも誤解が生じにくい。彼はそれをよく理解している。",
+      "ko": "남들은 모르테피가 도도하고 자만하여 소통하기 어렵다고 느끼지만, 사실 그와 함께 지내는 것이 생각보다 복잡하진 않아 그저 어떤 일이든 솔직하게 말하면 된다. 너무 돌려서 말하게 된다면 오해만 늘어날 뿐이지!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140453,
+     "title": {
+      "en": "About Jinhsi",
+      "zh-tw": "關於今汐",
+      "zh-cn": "关于今汐",
+      "ja": "今汐について",
+      "ko": "금희에 관하여"
+     },
+     "text": {
+      "en": "The \"battle\" Magistrate Jinhsi has been taking on may prove more complicated than our situation in the borderlands: stipulating rules, overseeing trade, ensuring the well-being of the people, and managing the city's functioning all demand her coordination and judgement. Every time I return to Jinzhou, I can feel the city's vibrancy and enthusiasm, all thanks to her meticulous governance.",
+      "zh-tw": "今汐所處的「戰場」或許比關外更加複雜，規章制定、商貿往來、民生福祉、城市運轉，無不需要她的協調與判斷。每次回城，都能切實感受到今州的繁華熱情，我想這一切都離不開她的精心管理。",
+      "zh-cn": "今汐所处的“战场”或许比关外更加复杂，规章制定、商贸往来、民生福祉、城市运转，无不需要她的协调与判断。每次回城，都能切实感受到今州的繁华热情，我想这一切都离不开她的精心管理。",
+      "ja": "今汐がいる「戦場」は、ある意味、城外よりも複雑なのかもしれない。規則の制定、商業における情報交流、市民の福祉、都市運営、これら全てにおいて彼女の調整と判断が必要だ。城内に戻るたびに、今州の繁栄と情熱を実感するが、全ては彼女の緻密な管理がもたらしたものなのだろう。",
+      "ko": "금희가 직면하고 있는 「전쟁터」는 관외보다 더 복잡할지도 모르지!\n규칙 제정, 무역 거래, 민생 복지, 도시 운영까지 그녀의 협조와 판단이 필요하지 않은 곳이 없으니!\n매번 성내에 갈 때마다 금주의 번화와 열기를 실감할 수 있는데 이 모든 것이 그녀의 세심한 관리가 있기에 가능하다고 생각한다네!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140454,
+     "title": {
+      "en": "About Taoqi",
+      "zh-tw": "關於桃祈",
+      "zh-cn": "关于桃祈",
+      "ja": "桃祈について",
+      "ko": "도기에 관하여"
+     },
+     "text": {
+      "en": "Taoqi... Though our views on loose management don't always align, I am able to focus on the front lines without any worries, thanks to her effective leadership in maintaining Jinzhou's fortifications.",
+      "zh-tw": "我雖與桃祈對寬鬆式管理有不同的看法，但今州的駐防工事由她負責，我在前線便無後顧之憂。",
+      "zh-cn": "我虽与桃祈对宽松式管理有不同的看法，但今州的驻防工事由她负责，我在前线便无后顾之忧。",
+      "ja": "桃祈の緩い管理について俺は是非を問うつもりはないが、今州の辺境防衛を彼女に任せたことで、俺は前線に専念できるようになった。",
+      "ko": "나는 비록 도기의 루즈한 관리 방식에 대해 다른 견해를 가지고 있지만, 금주의 방어는 그녀가 책임지고 있으니 나는 전선에서 걱정없이 전투할 수 있게 해주지!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140455,
+     "title": {
+      "en": "About Yangyang",
+      "zh-tw": "關於秧秧",
+      "zh-cn": "关于秧秧",
+      "ja": "秧秧について",
+      "ko": "양양에 관하여"
+     },
+     "text": {
+      "en": "She can perceive minute changes in the surroundings from the Streams, but there is a limit to the amount of information a single person can take in. Excessive use of this ability might add to her burden, and I hope she won't strain herself.",
+      "zh-tw": "流息能感知微弱的變化，但一個人能做的事往往是有極限的。感知過多也許會增加她的負擔，希望她不會傷及自身。",
+      "zh-cn": "流息能感知微弱的变化，但一个人能做的事往往是有极限的。感知过多也许会增加她的负担，希望她不会伤及自身。",
+      "ja": "流れ息から微弱な変化を感じ取るのは素晴らしい力だが、個人にできることには限界がある。その力を過度に使えば、彼女自身に悪影響をもたらすかもしれない。それだけは心配だ。",
+      "ko": "그녀는 기류의 정보에 대한 미약한 변화까지 감지할 수 있지만, 너무 많은 감지를 하게되면 그녀 역시 부담이 커질 수밖에 없겠지. 다치지만 않았으면 좋겠군!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140456,
+     "title": {
+      "en": "About Baizhi",
+      "zh-tw": "關於白芷",
+      "zh-cn": "关于白芷",
+      "ja": "白芷について",
+      "ko": "설지에 관하여"
+     },
+     "text": {
+      "en": "Many stumble through life directionless, without ever finding a purpose. Baizhi is among the rare few who have found their calling, and she is willing to give up anything for the truth she pursues.",
+      "zh-tw": "糊弄一生的人很多，像白芷這樣為追求真理甘願付出一切的人卻少之又少。",
+      "zh-cn": "糊弄一生的人很多，像白芷这样为追求真理甘愿付出一切的人却少之又少。",
+      "ja": "己の人生を欺いて生きる者は多くいるが、白芷のように真理の追究のため、すべてを捧げようとする者は極めて少ない。",
+      "ko": "평생을 대충사는 사람은 많지만 설지처럼 진리를 쫓기 위해 자신의 모든 것을 바치는 사람은 흔치 않지!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140457,
+     "title": {
+      "en": "About Chixia",
+      "zh-tw": "關於熾霞",
+      "zh-cn": "关于炽霞",
+      "ja": "熾霞について",
+      "ko": "치샤에 관하여"
+     },
+     "text": {
+      "en": "That energetic and passionate Patroller? Yes, I have heard of her. She has been devoting her time to protecting the dreams of children in Jinzhou.",
+      "zh-tw": "是那位充滿活力與熱情的巡尉吧？她一直在默默守護今州孩子們的夢想。",
+      "zh-cn": "是那位充满活力与热情的巡尉吧？她一直在默默守护今州孩子们的梦想。",
+      "ja": "活気と情熱に満ちたあの巡尉のことか？彼女はいつも今州の子供たちの夢を、密かに守ってくれている。",
+      "ko": "언제나 열정적이고 활기찬 순찰관을 묻는 건가? 그녀는 언제나 늘 묵묵히 금주 아이들의 꿈을 지켜주고 있단 걸 잘 알고있지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140458,
+     "title": {
+      "en": "About Aalto",
+      "zh-tw": "關於秋水",
+      "zh-cn": "关于秋水",
+      "ja": "アールトについて",
+      "ko": "알토에 관하여"
+     },
+     "text": {
+      "en": "Fog can be an enemy to soldiers on the march, as it limits visibility and complicates situational awareness. However, deploying fog strategically can be an effective move on the battlefield. I have had the opportunity to work with Aalto before, and he is an interesting person indeed.",
+      "zh-tw": "行軍之人最怕遇上大霧天，視野受限，局勢難辨。其實對霧氣巧加利用，未嘗不是一種新的戰術。我與他曾在機緣巧合下有過合作，他是個有趣的人。",
+      "zh-cn": "行军之人最怕遇上大雾天，视野受限，局势难辨。其实对雾气巧加利用，未尝不是一种新的战术。我与他曾在机缘巧合下有过合作，他是个有趣的人。",
+      "ja": "行軍する者にとって、霧は最も恐ろしいものの一つだ。視界が制限され、状況判断を鈍らせる。だが、霧を巧みに利用できれば、これもまた新たな戦術となる。彼とは過去に協力したことがあるが、なかなか面白い男だった。",
+      "ko": "행군하는 사람에게 안개는 가장 두려운 존재로서 시야를 제한하고 형세를 분간하기 어렵게 만들지만 사실 안개를 교묘하게 이용한다면 새로운 전술이 될 수도 있겠지! 나는 알토와 우연한 기회에 협력한 적이 있는데, 재미있고 유쾌한 성격을 가지고 있는 사람이네"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140459,
+     "title": {
+      "en": "About Encore",
+      "zh-tw": "關於安可",
+      "zh-cn": "关于安可",
+      "ja": "アンコについて",
+      "ko": "앙코에 관하여"
+     },
+     "text": {
+      "en": "Are you referring to the little girl who is always seen by Aalto's side? I have met her once. She and Aalto complement each other perfectly, personality wise.",
+      "zh-tw": "你是說跟在秋水身邊那個小女孩？有過一面之緣，她和秋水的確是天衣無縫的搭檔。",
+      "zh-cn": "你是说跟在秋水身边那个小女孩？有过一面之缘，她和秋水的确是天衣无缝的搭档。",
+      "ja": "アールトにくっついている女の子のことか？面識はある。彼女とアールト、良い二人組だ。",
+      "ko": "알토의 옆에 있는 그 소녀를 묻는 건가?\n한 번 밖에 만난 적은 없지만, 그녀는 알토의 완벽한 짝꿍이라고 평가할 수 있지!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140413,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "I have worn this vambrace since my first battle. It saved my life countless times. A vambrace like this is believed to bring good luck, ensuring the safe return of soldiers. Though it may show signs of wear, I wish to pass on this luck to you. Additionally, I have prepared a few travel essentials that I hope will prove useful. Happy birthday.",
+      "zh-tw": "這是我初入戰場使用的臂甲，多次幫我擋下致命攻擊。有人說它能帶來好運，保佑戰士平安歸來，雖然有些舊了，我仍想將這份好運傳遞給你。另外，我準備了一些出行常備用品，希望你旅途中能用得上。生日快樂。",
+      "zh-cn": "这是我初入战场使用的臂甲，多次帮我挡下致命攻击。有人说它能带来好运，保佑战士平安归来，虽然有些旧了，我仍想将这份好运传递给你。另外，我准备了一些出行常备用品，希望你旅途中能用得上。生日快乐。",
+      "ja": "この腕当ては、俺が初めて戦場に出たときに使った物。これには何度も命を救われた。それにこれには、幸運をもたらし、戦士が無事に帰還できるよう祈りが込められている。古臭い言い伝えかもしれないが、俺はその幸運をお前にも分けたいと思っている。それと、旅の常備品も用意した。どうか役立ててくれ。誕生日おめでとう。",
+      "ko": "이것은 내가 첫 전투에서 사용했던 권갑이라네. 여러 번의 치명적인 공격에서 나를 지켜주었지.\n어떤 사람들은 이것이 군인들의 무사귀환을 기원하고 행운을 가져다 준다고 말하더군! 비록 좀 낡았지만 나는 이 행운을 너에게 전해주고 싶군. 그리고, 여행 상비용품을 좀 준비했는데 너의 여행에 있어 유용하게 사용되길 바래! 생일 축하하네"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140414,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "Victory will be ours.",
+      "zh-tw": "不破不還！",
+      "zh-cn": "不破不还！",
+      "ja": "ただ勝つのみ！",
+      "ko": "끝까지 버틸거다!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140415,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "... (a soft sigh)",
+      "zh-tw": "以另一種方式，延續他們的意志。",
+      "zh-cn": "以另一种方式，延续他们的意志。",
+      "ja": "彼らの意志は……俺が引き継ぐ。",
+      "ko": "이건 역시, 의지를 잇는 방법이다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140416,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140417,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "Jiyan, of the Midnight Rangers. Protecting our lands and people is my solemn duty. Should you encounter any difficulties here, I will do my utmost to help.",
+      "zh-tw": "夜歸軍忌炎，守護山河乃職責所在。你遊歷至此，若遇困難，我定會傾力相助。",
+      "zh-cn": "夜归军忌炎，守护山河乃职责所在。你游历至此，若遇困难，我定会倾力相助。",
+      "ja": "夜帰軍の忌炎だ。民を守るのが責務。お前がここで何か困った時は、俺が全力で助けることを約束する。",
+      "ko": "야귀군 기염, 황룡을 지키는 것이 바로 내 존재의 의미지! 여기까지 오느라 고생했어. 어려움이 닥치면 최선을 다해 돕겠다!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140460,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "I have never regretted braving the long night.",
+      "zh-tw": "選擇與長夜同行，我從未後悔。",
+      "zh-cn": "选择与长夜同行，我从未后悔。",
+      "ja": "長き夜と共に歩む、それが俺の生き方だ。",
+      "ko": "기나긴 밤과 동행하길 선택한 것에, 후회란 없다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140418,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "Should you find yourself lost, follow the banner of the Qingloong.",
+      "zh-tw": "若是感到迷茫，就跟上青龍的旌旗。",
+      "zh-cn": "若是感到迷茫，就跟上青龙的旌旗。",
+      "ja": "迷いがあるなら、青龍の旗印に従うといい。",
+      "ko": "만약 길을 잃었다면 청룡의 깃발을 따라가라!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140419,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "When danger arises, take cover behind me.",
+      "zh-tw": "如遇危險，立即退到我身後。",
+      "zh-cn": "如遇危险，立即退到我身后。",
+      "ja": "危なくなったら、俺の後ろへ。",
+      "ko": "위험에 처한다면, 즉시 내 뒤로 물러서도록!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140420,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "The battlefield is dynamic. Do not let your guard down.",
+      "zh-tw": "戰局多變，切勿大意。",
+      "zh-cn": "战局多变，切勿大意。",
+      "ja": "戦況は常に変化している、油断は禁物だ。",
+      "ko": "전세가 변덕스러우니 방심 하지 마라!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140421,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "I can sense an improvement in my strength. I suppose you are well-versed in the art of training, too?",
+      "zh-tw": "氣勢確有提升，想來你對練兵之道也頗有研究？",
+      "zh-cn": "气势确有提升，想来你对练兵之道也颇有研究？",
+      "ja": "勢いが良くなったな、訓練法について詳しいのか？",
+      "ko": "기세가 확실히 올랐군! 병사 훈련에 관해 연구한적 있었나?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140422,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "So you have opted for a prudent strategy this time. Next time, maybe we can consider something more unconventional.",
+      "zh-tw": "這次你似乎選擇了保守之策，下次可以試著打破常規。",
+      "zh-cn": "这次你似乎选择了保守之策，下次可以试着打破常规。",
+      "ja": "今回は保守的にいったな。次回は、従来の常識を破るようなものを試してみようか。",
+      "ko": "이번엔 자네가 방어 전략을 선택한 것 같은데 다음 번에는 그 관례를 깨트려 보는 걸 추천하네!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140423,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "Remarkable strategy. Your insight provides me with unique and refreshing perspectives that I have not considered before.",
+      "zh-tw": "此為奇招，你的眼光果然獨到，為我提供了新的視野。",
+      "zh-cn": "此为奇招，你的眼光果然独到，为我提供了新的视野。",
+      "ja": "これは奇策だな。お前の考えは独特で、俺に新しい見解をもたらしてくれる。",
+      "ko": "매우 기발한 전술이군. 자네의 특별한 안목이 내 시야를 좀 더 넓게 해줬네!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140424,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "With your bold plan, my Qingloong has gained more momentum on the battlefield. I appreciate your assistance.",
+      "zh-tw": "嗯？此計頗為激進，青龍也更有凌躍四野之勢，多謝。",
+      "zh-cn": "嗯？此计颇为激进，青龙也更有凌跃四野之势，多谢。",
+      "ja": "ん？これはかなり過激だな。だが、青龍もまた勢いが増したようだ。感謝する。",
+      "ko": "응? 이 계획은 정말 파격적이군.\n청룡의 기세가 바다를 뒤덮을 정도로 느껴져. 고맙네!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140461,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "Commanding an army is not a simple task, and sometimes I find myself questioning my own decisions. Going forward, with you staying by my side, I should feel more at ease.",
+      "zh-tw": "率軍統兵，並非易事。有時我也會對自己的決定感到懷疑。今後若是有你在側，我也會感到安心一些。",
+      "zh-cn": "率军统兵，并非易事。有时我也会对自己的决定感到怀疑。今后若是有你在侧，我也会感到安心一些。",
+      "ja": "軍を率いる事は決して容易いことではない。俺も自分の決断を疑うことがあった。でも、これからはお前が傍にいてくれる。それだけで心強い。",
+      "ko": "군대를 지휘한다는 건 쉬운 일이 아니네. 사실 가끔은 자신의 결정에 대한 의심을 품을 때가 있지. 하지만 방랑자가 옆에 있으니 조금은 안심해도 될 것 같군"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140425,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Finale!",
+      "zh-tw": "止戈！",
+      "zh-cn": "止戈！",
+      "ja": "戈にて穿つ！",
+      "ko": "질풍!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140426,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Break!",
+      "zh-tw": "破局！",
+      "zh-cn": "破局！",
+      "ja": "局を開く！",
+      "ko": "돌파!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140427,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "Settled!",
+      "zh-tw": "落定！",
+      "zh-cn": "落定！",
+      "ja": "これで決める！",
+      "ko": "파진!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140428,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "Windrider!",
+      "zh-tw": "乘風而起。",
+      "zh-cn": "乘风而起。",
+      "ja": "風に乗れ！",
+      "ko": "바람의 질주!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140429,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "Fear no more!",
+      "zh-tw": "長夜無畏。",
+      "zh-cn": "长夜无畏。",
+      "ja": "恐れなし！",
+      "ko": "기류를 타고 긴 밤을 넘어!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140430,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Unstoppable!",
+      "zh-tw": "凌躍千嶂。",
+      "zh-cn": "凌跃千嶂。",
+      "ja": "止められるものか！",
+      "ko": "자유롭게 돌진하라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140434,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "Retreat to advance.",
+      "zh-tw": "以退為進。",
+      "zh-cn": "以退为进。",
+      "ja": "後退はしない。",
+      "ko": "진격을 위한 퇴각이다!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140435,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "Bide the time.",
+      "zh-tw": "等待時機。",
+      "zh-cn": "等待时机。",
+      "ja": "機を待つのみ。",
+      "ko": "때를 기다린다"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140436,
+     "title": {
+      "en": "Hit: III",
+      "zh-tw": "受擊·三",
+      "zh-cn": "受击·三",
+      "ja": "ダメージ・3",
+      "ko": "피격 · Ⅲ"
+     },
+     "text": {
+      "en": "Time to fight back.",
+      "zh-tw": "反攻之時。",
+      "zh-cn": "反攻之时。",
+      "ja": "反撃の時だ。",
+      "ko": "이제 반격할 차례다!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140437,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "Don't you worry.",
+      "zh-tw": "無礙。",
+      "zh-cn": "无碍。",
+      "ja": "平気だ。",
+      "ko": "이 정도로는 끄떡없다"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140438,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "I can take it.",
+      "zh-tw": "尚可一戰。",
+      "zh-cn": "尚可一战。",
+      "ja": "まだ戦える。",
+      "ko": "아직 할만 해"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140439,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "Till my last breath...",
+      "zh-tw": "戰至……力竭。",
+      "zh-cn": "战至……力竭。",
+      "ja": "この命…尽きるまで……",
+      "ko": "끝까지… 싸우겠다"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140440,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "A momentary setback...",
+      "zh-tw": "勝敗乃兵家常事。",
+      "zh-cn": "胜败乃兵家常事。",
+      "ja": "勝敗は兵家の常。",
+      "ko": "이기고 지는건 늘 군인에게 일어나는 일이다.."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140441,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "Time for a short break...",
+      "zh-tw": "是該短暫休息了……",
+      "zh-cn": "是该短暂休息了……",
+      "ja": "休む時か…",
+      "ko": "잠깐... 쉬어야 겠어"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140442,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "Prevail... the lasting night...",
+      "zh-tw": "穿越長夜……",
+      "zh-cn": "穿越长夜……",
+      "ja": "長き夜を越えて……",
+      "ko": "기나긴 밤을 건너…"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140443,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "Lend me your power.",
+      "zh-tw": "借力打力。",
+      "zh-cn": "借力打力。",
+      "ja": "力を貸してもらう。",
+      "ko": "힘을 빌려줘!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140444,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "Tell truth from facade.",
+      "zh-tw": "虛實有度。",
+      "zh-cn": "虚实有度。",
+      "ja": "これでどうだ。",
+      "ko": "약점 간파!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140445,
+     "title": {
+      "en": "Intro Skill: I",
+      "zh-tw": "變奏技能·一",
+      "zh-cn": "变奏技能·一",
+      "ja": "変奏スキル・1",
+      "ko": "변주 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "You're wide open.",
+      "zh-tw": "出其不意。",
+      "zh-cn": "出其不意。",
+      "ja": "隙あり！",
+      "ko": "방심을 틈타!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140466,
+     "title": {
+      "en": "Intro Skill: II",
+      "zh-tw": "變奏技能·二",
+      "zh-cn": "变奏技能·二",
+      "ja": "変奏スキル・2",
+      "ko": "변주 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Ready for battle.",
+      "zh-tw": "蓄勢待發。",
+      "zh-cn": "蓄势待发。",
+      "ja": "待ってたぞ！",
+      "ko": "준비 완료"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140462,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "Stay sharp.",
+      "zh-tw": "提高戒備。",
+      "zh-cn": "提高戒备。",
+      "ja": "警戒を怠るな。",
+      "ko": "경계 태세를 높여라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140446,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "A good vantage point.",
+      "zh-tw": "觀形方可取勢。",
+      "zh-cn": "观形方可取势。",
+      "ja": "情勢を見極める。",
+      "ko": "전체를 파악해야만 우위를 점할 수 있지"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140447,
+     "title": {
+      "en": "Grapple",
+      "zh-tw": "鉤索",
+      "zh-cn": "钩索",
+      "ja": "鉤縄",
+      "ko": "로프"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140463,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Approach with tact.",
+      "zh-tw": "用兵之要。",
+      "zh-cn": "用兵之要。",
+      "ja": "偵察も重要だ。",
+      "ko": "이래서 용병술이 필요한 거지"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140448,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140449,
+     "title": {
+      "en": "Wall Dash",
+      "zh-tw": "疾跑",
+      "zh-cn": "纵跑",
+      "ja": "壁走り",
+      "ko": "암벽 질주"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140451,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "Extra supplies.",
+      "zh-tw": "及時補給。",
+      "zh-cn": "及时补给。",
+      "ja": "補給として使おう。",
+      "ko": "보급품으로 사용하지"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140464,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "For emergencies.",
+      "zh-tw": "以備不時之需。",
+      "zh-cn": "以备不时之需。",
+      "ja": "来たるべき時に備えよう。",
+      "ko": "비상품 소지는 군인의 철칙이다!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140465,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "Wouldn't hurt to be more prepared.",
+      "zh-tw": "未雨綢繆，有備無患。",
+      "zh-cn": "未雨绸缪，有备无患。",
+      "ja": "備えあれば憂いなし。",
+      "ko": "비가 오기 전에 우산을 미리 챙기듯이 우선 보관해 놓자"
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

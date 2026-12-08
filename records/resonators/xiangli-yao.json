@@ -1,0 +1,6187 @@
+{
+ "ids": [
+  1305
+ ],
+ "slug": "xiangli-yao",
+ "names": {
+  "en": "Xiangli Yao",
+  "zh-tw": "相里要",
+  "zh-cn": "相里要",
+  "ja": "相里要",
+  "ko": "상리요"
+ },
+ "rarity": 5,
+ "attribute": {
+  "id": 3,
+  "names": {
+   "en": "Electro",
+   "zh-tw": "導電",
+   "zh-cn": "导电",
+   "ja": "電導",
+   "ko": "전도"
+  }
+ },
+ "weaponType": {
+  "id": 4,
+  "names": {
+   "en": "Gauntlets",
+   "zh-tw": "臂鎧",
+   "zh-cn": "臂铠",
+   "ja": "手甲",
+   "ko": "권갑"
+  }
+ },
+ "tags": [
+  {
+   "id": 2,
+   "names": {
+    "en": "Main Damage Dealer",
+    "zh-tw": "主力輸出",
+    "zh-cn": "主力输出",
+    "ja": "メインアタッカー",
+    "ko": "메인 딜러"
+   },
+   "descriptions": {
+    "en": "Powerful damage dealer",
+    "zh-tw": "擁有較強的輸出能力",
+    "zh-cn": "拥有较强的输出能力",
+    "ja": "高いダメージを出せる",
+    "ko": "비교적 강한 피해 부여 가능"
+   }
+  },
+  {
+   "id": 7,
+   "names": {
+    "en": "Resonance Liberation Damage",
+    "zh-tw": "共鳴解放傷害",
+    "zh-cn": "共鸣解放伤害",
+    "ja": "共鳴解放ダメージ",
+    "ko": "공명 해방 피해"
+   },
+   "descriptions": {
+    "en": "Deals higher Resonance Liberation DMG",
+    "zh-tw": "共鳴解放傷害較高",
+    "zh-cn": "共鸣解放伤害较高",
+    "ja": "共鳴解放のダメージが高い",
+    "ko": "비교적 높은 공명 해방 피해"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 850,
+      "shown": "850"
+     },
+     "Atk": {
+      "value": 34,
+      "shown": "34"
+     },
+     "Def": {
+      "value": 100,
+      "shown": "100"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 2210.935,
+      "shown": "2210"
+     },
+     "Atk": {
+      "value": 88.4374,
+      "shown": "88"
+     },
+     "Def": {
+      "value": 256.55,
+      "shown": "256"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 2777.545,
+      "shown": "2777"
+     },
+     "Atk": {
+      "value": 113.9374,
+      "shown": "113"
+     },
+     "Def": {
+      "value": 321.36,
+      "shown": "321"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 4210.135,
+      "shown": "4210"
+     },
+     "Atk": {
+      "value": 171.241,
+      "shown": "171"
+     },
+     "Def": {
+      "value": 486.16,
+      "shown": "486"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 4776.83,
+      "shown": "4776"
+     },
+     "Atk": {
+      "value": 196.741,
+      "shown": "196"
+     },
+     "Def": {
+      "value": 550.97,
+      "shown": "550"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 5493.125,
+      "shown": "5493"
+     },
+     "Atk": {
+      "value": 225.3928,
+      "shown": "225"
+     },
+     "Def": {
+      "value": 633.37,
+      "shown": "633"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6059.82,
+      "shown": "6059"
+     },
+     "Atk": {
+      "value": 250.8928,
+      "shown": "250"
+     },
+     "Def": {
+      "value": 698.18,
+      "shown": "698"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6776.115,
+      "shown": "6776"
+     },
+     "Atk": {
+      "value": 279.5446,
+      "shown": "279"
+     },
+     "Def": {
+      "value": 780.58,
+      "shown": "780"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 7342.725,
+      "shown": "7342"
+     },
+     "Atk": {
+      "value": 305.0446,
+      "shown": "305"
+     },
+     "Def": {
+      "value": 845.4,
+      "shown": "845"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 8059.02,
+      "shown": "8059"
+     },
+     "Atk": {
+      "value": 333.6964,
+      "shown": "333"
+     },
+     "Def": {
+      "value": 927.79,
+      "shown": "927"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 8625.715,
+      "shown": "8625"
+     },
+     "Atk": {
+      "value": 350.6964,
+      "shown": "350"
+     },
+     "Def": {
+      "value": 992.61,
+      "shown": "992"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 9342.01,
+      "shown": "9342"
+     },
+     "Atk": {
+      "value": 379.3482,
+      "shown": "379"
+     },
+     "Def": {
+      "value": 1075.01,
+      "shown": "1075"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 9908.705,
+      "shown": "9908"
+     },
+     "Atk": {
+      "value": 396.3482,
+      "shown": "396"
+     },
+     "Def": {
+      "value": 1139.82,
+      "shown": "1139"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 10625,
+      "shown": "10625"
+     },
+     "Atk": {
+      "value": 425,
+      "shown": "425"
+     },
+     "Def": {
+      "value": 1222.22,
+      "shown": "1222"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100011,
+     "names": {
+      "en": "LF Whisperin Core",
+      "zh-tw": "低頻囈語聲核",
+      "zh-cn": "低频呓语声核",
+      "ja": "低音・唸り音核",
+      "ko": "저주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400134,
+     "names": {
+      "en": "Hidden Thunder Tacet Core",
+      "zh-tw": "隱雷聲核",
+      "zh-cn": "隐雷声核",
+      "ja": "隠雷音核",
+      "ko": "벼락의 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 42300100,
+     "names": {
+      "en": "Violet Coral",
+      "zh-tw": "紫珊瑚",
+      "zh-cn": "紫珊瑚",
+      "ja": "紫珊瑚",
+      "ko": "보라색 산호"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100012,
+     "names": {
+      "en": "MF Whisperin Core",
+      "zh-tw": "中頻囈語聲核",
+      "zh-cn": "中频呓语声核",
+      "ja": "中音・唸り音核",
+      "ko": "중주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400134,
+     "names": {
+      "en": "Hidden Thunder Tacet Core",
+      "zh-tw": "隱雷聲核",
+      "zh-cn": "隐雷声核",
+      "ja": "隠雷音核",
+      "ko": "벼락의 성핵"
+     },
+     "count": 6
+    },
+    {
+     "id": 42300100,
+     "names": {
+      "en": "Violet Coral",
+      "zh-tw": "紫珊瑚",
+      "zh-cn": "紫珊瑚",
+      "ja": "紫珊瑚",
+      "ko": "보라색 산호"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100012,
+     "names": {
+      "en": "MF Whisperin Core",
+      "zh-tw": "中頻囈語聲核",
+      "zh-cn": "中频呓语声核",
+      "ja": "中音・唸り音核",
+      "ko": "중주파수 의음 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400134,
+     "names": {
+      "en": "Hidden Thunder Tacet Core",
+      "zh-tw": "隱雷聲核",
+      "zh-cn": "隐雷声核",
+      "ja": "隠雷音核",
+      "ko": "벼락의 성핵"
+     },
+     "count": 9
+    },
+    {
+     "id": 42300100,
+     "names": {
+      "en": "Violet Coral",
+      "zh-tw": "紫珊瑚",
+      "zh-cn": "紫珊瑚",
+      "ja": "紫珊瑚",
+      "ko": "보라색 산호"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400134,
+     "names": {
+      "en": "Hidden Thunder Tacet Core",
+      "zh-tw": "隱雷聲核",
+      "zh-cn": "隐雷声核",
+      "ja": "隠雷音核",
+      "ko": "벼락의 성핵"
+     },
+     "count": 12
+    },
+    {
+     "id": 42300100,
+     "names": {
+      "en": "Violet Coral",
+      "zh-tw": "紫珊瑚",
+      "zh-cn": "紫珊瑚",
+      "ja": "紫珊瑚",
+      "ko": "보라색 산호"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400134,
+     "names": {
+      "en": "Hidden Thunder Tacet Core",
+      "zh-tw": "隱雷聲核",
+      "zh-cn": "隐雷声核",
+      "ja": "隠雷音核",
+      "ko": "벼락의 성핵"
+     },
+     "count": 16
+    },
+    {
+     "id": 42300100,
+     "names": {
+      "en": "Violet Coral",
+      "zh-tw": "紫珊瑚",
+      "zh-cn": "紫珊瑚",
+      "ja": "紫珊瑚",
+      "ko": "보라색 산호"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1002301,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Probe",
+    "zh-tw": "問難",
+    "zh-cn": "问难",
+    "ja": "質疑討論",
+    "ko": "토론"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nPerform up to 5 consecutive attacks, dealing Electro DMG.\n\nHeavy Attack\nPerform a charged attack at the cost of STA, dealing Electro DMG.\n\nMid-air Attack\nPerform a Plunging Attack from mid-air at the cost of STA, dealing Electro DMG.\n\nDodge Counter\nUse Basic Attack after a successful Dodge to attack the target, dealing Electro DMG.",
+    "zh-tw": "普攻\n進行最多5段連續攻擊，造成導電傷害。\n\n重擊\n消耗耐力攻擊目標，造成導電傷害。\n\n空中攻擊\n消耗耐力進行空中下落攻擊，造成導電傷害。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成導電傷害。",
+    "zh-cn": "普攻\n进行最多5段连续攻击，造成导电伤害。\n\n重击\n消耗耐力攻击目标，造成导电伤害。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成导电伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。",
+    "ja": "通常攻撃\n最大5段の連続攻撃を行い、電導ダメージを与える。\n\n重撃\nスタミナを消費して敵を攻撃し、電導ダメージを与える。\n\n空中攻撃\nスタミナを消費して落下攻撃を行い、電導ダメージを与える。\n\n回避反撃\n回避成功直後に通常攻撃を行うと、敵を攻撃して電導ダメージを与える。",
+    "ko": "일반 공격\n최대 5단 연속 공격을 가하여 전도 피해를 입힌다.\n\n강공격\n스태미나를 소모하여 목표를 공격하고 전도 피해를 입힌다.\n\n공중 공격\n스태미나를 소모하여 공중 낙하 공격을 가하고 전도 피해를 입힌다.\n\n회피 반격\n회피 성공 후 일정 시간 내에 일반 공격을 짧게 누르면 목표를 공격하여 전도 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Electro DMG.\n\nHeavy Attack\nConsume STA to deal Electro DMG.\n\nMid-air Attack\nConsume STA to deal Electro DMG.\n\nDodge Counter\nDeal Electro DMG.",
+    "zh-tw": "普攻\n造成導電傷害。\n\n重擊\n消耗耐力，造成導電傷害。\n\n空中攻擊\n消耗耐力，造成導電傷害。\n\n閃避反擊\n造成導電傷害。",
+    "zh-cn": "普攻\n造成导电伤害。\n\n重击\n消耗耐力，造成导电伤害。\n\n空中攻击\n消耗耐力，造成导电伤害。\n\n闪避反击\n造成导电伤害。",
+    "ja": "通常攻撃\n電導ダメージを与える。\n\n重撃\nスタミナを消費し、電導ダメージを与える。\n\n空中攻撃\nスタミナを消費し、電導ダメージを与える。\n\n回避反撃\n電導ダメージを与える。",
+    "ko": "일반 공격\n 전도 피해를 입힌다.\n\n 강공격\n 스태미나를 소모하여 전도 피해를 입힌다.\n\n 공중 공격\n 스태미나를 소모하여 전도 피해를 입힌다.\n\n 회피 반격\n 전도 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "16.65%*2",
+      "18.02%*2",
+      "19.39%*2",
+      "21.30%*2",
+      "22.66%*2",
+      "24.23%*2",
+      "26.42%*2",
+      "28.60%*2",
+      "30.79%*2",
+      "33.11%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "50.10%",
+      "54.21%",
+      "58.32%",
+      "64.07%",
+      "68.18%",
+      "72.91%",
+      "79.48%",
+      "86.05%",
+      "92.62%",
+      "99.61%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "20.00%*3",
+      "21.64%*3",
+      "23.28%*3",
+      "25.58%*3",
+      "27.22%*3",
+      "29.10%*3",
+      "31.73%*3",
+      "34.35%*3",
+      "36.98%*3",
+      "39.76%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 4 DMG",
+      "zh-tw": "第四段傷害",
+      "zh-cn": "第四段伤害",
+      "ja": "4段目ダメージ",
+      "ko": "4단 피해"
+     },
+     "values": [
+      "26.68%*2+13.34%",
+      "28.87%*2+14.44%",
+      "31.06%*2+15.53%",
+      "34.12%*2+17.06%",
+      "36.31%*2+18.16%",
+      "38.83%*2+19.42%",
+      "42.33%*2+21.17%",
+      "45.83%*2+22.92%",
+      "49.33%*2+24.67%",
+      "53.05%*2+26.53%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 5 DMG",
+      "zh-tw": "第五段傷害",
+      "zh-cn": "第五段伤害",
+      "ja": "5段目ダメージ",
+      "ko": "5단 피해"
+     },
+     "values": [
+      "100.00%",
+      "108.20%",
+      "116.40%",
+      "127.88%",
+      "136.08%",
+      "145.51%",
+      "158.63%",
+      "171.75%",
+      "184.87%",
+      "198.81%"
+     ]
+    },
+    {
+     "label": {
+      "en": "HA DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "41.65%*2",
+      "45.07%*2",
+      "48.49%*2",
+      "53.27%*2",
+      "56.68%*2",
+      "60.61%*2",
+      "66.07%*2",
+      "71.54%*2",
+      "77.00%*2",
+      "82.81%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack DMG",
+      "zh-tw": "空中攻擊傷害",
+      "zh-cn": "空中攻击伤害",
+      "ja": "空中攻撃ダメージ",
+      "ko": "공중 공격 피해"
+     },
+     "values": [
+      "62.00%",
+      "67.09%",
+      "72.17%",
+      "79.29%",
+      "84.37%",
+      "90.22%",
+      "98.36%",
+      "106.49%",
+      "114.62%",
+      "123.27%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "120.00%",
+      "129.84%",
+      "139.68%",
+      "153.46%",
+      "163.30%",
+      "174.62%",
+      "190.36%",
+      "206.10%",
+      "221.85%",
+      "238.58%"
+     ]
+    },
+    {
+     "label": {
+      "en": "HA STA Cost",
+      "zh-tw": "重擊耐力消耗",
+      "zh-cn": "重击耐力消耗",
+      "ja": "重撃スタミナ消費",
+      "ko": "강공격 스태미나 소모"
+     },
+     "values": [
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊耐力消耗",
+      "zh-cn": "空中攻击耐力消耗",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002302,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Deduction",
+    "zh-tw": "基本推衍",
+    "zh-cn": "基本推衍",
+    "ja": "基礎演繹法",
+    "ko": "기본 추론"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Attack the target, dealing Electro DMG.",
+    "zh-tw": "攻擊目標，造成導電傷害。",
+    "zh-cn": "攻击目标，造成导电伤害。",
+    "ja": "敵を攻撃して電導ダメージを与える。",
+    "ko": "목표를 공격하여 전도 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Deal Electro DMG.",
+    "zh-tw": "攻擊目標，造成導電傷害。",
+    "zh-cn": "攻击目标，造成导电伤害。",
+    "ja": "敵を攻撃して電導ダメージを与える。",
+    "ko": "목표를 공격하여 전도 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "100.00%",
+      "108.20%",
+      "116.40%",
+      "127.88%",
+      "136.08%",
+      "145.51%",
+      "158.63%",
+      "171.75%",
+      "184.87%",
+      "198.81%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002303,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Cogitation Model",
+    "zh-tw": "思維矩陣",
+    "zh-cn": "思维矩阵",
+    "ja": "思考の羅列",
+    "ko": "사고의 배열"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Attack the target, dealing Electro DMG. Enter Intuition.\nWhen in Intuition:\n-Obtain 3 Hypercube(s). Each time Resonance Skill Law of Reigns is cast, consume 1 Hypercube(s). Intuition ends once all Hypercubes are consumed.\n-Basic Attack and Heavy Attack are replaced with Basic Attack Pivot - Impale, which performs up to 3 consecutive attacks, dealing Electro DMG.\n-Resonance Skill Deduction is replaced with Resonance Skill Divergence, which deals Electro DMG.\n-Dodge Counter is replaced with Dodge Counter Unfathomed, considered as Resonance Liberation DMG.",
+    "zh-tw": "攻擊目標，造成導電傷害，並進入洞見狀態。\n在洞見狀態下：\n·獲得3個幻方，施放共鳴技能萬方法則時消耗1個幻方，消耗完所有幻方時結束洞見狀態；\n·普攻和重擊替換為普攻樞機·勘破，進行最多3段連續攻擊，造成導電傷害；\n·共鳴技能基本推衍替換為共鳴技能一相萬殊，造成導電傷害；\n·閃避反擊替換為閃避反擊知無定形，此次傷害為共鳴解放傷害。",
+    "zh-cn": "攻击目标，造成导电伤害，并进入洞见状态。\n在洞见状态下：\n·获得3个幻方，施放共鸣技能万方法则时消耗1个幻方，消耗完所有幻方时结束洞见状态；\n·普攻和重击替换为普攻枢机·勘破，进行最多3段连续攻击，造成导电伤害；\n·共鸣技能基本推衍替换为共鸣技能一相万殊，造成导电伤害；\n·闪避反击替换为闪避反击知无定形，此次伤害为共鸣解放伤害。",
+    "ja": "敵を攻撃して電導ダメージを与えると同時に洞察状態に入る。\n洞察状態発動中：\n·キューブを3獲得、共鳴スキル万方の法則発動時、キューブを1消費、全てのキューブを消費すると洞察状態が終了する。\n·通常攻撃と重撃が通常攻撃枢機・勘破に代わり、最大3段の連続攻撃を行い、敵に電導ダメージを与える。\n·共鳴スキル基礎演繹法が共鳴スキル一相万殊に代わり、電導ダメージを与える。\n·回避反撃が回避反撃無定形の知に代わる。このダメージは共鳴解放ダメージと見なされる。",
+    "ko": "목표를 공격하여  전도 피해를 입히며, 통찰 상태에 진입한다.\n통찰 상태:\n· 판타지 큐브 3개를 획득하게 되며, 공명 스킬 만물의 법칙을 발동할 시 판타지 큐브 1개를 소모하게 되고, 모든 판타지 큐브가 소진되면 통찰 상태가 종료된다.\n· 일반 공격과 강공격은 일반 공격 논리 · 간파로 대체되며, 최대 3단 연속 공격을 가하여 전도 피해를 입힌다.\n· 공명 스킬 기본 추론이 공명 스킬 하나의 이치로 대체되며 전도 피해를 입힌다.\n· 회피 반격이 회피 반격 탐구의 관점으로 대체되며, 해당 피해는 공명 해방 피해로 적용된다"
+   },
+   "summary": {
+    "en": "Deal Electro DMG and enter Intuition.\nWhen in the Intuition state:\n- Gain 3 Hypercube(s). Each time Resonance Skill Law of Reigns is cast, 1 Hypercube(s) is consumed. Intuition ends once all Hypercubes are consumed.\n- Basic Attack and Heavy Attack are replaced with Basic Attack Pivot - Impale, dealing Electro DMG.\n- Resonance Skill Deduction becomes Resonance Skill Divergence, dealing Electro DMG.\n- Dodge Counter becomes Dodge Counter Unfathomed.",
+    "zh-tw": "造成導電傷害，並進入洞見狀態。\n在洞見狀態下：\n·獲得3個幻方，施放共鳴技能萬方法則時消耗1個幻方，消耗完所有幻方時結束洞見狀態；\n·普攻和重擊替換為普攻樞機·勘破，造成導電傷害；\n·共鳴技能基本推衍替換為共鳴技能一相萬殊，造成導電傷害；\n·閃避反擊替換為閃避反擊知無定形。",
+    "zh-cn": "造成导电伤害，并进入洞见状态。\n在洞见状态下：\n·获得3个幻方，施放共鸣技能万方法则时消耗1个幻方，消耗完所有幻方时结束洞见状态；\n·普攻和重击替换为普攻枢机·勘破，造成导电伤害；\n·共鸣技能基本推衍替换为共鸣技能一相万殊，造成导电伤害；\n·闪避反击替换为闪避反击知无定形。",
+    "ja": "電導ダメージを与えると同時に洞察状態に入る。\n洞察状態発動中：\n·キューブを3獲得、共鳴スキル万方の法則発動時、キューブを1消費、全てのキューブを消費すると洞察状態が終了する。\n·通常攻撃と重撃が通常攻撃枢機・勘破に代わり、電導ダメージを与える。\n·共鳴スキル基礎演繹法が共鳴スキル一相万殊に代わり、電導ダメージを与える。\n·回避反撃が回避反撃無定形の知に代わる。",
+    "ko": "목표를 공격하여  전도 피해를 입히며, 통찰 상태에 진입한다.\n 통찰 상태:\n · 판타지 큐브 3개를 획득하게 되며, 공명 스킬 만물의 법칙을 발동할 시 판타지 큐브 1개를 소모하게 되고, 모든 판타지 큐브가 소진되면 통찰 상태가 종료된다.\n · 일반 공격과 강공격은 일반 공격 논리 · 간파로 대체되며, 전도 피해를 입힌다.\n · 공명 스킬 기본 추론이 공명 스킬 하나의 이치로 대체되며 전도 피해를 입힌다.\n · 회피 반격이 회피 반격 탐구의 관점으로 대체된다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Cogitation Model DMG",
+      "zh-tw": "思維矩陣傷害",
+      "zh-cn": "思维矩阵伤害",
+      "ja": "思考の羅列ダメージ",
+      "ko": "사고의 배열 피해"
+     },
+     "values": [
+      "737.42%",
+      "797.89%",
+      "858.35%",
+      "943.01%",
+      "1003.48%",
+      "1073.02%",
+      "1169.76%",
+      "1266.51%",
+      "1363.26%",
+      "1466.06%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Pivot - Impale Stage 1 DMG",
+      "zh-tw": "樞機·勘破第一段傷害",
+      "zh-cn": "枢机·勘破第一段伤害",
+      "ja": "枢機·勘破1段目ダメージ",
+      "ko": "논리 · 간파 1단 피해"
+     },
+     "values": [
+      "60.19%",
+      "65.13%",
+      "70.06%",
+      "76.97%",
+      "81.91%",
+      "87.59%",
+      "95.48%",
+      "103.38%",
+      "111.28%",
+      "119.67%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Pivot - Impale Stage 2 DMG",
+      "zh-tw": "樞機·勘破第二段傷害",
+      "zh-cn": "枢机·勘破第二段伤害",
+      "ja": "枢機·勘破2段目ダメージ",
+      "ko": "논리 · 간파 2단 피해"
+     },
+     "values": [
+      "30.65%*4",
+      "33.16%*4",
+      "35.67%*4",
+      "39.19%*4",
+      "41.70%*4",
+      "44.59%*4",
+      "48.61%*4",
+      "52.63%*4",
+      "56.65%*4",
+      "60.92%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Pivot - Impale Stage 3 DMG",
+      "zh-tw": "樞機·勘破第三段傷害",
+      "zh-cn": "枢机·勘破第三段伤害",
+      "ja": "枢機·勘破3段目ダメージ",
+      "ko": "논리 · 간파 3단 피해"
+     },
+     "values": [
+      "67.03%*2",
+      "72.52%*2",
+      "78.02%*2",
+      "85.71%*2",
+      "91.21%*2",
+      "97.53%*2",
+      "106.32%*2",
+      "115.12%*2",
+      "123.91%*2",
+      "133.25%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Divergence DMG",
+      "zh-tw": "一相萬殊傷害",
+      "zh-cn": "一相万殊伤害",
+      "ja": "一相万殊ダメージ",
+      "ko": "하나의 이치 피해"
+     },
+     "values": [
+      "24.94%*3+87.29%*2",
+      "26.99%*3+94.45%*2",
+      "29.04%*3+101.61%*2",
+      "31.90%*3+111.63%*2",
+      "33.94%*3+118.79%*2",
+      "36.30%*3+127.02%*2",
+      "39.57%*3+138.47%*2",
+      "42.84%*3+149.93%*2",
+      "46.11%*3+161.38%*2",
+      "49.59%*3+173.55%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Unfathomed DMG",
+      "zh-tw": "知無定形傷害",
+      "zh-cn": "知无定形伤害",
+      "ja": "無定形の知ダメージ",
+      "ko": "탐구의 관점 피해"
+     },
+     "values": [
+      "19.53%*2+156.22%",
+      "21.13%*2+169.03%",
+      "22.73%*2+181.84%",
+      "24.98%*2+199.77%",
+      "26.58%*2+212.58%",
+      "28.42%*2+227.31%",
+      "30.98%*2+247.81%",
+      "33.54%*2+268.30%",
+      "36.10%*2+288.80%",
+      "38.83%*2+310.58%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Intuition Duration",
+      "zh-tw": "洞見狀態持續時間",
+      "zh-cn": "洞见状态持续时间",
+      "ja": "洞察状態持続時間",
+      "ko": "통찰 상태 지속 시간"
+     },
+     "values": [
+      {
+       "en": "24s",
+       "zh-tw": "24秒",
+       "zh-cn": "24秒",
+       "ja": "24秒",
+       "ko": "24초"
+      },
+      {
+       "en": "24s",
+       "zh-tw": "24秒",
+       "zh-cn": "24秒",
+       "ja": "24秒",
+       "ko": "24초"
+      },
+      {
+       "en": "24s",
+       "zh-tw": "24秒",
+       "zh-cn": "24秒",
+       "ja": "24秒",
+       "ko": "24초"
+      },
+      {
+       "en": "24s",
+       "zh-tw": "24秒",
+       "zh-cn": "24秒",
+       "ja": "24秒",
+       "ko": "24초"
+      },
+      {
+       "en": "24s",
+       "zh-tw": "24秒",
+       "zh-cn": "24秒",
+       "ja": "24秒",
+       "ko": "24초"
+      },
+      {
+       "en": "24s",
+       "zh-tw": "24秒",
+       "zh-cn": "24秒",
+       "ja": "24秒",
+       "ko": "24초"
+      },
+      {
+       "en": "24s",
+       "zh-tw": "24秒",
+       "zh-cn": "24秒",
+       "ja": "24秒",
+       "ko": "24초"
+      },
+      {
+       "en": "24s",
+       "zh-tw": "24秒",
+       "zh-cn": "24秒",
+       "ja": "24秒",
+       "ko": "24초"
+      },
+      {
+       "en": "24s",
+       "zh-tw": "24秒",
+       "zh-cn": "24秒",
+       "ja": "24秒",
+       "ko": "24초"
+      },
+      {
+       "en": "24s",
+       "zh-tw": "24秒",
+       "zh-cn": "24秒",
+       "ja": "24秒",
+       "ko": "24초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Cogitation Model Cooldown",
+      "zh-tw": "思維矩陣冷卻時間",
+      "zh-cn": "思维矩阵冷却时间",
+      "ja": "思考の羅列クールタイム",
+      "ko": "사고의 배열 쿨타임"
+     },
+     "values": [
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Divergence Cooldown",
+      "zh-tw": "一相萬殊冷卻時間",
+      "zh-cn": "一相万殊冷却时间",
+      "ja": "一相万殊クールタイム",
+      "ko": "하나의 이치 쿨타임"
+     },
+     "values": [
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      },
+      {
+       "en": "7s",
+       "zh-tw": "7秒",
+       "zh-cn": "7秒",
+       "ja": "7秒",
+       "ko": "7초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cogitation Model Concerto Regen",
+      "zh-tw": "思維矩陣回復協奏能量",
+      "zh-cn": "思维矩阵回复协奏能量",
+      "ja": "思考の羅列協奏エネルギー獲得",
+      "ko": "사고의 배열로 회복하는 협주 에너지"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    },
+    {
+     "label": {
+      "en": "Divergence Concerto Regen",
+      "zh-tw": "一相萬殊回復協奏能量",
+      "zh-cn": "一相万殊回复协奏能量",
+      "ja": "一相万殊協奏エネルギー獲得",
+      "ko": "하나의 이치로 회복하는 협주 에너지"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002304,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Knowing",
+    "zh-tw": "睿知",
+    "zh-cn": "睿知",
+    "ja": "叡智",
+    "ko": "예지"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Gain 5% Electro DMG Bonus after casting Resonance Skill for 8s, stackable for up to 4 times.",
+    "zh-tw": "施放共鳴技能時，導電傷害加成提升5%，持續8秒，可疊加4層。",
+    "zh-cn": "施放共鸣技能时，导电伤害加成提升5%，持续8秒，可叠加4层。",
+    "ja": "共鳴スキル発動時、電導ダメージが5%アップ、8秒間持続、最大4スタック。",
+    "ko": "공명 스킬 발동 시, 전도 피해 보너스가 5% 증가되고, 8초간 지속되며, 최대 4스택 중첩이 가능하다"
+   },
+   "summary": {
+    "en": "Gain 5% Electro DMG Bonus after casting Resonance Skill for 8s, stackable up to 4 times.",
+    "zh-tw": "施放共鳴技能時，導電傷害加成提升5%，持續8秒，可疊加4層。",
+    "zh-cn": "施放共鸣技能时，导电伤害加成提升5%，持续8秒，可叠加4层。",
+    "ja": "共鳴スキル発動時、電導ダメージが5%アップ、8秒間持続、最大4スタック。",
+    "ko": "공명 스킬 발동 시, 전도 피해 보너스가 5% 증가되고, 8초간 지속되며, 최대 4스택 중첩이 가능하다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002305,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Focus",
+    "zh-tw": "潛心",
+    "zh-cn": "潜心",
+    "ja": "潜心",
+    "ko": "집중"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When in Intuition triggered by Resonance Liberation, Xiangli Yao's resistance to interruption is enhanced.",
+    "zh-tw": "共鳴解放洞見期間抗打斷能力提升。",
+    "zh-cn": "共鸣解放洞见期间抗打断能力提升。",
+    "ja": "共鳴解放洞察状態発動中、中断耐性アップ。",
+    "ko": "공명 해방 통찰 기간 경직 저항력이 증가된다"
+   },
+   "summary": {
+    "en": "When in Intuition triggered by Resonance Liberation, Xiangli Yao's resistance to interruption is increased.",
+    "zh-tw": "共鳴解放洞見期間抗打斷能力提升。",
+    "zh-cn": "共鸣解放洞见期间抗打断能力提升。",
+    "ja": "共鳴解放洞察状態発動中、中断耐性アップ。",
+    "ko": "공명 해방 통찰 기간 경직 저항력이 증가된다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002306,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Principle",
+    "zh-tw": "正理",
+    "zh-cn": "正理",
+    "ja": "正理",
+    "ko": "진리"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Attack the target, dealing Electro DMG.",
+    "zh-tw": "攻擊目標，造成導電傷害。",
+    "zh-cn": "攻击目标，造成导电伤害。",
+    "ja": "敵を攻撃して電導ダメージを与える。",
+    "ko": "목표를 공격하여 전도 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Deal Electro DMG.",
+    "zh-tw": "造成導電傷害。",
+    "zh-cn": "造成导电伤害。",
+    "ja": "電導ダメージを与える。",
+    "ko": "전도 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "50.00%*2",
+      "54.10%*2",
+      "58.20%*2",
+      "63.94%*2",
+      "68.04%*2",
+      "72.76%*2",
+      "79.32%*2",
+      "85.88%*2",
+      "92.44%*2",
+      "99.41%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002307,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Forever Seeking",
+    "zh-tw": "察類明故",
+    "zh-cn": "察类明故",
+    "ja": "分類探究",
+    "ko": "이론의 일치"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Resonance Skill - Decipher\nWhen Capacity reaches 100, Resonance Skill Deduction is replaced by Resonance Skill Decipher.\nConsume 100 Capacity to cast Resonance Skill Decipher, dealing Electro DMG, considered as Resonance Liberation DMG.\n\nResonance Skill - Law of Reigns\nWhen Performance Capacity reaches 5 in Intuition state, Resonance Skill Divergence is replaced by Resonance Skill Law of Reigns.\nConsume 5 Performance Capacity to cast Resonance Skill Law of Reigns, dealing Electro DMG, considered as Resonance Liberation DMG.\n\nMid-air Attack - Revamp\nShortly after casting Resonance Skill Decipher or Resonance Skill Divergence, use Basic Attack to perform Mid-air Attack Revamp at the cost of STA, dealing Electro DMG, considered as Resonance Liberation DMG.\n\nCapacity\nXiangli Yao can hold up to 100 Capacity.\nEvery Normal Attack Probe on hit grants Capacity.\nEvery Resonance Skill Deduction on hit grants Capacity.\n\nPerformance Capacity\nXiangli Yao can hold up to 5 Performance Capacity.\nWhen in Intuition triggered by Resonance Liberation:\nObtain 1 Performance Capacity when Stage 1 of Basic Attack Pivot - Impale hits a target.\nObtain 2 Performance Capacity when Stage 2 or 3 of Basic Attack Pivot - Impale hits a target.\nObtain 2 Performance Capacity for every Resonance Skill Divergence on hit.\nObtain 3 Performance Capacity for every Mid-air Attack Revamp on hit.\nObtain 2 Performance Capacity for every Dodge Counter Unfathomed on hit.",
+    "zh-tw": "共鳴技能·應刃\n當【演算效能】達到100點時，共鳴技能基本推衍替換為應刃；\n施放共鳴技能應刃時，消耗100點【演算效能】，攻擊目標，造成導電傷害，此次傷害為共鳴解放傷害。\n\n共鳴技能·萬方法則\n共鳴解放洞見狀態期間，當【超算效能】達到5點時，共鳴技能一相萬殊替換為萬方法則；\n施放共鳴技能萬方法則時，消耗5點【超算效能】，攻擊目標，造成導電傷害，此次傷害為共鳴解放傷害。\n\n空中攻擊·解裂重構\n施放共鳴技能應刃或共鳴技能一相萬殊後一定時間內短按普攻，將消耗耐力施放空中攻擊解裂重構，造成導電傷害，此次傷害為共鳴解放傷害。\n\n演算效能獲取規則\n上限100點。\n常態攻擊問難命中目標時，回復【演算效能】。\n共鳴技能基本推衍命中目標時，回復【演算效能】。\n\n超算效能獲取規則\n上限5點。\n共鳴解放洞見狀態期間：\n普攻樞機·勘破第1段命中目標時，回復1點【超算效能】。\n普攻樞機·勘破第2、3段命中目標時，回復2點【超算效能】。\n施放共鳴技能一相萬殊時，回復2點【超算效能】。\n空中攻擊解裂重構命中目標時，回復3點【超算效能】。\n閃避反擊知無定形命中目標時，回復2點【超算效能】。",
+    "zh-cn": "共鸣技能·应刃\n当【演算效能】达到100点时，共鸣技能基本推衍替换为应刃；\n施放共鸣技能应刃时，消耗100点【演算效能】，攻击目标，造成导电伤害，此次伤害为共鸣解放伤害。\n\n共鸣技能·万方法则\n共鸣解放洞见状态期间，当【超算效能】达到5点时，共鸣技能一相万殊替换为万方法则；\n施放共鸣技能万方法则时，消耗5点【超算效能】，攻击目标，造成导电伤害，此次伤害为共鸣解放伤害。\n\n空中攻击·解裂重构\n施放共鸣技能应刃或共鸣技能一相万殊后一定时间内短按普攻，将消耗耐力施放空中攻击解裂重构，造成导电伤害，此次伤害为共鸣解放伤害。\n\n演算效能获取规则\n上限100点。\n常态攻击问难命中目标时，回复【演算效能】。\n共鸣技能基本推衍命中目标时，回复【演算效能】。\n\n超算效能获取规则\n上限5点。\n共鸣解放洞见状态期间：\n普攻枢机·勘破第1段命中目标时，回复1点【超算效能】。\n普攻枢机·勘破第2、3段命中目标时，回复2点【超算效能】。\n施放共鸣技能一相万殊时，回复2点【超算效能】。\n空中攻击解裂重构命中目标时，回复3点【超算效能】。\n闪避反击知无定形命中目标时，回复2点【超算效能】。",
+    "ja": "共鳴スキル・応刀\n【演算力】が100Ptに達した時、共鳴スキル基礎演繹法が応刀に代わる。\n共鳴スキル応刀を発動すると、【演算力】を100Pt消費して敵を攻撃し、電導ダメージを与える。このダメージは共鳴解放ダメージと見なされる。\n\n共鳴スキル・万方の法則\n共鳴解放洞察状態発動中、【超演算力】が5Ptに達した時、共鳴スキル一相万殊が万方の法則に代わる。\n共鳴スキル万方の法則を発動すると、【超演算力】を5Pt消費して敵を攻撃し、電導ダメージを与える。このダメージは共鳴解放ダメージと見なされる。\n\n空中攻撃・分解再構築\n共鳴スキル応刀または共鳴スキル一相万殊発動直後に通常攻撃を行うと、スタミナを消費して空中攻撃分解再構築を発動し、敵に電導ダメージを与える。このダメージは共鳴解放ダメージと見なされる。\n\n【演算力】獲得方法\n最大100Pt。\n基本攻撃質疑討論が敵に命中すると【演算力】を獲得。\n共鳴スキル基礎演繹法が敵に命中すると【演算力】を獲得。\n\n【超演算力】獲得方法\n最大5Pt。\n共鳴解放洞察状態中：\n通常攻撃枢機・勘破の1段目が敵に命中すると【超演算力】を1Pt獲得。\n通常攻撃枢機・勘破の2、3段目が敵に命中すると【超演算力】を2Pt獲得。\n共鳴スキル一相万殊を発動すると【超演算力】を2Pt獲得。\n空中攻撃分解再構築が敵に命中すると【超演算力】を3Pt獲得。\n回避反撃無定形の知が敵に命中すると【超演算力】を2Pt獲得。",
+    "ko": "공명 스킬 · 해답\n「연산 효과」 100pt 도달 시, 공명 스킬 기본 추론이 해답으로 대체된다.\n공명 스킬 해답 발동 시, 「연산 효과」 100pt를 소모하여 목표를 공격하고 전도 피해를 입히며, 해당 피해는 공명 해방 피해로 적용된다.\n\n공명 스킬 · 만물의 법칙\n공명 해방 통찰 상태 기간 「강력 연산 효과」 5pt 도달 시, 공명 스킬 하나의 이치가 만물의 법칙으로 대체된다.\n공명 스킬 만물의 법칙 발동 시, 「강력 연산 효과」 5pt를 소모하여 목표를 공격하고 전도 피해를 입히며, 해당 피해는 공명 해방 피해로 적용된다.\n\n공중 공격 · 해체와 재구성\n공명 스킬 해답 혹은 공명 스킬 하나의 이치 발동 후 일정 시간 내에 일반 공격을 짧게 누르면 스태미나를 소모하여 공중 공격 해체와 재구성을 발동하여 전도 피해를 입히며, 해당 피해는 공명 해방 피해로 적용된다.\n\n「연산 효과」 획득 규칙\n「연산 효과」 최대 누적 가능: 100pt\n기본 공격 토론으로 목표 명중 시 「연산 효과」를 회복한다.\n공명 스킬 기본 추론으로 목표 명중 시 「연산 효과」를 회복한다.\n\n「강력 연산 효과」 획득 규칙\n「강력 연산 효과」 최대 누적 가능: 5pt\n공명 해방 통찰 상태 기간 동안:\n일반 공격 논리 · 간파 1단으로 목표 명중 시 「강력 연산 효과」 1pt를 회복한다.\n일반 공격 논리 · 간파 2단, 3단으로 목표 명중 시 「강력 연산 효과」 2pt를 회복한다.\n공명 스킬 하나의 이치 발동 시 「강력 연산 효과」 2pt를 회복한다.\n공중 공격 해체와 재구성으로 목표 명중 시 「강력 연산 효과」 3pt를 회복한다.\n회피 반격 탐구의 관점으로 목표 명중 시 「강력 연산 효과」 2pt를 회복한다"
+   },
+   "summary": {
+    "en": "Resonance Skill - Decipher\nWhen Capacity reaches 100, Resonance Skill Deduction becomes Resonance Skill Decipher.\nConsume 100 Capacity to cast Resonance Skill Decipher, dealing Electro DMG.\n\nResonance Skill - Law of Reigns\nIn the Intuition state, when Performance Capacity reaches 5 , Resonance Skill Divergence becomes Resonance Skill Law of Reigns.\nConsume 5 Performance Capacity to cast Resonance Skill Law of Reigns, dealing Electro DMG.\n\nMid-air Attack - Revamp\nShortly after casting Resonance Skill Decipher or Resonance Skill Divergence, use Basic Attack to perform Mid-air Attack Revamp, consuming STA to deal Electro DMG.\n\nCapacity\nXiangli Yao can hold up to 100 Capacity.\nXiangli Yao gains Capacity through Normal Attack and Resonance Skill.\n\nPerformance Capacity\nXiangli Yao can hold up to 5 Performance Capacity.\nXiangli Yao gains Performance Capacity in the Intuition state through Basic Attack, Mid-air Attack Revamp, Resonance Skill Divergence, and Dodge Counter Unfathomed.",
+    "zh-tw": "共鳴技能·應刃\n當【演算效能】達到100點時，共鳴技能基本推衍替換為應刃；\n施放共鳴技能應刃時，消耗100點【演算效能】，造成導電傷害。\n\n共鳴技能·萬方法則\n共鳴解放洞見狀態期間，當【超算效能】達到5點時，共鳴技能一相萬殊替換為萬方法則；\n施放共鳴技能萬方法則時，消耗5點【超算效能】，造成導電傷害。\n\n空中攻擊·解裂重構\n施放共鳴技能應刃或共鳴技能一相萬殊後一定時間內短按普攻，將消耗耐力，造成導電傷害。\n\n演算效能獲取規則\n上限100點。\n【演算效能】的獲取途徑：常態攻擊、共鳴技能\n\n超算效能獲取規則\n上限5點。\n【超算效能】的獲取途徑：洞見狀態期間：普攻、空中攻擊解裂重構、共鳴技能一相萬殊、閃避反擊知無定形",
+    "zh-cn": "共鸣技能·应刃\n当【演算效能】达到100点时，共鸣技能基本推衍替换为应刃；\n施放共鸣技能应刃时，消耗100点【演算效能】，造成导电伤害。\n\n共鸣技能·万方法则\n共鸣解放洞见状态期间，当【超算效能】达到5点时，共鸣技能一相万殊替换为万方法则；\n施放共鸣技能万方法则时，消耗5点【超算效能】，造成导电伤害。\n\n空中攻击·解裂重构\n施放共鸣技能应刃或共鸣技能一相万殊后一定时间内短按普攻，将消耗耐力，造成导电伤害。\n\n演算效能获取规则\n上限100点。\n【演算效能】的获取途径：常态攻击、共鸣技能\n\n超算效能获取规则\n上限5点。\n【超算效能】的获取途径：洞见状态期间：普攻、空中攻击解裂重构、共鸣技能一相万殊、闪避反击知无定形",
+    "ja": "共鳴スキル・応刀\n【演算力】が100Ptに達した時、共鳴スキル基礎演繹法が応刀に代わる。\n共鳴スキル応刀を発動すると、【演算力】を100Pt消費して、電導ダメージを与える。\n\n共鳴スキル・万方の法則\n共鳴解放洞察状態発動中、【超演算力】が5Ptに達した時、共鳴スキル一相万殊が万方の法則に代わる。\n共鳴スキル万方の法則を発動すると、【超演算力】を5Pt消費して、電導ダメージを与える。\n\n空中攻撃・分解再構築\n共鳴スキル応刀または共鳴スキル一相万殊発動直後に通常攻撃を行うと、スタミナを消費して、電導ダメージを与える。\n\n【演算力】の獲得について\n最大100Pt。\n【演算力】の獲得方法：基本攻撃、共鳴スキル\n\n【超演算力】の獲得について\n最大5Pt。\n【超演算力】の獲得方法：洞察状態中：通常攻撃、空中攻撃分解再構築、共鳴スキル一相万殊、回避反撃無定形の知",
+    "ko": "공명 스킬 · 해답\n 「연산 효과」 100pt 도달 시, 공명 스킬 기본 추론이 해답으로 대체된다.\n 공명 스킬 해답 발동 시, 「연산 효과」 100pt를 소모하여 목표를 공격하고 전도 피해를 입힌다.\n\n 공명 스킬 · 만물의 법칙\n 공명 해방 통찰 상태 기간 「강력 연산 효과」 5pt 도달 시, 공명 스킬 하나의 이치가 만물의 법칙으로 대체된다.\n 공명 스킬 만물의 법칙 발동 시, 「강력 연산 효과」 5pt를 소모하여 전도 피해를 입힌다.\n\n 공중 공격 · 해체와 재구성\n 공명 스킬 해답 혹은 공명 스킬 하나의 이치 발동 후 일정 시간 내에 일반 공격을 짧게 누르면 스태미나를 소모하여전도 피해를 입힌다\n\n 「연산 효과」 획득 규칙\n 최대 누적 가능: 100pt\n 「연산 효과」 획득 도경: 일반 공격, 공명 스킬\n\n 「강력 연산 효과」 획득 규칙\n 최대 누적 가능: 5pt\n 「연산 효과」 획득 도경: 통찰 상태 기간 동안: 일반 공격, 공중 공격 해체와 재구성, 공명 스킬 하나의 이치, 회피 반격 탐구의 관점"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Decipher DMG",
+      "zh-tw": "應刃傷害",
+      "zh-cn": "应刃伤害",
+      "ja": "応刀ダメージ",
+      "ko": "해답 피해"
+     },
+     "values": [
+      "200.10%",
+      "216.51%",
+      "232.92%",
+      "255.89%",
+      "272.30%",
+      "291.17%",
+      "317.42%",
+      "343.68%",
+      "369.93%",
+      "397.82%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Law of Reigns DMG",
+      "zh-tw": "萬方法則傷害",
+      "zh-cn": "万方法则伤害",
+      "ja": "万方の法則ダメージ",
+      "ko": "만물의 법칙 피해"
+     },
+     "values": [
+      "48.15%*4+128.40%",
+      "52.10%*4+138.93%",
+      "56.05%*4+149.46%",
+      "61.58%*4+164.20%",
+      "65.53%*4+174.73%",
+      "70.07%*4+186.84%",
+      "76.39%*4+203.69%",
+      "82.70%*4+220.53%",
+      "89.02%*4+237.38%",
+      "95.73%*4+255.28%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Revamp DMG",
+      "zh-tw": "解裂重構傷害",
+      "zh-cn": "解裂重构伤害",
+      "ja": "分解再構築ダメージ",
+      "ko": "해체와 재구성 피해"
+     },
+     "values": [
+      "11.00%*4+33.00%*2",
+      "11.91%*4+35.71%*2",
+      "12.81%*4+38.42%*2",
+      "14.07%*4+42.21%*2",
+      "14.97%*4+44.91%*2",
+      "16.01%*4+48.02%*2",
+      "17.45%*4+52.35%*2",
+      "18.90%*4+56.68%*2",
+      "20.34%*4+61.01%*2",
+      "21.87%*4+65.61%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Revamp STA Cost",
+      "zh-tw": "解裂重構耐力消耗",
+      "zh-cn": "解裂重构耐力消耗",
+      "ja": "分解再構築スタミナ消費",
+      "ko": "해체와 재구성 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "Decipher Concerto Regen",
+      "zh-tw": "應刃回復協奏能量",
+      "zh-cn": "应刃回复协奏能量",
+      "ja": "応刀協奏エネルギー獲得",
+      "ko": "해답으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7",
+      "7"
+     ]
+    },
+    {
+     "label": {
+      "en": "Law of Reigns Concerto Regen",
+      "zh-tw": "萬方法則回復協奏能量",
+      "zh-cn": "万方法则回复协奏能量",
+      "ja": "万方の法則協奏エネルギー獲得",
+      "ko": "만물의 법칙으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    },
+    {
+     "label": {
+      "en": "Revamp Concerto Regen",
+      "zh-tw": "解裂重構回復協奏能量",
+      "zh-cn": "解裂重构回复协奏能量",
+      "ja": "分解再構築協奏エネルギー獲得",
+      "ko": "해체와 재구성으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020051,
+       "names": {
+        "en": "Cadence Seed",
+        "zh-tw": "聲律種核",
+        "zh-cn": "声律种核",
+        "ja": "声律の種",
+        "ko": "음률의 배주"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020052,
+       "names": {
+        "en": "Cadence Bud",
+        "zh-tw": "聲律萌芽",
+        "zh-cn": "声律萌芽",
+        "ja": "声律の苗",
+        "ko": "음률의 새싹"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020053,
+       "names": {
+        "en": "Cadence Leaf",
+        "zh-tw": "聲律新葉",
+        "zh-cn": "声律新叶",
+        "ja": "声律の葉",
+        "ko": "음률의 새잎"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020054,
+       "names": {
+        "en": "Cadence Blossom",
+        "zh-tw": "聲律花蕾",
+        "zh-cn": "声律花蕾",
+        "ja": "声律の蕾",
+        "ko": "음률의 꽃망울"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002309,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Chain Rule",
+    "zh-tw": "鏈式",
+    "zh-cn": "链式",
+    "ja": "連鎖",
+    "ko": "연쇄 법칙"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Xiangli Yao will call down a laser beam upon the first target the incoming Resonator's Basic Attack hits, dealing Electro DMG equal to 237.63% of Xiangli Yao's ATK to an area. This effect lasts for 8s and can be triggered once every 2s, up to 3 times.",
+    "zh-tw": "下一位登場角色普攻命中目標時，相里要將攻擊目標，造成相里要237.63%攻擊的導電傷害，持續8秒，每2秒可觸發1次，最多可觸發3次。",
+    "zh-cn": "下一位登场角色普攻命中目标时，相里要将攻击目标，造成相里要237.63%攻击的导电伤害，持续8秒，每2秒可触发1次，最多可触发3次。",
+    "ja": "次に登場するキャラの通常攻撃が敵に命中した時、相里要がその敵を攻撃し、攻撃力の237.63%の電導ダメージを与える、8秒間持続、2秒ごとに1回、最大3回発動可能。",
+    "ko": "다음 등장 캐릭터가 일반 공격으로 목표 명중 시, 상리요가 목표를 공격하여 상리요 공격력의 237.63%에 해당하는 전도 피해를 입힌다. 8초간 지속되고, 2초마다 1회 발생할 수 있으며, 최대 3회 발생할 수 있다"
+   },
+   "summary": {
+    "en": "Xiangli Yao will attack the first target the incoming Resonator's Basic Attack hits, dealing Electro DMG equal to 237.63% of his ATK.",
+    "zh-tw": "下一位登場角色普攻命中目標時，相里要將攻擊目標，造成相里要237.63%攻擊的導電傷害。",
+    "zh-cn": "下一位登场角色普攻命中目标时，相里要将攻击目标，造成相里要237.63%攻击的导电伤害。",
+    "ja": "次に登場するキャラの通常攻撃が敵に命中した時、相里要がその敵を攻撃し、攻撃力の237.63%の電導ダメージを与える。",
+    "ko": "다음 등장 캐릭터가 일반 공격으로 목표 명중 시, 상리요가 목표를 공격하여 상리요 공격력의 237.63%에 해당하는 전도 피해 를 입힌다"
+   },
+   "coopText": {
+    "en": "When nearby Resonators in the party activate Xiangli Yao's Outro Skill, Xiangli Yao calls down a laser beam upon the first target their Basic Attack hits, dealing Electro DMG equal to 237.63% of Xiangli Yao's ATK to an area. This effect lasts for 8s and the attack can be triggered once every 2s, up to 3 times.",
+    "zh-tw": "附近隊伍中啟動相里要延奏技能的角色普攻命中目標時，相里要將攻擊目標，造成相里要237.63%攻擊的導電傷害，持續8秒，每2秒可觸發1次，最多可觸發3次。",
+    "zh-cn": "附近队伍中激活相里要延奏技能的角色普攻命中目标时，相里要将攻击目标，造成相里要237.63%攻击的导电伤害，持续8秒，每2秒可触发1次，最多可触发3次。",
+    "ja": "近くにいる相里要の終奏スキルを発動させたキャラの通常攻撃が敵に命中した時、相里要がその敵を攻撃し、攻撃力237.63%の電導ダメージを与える、8秒間持続、2秒ごとに1回、最大3回発動可能。",
+    "ko": "상리요의 반주 스킬을 활성화하는 근처 파티 내 캐릭터가 일반 공격으로 목표 명중 시, 상리요가 목표을 공격하여 상리요 공격력의 237.63%에 해당하는 전도 피해를 입힌다. 8초간 지속되고, 2초마다 1번 발생할 수 있으며, 최대 3번 발생할 수 있다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1002310,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Gauntlets",
+    "zh-tw": "諧度破壞·臂鎧",
+    "zh-cn": "谐度破坏·臂铠",
+    "ja": "協和破壊・手甲",
+    "ko": "조화도 파괴 · 권갑"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 2.40%.",
+    "zh-tw": "暴擊傷害提升2.40%",
+    "zh-cn": "暴击伤害提升2.40%",
+    "ja": "クリティカルダメージ2.40%アップ",
+    "ko": "크리티컬 피해가 2.40% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 240,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020053,
+     "names": {
+      "en": "Cadence Leaf",
+      "zh-tw": "聲律新葉",
+      "zh-cn": "声律新叶",
+      "ja": "声律の葉",
+      "ko": "음률의 새잎"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020053,
+     "names": {
+      "en": "Cadence Leaf",
+      "zh-tw": "聲律新葉",
+      "zh-cn": "声律新叶",
+      "ja": "声律の葉",
+      "ko": "음률의 새잎"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020053,
+     "names": {
+      "en": "Cadence Leaf",
+      "zh-tw": "聲律新葉",
+      "zh-cn": "声律新叶",
+      "ja": "声律の葉",
+      "ko": "음률의 새잎"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 2.40%.",
+    "zh-tw": "暴擊傷害提升2.40%",
+    "zh-cn": "暴击伤害提升2.40%",
+    "ja": "クリティカルダメージ2.40%アップ",
+    "ko": "크리티컬 피해가 2.40% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 240,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020053,
+     "names": {
+      "en": "Cadence Leaf",
+      "zh-tw": "聲律新葉",
+      "zh-cn": "声律新叶",
+      "ja": "声律の葉",
+      "ko": "음률의 새잎"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 5.60%.",
+    "zh-tw": "暴擊傷害提升5.60%",
+    "zh-cn": "暴击伤害提升5.60%",
+    "ja": "クリティカルダメージ5.60%アップ",
+    "ko": "크리티컬 피해가 5.60% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 560,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020054,
+     "names": {
+      "en": "Cadence Blossom",
+      "zh-tw": "聲律花蕾",
+      "zh-cn": "声律花蕾",
+      "ja": "声律の蕾",
+      "ko": "음률의 꽃망울"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020054,
+     "names": {
+      "en": "Cadence Blossom",
+      "zh-tw": "聲律花蕾",
+      "zh-cn": "声律花蕾",
+      "ja": "声律の蕾",
+      "ko": "음률의 꽃망울"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020054,
+     "names": {
+      "en": "Cadence Blossom",
+      "zh-tw": "聲律花蕾",
+      "zh-cn": "声律花蕾",
+      "ja": "声律の蕾",
+      "ko": "음률의 꽃망울"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 5.60%.",
+    "zh-tw": "暴擊傷害提升5.60%",
+    "zh-cn": "暴击伤害提升5.60%",
+    "ja": "クリティカルダメージ5.60%アップ",
+    "ko": "크리티컬 피해가 5.60% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 560,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020054,
+     "names": {
+      "en": "Cadence Blossom",
+      "zh-tw": "聲律花蕾",
+      "zh-cn": "声律花蕾",
+      "ja": "声律の蕾",
+      "ko": "음률의 꽃망울"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Prodigy of Protégés",
+    "zh-tw": "卓異的門生",
+    "zh-cn": "卓异的门生",
+    "ja": "卓越した教え子",
+    "ko": "청출어람"
+   },
+   "text": {
+    "en": "Resonance Skill Law of Reigns additionally launches 6 Convolution Matrices at enemies, each dealing Resonance Liberation DMG equal to 8% of the skill's DMG Multiplier.",
+    "zh-tw": "施放共鳴技能萬方法則時，額外生成6個衍構模體攻擊目標，傷害倍率為共鳴技能萬方法則的8%，此次傷害為共鳴解放傷害。",
+    "zh-cn": "施放共鸣技能万方法则时，额外生成6个衍构模体攻击目标，伤害倍率为共鸣技能万方法则的8%，此次伤害为共鸣解放伤害。",
+    "ja": "共鳴スキル万方の法則を発動時、追加で6個の回旋マトリクスを生成して目標を攻撃、ダメージ倍率は共鳴スキル万方の法則の8%、このダメージは共鳴解放ダメージと見なされる。",
+    "ko": "공명 스킬 만물의 법칙 발동 시, 추가로 6개의 회선 매트릭스를 생성하여 목표를 공격하고, 피해 배율은 공명 스킬 만물의 법칙의 8%에 해당하며, 해당 피해는 공명 해방 피해로 적용된다"
+   },
+   "materials": [
+    {
+     "id": 10001305,
+     "names": {
+      "en": "Xiangli Yao's Waveband",
+      "zh-tw": "相里要的回音頻段",
+      "zh-cn": "相里要的回音频段",
+      "ja": "相里要の反響の周波帯",
+      "ko": "상리요의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Traces of Predecessors",
+    "zh-tw": "前人的行跡",
+    "zh-cn": "前人的行迹",
+    "ja": "先駆けの足跡",
+    "ko": "선구자의 발자취"
+   },
+   "text": {
+    "en": "Casting Resonance Skill or Resonance Liberation Cogitation Model increases Crit. DMG by 30% for 8s.",
+    "zh-tw": "施放共鳴技能或共鳴解放思維矩陣時，自身暴擊傷害提升30%，持續8秒。",
+    "zh-cn": "施放共鸣技能或共鸣解放思维矩阵时，自身暴击伤害提升30%，持续8秒。",
+    "ja": "共鳴スキルまたは共鳴解放思考の羅列発動時、自身のクリティカルダメージが30%アップ、8秒間持続。",
+    "ko": "공명 스킬 혹은 공명 해방 사고의 배열 발동 시, 자신의 크리티컬 피해가 30% 증가되며, 8초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001305,
+     "names": {
+      "en": "Xiangli Yao's Waveband",
+      "zh-tw": "相里要的回音頻段",
+      "zh-cn": "相里要的回音频段",
+      "ja": "相里要の反響の周波帯",
+      "ko": "상리요의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Ruins of Ancient",
+    "zh-tw": "邃古的遺墟",
+    "zh-cn": "邃古的遗墟",
+    "ja": "古跡の残り香",
+    "ko": "고대 유적지"
+   },
+   "text": {
+    "en": "Casting Resonance Liberation Cogitation Model increases the DMG of the following Resonance Skill moves by 63% for 24s:\nDecipher, Deduction, Divergence, and Law of Reigns.\nThis effect can be triggered up to 5 times.",
+    "zh-tw": "施放共鳴解放思維矩陣後，獲得效果：共鳴技能應刃、共鳴技能基本推衍、共鳴技能一相萬殊或共鳴技能萬方法則傷害提升63%，持續24秒，該效果最多可觸發5次。",
+    "zh-cn": "施放共鸣解放思维矩阵后，获得效果：共鸣技能应刃、共鸣技能基本推衍、共鸣技能一相万殊或共鸣技能万方法则伤害提升63%，持续24秒，该效果最多可触发5次。",
+    "ja": "共鳴解放思考の羅列発動後、以下の効果を獲得：共鳴スキル応刀、共鳴スキル基礎演繹法、共鳴スキル一相万殊または共鳴スキル万方の法則のダメージが63%アップ、24秒間持続、この効果は最大5回発動可能。",
+    "ko": "공명 해방 사고의 배열 발동 후, 다음 효과를 얻을 수 있다.\n공명 스킬 해답, 공명 스킬 기본 추론, 공명 스킬 하나의 이치 혹은 공명 스킬 만물의 법칙의 피해가 63% 증가되며, 24초간 지속되고, 최대 5회 발생할 수 있다"
+   },
+   "materials": [
+    {
+     "id": 10001305,
+     "names": {
+      "en": "Xiangli Yao's Waveband",
+      "zh-tw": "相里要的回音頻段",
+      "zh-cn": "相里要的回音频段",
+      "ja": "相里要の反響の周波帯",
+      "ko": "상리요의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Vessel of Rebirth",
+    "zh-tw": "再塑的軀骸",
+    "zh-cn": "再塑的躯骸",
+    "ja": "再構築された体",
+    "ko": "육체 재구성"
+   },
+   "text": {
+    "en": "Casting Resonance Liberation Cogitation Model grants a 25% DMG Bonus to all team members' Resonance Liberation for 30s.",
+    "zh-tw": "施放共鳴解放思維矩陣時，隊伍中的角色共鳴解放傷害加成提升25%，持續30秒。",
+    "zh-cn": "施放共鸣解放思维矩阵时，队伍中的角色共鸣解放伤害加成提升25%，持续30秒。",
+    "ja": "共鳴解放思考の羅列発動時、チーム内全員の共鳴解放ダメージが25%アップ、30秒間持続。",
+    "ko": "공명 해방 사고의 배열 발동 시, 파티 내 캐릭터의 공명 해방 피해 보너스가 25% 증가되며, 30초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001305,
+     "names": {
+      "en": "Xiangli Yao's Waveband",
+      "zh-tw": "相里要的回音頻段",
+      "zh-cn": "相里要的回音频段",
+      "ja": "相里要の反響の周波帯",
+      "ko": "상리요의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "End of Stars",
+    "zh-tw": "群星的止境",
+    "zh-cn": "群星的止境",
+    "ja": "星々の最果て",
+    "ko": "뭇별의 가장자리"
+   },
+   "text": {
+    "en": "The DMG Multiplier of Outro Skill Chain Rule is increased by 222%. The DMG Multiplier of Resonance Liberation Cogitation Model is increased by 100%.",
+    "zh-tw": "延奏技能鏈式傷害倍率增加222%，共鳴解放思維矩陣傷害倍率提升100%。",
+    "zh-cn": "延奏技能链式伤害倍率增加222%，共鸣解放思维矩阵伤害倍率提升100%。",
+    "ja": "終奏スキル連鎖のダメージ倍率+222%、共鳴解放思考の羅列のダメージ倍率が100%アップ。",
+    "ko": "반주 스킬 연쇄 법칙 피해 배율이 222% 증가되며, 공명 해방 사고의 배열 피해 배율이 100% 상승된다"
+   },
+   "materials": [
+    {
+     "id": 10001305,
+     "names": {
+      "en": "Xiangli Yao's Waveband",
+      "zh-tw": "相里要的回音頻段",
+      "zh-cn": "相里要的回音频段",
+      "ja": "相里要の反響の周波帯",
+      "ko": "상리요의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "Solace of the Ordinary",
+    "zh-tw": "坊市的煙火",
+    "zh-cn": "坊市的烟火",
+    "ja": "賑やかな街並み",
+    "ko": "도시의 연기"
+   },
+   "text": {
+    "en": "The Hypercubes obtained from Resonance Liberation Cogitation Model are enhanced, increasing the DMG Multiplier of Resonance Skill Law of Reigns by 76%.",
+    "zh-tw": "強化施放共鳴解放思維矩陣時獲得的幻方，使共鳴技能萬方法則傷害倍率提升76%。",
+    "zh-cn": "强化施放共鸣解放思维矩阵时获得的幻方，使共鸣技能万方法则伤害倍率提升76%。",
+    "ja": "共鳴解放思考の羅列で獲得したキューブを強化し、以下の効果を獲得：共鳴スキル万方の法則のダメージ倍率が76%アップ。",
+    "ko": "공명 해방 사고의 배열 발동 시 획득한 판타지 큐브를 강화하고, 공명 스킬 만물의 법칙 피해 배율을 76% 상승시킨다"
+   },
+   "materials": [
+    {
+     "id": 10001305,
+     "names": {
+      "en": "Xiangli Yao's Waveband",
+      "zh-tw": "相里要的回音頻段",
+      "zh-cn": "相里要的回音频段",
+      "ja": "相里要の反響の周波帯",
+      "ko": "상리요의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1305,
+   "profile": {
+    "birthday": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알수 없음"
+    },
+    "gender": {
+     "en": "Male",
+     "zh-tw": "男",
+     "zh-cn": "男",
+     "ja": "男",
+     "ko": "남성"
+    },
+    "birthplace": {
+     "en": "Huanglong",
+     "zh-tw": "瑝瓏",
+     "zh-cn": "瑝珑",
+     "ja": "瑝瓏",
+     "ko": "황룡"
+    },
+    "affiliation": {
+     "en": "Jinzhou",
+     "zh-tw": "今州",
+     "zh-cn": "今州",
+     "ja": "今州",
+     "ko": "금주"
+    },
+    "introduction": {
+     "en": "Principal Investigator at Jinzhou Huaxu Academy, and the Academy's youngest multi-disciplinary scientist.\nA gentle soul with a sharp mind, whose relentless passion for Automata Mechanics always translates into constructive findings and insights.",
+     "zh-tw": "今州華胥研究院首席研究員，最年輕的全科學者。\n為人溫和明理，對機關術研究有獨特的見解與執著的追求。",
+     "zh-cn": "今州华胥研究院首席研究员，最年轻的全科学者。\n为人温和明理，对机关术研究有独特的见解与执着的追求。",
+     "ja": "今州華胥研究院の首席研究員にして、最年少の全学科研究者。\n普段は温和かつ知性に溢れた人物で、機巧術に対しての鋭い洞察力と強い執着心を見せる。",
+     "ko": "금주 화서연구원의 수석 연구원이자 최연소 올라운더 과학자이다.\n성격이 부드럽고 지적이며 기관술 연구에 대한 독특한 견해와 집착을 가지고 있다"
+    },
+    "resonanceAbility": {
+     "en": "Matter Weaver",
+     "zh-tw": "萬象解明",
+     "zh-cn": "万象解明",
+     "ja": "解き明かされる万象",
+     "ko": "만상의 진리"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Evaluation Basis: [Resonance Assessment 2603-G]\n\nResonator Xiangli Yao's awakening occurred two years ago, following an incident at the Court of Savantae Ruins where he lost his arm and came into contact with an unknown metal substance.\n\nResonator Xiangli Yao's Tacet Mark is located on his prosthetic right arm. Post-Awakening observations revealed his ability to perform Metalmorph by manipulating the shape and storing energy of his prosthetic arm.\n\nThe Resonance Spectrum Pattern of Xiangli Yao has been observed to align closely with that of thunder. A strong Syntony reaction has been observed, yet the cause of Xiangli Yao's Awakening remains unclear due to the inability to recover samples of the unknown metal substance.\n\nAnalysis of test samples has revealed a consistent, flat Rabelle's Curve followed by a sharp ascent and stabilization. Therefore, Xiangli Yao is identified as a Mutant Resonator.",
+     "zh-tw": "鑒定依據：【頻譜檢驗報告RA2603-G】\n共鳴史兩年，主訴在探索稷廷遺址時斷臂並接觸到未知金屬，異能為與此未知金屬共鳴時覺醒。\n對象聲痕位於機械右臂，共鳴後部分體徵發生明顯改變，可操控金屬塑性使機械右臂進行變形、蓄能等多種改變。\n共鳴頻譜與已知導電頻率波動區間接近，測試有較強諧振反應，未找到主訴說明的稷廷未知金屬物質，無法完全確認共鳴源存在。\n受試樣本拉貝爾曲線前段平直無波動，後段拉貝爾曲線陡升，此後拉貝爾曲線波動趨於穩定，檢測結果判斷為突變型共鳴者。",
+     "zh-cn": "鉴定依据：【频谱检验报告RA2603-G】\n共鸣史两年，主诉在探索稷廷遗址时断臂并接触到未知金属，异能为与此未知金属共鸣时觉醒。\n对象声痕位于机械右臂，共鸣后部分体征发生明显改变，可操控金属塑性使机械右臂进行变形、蓄能等多种改变。\n共鸣频谱与已知导电频率波动区间接近，测试有较强谐振反应，未找到主诉说明的稷廷未知金属物质，无法完全确认共鸣源存在。\n受试样本拉贝尔曲线前段平直无波动，后段拉贝尔曲线陡升，此后拉贝尔曲线波动趋于稳定，检测结果判断为突变型共鸣者。",
+     "ja": "測定材料：【周波数スペクトル報告RA2603-G】\n共鳴歴2年。稷廷遺跡探索時に腕を失い、未知の金属と接触し共鳴したことにより、共鳴能力に目覚めたという。\n被検体の音痕は機械の義手にある。共鳴後、体に部分的な変異が生じ、金属を操る能力を用いて右腕の義手を変形させることやエナジーを蓄えさせることが可能となった。\nスペクトルは電導周波数変動域に近く、強い共振現象を示している。被検体が口にした「稷廷の未知の金属」の存在は確認できていないため、共鳴源の完全な特定に失敗。\nラベル曲線の前半に波動がなく、中段では急上昇を見せ、後半に入ると次第に安定するため、突然変異型共鳴者と認定。",
+     "ko": "감정 결과: [주파수 그래프 리포트 RA2603-G]\n공명 기간은 2년이며, 대상이 직정 유적지를 탐험하던 중 팔이 절단되며 미지의 금속에 접촉하게 되었고, 어빌리티가 이 미지의 금속과 공명 시 각성된다고 한다.\n대상의 성흔은 기계 오른팔에 위치하며 공명 후 일부 징후가 크게 변한다. 금속을 제어하여 기계 오른팔을 변형하거나 에너지를 저장하는 등 다양한 변화를 줄 수 있다.\n공명 주파수 스펙트럼은 이미 알려진 전도성 주파수의 파동 구간에 가깝고 테스트 결과 강한 공진 반응을 가진다. 대상이 설명한 직정의 알려지지 않은 금속 물질은 발견하지 못하였으며, 정확한 공명의 근원을 파악할 수 없었다.\n라벨 곡선 그래프 그래프의 앞부분은 평평하고 파동이 없으며, 뒷부분의 라벨 곡선은 급격히 상승한 이후 라벨 곡선의 파동이 안정되는 경향이 있다. 테스트 결과: 돌연변이형 공명자로 판단된다"
+    },
+    "overclockDiagnosticReport": {
+     "en": "Resonator Xiangli Yao's waveform graph shows elliptical fluctuations. The pattern of Time Domain is stable with no abnormal waveforms.\n\nResonant Criticality: High. Xiangli Yao's frequency displays high stability with minimal risk of Overclocking.\n\nRecords indicate no history of Overclocking.\n\nRoutine examinations are advised, with no current need for psychological counseling.",
+     "zh-tw": "受試樣本波形檢測呈現橢圓形波動，時域表示穩定，未見異常波形。\n診斷結果：超頻臨界值高，穩定性高，無超頻風險。\n無過往超頻史。\n建議按時進行身體檢查，暫無需心理輔導。",
+     "zh-cn": "受试样本波形检测呈现椭圆形波动，时域表示稳定，未见异常波形。\n诊断结果：超频临界值高，稳定性高，无超频风险。\n无过往超频史。\n建议按时进行身体检查，暂无需心理辅导。",
+     "ja": "波形は楕円形、時間領域表示は安定。異常波形なし。\n診断結果：オーバークロック閾値も安定性も高い。オーバークロックリスクなし。\nオーバークロック歴なし。\n定期検診を推奨。メンタルケアの必要なし。",
+     "ko": "파형 테스트 그래프는 타원형 파동을 나타내며, 시간 영역은 안정적이며 비정상적인 파형은 보이지 않는다.\n진단 결과: 오버클럭 임계치는 높으며, 안정성도 높은 편이어서 오버클럭 위험이 없다.\n오버클럭 기록 없음.\n심리 상담은 필요 없지만, 규정된 시간에 신체검사를 받을 것을 권장한다"
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "BanMa",
+      "zh-tw": "斑馬",
+      "zh-cn": "斑马",
+      "ja": "BanMa",
+      "ko": "BanMa"
+     },
+     "ja": {
+      "en": "Kobayashi Chiaki",
+      "zh-tw": "小林千晃",
+      "zh-cn": "小林千晃",
+      "ja": "小林千晃",
+      "ko": "Kobayashi Chiaki"
+     },
+     "ko": {
+      "en": "Jung Eui Jin",
+      "zh-tw": "Jung Eui Jin",
+      "zh-cn": "Jung Eui Jin",
+      "ja": "Jung Eui Jin",
+      "ko": "정의진"
+     },
+     "en": {
+      "en": "Shaun Mendum",
+      "zh-tw": "Shaun Mendum",
+      "zh-cn": "Shaun Mendum",
+      "ja": "Shaun Mendum",
+      "ko": "Shaun Mendum"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 130501,
+     "title": {
+      "en": "An Interview",
+      "zh-tw": "一場訪談",
+      "zh-cn": "一场访谈",
+      "ja": "インタビュー",
+      "ko": "과거의 인터뷰"
+     },
+     "text": {
+      "en": "Years later, I found myself standing at that door again.\n\nThe Xiangli family had always been a star in Jinzhou's journalistic circles. Back then, doing a piece on the family was considered an honor, and indeed, their scientific heritage continues to produce admirable accomplishments. The last time I stood on this doorstep, I was still a rookie, eager for recognition, and the Xianglis helped me with just that by allowing me to take their family portrait. A piece that ticked all the boxes.\n\nThe photo won me a small award and secured my job.\n\nAs the door opened, I looked down to see a boy with bright and clear eyes looking back at me. I flashed my press badge, and he ushered me inside.\n\nXiangli Yao, the \"Son of the Genius\" and \"Paragon's Descendant.\" His father's brilliance had turned heads across Jinzhou, and his mother's perseverance saved the lives of countless children in the city.\n\nThis very house once drew the attention of many, and it remains that way to this day.\n\nI prided myself on conducting interviews, but this young boy seemed more comfortable than I was. Xiangli Yao, like his parents, possessed a natural eloquence, his demeanor gentle and poised. The interview flowed smoothly, and after setting aside my notebook, he offered me a cup of tea. I thanked him, but he shook his head.\n\n\"I should thank you for visiting because of my parents,\" Xiangli Yao smiled, \"I've heard a thing or two about what's been happening.\"\n\nJinzhou, with its vast lands and rich resources, is not without its share of discord.\n\nThe Xianglis had done me a favor in the past, one I felt compelled to repay, both professionally and personally by making sure their son was okay. Xiangli Yao smiled wistfully, his expression hinting at a memory relived. \"My parents are always busy with work, so I'm glad someone remembers them. Your reports capture their moments, research results, words spoken, and many other details that I didn't even know about... When I read those news and interviews, I feel like I get to know them better.\"\n\nI hesitated for a moment but still went on to ask.\n\n\"Do you think... it's unfair? Perhaps your parents should have spent more time with their child?\"\n\n\"They both have their passions, and it's the same for me. I'm happy they're doing what they love.\"\n\n\"...Is that so.\"\n\nI took a deep breath and prepared to leave, but Xiangli Yao asked me to stay. I forgot the exact reason he gave. However, I'm sure it must've been a good one. Xiangli Yao had a way with words that made refusing his hospitality difficult. I only remember having another cup of warm tea and continuing to chat for a while before finally taking my leave.\n\nAs I reached for the door, the boy remarked with a straight face, \"If there's anything you want to confirm, it's best to do it in person. When I was little, my mother and I often talked about the importance of companionship—we even exchanged small notes. Though I was still very young then, those notes, with their few simple words... I find them just as comforting today.\"\n\nI nodded and left the house, ready to pen my next piece.\n\nBut before that, I would send a message to my child, whom I had neglected to contact for several days.",
+      "zh-tw": "數年後，我再次站到了那扇門前。\n相裡家一直是今州新聞圈子裡炙手可熱的題材，當年有許多人都以報導他們的消息為榮，而這個科研之家，也的確源源不斷地拿出了令人讚譽的成果。那時候我是個初出茅廬的新人記者，渴望獲得肯定，相里夫妻幫了我一把，讓我拍了一張選材和立意都不錯的家族合照。\n那張照片，讓我得了一個小小的獎項，讓我保住了工作。\n門開了，我低下頭，看到一個眼神明亮乾淨的男孩正望著我。\n我掏出了自己的工作證，他就把我請到了家裡。\n相里要，「天才之子」，他父親的才華讓整個今州為之側目；「英雄後人」，他母親的堅毅拯救了無數今州的孩子。\n曾經有許多目光時刻關注著這棟小屋，直到今天也一樣。\n我擅長做訪談，但這個年紀尚小的孩子卻似乎比我更適應這種交流形式。相里要和他的父母相似，也是個天才，笑容溫和，談吐有禮。過程相當輕鬆愉快，我把速記本放下後，男孩又端給了我一杯茶。我朝他道謝，他卻搖了搖頭。\n「是我應該謝謝你，為了我父母的事特意過來。」相里要笑了笑，「最近的事，我也有聽到一些。」\n瑝瓏地大物博，並不缺少紛爭。\n相裡家對我有恩，於公於私，我都應該照拂他們的孩子一二。\n相里要帶著微笑，露出回憶著什麼的神情：「我父母總是很忙，所以我很高興有人記得他們。你們的報導記錄下了父親和母親的影像、研究的成果、言談，還有很多我都不知道的細節和趣聞……讀那些資料和訪談的時候，我就好像又更了解他們一些。」\n我猶豫了一下，還是問他。\n「你……會覺得不公平嗎？父母總應該多陪陪孩子。」\n「他們都有自己想做的事，我也一樣，我很高興他們都去做了自己想做的。」\n「……是嗎。」\n我嘆了口氣，準備離開。但相里要攔住了我。我忘了他是用什麼理由，但必然是個妥帖的理由。相里要的確是個很會說話的孩子，讓人難以拒絕他的體貼。我只記得自己又喝了一會熱茶，在椅子上休息了一下，才重新出門。\n臨走前，男孩認真地對我說，「如果您有想確認的事，最好還是親自確認。母親在我小時候，就和我討論過陪伴的話題，我們還會彼此留小紙條。雖然那時候我還很小，紙條上只有一些短句……但現在看的時候，還是覺得很溫暖。」\n我點點頭，離開了這間屋子，準備回去寫稿。\n在那之前，我會先給已經數日未聯繫的孩子發個訊息。",
+      "zh-cn": "数年后，我再次站到了那扇门前。\n相里家一直是今州新闻圈子里炙手可热的题材，当年有许多人都以报道他们的消息为荣，而这个科研之家，也的确源源不断地拿出了令人赞誉的成果。那时候我是个初出茅庐的新人记者，渴望获得肯定，相里夫妻帮了我一把，让我拍了一张选材和立意都不错的家族合照。\n那张照片，让我得了一个小小的奖项，让我保住了工作。\n门开了，我低下头，看到一个眼神明亮干净的男孩正望着我。\n我掏出了自己的工作证，他就把我请到了家里。\n相里要，“天才之子”，他父亲的才华让整个今州为之侧目；“英雄后人”，他母亲的坚毅拯救了无数今州的孩子。\n曾经有许多目光时刻关注着这栋小屋，直到今天也一样。\n我擅长做访谈，但这个年纪尚小的孩子却似乎比我更适应这种交流形式。相里要和他的父母相似，也是个天才，笑容温和，谈吐有礼。过程相当轻松愉快，我把速记本放下后，男孩又端给了我一杯茶。我朝他道谢，他却摇了摇头。\n“是我应该谢谢你，为了我父母的事特意过来。”相里要笑了笑，“最近的事，我也有听到一些。”\n瑝珑地大物博，并不缺少纷争。\n相里家对我有恩，于公于私，我都应该照拂他们的孩子一二。\n相里要带着微笑，露出回忆着什么的神情：“我父母总是很忙，所以我很高兴有人记得他们。你们的报道记录下了父亲和母亲的影像、研究的成果、言谈，还有很多我都不知道的细节和趣闻……读那些资料和访谈的时候，我就好像又更了解他们一些。”\n我犹豫了一下，还是问他。\n“你……会觉得不公平吗？父母总应该多陪陪孩子。”\n“他们都有自己想做的事，我也一样，我很高兴他们都去做了自己想做的。”\n“……是吗。”\n我叹了口气，准备离开。但相里要拦住了我。我忘了他是用什么理由，但必然是个妥帖的理由。相里要的确是个很会说话的孩子，让人难以拒绝他的体贴。我只记得自己又喝了一会儿热茶，在椅子上休息了一下，才重新出门。\n临走前，男孩认真地对我说，“如果您有想确认的事，最好还是亲自确认。母亲在我小时候，就和我讨论过陪伴的话题，我们还会彼此留小纸条。虽然那时候我还很小，纸条上只有一些短句……但现在看的时候，还是觉得很温暖。”\n我点点头，离开了这间屋子，准备回去写稿。\n在那之前，我会先给已经数日未联系的孩子发个讯息。",
+      "ja": "あれから数年後、私はもう一度あのドアの前に立っている。\n相里一家は今州のマスコミ業界にとってありがたい存在だ。たくさんのネタを提供してくれるし、そのネタの多くは心踊るような研究成果記事だから、取り上げる記者もやりがいを感じる。あの時の私は、人から認めてもらうために奮闘する新米記者。それでも、相里夫婦が気を遣ってくれたおかげで、私は趣旨においても内容においても申し分のない家族写真を撮ることができた。\nあの写真はある小さな賞を受賞し、私も無事業界で一人前になった。\nドアが開き、視界に入ったのは透き通る目をした男の子だ。\n社員証を見せると、彼は家の中に礼儀正しく案内してくれた。\nこの子は相里要。天才科学者の父親から「天才の血を継ぐ者」と呼ばれ、今州の子供を救った母親から「英雄の末裔」と呼ばれている。\n今になっても、この屋敷は昔のように世間の注目の的だ。\n仕事柄、私はインタビューが得意だと自負している。しかし、それ以上にこの子はこういった会話に慣れている。この子は両親と同じ天才。それでいて、いつも優しい笑顔と優雅な立ち居振る舞いで人に接する。そのおかげで、相当に楽しいインタビューだった。私がノートを机に置くと、相里要はまたお茶を出してくれた。礼を言われた彼はそっと首に振って「礼を言うのはこっちの方です。僕の両親のことでわざわざ来てくれるなんて」と微笑みながら、「最近のことなら、僕も多少耳にしていますよ」と口にした。\n瑝瓏は国土が広い分、紛争と闘争も少なからずある。\n相里一家は私の恩人だ。仕事でも、プライベートでも、この子の世話をするべきだ。\n相里要は「両親はいつも忙しいから、誰かにこうして覚えられていると嬉しく思うのです。特にあなた方の記事は両親の映像も、研究の成果も、インタビューも、僕が知らないエピソードも載っているので、それを読むと両親のことをもっと知ることができる気がします」と何かを考えているように話を続けた。その笑顔は変わらないまま。\nその言葉を聞いて、私は少し躊躇ったが、「理不尽だとは思わない？両親と一緒にいたかったでしょ？」と聞き返した。\n「ううん。両親には僕と同じようにしたいことがあるんですよ。僕はしたいことができたら嬉しいので、両親にもそうしてほしいです」\n「……そうか」\n私は軽くため息をついて、その場を離れようとしていたが、相里要に引き留められた。理由はもう忘れたが、きっと逆らい難い理由を突きつけられた気がする。相里要は確かに口がうまい子だ。彼を拒むことは難しい。温かいお茶を飲んで椅子に背をもたれて休憩を取ってから、彼に改めて別れを告げた。\nそして、離れる前に、男の子は真剣な顔でこう伝えた。「もし確認したいことがあれば、自ら確認した方がいいですよ。幼い頃、母親は僕と『一緒にいる時間』について話していました。お互いメモを残すような習慣もできていました。まだ幼かったから、短い文章しか書かれてないメモだけど、今でもそれを読み返すと、心がポカポカします」\n私は頷いて屋敷を後にした。まだ書かねばいけない原稿が残っている。\n——ただ、その前に、まずは数日間連絡していなかった子供にメッセージを送らないと。",
+      "ko": "몇년 후, 난 다시 그 문 앞에 서게 되었다.\n상리 집안은 항상 금주 뉴스계의 뜨거운 화제였으며, 많은 기자들이 상리 가문의 소식을 보도하는 것을 자랑스럽게 여겼고, 이 과학 연구 가문의 집안도 역시 지속적으로 칭찬할 만한 결과를 내놓았다.\n그 당시 난 풋내기 기자였고, 인정을 받고 싶어 안달이 나 있었다. 상리 부부는 내가 그들의 가족사진을 찍을 수 있게 도와주었다. 그 사진 덕분에 난 작은 상도 받고 직장도 지킬 수 있었다.\n문이 열리고 고개를 숙이자 밝고 깨끗한 눈빛의 소년이 나를 바라보고 있었다. 내가 업무증을 꺼내자, 그는 날 집안으로 안내했다.\n상리요, 「천재의 아들」, 그의 아버지의 재능은 온 금주의 이목을 끌었고, 「영웅의 후손」, 그의 어머니의 의지는 수많은 금주의 아이들을 구했다. 한때 많은 시선이 이 작은 집을 주시했고, 지금도 마찬가지였다.\n난 내가 인터뷰를 잘한다고 생각했는데, 아직 나이도 어린 아이가 나보다도 더 능숙한 것 같았다.\n상리요는 그의 부모와 비슷했고, 또한 천재였으며, 온화한 웃음과 예의 바른 말투를 가진 아이였다.\n과정은 상당히 가볍고 즐거웠다. 내가 노트를 내려놓자 소년은 다시 나에게 차 한 잔을 가져다주었다. 나는 그에게 고맙다고 말했지만, 그는 고개를 가로저었다.\n「제가 감사해야 할 일이에요. 저희 부모님 일 때문에 일부러 와주셨잖아요.」\n상리요가 웃음을 지었다.\n「최근 일은 저도 좀 들었어요.」\n황룡은 땅이 넓고 자원이 풍부하여 분쟁이 적지 않다.\n상리 가문은 나에게 은혜를 베풀었으니, 난 반드시 그들의 아이를 돌봐야 한다.\n상리요는 미소를 지으며 무언가를 회상하는 표정을 지었다.\n「저희 부모님은 항상 바쁘셨는데, 이렇게 기억해 주는 분들이 계셔서 기쁘네요. 아버지와 어머니의 영상, 연구 성과, 말씀, 그리고 제가 몰랐던 많은 사소한 일들과 일화들... 그 자료와 인터뷰를 읽으면서 부모님에 대해 더 잘 알게 된 것 같아요.」\n나는 잠시 망설였지만, 그래도 그에게 질문을 던졌다.\n「당신은 불공평하다고 생각하지 않나요? 부모는 항상 자신의 아이를 더 많이 챙겨야 하잖아요.」\n「부모님 역시 하고 싶은 일이 있고, 저 역시 마찬가지니까요.」\n「...그런가요?」\n난 한숨을 쉬고, 떠날 준비를 하였고 상리요는 날 막으려고 하였다. 그가 어떤 이유에서 날 막은지는 잊어버렸지만, 분명 타당한 이유였을 것이다. 상리요는 정말 말을 잘하는 아이였다. 그래서 그의 자상함을 거절하기란 매우 어려웠다.\n난 따뜻한 차를 조금 더 마시고 의자에서 잠시 쉬다가 다시 집을 나섰던 기억밖에 없다. 떠나기 전 소년은 진지하게 나에게 말하였다.\n「확인하고 싶은 것이 있다면, 직접 확인하는 것이 좋아요. 어머니와 저는 제가 어렸을 때 서로 함께 하는 것에 대해 이야기를 나눴었어요. 그리고 서로에게 작은 쪽지를 남겼죠. 그때는 제가 너무 어려서 글 쓰는 게 서툴러 쪽지에 짧은 글귀밖에 남길 수 없었지만... 하지만 아직도 볼 때면 마음이 따뜻해져요.」\n난 고개를 끄덕였고, 돌아가서 원고를 쓰기 위해 자리를 떠났다.\n그전에, 수일 동안 연락하지 않은 나의 아이에게 먼저 메시지를 보내야겠다"
+     }
+    },
+    {
+     "id": 130502,
+     "title": {
+      "en": "A Persuasion",
+      "zh-tw": "一次勸說",
+      "zh-cn": "一次劝说",
+      "ja": "口説き",
+      "ko": "어르신의 충고"
+     },
+     "text": {
+      "en": "Xiangli Yao leaned forward in his chair and stared resolutely at the elderly man in front of him.\n\nThe older man held a prestigious position in the education system and had personal connections with Xiangli Yao's father. Today, it was another attempt at persuasion, much like the previous ones.\n\n\"I am not attending a separate class. Regular school is fine for me,\" Xiangli Yao reiterated.\nThe elderly man tapped on the table, \"Your current pace might not fit into the standard curriculum. Moving too quickly can bring challenges. You and your classmates are not on the same playing field.\"\n\nXiangli Yao shook his head.\n\n\"There's no point wasting resources opening a special class just for me. I already have access to the Jinzhou archives for study. Besides... I'm just like the others,\" he said, counting on his fingers, \"I have a great time watching hero plays with them, and we trade cards... Oh, and when they invite me over for dinner, I get to test my gadgets out on them and get their feedback!\"\n\nThe elder sighed deeply. \"Your teacher has mentioned such things to me. He says you get along well with your classmates. But this isn't just about you, it's about getting you into the Academy faster,\" he said, staring at the young person before him. \"Xiangli Yao, your father also accelerated his studies and had more time to conduct all the research he loved.\"\n\n\"I am not my father.\"\n\n\"Yet you share his talents and temperament. That I've noticed.\"\n\nXiangli Yao gripped the textbooks in his hands, as he slowly and firmly shook his head, \"But that's not what I want. I want to take things slow, like the way it is now.\"\n\n\"Playing trivial games with your classmates won't do you any good... You'll tire of it sooner or later. It's a waste of time.\"\n\nThe elder stood by the window, looking out at students playing and laughing in the schoolyard. Xiangli Yao went to him, patting his shoulder.\n\n\"That won't happen,\" Xiangli Yao said softly, also looking at the same view.\n\nThey were his friends.\n\n\"I want to be like them, going to school, talking about snacks, catching fish in the river, and watching cool Echoes. Hey, they even taught me when and how to smile and compliment someone. That's important to me. I know you mean well, but... I get to decide what's best for me, right?\"\n\nOld and young faced each other in the silent office.\n\nThe elder sighed again. \"You remind me of your father. But the two of you are not quite the same.\"\n\nXiangli Yao smiled, \"Well, like I said... I'm not my father. I'm not the student you once had.\"\n\nThe door opened again.\n\nThe next day, Xiangli Yao returned to his regular classes.",
+      "zh-tw": "相里要在椅子上挪了挪，堅持地和眼前的老人對視。\n老人在教育系統有一席之地，和他的父親也有私交。今天，又是一場與之前內容相似的勸說。\n「我不準備去專班上課，和其他人一樣去學宮就行。」相里要重複了一遍自己的觀點。\n老人敲了敲桌子，「以你現在的情況，不一定能融入到正常的學科教育進度中，跑得太快，有時候也會帶來問題。你的同學，和你不在一條跑道裡。」\n相里要搖搖頭。\n「不用為我浪費開設專班的資源，如果我想讀書，已經有今州書庫的權限了。而且……我不覺得自己和其他孩子有什麼區別。」少年扳著手指，認真道，「和他們一起看英雄戲很開心，我們還會交換卡片呢。我朋友會邀請我去他家裡吃飯，味道特別好。還有我做的小機關，每次都是他們第一個試用，給我提意見……」\n老人嘆了口氣。\n「你的先生和我說過這些，他說你和其他同學相處得很好。但專班不僅是對你的照顧，也是希望你能更快地進入研究院的系統。」老人抬起眼睛，蒼老的眼中映照著一個年少的影子，「相里要，你父親當年就越級讀書了，他因此有更多時間去做自己喜歡的研究。」\n「父親是父親，我是我。」\n「你們都有天賦，性情也相似，我看得出。」\n相里要握著手中的入學教材，緩慢而堅定地搖頭，「但那不是我想要的。我就想像現在這樣，慢慢來。」\n「和那些孩子玩過於簡單的遊戲……你遲早會膩煩。這是在浪費時間。」\n老人站在窗前向下看，窗外是學宮廣場上的孩子們，他們正在嬉戲打鬧，彼此談笑。\n相里要走到老人身邊，寬慰地拍拍他的手背。\n「不會的。」相里要輕聲說，也看著那些影子。\n他們都是他的朋友。\n「我想和他們一樣，一起上學、讀書，聊今州哪些零食味道最好，去河裡摸魚，偷偷觀察那些很酷的聲骸。我也是從他們那裡學習到，該在什麼時候微笑，什麼時候鼓掌。對我而言，這同樣重要。我知道您是為了我好，但……好和不好，總是當事人才能決定，對吧？」\n一老一少又在寂靜的辦公室裡對峙了片刻。\n老人嘆了口氣，「你和你父親很像，又不是那麼像。」\n相里要露出微笑，「所以，您知道的……我不是他。不是您的那個學生。」\n門重新打開。\n第二天，相里要又回到了他原本的課堂上。",
+      "zh-cn": "相里要在椅子上挪了挪，坚持地和眼前的老人对视。\n老人在教育系统有一席之地，和他的父亲也有私交。今天，又是一场与之前内容相似的劝说。\n“我不准备去专班上课，和其他人一样去学宫就行。”相里要重复了一遍自己的观点。\n老人敲了敲桌子，“以你现在的情况，不一定能融入到正常的学科教育进度中，跑得太快，有时候也会带来问题。你的同学，和你不在一条跑道里。”\n相里要摇摇头。\n“不用为我浪费开设专班的资源，如果我想读书，已经有今州书库的权限了。而且……我不觉得自己和其他孩子有什么区别。”少年扳着手指，认真道，“和他们一起看英雄戏很开心，我们还会交换卡片呢。我朋友会邀请我去他家里吃饭，味道特别好。还有我做的小机关，每次都是他们第一个试用，给我提意见……”\n老人叹了口气。\n“你的先生和我说过这些，他说你和其他同学相处得很好。但专班不仅是对你的照顾，也是希望你能更快地进入研究院的系统。”老人抬起眼睛，苍老的眼中映照着一个年少的影子，“相里要，你父亲当年就越级读书了，他因此有更多时间去做自己喜欢的研究。”\n“父亲是父亲，我是我。”\n“你们都有天赋，性情也相似，我看得出。”\n相里要握着手中的入学教材，缓慢而坚定地摇头，“但那不是我想要的。我就想像现在这样，慢慢来。”\n“和那些孩子玩过于简单的游戏……你迟早会腻烦。这是在浪费时间。”\n老人站在窗前向下看，窗外是学宫广场上的孩子们，他们正在嬉戏打闹，彼此谈笑。\n相里要走到老人身边，宽慰地拍拍他的手背。\n“不会的。”相里要轻声说，也看着那些影子。\n他们都是他的朋友。\n“我想和他们一样，一起上学、读书，聊今州哪些零食味道最好，去河里摸鱼，偷偷观察那些很酷的声骸。我也是从他们那里学习到，该在什么时候微笑，什么时候鼓掌。对我而言，这同样重要。我知道您是为了我好，但……好和不好，总是当事人才能决定，对吧？”\n一老一少又在寂静的办公室里对峙了片刻。\n老人叹了口气，“你和你父亲很像，又不是那么像。”\n相里要露出微笑，“所以，您知道的……我不是他。不是您的那个学生。”\n门重新打开。\n第二天，相里要又回到了他原本的课堂上。",
+      "ja": "椅子に座る相里要が姿勢を取り直して、目の前のお年寄りと視線を合わせた。\nお年寄りは父親の知り合いで、各教育機関にも影響力がある人物。彼による説得がまたしても行われている。「僕はエリートクラスに入るつもりはございません。みんなと同じ学宮に行きます」と、相里要は自分の意見をもう一度述べた。\nお年寄りは激しく机を叩く。「君の今の状況だと、普通の学級と教育体制に順応できない恐れがある。他人より足が速いのも、時に問題になり得る。そもそも違うトラックを走っているのだぞ」\nそれを聞いて、相里要は首を横に振った。\n「僕のためだけにエリートクラスを設置するなんて勿体ないです。本を読みたいなら、すでに今州書庫の権限がある。それに、他の子と違うとも思いません」少年は指を折りながら、真剣に答えた。「他の子のようにヒーローショーを楽しんでいるし、カードの交換もやっています。友達をよく食事に誘ったりします。美味しかったです。僕が作った機巧に意見を提供してくれる人もたくさんいて……」\nお年寄りは重くため息を漏らした。\n「君の担任からも聞いた。クラスメイトとの付き合いがうまくいっていると。しかし、この話は君のためだけではない。君がはやく研究院に入ればみんなのためにもなる」そう言いながらお年寄りは視線を上げる。「要くん、君の父親だって飛び級をしたぞ。そのおかげで彼も大好きな研究に専念できるようになったんだ」\n「僕は僕、父親は父親です」\n「君は父親と性格が似ているし、同じ天賦の才に恵まれている。それくらいわしにもわかるよ」\n相里要は教科書を握りしめて、ゆっくりと、されど力強く首を横に振った。「でも、そんな優遇はいりません。今のようにゆっくりでいいです」\n「他の子とごっこ遊びをするとは……いずれ君はうんざりするよ。全く時間の無駄だ」\nお年寄りは窓辺に立って見下ろした。窓の外には学宮の広場で遊ぶ子供たち。彼らは笑いながら互いを追いかけている。相里要はお年寄りに近づいて、宥めるように彼の手の甲を軽く叩いた。\n「そうはなりませんよ」と、低い声で返事しながら、広場ではしゃぐ人影を見つめる。\n皆彼の友達だ。\n「彼らと一緒に通学して、本を読んで、お菓子の品評会を開いたり、川で魚を獲ったり、かっこういい音骸をこっそり見たりしたいんです。それに、彼らはいい手本になってくれます。いつ笑うのか、いつ拍手するのかを教えてくれます。それは僕にとって大切なことです。あなたが僕のためを考えてくれていることは重々承知ですが……本当にためになるものは、本人にしかわかりません、でしょう？」\n2人の間を重たい沈黙が覆う。\nそれを破ったのはお年寄りのため息だった。「父親と似たようなところもあれば、そうでないところもある」\nその妥協を認めたような言葉に、相里は微笑んだ。「ご存知の通り、僕は父親……あなたの生徒ではないですから」\n斯くしてドアが開いて、会話は終了した。\n翌日、相里要は今までのように、いつもの教室に戻った。",
+      "ko": "의자에 앉아 있는 상리요는 결심을 낸듯, 눈앞의 노인과 눈을 마주쳤다.\n노인은 교육계에서 높은 지위를 차지하고 있으며 상리요의 아버지와도 개인적인 친분이 있었다. 오늘도 역시, 이전과 비슷한 내용으로 설득을 하고 있었다.\n「전공반에서 수업을 듣지 않으려고요. 다른 사람들처럼 학교를 다니면 돼요.」 상리요는 본인의 생각을 다시한번 서술하였다.\n노인은 책상을 두드리며, 「너의 현재 상황으로는 정상적인 교과 교육 진행 속도와 맞지 않을 수 있단다. 너무 빨리 달리는 것도 때때로 문제를 일으킬 수 있지. 너와 동갑인 친구들은 너와는 같은 길에 있지 않기 때문이란다.」\n상리요는 고개를 저었다.\n「저를 위해 특별반을 개설하여 자원을 낭비할 필요는 없어요. 제겐 금주 서고의 권한도 이미 있으니까요. 책을 읽고 싶을 때는 금주 서고를 이용하면 돼요. 그리고... 전 다른 아이들과 다를 게 없다고 생각해요.」\n소년은 손가락을 헤아리며 진지하게 말했다. 「그들과 함께 영웅극을 보는 게 즐거웠고, 카드도 주고받았어요. 저를 자기 집에 초대해 주기도 했고요. 그리고 제가 만든 작은 기관은 매번 그들이 처음으로 사용해 보고, 저에게 의견을 줘요...」\n노인은 한숨을 쉬었다.\n「너의 선생님이 네가 다른 친구들과 잘 지낸다고 나에게 말했었지. 하지만 전공반은 너를 위한 배려일 뿐만 아니라 널 더 빨리 연구원의 시스템에 들어가도록 하기 위함이기도 하단다.」\n노인이 고개를 들며 늙수드레한 눈에 강인하여 어린 소년이 비쳤다. 「상리요, 너의 아버지는 당시 반을 건너뛰어하여 공부했단다. 그래서 자신이 좋아하는 연구도 더 많이 할 수 있었지.」\n「하지만, 아버지는 아버지고 저는 저예요.」\n「자네와 아버지 둘 다 재능이 있고, 성격도 비슷한 것 같구나.」\n상리요는 손에 든 입학 교재를 쥐고 느릿느릿 고개를 갸웃거렸다. 「하지만, 그건 제가 원하는 게 아니에요. 저는 지금 이대로 천천히 하고 싶어요.」\n「아이들과 간단한 놀이를 몇번 해보면, 얼마 지나지 않아 곧 질릴 게다. 이건 시간을 낭비하는 거란다.」\n노인이 창가에 서서 아래를 내려다보니, 창밖에는 학교 광장의 아이들이 서로 장난치며 웃고 떠들고 있었다.\n상리요는 노인의 곁으로 다가가서 노인의 손등을 토닥였다.\n「아니요.」 상리요는 그림자를 바라보며 조용히 말하였다.\n그들은 상리요에게 있어서 모두 친구였다.\n「저는 그들과 같이 학교에 가고, 책을 읽고, 금주의 어떤 간식이 가장 맛있는지 이야기하고, 강에 가서 물고기를 잡고, 몰래 멋있는 에코도 관찰하고 싶어요. 저는 그들에게서 언제 웃어야 하는지, 언제 박수를 쳐야 하는지 배웠어요. 저에게 있어서는 중요해요. 저를 위해서 그러시는 건 알지만... 선택은 당사자가 하는 거잖아요. 그렇죠?」\n조용한 사무실에서 노인과 상리요는 잠시 대치하였다.\n노인은 한숨을 내쉬며 「넌 너의 아버지와 많이 닮은 것도 같지만 그렇지도 않구나.」\n상리요는 미소를 지으며 「이제 아시겠죠... 전 아버지가 아니에요. 할아버지의 그 학생이 아니에요.」\n문이 다시 열린다.\n다음날 상리요는 원래 수업으로 돌아가게 됐다"
+     }
+    },
+    {
+     "id": 130503,
+     "title": {
+      "en": "A Question",
+      "zh-tw": "一個問題",
+      "zh-cn": "一个问题",
+      "ja": "質問",
+      "ko": "일생의 난제"
+     },
+     "text": {
+      "en": "\"Here. Another package of yours.\"\n\nHis friend placed the box in a forgotten corner of the dorm, then sprawled out in bed, \"Xiangli Yao, you should definitely sign up for Lollo Logistics membership. With how often you've been getting these deliveries, it's worth it.\"\n\nXiangli Yao turned his chair to face his friend, \"Haha. I'll think about it.\"\n\n\"Latest issue?\"\n\n\"Yeah, they sent me a sample.\"\n\n\"Jealous! I wish I could work that fast, popping out articles left and right while taking classes at the same time. Man.\" He waved his arms and grinned, \"I guess you already have that Imperial Academy exam in the bag. So, where's it gonna be?\"\n\nWith that, he tossed over a can of soda.\n\nThe can drew a perfect arc in the air, landing squarely in Xiangli Yao's hand.\n\n\"Too much sugar,\" sighed the model student, known for his healthy habits as his lips quirked into a smile, cracking open the can anyway. \"About that...\"\n\nA brief silence followed. Then Xiangli shook his head softly. \"I haven't decided yet.\"\n\nHis friend raised an eyebrow, surprised. \"Well, that's new. I thought you made up your mind already. Professors must be fighting over you.\"\n\n\"There are a few things I haven't figured out yet.\"\n\n\"Which are...?\"\n\n\"Boundaries. The boundaries of truth,\" Xiangli Yao said slowly, twisting a cube in his hands. \"Pascar, do you suppose that humanity will hold itself back in pursuing the boundaries of truth?\"\n\n\"Maybe. There are plenty of nut job scientists out there, so who knows.\"\n\n\"We chase after the stars, only to fall beneath them. Boundaries limit our scope... but without it, there's no way to tell whether you're progressing.\"\n\n\"Well... you and I have different opinions on this, and I'll keep mine to myself to avoid an argument. But what's all this got to do with your admission? You trying to change the subject on me?\"\n\nXiangli Yao smiled softly. \"It does. After my father pursued his own path, I've heard little about him. But I've uncovered some leads... Perhaps they'll lead me to the Court of Savantae, the place he went searching for.\"\n\n\"You sure you're going? After so many years, plenty of people have tried to find even a smither of hint related to the CSC, with little success.\"\n\n\"I feel that I must go. Even if I end up finding nothing. I want to know...\"\n\nThe young scholar spoke slowly, his voice gradually softened, \"I want to know... if my father crossed that boundary.\"\n\nA month before exams, Xiangli vanished.\n\nHe left behind a video, revealing his confusion and the sense of emptiness he felt on his path of pursuing the truth. But whichever path he chose henceforth, he would embrace its outcome.\n\nEmpty seats lingered in the dorm, as life carried on.",
+      "zh-tw": "「喏，你的東西。」\n朋友把手裡的方形盒子放在牆角，悠然地躺到宿舍床上，「相里要，你趕緊去嗚嗚物流申請個會員吧，就你這收快遞的頻率，值得一個會員。」\n相里要轉動椅子，轉向自己的朋友，「哈哈，我會考慮一下的。」\n「又是新的期刊？」\n「嗯，那邊寄了樣刊過來。」\n「羨慕啊！什麼時候我也能趕上你這速度，一邊讀書一邊發刊發到手軟，爽。」朋友誇張地揮舞了一下手臂，咧嘴一笑，「之後太學考試大概你也沒什麼問題，想好去哪個地方了嗎？」\n說完，他拋出了一瓶罐裝飲料。\n冷飲在空中劃出一道弧線，被穩穩接在相里要的手中。\n「這糖度太高了。」這位始終如一保持著健康飲食作息的好學生嘆了口氣，最終還是打開了飲料拉口，「要去哪裡……」\n寂靜持續了片刻。\n過了一會，相里要搖頭道：「我還沒定呢。」\n朋友抬起眼，臉上浮出驚訝：「真意外。我以為你早就做好了打算——那些先生肯定都搶著要你。」\n「有些問題我還沒想好。」\n「什麼問題？」\n「邊界。真理的邊界。」相里要慢慢說著，轉動著手中的魔術方塊，「帕斯卡，你覺得人性會限制追尋真理的邊界嗎？」\n「可能吧。搞科研的瘋一點，也很正常。」\n「追逐群星，又倒在群星下。邊界限制了範圍……但沒有邊界，就無從定位是否在前進。」\n「這個嘛……咱倆意見不同，我就不說了，免得吵起來。不過，你這和我問的入學的事有關嗎？是不是扯太遠了。」\n相里要笑了笑，溫吞道：「有啊。我父親去追尋他自己的路後，一直沒有太多消息。但最近，我得到了一些線索……或許能順著這條線，找到他去往的稷廷所在地。」\n「你要去？這麼多年，很多人都想找稷廷相關的東西，沒幾個人成功的。」\n「我感覺，我必須去一趟，哪怕一無所獲。我想知道……」年輕的學者慢慢說著，聲音逐漸變輕，「我想知道……父親他，是否越過了那道邊界。」\n\n就在太學考試前一個月，相里要失蹤了。\n他留下了一段影像，直言自己仍在追求真理的道路上感到自身的困惑和貧瘠，因此要去尋找那個轉折點。從這個點後，無論走向哪邊，都必須接受這個結果。\n宿舍的那個空位空置下來，生活仍在繼續。",
+      "zh-cn": "“喏，你的东西。”\n朋友把手里的方形盒子放在墙角，悠然地躺到宿舍床上，“相里要，你赶紧去呜呜物流申请个会员吧，就你这收快递的频率，值得一个会员。”\n相里要转动椅子，转向自己的朋友，“哈哈，我会考虑一下的。”\n“又是新的期刊？”\n“嗯，那边寄了样刊过来。”\n“羡慕啊！什么时候我也能赶上你这速度，一边读书一边发刊发到手软，爽。”朋友夸张地挥舞了一下手臂，咧嘴一笑，“之后太学考试估计你也没什么问题，想好去哪个地方了吗？”\n说完，他抛出了一瓶罐装饮料。\n冷饮在空中划出一道弧线，被稳稳接在相里要的手中。\n“这糖度太高了。”这位始终如一保持着健康饮食作息的好学生叹了口气，最终还是打开了饮料拉口，“要去哪儿……”\n寂静持续了片刻。\n过了一会儿，相里要摇头道：“我还没定呢。”\n朋友抬起眼，脸上浮出惊讶：“真意外。我以为你早就做好了打算——那些先生肯定都抢着要你。”\n“有些问题我还没想好。”\n“什么问题？”\n“边界。真理的边界。”相里要慢慢说着，转动着手中的魔方，“帕斯卡，你觉得人性会限制追寻真理的边界吗？”\n“可能吧。搞科研的疯一点，也很正常。”\n“追逐群星，又倒在群星下。边界限制了范围……但没有边界，就无从定位是否在前进。”\n“这个嘛……咱俩意见不同，我就不说了，免得吵起来。不过，你这和我问的入学的事有关吗？是不是扯太远了。”\n相里要笑了笑，温吞道：“有啊。我父亲去追寻他自己的路后，一直没有太多消息。但最近，我得到了一些线索……或许能顺着这条线，找到他去往的稷廷所在地。”\n“你要去？这么多年，很多人都想找稷廷相关的东西，没几个人成功的。”\n“我感觉，我必须去一趟，哪怕一无所获。我想知道……”年轻的学者慢慢说着，声音逐渐变轻，“我想知道……父亲他，是否越过了那道边界。”\n\n就在太学考试前一个月，相里要失踪了。\n他留下了一段影像，直言自己仍在追求真理的道路上感到自身的困惑和贫瘠，因此要去寻找那个转折点。从这个点后，无论走向哪边，都必须接受这个结果。\n宿舍的那个空位空置下来，生活仍在继续。",
+      "ja": "「ほれ、あんたの荷物だ」\n友達は持っていた四角い箱を部屋の片隅に置くと、寮のベッドに大の字で倒れた。「相里、この頻度で宅急便が届くのなら、はやくブブ物流の会員になった方がいい」\n相里が椅子を回転させて、友達に顔を向ける。「あははっ、考えておくよ」\n「また新しい学術雑誌？」\n「うん、投稿した論文が採用されたから、サンプルが送られてきたんだ」\n「通学しながら学術雑誌に投稿してどんどん採用されるなんて、羨ましい限りだ」友達が大げさに手を振って笑い出した。「じゃ、太学の入学試験も問題ないよな。どこに行くのか、もう決めた？」\nそう言いながら、缶のドリンクを相里に投げる。\nドリンクが放物線を描いて相里要の手にピッタリと落ちた。\n「糖分過多なんだけど……」優等生はそう言いつつも蓋を開け、軽くため息をつき言葉を詰まらせた。「どこに行くと言われてもな……」\nしばらくすると、相里要は首を横に振りながら「まだ決めていないよ」と補足した。\n友達が急に目を見開いて、怪訝そうな顔を見せる。「それは意外だ。もうとっくに決めたと思ってたけど、太学の先生たち、みんなお前が欲しがるだろ？」\n「もうちょっと、考えておきたいことがあってね」\n「何を？」\n「境界線だよ。真理のね」そう言いながら、相里はゆっくりと手にあるキューブを回す。「パスカル、君は人間性を真理の道を阻む枷だと思うかい？」\n「かもしれない。科学者なんて、頭のおかしな奴らばかりだからな」\n「星々を追い求め、その道に倒れるのが定めなら、境界線を超えることは不可能……でも、それがないと現在地がわからない」\n「私にはそこに疑念を抱くことが理解できないが……言い争いは趣味じゃない。それがどうしたって言うんだ？」\n相里は軽く笑い出して、こう返事した「僕の父親は『自分の道』を探す旅に就いてから音信不通になっていた。でも最近、手がかりを幾つか入手したんだ。それがあれば、彼が向かった稷廷の所在地に行けるかもしれない」\n「本当に行くのか？多くの人が長年探しているというのに、成果を挙げた者は誰もいないんだぞ」\n「僕は今、使命感に駆られている……何も手に入らないとしても、知りたいことがある」若い研究者の声が次第に小さくなる。「父はあの境界線を超えたのだろうか」\n\n太学入学試験の直前、相里要は姿を消した。\n映像だけが残された。自分が真理を求めていく過程で感じた困惑と無力を感じたので、流れを変える転換点を探したい。その転換点の先が何であろうと、彼はその結果を受け入れる……そう述べていた。\n彼が住んでいた寮の部屋に空きができた。それでも生活は続いていく。",
+      "ko": "「자, 너꺼」\n친구는 손에 든 박스를 벽 구석에 놓고 유유히 기숙사 침대에 누웠다.\n「상리요, 빨리 가서 무무물류에 회원 가입 신청해. 네가 받는 택배의 양을 보면 회원되만 할걸」\n상리요는 의자를 친구 쪽으로 돌렸다. 「하하, 생각해 볼게」\n「또 최신 정기 간행물이야?」\n「응, 그쪽에서 샘플을 보내줬네.」\n「부럽다! 난 대체 언제 너의 속도를 따라잡을 수 있을까? 공부하면서 손모가지 빠지도록 발제 보고서를 쓰더니, 참 대단해!」\n친구는 과장스럽게 팔을 흔들며 싱글벙글 웃으며 말했다. 「대학 시험도 결과가 이미 뻔할 텐데 어디로 갈지 생각은 해둔 거냐?」\n말을 마치자, 그는 캔 음료 한 병을 던진다.\n차가운 음료는 공중에서 곡선을 그리며 상리요의 손에 안정적으로 안착했다.\n「이건 당도가 너무 높다.」 시종일관 건강한 식단과 휴식을 유지하던 이 「옆집 아들」은 한숨을 내쉬더니 결국 캔을 따고 말았다. 「어디로 갈까라...」\n잠시 정적이 흘렀다.\n그 후, 상리요는 고개를 저으면서 「아직 못 정했어」 라고 답하였다.\n친구가 그갤 들며, 놀란 표정을 지었다. 「의외인데, 난 네가 이미 계획을 모두 세웠다고 생각했거든. 선생님들께서 틀림없이 널 차지하려 할 걸.」\n「아직 답이 안 나온 문제가 있어서.」\n「무슨 문제?」\n「끝이 말이지. 진리의 끝.」 상리요는 천천히 말하면서 손에 든 큐브를 자연스레 돌리기 시작했다. 「파스칼, 넌 인간의 본성이 진리의 끝을 쫓는 걸 제약한다고 생각해?」\n「그럴 수도 있지. 과학 연구를 미친 듯이 하는 것도 뭐 정상이지.」\n「뭇별을 쫓는 건 또 뭇별 아래 쓰러진다는 거... 끝이란 게 범위를 제한하고... 하지만 끝이 없다면 전진을 하고 있는지 확인할 수도 없지 않나?」\n「글쎄... 서로의 의견이 다르니, 다투고 싶지않아 말을 아끼겠어. 하지만, 이게 내가 물어본 대학 입학과 관련이 있는 거야? 너무 멀리 간 거 아냐?」\n상리요가 웃으며, 차분한 목소리로 말했다. 「관련이야 있지. 아버지께서는 자신의 길을 찾으신 후, 줄곧 소식이 없으시거든. 그런데 최근에 단서를 좀 얻었어... 아마도 이 길을 따라가면 아버지가 다녀갔던 직정의 위치를 찾을 수 있을 거야.」\n「설마 가려고? 오랜 세월 동안 많은 사람들이 직정과 관련된 것을 찾고 싶어 했지만 성공한 사람은 거의 없었지.」\n「얻은 게 없더라도 한 번 가봐야 할 것 같아. 난 궁금하거든...」이 젊은 학자는 가벼운 목소리로 천천히 말을 했다. 「아버지는 과연 그 끝을 넘으셨는지 말이야.」\n\n대학 시험 한 달 전에 상리요가 실종되었다.\n그가 남긴 영상에는 자신이 여전히 진리를 추구하는 길에 의혹하고 부족함을 느끼고 있으며, 그 전환점을 찾아야 한다고, 그리고 이 시간 후로는 어느 쪽으로 가든지 그 결과를 받아들이겠다는 내용을 남겼다.\n기숙사에 그 자리는 비어있고, 세상은 어제와 같고, 삶은 그대로 계속 앞으로 가고..."
+     }
+    },
+    {
+     "id": 130504,
+     "title": {
+      "en": "A Ruin",
+      "zh-tw": "一處遺跡",
+      "zh-cn": "一处遗迹",
+      "ja": "遺跡",
+      "ko": "신비한 유적지"
+     },
+     "text": {
+      "en": "It took over ten days to get inside the ruins.\n\nAt every step, remnants of the Court of Savantae's defenses were giving Xiangli Yao a hard time. Despite his meticulous preparations, some supplies and provisions had been lost along the way.\n\nXiangli Yao assessed what remained, weighing his options, and ultimately chose to press deeper into the ruins.\n\nHe had long since departed from the borders of Huanglong, and returning a second time to explore further would prove highly difficult. After surveying the soil upon arrival, the young scholar conjectured that these ruins, like those before, had little time left.\n\nInternally, however, conditions were far better. The bulk of the instruments were well-preserved and intact. Cerulean fluids surged and circulated in the conduits of all the mechanisms with a vitality outlasting their creators. Each mechanism, precise, robust, and elegant, was meticulously cataloged by Xiangli Yao as he discerned subtle deviations from Huanglong's existing technologies.\n\nThe more he explored, the more an irrepressible thrill seized him. Like a poet enraptured by fine wine, Xiangli Yao felt drunk on the outpouring of knowledge that surrounded him.\n\nHis Terminal had lost its connection to the outside world, but he still did his best to record everything. His fascination with mechanics, a domain where Savantae had made unparalleled strides, led him to wonder whether his father had known of these innovations, and where he was now on the path of chasing the stars.\n\nYet amid the marvels, signs of a strange intrusion became apparent. Ever since the Lament, most technologies should have reverted back to their rudimentary states. But here, structures once familiar bore alien marks of alteration, defying erosion yet imbued with an elegance surpassing even Savantae's other creations.\n\nThe deeper Xiangli Yao went into the ruins, the anomalies intensified. Xiangli Yao's recordings slowed. The need to distinguish between anomalies and original designs demanded meticulous care. Eventually, he landed on a guess: The people here were trying to create some sort of door.\n\nA door. A gateway. A... portal.\n\nFor the first time, Xiangli Yao hesitated.\n\nBesides the danger, the doubt was about direction. So far, no alternate passage into the ruins had revealed itself, suggesting his father's departure had taken a different path. Had his father fallen here? Or...\n\nIf truth had a path, perhaps this was its nearest gateway.",
+      "zh-tw": "只是進入遺址，就已經花費了十多天。\n稷廷的確在他們所到之處都留下了防止外部入侵的機關，儘管做好了全部準備，儲備的食物和裝備也還是遺失了一部分。\n相里要檢查了剩餘的物資，權衡利弊後，還是選擇了繼續深入。\n他已經離開了瑝瓏境內，未來很難再在短時間裡返回探查。考慮到來的時候觀察這附近的土質狀況，年輕的學者判斷：這片遺跡恐怕也撐不了太久了。\n內部情況比外部好很多，有大量設備都被完整地保留了下來。\n瑩藍色的液體在附著於稷廷機關上的管線中湧動循環，比它們的創造者存在得更長久，精準、穩固、美麗。\n相里要一一記下它們，仔細分辨它們和瑝瓏現存的技術網微妙的區別。\n越是探查，越是讓他感到無可抑制地興奮。就像是痛飲美酒的詩人，相里要也因大量攝入知識的泉湧而陷入了陶醉的微醺中。\n終端已經失去了和外界的信號連接，但他還是盡自己所能地將一切記錄下來。相里要本就對機關術有興趣，在這方面，的確是稷廷有更長足的發展與技術積累。有些時候，他也會思考是否父親已經了解過這一切，現在又已在追逐群星的道路上走到了哪裡。\n但逐漸，他開始意識到那些技術呈現出某種古怪的痕跡。\n被某種和現有體系完全不同的東西侵蝕的痕跡。\n悲鳴之後，許多技術都開始從頭出發，但這裡的東西卻像是在這個演變的過程中，被一支外來物干涉。相里要很難將其稱之為汙染，因為其中顯出的結構無比優雅，遠超稷廷其他已有技術創造出的產物。\n他繼續深入遺跡。\n在更接近地下的區域，那種異變就更明顯。相里要的紀錄也變得緩慢，因為要分辨出異變產物和原本稷廷產物的區別。\n他有了一個推測：這裡的人，想要造出一扇門。\n一扇門，一道痕跡，一個……入口。\n相里要第一次開始猶豫。\n比起危險，更多是關於方向，關於那個轉折點。到目前為，相里要仍舊沒有發現這裡有另一條路，根據之前的調查，恐怕他的父親也沒有從入口離開。父親死去了嗎？還是……\n如果尋求真理有一個方向，或許這裡已經是距離最近的地方。",
+      "zh-cn": "只是进入遗址，就已经花费了十多天。\n稷廷的确在他们所到之处都留下了防止外部入侵的机关，尽管做好了全部准备，储备的食物和装备也还是丢失了一部分。\n相里要检查了剩余的物资，权衡利弊后，还是选择了继续深入。\n他已经离开了瑝珑境内，未来很难再在短时间里返回探查。考虑到来的时候观察这附近的土质状况，年轻的学者判断：这片遗迹恐怕也撑不了太久了。\n内部情况比外部好很多，有大量设备都被完整地保留了下来。\n莹蓝色的液体在附着于稷廷机关上的管线中涌动循环，比它们的创造者存在得更长久，精准、稳固、美丽。\n相里要一一记下它们，仔细分辨它们和瑝珑现存的技术网微妙的区别。\n越是探查，越是让他感到无可抑制地兴奋。就像是痛饮美酒的诗人，相里要也因大量摄入知识的泉涌而陷入了陶醉的微醺中。\n终端已经失去了和外界的信号连接，但他还是尽自己所能地将一切记录下来。相里要本就对机关术有兴趣，在这方面，的确是稷廷有更长足的发展与技术积累。有些时候，他也会思考是否父亲已经了解过这一切，现在又已在追逐群星的道路上走到了哪里。\n但逐渐，他开始意识到那些技术呈现出某种古怪的痕迹。\n被某种和现有体系完全不同的东西侵蚀的痕迹。\n悲鸣之后，许多技术都开始从头出发，但这里的东西却像是在这个演变的过程中，被一支外来物干涉。相里要很难将其称之为污染，因为其中显出的结构无比优雅，远超稷廷其他已有技术创造出的产物。\n他继续深入遗迹。\n在更接近地下的区域，那种异变就更明显。相里要的记录也变得缓慢，因为要分辨出异变产物和原本稷廷产物的区别。\n他有了一个推测：这里的人，想要造出一扇门。\n一扇门，一道痕迹，一个……入口。\n相里要第一次开始犹豫。\n比起危险，更多是关于方向，关于那个转折点。到目前为，相里要仍旧没有发现这里有另一条路，根据之前的调查，恐怕他的父亲也没有从入口离开。父亲死去了吗？还是……\n如果寻求真理有一个方向，或许这里已经是距离最近的地方。",
+      "ja": "遺跡の中に入るだけで、十日以上かかった。\n稷廷は至るところに侵入を防ぐ機巧を設置している。万全な備えをもってしても、用意した食料品と道具の一部失ってしまった。\n残った物資を確認する。まだ行けるはず。\nすでに瑝瓏の地は離れた。短期間の内にここへ戻ることは不可能だ。それに、ここに来る途中の土の状態を見るに、この遺跡も長くは持たない。\n外と比べて、内部の状態は割と綺麗に保たれている。\n青く光る液体は稷廷の機巧を繋ぐパイプを流れ、その創造者よりも長く、美しく、正確かつ安定して存在する。\n相里は稷廷の機巧を隈なく記録して、瑝瓏に現存する技術との違いを見出そうとしていた。\n調べるほどに感情が昂っていく。大量の知識がまるで美酒のように、彼の脳を酔わせていく。\nデバイスは外に繋がらなくても、彼はできる限りすべてを記録する。機巧術の天才だからこそわかる稷廷の技術の凄さに圧倒されていた。時折、父親が自分と同じことをしていたか、今は星々を求める道のどこにいるか考えながら。\nそれを調べていく中で、彼はある異常に気が付いた。\n稷廷による構造物は、得体の知れない何かに侵食されている。\n悲鳴発生後、多くの技術が一から再構築を強いられたが、ここにあるものは何か外からやって来たものの干渉を受けたようだ。「汚染」という負の言葉は似つかわしくない。それに影響されたものは、他にない優雅な構造を持っている。\n相里はさらに奥へと進む。\n地下深く進むほど、その異常はより顕著に現れてくる。稷廷の造物との区別を付けるため、相里の記録もスピードを落としていた。\n次第に、ある推測が形になってきた。ここにいたものは、ある「扉」を作ろうとしていた。\nそれは「扉」と言うべきか、「痕跡」と言うべきか、それとも……「入り口」と言うべきか。\n相里は初めて躊躇い始めた。\n未知の危険云々より、自分が目指している方向について、その「転換点」についてだ。ここに来る途中、他の道が見つからなかった。それを入り口付近で父親が離れた跡を確認できなかった事実と合わせると……父親は、もう死んだのか？それとも……\nここは目指すべき真理に最も近い場所かもしれない。",
+      "ko": "유적지에 들어가는 데, 열흘이 넘게 걸렸다.\n직정은 확실히 철저하다. 가는 곳마다 외부 침입을 막기 위한 기관을 남겨뒀고, 만반의 준비를 해왔음에도 불구하고 비축해둔 음식과 장비 일부를 잃어버렸다.\n상리요는 남은 물자를 점검하고 이해득실을 따져 본 뒤 계속 진입하기로 했다.\n그는 이미 황룡의 경내를 떠났고, 앞으로 단기간에 탐색하기는 어려울 것이다. 오면서 부근의 토질 상태를 살펴본 결과, 젊은 학자는 이 유적은 오래가지 못할 것이라고 인지했다.\n내부 상황은 외부보다 훨씬 낫고 많은 장비가 파손없이 보존되어 있었다.\n사파이어색의 액체가 직정 기관에 부착된 파이프라인에서 용솟음치며 순환했다. 또한 그들의 창조자보다 더 오래, 더 정확하게, 더 견고하게, 그리고 더 아름답게 존재했다.\n상리요는 그것들을 하나하나 메모하면서 황룡의 현존하는 기술망과의 미묘한 차이를 자세히 분석했다.\n탐색을 할수록 그는 억누를 수 없는 흥분을 느꼈다.\n마치 좋은 술을 실컷 마시는 시인처럼, 상리요도 또한 많은 양의 지식을 섭취하여 약간 취한 상태에 빠졌다. 단말기는 외부와의 신호 연결이 끊겼지만, 그는 할 수 있는 한 모든 것을 기록했다.\n상리요는 원래 기관술에 관심이 있었고, 이와 관련하여 직정은 더 많은 발전과 기술 축적을 가지고 있었다. 어떤 때는 아버지가 이 모든 것을 다 알고 계시는지, 지금은 뭇별의 길을 따라 어디로 가고 있는지 생각해 보곤 했다.\n그러나 점차 그는 그 기술들이 어떤 이상한 흔적을 나타낸다는 것을 깨닫기 시작했다. 현존하는 시스템 체계와는 전혀 다른 무언가에 침식된 흔적이었다.\n비명 이후 많은 기술이 처음부터 다시 시작되었지만, 이곳의 물건들은 이 진화 과정에서 한 외부 물체에 의해 간섭받는 것처럼 보였다.\n상리요는 이것을 오염이라고 표현하기에는 어려웠다. 그 이유는 그 구조가 매우 우아하고 직정의 다른 기존 기술을 훨씬 능가했기 때문이다. 그는 계속해서 유적 깊숙이 들어갔다.\n지하에 더 가까운 영역에서는 그러한 변이가 더 분명하게 나타났다. 상리요의 기록도 변이 산물과 원래 직정 산물의 차이를 가려내야 했기에 속도가 느려졌다.\n그는 이곳 사람들이 문을 만들고 싶어 했다고 추측했다.\n문 하나, 흔적 하나, 하나의... 입구\n상리요는 처음으로 망설였다. 위험보다는 방향과 그 전환점에 대해서 말이다.\n지금까지도 상리요는 여전히 이곳에 다른 길이 있다는 것을 발견하지 못했다. 이전 조사에 따르면 아버지도 입구에서 떠나지 않았을 것이다.\n아버지가 돌아가신 걸까? 아니면...\n진리를 찾는 데 한 가지 방향이 있다면 이곳은 이미 가장 가까운 곳일지도 모른다"
+     }
+    },
+    {
+     "id": 130505,
+     "title": {
+      "en": "A Smile",
+      "zh-tw": "一抹笑容",
+      "zh-cn": "一抹笑容",
+      "ja": "笑顔",
+      "ko": "만족한 미소"
+     },
+     "text": {
+      "en": "Later, when Xiangli Yao reflected on his journey through the Court of Savantae ruins, he realized that parts of his memory had become foggy. He suspected it was due to the effects of the ancient mechanisms and force fields—devices that transcended current technological limits and boasted near-unfathomable levels of advancement. Creating them was clearly unwise, at least for the CSC researchers. Since the Lament, exploration beyond had halted due to the warping of the laws of physics. Yet, many scholars still yearned to traverse the skies again and explore interstellar space.\n\nThat portal might have been built for that very purpose: to leap into the sky, or perhaps even further, into the heart of the civilization that had transformed these ruins.\n\nXiangli Yao wasn't sure if they had succeeded, but he paid a steep price for his curiosity—his arm. He could only speculate that he had managed to solve the sequence and activate the mechanism. He recalled the marks etched into the enormous cavity. They were rugged and twisted, as if a huge Tacet Mark was carved onto it.\n\nThen, crystalline, delicate butterflies emerged from the fracture. A strange power seeped from the gap, glowing with the mysteries of another civilization. As Xiangli Yao stared into it, past barriers that once seemed insurmountable now appeared solvable within this new framework. The waves of knowledge surged, capable of bending, subduing, and intertwining all frequencies in existence.\n\nHe took a step forward, almost forgetting the blood gushing from his torn flesh. The dizziness from blood loss and a faint euphoria blurred his senses.\n\nAt that moment, he noticed a familiar object lying dust-covered on the workstation. His childhood memories were hazy, but he recognized it immediately as a gift from his mother to his father. Xiangli Yan had once shown it to him as a child, a father and son photo of them together. Suddenly, he understood. Even at the end, his father held onto a memory of their family. He hadn't abandoned everything.\n\nBeyond that threshold, could he still see himself progressing, at the end of pure theory where no one could observe…?\n\nHis father devoted everything to theoretical science, his mother to applied science. Xiangli Yao was like them, always longing to reach for the stars, even willing to burn himself in the process.\n\nThey had given their all.\n\nAnd what about him?\n\nStanding just a step away from the ultimate answer, the young scholar found himself thinking about trivial, unrelated things. He recalled how, after his parents' departure, friends and neighbors had dragged him out to join a Jinzhou festival. It was supposed to be the Moon-Chasing Festival, but the threat from the Threnodian had forced a simpler celebration. Yet, a festival is always a festival, a reminder to celebrate even in hard times. He had demonstrated one of his newest creations, a small gadget, which won applause from the crowd.\n\nHe was like his parents.\n\nHowever, he was not their clone. Even as his shadow followed theirs, he found himself unable to journey the same roads they had traveled.\n\nWith trembling hands, the young scholar searched for scattered parts, trying to assemble a device to stop the bleeding. His newly acquired Forte gently surged and began to warp the metal structures according to his will.\n\nAs the bleeding ceased, so did the grand opportunity before him.\n\nIt was only a few steps away... but Xiangli Yao had already turned his back.\n\nHe knew he had found his own answer.",
+      "zh-tw": "後來，相里要再次回憶那次探查稷廷遺跡的旅途，察覺自己的記憶已經有部分出現了空白。\n他猜測是因為那些機關和力場的影響，那些已經超越了現有的技術限制、呈現出難以理解的科技高度的裝置。但顯然，製造它們這並不是一個明智的選擇，至少對於那些稷廷的研究員並非如此。自悲鳴之後，對地外的探索就因大量物理規則的扭曲而陷入停滯，但想要重新穿越天穹，進行星際探索的學者並不少。\n那扇門可能就是為此準備的。\n躍入星穹，或者更進一步，躍入那個為這處遺跡帶來技術改變的文明的所在地。\n相里要不確定他們是否做到了，但他為此付出了一些代價——一條斷臂。他只能推測，自己曾一度算出了打開那機關的數列，又真的將之啟動了。\n他能夠記得的，是那存在於巨大空洞上的痕跡。\n粗糲、扭曲，就像是一個巨大的聲痕被雕刻其上。\n晶瑩纖細的蝴蝶從中躍出，翩翩扇動翅膀。\n痕跡裂開的缺口中，似乎有某種力量正在外溢。屬於另一個文明的奧秘正在其中閃耀著光輝，相里要凝望著它，有許多過去難以理解和逾越的障礙，似乎都在這種嶄新的體系裡變得易於解決。知識的海嘯高昂地歌唱著，那聲音能夠使世上一切頻率都為之彎折、臣服、並加入合奏。\n他上前一步，幾乎遺忘了血液正從軀體的撕裂處湧出，失血的眩暈和微醺的狂喜都讓他的神志變得模糊。\n就在此時，相里要看到了某個熟悉的物件，來自於他父親，正落滿了灰躺在操作台上。兒時的記憶早已模糊，但那件東西是他母親送給父親的禮物，相裡衍曾經拿著合照給還是孩子的相里要看過。他忽然明白了：即便在最後，父親也仍舊帶著關於這個家的紀念物，並非完全拋卻一切。\n越過那道界限後，他還能看到自己正在向前嗎？在沒有人可觀測的、純粹的理論的盡頭……\n他的父親將一切都投入給理論科學，他的母親則將一切都奉獻給應用科學。相里要和他們相似，也總有那種燃盡己身，觸碰到星星的渴望。\n他們的確已經為此付出一切了。\n那麼他呢？\n在這距離答案一步之遙的時刻，年輕的學者忽然開始想一些無關緊要的事。他想起在父母都離去後的時刻，有朋友和鄰居把他從家裡拉出去，參加今州的節日。原本該是追月節，鳴式的威脅讓很多東西只能從簡——但節日總是節日，人們在掙扎地生活時，總想提醒自己記得這點。他拿出了自己的新作，一個小機關，贏得了人們的喝彩。\n他和他的父母相似。\n——但他終究不是他們，無法應用已有的方法和道路。\n年輕的學者顫抖著手尋找著零散在各處的部件，嘗試著組裝起能夠止血的機關造物。初次出現的共鳴力徐徐湧動，開始按照他的設想讓金屬的結構變形扭曲。\n傷痕在逐漸癒合，意味著一個巨大的機會正在離去。\n一步之遙……相里要停了下來。\n他知道，他已經得到了屬於自己的答案。",
+      "zh-cn": "后来，相里要再次回忆那次探查稷廷遗迹的旅途，察觉自己的记忆已经有部分出现了空白。\n他猜测是因为那些机关和力场的影响，那些已经超越了现有的技术限制、呈现出难以理解的科技高度的装置。但显然，制造它们这并不是一个明智的选择，至少对于那些稷廷的研究员并非如此。自悲鸣之后，对地外的探索就因大量物理规则的扭曲而陷入停滞，但想要重新穿越天穹，进行星际探索的学者并不少。\n那扇门可能就是为此准备的。\n跃入星穹，或者更进一步，跃入那个为这处遗迹带来技术改变的文明的所在地。\n相里要不确定他们是否做到了，但他为此付出了一些代价——一条断臂。他只能推测，自己曾一度算出了打开那机关的数列，又真的将之启动了。\n他能够记得的，是那存在于巨大空洞上的痕迹。\n粗粝、扭曲，就像是一个巨大的声痕被雕刻其上。\n晶莹纤细的蝴蝶从中跃出，翩翩扇动翅膀。\n痕迹裂开的缺口中，似乎有某种力量正在外溢。属于另一个文明的奥秘正在其中闪耀着光辉，相里要凝望着它，有许多过去难以理解和逾越的障碍，似乎都在这种崭新的体系里变得易于解决。知识的海啸高昂地歌唱着，那声音能够使世上一切频率都为之弯折、臣服、并加入合奏。\n他上前一步，几乎遗忘了血液正从躯体的撕裂处涌出，失血的眩晕和微醺的狂喜都让他的神志变得模糊。\n就在此时，相里要看到了某个熟悉的物件，来自于他父亲，正落满了灰躺在操作台上。儿时的记忆早已模糊，但那件东西是他母亲送给父亲的礼物，相里衍曾经拿着合照给还是孩子的相里要看过。他忽然明白了：即便在最后，父亲也仍旧带着关于这个家的纪念物，并非完全抛却一切。\n越过那道界限后，他还能看到自己正在向前吗？在没有人可观测的、纯粹的理论的尽头……\n他的父亲将一切都投入给理论科学，他的母亲则将一切都奉献给应用科学。相里要和他们相似，也总有那种燃尽己身，触碰到星星的渴望。\n他们的确已经为此付出一切了。\n那么他呢？\n在这距离答案一步之遥的时刻，年轻的学者忽然开始想一些无关紧要的事。他想起在父母都离去后的时刻，有朋友和邻居把他从家里拉出去，参加今州的节日。原本该是追月节，鸣式的威胁让很多东西只能从简——但节日总是节日，人们在挣扎地生活时，总想提醒自己记得这点。他拿出了自己的新作，一个小机关，赢得了人们的喝彩。\n他和他的父母相似。\n——但他终究不是他们，无法应用已有的方法和道路。\n年轻的学者颤抖着手寻找着零散在各处的部件，尝试着组装起能够止血的机关造物。初次出现的共鸣力徐徐涌动，开始按照他的设想让金属的结构变形扭曲。\n伤痕在逐渐愈合，意味着一个巨大的机会正在离去。\n一步之遥……相里要停了下来。\n他知道，他已经得到了属于自己的答案。",
+      "ja": "稷廷での調査を思い返し、相里は記憶に空白があると気づいた。\nそれは人知が及ばぬほど高度に発達した機巧の数々、そして、その空間に張り巡らせたフィールドの影響ではないかと彼は推測する。しかし、少なくとも稷廷の研究員にとって、それらを施すことは賢明な決断ではなかったのだろう。悲鳴の発生後、宇宙への探索は物理法則の変化によって停滞しており、その再開を望む研究者も少なからず存在していたからだ。\nこれは、そのための「扉」かもしれない。\n星の海へ飛び込む、もしくはこの遺跡に変化をもたらしたあの文明の所在地に通ずる扉。\n彼らの宿願が果たされたのかは確認できなかった。それでも、相里はある代価を支払った——片方の腕を失ったのだ。腕を失った際の記憶がない。ただぼんやりと、己の力で機巧の暗号を解き、起動したように感じている。\nただ一つ、彼の脳に深く刻み込まれたことがある。それは巨大な穴に開けられた痕跡と、亀裂。\n荒削りで、ねじ曲がっている。まるで巨大な音痕がそこに刻まれているかのように。\n水晶のように輝く蝶々の群れが、翅を緩やかに開閉させながら、そこから流れ出していた。\nその亀裂から、エナジーが湧き出しているように見える。それはもう一つの文明の光。見つめるだけで、過去の難解な疑問も乗り越えられない困難も、この斬新なシステムの中では容易く解決できるように感じた。それは知識の津波だ。この世の岸に押し寄せて来ながら、すべての周波数を服従させ、そのアンサンブルに加えようとしている。\n相里は一步前へ踏み出す。体の引き裂かれたところから、血が噴き出していることも忘れて。失血による目眩と発見による狂喜で意識がぼやけていく。\nちょうどその時、彼はある制御パネルに置かれているものを目にした。埃まみれになっていても、幼い頃の記憶が曖昧になっても、父親のものだと一瞬でわかった。彼が相里衍——父親が差し出した写真で見た、母親が父親に贈ったプレゼント。相里はふと気づいた。父親は何もかもを捨てたのではない。最後まで、家族の証を大切にしていた。\nあの境界線を越えた後でも、自分が進むべき方向は確認できるのだろうか？観測者のいない、純粋なる理論の、その最果てで……\n父親は自分の生涯を基礎科学に、母親はそれを応用科学に捧げた。相里要もまた、自分を燃料にしても星を目指そうとする渇望を継いでいる。\n少なくとも、両親は確実にすべてを捧げた。\nならば彼は？\n答えの目前に迫ったその瞬間、若い研究員の脳裏に取り留めのない情景が浮かんだ。両親はすでにいない、友達と近所の人に今州の祭りに連れられて行ったある日。その時の月追祭は、鳴式の脅威に備えるため、簡素化されていた。それでも、祭りは祭り。いくら生活が苦しくても、祭りは楽しむべき、人々はいつでもそう思っている。彼は祭りで自分の新作、ある小さな機巧を発表した。それに人々から喝采が上がった。\n彼は、両親と似ている。\n——ただ、彼は両親ではない。ならば、両親の道と方法論はそのまま流用できない。\nそれに気づくと、若い研究者はバラバラになったパーツを集め始めた。出血を止める機巧を作ろうとしていた。そして、その瞬間、初めての共鳴が起こった。彼の思うままに、金属の構造が変わっていく。\n傷が次第に癒えていく。それは同時に、もう望めない好機が遠くなっていくことも意味している。\nあと一歩を踏み出せば届くというところで、相里要は止まった。\nもう自分の答えを見つけたから。",
+      "ko": "후에, 상리요는 다시 한번 직정 유적을 탐사하던 여정을 회상하며 자신의 기억에 일부 공백이 생겼다는 것을 깨달았다.\n그는 기관과 파워 필드의 영향으로 인해 현존하는 기술적 한계를 넘어섰기에 이해하기 어려운 고도의 과학기술 장치를 보여준다고 추측했다. 그러나, 그것들을 만드는 것은 현명한 선택이 아니었다. 하지만 직정 연구원들에게는 그렇지 않았다. 비명 이후, 수많은 물리적 규칙의 뒤틀림으로 인해 솔라리스 밖의 탐사는 정체되었다. 하지만 다시 하늘을 건너 천체와 천체 사이를 탐사하려는 학자들은 적지 않았다.\n그 문은 아마 이를 위해 준비된 것일 것이다. 별하늘로, 또는 한 걸음 더 나아가서 이 유적에 기술적 변화를 가져온 문명이 있는 곳으로 뛰어드는 것이었다.\n상리요는 그들이 그것을 해냈는지 확신할 수 없었지만, 그 대가로 팔 한쪽을 지불해야 했다.\n그는 자신이 한때 그 기관을 여는 수열을 계산했고, 또 실제로 그것을 작동시켰다고 추측할 수 있을 뿐이었다.\n그가 기억할 수 있는 것은 거대한 구멍 위에 존재했던 흔적이었다.\n거칠고 뒤틀린 게 마치 거대한 성흔처럼 조각된 것이었다.\n영롱하고 섬세한 나비가 그 사이로 뛰어올라 날개를 나풀나풀 거리며 날았다. 자국이 갈라진 틈새에서 어떠한 힘이 넘쳐나고 있는 것 같았다.\n또 다른 문명에 속하는 신비가 그 안에서 빛나고 있었고, 상리요는 그것을 바라보며, 과거에는 이해하기 어려웠던 많은 장애물을 이 새로운 시스템 안에서 쉽게 해결할 수 있게 된 것 같았다.\n지식의 홍수는 소리 높여 노래하고, 그 소리는 세상의 모든 주파수를 굽히게 하고, 복종하게 하고, 합주하게 하였다.\n그는 신체가 찢어져 피가 솟구치고 있다는 것조차 잊고 한 걸음 앞으로 나아갔다. 피를 흘리며 나타나는 현기증과 약간 취한듯한 광기는 그의 정신을 흐릿하게 만들었다.\n바로 그때 상리요는 작업대에서 재를 가득 뒤집어쓰고 있는 익숙한 물체를 보았다. 그것은 아버지의 것이었다. 어린 시절의 기억은 희미하지만, 그 물건은 가족 사진으로 그의 어머니가 아버지에게 준 선물이었다. 그의 아버지 상리효가 이 사진을 어린 상리요에게 보여준 적이 있었다. 그는 문득 아버지는 마지막까지 집의 기념물을 갖고 다녔고, 모든 것을 다 버린 것이 아니라는 걸 깨달았다.\n그 한계를 넘은 후에도 그는 아직도 자신이 앞으로 나아가고 있는 것을 볼 수 있었을까?\n아무도 관측할 수 없는 순수한 이론의 끝에서... 그의 아버지는 이론과학에 모든 것을 바쳤고, 그의 어머니는 응용과학에 모든 것을 바쳤다.\n상리요 역시 그들과 비슷하다. 항상 자신의 몸을 불태워 별에 닿고 싶은 욕망도 있었다. 그들은 확실히 이것을 위해 모든 것을 바쳤다.\n그렇다면 자신은?\n해답을 눈앞에 둔 이 순간, 젊은 학자는 문득 대수롭지 않은 생각을 하기 시작했다.\n그는 부모님이 모두 돌아가신 순간, 친구와 이웃이 그를 집에서 끌어내, 금주의 축제에 참가하게 한 것을 떠올렸다. 원래는 달맞이 축제였지만, 명식의 위협으로 인해 많은 것들이 간소화될 수 밖에 없었다. 그러나 명절은 명절이었다. 사람들은 삶에 허덕일 때 오히려 그런 것들을 붙잡으려고 했다.\n그는 자신의 신작, 작은 기관을 꺼내 사람들의 갈채를 받았다.\n그는 그의 부모님과 비슷하다. 그러나 그는 결코 그들이 아니며, 기존의 방법과 길을 적용할 수도 없다.\n젊은 학자는 떨면서 이곳저곳 흩어져 있는 부품을 찾아 지혈이 가능한 기관물을 조립하였다.\n처음 나타난 공명 어빌리티는 서서히 용솟음쳤고, 그가 구상한 대로 금속의 구조를 뒤틀기 시작하였다.\n상처가 아물어 가고 있다는 것은 큰 기회가 떠나고 있다는 뜻이었다.\n한 발 남은 시점... 상리요는 멈추었다. 그는 이미 자신만의 답을 얻었다는 것을 깨달았다"
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 130501,
+     "title": {
+      "en": "Xiangli Yao's ID Card",
+      "zh-tw": "工作證件",
+      "zh-cn": "工作证件",
+      "ja": "職員証",
+      "ko": "사원증"
+     },
+     "text": {
+      "en": "Xiangli Yao's work ID card reads \"Xiangli Yao, Researcher, Huaxu Academy,\" neatly printed.\n\nIt took Xiangli Yao an extra year to wear this simple, plain card with a built-in ID chip on his chest compared to his peers at the Academy—a year ago, he had chosen not to take the Academy exam, instead leaving Jinzhou in search of answers to life's deeper questions. A teenager at the time, he stood at a crossroads, uncertain whether to follow in his parents' footsteps or forge his own path. However, a year later, his heart led him down a path entirely different from theirs...\n\nOn his first day as a researcher, Xiangli Yao placed his ID card neatly on his desk, opened the window, and let the bustling sounds of Jinzhou City drift in.\n\n\"Huaxu Academy. It's a nice place.\"",
+      "zh-tw": "相里要的工作證件，其上端正地印刷著「相里要，華胥研究院研究員」的字樣。\n為了將這張簡潔、樸實、內建有身分識別晶片的小卡片佩戴在胸前，相里要比同年且有機會在研究院施展才華的學宮同學，多耗用了一年的時間——一年前，相里要沒有如期參加太學考試，他選擇離開今州，去求索一個答案：迷惘的少年站在人生的岔路前，不知是否要去追隨父母的腳步，亦步亦趨。然而一年後，那顆成熟練達的心卻令他踏入了一條與父母截然不同的路……\n成為研究員的第一天，相里要將工作證端正著地擺放在桌面上，他推開窗戶，今州城的喧鬧聲悠悠落入耳畔。\n「華胥研究院，是個好地方。」",
+      "zh-cn": "相里要的工作证件，其上端正地印刷着“相里要，华胥研究院研究员”的字样。\n为了将这张简洁、朴实、内置有身份识别芯片的小卡片佩戴在胸前，相里要比同年且有机会在研究院施展才华的学宫同学，多耗用了一年的时间——一年前，相里要没有如期参加太学考试，他选择离开今州，去求索一个答案：迷惘的少年站在人生的岔路前，不知是否要去追随父母的脚步，亦步亦趋。然而一年后，那颗成熟练达的心却令他踏入了一条与父母截然不同的路……\n成为研究员的第一天，相里要将工作证端正着地摆放在桌面上，他推开窗户，今州城的喧闹声悠悠落入耳畔。\n“华胥研究院，是个好地方。”",
+      "ja": "相里要の職員証。「相里要・華胥研究院研究員」という字が綺麗なフォントで印刷されている。\nこのシンプルで簡素な身分認証付きのカードを胸元に付けられるようになるまで、相里要は同い年で同じく研究院を目指す学宮の学友より1年長くかかった。一年前、相里はある答えを探すために、太学の入学試験を受験しなかった。あの時、人生の分岐点で少年は自分の両親を追うか迷っていた。しかし、今では年齢も精神も大人になり、彼は両親と異なる道を選んだ……\n研究員になった初日、相里要は職員証を机の上に綺麗に置いて、窓を開けた。その時、今州城の人々の生活音が耳に入ってきた。\n「華胥研究院、やっぱりいいところだね」",
+      "ko": "상리요의 사원증.\n사원증에는 「상리요, 화서연구원 연구원」 이라는 문구가 반듯하게 인쇄돼 있다.\n간결하고 소박하며 신원 인식 칩이 내장된 이 작은 카드를 가슴에 달기 위해, 상리요는 같은 해에 연구원에서 재능을 발휘할 기회를 가졌던 동창들보다 1년 더 많은 시간을 소비했다.\n1년 전, 상리요는 예정대로 대학 시험을 치르지 않았고, 그는 금주를 떠나 답을 구하러 가기로 결정했다. 인생의 갈림길 앞에 서서 어떻게 해야할지 갈피를 못 잡던 소년은 부모의 발자취를 따라가야 할지 고민했다. 그러나 1년 후, 성숙해진 마음이 그를 부모님과 전혀 다른 길로 이끌었다...\n연구원이 된 첫날, 상리요는 사원증을 책상 위에 단정히 올려놓은 채, 창문을 열었고, 금주성의 활기찬 소리가 유유히 귓전에 파고들었다.\n「화서연구원, 정말 좋은 곳이야」"
+     }
+    },
+    {
+     "id": 130502,
+     "title": {
+      "en": "Beep-Boop",
+      "zh-tw": "小嗶啵",
+      "zh-cn": "小哔啵",
+      "ja": "ビーボーちゃん",
+      "ko": "삐뽀"
+     },
+     "text": {
+      "en": "This charming little robot, with its slightly yellowed surface, is both simple and compact. Give its tiny head a pat, and it will recite one of the classic Hero Play lines, accompanied by adorable pixel emojis displayed on its somewhat aged monitor. This was Xiangli Yao's first creation during his student days and served as the prototype for his later inventions, Xiang-Lee and Patty. Despite being Yao's initial attempt, the robot's design, materials, and programming beautifully showcase its creator's ingenuity.\nAffectionately named Beep-Boop, this lovable machine eventually found a home with one of Yao's lucky classmates. From that point on, Xiangli Yao devoted much of his free time to crafting models, robots, and other fascinating gadgets for his friends.\nWhether in school or now at the Academy, Yao's generosity in dedicating time and effort to those around him remains a constant. His selfless nature has always been, and continues to be, an integral part of who he is.",
+      "zh-tw": "外殼泛黃的簡易小機器人，輕輕拍一拍它的小腦袋，一句經典的英雄戲台詞「脫口而出」，略顯老化的螢幕上也配合顯示出由像素點拼湊成的可愛表情。\n這是在學宮念書時的相里要做出的第一個作品，亦是相裡、小帕的原型，從設計圖紙到材料組裝、編寫程式，雖是初試，但創造者的慧心巧思一覽無餘。\n最終，這隻小嗶啵被送予了一位幸運的學宮同學，從此往後，為同伴們製作模型、機器人或其它趣物幾乎占據了相里要大半的課餘。\n相里要從不吝惜為身邊的人花費時間和心思，自學宮到華胥研究院，過去如此，現在亦是如此。",
+      "zh-cn": "外壳泛黄的简易小机器人，轻轻拍一拍它的小脑袋，一句经典的英雄戏台词“脱口而出”，略显老化的屏幕上也配合显示出由像素点拼凑成的可爱表情。\n这是在学宫念书时的相里要做出的第一个作品，亦是相里、小帕的原型，从设计图纸到材料组装、编写程式，虽是初试，但创造者的慧心巧思一览无余。\n最终，这只小哔啵被送予了一位幸运的学宫同学，从此往后，为同伴们制作模型、机器人或其它趣物几乎占据了相里要大半的课余。\n相里要从不吝惜为身边的人花费时间和心思，自学宫到华胥研究院，过去如此，现在亦是如此。",
+      "ja": "黄ばんでいる簡単な構造のロボット。軽くその頭を叩くと、ヒーローショーの決めセリフを言ってくれる。少し古びたモニターにもそのセリフと合ったピクセルの表情が表示される。\nこれは学宮時代の相里要が作った最初のロボットであり、ソウリとハクのプロトタイプでもある。\nこの可愛い「ビーボーちゃん」を学宮のクラスメイトに贈って以降、仲間たちのためにモデルやロボットを作ることが、相里要の空き時間の大半を占めることになった。\n周りの人のためなら、相里要はいつだって時間と精力を惜しまない。学宮時代も華胥研究院に入った後も、それは変わらない。",
+      "ko": "녹이 슬어 겉이 누르스름한 간이 로봇. 머리를 툭툭 두드리면, 영웅극의 명대사 「무의식중에 내뱉다.」가 나오며, 약간 낡은 화면에는 픽셀이 모여 귀여운 표정이 만들어지기도 한다.\n이것은 대학에서 공부할 때 상리요가 만든 첫 작품이다. 또한 상리와 아스칼의 원형이기도 하며, 설계 도면부터 재료 조립, 프로그래밍까지 초보적인 시도였지만, 창조자의 지혜와 생각이 한눈에 들어온다.\n결국, 이 작은 삐뽀는 운이 좋은 한 학교 친구에게 보내졌고, 그 이후로도 친구들을 위한 모형, 로봇 또는 기타 재미있는 물건을 만드는 것이 수업 여가의 대부분을 차지했다.\n상리요는 학교에서 화서연구원에 이르기까지 주변 사람들을 위해 시간과 노력을 아끼지 않았다. 과거에도 그랬고 지금도 그러하다"
+     }
+    },
+    {
+     "id": 130503,
+     "title": {
+      "en": "CSC Lock Puzzle",
+      "zh-tw": "稷廷聯子",
+      "zh-cn": "稷廷联子",
+      "ja": "稷廷機巧「聯子」",
+      "ko": "직정의 목재퍼즐"
+     },
+     "text": {
+      "en": "A puzzle crafted from intricately interlocking joints, a testament to its ingenious design. It is said that such trinkets served as gifts from elder members of the Court of Savantae to their younger generations.\n\nXiangli Yao can still recall the warmth of his father's rough fingertips as he handed him the puzzle on his birthday. Yet what truly captivated him were its complex arrangements and perplexing structures—such puzzles were what drew him into a world of intricate logic, leaving him spellbound for years to come.\n\nThis was Xiangli Yao's first encounter with a puzzle, but certainly not his last.",
+      "zh-tw": "由卯榫拼綴而成的益智玩具，嚴絲合縫、精妙奇巧。 據傳在稷廷成員之中，年長者常以此物贈與年幼的後輩。\n相里要仍記得，那年生辰父親將聯子遞予自己時，粗糙的指尖傳來的溫度。 而令他更為銘心的，則是聯子繁複的排列以及玄奧的結構——是它們將他引入了一個複雜的理性世界，令他久久為之著迷。\n這是相里要遇到的第一個謎題，卻遠非最後一個。",
+      "zh-cn": "由卯榫拼缀而成的益知玩件，严丝合缝、精妙奇巧。据传在稷廷成员之中，年长者常以此物赠与年幼的后辈。\n相里要仍记得，那年生辰父亲将联子递予自己时，粗糙的指尖传来的温度。而令他更为铭心的，则是联子繁复的排列以及玄奥的结构——是它们将他引入了一个复杂的理性世界，令他久久为之着迷。\n这是相里要遇到的第一个谜题，却远非最后一个。",
+      "ja": "榫卯というほぞ継ぎの構造で作られた知育玩具。非常に精巧で、稷廷のメンバーはこの類のものを幼い後輩に贈る風習があると言われている。\n誕生日に、これを渡された時の父親の指の粗い感触と温度は今でも印象深く憶えている。そして何より相里要が気に入ったのは、その複雑で精妙な構造である。それが彼を理性で表現する世界へ案内してくれた。\nこれは相里要が出会った最初の難題であり、自ら難題を求めるようになった起点である。",
+      "ko": "오목하고 볼록한 부분을 연결하여 만든 퍼즐 장난감으로 빈틈이 없고 정교하다.\n직정 구성원들 사이에서 연장자들이 어린 후배들에게 이 물건을 자주 선물했다고 한다.\n상리요는 생일날 아버지가 목재 퍼즐을 건네줄 때 거친 손끝에서 전해진 온도를 아직도 기억한다.\n그를 더욱 각인시킨 것은 목재 퍼즐의 복잡한 배열과 심오한 구조였다.\n그것들은 그를 복잡한 이성의 세계로 끌어들였고, 오랫동안 그를 매료시켰다.\n이것은 상리요가 만나게 될 첫 번째 수수께끼로, 결코 마지막 수수께끼가 아니다"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 130501,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "I first heard about you when my colleagues were discussing your physical. I was caught up in technical support back then, but wanted to meet you in person. Now, I am content to see that, as I predicted... you have the potential to shape Solaris-3's future in unforeseen ways.",
+      "zh-tw": "最初聽到有關你的消息，是同事們在談論你的檢測結果。那時候我忙於後方的技術支援，一直沒來得及親自見你。現在我很高興，和預判的結果一樣，你是能夠為索拉里斯帶來不可知性未來的存在。",
+      "zh-cn": "最初听到有关你的消息，是同事们在谈论你的检测结果。那时候我忙于后方的技术支持，一直没来得及亲自见你。现在我很高兴，和预判的结果一样，你是能够为索拉里斯带来不可知性未来的存在。",
+      "ja": "君のことを初めて知ったのは、同僚が君の検査結果について議論していた時。あの日、僕は後方の技術支援に行っていて、君を見ることができなかったんだ。会えて嬉しいよ。君はソラリスに可能性をもたらす存在だから。",
+      "ko": "방랑자에 관한 얘기를 처음으로 들은 건 동료들이 방랑자의 검사 결과에 대해 이야기했을 때였어요. 그땐 후방 기술 지원으로 정신이 없어서 아쉽게도 만나지는 못했지만요. 하지만, 제 예상대로 방랑자는 솔라리스에 예측할 수 없는 미래를 가져다줄 수 있는 존재였네요. 정말 기뻐요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130502,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "As the child of two scholars, I was always drawn to the same path. Perhaps trying to follow in their footsteps. However, my recollections of them have blurred over time. Most of what I know about my parents comes from reading their published research and evaluations of their work by others, rather than personal memories. Their existence feels elusive to me, like a hazy dream. Yet, I am their legacy—a reflection of their brilliance, and... their madness.",
+      "zh-tw": "我的父母是學者，最初的我走向這條道路，或許也是出自孩童的模仿。但……記憶已經變得模糊。 他們的事，我更多是從兩人留下的論文，和旁人評判他們成績的資料中瞭解。就像一個有輪廓的幻象。但我知道，骨子裡我和他們一樣，都是……狂人。",
+      "zh-cn": "我的父母是学者，最初的我走向这条道路，或许也是出自孩童的模仿。但……记忆已经变得模糊。他们的事，我更多是从两人留下的论文，和旁人评判他们成绩的资料中了解。就像一个有轮廓的幻象。但我知道，骨子里我和他们一样，都是……狂人。",
+      "ja": "僕の両親は二人とも研究者なんだ。だから、今の僕は二人の真似事をしているにすぎないのかもしれない。ただ、昔の記憶はかなり曖昧で……両親のことは、遺された論文と他人からの評価でしか知らないんだ。まるで輪郭がぼやけた幻影のように。でも、これだけははっきりしている。僕も両親も、「狂っている」。",
+      "ko": "저희 부모님은 학자셨어요. 제가 이 길을 걷게 된 것도 두 분의 뒤를 따른 걸지도 모르죠. 하지만... 두 분에 대한 기억은 흐릿해요. 사실 부모님에 관한 일들은 두 분께서 남기신 논문과 다른 사람들이 남긴 자료를 통해 알게 된 거였거든요. 마치, 만질 수 없는 윤곽만 가진 환상 같달까요. 하지만 확실한 건, 저도 두 분과 마찬가지로... 뼛속까지 「광인」이라는 거죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130503,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "I like interacting with people, be it my colleagues at the Academy, or others. At times, I fear losing sight of my own humanity while chasing truth's elusive grasp... In those moments, I step away and seek solace in a bustling crowd. The laughter on their faces reminds me of the warmth of human connection.",
+      "zh-tw": "我喜歡和人來往，不管是研究院中的同事們，還是和這個領域無關的人。 有時候，我會感覺自己正在傾斜向某個為尋求真理無所顧忌的坡度……我選擇在那時候走到人群中去，很快就能把自己拉回來。 人們快樂的笑聲，總讓我感到溫暖。",
+      "zh-cn": "我喜欢和人来往，不管是研究院中的同事们，还是和这个领域无关的人。有时候，我会感觉自己正在倾斜向某个为寻求真理无所顾忌的坡度……我选择在那时候走到人群中去，很快就能把自己拉回来。人们快乐的笑声，总让我感到温暖。",
+      "ja": "人と話すのは好きだよ。研究院の同僚でも、街の人でもね。時折、僕の中にある探求心が溢れてこぼれそうになるんだ。そんな時、人に囲まれていると正気に戻れる。みんなの笑い声が僕を温めてくれるから。",
+      "ko": "저는 사람들과 소통하는 걸 좋아해요. 연구원 동료든, 이 분야와 아예 관련이 없는 사람이든 상관없어요. 가끔 진리를 찾기 위해 위험을 무릅쓰고 혼자 절벽을 오르는 것 같은 느낌이 들면, 그때마다 사람이 많은 시내로 나가곤 해요. 그렇게 하면 다시 제 자신을 현실에 붙들어놓을 수 있거든요. 사람들의 즐거운 웃음소리는, 항상 제 마음을 따뜻하게 해 줘요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130504,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "Losing my arm didn't bring as much pain as I expected. I was too consumed with excitement, finally discovering the Court of Savantae Ruins, following in my father's footsteps. The achievements I witnessed were beyond imagination. The secrets of a hidden civilization were revealed to me, their inventions harnessing the universe's echoes.",
+      "zh-tw": "斷臂的時候，我沒有太感覺到疼痛。 可能是因為那時候的我，正處在一種極度興奮的狀態中。 我循著父親的行蹤一路尋找，來到了那處稷廷遺址，看到了世人難以想像的成果。 還有那個隱秘的文明……那樣的科學，本身就蘊藏著宇宙的回聲。",
+      "zh-cn": "断臂的时候，我没有太感觉到疼痛。可能是因为那时候的我，正处在一种极度兴奋的状态中。我循着父亲的行踪一路寻找，来到了那处稷廷遗址，看到了世人难以想象的成果。还有那个隐秘的文明……那样的科学，本身就蕴藏着宇宙的回声。",
+      "ja": "腕をなくした時は……興奮状態だったからか、痛みはあまり感じなかったんだ。あの時、僕は父の足跡を追って、稷廷の遺跡に辿り着いた。そこにあったのは……秘められた文明と、想像もつかないような科学による、宇宙との共鳴だった。",
+      "ko": "팔이 절단됐을 때는 그다지 통증을 느끼지 못했어요. 아마 극도의 흥분 상태여서 그랬던 것 같네요. 아버지의 발자취를 따라 직정 유적지까지 가게 됐고, 거기서 상상조차 할 수 없는 성과를 보게 됐어요. 그리고 그 숨겨진 문명도... 그런 과학은, 그 자체로 우주의 메아리를 품고 있죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130505,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "...Ah, it's you. Please, come in. No need to worry, I just need to recharge after all those meetings. Like a machine needing a break. Hmm? So you would like to help? Sure, please sit here. Just... stay next to me for a while. You don't need to say anything. Yes, this will do. Thank you.",
+      "zh-tw": "……是你啊，你來了。 沒什麼，可能是高強度地參會有點消耗能量……你就理解成機器缺能，需要充電吧。 幫忙？……好呀，你就坐在我旁邊待一會兒吧。 嗯，這樣安靜地坐著就好。 謝謝你。",
+      "zh-cn": "……是你啊，你来了。没什么，可能是高强度的参会有点消耗能量……你就理解成机器缺能，需要充电吧。帮忙？……好呀，你就坐在我旁边待一会儿吧。嗯，这样安静地坐着就好。谢谢你。",
+      "ja": "……君か。いや、何でもないよ。会議続きで少し疲れただけ。ちょっとした充電切れ、かな。君にできること？……それなら、隣に座ってくれないか？……ありがとう。ただ君と一緒にいるだけで、僕は救われるんだ。",
+      "ko": "아, 오셨군요. 별거 아니에요. 쉴 틈 없이 계속 회의가 몰아쳐서 에너지를 많이 소모한 것뿐이니까... 기계에 빗대 생각하시면 쉽겠네요. 기계에 배터리가 부족하면 당연히 충전이 필요한 것처럼요... 도와주신다고요? 좋아요, 그럼 제 옆에 잠깐만 앉아 주세요. 네. 딱 이렇게, 가만히 앉아계시기만 하면 돼요. 고마워요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130506,
+     "title": {
+      "en": "Xiangli Yao's Hobby",
+      "zh-tw": "相里要的喜好",
+      "zh-cn": "相里要的喜好",
+      "ja": "好きなこと",
+      "ko": "상리요의 취미"
+     },
+     "text": {
+      "en": "Writing a report alone, after completing research, is satisfying. My scattered thoughts and inspirations come together during this time, becoming clear and organized.",
+      "zh-tw": "完成一項研究後，獨自撰寫報告的感覺很好。 許多紛雜的想法和靈感，都能隨著這一過程變得清明、有序。",
+      "zh-cn": "完成一项研究后，独自撰写报告的感觉很好。许多纷杂的想法和灵感，都能随着这一过程变得清明、有序。",
+      "ja": "研究の後に一人でレポートを書くことかな。雑多な考えや新しい発見が、整然とまとまっていくのが楽しいんだ。",
+      "ko": "연구가 끝난 후, 혼자 남아서 보고서 쓰는 걸 좋아해요. 수많은 아이디어나 쏟아지는 영감을 깔끔하게 정리하면 정말 기분이 좋거든요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130507,
+     "title": {
+      "en": "Xiangli Yao's Trouble",
+      "zh-tw": "相里要的煩惱",
+      "zh-cn": "相里要的烦恼",
+      "ja": "悩み",
+      "ko": "상리요의 고민"
+     },
+     "text": {
+      "en": "During back-to-back academic conferences, my focus wanes and I need time to recharge. Being with peers is enjoyable, but a little solitude is necessary for me to stay sharp.",
+      "zh-tw": "連續參加數場耗時過長的學術會議後，注意力總有些渙散。 我並不抗拒和同行者們相處，但……還是需要片刻獨處緩衝。",
+      "zh-cn": "连续参加数场耗时过长的学术会议后，总有些注意力涣散。我并不抗拒和同行者们相处，但……还是需要片刻独处缓冲。",
+      "ja": "立て続けに学術会議に参加すると、集中力が落ちる。交流自体は嫌いじゃないけど、独りの時間がないっていうのはね……。",
+      "ko": "기나긴 학술회의에 연달아 참가한 후에는 항상 주의력이 떨어질 수밖에 없어요. 그럴 땐 사람들과 같이 있는 것도 나쁘지 않지만... 그래도 잠깐 혼자 재충전할 시간도 필요해요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130508,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "I love all breakfast foods. I prefer to sleep and wake up early instead of staying up late and consuming caffeine. Eating consistent breakfast portions energizes my mind quickly.",
+      "zh-tw": "大部分早點我都很喜歡。 比起夜間喝咖啡熬夜，我更喜歡早起早睡，定量食用早餐能讓腦部更快地甦醒。",
+      "zh-cn": "大部分早点我都很喜欢。比起夜间喝咖啡熬夜，我更喜欢早起早睡，定量食用早餐能让脑部更快地苏醒。",
+      "ja": "ここの朝食メニューは概ね好きかな。カフェインで夜更かしするよりも、早寝早起きの方が生産的だからね。朝食は脳を覚醒させてくれるんだよ。",
+      "ko": "아침 식사로 먹을 만한 거라면 대부분 좋아해요. 커피로 밤을 새는 것보다는 일찍 자고 일찍 일어나는 패턴이 저랑 더 잘 맞아서요. 그리고, 적당한 아침 식사는 정신을 더 빨리 맑게 해준다고도 하고요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130509,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "Oh, the Sour Soy Milk… When I was a toddler, my mother once convinced me to try it. While most of my childhood memories are joyful, that particular taste was overwhelming for my young palate.",
+      "zh-tw": "冼碧莊豆汁……小時候，母親曾用它逗過我一次，哄我喝了半碗。 儘管童年回憶很美好，現在再喝也覺得沒什麼太大問題，但那味道對剛會走路的孩子來說，還是太刺激了。",
+      "zh-cn": "冼碧庄豆汁……小时候，母亲曾用它逗过我一次，哄我喝了半碗。尽管童年回忆很美好，现在再喝也觉得没什么太大问题，但那味道对刚会走路的孩子来说，还是太刺激了。",
+      "ja": "冼碧庄の豆汁かな……幼い頃、母に飲まされたことがあってね。今なら飲もうと思えば飲めるし、大切な想い出なんだけど……やっぱり、歩き始めたばかりの子供には刺激が強すぎるよ。",
+      "ko": "성벽마을 콩국... 어렸을 때 어머니께서 절 놀리려고 반 그릇이나 마시게 하셨거든요. 물론 아름다운 어린 시절의 추억이고, 지금이야 마셔도 딱히 문제가 없지만, 막 걸음마를 뗀 아기에게는 너무 자극적인 맛이 아니었나 싶어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130510,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "The laws of nature on Solaris have shifted under the Lament's sway, and even fundamental principles are now being questioned across all academic fields. Yet, I find the pursuit of new theories quite stimulating. Deep within the cosmos, beyond the stars, lies a vast expanse waiting to be understood. And there, amidst the barren landscape, truth awaits its discovery.",
+      "zh-tw": "索拉里斯的許多法則都因悲鳴的影響發生了變化，在各類領域，真理本身都變得不再堅固。但我總覺得，這樣探索的過程也很愉快……群星深處，宇宙無盡的波濤中，必然存在著一個更為寬闊的度量衡。真理就佇立在那片荒野上，等待採擷。",
+      "zh-cn": "索拉里斯的许多法则都因悲鸣的影响发生了变化，在各类领域，真理本身都变得不再坚固。但我总觉得，这样探索的过程也很愉快……群星深处，宇宙无尽的波涛中，必然存在着一个更为宽阔的度量衡。真理就伫立在那片荒野上，等待采撷。",
+      "ja": "ソラリスを支配していた法則は、悲鳴によって変わってしまった。あらゆる領域で、真理が絶対ではなくなったんだ。でも、僕はこれでいいと思っている。この星空の深淵、無限の宇宙には、もっと広大な尺度の真理が必ずある。僕はいつか、それを掴み取りたい。",
+      "ko": "비명의 영향으로 솔라리스의 많은 법칙이 바뀐 이래, 여러 분야의 진리조차도 이젠 절대적인 것이 아니게 됐죠. 그래도 저는 이렇게 탐색하는 과정이 정말 즐거워요... 뭇별 깊은 곳, 우주의 끝없는 파도 속에 더 많은 기준이 존재한다고 믿고 있거든요. 진리는 저 황야에서 저희가 꺼내주기만을 기다리고 있어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130511,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "This prosthetic arm is pretty handy, loaded with helpful features. I don't have to worry about any arm injury while working on risky experiments, and I can even pull a few pranks on my colleagues. Oh, you want examples? Well... I'll definitely show you when I get the chance.",
+      "zh-tw": "這只義手用起來很方便，我在它上面搭載了不少實用的功能。 部分有風險的實驗也不會擔心肢體損傷，有時候還能和研究院的同事們開個小玩笑。 哪種玩笑？ 呵呵，我會找機會展示給你看的。",
+      "zh-cn": "这只义手用起来很方便，我在它上面搭载了不少实用的功能。部分有风险的实验也不会担心肢体损伤，有时候还能和研究院的同事们开个小玩笑。哪种玩笑？呵呵，我会找机会展示给你看的。",
+      "ja": "この義手、実用的な機能を付けられるだけ付けてみたんだ。そうしたら思った以上に便利でね。危険な実験も、この手ならリスクなしで行える。同僚をからかうのにも使えるしね。何をしてるか？はは、機会があれば見せてあげるよ。",
+      "ko": "이 의수는 실용적인 기능을 많이 추가해서 편하게 사용할 수 있어요. 위험한 실험을 할 때 제 손을 직접 쓰지 않아도 되니까 부상의 위험도 줄고, 때로는 연구원 동료들과 가벼운 농담도 할 수 있죠. 어떤 농담이냐고요? 하하, 기회가 생기면 알려 드릴게요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130512,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "Among the friends I made when I was a kid, Pascar was the one who kept in touch with me for the longest time. Certain actions, when done too late, can lead to lingering regrets. Occasionally, I contemplate how each individual is a complex enigma, similar to the countless scientific theses I have studied.",
+      "zh-tw": "在我還是個孩子時交到的朋友中，帕斯卡是最樂於和我長期保持聯繫的那個。 有些事做的時候太晚，就會留下一些遺憾。 偶爾我會想，在無數瑰麗的科學論題外，每個人都是一個謎題。",
+      "zh-cn": "在我还是个孩子时交到的朋友中，帕斯卡是最乐于和我长期保持联系的那个。有些事做的时候太晚，就会留下一些遗憾。偶尔我会想，在无数瑰丽的科学论题外，每个人都是一个谜题。",
+      "ja": "幼少期からの友達の中で、パスカルは一番付き合いの長い幼馴染だった。この世には、機を逃すと取り戻せないものがある。いくら後悔したとしてもね……そんな風に、一人一人が、研究に値する主題を抱えているんだ。",
+      "ko": "어렸을 때 사귄 친구들 중에서 파스칼은 저랑 가장 오랫동안 가깝게 지냈던 친구예요. 어떤 일은 너무 늦게 시작하면 아쉬움이 남기 마련이죠. 가끔 저도 수많은 아름다운 미지의 과학 연구 과제와는 별개로, 모든 사람들 역시 하나의 수수께끼라는 생각이 들어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130513,
+     "title": {
+      "en": "About Mortefi",
+      "zh-tw": "關於莫特斐",
+      "zh-cn": "关于莫特斐",
+      "ja": "モルトフィーについて",
+      "ko": "모르테피에 관하여"
+     },
+     "text": {
+      "en": "Mortefi is an interesting person. He's devoted to his work with unwavering determination. It's that kind of intense drive that pushes scientists towards brilliant discoveries. I know he considers me a \"genius\"—but in a workplace with only \"geniuses\", many ideas will never be realized. My dear friend has yet to grasp his true potential.",
+      "zh-tw": "莫特斐是個很有意思的人，很認真，也很有熱情。 這種熱情是整個科研領域的基石，我知道他覺得我是「天才」——但如果一個領域只有「天才」，很多創造是絕對無法成功的。 我這位好友還不了解自身的潛力呢。",
+      "zh-cn": "莫特斐是个很有意思的人，很认真，也很有热情。这种热情是整个科研领域的基石，我知道他觉得我是“天才”——但如果一个领域只有“天才”，很多创造是绝对无法成功的。我这位好友还不了解自身的潜力呢。",
+      "ja": "モルトフィーか。面白い人だよね。真面目だし、何より情熱がある。情熱は科学の研究に欠かせない才能だ。彼は僕を「天才」だと思っているようだけど……「天才」だけでは、どんな分野にも発展はない。彼には早く自分の才能に気づいてほしいな。",
+      "ko": "모르테피는 아주 재미있는 사람이에요. 때로는 진지하고 때로는 열정적이죠. 이런 열정이 연구 분야의 토대라고 생각해요. 모르테피가 절 '천재'라고 생각하고 있다는 건 알고 있지만, 한 분야에 '천재'만 존재한다면 수많은 창조물들은 결코 성공하지 못했을 거예요. 아직 자기 잠재력을 모르는 친구라니까요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130514,
+     "title": {
+      "en": "About Jinhsi",
+      "zh-tw": "關於今汐",
+      "zh-cn": "关于今汐",
+      "ja": "今汐について",
+      "ko": "금희에 관하여"
+     },
+     "text": {
+      "en": "Magistrate Jinhsi has been paying close attention to the battles against Tacet Discords. She often visits the Academy to learn about our latest progress in weapons development. During those visits, she always seems tense. I understand the pressure and weight she carries, with all the promises and expectations placed on her shoulders...",
+      "zh-tw": "令尹一直很關注今州的戰事，也會時常來研究院確認武器開發的進度。只不過，她看起來總是身負壓力。我能理解那種感受，被許多人時刻密切關注，責任、承諾、期望……",
+      "zh-cn": "令尹一直很关注今州的战事，也会时常来研究院确认武器开发的进度。只不过，她看起来总是身负压力。我能理解那种感受，被许多人时刻密切关注，责任、承诺、期望……",
+      "ja": "常に今州の戦況に目を光らせ、研究院に来ては、武器開発の進捗を確認している令尹。ただ、僕には、彼女がいつも色んなことを抱えすぎているように見えるんだ。気持ちはわかるけどね。令尹は絶えず注目され、責任と期待を一身に背負う存在だから。",
+      "ko": "영윤 대인은 금주의 전력에 관심이 많으셔서, 연구원에 직접 찾아와 무기 개발 상황을 확인하곤 하셨어요. 다만, 항상 극도로 긴장하신 것 같더라고요. 저도 그 느낌을 잘 알거든요. 수많은 사람한테서 쏟아지는 관심과 책임감, 약속, 그리고 기대까지..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130515,
+     "title": {
+      "en": "About Jiyan",
+      "zh-tw": "關於忌炎",
+      "zh-cn": "关于忌炎",
+      "ja": "忌炎について",
+      "ko": "기염에 관하여"
+     },
+     "text": {
+      "en": "The Midnight Rangers bring valuable insights on Tacet Discords from their years of combat experience. General Jiyan has shared his extensive knowledge and new ideas with us. He possesses a gentle and just nature, but what truly sets him apart is his composure. This is essential for someone in his position.",
+      "zh-tw": "夜歸軍常年和殘象接觸，往往對相關研究有不同視角的看法，忌炎將軍也給我提供了許多新穎的思路和細節。他很重情義，而且懂得克制自己思考和情感的邊界，對一軍之將而言，這很好。",
+      "zh-cn": "夜归军常年和残象接触，往往对相关研究有不同视角的看法，忌炎将军也给我提供了许多新颖的思路和细节。他很重情义，而且懂得克制自己思考和情感的边界，对一军之将而言，这很好。",
+      "ja": "夜帰は残像との接触も多いから、僕たちと違う見解を提供してくれる。特に忌炎将軍は、彼が観察してきた残像について細かい情報や私見をまとめてくれる。本当に斬新な発想ばかりで驚かされるよ。情を重んじる人だけど、それを律する理性もしっかりと持ち合わせている。彼は軍を率いるに相応しい人物だ。",
+      "ko": "야귀군은 일 년 내내 잔상과 싸우다 보니, 잔상 연구에 대해 색다른 관점을 제시하기도 해요. 특히 기염 장군은 저한테 새로운 아이디어와 디테일을 많이 알려주셨고요. 정과 의리를 중요시하면서, 사적인 생각이나 감정은 자중할 줄 아는 분이세요. 군대의 일인자로서 딱 맞는 분이시죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130516,
+     "title": {
+      "en": "About Aalto",
+      "zh-tw": "關於秋水",
+      "zh-cn": "关于秋水",
+      "ja": "アールトについて",
+      "ko": "알토에 관하여"
+     },
+     "text": {
+      "en": "Aalto once approached me with an offer from the Black Shores, but I declined. Life at the Academy suits me well. Though his manner may seem unserious, Aalto has a sharp eye for valuable information and connections for rare materials. I've frequently relied on his services.",
+      "zh-tw": "秋水曾經帶著黑海岸的招攬來找我。嗯，我婉拒了，我喜歡現在研究院的生活。這位情報商人說話聽起來漫無邊際，實則眼光毒辣，總能抓住最有用的資訊。秋水也有自己的渠道能進貨一些特殊材料，我算是他的常客。",
+      "zh-cn": "秋水曾经带着黑海岸的招揽来找我。嗯，我婉拒了，我喜欢现在研究院的生活。这位情报商人说话听起来漫无边际，实则眼光毒辣，总能抓住最有用的信息。秋水也有自己的渠道能进货一些特殊材料，我算是他的常客。",
+      "ja": "ブラックショアの勧誘を受けたことがある。アールトからね。もちろん断った。僕は今の生活が気に入っているんだ。でもあの情報屋、言動はちょっとアレだけど、かなり有益な情報を持っている。彼独自の素材を仕入れるルートは、僕も利用させてもらっているよ。",
+      "ko": "예전에 알토가 절 검은 해안에 스카우트하기 위해 찾아온 적이 있었어요. 저는... 거절했죠. 지금 연구원 생활이 좋아서요. 정보 상인이라 하는 말이 영 막연하긴 하지만, 사실 정보를 포착하는 데 일가견이 있는 사람이에요. 아, 특별한 루트로 특수 재료를 들여오기도 해서, 제 단골 거래처기도 해요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130517,
+     "title": {
+      "en": "About Baizhi",
+      "zh-tw": "關於白芷",
+      "zh-cn": "关于白芷",
+      "ja": "白芷について",
+      "ko": "설지에 관하여"
+     },
+     "text": {
+      "en": "Baizhi is a great researcher. Our work doesn't often overlap, but I've read her reports and they're well-informed and persuasive. She often participates in field research, earning her a reputation among peers for bringing back valuable data.",
+      "zh-tw": "白芷是一名優秀的科研人員，我和她研究方向不同，少有交集。 但看過幾份她的報告，數據翔實，論點也堅實有力。過去她經常參與外部的考察項目，因為總能帶回不少新數據，在學生間很有名氣。",
+      "zh-cn": "白芷是一名优秀的科研人员，我和她研究方向不同，少有交集。但看过几份她的报告，数据翔实，论点也坚实有力。过去她经常参与外部的考察项目，因为总能带回不少新数据，在学生间很有名气。",
+      "ja": "優秀な研究者だとは聞いているけど、研究分野が違うから、接点を持つ機会は少ない。でも、他分野を勉強していた時、彼女のレポートを読んだことがある。データも論証も申し分ないほどしっかりしていたな。それと、彼女は外の調査プロジェクトによく参加していて、貴重なデータや情報を集めて帰ってくるから、学生たちに大人気なんだ。",
+      "ko": "설지는 굉장히 우수한 연구자이지만, 제 연구 방향과는 달라서 겹치는 부분은 거의 없어요. 그래도 전에 보고서를 몇 번 봤는데, 데이터도 상세한 데다가 논점도 탄탄하고 설득력이 있었죠. 듣기로는 야외 답사 프로젝트에도 자주 참여했었다는데, 항상 새로운 데이터를 많이 가져와서 학생들 사이에서는 유명 인사였어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130518,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "Happy birthday. Please, extend your hand. With the Lament crisis stalling our deep space exploration, our understanding of the galaxy has been limited. But this... See? This is a glimpse of the unchanging universe, brimming with secrets and tranquility, just for you. If my theories about your true place of origin are correct... I hope this memento offers some solace.",
+      "zh-tw": "生日快樂，來，攤開手。是我為你準備的禮物，一個小發明。悲鳴後，對索拉里斯深空的探索比過去停滯了很多，我們的雙眼再難以凝望星野。但如果用這個——你看到了嗎？一片閃爍的星河，亙古不變，飽含奧秘又沉默無言。如果你的來處像我猜測的那樣……希望這幕景色，能讓你感到些許慰藉。",
+      "zh-cn": "生日快乐，来，摊开手。是我为你准备的礼物，一个小发明。悲鸣后，对索拉里斯深空的探索比过去停滞了很多，我们的双眼再难以凝望星野。但如果用这个——你看到了吗？一片闪烁的星河，亘古不变，饱含奥秘又沉默无言。如果你的来处像我猜测的那样……希望这幕景色，能让你感到些许慰藉。",
+      "ja": "誕生日おめでとう。さあ、手を出して。これは僕からのプレゼント。小さいけれど発明品だよ。悲鳴の後、空の探索は停滞して、星空を仰ぐことすらできなくなった。でも、この発明品なら——ほら、見てごらん。瞬く銀河は変わらずそこにある。数多の秘密を抱えながら、黙ってこちらを見つめているんだ。もし君の出自が僕の考察通りなら……この景色が、せめてもの慰めになればと思ってね。",
+      "ko": "생일 축하해요. 자, 손을 펴 보시겠어요? 당신을 위해서 작은 발명품을 만들어 봤어요. 비명 이후로 솔라리스의 하늘에 대한 연구는 과거에 비해 많이 정체됐고, 더 이상 육안으로는 예전처럼 뚜렷하게 별을 볼 수 없게 됐죠. 하지만 이걸 사용하면... 보이시나요? 변함없이 신비롭고 아름답게 반짝이는 은하수 말이에요. 방랑자가 온 곳이 제가 생각하는 곳과 같다면... 제 발명품을 통해 보는 경치가, 당신에게 조금이나마 위로가 됐으면 좋겠네요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130519,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "(Effort Sounds)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130520,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "Time for replacements.",
+      "zh-tw": "該換新了。",
+      "zh-cn": "该换新了。",
+      "ja": "パーツ交換の時間か……よし。",
+      "ko": "바꿔야겠네..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130521,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "There, there... Off you go.",
+      "zh-tw": "好乖好乖……去吧。",
+      "zh-cn": "好乖好乖……去吧。",
+      "ja": "ん？……よし、いい子だ。さあ……行って。",
+      "ko": "착하지... 간다!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130522,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "My name is Xiangli Yao, a researcher at the Huaxu Academy. Rover, your rare resonance frequencies raise an intriguing question: are you a unique beacon of insight in our quest for truth? Or do you already hold the ultimate truth in your hand?",
+      "zh-tw": "我是相里要，華胥研究院的研究員。漂泊者，你的共鳴頻率特殊而珍貴，我很好奇……在探尋真理的道路上，你是一枚獨特的信標，還是等待在終點的旗幟？",
+      "zh-cn": "我是相里要，华胥研究院的研究员。漂泊者，你的共鸣频率特殊而珍贵，我很好奇……在探寻真理的道路上，你是一枚独特的信标，还是等待在终点的旗帜？",
+      "ja": "僕は相里要、華胥に所属する研究員だ。そして、唯一無二の周波数を持つ君に興味を抱く者の一人でもある。真理を導く灯台、真理の終着点……漂泊者、君はどちらなのかな？",
+      "ko": "저는 상리요라고 합니다. 화서연구원의 연구원이죠. 방랑자, 당신의 공명 주파수는 참 특이하고 귀중해요. 진리를 찾는 길목에서 당신은 유일무이한 비콘일까요, 아니면 종착역에서 누군가를 기다리고 있는 깃발일까요? 궁금하네요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130523,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "As truthseekers, we gauge the universe from within a nutshell. I'd love to hear your insights.",
+      "zh-tw": "果殼中，我們測算著宇宙。 你的新猜想，也讓我聽聽看吧。",
+      "zh-cn": "果壳中，我们测算着宇宙。你的新猜想，也让我听听看吧。",
+      "ja": "この小さい殻の中から、人類は宇宙を目指している。君の考え、僕に聞かせてもらえるかい？",
+      "ko": "먼지 속에도 우주가 깃들어 있죠. 당신의 추측도, 들려주시겠어요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130524,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "The experiment begins.",
+      "zh-tw": "實驗開始。",
+      "zh-cn": "实验开始。",
+      "ja": "実験開始。",
+      "ko": "실험 시작"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130525,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "Amidst disruptions, let's find our way to the right path.",
+      "zh-tw": "從紛亂的干擾項中，探尋正確的方向。",
+      "zh-cn": "从纷乱的干扰项中，探寻正确的方向。",
+      "ja": "ノイズを排除すれば、正解が現れる。",
+      "ko": "혼란을 일으키는 간섭 요소 속에서 정확한 방향을 찾아보죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130526,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "Science is life's questioning of truth.",
+      "zh-tw": "科學，是生命對真理的詰問。",
+      "zh-cn": "科学，是生命对真理的诘问。",
+      "ja": "科学とは、命あるものによる真理への問いかけだ。",
+      "ko": "과학은 진리에 대한 인간의 추궁입니다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130527,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "An interesting new perspective. Thank you. Now I should be able to further improve my prosthetic arm's energy output.",
+      "zh-tw": "一個有趣的新方向，我可以從這點著手，提升義手能量調用的頻率。",
+      "zh-cn": "一个有趣的新方向，我可以从这点着手，提升义手能量调用的频率。",
+      "ja": "面白い発想だね、その方向から義手を改善してみるよ。",
+      "ko": "새로운 시작점... 흥미롭네요. 여기서부터 시작해 볼까요. 의수의 에너지 출력 빈도를 높여 보죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130528,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "I can now achieve even greater things with Metalmorph. Is there a particular thing you desire? Please let me offer my new creation as a gift. It wouldn't exist without you.",
+      "zh-tw": "力量的提升，讓金屬塑性的延展性也隨之提升。漂泊者，你有什麼感興趣的小物件嗎？ 這個因你而出現的新造物，就作為禮物送給你吧。",
+      "zh-cn": "力量的提升，让金属塑性的延展性也随之提升。漂泊者，你有什么感兴趣的小物件吗？这个因你而出现的新造物，就作为礼物送给你吧。",
+      "ja": "これで義手に使う金属の展延性も上がったね。何かほしいものはないかい？君のおかげで生まれた技術だ、プレゼントを贈らせてほしい。",
+      "ko": "힘의 향상은 금속의 가소성을 향상시키죠. 방랑자, 관심 있는 아이템이 있으신가요? 당신 덕분에 만들어진 것이니, 선물로 드리겠습니다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130529,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "It's interesting. Your feedback reminds me of the texts I found in the Court of Savantae Ruins. Their ideology is fascinating and enigmatic, almost as if it came from the stars in outer space.",
+      "zh-tw": "你的建議和思考方式，讓我想起了曾在稷廷遺址中看到的一些文件。它們的觀點出自某個未知的體系，奇妙而美麗，如同汲取自群星。",
+      "zh-cn": "你的建议和思考方式，让我想起了曾在稷廷遗址中看到的一些文件。它们的观点出自某个未知的体系，奇妙而美丽，如同汲取自群星。",
+      "ja": "君の助言も考え方も、稷廷の遺跡で発見された記録の中で見たことがある。我々とは異なる未知の体系に基づいた……壮麗な星々が紡いだような、実に美しい記録だった。",
+      "ko": "당신의 조언과 사고방식은 직정 유적지의 문서들을 떠올리게 하네요. 미지의 체계에서 비롯된, 신비롭고 아름다운 관점이죠. 마치 반짝이는 뭇별처럼요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130530,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "I'm headed to test the new combat techniques I've learned. Care to join me? It's time to put theory into practice. I believe I have reached a critical point, and overcoming it will bring a new horizon.",
+      "zh-tw": "漂泊者，願意和我一起出去試試新的戰鬥方式嗎？ 實踐驗證理論。 我能感覺到，現在的我正位於某個臨界點。 越過它後，就將看到一片全新的領域。",
+      "zh-cn": "漂泊者，愿意和我一起出去试试新的战斗方式吗？实践验证理论。我能感觉到，现在的我正位于某个临界点。越过它后，就将看到一片全新的领域。",
+      "ja": "漂泊者。これから、戦闘で理論の検証をしようと思う。一緒に行かないかい？僕は今、ある到達点に近づいている。これを超えれば、きっとまた新しい景色が待っているんだ。",
+      "ko": "방랑자, 함께 나가서 새로운 전투 방식을 시도해 보지 않으시겠어요? 이론은 실제로 검증해야 하니까요. 지금의 저는 어떠한 임계점에 도달해 있어요. 이걸 넘어서면, 완전히 새로운 영역을 볼 수 있을 거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130531,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "The pursuit of truth is a rocky path to tread. Some stumble and push forward, others lament their weariness, and a few may even turn back. Our ranks thin as we near the ultimate goal. But Rover... Though you blaze your own trail, I know you are always with us, guiding the truthseekers forward.",
+      "zh-tw": "眾人追逐的真理原野上，有人蹣跚前行，有人疲憊哀歎，也有人轉身放棄。 走得越久，同行者就變得越少。 但我知道，哪怕你不在這條道路上，也會永遠守望著前行者們。",
+      "zh-cn": "众人追逐的真理原野上，有人蹒跚前行，有人疲惫哀叹，也有人转身放弃。走得越久，同行者就变得越少。但我知道，哪怕你不在这条道路上，也会永远守望着前行者们。",
+      "ja": "果てしない真理の野を駆けていると、一緒にいたはずの仲間たちが、いつの間にか消えていく。みんな躓き、疲れ果て、諦めてしまうんだ。でも、もう大丈夫。同じ道を歩まずとも、君が僕たちを見守ってくれるから。",
+      "ko": "모두가 쫓는 진리의 들판에서는, 힘겹게 걷는 사람도 있고, 지쳐서 주저앉는 사람도 있는가 하면, 포기하고 돌아서는 사람도 있죠. 앞으로 나아갈수록 동행자는 점점 적어지기 마련이에요. 하지만, 방랑자라면 비록 직접 이 길을 걷지 않더라도, 끝까지 묵묵히 앞을 향해 나아가는 사람들을 지켜줄 거라 믿습니다"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130532,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Disruption.",
+      "zh-tw": "裂解。",
+      "zh-cn": "裂解。",
+      "ja": "分解。",
+      "ko": "분열"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130533,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Reconfiguration!",
+      "zh-tw": "物質，重構！",
+      "zh-cn": "物质，重构！",
+      "ja": "再構築。",
+      "ko": "물질, 재구성!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130534,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "Exploit primed!",
+      "zh-tw": "弱點，解明。",
+      "zh-cn": "弱点，解明。",
+      "ja": "見えた。",
+      "ko": "약점 발견"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130535,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "All shall reveal itself.",
+      "zh-tw": "萬物，顯明本質。",
+      "zh-cn": "万物，显明本质。",
+      "ja": "僕が全て解き明かす。",
+      "ko": "만물의 본질이여"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130536,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "Pierce through the stars.",
+      "zh-tw": "群星，追逐原野。",
+      "zh-cn": "群星，追逐原野。",
+      "ja": "野を駆ける星々よ。",
+      "ko": "쏟아지는 뭇별이여"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130537,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Verity confined within limits.",
+      "zh-tw": "真理，囿於邊界。",
+      "zh-cn": "真理，囿于边界。",
+      "ja": "これが僕の真理だ。",
+      "ko": "끝없는 진리여"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130538,
+     "title": {
+      "en": "Intro Skill",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Variable elimination!",
+      "zh-tw": "變量清除！",
+      "zh-cn": "变量清除！",
+      "ja": "確実に！",
+      "ko": "변수 제거!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130539,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "Miscalculation.",
+      "zh-tw": "預判錯誤。",
+      "zh-cn": "预判错误。",
+      "ja": "エラー発生……",
+      "ko": "판단 실수"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130540,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "(Effort Sounds)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130541,
+     "title": {
+      "en": "Hit: III",
+      "zh-tw": "受擊·三",
+      "zh-cn": "受击·三",
+      "ja": "ダメージ・3",
+      "ko": "피격 · Ⅲ"
+     },
+     "text": {
+      "en": "(Effort Sounds)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130542,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "(Effort Sounds)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130543,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "Risk level increasing.",
+      "zh-tw": "風險上升。",
+      "zh-cn": "风险上升。",
+      "ja": "リスク上昇……",
+      "ko": "위험 증가"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130544,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "Damage... Critical.",
+      "zh-tw": "受損……嚴重。",
+      "zh-cn": "受损……严重。",
+      "ja": "損傷拡大……",
+      "ko": "부상... 심각"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130545,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "Insufficent energy.",
+      "zh-tw": "需要恢復時間。",
+      "zh-cn": "需要恢复时间。",
+      "ja": "調整不足か……",
+      "ko": "회복할, 시간이..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130546,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "Is this how it ends...?",
+      "zh-tw": "在這裡止步嗎……",
+      "zh-cn": "在这里止步吗……",
+      "ja": "ここまでか……",
+      "ko": "여기... 까지인가..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130547,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "(Effort Sounds)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130548,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "Integration initiated.",
+      "zh-tw": "凝合。",
+      "zh-cn": "凝合。",
+      "ja": "同調（どうちょう）。",
+      "ko": "응축"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130549,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "Complete overhaul.",
+      "zh-tw": "再塑。",
+      "zh-cn": "再塑。",
+      "ja": "同一（どういつ）。",
+      "ko": "재생"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130550,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "Watch out.",
+      "zh-tw": "請警戒。",
+      "zh-cn": "请警戒。",
+      "ja": "警戒体制に移行。",
+      "ko": "경계하세요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130551,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "Like the wind.",
+      "zh-tw": "風速舒緩。",
+      "zh-cn": "风速舒缓。",
+      "ja": "風速、許容範囲。",
+      "ko": "풍속, 딱 좋네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130552,
+     "title": {
+      "en": "Grapple",
+      "zh-tw": "鉤索",
+      "zh-cn": "钩索",
+      "ja": "鉤縄",
+      "ko": "로프"
+     },
+     "text": {
+      "en": "Nice.",
+      "zh-tw": "順利。",
+      "zh-cn": "顺利。",
+      "ja": "オールクリア。",
+      "ko": "순조롭군"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130553,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Coordinates confirmed.",
+      "zh-tw": "定位成功。",
+      "zh-cn": "定位成功。",
+      "ja": "特定完了。",
+      "ko": "위치 파악 완료"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130554,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "Faster.",
+      "zh-tw": "效率提升了呢。",
+      "zh-cn": "效率提升了呢。",
+      "ja": "効率良くいこう。",
+      "ko": "효율 증가"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130555,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "Hmm... That was a rudimentary lock.",
+      "zh-tw": "嗯……鎖芯結構不複雜。",
+      "zh-cn": "嗯……锁芯结构不复杂。",
+      "ja": "そこまで複雑じゃなかったかな。",
+      "ko": "음... 단순한 구조의 자물쇠네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130556,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "Intriguing artifacts.",
+      "zh-tw": "有趣的藏物。",
+      "zh-cn": "有趣的藏物。",
+      "ja": "……興味深い。",
+      "ko": "신기한 것들이 많네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130557,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "Does anything here catch your interest?",
+      "zh-tw": "是你感興趣的東西嗎？",
+      "zh-cn": "是你感兴趣的东西吗？",
+      "ja": "これ、気になる？",
+      "ko": "관심 가는 거라도 있나요?"
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

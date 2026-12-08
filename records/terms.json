@@ -802,6 +802,398 @@
    }
   }
  },
+ "roleTags": {
+  "1": {
+   "key": "RoleTag1",
+   "names": {
+    "en": "Support and Healer",
+    "zh-tw": "生存治療",
+    "zh-cn": "生存治疗",
+    "ja": "耐久・回復",
+    "ko": "생존 치료"
+   }
+  },
+  "2": {
+   "key": "RoleTag2",
+   "names": {
+    "en": "Main Damage Dealer",
+    "zh-tw": "主力輸出",
+    "zh-cn": "主力输出",
+    "ja": "メインアタッカー",
+    "ko": "메인 딜러"
+   }
+  },
+  "3": {
+   "key": "RoleTag3",
+   "names": {
+    "en": "Concerto Efficiency",
+    "zh-tw": "快速協奏",
+    "zh-cn": "快速协奏",
+    "ja": "協奏効率",
+    "ko": "빠른 협주"
+   }
+  },
+  "4": {
+   "key": "RoleTag4",
+   "names": {
+    "en": "Basic Attack DMG",
+    "zh-tw": "普攻傷害",
+    "zh-cn": "普攻伤害",
+    "ja": "通常攻撃ダメージ",
+    "ko": "일반 공격 피해"
+   }
+  },
+  "5": {
+   "key": "RoleTag5",
+   "names": {
+    "en": "Heavy Attack DMG",
+    "zh-tw": "重擊傷害",
+    "zh-cn": "重击伤害",
+    "ja": "重撃ダメージ",
+    "ko": "강공격 피해"
+   }
+  },
+  "6": {
+   "key": "RoleTag6",
+   "names": {
+    "en": "Resonance Skill DMG",
+    "zh-tw": "共鳴技能傷害",
+    "zh-cn": "共鸣技能伤害",
+    "ja": "共鳴スキルダメージ",
+    "ko": "공명 스킬 피해"
+   }
+  },
+  "7": {
+   "key": "RoleTag7",
+   "names": {
+    "en": "Resonance Liberation Damage",
+    "zh-tw": "共鳴解放傷害",
+    "zh-cn": "共鸣解放伤害",
+    "ja": "共鳴解放ダメージ",
+    "ko": "공명 해방 피해"
+   }
+  },
+  "8": {
+   "key": "RoleTag8",
+   "names": {
+    "en": "Traction",
+    "zh-tw": "牽引",
+    "zh-cn": "牵引",
+    "ja": "牽引",
+    "ko": "견인"
+   }
+  },
+  "9": {
+   "key": "RoleTag9",
+   "names": {
+    "en": "Coordinated Attack",
+    "zh-tw": "協同攻擊",
+    "zh-cn": "协同攻击",
+    "ja": "協同攻撃",
+    "ko": "협동 공격"
+   }
+  },
+  "10": {
+   "key": "RoleTag10",
+   "names": {
+    "en": "Stagnation",
+    "zh-tw": "凝滯",
+    "zh-cn": "凝滞",
+    "ja": "停滞",
+    "ko": "정체"
+   }
+  },
+  "11": {
+   "key": "RoleTag11",
+   "names": {
+    "en": "Resonance Liberation Regeneration",
+    "zh-tw": "共鳴解放充能",
+    "zh-cn": "共鸣解放充能",
+    "ja": "共鳴解放チャージ",
+    "ko": "공명 해방 차지"
+   }
+  },
+  "12": {
+   "key": "RoleTag12",
+   "names": {
+    "en": "Vibration Strength Reduction",
+    "zh-tw": "共振摧毀",
+    "zh-cn": "共振摧毁",
+    "ja": "共振度削り",
+    "ko": "공진 수치 파괴"
+   }
+  },
+  "13": {
+   "key": "RoleTag13",
+   "names": {
+    "en": "DMG Amplification",
+    "zh-tw": "傷害加深",
+    "zh-cn": "伤害加深",
+    "ja": "ダメージブースト",
+    "ko": "피해 부스트"
+   }
+  },
+  "14": {
+   "key": "RoleTag14",
+   "names": {
+    "en": "Havoc DMG Amplification",
+    "zh-tw": "湮滅傷害加深",
+    "zh-cn": "湮灭伤害加深",
+    "ja": "消滅ダメージブースト",
+    "ko": "인멸 피해 부스트"
+   }
+  },
+  "15": {
+   "key": "RoleTag15",
+   "names": {
+    "en": "Aero DMG Amplification",
+    "zh-tw": "氣動傷害加深",
+    "zh-cn": "气动伤害加深",
+    "ja": "気動ダメージブースト",
+    "ko": "기류 피해 부스트"
+   }
+  },
+  "16": {
+   "key": "RoleTag16",
+   "names": {
+    "en": "Electro DMG Amplification",
+    "zh-tw": "導電傷害加深",
+    "zh-cn": "导电伤害加深",
+    "ja": "電導ダメージブースト",
+    "ko": "전도 피해 부스트"
+   }
+  },
+  "17": {
+   "key": "RoleTag17",
+   "names": {
+    "en": "Fusion DMG Amplification",
+    "zh-tw": "熱熔傷害加深",
+    "zh-cn": "热熔伤害加深",
+    "ja": "焦熱ダメージブースト",
+    "ko": "용융 피해 부스트"
+   }
+  },
+  "18": {
+   "key": "RoleTag18",
+   "names": {
+    "en": "Glacio DMG Amplification",
+    "zh-tw": "冷凝傷害加深",
+    "zh-cn": "冷凝伤害加深",
+    "ja": "凝縮ダメージブースト",
+    "ko": "응결 피해 부스트"
+   }
+  },
+  "19": {
+   "key": "RoleTag19",
+   "names": {
+    "en": "Spectro DMG Amplification",
+    "zh-tw": "衍射傷害加深",
+    "zh-cn": "衍射伤害加深",
+    "ja": "回折ダメージブースト",
+    "ko": "회절 피해 부스트"
+   }
+  },
+  "20": {
+   "key": "RoleTag20",
+   "names": {
+    "en": "Basic Attack DMG Amplification",
+    "zh-tw": "普攻傷害加深",
+    "zh-cn": "普攻伤害加深",
+    "ja": "通常攻撃ダメージブースト",
+    "ko": "일반 공격 피해 부스트"
+   }
+  },
+  "21": {
+   "key": "RoleTag21",
+   "names": {
+    "en": "Heavy Attack DMG Amplification",
+    "zh-tw": "重擊傷害加深",
+    "zh-cn": "重击伤害加深",
+    "ja": "重撃ダメージブースト",
+    "ko": "강공격 피해 부스트"
+   }
+  },
+  "22": {
+   "key": "RoleTag22",
+   "names": {
+    "en": "Resonance Skill DMG Amplification",
+    "zh-tw": "共鳴技能傷害加深",
+    "zh-cn": "共鸣技能伤害加深",
+    "ja": "共鳴スキルダメージブースト",
+    "ko": "공명 스킬 피해 부스트"
+   }
+  },
+  "23": {
+   "key": "RoleTag23",
+   "names": {
+    "en": "Resonance Liberation DMG Amplification",
+    "zh-tw": "共鳴解放傷害加深",
+    "zh-cn": "共鸣解放伤害加深",
+    "ja": "共鳴解放ダメージブースト",
+    "ko": "공명 해방 피해 부스트"
+   }
+  },
+  "30": {
+   "key": "RoleTag30",
+   "names": {
+    "en": "Interruption Resistance Boost",
+    "zh-tw": "抗打斷",
+    "zh-cn": "抗打断",
+    "ja": "中断耐性",
+    "ko": "경직 저항력"
+   }
+  },
+  "31": {
+   "key": "RoleTag31",
+   "names": {
+    "en": "Coordinated Attack DMG Amplification",
+    "zh-tw": "協同攻擊傷害加深",
+    "zh-cn": "协同攻击伤害加深",
+    "ja": "協同攻撃ダメージブースト",
+    "ko": "협동 공격 피해 부스트"
+   }
+  },
+  "24": {
+   "key": "RoleTag24",
+   "names": {
+    "en": "Aero Erosion",
+    "zh-tw": "風蝕",
+    "zh-cn": "风蚀",
+    "ja": "風蝕効果",
+    "ko": "풍식"
+   }
+  },
+  "25": {
+   "key": "RoleTag25",
+   "names": {
+    "en": "Electro Flare",
+    "zh-tw": "電磁",
+    "zh-cn": "电磁",
+    "ja": "電磁効果",
+    "ko": "전자"
+   }
+  },
+  "26": {
+   "key": "RoleTag26",
+   "names": {
+    "en": "Glacio Chafe",
+    "zh-tw": "霜漸",
+    "zh-cn": "霜渐",
+    "ja": "結霜効果",
+    "ko": "서리"
+   }
+  },
+  "27": {
+   "key": "RoleTag27",
+   "names": {
+    "en": "Fusion Burst",
+    "zh-tw": "聚爆",
+    "zh-cn": "聚爆",
+    "ja": "斉爆効果",
+    "ko": "불꽃"
+   }
+  },
+  "28": {
+   "key": "RoleTag28",
+   "names": {
+    "en": "Spectro Frazzle",
+    "zh-tw": "光噪",
+    "zh-cn": "光噪",
+    "ja": "騒光効果",
+    "ko": "광학"
+   }
+  },
+  "29": {
+   "key": "RoleTag29",
+   "names": {
+    "en": "Havoc Bane",
+    "zh-tw": "虛湮",
+    "zh-cn": "虚湮",
+    "ja": "虚滅効果",
+    "ko": "암흑"
+   }
+  },
+  "32": {
+   "key": "RoleTag32",
+   "names": {
+    "en": "Echo Skill DMG Amplification",
+    "zh-tw": "聲骸技能傷害加深",
+    "zh-cn": "声骸技能伤害加深",
+    "ja": "音骸スキルダメージブースト",
+    "ko": "에코 어빌리티 피해 부스트"
+   }
+  },
+  "33": {
+   "key": "RoleTag33",
+   "names": {
+    "en": "Tune Rupture Response",
+    "zh-tw": "震諧響應",
+    "zh-cn": "震谐响应",
+    "ja": "震撃協和レスポンス",
+    "ko": "조화 파동 대응"
+   }
+  },
+  "34": {
+   "key": "RoleTag34",
+   "names": {
+    "en": "Tune Break Boost",
+    "zh-tw": "諧度破壞增幅",
+    "zh-cn": "谐度破坏增幅",
+    "ja": "協和破壊増強",
+    "ko": "조화도 파괴 증폭"
+   }
+  },
+  "35": {
+   "key": "RoleTag35",
+   "names": {
+    "en": "Off-Tune Buildup Efficiency",
+    "zh-tw": "偏諧值累積效率",
+    "zh-cn": "偏谐值累积效率",
+    "ja": "不協和値蓄積効率",
+    "ko": "부조화 수치 누적 효율"
+   }
+  },
+  "36": {
+   "key": "RoleTag36",
+   "names": {
+    "en": "Tune Strain Response",
+    "zh-tw": "集諧響應",
+    "zh-cn": "集谐响应",
+    "ja": "密集協和レスポンス",
+    "ko": "조화 밀집 대응"
+   }
+  },
+  "37": {
+   "key": "RoleTag37",
+   "names": {
+    "en": "Echo Skill DMG",
+    "zh-tw": "聲骸技能傷害",
+    "zh-cn": "声骸技能伤害",
+    "ja": "音骸スキルダメージ",
+    "ko": "에코 어빌리티 피해"
+   }
+  },
+  "38": {
+   "key": "RoleTag38",
+   "names": {
+    "en": "Hack Response",
+    "zh-tw": "駭破響應",
+    "zh-cn": "骇破响应",
+    "ja": "ハックレスポンス",
+    "ko": "해킹 대응"
+   }
+  },
+  "39": {
+   "key": "RoleTag39",
+   "names": {
+    "en": "Unison",
+    "zh-tw": "同奏",
+    "zh-cn": "同奏",
+    "ja": "同奏",
+    "ko": "합일"
+   }
+  }
+ },
  "rarity": {
   "1": {
    "key": "QualityInfo_1_Name",

@@ -1,0 +1,6375 @@
+{
+ "ids": [
+  1203
+ ],
+ "slug": "encore",
+ "names": {
+  "en": "Encore",
+  "zh-tw": "安可",
+  "zh-cn": "安可",
+  "ja": "アンコ",
+  "ko": "앙코"
+ },
+ "rarity": 5,
+ "attribute": {
+  "id": 2,
+  "names": {
+   "en": "Fusion",
+   "zh-tw": "熱熔",
+   "zh-cn": "热熔",
+   "ja": "焦熱",
+   "ko": "용융"
+  }
+ },
+ "weaponType": {
+  "id": 5,
+  "names": {
+   "en": "Rectifier",
+   "zh-tw": "音感儀",
+   "zh-cn": "音感仪",
+   "ja": "増幅器",
+   "ko": "증폭기"
+  }
+ },
+ "tags": [
+  {
+   "id": 2,
+   "names": {
+    "en": "Main Damage Dealer",
+    "zh-tw": "主力輸出",
+    "zh-cn": "主力输出",
+    "ja": "メインアタッカー",
+    "ko": "메인 딜러"
+   },
+   "descriptions": {
+    "en": "Powerful damage dealer",
+    "zh-tw": "擁有較強的輸出能力",
+    "zh-cn": "拥有较强的输出能力",
+    "ja": "高いダメージを出せる",
+    "ko": "비교적 강한 피해 부여 가능"
+   }
+  },
+  {
+   "id": 4,
+   "names": {
+    "en": "Basic Attack DMG",
+    "zh-tw": "普攻傷害",
+    "zh-cn": "普攻伤害",
+    "ja": "通常攻撃ダメージ",
+    "ko": "일반 공격 피해"
+   },
+   "descriptions": {
+    "en": "Deals higher Basic Attack DMG",
+    "zh-tw": "普攻傷害較高",
+    "zh-cn": "普攻伤害较高",
+    "ja": "通常攻撃のダメージが高い",
+    "ko": "비교적 높은 일반 공격 피해"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 841,
+      "shown": "841"
+     },
+     "Atk": {
+      "value": 34,
+      "shown": "34"
+     },
+     "Def": {
+      "value": 102,
+      "shown": "102"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 2187.5251,
+      "shown": "2187"
+     },
+     "Atk": {
+      "value": 88.4374,
+      "shown": "88"
+     },
+     "Def": {
+      "value": 261.681,
+      "shown": "261"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 2748.1357,
+      "shown": "2748"
+     },
+     "Atk": {
+      "value": 113.9374,
+      "shown": "113"
+     },
+     "Def": {
+      "value": 327.7872,
+      "shown": "327"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 4165.5571,
+      "shown": "4165"
+     },
+     "Atk": {
+      "value": 171.241,
+      "shown": "171"
+     },
+     "Def": {
+      "value": 495.8832,
+      "shown": "495"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 4726.2518,
+      "shown": "4726"
+     },
+     "Atk": {
+      "value": 196.741,
+      "shown": "196"
+     },
+     "Def": {
+      "value": 561.9894,
+      "shown": "561"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 5434.9625,
+      "shown": "5434"
+     },
+     "Atk": {
+      "value": 225.3928,
+      "shown": "225"
+     },
+     "Def": {
+      "value": 646.0374,
+      "shown": "646"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 5995.6572,
+      "shown": "5995"
+     },
+     "Atk": {
+      "value": 250.8928,
+      "shown": "250"
+     },
+     "Def": {
+      "value": 712.1436,
+      "shown": "712"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6704.3679,
+      "shown": "6704"
+     },
+     "Atk": {
+      "value": 279.5446,
+      "shown": "279"
+     },
+     "Def": {
+      "value": 796.1916,
+      "shown": "796"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 7264.9785,
+      "shown": "7264"
+     },
+     "Atk": {
+      "value": 305.0446,
+      "shown": "305"
+     },
+     "Def": {
+      "value": 862.308,
+      "shown": "862"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 7973.6892,
+      "shown": "7973"
+     },
+     "Atk": {
+      "value": 333.6964,
+      "shown": "333"
+     },
+     "Def": {
+      "value": 946.3458,
+      "shown": "946"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 8534.3839,
+      "shown": "8534"
+     },
+     "Atk": {
+      "value": 350.6964,
+      "shown": "350"
+     },
+     "Def": {
+      "value": 1012.4622,
+      "shown": "1012"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 9243.0946,
+      "shown": "9243"
+     },
+     "Atk": {
+      "value": 379.3482,
+      "shown": "379"
+     },
+     "Def": {
+      "value": 1096.5102,
+      "shown": "1096"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 9803.7893,
+      "shown": "9803"
+     },
+     "Atk": {
+      "value": 396.3482,
+      "shown": "396"
+     },
+     "Def": {
+      "value": 1162.6164,
+      "shown": "1162"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 10512.5,
+      "shown": "10512"
+     },
+     "Atk": {
+      "value": 425,
+      "shown": "425"
+     },
+     "Def": {
+      "value": 1246.6644,
+      "shown": "1246"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100011,
+     "names": {
+      "en": "LF Whisperin Core",
+      "zh-tw": "低頻囈語聲核",
+      "zh-cn": "低频呓语声核",
+      "ja": "低音・唸り音核",
+      "ko": "저주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400044,
+     "names": {
+      "en": "Rage Tacet Core",
+      "zh-tw": "怒號聲核",
+      "zh-cn": "怒号声核",
+      "ja": "怒声音核",
+      "ko": "분노의 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 42300060,
+     "names": {
+      "en": "Pecok Flower",
+      "zh-tw": "金陽鳳",
+      "zh-cn": "金阳凤",
+      "ja": "金陽鳳（オオゴチョウ）",
+      "ko": "공작화"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100012,
+     "names": {
+      "en": "MF Whisperin Core",
+      "zh-tw": "中頻囈語聲核",
+      "zh-cn": "中频呓语声核",
+      "ja": "中音・唸り音核",
+      "ko": "중주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400044,
+     "names": {
+      "en": "Rage Tacet Core",
+      "zh-tw": "怒號聲核",
+      "zh-cn": "怒号声核",
+      "ja": "怒声音核",
+      "ko": "분노의 성핵"
+     },
+     "count": 6
+    },
+    {
+     "id": 42300060,
+     "names": {
+      "en": "Pecok Flower",
+      "zh-tw": "金陽鳳",
+      "zh-cn": "金阳凤",
+      "ja": "金陽鳳（オオゴチョウ）",
+      "ko": "공작화"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100012,
+     "names": {
+      "en": "MF Whisperin Core",
+      "zh-tw": "中頻囈語聲核",
+      "zh-cn": "中频呓语声核",
+      "ja": "中音・唸り音核",
+      "ko": "중주파수 의음 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400044,
+     "names": {
+      "en": "Rage Tacet Core",
+      "zh-tw": "怒號聲核",
+      "zh-cn": "怒号声核",
+      "ja": "怒声音核",
+      "ko": "분노의 성핵"
+     },
+     "count": 9
+    },
+    {
+     "id": 42300060,
+     "names": {
+      "en": "Pecok Flower",
+      "zh-tw": "金陽鳳",
+      "zh-cn": "金阳凤",
+      "ja": "金陽鳳（オオゴチョウ）",
+      "ko": "공작화"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400044,
+     "names": {
+      "en": "Rage Tacet Core",
+      "zh-tw": "怒號聲核",
+      "zh-cn": "怒号声核",
+      "ja": "怒声音核",
+      "ko": "분노의 성핵"
+     },
+     "count": 12
+    },
+    {
+     "id": 42300060,
+     "names": {
+      "en": "Pecok Flower",
+      "zh-tw": "金陽鳳",
+      "zh-cn": "金阳凤",
+      "ja": "金陽鳳（オオゴチョウ）",
+      "ko": "공작화"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400044,
+     "names": {
+      "en": "Rage Tacet Core",
+      "zh-tw": "怒號聲核",
+      "zh-cn": "怒号声核",
+      "ja": "怒声音核",
+      "ko": "분노의 성핵"
+     },
+     "count": 16
+    },
+    {
+     "id": 42300060,
+     "names": {
+      "en": "Pecok Flower",
+      "zh-tw": "金陽鳳",
+      "zh-cn": "金阳凤",
+      "ja": "金陽鳳（オオゴチョウ）",
+      "ko": "공작화"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1000701,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Wooly Attack",
+    "zh-tw": "羊咩出擊",
+    "zh-cn": "羊咩出击",
+    "ja": "メェ、出撃！",
+    "ko": "그늘이와 구름이 출격"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nEncore performs up to 4 consecutive attacks, dealing Fusion DMG.\n\nBasic Attack: Wooly Strike\nAfter Basic Attack 4, press the Normal Attack button to attack the target, dealing Fusion DMG.\n\nHeavy Attack\nEncore consumes STA to attack the target, dealing Fusion DMG.\n\nMid-air Attack\nEncore consumes STA to perform a Mid-Air Plunging Attack, dealing Fusion DMG.\n\nDodge Counter\nUse Basic Attack after a successful Dodge to attack the target, dealing Fusion DMG.",
+    "zh-tw": "普攻\n進行最多4段的連續攻擊，造成熱熔傷害。\n\n普攻·咩咩\n在普攻第4段攻擊後一定時間內短按普攻，將會攻擊目標，造成熱熔傷害。\n\n重擊\n消耗耐力攻擊目標，造成熱熔傷害。\n\n空中攻擊\n消耗耐力進行空中下落攻擊，造成熱熔傷害。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成熱熔傷害。",
+    "zh-cn": "普攻\n进行最多4段的连续攻击，造成热熔伤害。\n\n普攻·咩咩\n在普攻第4段攻击后一定时间内短按普攻，将会攻击目标，造成热熔伤害。\n\n重击\n消耗耐力攻击目标，造成热熔伤害。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成热熔伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成热熔伤害。",
+    "ja": "通常攻撃\nメェメェを召喚し、最大4段の攻撃をさせ、焦熱ダメージを与える。\n\n通常攻撃・メェメェ\n通常攻撃4段目命中後、一定時間内に通常攻撃を再度行うと、敵に焦熱ダメージを与える。\n\n重撃\nスタミナを消費し、メェメェに敵を攻撃させ、焦熱ダメージを与える。\n\n空中攻撃\nアンコがスタミナを消費し、空中から落下攻撃を行い、炎で周りを焼き払い、焦熱ダメージを与える。\n\n回避反撃\n回避に成功後、一定時間内に通常攻撃を使うと、敵に焦熱ダメージを与える。",
+    "ko": "일반 공격\n최대 4단 연속 공격을 가하며 용융 피해를 가한다.\n\n일반 공격·메에메에\n4단 일반 공격이 발동 후, 일정 시간 내에 일반 공격을 짧게 누르면 목표를 공격하고 용융 피해를 가한다.\n\n강공격\n스태미나를 소모하여 용융 피해를 가한다.\n\n공중 공격\n스태미나를 소모하며 공중 낙하 공격을 가하여 용융 피해를 가한다.\n\n회피 반격\n회피 성공 후 일정 시간 내에 일반 공격을 짧게 누르면 목표를 공격하여 용융 피해를 가한다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Fusion DMG.\n\nBasic Attack: Wooly Strike\nAfter Basic Attack 4, use Basic Attack to deal Fusion DMG.\n\nHeavy Attack\nConsume STA to deal Fusion DMG.\n\nMid-air Attack\nConsume STA to deal Fusion DMG.\n\nDodge Counter\nDeal Fusion DMG.",
+    "zh-tw": "普攻\n造成熱熔傷害。\n\n普攻·咩咩\n在普攻第4段攻擊後一定時間內短按普攻，將會攻擊目標，造成熱熔傷害。\n\n重擊\n消耗耐力，造成熱熔傷害。\n\n空中攻擊\n消耗耐力，造成熱熔傷害。\n\n閃避反擊\n造成熱熔傷害。",
+    "zh-cn": "普攻\n造成热熔伤害。\n\n普攻·咩咩\n在普攻第4段攻击后一定时间内短按普攻，将会攻击目标，造成热熔伤害。\n\n重击\n消耗耐力，造成热熔伤害。\n\n空中攻击\n消耗耐力，造成热熔伤害。\n\n闪避反击\n造成热熔伤害。",
+    "ja": "通常攻撃\n焦熱ダメージを与える。\n\n通常攻撃・メェメェ\n通常攻撃4段目発動後、一定時間内に通常攻撃を再度行うと、敵に焦熱ダメージを与える。\n\n重撃\nスタミナを消費し、焦熱ダメージを与える。\n\n空中攻撃\nスタミナを消費し、焦熱ダメージを与える。\n\n回避反撃\n焦熱ダメージを与える。",
+    "ko": "일반 공격\n용융 피해를 입힌다.\n\n일반공격 · 메에메에\n일반 공격 4단 발동 후, 일정 시간 내에 일반 공격을 짧게 누르면 목표를 공격하고 용융 피해를 입힌다.\n\n강공격\n스태미나를 소모하여 용융 피해를 입힌다.\n\n공중 공격\n스태미나를 소모하여 용융 피해를 입힌다.\n\n회피 반격\n용융 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "28.00%",
+      "30.29%",
+      "32.59%",
+      "35.80%",
+      "38.10%",
+      "40.74%",
+      "44.41%",
+      "48.09%",
+      "51.76%",
+      "55.66%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "33.30%",
+      "36.03%",
+      "38.76%",
+      "42.58%",
+      "45.31%",
+      "48.45%",
+      "52.82%",
+      "57.19%",
+      "61.56%",
+      "66.20%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "33.35%*2",
+      "36.08%*2",
+      "38.81%*2",
+      "42.64%*2",
+      "45.38%*2",
+      "48.52%*2",
+      "52.90%*2",
+      "57.27%*2",
+      "61.65%*2",
+      "66.30%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 4 DMG",
+      "zh-tw": "第四段傷害",
+      "zh-cn": "第四段伤害",
+      "ja": "4段目ダメージ",
+      "ko": "4단 피해"
+     },
+     "values": [
+      "19.25%*4",
+      "20.82%*4",
+      "22.40%*4",
+      "24.61%*4",
+      "26.19%*4",
+      "28.01%*4",
+      "30.53%*4",
+      "33.06%*4",
+      "35.58%*4",
+      "38.27%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Woolies Damage",
+      "zh-tw": "咩咩傷害",
+      "zh-cn": "咩咩伤害",
+      "ja": "メェメェダメージ",
+      "ko": "메에메에 피해"
+     },
+     "values": [
+      "120.00%",
+      "129.84%",
+      "139.67%",
+      "153.45%",
+      "163.29%",
+      "174.61%",
+      "190.35%",
+      "206.10%",
+      "221.84%",
+      "238.57%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "94.10%",
+      "101.81%",
+      "109.53%",
+      "120.33%",
+      "128.05%",
+      "136.92%",
+      "149.27%",
+      "161.61%",
+      "173.96%",
+      "187.08%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack",
+      "zh-tw": "空中攻擊",
+      "zh-cn": "空中攻击",
+      "ja": "空中攻撃",
+      "ko": "공중 공격"
+     },
+     "values": [
+      "62.00%",
+      "67.08%",
+      "72.16%",
+      "79.28%",
+      "84.36%",
+      "90.21%",
+      "98.35%",
+      "106.48%",
+      "114.61%",
+      "123.26%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "63.34%*2",
+      "68.54%*2",
+      "73.73%*2",
+      "81.01%*2",
+      "86.20%*2",
+      "92.18%*2",
+      "100.49%*2",
+      "108.80%*2",
+      "117.11%*2",
+      "125.94%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack STA Cost",
+      "zh-tw": "重擊耐力消耗",
+      "zh-cn": "重击耐力消耗",
+      "ja": "重撃スタミナ消費",
+      "ko": "강공격 스태미나 소모"
+     },
+     "values": [
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊耐力消耗",
+      "zh-cn": "空中攻击耐力消耗",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000702,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Flaming Woolies",
+    "zh-tw": "熱力羊咩",
+    "zh-cn": "热力羊咩",
+    "ja": "アツアツ攻撃！",
+    "ko": "불꽃 양"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Flaming Woolies\nEncore summons Cloudy and Cosmos to attack with burning rays, dealing Fusion DMG.\n\nEnergetic Welcome\nAfter casting Flaming Woolies, use Resonance Skill to perform Energetic Welcome, dealing Fusion DMG.",
+    "zh-tw": "熱力羊咩\n召喚白咩與黑咩，以高溫射線攻擊目標，造成熱熔傷害。\n\n熱情歡迎式\n在施放熱力羊咩後一定時間內，短按共鳴技能，將會施放熱情歡迎式攻擊目標，造成熱熔傷害。",
+    "zh-cn": "热力羊咩\n召唤白咩与黑咩，以高温射线攻击目标，造成热熔伤害。\n\n热情欢迎式\n在施放热力羊咩后一定时间内，短按共鸣技能，将会施放热情欢迎式攻击目标，造成热熔伤害。",
+    "ja": "アツアツ攻撃！\n白メェと黒メェを召喚し、灼熱光線で敵を攻撃し、焦熱ダメージを与える。\n\nアツアツお迎え！\nアツアツ攻撃！発動直後に\n共鳴スキルを使うと、アツアツお迎え！を使って敵を攻撃し、焦熱ダメージを与える。",
+    "ko": "불꽃 양\n구름이와 그늘이를 소환하여 고온의 광선으로 목표를 공격하여 용융 피해를 가한다.\n\n열렬한 환영식\n불꽃 양을 발동한 후, 일정 시간 내에 공명 스킬을 짧게 누르면, 열렬한 환영식이 발동하여 목표를 공격하고 용융 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Flaming Woolies\nDeal Fusion DMG.\n\nEnergetic Welcome\nAfter casting Flaming Woolies, use Resonance Skill to perform Energetic Welcome, dealing Fusion DMG.",
+    "zh-tw": "熱力羊咩\n造成熱熔傷害。\n\n熱情歡迎式\n在施放熱力羊咩後一定時間內，短按共鳴技能，將會施放熱情歡迎式攻擊目標，造成熱熔傷害。",
+    "zh-cn": "热力羊咩\n造成热熔伤害。\n\n热情欢迎式\n在施放热力羊咩后一定时间内，短按共鸣技能，将会施放热情欢迎式攻击目标，造成热熔伤害。",
+    "ja": "アツアツ攻撃！\n焦熱ダメージを与える。\n\nアツアツお迎え！\nアツアツ攻撃！発動直後に共鳴スキルを使うと、アツアツお迎え！を使って敵を攻撃し、焦熱ダメージを与える。",
+    "ko": "불꽃 양\n용융 피해를 입힌다.\n\n열렬한 환영식\n불꽃 양을 발동한 후, 일정 시간 내에 공명 스킬을 짧게 누르면, 열렬한 환영식이 발동하여 목표를 공격하고, 용융 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Flaming Woolies Damage",
+      "zh-tw": "熱力羊咩傷害",
+      "zh-cn": "热力羊咩伤害",
+      "ja": "アツアツ攻撃！ダメージ",
+      "ko": "불꽃 양 피해"
+     },
+     "values": [
+      "38.53%*8",
+      "41.69%*8",
+      "44.85%*8",
+      "49.28%*8",
+      "52.44%*8",
+      "56.07%*8",
+      "61.13%*8",
+      "66.18%*8",
+      "71.24%*8",
+      "76.61%*8"
+     ]
+    },
+    {
+     "label": {
+      "en": "Energetic Welcome Damage",
+      "zh-tw": "熱情歡迎式傷害",
+      "zh-cn": "热情欢迎式伤害",
+      "ja": "アツアツお迎え！ダメージ",
+      "ko": "열렬한 환영식 피해"
+     },
+     "values": [
+      "170.60%",
+      "184.58%",
+      "198.57%",
+      "218.16%",
+      "232.15%",
+      "248.24%",
+      "270.62%",
+      "293.00%",
+      "315.38%",
+      "339.16%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "技能冷卻",
+      "zh-cn": "技能冷却",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Flaming Woolies Concerto Regen",
+      "zh-tw": "熱力羊咩回復協奏能量",
+      "zh-cn": "热力羊咩回复协奏能量",
+      "ja": "アツアツ攻撃！協奏エネルギー獲得",
+      "ko": "불꽃 양으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15"
+     ]
+    },
+    {
+     "label": {
+      "en": "Energetic Welcome Concerto Regen",
+      "zh-tw": "熱情歡迎式回復協奏能量",
+      "zh-cn": "热情欢迎式回复协奏能量",
+      "ja": "アツアツお迎え！協奏エネルギー獲得",
+      "ko": "열렬한 환영식으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000703,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Cosmos Rave",
+    "zh-tw": "黑咩大暴走",
+    "zh-cn": "黑咩大暴走",
+    "ja": "黒メェ大暴走",
+    "ko": "그늘이의 대폭주"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "As Encore loses control, Cosmos breaks free and wreaks havoc on its surroundings.\n\nBasic Attack: Cosmos - Frolicking\nDuring Cosmos Rave, the Basic Attack is replaced with Cosmos - Frolicking, which performs up to 4 consecutive attacks, dealing Fusion DMG, considered as Basic Attack DMG.\n\nCosmos: Heavy Attack\nDuring Cosmos Rave, the Heavy Attack is replaced with Cosmos - Heavy Attack, consuming STA to attack the target, dealing Fusion DMG, considered as Heavy Attack DMG.\n\nResonance Skill: Cosmos - Rampage\nDuring Cosmos Rave, Flaming Woolies is replaced with Cosmos - Rampage, dealing Fusion DMG, considered as Resonance Skill DMG.\n\nCosmos: Dodge Counter\nDuring Cosmos Rave, use Basic Attack after a successful Dodge to attack the target, dealing Fusion DMG, considered as Basic Attack DMG.",
+    "zh-tw": "安可無力壓制黑咩，暴走黑咩出現並開始攻擊目標。\n\n普攻·黑咩·胡鬧\n黑咩大暴走期間，普攻替換為黑咩·胡鬧，進行最多4段的連續攻擊，造成熱熔傷害，此次傷害為普攻傷害。\n\n黑咩·重擊\n黑咩大暴走期間，重擊替換為黑咩·重擊，消耗耐力攻擊目標，造成熱熔傷害，此次傷害為重擊傷害。\n\n共鳴技能·黑咩·狂熱\n黑咩大暴走期間，熱力羊咩轉換為黑咩·狂熱，以失控的火焰攻擊目標，造成熱熔傷害，此次傷害為共鳴技能傷害。\n\n黑咩·閃避反擊\n黑咩大暴走期間，成功閃避後一定時間內短按普攻，將會攻擊目標，造成熱熔傷害，此次傷害為普攻傷害。",
+    "zh-cn": "安可无力压制黑咩，暴走黑咩出现并开始攻击目标。\n\n普攻·黑咩·胡闹\n黑咩大暴走期间，普攻替换为黑咩·胡闹，进行最多4段的连续攻击，造成热熔伤害，此次伤害为普攻伤害。\n\n黑咩·重击\n黑咩大暴走期间，重击替换为黑咩·重击，消耗耐力攻击目标，造成热熔伤害，此次伤害为重击伤害。\n\n共鸣技能·黑咩·狂热\n黑咩大暴走期间，热力羊咩转换为黑咩·狂热，以失控的火焰攻击目标，造成热熔伤害，此次伤害为共鸣技能伤害。\n\n黑咩·闪避反击\n黑咩大暴走期间，成功闪避后一定时间内短按普攻，将会攻击目标，造成热熔伤害，此次伤害为普攻伤害。",
+    "ja": "暴走した黒メェが出現し、敵を攻撃開始。\n\n【通常攻撃・黒メェ・茶番】\n【黒メェ大暴走】発動中、通常攻撃は【黒メェ・茶番】に代わり、最大4段の攻撃で焦熱ダメージを与える。このダメージは通常攻撃ダメージと見なされる。\n\n【黒メェ・重撃】\n【黒メェ大暴走】発動中、重撃は黒メェ・重撃に代わる。スタミナを消費し、メェメェに敵を全力で攻撃させ、焦熱ダメージを与える。このダメージは重撃ダメージと見なされる。\n\n【共鳴スキル：黒メェ・大暴れ】\n【黒メェ大暴走】発動中、【アツアツ攻撃！】は【黒メェ・大暴れ】に代わり、暴走する炎で敵を攻撃し、焦熱ダメージを与える。このダメージは共鳴スキルダメージと見なされる。\n\n回避反撃\n【黒メェ大暴走】発動中、回避に成功後、一定時間内に通常攻撃を使うと、敵を攻撃し、焦熱ダメージを与える。このダメージは通常攻撃ダメージと見なされる。",
+    "ko": "앙코가 그늘이를 제압할 힘이 없어, 폭주한 그늘이가 나타나 목표물을 공격한다.\n\n일반 공격·그늘이·난리법석\n그늘이의 대폭주 기간，일반 공격은 그늘이·난리법석으로 대체되어 최대 4단 연속 공격을 가하여 용융 피해를 입힌다. 해당 피해는 일반 공격 피해로 적용된다.\n\n그늘이·강공격\n그늘이의 대폭주 기간, 강공격은 그늘이·강공격으로 대체되고 스태미나를 소모하여 목표를 공격하고 용융 피해를 입힌다. 해당 피해는 강공격 피해로 적용된다.\n\n공명 스킬·그늘이·광란\n그늘이의 대폭주 기간, 불꽃 양은 그늘이·광란으로 전환되며 폭주하는 화염으로 목표에게 공격을 가하여 용융 피해를 입힌다. 해당 피해는 공명 스킬 피해로 적용된다.\n\n그늘이·회피 반격\n그늘이의 대폭주 기간, 회피 성공 후 일정 기간 내에 일반 공격을 짧게 눌러 목표에게 공격을 가하여 용융 피해를 입힌다. 해당 피해는 일반 공격 피해로 적용된다"
+   },
+   "summary": {
+    "en": "Enter the Cosmos Rave state. In this state:\n- Basic Attack becomes Cosmos: Frolicking, dealing Fusion DMG.\n- Heavy Attack becomes Cosmos: Heavy Attack, consuming STA to deal Fusion DMG.\n- Flaming Woolies becomes Cosmos: Rampage, dealing Fusion DMG.\n- Dodge Counter becomes Cosmos: Dodge Counter, dealing Fusion DMG.",
+    "zh-tw": "進入黑咩大暴走狀態，期間：\n普攻替換為黑咩·胡鬧，造成熱熔傷害。\n重擊替換為黑咩·重擊，消耗耐力，造成熱熔傷害。\n熱力羊咩轉換為黑咩·狂熱，造成熱熔傷害。\n閃避反擊轉換為黑咩·閃避反擊，造成熱熔傷害。",
+    "zh-cn": "进入黑咩大暴走状态，期间：\n普攻替换为黑咩·胡闹，造成热熔伤害。\n重击替换为黑咩·重击，消耗耐力，造成热熔伤害。\n热力羊咩转换为黑咩·狂热，造成热熔伤害。\n闪避反击转换为黑咩·闪避反击，造成热熔伤害。",
+    "ja": "黒メェ大暴走発動中：\n通常攻撃は黒メェ・茶番に代わり、焦熱ダメージを与える。\n重撃は黒メェ・重撃に代わる。スタミナを消費し、焦熱ダメージを与える。\nアツアツ攻撃！は黒メェ・大暴れに代わり、焦熱ダメージを与える。\n回避反撃は黒メェ・回避反撃に代わり、焦熱ダメージを与える。",
+    "ko": "그늘이의 대폭주 상태 진입 기간:\n일반 공격은 그늘이 · 난리법석으로 대체되어 용융 피해를 입힌다.\n강공격은 그늘이 · 강공격으로 대체되어 스태미나를 소모하고 용융 피해를 입힌다.\n불꽃 양은 그늘이 · 광란으로 전환되어 용융 피해를 입힌다.\n회피 반격은 그늘이 · 회피 반격으로 전환되어 용융 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Cosmos: Frolicking Stage 1 DMG",
+      "zh-tw": "黑咩·胡鬧第一段傷害",
+      "zh-cn": "黑咩·胡闹第一段伤害",
+      "ja": "黒メェ・茶番1段目ダメージ",
+      "ko": "그늘이·난리법석 1단 피해"
+     },
+     "values": [
+      "45.36%*2",
+      "49.08%*2",
+      "52.80%*2",
+      "58.01%*2",
+      "61.73%*2",
+      "66.01%*2",
+      "71.96%*2",
+      "77.91%*2",
+      "83.86%*2",
+      "90.18%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cosmos: Frolicking Stage 2 DMG",
+      "zh-tw": "黑咩·胡鬧第二段傷害",
+      "zh-cn": "黑咩·胡闹第二段伤害",
+      "ja": "黒メェ・茶番2段目ダメージ",
+      "ko": "그늘이·난리법석 2단 피해"
+     },
+     "values": [
+      "28.37%*3",
+      "30.70%*3",
+      "33.02%*3",
+      "36.28%*3",
+      "38.61%*3",
+      "41.28%*3",
+      "45.00%*3",
+      "48.72%*3",
+      "52.45%*3",
+      "56.40%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cosmos: Frolicking Stage 3 DMG",
+      "zh-tw": "黑咩·胡鬧第三段傷害",
+      "zh-cn": "黑咩·胡闹第三段伤害",
+      "ja": "黒メェ・茶番3段目ダメージ",
+      "ko": "그늘이·난리법석 3단 피해"
+     },
+     "values": [
+      "33.19%*4",
+      "35.92%*4",
+      "38.64%*4",
+      "42.45%*4",
+      "45.17%*4",
+      "48.30%*4",
+      "52.65%*4",
+      "57.01%*4",
+      "61.36%*4",
+      "65.99%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 4 DMG",
+      "zh-tw": "黑咩·胡鬧第四段傷害",
+      "zh-cn": "黑咩·胡闹第四段伤害",
+      "ja": "黒メェ・茶番4段目ダメージ",
+      "ko": "그늘이·난리법석 4단 피해"
+     },
+     "values": [
+      "97.59%*3",
+      "105.59%*3",
+      "113.59%*3",
+      "124.79%*3",
+      "132.79%*3",
+      "142.00%*3",
+      "154.80%*3",
+      "167.60%*3",
+      "180.40%*3",
+      "194.01%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cosmos: Heavy Attack DMG",
+      "zh-tw": "黑咩·重擊傷害",
+      "zh-cn": "黑咩·重击伤害",
+      "ja": "黒メェ・重撃ダメージ",
+      "ko": "그늘이·강공격 피해"
+     },
+     "values": [
+      "109.44%",
+      "118.42%",
+      "127.39%",
+      "139.96%",
+      "148.93%",
+      "159.25%",
+      "173.61%",
+      "187.97%",
+      "202.32%",
+      "217.58%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cosmos Rampage Damage",
+      "zh-tw": "黑咩·狂熱傷害",
+      "zh-cn": "黑咩·狂热伤害",
+      "ja": "黒メェ・大暴れダメージ",
+      "ko": "그늘이·광란 피해"
+     },
+     "values": [
+      "31.85%*4",
+      "34.46%*4",
+      "37.07%*4",
+      "40.72%*4",
+      "43.34%*4",
+      "46.34%*4",
+      "50.52%*4",
+      "54.70%*4",
+      "58.88%*4",
+      "63.32%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cosmos: Dodge Counter DMG",
+      "zh-tw": "黑咩·閃避反擊傷害",
+      "zh-cn": "黑咩·闪避反击伤害",
+      "ja": "黒メェ・回避反撃ダメージ",
+      "ko": "그늘이·회피 반격 피해"
+     },
+     "values": [
+      "33.19%*4",
+      "35.92%*4",
+      "38.64%*4",
+      "42.45%*4",
+      "45.17%*4",
+      "48.30%*4",
+      "52.65%*4",
+      "57.01%*4",
+      "61.36%*4",
+      "65.99%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cosmos: Heavy Attack STA Cost",
+      "zh-tw": "黑咩·重擊耐力消耗",
+      "zh-cn": "黑咩·重击耐力消耗",
+      "ja": "黒メェ・重撃スタミナ消費",
+      "ko": "그늘이 · 강공격 스태미나 소모"
+     },
+     "values": [
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cosmos Rave Duration",
+      "zh-tw": "黑咩大暴走持續時間",
+      "zh-cn": "黑咩大暴走持续时间",
+      "ja": "黒メェ大暴走持続時間",
+      "ko": "그늘이의 대폭주 지속 시간"
+     },
+     "values": [
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Cosmos Rampage Cooldown",
+      "zh-tw": "黑咩·狂熱冷卻時間",
+      "zh-cn": "黑咩·狂热冷却时间",
+      "ja": "黒メェ・大暴れクールタイム",
+      "ko": "그늘이·광란 쿨타임"
+     },
+     "values": [
+      {
+       "en": "4s",
+       "zh-tw": "4秒",
+       "zh-cn": "4秒",
+       "ja": "4秒",
+       "ko": "4초"
+      },
+      {
+       "en": "4s",
+       "zh-tw": "4秒",
+       "zh-cn": "4秒",
+       "ja": "4秒",
+       "ko": "4초"
+      },
+      {
+       "en": "4s",
+       "zh-tw": "4秒",
+       "zh-cn": "4秒",
+       "ja": "4秒",
+       "ko": "4초"
+      },
+      {
+       "en": "4s",
+       "zh-tw": "4秒",
+       "zh-cn": "4秒",
+       "ja": "4秒",
+       "ko": "4초"
+      },
+      {
+       "en": "4s",
+       "zh-tw": "4秒",
+       "zh-cn": "4秒",
+       "ja": "4秒",
+       "ko": "4초"
+      },
+      {
+       "en": "4s",
+       "zh-tw": "4秒",
+       "zh-cn": "4秒",
+       "ja": "4秒",
+       "ko": "4초"
+      },
+      {
+       "en": "4s",
+       "zh-tw": "4秒",
+       "zh-cn": "4秒",
+       "ja": "4秒",
+       "ko": "4초"
+      },
+      {
+       "en": "4s",
+       "zh-tw": "4秒",
+       "zh-cn": "4秒",
+       "ja": "4秒",
+       "ko": "4초"
+      },
+      {
+       "en": "4s",
+       "zh-tw": "4秒",
+       "zh-cn": "4秒",
+       "ja": "4秒",
+       "ko": "4초"
+      },
+      {
+       "en": "4s",
+       "zh-tw": "4秒",
+       "zh-cn": "4秒",
+       "ja": "4秒",
+       "ko": "4초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000704,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Angry Cosmos",
+    "zh-tw": "生氣的黑咩",
+    "zh-cn": "生气的黑咩",
+    "ja": "黒メェ怒った！",
+    "ko": "화난 그늘이"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "During the Resonance Liberation Cosmos Rave, when Encore's HP is above 70%, DMG dealt is increased by 10%.",
+    "zh-tw": "共鳴解放黑咩大暴走期間，安可的生命高於70%時，傷害提升10%。",
+    "zh-cn": "共鸣解放黑咩大暴走期间，安可的生命高于70%时，伤害提升10%。",
+    "ja": "共鳴解放黒メェ大暴走発動中、アンコのHPが70%以上の時、ダメージが10%アップ。",
+    "ko": "공명 해방 그늘이의 대폭주가 지속되는 동안, 앙코의 HP가 70% 이상일 때, 피해가 10% 증가한다"
+   },
+   "summary": {
+    "en": "During the Resonance Liberation Cosmos Rave, when Encore's HP is above 70%, DMG dealt is increased by 10%.",
+    "zh-tw": "共鳴解放黑咩大暴走期間，安可的生命高於70%時，傷害提升10%。",
+    "zh-cn": "共鸣解放黑咩大暴走期间，安可的生命高于70%时，伤害提升10%。",
+    "ja": "共鳴解放黒メェ大暴走発動中、アンコのHPが70%以上の時、ダメージが10%アップ。",
+    "ko": "공명 해방 그늘이의 대폭주가 지속 기간 동안, 앙코의 HP가 70% 이상일 때, 피해가 10% 증가된다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000705,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Woolies Cheer Dance",
+    "zh-tw": "咩咩加油歌",
+    "zh-cn": "咩咩加油歌",
+    "ja": "メェメェ応援歌",
+    "ko": "음메음메 응원가"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When Resonance Skill Flaming Woolies or Resonance Skill Cosmos - Rampage is cast, Encore's Fusion DMG Bonus is increased by 10% for 10s.",
+    "zh-tw": "施放共鳴技能熱力羊咩或共鳴技能黑咩·狂熱時，安可的熱熔傷害加成提升10%，效果持續10秒。",
+    "zh-cn": "施放共鸣技能热力羊咩或共鸣技能黑咩·狂热时，安可的热熔伤害加成提升10%，效果持续10秒。",
+    "ja": "共鳴スキルアツアツ攻撃！または共鳴スキル黒メェ・大暴れ発動後、アンコの焦熱ダメージが10%アップ、10秒間持続。",
+    "ko": "공명 스킬 불꽃 양 또는 공명 스킬 그늘이·광란 발동 시, 앙코의 용융 피해 보너스가 10% 증가하며,  10초간 지속된다"
+   },
+   "summary": {
+    "en": "When Resonance Skill Flaming Woolies or Resonance Skill Cosmos - Rampage is cast, Encore's Fusion DMG Bonus is increased by 10% for 10s.",
+    "zh-tw": "施放共鳴技能熱力羊咩或共鳴技能黑咩·狂熱時，安可的熱熔傷害加成提升10%，效果持續10秒。",
+    "zh-cn": "施放共鸣技能热力羊咩或共鸣技能黑咩·狂热时，安可的热熔伤害加成提升10%，效果持续10秒。",
+    "ja": "共鳴スキルアツアツ攻撃！または共鳴スキル黒メェ・大暴れ発動後、アンコの焦熱ダメージが10%アップ、10秒間持続。",
+    "ko": "공명 스킬 불꽃 양 혹은 공명 스킬 그늘이 · 광란 발동 시, 앙코의 용융 피해 보너스가 10% 증가되며, 10초간 지속된다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000706,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Woolies Helpers",
+    "zh-tw": "咩咩幫手",
+    "zh-cn": "咩咩帮手",
+    "ja": "メェ、助けて！",
+    "ko": "양들의 도움"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Encore pounces at the enemies with Cosmos, dealing Fusion DMG.",
+    "zh-tw": "與黑咩一起從天而降，攻擊目標，造成熱熔傷害。",
+    "zh-cn": "与黑咩一起从天而降，攻击目标，造成热熔伤害。",
+    "ja": "黒メェと空中から落下して敵を攻撃し、焦熱ダメージを与える。",
+    "ko": "그늘이와 함께 하늘에서 떨어져 목표를 공격하고, 용융 피해를 가한다"
+   },
+   "summary": {
+    "en": "Deal Fusion DMG.",
+    "zh-tw": "造成熱熔傷害。",
+    "zh-cn": "造成热熔伤害。",
+    "ja": "焦熱ダメージを与える。",
+    "ko": "용융 피해을 입힌다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "100.00%",
+      "108.20%",
+      "116.40%",
+      "127.88%",
+      "136.08%",
+      "145.51%",
+      "158.63%",
+      "171.75%",
+      "184.87%",
+      "198.81%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000707,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Black & White Woolies",
+    "zh-tw": "黑白羊咩",
+    "zh-cn": "黑白羊咩",
+    "ja": "黒メェと白メェ",
+    "ko": "그늘이와 구름이"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Heavy Attack: Cloudy Frenzy\nWhen Encore's \"Mayhem\" is full, after casting a Heavy Attack, Encore will consume all \"Mayhem\" to enter the Mayhem state, reducing damage taken by 70%. Switching Characters does not interrupt the Mayhem state.\nAfter the Mayhem state ends, Encore will cast Cloudy Frenzy, dealing Fusion DMG, considered as Resonance Liberation damage.\n\nHeavy Attack: Cosmos Rupture\nDuring Cosmos Rave, when casting Heavy Attack, if \"Mayhem\" is full, Encore will consume all \"Mayhem\" to enter Cosmos' Mayhem state, reducing damage taken by 70%. Switching Characters does not interrupt the Cosmos' Mayhem state.\nAfter Cosmos' Mayhem state ends, Encore will cast Cosmos Rupture, dealing Fusion DMG, considered as Resonance Liberation DMG.\nMayhem\nEncore can hold up to 100 \"Mayhem\".\nWhen Normal Attack Wooly Attack hits a target, Encore restores \"Mayhem\".\nWhen Resonance Skill Flaming Woolies hits a target, Encore restores \"Mayhem\".\nWhen Resonance Skill Energetic Welcome hits a target, Encore restores \"Mayhem\".\nWhen Intro Skill Woolies Helpers hits a target, Encore restores \"Mayhem\".\nDuring the duration of Resonance Liberation Cosmos Rave, Encore restores \"Mayhem\" when hitting a target.",
+    "zh-tw": "重擊·白咩·失控之炎\n施放重擊時，若安可攢滿【失序值】，安可會消耗所有的【失序值】進入失序狀態，處於失序狀態時安可受到傷害降低70%，切換角色不會中斷失序狀態。\n失序狀態結束後，施放失控之炎，造成熱熔傷害，此次傷害為共鳴解放傷害。\n\n重擊·黑咩·暴走之炎\n黑咩大暴走期間，施放重擊時，若安可攢滿【失序值】，安可會消耗所有的【失序值】進入黑咩失序狀態，處於黑咩失序狀態時安可受到傷害降低70%，切換角色不會中斷黑咩失序狀態。\n黑咩失序狀態結束後，施放暴走之炎，造成熱熔傷害，此次傷害為共鳴解放傷害。\n\n失序值獲取規則\n【失序值】上限100點。\n常態攻擊羊咩出擊命中目標時，回復【失序值】。\n共鳴技能熱力羊咩命中目標時，回復【失序值】。\n共鳴技能熱情歡迎式命中目標時，回復【失序值】。\n變奏技能咩咩幫手命中目標時，回復【失序值】。\n共鳴解放黑咩大暴走持續期間命中目標時，回復【失序值】。",
+    "zh-cn": "重击·白咩·失控之炎\n施放重击时，若安可攒满【失序值】，安可会消耗所有的【失序值】进入失序状态，处于失序状态时安可受到伤害降低70%，切换角色不会中断失序状态。\n失序状态结束后，施放失控之炎，造成热熔伤害，此次伤害为共鸣解放伤害。\n\n重击·黑咩·暴走之炎\n黑咩大暴走期间，施放重击时，若安可攒满【失序值】，安可会消耗所有的【失序值】进入黑咩失序状态，处于黑咩失序状态时安可受到伤害降低70%，切换角色不会中断黑咩失序状态。\n黑咩失序状态结束后，施放暴走之炎，造成热熔伤害，此次伤害为共鸣解放伤害。\n\n失序值获取规则\n【失序值】上限100点。\n常态攻击羊咩出击命中目标时，回复【失序值】。\n共鸣技能热力羊咩命中目标时，回复【失序值】。\n共鸣技能热情欢迎式命中目标时，回复【失序值】。\n变奏技能咩咩帮手命中目标时，回复【失序值】。\n共鸣解放黑咩大暴走持续期间命中目标时，回复【失序值】。",
+    "ja": "重撃・白メェ・狂乱の炎\n【錯乱値】が満タンの時に重撃を使うと、アンコがすべての【錯乱値】を消費して錯乱状態に入る。錯乱状態では、アンコの被ダメージが70%軽減される。他のキャラクターに切り替えても、錯乱状態は終了しない。\n錯乱状態終了後、狂乱の炎を発動し、焦熱ダメージを与える。このダメージは共鳴解放ダメージと見なされる。\n\n重撃・黒メェ・暴走の炎\n黒メェ大暴走発動中、重撃を使うと、アンコがすべての【錯乱値】を消費して錯乱状態・黒メェに入る。錯乱状態・黒メェでは、アンコの被ダメージが70%軽減される。他のキャラクターに切り替えても、錯乱状態・黒メェは終了しない。\n錯乱状態・黒メェ状態終了時は暴走の炎を発動し、焦熱ダメージを与える。このダメージは共鳴解放ダメージと見なされる。\n\n錯乱値獲得方法\n【錯乱値】は最大100Pt。\n基本攻撃【メェ、出撃！】で敵に命中すると、【錯乱値】を回復。\n共鳴スキル【アツアツ攻撃！】で敵に命中すると、【錯乱値】を回復。\n共鳴スキル【アツアツお迎え！】で敵に命中すると、【錯乱値】を回復。\n変奏スキル【メェ、助けて！】で敵に命中すると、【錯乱値】を回復。\n共鳴解放【黒メェ大暴走】発動中に敵に命中すると、【錯乱値】を回復。",
+    "ko": "강공격 · 구름이 · 제어불가의 화염\n강공격 발동 시, 앙코의 「무질서 게이지」가 가득 차면 「무질서 게이지」를 전부 소모하고 무질서 상태로 진입할 수 있으며, 무질서 상태에서 앙코가 받는 피해가 70% 감소된다. 캐릭터를 교체해도 무질서 상태는 중단되지 않는다.\n무질서 상태가 종료되면 제어불가의 화염을 시전하여 용융 피해를 입힌다. 해당 피해는 공명 해방 피해로 적용된다.\n\n강공격·그늘이·폭주하는 화염\n그늘이의 대폭주 기간, 강공격 발동 시, 앙코의 「무질서 게이지」가 가득 차면 「무질서 게이지」를 전부 소모하고 그늘이의 무질서 상태로 진입할 수 있으며, 무질서 상태에서 앙코가 받는 피해가 70% 감소된다. 캐릭터를 교체해도 그늘이의 무질서 상태는 중단되지 않는다.\n그늘이의 무질서 상태가 끝나면 폭주하는 화염을 시전하여 용융 피해를 입힌다. 해당 피해는 공명 해방 피해로 적용된다.\n\n「무질서 게이지」 획득 규칙\n「무질서 게이지」 최대 누적 가능: 100pt\n기본 공격 그늘이와 구름이 출격이 목표에 명중할 시 「무질서 게이지」가 회복된다.\n공명 스킬 불꽃 양이 목표에 명중할 시 「무질서 게이지」가 회복된다.\n공명 스킬 열렬한 환영식이 목표에 명중할 시 「무질서 게이지」가 회복된다.\n변주 스킬 양들의 도움이 목표에 명중할 시 「무질서 게이지」가 회복된다.\n공명 해방 그늘이의 대폭주 지속 기간 동안 목표를 명중할 시 「무질서 게이지」가 회복된다"
+   },
+   "summary": {
+    "en": "Heavy Attack: Cloudy Frenzy\nWhen Encore's Mayhem is full, after casting a Heavy Attack, Encore will consume all Mayhem to enter the Mayhem state.\nAfter the Mayhem state ends, Encore will cast Cloudy Frenzy, dealing Fusion DMG.\n\nHeavy Attack: Cosmos Rupture\nDuring Cosmos Rave, when casting Heavy Attack, if Mayhem is full, Encore will consume all Mayhem to enter the Cosmos' Mayhem state.\nAfter the Cosmos' Mayhem state ends, Encore will cast Cosmos Rupture, dealing Fusion DMG.\n\nMayhem\nEncore can hold up to 100 Mayhem.\nEncore gains Mayhem through Normal Attack, Resonance Skill, Intro Skill, and Resonance Liberation.",
+    "zh-tw": "重擊·白咩·失控之炎\n施放重擊時，若安可攢滿【失序值】，安可會消耗所有的【失序值】進入失序狀態。\n失序狀態結束後，施放失控之炎，造成熱熔傷害。\n\n重擊·黑咩·暴走之炎\n黑咩大暴走期間，施放重擊時，若安可攢滿【失序值】，安可會消耗所有的【失序值】進入黑咩失序狀態。\n黑咩失序狀態結束後，施放暴走之炎，造成熱熔傷害。\n\n失序值獲取規則\n【失序值】上限100點。\n【失序值】的獲取途徑：常態攻擊、共鳴技能、變奏技能、共鳴解放。",
+    "zh-cn": "重击·白咩·失控之炎\n施放重击时，若安可攒满【失序值】，安可会消耗所有的【失序值】进入失序状态。\n失序状态结束后，施放失控之炎，造成热熔伤害。\n\n重击·黑咩·暴走之炎\n黑咩大暴走期间，施放重击时，若安可攒满【失序值】，安可会消耗所有的【失序值】进入黑咩失序状态。\n黑咩失序状态结束后，施放暴走之炎，造成热熔伤害。\n\n失序值获取规则\n【失序值】上限100点。\n【失序值】的获取途径：常态攻击、共鸣技能、变奏技能、共鸣解放。",
+    "ja": "重撃・白メェ・狂乱の炎\n【錯乱値】が満タンの時に重撃を使うと、アンコがすべての【錯乱値】を消費して錯乱状態に入る。\n錯乱状態終了後、狂乱の炎を発動し、焦熱ダメージを与える。\n\n重撃・黒メェ・暴走の炎\n黒メェ大暴走発動中、【錯乱値】が満タンの時に重撃を使うと、アンコがすべての【錯乱値】を消費して錯乱状態・黒メェに入る。\n錯乱状態・黒メェ状態終了時は暴走の炎を発動し、焦熱ダメージを与える。\n\n【錯乱値】の獲得について\n【錯乱値】は最大100Pt。\n【錯乱値】獲得方法：基本攻撃、共鳴スキル、変奏スキル、共鳴解放。",
+    "ko": "강공격 · 구름이 · 제어불가의 화염\n강공격 발동 시, 앙코의 「무질서 게이지」가 가득 차면 「무질서 게이지」를 모두 소모하고 무질서 상태로 진입할 수 있다.\n무질서 상태 종료 후, 제어불가의 화염을 발동하여 용융 피해를 입힌다.\n\n강공격 · 그늘이 · 폭주하는 화염\n그늘이의 대폭주 기간 동안, 강공격 발동 시, 앙코의 「무질서 게이지」가 가득 차면 「무질서 게이지」를 모두 소모하고 그늘이의 무질서 상태로 진입할 수 있다.\n그늘이의 무질서 상태 종료 후, 폭주하는 화염을 발동하여 용융 피해를 입힌다.\n\n무질서 게이지 획득 규칙\n「무질서 게이지」 최대 누적 가능: 100pt\n「무질서 게이지」 획득 방법: 기본 공격, 공명 스킬, 변주 스킬, 공명 해방"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Cloudy Frenzy Damage",
+      "zh-tw": "白咩·失控之炎傷害",
+      "zh-cn": "白咩·失控之炎伤害",
+      "ja": "白メェ・狂乱の炎ダメージ",
+      "ko": "구름이·제어불가의 화염 피해"
+     },
+     "values": [
+      "168.00%",
+      "181.77%",
+      "195.55%",
+      "214.83%",
+      "228.61%",
+      "244.45%",
+      "266.49%",
+      "288.53%",
+      "310.58%",
+      "334.00%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cosmos Rupture Damage",
+      "zh-tw": "黑咩·暴走之炎傷害",
+      "zh-cn": "黑咩·暴走之炎伤害",
+      "ja": "黒メェ・暴走の炎ダメージ",
+      "ko": "그늘이·폭주하는 화염 피해"
+     },
+     "values": [
+      "23.35%*6+249.08%",
+      "25.26%*6+269.51%",
+      "27.18%*6+289.93%",
+      "29.86%*6+318.53%",
+      "31.77%*6+338.95%",
+      "33.97%*6+362.44%",
+      "37.04%*6+395.12%",
+      "40.10%*6+427.80%",
+      "43.17%*6+460.48%",
+      "46.42%*6+495.21%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cloudy Frenzy Concerto Regen",
+      "zh-tw": "白咩·失控之炎回復協奏能量",
+      "zh-cn": "白咩·失控之炎回复协奏能量",
+      "ja": "白メェ・狂乱の炎協奏エネルギー獲得",
+      "ko": "구름이·제어불가의 화염으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cosmos Rupture Concerto Regen",
+      "zh-tw": "黑咩·暴走之炎回復協奏能量",
+      "zh-cn": "黑咩·暴走之炎回复协奏能量",
+      "ja": "黒メェ・暴走の炎協奏エネルギー獲得",
+      "ko": "그늘이·폭주하는 화염으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000708,
+   "type": 7,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Skillful Cooking",
+    "zh-tw": "巧手烹調",
+    "zh-cn": "巧手烹调",
+    "ja": "調理の達人",
+    "ko": "요리의 달인"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Has a chance to produce special dishes when cooking.",
+    "zh-tw": "當前角色烹飪時有機率產出特色料理",
+    "zh-cn": "当前角色烹饪时有概率产出特色料理",
+    "ja": "料理を作成する時、一定の確率で特別な料理を獲得できる。",
+    "ko": "현재 캐릭터가 요리할 때 일정 확률로 특색 요리를 획득할 수 있다"
+   }
+  },
+  {
+   "id": 1000709,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Thermal Field",
+    "zh-tw": "熱場",
+    "zh-cn": "热场",
+    "ja": "アツアツステージ！",
+    "ko": "워밍업"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Encore generates a Thermal Field centered around skill target, with a radius of 3m. Targets inside the Thermal Field are continuously burned, suffering Fusion DMG equal to 176.76% of Encore's ATK every 1.5s for 6s.",
+    "zh-tw": "以技能目標為中心，生成半徑3米的地炎。 地炎將持續灼燒範圍內的目標，每1.5秒後造成安可176.76%攻擊的熱熔傷害，持續6秒。",
+    "zh-cn": "以技能目标为中心，生成半径3米的地炎。地炎将持续灼烧范围内的目标，每1.5秒后造成安可176.76%攻击的热熔伤害，持续6秒。",
+    "ja": "スキルの目標を中心に、半径3メートルの炎を生成する。炎は範囲内の敵を継続的に燃やし、1.5秒ごとに、アンコの攻撃の176.76%の焦熱ダメージを与え、持続時間6秒。",
+    "ko": "스킬 목표를 중심으로 반경 3m의 「대지의 불길」이 생성된다. 「대지의 불길」은 범위 내의 적을 불태우며 1.5초마다 앙코 공격력의 176.76%에 해당하는 용융 피해를 입히며, 6초간 지속된다"
+   },
+   "summary": {
+    "en": "Generate a Thermal Field, dealing Fusion DMG equal to 176.76% of Encore's ATK every 1.5s.",
+    "zh-tw": "生成地炎，每1.5秒後造成安可176.76%攻擊的熱熔傷害。",
+    "zh-cn": "生成地炎，每1.5秒后造成安可176.76%攻击的热熔伤害。",
+    "ja": "地面に炎を生成し、1.5秒ごとにアンコ攻撃力176.76%の焦熱ダメージを与える。",
+    "ko": "대지의 불길이 생성되어 1.5초마다 앙코 공격력의 176.76%에 해당하는 용융 피해를 입힌다"
+   },
+   "coopText": {
+    "en": "Generate a Thermal Field centered around the skill target with a radius of 3m. Targets inside the Thermal Field are continuously burned, receiving Fusion DMG equal to 176.76% of Encore's ATK every 1.5s for 6s.",
+    "zh-tw": "以技能目標為中心，生成半徑3米的地炎。 地炎將持續灼燒範圍內的目標，每1.5秒造成安可176.76%攻擊的熱熔傷害，持續6秒。",
+    "zh-cn": "以技能目标为中心，生成半径3米的地炎。地炎将持续灼烧范围内的目标，每1.5秒后造成安可176.76%攻击的热熔伤害，持续6秒。",
+    "ja": "スキルの目標を中心に、地面に半径3メートルの炎を生成し、継続的に範囲内の敵を燃やす。1.5秒ごとにアンコ攻撃力176.76%の焦熱ダメージを与え、6秒間持続。",
+    "ko": "스킬 목표를 중심으로 반경 3m의 「대지의 불길」이 생성된다. 「대지의 불길」은 범위 내의 적을 지속적으로 불태우며 1.5초마다 앙코 공격력의 176.76%에 해당하는 용융 피해를 입히며, 6초간 지속된다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1000710,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Rectifier",
+    "zh-tw": "諧度破壞·音感儀",
+    "zh-cn": "谐度破坏·音感仪",
+    "ja": "協和破壊・増幅器",
+    "ko": "조화도 파괴 · 증폭기"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Fusion DMG Bonus+",
+    "zh-tw": "熱熔傷害加成提升",
+    "zh-cn": "热熔伤害加成提升",
+    "ja": "焦熱ダメージアップ",
+    "ko": "용융 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Fusion DMG Bonus increased by 1.80%.",
+    "zh-tw": "熱熔傷害加成提升1.80%",
+    "zh-cn": "热熔伤害加成提升1.80%",
+    "ja": "焦熱ダメージ1.80%アップ",
+    "ko": "용융 피해 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 23,
+    "key": "DamageChangeElement2",
+    "names": {
+     "en": "Fusion DMG Bonus",
+     "zh-tw": "熱熔傷害加成",
+     "zh-cn": "热熔伤害加成",
+     "ja": "焦熱ダメージアップ",
+     "ko": "용융 피해 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Fusion DMG Bonus+",
+    "zh-tw": "熱熔傷害加成提升",
+    "zh-cn": "热熔伤害加成提升",
+    "ja": "焦熱ダメージアップ",
+    "ko": "용융 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Fusion DMG Bonus increased by 1.80%.",
+    "zh-tw": "熱熔傷害加成提升1.80%",
+    "zh-cn": "热熔伤害加成提升1.80%",
+    "ja": "焦熱ダメージ1.80%アップ",
+    "ko": "용융 피해 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 23,
+    "key": "DamageChangeElement2",
+    "names": {
+     "en": "Fusion DMG Bonus",
+     "zh-tw": "熱熔傷害加成",
+     "zh-cn": "热熔伤害加成",
+     "ja": "焦熱ダメージアップ",
+     "ko": "용융 피해 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Fusion DMG Bonus+",
+    "zh-tw": "熱熔傷害加成提升",
+    "zh-cn": "热熔伤害加成提升",
+    "ja": "焦熱ダメージアップ",
+    "ko": "용융 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Fusion DMG Bonus increased by 4.20%.",
+    "zh-tw": "熱熔傷害加成提升4.20%",
+    "zh-cn": "热熔伤害加成提升4.20%",
+    "ja": "焦熱ダメージ4.20%アップ",
+    "ko": "용융 피해 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 23,
+    "key": "DamageChangeElement2",
+    "names": {
+     "en": "Fusion DMG Bonus",
+     "zh-tw": "熱熔傷害加成",
+     "zh-cn": "热熔伤害加成",
+     "ja": "焦熱ダメージアップ",
+     "ko": "용융 피해 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Fusion DMG Bonus+",
+    "zh-tw": "熱熔傷害加成提升",
+    "zh-cn": "热熔伤害加成提升",
+    "ja": "焦熱ダメージアップ",
+    "ko": "용융 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Fusion DMG Bonus increased by 4.20%.",
+    "zh-tw": "熱熔傷害加成提升4.20%",
+    "zh-cn": "热熔伤害加成提升4.20%",
+    "ja": "焦熱ダメージ4.20%アップ",
+    "ko": "용융 피해 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 23,
+    "key": "DamageChangeElement2",
+    "names": {
+     "en": "Fusion DMG Bonus",
+     "zh-tw": "熱熔傷害加成",
+     "zh-cn": "热熔伤害加成",
+     "ja": "焦熱ダメージアップ",
+     "ko": "용융 피해 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Wooly's Fairy Tale",
+    "zh-tw": "羊咩的童話書",
+    "zh-cn": "羊咩的童话书",
+    "ja": "メェの絵本",
+    "ko": "그늘이와 구름이의 동화책"
+   },
+   "text": {
+    "en": "When Basic Attack hits a target, Encore's Fusion DMG Bonus is increased by 3%, stacking up to 4 time(s) for 6s.",
+    "zh-tw": "普攻命中目標時，熱熔傷害額外提升3%，可疊加4層，持續6秒。",
+    "zh-cn": "普攻命中目标时，热熔伤害加成额外提升3%，可叠加4层，持续6秒。",
+    "ja": "通常攻撃が敵に命中すると、焦熱ダメージが3%アップ、最大4スタック、6秒間持続。",
+    "ko": "일반 공격이 목표에 명중 시 용융 피해 보너스가 추가로 3% 증가되고, 4스택 중첩이 가능하며, 6초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001203,
+     "names": {
+      "en": "Encore's Waveband",
+      "zh-tw": "安可的回音頻段",
+      "zh-cn": "安可的回音频段",
+      "ja": "アンコの反響の周波帯",
+      "ko": "앙코의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Sheep-counting Lullaby",
+    "zh-tw": "數羊安眠曲",
+    "zh-cn": "数羊安眠曲",
+    "ja": "メェの子守唄",
+    "ko": "양세기 수면곡"
+   },
+   "text": {
+    "en": "Encore additionally restores 10 Resonance Energy when casting Basic Attack Wooly Strike or Resonance Skill Energetic Welcome. This can be triggered once every 10s.",
+    "zh-tw": "施放普攻咩咩或共鳴技能熱情歡迎式時，額外回復10點共鳴能量，每10秒可觸發1次。",
+    "zh-cn": "施放普攻咩咩或共鸣技能热情欢迎式时，额外回复10点共鸣能量，每10秒可触发1次。",
+    "ja": "通常攻撃メェメェまたは共鳴スキルアツアツお迎え！を発動すると、共鳴エネルギーを10Pt獲得し、10秒ごとに1回発動可能。",
+    "ko": "일반 공격 메에메에 혹은 공명 스킬 열렬한 환영식 발동 시 추가로 공명 에너지 10pt를 회복하며, 10초마다 1회 발동된다"
+   },
+   "materials": [
+    {
+     "id": 10001203,
+     "names": {
+      "en": "Encore's Waveband",
+      "zh-tw": "安可的回音頻段",
+      "zh-cn": "安可的回音频段",
+      "ja": "アンコの反響の周波帯",
+      "ko": "앙코의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Fog? The Black Shores!",
+    "zh-tw": "迷霧？黑海岸！",
+    "zh-cn": "迷雾？黑海岸！",
+    "ja": "迷霧？黒海岸！",
+    "ko": "안개? 검은해안!"
+   },
+   "text": {
+    "en": "The DMG multiplier of Heavy Attack Cloudy Frenzy and Heavy Attack Cosmos Rupture is increased by 40%.",
+    "zh-tw": "重擊白咩·失控之炎、重擊黑咩·暴走之炎的傷害提升40%。",
+    "zh-cn": "重击白咩·失控之炎、重击黑咩·暴走之炎的伤害倍率提升40%。",
+    "ja": "重撃白メェ・狂乱の炎と重撃黒メェ・暴走の炎のダメージ倍率が40%アップ。",
+    "ko": "강공격 구름이 · 제어불가의 화염 및 강공격 그늘이 · 폭주하는 화염의 피해 배율이 40% 상승한다"
+   },
+   "materials": [
+    {
+     "id": 10001203,
+     "names": {
+      "en": "Encore's Waveband",
+      "zh-tw": "安可的回音頻段",
+      "zh-cn": "安可的回音频段",
+      "ja": "アンコの反響の周波帯",
+      "ko": "앙코의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Adventure? Let's go!",
+    "zh-tw": "冒險？好有趣！",
+    "zh-cn": "冒险？好有趣！",
+    "ja": "冒険？楽しい！",
+    "ko": "모험? 재밌어!"
+   },
+   "text": {
+    "en": "Heavy Attack Cosmos Rupture increases the Fusion DMG Bonus of all team members by 20% for 30s.",
+    "zh-tw": "施放重擊黑咩·暴走之炎時，隊伍中的角色熱熔傷害加成提升20%，效果持續30秒。",
+    "zh-cn": "施放重击黑咩·暴走之炎时，队伍中的角色热熔伤害加成提升20%，效果持续30秒。",
+    "ja": "重撃黒メェ・暴走の炎を使う時、チーム内全員の焦熱ダメージが20%アップ、30秒間持続。",
+    "ko": "강공격 그늘이·폭주하는 화염 발동 시, 파티 내의 캐릭터 용융 피해가 추가로 20% 증가하며, 30초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001203,
+     "names": {
+      "en": "Encore's Waveband",
+      "zh-tw": "安可的回音頻段",
+      "zh-cn": "安可的回音频段",
+      "ja": "アンコの反響の周波帯",
+      "ko": "앙코의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "Hero Takes the Stage!",
+    "zh-tw": "聚光燈，勇士登場！",
+    "zh-cn": "聚光灯，勇士登场！",
+    "ja": "騎士の登場だ！",
+    "ko": "주목주목, 용사 등장!"
+   },
+   "text": {
+    "en": "Resonance Skill DMG Bonus is increased by 35%.",
+    "zh-tw": "共鳴技能的傷害提升35%。",
+    "zh-cn": "共鸣技能伤害加成提升35%。",
+    "ja": "共鳴スキルのダメージ35%アップ。",
+    "ko": "공명 스킬 피해 보너스가 35% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001203,
+     "names": {
+      "en": "Encore's Waveband",
+      "zh-tw": "安可的回音頻段",
+      "zh-cn": "安可的回音频段",
+      "ja": "アンコの反響の周波帯",
+      "ko": "앙코의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "Woolies Save the World!",
+    "zh-tw": "羊咩，拯救世界！",
+    "zh-cn": "羊咩，拯救世界！",
+    "ja": "メェが、世界を救う！",
+    "ko": "그늘이와 구름이가 세계를 구한다!"
+   },
+   "text": {
+    "en": "During Resonance Liberation Cosmos Rave, Encore gains 1 stack(s) of \"Lost Lamb\" every time she deals damage, each stack increasing her ATK by 5% for 10s, stacking up to 5 time(s).",
+    "zh-tw": "共鳴解放黑咩大暴走期間，每次造成傷害為自身疊加1層【迷失羔羊】，每層使攻擊提升5%，效果持續10秒，最多可以疊加5層。",
+    "zh-cn": "共鸣解放黑咩大暴走期间，每次造成伤害为自身叠加1层【迷失羔羊】，每层使攻击提升5%，效果持续10秒，最多可以叠加5层。",
+    "ja": "共鳴解放黒メェ大暴走発動中、ダメージを与える度自身に【彷徨う子羊】を1スタック付与する。1スタックごとに攻撃力が5%アップ、10秒間持続、最大5スタック。",
+    "ko": "공명 해방 그늘이의 대폭주 기간 동안 입히는 피해마다 자신에게 1스택의 「길 잃은 새끼양」을 중첩하며 매 스택의 공격력이 5% 증가하며 최대 5스택까지 중첩이 가능하며, 10초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001203,
+     "names": {
+      "en": "Encore's Waveband",
+      "zh-tw": "安可的回音頻段",
+      "zh-cn": "安可的回音频段",
+      "ja": "アンコの反響の周波帯",
+      "ko": "앙코의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1203,
+   "profile": {
+    "birthday": {
+     "en": "March 21st",
+     "zh-tw": "3月21日",
+     "zh-cn": "3月21日",
+     "ja": "3月21日",
+     "ko": "3월 21일"
+    },
+    "gender": {
+     "en": "Female",
+     "zh-tw": "女",
+     "zh-cn": "女",
+     "ja": "女",
+     "ko": "여성"
+    },
+    "birthplace": {
+     "en": "New Federation",
+     "zh-tw": "新聯邦",
+     "zh-cn": "新联邦",
+     "ja": "ネオユニオン",
+     "ko": "신 연방"
+    },
+    "affiliation": {
+     "en": "The Black Shores",
+     "zh-tw": "黑海岸",
+     "zh-cn": "黑海岸",
+     "ja": "ブラックショア",
+     "ko": "검은 해안"
+    },
+    "introduction": {
+     "en": "A girl accompanied by one black and one white Wooly. Encore, consultant from the Black Shores, dreams of creating happy stories with candies, fairy tales, and her imagination.",
+     "zh-tw": "與黑白羊咩玩偶為伴的小女孩，黑海岸客卿安可，渴望用糖果、童話和幻想創造有著幸福結局的故事。",
+     "zh-cn": "与黑白羊咩玩偶为伴的小女孩，黑海岸客卿安可，渴望用糖果、童话和幻想创造有着幸福结局的故事。",
+     "ja": "ブラックショアの協力者で、二色の羊のおもちゃと一緒に行動する少女。\n飴と童話と幻想で幸せな物語を作ることが夢。",
+     "ko": "앙코의 곁에는 항상 그늘이와 구름이, 두 개의 양 인형이 함께 한다. 검은 해안의 멤버인 앙코는 캔디, 동화, 환상을 잔뜩 넣어 해피엔딩 이야기를 만드는 걸 좋아한다"
+    },
+    "resonanceAbility": {
+     "en": "Wooly-Counting Game",
+     "zh-tw": "數羊遊戲",
+     "zh-cn": "数羊游戏",
+     "ja": "メェとの戯れ",
+     "ko": "양세기 게임"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Evaluation Basis: [Resonance Assessment 1631-G]\nThe exact time of Resonator Encore's Awakening remains uncertain. According to Encore's reports and resonance inspection, the sheep-like entities that accompany her are considered to be manifestations of her imagination and psychological state. They are believed to represent her Forte abilities.\n\nEncore's Resonance Assessment was found to be influenced by the collective emotion in the testing environment, exhibiting a strong Syntony response. The cause of her Awakening remains unconfirmed.\n\nEncore bears a Tacet Mark on her upper back, and Post-Awakening examinations have revealed minor physical mutations, including wool-like hair tips. In times of heightened emotional states, she may also manifest sheep-like horns, requiring caution from testing personnel.\n\nAnalysis of test samples has revealed a non-convergent Rabelle's Curve with a noticeable periodic waveform, which classifies Encore as a Congenital Resonator.",
+     "zh-tw": "鑑定依據：【頻譜檢測報告RA-1631G】\n無明確共鳴時間，主訴與其伴遊的羊形實體為其「朋友」。根據共鳴檢測結果及對象自述，羊形實體或為幻想的現實投射，是對象共鳴能力的表徵。\n值得一提的是，對象的共鳴頻譜檢測結果受到其所處場域集體性情緒影響，檢測圖與擬情緒頻率波動區間接近，測試有較強的諧振反應，但無法完全確認共鳴源。\n對象聲痕位於背上部，共鳴後部分體徵發生輕微變化，頭髮尾端呈現羊毛狀，蓬鬆、柔軟，在瀕臨情緒閾值極點時或出現羊角，檢驗人員應當小心處置。\n受試樣本的拉貝爾曲線不具收斂性，具有顯著週期性特徵，檢測結果判斷為先天型共鳴者。",
+     "zh-cn": "鉴定依据：【频谱检测报告RA-1631G】\n无明确共鸣时间，主诉与其伴游的羊形实体为其“朋友”。根据共鸣检测结果及对象自述，羊形实体或为幻想的现实投射，是对象共鸣能力的表征。\n值得一提的是，对象的共鸣频谱检测结果受到其所处场域集体性情绪影响，检测图与拟情绪频率波动区间接近，测试有较强的谐振反应，但无法完全确认共鸣源。\n对象声痕位于背上部，共鸣后部分体征发生轻微变化，头发尾端呈现羊毛状，蓬松、柔软，在濒临情绪阈值极点时或出现羊角，检验人员应当小心处置。\n受试样本的拉贝尔曲线不具收敛性，具有显著周期性特征，检测结果判断为先天型共鸣者。",
+     "ja": "【周波数測定報告】\n測定材料：【周波数スペクトル報告RA1631-G】\n共鳴時間不明。被験者は共同行動を取る羊形のオブジェクトを「友達」と呼ぶ。測定結果と説明結果を鑑みて、当該オブジェクトは妄想の具現化であり、共鳴能力の産物と確認。\n音痕は上背部にある。共鳴後、身体における物理的な変化として、髪の末端が「羊毛」のように柔らかくなった。感情が昂った際は「羊の角」が頭上に出現するため、要注意。\n特筆すべき点は、被験者の周波数スペクトル表示は周囲の環境に影響される。共振現象は強いが共鳴源の完全特定には至っていない。\nラベル曲線に収束がなく、明確な周期性特徴を示したため、先天型共鳴者と認定する。",
+     "ko": "감정 결과: 「주파수 그래프 리포트RA-1631G」\n명확한 공명 시간이 없으며 함께 여행하는 양 모양의 실체를 「친구」라고 주장한다. 공명 검사 결과 및 대상의 진술에 따르면 양 모양의 실체 혹은 어쩌면 환상의 현실 투사는 대상의 공명 어빌리티의 특징이다.\n대상의 공명 스펙트럼 테스트 결과는 해당 영역의 집단적 정서에 영향을 받으며 테스트 그래프는 유사 감정 주파수의 변동 구간에 가깝다는 점에 대해 언급할 가치가 있다.\n테스트 시 강한 공진 반응을 보이지만 정확한 공명의 기원을 알 수 없다.\n대상의 성흔은 등 윗부분에 위치하며 공명 후 일부 체질에 약간의 변화가 생기며, 머리카락의 끝은 양털 모양으로 푹신하고 부드러우며 감정 한계치에 직면하면 뿔이 나타날 수 있으니, 검사관은 조심스럽게 처리해야 한다.\n라벨 곡선 그래프 그래프에 수렴성이 없고 주기성이 뚜렷한 것으로 보아 선천성 공명자로 판단된다"
+    },
+    "overclockDiagnosticReport": {
+     "en": "Resonator Encore's waveform graph shows zigzag fluctuations. The pattern of Time Domain is irregular. Both the upper and lower peak values are high and manifest proximity to the Criticality level. The waveform displays segments of partial fuzziness and abnormal waveform can be seen.\n\nResonant Criticality: relatively high, combined with low stability. Risk of Overclocking is significant.\n\nIt is recommended to contact her guardian for routine examinations and provide psychological intervention if necessary.\n\nScribbled annotation: Encore says Aalto is NOT her guardian! Don't want examinations! She likes stories better!\n\nAnnotation to the annotation: Please be good, little one. We have candies for you if you want some.",
+     "zh-tw": "受試樣本波形檢測圖呈現非週期性鋸齒形波動，上下峰值較高，波形呈現部分模糊狀態，可見異常波形。\n診斷結果：超頻臨界值較高，但穩定性較低，超頻風險較大。\n建議聯繫監護人對其進行定期檢查，並在必要時介入心理干預。\n歪歪扭扭的備註：都說了秋水不是安可的監護人！安可也不喜歡亂七八糟的檢查，講故事倒是可以！\n備註旁的備註：作為大人的建議，安可還是乖乖聽話，才有糖吃哦。",
+     "zh-cn": "受试样本波形检测图呈现非周期性锯齿形波动，上下峰值较高，波形呈现部分模糊状态，可见异常波形。\n诊断结果：超频临界值较高，但稳定性较低，超频风险较大。\n建议联系监护人对其进行定期检查，并在必要时介入心理干预。\n歪歪扭扭的备注：都说了秋水不是安可的监护人！安可也不喜欢乱七八糟的检查，讲故事倒是可以！\n备注旁的备注：作为大人的建议，安可还是乖乖听话，才有糖吃哦。",
+     "ja": "【オーバークロック診断報告】\n波形は不規則ジグザグ状。波高値が高く、波形に一部もやが観測され、異常波形あり。\n診断結果：オーバークロック域は広いが安定性に欠け、オーバークロックリスクが高い。\n保護者と連絡し定期検診させ、必要な場合に限りカウンセリングを推奨。\n歪な追記：だからアールトはアンコの保護者じゃない！検査もいや！でもお話聞きたい！\n追記の追記：大人として言わせてもらおう。ちゃんと話を聞いた方が飴ちゃんを貰えるよ。",
+     "ko": "테스트 샘플의 파형 테스트 그래프는 비주기적인 톱니 모양의 파동을 나타내며, 위아래 피크 값이 높고 파형이 부분적으로 흐릿한 상태를 나타내며 비정상적인 파형을 볼 수 있다.\n진단 결과: 오버클럭 임계치는 높지만, 안정성이 낮아 오버클럭 위험이 크다.\n보호자에게 연락하여 정기적인 검진을 받고 필요한 경우 심리적 개입을 권장한다.\n 비뚤비뚤한 메모: 알토는 앙코의 보호자가 아니라니까! 앙코도 이런 엉망진창인 검사는 좋아하지 않아! 다만, 스토리텔링은 괜찮아!\n 비고 옆에 비고: 어른으로서 조언하자면 앙코가 말을 잘 들어야 사탕을 먹을 수 있어"
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Shi Haku",
+      "zh-tw": "皛四白",
+      "zh-cn": "皛四白",
+      "ja": "Shi Haku",
+      "ko": "Shi Haku"
+     },
+     "ja": {
+      "en": "Ibuki Chikano",
+      "zh-tw": "伊吹誓乃",
+      "zh-cn": "伊吹誓乃",
+      "ja": "伊吹誓乃",
+      "ko": "Ibuki Chikano"
+     },
+     "ko": {
+      "en": "Lee Serena",
+      "zh-tw": "Lee Serena",
+      "zh-cn": "Lee Serena",
+      "ja": "Lee Serena",
+      "ko": "이세레나"
+     },
+     "en": {
+      "en": "Carina Reeves",
+      "zh-tw": "Carina Reeves",
+      "zh-cn": "Carina Reeves",
+      "ja": "Carina Reeves",
+      "ko": "Carina Reeves"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 120301,
+     "title": {
+      "en": "Let's be Friends!",
+      "zh-tw": "提個問題，交個朋友",
+      "zh-cn": "提个问题，交个朋友",
+      "ja": "友達になろう！",
+      "ko": "문제를 제기하고, 친구를 사귀세요"
+     },
+     "text": {
+      "en": "\"If you've got questions that can't be solved, no worries, just ask Encore for help! If you've got answers that feel out of grasp, no worries, just ask Encore to help! If there are places you can't reach... still, no worries, let's all shout that name together—'Encore'!\"\n\nFor those new to the Black Shores, please don't let the eerily beautiful Blake Bloom and the organization's unique way of doing \"horticulture\" throw you off.\n\nWith Little Encore by your side, any doubts will be dispelled by her warm and enthusiastic greetings. She is passionate, confident, and truly genuine. This charming friend will make sure your journey is anything but dull. Just remember to fully immerse yourself in those intimate moments with Encore's Woolies — Oh! Apologies if Cosmos accidentally bumps into you, it just tends to get a little too... excited. But no need to worry, not a single scratch will be left on your beautiful face, really.\n\nVisitors from afar, please cast all your worries aside, clear your minds, and listen to Encore's captivating stories. It's safe to accept her little gifts — usually handmade by herself. But if, by chance, the gift turns out to be some sweets, or... well, food, just make sure you're ready for its \"bold look.\" Though, truth be told, if you close your eyes while eating, you might be surprised to find it's not half bad.\n\nEncore is always a delightful companion. With her, your journey will be filled with boundless excitement and treasures. She'll take your hand and guide you through every nook and cranny of the world. Worried about Tacet Discords? Fear not. Encore isn't the average little girl who'd hide behind the adults. With a little bit of her flames, any Tacet Discords would be turned into ashes. Now, what if she accidentally sets your hair on fire? Encore assures you she'll be more careful next time! After all, changing your hairstyle every once in a while doesn't sound like a bad idea, does it?\n\nCome now, let's join Encore in the great adventure. Trust me, there's nothing in the Black Shores more enjoyable than this. Of course, you'll need to be fully prepared. Take a deep breath now, count to three, and ask yourself — Are you ready?",
+      "zh-tw": "「如果你有解決不了的問題，沒關係，找安可就好啦！如果你有得不到的答案，沒關係，找安可就好啦！如果你有去不了的地方……還是沒關係，讓我們大喊那個名字——『安可』！」\n初次到訪黑海岸的旅者啊，請不要憂心那瑰異的黑花和離奇的「園藝」學問，安可會來到你的身邊、解答你的疑惑，帶著她熱切的招呼，熱烈、霸道、不容置疑。\n這位有點莽撞的可愛的朋友，絕不會讓你的旅途枯燥乏味，但為了保證旅行順利，也煩請旅者們務必放下那點成年人裝模做樣的架子，盡情體驗與安可的羊咩玩偶們親密接觸的瞬間——哦……抱歉，黑咩不是有意撞到你的，它只是有點……過分熱情，不不，不用擔心，它沒有在你美麗的小臉留下任何一點抓痕，絕對沒有。\n遠道而來的訪客啊，請拋棄來自世俗的煩憂，沉下心來，聽聽安可的那些有趣的故事吧，你可以接受她的小禮物——通常是她自己做的，但如果這禮物是一些小甜點，或者……呃……食物，請事先確保你願意忍受它「充滿想像力」的造型。不過說實在的，閉上眼睛吃的話味道還算不錯。\n安可會是一個很好的朋友，與她同行，你的旅程將會被無處不在的探險與寶藏包圍，她會牽起你的手，帶你踏遍寰宇的每個角落。殘象？放一萬個心，安可向來不是需要躲在大人身後的小女孩，一團火焰，殘象不見，不小心點燃了你的頭髮？下次、下次注意！偶爾換個時髦的爆炸頭不是挺好的嘛？\n來吧，加入的安可的冒險，相信我，黑海岸裡沒有比這更有樂子的事了。\n當然、當然，你得做好準備，現在深呼吸，倒數三個數，仔細想想，你真的——做好準備了嗎？",
+      "zh-cn": "“如果你有解决不了的问题，没关系，找安可就好啦！如果你有得不到的答案，没关系，找安可就好啦！如果你有去不了的地方……还是没关系，让我们大喊那个名字——‘安可’！”\n初次到访黑海岸的旅者啊，请不要忧心那瑰异的黑花和离奇的“园艺”学问，安可会来到你的身边、解答你的疑惑，带着她热切的招呼，热烈、霸道、不容置疑。\n这位有点莽撞的可爱的朋友，绝不会让你的旅途枯燥乏味，但为了保证旅行顺利，也烦请旅者们务必放下那点成年人装模做样的架子，尽情体验与安可的羊咩玩偶们亲密接触的瞬间——哦……抱歉，黑咩不是有意撞到你的，它只是有点……过分热情，不不，不用担心，它没有在你美丽的小脸留下任何一点抓痕，绝对没有。\n远道而来的访客啊，请抛弃来自世俗的烦忧，沉下心来，听听安可的那些有趣的故事吧，你可以接受她的小礼物——通常是她自己做的，但如果这礼物是一些小甜点，或者……呃……食物，请事先确保你愿意忍受它“充满想象力”的造型。不过说实在的，闭上眼睛吃的话味道还算不错。\n安可会是一个很好的朋友，与她同行，你的旅程将会被无处不在的探险与宝藏包围，她会牵起你的手，带你踏遍寰宇的每个角落。残象？放一万个心，安可向来不是需要躲在大人身后的小女孩，一团火焰，残象不见，不小心点燃了你的头发？下次、下次注意！偶尔换个时髦的爆炸头不是挺好的嘛？\n来吧，加入的安可的冒险，相信我，黑海岸里没有比这更有乐子的事了。\n当然、当然，你得做好准备，现在深呼吸，倒数三个数，仔细想想，你真的——做好准备了吗？",
+      "ja": "「解決できない問題でも大丈夫！アンコにお任せ！答えが見つからなくても大丈夫！アンコにお任せ！そしてそして……行けない場所があったら何と！またまた大丈夫！アンコの名前を～大声で呼んでね！」\nブラックショアを訪ねた旅人よ。その奇妙な黒花と、奇妙な「庭造り」を忘れよう。アンコが傍に行き、問題に答え、誰にも拒めない挨拶をしてくれるから。\nこのちょっとだけお茶目で可愛い友人が、その旅を面白くすることを保証しよう。しかし、そのために成年故の無駄なプライドを捨てていただこう。アンコの羊のおもちゃと目一杯遊んで……おっと、黒メェが。わざとじゃないんだ。少し……情熱的過ぎてぶつかっただけ。顔に傷痕なんて残してないよ、決して。\nはるばる旅路を越えやってきたお客さん。つまらぬ煩悩を一旦捨てて、アンコの面白い話を聞いてみよう。おまけにプレゼントも……普通は、彼女の手作りだ。しかし、デザートやスナックの類なら……まず、その「創造的な」外見を受け入れよう。でも正直、目を閉じて食べてみれば意外といけるよ？\nアンコはいい友人になれるさ。彼女と同行すれば、数え切れない探検と宝物をいただけるだろう。残像？安心安心。彼女は大人の後ろで震えるような子供じゃない。ちょっとした火を振るって退治してやるのさ。髪の毛が燃えた？こ、今度は大丈夫！それに、いけたアフロも案外悪くないね？\nさあさ、アンコの冒険に加わろうじゃないか。ブラックショアに、これ以上の遊びはない。\n勿論勿論、ちゃんと準備するんだよ。深呼吸して、三つ数えて、はい、答えてくれ。本当に……準備できたか？",
+      "ko": "「만약 당신이 해결할 수 없는 문제가 있다면, 앙코를 찾으면 된다! 만약 당신이 문제의 답안을 잘 모르겠다면, 앙코를 찾으면 된다! 만약 당신이 갈 수 없는 곳이 있다면... 그래도 괜찮다. 그땐 앙코의 이름을 외치면 된다!」\n검은 해안을 처음 방문하는 여행자여, 그 기이한 검은 꽃과 수상한 「원예」 지식에 대해 걱정하지 마라. 앙코가 당신의 곁으로 와서 궁금증을 풀어줄 것이다. 그녀는 쾌활한 인사와 함께 직진으로 다가올 게 틀림없다.\n조금은 무모하고 귀여운 이 친구는 당신의 여행을 절대 지루하게 하지 않을 것이다. 하지만 순조로운 여행을 위해 어른 티를 내려놓기를 바란다. 앙코의 그늘이, 구름이와 친해지는 순간, 아... 미안하군, 그늘이는 일부로 당신에게 부딪친 게 아니라, 조금... 열정적, 아니, 아니 걱정 마라. 그늘이는 절대 당신의 얼굴에 흉터를 내지 않는다. 절대로!\n멀리서 온 방문객이여, 속세의 번뇌를 버리고, 마음을 가라앉히고, 앙코의 재미있는 이야기를 들어보라. 그녀의 작은 선물도 받을 수 있다. 앙코가 직접 만든 것이지만, 만약 이 선물이 디저트라면, 혹은... 음... 음식이라면, 우선 「기발한 아이디어」의 모양이리라 각오해야 한다. 솔직히 눈을 감고 먹으면 맛은 괜찮은 편이다.\n앙코는 분명 좋은 친구가 될 것이다. 호기심이 넘치는 그녀와 함께라면, 당신의 여정은 매순간 새로운 탐험과 함께 보물로 둘러싸여 있을 것이다. 그녀는 당신의 손을 잡고 유니버스 곳곳을 여행하게 될 것이다.\n잔상? 걱정 마라. 앙코는 어른 뒤에 숨어 있는 어린 소녀가 아니다! 화염을 일으키노니! 보아라, 잔상이 순신간에 모두 사라졌다! 아? 실수로 당신의 머리카락까지 태워버린 것인가? 다음부턴, 다음부턴 주의할 테니 걱정 마라! 괜찮다, 가끔은 스타일리시한 파마머리를 해보는 것도 나쁘지 않다!\n지금 당장 앙코의 모험에 합류하길! 속는 셈치고 한 번 믿어보길 바란다. 검은 해안에서 이보다 더 즐거운 일은 없을 것이라 보장한다!\n아, 미리 경고를 하지만 만반의 준비를 해야한다. 지금 당장 심호흡을 하며, 곰곰이 생각할 것을 권장한다.\n정말... 준비가 되었는가? 그렇다면 지금 당장 앙코와 함께 여행을 떠나보자!"
+     }
+    },
+    {
+     "id": 120302,
+     "title": {
+      "en": "A Kid from the Theater",
+      "zh-tw": "劇場的孩子",
+      "zh-cn": "剧场的孩子",
+      "ja": "劇場の子",
+      "ko": "극장의 아이"
+     },
+     "text": {
+      "en": "Encore can't quite remember how long Cosmos and Cloudy have been part of her life. It feels as if they have always been there, intertwined with her existence from the very beginning. Perhaps she met them when she was too young to remember? Anyway, her first vivid memories of these Woolies trace back to a cramped yet lively theater.\n\nBack then, a captivating play unfolded amidst enthusiastic applause and the cheers of children. Kids around her age passionately called out the hero's name, but the stage was dimly lit with tightly closed curtains. After a brief confusion, the children regained their rhythm, chanting in unison for an encore until drums sounded, and the curtains lifted, welcoming the return of the hero.\n\nHer mother—more precisely, the Wooly knight \"portrayed\" by her mother—graced the stage, wielding a long sword that sent the villain fleeing in defeat. The black Wooly saved the white Wooly princess, and then they had a happy ever after.\n\nFor a long time, Encore associated her mother with the black Wooly knight. This brave protector of the kingdom reminded her of how her mother took care of her. Sometimes, when Encore acted up, she saw the same faked stern expression in both her mother and the Wooly knight.\n\nAs a child, Encore secretly favored the cute Cloudy, a detail she never shared with Cosmos.\n\nCloudy represented a gentle princess with a kind heart, adorned in beautiful dresses and a crown, residing in a dreamlike castle. The young Encore aspired to be a princess, longing for elegant dresses, a majestic crown, and a sumptuous bed to rest on. Free-spirited children like her didn't fret over monsters beyond the castle; it was the black Wooly's duty to keep her safe — outside the castle was the knight's battlefield.\n\nDuring those days, Cosmos and Cloudy were mere plushies. They were Encore's good friends, but after playtime, they would always maintain a quiet distance, lying still in a box without uttering a word. It was only when the night fell that faint whispers would emerge beside Encore's bed.\n\nTheir fluffy little hands would tenderly stroke Encore's cheeks, offering comfort and freeing her from the clutches of nightmares.\n\nDon't be afraid, Encore; sweet dreams await you. Sleep well, for the adventures with the Woolies will be carefully preserved in dreams.",
+      "zh-tw": "安可不記得與黑咩、白咩相識多久了，似乎她生來便與它們是朋友，或許是相識時安可的年紀還太小，記不起太多的事，所以關於黑白羊咩最初、最久遠的記憶，落到了局促而喧鬧的劇場。\n那會兒，一場熱鬧的戲劇正在上演，到處是熱烈的掌聲與稚嫩的歡呼，那些與她年紀相仿的孩子熱切地呼喚著英雄的名字，而舞臺上卻燈光暗淡、幕布緊掩。\n在一小陣慌亂後，孩子們逐漸找到了節奏，他們齊聲呼喊著英雄返場的「安可」，直到鼓聲響起，幕布拉開，英雄再次登場。\n母親——準確來說是母親「扮演」的玩偶黑咩騎士出現在舞臺上，它揮舞著長劍，魔王落荒而逃。黑咩救下了白咩公主，故事的最後，是幸福的結局。\n自那時起，在隨後的很長的一段時間裡，母親的形象總是與黑咩交疊、糾纏著。英勇無畏的黑咩騎士保護著王國與白咩，母親則無微不至地守護著安可。有時安可犯錯，母親佯裝起的凶巴巴的念叨，又像極了黑咩氣衝衝的表情。\n不過年幼的安可還是更偏愛溫馴的白咩，關於這個，她從未同黑咩提起過。\n白咩是溫柔純潔的公主，它有著漂亮的禮服和王冠，住在如夢似幻的城堡裡。安可也想成為公主，她想要有漂亮的禮服和王冠，躺在如雲朵一般鬆軟的大床上。純真的孩子不必為城堡外的怪物而煩惱，交給黑咩吧，那裡是騎士的戰場。\n但彼時的黑咩、白咩還只是玩偶，它們與安可很親密，卻在玩樂過後與安可保持著不遠不近的距離，沒有演出或扮演遊戲時，它們靜靜地躺在匣子中一言不發，除非靜寂深夜降臨，床邊才會傳來竊竊私語。\n玩偶們的毛茸茸的小手會小心翼翼地撫過安可的臉頰，它們安慰著她，牽起衣角帶她擺脫夢魘的利爪。\n別怕安可，前面是甜美的夢鄉；睡吧安可，與羊咩同行的冒險會被夢境悉心珍藏。",
+      "zh-cn": "安可不记得与黑咩、白咩相识多久了，似乎她生来便与它们是朋友，或许是相识时安可的年纪还太小，记不起太多的事，所以关于黑白羊咩最初、最久远的记忆，落到了局促而喧闹的剧场。\n那会儿，一场热闹的戏剧正在上演，到处是热烈的掌声与稚嫩的欢呼，那些与她年纪相仿的孩子热切地呼唤着英雄的名字，而舞台上却灯光暗淡、幕布紧掩。\n在一小阵慌乱后，孩子们逐渐找到了节奏，他们齐声呼喊着英雄返场的“安可”，直到鼓声响起，幕布拉开，英雄再次登场。\n母亲——准确来说是母亲“扮演”的玩偶黑咩骑士出现在舞台上，它挥舞着长剑，魔王落荒而逃。黑咩救下了白咩公主，故事的最后，是幸福的结局。\n自那时起，在随后的很长的一段时间里，母亲的形象总是与黑咩交叠、纠缠着。英勇无畏的黑咩骑士保护着王国与白咩，母亲则无微不至地守护着安可。有时安可犯错，母亲佯装起的凶巴巴的念叨，又像极了黑咩气冲冲的表情。\n不过年幼的安可还是更偏爱温驯的白咩，关于这个，她从未同黑咩提起过。\n白咩是温柔纯洁的公主，它有着漂亮的礼服和王冠，住在如梦似幻的城堡里。安可也想成为公主，她想要有漂亮的礼服和王冠，躺在如云朵一般松软的大床上。纯真的孩子不必为城堡外的怪物而烦恼，交给黑咩吧，那里是骑士的战场。\n但彼时的黑咩、白咩还只是玩偶，它们与安可很亲密，却在玩乐过后与安可保持着不远不近的距离，没有演出或扮演游戏时，它们静静地躺在匣子中一言不发，除非静寂深夜降临，床边才会传来窃窃私语。\n玩偶们的毛茸茸的小手会小心翼翼地抚过安可的脸颊，它们安慰着她，牵起衣角带她摆脱梦魇的利爪。\n别怕安可，前面是甜美的梦乡；睡吧安可，与羊咩同行的冒险会被梦境悉心珍藏。",
+      "ja": "黒メェ白メェと出会ったのがいつの事か、覚えてない。生まれながらの友達か、それとも幼すぎて記憶にないか。だから、最初の記憶は、人が多い劇場だった。\n確か、楽しい劇をやっていた。拍手と歓声に溢れた劇場の中にで、年が近い子供たちがヒーローの名前を口にしている。しかしステージの上は、ライトもなく幕が閉じたまま。\n少しの喧騒のあと、子供たちは現状を掴んだ。再度アンコールを、大声で少しの間呼んでみたら、ドラムが響き、幕が開く。ヒーローの登場さ。\n母が……正確には、母が「演じた」黒メェ騎士が登場した。剣を振り、魔王は負けて逃げた。黒メェは白メェ姫を助け、物語はハッピーエンドを迎える。\nそれから長い間、母の姿は黒メェと重なった。勇敢な黒メェ騎士が王国と白メェを守るように、母はアンコを守ってくれたから。アンコが何か間違えた時に、母がわざとらしく怒る顔も、黒メェの顔とそっくり。\nしかし、幼いアンコはやっぱり白メェが好きだった。そのことは一度も黒メェに教えていない。\n白メェは優しく純粋な姫様。きれいなドレスとティアラで着飾り、ファンタジーなお城に住む。アンコも姫になりたかったのだ。きれいなドレスとティアラが欲しかった。雲のようなふわふわのベッドに寝転んでみたかった。子供は城外のバケモノに心配する必要がない。黒メェに任せてよ、あそこは騎士の戦場だから。\nでも、あの頃の黒メェ白メェもただのおもちゃ。アンコのいい友達だけど、ただのお友達。劇がない、おままごともない時は、箱の中で眠って何も喋らない。深夜にだけ、小声で耳打ちしてくれただけ。\nもふもふの手がアンコの顔を摩り、裾を取って悪夢から道を示してくれた。\n怖がらないで、夢はどれも鮮明で美しい。よく眠りなさい、冒険は全て夢の中。",
+      "ko": "앙코는 그늘이와 구름이를 언제 처음 만났는지 기억하지 못했다. 마치 태어났을 때부터 그들과 친구였던 것 같다. 혹은 첫만남 때는 앙코가 너무 어린 나이라 기억하지 못할 수도 있다. 그래서 그늘이와 구름이에 대한 첫 기억은 좁고 시끄러운 극장에서 시작되었다.\n그때 극장에는 떠들썩한 연극이 펼쳐지고 있었고, 여기저기서 큰 박수와 앳된 환호 소리가 터져 나왔다. 그녀 또래의 아이들은 영웅의 이름을 열렬히 부르는 반면 무대는 조명이 어둡고 막이 쳐져 있다.\n환호는 불규칙적으로 터져나오아가, 점차 하나의 리듬이 되어 어느새 아이들은 일제히 영웅 「앙코」의 이름을 외쳤고, 드디어 북소리와 함께 막이 열리고 다시 영웅이 등장했다.\n어머니--정확히 말하면 어머니가 「분장」한 인형 그늘이 기사가 무대에 나타나 장검을 휘둘렀고 마왕은 황급히 도망쳤다.\n그늘이 기사는 구름이 공주를 구했고, 이야기의 마지막은 행복한 결말로 마무리되었다.\n그 후 오랜 시간 동안 어머니의 이미지는 항상 그늘이와 얽히고 설켰다.\n용감무쌍한 그늘이는 왕국과 구름이를 보호하고, 어머니는 세심하게 앙코를 지켰다.\n때때로 앙코가 잘못을 저질렀을 때, 어머니는 험상궂은 체하며 중얼거렸는데 그 모습이 마치 그늘이와비슷했다.\n하지만 어린 앙코는 여전히 온순한 구름이를 더 좋아했고, 이 사실을 그늘이에게는 결코 말한 적이 없다.\n구름이는 부드럽고 순결한 공주로 아름다운 드레스와 왕관을 착용하고 있으며 환상적인 성에서 살고 있다.\n앙코 역시 공주가 되고 싶어 했고, 그녀는 예쁜 드레스와 왕관을 가지고 구름이처럼 푹신하고 큰 침대에 눕고 싶었다.\n순진한 아이는 성 밖에 있는 괴물 때문에 고민할 필요가 없다. 그런 건 그늘이에게 맡기면 된다, 그곳이 기사의 전쟁터니까.\n그러나 그때의 그늘이와 구름이는 그저 인형이었을 뿐, 앙코가 자주 가지고 놀긴 해도, 놀고 난 후에는 그저 인형으로 돌아가 거리감을 유지했다. 인형들은 공연이나 게임이 없을 때는 조용히 상자 속에 누워 아무 말도 하지 않았으나, 밤이 깊어지자 침대 옆쪽에서 속삭임이 들려오기 시작했다.\n인형들은 앙코의 볼을 조심스럽게 쓰다듬어주며 옷자락을 잡아당겨 악몽의 발톱에서 벗어나게 해준다.\n앙코 무서워하지 마! 이젠 달콤한 꿈나라에 도착했어, 잘 자, 앙코, 그늘이랑 구름이랑 함께하는 모험은 꿈나라에 소중히 간직될 거야"
+     }
+    },
+    {
+     "id": 120303,
+     "title": {
+      "en": "A Heroine's Return",
+      "zh-tw": "劇場的英雄",
+      "zh-cn": "剧场的英雄",
+      "ja": "劇場のヒーロー",
+      "ko": "극장의 영웅"
+     },
+     "text": {
+      "en": "The first time Cosmos and Cloudy spoke to Encore was at her mother's funeral. It was sudden; she still vividly remembers hearing them, as dirty soil and wilted leaves fell onto the coffin.\n\nInitially, the plushies were nestled quietly in Encore's arms, like how they always lay inside the box her mother carried for performances. However, as the funeral attendees began shoveling soil onto the coffin, Cloudy emitted an almost inaudible breath. The small episode went unnoticed by everyone except Encore.\n\n\"Encore, Encore...\" the plushies gradually upped their volume when they realized no one else was paying attention. Encore glanced around warily, trying to confirm no one else heard their voices.\n\n\"Let's go, Encore. I'm sooo bored,\" Cosmos bluntly complained. Surprisingly, its voice resembled Encore's more than her mother's.\n\n\"But... but Cloudy doesn't want to leave...\" Cloudy whimpered. Encore struggled to discern who it sounded like—sometimes like herself, and sometimes more like her mother.\n\nThen, a brief silence followed. The cold morning wind howled through the cemetery, across the mourning crowd, carrying the sound of soil falling onto the coffin further away.\n\n\"No!\" Cosmos impatiently urged, \"We can't wait anymore! The show's almost over!\"\n\nAs if it suddenly remembered something, Cloudy became anxious, \"Encore, Encore! Go to the theater! Let's go to the theater!\"\n\nGazing into the distance, beyond the shadowy trees of the cemetery, Encore fixated on the theater\"s worn but still eye-catching sign. She heard the laughter of children—their uninhibited joy contrasting with the somber sounds of gravel and dirt.\n\nAmidst disapproving stares of her relatives, Encore fled the cemetery and arrived at the abandoned theater. As she pushed open the door, dusty silence was disturbed. Warm spotlights glimmered on the stage, revealing a sea of flowers.\n\nAmid the flowers, her mother's once withered figure now shone brilliantly, igniting Encore's longing for the woman she loved so dearly.\n\n\"Mommy...\" tears shimmered in Encore's eyes as she stumbled toward the stage. But right before she could touch her mother, she was forcefully pulled into darkness.\n\nThe show was over. The lights dimmed, and the curtains closed tightly. An eerie silence filled the theater, as the demons of sadness and fear crept in. Encore was trapped once again in her haunting nightmare.\n\n\"Encore!\" Cosmos shouted.\n\n\"Encore!\" Cloudy echoed.\n\nTo dispel Encore's fear and help her regain courage, Cosmos and Cloudy continued to shout the very word that could bring back the show: \"ENCORE.\" They kept trying until Encore regained her senses and joined them in shouting her own name.\n\nMoments later, the curtains lifted once more, accompanied by drum rolls. As the lights dispelled the darkness, Encore emerged onto the stage as the new leading role, welcomed by enthusiastic applause from Cosmos and Cloudy.\n\nOverwhelmed, Encore couldn't help but burst into tears. All the sadness and fear were washed away with her streaming tears. Soon, her usual smile reappeared on her face. Now, it was Encore's turn to play the brave Wooly knight. A new adventure was about to unfold.\n\nThis time, she'll make sure her story has a happy ending.",
+      "zh-tw": "黑咩、白咩第一次同安可講話，是在母親的葬禮上，它們就那樣不合時宜地開口說話，任由泥土和枯葉落在母親的棺槨上。\n起初，玩偶們只是被安可懷抱著，沉默不語，與它們躺在母親的演出匣子裡時沒什麼兩樣，但當送葬人的鐵鍬掀起泥壤的一瞬，白咩發出了一聲幾不可聞的輕呼。\n沒有人注意到這哀悼中的小小插曲，當然，除了安可。\n「安可，安可……」見無人關注，玩偶們的膽子漸漸大了起來，安可警惕地四下張望著，確認這呼喚聲只有自己聽得到。\n「走吧，這裡一點都不好玩。」黑咩直截了當地抱怨著，和想像中的不太一樣，它的聲音不像母親，反而更像安可自己。\n「可是……可是……白咩不想走……」白咩委屈地囁嚅著，安可聽不出它的嗓音與誰相似，一會兒像是安可，一會兒又像是母親。\n之後，是短暫的沉默。\n冰涼的晨風呼嘯著橫貫進墓園，穿過悲傷的人群，將泥土落到靈柩上的聲音帶到了更遠的地方。\n「不行！」黑咩催促起來，「不行不行！來不及了，演出要結束了！」\n白咩忽地想起了什麼，話語也變得焦灼，「安可，安可，我們一起去劇場吧，到劇場去。」\n安可望向不遠處，越過墳場陰翳的樹叢，劇院的招牌破落卻招搖。她聽到了劇場裡孩子們渺遠的吵鬧聲，那毫不顧忌的歡笑，讓砂石與土塊的滾落聲變得愈發刺耳。\n在親戚們驚詫而鄙夷的目光中，安可飛奔著離開了墓園，她鑽過巷子，來到已無人光顧的頹敗劇場，然後推開門，攪亂了劇場裡無人問津的塵埃。\n溫暖的聚光燈將舞臺籠罩上一抹不真切的光暈，佈景上的花海一望無際，母親的身影模糊卻耀眼。\n那是安可朝思暮想的母親，不是棺木中枯槁的軀殼。\n「媽媽……」眷念的淚光在安可的雙眸中閃爍，她跌跌撞撞地朝舞臺跑去，卻在即將碰觸到母親的瞬間，被強橫地拉入了黑暗。\n演出結束了，燈光暗淡，幕布緊掩。哀傷、恐懼，還有那些躲藏在最幽暗角落裡的東西悄悄溜進了劇場。\n安可手腳無措地呆愣在原地，噩夢找上了她。\n「安可！」一聲，這是黑咩的呼喊。\n「安可！」兩聲，這是白咩的應和。\n從一開始的隨性而發到隨後的井然有序，劇場裡不斷回蕩著黑咩、白咩的聲氣，它們齊整地高呼著英雄返場的「安可」，直到安可也跟上節奏，喊出了那獨一無二的，屬於自己的名字。\n鼓聲響起，幕布拉開，燈光再次驅退晦暗。在黑白羊咩的掌聲中，舞臺上的主角悄然換成了安可。\n安可放聲大哭，她從不喜歡哭鬧，可這一次，她只想做被母親溺愛著的任性孩子。不過沒過多久，久違到陌生的笑容便無視淚痕的抗議，躍上了她的面龐。這次，輪到安可來扮演英勇無畏的黑咩騎士，新的冒險即將開場。\n這一次的故事，一定會是幸福的結局。",
+      "zh-cn": "黑咩、白咩第一次同安可讲话，是在母亲的葬礼上，它们就那样不合时宜地开口说话，任由泥土和枯叶落在母亲的棺椁上。\n起初，玩偶们只是被安可怀抱着，沉默不语，与它们躺在母亲的演出匣子里时没什么两样，但当送葬人的铁锹掀起泥壤的一瞬，白咩发出了一声几不可闻的轻呼。\n没有人注意到这哀悼中的小小插曲，当然，除了安可。\n“安可，安可……”见无人关注，玩偶们的胆子渐渐大了起来，安可警惕地四下张望着，确认这呼唤声只有自己听得到。\n“走吧，这里一点都不好玩。”黑咩直截了当地抱怨着，和想象中的不太一样，它的声音不像母亲，反而更像安可自己。\n“可是……可是……白咩不想走……”白咩委屈地嗫嚅着，安可听不出它的嗓音与谁相似，一会儿像是安可，一会儿又像是母亲。\n之后，是短暂的沉默。\n冰凉的晨风呼啸着横贯进墓园，穿过悲伤的人群，将泥土落到灵柩上的声音带到了更远的地方。\n“不行！”黑咩催促起来，“不行不行！来不及了，演出要结束了！”\n白咩忽地想起了什么，话语也变得焦灼，“安可，安可，我们一起去剧场吧，到剧场去。”\n安可望向不远处，越过坟场阴翳的树丛，剧院的招牌破落却招摇。她听到了剧场里孩子们渺远的吵闹声，那毫不顾忌的欢笑，让砂石与土块的滚落声变得愈发刺耳。\n在亲戚们惊诧而鄙夷的目光中，安可飞奔着离开了墓园，她钻过巷子，来到已无人光顾的颓败剧场，然后推开门，搅乱了剧场里无人问津的尘埃。\n温暖的聚光灯将舞台笼罩上一抹不真切的光晕，布景上的花海一望无际，母亲的身影模糊却耀眼。\n那是安可朝思暮想的母亲，不是棺木中枯槁的躯壳。\n“妈妈……”眷念的泪光在安可的双眸中闪烁，她跌跌撞撞地朝舞台跑去，却在即将碰触到母亲的瞬间，被强横地拉入了黑暗。\n演出结束了，灯光暗淡，幕布紧掩。哀伤、恐惧，还有那些躲藏在最幽暗角落里的东西悄悄溜进了剧场。\n安可手脚无措地呆愣在原地，噩梦找上了她。\n“安可！”一声，这是黑咩的呼喊。\n“安可！”两声，这是白咩的应和。\n从一开始的随性而发到随后的井然有序，剧场里不断回荡着黑咩、白咩的声气，它们齐整地高呼着英雄返场的“安可”，直到安可也跟上节奏，喊出了那独一无二的，属于自己的名字。\n鼓声响起，幕布拉开，灯光再次驱退晦暗。在黑白羊咩的掌声中，舞台上的主角悄然换成了安可。\n安可放声大哭，她从不喜欢哭闹，可这一次，她只想做被母亲溺爱着的任性孩子。不过没过多久，久违到陌生的笑容便无视泪痕的抗议，跃上了她的面庞。这次，轮到安可来扮演英勇无畏的黑咩骑士，新的冒险即将开场。\n这一次的故事，一定会是幸福的结局。",
+      "ja": "黒メェと白メェが初めて話しかけてくれたのは、母の葬式の最中。土と落ち葉が母の棺に次々と落とされた時。\n最初はアンコの腕の中で沈黙していた。母の柩で眠っていた時と一緒だった。しかし、シャベルから土が落とされ始めると、白メェが声を上げた。\nアンコ以外に、この状況に気づいた人は誰もいなかった。\n「アンコ、アンコ……」見られないのをいいことに、おもちゃが段々と動き始めた。そこでアンコは用心深く見回って、この声を聞けるのは自分だけかを確認した。\n「いこう。ここは楽しくない」黒メェは不満を漏らす。その声は母より、アンコの声に似ていた。\n「でも、でも……白メェは行きたくない……」白メェは恐る恐る喋る。それは、アンコの声にも母の声にも聞こえた。\nそして沈黙。\n冷たい朝風は墓地を通り抜け、悲しむ人々の合間を通り抜け、土が棺にぶつかる音を遠くまで伝えていった。\n「ダメだ！」黒メェは急ぐ。「ダメダメ！間に合わないよ、舞台が終わる！」\n白メェも急に何かを思い出したようで急いだ。「アンコ、アンコ。一緒に劇場へいこう、劇場に」\n少し遠い場所に、墓地の木々を越えた先に、劇場のボロ看板が揺らいでいる。何故か劇場から子供たちの声が聞こえた。その遠慮のない笑い声に比べ、土の音はやけに耳障りだ。\n親族の奇異と軽蔑の混じった視線を背にして、アンコは走って墓地を後にした。街道を抜け、人のないボロ劇場のドアを開けると、急に入ったせいで埃が舞い上がった。\n暖かいライトにステージは霞み、造花が一杯に広がっている。そこには母の姿があった。\n棺の中にある枯れた母ではなく、夢の中に出る母の姿。\n「お母さん……」涙が出そうなアンコは、倒れそうな勢いでステージに駆けた。しかし、あとちょっとのところで闇が全てを飲み込む。\n悪夢が彼女に襲い掛かったのだ。\n「アンコ！」これは、黒メェの声。\n「アンコ！」これは、白メェの声。\n最初の勝手な呼びかけから統率のとれた声援まで、劇場は黒メェと白メェの声に満たされた。ヒーローを呼ぶ「アンコール」。アンコもが響き渡るその声に釣られ自分だけの名前を呼び始めた。\n響くドラム、再び開く幕、闇を払うライト。黒メェと白メェの拍手の中、アンコは舞台に立ち主役となったのだ。泣く事は嫌いだ。でも、今だけは甘えさせてほしい。母を想いながら、アンコは大声で泣いた。暫くして、涙の痕もまだ乾いてないその顔に、久々に笑顔が咲いた。今度は、アンコが黒メェ騎士となって、新しい冒険に繰り出す番。\n今度の冒険もきっと、ハッピーエンドになるだろう。",
+      "ko": "그늘이와 구름이가 처음으로 앙코와 대화를 나눈 건, 앙코 엄마의 장례식이었다.\n엄마의 관에 모래와 흙이 덮일 때, 적절하지 않은 타이밍에 그들은 말을 걸어왔다.\n처음에 인형들은 조용히 앙코의 품에 안겨 있었고, 그 모습은 엄마의 공연 박스에 가만히 누워있었던 모습과 별반 다르지 않았다. 그런데 장례를 치르는 사람의 삽이 진흙을 퍼서 뿌리는 순간, 구름이가 갑자기 눈치채기 힘든 작은 소리를 냈다.\n물론 앙코를 제외하고는 아무도 그 소리를 듣지 못했다.\n\"앙코, 앙코...\" 아무도 주목하지 않자 점점 대담해진 인형들 때문에 앙코는 경계하며 주변을 두리번거렸고, 그 외침을 자신만이 들을 수 있다는 것을 깨달았다.\n\"가자, 여긴 재미없어\" 그늘이는 불만을 토로했다. 상상과는 달리 그의 목소리는 엄마를 닮지 않고 오히려 자기를 닮았다.\n\"구름이... 구름이는 가기 싫어...\" 구름이는 억울한 듯 오물거리고 있었는데 앙코는 그 목소리가 누구와 비슷한지 구별하지 못했다. 때로는 앙코 같기도 하고, 때로는 엄마 같기도 했다.\n잠시 침묵이 흘렀다.\n차가운 새벽바람이 공원묘지를 쌩쌩 가로지르며 슬픔에 빠진 인파를 헤치고 관위로 흙이 떨어지는 소리를 먼 곳으로 날려보냈다.\n\"안돼!\" 그늘이가 재촉하며, \"안돼, 안돼! 늦었다고, 공연이 곧 끝나!\"라고 말했다.\n구름이도 갑자기 뭔가 생각났는지 말이 다급한 목소리로 \"앙코, 앙코, 같이 극장에 가자\"라고 말했다.\n앙코가 멀지 않은 곳을 바라보니 무덤에 가려진 수풀 너머로 극장 간판이 나부끼고 있는 것이 보였다.\n앙코는 극장에서 아이들이 떠드는 소리를 들었다. 거침없는 웃음소리에 자갈과 흙덩이가 뒹구는 소리가 귀를 때렸다.\n친척들의 의아한 눈빛 속에서 앙코는 무덤을 지나, 골목길을 향해 달려가고, 아무도 찾지 않는 허름해진 극장에 도착했다. 극장 문을 열자 먼지가 허공에 날렸다.\n온화한 조명이 무대를 황홀한 빛으로 뒤덮고, 무대는 꽃바다로 장식되어 있었으며, 엄마의 모습은 희미하지만 눈부셨다.\n그것은 관 속의 초췌한 모습이 아니라 앙코가 그리워하는 엄마였다.\n\"엄마...\" 그리움의 눈물이 앙코의 눈가에 고이고, 앙코는 비틀거리며 무대를 향해 달려갔다. 하지만 엄마에게 닿는 순간 어둠 속으로 끌려갔다.\n공연이 끝나자 조명이 꺼졌고 막이 내렸다.\n슬픔과 두려움, 그리고 가장 어두운 구석에 숨어 있던 것들이 슬그머니 극장 안으로 들어왔다.\n앙코는 쩔쩔매며 그 자리에 멍하니 서있었고, 악몽이 그녀를 찾아왔다.\n\"앙코!\" 그늘이의 외침이 들렸다.\n\"앙코!\" 구름이가 맞장구를 쳤다.\n처음에는 불규칙적이지만 점점 하나가 된 그늘이와 구름이의 목소리가 극장에 울려 퍼지고, 그들은 동시에 \"앙코\"를 외치며 영웅의 앙코르를 부르고 있었다. 앙코도 그들을 따라서 유일무이한 자신의 이름을 외쳤다.\n북소리가 울리고 막이 오르며 불빛이 다시 어둠을 물리쳤다.\n그늘이와 구름이의 박수 속에서 무대 위의 주인공은 앙코로 바뀌었다.\n앙코는 울음을 터뜨렸다. 그녀는 우는 것을 싫어했지만, 이 순간에는 단지 엄마의 사랑을 듬뿍 받아 제멋대로인 어리광쟁이 아이가 되고 싶었다.\n하지만 얼마 지나지 않아 그동안 잊고 지냈던 웃음이 앙코의 얼굴에 피어났다.\n이번에는 앙코가 용감무쌍한 그늘이 기사 역을 맡아 새로운 모험을 시작할 것이다.\n이번에는 꼭 행복한 엔딩이 될 것 같다"
+     }
+    },
+    {
+     "id": 120304,
+     "title": {
+      "en": "Orphanage and Candy House",
+      "zh-tw": "孤兒院，糖果屋",
+      "zh-cn": "孤儿院，糖果屋",
+      "ja": "孤児院とキャンディーハウス",
+      "ko": "고아원, 캡슐 사탕집"
+     },
+     "text": {
+      "en": "Being the great Consultant of the Black Shores as she is now, Encore still refuses to act like a grown-up girl. To her, growing up means bidding farewell to bedtime stories, a prospect she firmly rejects. The very idea of drifting into sleep with empty, dark dreams instead of the vibrant hues of wonderful tales doesn't sit well with her.\n\nLuckily, the adults in the Black Shores are happy to indulge her. However, there lies a challenge—who among the busy grown-ups can spare the time to read Encore a brief bedtime story? That's when Cloudy raises its little fluffy hand, promptly followed by the dark, fluffy hand of Cosmos.\n\nOn this particular evening, Cloudy brought Encore the old story of the Candy House.\n\n\"Then... then...\" Cloudy's voice trailed off, growing softer. Oh no, it seemed to have forgotten the next part. Nervously, Cloudy glanced at its companion, lifting the blanket and attempting to hide itself from the intense embarrassment.\n\n\"I know! I know!\" Cosmos eagerly pushed Cloudy aside, standing beside Encore's bed, proudly taking over the storytelling. \"Then, The Great Encore, blessed by blazing flames, defeated the big bad cat! Its dirty fur was all burnt!\"\n\n\"And what about the Great Encore's friends?\"\n\n\"Everyone was safe because of the Great Encore, of course. From then on, people lived in happiness without worrying about the big bad cat!\"\n\nEncore immersed herself in the story until her eyelids succumbed to the irresistible call of sleep. She wanted to add that \"Director Mama is NOT a big bad cat,\" but she was too tired to form a complete sentence. In the end, Cloudy and Cosmos, confused by Encore's muttered objection, joined her under the soft covers, and they all drifted into a deep sleep.\n\nIn her dream, Encore found herself back at the orphanage, standing before the Candy House devoured by scorching flames.\n\nThe roof melted in the inferno, and boiling syrup oozed onto the dying black cat, adding to its suffering. The creature was a grotesque symbol of its own transgressions. Encore witnessed its demise, the inevitable consequence of its wicked deeds.\n\nHowever, the Reaper refused to easily forgive this sinful soul soaked in innocent blood, choosing instead to torture it and revel in its reluctant confession.\n\nAgonizing screams reverberated through the forest. All creatures, once aggressive hyenas and arrogant crows, cowered in fear. In this silent place, only Encore and the dying souls endured.\n\n\"It must hurt a lot...\" A fiery blaze cast a glow on Encore's face as she approached the dying cat. She gently pressed her cheek against its body, using her scarred little hands to stroke its fur.\n\nThe giant cat resented Encore for foiling its plan, expecting her to feel the same. After all, its evil deeds were cruel enough to earn the resentment of everyone. But why? Why did it feel nothing but warmth and sorrow from Encore's little hand?\n\nFrenzied flames danced around the Candy House, seemingly intent on devouring everything. Yet, Encore was not afraid. She leaned against the giant cat and started singing a lullaby.\n\nIt's a melody the cat had heard when it was still called \"Director Mama\" by Encore and other children in the orphanage. It had sung this same song countless times for every one of its children.\n\nEncore kept on singing, her voice becoming hoarse, until the blazing flames went out, until the first morning glow graced the sky. She felt the warm sunlight on her fingertips, and the cat's \"blessing\" faded away, disappearing into the misty depths of the forest.\n\nLooking down, the once huge, ugly cat had transformed into a small kitten, curling up in Encore's arms, sleeping soundly.\n\n\"Director Mama isn't a big bad cat!\" Encore's sleep talk startled the night patroller passing by. \"Encore has defeated the bad guys, so Mama no longer needs to be the big bad cat now!\" The night patrol shook her head in resignation, amused by the girl's unruly sleeping posture. She gently tucked Encore in and continued her patrol.",
+      "zh-tw": "即便是成為了堂堂黑海岸客卿，安可也不情願做個成熟穩重的大孩子，畢竟做大孩子就意味著失去睡前故事，沒有故事的夢空蕩蕩、黑漆漆，安可不喜歡。\n好在黑海岸的大人們允許她做個幼稚小孩，可誰又能從黑海岸繁瑣的事務中抽身，為安可講一小段睡前故事呢？在一籌莫展的大人間，白咩舉起了它的小手，緊接著，是黑咩黑乎乎的爪子。\n今天，白咩為安可帶來的還是那個關於糖果屋的老故事。\n「後來……後來……」白咩的聲音越來越小，糟糕，它有些忘詞了。白咩戰戰兢兢地望向同伴，它掀起被角，試圖將自己的難堪藏在被子後面。\n「我來我來！」黑咩將白咩擠到一旁，它得意洋洋地站在床沿邊，振振有詞、手舞足蹈，「後來，被熾烈火焰祝福的安可大人打敗了大壞怪貓！哼，它髒兮兮的毛都被安可燒焦了！」\n「……大壞怪貓……本來就是黑色的……」白咩嘀咕著，黑咩不滿地瞪了它一眼。\n「那……安可……唔……安可大人的朋友呢？」\n「大家都安全了，是安可大人做的好事，我們再也不用擔心被大壞怪貓抓走了。」\n安可津津有味地聽著，直到眼皮開始不聽使喚，她想反駁「院長媽媽是大壞怪貓」這個結論，但睡意總是打岔。最後，黑白羊咩再也聽不清的安可說了點什麼，它們鑽進被子，和安可依偎在一起，由睏倦包裹著落入了酣夢。\n夢裡，安可回到了孤兒院，回到了那被烈焰吞噬的糖果屋。\n糖果屋的屋頂在熊熊烈火中無可奈何地融化著，黏答答的糖液落到了黑貓身上，侵凌著它虛弱的身體。它巨大、醜陋，那是罪惡施加予它的「賜福」，如今，罪戾賜給它的只有死亡這一個下場。\n然而死神不願輕恕這個沾滿血汙的靈魂，祂想折磨它，聽它不甘的懺悔。\n痛苦的嘶吼響徹了整個森林，所有生靈，連同曾經狂妄的鬣狗、烏鴉全都膽怯地躲了起來。這片死寂之地，只剩下安可和那不甘的垂死魂靈。\n「……你一定很痛吧。」安可站在焰光中，慢慢走向奄奄一息的大貓。她將臉頰輕輕貼上大貓的身體，用滿是傷痕的小手，撫摸著它的絨毛。\n怨恨嗎？黑貓怨恨著安可，它篤定地認為安可也一定怨恨著它，它的惡行足以讓所有人都對它滿含憎惡，但……此刻，它卻感受不到任何怨懟或虛偽。\n狂亂的火舌舔舐得糖果屋噼啪作響，但安可並不害怕。她在大貓身旁坐下，與它相偎在一處，輕輕唱起童謠。\n那是黑貓聽過的旋律，在安可和孩子們還叫它「院長媽媽」時，它曾為每一個孩子唱過這首歌謠。\n安可一刻不停地唱著，唱到聲音沙啞，唱到烈火熄滅，唱到晨光熹微，她感覺到溫暖的陽光灑落到了指尖，施予黑貓的惡毒詛咒終而消散在了晨霧迷濛的深林深處。\n安可低頭看去，巨大醜陋的黑貓此時變得小小的，它蜷縮在安可的懷中，沉沉地睡著。\n「院長媽媽不是大壞怪貓！」安可的囈語驚擾了恰好經過的黑海岸巡夜人，她想要上前查看，卻又被安可嚇了一跳，「安可打跑了大魔王，院長媽媽不會再變成大壞怪貓了。」巡夜人搖了搖頭，為女孩不老實的睡相感到無奈，她溫柔地為安可揶上了被角，然後消失在黑海岸漫漫無際的「夜色」中。",
+      "zh-cn": "即便是成为了堂堂黑海岸客卿，安可也不情愿做个成熟稳重的大孩子，毕竟做大孩子就意味着失去睡前故事，没有故事的梦空荡荡、黑漆漆，安可不喜欢。\n好在黑海岸的大人们允许她做个幼稚小孩，可谁又能从黑海岸繁琐的事务中抽身，为安可讲一小段睡前故事呢？在一筹莫展的大人间，白咩举起了它的小手，紧接着，是黑咩黑乎乎的爪子。\n今天，白咩为安可带来的还是那个关于糖果屋的老故事。\n“后来……后来……”白咩的声音越来越小，糟糕，它有些忘词了。白咩战战兢兢地望向同伴，它掀起被角，试图将自己的难堪藏在被子后面。\n“我来我来！”黑咩将白咩挤到一旁，它得意洋洋地站在床沿边，振振有词、手舞足蹈，“后来，被炽烈火焰祝福的安可大人打败了大坏怪猫！哼，它脏兮兮的毛都被安可烧焦了！”\n“……大坏怪猫……本来就是黑色的……”白咩嘀咕着，黑咩不满地瞪了它一眼。\n“那……安可……唔……安可大人的朋友呢？”\n“大家都安全了，是安可大人做的好事，我们再也不用担心被大坏怪猫抓走了。”\n安可津津有味地听着，直到眼皮开始不听使唤，她想反驳“院长妈妈是大坏怪猫”这个结论，但困意总是打岔。最后，黑白羊咩再也听不清的安可说了点什么，它们钻进被子，和安可依偎在一起，由困倦包裹着落入了酣梦。\n梦里，安可回到了孤儿院，回到了那被烈焰吞噬的糖果屋。\n糖果屋的屋顶在熊熊烈火中无可奈何地融化着，黏答答的糖液落到了黑猫身上，侵凌着它虚弱的身体。它巨大、丑陋，那是罪恶施加予它的“赐福”，如今，罪戾赐给它的只有死亡这一个下场。\n然而死神不愿轻恕这个沾满血污的灵魂，祂想折磨它，听它不甘的忏悔。\n痛苦的嘶吼响彻了整个森林，所有生灵，连同曾经狂妄的鬣狗、乌鸦全都胆怯地躲了起来。这片死寂之地，只剩下安可和那不甘的垂死魂灵。\n“……你一定很痛吧。”安可站在焰光中，慢慢走向奄奄一息的大猫。她将脸颊轻轻贴上大猫的身体，用满是伤痕的小手，抚摸着它的绒毛。\n怨恨吗？黑猫怨恨着安可，它笃定地认为安可也一定怨恨着它，它的恶行足以让所有人都对它满含憎恶，但……此刻，它却感受不到任何怨怼或虚伪。\n狂乱的火舌舔舐得糖果屋噼啪作响，但安可并不害怕。她在大猫身旁坐下，与它相偎在一处，轻轻唱起童谣。\n那是黑猫听过的旋律，在安可和孩子们还叫它“院长妈妈”时，它曾为每一个孩子唱过这首歌谣。\n安可一刻不停地唱着，唱到声音沙哑，唱到烈火熄灭，唱到晨光熹微，她感觉到温暖的阳光洒落到了指尖，施予黑猫的恶毒诅咒终而消散在了晨雾迷蒙的深林深处。\n安可低头看去，巨大丑陋的黑猫此时变得小小的，它蜷缩在安可的怀中，沉沉地睡着。\n“院长妈妈不是大坏怪猫！”安可的呓语惊扰了恰好经过的黑海岸巡夜人，她想要上前查看，却又被安可吓了一跳，“安可打跑了大魔王，院长妈妈不会再变成大坏怪猫了。”巡夜人摇了摇头，为女孩不老实的睡相感到无奈，她温柔地为安可揶上了被角，然后消失在黑海岸漫漫无际的“夜色”中。",
+      "ja": "ブラックショアの協力者になっても、大人にはなりたくない。大人になったら、眠る前の話が聞けなくるからだ。話の無い夢は黒くて空っぽで、全然楽しくない。\n幸い、ブラックショアの大人たちはアンコが子供でいる事を認めてくれた。でも、仕事の多いこの島で、誰が話を聞かせているのだろう？悩んだ大人たちを尻目に、白メェが手を上げ、そして黒メェも手を上げた。\n今日話して聞かせてくれたのは、またキャンディーハウスの話。\n「そして……そして……」白メェの声が段々と小さくなった。おっといけない、忘れてしまったみたい。仲間に目をやった白メェは、布団の一角に身を潜めて、情けなさを一緒に隠したいようだ。\n「はいはい！」白メェにぶつかった黒メェはベッド沿いに立ち、身振り手振りで話を続けた。「その後、火の祝福を受けたアンコさまは、化け猫を倒した！へへっ、その汚い毛も全部焦がしてやった！」\n「化け猫は……元々黒いから……」と白メェは呟いたが、黒メェはすぐ不満な視線を投げた。\n「じゃ……アンコ……うむ……アンコさまの友達は？」\n「みんな安全だよ。アンコさまのお陰で、もう化け猫に囚われずに済んだ！」\n興味津々なアンコは段々と眠ってしまって、「院長さんは化け猫」に反論したくでも言葉がちゃんと出せなかった。黒メェ白メェもアンコが眠ってしまってから、布団に潜り込んでアンコと一緒に眠りについた。\n夢で彼女はまた、孤児院に戻った。あのキャンディーハウスに戻った。\n燃え盛る火は飴で作られた屋根を溶かす。ねばねばのシロップは黒猫の体に滴り落ちて、その無力な体で乱雑な絵を描く。大きくて醜い体は元々罪が授けた「祝福」。しかし、今得られるのは死という慈悲。\nそれでも死神はこの汚された魂を簡単に許す気はない。最後までいじめ、懺悔させるつもりのようだ。\n苦しい叫びは森の中を木霊をし、全ての生物、それこそ悪態ぶったハイエナやカラスまで全てが怯えて隠れた。この死の土地には、アンコと責められた魂だけが残された。\n「痛いよね」火を背にして、アンコは死にかけた大きい猫に近づいた。顔をその巨体にぴとりとくっつけ、傷だらけの両手で毛を繕った。\nきっと恨んでるよね。黒猫はアンコを恨んでいる。でも、その恨みはアンコにもきっとある。誰もが自分を恨むほどの罪を重ねてきたのだから。そのはずだが……この瞬間に、猫からは一切の怨恨や嘘が感じられなかった。\n激しい炎に灼かれ、キャンディーハウスは色んな奇声を上げたが、それでもアンコは怖くなかった。猫に体を寄せて、童謡を小声で歌い始めた。\nそれは黒猫もよく知った旋律。まだアンコと他の子の「院長さん」でいる時、みんなに教えていた歌。\n歌は途切れずに続いた。声が擦れて、火が止んで、太陽が顔を見せて、暖かい日差しが注いだ時……黒猫の受けた呪いがようやく、森の奥深くに消えていった。\n大きく醜かった黒猫は、アンコの懐の中で優しく眠っていった。\n「院長さんは化け猫じゃない！」突然の寝言は、偶然通りかかったブラックショアの夜番を驚かせた。彼は内容を確かめようとして近づいてみたが……「アンコが、魔王を倒した。院長さんは、二度と化け猫にならないから」。夜番はその寝姿を見て脱力しながら、布団を直してやった後、また途方もない夜に溶けていった。",
+      "ko": "비록 검은 해안의 멤버가 되었더라도, 앙코는 성숙하고 듬직한 어른이 되고 싶지는 않다. 어른이 된다는 것은 잠들기 전 포근한 침대 속에서 읽는 이야기를 잃는 것을 의미한다. 이야기가 없는 꿈은 텅 비고 캄캄해서 앙코는 어른이 되는 것을 싫어했다.\n다행히도 검은 해안의 어른들은 앙코가 유치한 어린이가 되는 것을 허락했으나, 검은 해안의 번거로운 일에서 벗어나 앙코를 위해 잠자기 전 이야기를 잠깐 들려줄 수 있는 사람은 없었다.\n어찌할 바를 모르는 어른들 사이에서 구름이는 작은 손을 들었고, 곧이어 그늘이도 검은 손을 내밀었다.\n오늘 구름이가 앙코에게 들려줄 이야기는 캔디 하우스에 관한 옛이야기였다.\n「나중에... 나중에...」 구름이의 목소리는 점점 작아지고, 대사를 조금 까먹은 것 같았다.\n구름이는 낑낑대며 동료들을 바라보았고, 이불자락을 들추며 부끄러움을 이불 뒤에 숨기려 했다.\n「내가 할게!」 그늘이는 구름이를 옆으로 밀어내고, 의기양양하게 침대 옆에 서서, 날뛰며 이야기했다. 「나중에, 뜨거운 화염의 축복을 받은 앙코는 나쁜 고양이를 물리쳤어! 흥, 앙코가 그 녀석의 더러운 털을 전부 태웠지!」\n「... 나쁜 고양이는... 원래 검은색이었다고...」 구름이는 중얼거렸고, 그늘이는 불만스러운 듯 째려보았다.\n「그럼... 앙코... 음... 앙코의 친구들은?」\n「다들 모두 안전해, 앙코 덕분에 우리는 더 이상 나쁜 고양이에게 잡혀갈 걱정을 안 해도 돼!」\n앙코는 흥미진진하게 들으면서 「원장 엄마는 나쁜 고양이」라는 결론을 반박하고 싶었지만, 졸음에 말이 자꾸 끊겼다.\n그늘이와 구름이는 결코 앙코의 뜻을 이해하지 못하고, 그들 역시 이불 속으로 들어가 앙코의 옆에서 달콤한 꿈나라로 빠져들었다.\n꿈속에서 앙코는 고아원으로, 불길이 삼켜버린 캔디 하우스로 돌아갔다.\n캔디 하우스의 지붕은 거센 불길에 속절없이 녹아내렸고, 끈적끈적하게 녹은 설탕이 볼품없는 검은 고양이 위로 뚝뚝 떨어졌다.\n고양이는 거대하고 추했으며, 죄악이 그에게 준 유일한 「축복」은 죽음이었다.\n그러나 사신은 피로 얼룩진 영혼을 용서하지 않았고, 그를 괴롭히며 달갑지 않은 참회를 듣고 싶어 했다.\n고통스러운 울부짖음이 숲에 울려 퍼졌고, 살아 있는 모든 것들, 광기 어린 하이에나와 까마귀들까지 겁에 질려 숨어버렸다.\n이곳에는 앙코와 죽어가는 혼령만 남아 있었다.\n「...많이 아프지?」\n앙코는 화염 속에서 서서히 죽어가는 고양이에게 천천히 다가갔다.\n그녀는 커다란 고양이의 몸에 볼을 살짝 대고 상처투성이의 작은 손으로 털을 어루만졌다.\n원망스러운 거야? 검은 고양이가 앙코를 원망하는 만큼, 앙코도 그를 원망하고 있음을 알고 있을 것이다. 그의 악행은 모든 사람들의 증오를 받기에 충분했다.\n하지만... 지금, 그는 더이상 어떤 미움도 느낄 수 없었다.\n광란의 불길이 캔디 하우스를 녹여버리고 있지만, 앙코는 두렵지 않았다.\n앙코는 큰 고양이 옆에 앉아 그를 안아주고, 동요를 부르기 시작했다.\n그것은 검은 고양이가 들어본 적이 있는 멜로디였다. 앙코와 아이들이「원장 엄마」라고 부를 때 모든 아이들에게 들려준 적이 있는 노래.\n앙코는 목이 잠길 때까지, 불길이 잦아들 때까지, 아침 햇살이 희미하게 보일 때까지 노래를 불렀다. 앙코는 따듯한 햇살이 손끝에 닿은 것을 느꼈고, 검은 고양이에게 내려진 독한 저주는 마침내 아침 안개가 자욱한 숲속 깊은 곳에서 사라졌다.\n앙코는 고개를 숙여 그를 바라봤고, 거대하고 못생긴 검은 고양이는 앙코의 품에 안겨 깊은 잠에 빠져 있었다.\n「원장 엄마는 나쁜 고양이가 아니야!」\n앙코의 잠꼬대가 마침 지나가던 검은 해안의 야간 순찰원을 놀라게 했고, 순찰원은 확인하다가 다시 한번 깜짝 놀란다. 「앙코가 대마왕을 쫓아냈으니 원장 엄마는 더 이상 못된 고양이가 되지 않아!」\n야간 순찰원은 고개를 가로저으며 앙코에게 이불을 덮어준 뒤, 검은 해안에 펼쳐진 「어둠」 속으로 사라졌다"
+     }
+    },
+    {
+     "id": 120305,
+     "title": {
+      "en": "A New Story, A New Adventure",
+      "zh-tw": "新的故事，新的冒險",
+      "zh-cn": "新的故事，新的冒险",
+      "ja": "新しい冒険",
+      "ko": "새로운 이야기, 새로운 모험"
+     },
+     "text": {
+      "en": "Encore's initial impression of Aalto fell somewhere between good and bad. \"A weird but fun grown-up,\" she remarked. The sight of someone donning sunglasses indoors intrigued her, but wearing them in a dimly lit place also struck her as peculiar. Encore couldn't quite figure out the reasoning behind it.\n\nUpon noticing the nurse guiding this weird grown-up inside, Encore hastily returned to her bed, pretending to read her storybook.\n\n\"So... you're that kid from the news? The one from the orphanage...\" Aalto removed his sunglasses, scrutinizing Encore with care. The idea of such a small child achieving all THAT seemed impossible to him. He recalled the headline he had glimpsed in the newspaper—\"Nine-Year-Old Girl Cracks Sensational Case.\" While uncertain about the reliability of tabloid content, he had a mission here. Well, even THAT ONE said, \"This is the decision of Tethys.\" And the Tethys System could never go wrong.\n\n\"What a strange uncle you are. Encore doesn't know what you're talking about.\" Setting aside her storybook, Encore studied Aalto, mirroring his earlier scrutiny. To her, Aalto looked like a big dog, or maybe a wolf—an affable gray wolf that wouldn't bare its fangs at her.\n\n\"Oh yeah, you are Encore. That's right. You're the one I'm looking for. Wait! How could you call me an uncle? Take a closer look. Do I look that old?\" Aalto's distressed expression only made Encore laugh. Perhaps a bit bored from her hospital stay, she decided to make fun of this weird grown-up a little more.\n\n\"Okay, let Encore take a closer look... Yup! You're still a big old guy! An uncle!\"\n\nAalto sighed in exasperation. \"Aww...\" He continued, \"C'mon, say something nice. This is no easy task, you know? I've got to take care of the other little ones from that orphanage, too.\" He pleaded, knowing that being teased by a child was insignificant compared to fulfilling his duties for the Black Shores.\n\n\"Anyway, back to the point. Little one, are you coming with me?\" Aalto's tone shifted from lighthearted to serious, but soon reverted to his usual playfulness, \"You can have as many candies as you want. Well... not too many, though. It's bad for your teeth.\"\n\n\"That sounds suspicious,\" Encore replied, her bright eyes blinking with curiosity. Rather than answering Aalto's question, she picked up Cosmos and Cloudy, bringing them close to her ears. \"Woolies? You got something to tell me? Hmm... Wow, really? So this weird uncle is actually a good guy? No way!\"\n\n\"Hey, I'll forgive you for calling me an uncle now, but what's with the 'No way'? Do I not look like the perfect good guy?\"\n\n\"Since Cosmos and Cloudy said you're a good guy, Encore will go with you,\" she said, trying to make her tone sound formal, \"but Cosmos and Cloudy are coming too. They are my best friends.\"\n\n\"Sure,\" Aalto agreed without hesitation. Those are just some ordinary plushies, aren't they? Aalto studied the plushies before him, trying to understand a child's perspective. It felt strange to him, but Encore seemed to truly believe that they were alive.\n\nIt was an adventure, a new adventure! Encore embraced her Woolie companions with joy, spinning first with Cosmos and then with Cloudy. As she grew older, she learned to treat all her friends with equal love and care.\n\nSuddenly, a crucial question struck Encore. \"What are we going to do?\"\n\n\"Well...\" Aalto donned his sunglasses once again, replying, \"To save the world, of course!\"",
+      "zh-tw": "安可對秋水的第一印象算不上太好，也稱不上太壞，「有趣的古怪大人」，這是安可給予秋水的評價。有趣……在屋子裡戴墨鏡確實挺有趣的，奇怪……那傢伙明明看得見，為什麼要在採光不足的醫院走廊裡戴墨鏡啊，安可想不通。\n眼見護士阿姨準備將那「有趣的古怪大人」領到病房，安可立刻躥回房間，坐回到小床上，裝模作樣拿起了故事書。\n「你……就是新聞上那個孩子？孤兒院裡那個，叫什麼……」秋水摘下墨鏡，上下打量起安可，他不敢相信這麼小的孩子能幹那麼一大票的事，「九歲女童破獲驚天大案」，他不確定街頭小報上那和詐騙無甚區別的內容到底有多少真實成分，但上頭讓他來的，就連那位大人都說「這是泰緹斯的選擇」。好吧，泰緹斯的推演不可能有錯。\n「好奇怪的叔叔，說一些安可聽不懂的話。」安可放下故事書，有樣學樣地端量起秋水。安可覺得他有點像某種大狗，可能是狼吧，一種溫順的、不會對安可露出獠牙的灰狼。\n「對，安可。我要找的就是你。不對……什麼叔叔，你仔細看看，我年紀有這麼大嗎？」\n看著秋水苦惱的怪樣子，安可忍不住笑出了聲，可能是醫院裡實在是太悶了吧，她決定破天荒捉弄一下面前這個古怪的大人。\n「嗯……安可仔細看看……確實是叔叔！」\n「哎……」秋水嘆了口氣，「說幾句好聽話嘛，做這筆生意很不容易的，除了你，我還得安排好孤兒院其他的小不點。」 他帶著求饒的語氣，畢竟被小鬼戲弄事小，黑海岸的任務事大。\n「我說……」他盤算著對策，「小傢伙，你跟不跟我走？想要多少糖果都可以，當然……不能吃太多。」\n「看起來很可疑哦……」安可清亮的眼睛咕嚕嚕轉著，她沒有回答秋水的提問，反而抱起床邊地黑白羊咩，將玩偶貼近自己的耳朵。「欸，羊咩，你們有話要對我說嗎？嗯……嗯嗯……哦？哇，真的嗎羊咩？這個大叔竟然是好人欸。」\n「怎麼還變大叔了……嘿喲，年紀大就罷了，怎麼連好人都不算了……」\n「既然羊咩說沒問題，那安可可以答應你哦。不過……」安可端坐起身，有模有樣地調整了一下語調，「可以帶著我的好朋友嗎？就是它們，黑咩和白咩。」\n「隨你。」幾乎沒有遲疑，秋水爽快地答應了，那不就兩個普通玩偶嗎？秋水盯著黑白羊咩瞧了一會，他搞不懂小孩子的想法，但讓人在意的是，安可似乎真的把它們當成了某種有生命的東西。\n是冒險，是新的冒險！安可開心地抱起羊咩轉圈圈，先是黑咩，然後是白咩，安可比以前長大一些些了，對待朋友們必須不偏不倚。\n但……安可又想起了一些重要的事，「那……我們要去做什麼呢？」\n「做什麼？」秋水鄭重其事地戴回了墨鏡，「當然，是拯救世界！」",
+      "zh-cn": "安可对秋水的第一印象算不上太好，也称不上太坏，“有趣的古怪大人”，这是安可给予秋水的评价。有趣……在屋子里戴墨镜确实挺有趣的，奇怪……那家伙明明看得见，为什么要在采光不足的医院走廊里戴墨镜啊，安可想不通。\n眼见护士阿姨准备将那“有趣的古怪大人”领到病房，安可立马蹿回房间，坐回到小床上，装模作样拿起了故事书。\n“你……就是新闻上那个孩子？孤儿院里那个，叫什么……”秋水摘下墨镜，上下打量起安可，他不敢相信这么小的孩子能干那么一大票的事，“九岁女童破获惊天大案”，他不确定街头小报上那和诈骗无甚区别的内容到底有多少真实成分，但上头让他来的，就连那位大人都说“这是泰缇斯的选择”。好吧，泰缇斯的推演不可能有错。\n“好奇怪的叔叔，说一些安可听不懂的话。”安可放下故事书，有样学样地端量起秋水。安可觉得他有点像某种大狗，可能是狼吧，一种温顺的、不会对安可露出獠牙的灰狼。\n“对，安可。我要找的就是你。不对……什么叔叔，你仔细看看，我年纪有这么大吗？”\n看着秋水苦恼的怪样子，安可忍不住笑出了声，可能是医院里实在是太闷了吧，她决定破天荒捉弄一下面前这个古怪的大人。\n“嗯……安可仔细看看……确实是叔叔！”\n“哎……”秋水叹了口气，“说几句好听话嘛，做这笔生意很不容易的，除了你，我还得安排好孤儿院其他的小不点儿。” 他带着求饶的语气，毕竟被小鬼戏弄事小，黑海岸的任务事大。\n“我说……”他盘算着对策，“小家伙，你跟不跟我走？想要多少糖果都可以，当然……不能吃太多。”\n“看起来很可疑哦……”安可清亮的眼睛咕噜噜转着，她没有回答秋水的提问，反而抱起床边地黑白羊咩，将玩偶贴近自己的耳朵。“诶，羊咩，你们有话要对我说吗？嗯……嗯嗯……哦？哇，真的吗羊咩？这个大叔竟然是好人诶。”\n“怎么还变大叔了……嘿哟，年纪大就罢了，怎么连好人都不算了……”\n“既然羊咩说没问题，那安可可以答应你哦。不过……”安可端坐起身，有模有样地调整了一下语调，“可以带上我的好朋友吗？就是它们，黑咩和白咩。”\n“随你。”几乎没有迟疑，秋水爽快地答应了，那不就两个普通玩偶吗？秋水盯着黑白羊咩瞧了一会儿，他搞不懂小孩子的想法，但让人在意的是，安可似乎真的把它们当成了某种有生命的东西。\n是冒险，是新的冒险！安可开心地抱起羊咩转圈圈，先是黑咩，然后是白咩，安可比以前长大一些些了，对待朋友们必须不偏不倚。\n但……安可又想起了一些重要的事，“那……我们要去做什么呢？”\n“做什么？”秋水郑重其事地戴回了墨镜，“当然，是拯救世界！”",
+      "ja": "アールトへの初印象は、良くも悪くもない。「面白い、変な大人」くらいだった。部屋の中でサングラスを掛けているのは、確かに面白かった。でも、暗い病院でサングラス掛けているのは変だった。\n看護師さんがその大人を連れて来そう。アンコは全速力で部屋に戻りベッドにつき絵本を手に取った。\n「君が……例のニュースの子？孤児院の、確か……」サングラスを外し、アンコをじろじろと見た。年端もいかない子供がとんでもない偉業を為した。「9歳児大事件解決」？この詐欺めいたタイトルに何割の真相があるかを本気で疑った。でも、これも「テティスの選択」で上の命令。それに、テティスに間違いなどないはずだ。\n「変なおじさん。それに変な話」アンコが絵本を置き、アールトを真似てじろじろ見始めた。犬に見える。そうか、狼ね。優しくて、アンコに牙を剝けない狼。\n「そうだ、アンコ。君を探してた。って違うよ……何が変なおじさんだ。俺まだまだぴちぴちだけど」\nその悩んだ姿を見てアンコは笑いを漏らした。ちょうど病院に退屈していたところだ。この変なおじさんはいじめるのにピッタリ。\n「ふむ……よくよく見ると……確かに変なおじさんであります！」\n「はぁ……」アールトはため息をついた。「別に褒めてくれたっていいんじゃないか？この商売、大変なんだよ。君以外にも、孤児院の全員、ちゃんと手配しないと……」弱音を込めた言葉だが、事実だ。子供を相手にする事は別にいいが、ブラックショアの任務を完遂する責任は重い。\n「なぁ」男は悪知恵を働かせた。「俺と一緒に来ないか？飴はいくらでもある。勿論食べ過ぎはいけないけど」\n「おかしいよ～」アンコの清い目はくるりと回って、返事もせずにベッドに置いた黒メェと白メェを抱えて、耳に二体のおもちゃを置いた。\n「あれメェ、話があるって？ん……ふむふむ……おお？本当か？このおじさん、いい人なの？」\n「なんでおじさんになっちゃうかなぁ……もうちょっと、こう、人畜無害なお兄さんだと自負していたんだけど……」\n「メェがいいって言うなら、アンコは勿論オッケー。でも……」。座り直したアンコは、真面目な面持ちで言った。「二人の友達も、一緒でいい？黒メェと、白メェだよ」\n「君の勝手だ」。躊躇せずにアールトは答えた。どこにでもあるおもちゃだろ？と少し睨んだ後、彼は諦めた。子供の考えなんてわからない。それに、アンコの目には本当に命のある何かが見えるって事は……\n冒険だ！新しい冒険だよ！アンコはメェたちを抱えて踊る。まずは黒メェ、そして白メェ。アンコも少しは成長したから、ひいきはやめて平等に扱わないと。\nそういえば……大事な事を聞き忘れた。「何をすればいいの？」\n「何って？」サングラスをかけ直し決めポーズでアールトは言った。「勿論、世界を救ってやる事だ！」",
+      "ko": "앙코에게 알토의 첫인상은 그리 좋지도 나쁘지도 않고, 「재미있지만 이상한 어른」이라고 생각했다.\n재미있어... 방에서까지 선글라스를 끼는 건 정말 재미있고 이상한 행동이다... 분명 눈이 멀지 않았는데, 채광이 부족한 병원 복도에서까지 굳이 왜 선글라스를 끼는지 궁금했다.\n간호사 이모가 그 「재미있지만 이상한 어른」을 병실로 데려오자, 앙코는 얼른 방으로 뛰어 들어와 작은 침대에 걸터앉아 이야기책을 집어 들었다.\n「너... 그 뉴스에 나온 아이? 고아원에 있던, 이름이 뭐더라...? 」알토가 선글라스를 벗고 앙코를 위아래로 훑어보았다. 그는 「아홉 살 여자아이가 놀라운 사건을 해결한 일」에 대해 믿을 수 없었다.\n그는 길거리의 타블로이드 신문의 사기나 다름없는 내용을 확신하지 못했지만, 윗 자리에 계신 대인조차 「테티스의 선택」이라고 말했다. 테티스의 추리는 틀릴 리가 없다.\n「이상한 아저씨, 자꾸 앙코가 못 알아듣는 말을 해」\n앙코가 이야기책을 내려놓고 그를 쳐다봤다. 앙코가 보기에 그는 모종의 큰 개, 아마도 늑대, 송곳니를 드러내지 않는 온순한 회색 늑대 같다고 느꼈다.\n「맞아. 앙코. 내가 찾는 사람이 바로 너야. 아니... 내가 아저씨야?, 잘 보라고, 내가 그렇게 나이 들어 보여?」\n답답해하는 알토의 괴상한 모습에 앙코는 참지 못하고 웃음을 터트렸다. 병원 생활이 너무 심심해서인지 앞에 있는 이상한 어른을 놀려보고 싶었다.\n「응... 앙코가 자세히 보니까... 확실히 아저씨가 맞아!」\n「에휴...」 알토가 한숨을 쉬며, 「듣기 좋은 말 몇 마디 해주는 게 그렇게 힘든 거야? 이 거래는 정말 쉽지 않네, 너 말고도 다른 고아원의 꼬맹이들은 챙겨야 해」\n검은 해안의 임무가 더 중요했기 때문에 그는 항복하는 듯한 어조로 어린아이의 장난을 받아들였다.\n「근데...」 그는 전략을 바꿔서 「꼬마야, 나랑 같이 갈래? 원하는 만큼 사탕을 줄 수 있어, 아... 물론 너무 많이 먹으면 안 돼」라고 말했다.\n「너무 수상해요...」 앙코는 맑은 눈을 데굴데굴 굴리며, 알토의 물음에 대답하지 않고 침대 옆에 있는 그늘이와 구름이를 안아 자신의 귀에 가까이 가져갔다.\n「오, 그늘이와 구름이, 나한테 하고 싶은 말이 있는 거야? 응... 응응... 어? 오, 진짜야? 이 아저씨가 보기와 다르게 좋은 사람이구나」\n「아직도 아저씨인 거야... 에휴, 나이가 많아 보이는 건 둘째치고, 좋은 사람 같아 보이지도 않은 거야?」\n「그늘이와 구름이가 괜찮다고 하네요, 아저씨 말대로 할게요. 하지만... 」앙코가 일어나더니 진지한 어조로 물어보았다. 「저의 친한 친구들을 데리고 가도 돼요? 바로 얘네들이에요, 그늘이와 구름이!」\n「마음대로 해」 알토는 망설임 없이 흔쾌히 승낙했다. 평범한 인형 2개 아니야? 알토는 잠시 동안 그늘이와 구름이를 쳐다보았다. 알토는 어린아이들의 생각을 이해하지 못했다. 하지만 앙코가 정말로 그들이 살아있는 것으로 생각하는 것이 신경 쓰였다.\n모험이야! 새로운 모험! 앙코는 기쁨에 못 이겨 그늘이와 구름이를 안고 빙빙 돌았다. 먼저 그늘이, 다음으로는 구름이, 앙코는 예전보다 좀 더 성숙해졌어. 친구를 차별하면 안 돼!\n그런데... 앙코가 갑자기 뭔가 중요한 걸 떠올렸다. 「그럼... 우리는 뭘 하러 갈 거예요?」\n「뭘 하다니?」 알토는 선글라스를 쓰며 말했다. 「당연히 세상을 구하러 가는 거지!」"
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 120301,
+     "title": {
+      "en": "Wooly Dolls",
+      "zh-tw": "羊咩玩偶",
+      "zh-cn": "羊咩玩偶",
+      "ja": "羊のぬいぐるみ",
+      "ko": "양 인형"
+     },
+     "text": {
+      "en": "The Wooly dolls are gifts from Mama. They always listen to Encore, and always stay by her side. The Woolies are not only Encore's emotional projection, but also important friends in her life.",
+      "zh-tw": "媽媽贈予安可的羊咩玩偶，始終傾聽安可的心聲，始終陪伴在安可身邊。羊咩不僅是安可的自我情緒投射，更是她生命中重要的朋友。",
+      "zh-cn": "妈妈赠予安可的羊咩玩偶，始终倾听安可的心声，始终陪伴在安可身边。羊咩不仅是安可的自我情绪投射，更是她生命中重要的朋友。",
+      "ja": "お母さんからもらった羊のぬいぐるみ。メェたちはいつもアンコの心の声に耳を傾け、いつもアンコのそばにいてくれる。メェたちはアンコ自身の感情の投影だけではなく、大切な仲間でもある。",
+      "ko": "엄마가 앙코에게 선물한 양 인형으로 항상 앙코의 목소리에 귀를 기울이고 항상 앙코의 곁에 있다. 양은 앙코의 자기 감정 투사일 뿐만 아니라 그녀의 삶에서 가장 중요한 친구이기도 하다"
+     }
+    },
+    {
+     "id": 120302,
+     "title": {
+      "en": "Coral Bowl",
+      "zh-tw": "珊瑚「鈣」飯",
+      "zh-cn": "珊瑚「钙」饭",
+      "ja": "珊瑚「回戦」丼",
+      "ko": "산호 「칼슘」밥"
+     },
+     "text": {
+      "en": "Encore's specialty dish, made of purple coral from the Black Shores and carefully cooked with various ingredients. Encore always tries to make something new, and somehow, the flavor is surprisingly good. But the thing looks so horrible that it takes a lot of courage to try. Not even Aalto can handle it.",
+      "zh-tw": "以黑海岸的紫珊瑚為主料，輔以各類食材精心烹飪的安可獨創特色料理。安可總是嘗試製作新東西，味道意外得還不錯。但賣相實在太差，吃的時候需要莫大的勇氣，就連秋水也難以招架。",
+      "zh-cn": "以黑海岸的紫珊瑚为主料，辅以各类食材精心烹饪的安可独创特色料理。安可总是尝试制作新东西，味道意外得还不错。但卖相实在太差，吃的时候需要莫大的勇气，就连秋水也难以招架。",
+      "ja": "ブラックショア特有の紫珊瑚をメインにし、様々な食材を投入したアンコが考えた創作料理。アンコはいつも新しいものを作ろうとしている。これは彼女の作品の中で味がいい方だが、見た目からはそうに見えなく、最初の一口には大きな勇気が必要だ。アールトでさえ勇気を振り絞ってから口にすることができた。",
+      "ko": "검은 해안의 보라색 산호를 주원료로 하여 다양한 식재료로 정성껏 조리한 앙코만의 특색있는 요리다.\n앙코는 항상 새로운 것을 만들려고 노력하는데, 의외로 맛은 괜찮다.\n하지만 비주얼이 너무 안 좋아서 먹을 때 용기가 필요하며, 이는 알토도 감당하기 어려워한다"
+     }
+    },
+    {
+     "id": 120303,
+     "title": {
+      "en": "Prank Toy",
+      "zh-tw": "整蠱玩具",
+      "zh-cn": "整蛊玩具",
+      "ja": "いたずらおもちゃ",
+      "ko": "장난감"
+     },
+     "text": {
+      "en": "Aalto had added his own twist to this prank toy. It made its debut on one of Encore's birthdays, much to Camellya's disapproval of Aalto's taste in toys. At every Black Shores member's birthday party, Encore plays the recorded birthday song from this little toy as a small surprise. After all, unexpected and unpleasant surprises are a frequent occurrence on their adventures.",
+      "zh-tw": "由秋水改造的整人玩具，第一次亮相是在安可生日那天。椿說，秋水的審美品位有待提升。安可將它用於黑海岸成員每一次的生日會上，作為餘興節目，畢竟冒險中總有這樣的「驚嚇時刻」。",
+      "zh-cn": "由秋水改造的整蛊玩具，第一次亮相是在安可生日那天。椿说，秋水的审美品位有待提升。安可将它用于黑海岸成员每一次的生日会上，作为余兴节目，毕竟冒险中总有这样的“惊吓时刻”。",
+      "ja": "アールトが改造を加えたドッキリグッズ。初披露はアンコの誕生日会で。ツバキが「センス悪いね」と評価したが、アンコはいつもそれをブラックショアメンバーの誕生日会を盛り上げる出し物として使っている。冒険には、「サプライズ」という名の調味料が必要だ。",
+      "ko": "알토가 개조한 몰래카메라 장난감이 처음으로 등장한 것은 앙코의 생일날이었다. 이를 본 카멜리아는 알토가 미적 감각을 더 높여야 한다고 말했다. 앙코가 검은 해안 멤버들의 생일 파티의 쿠키로 사용하는 데... 왜냐하면, 모험에는 늘 이런 「깜짝 놀랄 순간」이 필요하기 때문이라고 한다"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 120301,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "Isn't weird that there's only one right answer to every question? I mean, even the Woolies in my box aren't all the same. They're not all cute and cuddly. Some may even have pointy teeth! \"Baa!\" ...You see?",
+      "zh-tw": "一個問題只能有一個答案，這不是很奇怪嗎？就像盒子裡的羊咩，它們不都是溫柔的，也可以有尖利的牙齒，咩哇——你看，就像這樣。",
+      "zh-cn": "一个问题只能有一个答案，这不是很奇怪吗？就像盒子里的羊咩，它们不都是温柔的，也可以有尖利的牙齿，咩哇——你看，就像这样。",
+      "ja": "問題の正解が一つしかないのっておかしいよね？箱の中のメェーがみんな優しいだけじゃないみたいに、たまには……めぇあ――！ほら、こんなに鋭い歯を持っていることだってあるんだよ。",
+      "ko": "한 가지 문제에는 한 가지 답밖에 없다는 게 이상하지 않아? 상자 안에는 말을 잘 듣는 양들만 있는 건 아니야. 이빨이 날카로운 양도 있다고. 메에——! 깜짝이야... 이것 봐, 앙코 말 맞지?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120302,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "Do you know what's under the Black Shores' base? Aalto and the others won't ever let me go near. Are they keeping cool stuff and scary things down there?",
+      "zh-tw": "你知道黑海岸的底下是怎麼樣的嗎？秋水他們根本不讓安可過去，那裡不會藏著什麼寶藏和大怪物吧！",
+      "zh-cn": "你知道黑海岸的底下是怎么样的吗？秋水他们根本不让安可过去，那里不会藏着什么宝藏和大怪物吧！",
+      "ja": "ブラックショアの下に何があるか知ってる？？アールトたち、どうしてもアンコに見せてくれないんだ。実はすっごい宝物とか大怪獣がいたりして……。",
+      "ko": "혹시 검은 해안 밑에 뭐가 있는지 알아? 알토는 맨날 앙코가 거기 가려고 할 때마다 가까이 못 가게 해. 흥! 설마 거기 무슨 보물이나 큰 몬스터가 숨겨져 있는 건 아니겠지?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120303,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "Cosmos said you smell full of stories, and Cloudly told me you've been to many, many places. So, here's Encore's question of the day... What does it feel like to walk at night, when there's no stars in the sky? And... how's it like to be out there in the wild, all by yourself?",
+      "zh-tw": "黑咩說，它從你身上嗅到了故事的氣息，白咩則說你走過了很多地方。那安可問問你，當你一個人走在沒有星星的夜晚，走在漫漫長的原野的時候，是什麼感覺呀？",
+      "zh-cn": "黑咩说，它从你身上嗅到了故事的气息，白咩则说你走过了很多地方。那安可问问你，当你一个人走在没有星星的夜晚，走在漫漫长的原野的时候，是什么感觉呀？",
+      "ja": "黒メェがね、漂泊者の物語から匂いがするって。それと、白メェもね、漂泊者は色んなところに行ったって言ってた。じゃあさ、アンコに教えて、星のない夜に一人で歩くのって、どんな感じなの？",
+      "ko": "그늘이가 그랬는데, 방랑자한텐 비밀이 엄청 많이 숨겨져 있댔어! 그리고 구름이는 방랑자가 엄청 많이 여행했다고 말해 줬고. 그러니까, 방랑자는 앙코가 궁금한 걸 다 알려줄 것 같아. 깜깜한 밤에, 끝없이 펼쳐진 황야에서 혼자 걸으면 어떤 기분이 들어?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120304,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "At the end of a show, everybody yells \"Encore!\" really loud, then the curtains open, and they play another song. That's super cool, right? So... If you're friends with Encore, your story will never come to an end!",
+      "zh-tw": "劇演到結尾的時候，只要大家高喊安可的名字，幕布就會重新拉開，歌曲就會再次唱響，很厲害吧！這意味著只要你和安可做朋友，故事就絕對不會結束啦！",
+      "zh-cn": "剧演到结尾的时候，只要大家高喊安可的名字，幕布就会重新拉开，歌曲就会再次唱响，很厉害吧！这意味着只要你和安可做朋友，故事就绝对不会结束啦！",
+      "ja": "劇が終わると、みんながアンコールって叫ぶ。そしたら幕が再び開かれる。すごいよね！アンコの名前もアンコールから取ったんだ、だから、アンコとお友達になると、物語は絶対に終わらないんだよ！",
+      "ko": "연극이 끝날 때쯤, 앙코의 이름을 크게 외치면 막이 다시 열리고 노래도 다시 울려 퍼질 거야! 어때, 대단하지? 앙코랑 친구가 되면, 끝나지 않는 이야기를 들을 수 있다고!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120305,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "I've got lots of friends now, but sometimes in my dreams, I'm still all alone. Mommy's not with me anymore, and they say Cosmos and Cloudy are just my imaginary friends… Erm. C-can you hug me a little?",
+      "zh-tw": "雖然安可有很多朋友，但還是會做只有安可一個人的夢。媽媽不在身邊，黑咩白咩都是安可的幻想……不好意思，可以給安可一個擁抱嗎？",
+      "zh-cn": "虽然安可有很多朋友，但还是会做只有安可一个人的梦。妈妈不在身边，黑咩白咩都是安可的幻想……不好意思，可以给安可一个拥抱吗？",
+      "ja": "アンコはね、お友達がたくさんいるけど、たまにアンコ一人だけが残される夢を見るの。ママがいない、黒メェも白メェもアンコの妄想……ごめんなさい、アンコを抱きしめてくれる？",
+      "ko": "앙코는 친구가 엄—— 청 많아! 근데 꿈속에서 앙코는 항상 혼자야. 엄마도 곁에 없고, 그늘이랑 구름이도 앙코의 환상일 뿐이고... 있지, 앙코 한 번만 안아줄래?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120306,
+     "title": {
+      "en": "Encore's Hobby",
+      "zh-tw": "安可的喜好",
+      "zh-cn": "安可的喜好",
+      "ja": "好きなこと",
+      "ko": "앙코의 취미"
+     },
+     "text": {
+      "en": "What have you been up to today? Did you have fun? Saw anything cool? C'mon, spill the beans! Encore loves stories! And the feelings people share... they're like one story after another!",
+      "zh-tw": "你今天做了些什麼，看到什麼好玩的有趣的事情了？可都要告訴安可，安可喜歡聽故事。人與人之間的情感……就是一個接一個的故事嘛。",
+      "zh-cn": "你今天做了些什么，看到什么好玩的有趣的事情了？可都要告诉安可，安可喜欢听故事。人与人之间的情感……就是一个接一个的故事嘛。",
+      "ja": "今日は何をした？楽しいことはあった？全部アンコに教えてね、アンコは物語を聞くのが大好き！人と人との繋がりは、一つ一つの物語から感じるんだ。",
+      "ko": "오늘은 뭐 했어? 재미있는 일? 앙코는 이야기 듣는 걸 좋아하니까 꼭 앙코한테 말해줘야 해! 알았지? 사람과 사람 사이의 감정은... 끊임없이 쭈—— 욱 이어지는 이야기 같은 거랬어"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120307,
+     "title": {
+      "en": "Encore's Trouble",
+      "zh-tw": "安可的煩惱",
+      "zh-cn": "安可的烦恼",
+      "ja": "悩み",
+      "ko": "앙코의 고민"
+     },
+     "text": {
+      "en": "Mommy... will you be there in my dreams?",
+      "zh-tw": "……夢裡可以見到媽媽嗎？",
+      "zh-cn": "……梦里可以见到妈妈吗？",
+      "ja": "……夢の中でなら、ママに会えるかな？",
+      "ko": "...꿈속에선 엄마를 만날 수 있을까?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120308,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "Here! You can have this chocolate, and I'll take your Star Flakes! And presto! Now you have yummy chocolate, and I have chocolate-flavored Star Flakes! How's that for a deal? Psst, It's a little trade secret I got from Aalto!",
+      "zh-tw": "巧克力給你！作為報酬，把星星酥給我吧！這樣你就有了香香的巧克力，安可就有了巧克力星星酥！怎麼樣，是不是很合算呢？小聲告訴你，這是秋水教我的生意秘笈！",
+      "zh-cn": "巧克力给你！作为报酬，把星星酥给我吧！这样你就有了香香的巧克力，安可就有了巧克力星星酥！怎么样，是不是很合算呢？小声告诉你，这是秋水教我的生意秘籍！",
+      "ja": "チョコをあげる。その代わり、星ナゲットをアンコにちょうだい？これで漂泊者はおいしいチョコを食べれて、アンコはチョコ星ナゲットを作れる！どう？お得でしょう？アールトが教えてくれた商売の秘訣なの。……内緒だよ。",
+      "ko": "앙코가 초콜릿 하나 줄 테니까 그 대신 별튀김 하나 줘! 이렇게 하면 방랑자는 맛있는 초콜릿을 먹을 수 있고... 앙코는 별튀김을 먹을 수 있어! 어때? 앙코 똑똑하지? 비밀을 알려줄까? 안 돼, 이건 알토가 특별히 앙코한테만 알려준 비즈니스 비법이라고!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120309,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "Ooh… Watch out! The ghosts of food you didn't finish will crawl out of your tummy and give you bad dreams... Boo! Gotcha!",
+      "zh-tw": "千萬小心！吃剩的食物身上會有滿滿的怨念，它們會跑進你的夢裡去……有被安可嚇到嗎？",
+      "zh-cn": "千万小心！吃剩的食物身上会有满满的怨念，它们会跑进你的梦里去……有被安可吓到吗？",
+      "ja": "食べ残しは怨念となって、夢の中に現れる……。どう？怖かった？",
+      "ko": "조심메——에, 먹다 남긴 음식에는 한이 맺힌대. 꿈속까지 쫓아와서 복수한다고... 으으, 생각만 해도 무서워..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120310,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "Maybe one day, Encore will go everywhere in the world and be a hero too. Hehe, but first, what's for breakfast tomorrow?",
+      "zh-tw": "也許有一天，安可能走遍世界的每一個角落，還會順帶拯救世界呢！不過在那之前，先想想明天吃什麼早餐吧！",
+      "zh-cn": "也许有一天，安可能走遍世界的每一个角落，还会顺带拯救世界呢！不过在那之前，先想想明天吃什么早餐吧！",
+      "ja": "いつかね、アンコは世界中を旅して、ついでに世界を救っちゃうんだ。……明日の朝ご飯は何にしよっかなあ。",
+      "ko": "언젠간 앙코가 세계 여러 곳을 돌아다니면서 세상을 구할 날이 오지 않을까? 그래도 일단은 내일 아침에 뭘 먹을지부터 생각해야지!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120311,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "Cosmos and Cloudy are presents from mommy. They're my best buddies! Don't worry, they're nice Woolies, they tell me lots and lots of stories!",
+      "zh-tw": "黑咩和白咩是媽媽留給安可的禮物，也是安可最珍貴的朋友！它們會告訴安可很多事情，不壞不壞的哦。",
+      "zh-cn": "黑咩和白咩是妈妈留给安可的礼物，也是安可最珍贵的朋友！它们会告诉安可很多事情，不坏不坏的哦。",
+      "ja": "黒メェも白メェも、ママがアンコにくれたプレゼント、アンコの大事なお友達だよ！メェたちはアンコにいろいろ教えてくれたの、いい子たちだよ。",
+      "ko": "그늘이랑 구름이는 엄마가 앙코한테 남겨준 선물이자 앙코의 가장 소중한 친구들이야! 나쁜 애들 아니야. 항상 앙코한테 많은 걸 알려준다고!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120312,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "Being happy is the bestest feeling, but it can't just be some pretend thing in a dream! Once upon a time, Encore was living in the happiest dream ever... but it had to stop, like all dreams do. Then when a dream is over, it's another brand new day ahead. Let's do our best!",
+      "zh-tw": "幸福是世界上最美的情感，但不該是虛假的夢！安可遇到過最好最好的幸福的夢了，但既然是夢的話，就總該有醒來的一天吧？夢醒了之後又是新的一天了，可要好好努力呢。",
+      "zh-cn": "幸福是世界上最美的情感，但不该是虚假的梦！安可遇到过最好最好的幸福的梦了，但既然是梦的话，就总该有醒来的一天吧？梦醒了之后又是新的一天了，可要好好努力呢。",
+      "ja": "幸せは世界で一番綺麗な感情だよ、でも偽物の夢じゃダメ！アンコは最高に幸せな夢を見たことがあるんだ。——夢なら、いつか目が覚める？目が覚めたら、また新しい一日なんだから、頑張らないとね。",
+      "ko": "행복은 세상에서 가장 아름다운 감정이지만, 거짓된 꿈이 되어선 안 돼! 앙코가 엄청 행복한 꿈을 꿨다고 해도... 그건 꿈이니까 언젠간 깨어나게 될 거야. 그래도, 꿈에서 깨면 또다시 새로운 하루가 펼쳐지니까 앙코는 항상 열심히 노력할 거야! 그래야 행복해질 수 있으니까"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120352,
+     "title": {
+      "en": "About Aalto",
+      "zh-tw": "關於秋水",
+      "zh-cn": "关于秋水",
+      "ja": "アールトについて",
+      "ko": "알토에 관하여"
+     },
+     "text": {
+      "en": "Aalto's money this and money that all day, but did you know? Sometimes he helps people for free! He just wouldn't tell me why... Hmph. Then it's up to me to find out!",
+      "zh-tw": "別看他天天報酬來價格去的，其實秋水有時候也會免費幫人！只是為什麼呢......秋水沒告訴安可，只好安可自己去找答案了！",
+      "zh-cn": "别看他天天报酬来价格去的，其实秋水有时候也会免费帮人！只是为什么呢......秋水没告诉安可，只好安可自己去找答案了！",
+      "ja": "アールトいつも報酬のこと言ってるけど、タダで人助けもするんだよ。でもその理由はアンコに教えてくれなかったな……アンコが自分で答えを探さないといけないね。",
+      "ko": "알토는 맨날 대가를 치러야만 원하는 걸 얻을 수 있다고 말하지만, 사실 알토는 가끔 공짜로 사람들을 도와주기도 해! 「알토는 왜 말이랑 행동이 다른 거야?」하고 물어봤는데 대답을 안 해 주는 거 있지. 앙코가 스스로 답을 찾고 말 거야!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120353,
+     "title": {
+      "en": "About Verina",
+      "zh-tw": "關於維里奈",
+      "zh-cn": "关于维里奈",
+      "ja": "ヴェリーナについて",
+      "ko": "벨리나에 관하여"
+     },
+     "text": {
+      "en": "Verina's flowers are grown with love! Nothing like the ones they sell in the New Federation! But some of them looked a bit wacky, like the one that gobbled down on Aalto's head and gave him a new haircut… Gotta ask her what it's called next time!",
+      "zh-tw": "維里奈的花都是用心培育出來的，和新聯邦的商人賣的可不一樣！不過好像有些是很奇怪的品種，比如能把秋水腦袋包起來做個新髮型的花……下次一定要借來玩玩！",
+      "zh-cn": "维里奈的花都是用心培育出来的，和新联邦的商人卖的可不一样！不过好像有些是很奇怪的品种，比如能把秋水脑袋包起来做个新发型的花……下次一定要借来玩玩！",
+      "ja": "ヴェリーナのお花は、心を込めて育てられてるんだ。ネオユニオンの商人が売っているものとはゼンゼン違うよ！でも、変な品種もあるみたい、アールトの頭を包んで新しい髪型を作っちゃう花とかあるのかな……今度ヴェリーナに聞いてみよう！",
+      "ko": "벨리나가 키우는 꽃은 항상 정성이 듬뿍 들어가니까 신 연방 상인들이 파는 꽃하고는 차원이 달라! 근데, 가끔 이상한 것도 있었던 것 같은데... 알토 머리를 둘러싸서 새로운 헤어스타일을 만든 그 꽃도 있었고... 또 뭐가 있나 다음에 꼭 물어봐야지!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120354,
+     "title": {
+      "en": "About Mortefi",
+      "zh-tw": "關於莫特斐",
+      "zh-cn": "关于莫特斐",
+      "ja": "モルトフィーについて",
+      "ko": "모르테피에 관하여"
+     },
+     "text": {
+      "en": "Friends in Jinzhou told me Mortefi makes lots of fun gadgets and gizmos! That's so cool! Hmm, should I ask him for a bouncy sheep next time…",
+      "zh-tw": "聽今州的朋友們說，莫特斐可以做出很多很多好玩的東西！真厲害啊，要不要拜託他做一個會到處亂跳的羊呢……",
+      "zh-cn": "听今州的朋友们说，莫特斐可以做出很多很多好玩的东西！真厉害啊，要不要拜托他做一个会到处乱跳的羊呢……",
+      "ja": "モルトフィーは楽しいおもちゃをたくさん作れるって、今州のお友達たちから聞いたんだ！すごいね、アンコもおねだりして、あちこち跳び回る羊を作ってもらおうかな……。",
+      "ko": "금주 친구들이 그러는데, 모르테피는 재미있는 장난감을 만들 줄 안대! 정말 멋질 것 같지 않아? 음... 막 뛰어다니는 양을 만들어 달라고 부탁해 볼까?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120355,
+     "title": {
+      "en": "About Calcharo",
+      "zh-tw": "關於卡卡羅",
+      "zh-cn": "关于卡卡罗",
+      "ja": "カカロについて",
+      "ko": "카카루에 관하여"
+     },
+     "text": {
+      "en": "Psst. Wanna hear a secret? That strange big guy Aalto's been working with is actually... a doggy person! That's why he's a big doggy in Encore's stories!",
+      "zh-tw": "悄悄和你說，那個經常和秋水交易的奇怪叔叔其實很喜歡小狗！所以在安可的童話裡他是只大狗狗！",
+      "zh-cn": "悄悄和你说，那个经常和秋水交易的奇怪叔叔其实很喜欢小狗！所以在安可的童话里他是只大狗狗！",
+      "ja": "ここだけの話、よくアールトと商売しているあのおじさん、実はワンちゃんが好きなんだ！だからアールトが作った物語の中だと、あのおじさんはおっきいワンちゃんなの！",
+      "ko": "비밀 하나 알려줄까? 알토랑 자주 거래하는 그 이상한 아저씨는 사실 강아지를 엄청 좋아해! 그래서, 앙코의 동화 속에서 그 아저씨는 멍멍이 역할을 맡고 있어!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120356,
+     "title": {
+      "en": "About Jiyan",
+      "zh-tw": "關於忌炎",
+      "zh-cn": "关于忌炎",
+      "ja": "忌炎について",
+      "ko": "기염에 관하여"
+     },
+     "text": {
+      "en": "Grown-ups like him have to wear a long face all the time, you know. See? Being a grown-up is really tough!",
+      "zh-tw": "變成大人了就得每天板著臉了，知道了嗎？大人們很辛苦的！",
+      "zh-cn": "变成大人了就得每天板着脸了，知道了吗？大人们很辛苦的！",
+      "ja": "大人になるといつも難しい顔をしなきゃいけないのかな……大人って大変だね。",
+      "ko": "어른이 되면 매일 정색해야만 하는 거야? 흠... 어른은 참 힘든 거 같아!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120357,
+     "title": {
+      "en": "About Chixia",
+      "zh-tw": "關於熾霞",
+      "zh-cn": "关于炽霞",
+      "ja": "熾霞について",
+      "ko": "치샤에 관하여"
+     },
+     "text": {
+      "en": "Miss Chixia is another one of Encore's besties! She can get a bit strict sometimes, but in a good way! You can call her when you're lost in town, she doesn't mind the extra work.",
+      "zh-tw": "熾霞姐姐是安可的好朋友，她人很好的哦！你要是迷路了就去找她，她不怕加班的。",
+      "zh-cn": "炽霞姐姐是安可的好朋友，她人很好的哦！你要是迷路了就去找她，她不怕加班的。",
+      "ja": "熾霞姉ちゃんはアンコのお友達だよ！まあ、たまにアンコに厳しい時もあるけど、いい人なんだ。もし道がわからなかったら、熾霞姉ちゃんに聞くといいよ。残業とか気にしなさそうだもん。",
+      "ko": "치샤 언니는 앙코랑 제일 친한 친구야! 앙코한테 엄청 잘해줘! 밤에 길을 잃어버려도 그냥 치샤 언니를 부르면 돼! 어차피 언니는 맨날 밤에도 일하니까 괜찮을 거야~"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120313,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "♪Happy birthday to you, happy birthday to you...♪ Mommy used to sing this birthday song on Encore's birthdays! Now, Encore is singing it just for you. Here's to a new, happy life!",
+      "zh-tw": "祝你生日快樂，祝你生日快樂......以前生日的時候，媽媽就會給安可唱生日歌！現在安可把這首歌也唱給你聽，就祝你可以擁抱自己新的生活吧！",
+      "zh-cn": "祝你生日快乐，祝你生日快乐......以前生日的时候，妈妈就会给安可唱生日歌！现在安可把这首歌也唱给你听，就祝你可以拥抱自己的新的生活吧！",
+      "ja": "ハッピーバースデートゥーユー、ハッピーバースデートゥーユー……昔は誕生日になると、ママはこの歌を歌ってくれたんだ！だから今はアンコが歌ってあげる、これからも楽しい毎日を過ごせますように！",
+      "ko": "생일 축하합니다, 생일 축하합니다——! 앙코가 어렸을 땐 엄마가 생일 축하 노래를 불러주곤 했어! 이제 앙코가 방랑자한테 불러줄게! 방랑자가 꼬—— 옥 행복한 삶을 껴안길 바라면서!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120314,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "Be a good Wooly, now!",
+      "zh-tw": "……羊咩，別鬧了！",
+      "zh-cn": "……羊咩，别闹了！",
+      "ja": "もう！メェーは大人しくしてて！",
+      "ko": "앗! 아? 으으...! 정신 사나워~ 메에! 조용히 좀 있을래?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120315,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "One sheep, two sheep... Three... Um? Where was I?",
+      "zh-tw": "一只羊，兩只羊……三只羊……嗯？剛才數到哪兒了？",
+      "zh-cn": "一只羊，两只羊……三只羊……嗯？刚才数到哪儿了？",
+      "ja": "メェーが一匹、メェーが二匹……五十五匹……あれ？どこまで数えたっけ？",
+      "ko": "양 한 마리, 두 마리… 세 마리… 어라? 어디까지 셌더라?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120316,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "Encore spent a long, long time on this! Wanna have a bite? Hehe!",
+      "zh-tw": "安可準備了很久呢……要嘗一口嗎？嘿嘿！",
+      "zh-cn": "安可准备了很久呢……要尝一口吗？嘿嘿！",
+      "ja": "アンコが時間をかけて作ったから絶対美味しいよ……えへへ、一口食べる？",
+      "ko": "앙코가 만든 건데, 아무도 안 먹는대! ...히힛, 먹어 볼래?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120317,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "Hee-hee. Hi, there! I'm Encore from the Black Shores! Wanna go on an adventure with me and my Woolies?",
+      "zh-tw": "嗨嗨，你好呀！我是黑海岸的安可！準備好和安可一起玩黑白羊探險了嗎？",
+      "zh-cn": "嗨嗨，你好呀！我是黑海岸的安可！准备好和安可一起玩黑白羊探险了吗？",
+      "ja": "えへへ、こんにちは、アンコだよ！一緒に黒メェ白メ冒険に行く準備はできた？",
+      "ko": "안녕——! 검은 해안에서 온 앙코라고 해! 앙코랑 같이 그늘구름 모험 놀이 할 준비 됐어?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120358,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "Woah! Hey! Woolies, make some room! I wanna look, see? ...Black Shores member, Encore, reporting in!",
+      "zh-tw": "欸、欸！羊咩快讓讓，讓安可看看，哎呀！嗨嗨，黑海岸安可，前來報到囉！",
+      "zh-cn": "诶、诶！羊咩快让让，让安可看看，诶呀！嗨嗨，黑海岸安可，前来报到咯！",
+      "ja": "ん、んー！メェーはどいて、アンコも見たい！えへへ、ブラックショアのアンコだよ、よろしくね！",
+      "ko": "앙코도 볼 거야... 으악! 헤헤... 검은 해안에서 온 앙코야. 잘 부탁해!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120318,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "Knew it! You can't do without Encore! Off we go!",
+      "zh-tw": "果然少不了安可呢！出發！",
+      "zh-cn": "果然少不了安可呢！出发！",
+      "ja": "やっぱりアンコがいなくちゃね！出発だ！",
+      "ko": "역시 앙코가 없으면 안 되지! 출발!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120319,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "Time for another adventure?",
+      "zh-tw": "是要一起玩探險遊戲了嗎！",
+      "zh-cn": "是要一起玩探险游戏了吗！",
+      "ja": "一緒に探検ごっこする？",
+      "ko": "같이 모험 놀이할래?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120320,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "What kinda story will Encore hear today?",
+      "zh-tw": "今天要給安可看的是什麼故事呢？",
+      "zh-cn": "今天要给安可看的是什么故事呢？",
+      "ja": "今日はアンコにどんな物語を見せてくれるの？",
+      "ko": "힛... 오늘은 앙코한테 어떤 이야기를 들려줄 거야?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120321,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "This is wicked cool! It's just like in the stories... So Encore can beat up a bad dragon now?! Yay!",
+      "zh-tw": "好厲害，就像很久以前故事裡看到的那樣......安可是不是都可以打敗惡龍了！",
+      "zh-cn": "好厉害，就像很久以前故事里看到的那样......安可是不是都可以打败恶龙了！",
+      "ja": "すごい！物語みたい……アンコもいつかは邪悪なドラゴンを倒せるようになるかも！",
+      "ko": "우와! 앙코도 이제 사악한 용을 물리칠 수 있는 거 같아! 옛날이야기에서 들었던 것처럼... 맞지?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120322,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "Woah! Is this \"Rover Magic\"!? Oh no you don't, you're not going anywhere unless you tell me your secrets!",
+      "zh-tw": "你到底是怎麼做到的，可要好好告訴安可，不許跑掉！",
+      "zh-cn": "你到底是怎么做到的，可要好好告诉安可，不许跑掉！",
+      "ja": "ええ！どうやってやったの！？アンコにも教えて！",
+      "ko": "음? 어떻게 한 거야? 앙코한테도 알려줘... 어? 도망치지 말고!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120323,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "The fire's getting warmer and prettier! Can we share it with other people? Encore wanna be a helper!",
+      "zh-tw": "火焰更溫暖、更漂亮了！如果能用這個力量幫助到別人的話……",
+      "zh-cn": "火焰更温暖、更漂亮了！如果能用这个力量帮助到别人的话……",
+      "ja": "火がもっとあったかく、きれいになった気がするの！この力で人助けできたら……。",
+      "ko": "불꽃이 점점 더 따뜻해지고 밝아지고 있어! 이 힘으로 다른 사람을 도울 수 있으면 좋겠다..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120324,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "Woah, so that's how you did it! Encore's making it part of the story... You'll hear it when you've got the time.",
+      "zh-tw": "原來是這麼回事，安可要把這些好好寫到故事裡……等你什麼時候有空了，安可就念給你聽。",
+      "zh-cn": "原来是这么回事，安可要把这些好好写到故事里……等你什么时候有空了，安可就念给你听。",
+      "ja": "なるほど……この物語はしっかり書き留めないと……漂泊者が時間ある時にアンコが読んであげるね！",
+      "ko": "이런 방법이 있었구나! 앙코가 이 이야기를 잘 적어 놓고... 방랑자가 시간 날 때 앙코가 읽어줄게. 어때?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120359,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "Your adventure sounds so much fun! Encore really wanna go! Promise you'll take me next time? Pinky swear!",
+      "zh-tw": "你的旅行真有趣啊，安可好喜歡好喜歡！下次，一定要帶著安可一起去喔，來，拉鉤鉤！",
+      "zh-cn": "你的旅行真有趣啊，安可好喜欢好喜欢！下次，一定要带着安可一起去哦，来，拉钩钩！",
+      "ja": "漂泊者の旅は楽しいね、アンコそういうの大好き！次も、絶対アンコを連れていくんだよ。はい、指切りげんまん！",
+      "ko": "앙코는 방랑자의 여행 이야기 들을 때가 제일 행복해! 다음엔 꼭 앙코랑 같이 여행을 떠나는 거야! 약속——!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120325,
+     "title": {
+      "en": "Lose Control",
+      "zh-tw": "失控",
+      "zh-cn": "失控",
+      "ja": "暴走状態",
+      "ko": "제어 불가"
+     },
+     "text": {
+      "en": "Encore's... angry!",
+      "zh-tw": "安可，生氣了！",
+      "zh-cn": "安可，生气了！",
+      "ja": "アンコ、怒ったよ！",
+      "ko": "앙코 지금 화났어!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120360,
+     "title": {
+      "en": "Heavy Attack: I",
+      "zh-tw": "重擊·一",
+      "zh-cn": "重击·一",
+      "ja": "重撃・1",
+      "ko": "강공격 · Ⅰ"
+     },
+     "text": {
+      "en": "Take this!",
+      "zh-tw": "嘗嘗這個！",
+      "zh-cn": "尝尝这个！",
+      "ja": "これでもくらえ！",
+      "ko": "때찌때찌!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120361,
+     "title": {
+      "en": "Heavy Attack: II",
+      "zh-tw": "重擊·二",
+      "zh-cn": "重击·二",
+      "ja": "重撃・2",
+      "ko": "강공격 · Ⅱ"
+     },
+     "text": {
+      "en": "Snip-Snap!",
+      "zh-tw": "咔嚓咔嚓！",
+      "zh-cn": "咔嚓咔嚓！",
+      "ja": "チョキチョキ！",
+      "ko": "싹둑싹둑!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120326,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Tag! You're it!",
+      "zh-tw": "燒起來咯！",
+      "zh-cn": "烧起来咯！",
+      "ja": "燃えろ！",
+      "ko": "불꽃놀이!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120327,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Here comes Encore!",
+      "zh-tw": "幕布拉開！",
+      "zh-cn": "幕布拉开！",
+      "ja": "幕開けだ！",
+      "ko": "시작이야!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120328,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "♪Hmhmhm...♪",
+      "zh-tw": "當當當當~",
+      "zh-cn": "当当当当~",
+      "ja": "フフ～",
+      "ko": "따다단따!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120362,
+     "title": {
+      "en": "Resonance Skill: IV",
+      "zh-tw": "共鳴技能·四",
+      "zh-cn": "共鸣技能·四",
+      "ja": "共鳴スキル・4",
+      "ko": "공명 스킬 · IV"
+     },
+     "text": {
+      "en": "Wooly Stampede!",
+      "zh-tw": "蓋個章！",
+      "zh-cn": "盖个章！",
+      "ja": "ドカーン！",
+      "ko": "도장 꾹!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120363,
+     "title": {
+      "en": "Resonance Skill: V",
+      "zh-tw": "共鳴技能·五",
+      "zh-cn": "共鸣技能·五",
+      "ja": "共鳴スキル・5",
+      "ko": "공명 스킬 · V"
+     },
+     "text": {
+      "en": "Wooly, thataway!",
+      "zh-tw": "羊咩來！",
+      "zh-cn": "羊咩来！",
+      "ja": "メェー、来て！",
+      "ko": "메에 출동!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120364,
+     "title": {
+      "en": "Resonance Skill: VI",
+      "zh-tw": "共鳴技能·六",
+      "zh-cn": "共鸣技能·六",
+      "ja": "共鳴スキル・6",
+      "ko": "공명 스킬 · VI"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120329,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "You're in for it now!",
+      "zh-tw": "嘗嘗安可的厲害！",
+      "zh-cn": "尝尝安可的厉害！",
+      "ja": "アンコの力を見せてやる！",
+      "ko": "앙코 더는 못 참아!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120330,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "No one picks on Encore's friends!",
+      "zh-tw": "別想欺負安可的朋友！",
+      "zh-cn": "别想欺负安可的朋友！",
+      "ja": "アンコのお友達をいじめるな！",
+      "ko": "앙코 친구 괴롭히지 마!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120331,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Into Woolies' belly you go!",
+      "zh-tw": "吞到羊咩肚子裡！",
+      "zh-cn": "吞到羊咩肚子里！",
+      "ja": "メェーに飲まれろ！",
+      "ko": "메에! 삼켜버리자!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120332,
+     "title": {
+      "en": "Resonance Liberation: IV",
+      "zh-tw": "共鳴解放·四",
+      "zh-cn": "共鸣解放·四",
+      "ja": "共鳴解放・4",
+      "ko": "공명 해방 · IV"
+     },
+     "text": {
+      "en": "Leave me... Alone!",
+      "zh-tw": "別靠近、安可！",
+      "zh-cn": "别靠近、安可！",
+      "ja": "アンコに、近づくな！",
+      "ko": "윽... 앙코한테 오지 마!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120334,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "Baa…",
+      "zh-tw": "咩哇……",
+      "zh-cn": "咩哇……",
+      "ja": "めぇあ！",
+      "ko": "메에..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120335,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "Hey! What's the big idea!?",
+      "zh-tw": "小心一點！",
+      "zh-cn": "小心一点！",
+      "ja": "気を付けて！",
+      "ko": "조심메에..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120336,
+     "title": {
+      "en": "Hit: III",
+      "zh-tw": "受擊·三",
+      "zh-cn": "受击·三",
+      "ja": "ダメージ・3",
+      "ko": "피격 · Ⅲ"
+     },
+     "text": {
+      "en": "Woolies, behave!",
+      "zh-tw": "羊咩別鬧！",
+      "zh-cn": "羊咩别闹！",
+      "ja": "メェーは大人しくして！",
+      "ko": "이제 그만!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120337,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "Oopsie-daisy!",
+      "zh-tw": "唉呀！安可摔倒了。",
+      "zh-cn": "唉呀！安可摔倒了。",
+      "ja": "転んじゃった……",
+      "ko": "에쿠! 앙코 넘어졌어…"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120338,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "That didn't hurt at all... *whimpers*",
+      "zh-tw": "一點都不痛，嗚……",
+      "zh-cn": "一点都不痛，呜……",
+      "ja": "ゼンゼン痛くないよ、うう……",
+      "ko": "하나도 안 아파… 힝..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120340,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "The story... isn't over...",
+      "zh-tw": "故事……還沒有講完……",
+      "zh-cn": "故事……还没有讲完……",
+      "ja": "物語…まだ終わってない…",
+      "ko": "주인공은... 죽지 않는다고..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120341,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "I wanna go home…",
+      "zh-tw": "好想回家......",
+      "zh-cn": "好想回家......",
+      "ja": "お家に帰りたい……",
+      "ko": "집에 갈래..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120342,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "Yet... Can't sleep...",
+      "zh-tw": "還不能睡著……",
+      "zh-cn": "还不能睡着……",
+      "ja": "まだ……寝ちゃだめなのに……",
+      "ko": "자면 안 되는데..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120343,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "Dummy Funny, I choose you!",
+      "zh-tw": "大笨怪，出擊！",
+      "zh-cn": "大笨怪，出击！",
+      "ja": "デカブツ、出撃！",
+      "ko": "정했다, 가라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120344,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "This is SO MUCH fun!",
+      "zh-tw": "真好玩！",
+      "zh-cn": "真好玩！",
+      "ja": "これ楽しいね！",
+      "ko": "재밌어!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120345,
+     "title": {
+      "en": "Intro Skill: I",
+      "zh-tw": "變奏技能·一",
+      "zh-cn": "变奏技能·一",
+      "ja": "変奏スキル・1",
+      "ko": "변주 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Here we go again!",
+      "zh-tw": "返場時間！",
+      "zh-cn": "返场时间！",
+      "ja": "アンコールの時間だー！",
+      "ko": "앵콜타임!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120368,
+     "title": {
+      "en": "Intro Skill: II",
+      "zh-tw": "變奏技能·二",
+      "zh-cn": "变奏技能·二",
+      "ja": "変奏スキル・2",
+      "ko": "변주 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Woolies attack!",
+      "zh-tw": "羊咩登場！",
+      "zh-cn": "羊咩登场！",
+      "ja": "メェーの登場だー！",
+      "ko": "메에 등장——!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120369,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "Woolie sense is tingling!",
+      "zh-tw": "咩咯咩咯——！",
+      "zh-cn": "咩咯咩咯——！",
+      "ja": "メロメロー！",
+      "ko": "음메음메——!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120346,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "Time for Encore's aerial recon!",
+      "zh-tw": "安可的空中偵查時間！",
+      "zh-cn": "安可的空中侦查时间！",
+      "ja": "アンコの空中偵察タイム！",
+      "ko": "앙코의 정찰 시간!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120347,
+     "title": {
+      "en": "Grapple",
+      "zh-tw": "鉤索",
+      "zh-cn": "钩索",
+      "ja": "鉤縄",
+      "ko": "로프"
+     },
+     "text": {
+      "en": "Woohoo—",
+      "zh-tw": "嗚哇——",
+      "zh-cn": "呜哇——",
+      "ja": "うわ――",
+      "ko": "우와——"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120365,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Baa baa! It's treasure!",
+      "zh-tw": "咩哇咩哇，大寶藏！",
+      "zh-cn": "咩哇咩哇，大宝藏！",
+      "ja": "めぇあ！お宝だ！",
+      "ko": "메에——, 엄청 큰 보물이다!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120348,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "Woolies, let's race!",
+      "zh-tw": "羊咩快跑！",
+      "zh-cn": "羊咩快跑！",
+      "ja": "メェー走れ！",
+      "ko": "메에——, 빨리 뛰어!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120349,
+     "title": {
+      "en": "Wall Dash",
+      "zh-tw": "疾跑",
+      "zh-cn": "纵跑",
+      "ja": "壁走り",
+      "ko": "암벽 질주"
+     },
+     "text": {
+      "en": "Woolies, keep up!",
+      "zh-tw": "羊咩，快跟上！",
+      "zh-cn": "羊咩，快跟上！",
+      "ja": "メェー着いてきて！",
+      "ko": "메에——, 따라와!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120351,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "Ooh, shiny! It's gotta be a dragon's treasure!",
+      "zh-tw": "閃閃發光……這是巨龍的寶藏！",
+      "zh-cn": "闪闪发光……这是巨龙的宝藏！",
+      "ja": "キラキラしてる……これが秘宝ってやつだね！",
+      "ko": "히야——, 반짝거려… 이건 용의 보물이야!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120366,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "There has to be more. Right?",
+      "zh-tw": "還會有更多吧！",
+      "zh-cn": "还会有更多吧！",
+      "ja": "もっとあるよね！",
+      "ko": "부족해! 더 줘어——"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120367,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "Finders keepers!",
+      "zh-tw": "是安可找到的！",
+      "zh-cn": "是安可找到的！",
+      "ja": "アンコが見つけた！",
+      "ko": "앙코가 찾은 거야!"
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

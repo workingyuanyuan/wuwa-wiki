@@ -1,0 +1,1231 @@
+[
+ {
+  "id": 1,
+  "slug": "freezing-frost",
+  "names": {
+   "en": "Freezing Frost",
+   "zh-tw": "凝夜白霜",
+   "zh-cn": "凝夜白霜",
+   "ja": "夜にこびり付く白霜",
+   "ko": "야밤의 서리"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 1,
+    "text": {
+     "en": "Glacio DMG + 10%.",
+     "zh-tw": "冷凝傷害提升10%",
+     "zh-cn": "冷凝伤害提升10%",
+     "ja": "凝縮ダメージが10%アップ",
+     "ko": "응결 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 2,
+    "text": {
+     "en": "Glacio DMG + 10% after releasing Basic Attack or Heavy Attack. This effect stacks up to 3 times, each stack lasts 15s.",
+     "zh-tw": "使用普攻或重擊時，冷凝傷害提升10%，該效果可疊加三層，持續15秒",
+     "zh-cn": "使用普攻或重击时，冷凝伤害提升10%，该效果可叠加三层，持续15秒",
+     "ja": "通常攻撃、重撃を行う時、凝縮ダメージが10%アップ。この効果は最大3スタック、15秒間持続",
+     "ko": "일반 공격이나 강공격을 사용하면, 응결 피해가 10% 증가, 해당 효과는 3스택 중첩이 가능하며, 15초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "slug": "molten-rift",
+  "names": {
+   "en": "Molten Rift",
+   "zh-tw": "熔山裂谷",
+   "zh-cn": "熔山裂谷",
+   "ja": "山を轟かせる崩火",
+   "ko": "솟구치는 용암"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 3,
+    "text": {
+     "en": "Fusion DMG + 10%.",
+     "zh-tw": "熱熔傷害提升10%",
+     "zh-cn": "热熔伤害提升10%",
+     "ja": "焦熱ダメージが10%アップ",
+     "ko": "용융 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 4,
+    "text": {
+     "en": "Fusion DMG + 30% for 15s after releasing Resonance Skill.",
+     "zh-tw": "使用共鳴技能時，熱熔傷害提升30%，持續15秒",
+     "zh-cn": "使用共鸣技能时，热熔伤害提升30%，持续15秒",
+     "ja": "共鳴スキルを発動する時、焦熱ダメージが30%アップ、この効果は15秒間持続する",
+     "ko": "공명 스킬 사용 시, 용융 피해가 30% 증가되며, 15초 동안 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "slug": "void-thunder",
+  "names": {
+   "en": "Void Thunder",
+   "zh-tw": "徹空冥雷",
+   "zh-cn": "彻空冥雷",
+   "ja": "空を切り裂く冥雷",
+   "ko": "울려퍼지는 뇌음"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 5,
+    "text": {
+     "en": "Electro DMG + 10%.",
+     "zh-tw": "導電傷害提升10%",
+     "zh-cn": "导电伤害提升10%",
+     "ja": "電導ダメージが10%アップ",
+     "ko": "전도 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 6,
+    "text": {
+     "en": "Electro DMG + 15% after releasing Heavy Attack or Resonance Skill. This effect stacks up to 2 times, each stack lasts 15s.",
+     "zh-tw": "使用重擊或共鳴技能時，各獲得一層導電傷害提升15%的效果，該效果可疊加兩層，每層各持續15秒",
+     "zh-cn": "使用重击或共鸣技能时，各获得一层导电伤害提升15%的效果，该效果可叠加两层，每层各持续15秒",
+     "ja": "重撃、共鳴スキルを発動する時、電導ダメージが15%アップ、この効果は最大2スタック、1スタックごと15秒間持続する",
+     "ko": "강공격 또는 공명 스킬 사용 시, 전도 피해가 15% 증가된다, 해당 효과는 2스택 중첩이 가능하다, 각 스택당 15초 동안 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "slug": "sierra-gale",
+  "names": {
+   "en": "Sierra Gale",
+   "zh-tw": "嘯谷長風",
+   "zh-cn": "啸谷长风",
+   "ja": "谷を突き抜ける長風",
+   "ko": "스쳐가는 바람"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 7,
+    "text": {
+     "en": "Aero DMG + 10%.",
+     "zh-tw": "氣動傷害提升10%",
+     "zh-cn": "气动伤害提升10%",
+     "ja": "気動ダメージが10%アップ",
+     "ko": "기류 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 8,
+    "text": {
+     "en": "Aero DMG + 30% for 15s after releasing Intro Skill.",
+     "zh-tw": "使用變奏技能登場時，氣動傷害提升30%，持續15秒",
+     "zh-cn": "使用变奏技能登场时，气动伤害提升30%，持续15秒",
+     "ja": "変奏スキルで登場する時、気動ダメージが30%アップ。この効果は15秒間持続する",
+     "ko": "변주 스킬을 사용하여 등장 시, 기류 피해가 30% 증가하고, 15초 동안 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "slug": "celestial-light",
+  "names": {
+   "en": "Celestial Light",
+   "zh-tw": "浮星祛暗",
+   "zh-cn": "浮星祛暗",
+   "ja": "闇を取り払う浮星",
+   "ko": "빛나는 별"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 9,
+    "text": {
+     "en": "Spectro DMG + 10%.",
+     "zh-tw": "衍射傷害提升10%",
+     "zh-cn": "衍射伤害提升10%",
+     "ja": "回折ダメージが10%アップ",
+     "ko": "회절 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 10,
+    "text": {
+     "en": "Spectro DMG + 30% for 15s after releasing Intro Skill.",
+     "zh-tw": "使用變奏技能登場時，衍射傷害提升30%，持續15秒",
+     "zh-cn": "使用变奏技能登场时，衍射伤害提升30%，持续15秒",
+     "ja": "変奏スキルで登場する時、回折ダメージが30%アップ。この効果は15秒間持続する",
+     "ko": "변주 스킬을 사용하여 등장 시, 회절 피해가 30% 증가되고, 15초 동안 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "slug": "havoc-eclipse",
+  "names": {
+   "en": "Havoc Eclipse",
+   "zh-tw": "沉日劫明",
+   "zh-cn": "沉日劫明",
+   "ja": "二度と輝かない沈日",
+   "ko": "빛을 삼키는 해"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 11,
+    "text": {
+     "en": "Havoc DMG + 10%.",
+     "zh-tw": "湮滅傷害提升10%",
+     "zh-cn": "湮灭伤害提升10%",
+     "ja": "消滅ダメージが10%アップ",
+     "ko": "인멸 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 12,
+    "text": {
+     "en": "Havoc DMG + 7.5% after releasing Basic Attack or Heavy Attack. This effect stacks up to 4 times, each stack lasts 15s.",
+     "zh-tw": "使用普攻或重擊時，湮滅傷害提升7.5%，該效果可疊加四層，持續15秒",
+     "zh-cn": "使用普攻或重击时，湮灭伤害提升7.5%，该效果可叠加四层，持续15秒",
+     "ja": "通常攻撃、重撃を行う時、消滅ダメージは7.5%アップ、この効果は最大4スタック、15秒間持続",
+     "ko": "일반 공격 또는 강공격 사용 시, 인멸 피해가 7.5% 증가되고, 해당 효과는 4스택 중첩이 가능하며, 15초 동안 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "slug": "rejuvenating-glow",
+  "names": {
+   "en": "Rejuvenating Glow",
+   "zh-tw": "隱世回光",
+   "zh-cn": "隐世回光",
+   "ja": "喧騒に隠す回光",
+   "ko": "찬란한 광휘"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 13,
+    "text": {
+     "en": "Healing Bonus + 10%.",
+     "zh-tw": "治療效果提升10%",
+     "zh-cn": "治疗效果提升10%",
+     "ja": "HP回復効果10%アップ",
+     "ko": "치료 효과가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 14,
+    "text": {
+     "en": "Increases the ATK of all party members by 15% for 30s upon healing allies.",
+     "zh-tw": "自身為友方提供治療時，全隊共鳴者攻擊提升15%，持續30秒",
+     "zh-cn": "自身为友方提供治疗时，全队共鸣者攻击提升15%，持续30秒",
+     "ja": "味方を回復後、チーム内全員の攻撃力が15%アップ、30秒間持続",
+     "ko": "파티원 치료 시, 파티 전체의 공격력이 15% 증가하며, 30초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "slug": "moonlit-clouds",
+  "names": {
+   "en": "Moonlit Clouds",
+   "zh-tw": "輕雲出月",
+   "zh-cn": "轻云出月",
+   "ja": "月を窺う軽雲",
+   "ko": "떠오르는 구름"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 15,
+    "text": {
+     "en": "Energy Regen + 10%.",
+     "zh-tw": "共鳴效率提升10%",
+     "zh-cn": "共鸣效率提升10%",
+     "ja": "共鳴効率10%アップ",
+     "ko": "공명 효율이 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 16,
+    "text": {
+     "en": "Upon using Outro Skill, increases the ATK of the next Resonator by 22.5% for 15s.",
+     "zh-tw": "使用延奏技能後，下一個登場的共鳴者攻擊提升22.5%，持續15秒",
+     "zh-cn": "使用延奏技能后，下一个登场的共鸣者攻击提升22.5%，持续15秒",
+     "ja": "終奏スキルが発動されると、次に登場するキャラの攻撃力が22.5%アップ、この効果は15秒間持続する",
+     "ko": "반주 스킬을 사용한 후, 다음에 등장하는 공명자의 공격력이 22.5% 증가하며, 15초 동안 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "slug": "lingering-tunes",
+  "names": {
+   "en": "Lingering Tunes",
+   "zh-tw": "不絕餘音",
+   "zh-cn": "不绝余音",
+   "ja": "絶えない余韻",
+   "ko": "끊임없는 잔향"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 17,
+    "text": {
+     "en": "ATK +10%",
+     "zh-tw": "攻擊提升10%",
+     "zh-cn": "攻击提升10%",
+     "ja": "攻撃力10%アップ",
+     "ko": "공격력이 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 18,
+    "text": {
+     "en": "While on the field, ATK increases by 5% every 1.5s. This effect stacks up to 4 times. Outro Skill DMG + 60%.",
+     "zh-tw": "在場時，自身攻擊每1.5秒提升5%，該效果最多疊加四層。延奏技能傷害提升60%",
+     "zh-cn": "在场时，自身攻击每1.5秒提升5%，该效果最多叠加四层。延奏技能伤害提升60%",
+     "ja": "場にいる時、攻撃力が1.5秒度に5%アップ、この効果は最大4スタック。終奏スキルのダメージが60%アップ",
+     "ko": "출전 시, 자신의 공격력이 1.5초마다 5% 증가하며, 해당 효과는 최대 4스택까지 중첩된다. 반주 스킬 피해가 60% 증가된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "slug": "frosty-resolve",
+  "names": {
+   "en": "Frosty Resolve",
+   "zh-tw": "凌冽決斷之心",
+   "zh-cn": "凌冽决断之心",
+   "ja": "フロステッド・ハート",
+   "ko": "냉철한 결단"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 102,
+    "text": {
+     "en": "Resonance Skill DMG + 12%",
+     "zh-tw": "共鳴技能傷害提升12%",
+     "zh-cn": "共鸣技能伤害提升12%",
+     "ja": "共鳴スキルダメージが12%アップ",
+     "ko": "공명 스킬 피해가 12% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 105,
+    "text": {
+     "en": "Casting Resonance Skill grants 22.5% Glacio DMG Bonus for 15s and casting Resonance Liberation increases Resonance Skill DMG by 18%, lasting for 5s. This effect stacks up to 2 times.",
+     "zh-tw": "施放共鳴技能時，自身冷凝傷害提升22.5%，持續15秒；施放共鳴解放時，自身共鳴技能傷害提升18%，持續5秒，可疊加2層。",
+     "zh-cn": "施放共鸣技能时，自身冷凝伤害提升22.5%，持续15秒；施放共鸣解放时，自身共鸣技能伤害提升18%，持续5秒，可叠加2层。",
+     "ja": "共鳴スキル発動時、自身の凝縮ダメージが22.5%アップ、15秒間持続；共鳴解放発動時、自身の共鳴スキルダメージが18%アップ、5秒間持続、最大2スタック。",
+     "ko": "공명 스킬 발동 시, 자신의 응결 피해가 22.5% 증가되고, 15초간 지속된다. 공명 해방 발동 시, 자신의 공명 스킬 피해가 18% 증가되고, 5초간 지속되며, 최대 2스택 중첩이 가능하다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "slug": "eternal-radiance",
+  "names": {
+   "en": "Eternal Radiance",
+   "zh-tw": "此間永駐之光",
+   "zh-cn": "此间永驻之光",
+   "ja": "エターナル・ライト",
+   "ko": "영원의 광채"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 112,
+    "text": {
+     "en": "Spectro DMG + 10%",
+     "zh-tw": "衍射傷害提升10%",
+     "zh-cn": "衍射伤害提升10%",
+     "ja": "回折ダメージが10%アップ",
+     "ko": "회절 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 115,
+    "text": {
+     "en": "Inflicting Spectro Frazzle on enemies increases Crit. Rate by 20% for 15s. Attacking enemies inflicted with 10 stacks of Spectro Frazzle grants 15% Spectro DMG Bonus for 15s.",
+     "zh-tw": "角色為敵人添加【光噪效應】時，自身暴擊提升20%，持續15秒；攻擊存在10層【光噪效應】的敵人時，自身衍射傷害加成提升15%，持續15秒。",
+     "zh-cn": "角色为敌人添加【光噪效应】时，自身暴击提升20%，持续15秒；攻击存在10层【光噪效应】的敌人时，自身衍射伤害加成提升15%，持续15秒。",
+     "ja": "敵に【騒光効果】を付与時、自身のクリティカル率が20%アップ、15秒間持続。【騒光効果】が10スタック付与された敵を攻撃時、自身の回折ダメージが15%アップ、15秒間持続。",
+     "ko": "캐릭터가 적에게 「광학 효과」를 추가 시, 자신의 크리티컬이 20% 증가되고 15초간 지속된다. 「광학 효과」가 10스택인 적을 공격 시, 자신의 회절 피해 보너스가 15% 증가되고 15초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "slug": "midnight-veil",
+  "names": {
+   "en": "Midnight Veil",
+   "zh-tw": "幽夜隱匿之帷",
+   "zh-cn": "幽夜隐匿之帷",
+   "ja": "ミッドナイト・ベール",
+   "ko": "어둠의 장막"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 122,
+    "text": {
+     "en": "Havoc DMG + 10%",
+     "zh-tw": "湮滅屬性傷害提升10%",
+     "zh-cn": "湮灭属性伤害提升10%",
+     "ja": "消滅ダメージが10%アップ",
+     "ko": "인멸 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 125,
+    "text": {
+     "en": "When Outro Skill is triggered, deal additional 480% Havoc DMG to surrounding enemies, considered Outro Skill DMG, and grant the incoming Resonator 15% Havoc DMG Bonus for 15s.",
+     "zh-tw": "角色觸發延奏技能離場時，額外對周圍敵人造成480%的湮滅傷害，該傷害為延奏技能傷害，並使下一個登場角色湮滅屬性傷害加成提升15%，持續15秒。",
+     "zh-cn": "角色触发延奏技能离场时，额外对周围敌人造成480%的湮灭伤害，该伤害为延奏技能伤害，并使下一个登场角色湮灭属性伤害加成提升15%，持续15秒。",
+     "ja": "終奏スキルで退場時、追加で周囲の敵に480%の消滅ダメージを与え、このダメージは終奏スキルダメージと見なされる。次の登場キャラに15%の消滅ダメージアップ効果を付与し、15秒間持続。",
+     "ko": "캐릭터가 반주 스킬을 발생시키고 퇴장 시, 추가로 주변 적에게 480%의 인멸 피해를 입히고, 해당 피해는 반주 스킬 피해로 적용되며, 다음에 등장하는 캐릭터의 인멸 피해 보너스를 15% 증가시키고, 15초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "slug": "empyrean-anthem",
+  "names": {
+   "en": "Empyrean Anthem",
+   "zh-tw": "高天共奏之曲",
+   "zh-cn": "高天共奏之曲",
+   "ja": "セレッシャル・アンサム",
+   "ko": "하늘의 합주곡"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 132,
+    "text": {
+     "en": "Energy Regen + 10%",
+     "zh-tw": "共鳴效率提升10%",
+     "zh-cn": "共鸣效率提升10%",
+     "ja": "共鳴効率が10%アップ",
+     "ko": "공명 효율이 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 135,
+    "text": {
+     "en": "Increase the Resonator's Coordinated Attack DMG by 80%. Upon a critical hit of Coordinated Attack, increase the active Resonator's ATK by 20% for 4s.",
+     "zh-tw": "當前角色協同攻擊造成的傷害提升80%；協同攻擊命中敵人且暴擊時，隊伍中登場角色攻擊力提升20%，持續4秒。",
+     "zh-cn": "当前角色协同攻击造成的伤害提升80%；协同攻击命中敌人且暴击时，队伍中登场角色攻击力提升20%，持续4秒。",
+     "ja": "装備キャラの協同攻撃によるダメージが80%アップ。協同攻撃がクリティカル時、チーム内の登場キャラの攻撃力を20%アップさせ、4秒間持続。",
+     "ko": "현재 캐릭터의 협동 공격이 입히는 피해가 80% 증가된다. 협동 공격으로 적을 명중하여 크리티컬이 발생할 경우, 파티 내 등장 캐릭터의 공격력이 20% 증가되고, 4초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "slug": "tidebreaking-courage",
+  "names": {
+   "en": "Tidebreaking Courage",
+   "zh-tw": "無懼浪濤之勇",
+   "zh-cn": "无惧浪涛之勇",
+   "ja": "タイズターニング・ヴァラ",
+   "ko": "파도에 맞선 용기"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 142,
+    "text": {
+     "en": "Energy Regen + 10%",
+     "zh-tw": "共鳴效率提升10%",
+     "zh-cn": "共鸣效率提升10%",
+     "ja": "共鳴効率が10%アップ",
+     "ko": "공명 효율이 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 145,
+    "text": {
+     "en": "Increase the Resonator's ATK by 15%. Reaching 250% Energy Regen increases all Attribute DMG by 30% for the Resonator.",
+     "zh-tw": "角色攻擊提升15%，共鳴效率達到250%後，當前角色全屬性傷害提升30%。",
+     "zh-cn": "角色攻击提升15%，共鸣效率达到250%后，当前角色全属性伤害提升30%。",
+     "ja": "キャラの攻撃力が15%アップ、共鳴効率が250%以上時、装備キャラの全属性ダメージが30%アップ。",
+     "ko": "캐릭터의 공격력이 15% 증가되고, 공명 효율이 250%에 도달한 후 현재 캐릭터의 전체 속성 피해가 30% 증가된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "slug": "gusts-of-welkin",
+  "names": {
+   "en": "Gusts of Welkin",
+   "zh-tw": "流雲逝盡之空",
+   "zh-cn": "流云逝尽之空",
+   "ja": "バウンドレス・スカイ",
+   "ko": "끝없는 하늘"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 162,
+    "text": {
+     "en": "Aero DMG + 10%",
+     "zh-tw": "氣動傷害提升10%",
+     "zh-cn": "气动伤害提升10%",
+     "ja": "気動ダメージが10%アップ",
+     "ko": "기류 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 165,
+    "text": {
+     "en": "Inflicting Aero Erosion upon enemies increases Aero DMG for all Resonators in the team by 15%, and for the Resonator triggering this effect by an additional 15%, lasting for 20s.",
+     "zh-tw": "角色為敵人添加【風蝕效應】時，隊伍中角色氣動傷害提升15%，自身氣動傷害額外提升15%，持續20秒。",
+     "zh-cn": "角色为敌人添加【风蚀效应】时，队伍中角色气动伤害提升15%，自身气动伤害额外提升15%，持续20秒。",
+     "ja": "敵に【風蝕効果】を付与時、チーム内全員の気動ダメージが15%アップ、自身の気動ダメージが追加で15%アップ、20秒間持続。",
+     "ko": "캐릭터가 적에게 「풍식 효과」를 추가 시, 파티 내 캐릭터의 기류 피해가 15% 증가되고, 자신의 기류 피해가 추가로 15% 증가되며, 20초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "slug": "windward-pilgrimage",
+  "names": {
+   "en": "Windward Pilgrimage",
+   "zh-tw": "願戴榮光之旅",
+   "zh-cn": "愿戴荣光之旅",
+   "ja": "グロリアス・ウィンド",
+   "ko": "영광이 깃든 바람"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 172,
+    "text": {
+     "en": "Aero DMG + 10%",
+     "zh-tw": "氣動傷害提升10%",
+     "zh-cn": "气动伤害提升10%",
+     "ja": "気動ダメージが10%アップ",
+     "ko": "기류 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 175,
+    "text": {
+     "en": "Hitting a target with Aero Erosion increases Crit. Rate by 10% and grants 30% Aero DMG Bonus, lasting for 10s.",
+     "zh-tw": "攻擊命中存在【風蝕效應】的敵人時，自身暴擊提升10%，氣動傷害提升30%，持續10秒。",
+     "zh-cn": "攻击命中存在【风蚀效应】的敌人时，自身暴击提升10%，气动伤害提升30%，持续10秒。",
+     "ja": "【風蝕効果】が付与されている敵への攻撃が命中時、自身のクリティカル率が10%アップ、気動ダメージが30%アップ、10秒間持続。",
+     "ko": "공격으로 「풍식 효과」가 있는 목표 명중 시, 자신의 크리티컬이 10% 증가되고, 기류 피해가 30% 증가되며, 10초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "slug": "flaming-clawprint",
+  "names": {
+   "en": "Flaming Clawprint",
+   "zh-tw": "奔狼燎原之焰",
+   "zh-cn": "奔狼燎原之焰",
+   "ja": "ハウリング・フレイム",
+   "ko": "울부짖는 늑대의 불꽃"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 182,
+    "text": {
+     "en": "Fusion DMG + 10%",
+     "zh-tw": "熱熔傷害提升10%",
+     "zh-cn": "热熔伤害提升10%",
+     "ja": "焦熱ダメージが10%アップ",
+     "ko": "용융 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 185,
+    "text": {
+     "en": "Casting Resonance Liberation grants all Resonators in the team 15% Fusion DMG Bonus and the caster 20% Resonance Liberation DMG Bonus, lasting for 35s.",
+     "zh-tw": "施放共鳴解放時，隊伍中角色熱熔傷害提升15%，自身共鳴解放傷害提升20%，持續35秒。",
+     "zh-cn": "施放共鸣解放时，队伍中角色热熔伤害提升15%，自身共鸣解放伤害提升20%，持续35秒。",
+     "ja": "共鳴解放発動時、チーム内全員の焦熱ダメージが15%アップ、自身の共鳴解放ダメージが20%アップ、35秒間持続。",
+     "ko": "공명 해방 발동 시, 파티 내 캐릭터의 용융 피해가 15% 증가되고, 자신의 공명 해방 피해가 20% 증가되며, 35초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "slug": "dream-of-the-lost",
+  "names": {
+   "en": "Dream of the Lost",
+   "zh-tw": "失序彼岸之夢",
+   "zh-cn": "失序彼岸之梦",
+   "ja": "ロスト・ドリーム",
+   "ko": "뒤틀린 피안의 꿈"
+  },
+  "effects": [
+   {
+    "pieces": 3,
+    "fetterId": 192,
+    "text": {
+     "en": "Holding 0 Resonance Energy increases Crit. Rate by 20% and grants 35% Echo Skill DMG Bonus.",
+     "zh-tw": "角色共鳴能量為0時，自身暴擊率提升20%，聲骸技能傷害加成提升35%。",
+     "zh-cn": "角色共鸣能量为0时，自身暴击率提升20%，声骸技能伤害加成提升35%。",
+     "ja": "キャラの共鳴エネルギーが0の時、自身のクリティカル率が20%アップ、音骸スキルダメージが35%アップ。",
+     "ko": "캐릭터의 공명 에너지가 0일 시, 자신의 크리티컬이 20% 증가되고, 에코 어빌리티 피해 보너스가 35% 증가된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "slug": "crown-of-valor",
+  "names": {
+   "en": "Crown of Valor",
+   "zh-tw": "榮鬥鑄鋒之冠",
+   "zh-cn": "荣斗铸锋之冠",
+   "ja": "グローリーフォージ・クラウン",
+   "ko": "영광의 칼날로 만들어진 왕관"
+  },
+  "effects": [
+   {
+    "pieces": 3,
+    "fetterId": 203,
+    "text": {
+     "en": "Upon gaining a Shield, increase the Resonator's ATK by 6% and Crit. DMG by 4% for 4s. This effect can be triggered once every 0.5s and stacks up to 5 times.",
+     "zh-tw": "角色獲得護盾時，自身攻擊提升6%，暴擊傷害提升4%，該效果可疊加5層，持續4秒，每0.5秒可觸發一次。",
+     "zh-cn": "角色获得护盾时，自身攻击提升6%，暴击伤害提升4%，该效果可叠加5层，持续4秒，每0.5秒可触发一次。",
+     "ja": "キャラがシールドを獲得時、自身の攻撃力が6%、クリティカルダメージが4%アップ。この効果は最大5スタック、4秒間持続、0.5秒ごとに1回発動可能。",
+     "ko": "캐릭터가 실드 획득 시, 자신의 공격력이 6% 증가되고 크리티컬 피해가 4% 증가된다. 해당 효과는 최대 5스택까지 중첩이 가능하며, 4초간 지속되고 0.5초마다 1회 발생할 수 있다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "slug": "law-of-harmony",
+  "names": {
+   "en": "Law of Harmony",
+   "zh-tw": "息界同調之律",
+   "zh-cn": "息界同调之律",
+   "ja": "エーテル・レゾナンス",
+   "ko": "만물의 숨결에 비롯된 울림"
+  },
+  "effects": [
+   {
+    "pieces": 3,
+    "fetterId": 213,
+    "text": {
+     "en": "Casting Echo Skill grants 30% Heavy Attack DMG Bonus to the caster for 4s.\nAdditionally, all Resonators in the team gain 4% Echo Skill DMG Bonus for 30s, stacking up to 4 times. Echoes of the same name can only trigger this effect once. The record of Echo triggering this effect is cleared along with this effect. At 4 stacks, casting Echo Skill again resets the duration of this effect.",
+     "zh-tw": "角色施放聲骸技能時，自身重擊傷害加成提升30%，持續4秒；隊伍中角色聲骸技能傷害加成提升4%，該效果可疊加4層，持續30秒，同名聲骸僅可觸發1次該效果，效果消失時重置同名聲骸記錄，4層時施放聲骸技能可刷新持續時間。",
+     "zh-cn": "角色施放声骸技能时，自身重击伤害加成提升30%，持续4秒；队伍中角色声骸技能伤害加成提升4%，该效果可叠加4层，持续30秒，同名声骸仅可触发1次该效果，效果消失时重置同名声骸记录，4层时施放声骸技能可刷新持续时间。",
+     "ja": "キャラが音骸スキルを発動時、自身の重撃ダメージが30%アップ、4秒間持続。さらにチーム内全員の音骸スキルダメージが4%アップ、最大4スタック、30秒間持続。同名の音骸による発動は1回のみで、効果が切れると発動記録もリセットされる。4スタックの状態で音骸スキルを発動すると、持続時間がリセットされる。",
+     "ko": "캐릭터가 에코 어빌리티 발동 시, 자신의 강공격 피해 보너스가 30% 증가되고 4초간 지속된다. 파티 내 캐릭터의 에코 어빌리티 피해 보너스가 4% 증가되고, 최대 4스택 중첩이 가능하며 30초간 지속된다. 같은 이름의 에코일 시 해당 효과는 1회만 발생할 수 있으며, 효과 종료 시 같은 이름의 에코의 기록은 리셋되고, 4스택까지 중첩 시 에코 어빌리티를 발동할 경우 지속시간은 리셋된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "slug": "flamewing-s-shadow",
+  "names": {
+   "en": "Flamewing's Shadow",
+   "zh-tw": "焚羽獵魔之影",
+   "zh-cn": "焚羽猎魔之影",
+   "ja": "インフェルノ・シャドウ",
+   "ko": "불타는 깃털을 펼친 사냥꾼의 그림자"
+  },
+  "effects": [
+   {
+    "pieces": 3,
+    "fetterId": 223,
+    "text": {
+     "en": "Dealing Echo Skill DMG increases Heavy Attack Crit. Rate by 20% for 6s. Dealing Heavy Attack DMG increases Echo Skill Crit. Rate by 20% for 6s. While both effects are active, gain 16% Fusion DMG Bonus.",
+     "zh-tw": "角色造成聲骸技能傷害時，重擊傷害的暴擊提升20%，持續6秒；造成重擊傷害時，聲骸技能傷害的暴擊提升20%，持續6秒。同時擁有兩種效果時，自身熱熔傷害提升16%。",
+     "zh-cn": "角色造成声骸技能伤害时，重击伤害的暴击提升20%，持续6秒；造成重击伤害时，声骸技能伤害的暴击提升20%，持续6秒。同时拥有两种效果时，自身热熔伤害提升16%。",
+     "ja": "キャラが音骸スキルダメージを与えた時、重撃ダメージのクリティカル率が20%アップ、6秒間持続。また、重撃ダメージを与えた時、音骸スキルダメージのクリティカル率が20%アップ、6秒間持続。両方の効果を持つ間、自身の焦熱ダメージが16%アップ。",
+     "ko": "캐릭터가 에코 어빌리티 피해를 입힐 시, 강공격 피해의 크리티컬이 20% 증가되고 6초간 지속된다. 강공격 피해를 입힐 시, 에코 어빌리티 피해의 크리티컬이 20% 증가되고 6초간 지속된다. 두 가지 효과를 동시에 보유 시, 자신의 용융 피해가 16% 증가된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "slug": "thread-of-severed-fate",
+  "names": {
+   "en": "Thread of Severed Fate",
+   "zh-tw": "命理崩毀之弦",
+   "zh-cn": "命理崩毁之弦",
+   "ja": "命理崩壊の弦",
+   "ko": "운명을 붕괴시키는 현"
+  },
+  "effects": [
+   {
+    "pieces": 3,
+    "fetterId": 233,
+    "text": {
+     "en": "Inflicting Havoc Bane increases the Resonator's ATK by 20% and grants 30% Resonance Liberation DMG Bonus for 5s.",
+     "zh-tw": "角色為敵人添加【虛湮效應】時，自身攻擊提升20%，共鳴解放傷害加成提升30%，持續5秒。",
+     "zh-cn": "角色为敌人添加【虚湮效应】时，自身攻击提升20%，共鸣解放伤害加成提升30%，持续5秒。",
+     "ja": "キャラが敵に【虚滅効果】を付与時、自身の攻撃力が20%アップ、共鳴解放ダメージが30%アップ、5秒間持続。",
+     "ko": "캐릭터가 적에게 「암흑 효과」 추가 시, 자신의 공격력이 20% 증가되고 공명 해방 피해 보너스가 30% 증가되며 5초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "slug": "pact-of-neonlight-leap",
+  "names": {
+   "en": "Pact of Neonlight Leap",
+   "zh-tw": "逆光躍彩之約",
+   "zh-cn": "逆光跃彩之约",
+   "ja": "リフレクト・ブレイズ",
+   "ko": "역광 속 눈부신 서약"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 242,
+    "text": {
+     "en": "Spectro DMG + 10%",
+     "zh-tw": "衍射傷害提升10%",
+     "zh-cn": "衍射伤害提升10%",
+     "ja": "回折ダメージが10%アップ",
+     "ko": "회절 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 245,
+    "text": {
+     "en": "Casting Outro Skill increases the ATK of the incoming Resonator who casts Intro Skill by 15%. Each point of Tune Break Boost the incoming Resonator has additionally increases their ATK by 0.3%, up to 15%. This effect lasts for 15s, or until the Resonator is switched out.",
+     "zh-tw": "角色施放延奏技能後，下一個變奏技能登場的角色攻擊提升15%，其每點諧度破壞增幅還會使攻擊額外提升0.3%，上限15%，持續15秒，若切換至其他角色則該效果提前結束。",
+     "zh-cn": "角色施放延奏技能后，下一个变奏技能登场的角色攻击提升15%，其每点谐度破坏增幅还会使攻击额外提升0.3%，上限15%，持续15秒，若切换至其他角色则该效果提前结束。",
+     "ja": "終奏スキルを発動後、次に変奏スキルで登場するキャラの攻撃力が15%アップし、登場するキャラの協和破壊増強1Ptにつき、攻撃力が追加で0.3%アップ、最大15%アップ可能、15秒間持続。他のキャラに切り替えるとこの効果は消える。",
+     "ko": "캐릭터가 반주 스킬 발동 후, 다음번 변주 스킬로 등장하는 캐릭터의 공격력이 15% 증가된다. 조화도 파괴 증폭 1pt 당 공격력을 추가로 0.3% 증가시키고, 최대 15%까지 증가시키며, 15초간 지속된다. 다른 캐릭터로 전환하면 해당 효과는 즉시 종료된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "slug": "halo-of-starry-radiance",
+  "names": {
+   "en": "Halo of Starry Radiance",
+   "zh-tw": "星構尋輝之環",
+   "zh-cn": "星构寻辉之环",
+   "ja": "スターブライト・リング",
+   "ko": "빛을 쫓는 별의 고리"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 252,
+    "text": {
+     "en": "Healing Bonus + 10%.",
+     "zh-tw": "治療效果提升10%",
+     "zh-cn": "治疗效果提升10%",
+     "ja": "HP回復効果10%アップ",
+     "ko": "치료 효과가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 255,
+    "text": {
+     "en": "When healing a Resonator in the team, every 1% of Off-Tune Buildup Rate grants a 0.2% ATK increase to all Resonators in the team for 4s, up to 25%. Effects of the same name cannot be stacked.",
+     "zh-tw": "為隊伍中角色提供治療時，自身每1%的偏諧值累積效率使隊伍中角色攻擊提升0.2%，上限25%，持續4秒，同名效果之間不可疊加。",
+     "zh-cn": "为队伍中角色提供治疗时，自身每1%的偏谐值累积效率使队伍中角色攻击提升0.2%，上限25%，持续4秒，同名效果之间不可叠加。",
+     "ja": "チーム内キャラのHPを回復時、自身の不協和値蓄積効率の1%につき、チーム内キャラの攻撃力が0.2%アップ、最大25%アップ可能、4秒間持続、同名効果を重複発動できない。",
+     "ko": "캐릭터가 파티원 치료 시, 자신의 부조화 수치 누적 효율 1% 당 파티 내 캐릭터의 공격력을 0.2% 증가시키고, 최대 25%까지 증가시키며, 4초간 지속된다. 같은 이름의 효과는 중첩이 불가하다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "slug": "rite-of-gilded-revelation",
+  "names": {
+   "en": "Rite of Gilded Revelation",
+   "zh-tw": "流金溯真之式",
+   "zh-cn": "流金溯真之式",
+   "ja": "ゴールデン・ヴァリアント",
+   "ko": "흐르는 금빛 속 진리의 답"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 262,
+    "text": {
+     "en": "Spectro DMG + 10%",
+     "zh-tw": "衍射傷害提升10%",
+     "zh-cn": "衍射伤害提升10%",
+     "ja": "回折ダメージが10%アップ",
+     "ko": "회절 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 265,
+    "text": {
+     "en": "Dealing Basic Attack DMG increases Spectro DMG by 10% for 5s, stacking up to 3 times. With 3 stacks, casting Resonance Liberation grants 40% Basic Attack DMG Bonus.",
+     "zh-tw": "角色造成普攻傷害時，自身衍射傷害提升10%，該效果可疊加3層，持續5秒。疊至3層時，施放共鳴解放時，普攻傷害加成提升40%。",
+     "zh-cn": "角色造成普攻伤害时，自身衍射伤害提升10%，该效果可叠加3层，持续5秒。叠至3层时，施放共鸣解放时，普攻伤害加成提升40%。",
+     "ja": "通常攻撃ダメージを与えると、自身の回折ダメージが10%アップ、最大3スタック、5秒間持続。3スタックに到達時、共鳴解放を発動すると通常攻撃ダメージが40%アップ。",
+     "ko": "캐릭터가 일반 공격으로 피해를 입힐 시, 자신의 회절 피해가 10% 증가되고, 해당 효과는 3스택 중첩이 가능하며, 5초간 지속된다. 3스택까지 중첩 시, 공명 해방을 발동할 경우 일반 공격 피해 보너스가 40% 증가된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "slug": "trailblazing-star",
+  "names": {
+   "en": "Trailblazing Star",
+   "zh-tw": "長路啟航之星",
+   "zh-cn": "长路启航之星",
+   "ja": "アストロ・ロード",
+   "ko": "긴 여정을 떠나는 별"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 272,
+    "text": {
+     "en": "Fusion DMG + 10%",
+     "zh-tw": "熱熔傷害提升10%",
+     "zh-cn": "热熔伤害提升10%",
+     "ja": "焦熱ダメージが10%アップ",
+     "ko": "용융 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 275,
+    "text": {
+     "en": "Inflicting Fusion Burst or Tune Rupture - Shifting increases the Resonator's Crit. Rate by 20% and grants 20% Fusion DMG Bonus for 8s.",
+     "zh-tw": "角色為敵人添加【聚爆效應】或【震諧·偏移】時，自身暴擊提升20%，熱熔傷害提升20%，持續8秒。",
+     "zh-cn": "角色为敌人添加【聚爆效应】或【震谐·偏移】时，自身暴击提升20%，热熔伤害提升20%，持续8秒。",
+     "ja": "キャラが敵に【斉爆効果】または【震撃協和・オフセット】を付与時、自身のクリティカル率が20%、焦熱ダメージが20%アップ、8秒間持続。",
+     "ko": "캐릭터가 적에게 「불꽃 효과」 혹은 「조화 파동 · 이탈」 추가 시, 자신의 크리티컬이 20% 증가되고 용융 피해가 20% 증가되며, 8초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "slug": "chromatic-foam",
+  "names": {
+   "en": "Chromatic Foam",
+   "zh-tw": "斑駁粉飾之沫",
+   "zh-cn": "斑驳粉饰之沫",
+   "ja": "パティナ・フォーム",
+   "ko": "오색찬란한 거품"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 282,
+    "text": {
+     "en": "Fusion DMG + 10%",
+     "zh-tw": "熱熔傷害提升10%",
+     "zh-cn": "热熔伤害提升10%",
+     "ja": "焦熱ダメージが10%アップ",
+     "ko": "용융 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 285,
+    "text": {
+     "en": "When the Resonator inflicts Fusion Burst on the enemies, they gain the following effects: Gain 10% Fusion DMG Bonus for 15 s. While this effect is active, casting an Outro Skill grants the incoming Resonator 25% Fusion DMG Bonus for 15s.",
+     "zh-tw": "角色為敵人添加【聚爆效應】時，自身獲得下述效果：熱熔傷害提升10%，持續15秒。持續期間內施放延奏技能後，下一個變奏技能登場的角色熱熔傷害提升25%，持續15秒。",
+     "zh-cn": "角色为敌人添加【聚爆效应】时，自身获得下述效果：热熔伤害提升10%，持续15秒。持续期间内施放延奏技能后，下一个变奏技能登场的角色热熔伤害提升25%，持续15秒。",
+     "ja": "キャラが敵に【斉爆効果】を付与時、自身は以下の効果を得る：焦熱ダメージが10%アップ、15秒間持続。持続期間内に終奏スキルを発動した場合、次の変奏スキルで登場するキャラの焦熱ダメージが25%アップ、15秒間持続。",
+     "ko": "캐릭터가 적에게 「불꽃 효과」 추가 시, 자신은 다음과 같은 효과를 획득한다.\n용융 피해가 10% 증가되고, 15초간 지속된다. 지속 시간 내에 반주 스킬 발동 후, 다음 변주 스킬을 발동하여 등장하는 캐릭터의 용융 피해를 25% 증가시키고, 15초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "slug": "sound-of-true-name",
+  "names": {
+   "en": "Sound of True Name",
+   "zh-tw": "聽喚語義之願",
+   "zh-cn": "听唤语义之愿",
+   "ja": "セマンティック・ウィッシュ",
+   "ko": "함의의 소리를 따라"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 292,
+    "text": {
+     "en": "Aero DMG + 10%",
+     "zh-tw": "氣動傷害提升10%",
+     "zh-cn": "气动伤害提升10%",
+     "ja": "気動ダメージが10%アップ",
+     "ko": "기류 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 295,
+    "text": {
+     "en": "Dealing Echo Skill DMG to enemies increases the Resonator's Echo Skill Crit. Rate by 20%, and grants 15% Aero DMG Bonus for 5s.",
+     "zh-tw": "角色造成聲骸技能傷害時，聲骸技能傷害的暴擊提升20%，自身氣動傷害提升15%，持續5秒。",
+     "zh-cn": "角色造成声骸技能伤害时，声骸技能伤害的暴击提升20%，自身气动伤害提升15%，持续5秒。",
+     "ja": "キャラが音骸スキルダメージを与えた時、音骸スキルダメージのクリティカル率が20%、自身の気動ダメージが15%アップ、5秒間持続。",
+     "ko": "캐릭터가 에코 어빌리티 피해를 입힐 시, 에코 어빌리티 피해의 크리티컬이 20% 증가되고 자신의 기류 피해가 15% 증가되며 5초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "slug": "wishes-of-quiet-snowfall",
+  "names": {
+   "en": "Wishes of Quiet Snowfall",
+   "zh-tw": "雪落無聲之願",
+   "zh-cn": "雪落无声之愿",
+   "ja": "静寂祈念の雪",
+   "ko": "소리 없이 내려앉은 기도의 눈"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 302,
+    "text": {
+     "en": "Glacio DMG + 10%",
+     "zh-tw": "冷凝傷害提升10%",
+     "zh-cn": "冷凝伤害提升10%",
+     "ja": "凝縮ダメージ10%アップ",
+     "ko": "응결 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 305,
+    "text": {
+     "en": "Inflicting Glacio Chafe on enemies increases Glacio DMG dealt by 10% for 15s. The Resonator gains the Snowfall effect for 15s, which can be triggered once every 25s. While Snowfall is active:\n- Dealing Resonance Liberation DMG removes Snowfall and increases the Resonator's Crit. Rate by 25% for 6s. While the effect is active, dealing Resonance Liberation DMG extends its duration by 4s, triggered once every 0.5s, up to 6 times.\n- Casting Outro Skill removes Snowfall and grants 25% Glacio DMG Bonus to the incoming Resonator for 15s.\nWhen Snowfall is removed, only one of the effects above can be triggered.",
+     "zh-tw": "角色為敵人添加【霜漸效應】時，冷凝傷害提升10%，持續15秒。自身獲得【落雪】效果，持續15秒，該效果每25秒可觸發1次。擁有【落雪】效果時：\n·角色造成共鳴解放傷害時，將清除【落雪】效果，使自身暴擊提升25%，持續6秒。該效果持續期間角色造成共鳴解放傷害時，將延長4秒的持續時間，每0.5秒可觸發1次，每次清除【落雪】後該效果至多觸發6次。\n·角色施放延奏技能時，將清除【落雪】效果，使下一個變奏技能登場的角色冷凝傷害提升25%，持續15秒。\n每次清除【落雪】效果時，上述效果僅能同時觸發一個。",
+     "zh-cn": "角色为敌人添加【霜渐效应】时，冷凝伤害提升10%，持续15秒。自身获得【落雪】效果，持续15秒，该效果每25秒可触发1次。拥有【落雪】效果时：\n·角色造成共鸣解放伤害时，将清除【落雪】效果，使自身暴击提升25%，持续6秒。该效果持续期间角色造成共鸣解放伤害时，将延长4秒的持续时间，每0.5秒可触发1次，每次清除【落雪】后该效果至多触发6次。\n·角色施放延奏技能时，将清除【落雪】效果，使下一个变奏技能登场的角色冷凝伤害提升25%，持续15秒。\n每次清除【落雪】效果时，上述效果仅能同时触发一个。",
+     "ja": "キャラが敵に【結霜効果】を付与時、凝縮ダメージが10%アップ、15秒間持続。自身は【降雪】効果を獲得し、15秒間持続する。この効果は25秒ごとに1回発動可能。【降雪】効果を所持時：\n· キャラが共鳴解放ダメージを与えた時、【降雪】効果を消費して、自身のクリティカル率を25%アップ、6秒間持続。この効果の持続中にキャラが共鳴解放ダメージを与えると、効果時間が4秒延長され、0.5秒ごとに1回発動可能。【降雪】効果を消費するたびに、この効果は最大6回まで発動可能。\n· キャラが終奏スキルを発動時、【降雪】効果を消費して、次の変奏スキルで登場するキャラの凝縮ダメージを25%アップ、15秒間持続。\n【降雪】効果を消費するたびに、上記効果のうちいずれか1つのみが発動する。",
+     "ko": "캐릭터가 목표에게 「서리 효과」 추가 시, 응결 피해가 10% 증가되고, 15초간 지속된다. 자신이 「강설」 효과를 획득하고 15초간 지속되며, 해당 효과는 25초마다 1회 발생할 수 있다.\n「강설」 효과 보유 시, 다음과 같은 효과를 획득한다.\n· 캐릭터가 공명 해방 피해를 입힐 시, 「강설」 효과를 제거하고 자신의 크리티컬을 25% 증가시키며, 6초간 지속된다. 해당 효과 지속 기간 동안 캐릭터가 공명 해방 피해를 입힐 시, 지속 시간은 4초 연장되고 0.5초마다 1회 발생할 수 있다. 매번 「강설」 효과 제거 후, 해당 효과는 최대 6회 발생할 수 있다.\n· 캐릭터가 반주 스킬 발동 시, 「강설」 효과를 제거하고 다음번 변주 스킬로 등장하는 캐릭터의 응결 피해를 25% 증가시키며 15초간 지속된다.\n매번 「강설」 효과 제거 시, 위의 효과는 동시에 1개만 발생할 수 있다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "slug": "reel-of-spliced-memories",
+  "names": {
+   "en": "Reel of Spliced Memories",
+   "zh-tw": "剪心輯夢之影",
+   "zh-cn": "剪心辑梦之影",
+   "ja": "モンタージュ・シルエット",
+   "ko": "마음을 엮은 꿈의 그림자"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 312,
+    "text": {
+     "en": "ATK + 10%",
+     "zh-tw": "攻擊提升10%",
+     "zh-cn": "攻击提升10%",
+     "ja": "攻撃力10%アップ",
+     "ko": "공격력이 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 315,
+    "text": {
+     "en": "Inflicting Tune Rupture - Shifting or Tune Strain - Shifting on enemies increases the Tune Break Boost of Resonators in the team by 20 for 30s. Effects of the same name do not stack.",
+     "zh-tw": "角色為敵人添加【震諧·偏移】或【集諧·偏移】時，隊伍中角色諧度破壞增幅提升20點，持續30秒，同名效果之間不可疊加。",
+     "zh-cn": "角色为敌人添加【震谐·偏移】或【集谐·偏移】时，队伍中角色谐度破坏增幅提升20点，持续30秒，同名效果之间不可叠加。",
+     "ja": "キャラが敵に【震撃協和・オフセット】または【密集協和・オフセット】を付与時、チーム内キャラの協和破壊増強が20Ptアップ、30秒間持続。同名効果は重複発動できない。",
+     "ko": "캐릭터가 목표에게 「조화 파동 · 이탈」 혹은 「조화 밀집 · 이탈」 추가 시, 파티 내 캐릭터의 조화도 파괴 증폭이 20 증가되고, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "slug": "shadow-of-shattered-dreams",
+  "names": {
+   "en": "Shadow of Shattered Dreams",
+   "zh-tw": "碎夢亡鬼之魘",
+   "zh-cn": "碎梦亡鬼之魇",
+   "ja": "ナイトメア・スペクター",
+   "ko": "꿈을 깨뜨리는 망령의 악몽"
+  },
+  "effects": [
+   {
+    "pieces": 1,
+    "fetterId": 321,
+    "text": {
+     "en": "Inflicting Hack - Shifting on the target grants 35% Basic Attack DMG Bonus and Heavy Attack DMG Bonus for 15s.",
+     "zh-tw": "角色為敵人添加【駭破·偏移】時，自身普攻傷害加成和重擊傷害加成提升35%，持續15秒。",
+     "zh-cn": "角色为敌人添加【骇破·偏移】时，自身普攻伤害加成和重击伤害加成提升35%，持续15秒。",
+     "ja": "キャラが敵に【ハック・オフセット】を付与時、自身の通常攻撃ダメージと重撃ダメージが35%アップ、15秒間持続。",
+     "ko": "캐릭터가 적에게 「해킹 · 이탈」 추가 시, 자신의 일반 공격 피해 보너스와 강공격 피해 보너스가 35% 증가되며 15초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "slug": "song-of-feathered-trace",
+  "names": {
+   "en": "Song of Feathered Trace",
+   "zh-tw": "羽落空塵之歌",
+   "zh-cn": "羽落空尘之歌",
+   "ja": "羽舞う塵世の歌",
+   "ko": "내려앉은 깃털의 노래"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 332,
+    "text": {
+     "en": "Energy Regen + 10%",
+     "zh-tw": "共鳴效率提升10%",
+     "zh-cn": "共鸣效率提升10%",
+     "ja": "共鳴効率10%アップ",
+     "ko": "공명 효율이 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 335,
+    "text": {
+     "en": "Upon inflicting Havoc Bane, gain Xuanling's Feather, which grants a 20% increase in Crit. Rate and 35% increase in Heavy Attack DMG Bonus to the Resonator, lasting 15s.\nUpon inflicting Glacio Chafe, gain Chongming's Feather, which grants a 0.1% increase in ATK to Resonators in the team for every 1% of the Resonator's Energy Regen, up to 25%, lasting 10s.",
+     "zh-tw": "角色為敵人添加【虛湮效應】時，獲得【玄翎之羽】：自身暴擊提升20%，重擊傷害加成提升35%，持續15秒。\n角色為敵人添加【霜漸效應】時，獲得【重明之羽】：自身每1%的共鳴效率使隊伍中角色攻擊提升0.1%，上限25%，持續10秒。",
+     "zh-cn": "角色为敌人添加【虚湮效应】时，获得【玄翎之羽】：自身暴击提升20%，重击伤害加成提升35%，持续15秒。\n角色为敌人添加【霜渐效应】时，获得【重明之羽】：自身每1%的共鸣效率使队伍中角色攻击提升0.1%，上限25%，持续10秒。",
+     "ja": "キャラが敵に【虚滅効果】を付与時、【玄翎の羽】を獲得：自身のクリティカル率が20%アップ、重撃ダメージが35%アップ、15秒間持続。\nキャラが敵に【結霜効果】を付与時、【重明の羽】を獲得：自身の共鳴効率1%ごとに、チーム内キャラの攻撃力が0.1%アップ、最大25%、10秒間持続。",
+     "ko": "캐릭터가 적에게 「암흑 효과」 추가 시, 「현령의 깃털」을 획득한다. 자신의 크리티컬이 20% 증가되고, 강공격 피해 보너스가 35% 증가되며, 15초간 지속된다.\n캐릭터가 적에게 「서리 효과」 추가 시, 「중명조의 깃털」을 획득한다. 자신의 공명 효율 1% 당 파티 내 캐릭터의 공격력을 0.1% 증가시키고, 최대 25%까지 증가시키며, 10초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "slug": "heart-of-evil-s-purge",
+  "names": {
+   "en": "Heart of Evil's Purge",
+   "zh-tw": "清邪蕩煞之心",
+   "zh-cn": "清邪荡煞之心",
+   "ja": "煞を祓う浄心",
+   "ko": "악을 씻어내는 마음"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 342,
+    "text": {
+     "en": "Aero DMG + 10%",
+     "zh-tw": "氣動傷害提升10%",
+     "zh-cn": "气动伤害提升10%",
+     "ja": "気動ダメージが10%アップ",
+     "ko": "기류 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 345,
+    "text": {
+     "en": "Inflicting Tune Strain - Shifting increases Crit. DMG by 20% and Aero DMG Bonus 30% for 15s.",
+     "zh-tw": "角色為敵人添加【集諧·偏移】時，自身暴擊傷害提升20%，氣動傷害提升30%，持續15秒。",
+     "zh-cn": "角色为敌人添加【集谐·偏移】时，自身暴击伤害提升20%，气动伤害提升30%，持续15秒。",
+     "ja": "キャラが敵に【密集協和・オフセット】を付与時、自身のクリティカルダメージが20%アップ、気動ダメージが30%アップ、15秒間持続。",
+     "ko": "캐릭터가 적에게 「조화 밀집 · 이탈」 추가 시, 자신의 크리티컬 피해가 20% 증가되고 기류 피해가 30% 증가되며 15초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "slug": "lamp-of-nether-road",
+  "names": {
+   "en": "Lamp of Nether Road",
+   "zh-tw": "冥途夜行之燈",
+   "zh-cn": "冥途夜行之灯",
+   "ja": "冥夜を導く灯",
+   "ko": "황천길을 밝히는 등불"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 352,
+    "text": {
+     "en": "HP + 10%",
+     "zh-tw": "生命提升10%",
+     "zh-cn": "生命提升10%",
+     "ja": "HP上限10%アップ",
+     "ko": "HP가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 355,
+    "text": {
+     "en": "Upon gaining a Shield, gain 5% increase in Crit. Rate for 5s, max 4 stacks. This effect can be triggered every 0.5s. At max stacks, gain 15% Fusion DMG Bonus.",
+     "zh-tw": "角色獲得護盾時，自身暴擊提升5%，該效果可疊加4層，持續5秒，每0.5秒可觸發一次。疊至滿層時，自身造成的熱熔傷害提升15%。",
+     "zh-cn": "角色获得护盾时，自身暴击提升5%，该效果可叠加4层，持续5秒，每0.5秒可触发一次。叠至满层时，自身造成的热熔伤害提升15%。",
+     "ja": "キャラがシールドを獲得時、自身のクリティカル率が5%アップ。この効果は最大4スタック、5秒間持続、0.5秒ごとに1回発動可能。最大スタックに到達時、自身が与える焦熱ダメージが15%アップ。",
+     "ko": "캐릭터가 실드 획득 시, 자신의 크리티컬이 5% 증가된다. 해당 효과는 최대 4스택 중첩이 가능하고 5초간 지속되며 0.5초마다 1회 발생할 수 있다. 최대 스택까지 중첩 시, 자신이 입히는 용융 피해가 15% 증가된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "slug": "heart-of-sworn-vigil",
+  "names": {
+   "en": "Heart of Sworn Vigil",
+   "zh-tw": "銜夢照世之心",
+   "zh-cn": "衔梦照世之心",
+   "ja": "銜夢照世の心",
+   "ko": "꿈으로 세상을 비추는 마음"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 362,
+    "text": {
+     "en": "Electro DMG + 10%",
+     "zh-tw": "導電傷害提升10%",
+     "zh-cn": "导电伤害提升10%",
+     "ja": "電導ダメージ10%アップ",
+     "ko": "전도 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 365,
+    "text": {
+     "en": "Inflicting Electro Flare on the target, obtaining Unison, or triggering Unison Response increases the Resonator's Crit. Rate by 15% and grants them 22.5% Electro DMG for 30s.",
+     "zh-tw": "角色為敵人添加【電磁效應】時，或自身獲得同奏、響應同奏時，自身暴擊提升15%，導電傷害提升22.5%，持續30秒。",
+     "zh-cn": "角色为敌人添加【电磁效应】时，或自身获得同奏、响应同奏时，自身暴击提升15%，导电伤害提升22.5%，持续30秒。",
+     "ja": "キャラが敵に【電磁効果】を付与した時、または自身が同奏を獲得するか、同奏にレスポンスした時、自身のクリティカル率が15%、電導ダメージが22.5%アップ、30秒間持続。",
+     "ko": "캐릭터가 목표에게 「전자 효과」 추가 시, 혹은 자신이 합일을 획득하거나 합일에 대응할 시, 자신의 크리티컬이 15% 증가되고, 전도 피해가 22.5% 증가되며, 30초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "slug": "flash-of-electric-reflection",
+  "names": {
+   "en": "Flash of Electric Reflection",
+   "zh-tw": "鏡影流電之瞬",
+   "zh-cn": "镜影流电之瞬",
+   "ja": "鏡影流電の閃",
+   "ko": "거울 그림자에 번개가 스치는 찰나"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 372,
+    "text": {
+     "en": "Electro DMG + 10%",
+     "zh-tw": "導電傷害提升10%",
+     "zh-cn": "导电伤害提升10%",
+     "ja": "電導ダメージ10%アップ",
+     "ko": "전도 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 375,
+    "text": {
+     "en": "When the Resonator inflicts Electro Flare on enemies, they gain the following effects: Gain 10% Electro DMG Bonus for 15s. While this effect is active, casting Outro Skill grants the incoming Resonator 25% Electro DMG Bonus for 15s.",
+     "zh-tw": "角色為敵人添加【電磁效應】時，自身獲得下述效果：導電傷害提升10%，持續15秒。持續期間內施放延奏技能後，下一個變奏技能登場的角色導電傷害提升25%，持續15秒。",
+     "zh-cn": "角色为敌人添加【电磁效应】时，自身获得下述效果：导电伤害提升10%，持续15秒。持续期间内施放延奏技能后，下一个变奏技能登场的角色导电伤害提升25%，持续15秒。",
+     "ja": "キャラが敵に【電磁効果】を付与すると、自身の電導ダメージが10%アップ、15秒間持続。効果時間中に終奏スキルを発動すると、次に変奏スキルで登場するキャラの電導ダメージが25%アップ、15秒間持続。",
+     "ko": "캐릭터가 목표에게 「전자 효과」 추가 시, 자신은 다음과 같은 효과를 획득한다.\n전도 피해가 10% 증가되고, 15초간 지속된다. 지속 시간 내에 반주 스킬 발동 후, 다음 변주 스킬을 발동하여 등장하는 캐릭터의 전도 피해를 25% 증가시키고, 15초간 지속된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "slug": "flower-of-tinged-yearning",
+  "names": {
+   "en": "Flower of Tinged Yearning",
+   "zh-tw": "茜染懷想之花",
+   "zh-cn": "茜染怀想之花",
+   "ja": "フラワー・レミニセンス",
+   "ko": "추억에 붉게 물든 꽃"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 382,
+    "text": {
+     "en": "Healing + 10%",
+     "zh-tw": "治療效果提升10%",
+     "zh-cn": "治疗效果提升10%",
+     "ja": "HP回復効果10%アップ",
+     "ko": "치료 효과가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 385,
+    "text": {
+     "en": "Healing a Resonator in the team increases the ATK of all Resonators in the team by 10% for 30s. Effects of the same name cannot be stacked. While the effect is active, if the Resonator gains Unison or triggers Unison Response, their ATK is further increased by 15%.",
+     "zh-tw": "為隊伍中角色提供治療時，隊伍中角色攻擊提升10%，持續30秒，同名效果之間不可疊加。上述效果持續期間，若角色獲得同奏、響應同奏，攻擊額外提升15%。",
+     "zh-cn": "为队伍中角色提供治疗时，队伍中角色攻击提升10%，持续30秒，同名效果之间不可叠加。上述效果持续期间，若角色获得同奏、响应同奏，攻击额外提升15%。",
+     "ja": "キャラがチーム内キャラのHPを回復すると、チーム内キャラの攻撃力が10%アップ、30秒間持続。同名効果は重複発動できない。この効果の持続中、キャラが同奏を獲得するか、同奏にレスポンスすると、攻撃力が追加で15%アップ。",
+     "ko": "캐릭터가 파티원 치료 시, 파티 내 캐릭터의 공격력이 10% 증가되고, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다. 해당 효과 지속 기간 동안, 캐릭터가 합일을 획득하거나 합일에 대응할 시, 공격력이 추가로 15% 증가된다"
+    }
+   }
+  ]
+ }
+]

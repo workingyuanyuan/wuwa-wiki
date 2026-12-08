@@ -1,0 +1,5876 @@
+{
+ "ids": [
+  1402
+ ],
+ "slug": "yangyang",
+ "names": {
+  "en": "Yangyang",
+  "zh-tw": "秧秧",
+  "zh-cn": "秧秧",
+  "ja": "秧秧",
+  "ko": "양양"
+ },
+ "rarity": 4,
+ "attribute": {
+  "id": 4,
+  "names": {
+   "en": "Aero",
+   "zh-tw": "氣動",
+   "zh-cn": "气动",
+   "ja": "気動",
+   "ko": "기류"
+  }
+ },
+ "weaponType": {
+  "id": 2,
+  "names": {
+   "en": "Sword",
+   "zh-tw": "迅刀",
+   "zh-cn": "迅刀",
+   "ja": "迅刀",
+   "ko": "직검"
+  }
+ },
+ "tags": [
+  {
+   "id": 3,
+   "names": {
+    "en": "Concerto Efficiency",
+    "zh-tw": "快速協奏",
+    "zh-cn": "快速协奏",
+    "ja": "協奏効率",
+    "ko": "빠른 협주"
+   },
+   "descriptions": {
+    "en": "Quick concerto energy regeneration",
+    "zh-tw": "擁有較高的協奏效率",
+    "zh-cn": "拥有较高的协奏效率",
+    "ja": "高い協奏効率を持つ",
+    "ko": "짧은 시간에 비교적 높은 협주 효율 보유"
+   }
+  },
+  {
+   "id": 8,
+   "names": {
+    "en": "Traction",
+    "zh-tw": "牽引",
+    "zh-cn": "牵引",
+    "ja": "牽引",
+    "ko": "견인"
+   },
+   "descriptions": {
+    "en": "Pulls targets within range towards a specific position",
+    "zh-tw": "可以將一定範圍內的目標牽引至特定位置",
+    "zh-cn": "可以将一定范围内的目标牵引至特定位置",
+    "ja": "一定範囲内の敵を特定の位置まで牽引できる",
+    "ko": "일정 범위 내의 목표를 특정 위치로 끌어당기기 가능"
+   }
+  },
+  {
+   "id": 11,
+   "names": {
+    "en": "Resonance Liberation Regeneration",
+    "zh-tw": "共鳴解放充能",
+    "zh-cn": "共鸣解放充能",
+    "ja": "共鳴解放チャージ",
+    "ko": "공명 해방 차지"
+   },
+   "descriptions": {
+    "en": "Restores the Resonance Energy of a specific Resonator in the team",
+    "zh-tw": "可以為隊伍內特定角色回復共鳴能量",
+    "zh-cn": "可以为队伍内特定角色回复共鸣能量",
+    "ja": "特定のチームメイトの共鳴エネルギーをチャージできる",
+    "ko": "파티 내 특정 캐릭터의 공명 에너지 회복 가능"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 816,
+      "shown": "816"
+     },
+     "Atk": {
+      "value": 20,
+      "shown": "20"
+     },
+     "Def": {
+      "value": 90,
+      "shown": "90"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 2122.4976,
+      "shown": "2122"
+     },
+     "Atk": {
+      "value": 52.022,
+      "shown": "52"
+     },
+     "Def": {
+      "value": 230.895,
+      "shown": "230"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 2666.4432,
+      "shown": "2666"
+     },
+     "Atk": {
+      "value": 67.022,
+      "shown": "67"
+     },
+     "Def": {
+      "value": 289.224,
+      "shown": "289"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 4041.7296,
+      "shown": "4041"
+     },
+     "Atk": {
+      "value": 100.73,
+      "shown": "100"
+     },
+     "Def": {
+      "value": 437.544,
+      "shown": "437"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 4585.7568,
+      "shown": "4585"
+     },
+     "Atk": {
+      "value": 115.73,
+      "shown": "115"
+     },
+     "Def": {
+      "value": 495.873,
+      "shown": "495"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 5273.4,
+      "shown": "5273"
+     },
+     "Atk": {
+      "value": 132.584,
+      "shown": "132"
+     },
+     "Def": {
+      "value": 570.033,
+      "shown": "570"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 5817.4272,
+      "shown": "5817"
+     },
+     "Atk": {
+      "value": 147.584,
+      "shown": "147"
+     },
+     "Def": {
+      "value": 628.362,
+      "shown": "628"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6505.0704,
+      "shown": "6505"
+     },
+     "Atk": {
+      "value": 164.438,
+      "shown": "164"
+     },
+     "Def": {
+      "value": 702.522,
+      "shown": "702"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 7049.016,
+      "shown": "7049"
+     },
+     "Atk": {
+      "value": 179.438,
+      "shown": "179"
+     },
+     "Def": {
+      "value": 760.86,
+      "shown": "760"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 7736.6592,
+      "shown": "7736"
+     },
+     "Atk": {
+      "value": 196.292,
+      "shown": "196"
+     },
+     "Def": {
+      "value": 835.011,
+      "shown": "835"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 8280.6864,
+      "shown": "8280"
+     },
+     "Atk": {
+      "value": 206.292,
+      "shown": "206"
+     },
+     "Def": {
+      "value": 893.349,
+      "shown": "893"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 8968.3296,
+      "shown": "8968"
+     },
+     "Atk": {
+      "value": 223.146,
+      "shown": "223"
+     },
+     "Def": {
+      "value": 967.509,
+      "shown": "967"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 9512.3568,
+      "shown": "9512"
+     },
+     "Atk": {
+      "value": 233.146,
+      "shown": "233"
+     },
+     "Def": {
+      "value": 1025.838,
+      "shown": "1025"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 10200,
+      "shown": "10200"
+     },
+     "Atk": {
+      "value": 250,
+      "shown": "250"
+     },
+     "Def": {
+      "value": 1099.998,
+      "shown": "1099"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100031,
+     "names": {
+      "en": "Crude Ring",
+      "zh-tw": "簡陋鐐環",
+      "zh-cn": "简陋镣环",
+      "ja": "簡単な手かせ",
+      "ko": "낡은 구속팔찌"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400054,
+     "names": {
+      "en": "Roaring Rock Fist",
+      "zh-tw": "呼嘯岩拳",
+      "zh-cn": "呼啸岩拳",
+      "ja": "轟く岩拳",
+      "ko": "울부짖는 바위주먹"
+     },
+     "count": 3
+    },
+    {
+     "id": 42300090,
+     "names": {
+      "en": "Wintry Bell",
+      "zh-tw": "傲寒鐘",
+      "zh-cn": "傲寒钟",
+      "ja": "傲寒鐘（ヤグルマギク）",
+      "ko": "인동국화"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100032,
+     "names": {
+      "en": "Basic Ring",
+      "zh-tw": "基準鐐環",
+      "zh-cn": "基准镣环",
+      "ja": "普通の手かせ",
+      "ko": "보통 구속팔찌"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400054,
+     "names": {
+      "en": "Roaring Rock Fist",
+      "zh-tw": "呼嘯岩拳",
+      "zh-cn": "呼啸岩拳",
+      "ja": "轟く岩拳",
+      "ko": "울부짖는 바위주먹"
+     },
+     "count": 6
+    },
+    {
+     "id": 42300090,
+     "names": {
+      "en": "Wintry Bell",
+      "zh-tw": "傲寒鐘",
+      "zh-cn": "傲寒钟",
+      "ja": "傲寒鐘（ヤグルマギク）",
+      "ko": "인동국화"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100032,
+     "names": {
+      "en": "Basic Ring",
+      "zh-tw": "基準鐐環",
+      "zh-cn": "基准镣环",
+      "ja": "普通の手かせ",
+      "ko": "보통 구속팔찌"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400054,
+     "names": {
+      "en": "Roaring Rock Fist",
+      "zh-tw": "呼嘯岩拳",
+      "zh-cn": "呼啸岩拳",
+      "ja": "轟く岩拳",
+      "ko": "울부짖는 바위주먹"
+     },
+     "count": 9
+    },
+    {
+     "id": 42300090,
+     "names": {
+      "en": "Wintry Bell",
+      "zh-tw": "傲寒鐘",
+      "zh-cn": "傲寒钟",
+      "ja": "傲寒鐘（ヤグルマギク）",
+      "ko": "인동국화"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400054,
+     "names": {
+      "en": "Roaring Rock Fist",
+      "zh-tw": "呼嘯岩拳",
+      "zh-cn": "呼啸岩拳",
+      "ja": "轟く岩拳",
+      "ko": "울부짖는 바위주먹"
+     },
+     "count": 12
+    },
+    {
+     "id": 42300090,
+     "names": {
+      "en": "Wintry Bell",
+      "zh-tw": "傲寒鐘",
+      "zh-cn": "傲寒钟",
+      "ja": "傲寒鐘（ヤグルマギク）",
+      "ko": "인동국화"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400054,
+     "names": {
+      "en": "Roaring Rock Fist",
+      "zh-tw": "呼嘯岩拳",
+      "zh-cn": "呼啸岩拳",
+      "ja": "轟く岩拳",
+      "ko": "울부짖는 바위주먹"
+     },
+     "count": 16
+    },
+    {
+     "id": 42300090,
+     "names": {
+      "en": "Wintry Bell",
+      "zh-tw": "傲寒鐘",
+      "zh-cn": "傲寒钟",
+      "ja": "傲寒鐘（ヤグルマギク）",
+      "ko": "인동국화"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100034,
+     "names": {
+      "en": "Tailored Ring",
+      "zh-tw": "特製鐐環",
+      "zh-cn": "特制镣环",
+      "ja": "特注品の手かせ",
+      "ko": "특제 구속팔찌"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1000101,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Feather as Blade",
+    "zh-tw": "風羽為刃",
+    "zh-cn": "风羽为刃",
+    "ja": "羽の刃",
+    "ko": "날카로운 바람"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nYangyang performs up to 4 consecutive attacks, dealing Aero DMG.\n\nHeavy Attack\nYangyang consumes STA to lunge forward, dealing Aero DMG.\n\nHeavy Attack: Zephyr Song\nUse Basic Attack after Heavy Attack or Dodge Counter to perform Heavy Attack Zephyr Song, dealing Aero DMG.\n\nMid-air Attack\nYangyang consumes STA to perform a Plunging Attack from mid-air, dealing Aero DMG.\n\nDodge Counter\nUse Basic Attack after a successful Dodge to thrust forward, dealing Aero DMG.",
+    "zh-tw": "普攻\n進行最多4段的連續攻擊，造成氣動傷害。\n\n重擊\n消耗耐力攻擊目標，造成氣動傷害。\n\n重擊·風吟\n重擊或閃避反擊後一定時間內短按普攻，將會施放重擊風吟攻擊目標，造成氣動傷害。\n\n空中攻擊\n消耗耐力進行空中下落攻擊，造成氣動傷害。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成氣動傷害。",
+    "zh-cn": "普攻\n进行最多4段的连续攻击，造成气动伤害。\n\n重击\n消耗耐力攻击目标，造成气动伤害。\n\n重击·风吟\n重击或闪避反击后一定时间内短按普攻，将会施放重击风吟攻击目标，造成气动伤害。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成气动伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成气动伤害。",
+    "ja": "通常攻撃\n最大4段で気動ダメージを与える。\n\n重撃\nスタミナを消費し、前方へ突進し、気動ダメージを与える。\n\n重撃・風の唄\n重撃または回避反撃発動後一定時間内に通常攻撃を使うと、重撃・風の唄を発動し、気動ダメージを与える。\n\n空中攻撃\nスタミナを消費し落下攻撃を行い、気動ダメージを与える。\n\n回避反撃\n回避成功後一定時間内に通常攻撃を使うと、敵を攻撃し、気動ダメージを与える。",
+    "ko": "일반 공격\n최대 4단 연속 공격을 가하여 기류 피해를 가한다.\n\n강공격\n스태미나를 소모하여, 목표에 기류 피해를 가한다.\n\n강공격 · 바람의 찬송\n강공격 혹은 회피 반격 후, 일정 시간 내 일반 공격을 짧게 누르면 강공격 「바람의 찬송」이 발동하여 목표에게 기류 피해를 가한다.\n\n공중 공격\n스태미나를 소모하여 공중 낙하 공격을 가하여 기류 피해를 가한다.\n\n회피 반격\n회피 성공 후 일정 시간 내 일반 공격을 짧게 누르면 목표에 기류 피해를 가한다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Aero DMG.\n\nHeavy Attack\nConsume STA to deal Aero DMG.\n\nHeavy Attack: Zephyr Song\nUse Basic Attack right after Heavy Attack or Dodge Counter to perform Heavy Attack Zephyr Song, dealing Aero DMG.\n\nMid-air Attack\nConsume STA to deal Aero DMG.\n\nDodge Counter\nDeal Aero DMG.",
+    "zh-tw": "普攻\n造成氣動傷害。\n\n重擊\n消耗耐力，造成氣動傷害。\n\n重擊·風吟\n重擊或閃避反擊後一定時間內短按普攻，將會施放重擊風吟攻擊目標，造成氣動傷害。\n\n空中攻擊\n消耗耐力，造成氣動傷害。\n\n閃避反擊\n造成氣動傷害。",
+    "zh-cn": "普攻\n造成气动伤害。\n\n重击\n消耗耐力，造成气动伤害。\n\n重击·风吟\n重击或闪避反击后一定时间内短按普攻，将会施放重击风吟攻击目标，造成气动伤害。\n\n空中攻击\n消耗耐力，造成气动伤害。\n\n闪避反击\n造成气动伤害。",
+    "ja": "通常攻撃\n気動ダメージを与える。\n\n重撃\nスタミナを消費して気動ダメージを与える。\n\n重撃・風の唄\n重撃または回避反撃発動後一定時間内に通常攻撃を使うと、重撃・風の唄を発動し、気動ダメージを与える。\n\n空中攻撃\nスタミナを消費して気動ダメージを与える。\n\n回避反撃\n気動ダメージを与える。",
+    "ko": "일반 공격\n기류 피해를 입힌다.\n\n강공격\n스태미나를 소모하여 기류 피해를 입힌다.\n\n강공격 · 바람의 찬송\n강공격 혹은 회피 반격 후, 일정 시간 내 일반 공격을 짧게 누르면 강공격 바람의 찬송을 발동하여 목표에게 기류 피해를 입힌다.\n\n공중 공격\n스태미나를 소모하여 기류 피해를 입힌다.\n\n회피 반격\n기류 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "22.50%",
+      "24.34%",
+      "26.18%",
+      "28.77%",
+      "30.61%",
+      "32.73%",
+      "35.69%",
+      "38.64%",
+      "41.59%",
+      "44.73%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "30.00%",
+      "32.46%",
+      "34.92%",
+      "38.36%",
+      "40.82%",
+      "43.65%",
+      "47.58%",
+      "51.52%",
+      "55.46%",
+      "59.64%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "23.55%*2",
+      "25.48%*2",
+      "27.41%*2",
+      "30.11%*2",
+      "32.04%*2",
+      "34.26%*2",
+      "37.35%*2",
+      "40.44%*2",
+      "43.53%*2",
+      "46.81%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 4 DMG",
+      "zh-tw": "第四段傷害",
+      "zh-cn": "第四段伤害",
+      "ja": "4段目ダメージ",
+      "ko": "4단 피해"
+     },
+     "values": [
+      "29.86%*2+39.81%",
+      "32.31%*2+43.07%",
+      "34.76%*2+46.33%",
+      "38.19%*2+50.90%",
+      "40.64%*2+54.17%",
+      "43.45%*2+57.92%",
+      "47.37%*2+63.15%",
+      "51.29%*2+68.37%",
+      "55.20%*2+73.59%",
+      "59.36%*2+79.14%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "10.00%*3",
+      "10.82%*3",
+      "11.64%*3",
+      "12.78%*3",
+      "13.60%*3",
+      "14.55%*3",
+      "15.86%*3",
+      "17.17%*3",
+      "18.48%*3",
+      "19.88%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack DMG",
+      "zh-tw": "空中攻擊傷害",
+      "zh-cn": "空中攻击伤害",
+      "ja": "空中攻撃ダメージ",
+      "ko": "공중 공격 피해"
+     },
+     "values": [
+      "46.50%",
+      "50.31%",
+      "54.12%",
+      "59.46%",
+      "63.27%",
+      "67.66%",
+      "73.76%",
+      "79.86%",
+      "85.96%",
+      "92.44%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Zephyr Song Damage",
+      "zh-tw": "風吟傷害",
+      "zh-cn": "风吟伤害",
+      "ja": "風の唄ダメージ",
+      "ko": "바람의 찬송 피해"
+     },
+     "values": [
+      "53.62%",
+      "58.02%",
+      "62.41%",
+      "68.57%",
+      "72.97%",
+      "78.02%",
+      "85.06%",
+      "92.10%",
+      "99.13%",
+      "106.61%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "43.80%*2",
+      "47.39%*2",
+      "50.98%*2",
+      "56.01%*2",
+      "59.60%*2",
+      "63.73%*2",
+      "69.47%*2",
+      "75.22%*2",
+      "80.97%*2",
+      "87.07%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack STA Cost",
+      "zh-tw": "重擊耐力消耗",
+      "zh-cn": "重击耐力消耗",
+      "ja": "重撃スタミナ消費",
+      "ko": "강공격 스태미나 소모"
+     },
+     "values": [
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊耐力消耗",
+      "zh-cn": "空中攻击耐力消耗",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000102,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Zephyr Domain",
+    "zh-tw": "流風載域",
+    "zh-cn": "流风载域",
+    "ja": "流風",
+    "ko": "바람의 영역"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Yangyang wields her sword to create a whirling vortex of winds that pulls nearby enemies to the center, dealing Aero DMG.",
+    "zh-tw": "使用迅刀劃分風場，並將周圍的目標牽引至風場中心，造成氣動傷害。",
+    "zh-cn": "使用迅刀划分风场，并将周围的目标牵引至风场中心，造成气动伤害。",
+    "ja": "迅刀を使って風を分け、周囲にいる敵をその中心に引き付け、気動ダメージを与える。",
+    "ko": "직검으로 바람 필드를 나누고, 주변의 목표를 바람 필드 중심으로 끌어당겨, 기류 피해를 가한다"
+   },
+   "summary": {
+    "en": "Pull enemies together, dealing Aero DMG.",
+    "zh-tw": "牽引目標，造成氣動傷害。",
+    "zh-cn": "牵引目标，造成气动伤害。",
+    "ja": "敵を牽引し、気動ダメージを与える。",
+    "ko": "목표를 끌어당겨 기류 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "17.37%*4+104.22%",
+      "18.79%*4+112.76%",
+      "20.21%*4+121.31%",
+      "22.21%*4+133.27%",
+      "23.63%*4+141.82%",
+      "25.27%*4+151.65%",
+      "27.55%*4+165.32%",
+      "29.83%*4+178.99%",
+      "32.11%*4+192.67%",
+      "34.53%*4+207.19%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000103,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Wind Spirals",
+    "zh-tw": "朔風旋湧",
+    "zh-cn": "朔风旋涌",
+    "ja": "旋風",
+    "ko": "북풍의 소용돌이"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Yangyang conjures a mighty Cyclone that pulls nearby enemies, dealing Aero DMG.",
+    "zh-tw": "揮刃製造旋風，將周圍的目標牽引至旋風中心，造成氣動傷害。",
+    "zh-cn": "挥刃制造旋风，将周围的目标牵引至旋风中心，造成气动伤害。",
+    "ja": "旋風を作り、周囲にいる敵をその中心に引き寄せ、気動ダメージを与える。",
+    "ko": "칼날을 휘둘러 회오리바람을 만들고 주변 목표를 회오리 바람의 중심으로 끌어당겨 기류 피해를 가한다"
+   },
+   "summary": {
+    "en": "Pull enemies together, dealing Aero DMG.",
+    "zh-tw": "牽引目標，造成氣動傷害。",
+    "zh-cn": "牵引目标，造成气动伤害。",
+    "ja": "敵を牽引し、気動ダメージを与える。",
+    "ko": "목표를 끌어당겨 기류 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "23.43%*12+187.46%",
+      "25.35%*12+202.83%",
+      "27.27%*12+218.21%",
+      "29.96%*12+239.73%",
+      "31.88%*12+255.10%",
+      "34.09%*12+272.78%",
+      "37.17%*12+297.37%",
+      "40.24%*12+321.97%",
+      "43.32%*12+346.56%",
+      "46.58%*12+372.70%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "100",
+      "100",
+      "100",
+      "100",
+      "100",
+      "100",
+      "100",
+      "100",
+      "100",
+      "100"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000104,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Compassion",
+    "zh-tw": "解意",
+    "zh-cn": "解意",
+    "ja": "解明",
+    "ko": "바람의 해석"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Yangyang recovers 30 STA after she casts a Mid-air Attack Feather Release.",
+    "zh-tw": "施放空中攻擊釋羽後，回復30點耐力。",
+    "zh-cn": "施放空中攻击释羽后，回复30点耐力。",
+    "ja": "空中攻撃羽乱舞発動後、スタミナを30Pt回復する。",
+    "ko": "공중 공격 날개의 뜻 발동 후, 스태미나를 30pt 회복한다"
+   },
+   "summary": {
+    "en": "Recover 30 STA after casting Mid-air Attack Feather Release.",
+    "zh-tw": "施放空中攻擊釋羽後，回復30點耐力。",
+    "zh-cn": "施放空中攻击释羽后，回复30点耐力。",
+    "ja": "空中攻撃羽乱舞発動後、スタミナを30Pt回復する。",
+    "ko": "공중 공격 날개의 뜻 발동 후, 스태미나를 30pt 회복한다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000105,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Lazuline Mercy",
+    "zh-tw": "懷憫",
+    "zh-cn": "怀悯",
+    "ja": "慈しみ",
+    "ko": "근심"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Yangyang's Aero DMG Bonus is increased by 8% for 8s after casting Intro Skill Cerulean Song.",
+    "zh-tw": "施放變奏技能湛藍禮贊後，秧秧的氣動傷害加成提升8%，效果持續8秒。",
+    "zh-cn": "施放变奏技能湛蓝礼赞后，秧秧的气动伤害加成提升8%，效果持续8秒。",
+    "ja": "変奏スキル紺色礼賛発動後、秧秧の気動ダメージが8%アップ、8秒間持続。",
+    "ko": "변주 스킬 다크 블루의 찬송 발동 후, 양양의 기류 피해 보너스가 8% 증가하고 8초간 효과가 지속된다"
+   },
+   "summary": {
+    "en": "Increase Aero DMG Bonus by 8% for 8s after casting Intro Skill Cerulean Song.",
+    "zh-tw": "施放變奏技能湛藍禮贊後，秧秧的氣動傷害加成提升8%，效果持續8秒。",
+    "zh-cn": "施放变奏技能湛蓝礼赞后，秧秧的气动伤害加成提升8%，效果持续8秒。",
+    "ja": "変奏スキル紺色礼賛発動後、秧秧の気動ダメージが8%アップ、8秒間持続。",
+    "ko": "변주 스킬 다크 블루의 찬송 발동 후, 양양의 기류 피해 보너스가 8% 증가하고 8초간 지속된다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000106,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Cerulean Song",
+    "zh-tw": "湛藍禮贊",
+    "zh-cn": "湛蓝礼赞",
+    "ja": "紺色礼賛",
+    "ko": "다크 블루의 찬송"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Yangyang sends the target into the air, dealing Aero DMG.",
+    "zh-tw": "使用迅刀擊飛目標，造成氣動傷害。",
+    "zh-cn": "使用迅刀击飞目标，造成气动伤害。",
+    "ja": "迅刀で敵を吹っ飛ばし、気動ダメージを与える。",
+    "ko": "직검으로 목표를 공중에 날려, 기류 피해를 가한다"
+   },
+   "summary": {
+    "en": "Deal Aero DMG.",
+    "zh-tw": "造成氣動傷害。",
+    "zh-cn": "造成气动伤害。",
+    "ja": "気動ダメージを与える。",
+    "ko": "기류 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "40.00%*2",
+      "43.28%*2",
+      "46.56%*2",
+      "51.15%*2",
+      "54.43%*2",
+      "58.20%*2",
+      "63.45%*2",
+      "68.70%*2",
+      "73.94%*2",
+      "79.52%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000107,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Echoing Feathers",
+    "zh-tw": "覆聲裁羽",
+    "zh-cn": "覆声裁羽",
+    "ja": "音を乗せる軽羽",
+    "ko": "복성재우"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Heavy Attack: Stormy Strike\nWhen Yangyang has 3 Melodies, she can cast Stormy Strike after Heavy Attack or Dodge Counter, dealing Aero DMG.\n\nMid-air Attack: Feather Release\nWhen Yangyang has 3 Melodies, cast Basic Attack in mid-air to consume all Melodies and perform consecutive strikes, diving from mid-air, dealing Aero DMG. As Yangyang lands, she sheathes her sword with an attack, dealing Aero DMG, considered as Basic Attack DMG.\n\nMelody\nYangyang can hold up to 3 Melodies\nYangyang obtains 1 Melody with every Basic Attack 4 on hit.\nYangyang obtains 1 Melody for every Heavy Attack Zephyr Song on hit.\nYangyang obtains 1 Melody for every Resonance Skill Zephyr Domain on hit.\nYangyang obtains 1 Melody upon casting Intro Skill Cerulean Song.",
+    "zh-tw": "重擊·風襲\n當秧秧持有3聲【流響】時，施放重擊或閃避反擊後可觸發風襲，造成氣動傷害。\n\n空中攻擊·釋羽\n當秧秧持有3聲【流響】時，在空中使用普攻，將消耗所有【流響】，發動連續攻擊，並自空中俯衝造成氣動傷害。 落地後，秧秧將收刀攻擊，造成氣動傷害，此次傷害為普攻傷害。\n\n流響獲取規則\n【流響】上限3聲。\n第4段普攻命中目標時，獲取1聲【流響】。\n重擊風吟命中目標時，獲取1聲【流響】。\n共鳴技能流風載域命中目標時，獲取1聲【流響】。\n施放變奏技能湛藍禮贊時，獲取1聲【流響】。",
+    "zh-cn": "重击·风袭\n当秧秧持有3声【流响】时，施放重击或闪避反击后可触发风袭，造成气动伤害。\n\n空中攻击·释羽\n当秧秧持有3声【流响】时，在空中使用普攻，将消耗所有【流响】，发动连续攻击，并自空中俯冲造成气动伤害。落地后，秧秧将收刀攻击，造成气动伤害，此次伤害为普攻伤害。\n\n流响获取规则\n【流响】上限3声。\n第4段普攻命中目标时，获取1声【流响】。\n重击风吟命中目标时，获取1声【流响】。\n共鸣技能流风载域命中目标时，获取1声【流响】。\n施放变奏技能湛蓝礼赞时，获取1声【流响】。",
+    "ja": "重撃・風一閃\n【流れる響き】が3Pt溜まった時に重撃または回避反撃発動後、風一閃を発動し、気動ダメージを与える。\n\n空中攻撃・羽乱舞\n【流れる響き】が3Pt溜まった時、空中で通常攻撃を使うと、すべての【流れる響き】を消費し、連続攻撃を行ってから空から急降下し、気動ダメージを与える。着地後、納刀攻撃を放ち、気動ダメージを与える。この攻撃は通常攻撃と見なされる。\n\n流れる響き獲得方法\n【流れる響き】は最大3Pt。\n通常攻撃4段目で敵に命中すると【流れる響き】1Pt獲得。\n重撃風の唄で敵に命中すると【流れる響き】1Pt獲得。\n共鳴スキル流風で敵に命中すると【流れる響き】1Pt獲得。\n変奏スキル紺色礼賛を使うと【流れる響き】1Pt獲得。",
+    "ko": "강공격 · 풍랑\n양양이 「흐르는 소리」 3개를 가지고 있을 때 강공격 혹은 회피 반격 발동 후, 풍랑을 발동하여 기류 피해를 가한다.\n\n공중 공격·날개의 뜻\n양양이 「흐르는 소리」 3개를 가지고 있을 때, 공중에서 일반 공격을 사용하면 「흐르는 소리」를 전부 소모하여 연속 공격을 수행하고, 공중에서 급강하하여 기류 피해를 가한다. 착지 후 양양은 칼을 거두고 공격하여 기류 피해를 가하며 해당 피해는 일반 공격 피해로 적용된다.\n\n「흐르는 소리」 획득 규칙\n「흐르는 소리」 최대 누적 가능: 3개\n4단 일반 공격을 사용하여 목표에 명중 시 「흐르는 소리」 1개를 획득한다.\n강공격 바람의 찬송을 발동하여 목표에 명중 시 「흐르는 소리」 1개를 획득한다.\n공명 스킬 바람의 영역을 발동하여 목표에 명중 시 「흐르는 소리」 1개를 획득한다.\n변주 스킬 다크 블루의 찬송을 발동하여 목표에 명중 시 「흐르는 소리」 1개를 획득한다"
+   },
+   "summary": {
+    "en": "Heavy Attack: Stormy Strike\nWhen Yangyang has 3 Melodies, she can cast Stormy Strike after Heavy Attack or Dodge Counter, dealing Aero DMG.\n\nMid-air Attack: Feather Release\nWhen Yangyang has 3 Melodies, she can cast Basic Attack in mid-air to consume all Melodies and deal Aero DMG.\n\nMelody\nYangyang can hold up to 3 Melodies.\nYangyang gains Melody through Basic Attack, Heavy Attack: Zephyr Song, Resonance Skill, and Intro Skill.",
+    "zh-tw": "重擊·風襲\n當秧秧持有3聲【流響】時，施放重擊或閃避反擊後可觸發風襲，造成氣動傷害。\n\n空中攻擊·釋羽\n當秧秧持有3聲【流響】時，在空中使用普攻，將消耗所有【流響】，造成氣動傷害。\n\n流響獲取規則\n【流響】上限3點。\n【流響】的獲取途徑：普攻、重擊·風吟、共鳴技能、變奏技能。",
+    "zh-cn": "重击·风袭\n当秧秧持有3声【流响】时，施放重击或闪避反击后可触发风袭，造成气动伤害。\n\n空中攻击·释羽\n当秧秧持有3声【流响】时，在空中使用普攻，将消耗所有【流响】，造成气动伤害。\n\n流响获取规则\n【流响】上限3点。\n【流响】的获取途径：普攻、重击·风吟、共鸣技能、变奏技能。",
+    "ja": "重撃・風一閃\n【流れる響き】が3Pt溜まった時に重撃または回避反撃発動後、風一閃を発動し、気動ダメージを与える。\n\n空中攻撃・羽乱舞\n【流れる響き】が3Pt溜まった時、空中で通常攻撃を使うと、すべての【流れる響き】を消費して気動ダメージを与える。\n\n流れる響きの獲得について\n【流れる響き】は最大3Pt。\n【流れる響き】獲得方法：通常攻撃、重撃・風の唄、共鳴スキル、変奏スキル。",
+    "ko": "강공격 · 풍랑\n양양이 「흐르는 소리」 3개를 가지고 있을 때, 강공격 혹은 회피 반격 발동 후 풍랑을 발동하여 기류 피해를 입힌다.\n\n공중 공격 · 날개의 뜻\n양양이 「흐르는 소리」 3개를 가지고 있을 때, 공중에서 일반 공격을 사용하면 「흐르는 소리」를 모두 소모하여 기류 피해를 입힌다.\n\n「흐르는 소리」 획득 규칙\n「흐르는 소리」 최대 누적 가능: 3pt\n「흐르는 소리」 획득 방법: 일반 공격, 강공격 · 바람의 찬송, 공명 스킬, 변주 스킬"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stormy Strike Damage",
+      "zh-tw": "風襲傷害",
+      "zh-cn": "风袭伤害",
+      "ja": "風一閃ダメージ",
+      "ko": "풍랑 피해"
+     },
+     "values": [
+      "19.12%*2",
+      "20.69%*2",
+      "22.26%*2",
+      "24.45%*2",
+      "26.02%*2",
+      "27.82%*2",
+      "30.33%*2",
+      "32.84%*2",
+      "35.35%*2",
+      "38.02%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Feather Release Damage",
+      "zh-tw": "釋羽傷害",
+      "zh-cn": "释羽伤害",
+      "ja": "羽乱舞ダメージ",
+      "ko": "날개의 뜻 피해"
+     },
+     "values": [
+      "10.93%*5+63.78%*2",
+      "11.83%*5+69.01%*2",
+      "12.72%*5+74.24%*2",
+      "13.98%*5+81.57%*2",
+      "14.88%*5+86.80%*2",
+      "15.91%*5+92.81%*2",
+      "17.34%*5+101.18%*2",
+      "18.78%*5+109.55%*2",
+      "20.21%*5+117.92%*2",
+      "21.73%*5+126.81%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Feather Release Concerto Regen",
+      "zh-tw": "釋羽回復協奏能量",
+      "zh-cn": "释羽回复协奏能量",
+      "ja": "羽乱舞協奏エネルギー獲得",
+      "ko": "날개의 뜻으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100031,
+       "names": {
+        "en": "Crude Ring",
+        "zh-tw": "簡陋鐐環",
+        "zh-cn": "简陋镣环",
+        "ja": "簡単な手かせ",
+        "ko": "낡은 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100032,
+       "names": {
+        "en": "Basic Ring",
+        "zh-tw": "基準鐐環",
+        "zh-cn": "基准镣环",
+        "ja": "普通の手かせ",
+        "ko": "보통 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100033,
+       "names": {
+        "en": "Improved Ring",
+        "zh-tw": "改造鐐環",
+        "zh-cn": "改造镣环",
+        "ja": "改造された手かせ",
+        "ko": "개량 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100034,
+       "names": {
+        "en": "Tailored Ring",
+        "zh-tw": "特製鐐環",
+        "zh-cn": "特制镣环",
+        "ja": "特注品の手かせ",
+        "ko": "특제 구속팔찌"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000108,
+   "type": 7,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Skillful Cooking",
+    "zh-tw": "巧手烹調",
+    "zh-cn": "巧手烹调",
+    "ja": "調理の達人",
+    "ko": "요리의 달인"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Has a chance to produce special dishes when cooking.",
+    "zh-tw": "當前角色烹飪時有機率產出特色料理",
+    "zh-cn": "当前角色烹饪时有概率产出特色料理",
+    "ja": "料理を作成する時、一定の確率で特別な料理を獲得できる。",
+    "ko": "현재 캐릭터가 요리할 때 일정 확률로 특색 요리를 획득할 수 있다"
+   }
+  },
+  {
+   "id": 1000109,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Whispering Breeze",
+    "zh-tw": "衍息",
+    "zh-cn": "衍息",
+    "ja": "息継ぎ",
+    "ko": "숨결"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Restore 4 Resonance Energy per second for 5s for the incoming Resonator.",
+    "zh-tw": "持續為下一位登場角色回復共鳴能量，每秒回復4點共鳴能量，持續5秒。",
+    "zh-cn": "持续为下一位登场角色回复共鸣能量，每秒回复4点共鸣能量，持续5秒。",
+    "ja": "次の登場キャラの共鳴エネルギーを継続的にチャージする。1秒ごとに共鳴エネルギーを4Ptチャージ、5秒間持続。",
+    "ko": "다음 등장 캐릭터의 공명 에너지를 지속적으로 회복시킨다. 초당 공명 에너지 4pt를 회복시키며, 5초간 지속된다"
+   },
+   "summary": {
+    "en": "Restore Resonance Energy for the incoming Resonator.",
+    "zh-tw": "持續為下一位登場角色回復共鳴能量。",
+    "zh-cn": "持续为下一位登场角色回复共鸣能量。",
+    "ja": "次の登場キャラの共鳴エネルギーをチャージする。",
+    "ko": "다음 등장 캐릭터의 공명 에너지를 지속적으로 회복시킨다"
+   },
+   "coopText": {
+    "en": "Restore 4 Resonance Energy for the Resonator on a nearby team that activates Yangyang's Outro Skill every second for 5s.",
+    "zh-tw": "為附近隊伍中啟動秧秧延奏技能的角色回復共鳴能量，每秒回復4點共鳴能量，持續5秒。",
+    "zh-cn": "为附近队伍中激活秧秧延奏技能的角色回复共鸣能量，每秒回复4点共鸣能量，持续5秒。",
+    "ja": "近くにいる秧秧の終奏スキルを発動させたキャラの共鳴エネルギーを獲得する。1秒ごとに4Ptの共鳴エネルギーを獲得、5秒間持続。",
+    "ko": "양양 반주 스킬을 활성화하는 근처 파티 내 캐릭터의 공명 에너지를 회복하고, 공명 에너지가 1초마다 4pt를 회복하며, 5초간 지속된다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1000110,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Sword",
+    "zh-tw": "諧度破壞·迅刀",
+    "zh-cn": "谐度破坏·迅刀",
+    "ja": "協和破壊・迅刀",
+    "ko": "조화도 파괴 · 직검"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Aero DMG Bonus+",
+    "zh-tw": "氣動傷害加成提升",
+    "zh-cn": "气动伤害加成提升",
+    "ja": "気動ダメージアップ",
+    "ko": "기류 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Aero DMG Bonus increased by 1.80%.",
+    "zh-tw": "氣動傷害加成提升1.80%",
+    "zh-cn": "气动伤害加成提升1.80%",
+    "ja": "気動ダメージ1.80%アップ",
+    "ko": "기류 피해 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 25,
+    "key": "DamageChangeElement4",
+    "names": {
+     "en": "Aero DMG Bonus",
+     "zh-tw": "氣動傷害加成",
+     "zh-cn": "气动伤害加成",
+     "ja": "気動ダメージアップ",
+     "ko": "기류 피해 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Aero DMG Bonus+",
+    "zh-tw": "氣動傷害加成提升",
+    "zh-cn": "气动伤害加成提升",
+    "ja": "気動ダメージアップ",
+    "ko": "기류 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Aero DMG Bonus increased by 1.80%.",
+    "zh-tw": "氣動傷害加成提升1.80%",
+    "zh-cn": "气动伤害加成提升1.80%",
+    "ja": "気動ダメージ1.80%アップ",
+    "ko": "기류 피해 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 25,
+    "key": "DamageChangeElement4",
+    "names": {
+     "en": "Aero DMG Bonus",
+     "zh-tw": "氣動傷害加成",
+     "zh-cn": "气动伤害加成",
+     "ja": "気動ダメージアップ",
+     "ko": "기류 피해 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100033,
+     "names": {
+      "en": "Improved Ring",
+      "zh-tw": "改造鐐環",
+      "zh-cn": "改造镣环",
+      "ja": "改造された手かせ",
+      "ko": "개량 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Aero DMG Bonus+",
+    "zh-tw": "氣動傷害加成提升",
+    "zh-cn": "气动伤害加成提升",
+    "ja": "気動ダメージアップ",
+    "ko": "기류 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Aero DMG Bonus increased by 4.20%.",
+    "zh-tw": "氣動傷害加成提升4.20%",
+    "zh-cn": "气动伤害加成提升4.20%",
+    "ja": "気動ダメージ4.20%アップ",
+    "ko": "기류 피해 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 25,
+    "key": "DamageChangeElement4",
+    "names": {
+     "en": "Aero DMG Bonus",
+     "zh-tw": "氣動傷害加成",
+     "zh-cn": "气动伤害加成",
+     "ja": "気動ダメージアップ",
+     "ko": "기류 피해 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100034,
+     "names": {
+      "en": "Tailored Ring",
+      "zh-tw": "特製鐐環",
+      "zh-cn": "特制镣环",
+      "ja": "特注品の手かせ",
+      "ko": "특제 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100034,
+     "names": {
+      "en": "Tailored Ring",
+      "zh-tw": "特製鐐環",
+      "zh-cn": "特制镣环",
+      "ja": "特注品の手かせ",
+      "ko": "특제 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100034,
+     "names": {
+      "en": "Tailored Ring",
+      "zh-tw": "特製鐐環",
+      "zh-cn": "特制镣环",
+      "ja": "特注品の手かせ",
+      "ko": "특제 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Aero DMG Bonus+",
+    "zh-tw": "氣動傷害加成提升",
+    "zh-cn": "气动伤害加成提升",
+    "ja": "気動ダメージアップ",
+    "ko": "기류 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Aero DMG Bonus increased by 4.20%.",
+    "zh-tw": "氣動傷害加成提升4.20%",
+    "zh-cn": "气动伤害加成提升4.20%",
+    "ja": "気動ダメージ4.20%アップ",
+    "ko": "기류 피해 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 25,
+    "key": "DamageChangeElement4",
+    "names": {
+     "en": "Aero DMG Bonus",
+     "zh-tw": "氣動傷害加成",
+     "zh-cn": "气动伤害加成",
+     "ja": "気動ダメージアップ",
+     "ko": "기류 피해 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100034,
+     "names": {
+      "en": "Tailored Ring",
+      "zh-tw": "特製鐐環",
+      "zh-cn": "特制镣环",
+      "ja": "特注品の手かせ",
+      "ko": "특제 구속팔찌"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Sapphire Skies,\nSoaring Sparrows",
+    "zh-tw": "底色湛藍如洗",
+    "zh-cn": "底色湛蓝如洗",
+    "ja": "碧く透ける空色",
+    "ko": "다크 블루의 세례"
+   },
+   "text": {
+    "en": "Intro Skill Cerulean Song increases Yangyang's Aero DMG Bonus by an additional 15% for 8s.",
+    "zh-tw": "施放變奏技能湛藍禮贊後，秧秧的氣動傷害加成額外提升15%，效果持續8秒。",
+    "zh-cn": "施放变奏技能湛蓝礼赞后，秧秧的气动伤害加成额外提升15%，效果持续8秒。",
+    "ja": "変奏スキル紺色礼賛発動後、秧秧の気動ダメージが15%アップ、8秒間持続。",
+    "ko": "변주 스킬 다크 블루의 찬송 발동 후, 양양의 기류 피해보너스를 추가로 15%만큼 증가하며, 8초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001402,
+     "names": {
+      "en": "Yangyang's Waveband",
+      "zh-tw": "秧秧的回音頻段",
+      "zh-cn": "秧秧的回音频段",
+      "ja": "秧秧の反響の周波帯",
+      "ko": "양양의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Nesting Twigs,\nin Beaks They Harrow",
+    "zh-tw": "雀鳥銜枝而行",
+    "zh-cn": "雀鸟衔枝而行",
+    "ja": "枝を咥える小鳥",
+    "ko": "종달새의 여행"
+   },
+   "text": {
+    "en": "Heavy Attack recovers an additional 10 Resonance Energy for Yangyang when it hits a target, which can be triggered 1 time every 20s.",
+    "zh-tw": "重擊命中目標時，秧秧額外回復10點共鳴能量，每20秒可觸發1次。",
+    "zh-cn": "重击命中目标时，秧秧额外回复10点共鸣能量，每20秒可触发1次。",
+    "ja": "重撃が敵に命中すると、共鳴エネルギーを10Pt獲得する。20秒ごとに1回発動可能。",
+    "ko": "강공격이 목표에 명중 시, 양양은 추가로 10pt의 공명 에너지를 회복하며, 20초마다 1회 발동된다"
+   },
+   "materials": [
+    {
+     "id": 10001402,
+     "names": {
+      "en": "Yangyang's Waveband",
+      "zh-tw": "秧秧的回音頻段",
+      "zh-cn": "秧秧的回音频段",
+      "ja": "秧秧の反響の周波帯",
+      "ko": "양양의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Nature Sings in Symphony",
+    "zh-tw": "流息聲聲不絕",
+    "zh-cn": "流息声声不绝",
+    "ja": "止まない流れに",
+    "ko": "끊이지 않는 바람의 숨결"
+   },
+   "text": {
+    "en": "Resonance Skill DMG Bonus is increased by 40%. The Wind Field's pulling effect on surrounding targets is enhanced, and the pulling range is expanded by 33%.",
+    "zh-tw": "共鳴技能傷害加成提升40%，風場對周圍目標的牽引效果增強，牽引範圍增加33%。",
+    "zh-cn": "共鸣技能伤害加成提升40%，风场对周围目标的牵引效果增强，牵引范围增加33%。",
+    "ja": "共鳴スキルダメージが40%アップ。風の領域の引き寄せ効果強化、範囲が33%拡大。",
+    "ko": "공명 스킬 피해 보너스가 40% 증가하고, 바람 필드의 주변 목표에 대한 견인효과 증대하며, 견인 범위가 33% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001402,
+     "names": {
+      "en": "Yangyang's Waveband",
+      "zh-tw": "秧秧的回音頻段",
+      "zh-cn": "秧秧的回音频段",
+      "ja": "秧秧の反響の周波帯",
+      "ko": "양양의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Close Your Eyes and Listen in",
+    "zh-tw": "若可側耳傾聽",
+    "zh-cn": "若可侧耳倾听",
+    "ja": "耳を傾けよう",
+    "ko": "귀를 기울이면"
+   },
+   "text": {
+    "en": "Mid-air Attack Feather Release's damage is increased by 95%.",
+    "zh-tw": "空中攻擊釋羽造成的氣動傷害提升95%。",
+    "zh-cn": "空中攻击释羽的伤害提升95%。",
+    "ja": "空中攻撃羽乱舞のダメージが95%アップ。",
+    "ko": "공중 공격 날개의 뜻 피해가 95% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001402,
+     "names": {
+      "en": "Yangyang's Waveband",
+      "zh-tw": "秧秧的回音頻段",
+      "zh-cn": "秧秧的回音频段",
+      "ja": "秧秧の反響の周波帯",
+      "ko": "양양의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "Winds Whisper in Harmony",
+    "zh-tw": "緒風於此響徹",
+    "zh-cn": "绪风于此响彻",
+    "ja": "響き渡る緒風",
+    "ko": "울려 퍼지는 바람"
+   },
+   "text": {
+    "en": "Resonance Liberation Wind Spirals's damage is increased by 85%.",
+    "zh-tw": "共鳴解放朔風旋湧造成的傷害提升85%。",
+    "zh-cn": "共鸣解放朔风旋涌的伤害提升85%。",
+    "ja": "共鳴解放旋風のダメージ85%アップ。",
+    "ko": "공명 해방 북풍의 소용돌이로 인한 피해가 85% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001402,
+     "names": {
+      "en": "Yangyang's Waveband",
+      "zh-tw": "秧秧的回音頻段",
+      "zh-cn": "秧秧的回音频段",
+      "ja": "秧秧の反響の周波帯",
+      "ko": "양양의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "A Tribute to Life's Sweet Hymn",
+    "zh-tw": "致美好以頌歌",
+    "zh-cn": "致美好以颂歌",
+    "ja": "美しさに賛歌を",
+    "ko": "아름다움에게 바치는 찬가"
+   },
+   "text": {
+    "en": "After casting Mid-air Attack Feather Release, the ATK of all team members is increased by 20% for 20s.",
+    "zh-tw": "施放空中攻擊釋羽後，隊伍中的角色的攻擊提升20%，效果持續20秒。",
+    "zh-cn": "施放空中攻击释羽后，队伍中的角色的攻击提升20%，效果持续20秒。",
+    "ja": "空中攻撃羽乱舞発動後、チーム内全員の攻撃力が20%アップ、20秒間持続。",
+    "ko": "공중 공격 날개의 뜻 발동 후, 파티 내의 모든 캐릭터의 공격력이 20% 증가하며, 20초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001402,
+     "names": {
+      "en": "Yangyang's Waveband",
+      "zh-tw": "秧秧的回音頻段",
+      "zh-cn": "秧秧的回音频段",
+      "ja": "秧秧の反響の周波帯",
+      "ko": "양양의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1402,
+   "profile": {
+    "birthday": {
+     "en": "October 11th",
+     "zh-tw": "10月11日",
+     "zh-cn": "10月11日",
+     "ja": "10月11日",
+     "ko": "10월 11일"
+    },
+    "gender": {
+     "en": "Female",
+     "zh-tw": "女",
+     "zh-cn": "女",
+     "ja": "女",
+     "ko": "여성"
+    },
+    "birthplace": {
+     "en": "Huanglong",
+     "zh-tw": "瑝瓏",
+     "zh-cn": "瑝珑",
+     "ja": "瑝瓏",
+     "ko": "황룡"
+    },
+    "affiliation": {
+     "en": "Jinzhou",
+     "zh-tw": "今州",
+     "zh-cn": "今州",
+     "ja": "今州",
+     "ko": "금주"
+    },
+    "introduction": {
+     "en": "Yangyang is an Outrider of the Midnight Rangers.\nOnce sheltered, now a fighter. She soars with the wind to protect others, like a skylark in flight.",
+     "zh-tw": "夜歸下設臨時調查員，秧秧。\n雀鳥迎風而行、飛向遠方，受家境庇護順遂成長的少女，如今正試圖成為保護他人的力量。",
+     "zh-cn": "夜归下设临时调查员，秧秧。\n雀鸟迎风而行、飞向远方，受家境庇护顺遂成长的少女，如今正试图成为保护他人的力量。",
+     "ja": "夜帰所属の臨時調査員。風に向かって飛び立つ雲雀のように、真っ直ぐに育てられた少女は、今日も人々を守るために努力を続ける。",
+     "ko": "양양은 「야귀」에 속한 임시 조사원이다.\n가족의 울타리에서 온실의 화초처럼 자라던 소녀는 종달새가 바람을 뚫고 자신의 길을 향해 날아가듯, 이제는 자신의 힘으로 남을 지키려 노력하고 있다"
+    },
+    "resonanceAbility": {
+     "en": "Breath of Winds",
+     "zh-tw": "風聲流息",
+     "zh-cn": "风声流息",
+     "ja": "風の囁き",
+     "ko": "바람과 깃털의 속삭임"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Evaluation Basis: [Resonance Assessment 1011-G]\n\nThe exact time and cause of Resonator Yangyang's Awakening remain unclear. Resonator Yangyang reports heightened sensitivity to her surroundings since her childhood.\n\nThe Tacet Mark of Resonator Yangyang is located in the center of her forehead. Post-Awakening observations found no notable physical change. As frequency fluctuations resurge, limited feather-like transformation have been observed on the ends of her hair.\n\nResonator Yangyang synchronizes with the surrounding air by detecting information in air streams and creating an energy field using converging airflow.\n\nThe Resonance Spectrum Pattern of Resonator Yangyang displays over 20% resemblance to that of airflow and smaller bird species. While a strong Syntony reaction is present, the pattern also shares over 5% similarity with multiple other existing samples, indicating potential multiple or contaminating causes of Awakening.\n\nAnalysis of test samples has revealed a non-convergent Rabelle's Curve with a stable rise. Occasional fluctuations within the normal range have been detected. Therefore, Yangyang is identified as a Natural Resonator.",
+     "zh-tw": "鑒定依據：【頻譜檢驗報告RA1011-G】\n無明確共鳴時長和明確觸發事件，主訴自幼對周遭環境表現出模糊的感應性。\n對象聲痕位置於額頭中央，共鳴後原無明顯體徵變化，但隨頻率波動反噬，主訴的髮梢和髮尾出現局部的羽毛化表現。\n對象能與周遭湧動的自然氣流感應，具體表現為可感知暴露於氣流中的資訊、可匯聚氣流形成有能量的場域。\n共鳴頻率共性較強，頻譜檢測圖與已知氣流、小型雀鳥的頻率波動區間均有超過20%的相似率，測試有較強的諧振反應，但同樣與多個相已知的頻譜檢測圖存在5%左右的相似率，推測為非單一共鳴源或共鳴源本身具有強發散性，無法完全確認共鳴源。\n受試樣本拉貝爾曲線呈穩定上升態，最終趨向穩定波動，檢測結果判斷為自然型共鳴者。",
+     "zh-cn": "鉴定依据：【频谱检验报告RA1011-G】\n无明确共鸣时长和明确触发事件，主诉自幼对周遭环境表现出模糊的感应性。\n对象声痕位置于额头中央，共鸣后原无明显体征变化，但随频率波动反噬，主诉的发梢和发尾出现局部的羽毛化表现。\n对象能与周遭涌动的自然气流感应，具体表现为可感知暴露于气流中的信息、可汇聚气流形成有能量的场域。\n共鸣频率共性较强，频谱检测图与已知气流、小型雀鸟的频率波动区间均有超过20%的相似率，测试有较强的谐振反应，但同样与多个相已知的频谱检测图存在5%左右的相似率，推测为非单一共鸣源或共鸣源本身具有强发散性，无法完全确认共鸣源。\n受试样本拉贝尔曲线呈稳定上升态，最终趋向稳定波动，检测结果判断为自然型共鸣者。",
+     "ja": "測定材料：【周波数スペクトル報告RA1011-G】\n共鳴時間・共鳴原因は不明。幼少期、常人には感知できないものに対し微かな反応を示す。\n音痕は額中部にある。共鳴後すぐは物理的変化がなかったが、\n周波数エナジーの影響で髪の毛の末端が羽状に変化した。\nまた、付近の気流と同調することが可能。それにより、「風」に含まれる情報を読み、「風」を一点に集める。\n周波数スペクトルは「気流」、「ヒバリ科ヒバリ属」とも20％以上の類似を示した。\nまた、共振現象は強いが多数の既知周波数スペクトルと5%ほどの類似を示しており、\n複数共鳴源あるいは共鳴源自身が発散性を持つため、共鳴源の完全特定には至っていない。\nラベル曲線が全体的に緩やかに上昇し、現在は安定した状態を示す。自然型共鳴者と認定する。",
+     "ko": "감정 결과: 「주파수 그래프 리포트 RA1011-G」\n명확한 공명 시간과 발생 사건이 없으며, 대상의 진술에 의하면 어릴 때부터 주변 환경에 대한 희미한 감응 증상이 있었다고 한다\n대상의 성흔은 미간에 위치하며 공명 후 뚜렷한 체질 변화는 없었지만 주파수의 변동에 따라 번아웃 증상으로 머리카락 끝에 부분적으로 깃털화 현상이 나타난다.\n대상은 주변의 기류를 감지할 수 있으며 구체적인 징후로는 기류에 노출된 정보를 감지할 수 있고 기류를 모아 에너지 필드를 형성할 수 있다.\n공명 주파수는 공통성이 강하며 스펙트럼 테스트 그래프는 이미 알려진 기류 및 작은 종달새의 주파수 변동 범위와 20% 이상의 유사성을 가지고 있으며, 테스트 시 강력한 공진 반응을 나타냈다.\n그외 여러 단계에서 기존 스펙트럼 테스트 그래프와 약 5%의 유사성을 보인 것으로 보아 단일 공명의 기원이 아니거나 공명의 기원이 강한 발산성을 갖고 있어 공명의 기원을 완전하게 파악할 수 없는 것으로 추측된다.\n라벨 곡선 그래프 그래프는 안정적으로 상승하며, 결과적으로도 안정적으로 변동하는 경향을 보인다. 테스트 결과 자연형 공명자로 판단된다."
+    },
+    "overclockDiagnosticReport": {
+     "en": "The waveform graph for Resonator Yangyang displays stable elliptical fluctuations in the Time Domain with no abnormal patterns. Upon examination, all results fall within normal parameters.\n\nIn terms of Resonant Criticality, Resonator Yangyang ranks at a relatively low level with high stability. Examination results appear to fall within normal parameters with no risk of Overclocking.\n\nResonator Yangyang has a documented history of Overclocking.\nMaximum Overclocking rating: Negligible.\n\nDuring the event, Resonator Yangyang experienced emotional overflow and temporary loss of Forte control. Fortunately, there were no casualties or hazards reported, though she suffered several comatose episodes due to the overstimulation. Further examination revealed that Yangyang's heightened perception was causing harm to her body through her Forte. The aftereffects have since stabilized, but the feather-like transformation on the ends of her hair remains irreversible. Yangyang's sensory overload has been managed and her emotional state is stable, with a positive prognosis. Routine examinations are recommended for monitoring purposes.",
+     "zh-tw": "受試樣本波形檢測圖呈橢圓形波動，時域表示規律，未見異常波形。\n診斷結果：超頻臨界值較低，穩定性較高，無超頻風險。\n存在過往超頻史，最高等級：輕。\n超頻時對象曾長期處於感知過載狀態，間歇性共鳴能力失控導致超限度的資訊接收和資訊承載，雖未引發災害性事件和其他人員傷亡，但致使主訴多次陷入昏厥。\n診斷原因為心因性負荷過重，引發自身頻率波動，造成易感性上升和能力反噬。\n超頻後遺症為髮梢和髮尾的不可逆羽毛化表現，羽毛化範圍和位置固定，未有進一步擴散。\n當前對象感知能力已恢復可控，綜合狀態趨於穩定，未見復發傾向，按時進行定期檢查即可。",
+     "zh-cn": "受试样本波形检测图呈椭圆形波动，时域表示规律，未见异常波形。\n诊断结果：超频临界值较低，稳定性较高，无超频风险。\n存在过往超频史，最高等级：轻。\n超频时对象曾长期处于感知过载状态，间歇性共鸣能力失控导致超限度的信息接收和信息承载，虽未引发灾害性事件和其他人员伤亡，但致使主诉多次陷入昏厥。\n诊断原因为心因性负荷过重，引发自身频率波动，造成易感性上升和能力反噬。\n超频后遗症为发梢和发尾的不可逆羽毛化表现，羽毛化范围和位置固定，未有进一步扩散。\n当前对象感知能力已恢复可控，综合状态趋于稳定，未见复发倾向，按时进行定期检查即可。",
+     "ja": "波形は楕円形、時間領域表示は安定。異常波形なし。\n診断結果：オーバークロック域が狭いが安定性は高い、オーバークロックリスクなし。\nオーバークロック歴あり。最高レベル：低。\n長期で不安定な「感知」能力暴走により限界以上の情報接収と備蓄を繰り返しオーバークロックに陥った。\n人員損失がなく事件として収録されていないが、対象に何度も強烈な眩暈の症状が発生した。\n原因は心的ストレスが溜まり周波数が異常変動し、そのため能力の大幅強化とエナジー逆流が発生した。\n後遺症として、髪の末端が羽に変化した。変化の範囲と位置は一定に留まり、それ以上の拡大は確認されていない。\n能力を制御可能となった現在、状態は安定に至り再発の傾向もないため、定期検診を推奨する。",
+     "ko": "파형 테스트 그래프는 타원형 파동을 나타내며, 시간 영역은 규칙적이며 비정상적인 파형은 없다.\n진단 결과: 오버클럭 임계치는 낮으며, 안정성이 높아 현재로서는 오버클럭 위험이 없다\n오버클럭 기록 있음, 최고 등급: 낮음\n오버클럭 시 대상은 장기간 감지로 과부하 상태에 있었고, 간헐적으로 공명 어빌리티가 통제 불능 상태에 빠져 과도한 정보 수신 및 정보 적재가 발생했다. 다행히 재해 사건 및 기타 인명 피해는 발생하지 않았지만 대상이 여러 차례 의식 소실 상태에 빠졌다.\n진단 원인은 심인성 과부하로 인해 자체 주파수 변동이 발생하여 감수성이 증가하고 번아웃 증상을 유발한 것으로 판단된다.\n오버클럭 후유증으로 머리카락의 일부분이 깃털화되는 현상을 보이지만, 깃털화 범위와 위치가 고정되어 더이상 확산되지 않는다.\n현재 대상의 감지 능력은 제어 가능한 상태이며 전반적으로 안정된 경향을 보인다. 재발 경향은 없지만 정기 검사를 받을 것을 권장한다"
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Jen Zhang",
+      "zh-tw": "蟲蟲",
+      "zh-cn": "虫虫",
+      "ja": "Jen Zhang",
+      "ko": "Jen Zhang"
+     },
+     "ja": {
+      "en": "Ishikawa Yui",
+      "zh-tw": "石川由依",
+      "zh-cn": "石川由依",
+      "ja": "石川由依",
+      "ko": "Ishikawa Yui"
+     },
+     "ko": {
+      "en": "Lee Yoo Ri",
+      "zh-tw": "Lee Yoo Ri",
+      "zh-cn": "Lee Yoo Ri",
+      "ja": "Lee Yoo Ri",
+      "ko": "이유리"
+     },
+     "en": {
+      "en": "Rebecca Yeo",
+      "zh-tw": "Rebecca Yeo",
+      "zh-cn": "Rebecca Yeo",
+      "ja": "Rebecca Yeo",
+      "ko": "Rebecca Yeo"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 140201,
+     "title": {
+      "en": "The Secret to Excellence",
+      "zh-tw": "優勝的秘法",
+      "zh-cn": "优胜的秘法",
+      "ja": "優勝の方法",
+      "ko": "승리의 비밀"
+     },
+     "text": {
+      "en": "In any social group, there are those who exude a convincing, reliable aura that convinces people they could achieve anything, despite not having started or done it before.\n\nYangyang is one such person.\n\n\"Yangyang? It seems... She can do everything so well.\" People would always say so. This trust probably stems from their experiences with her.\n\nSince childhood, Yangyang has excelled in her studies, including etiquette, music, literature, mathematics, and martial arts... She always ranked at the top in all subjects and exams every year. Even when encountering new knowledge or difficult problems, Yangyang never showed frustration; rather, she would actively try to solve any problem that came her way.\n\nYangyang was always chosen to give speeches at her school's annual ceremonies. But, like everyone else, she would take a deep breath before speaking, hiding her nerves. Despite having some talent for understanding complex concepts, she lacked true genius. And while others may see her as successful and confident, she struggles just as much with everyday problems.\n\nIn her first swordsmanship lesson, she struggled to control her swings and execute proper techniques. Despite this setback, she resolved to work even harder. For the next two months, she practiced 100 times a day and sought guidance from experienced seniors, humbly acknowledging her weaknesses. She then continued to practice with a reflective mindset, improving upon the deficiencies pointed out by others. Eventually, her muscles adapted to the pain and she could withstand several strikes from an opponent.\n\nAnd in another two months, Yangyang, once again, emerged as the top student in her swordsmanship class.\n\nConcerned individuals tried to console Yangyang, reminding her that life is not perfect and that she should be content with the affirmation and praise she receives. But Yangyang would kindly reject this advice, knowing that her drive came from within and not from seeking validation from others.\n\nWas she giving her all? Was everything done to the best of her ability? These were the questions that consumed her.\n\nWith a smile and a gentle shake of her head, she would reject any advice to take it easy, determined to push herself to perfection with no room for regrets or shame.\n\n\"That's our Yangyang, doing amazing as always. We knew you'd make it!\"\n\nThat was when Yangyang became an Outrider and successfully helped resolve a regional TD crisis. People praised her excellence as usual.\n\n\"Yes, I did it this time, but how about next time? There are still so many things I could have done better; so many things I don't know. Perhaps I should go seek advice from senior members of the Midnight Rangers...\"\n\nBeing consistently reliable is daunting, yet crucial. It takes relentless effort and dedication.\n\nYangyang is determined to give her all to achieve this goal. She strives to be the one others can seek help from anytime, and won't stop until she succeeds.",
+      "zh-tw": "相處中，總會有這種人的吧，雖然還沒開始或者從沒做過，但如果是她的話，就覺得一定能做得到。\n秧秧就是會給人這種感覺的人。\n「秧秧她……似乎什麼都能做好「，這份篤定的信任，大概來自於過往的實例。\n自小成績優異，禮、樂、書、數、武……各科教考每年總是名列前茅，如遇上新的知識點或難題，也是不露懼色，積極嘗試。\n一年一度的學院評優，秧秧總會是上台發言的代表之一。\n但大家所不知的是，秧秧在發言之前，也會按著虎口小小吸氣平復緊張的心情，每一次開始或嘗試，她都不是抱有完全的把握的。\n要說感悟事理，秧秧的確算有些天賦，但那點天賦在真正的天才面前不過爾爾，常人會遇到的問題她也都沒辦法倖免。\n第一次修行劍道，她因收不住揮劍的力氣險些栽倒，更別提完整地舞出一套劍招。\n可越是還不夠好，越是要盡力做好。從那之後的兩個月裡，她每日練習一百下，不斷請教更為優秀的前輩師長，毫不避諱地展現自己的不足，再以一種近乎自省的態度，繼續每日一百下練習，完善他人指出的不足。如此這般，肌肉適應了酸痛，她已能和人打上幾個來回。\n而再兩個月後，在教考劍道的考場，秧秧便又一次拔得頭籌了。\n也有人不忍見秧秧如此辛苦，勸慰她道，「人生嘛，哪有那麼多的完滿，大家的肯定和稱讚也已足夠，不做到那麼好也是可以的吧？」\n這種時候，秧秧總是先笑著謝過對方的好意，再搖搖頭以作拒絕。\n不行吶，少女所求並不是他人的嘉獎，她不是要與旁人爭個高低，而是近乎執拗地和自己較著勁。\n是不是真的竭盡全力？是不是每個環節都做到了做到了當下範圍內的最好，沒留下任何遺憾、無愧於心呢？\n\n「不愧是秧秧，果然啊……就知道你沒問題！」\n在秧秧成為踏白，查出並幫著解決殘象區域性聚集異常後，人們一如既往給予了她這樣的評價。\n這一次的確如此，但是下一次……需要努力的地方還有很多，沒能掌握的東西也還有很多，再去請教一下夜歸的前輩們，該如何做得更好吧？\n想成為被篤定信任著的人，要付出難以想像的努力。\n不過，既然是秧秧認定的事情，無論會多辛苦，她都會不遺餘力。",
+      "zh-cn": "相处中，总会有这种人的吧，虽然还没开始或者从没做过，但如果是她的话，就觉得一定能做得到。\n秧秧就是会给人这种感觉的人。\n“秧秧她……似乎什么都能做好“，这份笃定的信任，大概来自于过往的实例。\n自小成绩优异，礼、乐、书、数、武……各科教考每年总是名列前茅，如遇上新的知识点或难题，也是不露惧色，积极尝试。\n一年一度的学院评优，秧秧总会是上台发言的代表之一。\n但大家所不知的是，秧秧在发言之前，也会按着虎口小小吸气平复紧张的心情，每一次开始或尝试，她都不是抱有完全的把握的。\n要说感悟事理，秧秧的确算有些天赋，但那点天赋在真正的天才面前不过尔尔，常人会遇到的问题她也都没法幸免。\n第一次修行剑道，她因收不住挥剑的力气险些栽倒，更别提完整地舞出一套剑招。\n可越是还不够好，越是要尽力做好。自那之后的两个月里，她每日练习一百下，不断请教更为优秀的前辈师长，毫不避讳地展现自己的不足，再以一种近乎自省的态度，继续每日一百下练习，完善他人指出的不足。如此这般，肌肉适应了酸痛，她已能和人打上几个来回。\n而再两个月后，在教考剑道的考场，秧秧便又一次拔得头筹了。\n也有人不忍见秧秧如此辛苦，劝慰她道，“人生嘛，哪有那么多的完满，大家的肯定和称赞也已足够，不做到那么好也是可以的吧？”\n这种时候，秧秧总是先笑着谢过对方的好意，再摇摇头以作拒绝。\n不行呐，少女所求并不是他人的嘉奖，她不是要与旁人争个高低，而是近乎执拗地和自己较着劲。\n是不是真的竭尽全力？是不是每个环节都做到了做到了当下范围内的最好，没留下任何遗憾、无愧于心呢？\n\n“不愧是秧秧，果然啊……就知道你没问题！”\n在秧秧成为踏白，查出并帮着解决残象区域性聚集异常后，人们一如既往给予了她这样的评价。\n这一次的确如此，但是下一次……需要努力的地方还有很多，没能掌握的东西也还有很多，再去请教下夜归的前辈们，该如何做得更好吧？\n想成为被笃定信任着的人，要付出难以想象的努力。\n不过，既然是秧秧认定的事情，无论会多辛苦，她都会不遗余力。",
+      "ja": "きっとこんな人を一人か二人くらい知っているかもしれない。経験のないことでも、何でもこなす人。\nまさに秧秧はそんな人物である。\n「彼女は何でもできる」。この言葉は、その経歴が何よりの証明となるだろう。\n幼年の頃から成績優秀。作法、音楽、書法、数学、武術……いずれも上位。新しい知識や難点に怯えることもない。\n年に一度の表彰式でも、壇上に立つのはいつも彼女。\nしかし、その壇上に立つまで、彼女が緊張を緩めることはない。というより、常に十分な自信を持っているわけではないのである。\n勉強には少しくらいの才能があるが、本物の天才とは比べようもない。人並みに失敗もあった。\n初めての剣の稽古では、技を出すところか、力を抑え切れずに転びそうになる始末。\nそれからの二ヶ月、彼女は毎日百回の稽古を繰り返し、先輩たちに助言を請い、体に覚えさせた。\nそして、二か月後の剣術テストで、彼女は一位を取ったのだった。\n時に、その苦労っぷりを見て、彼女を諭す人もいる。「人生に完全などない。これだけ褒められて、賞を取ったのならもういいじゃないか。別にそこまで自分を追い詰めなくても……」\nしかし、彼女はそれを聞いて、ただ笑いながら頭を横に軽く振った。\nそれではダメだ。人に褒められるために、地位を得るために努力をするわけではない。彼女にとっての努力は自分との戦いだから。\n全力を尽くしたか？最善を尽くしたか？悔いのない答えを示したか？\n\n「さすが秧秧さん。あんたに任せて正解だった！」\n踏白になり、残像の問題を解決した後、またこうして褒められた。\n今回は確かに無事片付いた。でも今度は……まだまだ努力しなければ、学ばなければ。やはり夜帰の先輩たちに改善点を聞いてみようか？\n信頼に値する人になる。それは血の滲む努力の結果。\nでも、これは彼女が一度決めた事。きっとどんなに苦しくてもやり遂げるのだろう。",
+      "ko": "함께 있다 보면 그런 사람이 있지 않은가? 아직 해본 적이 없는 일이라도 그녀라면 꼭 해낼 수 있을 것 같은 사람 말이다.\n양양은 이런 느낌을 주는 사람이다.\n「양양은... 무엇이든 잘할 수 있을 것 같다」라는 사람들의 확고한 믿음은 아마도 그녀의 과거에서 비롯된 것 같다.\n어려서부터 성적이 우수하여, 「예절」, 「음악」, 「문학」, 「수학」, 「무예」... 매년 다양한 과목의 시험에서 항상 상위권을 차지하며, 새로운 지식이나 문제에 직면해도 두려워하지 않고 적극적으로 도전했다.\n1년에 한 번 진행하는 학원 우수 평가 선정에서 양양은 항상 연설을 하는 대표 자리를 놓치지 않는다.\n그러나 사람들이 모르는 것은 양양도 연설을 하기 전에 마음의 안정을 위해 심호흡을 하며 긴장을 풀곤 한다는 것이다.\n양양은 지식을 익히는 것에 천부적인 재능이 있지만, 진정한 천재라기엔 조금 부족하다. 일반인들이 겪는 문제를 그녀도 피할 수는 없었다.\n첫 검도 수행에서, 그녀는 검을 휘두르는 힘을 이기지 못해 하마터면 넘어질 뻔했다. 게다가 검술을 완벽하게 구사하는 것은 말할 것도 없었다.\n하지만 부족할수록 최선을 다해야 한다.\n그 후 두 달 동안 그녀는 매일 100번씩 연습을 했고, 더 훌륭한 선배와 스승님에게 끊임없이 조언을 구했고, 자신의 부족함을 거리낌 없이 드러냈으며, 수행하는 태도로 매일 100번씩 연습을 지속하며 다른 사람들이 지적하는 자신의 부족한 점을 보완해 나갔다.\n이런 식으로 근육은 통증에 적응했고 그녀는 사람들과 몇 번이고 겨룰 수 있었다.\n그리고 두 달이 지난 후, 검도를 가르치는 시험장에서 양양은 또다시 1등을 차치할 수 있었다.\n양양이 이렇게 애쓰는 것을 차마 보기 힘든 사람들도 있었다. 그들은 양양을 달래며, 「인생은 완벽하지 않아도 돼. 다들 인정하고 칭찬하는 것으로도 충분한 거야, 그렇게까지 자신을 혹독하게 대하여 모든 것을 다 잘하려 할 필요는 없어」\n이럴 때면, 양양은 항상 먼저 웃으며 상대방의 호의에 감사를 표한 다음 고개를 저으며 거절한다.\n사실 양양이 바라는 건 다른 사람의 칭찬이 아니었다. 다른 사람과 우열을 가리는 것도 아니었다. 그저 제 자신과 겨루고 있을 뿐이었다.\n정말 최선을 다한 걸까? 모든 단계에서 후회 없이 최선을 다해야 어떠한 후회도 아쉬움도 남지 않지 않을까?\n「역시 양양이야, 너라면 잘할 수 있을 거야!」\n양양이 행정부대의 멤버가 되고 잔상의 지역적 응집 이상을 감지하고 해결하는 데 도움을 준 후, 사람들은 더더욱 그녀에게 높은 평가를 내렸다.\n이번에는 그렇다 치고 다음 번에는... 더 열심히 해야 할 것도 많고, 아직 파악하지 못한 것도 많은데 야귀 선배들에게 더 잘할 수 있는 방법을 물어봐야겠죠?\n믿음직한 사람이 되기 위해서는 상상할 수도 없는 노력이 필요하다.\n하지만 양양은 하고 싶은 일이라면 아무리 힘들어도 늘 최선을 다할 것이다"
+     }
+    },
+    {
+     "id": 140202,
+     "title": {
+      "en": "The Secret to Listening",
+      "zh-tw": "傾聽的秘法",
+      "zh-cn": "倾听的秘法",
+      "ja": "聞くの方法",
+      "ko": "경청의 비법"
+     },
+     "text": {
+      "en": "Most people didn't know that Yangyang had a perfect pitch.\n\nPerhaps it was because how she was always a passive presence, never singing in public or taking the spotlight. She preferred to stay in the background and listen. It seemed like she was born to be a listener.\n\nThat's why Chixia was shocked at Yangyang's ability to accurately hum a melody she had only heard. She couldn't help but exclaim, \"How did you memorize that so fast? And it sounded amazing! Good heavens!\"\n\nSuddenly, everyone remembered Yangyang's other identity, the second daughter of a family of musicians. It would be only unnatural if she didn't understand music theory or know how to sing.\n\nThis revelation resolved some of the previous confusion. That perfect way of dealing with people, that etiquette which seemed faultless to even the most demanding people. Yes, of course, she had to come from such a well-educated family.\n\nHowever, it also begged another question: Why would the daughter of such a renowned family go to the border city alone, at the expense of her otherwise luxurious life and promising career? Was there an underlying reason that compelled her to leave?\n\nIf there really was such a reason, Yangyang never mentioned it to anyone. She never complained or avoided responsibilities, whether when she fulfilled her Outrider responsibilities, or when she spent time with friends. If one had to say, it was her Outrider companions that bothered her more, because... She was always patiently lending an ear.\n\nMany sought solace in confiding to Yangyang, not seeking solutions but simply venting their stress. She knew this well and remained neutral, empathizing with the narrator's feelings. She listened without interruption, offering guidance when needed before returning to a silent role. With her help, the tangled emotions were untangled unnoticed. These cathartic sessions proved valuable. However, Yangyang's support was not blind agreement; she offered advice prioritizing the speaker's desires.\n\nSoon enough, Chixia told everyone else about Yangyang's amazing talent, sparking playful requests for a song.\nYangyang shyly waved off their request, saying, \"Maybe... I'll sing it for everyone later, when I am ready?\"\n\nYangyang looked sincere, so it seemed not just perfunctory or an excuse. It was truly what she thought from the bottom of her heart. But when would that be? Perhaps she wanted to wait until everyone else who wanted her to hear out their worries had finished talking?\n\nUnderstanding and critiquing performances requires a deep knowledge of music.\nHowever, being skilled in music does not necessitate taking the stage.\n\nSo thought Yangyang, as she again chose to step back, allowing others to shine.",
+      "zh-tw": "大多數人不知道的是，秧秧有著絕對音感。\n這或許是因為秧秧從未主動在人前演唱過，又或許是因為大部分時候，她都退居角落，將舞台讓給他人，似乎她生來就只適合擔當傾聽的角色。\n所以當秧秧精準地哼唱出只聽過一遍的旋律時，熾霞驚訝地瞪大了眼睛，「這，這麼快就……而且，還唱得這麼好聽！」\n恍然間，大家這才想起秧秧的另一重身分，聲樂世家的二小姐，不通樂理、不懂歌唱什麼的才說不過去吧。\n秧秧的這一身分，讓原先的部分困惑合理了起來，那恰到好處的待人處事，那再嚴苛的人挑不出錯誤的禮節，原是這麼個淵源。但隨即，更大的困惑湧上眾人心頭，世家的小姐放棄原有的優渥安穩、隻身來到邊境，是有什麼非這樣不可的緣由嗎？\n偏偏從沒聽秧秧提起過，踏白出勤還是日常相處，她沒推脫過什麼，也沒抱怨過辛苦。\n真要說起來，反倒是他們麻煩她更多，因為……她總是在聽他們說。\n有時人們不斷講述，所求並不是對錯或者解法，只是想找個方法將鬱結的情緒宣洩出去。秧秧深知這點，所以並不預設立場，而是懷著平常心，理解每一位講述者當下的感受和需要。對方訴說，她並不打斷，只在卡彈或為難時出聲提示一二，然後又繼續到靜靜聆聽的狀態。於是乎，那些原本理不順、掰不清的情緒不知不覺就豁然開朗，一次傾訴真正發揮了功效。\n當然，傾聽絕不是一味的附和，如需建議，秧秧也從不吝嗇，但她給出建議的首要原則，便是以當事人意願為先。\n\n熾霞的一番宣傳，讓眾人好奇不已，都打趣秧秧什麼時候給大家唱上一首。\n秧秧卻非常不好意思地擺擺手拒絕，「還是……等之後準備好的時候再唱給你們聽吧？」\n秧秧神情懇切，想來並不是敷衍或託詞，而是發自內心真的這麼想。只是，那是什麼時候呢，恐怕……是要等所有想要被聆聽之人統統說完吧？\n能聽懂他人演繹並給出建議的，自身也一定是通曉樂理之人。\n但自身精通，未必就要登台獻藝，能聆聽也是好差事啊，少女這樣想著又退後兩步，將舞台讓給了她覺得真正需要的人。",
+      "zh-cn": "大多数人不知道的是，秧秧有着绝对音感。\n这或许是因为秧秧从未主动在人前演唱过，又或许是因为大部分时候，她都退居角落，将舞台让给他人，似乎她生来就只适合担当倾听的角色。\n所以当秧秧精准地哼唱出只听过一遍的旋律时，炽霞惊讶地瞪大了眼睛，“这，这么快就……而且，还唱得这么好听！”\n恍然间，大家这才想起秧秧的另一重身份，声乐世家的二小姐，不通乐理、不懂歌唱什么的才说不过去吧。\n秧秧的这一身份，让原先的部分困惑合理了起来，那恰到好处的待人处事，那再严苛的人挑不出错误的礼节，原是这么个渊源。但随即，更大的困惑涌上众人心头，世家的小姐放弃原有的优渥安稳、只身来到边境，是有什么非这样不可的缘由吗？\n偏偏从没听秧秧提起过，踏白出勤还是日常相处，她没推脱过什么，也没抱怨过辛苦。\n真要说起来，反倒是他们麻烦她更多，因为……她总是在听他们说。\n有时人们不断讲述，所求并不是对错或者解法，只是想找个方法将郁结的情绪宣泄出去。秧秧深知这点，所以并不预设立场，而是怀着平常心，理解每一位讲述者当下的感受和需要。对方诉说，她并不打断，只在卡壳或为难时出声提示一二，然后又继续到静静聆听的状态。于是乎，那些原本理不顺、掰不清的情绪不知不觉就豁然开朗，一次倾诉真正发挥了功效。\n当然，倾听绝不是一味的附和，如需建议，秧秧也从不吝啬，但她给出建议的首要原则，便是以当事人意愿为先。\n\n炽霞的一番宣传，让众人好奇不已，都打趣秧秧什么时候给大家唱上一首。\n秧秧却很是不好意思地摆摆手拒绝，“还是……等之后准备好的时候再唱给你们听吧？”\n秧秧神情恳切，想来并不是敷衍或托词，而是发自内心真的这么想。只是，那是什么时候呢，恐怕……是要等所有想要被聆听之人统统说完吧？\n能听懂他人演绎并给出建议的，自身也一定是通晓乐理之人。\n但自身精通，未必就要登台献艺，能聆听也是好差事啊，少女这样想着又退后两步，将舞台让给了她觉得真正需要的人。",
+      "ja": "秧秧が絶対音感を持っていることを、知らない人は多い。\n進んで人前で歌おうとしない、必要でない場合はいつもステージを他人に譲り、歌手でなく観客として聞くことに徹していることが多いからだろう。\nだから、彼女が一回しか聞いていない旋律を正確に口ずさんだ時、驚きのあまりに熾霞は目を丸くした。「は、はやい……！しかも綺麗！」\nそれもそのはず。彼女は声楽家系のお嬢様。音楽に詳しく、歌えるのは当たり前。\nその事実は彼女に向けられる様々な困惑を晴らしてくれる。人と接する時の完璧な礼儀は、厳しい教育のお陰なのだ。\nしかし、そんなお嬢様がお気楽な生活を捨て、単身で辺境まで赴いた理由とは一体何なのだとうか？\nその答えを秧秧が一度も口にすることはなかった。\nというより、彼女は人の話を聞くことの方が圧倒的に多いのである。\n話をしたがる者というのは、ただその感情を何処かにぶつけたがっているだけ。それを心得ている秧秧は話の腰を折る事なく淡々と聞き、時にヒントを小声で示す。大事なのは、平常心を持って先入観を持たずに、相手の感情を理解しようとする事だ。\nもちろん、意見を求める人には彼女も惜しみなく教えるが……当事者の意志を尊重するのが第一。\n\nしかし、いくら彼女の気質を説いたところで、お喋り好きな熾霞の口が止まるわけではない。「いつ歌ってくれるんだ？」興味を持った人の冗談めいた言葉。\n秧秧はそれに対し、恥ずかしそうに手を振った。「こ、今度……ちゃんと用意しますから、ね？」\nその顔を見れば、建前や言い訳ではないと難なく読み取れる。しかし、今度とはいつなのだろうか？話したがる者がいなくなる時だろうか？\n人の音楽を聞き、意見できるのはもちろん、音楽がわかる人。\nしかし、わかったとしても、別に歌うことに執着する必要はないと、少女は考えた。聞くだけでも楽しいですからね。そうして、今日も彼女は、必要とする人にステージを譲っている。",
+      "ko": "대부분의 사람들이 양양이 절대음감을 가지고 있는 것을 몰랐다.\n양양이 먼저 사람들 앞에서 노래를 부른 적이 없어서인지, 아니면 구석으로 물러나 무대를 넘겨주는 경우가 많아서인지, 그녀는 천성적으로 듣는 역할에 더 적합한 듯했다.\n그래서 한 번쯤 들어봤을 법한 멜로디를 정확하게 흥얼거리자 치샤의 눈이 휘둥그레지며 놀란 표정을 지었다. 「이, 이렇게 빨리 배우다니... 게다가, 이렇게 노래를 잘 부르다니!」\n그제야 모두들 양양의 또 다른 신분을 떠올리게 되었다. 성악가 가문의 둘째 아가씨가 음악도 모르고 노래도 잘 모르는 건 말이 안 되는 일이다.\n양양의 신분은 사람들의 궁금증을 풀어 주었다. 적절한 대인 관계, 흠잡을 곳 없는 예의, 이 모든 것이 가문의 영향을 받았다.\n그러나 높은 가문의 아가씨가 넉넉함과 편안함을 포기하고, 혼자 변경 지대에 왔으니 과연 무슨 사연이 있을까?\n양양의 사연을 들어 본 적이 없다. 행정부대에 출근을 할 때도 일상생활을 하면서도 그녀는 어떤 핑계도 대지 않았고, 힘들다고 불평하지도 않았다.\n오히려 그들이 그녀에게 더 많은 폐를 끼쳤다. 양양은.... 항상 그들의 말을 귀 기울여 듣기 때문이다.\n양양은 사람들이 보통 하소연을 할 때, 원하는 것은 옳고 그름의 판단이나 해결 방법이 아니라, 응어리진 감정을 풀어줄 방법을 찾는 것이라고 생각한다.\n이것을 잘 알고 있는 양양은 미리 선입견을 갖지 않고 늘 평정심을 가지고 모든 사람들의 감정을 이해하려고 노력한다.\n상대방이 하소연을 할 때면, 양양은 그의 말을 끊지 않고 난처할 때만 한두 마디만 건넨 뒤 계속해서 그 사람의 말을 경청한다.\n그러다 보니 좀처럼 해결할 수 없었던 고민들이 어느새 풀리게 되고, 한 번 털어놓은 것만으로도 마음이 안정되는 효과를 발휘했다.\n물론 경청은 무조건 맞장구치는 것이 아니며, 조언이 필요하다면 양양도 아끼지 않고 하지만, 그녀가 조언하는 첫 번째 원칙은 당사자의 의사가 우선이라는 것이다.\n\n치샤가 여기저기 말하고 다닌 덕분에 사람들은 양양이 부르는 노래를 듣고 싶어 했다.\n양양은 쑥스러운 듯 손을 내저으며 「나중에... 준비됐을 때 들려드리면 안 될까요?」라고 거절했다.\n양양의 간절한 표정은 핑계가 아니라 진심으로 쑥쓰러워 하는 것 같다.\n다만, 그게 언제인지는... 설마, 모든 사람들이 다 듣고 싶어 할 때까지 기다리는 것은 아니겠지...\n자신이 음악에 능통하다고 해서 꼭 무대에 설 필요는 없다. 경청하는 것도 좋은 일이라고 생각하며 소녀는 한 발짝 더 물러서서, 무대를 간절히 원하는 사람들에게 양보했다"
+     }
+    },
+    {
+     "id": 140203,
+     "title": {
+      "en": "The Secret to Believing",
+      "zh-tw": "相信的秘法",
+      "zh-cn": "相信的秘法",
+      "ja": "信じる方法",
+      "ko": "믿음의 비밀"
+     },
+     "text": {
+      "en": "To some extent, there isn't much difference between the sixteen-year-old Yangyang and the six-year-old Yangyang.\n\nShe still holds the same expectations for the world, believing in fairy tales as always, believing in the goodness between people, believing in miracles, believing that all things beautiful will eventually happen.\n\nMany would call this naive luck, the thoughts of a spoiled child who has never faced the harsh realities of life.\n\nIndeed, Yangyang grew up in a privileged and nurturing home, shielded from suffering. Her life was perfect...\n\n...Until that fateful day.\n\nAt age 11, her tranquil life was shattered by a ruthless attack from Exiles while traveling with her family's caravan. The brutal reality of death and cruelty left her reeling as she fled and sought refuge among strangers in an unfamiliar settlement. These resilient people lived off the land, cautious yet resourceful. She was forced to fend for herself, adapting to this harsh new world at a young age. She couldn't tell if they were like the ruthless attackers or not. The constant alertness of these settlers made her question if it was safe to trust anyone. Dressed in fine clothes and alone, she stood out among them, and they too were suspicious of her. Could it be a trap?\n\nIn the end, they passed food to her, and she took it, though she'd never seen anything like it.\n\nKindness found its roots even in the most barren of lands. Yangyang wanted to repay the trust they released before her, but her knowledge proved not helpful at all in the wild, and her sword skills proved too childish against real hostility. Everything seemed entirely unfamiliar to her, yet this was the harsh reality most people had to face. The reality felt so overwhelmingly agonizing.\n\n\"Grandma, have you... been living like this all the time?\" As Yangyang tried to help an old lady sort out the meager resources they had, she couldn't help but ask this abrupt question.\n\n\"Yes, why? City girl. You shocked? Relax. Everything will be fine.\"\n\n\"But when? Will things really be fine one day?\"\n\n\"Of course. How will good things come true if you don't even believe them yourself? We were skeptical of you, too, but we chose to believe. It's the same for you. Gotta have faith in something in life. Even if you don't know how it'll turn out. That's what faith is all about.\"\n\n\"When? Hm, maybe when you grow up, little one.\"\n\nSo yes, perhaps Yangyang hasn't experienced enough hardship yet. Or maybe one's inclination to show kindness isn't based on past experiences, but inherent in their character.\n\nIn the darkest of situations, some will show kindness simply because others choose to trust them. And this in turn will spark more acts of goodwill.\n\nEver since, Yangyang always spread kindness to strangers, sparked by that one encounter.\n\nOf course, her kindness is not without boundaries. Betrayal can turn her warm breeze into a harsh storm.\n\nBut she holds onto hope, believing in the power of goodness. She chooses to trust and expects the best from others. This is her chosen way to make the world a better place.",
+      "zh-tw": "從某種程度來說，十六歲的秧秧和六歲時的秧秧相比，並沒有太大的差異。\n她還是對世界抱有同樣的期許，一如既往地相信童話，相信人與人之間的善意，相信奇跡，相信一切美好終會發生。\n有人說，這種僥倖的天真，是沒吃過生活苦頭的寵兒才會有的想法。\n的確，秧秧的成長沒多少苦難的參與，優渥的家境、疼愛她的家人，她天然就被隔絕在相對幸運的那一邊，順遂地長大。\n但並不是沒體會過。\n十一歲那年，名為現實的暴雨，順著偶然撕裂的縫隙，開始斜進她世界的一角。\n蟄伏已久的流放者襲擊了家中的商隊，秧秧還沒來得及消化死亡、人類對待同胞的殘忍，就開始了逃竄。她流落到某個不知名的村莊聚落，聚落貧瘠，靠自己的雙手在野外活下來的人瘦削精幹，驚魂未定間，秧秧分不清他們與那群窮兇極惡的歹徒是不是同類。對面同樣警惕又戒備，他們用試探的眼神緊盯衣著華麗又獨自一人的秧秧，疑心這是一個陷阱。\n但最終她還是接過了他們遞來的、她從沒見過的食物。\n最貧瘠的地方也滋生著善意，秧秧想回報他們率先給出的信任，但她的學識在野外派不上用場，她的劍法在真正的敵人面前又太過稚嫩。她與周邊的一切如此格格不入，偏偏這一切或許才是大多數人需要面對的真實，而這真實如此苦澀，看不見盡頭。\n「阿婆，你們……一直這樣生活嘛？」秧秧幫聚落裡的阿婆一起清點著並不寬裕的物資，忍不住問出這個略顯突兀的問題。\n「咋啦，城裡來的小丫頭，被嚇到了？放寬心，等到以後啊，就好咯。」\n「那要到多久以後呢？真會有那樣的以後嗎？」\n「當然有，要是你自己都不相信，那還怎麼成真？就像那時候，我們也不敢保證你不是壞人嘛。人呀，總要試著先去相信些什麼，知道結果了才信，那叫個屁的相信啊！」\n「至於多久……喏，就你們長大以後吧。」\n所以，或許秧秧行至此刻的生命中還沒有經歷足夠的苦難，但又或許，期許與否並不取決於一個人的經歷，而是一個人的本性。\n就是會有人在最貧瘠的時候，因一份近乎於期許的相信，釋放善意，而他們的身體力行，又催生出一份新的期許。\n從那之後，面對陌生未知的人和事，秧秧會率先一步給出信任。\n當然，她的交付不是毫無底線，一旦發現對方辜負了這份信任，和煦的輕風也會化為劃破長空的利刃。\n只是相信的心是一切的開始，先抱有美好的期許，再設法使這樣的期許成真，這正是使世界不再變糟的萬千方式中，她所選定的那一種。",
+      "zh-cn": "从某种程度来说，十六岁的秧秧和六岁时的秧秧相比，并没有太大的差异。\n她还是对世界抱有同样的期许，一如既往地相信童话，相信人与人之间的善意，相信奇迹，相信一切美好终会发生。\n有人说，这种侥幸的天真，是没吃过生活苦头的宠儿才会有的想法。\n的确，秧秧的成长没多少苦难的参与，优渥的家境、疼爱她的家人，她天然就被隔绝在相对幸运的那一边，顺遂地长大。\n但并不是没体会过。\n十一岁那年，名为现实的暴雨，顺着偶然撕裂的缝隙，开始斜进她世界的一角。\n蛰伏已久的流放者袭击了家中的商队，秧秧还没来得及消化死亡、人类对待同胞的残忍，就开始了逃窜。她流落到某个不知名的村庄聚落，聚落贫瘠，靠自己的双手在野外活下来的人瘦削精干，惊魂未定间，秧秧分不清他们与那群穷凶极恶的歹徒是不是同类。对面同样警惕又戒备，他们用试探的眼神紧盯衣着华丽又独自一人的秧秧，疑心这是一个陷阱。\n但最终她还是接过了他们递来的、她从没见过的食物。\n最贫瘠的地方也滋生着善意，秧秧想回报他们率先给出的信任，但她的学识在野外派不上用场，她的剑法在真正的敌人面前又太过稚嫩。她与周边的一切如此格格不入，偏偏这一切或许才是大多数人需要面对的真实，而这真实如此苦涩，看不见尽头。\n“阿婆，你们……一直这样生活嘛？”秧秧帮聚落里的阿婆一起清点着并不宽裕的物资，忍不住问出这个略显突兀的问题。\n“咋啦，城里来的小丫头，被吓到了？放宽心，等到以后啊，就好咯。”\n“那要到多久以后呢？真会有那样的以后吗？”\n“当然有，要是你自己都不相信，那还怎么成真？就像那时候，我们也不敢保证你不是坏人嘛。人呀，总要试着先去相信些什么，知道结果了才信，那叫个屁的相信啊！”\n“至于多久……喏，就你们长大以后吧。“\n所以，或许秧秧行至此刻的生命中还没有经历足够的苦难，但又或许，期许与否并不取决于一个人的经历，而是一个人的本性。\n就是会有人在最贫瘠的时候，因一份近乎于期许的相信，释放善意，而他们的身体力行，又催生出一份新的期许。\n从那之后，面对陌生未知的人和事，秧秧会率先一步给出信任。\n当然，她的交付不是毫无底线，一旦发现对方辜负了这份信任，和煦的轻风也会化为划破长空的利刃。\n只是相信的心是一切的开始，先抱有美好的期许，再设法使这样的期许成真，这正是使世界不再变糟的万千方式中，她所选定的那一种。",
+      "ja": "世界に同じ夢を抱き続ける。童話を、人の善意を、奇跡を信じる。秧秧はいずれ全てが報われると信じている。\nだから、十六歳の彼女も、六歳の彼女も変わらない。\n人は言う。こんな性格は、苦難を味わっていないが故の未熟さによるものだと。\nそれも確かだ。恵まれた家庭、親切な家族。言わば勝ち組の幼年を送り、何不自由なく過ごせる……\nはずだった。\n十一歳の時、過酷な現実が雨となり、彼女の世界に降り始めた。\n追放者が輸送隊を襲ったのだ。秧秧は死や人が持つ残忍を理解しきれないまま逃げた。そして、たどり着いた名前も知らない村。そこにはやせ細った人たちがいた。襲い掛かって来る凶暴な賊と重なるその姿。彼女は恐怖を感じた。また、華麗で場に合わない服装に身を包んだ一人の少女を目にした村民も、疑いの視線を投げた。\nしかし、最終的に彼女は見たことない食べ物を、悴んだ手から受け取ったのだった。\n\n乏しい土地でも、人の善意は変わらない。その信頼に報いたいと思ったが、自分の知識はこんな野外では役立たないし、自分の剣術は本当の敵を前にすればまだ幼い。自分が周りに溶け込めないのは当たり前だけど、その当たり前は何より辛くて耐えられないものだ。\n「おばさん。あなたたちはずっと……こういう生活をしてきたのですか？」充分とは程遠い量の物資を整理しながら、秧秧は唐突に聞いた。\n「なんだい、城内の小娘。怖気着いたのかい？安心しな。もう少しの辛抱だ」\n「もう少しとは、どのくらいですか？本当にそんな時があるのですか？」\n「もちろんだ。自分がそれを信じないでどうする？あん時も、あんたが悪者でない保証はなかったじゃないか。人はな……何かを信じてから始まるんだ。知ってから信じてどうする！」\n「しかし、どのくらいと来たか……まぁ、あんたが大人になった頃だな」\n\n今までの人生で、彼女が味わった苦難は確かに足りないかもしれない。しかし、「信じる」のは経験による決断ではなく、本性にある選択。\nどんな苦しい生活をしても、期待に近い信頼を与える人がいつだっている。その選択が、新しい信頼を生み出せる。\nだから、秧秧も知らない人とことには、まず信じるようになった。\n勿論、その信頼も無条件ではない。裏切られた場合は、そよ風も激しい刃となる。\nそれでも、信じる心が全ての始まり。夢を抱えて、そして叶えるために働く。それは世界を変える無数の方法の中で、彼女が選んだやり方だ。",
+      "ko": "16살의 양양과 6살의 양양은 큰 차이가 없다.\n그녀는 여전히 세상에 많은 기대를 가지고 있고, 변함없이 동화를 믿고, 사람들 사이의 선의를 믿고, 기적을 믿고, 아름다움이 이루어질  것이라고 믿고 있다.\n어떤 사람들은 이런 천진난만함은 인생의 쓴맛을 보지 못한 행운아들이나 하는 생각이라고 말한다.\n실제로 양양의 성장 과정에는 고난이 거의 없었고, 넉넉한 가정 환경과 그녀를 아끼는 가족 덕분에 그녀는 행복하게 자랐다.\n하지만 고난을 겪어보지 못한 건 아니었다.\n11살이 되던 해, \"현실\"이라는 이름을 가진 폭우가 우연히 찢어진 틈을 타고 그녀의 세상 한편으로 비집고 들어오기 시작했다.\n칩거하던 추방자들이 집안의 상인 무리를 습격하였고, 양양은 동료의 죽음, 그리고 인간의 잔인함을 받아들이기도 전에 도망쳐야만 했다.\n그녀는 어느 이름 모를 마을을 떠돌아다니다 불모지나 다름없는 시골 마을에 도착했고, 그곳에서 야외에서 살아남은 깡마른 사람들을 발견했다. 겁에 질린 양양은 그들이 그 극악무도한 악당들의 동료인지 아닌지 구분하지 못하였다.\n상대도 마찬가지로 경계를 하였고, 탐색하는 눈빛으로 화려한 차림의 양양을 응시하며 혹시 함정이 아닐까 의심했다.\n하지만 그들은 그녀에게 본 적이 없는 음식을 건네주었다.\n가장 척박한 곳에서도 선의가 싹텄고, 그들의 믿음에 보답하려 했지만, 양양의 학식은 야외에서 쓸모가 없고, 검술은 진정한 적 앞에서는 너무 미숙했다.\n그녀는 주변의 모든 것들과 어울리지 않았는데, 하필이면 이 모든 것이 대부분의 사람들이 직면해야 할 현실인지도 모른다. 이 현실은 너무 씁쓸하고 끝이 보이지 않았다.\n\"할머니, 여기 사람들은... 계속 이렇게 살았나요?\"\n양양은 마을 할머니들과 함께 넉넉지 않은 물자를 세고 있었는데, 참지 못하고 당돌한 질문을 던졌다.\n\"여기의 생활을 보고 놀란 거니? 마음 편하게 먹어도 돼, 나중에는 다 괜찮아질 테니까\"\n\"얼마 뒤면 될까요? 정말 그런 날이 올까요?\"\n\"물론이지, 만약 너 자신조차 믿지 못한다면, 어떻게 실현하겠니? 그때의 우리도 네가 나쁜 사람이 아니라고 장담할 수 없었잖니! 사람은 무엇이든 먼저 믿으려고 노력해야 한단다. 결과를 알아야만 믿을 수 있다면 그건 헛된 믿음일 테니까!\"\n\"얼마 후냐고 묻는다면... 흠, 너희들이 다 자란 뒤겠지\"\n양양이 지금까지 살아오면서 충분한 고난을 겪지 못했을 수도 있지만, 성격은 그 사람의 경험에 달려 있지 않고 그 사람의 본성에 달려 있을 수도 있다.\n가장 척박한 시기에도 믿음으로서 선의를 베푸는 사람이 있을 것이고, 그들로 인해 또 다른 희망을 낳을 것이다.\n그 후, 양양은 낯선 사람과의 일에 직면했을 때 한 걸음 먼저 신뢰를 주었다.\n물론 그녀에게 한계가 없는 것은 아니다. 상대방이 그 믿음을 저버린 것을 알게 되면 따뜻한 바람도 하늘을 가르는 날카로운 칼이 될 것이다.\n다만 믿는 마음은 모든 것의 시작이다. 먼저 아름다운 기대를 가지고, 그런 기대를 실현시키려 애쓰는 것, 그것이 세상을 더 이상 나쁘지 않게 하는 방법 중 하나로 그녀가 선택한 길이기도 하다"
+     }
+    },
+    {
+     "id": 140204,
+     "title": {
+      "en": "What Wind Taught Her",
+      "zh-tw": "風所教會她的",
+      "zh-cn": "风所教会她的",
+      "ja": "風の教え",
+      "ko": "바람의 가르침"
+     },
+     "text": {
+      "en": "Yangyang had fallen into the winds three times.\n\nThe first time was when she fell from her mother's arms.\n\nShortly after Yangyang's birth, she was already surrounded by love. Her mother playfully swung her in her arms, pretending she was flying and landing.\n\nBut when the swing went a little too high, Yangyang felt the whispers of wind and sensed an approaching storm, even before she could speak. As she landed, her babbling was mistaken for fear from the accident, but it was actually a reaction to the oncoming tempest.\n\nThe second time was when she passed out from sensory overload.\n\nAs she grew up, Yangyang's once vague sensing ability strengthened, allowing her to feel intangible airstreams in her palms. She called them the \"Streams,\" and they gave her insights into energy fluctuations, anomalies, and even the smallest physical details of a person.\n\nTrapped in a self-destructive cycle, Yangyang yearned to explore her ability and gain more insight. But the more she tried to be thorough, the deeper she fell into a maze of details.\n\nWhat followed cannot be called a fall, for it was a descent through time, not space. The sensory overload lasted for months, between faintness and sobriety. Yangyang felt as light as a feather caught in a raging storm, perpetually falling.\n\n\"I must focus on the key details within my reach, rather than trying to capture everything...\" Finally, Yangyang pulled herself out of the never-ending free fall and safely landed.\n\nThe third, but maybe not the last time, was when Yangyang leaped up and threw herself into the winds.\n\nThe continual sensory overload altered her hair and taught Yangyang to tolerate the discomfort. Despite the Streams' excessive information, the recipient could sift through and extract crucial details. Signs of a struggle at the disappearance site, unusual fluctuations outside the city, and a steady rise in energy reactions...\n\nYangyang had never used her ability in such a dire situation, but her determination to help overrode any hesitation. The Streams surged, forming a distinct line that led to a missing child, being chased by TDs and teetering on the edge of a cliff. Without hesitation, Yangyang leaped towards the precarious figure, stretching out her hand to save the child.\n\nFeathers danced in the air, carrying Yangyang and the child in a gentle yet powerful wind. The child looked around at the floating feathers and asked, \"Are you the lark fairy that flies in the wind, miss?\"\n\nLost in memories, Yangyang smiled. She thought of the times when she fell into the winds, again and again. Perhaps she truly was one with the winds.",
+      "zh-tw": "秧秧曾三次於風中墜落。\n\n第一次，是從母親悠蕩起的懷抱裡。\n彼時秧秧剛誕生於人世不久，被愛意包圍，母親將小小的她放在臂彎間晃蕩，玩著假裝騰起又假裝落地的遊戲。一次更為用力的晃蕩，母親一時不察，竟真的讓她短暫騰空。\n在通曉人言之前，秧秧先一步聽懂了風的秘語，不過半臂距離的下落，她竟於無形中察覺到暴雨將至的潮濕。\n秧秧咿咿呀呀，眾人皆當她是因剛剛的意外受了驚嚇，卻無人想到，其實那是因為片刻後來臨的一場風雨。\n\n第二次，是因為過載而陷入昏厥。\n隨年歲漸長，原先那種朦朧的感應，已經變成一種可被感知的精準傳達。無形的氣流便在秧秧她掌間匯聚，被她稱做「流息」，大到能量的波動、異常的先兆，小到一個人的服飾、肢體動作、甚至語氣中的沉默，凡是暴露在風場中，她都能有所感知。\n但也是因此，秧秧陷入了一種誤區，她不願辜負這種能力，總想著多感知一些……但秧秧越是想把一切納入考量，就越迷失在茫茫細節中。\n將後來發生的事歸為墜落，也許並不準確，因為衡量它的維度不是距離，而是時間。\n由過載而帶來的負荷，斷斷續續地持續了數個月之久，渾渾噩噩間，秧秧幾乎以為自己只是是被風挾裹的一片落羽，要永無止盡地向下墜去，直到——「面面俱到，面面皆失，我真正該做的……是在限度之內找准真正的關鍵」，如同頓悟一般，少女為自己劃下了停歇的落點。\n\n第三次，但或許不是最後一次，是秧秧主動躍起，擁風入懷。\n當過載在髮間留下不可逆轉的印記，秧秧也徹底擺脫了過載的負荷。\n流息依舊反映著冗雜的細節，但感知者卻學會集中於所需的一點，篩選出真正有用的資訊。\n失蹤處掙扎的痕跡，城郊外異常的波動，持續增強的能量反應……秧秧從沒在如此急迫的情況下感知過，但她決意先不管結果的好壞，只純粹地採取想要採取的行動。 流息湧動，逐漸匯聚成明確唯一的線，而那線所指向的盡頭，正是失蹤孩童的身影——被殘象緊逼，她惶惶然就要跌落山崖，顧不得思索，秧秧躍向崖底，朝她伸出了手。\n雀羽飄蕩，氣流飄蕩的軌跡構成風場，輕柔卻有力地托住了墜落的少女和孩童。\n孩童看著四散的羽毛，驚喜地拍著小手，「姐姐，你是會在風中飛飛的雀鳥仙人嗎？」\n秧秧怔愣，在想起那些與風交纏的過往後淺笑，大概……真是如此吧。",
+      "zh-cn": "秧秧曾三次于风中坠落。\n\n第一次，是从母亲悠荡起的怀抱里。\n彼时秧秧刚诞生于人世不久，被爱意包围，母亲将小小的她放在臂弯间晃荡，玩着假装腾起又假装落地的游戏。一次更为用力的晃荡，母亲一时不察，竟真的让她短暂腾空。\n在通晓人言之前，秧秧先一步听懂了风的秘语，不过半臂距离的下落，她竟于无形中察觉到暴雨将至的潮湿。\n秧秧咿咿呀呀，众人皆当她是因刚刚的意外受了惊吓，却无人想到，其实那是因为片刻后来临的一场风雨。\n\n第二次，是因为过载而陷入昏厥。\n随年岁渐长，原先那种朦胧的感应，已经变成一种可被感知的精准传达。无形的气流便在秧秧她掌间汇聚，被她称做“流息”，大到能量的波动、异常的先兆，小到一个人的服饰、肢体动作、甚至语气中的沉默，凡是暴露在风场中，她都能有所感知。\n但也是因此，秧秧陷入了一种误区，她不愿辜负这种能力，总想着多感知一些……但秧秧越是想把一切纳入考量，就越迷失在茫茫细节中。\n将后来发生的事归为坠落，也许并不准确，因为衡量它的维度不是距离，而是时间。\n由过载而带来的负荷，断断续续地持续了数个月之久，浑浑噩噩间，秧秧几乎以为自己只是是被风挟裹的一片落羽，要永无止尽地向下坠去，直到——“面面俱到，面面皆失，我真正该做的……是在限度之内找准真正的关键“，如同顿悟一般，少女为自己划下了停歇的落点。\n\n第三次，但或许不是最后一次，是秧秧主动跃起，拥风入怀。\n当过载在发间留下不可逆转的印记，秧秧也彻底摆脱了过载的负荷。\n流息依旧反映着冗杂的细节，但感知者却学会集中于所需的一点，筛选出真正有用的信息。\n失踪处挣扎的痕迹，城郊外异常的波动，持续增强的能量反应……秧秧从没在如此急迫的情况下感知过，但她决意先不管结果的好坏，只纯粹地采取想要采取的行动。 流息涌动，逐渐汇聚成明确唯一的线，而那线所指向的尽头，正是失踪孩童的身影——被残象紧逼，她惶惶然就要跌落山崖，顾不得思索，秧秧跃向崖底，朝她伸出了手。\n雀羽飘荡，气流飘荡的轨迹构成风场，轻柔却有力地托住了坠落的少女和孩童。\n孩童看着四散的羽毛，惊喜地拍着小手，“姐姐，你是会在风中飞飞的雀鸟仙人吗？”\n秧秧怔愣，在想起那些与风交缠的过往后浅笑，大概……真是如此吧。",
+      "ja": "三回。それは秧秧が風から墜ちた回数。\n\n一回目は、母親の手から。\n生まれたばかりの頃、母が小さな秧秧を腕の中で揺らしていると、誰一人として気づいてはいなかったが、彼女はその腕の中でわずかに浮かんでいた。\nそのわずかな墜落は、雨の到来を示すもの。彼女は人の言葉を知る前から、風の囁きを聞くことができたのだ。\n誰もがわんわんと泣きはじめた秧秧に驚いた。少し遅れて急に降り始めた雨との関係を全く知らずに。\n\n二回目は、オーバークロックに伴う失神。\n年齢を重ねるにつれ、かつては微かにしか掴めなかった感覚をはっきり掴めるようになった。彼女が「流れ息」と呼ぶ形のない気流。彼女はそれを読み取り、エナジーの変動や異常の兆し、人の服装や動き、ひいては少しの沈黙でも、風に残る全てを見逃さない。\nしかし、そこで秧秧は間違えた。せっかくの能力だ、使わなければ意味がない。そして、あまりに膨大な情報に押しつぶされた。\nそれからの事を「墜落」と呼ぶのは少し不適切かもしれない。その基準は高さではなく、時間の長さだから。\nオーバークロックによる混迷は数か月に及んだ。まるで、どこまでも落ちていく、風に吹かれる羽。彼女はようやく気づいた。「全てを掴めるほど、私は器用ではありません。今できるのは……本当に大事なものを掴むことだけ」。そこで、彼女はようやく限界を知り混沌から脱したのだった。\n\n三回目は、自ら風を受け入れた。だが、それは決して最後ではない。\nオーバークロックで髪が変異を遂げた後、秧秧はようやくその影響を払拭できた。\n流れ息は今でも不安定で乱雑だ。しかし、今の彼女はその中で使える情報を抜き出すことができる。\n失踪地点での暴れた痕跡。城外の異常な気配。強くなるエナジー反応……これほど逼迫したが状況は初めてだ。踊る流れ息はやがて収束して線となり、示した先で残像に襲われている子供を発見した。\n残像に迫られ崖から落ちる瞬間だった。それでも、秧秧はためらうことなく一気に飛び出し、子供に向け手を伸ばした。\n羽が四散する中、風は軌跡を作りながら体に覆い、少女と子供を柔らかく受け止めてくれる。\nこの光景を見て、「お姉さん！鳥の仙人なの？」と歓喜の声を上げた子供に、\n彼女は少しぼんやりした後、今まで風とのまつわりを思い出して笑った。そうかもしれないね。",
+      "ko": "양양은 이전에 바람의 품에서 떨어진 적이 3번 있다.\n첫 번째는 엄마의 품에서였다.\n그 당시 양양은 태어난 지 얼마 되지 않았고, 그녀를 너무 사랑한 엄마는 그녀를 안고 달래주면서 하늘을 나는 척, 착지하는 척하며 놀아주었다.\n한 번 더 세게 흔들었을 때, 엄마가 조심하지 않은 사이에, 그녀는 잠시 동안 하늘로 붕 떠올랐다.\n말을 배우기 전에, 양양은 먼저 바람의 속삭임을 알아들었고, 그 공중에 조금 뜬 사이에 그녀는 뜻밖에도 곧 폭우가 쏟아질 예정이라는 것을 알아차렸다.\n\n양양이 옹알옹알하자, 사람들은 모두 그녀가 방금의 사고로 놀랐다고 생각했지만, 사실 그것은 잠시 후에 닥칠 폭우 때문이었다.\n두 번째는 과부하로 인한 기절이었다.\n시간이 지남에 따라 원래의 희미한 감응은 감지 가능한 정확한 전달로 변했다.\n양양은 손바닥 사이에 모인 보이지 않는 기류를 「바람의 숨결」이라고 불렀고, 에너지의 파동, 비정상적인 전조부터 작게는 개인의 복장, 몸짓, 말투들이 바람에 노출되면 모두 감지할 수 있었다.\n양양은 이 능력을 무시하지 않고, 항상 더 많은 것을 감지하려고 했지만... 모든 것을 감지할수록 더 막막한 세부 사항에서 길을 잃었다.\n미래에 일어나는 일을 추락으로 분류하는 것은 정확하지 않을지도 모른다. 그것의 표준은 거리가 아니라 시간이기 때문이다.\n과부하로 인한 부담은 몇 달 동안 간헐적으로 지속되었다. 혼돈 속에서, 양양은 거의 자신이 바람에 싸인 깃털 한 조각이라고 생각하고 끝없이 아래로 떨어졌다. 「모든 것을 고려하려고 하면 모든 것을 잃을 수 있다. 내가 해야 할 일은... 제한된 곳에서 중요한 요소를 찾는 것이다」 이 깨달음 후에 양양은 멈춤의 마침표를 찍을 수 있었다.\n\n세 번째, 어쩌면 마지막이 아닐 수 있지만 양양이 스스로 뛰어올라 바람을 안았다.\n과부하가 머리 사이에 돌이킬 수 없는 흔적을 남기며 양양도 과부하로부터 완전히 벗어났다.\n바람의 숨결은 여전히 복잡하고 자세한 부분을 반영했지만 지각자는 필요한 점에 집중하여 정말 유용한 정보를 선택하는 법을 배웠다.\n행방불명된 곳에서의 몸부림 흔적, 교외의 이상한 파동, 지속적으로 증폭되는 에너지 반응... 이렇게 다급한 상황에선 감지를 해 본 적이 없는 양양은 일단 결과가 좋든 나쁘든 상관없이 원하는 행동만 취하기로 마음먹었다.\n바람의 숨결은 점차 명확하고 유일한 선을 형성하기 위해 모였고, 그 선이 가리키는 끝에는 바로 실종된 아이의 모습이 있었다. 잔상에 쫓기던 그녀는 겁에 질려 절벽에서 뛰어내리려 했고, 생각할 겨를도 없이 양양은 절벽 아래로 뛰어내려 그녀에게 손을 내밀었다.\n깃털이 흩날리고 기류가 흐르는 궤적이 소용돌이를 이루며, 추락하는 소녀와 어린아이를 힘껏 받쳐주었다.\n아이는 흩어진 깃털을 보며 놀라면서도 기뻐하며 작은 손으로 박수를 쳤다, 「언니는 바람에 의해 나는 참새 선인이세요?」\n양양은 멍하니 바람과 뒤엉킨 옛일을 떠올린 후 가볍게 웃으며, 「아마... 정말 그럴지도 모르지?」라고 생각했다"
+     }
+    },
+    {
+     "id": 140205,
+     "title": {
+      "en": "Answer Lies in the Winds",
+      "zh-tw": "答案就在風中",
+      "zh-cn": "答案就在风中",
+      "ja": "風の答え",
+      "ko": "바람 속의 답"
+     },
+     "text": {
+      "en": "On her journey away from home, Yangyang met two kinds of people.\n\nThe first kind always seemed in such haste, yet remained unsure where they were heading, and often ended up lost and returned in regret. The other kind always had a clear destination in mind. They always made it finally, despite arduous roads and occasional stumbles. Yangyang held up her head and looked at Jinzhou city on the horizon, unsure if she could be considered one of the second kind of people. Once again, she thought of the term \"One Instrument for Life.\"\n\n\"One Instrument for Life.\" That is the most important principle in Yangyang's family teachings. Originally, it meant that every family member could strive to excel in everything, but they must choose one musical instrument to specialize in and practice continuously throughout their life to become a master. As circumstances changed, the principle gradually evolved into dedicating one's entire life to one pursuit, striving for excellence to make this life worthwhile.\n\nHer mother's Instrument was composing. Yangyang had seen people dancing to her mother's songs. On the other hand, Yangyang's sister was already a successful figure in the chamber of commerce.\n\nHowever, Yangyang could not easily decide on her own Instrument as they once did. What was the thing worthy of dedicating her life to? What person should she be?\n\nShe turned to her mother for help: Mother, do you want me to inherit the family business? Or, what do you want me to do? I can try anything and I will strive for excellence. Although life is full of infinite possibilities, in the end, we can only choose one path, right?\n\nHer mother looked at her with love and said, my child, it is precisely because of this that you should not seek answers from me, but rather ask your own heart. This is a difficult question, but you need not rush an answer.\n\nAnd so, Yangyang held onto her question, waiting patiently for an answer that seemed to elude her. She waited through her returning home from the desolate settlement, through the climbing out of an abyss, and through growing weary of her family's overprotectiveness. Her desire to join the world and experience its harshness grew stronger, no longer content with being a mere leaf drifting in the wind. She longed to bear the weight of reality, instead of hiding away from it.\n\nThat was when a sudden ambush in the wilderness resulted in heavy casualties from Tacet Discord attacks on the frontline. News of this tragedy quickly spread through the city, igniting feelings of sorrow, anger, and despair among its inhabitants. Emotions boiled over, with people gathered around a bonfire. Tears flowed freely, hoarse cries echoed through the night. But by morning, grief became a luxury as life returned to normal.\n\nYangyang stood among them, tears streaming down her face. She hadn't experienced any personal loss, but witnessing their sorrow and the joy of the rescued children stirred something inside her. It was a transformative moment, as she realized her true calling: to protect others, just as she had been protected before. She wanted to shield them from misfortune and give them hope for a brighter future.\n\nAs Yangyang stood at the edge of Jinzhou on her enrollment night as an Outrider, she gazed at the sky and the bustling residents below. Doubt crept in as she questioned her ability to protect these lively citizens, a responsibility she had always dreamed of fulfilling.\n\nThe Streams came from afar and gently held Yangyang in their embrace, dispelling her last bits of doubt.\n\nThey silently whispered: Jinzhou is the place. It is the destination for Yangyang the wealthy daughter, and the beginning of her journey as Yangyang the Outrider.",
+      "zh-tw": "離家遠行的路上，秧秧曾見過這麼兩類人。\n一類行色匆匆，卻不知道自己為什麼奔忙，最終迷失在路途之中，悻悻而返。而另一類，他們目標明確，哪怕偶有停歇、繞了遠路，也總能抵達終點。秧秧望了望不遠處依稀可見的今州城，不確定自己可否算作第二類，但這兩類人的存在讓她不置可否，又一次想起那個叫做「一生一器」的詞。\n一生一器，是秧秧家學中的最重要一條，本意為家中成員盡可以無所不長，但需擇定一種樂器為專，終其一生不斷修練，成為此間大拿。後隨事局變化，漸漸衍生為一生只為一事，砥礪至極致，以求不枉此生。\n母親的「器」，應該就是制曲，秧秧見過大家在母親的曲子中歡興起舞，而姐姐，也已經能在商會獨當一面了。\n但秧秧卻無法像她們那樣輕易地做出決定，什麼樣的事才值得獻上一生？她到底該成為什麼樣的人？\n她向母親求助，您希望我繼承家業嗎？或者說，您希望我做什麼呢？我什麼都可以一試，也一定會將嘗試做到極致，人生雖有無限可能，但終究也只能選擇其中一條吧？\n母親慈愛地看向她，孩子，正因如此，你才不該從我這尋找答案，而是該問一問自己的心，這本就是很難的問題，你不必著急。\n於是，秧秧將這個問題放在心裡，積壓了很久很久。\n久到她從貧瘠聚落重新返回家中，從永無止盡墜落再度爬了回來，久到她終於厭倦了家境的庇佑，想要走入她曾見過的其他人群裡，如他們一樣感悟世界的坎坷。她不想再只是輕薄一片，她想要變得充滿份量，想要真實將她侵染。\n野外突然襲擊，前線因殘象損失慘重的消息傳回城裡，哀戚、憤恨、絕望……情緒在聚集的人群中翻湧，彷彿下一秒就將滾沸。大家就著篝火，不知是誰先起的頭，低沉的男聲、沙啞的女聲，大家抽噎著哭得厲害，但在第二日清晨就恢復如初了，悲傷變得奢侈，而秧秧沒有具體的失去，她因他們的哭泣而流淚。\n他們悲慟的淚光與被救下的孩童的笑容交相閃過，所有經歷種種融會貫通，終於讓她意識到自己想要成為怎樣的人——她想要保護他人，如同曾被保護的自己一樣，讓他們免受不幸，讓他們既可以放聲哭泣，也可以期許美好。\n\n授資加入踏白的那個夜晚，秧秧獨自來到今州城的最邊緣，她仰望天空，也俯瞰生活著的居民，她詢問自己，這城市如此鮮活，自己是否真能如自己所想，擁有保護他們的力量？\n流息從遠方湧來，將少女輕柔地擁入懷中，拂去她最後一絲疑慮。\n它告訴她，今州城，是世家二小姐秧秧的終點，但卻只是踏白成員秧秧的起點。",
+      "zh-cn": "离家远行的路上，秧秧曾见过这么两类人。\n一类行色匆匆，却不知道自己为什么奔忙，最终迷失在路途之中，悻悻而返。而另一类，他们目标明确，哪怕偶有停歇、绕了远路，也总能抵达终点。秧秧望了望不远处依稀可见的今州城，不确定自己可否算作第二类，但这两类人的存在让她不置可否，又一次想起那个叫做“一生一器”的词。\n一生一器，是秧秧家学中的最重要一条，本意为家中成员尽可以无所不长，但需择定一种乐器为专，终其一生不断修练，成为此间大拿。后随事局变化，渐渐衍生为一生只为一事，砥砺至极致，以求不枉此生。\n母亲的“器”，应该就是制曲，秧秧见过大家在母亲的曲子中欢兴起舞，而姐姐，也已经能在商会独当一面了。\n但秧秧却无法像她们那样轻易地做出决定，什么样的事才值得献上一生？她到底该成为什么样的人？\n她向母亲求助，您希望我继承家业吗？或者说，您希望我做什么呢？我什么都可以一试，也一定会将尝试做到极致，人生虽有无限可能，但终究也只能选择其中一条吧？\n母亲慈爱地看向她，孩子，正因如此，你才不该从我这寻找答案，而是该问一问自己的心，这本就是很难的问题，你不必着急。\n于是，秧秧将这个问题放在心里，积压了很久很久。\n久到她从贫瘠聚落重新返回家中，从永无止尽坠落再度爬了回来，久到她终于厌倦了家境的庇佑，想要走入她曾见过的其他人群里，如他们一样感悟世界的坎坷。她不想再只是轻薄一片，她想要变得充满份量，想要真实将她侵染。\n野外突然袭击，前线因残象损失惨重的消息传回城里，哀戚、愤恨、绝望……情绪在聚集的人群中翻涌，仿佛下一秒就将滚沸。大家就着篝火，不知是谁先起的头，低沉的男声、沙哑的女声，大家抽噎着哭得厉害，但在第二日清晨就恢复如初了，悲伤变得奢侈，而秧秧没有具体的失去，她因他们的哭泣而流泪。\n他们悲恸的泪光与被救下的孩童的笑容交相闪过，所有经历种种融会贯通，终于让她意识到自己想要成为怎样的人——她想要保护他人，如同曾被保护的自己一样，让他们免受不幸，让他们既可以放声哭泣，也可以期许美好。\n\n授资加入踏白的那个夜晚，秧秧独自来到今州城的最边缘，她仰望天空，也俯瞰生活着的居民，她询问自己，这城市如此鲜活，自己是否真能如自己所想，拥有保护他们的力量？\n流息从远方涌来，将少女轻柔地拥入怀中，拂去她最后一丝疑虑。\n它告诉她，今州城，是世家二小姐秧秧的终点，但却只是踏白成员秧秧的起点。",
+      "ja": "家を離れてから、秧秧は二種類の人を見た。\n慌ただしく行き来しても、その理由がわからず道に迷ってしまう人。最初から明確な目標を持って、紆余曲折と行き止まりを恐れず進み、最終的に目的地まで辿り着く人。遠方の今州城を見て、自分は果たして後者と言えるのかと考え、彼女はまた家訓の「一生一器」を思い出した。\nそれは、とても大事な言葉である。本来は「何を学んでも構わないが、楽器一種を選んで生涯精進すべき」だが、後々「決めた事に生涯を捧げる」という意味になった。\n母親の「器」は、曲を作る事。踊り手が母親の曲で踊る光景が今でも目に浮かぶ。姉さんも、商会で大きな仕事を仕切っている。\nしかし、秧秧は簡単に決められなかった。どんな事が生涯を捧げるに値する？どんな人になればいい？\nそこで母親に答えを求めた。「私はどうすればいいのでしょうか？私に何をしてほしいのですか？人生は可能性に満ちていますが、結局一つ選ばないといけないのですか？」\n「だからこそです。だからこそ、私に聞くのではなくて、あなたの本心に聞いて欲しいのです。とはいえ、難しい問題です。焦って答えを求めるものではありませんよ」と、母親は慈愛に満ちた目をして答えた。\nこの問題は心の中に長い間秘められていた。\nしかし、彼女は「村」から戻り、墜落から戻り、家族のもとにいるのではなく、昔見た人たちのように、世界の全てを感じたいと思うようになった。もう薄い羽のままではいられない。もっと大きくなりたい。真実をこの身で感じたい、と。\n野外の襲撃で、戦線が被害を受けた。悲しみ、怒り、絶望……人々の感情が滾る。皆が焚き火の前で、誰からでもなく一緒に泣き始めた。そんな心の打たれた咽び泣きも、次の日にはもう聞こえなくなった。哀しさは失う度に薄れる。しかし、秧秧はその泣き顔のために涙を流した。\n大勢の涙と、助けた子供の笑顔が目の前を過ぎ、全てが重なり合う……そして、彼女は自分のやるべき事を決めた。それは人を守る事。かつて自分が守られたように、皆の涙も人々の生活を守る事である。\n\n踏白になったその夜、秧秧は今州城の壁に登り、空を見上げ、そこに住む人々を見た。そこで、この大事な街を守れる力を手に入れる事はできるだろうか、と自分に問いかける。\n流れ息は少女の、最後の問に答えた。\n今州城は声楽家系の令嬢秧秧の終着点。しかし、踏白秧秧の発着点ですぎない、と。",
+      "ko": "집을 떠나 먼 길을 가던 중, 양양은 두 종류의 사람을 본 적이 있다.\n첫 번째 유형은 분주한 사람으로, 자신이 왜 바쁜지 모르며, 결국 길을 잃고 화를 내며 돌아온다. 다른 유형은 목표가 명확한 사람으로, 가끔 쉬거나 먼 길을 돌아가더라도 항상 결승점에 도달할 수 있었다.\n양양은 멀지 않은 곳에 희미하게 보이는 금주성을 바라보며 자신은 두 번째 유형의 사람이라 확신이 서지는 않았지만, 그런 사람이 되고자 하는 것은 분명했다. 그리고 순간 「일생일기」라는 단어가 생각났다.\n일생일기는 양양의 집안 대대로 전해 내려오는 가르침 중에서 가장 중요한 것으로, 본래 집안의 구성원들이 기본적으로 대부분의 악기를 다룰 수 있긴 하지만, 한 사람이 반드시 한 가지 악기를 선택하여 평생 연습하여 마스터로 거듭나야 했다.\n그리고 또한 이 인생이 헛되지 않도록 일생을 위한 하나의 일을 꾸준히 해야 한다.\n어머니의 「기」는 악곡을 만드는 것이었고, 양양은 어머니의 곡으로 모두가 신나게 춤을 추는 것을 보았다. 그의 언니 역시 상인 길드에서 중책을 맡게 되었다.\n그러나 양양은 그들처럼 쉽게 결정을 내리지 못하였고, 어떤 일이 일생을 바칠 가치가 있는지, 자신이 도대체 어떤 사람이 되어야 하는지 고민했다.\n양양은 어머니에게 도움을 청하며, 자신이 가업을 물려받기를 원하는지 아니면 무엇을 했으면 좋겠는지 물었다.\n자신은 무엇이든 해볼 수 있고, 반드시 최대한 노력을 할 것이며, 인생은 가능성이 많지만, 결국 하나만 선택할 수 있다고 말하였다.\n어머니는 자애롭게 그녀를 바라보며, 「얘야, 나에게서 답을 찾을 것이 아니라 자신의 마음에게 물어야 한다. 이것은 매우 어려운 일이니 조급해 할 필요가 없단다」라고 답하였다.\n양양은 이 문제를 오랫동안 마음에 묵혀 두며 고민하였다.\n척박한 시골마을에서 다시 집으로 돌아왔고, 끝없이 추락하고 다시 돌아왔을 때, 마침내 집안의 보호가 지겨워졌고, 그녀가 만났던 다른 사람들 속으로 들어가 그들처럼 세상의 험난함을 깨닫고 싶었다.\n그녀는 더 이상 경박하게 굴고 싶지도 않았고, 무게감 있게 진실하게 자신을 물들이고 싶었다.\n야외에서 기습공격을 받고 전방이 잔상으로 인해 큰 피해를 입었다는 소식이 전해졌다. 슬픔, 분노, 절망 등의 감정이 모여든 군중 속에서 소용돌이치며, 금방이라도 끓어오를 듯했다\n모두 모닥불을 피우고 있는데, 누가 먼저 시작했는지 모르지만 나지막한 남자의 목소리와 목이 잠긴 여자의 목소리들이 모두 흐느끼며 울기 시작했고, 양양 역시 그들의 울음소리에 눈물을 흘렸다.\n그들의 비통한 눈물과 구조된 아이들의 웃음이 교차하며 어우러지고, 마침내 그녀는 자신이 어떤 사람이 되고 싶은지 깨닫게 되었다. 그녀는 다른 사람들을 보호하고 싶었다. 보호받았던 자신처럼 그들을 불행에서 벗어나게 해주고, 희망을 줄 수 있는 사람이 되고 싶었다.\n행정부대에 가입했던 날, 양양은 홀로 금주성 가장자리에 서서 하늘을 쳐다보고 주민들을 내려다보며, 이렇게 평화로운 삶을 자신이 끝까지 지킬 힘이 있는지 스스로에게 되물었다.\n멀리서 온 바람의 숨결이 소녀를 부드럽게 품에 안으며 마지막 고민까지 해결해 주었다.\n바람은 그녀에게 금주성은 유서깊은 가문의 둘째 아가씨 양양의 종착지이며, 야귀군 행정부대는 그녀의 출발점이라고 알려주었다"
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 140201,
+     "title": {
+      "en": "Striped Ribbon",
+      "zh-tw": "風紋髮帶",
+      "zh-cn": "风纹发带",
+      "ja": "風の模様のリボン",
+      "ko": "바람무늬 머리띠"
+     },
+     "text": {
+      "en": "Yangyang's blue beret always has a delicate ribbon attached to its brim. It's her signature look, and a precious gift from her mother before she embarked on her journey.\nTo Yangyang, it symbolizes her mother's blessing and marks the start of her own journey. She holds onto the resolution she made when putting on the ribbon, determined to see it through until the end.",
+      "zh-tw": "做工精緻的髮帶，總是被秧秧戴在頭上，連同那頂藍色的帽子一起，成為了她的某種標誌物。\n離家遠行前，母親將這條髮帶作為禮物送給秧秧。對秧秧而言，它代表了母親對自己的臨別祝福，也象徵著一段旅途的開始，她會一直記得自己第一次佩戴時，所下定的那份決心。",
+      "zh-cn": "做工精致的发带，总是被秧秧戴在头上，连同那顶蓝色的帽子一起，成为了她的某种标志物。\n离家远行前，母亲将这条发带作为礼物送给秧秧。对秧秧而言，它代表了母亲对自己的临别祝福，也象征着一段旅途的开始，她会一直记得自己第一次佩戴时，所下定的那份决心。",
+      "ja": "精巧にできているリボン。いつもある青色の帽子と一緒に付けており、秧秧のシンボルとなっている。\nこれは故郷を立つ前に、お母さんからもらったプレゼントである。秧秧にとって、お母さんの祝福であり、旅の始まりでもある。初めてこのリボンを付けた時の決意は、いつまでも胸に灯している。",
+      "ko": "양양이 늘 머리에 착용하고 있는 정교한 머리띠로, 파란색 모자와 함께 어느새부터 양양을 대표하는 상징물이 되었다.\n집을 떠나기 전 어머니에게 선물로 이 머리띠를 받았다. 양양에게 머리띠는 어머니의 작별 인사와 미래에 대한 축복이자, 더 나아가 성장을 위한 여행의 시작을 상징한다. 양양이 어머니에게 머리띠를 받아서 첫 착용했을 때 했던 결심을 항상 마음속에서 되새기고 있다"
+     }
+    },
+    {
+     "id": 140202,
+     "title": {
+      "en": "Sound Recorder",
+      "zh-tw": "留聲裝置",
+      "zh-cn": "留声装置",
+      "ja": "音記録装置",
+      "ko": "레코드 장치"
+     },
+     "text": {
+      "en": "As Yangyang grew accustomed to the constant presence of Streams, she began to contemplate capturing the fleeting sound of the wind. With the help of Baizhi's modifications and innovative energy conversion technology, a device was created to store the Streams as visual and tangible information. Whether it be the gentle sound of snow falling on a mountain, an untold story, or a poignant moment that brings tears to one's eyes, Yangyang now had the ability to record these realities that her senses were attuned to.",
+      "zh-tw": "流息無時不在，卻又轉瞬即逝，習慣了聆聽這種講述，秧秧偶爾也會有將「風聲」存儲下來的想法。\n由白芷改良的這款留聲裝置，搭載了最新的能量轉化技術，能夠將秧秧感知到的流息，存儲為可視可感的信息頻譜。\n某場雪落山間的輕響，某個不被人知曉的故事，某刻叫人落淚的瞬間……秧秧用這種方式，記錄下自己曾感知到的真實。",
+      "zh-cn": "流息无时不在，却又转瞬即逝，习惯了聆听这种讲述，秧秧偶尔也会有将“风声”存储下来的想法。\n由白芷改良的这款留声装置，搭载了最新的能量转化技术，能够将秧秧感知到的流息，存储为可视可感的信息频谱。\n某场雪落山间的轻响，某个不被人知晓的故事，某刻叫人落泪的瞬间……秧秧用这种方式，记录下自己曾感知到的真实。",
+      "ja": "流れ息は常に発生し、常に消滅する。そういう風の囁きをいつも聞いている秧秧に、それを「記録する」考えが芽生えた。\n白芷が音記録装置を改造し、最新のエナジー変換技術をそれに搭載させた。この装置のおかげで、秧秧が感じた流れ息を見える、感じられる情報スペクトルに保存できるようになった。\n雪が山に落ちる音、知られていない物語、人を泣かせる感動の瞬間……自分の感じた真実を、秧秧はこうして記録している。",
+      "ko": "바람의 숨결은 항상 있지만 순식간에 사라지기도 한다. 이런 이야기를 듣는 것에 익숙해진 양양은 가끔 「바람의 소리」를 저장하고 싶은 생각이 들기도 한다.\n설지가 개선한 이 음성 레코드 장치는 최신 에너지 변환 기술이 탑재되어 있어, 양양이 느끼는 바람의 숨결을 눈으로 확인할 수 있는 정보 주파수 스펙트럼으로 전환하여 저장할 수 있다.\n눈이 내려 산 속 바닥에 가볍게 떨어지는 소리, 사람들이 모르는 어떠한 이야기, 감동적이고 눈물을 흘리게 하는 일순... 양양은 이런 방식으로, 자신이 느낀 진실을 기록해 둔다"
+     }
+    },
+    {
+     "id": 140203,
+     "title": {
+      "en": "All in One",
+      "zh-tw": "萬物彌聲",
+      "zh-cn": "万物弥声",
+      "ja": "万物の声",
+      "ko": "만물의 소리"
+     },
+     "text": {
+      "en": "Yangyang has been crafting wind chimes since she was a child, using polished jade crystals in the shape of birds as plectrums. Starting with just a few, she has now collected and gifted dozens of them to her loved ones. Each one is different, with intricate designs that evolve over time as Yangyang adds new plectrums and adjusts their placement. She sees it as a never-ending journey, with endless possibilities for interpretation. Despite not knowing what kind of melody the wind chimes will eventually create, Yangyang stays true to her original intention—a lifelong pursuit of perfecting her craft, just like her family's tradition of \"One Instrument for Life.\"",
+      "zh-tw": "秧秧自童年起製作至今的風鈴，撥片是打磨成鳥雀形狀的晶石玉料。\n一開始只有寥寥幾片，但隨秧秧去過的地方越來越多，自己收集或是夥伴所贈，如今已有數十片之多，長度和複雜度也是最初的好幾倍。\n有限的基石不斷延續，構成了可能性無限的演繹。隨新的撥片不斷加入，秧秧也不斷調整著原有的位置和編排，最後風鈴所奏究竟會是怎樣一曲，秧秧不得而知，但砥礪初心、方得始終，家學所說的「一生一器」不外乎如此。",
+      "zh-cn": "秧秧自童年起制作至今的风铃，拨片是打磨成鸟雀形状的晶石玉料。\n一开始只有寥寥几片，但随秧秧去过的地方越来越多，自己收集或是伙伴所赠，如今已有数十片之多，长度和复杂度也是最初的好几倍。\n有限的基石不断延续，构成了可能性无限的演绎。随新的拨片不断加入，秧秧也不断调整着原有的位置和编排，最后风铃所奏究竟会是怎样一曲，秧秧不得而知，但砥砺初心、方得始终，家学所说的“一生一器”不外乎如此。",
+      "ja": "秧秧が子供の頃から手を加えてきた風鈴、そのピックは水晶を鳥の形に磨いたものである。\nピックは最初数個しかなかったが、秧秧が一つの地域を旅した都度、自分で集めたり、その地域の知り合いから贈られたりして、今では数十個になっている。長さと複雑さも当初より何倍になっている。\n限りのある基盤が続いていく間、無限の可能性を持つようになった。新しいピックが追加されるたび、秧秧はデザインとピックの位置を調整し続けてきた。この風鈴はこれからどんな曲を奏でるかは、持ち主である秧秧にもわからない。しかし、初心を忘れずに自分を磨いていけば、いつかは成就できる。これが家族に教わった「一生一器」ということだ。",
+      "ko": "양양이 어릴 때부터 만들어 온 풍경, 플립은 새 모양의 수정 투구로 연마되었다.\n처음에는 몇 개뿐이었지만, 양양이 갔던 곳이 점점 많아지면서, 스스로 모으거나 동료들이 선물한 것을 받아서, 지금은 수십 개에 이르렀으며, 길이와 구성도 복잡해지고 있다.\n제한된 기초 돌이 계속 연장되면서, 무한한 가능성의 연주를 구성되었다. 새로운 플립이 계속 추가되면서, 양양은 기존의 위치와 배치를 바꾸었다. 마지막에 풍경으로부터 연주할 곡이 어떤 것일지, 양양도 잘 모르지만, 초심을 잃지 않고, 끝까지 소신을 지킨다. 가훈에서 말한 「인생의 악기」는 바로 이거일지 않을까?"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 140201,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "If anything feels unfamiliar or unaccommodating, you can always ask me for help, Rover. This isn't only because you are our guest. It's just... you have no memory or any friends here in Jinzhou. I think there might be moments when you'd need me.",
+      "zh-tw": "漂泊者，在今州有什麼不了解、不適應的隨時可以來找我。並不是因為你的客人身分才這麼說的，只是覺得……你失去記憶又隻身一人，或許會有需要我的時候。",
+      "zh-cn": "漂泊者，在今州有什么不了解、不适应的随时可以来找我。并不是因为你的客人身份才这么说的，只是觉得……你失去记忆又只身一人，或许会有需要我的时候。",
+      "ja": "漂泊者さん、今州でなにかわからないことや不慣れなことがあれば、いつでも私に相談してください。お客さんだからそう言っているのではなくて、ただ…記憶を失って一人でいる漂泊者さんなら、私の助けが必要とする時がいつかくると思います。",
+      "ko": "방랑자, 금주에서 잘 모르거나 적응하지 못하는 일이 있으면 언제든지 나를 찾아와요. 손님 신분이라 그렇게 말한게 아니라 그냥... 기억도 잃고 혼자라서 외로울거 같고... 혹시라도 내가 필요할 때가 있을 수도 있잖아요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140202,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "Since I became an Outrider, I've met people from all walks of life in the wild. Some always seemed in such haste, yet remained unsure where they were heading, and often ended up lost. On the other hand, those who had a clear destination in mind usually did make it, despite arduous roads and occasional stumbles. I aspire to be one of the latter, and leaving home for Jinzhou was the first step I took.",
+      "zh-tw": "成為踏白後，我在野外見過形形色色許多人。他們有的行色匆匆，卻不知道為何忙碌，最終迷失在途中。相反，那些目標明確的出行者，哪怕迂迴而吃力，哪怕偶有停滯，總能一點一點到達想去的地方。我希望我會是後者，而離開家鄉來到今州就是我邁出的第一步。",
+      "zh-cn": "成为踏白后，我在野外见过形形色色许多人。他们有的行色匆匆，却不知道为何忙碌，最终迷失在途中。相反，那些目标明确的出行者，哪怕迂回而吃力，哪怕偶有停滞，总能一点一点到达想去的地方。我希望我会是后者，而离开家乡来到今州就是我迈出的第一步。",
+      "ja": "踏白になって以来、野外でたくさんの人と出会いました。慌ただしく行き来しても、その理由がわからず道に迷ってしまう人。最初から明確な目標を持って、紆余曲折と行き止まりを恐れず進み、最終的に目的地まで辿り着く人。私は後者の方でいるつもりです。故郷を離れ、今州に来たことこそ、その最初の一歩です。",
+      "ko": "야귀 소속 행정부대의 일원이 된 후, 밖에서 수많은 사람들을 보게 됐어요. 어떤 사람들은 정신없이 서두르지만, 왜 그리 바쁜지도 모르고 결국 길을 잃게 됐죠. 하지만 목표가 분명한 사람들은 길을 빙 돌아서 가거나 힘들어서 가끔 멈추어 서더라도 원하는 곳을 향해 조금씩 나아가더라고요. 저는 제가 후자였으면 좋겠어요. 고향을 떠나 금주에 온 것이 바로 제 첫걸음이에요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140203,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "I've been able to hear what the Streams have to tell me for as long as I can remember. They are not sounds produced by the vibrations of air, nor sentences spoken in any known language. They are signals carried by the wind, tangible to me whenever I focus myself to feel those incorporeal, rippling airstreams. The wind that flowed beside my ears just whispered another spellbinding story. Do you wish to hear it?",
+      "zh-tw": "從記事時起，我就能聽見風說的話，流息。它們並非空氣振動時發出的聲響，也不是某種具象的對話聲，但只要我沉下心來，觸摸那些無形的流淌著的氣流，就能感知到曾暴露在風場中的訊息。就在剛剛，流淌在耳邊的風，又和我說了一個有趣的故事，你想要聽聽看嗎？",
+      "zh-cn": "从记事时起，我就能听见风说的话，流息。它们并非空气振动时发出的声响，也不是某种具象的对话声，但只要我沉下心来，触摸那些无形的流淌着的气流，就能感知到曾暴露在风场中的信息。就在刚刚，流淌在耳边的风，又和我说了一个有趣的故事，你想要听听看吗？",
+      "ja": "物心がついた頃から、私は風の言葉、「流れ息」を聞くことが出来ます。これは誰かの話し声でも、振動による音でもありません。落ち着いて目に見えない気流に触れると、風の場に記された情報を読み取れます。たった今、耳元を過ぎ去った風が、一つ面白い物語を届けてくれました。ふふっ、聞いてみますか？",
+      "ko": "메모를 하기 시작하면서부터 바람이 전하는 소리, 그리고 「숨결」을 들을 수 있게 되었어요! 그것들은 공기가 진동할 때 나는 소리도 아니고, 어떤 구체적인 대화 소리도 아니지만, 저는 보이지 않는 기류를 느끼고 바람의 필드에 노출된 정보를 감지할 수 있어요. 마침 방금전에 귓가를 간지럽히듯 흐르는 바람이 재미있는 이야기를 들려줬는데... 당신도 들어보실래요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140204,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "The Streams make an unusual ripple whenever they flow beside you, as if they are being drawn to you once they come close. I don't know what that implies, but I'm sure I won't settle for standing aside and watching, no matter the implications. If circumstances permit, I want to face everything with you.",
+      "zh-tw": "每當流息從你身旁經過，就會變得很不尋常，仿佛一旦靠近就會不由自主被你牽引，失去控制。我不知道這究竟意味著什麼，但我很確定不管是什麼，我都不想只是站在一旁看著。可以的話，我想和你一起面對可能的一切。",
+      "zh-cn": "每当流息从你身旁经过，就会变得很不寻常，仿佛一旦靠近就会不由自主被你牵引，失去控制。我不知道这究竟意味着什么，但我很确定不管是什么，我都不想只是站在一旁看着。可以的话，我想和你一起面对可能的一切。",
+      "ja": "漂泊者さんの近くを通る流れ息には、変わった性質があるようです。漂泊者さんに近づくと、知らず知らずのうちにあなたという存在に惹かれ、本来の軌道から離れます。私にはそれが何を意味しているのかまだわかりませんが、一つだけ確信したことがあります。それは私は傍観者でいるのが嫌だということです。できれば、あなたと一緒に来たるべき時を迎えたい。",
+      "ko": "「숨결」은 당신의 곁을 지날 때마다 마치 당신에게 이끌린듯 특별하게 변하는 것 같아요! 이것이 도대체 무엇을 의미하는지는 모르겠지만 무엇이든, 난 그저 지켜만 보고 싶진 않아요! 가능하다면 당신과 함께 모든 것을 마주하고 싶어요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140205,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "Call my name whenever you need me. From desolate lands to vibrant cities, from the beginning prologue to the final epilogue... no matter what awaits us in the end of this journey, no matter what kind of storm you are about to bring, I want to witness everything with you, as long as you'd let me.",
+      "zh-tw": "需要的時候，就呼喚我的名字吧。從荒蕪之地到生機之所，從最初的起點到最後的結局……無論盡頭處等待我們的究竟是什麼，無論你會引發怎樣的暴風雨，只要你願意，我就會陪你一同見證。",
+      "zh-cn": "需要的时候，就呼唤我的名字吧。从荒芜之地到生机之所，从最初的起点到最后的结局……无论尽头处等待我们的究竟是什么，无论你会引发怎样的暴风雨，只要你愿意，我就会陪你一同见证。",
+      "ja": "用がある時は、私の名前を呼んでください。荒れ果てた地から命が芽吹く場所、起点から終局まで…例えどんなものがその最果てに待ち構えようとも、漂泊者さんがどんな嵐を呼び起こそうとも、あなたが望むことなら、私は一緒にすべてを見届けます。",
+      "ko": "필요할 때는 내 이름을 불러줘요. 당신이 원한다면 그 끝에 무엇이 우리를 기다리고 있던 당신이 있는 곳으로 언제든 달려갈게요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140206,
+     "title": {
+      "en": "Yangyang's Hobby",
+      "zh-tw": "秧秧的喜好",
+      "zh-cn": "秧秧的喜好",
+      "ja": "好きなこと",
+      "ko": "양양의 취미"
+     },
+     "text": {
+      "en": "Songs are resonating thoughts from the bottom of our hearts. They represent a person's truest feelings.",
+      "zh-tw": "歌聲，是從心底迸發出的共鳴，它會傳遞最真摯的心情。",
+      "zh-cn": "歌声，是从心底迸发出的共鸣，它会传递最真挚的心情。",
+      "ja": "歌声は、心の奥から放つ共鳴です。無垢で偽りのない気持ちを伝えてくれます。",
+      "ko": "노랫소리는 마음속에서 터져 나오는 공명이에요. 그것이야 말로 가장 진솔한 마음을 전달하죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140207,
+     "title": {
+      "en": "Yangyang's Trouble",
+      "zh-tw": "秧秧的煩惱",
+      "zh-cn": "秧秧的烦恼",
+      "ja": "悩み",
+      "ko": "양양의 고민"
+     },
+     "text": {
+      "en": "I want to do as much as I can for everyone in need, but if I take on more than I can handle... I guess it would only trouble those on the receiving end of my help, and burden me further.",
+      "zh-tw": "雖然總想著為大家做到更多更多，但超出承受的限度……反而會給自己、給無法回饋的他人造成困擾吧？",
+      "zh-cn": "虽然总想着为大家做到更多更多，但超出承受的限度……反而会给自己、给无法回馈的他人造成困扰吧？",
+      "ja": "いつもみんなのために、もっと自分の力を発揮したいのですが、限界を超えてしまうと…かえってみんなに迷惑をかけてしまいます…よね？",
+      "ko": "항상 모두를 위해 더 많은... 아주 많은 것을 하려하지만 감당할 수 있는 한계를 넘어선다면... 오히려 모두에게 폐를 끼치게 되겠죠?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140208,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "Wuthercake is a national dish in Huanglong, though how it is made varies depending on the region. They make delicious Wuthercakes here in Jinzhou, but for me, homemade Wuthercakes are always the best. When we have the chance, would you come home with me, and have a taste of my mother's Wuthercakes?",
+      "zh-tw": "潮餅在瑝瓏稱得上家喻戶曉，但各地做法卻有不同。今州的潮餅已經很美味了，但在我心中，還是家裡做的更勝一籌……有機會的話，帶你回家嚐嚐母親的手藝吧？",
+      "zh-cn": "潮饼在瑝珑称得上家喻户晓，但各地做法却有不同。今州的潮饼已经很美味了，但在我心中，还是家里做的更胜一筹……有机会的话，带你回家尝尝母亲的手艺吧？",
+      "ja": "潮パイは瑝瓏では定番とされていますが、各地でその作り方が異なります。今州の潮パイも美味しいと思いますが、やっぱりお母さんの手料理には敵いません…機会があれば、お母さんにその腕前を漂泊者さんにも披露していただきましょうか。",
+      "ko": "「계란과자」는 황룡에서는 흔히 볼 수 있지만 지역마다 만드는 방법이 다양해요. 금주의 계란과자 역시 매우 맛있지만, 저는 저희집 계란과자를 제일 좋아해요... 기회가 되면 저희 집에 가서 어머니의 손맛을 느껴보실래요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140209,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "Shouldn't we cherish all food and not let any go to waste? Oh... Well, if it's truly badly cooked, then.. uhm...",
+      "zh-tw": "任何食物都該被好好對待吧？欸？黑，黑暗料理的話……",
+      "zh-cn": "任何食物都该被好好对待吧？欸？黑，黑暗料理的话……",
+      "ja": "食べ物は大切に扱うべきでしょう？え？「闇の料理」といわれるほどの謎料理なら…",
+      "ko": "어떤 음식이든 모두 감사한 마음으로 대해야 하지 않을까요? 아? 괴... 괴상한 요리는..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140210,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "We all have an appreciation for beauty, but life isn't always full of it. I don't want to always rely on the comforts and safety others provide me with. I must be brave to face the ugly truth. I must be one that guards and gives.",
+      "zh-tw": "美好的事物讓人心生嚮往，但不夠美好的那些部分也是真實存在著的。我不想只是沉溺在安逸中，享受著他人的保護，我必須……親自面對沒那麼完滿但足夠真實的東西，成為能夠保護他人、給予他人的人。",
+      "zh-cn": "美好的事物让人心生向往，但不够美好的那些部分也是真实存在着的。我不想只是沉溺在安逸中，享受着他人的保护，我必须……亲自面对没那么完满但足够真实的东西，成为能够保护他人、给予他人的人。",
+      "ja": "人は美しいところに目が行きがちですが、世の中には醜い側面もたくさん存在しています。私はただ…何も考えず気楽に過ごせる環境に、他人からの無償の庇護に身を委ねたくありません…不完全なこの世の真実に真っ向から立ち向かって、他の誰かを守る、他の誰かに身を捧げられる人になりたいです。",
+      "ko": "아름다운 것은 사람을 동경하게 만들지만, 저는 아름답지 못한 부분도 품고싶어요. 완벽하진 않아도, 온전히 진실된 것을 직접 마주하고, 남을 보호하고 베풀 수 있는 사람이 되려고 노력할거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140211,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "Interested in my ribbon? It's a farewell gift from my mother back when I left for Jinzhou. I consider it a sign of a new chapter in my life, one which symbolizes rebirth. I hope it will continue to remind me I should always follow my heart.",
+      "zh-tw": "對我的髮帶有點在意？這是我前往今州時，母親送我的臨別禮物。對我而言，它象徵著一段旅途的開始，紀念著屬於我的新生。我希望，它能一直提醒我「踐行自己心意」這件事。",
+      "zh-cn": "对我的发带有点在意？这是我前往今州时，母亲送我的临别礼物。对我而言，它象征着一段旅途的开始，纪念着属于我的新生。我希望，它能一直提醒我“践行自己心意”这件事。",
+      "ja": "このリボンが気になりますか？これは家を出た時にお母さんから頂いたプレゼントです。私にとって、これは旅の始まりの象徴であり、新しい人生の始まりの印でもあります。きっとこれからも、私が貫くべき初心を思い出せてくれる大事なリボンです。",
+      "ko": "아! 이 머리띠요? 이건 제가 금주로 떠날 때 어머니가 주신 작별 선물이에요. 저에게 머리띠는 여행의 시작을 상징할 뿐만 아니라 저만의 새 삶을 기념하고 있어요. 그리고 항상 제게 「마음은 실천해야한다」라는 스스로의 약속을 상기시켜주곤 하죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140212,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "My senses are sharper than most, though it used to cause me severe distress. Various stimuli seemed to come at me from all directions, slamming into my mind at once. I felt like a lone feather, tossed around in a wild storm. Don't worry... I am okay now. I have found a way to stabilize myself in the Streams, and it was the Stream's message that led me to you.",
+      "zh-tw": "敏銳的感知曾經令我非常痛苦。訊息從四面八方湧來，嘈雜、紊亂、猛烈，而我只是風暴中的一片落羽。不過，沒關係……都過去了，我已經找到了穩住方向的訣竅，也由此，發現了你。",
+      "zh-cn": "敏锐的感知曾经令我非常痛苦。讯息从四面八方涌来，嘈杂、紊乱、猛烈，而我只是风暴中的一片落羽。不过，没关系……都过去了，我已经找到了稳住方向的诀窍，也由此，发现了你。",
+      "ja": "鋭い感性を持つことは私にとって苦痛でした。騒がしい無秩序、猛烈な情報の高波が押し寄せていたのです。私はその嵐の中に漂うただ一枚の羽根。でも、それももう過去のことです。気にしなくて大丈夫……嵐の中でも前に進み続ける方法を見つけました。そして、漂泊者さん、その歩みの先であなたに出会いました。",
+      "ko": "예리한 감지 능력은 저를 매우 고통스럽게 했었죠. 예전엔 능력을 통제하지 못해 수많은 것들이 사방에서 시끄럽고, 맹렬하게 다가와서 저는 폭풍 속의 낙엽 같은 존재일 뿐이었어요. 하지만, 이제는 괜찮아요. 다 지나간 일인데다 저는 이미 능력을 조절하는 방법을 찾았고, 그로인해 당신을 만나게 되었으니까요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140249,
+     "title": {
+      "en": "About Jiyan",
+      "zh-tw": "關於忌炎",
+      "zh-cn": "关于忌炎",
+      "ja": "忌炎について",
+      "ko": "기염에 관하여"
+     },
+     "text": {
+      "en": "On the dangerous frontiers where we suffered immense losses, it was General Jiyan who stepped up to protect everyone, making all the tough decisions to ensure our safety. As the backbone of the Midnight Rangers, he has led us to countless victories as our Qingloong. The weight on his shoulders is beyond our imagination.",
+      "zh-tw": "在充斥著鐵鏽味與失去的前線上，是他一次又一次擋在所有人面前，做出決斷。作為全體夜歸的倚靠，作為指引旌旗的青龍，他所背負的那份沉重，是我們難以想像的。",
+      "zh-cn": "在充斥着铁锈味与失去的前线上，是他一次又一次挡在所有人面前，做出决断。作为全体夜归的倚靠，作为指引旌旗的青龙，他所背负的那份沉重，是我们难以想象的。",
+      "ja": "彼は錆の臭いと喪失で充満した前線で、みんなの前に立って決断を下しています。夜帰全員の頼りになって、旗を高く掲げる青龍として、彼が背負うものの重さは、私たちの理解には及ばないものなのでしょう。",
+      "ko": "녹슬고 이별의 슬픔이 가득한 전선에서 그는 매번 모든 사람들 앞에서 적을 막아주고 결단을 내리곤 했어요. 야귀의 의지로서, 깃발을 안내하는 청룡으로서, 그가 짊어진 그 무게는 우리가 감히 상상할 수 없는 것들이에요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140250,
+     "title": {
+      "en": "About Chixia",
+      "zh-tw": "關於熾霞",
+      "zh-cn": "关于炽霞",
+      "ja": "熾霞について",
+      "ko": "치샤에 관하여"
+     },
+     "text": {
+      "en": "\"When in trouble, ask Chixia, the Ally of Justice!\" This statement, while playful, rings very true. With her surging passion, seasoned prowess, and abundant vigor, Chixia already meets every quality a hero should have, helping the people in need.",
+      "zh-tw": "「有問題，找正義夥伴熾霞」，這可不是一句玩笑話。高漲的熱情，超凡的身手，滿滿的精力……英雄戲裡主角該有的一切，她已經統統具備了。",
+      "zh-cn": "“有问题，找正义伙伴炽霞”，这可不是一句玩笑话。高涨的热情，超凡的身手，满满的精力……英雄戏里主角该有的一切，她已经统统具备了。",
+      "ja": "「問題があれば、正義の味方熾霞に任せて」というのは決して与太話ではありません。漲る情熱、卓越した戦闘技術、なによりその底なしの体力…彼女はヒーローに欠かせない要素を全て持ち合わせています。",
+      "ko": "\"문제가 생기면 정의의 동반자 치샤를 찾으세요!\" 이건 농담이 아니에요! 뜨거운 열정, 뛰어난 몸놀림, 넘치는 에너지... 영웅극에서 주인공이 가져야 할 모든 것들을 그녀는 이미 다 갖추고 있어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140251,
+     "title": {
+      "en": "About Baizhi",
+      "zh-tw": "關於白芷",
+      "zh-cn": "关于白芷",
+      "ja": "白芷について",
+      "ko": "설지에 관하여"
+     },
+     "text": {
+      "en": "Baizhi has a unique approach to comprehending and accomplishing tasks, but that doesn't make her a difficult person to talk to. When you ask her for help, you may notice a flicker of surprise on her face, but you will never receive a refusal.",
+      "zh-tw": "白芷對世界有著自己的解讀，說話做事也會遵循自己認同的方式，但她並不是嚴於待人的人，靠近她向她求助的話，你會在她臉上看到一晃而過的驚訝，但絕對絕對不會拒絕你。",
+      "zh-cn": "白芷对世界有着自己的解读，说话做事也会遵循自己认同的方式，但她并不是严于待人的人，靠近她向她求助的话，你会在她脸上看到一晃而过的惊讶，但绝对绝对不会拒绝你。",
+      "ja": "白芷さんは世界に対して、自分なりの見解を持っています。加えて、彼女なりの厳格な言動を貫いていますが、決して他人に厳しいわけではありません。彼女に近づいて助けを求めると、ほんの一瞬だけ怪訝そうな表情を見せますが、絶対に拒むことはありません。",
+      "ko": "설지는 세상에 대한 자신만의 해석을 가지고 있어요. 말과 행동도 자신이 인정하는 방식을 따르지만, 결코 다른 사람을 엄하게 대하는 사람은 아니에요. 그녀에게 다가가 도움을 청하면 순간 놀라는 표정을 볼 수 있지만, 절대 당신의 요청을 거절하지 않을 거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140252,
+     "title": {
+      "en": "About Danjin",
+      "zh-tw": "關於丹瑾",
+      "zh-cn": "关于丹瑾",
+      "ja": "丹瑾について",
+      "ko": "단근에 관하여"
+     },
+     "text": {
+      "en": "I met Danjin a few times on different occasions. I could tell how much she values justice. She is very clear about when to unsheath her blade, and for what she fights, despite being surprisingly young. Her actions reflect her belief in an ideal world—one that she is determined to create.",
+      "zh-tw": "野外執勤的時候，我曾和她打過幾次照面。她的身上有著一股俠氣，知道何時該揮劍，知道為何而揮劍，儘管年紀尚小，但她已經像自己所求的世界一般，清正分明。",
+      "zh-cn": "野外执勤的时候，我曾和她打过几次照面。她的身上有着一股侠气，知道何时该挥剑，知道为何而挥剑，尽管年纪尚小，但她已经像自己所求的世界一般，清正分明。",
+      "ja": "野外勤務の時、何度も顔を合わせたことがあります。彼女からは任侠の気性が感じられます。いつ剣を抜くのか、何のために剣を振るうのかをよく心得ていますね。まだ年が若いけれど、彼女に満ち溢れる清らかさと正義で、この世を満たしてくれるでしょう。",
+      "ko": "야외에서 근무할 때, 저는 그녀와 몇 번 만난 적이 있어요. 그녀는 의협심이 대단한데다 비록 나이는 어리지만 언제 검을 휘두를지, 왜 검을 휘둘렀는지까지 신중하게 생각하고 행동 할 줄 알아요. 그녀는 마치 자신이 원하는 맑고 깨끗한 세상과 닮았어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140253,
+     "title": {
+      "en": "About Taoqi",
+      "zh-tw": "關於桃祈",
+      "zh-cn": "关于桃祈",
+      "ja": "桃祈について",
+      "ko": "도기에 관하여"
+     },
+     "text": {
+      "en": "Ms. Taoqi is always gracefully poised. She is the kind of person to quickly produce multiple solutions with ease in the most urgent situations, with a smile on her face: \"Don't worry. I've got it sorted.\" Her seemingly unhurried demeanor must have been earned through hard work that we don't know about.",
+      "zh-tw": "桃祈身上有一種舉重若輕的氣度，好像不管什麼突發情況，她都能不緊不慢地掏出幾個方案，留下一句「別慌~這樣不就解決了嘛~」。所謂懶散，一定是因為她在我們看不見的地方做了十足的努力吧。",
+      "zh-cn": "桃祈身上有一种举重若轻的气度，好像不管什么突发情况，她都能不紧不慢地掏出几个方案，留下一句“别慌~这样不就解决了嘛~”。所谓懒散，一定是因为她在我们看不见的地方做了十足的努力吧。",
+      "ja": "桃祈さんからはいつも、どんな難しいことでも容易に紐解いてしまうようなオーラが読み取れます。どんな緊急事態でも、たっぷり余裕を持っていくつか策を提案してくれて、「慌てないで～ほらこれで一件落着でしょう」とあっという間に解決してくれます。彼女がだらしなく見えてしまうのは、きっと私たちの見えないところで十二分に努力しているからでしょう。",
+      "ko": "도기는 어떤 돌발상황이 발생하더라도 몇 가지 방안을 차근차근 꺼내면서 \"당황하지 마세요~ 이렇게 하면 해결되잖아요~\"라는 말을 남길 정도로 뛰어난 능력을 가지고 있어요. 게으름...이라 아마도 저희가 보이지 않는 곳에서 최선을 다했기 때문이겠죠?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140213,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "Today is very special. It's your big day. So... *clears throat* happy birthday to you, happy birthday to you, happy birthday to you... Rover, I hope I can sing for you on your birthday this year, then your next birthday, and then the birthday after your next birthday.",
+      "zh-tw": "今天是個特別的日子，是屬於你的紀念日，所以…祝你生日快樂，祝你生日快樂，祝你生日快樂…這一個生日、下一個生日、下下個生日，希望我都能為你唱起這首歌。",
+      "zh-cn": "今天是个特别的日子，是属于你的纪念日，所以…祝你生日快乐，祝你生日快乐，祝你生日快乐…这一个生日、下一个生日、下下个生日，希望我都能为你唱起这首歌。",
+      "ja": "今日は特別な日、漂泊者さんの記念日ですから…ゴホン…\n「Happy Birthday to you\nHappy Birthday to you\nHappy Birthday dear 漂泊者さん\nHappy Birthday to you」…次の誕生日も、次の次の誕生日も、漂泊者さんにこの歌を歌ってあげたいと思います。",
+      "ko": "오늘은 특별한 날이에요! 당신만의 기념일이죠~ 그래서... 크흠... 생일 축하합니다~ 생일 축하합니다... 오늘, 다음, 다다음 생일 모두 당신을 위해 이 노래를 불렀으면 좋겠어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140214,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "Buoyant and languid... where will the wind take you?",
+      "zh-tw": "輕飄飄、慢悠悠…你會飄向哪裡?",
+      "zh-cn": "轻飘飘、慢悠悠…你会飘向哪里?",
+      "ja": "ひらりと、ふんわりと…どこへ漂って行くのでしょうか？",
+      "ko": "살랑살랑, 나긋하게... 어디로 날아가나요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140215,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "♪~♪...",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140216,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "With every meeting... comes the inevitable parting. Let's not dwell on it.",
+      "zh-tw": "聚散有時，不用太介懷。",
+      "zh-cn": "聚散有时，不用太介怀。",
+      "ja": "すべての出会いに別れの時はいつか来ます。でも心配はいりませんよ。",
+      "ko": "만남과 이별에, 미련 두지 말아요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140217,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "I am Yangyang, a temporary Outrider of the Midnight Rangers, responsible for detecting and investigating anomalies. The Streams have guided me to you. I have a feeling we'll be companions for many moons to come.",
+      "zh-tw": "我叫秧秧，夜歸下屬臨時踏白，負責調查發生的異常。萬事萬物，凡是暴露在流息中的，我都能有所感知。所以遇到什麼不對勁的，不要自己硬扛，第一時間告訴我，好嗎？",
+      "zh-cn": "我叫秧秧，夜归下属临时踏白，负责调查发生的异常。万事万物，凡是暴露在流息中的，我都能有所感知。所以遇到什么不对劲的，不要自己硬扛，第一时间告诉我，好吗？",
+      "ja": "秧秧、夜帰に所属する予備役の踏白です。異変に対する調査を担当しています。流れ息の導きで漂泊者さんと出会えました。長いご縁となる予感…これからよろしくお願いします。",
+      "ko": "야귀 소속 행정부대의 임시 일원이 된 양양이라고 해요. 조사 중 발생하는 이상 현상을 감지하는 역할을 하고 있답니다. 바람의 흐름이 절 당신에게 인도했어요... 앞으로 오랫동안 동반자로써 여행을 할 거라는 예감이 드네요! 잘 부탁드려요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140254,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "The Streams have guided me to you. I have a feeling we'll be companions for many moons to come.",
+      "zh-tw": "流息指引我們相遇……我有預感，我們會成為彼此的旅伴。",
+      "zh-cn": "流息指引我们相遇……我有预感，我们会成为彼此的旅伴。",
+      "ja": "流れ息を頼りにここまで来ました。……これからの旅は、共に参りましょう。",
+      "ko": "「숨결」이 인도해 줬네요... 좋은 동반자가 될 것 같은 느낌이에요."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140218,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "Let's reach farther destinations together.",
+      "zh-tw": "一起抵達更遠的地方吧。",
+      "zh-cn": "一起抵达更远的地方吧。",
+      "ja": "共に参りましょう。もっと遠くへ。",
+      "ko": "함께 더 먼 곳으로 떠나요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140219,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "The skylark's song is about to sound.",
+      "zh-tw": "雲雀的歌，即將唱響。",
+      "zh-cn": "云雀的歌，即将唱响。",
+      "ja": "雲雀の歌声が響く。",
+      "ko": "종달새의 노래가 곧 울려 퍼질 거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140220,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "I will do my best to help everyone.",
+      "zh-tw": "我會盡我所能，成為大家的慰藉。",
+      "zh-cn": "我会尽我所能，成为大家的慰藉。",
+      "ja": "できる限りみんなの助けになるよう頑張ります。",
+      "ko": "최선을 다해 모두를 돌봐줄게요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140221,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "The Streams are getting louder. What do they have to tell me?",
+      "zh-tw": "流息越發強烈，它……想告訴我什麼呢？",
+      "zh-cn": "流息越发强烈，它……想告诉我什么呢？",
+      "ja": "流れ息がより強烈になりました…果たして何を伝えたかったのでしょうか？",
+      "ko": "흐름이 점점 강렬해지고 있어요! 그는… 무엇을 알려주려는 걸까요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140222,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "I've never felt such strength in me. It's all thanks to you, isn't it? I am forever grateful, Rover, for everything you've done for me.",
+      "zh-tw": "我從沒感受過這樣充盈的力量……是因為你，對嗎？謝謝你，漂泊者。謝謝你……為我所做的一切。",
+      "zh-cn": "我从没感受过这样充盈的力量……是因为你，对吗？谢谢你，漂泊者。谢谢你……为我所做的一切。",
+      "ja": "今までこのような体を満たす力を体感したことがありません…漂泊者さんのおかげなのでしょうか？いままで私のために尽くしてくれたこと、お礼申しあげます、漂泊者さん。",
+      "ko": "저는 이렇게 충만한 힘을 느껴본 적이 없어요. 당신 때문인가요? 고마워요 방랑자! 저를 위해 해주신 모든 것에 감사드려요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140223,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "Streams are converging from all sides, and I stand in their midst, expecting the wind's arrival.",
+      "zh-tw": "流息從四周聚集，而我站在中心，等待著起風的時機。",
+      "zh-cn": "流息从四周聚集，而我站在中心，等待着起风的时机。",
+      "ja": "流れ息が四方から集って来ます。私はその中心で、風が舞い上がる時を待ちましょう。",
+      "ko": "「숨결」의 흐름이 사방에서 모여들고 있어요. 저는 중심에 서서 바람이 불 때를 기다리고 있어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140224,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "I dedicate my song to brilliance, braving the raging storm. The skylark in me has never soared higher into the heavens.",
+      "zh-tw": "越過風雨，向美好獻上頌歌…此時此刻，是雲雀離天空最近的時候。",
+      "zh-cn": "越过风雨，向美好献上颂歌…此时此刻，是云雀离天空最近的时候。",
+      "ja": "雨風を乗り越え、素晴らしきものに讃歌を…これが、雲雀が最も空に近い時です。",
+      "ko": "비바람을 헤치고 아름다운 찬송가를 바쳐드릴게요... 지금 이 순간은 종달새가 하늘에 가장 가까이 있을 때에요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140255,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "This is it... Rover, you have already done so much for me, I shouldn't ask for more. From now on, I want to be the one taking care of you. Please... will you let me? I hope I can be the one to embrace all that you are, and share with you all that you carry.",
+      "zh-tw": "已經夠了，漂泊者，你為我做的一切已經很多了。之後的日子，請安心待在我的身後，讓我來為你做些什麼吧？因為……我希望自己可以是那個接納你所有、分擔你所有的人。",
+      "zh-cn": "已经够了，漂泊者，你为我做的一切已经很多了。之后的日子，请安心待在我的身后，让我来为你做些什么吧？因为……我希望自己可以是那个接纳你所有、分担你所有的人。",
+      "ja": "ありがとうございます、漂泊者さん。あなたはもう十分、私に与えてくれました。これからは、私が精一杯、あなたに報いる番ですね。いつかあなたの全てを受け入れ……お互いに支え合う存在になりたいです。",
+      "ko": "정말 감사해요, 방랑자. 당신이 절 위해 많은 걸 해주셨으니까, 제가 끝까지 지켜드릴게요. 이젠 당신을 위해 무엇이든 할 수 있어요. 왜냐하면... 결심했으니까요. 당신의 모든 걸 받아들이고 함께하는 존재가 되고 싶다고..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140256,
+     "title": {
+      "en": "Aerial Attack",
+      "zh-tw": "空中攻擊",
+      "zh-cn": "空中攻击",
+      "ja": "空中攻撃",
+      "ko": "공중 공격"
+     },
+     "text": {
+      "en": "Tempest.",
+      "zh-tw": "風華繚亂。",
+      "zh-cn": "风华缭乱。",
+      "ja": "風花繚乱。",
+      "ko": "칼날의 숨결"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140225,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Precipitance.",
+      "zh-tw": "驟襲。",
+      "zh-cn": "骤袭。",
+      "ja": "急襲。",
+      "ko": "강풍의 기습"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140226,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Serenade.",
+      "zh-tw": "解意。",
+      "zh-cn": "解意。",
+      "ja": "解明。",
+      "ko": "바람의 해답"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140227,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "Deference.",
+      "zh-tw": "行止。",
+      "zh-cn": "行止。",
+      "ja": "蹤跡。",
+      "ko": "고요한 마음"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140228,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "Storm, hear my command.",
+      "zh-tw": "挾風起勢。",
+      "zh-cn": "挟风起势。",
+      "ja": "我が剣の指す先に。",
+      "ko": "흩날려라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140229,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "Let the winds roar.",
+      "zh-tw": "簌簌凌霄。",
+      "zh-cn": "簌簌凌霄。",
+      "ja": "高く舞い上がれ。",
+      "ko": "바람의 소리"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140230,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Shape the shapeless.",
+      "zh-tw": "化象有形。",
+      "zh-cn": "化象有形。",
+      "ja": "風よおこれ！",
+      "ko": "회오리의 힘을 빌려줘!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140231,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140232,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "Ugh...I'm okay.",
+      "zh-tw": "不要緊。",
+      "zh-cn": "不要紧。",
+      "ja": "っ…平気です。",
+      "ko": "흑 별거 아니에요!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140233,
+     "title": {
+      "en": "Hit: III",
+      "zh-tw": "受擊·三",
+      "zh-cn": "受击·三",
+      "ja": "ダメージ・3",
+      "ko": "피격 · Ⅲ"
+     },
+     "text": {
+      "en": "Doesn't... matter.",
+      "zh-tw": "沒…關係。",
+      "zh-cn": "没…关系。",
+      "ja": "大丈夫…です。",
+      "ko": "괜… 괜찮아요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140234,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "Don't worry.",
+      "zh-tw": "別擔心。",
+      "zh-cn": "别担心。",
+      "ja": "心配しないで。",
+      "ko": "걱정마세요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140235,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "I can... take it.",
+      "zh-tw": "還能…承受。",
+      "zh-cn": "还能…承受。",
+      "ja": "まだ…いけます。",
+      "ko": "아직... 버틸수 있어요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140236,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "I should... Give it my all...",
+      "zh-tw": "要…全力以赴。",
+      "zh-cn": "要…全力以赴。",
+      "ja": "全力を…尽くします…",
+      "ko": "전력을... 다해야 겠어요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140237,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "The wind... has stopped.",
+      "zh-tw": "風，好像停了。",
+      "zh-cn": "风，好像停了。",
+      "ja": "風が…止んでいるみたい…",
+      "ko": "하… 바람이 멈추었네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140238,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "Sorry, I didn't...",
+      "zh-tw": "抱歉，還是沒能…",
+      "zh-cn": "抱歉，还是没能…",
+      "ja": "ごめん、みんなを…",
+      "ko": "미안해요. 아직... 많이 부족한 가봐요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140239,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "Is this it... for me...",
+      "zh-tw": "只能…到這裡了。",
+      "zh-cn": "只能…到这里了。",
+      "ja": "ここまでなのですか…",
+      "ko": "여기까지인가봐요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140240,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "Please.",
+      "zh-tw": "拜託了。",
+      "zh-cn": "拜托了。",
+      "ja": "任せます。",
+      "ko": "부탁해요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140241,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "Synchronization.",
+      "zh-tw": "物我同頻。",
+      "zh-cn": "物我同频。",
+      "ja": "物我同調。",
+      "ko": "힘을 주세요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140242,
+     "title": {
+      "en": "Intro Skill",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Let me be your blade.",
+      "zh-tw": "以我為刃。",
+      "zh-cn": "以我为刃。",
+      "ja": "この身を刃に。",
+      "ko": "당신의 검이 되어"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140243,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "Against the winds.",
+      "zh-tw": "迎著風的方向——",
+      "zh-cn": "迎着风的方向——",
+      "ja": "風の吹く方へ――",
+      "ko": "바람을 따라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140244,
+     "title": {
+      "en": "Grapple",
+      "zh-tw": "鉤索",
+      "zh-cn": "钩索",
+      "ja": "鉤縄",
+      "ko": "로프"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "やっ。",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140257,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Shall we take a look?",
+      "zh-tw": "去看看嗎？",
+      "zh-cn": "去看看吗？",
+      "ja": "見に行きましょうか。",
+      "ko": "가서 확인해 볼까요?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140245,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "Speeding up.",
+      "zh-tw": "加速了喔。",
+      "zh-cn": "加速了哦。",
+      "ja": "加速します。",
+      "ko": "좀 더 빠르게"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140246,
+     "title": {
+      "en": "Wall Dash",
+      "zh-tw": "疾跑",
+      "zh-cn": "纵跑",
+      "ja": "壁走り",
+      "ko": "암벽 질주"
+     },
+     "text": {
+      "en": "Winds, lift me.",
+      "zh-tw": "踏空，起。",
+      "zh-cn": "踏空，起。",
+      "ja": "空へ、一歩。",
+      "ko": "가벼운 걸음으로!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140248,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "Something you need?",
+      "zh-tw": "裡面…有你需要的嗎？",
+      "zh-cn": "里面…有你需要的吗？",
+      "ja": "役に立ちそうなものはありますか？",
+      "ko": "안에... 필요로 하는 것이 있나요?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140258,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "This is the answer to our endeavor.",
+      "zh-tw": "努力得來的回應。",
+      "zh-cn": "努力得来的回应。",
+      "ja": "努力の賜物です。",
+      "ko": "노력 끝에 얻은 보답이네요!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140259,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "This should suffice for a while.",
+      "zh-tw": "應該夠用一陣吧？",
+      "zh-cn": "应该够用一阵吧？",
+      "ja": "しばらくは凌げるでしょう。",
+      "ko": "한동안은 충분히 쓸 수 있겠죠?"
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

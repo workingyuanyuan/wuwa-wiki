@@ -1,0 +1,5989 @@
+{
+ "ids": [
+  1105
+ ],
+ "slug": "zhezhi",
+ "names": {
+  "en": "Zhezhi",
+  "zh-tw": "折枝",
+  "zh-cn": "折枝",
+  "ja": "折枝",
+  "ko": "절지"
+ },
+ "rarity": 5,
+ "attribute": {
+  "id": 1,
+  "names": {
+   "en": "Glacio",
+   "zh-tw": "冷凝",
+   "zh-cn": "冷凝",
+   "ja": "凝縮",
+   "ko": "응결"
+  }
+ },
+ "weaponType": {
+  "id": 5,
+  "names": {
+   "en": "Rectifier",
+   "zh-tw": "音感儀",
+   "zh-cn": "音感仪",
+   "ja": "増幅器",
+   "ko": "증폭기"
+  }
+ },
+ "tags": [
+  {
+   "id": 3,
+   "names": {
+    "en": "Concerto Efficiency",
+    "zh-tw": "快速協奏",
+    "zh-cn": "快速协奏",
+    "ja": "協奏効率",
+    "ko": "빠른 협주"
+   },
+   "descriptions": {
+    "en": "Quick concerto energy regeneration",
+    "zh-tw": "擁有較高的協奏效率",
+    "zh-cn": "拥有较高的协奏效率",
+    "ja": "高い協奏効率を持つ",
+    "ko": "짧은 시간에 비교적 높은 협주 효율 보유"
+   }
+  },
+  {
+   "id": 4,
+   "names": {
+    "en": "Basic Attack DMG",
+    "zh-tw": "普攻傷害",
+    "zh-cn": "普攻伤害",
+    "ja": "通常攻撃ダメージ",
+    "ko": "일반 공격 피해"
+   },
+   "descriptions": {
+    "en": "Deals higher Basic Attack DMG",
+    "zh-tw": "普攻傷害較高",
+    "zh-cn": "普攻伤害较高",
+    "ja": "通常攻撃のダメージが高い",
+    "ko": "비교적 높은 일반 공격 피해"
+   }
+  },
+  {
+   "id": 9,
+   "names": {
+    "en": "Coordinated Attack",
+    "zh-tw": "協同攻擊",
+    "zh-cn": "协同攻击",
+    "ja": "協同攻撃",
+    "ko": "협동 공격"
+   },
+   "descriptions": {
+    "en": "Excels at Coordinated Attacks",
+    "zh-tw": "擁有較強的協同攻擊能力",
+    "zh-cn": "拥有较强的协同攻击能力",
+    "ja": "特定の状況で協同攻撃を行う",
+    "ko": "비교적 강한 협동 공격 능력 보유"
+   }
+  },
+  {
+   "id": 11,
+   "names": {
+    "en": "Resonance Liberation Regeneration",
+    "zh-tw": "共鳴解放充能",
+    "zh-cn": "共鸣解放充能",
+    "ja": "共鳴解放チャージ",
+    "ko": "공명 해방 차지"
+   },
+   "descriptions": {
+    "en": "Restores the Resonance Energy of a specific Resonator in the team",
+    "zh-tw": "可以為隊伍內特定角色回復共鳴能量",
+    "zh-cn": "可以为队伍内特定角色回复共鸣能量",
+    "ja": "特定のチームメイトの共鳴エネルギーをチャージできる",
+    "ko": "파티 내 특정 캐릭터의 공명 에너지 회복 가능"
+   }
+  },
+  {
+   "id": 18,
+   "names": {
+    "en": "Glacio DMG Amplification",
+    "zh-tw": "冷凝傷害加深",
+    "zh-cn": "冷凝伤害加深",
+    "ja": "凝縮ダメージブースト",
+    "ko": "응결 피해 부스트"
+   },
+   "descriptions": {
+    "en": "Provides Glacio DMG Amplification for a specific Resonator in the team",
+    "zh-tw": "可以使隊伍中特定角色冷凝傷害加深",
+    "zh-cn": "可以使队伍中特定角色冷凝伤害加深",
+    "ja": "特定のチームメイトに凝縮ダメージブースト効果を付与する",
+    "ko": "파티 내 특정 캐릭터의 응결 피해 부스트 가능"
+   }
+  },
+  {
+   "id": 22,
+   "names": {
+    "en": "Resonance Skill DMG Amplification",
+    "zh-tw": "共鳴技能傷害加深",
+    "zh-cn": "共鸣技能伤害加深",
+    "ja": "共鳴スキルダメージブースト",
+    "ko": "공명 스킬 피해 부스트"
+   },
+   "descriptions": {
+    "en": "Provides Resonance Skill DMG Amplification for a specific Resonator in the team",
+    "zh-tw": "可以使隊伍中特定角色共鳴技能傷害加深",
+    "zh-cn": "可以使队伍中特定角色共鸣技能伤害加深",
+    "ja": "特定のチームメイトに共鳴スキルダメージブースト効果を付与する",
+    "ko": "파티 내 특정 캐릭터의 공명 스킬 피해 부스트 가능"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 980,
+      "shown": "980"
+     },
+     "Atk": {
+      "value": 30,
+      "shown": "30"
+     },
+     "Def": {
+      "value": 98,
+      "shown": "98"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 2549.078,
+      "shown": "2549"
+     },
+     "Atk": {
+      "value": 78.033,
+      "shown": "78"
+     },
+     "Def": {
+      "value": 251.419,
+      "shown": "251"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 3202.346,
+      "shown": "3202"
+     },
+     "Atk": {
+      "value": 100.533,
+      "shown": "100"
+     },
+     "Def": {
+      "value": 314.9328,
+      "shown": "314"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 4854.038,
+      "shown": "4854"
+     },
+     "Atk": {
+      "value": 151.095,
+      "shown": "151"
+     },
+     "Def": {
+      "value": 476.4368,
+      "shown": "476"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 5507.404,
+      "shown": "5507"
+     },
+     "Atk": {
+      "value": 173.595,
+      "shown": "173"
+     },
+     "Def": {
+      "value": 539.9506,
+      "shown": "539"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 6333.25,
+      "shown": "6333"
+     },
+     "Atk": {
+      "value": 198.876,
+      "shown": "198"
+     },
+     "Def": {
+      "value": 620.7026,
+      "shown": "620"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6986.616,
+      "shown": "6986"
+     },
+     "Atk": {
+      "value": 221.376,
+      "shown": "221"
+     },
+     "Def": {
+      "value": 684.2164,
+      "shown": "684"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 7812.462,
+      "shown": "7812"
+     },
+     "Atk": {
+      "value": 246.657,
+      "shown": "246"
+     },
+     "Def": {
+      "value": 764.9684,
+      "shown": "764"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 8465.73,
+      "shown": "8465"
+     },
+     "Atk": {
+      "value": 269.157,
+      "shown": "269"
+     },
+     "Def": {
+      "value": 828.492,
+      "shown": "828"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 9291.576,
+      "shown": "9291"
+     },
+     "Atk": {
+      "value": 294.438,
+      "shown": "294"
+     },
+     "Def": {
+      "value": 909.2342,
+      "shown": "909"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 9944.942,
+      "shown": "9944"
+     },
+     "Atk": {
+      "value": 309.438,
+      "shown": "309"
+     },
+     "Def": {
+      "value": 972.7578,
+      "shown": "972"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 10770.788,
+      "shown": "10770"
+     },
+     "Atk": {
+      "value": 334.719,
+      "shown": "334"
+     },
+     "Def": {
+      "value": 1053.5098,
+      "shown": "1053"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 11424.154,
+      "shown": "11424"
+     },
+     "Atk": {
+      "value": 349.719,
+      "shown": "349"
+     },
+     "Def": {
+      "value": 1117.0236,
+      "shown": "1117"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 12250,
+      "shown": "12250"
+     },
+     "Atk": {
+      "value": 375,
+      "shown": "375"
+     },
+     "Def": {
+      "value": 1197.7756,
+      "shown": "1197"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100021,
+     "names": {
+      "en": "LF Howler Core",
+      "zh-tw": "低頻嘯叫聲核",
+      "zh-cn": "低频啸叫声核",
+      "ja": "低音・叫び音核",
+      "ko": "저주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400074,
+     "names": {
+      "en": "Sound-Keeping Tacet Core",
+      "zh-tw": "留音聲核",
+      "zh-cn": "留音声核",
+      "ja": "留声音核",
+      "ko": "음향의 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 42300050,
+     "names": {
+      "en": "Lanternberry",
+      "zh-tw": "燈籠果",
+      "zh-cn": "灯笼果",
+      "ja": "灯籠菓（ブドウホオズキ）",
+      "ko": "등롱초"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100022,
+     "names": {
+      "en": "MF Howler Core",
+      "zh-tw": "中頻嘯叫聲核",
+      "zh-cn": "中频啸叫声核",
+      "ja": "中音・叫び音核",
+      "ko": "중주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400074,
+     "names": {
+      "en": "Sound-Keeping Tacet Core",
+      "zh-tw": "留音聲核",
+      "zh-cn": "留音声核",
+      "ja": "留声音核",
+      "ko": "음향의 성핵"
+     },
+     "count": 6
+    },
+    {
+     "id": 42300050,
+     "names": {
+      "en": "Lanternberry",
+      "zh-tw": "燈籠果",
+      "zh-cn": "灯笼果",
+      "ja": "灯籠菓（ブドウホオズキ）",
+      "ko": "등롱초"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100022,
+     "names": {
+      "en": "MF Howler Core",
+      "zh-tw": "中頻嘯叫聲核",
+      "zh-cn": "中频啸叫声核",
+      "ja": "中音・叫び音核",
+      "ko": "중주파수 포효 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400074,
+     "names": {
+      "en": "Sound-Keeping Tacet Core",
+      "zh-tw": "留音聲核",
+      "zh-cn": "留音声核",
+      "ja": "留声音核",
+      "ko": "음향의 성핵"
+     },
+     "count": 9
+    },
+    {
+     "id": 42300050,
+     "names": {
+      "en": "Lanternberry",
+      "zh-tw": "燈籠果",
+      "zh-cn": "灯笼果",
+      "ja": "灯籠菓（ブドウホオズキ）",
+      "ko": "등롱초"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400074,
+     "names": {
+      "en": "Sound-Keeping Tacet Core",
+      "zh-tw": "留音聲核",
+      "zh-cn": "留音声核",
+      "ja": "留声音核",
+      "ko": "음향의 성핵"
+     },
+     "count": 12
+    },
+    {
+     "id": 42300050,
+     "names": {
+      "en": "Lanternberry",
+      "zh-tw": "燈籠果",
+      "zh-cn": "灯笼果",
+      "ja": "灯籠菓（ブドウホオズキ）",
+      "ko": "등롱초"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400074,
+     "names": {
+      "en": "Sound-Keeping Tacet Core",
+      "zh-tw": "留音聲核",
+      "zh-cn": "留音声核",
+      "ja": "留声音核",
+      "ko": "음향의 성핵"
+     },
+     "count": 16
+    },
+    {
+     "id": 42300050,
+     "names": {
+      "en": "Lanternberry",
+      "zh-tw": "燈籠果",
+      "zh-cn": "灯笼果",
+      "ja": "灯籠菓（ブドウホオズキ）",
+      "ko": "등롱초"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1002201,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Dimming Brush",
+    "zh-tw": "輕雲淡墨",
+    "zh-cn": "轻云淡墨",
+    "ja": "軽雲淡墨",
+    "ko": "수묵담채화"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nPerform up to 3 consecutive attacks, dealing Glacio DMG.\n\nHeavy Attack\nConsume STA to perform an attack, dealing Glacio DMG.\nHeavy Attack does not reset the Basic Attack cycle.\n\nMid-air Attack\nConsume STA to perform up to 2 consecutive attacks while in mid-air, dealing Glacio DMG.\n\nDodge Counter\nUse Basic Attack after a successful Dodge to attack the target, dealing Glacio DMG.",
+    "zh-tw": "普攻\n進行最多3段的連續攻擊，造成冷凝傷害。\n\n重擊\n消耗耐力攻擊目標，造成冷凝傷害。\n重擊不會打斷普攻段數。\n\n空中攻擊\n消耗耐力在空中進行最多2段的連續攻擊，造成冷凝傷害。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成冷凝傷害。",
+    "zh-cn": "普攻\n进行最多3段的连续攻击，造成冷凝伤害。\n\n重击\n消耗耐力攻击目标，造成冷凝伤害。\n重击不会打断普攻段数。\n\n空中攻击\n消耗耐力在空中进行最多2段的连续攻击，造成冷凝伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成冷凝伤害。",
+    "ja": "通常攻撃\n最大3段の連続攻撃を行い、凝縮ダメージを与える。\n\n重撃\nスタミナを消費し、凝縮ダメージを与える。\n通常攻撃の段数カウントは重撃にリセットされない。\n\n空中攻撃\nスタミナを消費し、空中で最大2段の連続攻撃を行い、凝縮ダメージを与える。\n\n回避反撃\n回避成功直後に、通常攻撃を行うと、敵を攻撃して凝縮ダメージを与える。",
+    "ko": "일반 공격\n최대 3단 연속 공격을 가하여 응결 피해를 입힌다.\n\n강공격\n스태미나를 소모하여 목표를 공격하고 응결 피해를 입힌다.\n강공격은 일반 공격 단수를 중단시키지 않는다.\n\n공중 공격\n스태미나를 소모하여 공중에서 최대 2단 연속 공격을 가하고 응결 피해를 입힌다.\n\n회피 반격\n회피 성공 후 일정 시간 내에 일반 공격을 짧게 누르면 목표를 공격하여 응결 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Glacio DMG.\n\nHeavy Attack\nConsume STA to deal Glacio DMG.\n\nMid-air Attack\nConsume STA to deal Glacio DMG.\n\nDodge Counter\nDeal Glacio DMG.",
+    "zh-tw": "普攻\n造成冷凝傷害。\n\n重擊\n消耗耐力，造成冷凝傷害。\n\n空中攻擊\n消耗耐力，造成冷凝傷害。\n\n閃避反擊\n造成冷凝傷害。",
+    "zh-cn": "普攻\n造成冷凝伤害。\n\n重击\n消耗耐力，造成冷凝伤害。\n\n空中攻击\n消耗耐力，造成冷凝伤害。\n\n闪避反击\n造成冷凝伤害。",
+    "ja": "通常攻撃\n凝縮ダメージを与える。\n\n重撃\nスタミナを消費して凝縮ダメージを与える。\n\n空中攻撃\nスタミナを消費して凝縮ダメージを与える。\n\n回避反撃\n凝縮ダメージを与える。",
+    "ko": "일반 공격\n응결 피해를 입힌다.\n\n강공격\n스태미나를 소모하여 응결 피해를 입힌다.\n\n공중 공격\n스태미나를 소모하여 응결 피해를 입힌다.\n\n회피 반격\n응결 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "21.00%*2",
+      "22.73%*2",
+      "24.45%*2",
+      "26.86%*2",
+      "28.58%*2",
+      "30.56%*2",
+      "33.32%*2",
+      "36.07%*2",
+      "38.83%*2",
+      "41.76%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "10.34%*5",
+      "11.18%*5",
+      "12.03%*5",
+      "13.22%*5",
+      "14.06%*5",
+      "15.04%*5",
+      "16.39%*5",
+      "17.75%*5",
+      "19.11%*5",
+      "20.55%*5"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "67.20%",
+      "72.72%",
+      "78.23%",
+      "85.94%",
+      "91.45%",
+      "97.79%",
+      "106.60%",
+      "115.42%",
+      "124.24%",
+      "133.61%"
+     ]
+    },
+    {
+     "label": {
+      "en": "HA DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "56.70%",
+      "61.35%",
+      "66.00%",
+      "72.51%",
+      "77.16%",
+      "82.50%",
+      "89.94%",
+      "97.38%",
+      "104.82%",
+      "112.72%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack DMG",
+      "zh-tw": "空中攻擊傷害",
+      "zh-cn": "空中攻击伤害",
+      "ja": "空中攻撃ダメージ",
+      "ko": "공중 공격 피해"
+     },
+     "values": [
+      "12.55%*5+52.70%",
+      "13.58%*5+57.03%",
+      "14.61%*5+61.35%",
+      "16.05%*5+67.40%",
+      "17.08%*5+71.72%",
+      "18.26%*5+76.69%",
+      "19.91%*5+83.60%",
+      "21.55%*5+90.52%",
+      "23.20%*5+97.43%",
+      "24.95%*5+104.78%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "14.62%*5",
+      "15.82%*5",
+      "17.02%*5",
+      "18.70%*5",
+      "19.90%*5",
+      "21.28%*5",
+      "23.20%*5",
+      "25.11%*5",
+      "27.03%*5",
+      "29.07%*5"
+     ]
+    },
+    {
+     "label": {
+      "en": "HA STA Cost",
+      "zh-tw": "重擊耐力消耗",
+      "zh-cn": "重击耐力消耗",
+      "ja": "重撃スタミナ消費",
+      "ko": "강공격 스태미나 소모"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊耐力消耗",
+      "zh-cn": "空中攻击耐力消耗",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "5+25",
+      "5+25",
+      "5+25",
+      "5+25",
+      "5+25",
+      "5+25",
+      "5+25",
+      "5+25",
+      "5+25",
+      "5+25"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002202,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Manifestation",
+    "zh-tw": "以形寫神",
+    "zh-cn": "以形写神",
+    "ja": "形を以て韻を為す",
+    "ko": "무형의 형상화"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Deal Glacio DMG. If Afflatus is no less than 60, consume 60 Afflatus to summon Phatasmic Imprint - Left and Phantasmic Imprint - Right.\n-Press the button on the ground to summon the Phantasmic Imprints on the ground.\n-Hold the button on the ground or press the button in mid-air to summon the Phantasmic Imprints in mid-air.",
+    "zh-tw": "造成冷凝傷害。若折枝至少擁有60點【靈韻】，則會消耗60點【靈韻】，召喚鶴影·左以及鶴影·右。\n·在地面短按時，鶴影會召喚在地面。\n·在地面長按或空中短按時，鶴影會召喚在空中。",
+    "zh-cn": "造成冷凝伤害。若折枝至少拥有60点【灵韵】，则会消耗60点【灵韵】，召唤鹤影·左以及鹤影·右。\n·在地面短按时，鹤影会召唤在地面。\n·在地面长按或空中短按时，鹤影会召唤在空中。",
+    "ja": "凝縮ダメージを与える。折枝の所持する【神韻】が60Pt以上の場合、【神韻】を60Pt消費して鶴影・左と鶴影・右を召喚する。\n·地面で短押しすると、鶴影を地面に召喚する。\n·地面で長押しまたは空中で短押しすると、鶴影を空中に召喚する。",
+    "ko": "응결 피해를 입힌다. 절지가 60pt 이상의 「영감」을 보유하면 「영감」 60pt를 소모하여 두루미의 그림자 · 좌 및 두루미의 그림자 · 우를 소환한다.\n· 지상에서 짧게 누르면 지상에 두루미의 그림자가 소환된다.\n· 지상에서 길게 누르거나 공중에서 짧게 누르면 공중에 두루미의 그림자가 소환된다"
+   },
+   "summary": {
+    "en": "Deal Glacio DMG. If Zhezhi has at least 60 Afflatus, consume 60 Afflatus to summon 2 Phantasmic Imprints.",
+    "zh-tw": "造成冷凝傷害。若折枝至少擁有60點【靈韻】，則會消耗60點【靈韻】，召喚2個鶴影",
+    "zh-cn": "造成冷凝伤害。若折枝至少拥有60点【灵韵】，则会消耗60点【灵韵】，召唤2个鹤影",
+    "ja": "凝縮ダメージを与える。折枝の所持する【神韻】が60Pt以上の場合、【神韻】を60Pt消費して鶴影を2つ召喚する。",
+    "ko": "응결 피해를 입힌다. 절지가 60pt 이상의 「영감」을 보유하면 「영감」 60pt를 소모하여 두루미의 그림자 2개를 소환한다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Press DMG",
+      "zh-tw": "短按技能傷害",
+      "zh-cn": "短按技能伤害",
+      "ja": "短押しスキルダメージ",
+      "ko": "짧게 누르기 스킬 피해"
+     },
+     "values": [
+      "49.50%*3",
+      "53.56%*3",
+      "57.62%*3",
+      "63.31%*3",
+      "67.36%*3",
+      "72.03%*3",
+      "78.53%*3",
+      "85.02%*3",
+      "91.52%*3",
+      "98.42%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Hold DMG",
+      "zh-tw": "長按技能傷害",
+      "zh-cn": "长按技能伤害",
+      "ja": "長押しスキルダメージ",
+      "ko": "길게 누르기 스킬 피해"
+     },
+     "values": [
+      "49.50%*3",
+      "53.56%*3",
+      "57.62%*3",
+      "63.31%*3",
+      "67.36%*3",
+      "72.03%*3",
+      "78.53%*3",
+      "85.02%*3",
+      "91.52%*3",
+      "98.42%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Press DMG",
+      "zh-tw": "空中短按傷害",
+      "zh-cn": "空中短按伤害",
+      "ja": "空中短押しダメージ",
+      "ko": "공중에서 짧게 누르기 피해"
+     },
+     "values": [
+      "49.50%*3",
+      "53.56%*3",
+      "57.62%*3",
+      "63.31%*3",
+      "67.36%*3",
+      "72.03%*3",
+      "78.53%*3",
+      "85.02%*3",
+      "91.52%*3",
+      "98.42%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "6s",
+       "zh-tw": "6秒",
+       "zh-cn": "6秒",
+       "ja": "6秒",
+       "ko": "6초"
+      },
+      {
+       "en": "6s",
+       "zh-tw": "6秒",
+       "zh-cn": "6秒",
+       "ja": "6秒",
+       "ko": "6초"
+      },
+      {
+       "en": "6s",
+       "zh-tw": "6秒",
+       "zh-cn": "6秒",
+       "ja": "6秒",
+       "ko": "6초"
+      },
+      {
+       "en": "6s",
+       "zh-tw": "6秒",
+       "zh-cn": "6秒",
+       "ja": "6秒",
+       "ko": "6초"
+      },
+      {
+       "en": "6s",
+       "zh-tw": "6秒",
+       "zh-cn": "6秒",
+       "ja": "6秒",
+       "ko": "6초"
+      },
+      {
+       "en": "6s",
+       "zh-tw": "6秒",
+       "zh-cn": "6秒",
+       "ja": "6秒",
+       "ko": "6초"
+      },
+      {
+       "en": "6s",
+       "zh-tw": "6秒",
+       "zh-cn": "6秒",
+       "ja": "6秒",
+       "ko": "6초"
+      },
+      {
+       "en": "6s",
+       "zh-tw": "6秒",
+       "zh-cn": "6秒",
+       "ja": "6秒",
+       "ko": "6초"
+      },
+      {
+       "en": "6s",
+       "zh-tw": "6秒",
+       "zh-cn": "6秒",
+       "ja": "6秒",
+       "ko": "6초"
+      },
+      {
+       "en": "6s",
+       "zh-tw": "6秒",
+       "zh-cn": "6秒",
+       "ja": "6秒",
+       "ko": "6초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Press Concerto Regen",
+      "zh-tw": "短按回復協奏能量",
+      "zh-cn": "短按回复协奏能量",
+      "ja": "短押しで協奏エネルギー獲得",
+      "ko": "짧게 누르기로 회복하는 협주 에너지"
+     },
+     "values": [
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8"
+     ]
+    },
+    {
+     "label": {
+      "en": "Hold Concerto Regen",
+      "zh-tw": "長按回復協奏能量",
+      "zh-cn": "长按回复协奏能量",
+      "ja": "長押しで協奏エネルギー獲得",
+      "ko": "길게 누르기로 회복하는 협주 에너지"
+     },
+     "values": [
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Press Concerto Regen",
+      "zh-tw": "空中短按回復協奏能量",
+      "zh-cn": "空中短按回复协奏能量",
+      "ja": "空中短押し協奏エネルギー獲得",
+      "ko": "공중에서 짧게 누르기로 회복하는 협주 에너지"
+     },
+     "values": [
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002203,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Living Canvas",
+    "zh-tw": "虛實境趣",
+    "zh-cn": "虚实境趣",
+    "ja": "虚実の雅趣",
+    "ko": "상상과 현실"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Summon Inklit Spirits for assistance.\nCan be cast in mid-air.\n\nInklit Spirit\nWhen the active Resonator deals DMG, an Inklit Spirit will be summoned to perform a Coordinated Attack, dealing Glacio DMG, considered as Basic Attack DMG.\n-For 3s after dealing DMG, 1 Inklit Spirit is summoned per second. This effect can trigger once per second. Damage dealt by an Inklit Spirit does not trigger this effect.\n-Up to 1 Inklit Spirit can be summoned every second, and up to 21 in total.\n-This effect lasts for 30s, or until max Inklit Spirits are summoned.",
+    "zh-tw": "折枝召喚墨鶴協助戰鬥。\n可以在空中施放。\n\n墨鶴\n隊伍中在場角色造成傷害時，會召喚墨鶴對目標進行協同攻擊，造成冷凝傷害，此次傷害為普攻傷害。\n·造成傷害的接下來3秒內，每秒可召喚1隻墨鶴，該效果每秒可觸發1次。墨鶴造成的傷害不會觸發該效果。\n·墨鶴每秒最多召喚1隻，共可召喚21隻。\n·效果持續30秒，或持續至墨鶴達到最大召喚數。",
+    "zh-cn": "折枝召唤墨鹤协助战斗。\n可以在空中施放。\n\n墨鹤\n队伍中在场角色造成伤害时，会召唤墨鹤对目标进行协同攻击，造成冷凝伤害，此次伤害为普攻伤害。\n·造成伤害的接下来3秒内，每秒可召唤1只墨鹤，该效果每秒可触发1次。墨鹤造成的伤害不会触发该效果。\n·墨鹤每秒最多召唤1只，共可召唤21只。\n·效果持续30秒，或持续至墨鹤达到最大召唤数。",
+    "ja": "折枝が墨鶴を召喚して協同攻撃を行わせる。\n空中で発動可能。\n\n墨鶴\nフィールド上のチーム内キャラがダメージを与えると、墨鶴が召喚され、協同攻撃で敵に凝縮ダメージを与える。このダメージは通常攻撃ダメージと見なされる。\n·ダメージを与えた後3秒間、1秒ごとに最大墨鶴を1羽召喚できる。この効果は1秒ごとに1回発動可能、墨鶴によるダメージには発動されない。\n·墨鶴は1秒ごとに最大1羽召喚でき、合計21羽召喚可能。\n·この効果は30秒間持続、墨鶴の最大召喚数に達した場合、この効果は消える。",
+    "ko": "절지가 재두루미를 소환하여 전투를 지원한다.\n공중 발동이 가능하다.\n\n재두루미\n파티 내의 출전 캐릭터가 피해를 입힐 경우, 재두루미를 소환하여 목표에게 협동 공격을 가하고 응결 피해를 입히며, 해당 피해는 일반 공격 피해로 적용된다.\n· 피해를 입힌 후 3초 내에 초당 재두루미 1마리를 소환할 수 있으며, 해당 효과는 초당 1회 발생할 수 있다. 재두루미가 입힌 피해는 해당 효과를 발생시키지 않는다.\n· 재두루미는 초당 최대 1마리까지 소환할 수 있으며, 누적 21마리를 소환할 수 있다.\n· 해당 효과는 30초간 지속되거나, 재두루미가 소환 가능한 수량에 도달할 때까지 지속된다"
+   },
+   "summary": {
+    "en": "Summon Inklit Spirits for assistance.\n\nInklit Spirit\nWhen the Resonator on the field deals damage, an Inklit Spirit is summoned to perform a Coordinated Attack, dealing Glacio DMG.",
+    "zh-tw": "折枝召喚墨鶴協助戰鬥。\n\n墨鶴\n隊伍中在場角色造成傷害時，會召喚墨鶴對目標進行協同攻擊，造成冷凝傷害。",
+    "zh-cn": "折枝召唤墨鹤协助战斗。\n\n墨鹤\n队伍中在场角色造成伤害时，会召唤墨鹤对目标进行协同攻击，造成冷凝伤害。",
+    "ja": "折枝が墨鶴を召喚して協同攻撃を行わせる。\n\n墨鶴\nフィールド上のチーム内キャラがダメージを与えると墨鶴が召喚され、協同攻撃で敵に凝縮ダメージを与える。",
+    "ko": "절지가 재두루미를 소환하여 전투를 지원한다.\n공중 발동이 가능하다.\n\n재두루미\n파티 내의 출전 캐릭터가 피해를 입힐 경우, 재두루미를 소환하여 목표에게 협동 공격을 가하고 응결 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Inklit Spirit DMG",
+      "zh-tw": "墨鶴傷害",
+      "zh-cn": "墨鹤伤害",
+      "ja": "墨鶴ダメージ",
+      "ko": "재두루미 피해"
+     },
+     "values": [
+      "32.80%",
+      "35.49%",
+      "38.18%",
+      "41.95%",
+      "44.64%",
+      "47.73%",
+      "52.04%",
+      "56.34%",
+      "60.64%",
+      "65.21%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002204,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Calligrapher's Touch",
+    "zh-tw": "揮毫",
+    "zh-cn": "挥毫",
+    "ja": "揮毫",
+    "ko": "일필휘지"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When casting Resonance Skill Stroke of Genius or Resonance Skill Creation's Zenith, ATK is increased by 6% for 27s. This can be stacked up to 3 time(s).",
+    "zh-tw": "施放共鳴技能神來之筆或共鳴技能極意·神來之筆時，攻擊提升6%，可疊加3層，持續27秒。",
+    "zh-cn": "施放共鸣技能神来之笔或共鸣技能极意·神来之笔时，攻击提升6%，可叠加3层，持续27秒。",
+    "ja": "共鳴スキル神の宿りし筆または共鳴スキル極意・神の宿りし筆発動時、攻撃力が6%アップ、27秒間持続、最大3スタック。",
+    "ko": "공명 스킬 천재의 붓놀림 혹은 공명 스킬 궁극 · 천재의 붓놀림 발동 시, 공격력이 6% 증가되고, 최대 3스택 중첩이 가능하며, 27초간 지속된다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002205,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Flourish",
+    "zh-tw": "點睛",
+    "zh-cn": "点睛",
+    "ja": "点睛",
+    "ko": "화룡점정"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "After Outro Skill is cast, restore 15 Resonance Energy for the incoming Resonator.",
+    "zh-tw": "施放延奏技能後，為下一位登場角色回復15點共鳴能量。",
+    "zh-cn": "施放延奏技能后，为下一位登场角色回复15点共鸣能量。",
+    "ja": "終奏スキル発動後、次の登場キャラの共鳴エネルギーを15Ptチャージする。",
+    "ko": "반주 스킬 발동 후 다음 등장 캐릭터의 공명 에너지 15pt를 회복시킨다"
+   },
+   "coopText": {
+    "en": "When nearby Resonators in the party activate Zhezhi's Outro Skill, their Resonance Energy is regenerated by 15.",
+    "zh-tw": "附近隊伍中啟動折枝延奏技能角色回復15點共鳴能量。",
+    "zh-cn": "附近队伍中激活折枝延奏技能角色回复15点共鸣能量。",
+    "ja": "近くにいる折枝の終奏スキルを発動させたキャラは、15Ptの共鳴エネルギーを獲得する。",
+    "ko": "절지 반주 스킬을 활성화하는 파티 내 캐릭터의 공명 에너지 15pt를 회복한다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002206,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Radiant Ruin",
+    "zh-tw": "柔翰生輝",
+    "zh-cn": "柔翰生辉",
+    "ja": "燦然たる柔毫",
+    "ko": "붓끝의 빛"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Attack the target, dealing Glacio DMG.",
+    "zh-tw": "攻擊目標，造成冷凝傷害。",
+    "zh-cn": "攻击目标，造成冷凝伤害。",
+    "ja": "敵を攻撃して凝縮ダメージを与える。",
+    "ko": "목표를 공격하여 응결 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Deal Glacio DMG.",
+    "zh-tw": "造成冷凝傷害。",
+    "zh-cn": "造成冷凝伤害。",
+    "ja": "凝縮ダメージを与える。",
+    "ko": "응결 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "43.34%*3",
+      "46.89%*3",
+      "50.44%*3",
+      "55.42%*3",
+      "58.97%*3",
+      "63.06%*3",
+      "68.74%*3",
+      "74.43%*3",
+      "80.12%*3",
+      "86.16%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002207,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Ink and Wash",
+    "zh-tw": "妙筆丹青",
+    "zh-cn": "妙笔丹青",
+    "ja": "丹青の妙筆",
+    "ko": "명작의 탄생"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Phantasmic Imprint\nZhezhi may summon Phantasmic Imprints at the cost of Afflatus when casting Resonance Skill Manifestation or Heavy Attack Conjuration.\nUp to 1 of each of Phantasmic Imprint - Left, Phantasmic Imprint - Middle, and Phantasmic Imprint - Right can exist at the same time, each lasting for 15s.\n\nHeavy Attack - Conjuration\nThe 5 moves below consume STA to perform Conjuration to attack the target, dealing Glacio DMG.\n-Hold the Normal Attack button shortly after Basic Attack Stage 3.\n-Press the Normal Attack button shortly after casting Resonance Skill Manifestation.\n-Hold the Normal Attack button shortly after casting Resonance Skill Stroke of Genius or Resonance Skill Creation's Zenith.\n-Hold the Normal Attack button while in mid-air.\n-Hold the Normal Attack button after a successful Dodge.\nIf Zhezhi has at least 30 Afflatus when performing any of these, consume 30 Afflatus to summon a Phantasmic Imprint - Middle.\n\nResonance Skill - Stroke of Genius\nWhen a Phatasmic Imprint is nearby, the Resonance Skill is replaced with Stroke of Genius, which can be cast while in mid-air. When it is cast, Zhezhi will:\n-Move to the location of the Phatasmic Imprint, remove it, and then summon an Ivory Herald to attack the target, dealing Glacio DMG, considered as Basic Attack DMG. Refresh the mid-air Dodge attempts if the target Phatasmic Imprint is in mid-air.\n-Gain 1 stack of Painter's Delight, lasting for 8s and stacking up to 2 times.\n\nResonance Skill - Creation's Zenith\nWhen a Phantasmic Imprint is nearby and there are 2 stacks of Painter's Delight, Stroke of Genius is replaced with Creation's Zenith, which can be cast while in mid-air. When it is cast, Zhezhi will:\n-Lose all stacks of Painter's Delight\n-Move to the location of the Phantasmic Imprint, remove it, and then summon an Ivory Herald to attack the target, dealing greater Glacio DMG, considered as Basic Attack DMG, additionally increasing the Basic Attack DMG Bonus by 18% for 27s. Refresh the mid-air Dodge attempts if the target Phatasmic Imprint is in mid-air.\n\nAfflatus\nZhezhi can hold up to 90 Afflatus.\nNormal Attacks grant Afflatus on hit.\nCasting Intro Skill grants Afflatus.",
+    "zh-tw": "鶴影\n折枝施放共鳴技能以形寫神或重擊構形時，消耗【靈韻】可召喚鶴影。\n鶴影分為鶴影·左，鶴影·中，鶴影·右三種，每種最多存在1幅，持續15秒。\n\n重擊·構形\n進行下述5種操作時，可消耗耐力施放該技能攻擊目標，造成冷凝傷害。\n·普攻第3段後一定時間內長按普攻\n·施放共鳴技能以形寫神後一定時間內短按普攻\n·施放共鳴技能神來之筆、共鳴技能極意·神來之筆後一定時間內長按普攻\n·處於空中狀態時長按普攻\n·成功閃避後長按普攻\n若施放時折枝至少擁有30點【靈韻】，則消耗30點【靈韻】在場上召喚鶴影·中。\n\n共鳴技能·神來之筆\n折枝附近存在鶴影時，共鳴技能替換為神來之筆。 施放時：\n·移動到鶴影的位置並將它清除，然後召喚白鶴攻擊目標，造成冷凝傷害，此次傷害為普攻傷害。若移動到處於空中的鶴影，可重置空中閃避次數。\n·獲得1層【極意】，持續8秒，可疊加2層。\n·可在空中施放。\n\n共鳴技能·極意·神來之筆\n折枝附近存在鶴影，且【極意】層數為2時，神來之筆替換為極意·神來之筆。 施放時：\n·移除全部【極意】。\n·移動到鶴影的位置並將它清除，然後召喚白鶴攻擊目標，造成更高的冷凝傷害，此次傷害為普攻傷害，並且讓折枝的普攻傷害加成提升18%，持續27秒。若移動到處於空中的鶴影，可重置空中閃避次數。\n·可在空中施放。\n\n【靈韻】獲取規則\n【靈韻】上限為90點。\n常態攻擊造成傷害可回復【靈韻】。\n施放變奏技能可回復【靈韻】。",
+    "zh-cn": "鹤影\n折枝施放共鸣技能以形写神或重击构形时，消耗【灵韵】可召唤鹤影。\n鹤影分为鹤影·左，鹤影·中，鹤影·右三种，每种最多存在1幅，持续15秒。\n\n重击·构形\n进行下述5种操作时，可消耗耐力施放该技能攻击目标，造成冷凝伤害。\n·普攻第3段后一定时间内长按普攻\n·施放共鸣技能以形写神后一定时间内短按普攻\n·施放共鸣技能神来之笔、共鸣技能极意·神来之笔后一定时间内长按普攻\n·处于空中状态时长按普攻\n·成功闪避后长按普攻\n若施放时折枝至少拥有30点【灵韵】，则消耗30点【灵韵】在场上召唤鹤影·中。\n\n共鸣技能·神来之笔\n折枝附近存在鹤影时，共鸣技能替换为神来之笔。施放时：\n·移动到鹤影的位置并将它清除，然后召唤白鹤攻击目标，造成冷凝伤害，此次伤害为普攻伤害。若移动到处于空中的鹤影，可重置空中闪避次数。\n·获得1层【极意】，持续8秒，可叠加2层。\n·可在空中施放。\n\n共鸣技能·极意·神来之笔\n折枝附近存在鹤影，且【极意】层数为2时，神来之笔替换为极意·神来之笔。施放时：\n·移除全部【极意】。\n·移动到鹤影的位置并将它清除，然后召唤白鹤攻击目标，造成更高的冷凝伤害，此次伤害为普攻伤害，并且让折枝的普攻伤害加成提升18%，持续27秒。若移动到处于空中的鹤影，可重置空中闪避次数。\n·可在空中施放。\n\n【灵韵】获取规则\n【灵韵】上限为90点。\n常态攻击造成伤害可回复【灵韵】。\n施放变奏技能可回复【灵韵】。",
+    "ja": "鶴影\n共鳴スキル形を以て韻を為すまたは重撃形作り発動時、【神韻】を消費して鶴影を召喚できる。\n鶴影は鶴影・左、鶴影・中、鶴影・右の3種類あり、1種類につき1つ存在可能、15秒間持続。\n\n重撃・形作り\n下記の5種の操作を行う時、スタミナを消費してスキルを発動し、敵に凝縮ダメージを与える。\n·通常攻撃3段目発動直後に通常攻撃を長押し\n·共鳴スキル形を以て韻を為す発動直後に通常攻撃を短押し\n·共鳴スキル神の宿りし筆または極意・神の宿りし筆発動直後に通常攻撃を長押し\n·空中状態で通常攻撃を長押し\n·回避成功直後に通常攻撃を長押し\nスキル発動時、折枝の所持する【神韻】が30Pt以上の場合、【神韻】を30Pt消費して鶴影・中を召喚する。\n\n共鳴スキル・神の宿りし筆\n折枝の近くに鶴影が存在する間、共鳴スキルが神の宿りし筆に代わる。スキル発動時：\n\n·鶴影の位置に移動し、鶴影を消して白鶴を召喚し、敵に凝縮ダメージを与える。このダメージは通常攻撃ダメージと見なされる。移動の座標となる鶴影が空中にあった場合、空中回避回数はリセットされる。\n·さらに【極意】を1スタック獲得、8秒間持続、最大2スタック。\n·空中で発動可能。\n\n共鳴スキル・極意・神の宿りし筆\n折枝の近くに鶴影が存在し、かつ【極意】が2スタックの時、神の宿りし筆が極意・神の宿りし筆に代わる。発動時：\n·すべての【極意】が消える。\n·鶴影の位置に移動し、鶴影を消し白鶴を召喚して、敵により強力な凝縮ダメージを与えると同時に、折枝の通常攻撃ダメージが18%アップ、27秒間持続。このダメージは通常攻撃ダメージと見なされる。移動の座標となる鶴影が空中にあった場合、空中回避回数はリセットされる。\n·空中で発動可能。\n\n【神韻】獲得方法\n【神韻】は最大90Pt。\n基本攻撃でダメージを与えると、【神韻】を獲得。\n変奏スキルを発動すると、【神韻】を獲得。",
+    "ko": "두루미의 그림자\n절지가 공명 스킬 무형의 형상화 혹은 강공격 구성 발동 시, 「영감」을 소모하여 두루미의 그림자를 소환할 수 있다.\n두루미의 그림자는 두루미의 그림자 · 좌, 두루미의 그림자 · 중, 두루미의 그림자 · 우로 나뉘며, 각 유형은 최대 1개까지 존재할 수 있고, 15초간 지속된다.\n\n강공격 · 구성\n다음 5가지 조작을 수행할 때, 스태미나를 소모하여 해당 스킬을 발동하며, 목표에게 공격을 가하여 응결 피해를 입힐 수 있다.\n· 일반 공격 3단 발동 후 일정 시간 내에 일반 공격 길게 누르기\n· 공명 스킬 무형의 형상화 발동 후 일정 시간 내에 일반 공격 짧게 누르기\n· 공명 스킬 천재의 붓놀림, 공명 스킬 궁극 · 천재의 붓놀림 발동 후 일정 시간 내에 일반 공격 길게 누르기\n· 공중 상태일 경우 일반 공격 길게 누르기\n· 회피 성공 후 일반 공격 길게 누르기\n발동 시 절지가 30pt 이상의 「영감」을 보유하면, 「영감」 30pt를 소모하여 두루미의 그림자 · 중을 소환한다.\n\n공명 스킬 · 천재의 붓놀림\n절지의 주변에 두루미의 그림자가 있는 경우, 공명 스킬은 천재의 붓놀림으로 대체된다.\n해당 스킬 발동 시:\n· 두루미의 그림자 위치로 이동하여 두루미의 그림자를 제거한 후, 흰두루미를 소환하여 목표를 공격하고 응결 피해를 입히며, 해당 피해는 일반 공격 피해로 적용된다. 공중에 있는 두루미의 그림자 위치로 이동할 경우 공중 회피 횟수가 리셋된다.\n· 「궁극」 1스택을 획득하게 되고, 8초간 지속되며, 최대 2스택 중첩이 가능하다.\n· 공중에서 발동 가능하다.\n\n공명 스킬 · 궁극 · 천재의 붓놀림\n절지의 주변에 두루미의 그림자 가 있고 「궁극」 스택이 2스택일 경우, 천재의 붓놀림은 궁극 · 천재의 붓놀림으로 대체된다.\n해당 스킬 발동 시:\n· 궁극이 모두 제거된다.\n· 두루미의 그림자 위치로 이동하여 두루미의 그림자를 제거한 후, 흰두루미를 소환하여 목표를 공격하여 더 높은 피해량의 응결 피해를 입히며, 해당 피해는 일반 공격 피해로 적용된다. 동시에 절지의 일반 공격 피해 보너스를 18% 증가시키며, 27초간 지속된다. 공중에 있는 두루미의 그림자 위치로 이동할 경우 공중 회피 횟수가 리셋된다.\n· 공중에서 발동 가능하다.\n\n「영감」 획득 규칙\n「영감」 최대 누적 가능: 90pt\n기본 공격으로 피해를 입힐 시 「영감」을 회복할 수 있다.\n변주 스킬 발동 시 「영감」을 회복할 수 있다"
+   },
+   "summary": {
+    "en": "Phantasmic Imprint\nZhezhi consumes Afflatus to summon Phantasmic Imprints when casting Resonance Skill Manifestation or Heavy Attack Conjuration.\n\nHeavy Attack - Conjuration\nThe 5 moves below consume STA to perform Conjuration, dealing Glacio DMG.\n- Holding Basic Attack after Basic Attack 3.\n- Using Basic Attack after casting Resonance Skill Manifestation.\n- Holding Basic Attack after casting Resonance Skill Stroke of Genius or Resonance Skill Creation's Zenith.\n- Holding Basic Attack while in mid-air.\n- Holding Basic Attack after a successful Dodge.\nIf Zhezhi has at least 30 Afflatus when performing any of these, 30 Afflatus is consumed to summon a Phantasmic Imprint - Middle.\n\nResonance Skill - Stroke of Genius\nWhen any Phantasmic Imprint is on the field, Zhezhi's Resonance Skill becomes Stroke of Genius. When it is cast, Zhezhi deals Glacio DMG and gains 1 stack of Painter's Delight.\n\nResonance Skill - Creation's Zenith\nWhen any Phantasmic Imprint is on the field and there are 2 stacks of Painter's Delight, Stroke of Genius becomes Creation's Zenith. When cast, Zhezhi deals greater Glacio DMG, and her Basic Attack DMG Bonus is increased.\n\n\nAfflatus\nZhezhi can hold up to 90 Afflatus.\nZhezhi gains Afflatus through Normal Attack and Intro Skill.",
+    "zh-tw": "鶴影\n折枝施放共鳴技能以形寫神或重擊構形時，消耗【靈韻】可召喚鶴影。\n\n重擊·構形\n進行下述5種操作時，可消耗耐力，造成冷凝傷害。\n·普攻第3段後一定時間內長按普攻\n·施放共鳴技能以形寫神後一定時間內短按普攻\n·施放共鳴技能神來之筆、共鳴技能極意·神來之筆後一定時間內長按普攻\n·處於空中狀態時長按普攻\n·成功閃避後長按普攻\n若施放時折枝至少擁有30點【靈韻】，則消耗30點【靈韻】在場上召喚鶴影·中。\n\n共鳴技能·神來之筆\n存在鶴影時，共鳴技能替換為神來之筆。施放時：\n·造成冷凝傷害。\n·獲得1層【極意】。\n\n共鳴技能·極意·神來之筆\n存在鶴影，且【極意】層數為2時，神來之筆替換為極意·神來之筆。施放時：\n·造成更高的冷凝傷害，並使折枝普攻傷害加成提升。\n\n\n【靈韻】獲取規則\n【靈韻】上限為90點。\n【靈韻】的獲取途徑：常態攻擊、變奏技能。",
+    "zh-cn": "鹤影\n折枝施放共鸣技能以形写神或重击构形时，消耗【灵韵】可召唤鹤影。\n\n重击·构形\n进行下述5种操作时，可消耗耐力，造成冷凝伤害。\n·普攻第3段后一定时间内长按普攻\n·施放共鸣技能以形写神后一定时间内短按普攻\n·施放共鸣技能神来之笔、共鸣技能极意·神来之笔后一定时间内长按普攻\n·处于空中状态时长按普攻\n·成功闪避后长按普攻\n若施放时折枝至少拥有30点【灵韵】，则消耗30点【灵韵】在场上召唤鹤影·中。\n\n共鸣技能·神来之笔\n存在鹤影时，共鸣技能替换为神来之笔。施放时：\n·造成冷凝伤害。\n·获得1层【极意】。\n\n共鸣技能·极意·神来之笔\n存在鹤影，且【极意】层数为2时，神来之笔替换为极意·神来之笔。施放时：\n·造成更高的冷凝伤害，并使折枝普攻伤害加成提升。\n\n\n【灵韵】获取规则\n【灵韵】上限为90点。\n【灵韵】的获取途径：常态攻击、变奏技能。",
+    "ja": "鶴影\n共鳴スキル形を以て韻を為すまたは重撃形作り発動時、【神韻】を消費して鶴影を召喚できる。\n\n重撃・形作り\n下記の5種の操作を行う時、スタミナを消費して凝縮ダメージを与える。\n·通常攻撃3段目発動直後に通常攻撃を長押し\n·共鳴スキル形を以て韻を為す発動直後に通常攻撃を短押し\n·共鳴スキル神の宿りし筆または極意・神の宿りし筆発動直後に通常攻撃を長押し\n·空中状態で通常攻撃を長押し\n·回避成功直後に通常攻撃を長押し\nスキル発動時、折枝の所持する【神韻】が30Pt以上の場合、【神韻】を30Pt消費して鶴影・中を召喚する。\n\n共鳴スキル・神の宿りし筆\n鶴影が存在する間、共鳴スキルが神の宿りし筆に代わる。スキル発動時：\n·凝縮ダメージを与える。\n·【極意】を1スタック獲得。\n\n共鳴スキル・極意・神の宿りし筆\n鶴影が存在し、かつ【極意】を2スタック持つ時、神の宿りし筆が極意・神の宿りし筆に代わる。発動時：\n·より強力な凝縮ダメージを与える他、折枝の通常攻撃ダメージがアップ。\n\n【神韻】の獲得について\n【神韻】は最大90Pt。\n【神韻】獲得方法：基本攻撃、変奏スキル。",
+    "ko": "두루미의 그림자\n절지가 공명 스킬 무형의 형상화 혹은 강공격 구성 발동 시, 「영감」을 소모하여 두루미의 그림자를 소환할 수 있다.\n\n강공격 · 구성\n다음 5가지 조작을 수행할 때, 스태미나를 소모하여 응결 피해를 입힐 수 있다.\n· 일반 공격 3단 발동 후 일정 시간 내에 일반 공격 길게 누르기\n· 공명 스킬 무형의 형상화 발동 후 일정 시간 내에 일반 공격 짧게 누르기\n· 공명 스킬 천재의 붓놀림, 공명 스킬 궁극 · 천재의 붓놀림 발동 후 일정 시간 내에 일반 공격 길게 누르기\n· 공중 상태일 경우 일반 공격 길게 누르기\n· 회피 성공 후 일반 공격 길게 누르기\n발동 시 절지가 30pt 이상의 「영감」을 보유하면, 「영감」 30pt를 소모하여 두루미의 그림자 · 중을 소환한다.\n\n공명 스킬 · 천재의 붓놀림\n두루미의 그림자가 있는 경우, 공명 스킬은 천재의 붓놀림으로 대체된다.\n해당 스킬 발동 시:\n· 응결 피해를 입힌다.\n· 「궁극」 1스택을 획득한다.\n\n공명 스킬 · 궁극 · 천재의 붓놀림\n두루미의 그림자가 있고 「궁극」 스택이 2스택일 경우, 천재의 붓놀림은 궁극 · 천재의 붓놀림으로 대체된다.\n해당 스킬 발동 시:\n· 더 높은 피해량의 응결 피해를 입히며, 절지의 일반 공격 피해 보너스를 증가시킨다.\n\n\n「영감」 획득 규칙\n「영감」 최대 누적 가능: 90pt\n「영감」 획득 방법: 기본 공격, 변주 스킬"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "HA - Conjuration DMG",
+      "zh-tw": "重擊·構形傷害",
+      "zh-cn": "重击·构形伤害",
+      "ja": "重撃・形作りダメージ",
+      "ko": "강공격 · 구성 피해"
+     },
+     "values": [
+      "41.75%*3",
+      "45.18%*3",
+      "48.60%*3",
+      "53.39%*3",
+      "56.82%*3",
+      "60.76%*3",
+      "66.23%*3",
+      "71.71%*3",
+      "77.19%*3",
+      "83.01%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "HA - Conjuration STA Cost",
+      "zh-tw": "重擊·構形耐力消耗",
+      "zh-cn": "重击·构形耐力消耗",
+      "ja": "重撃・形作りスタミナ消費",
+      "ko": "강공격 · 구성 스태미나 소모"
+     },
+     "values": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stroke of Genius DMG",
+      "zh-tw": "神來之筆傷害",
+      "zh-cn": "神来之笔伤害",
+      "ja": "神の宿りし筆ダメージ",
+      "ko": "천재의 붓놀림 피해"
+     },
+     "values": [
+      "150.00%",
+      "162.30%",
+      "174.60%",
+      "191.82%",
+      "204.12%",
+      "218.27%",
+      "237.95%",
+      "257.63%",
+      "277.31%",
+      "298.22%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Creation's Zenith DMG",
+      "zh-tw": "極意·神來之筆傷害",
+      "zh-cn": "极意·神来之笔伤害",
+      "ja": "極意·神の宿りし筆ダメージ",
+      "ko": "궁극 · 천재의 붓놀림 피해"
+     },
+     "values": [
+      "60.00%*3",
+      "64.92%*3",
+      "69.84%*3",
+      "76.73%*3",
+      "81.65%*3",
+      "87.31%*3",
+      "95.18%*3",
+      "103.05%*3",
+      "110.93%*3",
+      "119.29%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stroke of Genius Concerto Regen",
+      "zh-tw": "神來之筆回復協奏能量",
+      "zh-cn": "神来之笔回复协奏能量",
+      "ja": "神の宿りし筆協奏エネルギー獲得",
+      "ko": "천재의 붓놀림으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "13",
+      "13",
+      "13",
+      "13",
+      "13",
+      "13",
+      "13",
+      "13",
+      "13",
+      "13"
+     ]
+    },
+    {
+     "label": {
+      "en": "Creation's Zenith Concerto Regen",
+      "zh-tw": "極意·神來之筆回復協奏能量",
+      "zh-cn": "极意·神来之笔回复协奏能量",
+      "ja": "極意·神の宿りし筆協奏エネルギー獲得",
+      "ko": "궁극 · 천재의 붓놀림으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "13",
+      "13",
+      "13",
+      "13",
+      "13",
+      "13",
+      "13",
+      "13",
+      "13",
+      "13"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1002208,
+   "type": 7,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Skillful Cooking",
+    "zh-tw": "巧手烹調",
+    "zh-cn": "巧手烹调",
+    "ja": "調理の達人",
+    "ko": "요리의 달인"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Has a chance to produce special dishes when cooking.",
+    "zh-tw": "當前角色烹飪時有機率產出特色料理",
+    "zh-cn": "当前角色烹饪时有概率产出特色料理",
+    "ja": "料理を作成する時、一定の確率で特別な料理を獲得できる。",
+    "ko": "현재 캐릭터가 요리할 때 일정 확률로 특색 요리를 획득할 수 있다"
+   }
+  },
+  {
+   "id": 1002209,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Carve and Draw",
+    "zh-tw": "提白",
+    "zh-cn": "提白",
+    "ja": "ハイライト",
+    "ko": "글레이징 기법"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "The incoming Resonator has their Glacio DMG Amplified by 20% and Resonance Skill DMG Amplified by 25% for 14s or until they are switched out.",
+    "zh-tw": "下一位登場角色冷凝傷害加深20%，共鳴技能傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "下一位登场角色冷凝伤害加深20%，共鸣技能伤害加深25%，效果持续14秒，若切换至其他角色则该效果提前结束。",
+    "ja": "次の登場キャラに20%の凝縮ダメージブーストと25%の共鳴スキルダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。",
+    "ko": "다음 등장 캐릭터의 응결 피해를 20% 부스트하고, 공명 스킬 피해를 25% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "summary": {
+    "en": "The incoming Resonator has their Glacio DMG Amplified by 20% and Resonance Skill DMG Amplified by 25%. Switching Resonators ends the effect.",
+    "zh-tw": "下一位登場角色冷凝傷害加深20%，共鳴技能傷害加深25%，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "下一位登场角色冷凝伤害加深20%，共鸣技能伤害加深25%，若切换至其他角色则该效果提前结束。",
+    "ja": "次の登場キャラに20%の凝縮ダメージブースト、25%の共鳴スキルダメージブーストを付与する。他のキャラに切り替えると、この効果は消える。",
+    "ko": "다음 등장 캐릭터의 응결 피해를 20% 부스트하고, 공명 스킬 피해를 25% 부스트 한다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "coopText": {
+    "en": "When nearby Resonators in the party activate Zhezhi's Outro Skill, their Glacio DMG is Amplified by 20%, and Resonance Skill DMG is Amplified by 25%, lasting for 14s or until they are switched out.",
+    "zh-tw": "附近隊伍中啟動折枝延奏技能的角色冷凝傷害加深20%，共鳴技能傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "附近队伍中激活折枝延奏技能的角色冷凝伤害加深20%，共鸣技能伤害加深25%，效果持续14秒，若切换至其他角色则该效果提前结束。",
+    "ja": "近くにいる折枝の終奏スキルを発動させたキャラに20%の凝縮ダメージブーストと25%の共鳴スキルダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。",
+    "ko": "절지 반주 스킬을 활성화하는 근처 파티 내 캐릭터의 응결 피해를 20% 부스트하고, 공명 스킬 피해를 25% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1002210,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Rectifier",
+    "zh-tw": "諧度破壞·音感儀",
+    "zh-cn": "谐度破坏·音感仪",
+    "ja": "協和破壊・増幅器",
+    "ko": "조화도 파괴 · 증폭기"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 1.20%.",
+    "zh-tw": "暴擊提升1.20%",
+    "zh-cn": "暴击提升1.20%",
+    "ja": "クリティカル率1.20%アップ",
+    "ko": "크리티컬이 1.20% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 120,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 1.20%.",
+    "zh-tw": "暴擊提升1.20%",
+    "zh-cn": "暴击提升1.20%",
+    "ja": "クリティカル率1.20%アップ",
+    "ko": "크리티컬이 1.20% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 120,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 2.80%.",
+    "zh-tw": "暴擊提升2.80%",
+    "zh-cn": "暴击提升2.80%",
+    "ja": "クリティカル率2.80%アップ",
+    "ko": "크리티컬이 2.80% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 280,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 2.80%.",
+    "zh-tw": "暴擊提升2.80%",
+    "zh-cn": "暴击提升2.80%",
+    "ja": "クリティカル率2.80%アップ",
+    "ko": "크리티컬이 2.80% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 280,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Brushwork's Finish",
+    "zh-tw": "骨法用筆",
+    "zh-cn": "骨法用笔",
+    "ja": "骨法用筆",
+    "ko": "골법용필(骨法用筆)"
+   },
+   "text": {
+    "en": "Casting Resonance Skill Creation's Zenith restores 15 Resonance Energy and increases Crit. Rate by 10% for 27s.",
+    "zh-tw": "折枝施放共鳴技能極意·神來之筆時，回復15點共鳴能量，且自身暴擊提升10%，持續27秒。",
+    "zh-cn": "折枝施放共鸣技能极意·神来之笔时，回复15点共鸣能量，且自身暴击提升10%，持续27秒。",
+    "ja": "折枝が共鳴スキル極意・神の宿りし筆を発動する時、15Ptの共鳴エネルギーを獲得し、自身のクリティカル率が10%アップ、27秒間持続。",
+    "ko": "절지가 공명 스킬 궁극 · 천재의 붓놀림을 발동할 시 공명 에너지 15pt가 회복되고, 자신의 크리티컬이 10% 증가되며, 27초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001105,
+     "names": {
+      "en": "Zhezhi's Waveband",
+      "zh-tw": "折枝的回音頻段",
+      "zh-cn": "折枝的回音频段",
+      "ja": "折枝の反響の周波帯",
+      "ko": "절지의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Vivid Strokes",
+    "zh-tw": "氣韻生動",
+    "zh-cn": "气韵生动",
+    "ja": "気韻生動",
+    "ko": "기운생동(氣韻生動)"
+   },
+   "text": {
+    "en": "Max Inklit Spirits summoned by Resonance Liberation Living Canvas increases by 6.",
+    "zh-tw": "共鳴解放虛實境趣的墨鶴的最大召喚數增加6隻。",
+    "zh-cn": "共鸣解放虚实境趣的墨鹤的最大召唤数增加6只。",
+    "ja": "共鳴解放虚実の雅趣の墨鶴の最大召喚数が6増加。",
+    "ko": "공명 해방 상상과 현실로 재두루미 소환 가능한 수량을 6마리 증가시킨다"
+   },
+   "materials": [
+    {
+     "id": 10001105,
+     "names": {
+      "en": "Zhezhi's Waveband",
+      "zh-tw": "折枝的回音頻段",
+      "zh-cn": "折枝的回音频段",
+      "ja": "折枝の反響の周波帯",
+      "ko": "절지의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Reflection's Grace",
+    "zh-tw": "應物象形",
+    "zh-cn": "应物象形",
+    "ja": "応物象形",
+    "ko": "응물상형(應物象形)"
+   },
+   "text": {
+    "en": "Casting Resonance Skill Manifestation, Resonance Skill Stroke of Genius, or Resonance Skill Creation's Zenith increases ATK by 15% for 27s, stacking up to 3 time(s).",
+    "zh-tw": "折枝施放共鳴技能以形寫神、共鳴技能神來之筆或共鳴技能極意·神來之筆時，攻擊提升15%，可疊加3層，持續27秒。",
+    "zh-cn": "折枝施放共鸣技能以形写神、共鸣技能神来之笔或共鸣技能极意·神来之笔时，攻击提升15%，可叠加3层，持续27秒。",
+    "ja": "折枝が共鳴スキル形を以て韻を為す、共鳴スキル神の宿りし筆または共鳴スキル極意・神の宿りし筆を発動する時、攻撃力が15%アップ、最大3スタック、27秒間持続。",
+    "ko": "절지가 공명 스킬 무형의 형상화, 공명 스킬 천재의 붓놀림 혹은 공명 스킬 궁극 · 천재의 붓놀림을 발동할 시 공격력이 15% 증가되고, 최대 3스택 중첩이 가능하며, 27초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001105,
+     "names": {
+      "en": "Zhezhi's Waveband",
+      "zh-tw": "折枝的回音頻段",
+      "zh-cn": "折枝的回音频段",
+      "ja": "折枝の反響の周波帯",
+      "ko": "절지의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Hue's Spectrum",
+    "zh-tw": "隨類賦彩",
+    "zh-cn": "随类赋彩",
+    "ja": "随類賦彩",
+    "ko": "수류부채(隨類賦彩)"
+   },
+   "text": {
+    "en": "Casting Resonance Liberation Living Canvas increases ATK of Resonators on the team 20% for 30s.",
+    "zh-tw": "折枝施放共鳴解放虛實境趣時，隊伍中角色攻擊提升20%，持續30秒。",
+    "zh-cn": "折枝施放共鸣解放虚实境趣时，队伍中角色攻击提升20%，持续30秒。",
+    "ja": "折枝が共鳴解放虚実の雅趣を発動する時、チーム内全員の攻撃力が20%アップし、30秒間持続。",
+    "ko": "절지가 공명 해방 상상과 현실을 발동할 시 파티 내 캐릭터의 공격력이 20% 증가되며, 30초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001105,
+     "names": {
+      "en": "Zhezhi's Waveband",
+      "zh-tw": "折枝的回音頻段",
+      "zh-cn": "折枝的回音频段",
+      "ja": "折枝の反響の周波帯",
+      "ko": "절지의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "Composition's Clue",
+    "zh-tw": "經營位置",
+    "zh-cn": "经营位置",
+    "ja": "経営位置",
+    "ko": "경영위치(經營位置)"
+   },
+   "text": {
+    "en": "For every 3 Inklit Spirits summoned by Resonance Liberation Living Canvas, 1 extra Inklit Spirit is summoned to perform a Coordinated Attack, dealing DMG equal to 140% of Inklit Spirit's DMG, considered as Basic Attack DMG. This damage dealt will not further summon Inklit Spirit.",
+    "zh-tw": "共鳴解放虛實境趣持續期間，每召喚3隻墨鶴，會額外召喚1隻墨鶴進行協同攻擊，能造成等同於墨鶴140%的傷害，此次傷害為普攻傷害，該傷害不會觸發召喚墨鶴的效果。",
+    "zh-cn": "共鸣解放虚实境趣持续期间，每召唤3只墨鹤，会额外召唤1只墨鹤进行协同攻击，能造成等同于墨鹤140%的伤害，此次伤害为普攻伤害，该伤害不会触发召唤墨鹤的效果。",
+    "ja": "共鳴解放虚実の雅趣の持続時間中、3羽の墨鶴を召喚する度に、追加で1羽の墨鶴が協同攻撃を行い、墨鶴の140%に相当するダメージを与える。このダメージは通常攻撃ダメージと見なされ、墨鶴を召喚する効果は発動しない。",
+    "ko": "공명 해방 상상과 현실이 지속되는 동안, 재두루미 3마리를 소환할 때마다 재두루미 1마리를 추가로 소환하여 협동 공격을 가하고 재두루미 피해량의 140%에 해당하는 피해를 입힐 수 있다. 해당 피해는 일반 공격 피해로 적용되고, 재두루미 소환 효과를 발생시키지 않는다"
+   },
+   "materials": [
+    {
+     "id": 10001105,
+     "names": {
+      "en": "Zhezhi's Waveband",
+      "zh-tw": "折枝的回音頻段",
+      "zh-cn": "折枝的回音频段",
+      "ja": "折枝の反響の周波帯",
+      "ko": "절지의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "Infinite Legacy",
+    "zh-tw": "傳移摹寫",
+    "zh-cn": "传移摹写",
+    "ja": "伝移模写",
+    "ko": "전이모사(傳移模寫)"
+   },
+   "text": {
+    "en": "Casting Resonance Skill Stroke of Genius or Resonance Skill Creation's Zenith summons an extra Ivory Herald to deal DMG equal to 120% of Resonance Skill Stroke of Genius's DMG, considered as Basic Attack DMG.",
+    "zh-tw": "施放共鳴技能神來之筆或共鳴技能極意·神來之筆時，會額外召喚一隻白鶴，能造成等同於共鳴技能神來之筆120%的傷害，此次傷害為普攻傷害。",
+    "zh-cn": "施放共鸣技能神来之笔或共鸣技能极意·神来之笔时，会额外召唤一只白鹤，能造成等同于共鸣技能神来之笔120%的伤害，此次伤害为普攻伤害。",
+    "ja": "共鳴スキル神の宿りし筆または共鳴スキル極意・神の宿りし筆発動時、追加で1羽の白鶴を召喚する。白鶴は共鳴スキル神の宿りし筆の120%相当のダメージを与える。このダメージは通常攻撃ダメージと見なされる。",
+    "ko": "공명 스킬 천재의 붓놀림 혹은 공명 스킬 궁극 · 천재의 붓놀림을 발동할 시 흰두루미 1마리를 추가로 소환하여 공명 스킬 천재의 붓놀림 피해량의 120%에 해당하는 피해를 입힐 수 있으며, 해당 피해는 일반 공격 피해로 적용된다"
+   },
+   "materials": [
+    {
+     "id": 10001105,
+     "names": {
+      "en": "Zhezhi's Waveband",
+      "zh-tw": "折枝的回音頻段",
+      "zh-cn": "折枝的回音频段",
+      "ja": "折枝の反響の周波帯",
+      "ko": "절지의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1105,
+   "profile": {
+    "birthday": {
+     "en": "December 31",
+     "zh-tw": "12月31日",
+     "zh-cn": "12月31日",
+     "ja": "12月31日",
+     "ko": "12월 31일"
+    },
+    "gender": {
+     "en": "Female",
+     "zh-tw": "女",
+     "zh-cn": "女",
+     "ja": "女",
+     "ko": "여성"
+    },
+    "birthplace": {
+     "en": "Huanglong",
+     "zh-tw": "瑝瓏",
+     "zh-cn": "瑝珑",
+     "ja": "瑝瓏",
+     "ko": "황룡"
+    },
+    "affiliation": {
+     "en": "Jinzhou",
+     "zh-tw": "今州",
+     "zh-cn": "今州",
+     "ja": "今州",
+     "ko": "금주"
+    },
+    "introduction": {
+     "en": "An artist for hire trying to make a living. Reserved and timid, she is not good with words but speaks volumes through her art, where her creations come to life with impossible authenticity.",
+     "zh-tw": "鬻畫維生的委託畫師，憂思敏感，不善言辭，所思所想皆寄寓於畫，筆下萬物可幻化而出，惟妙惟肖。",
+     "zh-cn": "鬻画维生的委托画师，忧思敏感，不善言辞，所思所想皆寄寓于画，笔下万物可幻化而出，惟妙惟肖。",
+     "ja": "絵画の依頼を受けることを生業とする画家。感情に敏感で口下手。感じたことや思ったことを絵でしかうまく表現できないが、その筆は描いたものに命を吹き込む。",
+     "ko": "의뢰를 받아 생계를 유지하는 화가이다. 걱정이 많고 예민하며, 표현이 서투르다. 자신의 생각과 느낌을 그림에 오롯이 담아내곤 한다. 그녀의 붓끝을 통해 그려진 만물은 생동감이 넘쳐 마치 그림 밖으로 금방이라도 뛰쳐나올 것만 같다"
+    },
+    "resonanceAbility": {
+     "en": "Enchanted Brush",
+     "zh-tw": "筆落春風",
+     "zh-cn": "笔落春风",
+     "ja": "春風を吹き込む絵筆",
+     "ko": "춤추는 붓끝"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Evaluation Basis: [Resonance Assessment 1231-G]\n\nThe exact timing of Resonator Zhezhi's Awakening is unclear. Signs of \"animation\" appeared in her childhood drawings, and her Forte control improved alongside her painting skills.\n\nResonator Zhezhi's Tacet Mark is located on the back of her right hand. Post-Awakening observations have not found any significant physical changes. Testing shows Zhezhi can \"animate\" her paintings, affecting observers' visual perception and judgment (effective on both living organisms and Tacet Discords).\n\n\"Animation\" has two levels:\nModerate: Causes slight movements in two-dimensional images.\nSevere: Simulates three-dimensional volumetric forms, lasting up to 30 minutes and 28 seconds, covering up to 274.5 square meters.\n\nBoth levels produce illusions, not actual objects. No stable interval detected.\n\nNo similar Resonance Spectrum Pattern identified, and the cause of Zhezhi's Awakening remains unclear.\nAdditionally, analysis of test samples show a Rabelle's Curve with a noticeable periodic waveform. Therefore, Zhezhi is identified as a Congenital Resonator.",
+     "zh-tw": "鑒定依據：【頻譜檢驗報告RA1231-G】\n對象無明確共鳴時間，幼年時期的畫作已有「活化」徵兆，後在繪畫練習中逐漸提升對能力的掌控。\n對象聲痕位於右手，共鳴後體徵未發生明顯變化。\n經測試，對象可以「活化」自己繪製的圖像，並對旁觀者視覺造成影響，干擾旁觀者判斷（對正常生物、殘象皆有效）。「活化」共有兩種程度，輕度僅能造成紙上圖像在二維平面上輕微移動；重度為畫出的圖像可以在三維空間中模擬立體形態並留存下來。兩種程度「活化」出的對象皆為幻象，非正常實物。本場測試中，幻象最大覆蓋範圍達到274.5平方公尺，最長持續時長30分28秒，未能檢測出穩定的區間值。\n暫未發現與該對像相似的共鳴頻譜檢測圖，暫時無法確認共鳴源。\n受試樣本拉貝爾曲線波動規律、具有顯著週期性特徵，檢測結果判斷為先天型共鳴者。",
+     "zh-cn": "鉴定依据：【频谱检验报告RA1231-G】\n对象无明确共鸣时间，幼年时期的画作已有“活化”征兆，后在绘画练习中逐渐提升对能力的掌控。\n对象声痕位于右手，共鸣后体征未发生明显变化。\n经测试，对象可以“活化”自己绘制的图像，并对旁观者视觉造成影响，干扰旁观者判断（对正常生物、残象皆有效）。“活化”共有两种程度，轻度仅能造成纸上图像在二维平面上轻微移动；重度为画出的图像可以在三维空间中仿真立体形态并留存下来。两种程度“活化”出的对象皆为幻象，非正常实物。本场测试中，幻象最大覆盖范围达到274.5平方米，最长持续时长30分28秒，未能检测出稳定的区间值。\n暂未发现与该对象相似的共鸣频谱检测图，暂时无法确认共鸣源。\n受试样本拉贝尔曲线波动规律、具有显著周期性特征，检测结果判断为先天型共鸣者。",
+     "ja": "測定材料：【周波数スペクトル報告RA1231-G】\n被検者の共鳴時間の特定に失敗。幼少期から被検者が描いた絵画作品に「命を宿す」兆しが現れ始め、次第にその能力に対する制御能力が高まっていった。\n被検者の音痕は右腕にあり、共鳴による体の変異は特になし。\n被検者は自分の絵画作品に「命を宿す」ことが可能、さらにそれを見る者（人類・残像共に確認済み）の視覚にも影響を与えその認知に干渉する。「命を宿す」能力は2種類に分かれている。軽度の段階では紙などの平面上で移動することのみが可能。重度の段階では描いたものを立体的な形に変え、空間に固定することが可能となる。程度を問わず「命を宿された」ものは皆幻像であり、実在はしない。本測定における幻像の最大影響範囲は274.5平米ほどあり、持続時間は30分28秒ほど。安定する区間の検出に失敗。\n被検者と類似するスペクトルは確認できておらず、現時点では共鳴源の特定は不可。\nラベル曲線の波動が明らかな周期性の特徴を示したため、先天型共鳴者と認定する。",
+     "ko": "감정 결과: [주파수 그래프 리포트 RA1231-G]\n명확한 공명 시간은 없으며, 어릴 때부터 그림에서 이미 「활성화」의 징후를 보였다고 한다. 이후 그림 연습을 통해 점차 능력 제어를 습득하게 되었다.\n대상의 성흔은 오른손에 위치하며, 공명 후 징후는 크게 변하지 않는다.\n테스트 결과, 대상은 자신이 그린 그림을 「활성화」할 수 있으며 보는 사람에게 영향을 미치고, 해당 그림을 보는 이들에게 판단을 방해할 수 있다(일반적인 생물 및 잔상에게 모두 효과가 있다).\n「활성화」에는 두 가지 단계가 있다. 가벼운 단계에서는 2차원 평면 위에서 그려진 형상을 약간 이동시킬 수 있다. 강한 단계에서는 그려진 형상이 3차원 공간에서 입체 형태로 움직이게 할 수 있다. 두 가지 단계의 「활성화」 대상은 모두 환상이며, 일반적인 실체가 아니다. 해당 테스트에서 환상의 최대 범위는 274.5㎡에 달하였고, 최대 지속 시간은 30분 28초였으며, 안정적인 구간 값을 감지하지는 못하였다.\n대상과 유사한 공명 주파수 스펙트럼 테스트 그래프는 발견되지 않았으며, 공명의 근원 또한 확인할 수 없었다.\n라벨 곡선 그래프는 규칙적으로 변동하고 상당한 주기적 특성을 가지며 테스트 결과 선천성 공명자로 판단된다"
+    },
+    "overclockDiagnosticReport": {
+     "en": "Resonator Zhezhi's waveform graph shows a regular pattern with brief abnormal fluctuations. Long-term monitoring of her Time Domain indicates that the waveforms remain stable. Examination results are within normal parameters.\n\nResonant Criticality: Normal. However, Zhezhi's frequency displays low stability with a high risk of Overclocking.\n\nRecords indicate no history of Overclocking.\n\nRoutine examinations and psychological counseling are advised.",
+     "zh-tw": "受試樣本拉貝爾波形時域表示規律，有短暫異常波動傾向出現，但長期檢測結果時域仍較為穩定，檢測結果判斷為正常。當前超頻臨界值正常，穩定性偏低，超頻機率偏高，存在潛在超頻風險。\n無過往超頻史。\n建議定期檢查並接受心理輔導。",
+     "zh-cn": "受试样本拉贝尔波形时域表示规律，有短暂异常波动倾向出现，但长期检测结果时域仍较为稳定，检测结果判断为正常。当前超频临界值正常，稳定性偏低，超频概率偏高，存在潜在超频风险。\n无过往超频史。\n建议定期检查并接受心理辅导。",
+     "ja": "ラベル波形の時間領域は短期間では波動を示したが、長期測定では安定している。よって正常範囲内と判断。現在オーバークロック域は正常範囲内。安定性にやや欠けるため、オーバークロック確率はやや高い。オーバークロックリスクがある。\nオーバークロック歴はなし。\n定期検診およびメンタルケアを推奨。",
+     "ko": "라벨 곡선 그래프 파형의 시간 영역은 규칙적으로 표시되며, 일시적인 이상 변동의 경향이 존재한다. 하지만 장기 테스트 결과 시간 영역은 여전히 비교적 안정적이며 테스트 결과는 정상으로 판단된다. 현재 오버클럭 임계치는 정상이지만 안정성이 낮아 오버클럭 확률이 높으며 잠재적인 오버클럭 위험이 존재한다.\n오버클럭 기록 없음.\n정기적인 검진 및 심리 상담을 받을 것을 권장한다"
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Miao Zi",
+      "zh-tw": "苗子",
+      "zh-cn": "苗子",
+      "ja": "Miao Zi",
+      "ko": "Miao Zi"
+     },
+     "ja": {
+      "en": "Makino Yui",
+      "zh-tw": "牧野由依",
+      "zh-cn": "牧野由依",
+      "ja": "牧野由依",
+      "ko": "Makino Yui"
+     },
+     "ko": {
+      "en": "Kim Ha Ru",
+      "zh-tw": "Kim Ha Ru",
+      "zh-cn": "Kim Ha Ru",
+      "ja": "Kim Ha Ru",
+      "ko": "김하루"
+     },
+     "en": {
+      "en": "Shin-Fei Chen",
+      "zh-tw": "Shin-Fei Chen",
+      "zh-cn": "Shin-Fei Chen",
+      "ja": "Shin-Fei Chen",
+      "ko": "Shin-Fei Chen"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 110501,
+     "title": {
+      "en": "Prized Possessions",
+      "zh-tw": "掌上明珠",
+      "zh-cn": "掌上明珠",
+      "ja": "「掌中の玉」",
+      "ko": "장중보옥"
+     },
+     "text": {
+      "en": "The girl proudly presented her painting to her mother, eager to share her achievement. The woman, absorbed in selecting jewelry to wear, stole a fleeting glance at the artwork. \"Impressive, Zhezhi,\" she murmured with a brief smile. Delighted by the praise, the girl inched closer. \"The people in this one are—\" Her words faltered as her mother turned, absorbed in wardrobe choices, oblivious to her daughter's attempt at connection. \"Well done. Now, why don't you paint a few more before the guests arrive?\" Zhezhi blinked, at a loss for words. Her mother grew impatient, sighing as she marched Zhezhi to the door. \"Buy whatever supplies you need, dear. The price doesn't matter, we can afford it. Now, I need to dress. Be a good girl. Off you go.\" As the door closed, Zhezhi stared at it, wanting to say more but unable to find the courage to voice the sinking feeling in her chest.\n\nLater that evening, Zhezhi, dressed to impress, nervously clutched her skirt in the corner seat, silent amidst the bustling room of guests. The woman noted Zhezhi's unease, the sight of it triggering memories of their family's past struggles and humble beginnings. She strode forward, taking Zhezhi's hand and leading her into the center of attention. \"Didn't you know? Zhezhi was gifted from the day she was born. Her paintings were chosen for exhibitions even before we hired a tutor.\" With a painted smile, she mimicked the grace of the upper class. \"Would you care for a painting too? Zhezhi can finish one in a day.\" Zhezhi shrank inwardly, wishing to disappear, only to be thrust forward. \"Show everyone your skills, Zhezhi.\" All eyes turned to her, leaving Zhezhi trembling, unable to paint a single stroke.\n\nLater, as the mansion fell silent, Zhezhi gathered her courage again. Holding the day's painting, she approached her parents' bedroom door. Just before knocking, she overheard their conversation inside.\n\"Did you know? That painting sold for 400,000 Credits today. With this money, we can fulfill the paused order.\"\n\"Right. Are the paintings for the guests ready for this weekend?\"\n\"Not yet. Zhezhi mentioned wanting to go to the theater. That girl, always seeking diversions, never thinking about what's best for this family...\"\n\nZhezhi looked down at the happy family in the painting, her grip tightening until it crumpled, distorting her mother and father's faces.\n\"...I'm sorry.\"",
+      "zh-tw": "女孩將自己手中的畫舉到母親面前，開心地分享自己的成果。 專心搭配首飾的女人瞥了一眼畫面，臉上露出短暫的笑容，「天啊，折枝，你畫得真好。」女孩聽到誇讚，雀躍地貼近自己的母親，「這張畫裡的人和之前的……」她的話還沒說完，女人已經走到衣櫃前開始挑選包裝自己的衣服，完全沒在意身後女孩的親近，「很好，你進步很大！客人來之前自己再多畫幾張好嗎？」女人見她不走，不耐煩地將她推了出去，「畫材有什麼缺的直接買就好。無論多名貴的東西，咱們都買得起。乖，去畫吧。」一聲乾脆的關門聲後，折枝看著面前緊閉的大門，還想說些什麼，可她想了一會，最終沒有勇氣再次敲響它。\n面對滿堂賓客，衣著華麗的女孩攥著裙角，躲在角落的座位上默不作聲。 女人看著她局促的樣子，似乎再次看到了他們貧困落魄的過去、無趣廉價的靈魂。 她立即走過去，拉著女孩的手將她帶到了人群中央。 有天賦的女兒是他們炫耀的資本，也是他們成為真正人上人的最後希望。 「我們家折枝確實從小就有天賦，沒給她請老師之前，她的畫就已經被選去參加畫展了。」母親臉上帶著得意的笑意，舉手投足間都是為融入更高階層而模仿出的高貴與優雅，「您也想要一張畫？那有什麼問題，折枝不到一天就能畫完。什麼主題都可以，放心交給她就行。」折枝站在母親身後，聽到這話忍不住悄悄扯了扯她的衣服，卻沒想到母親將她直接推了出去，「快，折枝，給大家展示一下你的畫技。」擁擠的目光齊刷刷集中到了她的身上，折枝想退卻無路可退。 她拿著畫筆的手第一次有些顫抖，久久無法落墨。\n直到深夜，偌大的宅邸才終於重歸沉寂。 折枝重新鼓起勇氣，拿著白天的那幅畫跑到父母房門前，抬手敲門前卻聽到了屋裡的談話。\n「你知道嗎，今天那張畫賣了四十萬錢。有了這筆錢，那個被迫暫停的訂單就可以繼續了。」\n「對了，這週末要帶給客人的畫應該都準備好了吧？」\n「還沒有呢。折枝前兩天和我說她想去看戲。真是的…只想著享樂，一點都不願意為這個家付出……」\n站在門外的折枝低頭看著畫紙上幸福的一家三口，攥著畫紙的手漸漸收緊，直到紙張起皺，扭曲了父母的臉。\n「……對不起。」",
+      "zh-cn": "女孩将自己手中的画举到母亲面前，开心地分享自己的成果。专心搭配首饰的女人瞥了一眼画面，脸上露出短暂的笑容，“天啊，折枝，你画得真好。”女孩听到夸赞，雀跃地贴近自己的母亲，“这张画里的人和之前的……”她的话还没说完，女人已经走到衣柜前开始挑选包装自己的衣服，完全没在意身后女孩的亲近，“很好，你进步很大！客人来之前自己再多画几张好吗？”女人见她不走，不耐烦的将她推了出去，“画材有什么缺的直接买就好。无论多名贵的东西，咱们都买得起。乖，去画吧。”一声干脆的关门声后，折枝看着面前紧闭的大门，还想说些什么，可她想了一会，最终没有勇气再次敲响它。\n面对满堂宾客，衣着华丽的女孩攥着裙角，躲在角落的座位上默不作声。女人看着她局促的样子，似乎再次看到了他们贫困落魄的过去、无趣廉价的灵魂。她立即走过去，拉着女孩的手将她带到了人群中央。有天赋的女儿是他们炫耀的资本，也是他们成为真正人上人的最后希望。“我们家折枝确实从小就有天赋，没给她请老师之前，她的画就已经被选去参加画展了。”母亲脸上带着得意的笑意，举手投足间都是为融入更高阶层而模仿出的高贵与优雅，“您也想要一张画？那有什么问题，折枝不到一天就能画完。什么主题都可以，放心交给她就行。”折枝站在母亲身后，听到这话忍不住悄悄扯了扯她的衣服，却没想到母亲将她直接推了出去，“快，折枝，给大家展示一下你的画技。”拥挤的目光齐刷刷集中到了她的身上，折枝想退却无路可退。她拿着画笔的手第一次有些颤抖，久久无法落墨。\n直到深夜，偌大的宅邸才终于重归沉寂。折枝重新鼓起勇气，拿着白天的那幅画跑到父母房门前，抬手敲门前却听到了屋里的谈话。\n“你知道吗，今天那张画卖了四十万钱。有了这笔钱，那个被迫暂停的订单就可以继续了。”\n“对了，这周末要带给客人的画应该都准备好了吧？”\n“还没有呢。折枝前两天和我说她想去看戏。真是的…只想着享乐，一点都不愿意为这个家付出……”\n站在门外的折枝低头看着画纸上幸福的一家三口，攥着画纸的手渐渐收紧，直到纸张起皱，扭曲了父母的脸。\n“……对不起。”",
+      "ja": "女の子が自分の絵を高く掲げて、母親に見せようとしている。アクセサリーの組み合わせに専念している母親はチラッと見て、一瞬だけ笑顔を見せ「あら、折枝、とても素敵だわ」と褒めた。母親の返事を聞いた女の子は、愉しそうに母親に近寄って、「あのね、ここの人物は前のより……」と自分の進歩を紹介しようとする。しかし、その言葉を遮るように、女はクローゼットの前に移動して服を選び始めた。「ええ、よく描けているわね！お客さんが来る前にもっと描きなさい」と誤魔化す。それでも女の子は部屋から出なかった。母親はそれを見て、我慢できずに女の子を外へ押し出した。「画材が足りないなら好きなものを買って構わないわ。うちはどれほど高いものでも買えるからね。さあ、いい子にして絵を描きなさい」と扉を閉じた。折枝は閉ざされた扉を見て、何かを言おうとしたが、結局扉をノックする勇気はなかった。\n席を埋め尽くす客人。それを前に、華美な服装に飾られた女の子はドレスの裾を握り締めながら、ロビーの隅の椅子に座って黙り込んでいる。女はそれを見て、貧乏だった過去と、深みのない自分の魂を見たかのように、そばに行って女の子を客人の真ん中に連れていった。天賦の才に恵まれている女の子は彼らにとって、自慢話に取り上げるネタであり、上流階級の列車に乗る切符だ。「うちの折枝はね、まあちょっと絵を描くのが得意ですね。先生を雇う前に美術展に入選したくらい」母親は得意満面の表情を浮かべながら、上流階級の立ち居振る舞いを真似して自分の娘を紹介した。「あら、絵のご注文を希望されるんですか？ええ、もちろんいいですよ！折枝なら一日もかかりません。モチーフは選び放題、この子に任せてください！」折枝はその話を聞いて、母親の服をこっそりと引っ張ったが、母親は彼女を前に押し出して「ほら、折枝、お客さんに見せてあげなさい」と要求した。その言葉は視線を折枝に集め、彼女は引きたくても引けなくなった。初めて筆を取る手が微かに震え、筆を起こすのも久しくできなかった。深夜まで続いた宴会がようやく終わり、屋敷に静寂が戻った。折枝は勇気を振り絞って、昼の絵を持って両親の部屋の前に行った。扉をノックしようとする彼女は、2人の会話を不意に耳にした。\n「さっきの絵、40万シェルコインも売れたんだ。これで中止になってた注文も再開できる」\n「そういえば、今週末にお客さんが注文した絵はもう用意できた？」\n「まだだ。折枝は演劇を見たいって言うから。まったく、あの子はいつも遊ぶことだけ考えて、この家のことちっとも考えてないな」\n扉の向こうに立つ折枝はキャンバスに描いた3人家族を見て、自分の手を握りしめた。紙にできた皺が両親の顔を歪ませていく。\n「……ごめんなさい」",
+      "ko": "소녀는 손에 들고 있는 그림을 엄마 앞에 들어 보이며, 즐겁게 자신의 성과를 자랑하였다.\n액세서리에 열중하던 여인은 그림을 힐끗 쳐다보더니 「어머! 절지, 정말 잘 그렸네.」라고 답했다.\n여자아이는 칭찬을 듣고 기뻐서 껑충껑충 뛰며 자신의 엄마에게 다가갔다.\n「이 그림 속의 사람과 그전의...」\n그녀의 말이 끝나기도 전에 여인은 옷장 앞으로 다가가 자신의 옷을 고르기 시작했고, 뒤에 아이가 다가오든 말든 전혀 신경 쓰지 않았다.\n「좋아, 실력이 많이 늘었으니, 손님이 오기 전에 몇 장 더 그릴까?」\n여인은 아이가 가지 않자 짜증스럽게 밀어냈고, 「그림 재료가 부족하면 마음대로 사. 돈은 얼마든지 있어. 그러니 착하지! 가서 계속 그림이나 그리렴.」이라고 말했다. 문이 닫히는 소리가 들린 후, 절지는 굳게 닫힌 문을 바라보았다. 아직 할 말이 더 있기에 잠시 고민하였지만 다시 문을 두드릴 용기가 나지 않았다.\n눈앞의 많은 손님들 앞에서 화려한 옷차림을 한 소녀는 구석 자리에서 그저 치맛자락만 움켜쥔 채 잠자코 있었다.\n여인은 그녀의 쭈뼛쭈뼛 대는 모습을 보면서 가난하고 초라했던 그들의 과거가 다시 떠오르는 것 같았다.\n여인은 즉시 소녀에게 다가가서 손을 잡고 군중 속으로 데리고 나갔다.\n재능 있는 딸은 부자가 되기 위한 마지막 희망이었다.\n「절지는 어렸을 때부터 타고난 미술 소질이 있었어요. 그림을 배운 적도 없는데 전시회 출품작으로 선정됐죠.」\n자신만만한 미소를 짓고 있는 어머니의 행동 하나하나는 더 높은 계층이 되기 위한 고귀함과 우아함을 흉내 내고 있었다. 「그림 한 장 드릴까요? 문제없어요. 절지는 하루도 안돼서 다 그릴 수 있거든요. 어떤 주제든 상관없으니 안심하고 맡기면 된답니다.」\n절지가 엄마 뒤에 서 있다가 참지 못하고 슬쩍 옷을 잡아당겼지만, 엄마가 자신을 바로 밀어낼 줄은 몰랐다.\n「절지야, 어서 모두에게 너의 그림 솜씨를 보여주렴.」\n수많은 시선이 일제히 그녀에게 쏠렸고, 그녀는 도망칠 곳이 없었다.\n붓을 든 그녀의 손이 처음으로 떨리기 시작했고, 오랫동안 먹물을 묻히지 못했다.\n한밤중이 되어서야 큼지막한 저택이 정적을 되찾았다. 절지는 다시 용기를 내어 낮에 그린 그림을 들고 부모님 방문 앞으로 달려가 문을 두드렸고, 방안에서는 대화하는 소리가 들렸다.\n「오늘 그 그림이 40만 클램 코인에 팔린 거 알아? 이 돈만 있으면 저번 주문 건을 계속 진행할 수 있어.」\n「참, 이번 주말에 손님들에게 줄 그림은 다 준비했겠지?」\n「아직, 절지가 이틀 전에 연극을 보러 가고 싶다고 말해서... 에휴, 놀고만 싶어 하지, 조금도 집안을 위해 뭔가를 할 생각은 없다니까...」\n문밖에 서 있던 절지는 고개를 숙여 종이에 그려진 행복한 세 식구를 바라보았고, 어느새 점점 종이를 쥔 손에 힘이 들어가, 그림 속 부모님의 얼굴이 일그러져갔다.\n「...죄송해요」"
+     }
+    },
+    {
+     "id": 110502,
+     "title": {
+      "en": "The True Meaning of Art",
+      "zh-tw": "畫的真意",
+      "zh-cn": "画的真意",
+      "ja": "絵の真髄",
+      "ko": "그림의 의미"
+     },
+     "text": {
+      "en": "Zhezhi realized something was amiss in her painting only after heading out for a sketch. As she took in the idyllic countryside, a new idea struck her like a ray of sunlight. Glancing around to make sure she was alone, she stretched her arms, and for a moment, let go of her parents' demands.\n\nAs her bare feet met the grass, its prickly, cool softness awakened a sense of nature's healing vitality. She broke into an impulsive run, shedding worries about upholding the refined image her family demanded. A distant voice abruptly interrupted her frolic.\n\n\"Hey, who are you? What are you doing in our field?\"\n\nStartled, Zhezhi immediately looked down at her feet in embarrassment. Realizing she was trespassing on private property, she apologized as she tried to leave. \"I'm so sorry! I came here to paint. I didn't know this was someone's field...\"\n\nThe girl laughed, seeing the panic on Zhezhi's face. \"Don't worry! These veggies are tough. You don't need to run!\" She laughed as she continued gathering the vegetables with her sickle. \"A painter, huh? That's different...\" Zhezhi hesitated for a moment, seeing the girl hard at work. \"Let me help you with that...\" The girl met Zhezhi's eyes with a twinkle. \"Sure! Thanks for offerin'! Here, use this sickle, I'll go grab another one!\"\n\nZhezhi stared in confusion at the sickle promptly shoved into her hands. But she soon squatted down among the tall vegetables, mimicking the farm girl's movements. \"Wait, wait. You won't get anywhere doin' it like that. Here, lemme show ya!\"\n\nUnder the hot sun, the two girls worked together to harvest the field until they reached its end. Exhausted, they lay under a tree to rest. Zhezhi forgot about the mud on her shoes and the dirt on her expensive dress, lost in the joy of spending time with her new friend. The carefree laughter between them filled her heart with ease and brought a true smile to her lips.\n\nThe mood was suddenly cut by a sharp voice. Zhezhi turned to see her mother watching, her eyes squinted in anger. Zhezhi could see her disdain for her new friend. Sprinting to her feet, she ran to explain and apologize, transforming back into the child her parents demanded she be.\n\nA few days later, the girl received a scroll. She unrolled it carefully, gasping softly at the sight. The painting showed her and Zhezhi in the sprawling fields of her home, picking vegetables together.\n\nA letter fell from the painting.\n\n\"I'm sorry I didn't say goodbye. I had so much fun harvesting the field with you! The sickle, the sun beating down on us, my sore hands... It made me realize what my paintings were missing. This is my best work, and it's for you! I hope you like it! Maybe next week, I can sneak out to help again.\"\n\nReading the letter made the girl smile, but she couldn't help being confused by Zhezhi's last line.\n\nNext week? Did she think the vegetables would grow back that fast?",
+      "zh-tw": "折枝出門寫生後才發現自己筆下的畫面似乎還缺什麼。 女孩望著眼前的田園風光，突然有了個新的想法。 她小心地環顧四周，發現無人後便大膽地伸了個懶腰，暫時將父母對她提出的各種要求拋之腦後。\n赤脚踏上草地的那一刻，刺刺的癢意、微凉的柔軟讓她感受到了自然的生機。她肆意地跑了幾步，不再去想自己的舉止是否足夠高貴，以至於不會給家裡丟臉。\n就在這時，一個聲音突然從遠處傳來。\n「喂，你是誰？你在我們家菜地裡幹什麼？」\n折枝聽到聲音，立刻看了一眼腳下，尷尬地跑開，連連道歉，「對不起！對不起！我、我是來畫畫的，我不知道那裡是田地……」\n女孩看她不認識地裡種的菜，慌張離開時還差點踉蹌摔倒，忍不住笑出了聲，「哈哈哈！這些菜壓不壞的，你別跑了！」她說完拿著手裡的鐮刀一邊笑一邊收起菜來，「畫畫的人，真稀奇……」折枝猶豫了片刻，忍不住走過去有些愧疚地說道：「我幫你吧……」女孩抬起頭，笑著點頭，「好啊！謝謝！這把鐮刀給你用，我再去拿一把！」\n折枝看著塞到自己手裡的鐮刀，又看了看地上的菜，蹲下身學著女孩的樣子握緊鐮刀，刀還未落，就被跑回來的女孩叫住了，「不對不對，這樣收很慢的，我教你怎麼用！」\n兩個小小的身影互相支持著在陽光下緩緩前行，直到走到田地的盡頭。 她們累得躺倒在樹蔭下，昂貴的衣服沾滿了泥土，折枝渾然不覺，只顧和新朋友暢聊趣事。 這樣無所顧忌地說笑讓她感覺異常輕鬆、快樂。\n一道尖利的責備聲突然響起，打斷了她們的交談。 看到憤怒的母親正站在不遠處盯著她們的一舉一動，鄙夷嫌棄的目光刺向旁邊的女孩，折枝連忙跑回去道歉、解釋，在一陣嚴厲的數落聲中重新將自己規整成了乖巧端莊的模樣。\n\n多日後，女孩收到了一個卷軸。 她好奇地打開後，立刻笑出了聲。\n畫面上不僅有她家周圍的美麗風景，還記錄下了那天二人在田地間收菜的樣子。\n夾在畫中的信輕輕掉落。\n「很抱歉上次沒能和你道別，和你一起收菜很開心！鐮刀的重量、陽光打在背上的溫度、手掌的酸痛……這一切真實的感受讓我明白我的畫欠缺的是什麼了。這是我至今為止畫得最好的一張畫，送給你！希望你能喜歡！如果下週還有機會，我再偷偷溜出來幫你收菜。」\n女孩笑著讀過每一行，直到看到最後一句，她撓了撓腦袋。\n下週？ 沒有要收的菜啊……難道，她覺得那些菜下週就會再長出來嗎……",
+      "zh-cn": "折枝出门写生后才发现自己笔下的画面似乎还缺什么。女孩望着眼前的田园风光，突然有了个新的想法。她小心地环顾四周，发现无人后便大胆地伸了个懒腰，暂时将父母对她提出的各种要求抛之脑后。\n赤脚踏上草地的那一刻，刺刺的痒意、微凉的柔软让她感受到了自然的生机。她肆意地跑了几步，不再去想自己的举止是否足够高贵，以至于不会给家里丢脸。\n就在这时，一个声音突然从远处传来。\n“喂，你是谁？你在我们家菜地里干什么？”\n折枝听到声音，立刻看了一眼脚下，尴尬地跑开，连连道歉，“对不起！对不起！我、我是来画画的，我不知道那里是田地……”\n女孩看她不认识地里种的菜，慌张离开时还差点踉跄摔倒，忍不住笑出了声，“哈哈哈！这些菜压不坏的，你别跑了！”她说完拿着手里的镰刀一边笑一边收起菜来，“画画的人，真稀奇……”折枝犹豫了片刻，忍不住走过去有些愧疚地说道：“我帮你吧……”女孩抬起头，笑着点头，“好啊！谢谢！这把镰刀给你用，我再去拿一把！”\n折枝看着塞到自己手里的镰刀，又看了看地上的菜，蹲下身学着女孩的样子握紧镰刀，刀还未落，就被跑回来的女孩叫住了，“不对不对，这样收很慢的，我教你怎么用！”\n两个小小的身影互相支持着在阳光下缓缓前行，直到走到田地的尽头。她们累得躺倒在树荫下，昂贵的衣服沾满了泥土，折枝浑然不觉，只顾和新朋友畅聊趣事。这样无所顾忌的说笑让她感觉异常轻松、快乐。\n一道尖利的责备声突然响起，打断了她们的交谈。看到愤怒的母亲正站在不远处盯着她们的一举一动，鄙夷嫌弃的目光刺向旁边的女孩，折枝连忙跑回去道歉、解释，在一阵严厉的数落声中重新将自己规整成了乖巧端庄的模样。\n\n多日后，女孩收到了一个卷轴。她好奇地打开后，立刻笑出了声。\n画面上不仅有她家周围的美丽风景，还记录下了那天二人在田地间收菜的样子。\n夹在画中的信轻轻掉落。\n“很抱歉上次没能和你道别，和你一起收菜很开心！镰刀的重量、阳光打在背上的温度、手掌的酸痛……这一切真实的感受让我明白我的画欠缺的是什么了。这是我至今为止画得最好的一张画，送给你！希望你能喜欢！如果下周还有机会，我再偷偷溜出来帮你收菜。”\n女孩笑着读过每一行，直到看到最后一句，她挠了挠脑袋。\n下周？没有要收的菜啊……难道，她觉得那些菜下周就会再长出来吗……",
+      "ja": "野外で写生する折枝が自分の絵を見て、まだ何かが足りないなと思った。目の前に広がるは田舎の風景。それを見て、あることを思いつく。周りに人がいないことをきちんと確認し、大きく伸びをした。彼女は両親から言われたことを暫し無視して、素足で芝生に踏み入れた。痒さとひんやりとした触感に自然の生命力を感じる。彼女はそのまま芝生の上を走り回った。自分の立ち居振る舞いが上品かどうかも考えずに、家に恥をかかせるかも考えずに。\nちょうどその時、遠くから人の声がした。\n「ちょっと！あなた誰？うちの畑で何してるの？」\nそれを聞くと、折枝は足元を見て、気まずそうに隣まで走って謝った「ごめんなさい！ごめんなさい！絵を描くために来たんです……畑だと知りませんでした……」\n野菜すらも見分けられない慌ただしい様子を見て、女の子は笑い出した「はははっ！別に踏んでも傷まないよ！もう大丈夫だって」彼女はまた鎌を取って野菜を獲り始めた。「絵を描くなんて、珍しいね」折枝は少し躊躇って、気まずそうに「手伝います……」と言った。女の子は顔を上げて「はい、これね！私、もう一つ持ってくる！」と返事した。\n折枝は渡された鎌と野菜を交互に見る。女の子の真似をして鎌を握り締め野菜を獲ろうとしたが……女の子に止められた。「違う、違う！その姿勢だと時間かかっちゃうよ。教えたげる！」\n日差しの中、2つの小さな姿は支え合いながら、畑の野菜を獲り終えた。高価な服が泥まみれになっても、折枝は気にせずに新しい友達との会話に花を咲かせた。このような会話は彼女にとって楽しく幸せなものだった。\nしかし、鋭い責める声が2人の会話に終止符を打った。仏頂面になった母親が近くで2人を睨みつけている。母親が農家の娘を見る目付きはまるで汚物を見る時のそれだった。折枝は取り急いで母親の元へ行って、何度も謝って説明した。母親の叱りで、折枝はまたあの物静かな少女に戻った。\n\n数日後、農家にある絵巻が届いた。娘がそれを開くと、どっと笑い出した。\nそれに描かれていたのは田舎の風景だけではなく、野菜を獲る2人の姿もあった。\nふと、絵巻に挟まれていた手紙が地面に落ちる。\n「この前は挨拶もできなくてすみませんでした！あなたと野菜を獲ることはとても楽しかったです！鎌の重さ、日差しの温度感、それに遅れてやってくる筋肉痛……このような体験ができたおかげで、やっと自分の絵に足りないものに気づきました。これは今まで私自身が最も納得できる作品です！どうぞ受け取ってください！喜んでいただけると嬉しく思います。来週あたりに機会があれば、また一緒に野菜を獲りましょう……もちろん私の両親に隠れて」\n最後の一行を読み終えると、女の子の笑顔は困惑の表情に変わった。頭を掻いてつぶやく。\n「来週？もう野菜は全部獲ったじゃない。まさかあの子は来週になったら野菜はまだ生えてくると思ってるの……？」",
+      "ko": "절지는 사회에 나가 생활을 해보고 나서야 자신이 그린 그림에 뭔가가 부족함을 알게 되었다.\n눈앞에 펼쳐진 자연 풍경을 바라보던 그녀는 문득 새로운 생각이 떠올랐다.\n그녀는 조심스럽게 주위를 둘러보다 아무도 없는 것을 발견하고는 대담하게 기지개를 켜며 부모가 자신에게 바라던 각종 요구를 잠시 뒷전으로 밀어버렸다.\n맨발로 잔디밭에 발을 내딛는 순간 찌릿찌릿한 간지러움과 서늘한 부드러움이 자연의 생기를 느끼게 하였다.\n그녀는 마음 가는 대로 뛰어다니며, 집안에 망신이 되지 않도록 항상 기품있게 행동해야 한다는 잔소리를 잠시 잊어버렸다.\n바로 그때, 갑자기 어떤 목소리가 멀리서 들려왔다.\n「저기요. 누구시죠? 저희 집 텃밭에서 뭘 하고 있는 거죠?」\n절지가 그 소리를 듣고는 화들짝 놀라 바로 발밑을 바라보았고, 자리를 벗어나며 연거푸 사과했다.\n「죄송해요. 저, 전 그림을 그리러 왔는데, 저기가 밭인 줄은...」 밭에 채소를 심은 걸 몰랐던 그녀가 당황하여 떠나려 하다 비틀거리며 넘어질 뻔 한 모습을 보자, 상대방은 웃음을 참지 못했다. 「후훗! 이 채소들은 밟아도 멀쩡하니까, 도망가지 마세요!」\n그녀는 말하고 나서 손에 든 낫을 들고 웃으며 채소를 수확했다.\n「그림을 그리는 사람이라, 신기하네...」\n절지는 잠시 머뭇거리다가 참지 못하고 다가가 미안한 마음을 표하며 「제가 도와드릴게요...」라고 말했다.\n여자아이는 고개를 들고 웃으며 고개를 끄덕였다. 「좋아요! 도와준다니 고맙군요! 자, 이 낫을 쓰세요. 전 다른 걸 가져올게요!」\n절지는 한편으론 자기 손에 쥐어진 낫을 보고, 한편으론 바닥에 있는 채소를 살펴보았다.\n그러고는 쪼그리고 앉아 여자아이의 행동을 따라하며 낫을 움켜쥐고, 채소를 베려는 순간, 달려온 여자에 의해 제지당했다.\n「아뇨 아뇨, 그렇게 하면 너무 느려요. 제가 어떻게 쓰는지 알려드릴게요!」\n나란히 선 두 사람은 들판 끝까지 햇빛을 받으며 천천히 작업을 해나갔다.\n지친 그녀들은 나무 그늘에 드러누웠고, 값비싼 옷에는 흙이 잔뜩 묻었다. 그녀는 전혀 자각하지 못한 채 새 친구와 재미있는 이야기를 나누었다.\n새 친구의 거침없는 농담은 그녀를 매우 홀가분하고 행복하게 만들었다.\n그러던 와중 갑자기 꾸짖는 소리가 울려 퍼지며 그녀들의 대화를 중단시켰다.\n분노한 어머니는 멀찌감치 서서 그녀들의 행동을 지켜봤고, 혐오스러운 눈빛으로 옆에 있는 여자아이를 쏘아보았다.\n절지는 급히 돌아가 용서를 빌었고, 한바탕 매서운 잔소리에 다시 얌전하고 단정한 모습으로 돌아갔다.\n며칠 후, 여자아이는 두루마리 하나를 받았다. 그녀는 호기심에 두루마리를 열어본 후, 즉시 웃음을 터뜨렸다.\n두루마리에는 집 주변의 아름다운 풍경뿐 아니라 밭에서 채소를 수확하는 두 사람의 모습이 담겨 있었다. 그리고 숨겨져 있던 한 통의 편지가 사르르 떨어졌다.\n「지난번에 작별 인사를 못해서 미안해요. 당신과 함께 채소를 수확했던 일은 정말 즐거웠어요. 낫의 무게, 햇살이 등에 닿는 온도, 손바닥의 뻐근함... 이 모든 생생한 느낌은 제 그림에 무엇이 부족한지 깨닫게 해주었어요. 이건 제가 지금까지 그린 것 중에 가장 잘 그린 그림이에요. 당신에게 선물하니, 부디 마음에 드셨으면 좋겠어요! 다음 주에 또 기회가 있으면 몰래 나와서 채소 수확을 도와줄게요.」\n소녀는 웃으면서 한 줄 한 줄 읽다가 마지막 구절을 보고 머리를 긁적였다.\n「다음 주? 수확할 채소가 없는데... 설마, 그 채소들이 다음 주에 다시 자라날 거라고 생각하는 건가...?」"
+     }
+    },
+    {
+     "id": 110503,
+     "title": {
+      "en": "No More Hesitation",
+      "zh-tw": "或將不再躑躅",
+      "zh-cn": "或将不再踯躅",
+      "ja": "もう躊躇うことはない……かも？",
+      "ko": "배회는 여기까지"
+     },
+     "text": {
+      "en": "Zhezhi stood a short distance from the art supply store, eyeing the tall, gruff-looking clerk who was frowning and scribbling something in a notepad. She hesitated, taking a few steps back.\n\n\"Maybe I should go to another store...\" The thought had barely crossed her mind before she dismissed it. \"But... this is the only store with the latest supplies...\"\n\nZhezhi stopped her pacing and pulled out a coin, a habit she had developed for situations like this. She tossed it into the air, caught it, and thought to herself, \"The usual. Heads, I go in. Tails, I come back another time...\"\n\nShe slowly opened her palm, peeking briefly before quickly squeezing her hand shut. \"No, wait. Best two out of three.\"\n\nThe coin went up and came back down. \"Heads again,\" she sighed.\n\nClutching the coin tightly, Zhezhi took a deep breath and steeled herself. \"Oh well, I guess this is a sign. I can't keep running away.\"\n\nTaking a deep breath to gather her courage, she marched to the store and pushed the door open with all her might. The sharp ring of the bell above the door sent her nerves into overdrive. She rushed forward with a lowered gaze and blurted out the lines she'd rehearsed countless times, as if her tongue was on fire.\n\n\"H-Hello! I'd like to buy some new paint! Six cans of Malachite Green No.3, five cans of Azurite Blue No.3, five cans of Vermilion, three cans of Indigo, three cans of Ochre, three cans of Gamboge, and two cans of Golden Yellow. Thank you!\"\n\nRelieved to have finished her sentence smoothly without a single pause, Zhezhi inhaled deeply to catch her breath. When she looked up, she met the eyes of a surprised-looking clerk who was just coming out from the back room.\n\n\"Hello there. How can I help you?\" The clerk's gentle voice was a stark contrast to what Zhezhi had imagined.\n\nRealizing that her earlier words had gone unheard, she froze. \"Uhh... I...\"\n\n\"Are you looking for any specific art supplies?\"\n\n\"P-Paint... I...\"\n\n\"The new releases? They're quite popular.\"\n\n\"N-No... I think I...\"\n\n\"No rush. Feel free to look around.\"\n\nZhezhi, sweating and nervous, walked over to a shelf. \"O-Okay...\"\n\nThe clerk's detailed and professional introduction of the products gradually eased Zhezhi's nerves. She relaxed and was able to name what she wanted, even chatting about her painting.\n\n\"If you're using White Jade Paper, these new products would pair nicely.\"\n\n\"Perfect, that's just what I needed. I'll take these too.\"\n\nWalking out of the store with her new supplies, Zhezhi felt light and confident.\n\n\"I guess I can talk to people when I'm not feeling anxious. Next time... I'll try it without flipping the coin. Maybe it'll work out again...\"",
+      "zh-tw": "折枝站在畫材店不遠處，看到人高馬大的店員臉色不善，正緊皺著眉頭記錄著什麼，她猶豫了一下，向後退了幾步。\n要不還是去別的店買吧……腦袋裡剛冒出退縮的想法，就立刻被自己否決了。但是…這個新品別的店還沒有……\n在不遠處徘徊的女孩停下了腳步，習慣性地拿出了一枚貝幣。她將貝幣拋向空中，很快接住，心裡默念。\n老規矩，如果是正面，我就進去看看，如果是背面，就下次再說吧……\n折枝慢慢打開手心，看到結果後，立刻攥緊。\n不行不行，還是三局兩勝吧。\n貝幣再一次從空中落入手中。\n……還是一樣的結果啊。\n折枝攥緊手中貝幣，深呼吸之後雙眼變得堅毅。\n這一定是一種指引，暗示我不能總是逃避下去。\n她鼓足勇氣，堅定地走向店裡，用力推開門後，頭頂鈴鐺清脆的聲音讓她頓時緊張到了極點。她低著頭，舌頭著火似的快速把心裡默念了無數遍的句子說了出來。\n「你、你好！我想買新到的顏料，六罐三綠、五罐三青、五罐大紅、三罐花青、三罐赭石、三罐藤黃，兩罐鵝黃，謝謝！」\n順暢無誤的說完後，折枝長呼一口氣。她開心地抬起頭，卻正好與剛從後面房間走過來的店員四目相對。\n「您好，請問您有需要什麼嗎？」\n店員有些疑惑地看著不知何時出現在店裡的客人，語氣是與折枝想像中完全不同的溫和親切。\n折枝看著剛出現的店員，意識到剛才的話其實除了自己沒有任何人聽到，她一時間僵在了原地。\n「呃…我……」\n「您是需要購買什麼畫材嗎？」\n「……顏…料…那個……」\n「新品顏料嗎？最近很多人來買呢。」\n「不不…我還是……」\n「沒關係您可以慢慢看的。」\n看到店員伸出手熱情的邀請，折枝攥緊滲出冷汗的雙手，硬著頭皮走到了貨架旁，「好…好的……」\n在店員細心、專業的介紹下，認真聽著的折枝慢慢放鬆了下來，重新說出了自己的需求，甚至還多聊了些繪畫上的習慣。\n「如果搭配白玉堂紙的話，推薦您也試試這幾款新品，效果也很好。」\n「太好了，這正好符合我的需求。那…這幾支我也試試看吧。」\n心滿意足拎著顏料走出店鋪的折枝腳步輕盈，對自己的信心都上漲了起來。\n放鬆下來還是可以好好和別人說清楚的，下一次…試試看不拋貝幣吧，說不定也能成功呢……",
+      "zh-cn": "折枝站在画材店不远处，看到人高马大的店员面色不善，正紧皱着眉头记录着什么，她犹豫了一下，向后退了几步。\n要不还是去别的店买吧……脑袋里刚冒出退缩的想法，就立刻被自己否决了。但是…这个新品别的店还没有……\n在不远处徘徊的女孩停下了脚步，习惯性地拿出了一枚贝币。她将贝币抛向空中，很快接住，心里默念。\n老规矩，如果是正面，我就进去看看，如果是背面，就下次再说吧……\n折枝慢慢打开手心，看到结果后，立刻攥紧。\n不行不行，还是三局两胜吧。\n贝币再一次从空中落入手中。\n……还是一样的结果啊。\n折枝攥紧手中贝币，深呼吸之后双眼变得坚毅。\n这一定是一种指引，暗示我不能总是逃避下去。\n她鼓足勇气，坚定地走向店里，用力推开门后，头顶铃铛清脆的声音让她顿时紧张到了极点。她低着头，舌头着火似的快速把心里默念了无数遍的句子说了出来。\n“你、你好！我想买新到的颜料，六罐三绿、五罐三青、五罐大红、三罐花青、三罐赭石、三罐藤黄，两罐鹅黄，谢谢！”\n顺畅无误的说完后，折枝长呼一口气。她开心地抬起头，却正好与刚从后面房间走过来的店员四目相对。\n“亲亲您好，请问您需要什么吗？”\n店员有些疑惑地看着不知何时出现在店里的客人，语气是与折枝想象中完全不同的温和亲切。\n折枝看着刚出现的店员，意识到刚才的话其实除了自己没有任何人听到，她一时间僵在了原地。\n“呃…我……”\n“您是需要购买什么画材吗？”\n“……颜…料…那个……”\n“新品颜料吗？最近很多人来买呢。”\n“不不…我还是……”\n“没关系您可以慢慢看的。”\n看到店员伸出手热情的邀请，折枝攥紧渗出冷汗的双手，硬着头皮走到了货架旁，“好…好的……”\n在店员细心、专业的介绍下，认真听着的折枝慢慢放松了下来，重新说出了自己的需求，甚至还多聊了些绘画上的习惯。\n“如果搭配白玉堂纸的话，推荐您也试试这几款新品，效果也很好。”\n“太好了，这正好符合我的需求。那…这几支我也试试看吧。”\n心满意足拎着颜料走出店铺的折枝脚步轻盈，对自己的信心都上涨了起来。\n放松下来还是可以好好和别人说清楚的，下一次…试试看不抛贝币吧，说不定也能成功呢……",
+      "ja": "画材屋の前に、折枝が立っている。厳しい表情をした体格のいい店員が何かを書き込んでいるらしい。それを見ると彼女は動揺し後ずさる。\n他の店に行こうか……でも、新発売商品を取り扱っているのはこの店だけ……\nしばらくの間、店の近くをウロウロし、女の子はようやく決心する。彼女は一枚のシェルコインを取り出し、コイントスをした。\n今までのように、表なら店に入る、裏ならまた次回に……\n手をゆっくり開いて、その結果を見て、折枝はすぐに手をもう一度握り締めた。\nやっぱり三番勝負にしよう……そう自分を説得した。\nコインは再び放物線を描いて手の中に落ちる。\n……また同じ結果だ。\n折枝はコインを握り締めて、深呼吸をして目付きを鋭くさせた。\nきっとこれは天の導き。もう逃げられない。\n勇気を振り絞って、店に向かって扉を強く押す。その瞬間に響いた来客を知らせる鈴の音は、折枝の緊張を頂点に押し上げた。彼女は視線を地に向けながら、何度も頭の中で練習した注文のセリフを早口で……\n「え、えっと！先日発売された絵の具をください！『三緑』を6缶、『三青』を3缶、『大紅』を5缶、『花青』を3缶、『赭石』を3缶、『藤黄』を3缶、『鵞黄』を2缶ください！お願いします！」\n堰を切るような勢いで注文の品をすべて言い終え、折枝は安堵の息を長くついて顔を上げた。ちょうどその時、後の部屋から戻ってきた店員と視線を合わせ……\n「いらっしゃいませ、何かお探しでしょうか？」\n店員は客の動きに少し困惑を感じていたが、それは思っていたより遥かに優しい声だった。\nしかし、折枝は……さっきの注文が誰にも伝わっていなかったと気づき、呆然としていた。\n「えっと、その……」\n「画材をお探しでしょうか？」\n「……え、絵の具を……その……」\n「ああ、新発売の絵の具ですね。かなり人気がありますよ」\n「あっ……うん、やっぱり……」\n「まだ在庫はありますよ。ごゆっくりご覧ください」\n丁寧かつ温かな接客に、折枝は断り切れず、冷や汗が滲み出る両手を握り締め、棚の前に行った。\nしかし、店員の無駄のない紹介に折枝は段々と気を緩める。結局、彼女はしっかりと自分の注文を伝え、さらに店員と絵を描く時の習慣について話し合った。\n「『白玉堂』の紙をお使いになっているであれば、こちらの新商品もおすすめですよ」\n「なるほど、ちょうどこういうのがほしかったところです。じゃあ、これもください」\nすっかり満足した折枝は絵の具がいっぱい入ったバッグを持って店を出た。幾分、自分に自信がついた気さえする。\nちゃんとリラックスしてれば、私だって話せるんだ。今度はコイントスをしなくても大丈夫……かも？",
+      "ko": "화방에서 멀지 않은 곳에 서 있던 절지는 키가 큰 점원이 기분이 좋지 않은 듯 인상을 찌푸리며 무언가를 적고 있는 것을 보고 머뭇거리다가 뒤로 몇 걸음 물러섰다.\n다른 가게에 가서 살까... 머릿 속에 떠오른 후퇴에 대한 생각은 결국 스스로 접게 되었다. 하지만... 이 신상품은 다른 가게에는 아직 없는데... 서성이던 소녀는 무언가 결심한 듯 습관적으로 클램 코인을 한 개 꺼냈다.\n그녀는 동전을 공중으로 던지고 재빨리 받으며 마음속으로 생각했다. 이전 룰대로 앞면이면 들어가서 보고, 뒷면이면 다음에 다시... 절지는 손바닥을 천천히 열어 결과를 본 후 즉시 꽉 잡았다.\n안돼! 안돼! 3판 2승으로 해야 해! 동전이 다시 공중에서 손바닥으로 떨어졌다.\n역시 같은 결과잖아... 절지가 동전을 움켜쥐고 심호흡을 한 후 자기 자신을 다잡았다.\n이건 분명 계시일거야. 도망가서는 안 된다는 걸 암시해!\n용기를 내어 꿋꿋이 가게로 걸어가 문을 힘껏 밀자 머리 위의 방울 소리가 갑자기 그녀를 긴장하게 만들었다.\n그녀는 고개를 숙이고 마음속으로 수없이 생각해 온 문장을 속사포처럼 빠르게 쏟아냈다.\n「아, 안녕하세요! 새로 나온 물감을 사고 싶어요. 삼녹색 6캔, 삼청색 5캔, 다홍색 5캔, 화청색 3캔, 자석색 3캔, 등황색 3캔, 담황색 2캔이요! 감사합니다!」\n거침없이 말하고는 절지는 길게 한숨을 쉬었다. 기쁜 마음으로 고개를 든 그녀는 마침 뒷방에서 걸어오는 점원과 눈이 마주쳤다.\n「안녕하세요. 무엇을 도와드릴까요?」\n어느새 찾아온 손님을 수상쩍게 쳐다보는 점원의 말투는 절지가 상상했던 것과는 전혀 다른 온화하고 친절한 말투였다.\n절지는 막 나타난 점원을 바라보며, 자신이 방금 한 말을 자신 말고는 아무도 듣지 못했다는 것을 깨닫고는 다시 그 자리에 얼어붙었다.\n「어... 저...」\n「어떤 재료를 구매하실 건가요?」\n「... 물... 감... 저거...」\n「신상 물감이요? 요즘 많이들 찾으시네요.」\n「아, 아뇨... 전...」\n「괜찮으니 천천히 보세요.」\n점원이 손을 내밀며 반갑게 안내하자 절지는 식은땀이 밴 두 손을 움켜쥐고 억지로 진열대 옆으로 다가서며 「아... 알겠어요.」라고 답했다.\n점원의 세심하고 전문적인 소개를 주의 깊게 듣던 절지는 서서히 긴장이 풀렸고 자신의 요구를 다시 말하였다. 심지어 그림의 습관에 대해서도 많은 이야기를 나누었다.\n「백옥당의 종이와 함께 쓸 거라면 이 몇 가지 신상품을 추천해요. 효과가 엄청 좋답니다.」\n「잘 됐네요. 제가 딱 찾던 거예요. 이... 몇 개도 써볼게요.」\n흐뭇하게 물감을 들고 가게를 나서는 절지의 발걸음은 가벼웠다. 또한 자신에 대한 자신감도 상승했고, 자신도 긴장을 풀면 다른 사람에게도 말을 잘할 수 있다는 걸 알게 되었다.\n다음에는... 클램 코인 던지기를 하지 말자... 성공할 수 있을지도..."
+     }
+    },
+    {
+     "id": 110504,
+     "title": {
+      "en": "Shaping a World",
+      "zh-tw": "折疊世界",
+      "zh-cn": "折叠世界",
+      "ja": "世界の軋む音",
+      "ko": "왜곡된 세상"
+     },
+     "text": {
+      "en": "Unsuspecting, Zhezhi was thrown out of her home, her belongings strewn across the courtyard like discarded memories. As she gazed at the mess, it dawned on her that she herself was just another discarded item, abandoned by her parents like the rest.\n\nDesperate for shelter, she first sought out places familiar to her. But those once kind and welcoming turned cold when they learned of her plight. Behind their polite excuses, Zhezhi saw the distaste in their eyes as they pointed her to an old hotel on a street corner.\n\nThe hotel's decaying corridors teemed with unfamiliar fights and loud arguments. Sitting on the bed, she wrapped herself tightly in the musty covers, eyes fixed on the flimsy wooden door barricaded by a table. She longed for sleep, hoping to wake from this nightmare, yet fear kept her awake, afraid the door would shatter if she closed her eyes.\n\nHer descent from luxury to hardship stretched endlessly, each day a painful reminder. The staggering figures of her parents' debt seemed to flicker across the ceiling in the dim light of her windowless room. Her hands, covered in worn bandages, trembled from painting non-stop for two days, but she dared not rest.\n\n\"It's a big order... I can't mess this up,\" she murmured, her weary eyes blurring the landscapes on her canvas.\n\nSuddenly, harsh shouts pierced the night, jarring her awake from an unintended nap at her desk. She stumbled to the door, slipping on something wet at her feet.\n\nAching from the fall, she stood nervously at the door of her leaking room, apologizing repeatedly to her neighbors. The biting cold seeped through her wet clothes, and the neighbors' complaints echoed through the thin walls. She stared at her painting, ruined by the water, and a heavy sigh escaped her lips, compressing the room's thin air, almost crushing her fragile frame.\n\nZhezhi's exhausted figure stood motionless in the cold puddle. After a long pause, a faint light glowed in the cramped room. With paint-stained fingertips, she scrolled through her Terminal, \"First, shut off the water valve... then replace the damaged parts...\"\n\nShe had made a habit of looking up solutions for life's unexpected challenges.\n\n\"I think I've got it... I'll give it a try...\"\n\nShe waded through the water, slowly making her way to the source of the problem.",
+      "zh-tw": "毫不知情的少女被逐出了家門。 她看著被丟在院子的凌亂雜物，才知道自己和它們一樣，被父母丟棄在了這裡。\n流落街頭的她本能地尋找著自己熟悉的庇護所。 過去無比親切的人在得知她的狀況時，臉上的笑容消失無影，只將街角那幢搖搖欲墜的旅館指給了她。\n腐朽潮濕的走廊中滋生著她從未見過的爭吵與鬥毆。 坐在床上的少女裹緊發霉的被子，不安地看著那扇被桌子抵死的單薄木門。 她想要睡去，希望醒來發現這一切不過是一場噩夢。 她不敢睡去，因為她害怕自己一閉上眼，那扇木門就將支離破碎。\n由奢入儉具象化為每一個日夜，凝聚成了一段漫長而痛苦的過程。\n昏暗的燈在沒有窗戶的房間中忽明忽暗，讓還債清單上的那一串串天文數字不停地躁動。 那雙畫畫的手上綁著陳舊的繃帶，即使手指已經開始微微顫抖，連畫了兩天兩夜的折枝依舊專注於畫面，不敢停下。\n好不容易接到大單子，一定要畫好……\n睏倦的雙眼逐漸模糊，畫面上的山水開始出現重影。\n激烈的叫嚷在深夜中格外刺耳，不知何時趴在桌子上睡著了的折枝被粗暴的敲門聲驚醒。 她起身跑去開門，卻被沒過膝蓋的冷水絆倒。\n渾身濕透的人不安地站在漏水的房前，不停向鄰居們道歉。\n刺骨的寒冷經過衣裳穿透她的身體，鄰居的抱怨聲隔著薄牆依舊回蕩在耳邊，折枝靜靜看向桌上的畫，看著畫了無數個日夜的畫面在水中毀於一旦。\n一聲沉重的歎氣回蕩在幽暗的房間中，逐漸擠壓掉稀薄的空氣，即將壓垮那副瘦削的肩膀。\n疲倦的背影伫立在冷水中，沉默了很久。\n許久之後，微弱的光亮在狹促的屋子裡亮起。\n傷痕累累的手在終端上艱難起落，「先關閉水閥…再替換受損部分……」\n她習慣性地搜索著自己沒遇到過的情况，不斷瞭解著生活中未曾面對過的一切。\n「大概明白了…試試看吧……」\n她蹚過急流，緩緩走向問題的源頭。",
+      "zh-cn": "毫不知情的少女被逐出了家门。她看着被丢在院子的凌乱杂物，才知道自己和它们一样，被父母丢弃在了这里。\n流落街头的她本能地寻找着自己熟悉的庇护所。过去无比亲切的人在得知她的状况时，脸上的笑容消失无影，只将街角那幢摇摇欲坠的旅馆指给了她。\n腐朽潮湿的走廊中滋生着她从未见过的争吵与斗殴。坐在床上的少女裹紧发霉的被子，不安地看着那扇被桌子抵死的单薄木门。她想要睡去，希望醒来发现这一切不过是一场噩梦。她不敢睡去，因为她害怕自己一闭上眼，那扇木门就将支离破碎。\n由奢入俭具象化为每一个日夜，凝聚成了一段漫长而痛苦的过程。\n昏暗的灯在没有窗户的房间中忽明忽暗，让还债清单上的那一串串天文数字不停的躁动。那双画画的手上绑着陈旧的绷带，即使手指已经开始微微颤抖，连画了两天两夜的折枝依旧专注于画面，不敢停下。\n好不容易接到大单子，一定要画好……\n困倦的双眼逐渐模糊，画面上的山水开始出现重影。\n激烈的叫嚷在深夜中格外刺耳，不知何时趴在桌子上睡着了的折枝被粗暴的敲门声惊醒。她起身跑去开门，却被没过膝盖的冷水绊倒。\n浑身湿透的人不安地站在漏水的房前，不停向邻居们道歉。\n刺骨的寒冷经过衣裳穿透她的身体，邻居的抱怨声隔着薄墙依旧回荡在耳边，折枝静静看向桌上的画，看着画了无数个日夜的画面在水中被毁于一旦。\n一声沉重的叹气回荡在幽暗的房间中，逐渐挤压掉稀薄的空气，即将压垮那副瘦削的肩膀。\n疲倦的背影伫立在冷水中，沉默了很久。\n许久之后，微弱的光亮在狭促的屋子里亮起。\n伤痕累累的手在终端上艰难起落，“先关闭水阀…再替换受损部分……”\n她习惯性地搜索着自己没遇到过的情况，不断了解着生活中未曾面对过的一切。\n“大概明白了…试试看吧……”\n她淌过急流，缓缓走向问题的源头。",
+      "ja": "少女は何も教えられないまま、家を追い出された。庭に散らばるゴミを見て、彼女は悟る。自分も捨てられたのだ。\n居場所を無くした彼女は、馴染みのある大人を頼ろうとした。しかし、かつて彼女に親切にした人は事情を聞くと、笑顔を消して、街角の古びた旅館の方へ行くよう伝えた。\n薄暗く陰湿な廊下に喧嘩の音が響く。ベッドの端に座り込む少女はカビが生えた布団を纏って、不安気にテーブルで塞がれた薄い木製のドアを見つめた。はやく眠りたい。目を開けたら、これはただの悪い夢になるかもしれない。でも同時に、眠るのが怖い。目を閉じたら、ドアが何者かに壊されるかもしれない。\n裕福な暮らしからドン底の貧乏に成り下がる。苦痛に満ちた一分一秒は、彼女にとってあまりに長すぎた。\n暗い明かりは点滅を繰り返し、借金支払督促状に書かれている数字を揺らす。絵を描く両手は包帯で巻かれているとしても、指先の震えはもう止まらないとしても、丸二日絵を描き続けてきた折枝は筆を止められなかった。\nせっかくの大きな注文だから、頑張らないと……\nしかし、次第に疲れ切った視界はぼやけていき、キャンバスの風景も歪み始めた。\nいつ机の上で眠りに落ちたのかはわからない。そんな折枝の鼓膜を突き破るかのように、激しい叫び声とノックの音が深夜の静寂を引き裂いた。彼女は慌ててドアを開けようとしたら、いつの間にか膝までくる浸水のせいで足を滑らせた。\n折枝の部屋に水漏れがあったんだ。彼女はずぶ濡れになっていても、隣部屋の住人たちに謝り続けていた。\n骨身にしみる寒さ、薄い壁を貫通する隣の住人の文句、それに何日も描き続けたのに、浸水で台無しになった絵。\nそれを見て折枝は長いため息をついた。もうこれ以上は持たないと、彼女は一瞬思った。\n冷たい水を浴びながら、しばらく動けずにいた。\nどれくらい経ったのだろうか。彼女の目に微かな明かりが映る。\nそれはデバイスの明かりだ。傷だらけの手がそれを操作している。「まずはバルブを閉めて……そして破れたパーツを入れ替える……」\n彼女はボロボロになりながらも前を向く。\n「これで解決できそう……やってみよう……」\n折枝は流れる水を跨いで、問題を解決しに行くのだった。",
+      "ko": "사건의 내막을 전혀 모르는 소녀는 집에서 쫓겨났다.\n그녀는 마당에 버려진 어수선한 물건들을 보면서 자신이 그것들과 마찬가지로 부모님에 의해 이곳에 버려졌다는 것을 알게 되었다.\n거리를 헤매던 그녀는 본능적으로 자신이 잘 아는 보호소를 찾아갔다.\n과거에 다정했던 사람들은 그녀의 상황을 알게 되자 얼굴의 웃음은 사라졌고, 길모퉁이의 곧 무너져도 이상하지 않을 여관을 그녀에게 가리켜줄 뿐이었다.\n여관의 낡고 습한 복도의 삐걱거리는 소리는 그녀가 경험한 적 없는 말싸움과도 같았다.\n침대에 앉은 소녀는 곰팡이가 핀 이불을 감싸 안은 채 탁자로 막은 낡은 문짝을 불안하게 바라보았다. 그녀는 잠을 자고 싶었고, 자고 일어나면 이 모든 것이 악몽에 불과하길 바랐다. 하지만 눈을 감으면 나무 문이 산산조각 날까 봐 두려워 감히 잠들지 못했다.\n하루하루 지날수록 가난한 생활은 기나긴 고통의 과정이 되었다.\n희미한 불빛이 창문이 없는 방에서 깜빡거렸고, 빚 장부에 있는 천문학적인 숫자들만 끊임없이 떠올랐다.\n그림을 그리는 두 손에는 낡은 붕대가 묶여 있었다. 손가락이 떨리기 시작했는데도 그림에 집중한 절지는 이틀 밤낮으로 그림 그리는 걸 멈추지 않았다.\n모처럼 큰 주문을 받았으니 반드시 잘 그려야 해...\n졸린 두 눈은 점차 흐려지고 그림 속 풍경이 서로 겹쳐보이기 시작했다.\n깊은 밤 격렬한 고함소리는 유난히 귀에 울렸고, 어느새 책상에 엎드려 잠이 들었던 절지는 난폭하게 문을 두드리는 소리에 잠에서 깼다.\n그녀는 일어나서 문을 열려고 달려갔지만, 차가운 물에 미끄러져 바닥에 넘어졌다.\n물에 흠뻑 젖은 그녀는 물이 새는 집 앞에 불안한 모습으로 서서 이웃들에게 계속 사과를 하였다.\n살을 에는 듯한 추위가 옷을 뚫고 들어갔고, 이웃의 불평은 얇은 벽을 사이에 두고 여전히 귓가에 맴돌았다.\n절지는 밤낮으로 그린 수많은 그림들이 물에 젖어 엉망이 되는 걸 지켜보았다.\n무거운 한숨 소리가 어두운 방에 메아리치며, 희박한 공기를 조금씩 밀어내고, 앙상한 어깨를 짓누르려 했다.\n절지는 차가운 물에 젖은 채 한참 동안 침묵을 지켰다.\n오랜 시간이 흐른 후, 비좁은 방에 희미한 빛이 들어왔다.\n상처투성이의 손이 힘겹게 단말기 위에서 움직였다. 「우선 밸브를 잠그고... 망가진 부분을 다시 교체...」\n그녀는 습관적으로 자신이 겪어보지 못한 상황들을 검색하며, 살아가면서 마주하지 못했던 모든 것을 알게 되었다.\n「대충 알겠는데... 한번 해봐야겠어...」\n그녀는 급류를 타고 천천히 문제의 근원으로 향했다"
+     }
+    },
+    {
+     "id": 110505,
+     "title": {
+      "en": "A Ray of Light",
+      "zh-tw": "一束光的到來",
+      "zh-cn": "一束光的到来",
+      "ja": "闇に差し込んだ光",
+      "ko": "다가오는 한줄기의 빛"
+     },
+     "text": {
+      "en": "\"This painting is a reflection of me. Everyone needs to see at first glance that it's an expensive masterpiece.\"\n\n\"If this is the best you can do, I'll take it. But only at half the price.\"\n\nThe client's words echoed in Zhezhi's mind. She wandered the streets with her bundle of paintings, feeling a sense of numbness begin to creep over her as the festive preparations around her started to fade into the background. It wasn't until she tripped, her paintings scattering, that she snapped out of her daze. Without bothering to look for her glasses, at first she scrambled to pick up her work. But as the wind blew some paintings out of reach, she stopped, staring for a moment before deciding to let them go.\n\n\"Forget it, they're lousy anyway... What's the point of having them back...\"\n\nShe dropped the remaining paintings in her arms, letting them fall. Lost in her thoughts, she didn't notice someone stopping in front of her.\n\nA stranger picked up her paintings and glasses, handing them back to her.\n\n\"Did you paint these? I've never seen art like that. Remarkable.\"\n\nZhezhi, stunned by the compliment, could only accept the outstretched paintings and watch the stranger turn and leave alongside their companions, disappearing into the night.\n\nShe fumbled to put on her glasses to catch a clearer glimpse of who it was, but all she caught was a distant silhouette.\n\n\"Someone complimented me... \"\n\"They had nothing to gain from it. It was just... simple praise for my paintings.\"\n\nThe stranger's words, simple yet sincere, pierced through her paintings to reach her heart. For the first time ever, it was as if someone saw her creative intentions. It was like a sudden beam of light scattering the dark clouds that had long weighed her down, bringing a sense of warmth long overdue.\n\nZhezhi stared in the direction the stranger had vanished, clutching her paintings tightly. Until...\n\n\"Excuse me... Hello?\"\n\nDays later, a familiar voice startled her out of her thoughts as she searched for the perfect spot to paint.\n\n\"Don't worry, we're just here to chat.\"\n\nZhezhi looked up and saw a pair of golden eyes. The memory of that night rushed back—this was the person who had complimented her work, their voice free of the pretense she had grown to despise from everyone else. That voice had given her strength when she had been ready to give it all up.\n\nThe warmth from that night returned, filling a world of pale grey with color once more.",
+      "zh-tw": "「我要讓所有人第一眼看到這幅畫就知道它很貴，這樣才襯托得起我的身分。」\n「就這種成稿品質……你給我打個五折，這幅畫我就勉強收下了。」\n委託人的話在腦海中揮之不去，折枝抱著無數畫卷，渾渾噩噩地走在街上，像具失去靈魂的空殼，完全沒注意到周圍正在佈置節慶活動。 直到被地上的木材絆倒，畫卷散落一地。 跌倒在地的人緩過神來，顧不上尋找眼鏡，急忙拿回畫卷。 避開忙碌的人們，收回身邊幾幅畫後，她看到剩餘的作品被風吹著滾落遠處，疲憊的人漸漸停下了動作，不再試圖挽救。\n算了，這麼差勁的畫…拿回來又有什麼用……\n沒有人真正好好看看它們……\n她鬆開了雙手，讓懷裡僅存的幾幅畫也滾到了地上，低頭沮喪之時，卻沒注意到有個人停在了她的面前。\n陌生人將畫卷與眼鏡一起收了回來，遞給了她。\n「這些畫是你畫的嗎？形神兼備，柔中帶剛，畫得真好。」\n聲音從頭頂傳來，接過物品的折枝聽到這句話詫愕不已。 她連忙抬頭，還沒來得及說什麼，卻發現說話之人放下東西後早已和同伴一起，在夜色中漸行漸遠。\n她手忙腳亂地戴好眼鏡，看向遠去的人，卻只看到模糊的黑衣背影。\n有人讚美了我的畫……\n不是為了趨炎附勢的社交，也沒有撕扯不盡的利益，只是在誇獎我的畫……\n那句話穿過畫面看透了她的內心，真正懂得她的創作，懂得她所在意的一切，像是突如其來的一束光，驅散了內心深處積聚多時的烏雲，久違的讓她感受到了溫暖。\n她看向那個身影早已消失的方向，漸漸抱緊了懷裡的畫。\n\n「打擾了……你好？」\n藏在心底的聲音突然在身邊響起，讓沉迷於取景的折枝一時恍然。\n「別緊張，我們沒有惡意……」\n那道聲音的主人，在這一刻，從一個模糊的黑衣背影漸漸變得清晰。\n她回頭望向那雙金瞳，回想起了街上偶遇的夜晚：在她身前半蹲下來的人，語氣裡帶著一樣溫柔的笑意，說話時短暫創造了一片安全的氛圍，及時將她拉出了自我懷疑的無底漩渦。\n深夜中的那股溫暖再次湧上心頭，讓她眼前淺淡黑白的水墨世界，由此染上色彩。",
+      "zh-cn": "“我要让所有人第一眼看到这幅画就知道它很贵，这样才衬托得起我的身份。”\n“就这种成稿质量……你给我打个五折，这幅画我就勉强收下了。”\n委托人的话在脑海中挥之不去，折枝抱着无数画卷，浑浑噩噩地走在街上，像具失去灵魂的空壳，完全没注意到周围正在布置节庆活动。直到被地上的木材绊倒，画卷散落一地。跌到地上的人才醒过神来，不顾寻找眼镜，急忙拿回画卷。避开忙碌的人们，收回身边几幅画后，她看到剩余的作品被风吹着滚落远处，疲惫的人渐渐停下了动作，不再试图挽救。\n算了，这么差劲的画…拿回来又有什么用……\n没有人真正好好看看它们……\n她松开了双手，让怀里仅存的几幅画也滚到了地上，低头沮丧之时，却没注意到有个人停在了她的面前。\n陌生人将画卷与眼镜一起收了回来，递给了她。\n“这些画是你画的吗？形神兼备，柔中带刚，画得真好。”\n声音从头顶传来，接过物品的折枝听到这句话诧愕不已。她连忙抬头，还没来得及说什么，却发现说话之人放下东西后早已和同伴一起，在夜色中渐行渐远。\n她手忙脚乱地戴好眼镜，看向远去的人，却只看到模糊的黑衣背影。\n有人赞美了我的画……\n不是为了趋炎附势的社交，也没有撕扯不尽的利益，只是在夸奖我的画……\n那句话穿过画面看透了她的内心，真正懂得她的创作，懂得她所在意的一切，像是突如其来的一束光，驱散了内心深处积聚多时的乌云，久违的让她感受到了温暖。\n她看向那个身影早已消失的方向，渐渐抱紧了怀里的画。\n\n“打扰了……你好？”\n藏在心底的声音突然在身边响起，让沉迷于取景的折枝一时恍然。\n“别紧张，我们没有恶意……”\n那道声音的主人，在这一刻，从一个模糊的黑衣背影渐渐变得清晰。\n她回头望向那双金瞳，回想起了街上偶遇的夜晚：在她身前半蹲下来的人，语气里带着一样温柔的笑意，说话时短暂创造了一片安全的氛围，及时将她拉出了自我怀疑的无底漩涡。\n深夜中的那股温暖再次涌上心头，让她眼前浅淡黑白的水墨世界，由此染上色彩。",
+      "ja": "「こっちの身分に見合った価値を感じる作品じゃないと意味がないんだよね」\n「こんな出来じゃあな……5割引なら買うよ」\n依頼人の話を反芻しながら、折枝は絵巻を抱え込んで、あてもなくただウロウロしていた。そして、祭りのための建材につまずいて転んだ。メガネより、地面を転がる絵巻を優先して追いかける。しかし、祭りの雑踏が彼女を遮り、何枚かは手の届かない場所に飛んで行ってしまった。もう体も精神も疲れ切っている。折枝は追うのを諦めた。\nああ、もういいや。どうせ出来の悪い作品ばかりで、持っていても仕方がない……\n誰かに気に入ってもらえるような作品でもないし……\n折枝は力を抜く。懐にあった残りの絵が地面に落ちる。その時、彼女の前に誰かがやって来た。\nその人はすべての絵巻と彼女のメガネを集めて拾い上げ、彼女に渡す。\n「これ、あなたの作品？筋の通った画風を貫いていて、モチーフの表現も申し分ない。メリハリもちゃんとついている。いい作品だと思う」\n慌ててメガネを付けても、仲間たちと共に夜の街に溶け込んでいく黒い服のシルエットしか見えなかった。\n誰かが自分の絵を褒めた……\n社交のためではなく、金や名誉にも関係がない……ただ、絵そのものを褒めてくれるなんて……\nその評価はちゃんと絵を見て自分の意図を理解してから発したものだ。彼女の心に暗雲を貫く一縷の光が差し込んだ気がした。\n彼女はずっとあの人が行った方向を向いて、絵巻を抱きしめた。\n\n「あの……こんにちは……」\nずっと胸の奥で大事に憶えていたあの声が急に響く。目の前の景色に意識を奪われていた折枝は突然のことに驚いた。\n「落ち着いて。悪意はなかった」\nあの時微かに見た黒い服のシルエットが鮮明になる。\n金色の瞳を見て、あの夜のことを思い返した。優しく笑いながら彼女の前にしゃがんでいた人。まるで暖かい日差しのように自分を包んでくれて、自分を疑う渦から引っ張り出してくれた人。\n今、それと同じ温もりが胸に溢れる。モノクロームだった墨と紙の世界が、色づき始めた。",
+      "ko": "「사람들이 딱 봐도 비싼 그림이구나 해야 내 체면이 살죠.」\n「이런 퀄리티는... 50% 할인해 주면 특별히 받아는 드리죠.」\n의뢰인의 말이 머릿속에서 떠나지 않은 채, 절지는 수많은 그림을 끌어안고 멍하니 거리를 걸었다. 그녀는 마치 영혼이 사라진 빈 껍데기와도 같은 상태라 주변에 축제 준비가 한창이라는 것조차 전혀 눈치채지 못했다.\n바닥의 목재에 걸려 넘어지며 들고 있던 두루마리 그림이 바닥에 흩어졌다.\n바닥에 넘어진 뒤에야 정신을 차린 절지는 안경은 아랑곳하지 않은 채 서둘러 그림부터 챙겼다.\n바쁜 사람들을 피해 주변에 있던 그림 몇 점을 거둬들인 그녀는 남은 작품들이 바람에 실려 멀리 굴러떨어지는 것을 보았다.\n지친 그녀는 포기하고 더 이상 그림을 줍는 것을 멈췄다.\n됐어... 이렇게 형편없는 그림... 가져간들 무슨 소용이 있겠어...\n제대로 봐주는 사람도 없는걸...\n그녀는 두 손을 놓았고, 품에 남아 있던 그림 몇 점까지 바닥에 나뒹굴었다. 고개를 숙이고 낙담하던 그녀는 누군가 그녀 앞에 멈춰 선 것조차 눈치채지 못했다.\n한 낯선 사람이 그녀의 두루마리 그림과 안경을 함께 주워 와 그녀에게 건네줬다.\n「이 그림들 당신이 그린 건가요? 형태와 정신의 조화, 부드러움 속의 강인함, 정말 잘 그린 그림이네요.」 머리 위에서 들려오는 목소리, 물건을 건네받은 절지는 깜짝 놀랐다.\n그녀는 얼른 고개를 들었고 뭐라고 얘기하기도 전에 말을 건넨 사람은 물건을 내려놓은 후 이미 동료들과 함께 어둠 속으로 점점 멀어져 갔다.\n그녀는 정신없이 안경을 쓰고 멀어져 가는 사람을 바라봤지만 희미한 검은 옷의 뒷모습만 바라볼 수 있었다.\n누군가 내 그림을 칭찬해 줬어...\n권력 있는 사람에게 아부하기 위해서도, 이익을 쫓기 위해서도 아닌, 그냥 내 그림에 대한 칭찬을...\n그림을 뚫고 그녀의 마음을 꿰뚫어 본 그 말, 그녀의 창작을 진정으로 이해하고 그녀가 어떤 생각을 하고 있는지 알아준 것이 갑작스러운 한줄기 빛처럼 가슴 깊은 곳에 쌓인 먹구름을 몰아내고 오랜만에 그녀를 따뜻하게 만들었다.\n그녀는 그 사람의 뒷모습이 사라진 쪽을 보며 자신의 그림을 끌어안았다.\n「실례합니다... 안녕하세요?」\n마음속 깊은 곳에 기억해 두었던 목소리가 갑자기 울려 퍼지자 그림 소재를 찾는데 빠져있던 절지는 그때 그 순간을 바로 떠올렸다.\n「긴장하지 마세요, 저희는 나쁜 사람이 아니에요.」\n이 다정한 목소리가 검은 옷의 뒷모습을 생생하게 생각나게 했다.\n그녀는 고개를 돌려 금색 눈동자를 바라봤고 거리에서 우연히 만난 그 밤을 회상했다.\n그녀는 자신의 앞에 반쯤 웅크리고 앉아 있는 사람을 잠시 고요히 바라보았다. 의심은 점점 확신으로 변해갔다.\n그날 밤의 그 따스함이 다시 마음속에서 번져 나오며 그녀의 눈앞에 보이는 옅은 흑백 수묵화로 이루어진 세계는 여러 가지 고운 빛깔로 물들기 시작했다"
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 110501,
+     "title": {
+      "en": "Paintbrush Set",
+      "zh-tw": "寫生畫筆",
+      "zh-cn": "写生画笔",
+      "ja": "写生用絵筆セット",
+      "ko": "스케치 용 붓 세트"
+     },
+     "text": {
+      "en": "A set of paintbrushes Zhezhi purchased during her first solo shopping trip as a child, after fumbling for words in front of the shop owner. Wherever Zhezhi went, so did these paintbrushes, recording her artistic growth along the way. Though now too old and fragile to use, Zhezhi still regards them as a source of encouragement, handling them with great care.",
+      "zh-tw": "折枝幼時第一次獨自出門購物，在老闆面前結巴半晌好不容易買下的屬於自己的第一套畫筆。 這些畫筆陪她走過許多地方，留下了她畫技成長的痕跡，即使如今它已陳舊脆弱，無法再被繼續使用，折枝依然將其視作可以鼓勵自己的珍寶，小心呵護。",
+      "zh-cn": "折枝幼时第一次独自出门购物，在老板面前结巴半晌好不容易买下的属于自己的第一套画笔。这些画笔陪她走过许多地方，留下了她画技成长的痕迹，即使如今它已陈旧脆弱，无法再被继续使用，折枝依然将其视作可以鼓励自己的珍宝，小心呵护。",
+      "ja": "幼い頃、折枝が初めて一人で画材の買い出しに行った時に買った絵筆のセット。勇気を振り絞って店主に注文を伝え、やっとのことで購入できた。折枝と共に色んな風景や彼女の成長を見届けてきた、大切な相棒。今は劣化がひどく使えなくなっているが、折枝は相変わらず宝物として大事にしている。",
+      "ko": "절지가 어릴 때 처음으로 혼자 쇼핑하러 나갔다가 사장님 앞에서 말을 더듬으며 한참 뒤에 용기를 내어 겨우 구매한 자신만의 첫 번째 스케치 용 붓 세트이다.\n이 붓들은 절지와 함께 여러 곳을 방문했으며, 그녀의 그림 솜씨가 성장한 흔적도 고스란히 남겨있다. 지금은 낡고 호(붓끝의 털)가 벌어져서 더 이상 사용할 수 없게 되었지만, 절지는 여전히 자신을 격려할 수 있는 소중한 보물로 여기면서 조심스럽게 보관하고 있다"
+     }
+    },
+    {
+     "id": 110502,
+     "title": {
+      "en": "Empty Birdcage",
+      "zh-tw": "空鳥籠",
+      "zh-cn": "空鸟笼",
+      "ja": "空っぽの鳥籠",
+      "ko": "텅 빈 새장"
+     },
+     "text": {
+      "en": "A luxurious birdcage left empty for a long time.\n\nAs a reward for Zhezhi's obedience in using her Forte to paint and help save the family business, her parents bought her a pet bird as a surprise. Every day, Zhezhi watched the bird beat its wings against the cage until it was exhausted. After much hesitation, one day she boldly defied her parents and released the bird from its captivity.\n\nAfter her parents disappeared, Zhezhi sold off the family's remaining belongings, keeping only the birdcage as a memento. Whenever she looked at it, she didn't see the bars but the bird that had long since flown free.",
+      "zh-tw": "一個空置已久的奢華鳥籠。\n為了獎勵折枝聽話地用共鳴能力作畫，幫他們解決了生意危機，父母自作主張買下鳥兒作為禮物送給她。 折枝看著那隻鳥兒在籠邊不停衝撞，猶豫許久後，大膽違抗父母嚴令，打開了那扇門。\n父母失蹤後，折枝獨自變賣所剩無幾的家產，唯獨留下了這個早已空無一物的鳥籠。 每每看向它時，她看的似乎並不是那道道禁錮，而是那隻早已獲得自由的鳥兒。",
+      "zh-cn": "一个空置已久的奢华鸟笼。\n为了奖励折枝听话地用共鸣能力作画，帮他们解决了生意危机，父母自作主张买下鸟儿作为送给她的礼物。折枝看着那只鸟儿在笼边不停冲撞，犹豫许久后，大胆违抗父母严令，打开了那扇门。\n父母失踪后，折枝独自变卖所剩无几的家产，唯独留下了这个早已空无一物的鸟笼。每每看向它时，她看的似乎并不是那道道禁锢，而是那只早已获得自由的鸟儿。",
+      "ja": "とうの昔から空っぽになっている精巧な鳥籠。\n折枝が大人しく共鳴能力で絵を描いて、商売の危機を解決したご褒美として、両親が勝手に買ったプレゼント。鳥籠に入っていた鳥は、何度も何度も鳥籠にぶつかって、外へ出ようとしていた。それを見て、折枝は躊躇いながらも勇気を振り絞り、両親の要求を無視して鳥籠を開けた。\n両親が行方不明になった後、折枝は残された殆どのものを金にしたが、この鳥籠だけを残している。それを見つめる時、彼女は鳥籠ではなく、自由になった鳥を見ている気がする。",
+      "ko": "오래 비워둔 화려한 새장.\n절지가 말을 잘 듣고 공명 어빌리티로 그림을 그리면서 사업 위기를 잘 넘기자, 절지의 부모님이 마음대로 새를 사서 그녀에게 선물로 주었다. 절지는 그 새가 새장 가장자리에서 계속 부딪치는 것을 보고 한참을 망설이다가 부모님의 엄명을 어기고 대담하게 그 문을 열고 말았다.\n부모님이 실종된 후 절지는 홀로 얼마 남지 않은 가산을 팔아넘겼지만, 유일하게 텅 빈 새장만 남겼다. 그것을 바라본 절지는 새장의 의미하는 속박이 아닌 이미 자유를 되찾은 그 새가 떠오르기 때문이다"
+     }
+    },
+    {
+     "id": 110503,
+     "title": {
+      "en": "Wish List",
+      "zh-tw": "願望清單",
+      "zh-cn": "愿望清单",
+      "ja": "願いごとリスト",
+      "ko": "위시 리스트"
+     },
+     "text": {
+      "en": "New desserts, art exhibit tickets, trips to new cities... Struggling to pay off her family's debt while barely making ends meet, Zhezhi took the habit of jotting down things she wanted to buy or do on a wish list. She often checks this list, but can only fulfill one or two of these smaller wishes on rare occasions when she has a bit of extra money.",
+      "zh-tw": "新式甜點、畫展門票、跨州寫生……常年還債、生活清貧的折枝遇到想買的東西、想做的事情，習慣性先將它們記在自己的願望清單上。 她時常將這份清單拿出來翻看，卻只有在偶爾手中錢財有餘裕時，才能實現自己的一兩個小小願望。",
+      "zh-cn": "新式甜点、画展门票、跨州写生……常年还债、生活清贫的折枝遇到想买的东西、想做的事情，习惯性先将它们记在自己的愿望清单上。她时常将这份清单拿出来翻看，却只有在偶尔手中钱财有余裕时，才能实现自己的一两个小小愿望。",
+      "ja": "新発売のスイーツ、美術展のチケット、他の州への取材の旅……借金の返済に追われる生活を強いられた折枝は自分が買いたいものや、やりたいことは全部このリストに記録するようにしている。彼女はよくこのリストを取り出して何度も眺めるが、ごく稀に余裕が出来た時だけ、それに書かれている1つや2つの小さな願いを叶えることができる。",
+      "ko": "디저트 신제품, 그림 전시회 티켓, 여행하며 스케치하기... 항상 빚을 갚으면서 가난하게 살던 절지는 사고 싶은 것, 하고 싶은 것들이 생각나는대로 습관적으로 위시 리스트에 먼저 적어놓는다.\n자주 이 리스트를 꺼내서 들여다보지만, 가끔 금전적으로 여유가 있을 때만 그 안에 적힌 작은 소원 한두 가지를 이루곤 한다"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 110501,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "So many paintings... Ah, not that I'm complaining about the commissions! It's just, I keep finding new things that inspire me... Oh, sorry. What I wanted to say is, the sunlight on you right now is so beautiful. Can I... paint you?",
+      "zh-tw": "畫永遠也畫不完……啊，我、我不是在抱怨委託…而是我經常會發現新的適合入畫的景色、遇到容易被人們忽略的美景，這種令人驚喜的獲得一直激發著我……抱歉…其實我真正想說的是！ 現在陽光照在你身上，光影很美……我可以用筆記錄下這一刻嗎？",
+      "zh-cn": "画永远也画不完……啊，我、我不是在抱怨委托…而是我经常会发现新的适合入画的景色、遇到容易被人们忽略的美景，这种令人惊喜的获得一直激发着我……抱歉…其实我真正想说的是！现在阳光照在你身上，光影很美……我可以用笔记录下这一刻吗？",
+      "ja": "うぅ、描いても描いても終わりません……あ、い、依頼が嫌なわけじゃなくて！その、新しい景色とか綺麗なものを見つけると、新たな技法を思いついたりして！だから、もっといい絵にしたくなって、その、あの……ち、違うんです！本当は、日差しを浴びているあなたのコントラストが綺麗で、描きたいなって……か、描いてもいいでしょうか？",
+      "ko": "모든 걸 그림으로 담기에는 인생이 너무 짧아요... 아, 그, 그렇다고 의뢰가 싫다는 건 아니에요... 오히려 새로운 그림에 어울리는 풍경이나, 사람들이 쉽게 놓치는 아름다운 경치를 발견하곤 하니까요. 그리고 그런 발견들이 항상 제 영감이 되기도 하고요... 죄송해요... 그러니까, 사실 제가 정말 하고 싶은 말은, 지금 햇빛에 비친 방랑자의 모습과 그림자가 너무 아름답다는 거예요...! 이 순간을... 그림에 담아도 될까요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110502,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "I-I saved half of a lemon cake for you. Want to try it? I couldn't help myself and bought it with some of the money I saved up, as a celebration for finishing my commission. I've wanted it for so long! It's sweet but not too rich, with perfect layers. It tastes just as amazing as I imagined!",
+      "zh-tw": "那個…我專門給你留了半份香檸蛋糕…要嚐嚐看嗎？ 這是我昨天沒忍住，用省下來的錢買的，作為完成委託的小小慶祝。 我已經看上它很久了，甜而不膩，層次分明，入口之後和我想像的一樣好吃！",
+      "zh-cn": "那个…我专门给你留了半份香柠蛋糕…要尝尝看吗？这是我昨天没忍住，用省下来的钱买的，作为完成委托的小小庆祝。我已经看上它很久了，甜而不腻，层次分明，入口之后和我想象的一样好吃！",
+      "ja": "あの……レモングラス味のケーキ、まだ半分ありますけど……食べますか？その、昨日我慢できなくて、仕事が終わったお祝いに買っちゃったんです。じ、実はかなり前から気になっていて……甘さと爽やかさが複雑に絡み合った味で、口に入れた瞬間おいしさが溢れて！その……とにかくおすすめです！",
+      "ko": "그... 제가 레몬 케이크를 절반 남겨놓은 게 있는데... 한번 드셔보시겠어요? 어제 의뢰를 끝낸 다음... 자축한다는 핑계를 대고 아껴둔 돈으로 사버렸거든요. 사실 오랫동안 봐 왔던 거예요. 달콤하지만 느끼하지도 않고, 레이어도 잘 쌓여 있고... 입에 넣었을 때 상상했던 것처럼 살살 녹더라고요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110503,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "You mean those phantasms? They're just illusions. They might look vibrant and stunning, but... they're not real. I prefer a flawed reality over a perfect illusion. Even though it's tough and unpredictable, it also has its surprises, like... meeting you.",
+      "zh-tw": "那些畫出來的幻象？ 其實只是泡影。 它們絢爛多姿、美輪美奐，看起來比我們身處的世界好上千倍萬倍……但終究是虛幻的。 我還是更喜歡不那麼完美的現實世界，雖然困難重重、意外頻生，但也有驚喜出現，就像……我認識了你。",
+      "zh-cn": "那些画出来的幻象？其实只是泡影。它们绚烂多姿、美轮美奂，看起来比我们身处的世界好上千倍万倍……但终究是虚幻的。我还是更喜欢不那么完美的现实世界，虽然困难重重、意外频生，但也有惊喜出现，就像……我认识了你。",
+      "ja": "私が描いた幻影？あれは……泡沫のようなものです。この世界よりも美しく見えますけど、結局は幻……私は、不完全なこの現実の方が好きです。困難も多いけど、たまにすごく良いことがありますので。その、あ、あなたに出会えたこととか……",
+      "ko": "제가 그린 환상은 사실 물거품에 불과해요. 우리가 살고 있는 세상보다 훨씬 더 아름답고 다채로워 보이지만... 결국 허황된 환상일 뿐이죠. 완벽하지는 않아도, 저는 현실 세계가 더 좋아요. 비록 어려운 것도 많고, 예상 밖의 사고도 자주 벌어지지만, 놀라운 일도 일어나니까요. 제가... 방랑자를 알게 된 것처럼요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110504,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "Do you ever feel lonely when you're alone? I do enjoy my own company, but after a while, I start wishing I had someone to talk to. But... whenever I try, I never know what to say and I'm afraid of saying the wrong thing, so it usually ends up awkward... But talking to you feels different. It's like a conversation I used to only dream about. I really wish we could talk like this... forever.",
+      "zh-tw": "一個人的時候，你會覺得孤獨嗎？ 雖然我很享受獨處時光，但時間一長，我還是很希望能和別人說說話的。 只是…每次我都不知道該說什麼，又怕會說錯，所以嘗試和別人交流的時候，經常以尷尬告終……現在這樣愜意的交談，以前只在我的想像中出現過。 如果能一直這樣聊下去就好了。",
+      "zh-cn": "一个人的时候，你会觉得孤独吗？虽然我很享受独处时光，但时间一长，我还是很希望能和别人说说话的。只是…每次我都不知道该说什么，又怕会说错，所以尝试和别人交流的时候，经常以尴尬告终……现在这样惬意的交谈，以前只在我的想象中出现过。如果能一直这样聊下去就好了。",
+      "ja": "独りでいる時、あなたは孤独を感じますか？あ、その、私は好きなんです、一人の時間。でも、たまには話し相手が欲しいと思うこともあります。いつもうまく話せなくて、気まずい空気になっちゃうんですけどね……こんな風に落ち着いて話せる相手が出来るなんて、想像もしませんでした。ずっとこうして、あなたと話していられたら……嬉しいです。",
+      "ko": "방랑자는 혼자 있을 때, 외롭지 않으신가요? 전 혼자 있는 시간이 좋긴 하지만, 너무 길어지면 다른 사람과 이야기하고 싶다는 생각이 들어요. 근데... 매번 무슨 말을 해야 할지도 모르겠고, 말실수를 할까봐 두려워하는 바람에 남들과 얘기하려고 할 때마다 항상 어색하게 끝나곤 했거든요... 지금처럼 편하게 대화하는 건 제 상상 속에서만 가능한 일이었어요. 앞으로도 지금만 같으면 좋겠네요... 정말이에요..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110505,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "You know, I started a portrait of you a while ago, but I haven't finished it yet… I feel like I can't capture everything I feel for you on just one piece of paper. If it's alright, I'd like to show it gradually, through what I do and say.",
+      "zh-tw": "其實…我曾經為你畫過像，只是，那張畫至今都沒有完成……一張有限的畫紙，無法完全表達我對你的感受。 如果可以的話…我想用更多的時間和空間，用更多的行動和語言去描繪我對你的全部情感。",
+      "zh-cn": "其实…我曾经为你画过像，只是，那张画至今都没有完成……一张有限的画纸，无法完全表达我对你的感受。如果可以的话…我想用更多的时间和空间，用更多的行动和语言去描绘我对你的全部情感。",
+      "ja": "実は……あなたの絵を描き始めたんです。でも、どうしても完成しなくて……私の気持ちを、完全に表現できたと思えないんです。なので、もっとたくさんの時間と、色んな手段と、行動と……言葉で、この気持ちを伝えたいです。",
+      "ko": "사실... 방랑자의 초상화를 그리고 있는데요, 아직 다 완성하지는 못했어요... 한정된 도화지로는 제 감상을 완전히 표현할 수 없었거든요. 괜찮으시다면... 방랑자에 대한 제 모든 감정을 더 많은 시간과 공간, 더 많은 행동과 언어로 그려 보고 싶어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110506,
+     "title": {
+      "en": "Zhezhi's Hobby",
+      "zh-tw": "折枝的喜好",
+      "zh-cn": "折枝的喜好",
+      "ja": "好きなこと",
+      "ko": "절지의 취미"
+     },
+     "text": {
+      "en": "I like… being by myself.",
+      "zh-tw": "我喜歡……自己待著。",
+      "zh-cn": "我喜欢……自己待着。",
+      "ja": "独りでいるのが、好きです。",
+      "ko": "저는... 혼자 있는 게 좋아요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110507,
+     "title": {
+      "en": "Zhezhi's Trouble",
+      "zh-tw": "折枝的煩惱",
+      "zh-cn": "折枝的烦恼",
+      "ja": "悩み",
+      "ko": "절지의 고민"
+     },
+     "text": {
+      "en": "My family's debt… It'll probably take me my whole life to pay it off by myself…",
+      "zh-tw": "家裡的債務…只有我一個人的話，估計要還一輩子……",
+      "zh-cn": "家里的债务…只有我一个人的话，估计要还一辈子……",
+      "ja": "今抱えてる借金……私一人で返すと、一生掛かるみたいです……",
+      "ko": "집안의 빚은... 저 혼자만 갚는다면, 평생 걸릴 거예요..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110508,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "I have a sweet tooth. Sweet things always give me more energy!",
+      "zh-tw": "一切甜的食物我都喜歡。 只要嘗到甜味，我做什麼事都覺得更有動力了！",
+      "zh-cn": "一切甜的食物我都喜欢。只要尝到甜味，我做什么事都觉得更有动力了！",
+      "ja": "甘いものは好きです。食べると、力がみなぎります。",
+      "ko": "달콤한 거라면 전부 좋아해요. 단 걸 먹으면, 뭘 하든 힘이 나거든요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110509,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "When I cook, it feels like the flavors never blend, like the ingredients and seasonings are at odds… Are-are you interested in tasting it? Um, I'll have to practice more before you try it…",
+      "zh-tw": "我做的飯菜…不知道為什麼，菜和調料的味道總是無法融合……你、你好奇是什麼味道嗎？ 那…等我再練習一下再給你品嚐……",
+      "zh-cn": "我做的饭菜…不知道为什么，菜和调料的味道总是无法融合……你、你好奇是什么味道吗？那…等我再练习一下再给你品尝……",
+      "ja": "私が作る料理……なぜか微妙な味になるんです……え、た、食べてみたいんですか？……わ、わかりました。でも、もう少し練習してからで……",
+      "ko": "제가 만든 음식은... 이상하게 재료랑 양념의 맛이 잘 어우러지지를 않더라고요... 무, 무슨 맛인지 궁금하시다고요? 어... 연습을 좀 더 한 다음에 맛보여드릴게요..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110510,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "I hope… that one day, I can spend all my time painting what I truly want, leaving a piece of the real me in this world.",
+      "zh-tw": "我希望…終有一天，我能用自己全部的時間去畫我真正想畫的，在這個世界上留下真正的我的痕跡。",
+      "zh-cn": "我希望…终有一天，我能用自己全部的时间去画我真正想画的，在这个世界上留下真正的我的痕迹。",
+      "ja": "いつか仕事ではなく、私の全部の時間を本当に描きたいものに使いたいです。それはきっと、私がこの世に生まれた証になるから。",
+      "ko": "언젠가는... 제가 정말 그리고 싶은 것을 그리는 데에, 제 시간을 오롯이 쓰고 싶어요. 그리고, 이 세상에 진정한 제 흔적을 남기고 싶어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110511,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "This brush is called Miaohua. It reacts to phantasms. When I was younger, I had trouble controlling my ability, and sometimes I couldn't tell reality from illusion… The worst time, I was trapped in an illusion for two whole days without realizing it. It was Miaohua's reaction that made me realize everything around me was fake and helped me find my way back to reality.",
+      "zh-tw": "這支大毛筆叫杪華，它對自己畫出來的幻象有特殊反應。 小時候我能力不穩，有時會分不清哪裡是現實、哪裡是幻覺……最嚴重的一次，我被困在自己的畫境中整整兩天，毫無感知，最後是杪華筆反應有異，我才意識到周圍的一切都是假的，及時回到了真正的現實。",
+      "zh-cn": "这只大毛笔叫杪华，它对自己画出来的幻象有特殊反应。小时候我能力不稳，有时会分不清哪里是现实、哪里是幻觉……最严重的一次，我被困在自己的画境中整整两天，毫无感知，最后是杪华笔反应有异，我才意识到周围的一切都是假的，及时回到了真正的现实。",
+      "ja": "この筆は杪華（びょうか）。描かれた幻影に反応します。私、小さい頃に現実と絵の区別がつかなくて、自分の絵に丸2日閉じ込められたことがあるんです。でも、杪華が反応してくれたおかげで、戻って来ることができました。",
+      "ko": "이 큰 붓의 이름은 초화라고 해요. 자기가 그린 환상에 특별한 반응을 보이죠. 전 어렸을 때 능력이 불안정해서, 어디까지가 환각이고 어디까지가 현실인지 헷갈릴 때가 있었어요... 가장 심했을 때는, 이틀 내내 제 그림 속에 갇혀 아무것도 느끼지 못하기도 했고요. 초화가 이상한 반응을 보이고 나서야, 주위의 모든 것들이 가짜라는 걸 깨달아서 제때 현실로 돌아오게 됐죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110512,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "If your living space feels cramped, try using furniture in a single color. If prices seem unfair, try going right before the shop closes to find a good deal... I've realized that since I can't change everything, changing my perspective can really help... it's helped me find little bits of happiness in life!",
+      "zh-tw": "如果覺得住屋狹小，可以試試用單色調傢俱增加空間感； 如果遇到價格不公，可以趁關門前去試試能不能淘到促銷好貨……有時候，現狀註定無法立刻改變，我給自己增加幸福感的方式就是……換個方式想想。 有時候這樣做，能找到讓生活更美好的方法！",
+      "zh-cn": "如果觉得住屋狭小，可以试试用单色调家具增加空间感；如果遇到价格不公，可以趁关门前去试试能不能淘到促销好货……有时候，现状注定无法立刻改变，我给自己增加幸福感的方式就是……换个方式想想。有时候这样做，能找到让生活更美好的方法！",
+      "ja": "部屋が狭いと感じたら同じ色の家具を使って広く見せ、節約しなきゃいけない時はセール品を探す。同じ現実でも、見方を変えれば、幸福を見つけることができます。これがより楽しく暮らすための秘訣です。",
+      "ko": "집이 좁다면 단색 가구로 공간감을 더할 수 있고, 가격이 부담스러운 물건은 마감 세일 때 싸게 살 수도 있어요. 가끔 눈앞의 상황을 바꿀 수 없을 때 제 자신에게 행복감을 주는 방법은... 관점을 바꿔서 생각해 보는 거예요. 이렇게 하면, 더 나은 삶을 사는 방법을 찾을 수 있거든요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110513,
+     "title": {
+      "en": "About Jianxin",
+      "zh-tw": "關於鑒心",
+      "zh-cn": "关于鉴心",
+      "ja": "鑑心について",
+      "ko": "감심에 관하여"
+     },
+     "text": {
+      "en": "Before I came to Jinzhou, I once met her training in the mountains. She had journeyed far and wide, sharing tales of the incredible places she'd been. Her views on nature completely changed how I paint. That deep focus she had while training... I aim for that same focus in my own art.",
+      "zh-tw": "來今州前，我與正在林中修行的她有過一面之緣。她遊歷已久，向我介紹了許多山川景色，她對自然萬物的看法改變了我畫景時的心態，那樣忘我的境界不僅是她修行所需，也是我繪畫時追求的狀態。",
+      "zh-cn": "来今州前，我与正在林中修行的她有过一面之缘。她游历已久，向我介绍了许多山川景色，她对自然万物的看法改变了我画景时的心态，那样忘我的境界不仅是她修行所需，也是我绘画时追求的状态。",
+      "ja": "今州に来る前、一度だけ森で修行する彼女にあったことがあります。いろんな景色を教えてくれて、天地万物に対する新たな見方に触れることができました。彼女が至った忘我の境地は、私の目標です。",
+      "ko": "금주에 오기 전에 숲에서 수행 중이던 감심과 한 번 만난 적이 있어요. 오랫동안 여행을 하면서 본 산천의 경치를 저한테 소개해 줬죠. 자연에 대한 감심의 생각은 제가 풍경화를 그릴 때의 마음가짐을 바꾸게 해 줬어요. 수행할 때 감심이 봤던 무아의 경지는, 제가 그림을 그릴 때 추구하는 것이기도 하니까요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110514,
+     "title": {
+      "en": "About Verina",
+      "zh-tw": "關於維里奈",
+      "zh-cn": "关于维里奈",
+      "ja": "ヴェリーナについて",
+      "ko": "벨리나에 관하여"
+     },
+     "text": {
+      "en": "I often run into her when I'm out painting. I'm curious about the habits of plants, and she's really into what they mean in Huanglong culture. So we end up spending a lot of time just squatting by some plant, chatting.",
+      "zh-tw": "我經常在戶外寫生時遇到她。我想知道更多植物的習性，她想知道這些植物在瑝瓏文化中的象徵意義，所以每次我們都會蹲在一株植物前聊很久。",
+      "zh-cn": "我经常在户外写生时遇到她。我想知道更多植物的习性，她想知道这些植物在瑝珑文化中的象征意义，所以每次我们都会蹲在一株植物前聊很久。",
+      "ja": "野外で写生をしていると、よく彼女に会います。私は植物の習性について聞いて、彼女は瑝瓏の植物文化に興味津々で……つい長話しちゃうんですよね。",
+      "ko": "야외 스케치를 하고 있으면 벨리나를 자주 만나요. 저는 식물의 습성을 더 알고 싶어하고, 벨리나는 황룡에서 식물들이 어떤 의미를 갖고 있는지 궁금해하니까, 항상 식물 앞에 쪼그리고 앉아서 오랫동안 이야기를 나누곤 했죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110515,
+     "title": {
+      "en": "About Youhu",
+      "zh-tw": "關於釉瑚",
+      "zh-cn": "关于釉瑚",
+      "ja": "釉瑚について",
+      "ko": "유호에 관하여"
+     },
+     "text": {
+      "en": "She's got a real knack for appraising antiques, and knows all about where the rare old paintings are kept. If she hadn't told me where to find those friendly collectors, I'd never have gotten to see the originals with my own eyes. Though she's never told me how she gets her info, I can tell it's not easy. So now and then, I slip some money into her pocket when she's not looking!",
+      "zh-tw": "她是個很有眼光的古物鑑定師，知道許多珍稀古畫的收藏情況。 如果不是她告訴我那些友善的藏家所在，我可能就沒機會看到那些真跡了。 雖然她從沒說過，但我知道這些消息來之不易，所以有時候我會趁她不注意，把報酬塞進她的衣兜裡，嘿嘿……",
+      "zh-cn": "她是个很有眼光的古物鉴定师，知道许多珍稀古画的收藏情况。如果不是她告诉我那些友善的藏家所在，我可能就没机会看到那些真迹了。虽然她从没说过，但我知道这些消息来之不易，所以有时候我会趁她不注意，把报酬塞进她的衣兜里，嘿嘿……",
+      "ja": "素晴らしい審美眼を持った古物鑑定士で、絵画の収蔵先もたくさん知っている方です。\nおかげで、私も色んな名画を見ることができました。\n何かを求められたりしたことはないんですけど、\nたまにこっそり彼女のポケットに報酬を入れたりしています。えへへ……",
+      "ko": "유호는 안목이 좋은 보물 감정사예요. 수많은 고서화가 누구의 손에 들어가 있는지 알고 있죠. 만약 유호가 저한테 소장가들이 어디 살고 있는지 알려 주지 않았다면, 아마 그 진귀한 그림들을 볼 기회도 없었을 거예요. 저한테 말해 준 적은 없지만, 이런 소식들은 쉽게 얻어지는 것들이 아니라서... 가끔 유호가 눈치채지 못하게 주머니에 보수를 넣어주곤 해요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110516,
+     "title": {
+      "en": "About Chixia",
+      "zh-tw": "關於熾霞",
+      "zh-cn": "关于炽霞",
+      "ja": "熾霞について",
+      "ko": "치샤에 관하여"
+     },
+     "text": {
+      "en": "Oh! She once invited me to dinner, and I said yes. However, when I arrived at the restaurant, it turned out to be a large gathering with dozens of people… I was quite nervous, but she was super nice, always making sure I was okay. Thanks to that, I actually met a lot of new people... and some of them even became my clients later on.",
+      "zh-tw": "她！ 她有一次邀請我共進晚餐，我到了現場才發現是個十幾個人的大型聚會……雖然在聚會過程中，我還是有點緊張，但她一直在替我解圍，我也借此機會認識了許多新的朋友，其中不少人後來還成為了我的委託人。",
+      "zh-cn": "她！她有一次邀请我共进晚餐，我到了现场才发现是个十几个人的大型聚会……虽然在聚会过程中，我还是有点紧张，但她一直在替我解围，我也借此机会认识了许多新的朋友，其中不少人后来还成为了我的委托人。",
+      "ja": "そうそう！この前夕食に誘われて、行ってきたんです。人がたくさんいてとても緊張したのですが、彼女が助けてくれたおかげで、新しい友達を作れました。新しいお客さんもできちゃったんですよ。",
+      "ko": "한번은 치샤가 저녁 식사에 초대해 준 적이 있어요. 약속 장소에 도착하고 나서야 사람들이 몇십 명이나 모이는 자리라는 걸 알게 됐었죠... 모임 내내 긴장했지만 계속 절 도와줬고, 그 기회에 새로운 친구들을 알게 됐어요... 그중 적지 않은 분들이 제 의뢰인이 되기도 했고요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110517,
+     "title": {
+      "en": "About Lingyang",
+      "zh-tw": "關於凌陽",
+      "zh-cn": "关于凌阳",
+      "ja": "凌陽について",
+      "ko": "능양에 관하여"
+     },
+     "text": {
+      "en": "His lion dancing... it's really something. So precise and yet so full of life. I once walked by a lion dance performance and tried to sketch it quickly, but the movements kept changing... My pencil couldn't keep up. So, I ended up going to the theater a few more times just to watch. Before I knew it, I actually started enjoying the liondances quite a bit.",
+      "zh-tw": "他的獅舞，動作豐富又乾淨俐落。我偶然路過看到表演，忍不住想藉機練習一下動態速寫…沒想到獅舞變換迅速，畫筆很難捕捉……所以後來我又去劇院認真看了幾次，不知不覺就喜歡上看獅子舞了。",
+      "zh-cn": "他的狮舞，动作丰富又干净利落。我偶然路过看到表演，忍不住想借机练习一下动态速写…没想到狮舞变换迅速，画笔很难捕捉……所以后来我又去剧院认真看了几次，不知不觉就喜欢上看狮子舞了。",
+      "ja": "彼の獅子舞は、まったく無駄のない動きなんです。以前、偶然彼が出演した獅子舞を見かけて……速写の練習をしようとしたのですが、筆がまったく追いつかなくて……そのあと、何度も劇場に見に行きました。そしたら、獅子舞にハマっちゃいまして……",
+      "ko": "능양의 사자춤은 동작이 풍부하고 깔끔하죠. 우연히 지나가다가 공연을 본 적이 있어요. 참지 못하고 크로키를 했는데, 의외로 사자춤 동작이 너무 빨라서 자세를 포착하기가 쉽지 않더라고요... 그래서 더 열심히 관찰하려고 극장에 몇 번 갔다가, 저도 모르게 사자춤에 빠져버리게 됐어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110518,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "It's your birthday today. I-I know there will be many people celebrating and giving you gifts, so... I'm not sure what to get that won't be repetitive… How-how about you tell me what you want? Anything you want, I can find it, or any place you wanna go, I'll come along. If you haven't decided yet, that's okay too! My offer will never expire. Really, anytime you need something, just ask and I'll do my best. Oops, sorry, I-I'm rambling... I meant to say, happy birthday!",
+      "zh-tw": "今天是你的生日，我、我知道應該會有很多人來給你慶祝，送給你許多禮物，所以我不知道送什麼才不會重複……不如…由你來決定吧！ 你需要什麼，我都會準備好，你想要做什麼事，我都會陪你去做。 沒想好也沒關係！ 這份禮物永遠有效。 無論何時，你需要我做什麼，我都會好好完成。 對不起，我說了這麼多話，還沒有說…祝你生日快樂！",
+      "zh-cn": "今天是你的生日，我、我知道应该会有很多人来给你庆祝，送给你许多礼物，所以我不知道送什么才不会重复……不如…由你来决定吧！你需要什么，我都会准备好，你想要做什么事，我都会陪你去做。没想好也没关系！这份礼物永远有效。无论何时，你需要我做什么，我都会好好完成。对不起，我说了这么多话，还没有说…祝你生日快乐！",
+      "ja": "今日はあなたの誕生日、ですよね……？\n誕生日プレゼント、私が選んじゃうと他の方のと被ってしまうので……\nあなたに決めてほしいです！あ、もちろん今日決めなくても大丈夫です！\nいつでも、どんな注文にも応えます！……あ、す、すみません！\n勝手に言い立てて……ええっと、その、つまり……お誕生日おめでとうございます！",
+      "ko": "오늘, 생일이시죠. 저, 많은 분들한테 선물을 받으실 거란 건 알고 있어요... 그래서 어떤 걸 드려야 겹치지 않을까 고민했는데... 그냥... 방랑자가 골라 주세요! 필요하신 건 뭐든지 준비해 드리고, 하고 싶은 일이 있다면 뭐든 같이 할게요. 아직 생각해 둔 게 없으셔도 괜찮아요! 이 선물은 유효 기간이 없으니까요. 언제든지 제가 필요하시다면 최선을 다할 거예요. 죄송해요, 이렇게 잔뜩 말해놓고, 정작 생일 축하드린다는 말도 까먹고 있었네요... 생일 축하드려요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110519,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "Hmm… what should I paint… Oh…",
+      "zh-tw": "嗯…畫什麼好呢…啊……",
+      "zh-cn": "嗯…画什么好呢…啊……",
+      "ja": "どうしよう……何を描こうかな……あっ……",
+      "ko": "음... 뭘 그릴까나... 아..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110520,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "(Effort Sounds)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110521,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "Time to take a break…",
+      "zh-tw": "休息一下吧……",
+      "zh-cn": "休息一下吧……",
+      "ja": "ちょっと休憩……",
+      "ko": "이제 좀 쉴까... 아! 휴..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110522,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "I'm Zhezhi… I do commissioned paintings. Um, what else...? Oh, I'm open for commissions! I offer fair prices, can adapt to any style you need, and do revisions too. And I never miss a deadline!",
+      "zh-tw": "我是折枝……是一名委託畫師。 還、還需要說什麼嗎？ 呃…在線求約稿，價格合理、畫風不限、按需修改、從不拖欠！",
+      "zh-cn": "我是折枝……是一名委托画师。还、还需要说什么吗？呃…在线求约稿，价格合理、画风不限、按需修改、从不拖欠！",
+      "ja": "お、折枝です。依頼を受けて絵を描いています……\nえっと、他に言うことは……あ、そうだ。\nうちはお手頃価格で、絵柄の指定もできます。\n締め切りも守るし、リテイクも可能です。たくさんのご依頼、お待ちしております……！",
+      "ko": "저는 절지라고 해요... 의뢰를 받아서 그림을 그리는 화가죠. 그, 그리고... 또... 윽... 합리적인 가격에, 화풍도 자유로워요! 예약은 온라인으로 받고 있고, 컨펌 후 수정도 가능한데다... 납, 납기일도 밀린 적 없고요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110523,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "(Effort Sounds)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110524,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "Me?",
+      "zh-tw": "我嗎？",
+      "zh-cn": "我吗？",
+      "ja": "わ、私ですか？",
+      "ko": "저요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110525,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "Eh?",
+      "zh-tw": "欸？！",
+      "zh-cn": "诶？！",
+      "ja": "ええっ！？",
+      "ko": "엣?!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110526,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "Is-is it compulsory…?",
+      "zh-tw": "一、一定要去嗎……",
+      "zh-cn": "一、一定要去吗……",
+      "ja": "い、行かなきゃだめですか？",
+      "ko": "꼭, 꼭 가야 되나요..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110527,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "Is this power… mine now?",
+      "zh-tw": "這份力量……屬於我了嗎？",
+      "zh-cn": "这份力量……属于我了吗？",
+      "ja": "こ……これが私の力？",
+      "ko": "이 힘이... 이제 제 거라고요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110528,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "Now I've got the energy to work on my commissions.",
+      "zh-tw": "這下有力氣繼續趕稿了。",
+      "zh-cn": "这下有力气继续赶稿了。",
+      "ja": "これで締め切りに間に合いそう。",
+      "ko": "그림을 그릴 기운이 나는 것 같아요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110529,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "Your trust… means so much to me!",
+      "zh-tw": "你的信任，對我來說…非常珍貴！",
+      "zh-cn": "你的信任，对我来说…非常珍贵！",
+      "ja": "あなたの信頼は、大切な宝物です！",
+      "ko": "절 향한 신뢰는... 아주 소중해요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110530,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "Fighting… has never been my strong suit. But, I understand what you're asking of me. I won't give up easily, no matter who or what I'm up against!",
+      "zh-tw": "戰鬥…我一直不太擅長……不過，我已經明白了你對我的期待，現在的我，無論面對什麼樣的敵人，都不會輕易打退堂鼓了！",
+      "zh-cn": "战斗…我一直不太擅长……不过，我已经明白了你对我的期待，现在的我，无论面对什么样的敌人，都不会轻易打退堂鼓了！",
+      "ja": "戦闘は……昔から苦手で……でも、あなたが期待してくれるなら、私はどんな敵からも逃げません！",
+      "ko": "싸우는 건... 잘 못하지만... 저한테 걸어 주신 기대에 꼭 부응할 거예요. 이젠 어떤 적과 마주해도 절대 물러서지 않겠어요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110531,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "Th-thank you! Sorry if I've been a bother... Please make sure to take care of yourself before helping me. I wouldn't know what to do with this power if something happened to you... But please, know how much I cherish y—Er, I mean, know how much I cherish your help!",
+      "zh-tw": "謝…謝謝！ 這應該為你添了許多麻煩吧……請在幫助我之前，一定照顧好自己…不然我會不知道該如何面對這份力量……但請相信我，這份情意我會好好珍惜…啊不，我會讓你的付出變得更加值得的！",
+      "zh-cn": "谢…谢谢！这应该为你添了许多麻烦吧……请在帮助我之前，一定照顾好自己…不然我会不知道该如何面对这份力量……但请相信我，这份情意我会好好珍惜…啊不，我会让你的付出变得更加值得的！",
+      "ja": "あ、ありがとうございます！たくさん面倒をかけてすみません……\nあの、ひとつだけお願いです。自分のことを大切にしてください。\n私、必ず期待に応えますから……これからも任せてください！",
+      "ko": "저... 정말 고맙습니다! 그동안 폐를 정말 많이 끼쳤네요... 절 도와주시기 전에, 자기 자신부터 잘 챙겨 주세요. 전 이 힘을 어떻게 다뤄야 할지 잘 모르겠거든요... 그래도, 믿어주세요! 이 마음은 꼭 소중히 간직할 거예요... 아아니, 반드시 당신의 노력이 헛되지 않도록 할게요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110532,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Ink drops.",
+      "zh-tw": "墨去。",
+      "zh-cn": "墨去。",
+      "ja": "返し筆（かえしふで）。",
+      "ko": "먹물이여"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110533,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Springs into life.",
+      "zh-tw": "韻生。",
+      "zh-cn": "韵生。",
+      "ja": "気韻生動（きいんせいどう）。",
+      "ko": "소생하라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110534,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "Art unveiled.",
+      "zh-tw": "畫境盡現。",
+      "zh-cn": "画境尽现。",
+      "ja": "鶴よ、舞い上がれ！",
+      "ko": "그림의 경지"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110535,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "Capture the spark.",
+      "zh-tw": "抓住新的靈感。",
+      "zh-cn": "抓住新的灵感。",
+      "ja": "ひらめきました！",
+      "ko": "새로운 영감"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110536,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Witness the art's true form!",
+      "zh-tw": "此為畫中意。",
+      "zh-cn": "此为画中意。",
+      "ja": "画竜点睛（がりょうてんせい）。",
+      "ko": "그림의 의미"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110537,
+     "title": {
+      "en": "Intro Skill",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Into the painting.",
+      "zh-tw": "一起入畫吧。",
+      "zh-cn": "一起入画吧。",
+      "ja": "さあ、絵の中へ。",
+      "ko": "함께 들어가시죠"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110538,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "Ouch…",
+      "zh-tw": "哎呦……",
+      "zh-cn": "哎呦……",
+      "ja": "うぐっ……",
+      "ko": "으아..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110539,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "It hurts…",
+      "zh-tw": "好痛……",
+      "zh-cn": "好痛……",
+      "ja": "いたい……",
+      "ko": "아파요..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110540,
+     "title": {
+      "en": "Hit: III",
+      "zh-tw": "受擊·三",
+      "zh-cn": "受击·三",
+      "ja": "ダメージ・3",
+      "ko": "피격 · Ⅲ"
+     },
+     "text": {
+      "en": "Hold on…",
+      "zh-tw": "等等……",
+      "zh-cn": "等等……",
+      "ja": "え、ちょっと待って……",
+      "ko": "잠시만요..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110541,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "*sighs* I'm so tired…",
+      "zh-tw": "呼…好累……",
+      "zh-cn": "呼…好累……",
+      "ja": "はあ、疲れちゃった……",
+      "ko": "후... 힘들어..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110542,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "Did I mess it up…",
+      "zh-tw": "不會搞砸吧……",
+      "zh-cn": "不会搞砸吧……",
+      "ja": "し、失敗の予感……",
+      "ko": "망치면 안 돼..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110543,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "I-I'm no match…",
+      "zh-tw": "我、我打不過……",
+      "zh-cn": "我、我打不过……",
+      "ja": "こんなの、倒せっこない……",
+      "ko": "전... 안되나봐요..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110544,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "Sorry to burden you…",
+      "zh-tw": "給你添麻煩了……",
+      "zh-cn": "给你添麻烦了……",
+      "ja": "迷惑かけてすみません……",
+      "ko": "폐를 끼쳤네요..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110545,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "The painting... isn't finished yet…",
+      "zh-tw": "還沒畫完……",
+      "zh-cn": "还没画完……",
+      "ja": "まだ、絵が……",
+      "ko": "그림이 아직..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110546,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "I'm sorry…",
+      "zh-tw": "對不起……",
+      "zh-cn": "对不起……",
+      "ja": "ごめんなさい……",
+      "ko": "죄송해요..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110547,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "Here comes a helper.",
+      "zh-tw": "多一份力。",
+      "zh-cn": "多一份力。",
+      "ja": "力を貸して……",
+      "ko": "힘이 되어주세요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110548,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "A new technique.",
+      "zh-tw": "換個畫風。",
+      "zh-cn": "换个画风。",
+      "ja": "画風を変えます！",
+      "ko": "색다르게..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110549,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "W-watch out!",
+      "zh-tw": "有、有危險！",
+      "zh-cn": "有、有危险！",
+      "ja": "あ、危ないです！",
+      "ko": "위, 위험해요!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110550,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "(Effort Sounds)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110551,
+     "title": {
+      "en": "Grapple",
+      "zh-tw": "鉤索",
+      "zh-cn": "钩索",
+      "ja": "鉤縄",
+      "ko": "로프"
+     },
+     "text": {
+      "en": "(Effort Sounds)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110552,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Huh?",
+      "zh-tw": "咦？",
+      "zh-cn": "咦？",
+      "ja": "あれ？",
+      "ko": "음?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110553,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "(Effort Sounds)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110554,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "This looks valuable.",
+      "zh-tw": "看起來很貴的樣子。",
+      "zh-cn": "看起来很贵的样子。",
+      "ja": "これ、すごく高価なものじゃ……",
+      "ko": "비싸 보이는데요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110555,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "Little by little.",
+      "zh-tw": "積少成多。",
+      "zh-cn": "积少成多。",
+      "ja": "「塵も積もれば山となる」ですね。",
+      "ko": "티끌 모아 태산이죠"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110556,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "Wow, beautiful… Oh, I'd better put them away first.",
+      "zh-tw": "好漂亮的造型…啊，不對，先收好它們吧。",
+      "zh-cn": "好漂亮的造型…啊，不对，先收好它们吧。",
+      "ja": "綺麗……あ、仕舞っておきますね……！",
+      "ko": "예쁘다... 아, 아니, 일단 챙겨야겠죠"
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

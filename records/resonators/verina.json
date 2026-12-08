@@ -1,0 +1,6383 @@
+{
+ "ids": [
+  1503
+ ],
+ "slug": "verina",
+ "names": {
+  "en": "Verina",
+  "zh-tw": "維里奈",
+  "zh-cn": "维里奈",
+  "ja": "ヴェリーナ",
+  "ko": "벨리나"
+ },
+ "rarity": 5,
+ "attribute": {
+  "id": 5,
+  "names": {
+   "en": "Spectro",
+   "zh-tw": "衍射",
+   "zh-cn": "衍射",
+   "ja": "回折",
+   "ko": "회절"
+  }
+ },
+ "weaponType": {
+  "id": 5,
+  "names": {
+   "en": "Rectifier",
+   "zh-tw": "音感儀",
+   "zh-cn": "音感仪",
+   "ja": "増幅器",
+   "ko": "증폭기"
+  }
+ },
+ "tags": [
+  {
+   "id": 1,
+   "names": {
+    "en": "Support and Healer",
+    "zh-tw": "生存治療",
+    "zh-cn": "生存治疗",
+    "ja": "耐久・回復",
+    "ko": "생존 치료"
+   },
+   "descriptions": {
+    "en": "Improves team survivability",
+    "zh-tw": "可以提升隊伍的生存能力",
+    "zh-cn": "可以提升队伍的生存能力",
+    "ja": "チームの耐久力を向上させる",
+    "ko": "파티의 생존력 향상 가능"
+   }
+  },
+  {
+   "id": 9,
+   "names": {
+    "en": "Coordinated Attack",
+    "zh-tw": "協同攻擊",
+    "zh-cn": "协同攻击",
+    "ja": "協同攻撃",
+    "ko": "협동 공격"
+   },
+   "descriptions": {
+    "en": "Excels at Coordinated Attacks",
+    "zh-tw": "擁有較強的協同攻擊能力",
+    "zh-cn": "拥有较强的协同攻击能力",
+    "ja": "特定の状況で協同攻撃を行う",
+    "ko": "비교적 강한 협동 공격 능력 보유"
+   }
+  },
+  {
+   "id": 13,
+   "names": {
+    "en": "DMG Amplification",
+    "zh-tw": "傷害加深",
+    "zh-cn": "伤害加深",
+    "ja": "ダメージブースト",
+    "ko": "피해 부스트"
+   },
+   "descriptions": {
+    "en": "Provides DMG Amplification for a specific Resonator in the team",
+    "zh-tw": "可以使隊伍中特定角色傷害加深",
+    "zh-cn": "可以使队伍中特定角色伤害加深",
+    "ja": "特定のチームメイトにダメージブースト効果を付与する",
+    "ko": "파티 내 특정 캐릭터의 피해 부스트 가능"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 1139,
+      "shown": "1139"
+     },
+     "Atk": {
+      "value": 27,
+      "shown": "27"
+     },
+     "Def": {
+      "value": 90,
+      "shown": "90"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 2962.6529,
+      "shown": "2962"
+     },
+     "Atk": {
+      "value": 70.2297,
+      "shown": "70"
+     },
+     "Def": {
+      "value": 230.895,
+      "shown": "230"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 3721.9103,
+      "shown": "3721"
+     },
+     "Atk": {
+      "value": 90.4797,
+      "shown": "90"
+     },
+     "Def": {
+      "value": 289.224,
+      "shown": "289"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 5641.5809,
+      "shown": "5641"
+     },
+     "Atk": {
+      "value": 135.9855,
+      "shown": "135"
+     },
+     "Def": {
+      "value": 437.544,
+      "shown": "437"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 6400.9522,
+      "shown": "6400"
+     },
+     "Atk": {
+      "value": 156.2355,
+      "shown": "156"
+     },
+     "Def": {
+      "value": 495.873,
+      "shown": "495"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 7360.7875,
+      "shown": "7360"
+     },
+     "Atk": {
+      "value": 178.9884,
+      "shown": "178"
+     },
+     "Def": {
+      "value": 570.033,
+      "shown": "570"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 8120.1588,
+      "shown": "8120"
+     },
+     "Atk": {
+      "value": 199.2384,
+      "shown": "199"
+     },
+     "Def": {
+      "value": 628.362,
+      "shown": "628"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 9079.9941,
+      "shown": "9079"
+     },
+     "Atk": {
+      "value": 221.9913,
+      "shown": "221"
+     },
+     "Def": {
+      "value": 702.522,
+      "shown": "702"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 9839.2515,
+      "shown": "9839"
+     },
+     "Atk": {
+      "value": 242.2413,
+      "shown": "242"
+     },
+     "Def": {
+      "value": 760.86,
+      "shown": "760"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 10799.0868,
+      "shown": "10799"
+     },
+     "Atk": {
+      "value": 264.9942,
+      "shown": "264"
+     },
+     "Def": {
+      "value": 835.011,
+      "shown": "835"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 11558.4581,
+      "shown": "11558"
+     },
+     "Atk": {
+      "value": 278.4942,
+      "shown": "278"
+     },
+     "Def": {
+      "value": 893.349,
+      "shown": "893"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 12518.2934,
+      "shown": "12518"
+     },
+     "Atk": {
+      "value": 301.2471,
+      "shown": "301"
+     },
+     "Def": {
+      "value": 967.509,
+      "shown": "967"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 13277.6647,
+      "shown": "13277"
+     },
+     "Atk": {
+      "value": 314.7471,
+      "shown": "314"
+     },
+     "Def": {
+      "value": 1025.838,
+      "shown": "1025"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 14237.5,
+      "shown": "14237"
+     },
+     "Atk": {
+      "value": 337.5,
+      "shown": "337"
+     },
+     "Def": {
+      "value": 1099.998,
+      "shown": "1099"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100021,
+     "names": {
+      "en": "LF Howler Core",
+      "zh-tw": "低頻嘯叫聲核",
+      "zh-cn": "低频啸叫声核",
+      "ja": "低音・叫び音核",
+      "ko": "저주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400034,
+     "names": {
+      "en": "Elegy Tacet Core",
+      "zh-tw": "哀歌聲核",
+      "zh-cn": "哀歌声核",
+      "ja": "哀歌音核",
+      "ko": "애가의 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 42300070,
+     "names": {
+      "en": "Belle Poppy",
+      "zh-tw": "妙弋花",
+      "zh-cn": "妙弋花",
+      "ja": "妙姿花（グビジン）",
+      "ko": "개양귀비"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100022,
+     "names": {
+      "en": "MF Howler Core",
+      "zh-tw": "中頻嘯叫聲核",
+      "zh-cn": "中频啸叫声核",
+      "ja": "中音・叫び音核",
+      "ko": "중주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400034,
+     "names": {
+      "en": "Elegy Tacet Core",
+      "zh-tw": "哀歌聲核",
+      "zh-cn": "哀歌声核",
+      "ja": "哀歌音核",
+      "ko": "애가의 성핵"
+     },
+     "count": 6
+    },
+    {
+     "id": 42300070,
+     "names": {
+      "en": "Belle Poppy",
+      "zh-tw": "妙弋花",
+      "zh-cn": "妙弋花",
+      "ja": "妙姿花（グビジン）",
+      "ko": "개양귀비"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100022,
+     "names": {
+      "en": "MF Howler Core",
+      "zh-tw": "中頻嘯叫聲核",
+      "zh-cn": "中频啸叫声核",
+      "ja": "中音・叫び音核",
+      "ko": "중주파수 포효 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400034,
+     "names": {
+      "en": "Elegy Tacet Core",
+      "zh-tw": "哀歌聲核",
+      "zh-cn": "哀歌声核",
+      "ja": "哀歌音核",
+      "ko": "애가의 성핵"
+     },
+     "count": 9
+    },
+    {
+     "id": 42300070,
+     "names": {
+      "en": "Belle Poppy",
+      "zh-tw": "妙弋花",
+      "zh-cn": "妙弋花",
+      "ja": "妙姿花（グビジン）",
+      "ko": "개양귀비"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400034,
+     "names": {
+      "en": "Elegy Tacet Core",
+      "zh-tw": "哀歌聲核",
+      "zh-cn": "哀歌声核",
+      "ja": "哀歌音核",
+      "ko": "애가의 성핵"
+     },
+     "count": 12
+    },
+    {
+     "id": 42300070,
+     "names": {
+      "en": "Belle Poppy",
+      "zh-tw": "妙弋花",
+      "zh-cn": "妙弋花",
+      "ja": "妙姿花（グビジン）",
+      "ko": "개양귀비"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400034,
+     "names": {
+      "en": "Elegy Tacet Core",
+      "zh-tw": "哀歌聲核",
+      "zh-cn": "哀歌声核",
+      "ja": "哀歌音核",
+      "ko": "애가의 성핵"
+     },
+     "count": 16
+    },
+    {
+     "id": 42300070,
+     "names": {
+      "en": "Belle Poppy",
+      "zh-tw": "妙弋花",
+      "zh-cn": "妙弋花",
+      "ja": "妙姿花（グビジン）",
+      "ko": "개양귀비"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1000301,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Cultivation",
+    "zh-tw": "育苗",
+    "zh-cn": "育苗",
+    "ja": "育成",
+    "ko": "육묘"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nVerina performs up to 5 consecutive attacks with vines, dealing Spectro DMG.\n\nHeavy Attack\nVerina consumes STA to charge forward, dealing Spectro DMG.\n\nMid-air Attack\nVerina consumes STA to perform up to 3 consecutive attacks in mid-air, dealing Spectro DMG.\n\nMid-air Heavy Attack\nHold Basic Attack to consume STA and perform a mid-air Plunging Attack, dealing Spectro DMG.\n\nDodge Counter\nUse Basic Attack after a successful Dodge to attack the target, dealing Spectro DMG.",
+    "zh-tw": "普攻\n培育藤蔓進行最多5段攻擊，造成衍射傷害。\n\n重擊\n消耗耐力往前衝刺，並造成衍射傷害。\n\n空中攻擊\n消耗耐力，在空中進行最多3段的連續攻擊，造成衍射傷害。\n\n空中重擊\n在空中長按普攻，消耗耐力進行空中下落攻擊，造成衍射傷害。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成衍射傷害。",
+    "zh-cn": "普攻\n培育藤蔓进行最多5段攻击，造成衍射伤害。\n\n重击\n消耗耐力往前冲刺，并造成衍射伤害。\n\n空中攻击\n消耗耐力，在空中进行最多3段的连续攻击，造成衍射伤害。\n\n空中重击\n在空中长按普攻，消耗耐力进行空中下落攻击，造成衍射伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成衍射伤害。",
+    "ja": "通常攻撃\n蔓を操り最大5段の連続攻撃を行い、回折ダメージを与える。\n\n重撃\nスタミナを消費し前にダッシュをし、回折ダメージを与える。\n\n空中攻撃\nスタミナを消費して空中で最大3段の連続攻撃を行い、回折ダメージを与える。\n\n空中重撃\n通常攻撃を長押し、スタミナを消費し落下攻撃を行い、回折ダメージを与える。\n\n回避反撃\n回避に成功後一定時間内に通常攻撃を使うと、攻撃を行い、回折ダメージを与える。",
+    "ko": "일반 공격\n덩굴을 재배하여 최대 5단 공격을 진행하여 회절 피해를 가한다.\n\n강공격\n스태미나를 소모하여 앞으로 돌진하고 회절 피해를 가한다.\n\n공중 공격\n스태미나를 소모하여 공중에서 최대 3단 연속 공격을 가해 회절 피해를 가한다.\n\n공중 강공격\n공중에서 일반 공격을 길게 누르면 스테미나를 소모하여 공중 낙하 공격을 진행하여 회절 피해를 가한다.\n\n회피 반격\n회피 성공 후 일정 시간 동안 일반 공격을 짧게 누르면 목표를 공격하여 회절 피해를 가한다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Spectro DMG.\n\nHeavy Attack\nConsume STA to deal Spectro DMG.\n\nMid-air Attack\nConsume STA to deal Spectro DMG.\n\nMid-air Heavy Attack\nHold Basic Attack to consume STA to deal Spectro DMG.\n\nDodge Counter\nDeal Spectro DMG.",
+    "zh-tw": "普攻\n造成衍射傷害。\n\n重擊\n消耗耐力，造成衍射傷害。\n\n空中攻擊\n消耗耐力，造成衍射傷害。\n\n空中重擊\n在空中長按普攻，消耗耐力，造成衍射傷害。\n\n閃避反擊\n造成衍射傷害。",
+    "zh-cn": "普攻\n造成衍射伤害。\n\n重击\n消耗耐力，造成衍射伤害。\n\n空中攻击\n消耗耐力，造成衍射伤害。\n\n空中重击\n在空中长按普攻，消耗耐力，造成衍射伤害。\n\n闪避反击\n造成衍射伤害。",
+    "ja": "通常攻撃\n回折ダメージを与える。\n\n重撃\nスタミナを消費して回折ダメージを与える。\n\n空中攻撃\nスタミナを消費して回折ダメージを与える。\n\n空中重撃\n空中で通常攻撃を長押し、スタミナを消費して回折ダメージを与える。\n\n回避反撃\n回折ダメージを与える。",
+    "ko": "일반 공격\n회절 피해를 입힌다.\n\n강공격\n스태미나를 소모하여 회절 피해를 입힌다.\n\n공중 공격\n스태미나를 소모하여 회절 피해를 입힌다.\n\n공중 강공격\n공중에서 일반 공격을 길게 누르면 스태미나를 소모하여, 회절 피해를 입힌다.\n\n회피 반격\n회절 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "19.04%",
+      "20.61%",
+      "22.17%",
+      "24.35%",
+      "25.91%",
+      "27.71%",
+      "30.21%",
+      "32.70%",
+      "35.20%",
+      "37.86%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "25.73%",
+      "27.84%",
+      "29.95%",
+      "32.91%",
+      "35.02%",
+      "37.44%",
+      "40.82%",
+      "44.19%",
+      "47.57%",
+      "51.16%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "12.87%*2",
+      "13.92%*2",
+      "14.98%*2",
+      "16.46%*2",
+      "17.51%*2",
+      "18.72%*2",
+      "20.41%*2",
+      "22.10%*2",
+      "23.79%*2",
+      "25.58%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 4 DMG",
+      "zh-tw": "第四段傷害",
+      "zh-cn": "第四段伤害",
+      "ja": "4段目ダメージ",
+      "ko": "4단 피해"
+     },
+     "values": [
+      "33.86%",
+      "36.64%",
+      "39.42%",
+      "43.30%",
+      "46.08%",
+      "49.27%",
+      "53.72%",
+      "58.16%",
+      "62.60%",
+      "67.32%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 5 DMG",
+      "zh-tw": "第五段傷害",
+      "zh-cn": "第五段伤害",
+      "ja": "5段目ダメージ",
+      "ko": "5단 피해"
+     },
+     "values": [
+      "36.03%",
+      "38.98%",
+      "41.93%",
+      "46.07%",
+      "49.02%",
+      "52.42%",
+      "57.14%",
+      "61.87%",
+      "66.60%",
+      "71.62%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "50.00%",
+      "54.10%",
+      "58.20%",
+      "63.94%",
+      "68.04%",
+      "72.76%",
+      "79.32%",
+      "85.88%",
+      "92.44%",
+      "99.41%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack Stage 1 DMG",
+      "zh-tw": "空中攻擊第一段傷害",
+      "zh-cn": "空中攻击第一段伤害",
+      "ja": "空中攻撃1段目ダメージ",
+      "ko": "공중 공격 1단 피해"
+     },
+     "values": [
+      "28.35%",
+      "30.68%",
+      "33.00%",
+      "36.26%",
+      "38.58%",
+      "41.26%",
+      "44.98%",
+      "48.70%",
+      "52.42%",
+      "56.37%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack Stage 2 DMG",
+      "zh-tw": "空中攻擊第二段傷害",
+      "zh-cn": "空中攻击第二段伤害",
+      "ja": "空中攻撃2段目ダメージ",
+      "ko": "공중 공격 2단 피해"
+     },
+     "values": [
+      "26.75%",
+      "28.95%",
+      "31.14%",
+      "34.21%",
+      "36.41%",
+      "38.93%",
+      "42.44%",
+      "45.95%",
+      "49.46%",
+      "53.19%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack Stage 3 DMG",
+      "zh-tw": "空中攻擊第三段傷害",
+      "zh-cn": "空中攻击第三段伤害",
+      "ja": "空中攻撃3段目ダメージ",
+      "ko": "공중 공격 3단 피해"
+     },
+     "values": [
+      "12.79%*3",
+      "13.84%*3",
+      "14.88%*3",
+      "16.35%*3",
+      "17.40%*3",
+      "18.61%*3",
+      "20.28%*3",
+      "21.96%*3",
+      "23.64%*3",
+      "25.42%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Heavy Attack DMG",
+      "zh-tw": "空中重擊傷害",
+      "zh-cn": "空中重击伤害",
+      "ja": "空中重撃ダメージ",
+      "ko": "공중 강공격 피해"
+     },
+     "values": [
+      "31.00%",
+      "33.55%",
+      "36.09%",
+      "39.65%",
+      "42.19%",
+      "45.11%",
+      "49.18%",
+      "53.25%",
+      "57.31%",
+      "61.64%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "65.00%",
+      "70.33%",
+      "75.66%",
+      "83.13%",
+      "88.46%",
+      "94.59%",
+      "103.11%",
+      "111.64%",
+      "120.17%",
+      "129.23%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack STA Cost",
+      "zh-tw": "重擊耐力消耗",
+      "zh-cn": "重击耐力消耗",
+      "ja": "重撃スタミナ消費",
+      "ko": "강공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊耐力消耗",
+      "zh-cn": "空中攻击耐力消耗",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Heavy Attack STA Cost",
+      "zh-tw": "空中重擊耐力消耗",
+      "zh-cn": "空中重击耐力消耗",
+      "ja": "空中重撃スタミナ消費",
+      "ko": "공중 강공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000302,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Botany Experiment",
+    "zh-tw": "擴繁試驗",
+    "zh-cn": "扩繁试验",
+    "ja": "生長実験",
+    "ko": "식물 실험"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Verina converges an energy field in front to grow foliage, dealing Spectro DMG within the range.",
+    "zh-tw": "向前方集聚能量，讓部分植物急速生長，在範圍內造成衍射傷害。",
+    "zh-cn": "向前方集聚能量，让部分植物急速生长，在范围内造成衍射伤害。",
+    "ja": "前に向かってエナジーを集わせ、植物を急速成長させ、回折ダメージを与える。",
+    "ko": "앞쪽에 에너지를 집중하여 일부 식물을 빠르게 성장시키며, 범위 내에서 회절 피해를 가한다"
+   },
+   "summary": {
+    "en": "Deal Spectro DMG.",
+    "zh-tw": "造成衍射傷害。",
+    "zh-cn": "造成衍射伤害。",
+    "ja": "回折ダメージを与える。",
+    "ko": "회절 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "18.00%*3+36.00%",
+      "19.48%*3+38.96%",
+      "20.96%*3+41.91%",
+      "23.02%*3+46.04%",
+      "24.50%*3+48.99%",
+      "26.20%*3+52.39%",
+      "28.56%*3+57.11%",
+      "30.92%*3+61.83%",
+      "33.28%*3+66.56%",
+      "35.79%*3+71.58%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000303,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Arboreal Flourish",
+    "zh-tw": "草木生長",
+    "zh-cn": "草木生长",
+    "ja": "急速成長",
+    "ko": "자라난 초목"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Verina nourishes nearby foliage at rapid speed, dealing Spectro DMG while healing all Characters on teams nearby. A Photosynthesis Mark is applied to the target on hit.\n\nPhotosynthesis Mark\nWhenever a Character on a team nearby performs an attack on targets with a Photosynthesis Mark, Verina performs a Coordinated Attack, dealing Spectro DMG while healing the active Character dealing damage on a team nearby, triggered 1 time per second.",
+    "zh-tw": "促使周圍的草木急速生長，造成衍射傷害，回復附近隊伍中所有角色的生命值，命中目標時給目標附加光合標記。\n\n光合標記\n附近隊伍中所有角色攻擊命中攜帶光合標記的目標時，維里奈都會進行協同攻擊，造成衍射傷害，並為造成傷害的附近隊伍登場角色回復生命值，每秒可觸發1次。",
+    "zh-cn": "促使周围的草木急速生长，造成衍射伤害，回复附近队伍中所有角色的生命值，命中目标时给目标附加光合标记。\n\n光合标记\n附近队伍中所有角色攻击命中携带光合标记的目标时，维里奈都会进行协同攻击，造成衍射伤害，并为造成伤害的附近队伍登场角色回复生命值，每秒可触发1次。",
+    "ja": "周りの草木を急速成長させ、回折ダメージを与え、近くにいるチーム内全員のHPを回復し、命中した敵に光合成マークを付ける。\n\n 光合成マーク\n 近くにいるチーム内全員が光合成マークの付いた敵を攻撃するたびに、ヴェリーナによる協同攻撃が発生し、回折ダメージを与え、攻撃を行った近くにいる登場キャラのHPを回復。1秒ごとに1回発動可能。",
+    "ko": "주변 초목의 급속한 성장을 촉진하여 회절 피해를 입히고 인근 파티의 모든 캐릭터의 HP를 회복하고 목표를 명중시킬 때 목표에 광합성 표식을 추가한다.\n\n광합성 표식\n근처 파티의 모든 캐릭터가 광합성 표식을 가진 목표를 명중할 경우, 벨리나는 협동 공격을 진행하여 회절 피해를 입히고 피해를 입힌 출전 중인 캐릭터는 HP를 회복한다. 초당 1회 발동할 수 있다"
+   },
+   "summary": {
+    "en": "Deal Spectro DMG and heal nearby party members. A  Photosynthesis Mark is applied to the target on hit.\n\nPhotosynthesis Mark\nWhen her own team members attack targets with a Photosynthesis Mark, Verina performs a Coordinated Attack, dealing Spectro DMG, and heals party members who are dealing damage nearby.",
+    "zh-tw": "造成衍射傷害，回復附近隊伍中所有角色的生命值，給命中目標附加光合標記。\n\n光合標記\n隊伍中所有角色攻擊命中攜帶光合標記的目標時，進行協同攻擊，造成衍射傷害，為造成傷害的附近隊伍登場角色回復生命值。",
+    "zh-cn": "造成衍射伤害，回复附近队伍中所有角色的生命值，给命中目标附加光合标记。\n\n光合标记\n队伍中所有角色攻击命中携带光合标记的目标时，进行协同攻击，造成衍射伤害，为造成伤害的附近队伍登场角色回复生命值。",
+    "ja": "回折ダメージを与える他、近くにいるチーム内全員のHPを回復し、命中した敵に光合成マークを付ける。\n\n光合成マーク\n近くにいるチーム内全員が光合成マークの付いた敵を攻撃するたびに、協同攻撃による回折ダメージを与え、攻撃を行った近くにいる登場キャラのHPを回復。",
+    "ko": "회절 피해를 입히고, 근처 파티 내 모든 캐릭터의 HP를 회복하고, 명중된 목표에 광합성 표식을 추가한다.\n\n광합성 표식\n근처 파티 내 모든 캐릭터가 광합성 표식을 가진 목표를 명중할 경우, 협동 공격을 가하여, 회절 피해를 입히고, 피해를 입힌 근처 파티 내 등장 캐릭터의 HP를 회복시킨다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "100.00%",
+      "108.20%",
+      "116.40%",
+      "127.88%",
+      "136.08%",
+      "145.51%",
+      "158.63%",
+      "171.75%",
+      "184.87%",
+      "198.81%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Arboreal Flourish Healing",
+      "zh-tw": "草木生長治療量",
+      "zh-cn": "草木生长治疗量",
+      "ja": "急速成長HP回復量",
+      "ko": "자라난 초목 치료량"
+     },
+     "values": [
+      {
+       "en": "500+11.33% ATK",
+       "zh-tw": "500+11.33%攻擊",
+       "zh-cn": "500+11.33%攻击",
+       "ja": "500+11.33%攻撃力",
+       "ko": "500+11.33%공격력"
+      },
+      {
+       "en": "600+13.03% ATK",
+       "zh-tw": "600+13.03%攻擊",
+       "zh-cn": "600+13.03%攻击",
+       "ja": "600+13.03%攻撃力",
+       "ko": "600+13.03%공격력"
+      },
+      {
+       "en": "700+14.17% ATK",
+       "zh-tw": "700+14.17%攻擊",
+       "zh-cn": "700+14.17%攻击",
+       "ja": "700+14.17%攻撃力",
+       "ko": "700+14.17%공격력"
+      },
+      {
+       "en": "800+15.87% ATK",
+       "zh-tw": "800+15.87%攻擊",
+       "zh-cn": "800+15.87%攻击",
+       "ja": "800+15.87%攻撃力",
+       "ko": "800+15.87%공격력"
+      },
+      {
+       "en": "825+17.00% ATK",
+       "zh-tw": "825+17.00%攻擊",
+       "zh-cn": "825+17.00%攻击",
+       "ja": "825+17.00%攻撃力",
+       "ko": "825+17.00%공격력"
+      },
+      {
+       "en": "890+18.13% ATK",
+       "zh-tw": "890+18.13%攻擊",
+       "zh-cn": "890+18.13%攻击",
+       "ja": "890+18.13%攻撃力",
+       "ko": "890+18.13%공격력"
+      },
+      {
+       "en": "900+19.27% ATK",
+       "zh-tw": "900+19.27%攻擊",
+       "zh-cn": "900+19.27%攻击",
+       "ja": "900+19.27%攻撃力",
+       "ko": "900+19.27%공격력"
+      },
+      {
+       "en": "915+20.40% ATK",
+       "zh-tw": "915+20.40%攻擊",
+       "zh-cn": "915+20.40%攻击",
+       "ja": "915+20.40%攻撃力",
+       "ko": "915+20.40%공격력"
+      },
+      {
+       "en": "930+21.53% ATK",
+       "zh-tw": "930+21.53%攻擊",
+       "zh-cn": "930+21.53%攻击",
+       "ja": "930+21.53%攻撃力",
+       "ko": "930+21.53%공격력"
+      },
+      {
+       "en": "950+23.80% ATK",
+       "zh-tw": "950+23.80%攻擊",
+       "zh-cn": "950+23.80%攻击",
+       "ja": "950+23.80%攻撃力",
+       "ko": "950+23.80%공격력"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Coordinated Attack DMG",
+      "zh-tw": "協同攻擊傷害",
+      "zh-cn": "协同攻击伤害",
+      "ja": "協同攻撃ダメージ",
+      "ko": "협동 공격 피해"
+     },
+     "values": [
+      "5.00%",
+      "5.41%",
+      "5.82%",
+      "6.40%",
+      "6.81%",
+      "7.28%",
+      "7.94%",
+      "8.59%",
+      "9.25%",
+      "9.95%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Coordinated Attack Healing",
+      "zh-tw": "協同攻擊治療量",
+      "zh-cn": "协同攻击治疗量",
+      "ja": "協同攻撃HP回復量",
+      "ko": "협동 공격 치료량"
+     },
+     "values": [
+      {
+       "en": "225+5.10% ATK",
+       "zh-tw": "225+5.10%攻擊",
+       "zh-cn": "225+5.10%攻击",
+       "ja": "225+5.10%攻撃力",
+       "ko": "225+5.10%공격력"
+      },
+      {
+       "en": "270+5.87% ATK",
+       "zh-tw": "270+5.87%攻擊",
+       "zh-cn": "270+5.87%攻击",
+       "ja": "270+5.87%攻撃力",
+       "ko": "270+5.87%공격력"
+      },
+      {
+       "en": "315+6.38% ATK",
+       "zh-tw": "315+6.38%攻擊",
+       "zh-cn": "315+6.38%攻击",
+       "ja": "315+6.38%攻撃力",
+       "ko": "315+6.38%공격력"
+      },
+      {
+       "en": "360+7.14% ATK",
+       "zh-tw": "360+7.14%攻擊",
+       "zh-cn": "360+7.14%攻击",
+       "ja": "360+7.14%攻撃力",
+       "ko": "360+7.14%공격력"
+      },
+      {
+       "en": "372+7.65% ATK",
+       "zh-tw": "372+7.65%攻擊",
+       "zh-cn": "372+7.65%攻击",
+       "ja": "372+7.65%攻撃力",
+       "ko": "372+7.65%공격력"
+      },
+      {
+       "en": "401+8.16% ATK",
+       "zh-tw": "401+8.16%攻擊",
+       "zh-cn": "401+8.16%攻击",
+       "ja": "401+8.16%攻撃力",
+       "ko": "401+8.16%공격력"
+      },
+      {
+       "en": "405+8.67% ATK",
+       "zh-tw": "405+8.67%攻擊",
+       "zh-cn": "405+8.67%攻击",
+       "ja": "405+8.67%攻撃力",
+       "ko": "405+8.67%공격력"
+      },
+      {
+       "en": "412+9.18% ATK",
+       "zh-tw": "412+9.18%攻擊",
+       "zh-cn": "412+9.18%攻击",
+       "ja": "412+9.18%攻撃力",
+       "ko": "412+9.18%공격력"
+      },
+      {
+       "en": "419+9.69% ATK",
+       "zh-tw": "419+9.69%攻擊",
+       "zh-cn": "419+9.69%攻击",
+       "ja": "419+9.69%攻撃力",
+       "ko": "419+9.69%공격력"
+      },
+      {
+       "en": "428+10.71% ATK",
+       "zh-tw": "428+10.71%攻擊",
+       "zh-cn": "428+10.71%攻击",
+       "ja": "428+10.71%攻撃力",
+       "ko": "428+10.71%공격력"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Photosynthesis Mark Duration",
+      "zh-tw": "光合標記持續時間",
+      "zh-cn": "光合标记持续时间",
+      "ja": "光合成マーク持続時間",
+      "ko": "광합성 표식 지속 시간"
+     },
+     "values": [
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "175",
+      "175",
+      "175",
+      "175",
+      "175",
+      "175",
+      "175",
+      "175",
+      "175",
+      "175"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000304,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Grace of Life",
+    "zh-tw": "生命的恩惠",
+    "zh-cn": "生命的恩惠",
+    "ja": "命の恩恵",
+    "ko": "생명의 은혜"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Verina protects a team member from fatal damage and grants a shield with strength equal to 120% of Verina's ATK, lasting for 10s. This can be triggered 1 time every 10 minutes.",
+    "zh-tw": "隊伍中有角色受到致死傷害時，此次傷害不會使該角色倒下，並獲得基於維里奈120%攻擊的護盾，護盾持續10秒，該效果每10分鐘可觸發1次。",
+    "zh-cn": "队伍中有角色受到致死伤害时，此次伤害不会使该角色倒下，并获得基于维里奈120%攻击的护盾，护盾持续10秒，该效果每10分钟可触发1次。",
+    "ja": "チーム内キャラが戦闘不能に至るダメージを受けた場合、このダメージで戦闘不能にならない。同時に10秒間持続するシールドを獲得する。シールドのダメージ吸収量はヴェリーナの攻撃力の120%になる。この効果は10分ごとに1回発動可能。",
+    "ko": "파티 내의 캐릭터가 치명적인 피해를 입을 때, 해당 피해는 캐릭터를 쓰러뜨리지 않고, 10초간 지속되는 실드를 획득하며, 실드의 양은 벨리나의 공격력의 120%에 해당하며, 해당 효과는 10분마다 1번 발생할 수 있다"
+   },
+   "summary": {
+    "en": "Verina protects her own team members from fatal damage and grants them a shield equal to 120% of her ATK, lasting for 10s. This can be triggered 1 time every 10 minutes.",
+    "zh-tw": "隊伍中有角色受到致死傷害時，此次傷害不會使該角色倒下，並獲得基於維里奈120%攻擊的護盾，護盾持續10秒，該效果每10分鐘可觸發1次。",
+    "zh-cn": "队伍中有角色受到致死伤害时，此次伤害不会使该角色倒下，并获得基于维里奈120%攻击的护盾，护盾持续10秒，该效果每10分钟可触发1次。",
+    "ja": "チーム内キャラが戦闘不能に至るダメージを受けた場合、このダメージで戦闘不能にならない。同時に10秒間持続するシールドを獲得する。シールドのダメージ吸収量はヴェリーナの攻撃力の120%になる。この効果は10分ごとに1回発動可能。",
+    "ko": "파티 내 모든 캐릭터가 치명적인 피해를 입었을 경우, 해당 피해로 인해 캐릭터는 의식을 잃지 않고, 벨리나 공격력의 120%에 해당하는 실드를 획득하고 10초간 지속되며, 해당 효과는 10분마다 1회 발생할 수 있다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000305,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Gift of Nature",
+    "zh-tw": "自然的獻禮",
+    "zh-cn": "自然的献礼",
+    "ja": "自然の恵み",
+    "ko": "자연의 선물"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When Verina casts Heavy Attack Starflower Blooms, Mid-air Attack Starflower Blooms, Resonance Liberation Arboreal Flourish or Outro Skill Blossom, all team members' ATK are increased by 20% for 20s.",
+    "zh-tw": "施放重擊星星花綻放、空中攻擊星星花綻放、共鳴解放草木生長或延奏技能盛放時，隊伍中的角色攻擊提升20%，持續20秒。",
+    "zh-cn": "施放重击星星花绽放、空中攻击星星花绽放、共鸣解放草木生长或延奏技能盛放时，队伍中的角色攻击提升20%，持续20秒。",
+    "ja": "重撃綺羅花咲き、空中攻撃綺羅花咲き共鳴解放急速成長または終奏スキル開花を使うと、チームメンバーの攻撃力が20%アップ。この効果は20秒間持続。",
+    "ko": "강공격 별꽃의 개화, 공중 공격 별꽃의 개화, 공명 해방 자라난 초목 또는 반주 스킬 꽃의 만발을 발동할 때, 파티 내의 캐릭터의 공격력이 20% 증가하며, 20초 동안 지속된다"
+   },
+   "summary": {
+    "en": "When Verina casts Heavy Attack Starflower Blooms, Mid-air Attack Starflower Blooms, Resonance Liberation Arboreal Flourish or Outro Skill Blossom, her own team members' ATK are increased by 20% for 20s.",
+    "zh-tw": "施放重擊星星花綻放、空中攻擊星星花綻放、共鳴解放草木生長或延奏技能盛放時，隊伍中的角色攻擊提升20%，持續20秒。",
+    "zh-cn": "施放重击星星花绽放、空中攻击星星花绽放、共鸣解放草木生长或延奏技能盛放时，队伍中的角色攻击提升20%，持续20秒。",
+    "ja": "重撃綺羅花咲き、空中攻撃綺羅花咲き共鳴解放急速成長または終奏スキル開花を使うと、チームメンバーの攻撃力が20%アップ。この効果は20秒間持続。",
+    "ko": "강공격 별꽃의 개화, 공중 공격 별꽃의 개화, 공명 해방 자라난 초목 혹은 반주 스킬 꽃의 만발을 발동할 때, 파티 내 캐릭터의 공격력이 20% 증가하며, 20초간 지속된다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000306,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Verdant Growth",
+    "zh-tw": "蔓延",
+    "zh-cn": "蔓延",
+    "ja": "蔓延る",
+    "ko": "확산"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Verina attacks the target, dealing Spectro DMG.",
+    "zh-tw": "攻擊目標，造成衍射傷害。",
+    "zh-cn": "攻击目标，造成衍射伤害。",
+    "ja": "敵を攻撃して回折ダメージを与える。",
+    "ko": "목표를 공격하여 회절 피해를 가한다"
+   },
+   "summary": {
+    "en": "Deal Spectro DMG.",
+    "zh-tw": "造成衍射傷害。",
+    "zh-cn": "造成衍射伤害。",
+    "ja": "回折ダメージを与える。",
+    "ko": "회절 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "50.00%",
+      "54.10%",
+      "58.20%",
+      "63.94%",
+      "68.04%",
+      "72.76%",
+      "79.32%",
+      "85.88%",
+      "92.44%",
+      "99.41%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000307,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Starflower Blooms",
+    "zh-tw": "星星花綻放",
+    "zh-cn": "星星花绽放",
+    "ja": "綺羅花咲き",
+    "ko": "별꽃의 개화"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Heavy Attack: Starflower Blooms\nWhen casting Heavy Attack, if Verina carries \"Photosynthesis Energy\", Verina consumes 1 stack of \"Photosynthesis Energy\" to recover Concerto Energy and heal all characters on a nearby team.\nHeavy Attack: Starflower Blooms deals Spectro DMG, considered as Heavy Attack DMG.\n\nMid-air Attack: Starflower Blooms\nWhen casting Mid-air Attack, if Verina carries \"Photosynthesis Energy\", Verina consumes 1 stack of \"Photosynthesis Energy\" to recover Concerto Energy and heal all characters on a nearby team.\nMid-air Attack: Starflower Blooms deals Spectro DMG, considered as Basic Attack DMG.\nVerina can cast Mid-air Attack: Starflower Blooms by using Basic Attack after casting Heavy Attack: Starflower Blooms.\n\nPhotosynthesis Energy\nVerina can hold up to 4 stacks of \"Photosynthesis Energy\".\nVerina obtains 1 stack of \"Photosynthesis Energy\" for every Basic Attack 5 on hit.\nVerina obtains 1 stack of \"Photosynthesis Energy\" after casting Resonance Skill Botany Experiment.\nVerina obtains 1 stack of \"Photosynthesis Energy\" after casting Intro Skill Verdant Growth.",
+    "zh-tw": "重擊·星星花綻放\n施放重擊時，若擁有【光合能量】，則消耗1層【光合能量】，回復協奏能量，並回復附近隊伍中所有角色的生命值；\n重擊星星花綻放命中目標時，造成衍射傷害，此次傷害為重擊傷害。\n\n空中攻擊·星星花綻放\n施放空中攻擊時，若擁有【光合能量】，則消耗1層【光合能量】，回復協奏能量，並回復附近隊伍中所有角色的生命值；\n空中攻擊星星花綻放命中目標時，造成衍射傷害，此次傷害為普攻傷害。\n施放重擊星星花綻放後短按普攻，可以施放空中攻擊星星花綻放。\n\n光合能量獲取規則\n【光合能量】上限4層。\n第5段普攻命中目標時，獲得1層【光合能量】。\n施放共鳴技能擴繁試驗時，獲得1層【光合能量】。\n施放變奏技能蔓延時，獲得1層【光合能量】。",
+    "zh-cn": "重击·星星花绽放\n施放重击时，若拥有【光合能量】，则消耗1层【光合能量】，回复协奏能量，并回复附近队伍中所有角色的生命值；\n重击星星花绽放命中目标时，造成衍射伤害，此次伤害为重击伤害。\n\n空中攻击·星星花绽放\n施放空中攻击时，若拥有【光合能量】，则消耗1层【光合能量】，回复协奏能量，并回复附近队伍中所有角色的生命值；\n空中攻击星星花绽放命中目标时，造成衍射伤害，此次伤害为普攻伤害。\n施放重击星星花绽放后短按普攻，可以施放空中攻击星星花绽放。\n\n光合能量获取规则\n【光合能量】上限4层。\n第5段普攻命中目标时，获得1层【光合能量】。\n施放共鸣技能扩繁试验时，获得1层【光合能量】。\n施放变奏技能蔓延时，获得1层【光合能量】。",
+    "ja": "重撃・綺羅花咲き\n重撃を使う時、【光合成エネルギー】を所有する場合、【光合成エネルギー】を1Pt消費して協奏エネルギーを獲得し、近くにいるチーム内全員のHPを回復する。\n重撃・綺羅花咲きで敵に命中した場合、回折ダメージを与える。このダメージは重撃ダメージと見なされる。\n\n空中攻撃・綺羅花咲き\n空中攻撃を使う時、【光合成エネルギー】を所有する場合、【光合成エネルギー】を1Pt消費して協奏エネルギーを獲得し、近くにいるチーム内全員のHPを回復する。\n空中攻撃・綺羅花咲きで敵に命中した場合、回折ダメージを与える。このダメージは通常攻撃ダメージと見なされる。\n空中攻撃・綺羅花咲きは重撃・綺羅花咲き使用直後に通常攻撃を使うことで発動する。\n\n光合成エネルギー獲得方法\n【光合成エネルギー】は最大4Pt。\n通常攻撃5段目で敵に命中すると【光合成エネルギー】を1Pt獲得\n共鳴スキル生長実験を発動すると【光合成エネルギー】を1Pt獲得\n変奏スキル蔓延るを発動すると【光合成エネルギー】を1Pt獲得。",
+    "ko": "강공격 · 별꽃의 개화\n강공격 발동 시, 「광합성 에너지」를 보유할 경우 1스택의 「광합성 에너지」를 소모하고 협주 에너지를 회복하며, 근처 파티 내의 모든 캐릭터의 HP를 회복한다.\n강공격 별꽃의 개화가 목표를 명중 시, 회절 피해를 가하고 해당 피해는 강공격 피해로 적용된다.\n\n공중 공격 · 별꽃의 개화\n공중 공격 발동 시, 「광합성 에너지」를 보유할 경우 1스택의 「광합성 에너지」를 소모하고 협주 에너지를 회복하며, 근처 파티 내의 모든 캐릭터의 HP를 회복한다.\n공중 공격 별꽃의 개화가 목표를 명중 시, 회절 피해를 가하고 해당 피해는  일반 공격 피해로 적용된다.\n강공격 별꽃의 개화를 발동한 후, 일반 공격을 짧게 누르면 공중 공격 별꽃의 개화를 발동한다.\n\n「광합성 에너지」 획득 규칙\n「광합성 에너지」 최대 누적 가능: 4스택\n5단 일반 공격을 사용하여 목표 명중 시, 1스택 「광합성 에너지」를 획득한다.\n공명 스킬 식물 실험을 발동하여 목표 명중 시, 1스택 「광합성 에너지」를 획득한다.\n변주 스킬 확산을 발동하여 목표 명중 시, 1스택 「광합성 에너지」를 획득한다"
+   },
+   "summary": {
+    "en": "Heavy Attack: Starflower Blooms\nWhen casting Heavy Attack, if Verina has Photosynthesis Energy, she consumes 1 stack of it to recover Concerto Energy and heal all nearby party members.\nHeavy Attack: Starflower Blooms deals Spectro DMG on hit.\n\nMid-air Attack: Starflower Blooms\nWhen casting Mid-air Attack, if Verina has Photosynthesis Energy, she consumes 1 stack of it to recover Concerto Energy and heal all nearby party members.\nMid-air Attack: Starflower Blooms deals Spectro DMG on hit.\nVerina can cast Mid-air Attack: Starflower Blooms by using Basic Attack shortly after casting Heavy Attack: Starflower Blooms.\n\nPhotosynthesis Energy\nVerina can hold up to 4 Photosynthesis Energy.\nVerina gains Photosynthesis Energy through Basic Attack, Resonance Skill, and Intro Skill.",
+    "zh-tw": "重擊·星星花綻放\n施放重擊時，若擁有【光合能量】，則消耗1層【光合能量】，回復協奏能量，並回復附近隊伍中所有角色的生命值；\n重擊星星花綻放命中目標時，造成衍射傷害。\n\n空中攻擊·星星花綻放\n施放空中攻擊時，若擁有【光合能量】，則消耗1層【光合能量】，回復協奏能量，並回復附近隊伍中所有角色的生命值；\n空中攻擊星星花綻放命中目標時，造成衍射傷害。\n施放重擊星星花綻放後短按普攻，可以施放空中攻擊星星花綻放。\n\n光合能量獲取規則\n【光合能量】上限4層。\n【光合能量】的獲取途徑：普攻、共鳴技能、變奏技能。",
+    "zh-cn": "重击·星星花绽放\n施放重击时，若拥有【光合能量】，则消耗1层【光合能量】，回复协奏能量，并回复附近队伍中所有角色的生命值；\n重击星星花绽放命中目标时，造成衍射伤害。\n\n空中攻击·星星花绽放\n施放空中攻击时，若拥有【光合能量】，则消耗1层【光合能量】，回复协奏能量，并回复附近队伍中所有角色的生命值；\n空中攻击星星花绽放命中目标时，造成衍射伤害。\n施放重击星星花绽放后短按普攻，可以施放空中攻击星星花绽放。\n\n光合能量获取规则\n【光合能量】上限4层。\n【光合能量】的获取途径：普攻、共鸣技能、变奏技能。",
+    "ja": "重撃・綺羅花咲き\n重撃を使う時、【光合成エネルギー】を所有する場合、【光合成エネルギー】を1Pt消費して協奏エネルギーを獲得し、近くにいるチーム内全員のHPを回復する。\n重撃・綺羅花咲きで敵に命中した場合、回折ダメージを与える。\n\n空中攻撃・綺羅花咲き\n空中攻撃を使う時、【光合成エネルギー】を所有する場合、【光合成エネルギー】を1Pt消費して協奏エネルギーを獲得し、近くにいるチーム内全員のHPを回復する。\n空中攻撃・綺羅花咲きで敵に命中した場合、回折ダメージを与える。\n空中攻撃・綺羅花咲きは重撃・綺羅花咲き使用直後に通常攻撃を使うことで発動する。\n\n光合成エネルギーの獲得について\n【光合成エネルギー】は最大4Pt。\n【光合成エネルギー】獲得方法：通常攻撃、共鳴スキル、変奏スキル。",
+    "ko": "강공격 · 별꽃의 개화\n강공격 발동 시, 「광합성 에너지」를 보유할 경우 1스택의 「광합성 에너지」를 소모하여 협주 에너지를 회복하며, 근처 파티 내 모든 캐릭터의 HP를 회복시킨다.\n강공격 별꽃의 개화가 목표를 명중 시, 회절 피해를 입힌다.\n\n공중 공격 · 별꽃의 개화\n공중 공격 발동 시, 「광합성 에너지」를 보유할 경우 1스택의 「광합성 에너지」를 소모하여 협주 에너지를 회복하며, 근처 파티 내 모든 캐릭터의 HP를 회복시킨다.\n공중 공격 별꽃의 개화가 목표를 명중 시, 회절 피해를 입힌다.\n강공격 별꽃의 개화 발동 후 일반 공격을 짧게 누르면 공중 공격 별꽃의 개화를 발동한다.\n\n「광합성 에너지」 획득 규칙\n「광합성 에너지」 최대 누적 가능: 4스택\n「광합성 에너지」 획득 방법: 일반 공격, 공명 스킬, 변주 스킬"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Heavy Attack: Starflower Blooms Damage",
+      "zh-tw": "重擊·星星花綻放傷害",
+      "zh-cn": "重击·星星花绽放伤害",
+      "ja": "重撃・綺羅花咲きダメージ",
+      "ko": "강공격·별꽃의 개화 피해"
+     },
+     "values": [
+      "32.67%+49.00%",
+      "35.35%+53.02%",
+      "38.03%+57.04%",
+      "41.78%+62.67%",
+      "44.46%+66.68%",
+      "47.54%+71.30%",
+      "51.82%+77.73%",
+      "56.11%+84.16%",
+      "60.40%+90.59%",
+      "64.95%+97.42%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack: Starflower Blooms Stage 1 DMG",
+      "zh-tw": "空中攻擊·星星花綻放第一段傷害",
+      "zh-cn": "空中攻击·星星花绽放第一段伤害",
+      "ja": "空中攻撃・綺羅花咲き1段目ダメージ",
+      "ko": "공중 공격 · 별꽃의 개화 1단 피해"
+     },
+     "values": [
+      "34.02%",
+      "36.81%",
+      "39.60%",
+      "43.51%",
+      "46.30%",
+      "49.51%",
+      "53.97%",
+      "58.43%",
+      "62.90%",
+      "67.64%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack: Starflower Blooms Stage 2 DMG",
+      "zh-tw": "空中攻擊·星星花綻放第二段傷害",
+      "zh-cn": "空中攻击·星星花绽放第二段伤害",
+      "ja": "空中攻撃・綺羅花咲き2段目ダメージ",
+      "ko": "공중 공격 · 별꽃의 개화 2단 피해"
+     },
+     "values": [
+      "32.10%",
+      "34.74%",
+      "37.37%",
+      "41.05%",
+      "43.69%",
+      "46.71%",
+      "50.93%",
+      "55.14%",
+      "59.35%",
+      "63.82%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack: Starflower Blooms Stage 3 DMG",
+      "zh-tw": "空中攻擊·星星花綻放第三段傷害",
+      "zh-cn": "空中攻击·星星花绽放第三段伤害",
+      "ja": "空中攻撃・綺羅花咲き3段目ダメージ",
+      "ko": "공중 공격 · 별꽃의 개화 3단 피해"
+     },
+     "values": [
+      "15.34%*3",
+      "16.60%*3",
+      "17.86%*3",
+      "19.62%*3",
+      "20.88%*3",
+      "22.33%*3",
+      "24.34%*3",
+      "26.35%*3",
+      "28.36%*3",
+      "30.50%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Starflower Blooms Healing",
+      "zh-tw": "星星花綻放治療量",
+      "zh-cn": "星星花绽放治疗量",
+      "ja": "綺羅花咲きHP回復量",
+      "ko": "별꽃의 개화 치료량"
+     },
+     "values": [
+      {
+       "en": "625+14.17% ATK",
+       "zh-tw": "625+14.17%攻擊",
+       "zh-cn": "625+14.17%攻击",
+       "ja": "625+14.17%攻撃力",
+       "ko": "625+14.17%공격력"
+      },
+      {
+       "en": "750+16.29% ATK",
+       "zh-tw": "750+16.29%攻擊",
+       "zh-cn": "750+16.29%攻击",
+       "ja": "750+16.29%攻撃力",
+       "ko": "750+16.29%공격력"
+      },
+      {
+       "en": "875+17.71% ATK",
+       "zh-tw": "875+17.71%攻擊",
+       "zh-cn": "875+17.71%攻击",
+       "ja": "875+17.71%攻撃力",
+       "ko": "875+17.71%공격력"
+      },
+      {
+       "en": "1000+19.83% ATK",
+       "zh-tw": "1000+19.83%攻擊",
+       "zh-cn": "1000+19.83%攻击",
+       "ja": "1000+19.83%攻撃力",
+       "ko": "1000+19.83%공격력"
+      },
+      {
+       "en": "1032+21.25% ATK",
+       "zh-tw": "1032+21.25%攻擊",
+       "zh-cn": "1032+21.25%攻击",
+       "ja": "1032+21.25%攻撃力",
+       "ko": "1032+21.25%공격력"
+      },
+      {
+       "en": "1113+22.67% ATK",
+       "zh-tw": "1113+22.67%攻擊",
+       "zh-cn": "1113+22.67%攻击",
+       "ja": "1113+22.67%攻撃力",
+       "ko": "1113+22.67%공격력"
+      },
+      {
+       "en": "1125+24.08% ATK",
+       "zh-tw": "1125+24.08%攻擊",
+       "zh-cn": "1125+24.08%攻击",
+       "ja": "1125+24.08%攻撃力",
+       "ko": "1125+24.08%공격력"
+      },
+      {
+       "en": "1144+25.50% ATK",
+       "zh-tw": "1144+25.50%攻擊",
+       "zh-cn": "1144+25.50%攻击",
+       "ja": "1144+25.50%攻撃力",
+       "ko": "1144+25.50%공격력"
+      },
+      {
+       "en": "1163+26.92% ATK",
+       "zh-tw": "1163+26.92%攻擊",
+       "zh-cn": "1163+26.92%攻击",
+       "ja": "1163+26.92%攻撃力",
+       "ko": "1163+26.92%공격력"
+      },
+      {
+       "en": "1188+29.75% ATK",
+       "zh-tw": "1188+29.75%攻擊",
+       "zh-cn": "1188+29.75%攻击",
+       "ja": "1188+29.75%攻撃力",
+       "ko": "1188+29.75%공격력"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "\"Photosynthesis Energy\" Concerto Regen",
+      "zh-tw": "每層【光合能量】回復協奏能量",
+      "zh-cn": "每层【光合能量】回复协奏能量",
+      "ja": "光合成エネルギー協奏エネルギー獲得（1Ptごと）",
+      "ko": "각 스택의 「광합성 에너지」가  회복하는 협주 에너지"
+     },
+     "values": [
+      "12",
+      "12",
+      "12",
+      "12",
+      "12",
+      "12",
+      "12",
+      "12",
+      "12",
+      "12"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000308,
+   "type": 7,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Skillful Cooking",
+    "zh-tw": "巧手烹調",
+    "zh-cn": "巧手烹调",
+    "ja": "調理の達人",
+    "ko": "요리의 달인"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Has a chance to produce special dishes when cooking.",
+    "zh-tw": "當前角色烹飪時有機率產出特色料理",
+    "zh-cn": "当前角色烹饪时有概率产出特色料理",
+    "ja": "料理を作成する時、一定の確率で特別な料理を獲得できる。",
+    "ko": "현재 캐릭터가 요리할 때 일정 확률로 특색 요리를 획득할 수 있다"
+   }
+  },
+  {
+   "id": 1000309,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Blossom",
+    "zh-tw": "盛放",
+    "zh-cn": "盛放",
+    "ja": "開花",
+    "ko": "꽃의 만발"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Heal the incoming Resonator by 19% of Verina's ATK per second for 6s. All Resonators on nearby teams have their DMG Amplified by 15% for 30s.",
+    "zh-tw": "持續為下一位登場角色回復生命值，每秒回復維里奈19%攻擊的生命值，持續6秒。 附近隊伍中所有角色全傷害加深15%，持續30秒。",
+    "zh-cn": "持续为下一位登场角色回复生命值，每秒回复维里奈19%攻击的生命值，持续6秒。附近队伍中所有角色全伤害加深15%，持续30秒。",
+    "ja": "次の登場キャラのHPを継続的に回復する。1秒ごとにヴェリーナ攻撃力の19%のHPを回復、6秒間持続。近くにいるチーム全員に15%の全ダメージブーストを付与する。30秒間持続。",
+    "ko": "다음 등장 캐릭터의 HP를 지속적으로 회복시키고, 초당 벨리나 공격력 19%의 HP를 회복시키며, 6초간 지속된다. 주변의 모든 파티 내 캐릭터의 전체 피해가 15% 부스트하며, 30초간 지속된다"
+   },
+   "summary": {
+    "en": "Continuously heal the incoming Resonator. All nearby party members have their DMG Amplified by 15%.",
+    "zh-tw": "持續為下一位登場角色回復生命值。附近隊伍中所有角色全傷害加深15%。",
+    "zh-cn": "持续为下一位登场角色回复生命值。附近队伍中所有角色全伤害加深15%。",
+    "ja": "次の登場キャラのHPを継続的に回復する。近くにいるチーム全員に15%の全ダメージブーストを付与する。",
+    "ko": "다음 등장 캐릭터의 HP를 지속적으로 회복시킨다. 근처 파티 내 모든 캐릭터의 전체 피해를 15% 부스트 한다"
+   },
+   "coopText": {
+    "en": "Heals the Resonator on a nearby team that activates Verina's Outro Skill by 6 of her Max HP every 19%s for 15%s. All Resonators on nearby teams have their DMG Amplified by 15% for 30s.",
+    "zh-tw": "持續為附近隊伍中啟動維里奈延奏技能的角色回復生命值，每秒回復維里奈19%攻擊的生命值，持續6秒。 附近隊伍中所有角色全傷害加深15%，持續30秒。",
+    "zh-cn": "持续为附近队伍中激活维里奈延奏技能的角色回复生命值，每秒回复维里奈19%攻击的生命值，持续6秒。附近队伍中所有角色全伤害加深15%，持续30秒。",
+    "ja": "近くにいるヴェリーナの終奏スキルを発動させたキャラのHPを継続的に回復する。1秒ごとにヴェリーナ攻撃力19%分のHPを回復、6秒間持続。近くにいるチーム全員に15%の全ダメージブーストを付与する。30秒間持続。",
+    "ko": "벨리나 반주 스킬을 활성화하는 근처 파티 내 캐릭터의 HP를 지속적으로 회복시키고, 1초마다 벨리나 공격력 19%에 해당하는 HP를 회복시키며, 6초간 지속된다. 주변의 파티 내 모든 캐릭터의 전체 피해가 15% 부스트하며, 30초간 지속된다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1000310,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Rectifier",
+    "zh-tw": "諧度破壞·音感儀",
+    "zh-cn": "谐度破坏·音感仪",
+    "ja": "協和破壊・増幅器",
+    "ko": "조화도 파괴 · 증폭기"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Healing Bonus+",
+    "zh-tw": "治療效果加成提升",
+    "zh-cn": "治疗效果加成提升",
+    "ja": "HP回復効果アップ",
+    "ko": "치료 효과 보너스 증가"
+   },
+   "text": {
+    "en": "Healing Bonus increased by 1.80%.",
+    "zh-tw": "治療效果加成提升1.80%",
+    "zh-cn": "治疗效果加成提升1.80%",
+    "ja": "HP回復効果1.80%アップ",
+    "ko": "치료 효과 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 35,
+    "key": "HealChange",
+    "names": {
+     "en": "Healing Bonus",
+     "zh-tw": "治療效果加成",
+     "zh-cn": "治疗效果加成",
+     "ja": "HP回復効果アップ",
+     "ko": "치료 효과 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Healing Bonus+",
+    "zh-tw": "治療效果加成提升",
+    "zh-cn": "治疗效果加成提升",
+    "ja": "HP回復効果アップ",
+    "ko": "치료 효과 보너스 증가"
+   },
+   "text": {
+    "en": "Healing Bonus increased by 1.80%.",
+    "zh-tw": "治療效果加成提升1.80%",
+    "zh-cn": "治疗效果加成提升1.80%",
+    "ja": "HP回復効果1.80%アップ",
+    "ko": "치료 효과 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 35,
+    "key": "HealChange",
+    "names": {
+     "en": "Healing Bonus",
+     "zh-tw": "治療效果加成",
+     "zh-cn": "治疗效果加成",
+     "ja": "HP回復効果アップ",
+     "ko": "치료 효과 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Healing Bonus+",
+    "zh-tw": "治療效果加成提升",
+    "zh-cn": "治疗效果加成提升",
+    "ja": "HP回復効果アップ",
+    "ko": "치료 효과 보너스 증가"
+   },
+   "text": {
+    "en": "Healing Bonus increased by 4.20%.",
+    "zh-tw": "治療效果加成提升4.20%",
+    "zh-cn": "治疗效果加成提升4.20%",
+    "ja": "HP回復効果4.20%アップ",
+    "ko": "치료 효과 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 35,
+    "key": "HealChange",
+    "names": {
+     "en": "Healing Bonus",
+     "zh-tw": "治療效果加成",
+     "zh-cn": "治疗效果加成",
+     "ja": "HP回復効果アップ",
+     "ko": "치료 효과 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Healing Bonus+",
+    "zh-tw": "治療效果加成提升",
+    "zh-cn": "治疗效果加成提升",
+    "ja": "HP回復効果アップ",
+    "ko": "치료 효과 보너스 증가"
+   },
+   "text": {
+    "en": "Healing Bonus increased by 4.20%.",
+    "zh-tw": "治療效果加成提升4.20%",
+    "zh-cn": "治疗效果加成提升4.20%",
+    "ja": "HP回復効果4.20%アップ",
+    "ko": "치료 효과 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 35,
+    "key": "HealChange",
+    "names": {
+     "en": "Healing Bonus",
+     "zh-tw": "治療效果加成",
+     "zh-cn": "治疗效果加成",
+     "ja": "HP回復効果アップ",
+     "ko": "치료 효과 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Moment of Emergence",
+    "zh-tw": "萌芽的一瞬",
+    "zh-cn": "萌芽的一瞬",
+    "ja": "芽生えた一瞬",
+    "ko": "싹이 트는 순간"
+   },
+   "text": {
+    "en": "Outro Skill Blossom grants the next character a continuous Healing effect, recovering HP by 20% of Verina's ATK every 5s for 30s.",
+    "zh-tw": "施放延奏技能盛放時，隊伍中登場角色額外獲得持續回復生命效果，每5秒回復維里奈20%攻擊的生命值，持續30秒。",
+    "zh-cn": "施放延奏技能盛放时，队伍中登场角色额外获得持续回复生命效果，每5秒回复维里奈20%攻击的生命值，持续30秒。",
+    "ja": "終奏スキル開花発動時、チーム内登場キャラのHPを5秒ごとに回復。回復量はヴェリーナの攻撃力の20%、30秒間持続。",
+    "ko": "반주 스킬 꽃의 만발이 발동 시, 파티 내 등장 캐릭터에게 추가로 HP 지속 회복의 효과를 부여하고 5초당 벨리나 공격력 20%의 HP를 회복하며 30초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001503,
+     "names": {
+      "en": "Verina's Waveband",
+      "zh-tw": "維里奈的回音頻段",
+      "zh-cn": "维里奈的回音频段",
+      "ja": "ヴェリーナの反響の周波帯",
+      "ko": "벨리나의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Sprouting Reflections",
+    "zh-tw": "抽葉的思考",
+    "zh-cn": "抽叶的思考",
+    "ja": "子葉の思考",
+    "ko": "꽃잎의 생각"
+   },
+   "text": {
+    "en": "Resonance Skill Botany Experiment additionally grants 1 [Photosynthesis Energy] and 10 Concerto Energy.",
+    "zh-tw": "施放共鳴技能擴繁試驗時，額外獲得1點【光合能量】和10點協奏能量。",
+    "zh-cn": "施放共鸣技能扩繁试验时，额外获得1点【光合能量】和10点协奏能量。",
+    "ja": "共鳴スキル生長実験発動時、追加で【光合成エネルギー】を1Pt、協奏エネルギーを10Pt獲得する。",
+    "ko": "공명 스킬 식물 실험 발동 시, 추가로 「광합성 에너지」 1pt와 협주 에너지 10pt를 획득한다"
+   },
+   "materials": [
+    {
+     "id": 10001503,
+     "names": {
+      "en": "Verina's Waveband",
+      "zh-tw": "維里奈的回音頻段",
+      "zh-cn": "维里奈的回音频段",
+      "ja": "ヴェリーナの反響の周波帯",
+      "ko": "벨리나의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "The Choice to Flourish",
+    "zh-tw": "生長的選擇",
+    "zh-cn": "生长的选择",
+    "ja": "成長の選択",
+    "ko": "성장의 선택"
+   },
+   "text": {
+    "en": "Healing of Resonance Liberation's Photosynthesis Mark is increased by 12%.",
+    "zh-tw": "共鳴解放光合標記的治療效果加成提升12%。",
+    "zh-cn": "共鸣解放光合标记的治疗效果加成提升12%。",
+    "ja": "共鳴解放・光合成マークのHP回復効果が12%アップ。",
+    "ko": "공명 해방 광합 표기의 치료 효과 보너스가 12% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001503,
+     "names": {
+      "en": "Verina's Waveband",
+      "zh-tw": "維里奈的回音頻段",
+      "zh-cn": "维里奈的回音频段",
+      "ja": "ヴェリーナの反響の周波帯",
+      "ko": "벨리나의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Blossoming Embrace",
+    "zh-tw": "盛放的擁抱",
+    "zh-cn": "盛放的拥抱",
+    "ja": "開花の祝福",
+    "ko": "만발한 꽃의 포옹"
+   },
+   "text": {
+    "en": "Heavy Attack Starflower Blooms, Mid-Air Attack Starflower Blooms, Resonance Liberation Arboreal Flourish and Outro Skill Blossom increases the Spectro DMG Bonus of all team members by 15% for 24s.",
+    "zh-tw": "施放重擊星星花綻放、空中攻擊星星花綻放、共鳴解放草木生長或延奏技能盛放時，隊伍中的角色衍射傷害加成提升15%，持續24秒。",
+    "zh-cn": "施放重击星星花绽放、空中攻击星星花绽放、共鸣解放草木生长或延奏技能盛放时，队伍中的角色衍射伤害加成提升15%，持续24秒。",
+    "ja": "重撃【綺羅花咲き】、空中攻撃【綺羅花咲き】または共鳴解放【急速成長】を発動すると、チーム内全員の回折ダメージが15%アップ、20秒間持続。",
+    "ko": "강공격 별꽃의 개화, 공중 공격 별꽃의 개화, 공명 해방 자라난 초목 또는 반주 스킬 꽃의 만발을 발동할 경우, 파티 내 캐릭터의 회절 피해 보너스가 15% 증가하며, 24초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001503,
+     "names": {
+      "en": "Verina's Waveband",
+      "zh-tw": "維里奈的回音頻段",
+      "zh-cn": "维里奈的回音频段",
+      "ja": "ヴェリーナの反響の周波帯",
+      "ko": "벨리나의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "Miraculous Blooms",
+    "zh-tw": "結果的奇跡",
+    "zh-cn": "结果的奇迹",
+    "ja": "実る奇跡",
+    "ko": "결실의 기적"
+   },
+   "text": {
+    "en": "When Verina heals a team member with HP less than 50%, her Healing is increased by 20%.",
+    "zh-tw": "治療生命值低於50%的角色時，維里奈的治療效果加成提升20%。",
+    "zh-cn": "治疗生命值低于50%的角色时，维里奈的治疗效果加成提升20%。",
+    "ja": "HPが50%未満のキャラを回復する時、ヴェリーナによる回復効果が20%アップ。",
+    "ko": "HP가 50%보다 낮은 캐릭터 치료 시, 벨리나의 치료 효과 보너스가 20% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001503,
+     "names": {
+      "en": "Verina's Waveband",
+      "zh-tw": "維里奈的回音頻段",
+      "zh-cn": "维里奈的回音频段",
+      "ja": "ヴェリーナの反響の周波帯",
+      "ko": "벨리나의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "Joyous Harvest",
+    "zh-tw": "豐收的喜悅",
+    "zh-cn": "丰收的喜悦",
+    "ja": "収穫の喜び",
+    "ko": "수확의 희열"
+   },
+   "text": {
+    "en": "Heavy Attack Starflower Blooms and Mid-air Attack Starflower Blooms deal 20% more DMG. They will trigger Coordinated Attack 1 time and heal all characters nearby. The damage of this Coordinated Attack and the Healing are equal to those of the Resonance Liberation's Photosynthesis Mark.",
+    "zh-tw": "重擊星星花綻放及空中攻擊星星花綻放的傷害提升20%，命中目標時觸發1次協同攻擊，並為附近隊伍中所有角色回復生命值，此次協同攻擊傷害和回復生命值等同於共鳴解放光合標記。",
+    "zh-cn": "重击星星花绽放及空中攻击星星花绽放的伤害提升20%，命中目标时触发1次协同攻击，并为附近队伍中所有角色回复生命值，此次协同攻击伤害和回复生命值等同于共鸣解放光合标记。",
+    "ja": "重撃綺羅花咲き、空中攻撃綺羅花咲きのダメージが20%アップ、命中すると1回協同攻撃が発動され、さらに近くにいるチーム内全員のHPを回復する。協同攻撃のダメージおよびHP回復量は共鳴解放光合成マークに等しい。",
+    "ko": "강공격 별꽃의 개화 및 공중 공격 별꽃의 개화의 피해가 20% 증가하며, 목표 명중 시 협동 공격 1회를 발동시키고 근처 파티 내 모든 캐릭터의 HP를 회복시킨다. 이번 협동 공격의 피해량과 HP 회복량은 공명 해방 광합성 표식과 동일하다"
+   },
+   "materials": [
+    {
+     "id": 10001503,
+     "names": {
+      "en": "Verina's Waveband",
+      "zh-tw": "維里奈的回音頻段",
+      "zh-cn": "维里奈的回音频段",
+      "ja": "ヴェリーナの反響の周波帯",
+      "ko": "벨리나의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1503,
+   "profile": {
+    "birthday": {
+     "en": "May 18th",
+     "zh-tw": "5月18日",
+     "zh-cn": "5月18日",
+     "ja": "5月18日",
+     "ko": "5월 18일"
+    },
+    "gender": {
+     "en": "Female",
+     "zh-tw": "女",
+     "zh-cn": "女",
+     "ja": "女",
+     "ko": "여성"
+    },
+    "birthplace": {
+     "en": "New Federation",
+     "zh-tw": "新聯邦",
+     "zh-cn": "新联邦",
+     "ja": "ネオユニオン",
+     "ko": "신 연방"
+    },
+    "affiliation": {
+     "en": "Jinzhou",
+     "zh-tw": "今州",
+     "zh-cn": "今州",
+     "ja": "今州",
+     "ko": "금주"
+    },
+    "introduction": {
+     "en": "With an extensive knowledge of botany, Verina is always solicitous, always smiling, and always wishing for every flower to be blessed with the miracle of life.",
+     "zh-tw": "具有豐富植物知識儲備的育種員維里奈，總是微笑，始終溫柔，用她的治癒之力呵護每一個朋友，希望所有的花朵都擁有生命的奇跡。",
+     "zh-cn": "具有丰富植物知识储备的育种员维里奈，总是微笑，始终温柔，用她的治愈之力呵护每一个朋友，希望所有的花朵都拥有生命的奇迹。",
+     "ja": "いつも優しい微笑みを見せてくれる。加えて、植物の知識量なら、誰にも負けない。彼女はその知識を存分に活かし、植物に秘める命という奇跡を守ろうとする。",
+     "ko": "벨리나는 항상 다정하고, 늘 미소짓고 있으며, 식물 지식에 능하다. 그녀는 모든 꽃들이 생명의 기적을 가질 수 있길 바란다"
+    },
+    "resonanceAbility": {
+     "en": "Nature Calling",
+     "zh-tw": "自然聆律",
+     "zh-cn": "自然聆律",
+     "ja": "自然の調律師",
+     "ko": "자연의 소리"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Evaluation Basis: [Resonance Assessment 1916-G]\n\nAccording to Resonator Verina's reports, she has had significant exposure to botanical samples since childhood and is able to audibly detect their frequencies. The timing of her Awakening is unknown.\n\nVerina's resonance frequency shows an increasing trend over time, leading to speculation that her Forte abilities will also continue to strengthen with age. The extent of this growth is still being monitored.\n\nResonator Verina bears a Tacet Mark below her clavicle. Following her Awakening, physical changes have been noted, such as the emergence of vines on both ears and dorsal spine.\n\nThese vines form a symbiotic relationship with Verina and assist in converting her resonance frequency into Spectro energy for efficient storage and release during use of Forte.\n\nAdditionally, Verina's Resonance Spectrum Pattern aligns with known patterns of plant life. Strong Syntony reactions have been recorded during testing, yet the exact cause of Verina's Awakening remains inconclusive.\n\nAnalysis of test samples has revealed a non-convergent Rabelle's Curve with a noticeable periodic waveform. Therefore, Verina is classified as a Congenital Resonator.",
+     "zh-tw": "鑒定依據:【頻譜檢驗報告RA1916-G】\n無明確共鳴時間,主訴自幼大量接觸植物研究樣本,可在聽覺上捕捉到植物類頻率。\n對象共鳴頻率隨時間變化有明顯增幅。推測共鳴能力依據年歲增長將持續增強,增強幅度尚在觀測中。\n對象聲痕位於鎖骨下方,共鳴後部分體徵產生顯著變化。雙耳與背脊部位依附有常綠木質藤本植物。\n該植物與對象共生關係穩定,在對象使用異能力時,能有效催化共鳴頻率向衍射能量轉化,完成蓄能與釋放。\n共鳴頻譜檢驗圖與植物類頻率波動區間接近,測試有較強的諧振反應,但無法完全確認其共鳴源。\n受試樣本拉貝爾曲線不具收斂性,具有顯著週期性特徵,檢測結果判斷為先天型共鳴者。",
+     "zh-cn": "鉴定依据:【频谱检验报告RA1916-G】\n无明确共鸣时间,主诉自幼大量接触植物研究样本,可在听觉上捕捉到植物类频率。\n对象共鸣频率随时间变化有明显增幅。推测共鸣能力依据年岁增长将持续增强,增强幅度尚在观测中。\n对象声痕位于锁骨下方,共鸣后部分体征产生显著变化。双耳与背脊部位依附有常绿木质藤本植物。\n该植物与对象共生关系稳定,在对象使用异能力时,能有效催化共鸣频率向衍射能量转化,完成蓄能与释放。\n共鸣频谱检验图与植物类频率波动区间接近,测试有较强的谐振反应,但无法完全确认其共鸣源。\n受试样本拉贝尔曲线不具收敛性,具有显著周期性特征,检测结果判断为先天型共鸣者。",
+     "ja": "測定材料：【周波数スペクトル報告RA1916-G】\n共鳴時間不明。幼時から植物の周波数を聞こえると被験者は主張する。\n共鳴能力の増長現状を鑑みて、年齢の増長に連れ更なる成長を遂げると推測。具体的な数値は測定中。\n音痕は鎖骨下部にある。共鳴後、身体における一部物理的な変化あり：両耳及び脊椎部は木本性つる植物が生えている。\n共生関係を築いた当該植物は、被験者が異能力を行使する時に共鳴周波数が回折エナジーへの変換を加速させ、能力の使用を「手助け」する行為が認められた。\n共鳴周波数スペクトルは「植物類」との類似を示した。共振現象は強いが完全特定には至っていない。\nラベル曲線に収束がなく、明確な周期性特徴を示したため、先天型共鳴者と認定する。",
+     "ko": "감정 결과: 「공명 리포트 RA1916-G」\n명확한 공명 시간이 없으며, 대상의 진술에 의하면 주로 어린 시절 식물 연구 샘플에 많이 노출되어 청각적으로 식물 주파수를 포착할 수 있다고 한다.\n대상의 공명 주파수는 시간이 지남에 따라 크게 증가한다.\n공명 어빌리티는 연령에 따라 지속적으로 증가할 것으로 추청되며, 증가폭은 아직 관측 중이다.\n대상의 성흔은 쇄골 아래에 위치하며 공명 후 일부 체질에 큰 변화가 있다. 양쪽 귀와 등 부위에 상록수 덩굴식물이 부착되어 있다.\n해당 식물과 대상의 공생 관계는 안정적이며 대상이 어빌리티를 사용할 시 공명 주파수의 회절 에너지 전환을 효과적으로 촉진시키고 에너지 저장 및 방출을 완료할 수 있다.\n공명 스펙트럼 테스트 그래프는 식물 주파수 변동 범위에 가깝고 테스트 시 강력한 공진 반응이 나타났지만 정확한 공명의 기원을 파악할 수는 없었다.\n라벨 곡선 그래프는 수렴성이 없고 주기적 특성을 보이는 것으로 보아 선천성 공명자로 판단된다"
+    },
+    "overclockDiagnosticReport": {
+     "en": "The waveform graph for Resonator Verina displays stable elliptical fluctuations in the Time Domain with no abnormal patterns. Upon examination, all results fall within normal parameters.\nResonant Criticality: Low, with high stability. Examination results appear to fall within normal parameters with no risk of Overclocking.\nAnnotation: Resonator Verina's emotional state and volitional level are generally very stable, and only fluctuate slightly and briefly when she is situated away from the natural environment. Test results indicate her symbiotic plants are capable of transmitting a special frequency band to Verina, which aids her in returning to a stable state of mind. This is a rare case in the relationship between a Resonator and the symbiotic plants and serves as a useful reference for related research.",
+     "zh-tw": "波形檢測圖呈橢圓形波動,時域表示穩定,未見異常波形。檢測結果判斷為正常階段,無超頻風險。\n診斷結果:超頻臨界值較低,穩定性較高,超頻風險低。\n無過往超頻史。\n研究員備註:對象的情緒狀態與意志水平在一般情況下十分穩定,僅在遠離自然環境時會小幅度短暫波動。觀測結果表明,共生植物能向對象傳遞特殊頻段,輔助其心緒回歸安定。這在共鳴者與體表附著物或共生物的關係中,屬於罕見案例,對相關研究具有啟發性意義。",
+     "zh-cn": "波形检测图呈椭圆形波动,时域表示稳定,未见异常波形。检测结果判断为正常阶段,无超频风险。\n诊断结果:超频临界值较低,稳定性较高,超频风险低。\n无过往超频史。\n研究员备注:对象的情绪状态与意志水平在一般情况下十分稳定,仅在远离自然环境时会小幅度短暂波动。观测结果表明,共生植物能向对象传递特殊频段,辅助其心绪回归安定。这在共鸣者与体表附着物或共生物的关系中,属于罕见案例,对相关研究具有启发性意义。",
+     "ja": "波形は楕円形、時間領域表示は安定。異常波形なし。\n診断結果：オーバークロック域は狭いが安定性は高く、オーバークロックリスクは低い。\nオーバークロック歴なし。\n 責任者追記：被験者の感情と意志表現は極めて安定。特例として、自然環境から遮断された状況だけに小幅の変動が観測された。共生関係の植物が特殊の周波帯を被験者に提供し、精神状態を安定させる現象を確認。共鳴者が体表付着物・共生生物との関係においてかなり希少な異例で、今後の研究に大きい価値を持つだろう。",
+     "ko": "파형 테스트 그래프는 타원형의 파동을 나타내며, 시간 영역은 안정적이며, 비정상적인 파형은 보이지 않는다. 테스트 결과는 정상 단계로 판단되며 오버클럭 위험은 없다.\n진단 결과: 오버클럭 임계치가 낮지만 안정성이 높아 오버클럭 위험이 적다.\n오버클럭 기록 없음.\n연구원 메모: 대상의 감정 상태와 의지 수준은 일반적으로 매우 안정적이며 자연 환경에서 멀리 떨어져 있을 때만 일시적으로 약간의 변동이 발생한다. 관측 결과 공생식물은 대상에게 특별한 주파수 단계를 전달하고 감정이 안정적으로 돌아갈 수 있도록 돕는다. 이는 공명자와 몸의 부착물 혹은 공생물의 관계에서 드문 사례로 관련 연구에 시사하는 바가 크다."
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Zhao Shuang",
+      "zh-tw": "趙爽",
+      "zh-cn": "赵爽",
+      "ja": "Zhao Shuang",
+      "ko": "Zhao Shuang"
+     },
+     "ja": {
+      "en": "Sasahara Yu",
+      "zh-tw": "筱原侑",
+      "zh-cn": "筱原侑",
+      "ja": "篠原侑",
+      "ko": "Sasahara Yu"
+     },
+     "ko": {
+      "en": "Kang Sae Bom",
+      "zh-tw": "Kang Sae Bom",
+      "zh-cn": "Kang Sae Bom",
+      "ja": "Kang Sae Bom",
+      "ko": "강새봄"
+     },
+     "en": {
+      "en": "Heather Nicol",
+      "zh-tw": "Heather Nicol",
+      "zh-cn": "Heather Nicol",
+      "ja": "Heather Nicol",
+      "ko": "Heather Nicol"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 150301,
+     "title": {
+      "en": "Mushrooms 101",
+      "zh-tw": "蘑菇問題",
+      "zh-cn": "蘑菇问题",
+      "ja": "キノコ事件",
+      "ko": "버섯 문제"
+     },
+     "text": {
+      "en": "\"If you're asking about Verina. Boy, you're in for a story,\" When asked about Verina, Riggs, leader of one of the Pioneer exploration teams, always begins with these words, \"When she first came aboard our team, she was always by herself and didn't really talk to people. We were all worried about her, since she had lost her parents...\"\n\n\"We couldn't help but feel sad for her. She was so young, but already had it rough in life. And she was such a kind girl. We loved exploring, but it's no walk in the park. But Verina never complained. She did all the hard work like mountain climbing and getting water by herself. She even went scavenging for food without being asked. She was such a big help to us, but we worried about her keeping everything bottled up inside for too long... what if something happened?\"\n\n\"Until one day, something actually happened. And it was funny, to say the least. One of the lads on the team really liked mushrooms and went out to pick a few for the soup he made. Verina held on to that pot and wouldn't let it go as if her life depended on it. By the time we got over to them, they were already in a shouting match.\"\n\n\"The lad was bragging to Verina about his wildlife experiences. Hell, don't know what'd gotten into his head, thinkin' he could out-talk our little botanist! Verina had all the mushrooms spread out and started naming out all the rings, caps, and butts of each and every one of them. Being out exploring for so long, we all caught on that she was telling us the mushrooms were poisonous. She's got more knowledge of them than any of us, even gave us a lecture on the spot, teaching us how to tell them apart one by one. Now that was a lesson.\"\n\n\"After she was done, she even tapped on a piece of wood she found somewhere like an instructor, and asked if we understood it all. We looked at each other and blinked dumbly, then burst into laughs, which drove her nuts.\"\n\n\"W-why are you all laughing... Did I get something wrong? Eugh... Sob...\" She was so panicked that she started picking out the mushrooms still in the pot and went over them again one by one, but we were already all clapping for her. And then I yelled, \"Bravo! That's our little botanist, folks!\"\n\nEver since then, Verina would still think of that day and feel super embarrassed; she'd put her head inside a mushroom pot if she could. But she'd still give her opinions carefully and patiently whenever it came to anything plant-related.",
+      "zh-tw": "「你要問起維里奈，我可是三句兩句講不完啊。」在被問到維里奈的情況時，先行公約某探索小隊的隊長里格斯先生總要這樣開頭，「她剛來我們探險小隊那會兒，總是一個人呆著，也不太和人主動說話。我們都擔心她是父母不在身邊了，沒辦法習慣。」\n「這可讓我們發愁，畢竟我們知道她的一些事，小姑娘命不好，人卻太乖了。探險這活兒，聽起來是浪漫，幹起來倒苦得不行。可維里奈這孩子打進來就沒抱怨過一句。什麼爬山、淌水，她總是一個人做了，沒人吩咐的時候，她都主動去找些乾柴火和莓果蘑菇之類的回來。當時這可幫得我們不少忙，只是大家擔心啊，擔心她一個人憋壞了......」\n「直到有一天出了個事兒，這事兒說起來也有意思。我們隊裡有個愣頭青，就喜歡吃蘑菇，上外邊采了好些個蘑菇回來，還煲了湯給大家喝。結果維里奈死抓著那鍋湯不放，我們過來的時候，她和那個隊員吵起來了。」\n「那小伙子和維里奈說自己的野外探險經驗，嘿！哪能說得過我們的小植物學家！維里奈當時扒拉著那些蘑菇，什麼這是菌環、那是菌蓋，這還有菌托。我們這些人在外久了，聽了就知道她在說這蘑菇有毒。只是這小姑娘可比我們專業，這講完了還要讓我們全部搬凳子來，跟我們一個一個講清楚，怎麼分辨怎麼找都說得清清楚楚，可是給我們這些人都上了一課。」\n「上完課之後呢，她還敲著不知道從哪找來的木板，問我們聽懂了沒有。我們面面相覷，看了半天，突然大家一起笑起來，把這小孩弄得乾著急。」\n\n「怎麼，怎麼都笑啊.....是、是維里奈講得不對嗎，嗚......」當時的維里奈急得把那些鍋中的蘑菇撿出來再仔細翻了幾個面，掌聲卻已經響徹在耳邊，里格斯先生為她歡呼：「我們的小植物學家講得真好！」\n很久後維里奈想到那時候，還會想把那個蘑菇鍋套在自己的頭上。但那之後，要還有和植物有關的事情，她還是會認真地、細緻地發表自己的看法。",
+      "zh-cn": "“你要问起维里奈，我可是三句两句讲不完啊。”在被问到维里奈的情况时，先行公约某探索小队的队长里格斯先生总要这样开头，“她刚来我们探险小队那会儿，总是一个人呆着，也不太和人主动说话。我们都担心她是父母不在身边了，没办法习惯。”\n“这可让我们发愁，毕竟我们知道她的一些事，小姑娘命不好，人却太乖了。探险这活儿，听起来是浪漫，干起来倒苦得不行。可维里奈这孩子打进来就没抱怨过一句。什么爬山、淌水，她总是一个人做了，没人吩咐的时候，她都主动去找些干柴火和莓果蘑菇之类的回来。当时这可帮得我们不少忙，只是大家担心啊，担心她一个人憋坏了......”\n“直到有一天出了个事儿，这事儿说起来也有意思。我们队里有个愣头青，就喜欢吃蘑菇，上外边采了好些个蘑菇回来，还煲了汤给大家喝。结果维里奈死抓着那锅汤不放，我们过来的时候，她和那个队员吵起来了。”\n“那小伙子和维里奈说自己的野外探险经验，嘿！哪能说得过我们的小植物学家！维里奈当时扒拉着那些蘑菇，什么这是菌环、那是菌盖，这还有菌托。我们这些人在外久了，听了就知道她在说这蘑菇有毒。只是这小姑娘可比我们专业，这讲完了还要让我们全部搬凳子来，跟我们一个一个讲清楚，怎么分辨怎么找都说得清清楚楚，可是给我们这些人都上了一课。”\n“上完课之后呢，她还敲着不知道从哪找来的木板，问我们听懂了没有。我们面面相觑，看了半天，突然大家一起笑起来，把这小孩弄得干着急。”\n\n“怎么，怎么都笑啊.....是、是维里奈讲得不对吗，呜......”当时的维里奈急得把那些锅中的蘑菇捡出来再仔细翻了几个面，掌声却已经响彻在耳边，里格斯先生为她欢呼：“我们的小植物学家讲得真好！”\n很久后维里奈想到那时候，还会想把那个蘑菇锅套在自己的头上。但那之后，要还有和植物有关的事情，她还是会认真地、细致地发表自己的看法。",
+      "ja": "「ヴェリーナちゃんのことか。そりゃ、いくらでも教えるぞ！」先駆条約のある探索チームリーダーを務める、リーグスはペラペラとしゃべり始めた。「最初にこのチームに配属された時はな、いっつもぽっちで誰とも喋らなかった。やはり両親がいないせいで慣れなかっただろうな。」\n「正直、かなり苦労をさせた。彼女の事は皆、多少は知ってるんだ。酷い目に会ったけどよ、何も表に出さなかった。探検ってのは聞えはいいが、実際はそうでもない。しかし彼女と来たら、山を越えても川を渡っても、一切の文句はない。暇の時は、薪や液果、キノコなども探してくれたのはありがたいけどよ……本当は、彼女の気苦労でも聞いてやれたかったんだ……」\n「その時は、面白い出来事があってな。あの頃のチームには、キノコ好きが一人いてな。彼はキノコが少し取ってきて、スープを作って皆に配ったが……ヴェリーナだけはどうしても皆に飲ませなくて、挙句に彼と口喧嘩をしたんだ。」\n「それなりに探検経験を積んだ男だけどな？へへっ！俺らの植物学者ちゃんには全く敵わなかったんだ。ヴェリーナちゃんは菌環や菌蓋、脚苞も説明し始めたが、さすがの俺ら経験者には「毒がある」くらいすぐ理解した。しかしよ、あんな状態のヴェリーナちゃんは怖いぞ。そんで講座はまだまだ続いて、キノコの識別法から採り方まできっちりと教え込まれたんだ、皆は。」\n「おまけに最後は、どっかで見つけた棒を振るって、ちゃんと覚えましたかって大声出してよ。返事に困る俺らは見つめ合って急に笑い出して、逆に彼女を困らせたようだ。」\n\n「な、何笑ってるのよ……私は何か、間違ってましたか……？うぅ……」頬を赤くした自分に、リーグスさんを始め全員は拍手を送った：「いいぞ！さすが俺らの植物学者ちゃんだ！」\nと、毎回毎回思い出しても穴を掘って自分を埋めたいヴェリーナでした。でも、植物に関する事なら、どこまでも本気で説明する性格は変わらない模様。",
+      "ko": "\"벨리나에 대해 묻는다면, 고작 몇 마디 말로는 부족하지\"\n벨리나에 대한 질문을 받으면 선행 공약의 모 탐사 소대의 리더 리그스는 항상 이렇게 운을 뗀다. \"처음 우리 탐사 소대에 왔을 때는 늘 혼자 있었고, 먼저 말을 걸지도 않았어. 우리는 모두 그녀가 부모님이 곁에 계시지 않아 이곳에 익숙해지지 못할까 봐 걱정했단 말이야\"\n\"어쨌든 우리는 그녀에 관해 좀 알고 있지. 그 아이는 힘든 일을 많이 겪었는데도 무척 온화해. 탐험 이 일은 듣기에는 낭만적이지만, 직접 해보면 매우 고생이야. 하지만 벨리나는 한마디의 불평불만도 하지 않았어. 산을 오르고 물을 건너는 일도 그녀는 항상 혼자서 해냈었지. 아무도 시키지 않아도 그녀는 스스로 말린 장작과 각종 베리류 과일, 버섯을 찾아서 돌아왔어. 그때 우리는 그녀에게 많은 도움을 받았어. 모두가 여전히 그녀가 고독하고 지루할지 않을까 걱정했다네...\"\n\"어느 날 어떤 일이 발생했는데, 그것도 재미있는 추억 중 하나야. 우리 팀에 덜렁이가 버섯을 좋아해서 밖에서 버섯을 많이 따와 국을 끓여 모두에게 나눠주었어. 그런데 벨리나가 그 버섯국을 붙잡고 놓지 않았고, 우리가 왔을 때 그녀는 그 팀원과 싸우기 시작했어\"\n\"그 녀석이 벨리나에게 자신의 야외 탐험 경험을 말하고 있었지. 그런데 누가 감히 우리의 꼬마 식물학자를 이길 수 있을까? 벨리나는 당시 버섯들을 살피면서, 이게 무슨 균 고리이고, 균 뚜껑이고, 그리고 균탁이라고 하더라고. 우리도 탐험 경험이 있어 그녀가 버섯에 독이 있다고 알려주는 것을 눈치챘지. 다만 이 아가씨가 우리보다 더 전문적이어서, 강의가 끝난 후 한 명 한 명씩 찾아가 어떻게 구분하고 어떻게 찾는지 꼼꼼하게 알려줬어\"\n\"강의가 끝난 뒤에도 어디서 구해 온 널빤지를 두드리며 알아들었냐고 물었고, 우리는 서로 한참 동안 쳐다보았는데, 갑자기 모두 함께 웃기 시작하여 그 아이를 초조하게 만들었어\"\n\"왜, 왜 다들 웃는 거예요... 제, 제 말이 틀렸나요? 흑...\" 그때 벨리나는 다급하게 냄비 속의 버섯들을 주워다가 몇 번이고 찬찬히 뒤적거렸지만, 이미 박수 소리가 귓가를 울려 퍼졌고, 리그스는 웃으며 말했어. \"우리의 꼬마 식물학자는 정말 잘 가르쳐 주는군요\"\n오랜 시간이 지나도 벨리나는 그때를 생각하면 부끄러워 버섯 냄비를 자신의 머리에 씌우고 싶었다고 한다.\n하지만 그 후에도 식물과 관련된 일이 있으면 그녀는 진지하고 세심하게 자신의 의견을 말한다"
+     }
+    },
+    {
+     "id": 150302,
+     "title": {
+      "en": "Cultivating Flowers",
+      "zh-tw": "選育花束",
+      "zh-cn": "选育花束",
+      "ja": "花の意味",
+      "ko": "키울 꽃을 선택하다"
+     },
+     "text": {
+      "en": "The people of Jinzhou love flowers.\n\nDuring tense battles, the military often requested extra bouquets with their supplies. These orders would end up in Verina's hands, which felt strange at first.\n\nThe bouquets bloomed for only a short time. Those picked today would wilt tomorrow. A bouquet that blooms in a greenhouse may have withered petals by the time it makes it to its recipient. At this point, the flowers would have already lost most of their beauty in people's hands, so why the need for them?\n\nUntil one day, she read the wishes attached to one of the orders.\n\n\"In honor of my comrade in arms. He gave his life for the peace of Jinzhou, yet his name is not known to many. Yet I still remember his heartfelt smile when he received an Iris from a friend long ago. If one's name cannot be remembered, let the meanings of these flowers honor him forever.\"\n\nThat night, Verina locked herself in the greenhouse.\n\nFlowers are adored for their intricate leaf patterns, but it's the fleeting feelings they evoke that truly captivate us. Verina carefully selected and cultivated the finest seeds, preserving those precious emotions in her garden.\n\nShe longed to preserve the stories and emotions associated with each bouquet, wishing for them to last beyond their natural lifespan. She hoped that by doing so, recipients would experience the true essence and beauty of the flowers, igniting a deeper connection to the emotions they held within.\n\nIt was at these times that Verena wished she could work a little harder and a little longer.",
+      "zh-tw": "今州人喜歡花。\n前線的戰事緊張，後方調劑準備的時候，總會想要在物資裡放上幾朵花束。這些訂單輾轉多次，最終總流到維里奈手裡。而最開始看到這些訂單時，維里奈總會覺得奇怪。\n花束盛放的年華過於短暫，可能今天採摘下來，明天就會枯萎。這些在花房裡盛開得再漂亮的花束，可能到人們收到的時候花瓣已經都已焦枯。這時候，人們收到的花不會美麗，那為什麼還要這些花朵呢？\n直到她讀到訂單中附著的請求：「我想要，紀念我的戰友。他為今州的和平奉獻自己的生命，但他的名字無幾人知曉。可我記得很久前他收到友人的鳶尾花時發自內心的笑容。若人的名字不被記得，那就用花語去永遠紀念吧。」\n那天晚上，維里奈在花房裡待了很久很久。\n人們喜歡一朵花，不一定只是因為花朵裡那些葉脈的走向，可能只是一段故事，一些瞬間的情感。而為了記下這些情感，維里奈挑選出最好的種子，進行了很多次很多次的培育。\n她想要去記住這些故事，想要去銘記這些情感，她想要花束能夠開得久一點、再久一點，這樣人們收到花朵的時候，看到的也是花束最美的模樣，也以此能感受到花中藏著的那些最好的感情。\n在這些時候，維里奈就希望自己能努力一點、再努力一點。",
+      "zh-cn": "今州人喜欢花。\n前线的战事紧张，后方调剂准备的时候，总会想要在物资里放上几朵花束。这些订单辗转多次，最终总流到维里奈手里。而最开始看到这些订单时，维里奈总会觉得奇怪。\n花束盛放的年华过于短暂，可能今天采摘下来，明天就会枯萎。这些在花房里盛开得再漂亮的花束，可能到人们收到的时候花瓣已经都已焦枯。这时候，人们收到的花不会美丽，那为什么还要这些花朵呢？\n直到她读到订单中附着的请求：“我想要，纪念我的战友。他为今州的和平奉献自己的生命，但他的名字无几人知晓。可我记得很久前他收到友人的鸢尾花时发自内心的笑容。若人的名字不被记得，那就用花语去永远纪念吧。”\n那天晚上，维里奈在花房里呆了很久很久。\n人们喜欢一朵花，不一定只是因为花朵里那些叶脉的走向，可能只是一段故事，一些瞬间的情感。而为了记下这些情感，维里奈挑选出最好的种子，进行了很多次很多次的培育。\n她想要去记住这些故事，想要去铭记这些情感，她想要花束能够开得久一点、再久一点，这样人们收到花朵的时候，看到的也是花束最美的模样，也以此能感受到花中藏着的那些最好的感情。\n在这些时候，维里奈就希望自己能努力一点、再努力一点。",
+      "ja": "今州の人は花が好き。\n戦線へ送る物資に、いつも花の注文が添えてある。そして、それらの注文はいつもヴェリーナの所に回された。最初は、彼女もかなり困惑した。\n輸送の所要と比べて、保存期間は短すぎる。温室で美しく咲いた花でも、届いた頃はもう乾びて焦げた姿になるかもしれないのに……もう美しくないのに。どうしてまた、花が欲しいのかな？\n偶然にも、彼女は注文に付いた便箋を一通読んだ。「俺は、俺の戦友を弔いたい。今州の平和に命を捧げたが、その名前は殆ど誰も知らない。俺だけが、友の贈った鳶尾花を貰った時の、彼の笑顔を覚えている。名前が無理なら……せめて、花言葉に記憶を刻んであげよう。」\nその夜、ヴェリーナは温室で引き籠った。\n花が好きという行為は、何も花の姿に恋するだけではない。花に乗った物語、花に関する瞬間もある。そんな大事な感情を乗せられるように、ヴェリーナは優良な種を選び、何度も改良を重ねた。もっと長く、長く咲かせれば。花を貰った時、乗せてある思いも、花の姿と同じ鮮明のままでいれば。\nヴェリーナは今日も自分に聞かせた。もっと、もっと頑張らないと。",
+      "ko": "금주 사람들은 꽃을 좋아한다.\n전방의 전투가 치열하여 후방에서 준비를 할 때, 항상 물자에 꽃다발 몇 송이를 넣으려고 한다.\n주문서들은 여러 곳을 전전하다 결국 항상 벨리나에게 전해졌다. 처음에 이 주문서를 보았을 때, 벨리나는 신기해했다.\n꽃이 피어나는 순간은 너무 짧아서 오늘 따면 내일 시들 것이다.\n온실에서 아무리 예쁘게 핀 꽃다발이라도 사람들이 받을 때쯤이면 꽃잎은 이미 말라 버릴 것이니 말이다.\n사람들이 받는 꽃은 아름답지 않을 텐데 왜 이 꽃들을 보내려 할까?\n그녀는 주문서에 첨부된 요청을 읽었을 때 그제야 깨달았다.\n「나는 나의 전우를 기념하고 싶습니다. 그는 금주의 평화를 위해 자신의 생명을 바쳤지만, 그의 이름을 기억하는 자는 거의 존재하지 않습니다. 오래 전 그가 지인에게서 붓꽃을 받았을 때, 마음에서 우러나오는 미소를 지었던 것을 저는 아직도 기억하고 있습니다. 만약 그의 이름이 기억되지 않는다면 꽃말로 영원히 기념하고 싶습니다.」\n그날 밤, 벨리나는 오랫동안 온실에 앉아 있었다.\n사람들이 꽃을 좋아하는 이유는 꽃의 모양 때문만이 아니라, 한 편의 이야기일 수도 있고, 순간적인 감정일 수도 있다. 벨리나는 이런 감정을 기억하기 위해 최고의 씨앗을 골라내 여러 번 재배했다.\n그녀는 이 이야기들을, 그 감정들을 기억하고 싶었고, 꽃다발을 오래오래 피울 수 있게 하고 싶었다. 사람들이 꽃다발을 받았을 때, 가장 아름다운 모습을 볼 수 있고, 꽃 속에 숨겨진 가장 좋은 감정을 느낄 수 있게 하고 싶었다\n벨리나는 앞으로 자신이 조금 더, 조금 더 노력해야 한다는 결심을 하게 되었다"
+     }
+    },
+    {
+     "id": 150303,
+     "title": {
+      "en": "Noting the Differences",
+      "zh-tw": "記下不同",
+      "zh-cn": "记下不同",
+      "ja": "間違い探し",
+      "ko": "다른 것을 기록하다"
+     },
+     "text": {
+      "en": "People always ask Verina why she loves plants so much. It's a question that Verina has answered countless times, but she knows that people will always start off the conversations with question after question, so each time she would give out her well-thought-out answer: \"When I was little, my mom would place two pieces of leaves in my hand and ask me what the differences were between them.\n\nI would reply, 'Aren't they exactly the same? They came from the same tree.'\n\nAnd Mom would shake her head, 'Look closely, Verina.'\n\nSo I gave them a closer look, and then I realized that even though they looked the same on the outside, their veins spread out in varying directions. They drew completely different patterns.\"\n\nThis changed Verina's perspective entirely, the differences which she had never noticed nor cared about in the past were now displaying right before her eyes.\n\nSome flowers may look similar but grow in completely different environments. Some trees or plants may grow in near identical environments but end up taking on various shapes.\n\nVerina was captivated by the similarities and differences among plants, spurring her passion for botany. She meticulously studied their traits to help them thrive in different environments and cultivate stunning flowers. Through this, she also began to notice the unique qualities of those around her. Just as every leaf is distinct, so are people and experiences. Verina observes her friends closely, noting their preferences and sorrows with care.\n\n\"For example, some people like to eat Lemongrass and some people don't. It must feel nice to have someone remember their preferences.\"\n\nWith this sentiment in mind, Verina carefully and conscientiously jotted down every little thing about her friends.",
+      "zh-tw": "總有人問維里奈為什麼那麼喜歡植物。這個問題維里奈回答了很多次，但她知道人們總會用一個又一個問題去開啟話題，於是她每一次都認真地給出自己的答案：小時候，媽媽把兩片綠葉放在維里奈手中，問她兩片葉子有什麼不同。\n維里奈說：這是兩片一樣的葉子，是從同一棵樹上掉下來的。\n而母親搖頭，和她說：維里奈再好好看看。\n於是她再仔細檢查，這回她發現了，兩片葉子雖然看上去一模一樣，但葉脈的走向截然不同。在這些葉子上，葉脈畫出了完全不一樣的圖畫。\n這一下，維里奈眼中的世界都發生了變化，這些以前她從未注意到的從未在意過的不同，現在都展現在她的眼前。\n有些花朵看上去相似，但生長的環境完全不同；有些草木在幾乎相同的環境中生長，但最後呈現出來的形狀卻並不一樣。\n這些奇妙的相似又不同的特性，讓維里奈著迷。也因此，她開始學習植物學，開始尋找植物間的共性和差異，去因地制宜，培育出最美的花朵。\n也正是如此，她開始看到大家的不同。植物的每一片葉子都不一樣，生活中的每一個人、每一件事也不會重合。她觀察細緻，記下朋友們的喜好和難過。\n「比如說，有人喜歡吃香檸草，有人不喜歡吃。要是有人記得自己的這些小事的話，一定很開心吧。」\n抱著這樣的心情，維里奈認真地、認真地記下每一件關於朋友的小事。",
+      "zh-cn": "总有人问维里奈为什么那么喜欢植物。这个问题维里奈回答了很多次，但她知道人们总会用一个又一个问题去开启话题，于是她每一次都认真地给出自己的答案：小时候，妈妈把两片绿叶放在维里奈手中，问她两片叶子有什么不同。\n维里奈说：这是两片一样的叶子，是从同一棵树上掉下来的。\n而母亲摇头，和她说：维里奈再好好看看。\n于是她再仔细检查，这回她发现了，两片叶子虽然看上去一模一样，但叶脉的走向截然不同。在这些叶子上，叶脉画出了完全不一样的图画。\n这一下，维里奈眼中的世界都发生了变化，这些以前她从未注意到的从未在意过的不同，现在都展现在她的眼前。\n有些花朵看上去相似，但生长的环境完全不同；有些草木在几乎相同的环境中生长，但最后呈现出来的形状却并不一样。\n这些奇妙的相似又不同的特性，让维里奈着迷。也因此，她开始学习植物学，开始寻找植物间的共性和差异，去因地制宜，培育出最美的花朵。\n也正是如此，她开始看到大家的不同。植物的每一片叶子都不一样，生活中的每一个人、每一件事也不会重合。她观察细致，记下朋友们的喜好和难过。\n“比如说，有人喜欢吃香柠草，有人不喜欢吃。要是有人记得自己的这些小事的话，一定很开心吧。”\n抱着这样的心情，维里奈认真地、认真地记下每一件关于朋友的小事。",
+      "ja": "ヴェリーナの植物好きの理由を聞く者に、彼女は何度も繰り返した返答を今日も口にする。小さい頃は、小さな葉っぱを二枚渡されて、母さんは「その葉っぱの違いを言ってご覧」と言った。\n小さなヴェリーナは、「同じ木から落ちた、同じ種類の葉っぱ」と答えたが、「もっと観察しなさい」と母さんは頭を横に振った。\nよくよく見たら、今回は見つけた。二つの葉っぱは一見同じだけど、葉脈の構造は違う。まるで同じキャンバスで描かれた、真逆の絵画。\n一瞬で、世界への見方が全て変われた。昔は全然気付かない違いも、今は鮮明に感じ取れる。\n似たような花だけど、生長できる環境は全然違う。生長環境が近い草木でも、また別々の形をしている。\nこんな奇妙な特性に、ヴェリーナは夢中した。そこで植物学を学び始め、植物の共通性と差異を探し、色んな方法で最高の花を育てるよう努力した。\nその経験もあり、彼女は人々の違いに鋭い。同じ葉っぱがないように、同じ人や同じ事が存在しない。だから、一人一人の好みと嫌いを別々に分けたい。\n「例えですね。レモングラスが好きの人も、嫌いの人もいる。そんな好みを覚えてくれる友が居たら、きっと楽しいですよね。」\nこんな気持ちで、ヴェリーナは友達の情報を細かく記した。",
+      "ko": "사람들은 늘 벨리나에게 왜 그렇게 식물을 좋아하냐고 물어본다.\n이 질문에 벨리나는 여러 번 대답했지만, 사람들은 여전히 계속 질문을 한다. 그녀는 사람들이 항상 하나의 질문으로 화제를 꺼내어 대화를 이어간다는 것을 알고 있다. 그래서 그녀는 매번 진지하게 자신의 답을 제시한다.\n어렸을 때, 벨리나의 어머니는 두 개의 잎을 벨리나의 손에 놓고 두 잎이 어떻게 다른지 물었다.\n벨리나는 두 개 모두 같은 잎이며, 같은 나무에서 떨어졌다고 대답했다.\n어머니는 고개를 가로저으며 벨리나에게 좀 더 자세히 보라고 말했다.\n그래서 그녀는 다시 자세히 살펴보았고, 잎맥의 방향이 완전히 다르다는 것을 발견했고, 두 잎은 서로 전혀 다른 모양을 그리고 있었다.\n이 순간 벨리나의 눈에 비친 세상은 모두 변하였고, 이전에는 전혀 눈치채지 못했던, 신경 쓰지 않던 것들이 이제 그녀의 눈앞에 가득 펼쳐졌다. 어떤 꽃은 비슷해 보이지만 자라는 환경이 완전히 다르고, 어떤 초목은 거의 같은 환경에서 자라지만 나중에는 모양이 달랐다.\n묘하게 비슷하면서도 다른 이 특성들은 벨리나를 매료시켰다. 그래서 그녀는 식물학을 공부하기 시작했고, 식물의 공통점과 차이점을 찾고, 그 식물에게 가장 알맞은 환경을 찾아주고 가장 아름다운 꽃을 재배하기 시작했다.\n모든 것이 서로 다른 것을 보기 시작한 것도 이 때문이다. 식물이 잎사귀마다 다르듯, 살아가는 모든 사람, 모든 일은 겹치지 않는다.\n그녀는 꼼꼼하게 관찰하여 친구들의 취향과 고민을 기록한다.\n\"예를 들어, 라임그라스을 좋아하는 사람도 있고 싫어하는 사람도 있다. 누군가 자신의 이런 작은 일들을 기억한다면 정말 기쁠 것이다.\"\n그런 마음으로 벨리나는 친구에 관한 사소한 일 하나하나를 모두 정성껏 메모한다"
+     }
+    },
+    {
+     "id": 150304,
+     "title": {
+      "en": "Moments of Woe",
+      "zh-tw": "迷茫片刻",
+      "zh-cn": "迷茫片刻",
+      "ja": "一時の迷い",
+      "ko": "막막한 순간"
+     },
+     "text": {
+      "en": "Being an ordinary girl, Verina has her moments of woe, too.\n\nPlant cultivation can be unpredictable. Often, Verina would wake up to find dried seedpods in the petri dish after a night's rest. And then after working tirelessly all day, she would realize she had skipped her lunch again. In these moments, she missed her parents dearly.\n\n\"If Mom and Dad were still around, I wouldn't have to worry about all this...\" Verina thought. A hot, hearty lunch would be right there waiting for her as she walked in the door, and she would get all the help she needed in time whenever she wanted to figure something out. But all of that had long since become a memory, left in the notes that she had lost when she departed the New Federation a long time ago.\n\nNow she would have to pull herself together and live on her own.\n\nSometimes, she wondered: Is there any meaning to all the work I've done? Is there any meaning in the life I'm living?\n\nBut then, she would always find the answer in her thriving plants.\n\nDespite the struggle, the dry seedpods continued to produce new life and their growth whispered tales of perseverance and joy into her ears. As she nestled herself in this green oasis, Verina could hear the plants sharing their stories of pain and triumph, reminding her of the beauty of growth and blooming.\n\nPerhaps this was the meaning of her endeavors. Verina thought as she stood up and put on her gardening gloves again.\n\nEven if her parents aren't by her side, she is still determined to keep working hard and show them how much she's grown.\n\nAfter a brief moment of sorrow, she picked up the spray can and carried on with her day's work.",
+      "zh-tw": "但維里奈也只是個普通的小女孩，她有太多迷茫的時候。\n花朵的選育不會一帆風順，她總會在睡得很好的第二天早上看到培養皿中乾枯的種球；連續工作大半天之後，她總會突然想起自己又忘記吃午餐。每到這時候，她都會想爸爸媽媽。\n如果爸爸媽媽在的話，就不用擔心這一切了吧。維里奈總會這樣想，進門就會有熱騰騰的午餐，遇到不懂的地方也能及時地獲得幫助。但這一切早就成為了回憶，留在自己很久前的離開新聯邦時丟失的筆記裡。\n現在的她要自己好好生活，要把自己的一切收拾清楚。她也會想：\n自己的工作有意義嗎，自己現在的生活有意義嗎？\n但是那些認真生長的植物在給她答案。\n太多次的失敗之後，本已經乾枯的種球掙扎著爬出一根新的枝芽，植物抽長的聲音正和她分享著名為生命的喜悅。\n維里奈躺在這片綠色裡，她的耳邊有太多太多的聲音，那些植物正在告訴她生長的疼痛和綻放的快樂。\n也許這就是自己努力的意義吧。維里奈這樣想著，她站起來，戴上園藝專用手套。\n就算爸爸媽媽不在自己的身邊，也要好好努力，讓他們看到自己的成長才行啊。\n迷茫過後，維里奈拿起噴壺，今天也要好好工作。",
+      "zh-cn": "但维里奈也只是个普通的小女孩，她有太多迷茫的时候。\n花朵的选育不会一帆风顺，她总会在睡得很好的第二天早上看到培养皿中干枯的种球；连续工作大半天之后，她总会突然想起自己又忘记吃午餐。每到这时候，她都会想爸爸妈妈。\n如果爸爸妈妈在的话，就不用担心这一切了吧。维里奈总会这样想，进门就会有热腾腾的午餐，遇到不懂的地方也能及时地获得帮助。但这一切早就成为了回忆，留在自己很久前的离开新联邦时丢失的笔记里。\n现在的她要自己好好生活，要把自己的一切收拾清楚。她也会想：\n自己的工作有意义吗，自己现在的生活有意义吗？\n但是那些认真生长的植物在给她答案。\n太多次的失败之后，本已经干枯的种球挣扎着爬出一根新的枝芽，植物抽长的声音正和她分享着名为生命的喜悦。\n维里奈躺在这片绿色里，她的耳边有太多太多的声音，那些植物正在告诉她生长的疼痛和绽放的快乐。\n也许这就是自己努力的意义吧。维里奈这样想着，她站起来，戴上园艺专用手套。\n就算爸爸妈妈不在自己的身边，也要好好努力，让他们看到自己的成长才行啊。\n迷茫过后，维里奈拿起喷壶，今天也要好好工作。",
+      "ja": "それでも、彼女はただの少女。迷う時も普通にある。\n花を育てるのはいつも大変。寝起きに急に枯れた事も多い；昼飯を忘れて、ひたすら仕事に打ち込む時も多い。こんな時に限って、よくよく両親のことを思い出す。\nお父さんとお母さんが生きていれば、こんなことになれずに済むのかな。彼女は思う。家に帰ったら、アツアツのご飯があって……わからない事も、真っ先に聞けて。でもそれは叶わない夢。ネオユニオンから離れた時の日記と一緒に、どっかに無くしてしまった。\n今は自分だけでも、ちゃんと生きていかないと。\n\n時に彼女も思う。\n今の仕事に……今の生活に、何の意味があるのかな？\nそれを答えてくれたのは、シャーレの中で芽生えた緑。\n何回もの失敗を重ねて、枯れたはずの球根は必死で新芽を吹いた。ひそひそと生長している音は、命の歓声にも聞こえる。\n温室を見渡すヴェリーナは、似たような声に包まれた。成長の痛みと花咲く喜びは、この小さな空間を満たした。\n意味なら、ここにある。そう考えて、彼女はまたガーデニング手袋をした。\nお父さんお母さんがいなくても、ちゃんと成長を見せないと。\n意を決めて、じょうろを手に取って……仕事は、まだまだ終わらない。",
+      "ko": "벨리나 역시 그저 어린 소녀로서, 가끔은 막막할 때가 있다.\n그것은 꽃의 선택과 번식이 순탄하지 않을 때인데, 저녁까지 관찰하다 상태가 좋은 걸 보고 잠을 청한 뒤 다음날 아침에 일어나면 눈앞에는 이미 말라버린 구근이 있기도 했다.\n그녀는 그렇게 한나절을 계속 일만 하며, 점심 먹는 것까지 잊어버릴 때가 많다.\n매번 이맘때가 되면 그녀는 엄마, 아빠를 생각한다.\n엄마, 아빠가 있었다면 이 모든 걸 걱정하지 않아도 될 것 같았다.\n문에 들어서면 따듯한 점심 식사가 있고, 모르는 것이 있으면 그때그때 도움을 받을 수 있다고 생각했다.\n그러나 이 모든 것은 추억이 되어, 오래전 자신이 신연방을 떠나면서 잃어버린 메모에 남겨진 지 오래다.\n지금의 그녀는 스스로 잘 살아야 하고, 자신의 모든 것을 확실히 챙겨야 한다.\n그녀는 자신의 일이 의미가 있는지, 자신의 현재 생활이 의미가 있는지 매번 생각해본다.\n그런 그녀에게 답을 주는 것은 열심히 자라난 식물들이었다.\n너무나 많은 실패 끝에 말라버린 씨앗이 다시 새싹을 돋우려고 발버둥 치며 새싹을 피워내는 소리가 그녀에게 생명이라는 기쁨을 나눠주고 있다.\n녹색 속에 누워 있는 벨리나의 귓가에 많은 소리가 들렸고, 그 식물들은 그녀에게 성장의 아픔과 피어나는 즐거움을 알려주고 있다.\n아마도 이것이 자신의 노력의 의미일 것이다. 이렇게 생각하며 벨리나는 일어서서 정원용 장갑을 꼈다.\n엄마, 아빠가 옆에 없어도 열심히 해서 성장하는 모습을 보여줘야 한다는 마음가짐으로 말이다.\n막막함에서 빠져나온 벨리나는 물뿌리개를 집어 들고 오늘도 열심히 일을 한다"
+     }
+    },
+    {
+     "id": 150305,
+     "title": {
+      "en": "A Little Time Off",
+      "zh-tw": "放個小假",
+      "zh-cn": "放个小假",
+      "ja": "ちょっと休憩",
+      "ko": "짧은 휴가"
+     },
+     "text": {
+      "en": "Verina would give herself some time off from time to time.\n\nVerina set the flower room temperature and watering schedule. As she finished, she exhaled in relief.\n\nAfter days of work, she knew the importance of taking a break for both herself and her plants. She cleared her mind and grabbed her adventure notes to explore the streets of Jinzhou.\n\nJinzhou was a far cry from her hometown in the New Federation. No inflated flower prices or elaborate competitions here. As she strolled through the bustling alleyways, Verina was struck with a sense of genuine relief. The steam rising from vendors' stalls and the busy shoppers around her brought a comforting normalcy to this new city.\n\nThis is good, this is good. As she walked along the road, Verina thought to herself. Memories flooded her mind of studying plants with her parents, and the painful loneliness she felt after their absence. But now, standing on her own two feet, she could finally treat herself to a peaceful vacation. After what felt like an eternity of walking alone, she had grown into her own person.\n\nAnd then she saw her friends waving to her: Chixia and Yangyang were walking towards her with freshly purchased Salted Milk Tea in their hands. The Midnight Rangers must be taking a little vacation as well. Verina hurriedly rummaged through her satchel, pulling out a few bouquets of tiny, star-like flowers from it.\n\nThis was the most precious gift Verina would ever give her friends. The selection had taken far, far too long, and while the Starflowers had waited for the best of times and sunshine, she had also waited for sunshine that would make her feel warm.\n\nNow that she saw her sunshine, Verina ran toward her friends.\n\nThere was a long road ahead, and it would take some time for the flowers to bloom.\n\nAnd for now, she is content to enjoy the vacation.",
+      "zh-tw": "偶爾，維里奈也會給自己放個小假。\n把花房的溫度調至適中，把定時灑水的程式訂好。做完這些事情後，維里奈總會長長鬆口氣。\n連日的勞作總需要一個休息的空閒來調劑，維里奈深知給自己和植物們放個小假的重要，於是她放空思緒，帶著探險筆記去漫遊今州。\n今州城是和自己的故鄉新聯邦完全不一樣的地方，這裡沒有那些哄抬花價的商人，沒有那些規則繁複的比賽。走過今州城裡的每一個小巷，看著攤子前升騰而起的水氣，看著熱熱鬧鬧正在採買的人們，維里奈感到由衷的舒暢。\n這樣就好、這樣就好。走在路上的時候，維里奈這樣想著。她想到很久前和父母一起研究植物的時光，也想到那些見不到父母的孤獨寂寞的日子。她感覺自己一個人走了很久很久，但現在，她可以照顧好自己，甚至還能給自己放個小假。\n而更重要的是，她的朋友們正和她揮手，熾霞和秧秧向她走來，手上還提著剛買的鹹奶茶，看來夜歸也剛好放了個小假。維里奈趕緊翻找自己的挎包，從裡面拿出幾束小小的、像星星一樣的花朵。\n這是維里奈要送給朋友們的最珍貴的禮物。選育花費了太長太長的時間，在星星花等待著最好的時節和陽光的時候，她也在等待著讓自己感到溫暖的陽光。\n現在她看到了，維里奈自由地、從心地向朋友那跑去。\n未來的路還很長，花朵的綻放還需要一些時間。\n而現在，好好享受假期吧。",
+      "zh-cn": "偶尔，维里奈也会给自己放个小假。\n把花房的温度调至适中，把定时洒水的程式订好。做完这些事情后，维里奈总会长长松口气。\n连日的劳作总需要一个休息的空闲来调剂，维里奈深知给自己和植物们放个小假的重要，于是她放空思绪，带着探险笔记去漫游今州。\n今州城是和自己的故乡新联邦完全不一样的地方，这里没有那些哄抬花价的商人，没有那些规则繁复的比赛。走过今州城里的每一个小巷，看着摊子前升腾而起的水汽，看着热热闹闹正在采买的人们，维里奈感到由衷的舒畅。\n这样就好、这样就好。走在路上的时候，维里奈这样想着。她想到很久前和父母一起研究植物的时光，也想到那些见不到父母的孤独寂寞的日子。她感觉自己一个人走了很久很久，但现在，她可以照顾好自己，甚至还能给自己放个小假。\n而更重要的是，她的朋友们正和她挥手，炽霞和秧秧向她走来，手上还提着刚买的咸奶茶，看来夜归也刚好放了个小假。维里奈赶紧翻找自己的挎包，从里面拿出几束小小的、像星星一样的花朵。\n这是维里奈要送给朋友们的最珍贵的礼物。选育花费了太长太长的时间，在星星花等待着最好的时节和阳光的时候，她也在等待着让自己感到温暖的阳光。\n现在她看到了，维里奈自由地、从心地向朋友那跑去。\n未来的路还很长，花朵的绽放还需要一些时间。\n而现在，好好享受假期吧。",
+      "ja": "たまには、休暇も必要。\n温室の温度管理も、定時給水も設定完了。彼女は珍しく、胸を撫で下ろした真似を見せた。\n連日の仕事の後こそ、ちゃんと植物たちに、自分に休みを取らせるのが大事。今日は、探検ノートを埋めるために今州を回ろう。\n\nこことネオユニオン……自分の故郷は真逆に見える。値段を吹っ掛けてくる花売りも、選定基準がややこしいコンテストもない。城内の道を歩いて、屋台から昇る水蒸気を見て、わいわいする人混みに視線を投げて。なんとなく気持ちいい。\nこれでいいんだ。彼女は思う。両親と一緒に植物をお世話する時も、会えなくて寂しい日々もあったね。一人で頑張って、ようやくここまで来られた。今は自分のお世話ができて、休暇もちゃんと取れる。\n何より、友達ができた。少し前の所で手を振っているのは熾霞さんと秧秧さん。その手に持っている岩塩ミルクティーから見ると、二人も休暇を満喫している様子。ヴェリーナは急いでカバンを探り、小さな星に見える花を取り出した。\nこれが、友達に贈る一番大切なプレゼント；これを育つには、長い長い時間を費やした。綺羅花も彼女も、自分を温める日差しをただ待っていた。\nそれも今日で終わりだ。二人に向けて、彼女は気軽に、自然に足を速めた。\n未来はまだまだ遠いけど。その時が来れば、花は自ら咲くから。\n今は、ただ楽しもう。",
+      "ko": "벨리나는 가끔 자신에게 짧은 휴가를 주기도 한다.\n온실의 온도를 적당히 조절하고 정기적으로 물을 뿌리는 프로그램을 예약한다.\n이 일을 끝낸 벨리나는 안도의 한숨을 내쉰다. 연일 계속되는 일에는 몸을 가누기 위해 쉴 틈이 필요했고, 자신과 식물들에게 휴가를 주는 것이 중요하다는 것을 잘 알고 있다. 벨리나는 생각을 비우고 탐험 노트를 가지고 금주를 여행한다.\n금주성은 자신의 고향인 신연방과는 전혀 다른 곳으로, 꽃값을 올리는 장사꾼도 없고, 규칙이 복잡한 대회도 없다.\n금주 시내의 골목 곳곳을 한가롭게 산책하며, 노점 앞에서 피어오르는 수증기, 쇼핑하는 사람들로 북적이는 모습을 보며 벨리나는 마음이 편안해진다.\n이것만으로도 충분해. 이것만으로도 충분해. 길을 걸으면서 벨리나는 이렇게 생각했다.\n그녀는 오래전 부모님과 함께 식물을 연구하던 시절을 떠올렸고, 한편으론 부모님을 볼 수 없는 쓸쓸한 날들을 떠올렸다.\n이미 혼자서 오랫동안 걸어온 그녀는, 이제 스스로를 돌볼 수 있고, 심지어 자신에게 휴가를 줄 수도 있었다.\n그리고 더 중요한 것은 그녀의 친구들인 치샤와 양양이 손을 흔들며 그녀를 향해 걸어오고 있었다는 것이다. 그녀들의 손에는 방금 산 솔티밀크티가 들려있었는데, 보아하니 야귀도 마침 휴가였던 것 같다.\n벨리나는 재빨리 자신의 숄더백을 뒤적여 그 안에서 작고 별 같은 꽃다발을 꺼내들었다.\n이것은 벨리나가 친구들에게 줄 가장 소중한 선물이다.\n이 꽃을 고르고 키우는데 너무나 오랜 시간이 걸렸다. 별꽃이 최고의 계절과 햇살을 기다리는 동안, 그녀도 자신을 따뜻하게 해주는 햇살을 기다렸다.\n벨리나는 마음이 향하는 대로 자유롭게 친구들을 향해 달려갔다.\n아직 갈 길이 멀고 꽃이 피기까지는 시간이 좀 걸릴 것이다.\n그러니 지금은 마음껏 휴가를 즐기려 한다"
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 150301,
+     "title": {
+      "en": "Expedition Goggles",
+      "zh-tw": "監測眼鏡",
+      "zh-cn": "监测眼镜",
+      "ja": "観測用ゴーグル",
+      "ko": "관측 안경"
+     },
+     "text": {
+      "en": "Verina cherishes her Pioneer Association expedition goggles, remnants of a journey and warm memories like Starflower. Now useless for danger detection, they hold sentimental value to her.",
+      "zh-tw": "在先行公約時，探險隊配發的護目鏡，可以監測周圍環境是否危險，現在已經不能使用了，但維里奈一直好好收藏。因為這代表著一段生活，一段旅途，一段星星花一樣的溫暖回憶。",
+      "zh-cn": "在先行公约时，探险队配发的护目镜，可以监测周围环境是否危险，现在已经不能使用了，但维里奈一直好好收藏。因为这代表着一段生活，一段旅途，一段星星花一样的温暖回忆。",
+      "ja": "先駆条約所属中に探検隊メンバーに支給されたゴーグル。周りの環境を観測し、危険性を認識できる。今はもう壊れているが、ヴェリーナが大切に保管している。これは一つの生き方、一つの旅、綺羅花のような一つの温かい思い出である。",
+      "ko": "선행 공약 때, 탐험팀이 발급한 보호안경이다. 주변 환경의 위험도를 감지할 수 있지만, 이제는 사용할 수 없다. 하지만 벨리나는 이것을 잘 보관하고 있다. 이것은 삶의 한 단계, 여행의 한 단계, 별꽃처럼 따뜻한 추억을 상징한다"
+     }
+    },
+    {
+     "id": 150302,
+     "title": {
+      "en": "Eternity in Bloom",
+      "zh-tw": "盛放的永恆",
+      "zh-cn": "盛放的永恒",
+      "ja": "咲き誇る永遠",
+      "ko": "만개하는 영원"
+     },
+     "text": {
+      "en": "The flower sample from Verina's first fieldwork. She waited for the flower to bloom and carefully preserved it. Verina sees the blooming of a flower as an everlasting moment of life's beauty, encapsulating her love for both flowers and life itself.",
+      "zh-tw": "維里奈第一次參與田野調查帶回的花朵。她靜靜等待這朵花盛開，也仔細將其保存下來。花朵盛開的一瞬是生命美麗的永恆，維里奈這樣理解花朵，也因此熱愛生命。",
+      "zh-cn": "维里奈第一次参与田野调查带回的花朵。她静静等待这朵花盛开，也仔细将其保存下来。花朵盛开的一瞬是生命美丽的永恒，维里奈这样理解花朵，也因此热爱生命。",
+      "ja": "ヴェリーナが初めて行った現地調査で持ち帰った花。この花が咲くのをずっと待ており、大切に保管している。花が咲く瞬間は、生命の美しさを象徴する永遠の時であると、ヴェリーナがこうして花のことを理解し、生命を愛している。",
+      "ko": "벨리나가 처음으로 야외 조사에 참여했을 때 가져온 꽃이다. 그녀는 이 꽃이 꽃의 만발을 조용히 기다리고, 그것을 잘 보관했다. 꽃이 만발하는 순간은 생명의 아름다움을 영원히 보여주는 것이다. 벨리나는 이렇게 꽃을 이해하고, 그래서 그녀는 생명을 사랑한다"
+     }
+    },
+    {
+     "id": 150303,
+     "title": {
+      "en": "Notes on Wilderness Exploration",
+      "zh-tw": "野外探索筆記",
+      "zh-cn": "野外探索笔记",
+      "ja": "フィールド観測ノート",
+      "ko": "야외 탐색 노트"
+     },
+     "text": {
+      "en": "Whenever she goes out to participate in expeditions or field trips, Verina always finds shortcuts to explore or avoids lurking dangers with the help of her plant friends. Verina draws them all. Behind a small map with childish strokes are valuable lessons, proof that Verina is following in her mother's footsteps.",
+      "zh-tw": "每次外出參與探險或田野考察時，維里奈總能在植物朋友們的幫助下，找到探索的捷徑，或是避開潛藏的危險。這些都被維里奈畫了下來。一幅幅筆觸稚嫩的小地圖背後都是寶貴的經驗，是維里奈追隨著母親的步伐前進的證明。",
+      "zh-cn": "每次外出参与探险或田野考察时，维里奈总能在植物朋友们的帮助下，找到探索的捷径，或是避开潜藏的危险。这些都被维里奈画了下来。一幅幅笔触稚嫩的小地图背后都是宝贵的经验，是维里奈追随着母亲的步伐前进的证明。",
+      "ja": "探検活動や現地調査に出かけるたびに、ヴェリーナはいつも植物仲間の助けで近道を見つけたり、危険を避けたりするができる。これらすべての経験を、ヴェリーナがノートにまとめている。稚拙な筆跡で描かれた一枚一枚の小さな地図は、ヴェリーナが母親の足跡をたどる証明だ。",
+      "ko": "벨리나가 탐험이나 야외 조사에 참여할 때마다, 식물 친구들의 도움을 받아 탐사의 지름길을 찾거나 숨겨진 위험을 피할 수 있었다. 이것들은 모두 벨리나가 그려놓았다. 이런 어린이 같은 그림들의 뒤에는 모두 소중한 경험이 있고, 벨리나가 어머니의 발걸음을 따라가는 증거이다"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 150301,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "Do you know? The little flower next to you really likes you! I heard it talking about it. Plants talk in a silent and sincere language. I can translate their talk for you, if you want.",
+      "zh-tw": "你知道嗎，你身邊的那束小花很喜歡你哦，我都聽到了。植物的語言安靜但真誠，我可以把它們說的話講給你聽。",
+      "zh-cn": "你知道吗，你身边的那束小花很喜欢你哦，我都听到了。植物的语言安静但真诚，我可以把它们说的话讲给你听。",
+      "ja": "知っていますか？あなたの後ろにいる子は「あなたが好き」と言っているのですよ。\n私は植物の嘘偽りない言葉を聞くことができます。\nまた今度植物たちのこと、もっと教えてあげますね？",
+      "ko": "그거 아세요? 제가 방금 들은 건데, 옆에 있는 꽃송이가 방랑자를 많이 좋아한대요. 식물의 언어는 조용하지만, 진실이 담겨있죠. 궁금하면 무슨 말을 하는지 방랑자한테 말해 드릴게요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150302,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "You saw me in the Dim Forest late at night? My bad, I was probably too caught up waiting for a Noctemint to blossom to notice you. Those plants wait their whole lives for that one bloom. I think they'd be happy to have someone there, witnessing and recording it all.",
+      "zh-tw": "上次深夜在無光之森周圍遇到了我？不好意思，我都沒注意到，當時應該在等待一朵夜息香盛開吧。對於花朵來說，綻放的瞬間花了它們一生的努力，要是有人記下來，也許它們也會感到開心呢？",
+      "zh-cn": "上次深夜在无光之森周围遇到了我？不好意思，我都没注意到，当时应该在等待一朵夜息香盛开吧。对于花朵来说，绽放的瞬间花了它们一生的努力，要是有人记下来，也许它们也会感到开心呢？",
+      "ja": "前に深夜の光なき森で出会った……本当ですか？全然気づきませんでした……。\n夜でしたら、夜息草の開花を待っていたのかもしれません。\n花を咲かせるということには……とてつもない苦労が伴います。\nその瞬間を誰かに見てもらえたら、植物もきっと喜んでくれると思いますよ？",
+      "ko": "암흑 밀림 주변에서 저를 본 적이 있다고요? 아, 죄송해요. 제가 눈치를 못 챘었나 봐요. 그땐 아마 베리민트가 꽃 피우기를 기다리고 있었을 거예요. 꽃은 피어나기 위해 평생의 노력을 기울이죠. 이런 순간을 기록해 둔다면 꽃들도 행복하지 않을까요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150303,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "O-of course we can talk about something other than plants. I do take breaks from the greenhouse, you know. Um... Do you like Morri Pot? The various types of mushrooms in it are so... What? M-mushrooms are not plants. They're fungi!",
+      "zh-tw": "當、當然可以不說植物相關的話題，我也不是什麼時候都呆在花房裡。嗯、嗯......你喜歡吃森棲鍋嗎，裡面的菌菇種類……啊、欸？這、菌菇可不算植物，是真菌哦！",
+      "zh-cn": "当、当然可以不说植物相关的话题，我也不是什么时候都呆在花房里。嗯、嗯......你喜欢吃森栖锅吗，里面的菌菇种类……啊、诶？这、菌菇可不算植物，是真菌哦！",
+      "ja": "も、もちろん植物以外の話だってできます！私だって四六時中温室にいるわけじゃないですし……。\nうーんと……あ、森牛の鍋は好きですか？鍋はいいですよね。入れるキノコの種類によって味が——\n……な、なんですか？キ、キノコは植物じゃないです！セーフです！",
+      "ko": "무... 물론 식물에 관한 이야기만 하는 건 아니에요. 제가 항상 온실에 있는 건 아니니까요. 호... 혹시 소고기 버섯전골 좋아하세요? 거기 들어가는 버섯 종류가... 이런, 또 식물 이야기네요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150304,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "When you have the time, how about we take a walk together? The world is going to look very different when you don't have a particular destination in mind. Want to give it a try?",
+      "zh-tw": "不忙的時候，要不要一起出去轉轉？不帶任何目的亂轉的話，也許世界都會不一樣了呢。要試試嗎？",
+      "zh-cn": "不忙的时候，要不要一起出去转转？不带任何目的乱转的话，也许世界都会不一样了呢。要试试吗？",
+      "ja": "暇でしたら、一緒に出掛けませんか？目的もなくふらふらと歩いてみれば、\n世界の見方も変わるかもしれません。ね、どうですか？",
+      "ko": "바쁘지 않으시다면, 같이 걸으실래요? 아무 목적 없이 돌아다니다 보면 세상이 다르게 보일 수도 있으니까요. 어떠세요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150305,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "Sometimes, it feels like the two of us are dandelion seeds, drifting wherever the wind takes us. We have our ups and downs, just like weathering a storm, but one day we may finally land and flourish, after a good rain. Rover, as fellow travelers, let's embrace what lies ahead, wherever and whenever we may be. To me, that's what truly makes life worth living.",
+      "zh-tw": "說起來，我們兩個就像被風吹向天空的蒲公英種子，可能會經歷水土不服、風吹雨淋，也有可能在某個雨後彩虹的日子落地發芽。漂泊者，同為異鄉人，希望你無論何時，身處何地，都對下一秒抱有期待。我想這就是生命的意義吧。",
+      "zh-cn": "说起来，我们两个就像被风吹向天空的蒲公英种子，可能会经历水土不服、风吹雨淋，也有可能在某个雨后彩虹的日子落地发芽。漂泊者，同为异乡人，希望你无论何时，身处何地，都对下一秒抱有期待。我想这就是生命的意义吧。",
+      "ja": "私たち……何だか、タンポポの種みたいですね。\n風に飛ばされ、雨に打たれ、泥に埋もれ……それでもいつか訪れる芽生えを信じる……。\n漂泊者さん……どんな時でも、希望を失わないでください。それが命の意味ですから。",
+      "ko": "저희 같은 이방인은 바람을 타고 날아다니는 민들레 씨앗 같은 존재 아닐까요? 민들레 씨앗은 발붙일 곳 없이 하늘을 떠다니면서 온갖 비바람을 맞지만, 비 온 뒤 무지개가 펼쳐지면, 그 빛이 비추는 땅으로 내려와서 싹을 틔우니까요. 전 방랑자가 어디서 뭘 하든지 그 행동 하나하나가 미래에 대한 기대를 담고 있다고 생각해요. 그거야말로 진정한 삶의 의미일 거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150306,
+     "title": {
+      "en": "Verina's Hobby",
+      "zh-tw": "維里奈的喜好",
+      "zh-cn": "维里奈的喜好",
+      "ja": "好きなこと",
+      "ko": "벨리나의 취미"
+     },
+     "text": {
+      "en": "During my free time, I enjoy strolling around Jinzhou on my own. Every brick and tile looks slightly different from one another, and I can find resilient little flowers growing in the cracks. The streets are always bustling with people, and the smell of steaming food brings a cozy atmosphere. Whenever I wander around and take in all these sights and sensations, I feel... hmm, is \"invigorated\" the right word for it?",
+      "zh-tw": "沒事的時候，我會喜歡一個人到處走走。今州城裡的每一片磚瓦都有些不同，有些縫隙裡還生著一些堅強的小花。小巷裡的攤點總是人很多，熱騰騰上升的蒸汽讓大家都很開心。看著這些，我就覺得這裡有種、有種……「煙火氣」？是這樣說嗎？",
+      "zh-cn": "没事的时候，我会喜欢一个人到处走走。今州城里的每一片砖瓦都有些不同，有些缝隙里还生着一些坚强的小花。小巷里的摊点总是人很多，热腾腾上升的蒸汽让大家都很开心。看着这些，我就觉得这里有种、有种……“烟火气”？是这样说吗？",
+      "ja": "暇な時はよく一人で散歩をします。城内の建物はまだ見慣れていないので新鮮ですし、時にはレンガの隙間で小さな花を見つけられたりもします。街行く方々の笑顔もとても素敵です。こういうのを見てると、なんだか人の……い……「営み」？を、体感出来ますしね。",
+      "ko": "일이 없을 때는 혼자 돌아다니는 것을 좋아해요. 금주성의 벽돌이랑 기와를 자세히 보면 그 틈을 뚫고 의지가 강한 작은 꽃들이 자라고 있어요. 골목길 노점상에는 후끈후끈한 수증기부터 사람들의 발걸음이랑 웃음소리가 끊이지 않고요. 그런 걸 볼 때마다 항상 뭔가가 있는 것 같은데... 그러니까... 「사람 냄새」... 라고 하는 게 맞나요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150307,
+     "title": {
+      "en": "Verina's Trouble",
+      "zh-tw": "維里奈的煩惱",
+      "zh-cn": "维里奈的烦恼",
+      "ja": "悩み",
+      "ko": "벨리나의 고민"
+     },
+     "text": {
+      "en": "I've noticed a trend of people sharing Terminal-generated images online, saying those must be new plant species. While I understand their interest and curiosity, I'm worried this could mislead the public. As a botanist myself, I always try to be accurate and honest when I'm sharing information about plants. I've been wanting to find a way to help people tell the difference between fake images and real photos, but it seems there's still a lot of work to do. What should I do...",
+      "zh-tw": "總有人拿終端生成的圖片，說這是新發現的植物……雖然大家想看到新鮮東西的想法是好的，但這樣總會誤導別人吧。科普工作容不得半點馬虎的，我總想著幫大家分辨這些，可是……還是不夠，要怎麼做呢……",
+      "zh-cn": "总有人拿终端生成的图片，说这是新发现的植物……虽然大家想看到新鲜东西的想法是好的，但这样总会误导别人吧。科普工作容不得半点马虎的，我总想着帮大家分辨这些，可是……还是不够，要怎么做呢……",
+      "ja": "デバイスの機能で生成した植物の写真を使って、新種を見つけたとかいうデマを流す人がたくさんいます……。\n新しいものを見たい気持ちはわかりますが、誤解を招くようなことはよくないです。\n科学に嘘は許されません……一体どうすれば、この悪行を止められるのでしょうか……。",
+      "ko": "매번 누군가 단말기에서 만들어낸 사진을 가지고 새로 발견된 식물이라고 하는데... 모두가 새로운 걸 원하는 건 이해하지만 이러면 잘못된 정보로 다른 사람한테 피해를 줄 수 있어요. 과학 보급 업무는 소홀히 할 수 없으니까 항상 모두를 위해 판별해 주려고 하지만... 그렇지만... 아직 많이 부족해요. 어떻게 해야 할까요..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150308,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "My mom always said milk would help me grow taller, like how plants need fertilizer. And every time I drink it, I feel warm and cozy. Maybe that's what happiness feels like.",
+      "zh-tw": "媽媽說過，喝牛奶能讓人長高，就像花草也要喝營養液一樣？不過牛奶喝起來讓人暖乎乎的，大概就是幸福的感覺吧。",
+      "zh-cn": "妈妈说过，喝牛奶能让人长高，就像花草也要喝营养液一样？不过牛奶喝起来让人暖乎乎的，大概就是幸福的感觉吧。",
+      "ja": "牛乳を飲めば体が育つと、母さんが言ってました。植物に養分が必要なのと同じですね。",
+      "ko": "엄마가 우유를 마시면 키가 커진다고 했어요. 화초가 영양액을 마셔야 하는 것과 같다고 할까요? 헤헤, 우유를 마시면 건강해지는 것 같아서 행복해져요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150309,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "I'm not a big fan of big, greasy dishes—like steaks... It's not that they aren't tasty, I just hate the idea of letting food go to waste if I can't finish it. It doesn't sit right with me...",
+      "zh-tw": "我不太喜歡吃太大份太多油的食物，比如說牛排之類的……倒不是說這些不好吃，只是吃不完的話，會很浪費，那樣可不好……",
+      "zh-cn": "我不太喜欢吃太大份太多油的食物，比如说牛排之类的……倒不是说这些不好吃，只是吃不完的话，会很浪费，那样可不好……",
+      "ja": "量が多くて脂っこい食べ物は苦手です……ステーキとか。\n味の問題というわけではなく……私、小食なので。苦手なものでも食べ残しは良くないです……。",
+      "ko": "너무 기름진 음식은 좋아하지 않아요. 예를 들면 스테이크라든지... 맛이 없다는 건 아니지만, 다 먹지 못하면 낭비하게 되고, 낭비하면 천벌을 받으니까요..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150310,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "Maintaining a balanced ecosystem is no easy feat, especially when it involves regulating the population of various species. But what if we could grow flowers that have a calming effect on the Tacet Discords? This could greatly reduce the strain on our frontline soldiers and potentially save lives.",
+      "zh-tw": "植物的生態裡，平衡和制約是一門難解的學問。要是能培育出可以安撫那些兇暴殘象的花朵，前線戰士們的辛苦會不會少一點呢？",
+      "zh-cn": "植物的生态里，平衡和制约是一门难解的学问。要是能培育出可以安抚那些凶暴残象的花朵，前线战士们的辛苦会不会少一点呢？",
+      "ja": "「均衡」は、植物の世界において一番大事で……難しいものです。\n怖い残像を牽制できる植物がいたら、兵士の方々も少しは楽できるでしょうか……？",
+      "ko": "식물의 생태에서 가장 어려운 것은 균형과 제약이에요. 만약 그 흉포한 잔상들을 달래줄 꽃을 피울 수 있다면 전선에서 싸우시는 분들의 수고도 덜 수 있지 않을까요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150311,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "My adventure journal isn't just about plants. Check it out - this story is about an old lady patiently waiting for a flower to bloom, and this one is about an adventurer going all out to snap a photo of a rare type of grass. Each leaf represents a unique story that has bloomed into something beautiful. I wrote them down to remember every one of these stories.",
+      "zh-tw": "這本探險筆記裡，記載的不僅僅是那些植物呢，我翻給你看。有個老奶奶用一生去等一株花綻放，有個冒險家拼盡全力為一株草留念。這些故事纏繞在這些葉片裡，開出一朵朵美麗的花。記住他們吧，當時的維里奈就是這樣想的。",
+      "zh-cn": "这本探险笔记里，记载的不仅仅是那些植物呢，我翻给你看。有个老奶奶用一生去等一株花绽放，有个冒险家拼尽全力为一株草留念。这些故事缠绕在这些叶片里，开出一朵朵美丽的花。记住他们吧，当时的维里奈就是这样想的。",
+      "ja": "この探検ノートには、植物以外の事も記録してありますよ。例えば……半生をかけて花が咲くのを待つおばあさん、ある草の写真を取るために奮闘する冒険家……色んな物語が、まるで蔦のように絡み合い、そして綺麗な花を咲かせます。だから私、この人達のこと、ずっと覚えていたいんです。",
+      "ko": "이 탐험 노트가 궁금하신가요? 헤헤, 이 노트에는 식물만 기록돼 있는 게 아니에요. 한평생 꽃이 피기를 기다린 할머니부터, 하나의 식물을 기념하기 위해 자신의 모든 걸 바친 모험가 이야기까지. 이 모든 이야기들이 잎사귀에 감싸여 아름다운 꽃으로 태어나죠. 그들을 기억하라는 메시지처럼요. 벨리나는 그렇게 믿고 있어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150312,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "When I was little, I thought showcasing the beauty of flowers would make people appreciate and protect them... Reality hit me hard when I saw people plucking and flaunting expensive flowers instead. It used to upset me, but then I'd remind myself: Verina, remember the value of every plant's life. Remember what mom and dad had wanted you to do.",
+      "zh-tw": "小時候，我總以為讓人看見這些花就好了，大家喜歡上這些花，自然就會去保護它們。但其實，人們看見美麗的花會想摘下，獲得昂貴的花會想炫耀。沉靜下來、沉靜下來，我對自己說：維里奈，你要記得植物生命的含義，要記得爸爸媽媽的囑託。",
+      "zh-cn": "小时候，我总以为让人看见这些花就好了，大家喜欢上这些花，自然就会去保护它们。但其实，人们看见美丽的花会想摘下，获得昂贵的花会想炫耀。沉静下来、沉静下来，我对自己说：维里奈，你要记得植物生命的含义，要记得爸爸妈妈的嘱托。",
+      "ja": "かつては、美しい花を咲かせるために尽くしました。\n綺麗な花は、当然愛され、守られると思っていたからです。\nでも実際には、花を摘む人も、花をただの見世物とする人もいます。\nそれに気づいて、父さん母さんの教えを守りながら、植物の命の価値を……共に生きていく未来を探すために努力すると決めました。",
+      "ko": "어렸을 때, 저는 항상 사람들에게 이 꽃들을 보여주면 좋겠다고 생각했어요. 꽃들을 좋아하게 되면 자연스럽게 꽃들을 보호하고 싶어질 테니까요. 하지만 사람들은 예쁜 꽃을 보면 따고 싶어 하고 비싼 꽃을 얻으면 자랑하고 싶어 하죠. 그래서 그런 모습을 볼 때마다 항상 제 자신한테 이렇게 말해요. \"벨리나, 생명의 의미와 엄마 아빠의 당부를 기억해야 해.\" 그러면 침착함을 유지할 수 있어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150349,
+     "title": {
+      "en": "About Yangyang",
+      "zh-tw": "關於秧秧",
+      "zh-cn": "关于秧秧",
+      "ja": "秧秧について",
+      "ko": "양양에 관하여"
+     },
+     "text": {
+      "en": "Miss Yangyang was curious about my plant growing skills, and she asked me many questions earlier. Then, she patiently listened to me explaining details for a long, long time. Hanging out with her feels like basking in a gentle breeze.",
+      "zh-tw": "先前秧秧姐姐問了我很多關於植物培育的知識。她很耐心地聽我說了很久很久，和她呆在一起，像微風吹過……呼。",
+      "zh-cn": "先前秧秧姐姐问了我很多关于植物培育的知识。她很耐心地听我说了很久很久，和她呆在一起，像微风吹过……呼。",
+      "ja": "この前、秧秧姉さんが植物の育成についての話をたくさん聞いてくれました。それも何時間も……。\n本当にそよ風のような心地のいい人ですね。",
+      "ko": "요전에 양양 언니가 식물 키우는 법에 대해 많이 물어본 적이 있어요. 오랫동안 끝까지 제 말을 들어줬고요. 마치 산들바람이 불어오는 것 같은 시간이었어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150350,
+     "title": {
+      "en": "About Chixia",
+      "zh-tw": "關於熾霞",
+      "zh-cn": "关于炽霞",
+      "ja": "熾霞について",
+      "ko": "치샤에 관하여"
+     },
+     "text": {
+      "en": "Miss Chixia once fed me a spoonful of her Victor Savor... I-I couldn't believe how spicy it was! What kind of pepper was that? Ow, my mouth still burns just thinking about it.",
+      "zh-tw": "熾霞姐姐給我吃過一勺冠軍辣醬……居、居然有這麼辣的品種，到底是什麼，現在想想都……啊，維里奈冒煙了。",
+      "zh-cn": "炽霞姐姐给我吃过一勺冠军辣酱……居、居然有这么辣的品种，到底是什么，现在想想都……啊，维里奈冒烟了。",
+      "ja": "一度だけ、熾霞姉さんの王者ラージャンを食べてみたのですが……\nあんなに辛い調味料は一体どんな植物から……考えるだけで恐ろしい……。",
+      "ko": "치샤 언니가 저한테 「챔피언 고추장」을 한 숟가락 준 적이 있는데... 그, 그렇게 매운 건 처음이었어요. 지금 생각해도... 아, 벨리나의 머리에서 연기가 나는 것 같아요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150351,
+     "title": {
+      "en": "About Baizhi",
+      "zh-tw": "關於白芷",
+      "zh-cn": "关于白芷",
+      "ja": "白芷について",
+      "ko": "설지에 관하여"
+     },
+     "text": {
+      "en": "Did you know? \"Baizhi\" is actually an old name for Angelica, a plant that can bloom beautiful flowers in freezing temperatures. It kinda makes me think of Miss Baizhi herself—some might say she seems a bit chilly, but I have a feeling she's got a warm and gentle heart underneath.",
+      "zh-tw": "白芷白芷，其實就是清芬草吧……人們可能總覺得白芷姐姐冷漠，但其實，清芬草在很冷的時候也能開出最美的花，內心一定是非常溫暖的吧。",
+      "zh-cn": "白芷白芷，其实就是清芬草吧……人们可能总觉得白芷姐姐冷漠，但其实，清芬草在很冷的时候也能开出最美的花，内心一定是非常温暖的吧。",
+      "ja": "白芷さん……清芬草と似ている気がします。人を寄せ付けないような見た目をしていますが、冷たい環境でも花を咲かせる植物ですよ。それと同じで、きっと白芷さんも暖かい心の持ち主なのでしょう。",
+      "ko": "설지 언니는 마치 청분초 같아요. 차갑게 느껴질지도 모르지만, 사실 청분초는 가장 추운 날씨에도 따뜻한 마음처럼 아름다운 꽃을 피워내는 꽃이거든요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150352,
+     "title": {
+      "en": "About Mortefi",
+      "zh-tw": "關於莫特斐",
+      "zh-cn": "关于莫特斐",
+      "ja": "モルトフィーについて",
+      "ko": "모르테피에 관하여"
+     },
+     "text": {
+      "en": "Mr. Mortefi's dedication to his work is remarkable, but I do worry about his well-being... I mean, we all know how important the research project is, but a good night's sleep is just as crucial! Whenever I go and check on the nocturnal plants at night, I can see the lights on in his lab from a distance.",
+      "zh-tw": "莫特斐先生在科學研究上非常認真，認真到讓人擔心了……畢竟，再怎樣都該好好睡覺吧，可我半夜出門觀察植物的時候，遠遠還能看見他的研究室亮著燈呢。",
+      "zh-cn": "莫特斐先生在科学研究上非常认真，认真到让人担心了……毕竟，再怎样都该好好睡觉吧，可我半夜出门观察植物的时候，远远还能看见他的研究室亮着灯呢。",
+      "ja": "モルトフィーさんは真面目過ぎます……。\n夜は普通、眠る時間なのに、私が植物観察に行くと、彼の研究所にはいつも灯りがついているんですよ。",
+      "ko": "모르테피 아저... 오빠는 과학 연구에 진심인 사람이에요. 한밤중에 식물을 관찰하러 가면 항상 연구실에 불이 켜져 있거든요. 사람은 어쨌든 잠을 자야 하는데... 조금은 걱정돼요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150353,
+     "title": {
+      "en": "About Encore",
+      "zh-tw": "關於安可",
+      "zh-cn": "关于安可",
+      "ja": "アンコについて",
+      "ko": "앙코에 관하여"
+     },
+     "text": {
+      "en": "Little Encore is full of intriguing ideas, and she always has a lot of curious questions to ask. Hmm... I've got to keep looking for all the answers she wants. Oh, you're wondering why I call her \"little\"? Hehe, we're just playing big sister and little baby.",
+      "zh-tw": "安可寶寶有好多乖乖點子呢，還總抓著我問很多奇怪的問題，嗯……得找到答案告訴她才行。為什麼叫安可寶寶？因為我們在玩扮演遊戲。",
+      "zh-cn": "安可宝宝有好多乖乖点子呢，还总抓着我问很多奇怪的问题，嗯……得找到答案告诉她才行。为什么叫安可宝宝？因为我们在玩扮演游戏。",
+      "ja": "アンコちゃんはいつも変わった問題を出してくるから……\n頑張って答えを見つけ出さないとですね。\nえ？なぜ「ちゃん付け」なのか、ですか？ふふーん、私たちおままごと中なので！",
+      "ko": "아기 앙코는 엄청 귀엽죠. 자꾸 저를 잡고 이상한 질문을 하는데 그때마다 답을 찾아서 알려줘야 해요. 왜 아기 앙코라고 부르냐고요? 지금 저희는 역할 놀이 중이거든요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150354,
+     "title": {
+      "en": "About Calcharo",
+      "zh-tw": "關於卡卡羅",
+      "zh-cn": "关于卡卡罗",
+      "ja": "カカロについて",
+      "ko": "카카루에 관하여"
+     },
+     "text": {
+      "en": "I remember meeting Mr. Calcharo when I was out collecting data in the wild. At first, he didn't seem very approachable... but then he gave me some flower seeds, all super rare species. He's so awesome.",
+      "zh-tw": "之前去野外收集數據的時候遇到了他，看上去實在是不太能親近……但他送了我一些花種，都是非常珍稀的品種，真厲害啊。",
+      "zh-cn": "之前去野外收集数据的时候遇到了他，看上去实在是不太能亲近……但他送了我一些花种，都是非常珍稀的品种，真厉害啊。",
+      "ja": "データ収集の時、一度だけ会ったことがあります。怖い人かと思ったのですが……花の種をたくさんくれました。\nそれも稀少な種ばかり……なんだか凄い人ですよね。",
+      "ko": "전에 정보를 수집하러 밖에 나갔을 때 만난 적이 있어요. 친근하게 다가가기 어려웠는데도... 저한테 꽃씨를 보내주셨죠. 모두 희귀한 품종이라서 정말 기뻤어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150313,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "H-here. This Starflower is for you, and it represents... hope and miracles. Happy birthday! Sorry, I'm not really used to celebrating other people's birthdays yet, erm... Yeah. I just want you to always be happy, Rover.",
+      "zh-tw": "這、這株星星花送給你，花語是……奇蹟和希望，祝、祝你生日快樂！我很少直接送人禮物所以……總之，要幸福哦。",
+      "zh-cn": "这、这株星星花送给你，花语是……奇迹和希望，祝、祝你生日快乐！我很少直接送人礼物所以……总之，要幸福哦。",
+      "ja": "こ、この綺羅花をあげます！花言葉は……「奇跡」と「希望」。お、お誕生日おめでとう！私、実はこういう事に詳しくなくて……とにかく、これからもよろしくお願いしますね。",
+      "ko": "이 별꽃의 꽃말은 기적과 희망이에요. 새... 생일 축하해요. 직접 선물하는 건 처음이라... 아무튼, 항상 행복해야 해요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150314,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "Wow, such a rare species! It's my lucky day!",
+      "zh-tw": "讓我看看……嗯，今天也有好好生長呢。",
+      "zh-cn": "让我看看……嗯，今天也有好好生长呢。",
+      "ja": "どれどれ……うん！今日もちゃんと成長してますね！",
+      "ko": "음, 어디 보자… 응응! 오늘도 컨디션이 좋네요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150315,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "I wonder how they're growing...",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "ふぅ……サンプル状態良好、っと……順調ですね。",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150316,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "Can you hear it? Shh... That's the sound of sprouting.",
+      "zh-tw": "噓……有聽到嗎，這是抽芽的聲音呢。",
+      "zh-cn": "嘘……有听到吗，这是抽芽的声音呢。",
+      "ja": "聞こえますか？しぃ……芽吹きの音です。",
+      "ko": "들리시나요? 쉬잇... 싹이 트는 소리예요…"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150317,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "I'm Verina. If you come across any plants that pique your interest, do let me know! Huh? You want me to go on field researches with you? Of-of course! It's my honor. But it can get quite dangerous out in the wild. Please be careful and stay close to me.",
+      "zh-tw": "我是維里奈，要是你看到了什麼感興趣的植物，一定要告訴我。欸？要我加入你的野外調研隊？當、當然可以，我很開心！不過野外可是很危險的，千萬小心，跟緊我哦。",
+      "zh-cn": "我是维里奈，要是你看到了什么感兴趣的植物，一定要告诉我。欸？要我加入你的野外调研队？当、当然可以，我很开心！不过野外可是很危险的，千万小心，跟紧我哦。",
+      "ja": "私はヴェリーナと言います。面白い植物を見つけましたら、教えてくれると嬉しいです！\nえ？調査チームに同行してほしい？も、もちろんです！ありがとうございます！\nでも、野外は危険ですからね……私についてきてください！",
+      "ko": "벨리나라고 해요! 만약 신기한 식물을 보시면 저한테 꼬옥 알려주세요! 네? 현장 조사 연구팀에 가입해야 알려준다고요? 무... 물론이죠! 저도 정말 기뻐요. 야외는 위험하니까 제 곁에 꼭 붙어계셔야 해요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150355,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "This flower is for you. I hope it makes you happy!",
+      "zh-tw": "……這朵花送給你，要開心呀。",
+      "zh-cn": "……这朵花送给你，要开心呀。",
+      "ja": "……この花をあげます。はい、笑って？",
+      "ko": "이 꽃을 받고 기분이 좋아지셨으면 좋겠네요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150318,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "Another field trip? I'm ready.",
+      "zh-tw": "野外調研？維里奈明白了。",
+      "zh-cn": "野外调研？维里奈明白了。",
+      "ja": "野外調査ですか？わかりました！",
+      "ko": "야외 조사 연구요? 벨리나도 할 수 있어요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150319,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "Hopefully we'll make new findings.",
+      "zh-tw": "希望能有新發現。",
+      "zh-cn": "希望能有新发现。",
+      "ja": "新発見があるといいですね！",
+      "ko": "새로운 발견이 있기를!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150320,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "Shall we go sightseeing together?",
+      "zh-tw": "要一起去看看風景嗎？",
+      "zh-cn": "要一起去看看风景吗？",
+      "ja": "一緒に散歩しますか？",
+      "ko": "같이 경치 구경하러 가실래요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150321,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "Sprouting marks the inception of a plant's journey, a tiny miracle in motion.",
+      "zh-tw": "萌芽，這是生命的起點，從這一刻起，就可以期待一個奇跡。",
+      "zh-cn": "萌芽，这是生命的起点，从这一刻起，就可以期待一个奇迹。",
+      "ja": "芽生え……それは命の始まりです。本当の奇跡は、これからですよ？",
+      "ko": "싹이 트는 순간. 그건 생명의 시작점이에요. 그 순간부터 기적을 기대할 수 있죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150322,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "As I grow, even my breaths feel lighter...",
+      "zh-tw": "生長，這時候呼吸都變得輕盈……",
+      "zh-cn": "生长，这时候呼吸都变得轻盈……",
+      "ja": "成長……呼吸すらも、何だか気持ちよくなりますね……",
+      "ko": "성장하는 순간은 참 신기해요. 호흡도 아주 가벼워지고요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150323,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "Now is the time to bloom... I didn't realize I was holding my breath. Look. It's so beautiful!",
+      "zh-tw": "盛放——呼……感覺自己都有些緊張，真漂亮呢！",
+      "zh-cn": "盛放——呼……感觉自己都有些紧张，真漂亮呢！",
+      "ja": "開花……うん！少し緊張しましたけど、立派に咲いて良かったです！",
+      "ko": "꽃이 활짝 피었어요! 후... 저까지 긴장했네요. 어때요? 정말 예쁘지 않나요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150324,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "Look, it's bearing tiny fruits! Another miracle, but the journey of a plant doesn't end here.",
+      "zh-tw": "你看，結出了小小的果子！又是一個小小的奇跡呢，但生命不會只停留在這裡喔。",
+      "zh-cn": "你看，结出了小小的果子！又是一个小小的奇迹呢，但生命不会只停留在这里哦。",
+      "ja": "見て！小さな実ができました！でも……奇跡はまだ終わりません。",
+      "ko": "보세요. 또 하나의 기적처럼 작은 열매가 열렸어요. 하지만 생명은 여기서 멈추지 않을 거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150356,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "As of late, my thoughts have turned to the wondrous ways in which life flourishes. The fish dance in the sea, the trees root deep in the earth, and the birds take flight in the sky...all thriving and growing in unique ways. You seem to always inspire me to new wonders, too... Would you like to hear about them?",
+      "zh-tw": "最近我總在想，生命究竟是以何種形式生長呢？有樹木紮根在大地，也有飛鳥翱翔於天空……生命太過多姿多彩，看到你的時候，我也總有些新的發現……要聽聽嗎？",
+      "zh-cn": "最近我总在想，生命究竟是以何种形式生长呢？有树木扎根在大地，也有飞鸟翱翔于天空……生命太过多姿多彩，看到你的时候，我也总有些新的发现……要听听吗？",
+      "ja": "命とは一体何か……時々そんなことを考えちゃうんです。地面に根付く木、空を羽ばたく鳥……他にも命には色んな形があって。でも、あなたと一緒にいれば、その答えも見つかるような気がします。……いつかきっと教えてあげますね。",
+      "ko": "요즘 생명은 과연 어떤 형태로 자라나는지 계속 생각하고 있어요. 대지에 뿌리를 내린 나무도 있고, 하늘을 나는 새도 있고... 생명은 참 다채로워요. 방랑자를 볼 때도 항상 새로운 걸 발견하게 되는데... 들어보실래요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 150325,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Listen up!",
+      "zh-tw": "生長吧！",
+      "zh-cn": "生长吧！",
+      "ja": "大きくな～れ！",
+      "ko": "자라나라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150326,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Grow for me.",
+      "zh-tw": "看看腳下。",
+      "zh-cn": "看看脚下。",
+      "ja": "気を付けましょうね？",
+      "ko": "만발해라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150327,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "Photosynthesis.",
+      "zh-tw": "光合轉換。",
+      "zh-cn": "光合转换。",
+      "ja": "フォトンシンセシス！",
+      "ko": "햇빛의 힘!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150328,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "Life is in everything.",
+      "zh-tw": "萬物有靈。",
+      "zh-cn": "万物有灵。",
+      "ja": "植物だって、生きてるんです！",
+      "ko": "만물의 기운!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150329,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "Luminous energy!",
+      "zh-tw": "不痛不痛了。",
+      "zh-cn": "不痛不痛了。",
+      "ja": "痛いの～飛んでけ！",
+      "ko": "치유의 손길!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150330,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Bask in the sunlight!",
+      "zh-tw": "曬足太陽吧！",
+      "zh-cn": "晒足太阳吧！",
+      "ja": "日向ぼっこの時間ですよ？",
+      "ko": "햇빛의 선물!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150331,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "...Mommy!",
+      "zh-tw": "沒關係的。",
+      "zh-cn": "没关系的。",
+      "ja": "大丈夫。",
+      "ko": "괜찮아요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150332,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "Watch out.",
+      "zh-tw": "小心一點。",
+      "zh-cn": "小心一点。",
+      "ja": "冷静に……",
+      "ko": "조심하세요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150333,
+     "title": {
+      "en": "Hit: III",
+      "zh-tw": "受擊·三",
+      "zh-cn": "受击·三",
+      "ja": "ダメージ・3",
+      "ko": "피격 · Ⅲ"
+     },
+     "text": {
+      "en": "*whimpers*",
+      "zh-tw": "嗚……",
+      "zh-cn": "呜……",
+      "ja": "うぐ……",
+      "ko": "윽..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150334,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "I can use some fertilizer.",
+      "zh-tw": "你還好嗎？",
+      "zh-cn": "你还好吗？",
+      "ja": "行けますか？",
+      "ko": "아프지 않아요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150335,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "I'm just low on fluids.",
+      "zh-tw": "注意安全。",
+      "zh-cn": "注意安全。",
+      "ja": "守らなきゃ……",
+      "ko": "다치면 안 돼요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150336,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "Now I'm super dehydrated...",
+      "zh-tw": "我、我沒事……",
+      "zh-cn": "我、我没事……",
+      "ja": "わ…私は平気です……",
+      "ko": "아직 버틸 수 있어요..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150337,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "Time to hibernate...",
+      "zh-tw": "進入休眠期……",
+      "zh-cn": "进入休眠期……",
+      "ja": "休眠に入ります……",
+      "ko": "봄이 되면 돌아올게요..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150338,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "Withering... is natural to life...",
+      "zh-tw": "凋零……是自然規律。",
+      "zh-cn": "凋零……是自然规律。",
+      "ja": "これも……自然の摂理です……",
+      "ko": "시드는 건... 자연의 법칙이죠..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150339,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "My dreams... I haven't...",
+      "zh-tw": "沒關係，只是睡一覺……",
+      "zh-cn": "没关系，只是睡一觉……",
+      "ja": "少し……休めば……",
+      "ko": "괜찮아요. 조금만 잘게요..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150340,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "The fruit of evolution.",
+      "zh-tw": "演化規律！",
+      "zh-cn": "演化规律！",
+      "ja": "進化をお見せします！",
+      "ko": "자연의 법칙!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150341,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "Imitation!",
+      "zh-tw": "模仿行為！",
+      "zh-cn": "模仿行为！",
+      "ja": "バイオミメティクス！",
+      "ko": "시뮬레이션!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150342,
+     "title": {
+      "en": "Intro Skill: I",
+      "zh-tw": "變奏技能·一",
+      "zh-cn": "变奏技能·一",
+      "ja": "変奏スキル・1",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Bloom!",
+      "zh-tw": "綻放吧！",
+      "zh-cn": "绽放吧！",
+      "ja": "花よ！",
+      "ko": "만개!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150360,
+     "title": {
+      "en": "Intro Skill: II",
+      "zh-tw": "變奏技能·二",
+      "zh-cn": "变奏技能·二",
+      "ja": "変奏スキル・2",
+      "ko": "변주 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Leave it to me!",
+      "zh-tw": "就交給我吧。",
+      "zh-cn": "就交给我吧。",
+      "ja": "任せてください。",
+      "ko": "맡겨주세요!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150361,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "Hands off my friends.",
+      "zh-tw": "不許傷害大家。",
+      "zh-cn": "不许伤害大家。",
+      "ja": "傷つけさせない！",
+      "ko": "내 친구는 내가 지킬 거예요!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150343,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "Hehe, I'm a dandelion!",
+      "zh-tw": "好像蒲公英啊。",
+      "zh-cn": "好像蒲公英啊。",
+      "ja": "タンポポみたい～",
+      "ko": "민들레처럼 자유롭게!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150344,
+     "title": {
+      "en": "Grapple",
+      "zh-tw": "鉤索",
+      "zh-cn": "钩索",
+      "ja": "鉤縄",
+      "ko": "로프"
+     },
+     "text": {
+      "en": "Whoa!",
+      "zh-tw": "咦呀——！",
+      "zh-cn": "咦呀——！",
+      "ja": "やあっ……！",
+      "ko": "이얍!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150359,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Wow, what is that?",
+      "zh-tw": "少見的收獲。",
+      "zh-cn": "少见的收获。",
+      "ja": "予想外の収穫です！",
+      "ko": "신기한 걸 발견했어요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150345,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "Growing against wind.",
+      "zh-tw": "迎風生長吧。",
+      "zh-cn": "迎风生长吧。",
+      "ja": "行きますよー……！",
+      "ko": "바람과 함께 자라라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150346,
+     "title": {
+      "en": "Wall Dash",
+      "zh-tw": "疾跑",
+      "zh-cn": "纵跑",
+      "ja": "壁走り",
+      "ko": "암벽 질주"
+     },
+     "text": {
+      "en": "Speeding up!",
+      "zh-tw": "加速——！",
+      "zh-cn": "加速——！",
+      "ja": "はあぁー！",
+      "ko": "가속!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150348,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "A pleasant discovery.",
+      "zh-tw": "不錯的收獲。",
+      "zh-cn": "不错的收获。",
+      "ja": "新発見です。",
+      "ko": "괜찮은 수확이네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150357,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "Are those little flowers growing inside?",
+      "zh-tw": "箱子裡也長著小花呀。",
+      "zh-cn": "箱子里也长着小花呀。",
+      "ja": "……お花はありましたか？",
+      "ko": "와아... 상자에도 꽃이 자라고 있어요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 150358,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "It's nature's gift! Let's keep it well.",
+      "zh-tw": "大自然的饋贈，好好收藏喔。",
+      "zh-cn": "大自然的馈赠，好好收藏哦。",
+      "ja": "自然の贈り物ですね。大事にしましょう？",
+      "ko": "자연의 선물이네요, 잘 간직할게요"
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

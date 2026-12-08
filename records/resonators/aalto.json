@@ -1,0 +1,6069 @@
+{
+ "ids": [
+  1403
+ ],
+ "slug": "aalto",
+ "names": {
+  "en": "Aalto",
+  "zh-tw": "秋水",
+  "zh-cn": "秋水",
+  "ja": "アールト",
+  "ko": "알토"
+ },
+ "rarity": 4,
+ "attribute": {
+  "id": 4,
+  "names": {
+   "en": "Aero",
+   "zh-tw": "氣動",
+   "zh-cn": "气动",
+   "ja": "気動",
+   "ko": "기류"
+  }
+ },
+ "weaponType": {
+  "id": 3,
+  "names": {
+   "en": "Pistols",
+   "zh-tw": "佩槍",
+   "zh-cn": "佩枪",
+   "ja": "拳銃",
+   "ko": "권총"
+  }
+ },
+ "tags": [
+  {
+   "id": 3,
+   "names": {
+    "en": "Concerto Efficiency",
+    "zh-tw": "快速協奏",
+    "zh-cn": "快速协奏",
+    "ja": "協奏効率",
+    "ko": "빠른 협주"
+   },
+   "descriptions": {
+    "en": "Quick concerto energy regeneration",
+    "zh-tw": "擁有較高的協奏效率",
+    "zh-cn": "拥有较高的协奏效率",
+    "ja": "高い協奏効率を持つ",
+    "ko": "짧은 시간에 비교적 높은 협주 효율 보유"
+   }
+  },
+  {
+   "id": 15,
+   "names": {
+    "en": "Aero DMG Amplification",
+    "zh-tw": "氣動傷害加深",
+    "zh-cn": "气动伤害加深",
+    "ja": "気動ダメージブースト",
+    "ko": "기류 피해 부스트"
+   },
+   "descriptions": {
+    "en": "Provides Aero DMG Amplification for a specific Resonator in the team",
+    "zh-tw": "可以使隊伍中特定角色氣動傷害加深",
+    "zh-cn": "可以使队伍中特定角色气动伤害加深",
+    "ja": "特定のチームメイトに気動ダメージブースト効果を付与する",
+    "ko": "파티 내 특정 캐릭터의 기류 피해 부스트 가능"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 788,
+      "shown": "788"
+     },
+     "Atk": {
+      "value": 21,
+      "shown": "21"
+     },
+     "Def": {
+      "value": 88,
+      "shown": "88"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 2049.6668,
+      "shown": "2049"
+     },
+     "Atk": {
+      "value": 54.6231,
+      "shown": "54"
+     },
+     "Def": {
+      "value": 225.764,
+      "shown": "225"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 2574.9476,
+      "shown": "2574"
+     },
+     "Atk": {
+      "value": 70.3731,
+      "shown": "70"
+     },
+     "Def": {
+      "value": 282.7968,
+      "shown": "282"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 3903.0428,
+      "shown": "3903"
+     },
+     "Atk": {
+      "value": 105.7665,
+      "shown": "105"
+     },
+     "Def": {
+      "value": 427.8208,
+      "shown": "427"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 4428.4024,
+      "shown": "4428"
+     },
+     "Atk": {
+      "value": 121.5165,
+      "shown": "121"
+     },
+     "Def": {
+      "value": 484.8536,
+      "shown": "484"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 5092.45,
+      "shown": "5092"
+     },
+     "Atk": {
+      "value": 139.2132,
+      "shown": "139"
+     },
+     "Def": {
+      "value": 557.3656,
+      "shown": "557"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 5617.8096,
+      "shown": "5617"
+     },
+     "Atk": {
+      "value": 154.9632,
+      "shown": "154"
+     },
+     "Def": {
+      "value": 614.3984,
+      "shown": "614"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6281.8572,
+      "shown": "6281"
+     },
+     "Atk": {
+      "value": 172.6599,
+      "shown": "172"
+     },
+     "Def": {
+      "value": 686.9104,
+      "shown": "686"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 6807.138,
+      "shown": "6807"
+     },
+     "Atk": {
+      "value": 188.4099,
+      "shown": "188"
+     },
+     "Def": {
+      "value": 743.952,
+      "shown": "743"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 7471.1856,
+      "shown": "7471"
+     },
+     "Atk": {
+      "value": 206.1066,
+      "shown": "206"
+     },
+     "Def": {
+      "value": 816.4552,
+      "shown": "816"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 7996.5452,
+      "shown": "7996"
+     },
+     "Atk": {
+      "value": 216.6066,
+      "shown": "216"
+     },
+     "Def": {
+      "value": 873.4968,
+      "shown": "873"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 8660.5928,
+      "shown": "8660"
+     },
+     "Atk": {
+      "value": 234.3033,
+      "shown": "234"
+     },
+     "Def": {
+      "value": 946.0088,
+      "shown": "946"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 9185.9524,
+      "shown": "9185"
+     },
+     "Atk": {
+      "value": 244.8033,
+      "shown": "244"
+     },
+     "Def": {
+      "value": 1003.0416,
+      "shown": "1003"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 9850,
+      "shown": "9850"
+     },
+     "Atk": {
+      "value": 262.5,
+      "shown": "262"
+     },
+     "Def": {
+      "value": 1075.5536,
+      "shown": "1075"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100021,
+     "names": {
+      "en": "LF Howler Core",
+      "zh-tw": "低頻嘯叫聲核",
+      "zh-cn": "低频啸叫声核",
+      "ja": "低音・叫び音核",
+      "ko": "저주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400054,
+     "names": {
+      "en": "Roaring Rock Fist",
+      "zh-tw": "呼嘯岩拳",
+      "zh-cn": "呼啸岩拳",
+      "ja": "轟く岩拳",
+      "ko": "울부짖는 바위주먹"
+     },
+     "count": 3
+    },
+    {
+     "id": 42300090,
+     "names": {
+      "en": "Wintry Bell",
+      "zh-tw": "傲寒鐘",
+      "zh-cn": "傲寒钟",
+      "ja": "傲寒鐘（ヤグルマギク）",
+      "ko": "인동국화"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100022,
+     "names": {
+      "en": "MF Howler Core",
+      "zh-tw": "中頻嘯叫聲核",
+      "zh-cn": "中频啸叫声核",
+      "ja": "中音・叫び音核",
+      "ko": "중주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400054,
+     "names": {
+      "en": "Roaring Rock Fist",
+      "zh-tw": "呼嘯岩拳",
+      "zh-cn": "呼啸岩拳",
+      "ja": "轟く岩拳",
+      "ko": "울부짖는 바위주먹"
+     },
+     "count": 6
+    },
+    {
+     "id": 42300090,
+     "names": {
+      "en": "Wintry Bell",
+      "zh-tw": "傲寒鐘",
+      "zh-cn": "傲寒钟",
+      "ja": "傲寒鐘（ヤグルマギク）",
+      "ko": "인동국화"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100022,
+     "names": {
+      "en": "MF Howler Core",
+      "zh-tw": "中頻嘯叫聲核",
+      "zh-cn": "中频啸叫声核",
+      "ja": "中音・叫び音核",
+      "ko": "중주파수 포효 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400054,
+     "names": {
+      "en": "Roaring Rock Fist",
+      "zh-tw": "呼嘯岩拳",
+      "zh-cn": "呼啸岩拳",
+      "ja": "轟く岩拳",
+      "ko": "울부짖는 바위주먹"
+     },
+     "count": 9
+    },
+    {
+     "id": 42300090,
+     "names": {
+      "en": "Wintry Bell",
+      "zh-tw": "傲寒鐘",
+      "zh-cn": "傲寒钟",
+      "ja": "傲寒鐘（ヤグルマギク）",
+      "ko": "인동국화"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400054,
+     "names": {
+      "en": "Roaring Rock Fist",
+      "zh-tw": "呼嘯岩拳",
+      "zh-cn": "呼啸岩拳",
+      "ja": "轟く岩拳",
+      "ko": "울부짖는 바위주먹"
+     },
+     "count": 12
+    },
+    {
+     "id": 42300090,
+     "names": {
+      "en": "Wintry Bell",
+      "zh-tw": "傲寒鐘",
+      "zh-cn": "傲寒钟",
+      "ja": "傲寒鐘（ヤグルマギク）",
+      "ko": "인동국화"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400054,
+     "names": {
+      "en": "Roaring Rock Fist",
+      "zh-tw": "呼嘯岩拳",
+      "zh-cn": "呼啸岩拳",
+      "ja": "轟く岩拳",
+      "ko": "울부짖는 바위주먹"
+     },
+     "count": 16
+    },
+    {
+     "id": 42300090,
+     "names": {
+      "en": "Wintry Bell",
+      "zh-tw": "傲寒鐘",
+      "zh-cn": "傲寒钟",
+      "ja": "傲寒鐘（ヤグルマギク）",
+      "ko": "인동국화"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1001001,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Half Truths",
+    "zh-tw": "真假參半",
+    "zh-cn": "真假参半",
+    "ja": "真偽",
+    "ko": "진실과 거짓"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nAalto fires up to 5 consecutive shots, dealing Aero DMG. Basic Attack 4 will spread the Mist forward, which lasts for 1.5s.\n\nHeavy Attack\nAalto enters the aiming state for a more powerful shot.\nThe aimed shot fired after charging finishes deals Aero DMG.\n\nMid-air Attack\nAalto consumes STA to perform consecutive shots at the target in mid-air, dealing Aero DMG.\n\nDodge Counter\nUse Basic Attack after a successful Dodge to attack the target, dealing Aero DMG.",
+    "zh-tw": "普攻\n進行最多5段連續射擊，造成氣動傷害，普攻第4段會向前方擴散出【霧氣】，【霧氣】持續1.5秒。\n\n重擊\n進入瞄準狀態，可以進行更強力的射擊。\n蓄力完成後攻擊目標，造成氣動傷害。\n\n空中攻擊\n消耗耐力，在空中進行連續攻擊，造成氣動傷害。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成氣動傷害。",
+    "zh-cn": "普攻\n进行最多5段连续射击，造成气动伤害，普攻第4段会向前方扩散出【雾气】，【雾气】持续1.5秒。\n\n重击\n进入瞄准状态，可以进行更强力的射击。\n蓄力完成后攻击目标，造成气动伤害。\n\n空中攻击\n消耗耐力，在空中进行连续攻击，造成气动伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成气动伤害。",
+    "ja": "通常攻撃\n最大5段で、気動ダメージを与える。4段目は前方に【スパイラル】を生成、【スパイラル】は1.5秒間存在する。\n\n重撃\n照準モードになり、より強力な弾を撃てる。\n溜め完了後は強力な射撃を行い、気動ダメージを与える。\n\n空中攻撃\nスタミナを消費して空中から射撃を行い、気動ダメージを与える。\n\n回避反撃\n回避成功直後に通常攻撃を使うと、敵を攻撃して気動ダメージを与える。",
+    "ko": "일반 공격\n최대 5단 연속 사격을 가하여 기류 피해를 입히고 4단 일반 공격은 전방에 「안개」를 퍼트리고 1.5초간 지속된다.\n\n강공격\n조준 상태 진입 시, 더욱 높은 피해의 공격을 가할 수 있다.\n차지 완료 후 목표를 공격하면 기류 피해를 가한다.\n\n공중 공격\n스태미나를 소모하여, 공중에서 목표에 연속 사격을 가하여 기류 피해를 가한다.\n\n회피 반격\n회피 성공 후 일정 시간 내 일반 공격을 짧게 누르면 목표를 공격하여 기류 피해를 가한다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Aero DMG. Basic Attack 4 will release a Mist that spreads forward.\n\nHeavy Attack\nDeal Aero DMG.\n\nMid-air Attack\nConsume STA to deal Aero DMG.\n\nDodge Counter\nDeal Aero DMG.",
+    "zh-tw": "普攻\n造成氣動傷害，普攻第4段會向前方擴散出【霧氣】\n\n重擊\n造成氣動傷害。\n\n空中攻擊\n消耗耐力，造成氣動傷害。\n\n閃避反擊\n造成氣動傷害。",
+    "zh-cn": "普攻\n造成气动伤害，普攻第4段会向前方扩散出【雾气】\n\n重击\n造成气动伤害。\n\n空中攻击\n消耗耐力，造成气动伤害。\n\n闪避反击\n造成气动伤害。",
+    "ja": "通常攻撃\n気動ダメージを与え、通常攻撃4段目で前方に【スパイラル】を生成する。\n\n重撃\n気動ダメージを与える。\n\n空中攻撃\nスタミナを消費して気動ダメージを与える。\n\n回避反撃\n気動ダメージを与える。",
+    "ko": "일반 공격\n기류 피해를 입히고, 일반 공격 4단은 전방에 「안개」를 퍼트린다.\n\n강공격\n기류 피해를 입힌다.\n\n공중 공격\n스태미나를 소모하여 기류 피해를 입힌다.\n\n회피 반격\n기류 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "16%",
+      "17.32%",
+      "18.63%",
+      "20.47%",
+      "21.78%",
+      "23.29%",
+      "25.39%",
+      "27.48%",
+      "29.58%",
+      "31.81%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "26.67%",
+      "28.86%",
+      "31.04%",
+      "34.11%",
+      "36.29%",
+      "38.81%",
+      "42.31%",
+      "45.8%",
+      "49.3%",
+      "53.02%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "24%*2",
+      "25.97%*2",
+      "27.94%*2",
+      "30.7%*2",
+      "32.66%*2",
+      "34.93%*2",
+      "38.08%*2",
+      "41.22%*2",
+      "44.37%*2",
+      "47.72%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 4 DMG",
+      "zh-tw": "第四段傷害",
+      "zh-cn": "第四段伤害",
+      "ja": "4段目ダメージ",
+      "ko": "4단 피해"
+     },
+     "values": [
+      "25.34%*2",
+      "27.42%*2",
+      "29.49%*2",
+      "32.4%*2",
+      "34.48%*2",
+      "36.87%*2",
+      "40.19%*2",
+      "43.51%*2",
+      "46.84%*2",
+      "50.37%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 5 DMG",
+      "zh-tw": "第五段傷害",
+      "zh-cn": "第五段伤害",
+      "ja": "5段目ダメージ",
+      "ko": "5단 피해"
+     },
+     "values": [
+      "90.4%",
+      "97.82%",
+      "105.23%",
+      "115.61%",
+      "123.02%",
+      "131.55%",
+      "143.41%",
+      "155.27%",
+      "167.13%",
+      "179.73%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack",
+      "zh-tw": "空中攻擊",
+      "zh-cn": "空中攻击",
+      "ja": "空中攻撃",
+      "ko": "공중 공격"
+     },
+     "values": [
+      "30%",
+      "32.46%",
+      "34.92%",
+      "38.37%",
+      "40.83%",
+      "43.66%",
+      "47.59%",
+      "51.53%",
+      "55.47%",
+      "59.65%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Aimed Shot Damage",
+      "zh-tw": "瞄準傷害",
+      "zh-cn": "瞄准伤害",
+      "ja": "照準ダメージ",
+      "ko": "조준 피해"
+     },
+     "values": [
+      "18.00%",
+      "19.48%",
+      "20.96%",
+      "23.02%",
+      "24.50%",
+      "26.20%",
+      "28.56%",
+      "30.92%",
+      "33.28%",
+      "35.79%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Fully Charged Aimed Shot Damage",
+      "zh-tw": "瞄準完全蓄力傷害",
+      "zh-cn": "瞄准完全蓄力伤害",
+      "ja": "照準完全溜めダメージ",
+      "ko": "조준 풀 차지 피해"
+     },
+     "values": [
+      "40.50%",
+      "43.83%",
+      "47.15%",
+      "51.80%",
+      "55.12%",
+      "58.94%",
+      "64.25%",
+      "69.56%",
+      "74.88%",
+      "80.52%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "107.7%",
+      "116.54%",
+      "125.37%",
+      "137.73%",
+      "146.56%",
+      "156.72%",
+      "170.85%",
+      "184.98%",
+      "199.11%",
+      "214.12%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊耐力消耗",
+      "zh-cn": "空中攻击耐力消耗",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001002,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Shift Trick",
+    "zh-tw": "移位戲法",
+    "zh-cn": "移位戏法",
+    "ja": "瞬間移動トリック",
+    "ko": "순간이동"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Mist Avatar\nCasts Mist and 1 \"Mist Avatar(s)\" to taunt the surrounding targets. The avatars inherit a portion of Aalto's HP and generate 6 Mist Bullets around them, dealing Aero DMG.\n\nMist Bullets\nDeals Aero DMG, considered as Resonance Skill DMG.",
+    "zh-tw": "霧化幻影\n施放【霧氣】和1個【霧化分身】嘲諷周圍的目標，分身會繼承秋水一定比例生命值，並在幻影周圍生成6顆【霧化子彈】，造成氣動傷害。\n\n霧化子彈\n造成氣動傷害，此次傷害為共鳴技能傷害。",
+    "zh-cn": "雾化幻影\n施放【雾气】和1个【雾化分身】嘲讽周围的目标，分身会继承秋水一定比例生命值，并在幻影周围生成6颗【雾化子弹】，造成气动伤害。\n\n雾化子弹\n造成气动伤害，此次伤害为共鸣技能伤害。",
+    "ja": "霧のフェイク\n【霧のフェイク】1体と【スパイラル】を生成し、【霧のフェイク】に周りの敵を挑発させる。霧のフェイクのHPはアールトのHPの一部を継承する。霧のフェイクの周りに霧弾丸を6発生成し、気動ダメージを与える。\n\n霧弾丸\n気動ダメージを与える。このダメージは共鳴スキルダメージと見なされる。",
+    "ko": "안개 팬텀\n「안개」와 1개의 「안개 분신」을 발동해 주변의 목표를 도발한다. 분신은 알토의 일부 HP를 이어받고 팬텀 주위에 6개의 「안개탄」을 생성하여 기류 피해를 입힌다.\n\n안개탄\n기류 피해를 입히며, 해당 피해는 공명 스킬 피해로 적용된다"
+   },
+   "summary": {
+    "en": "Mist Avatar\nCast \"Mist\" and 1 \"Mist Avatar(s)\" to taunt the surrounding targets. The avatars inherit a portion of Aalto's HP and generate 6 Mist Bullets around them, dealing Aero DMG.",
+    "zh-tw": "霧化幻影\n施放【霧氣】和1個【霧化分身】嘲諷周圍的目標，分身會繼承秋水部分生命值，並生成6顆【霧化子彈】，造成氣動傷害。",
+    "zh-cn": "雾化幻影\n施放【雾气】和1个【雾化分身】嘲讽周围的目标，分身会继承秋水部分生命值，并生成6颗【雾化子弹】，造成气动伤害。",
+    "ja": "霧のフェイク\n【霧のフェイク】1体と【スパイラル】を生成し、【霧のフェイク】に周りの敵を挑発させる。霧のフェイクのHPはアールトのHPの一部を継承する。霧のフェイクの周りに霧弾丸を6発生成し、気動ダメージを与える。",
+    "ko": "안개 팬텀\n「안개」와 1개의 「안개 분신」을 발동해 주변의 목표를 도발한다. 분신은 알토의 일부 HP를 이어받고 6개의 「안개탄」을 생성하여 기류 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Mist Bullet Damage",
+      "zh-tw": "霧化彈傷害",
+      "zh-cn": "雾化弹伤害",
+      "ja": "霧弾丸ダメージ",
+      "ko": "안개탄 피해"
+     },
+     "values": [
+      "30%",
+      "32.46%",
+      "34.92%",
+      "38.37%",
+      "40.83%",
+      "43.66%",
+      "47.59%",
+      "51.53%",
+      "55.47%",
+      "59.65%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mist Avatar HP",
+      "zh-tw": "霧化幻影生命值",
+      "zh-cn": "雾化幻影生命值",
+      "ja": "霧のフェイクHP",
+      "ko": "안개 팬텀 HP"
+     },
+     "values": [
+      "100%",
+      "100%",
+      "100%",
+      "100%",
+      "100%",
+      "100%",
+      "100%",
+      "100%",
+      "100%",
+      "100%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mist Avatar Duration",
+      "zh-tw": "霧化幻影持續時間",
+      "zh-cn": "雾化幻影持续时间",
+      "ja": "霧のフェイク持続時間",
+      "ko": "안개 팬텀 지속 시간"
+     },
+     "values": [
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001003,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Flower in the Mist",
+    "zh-tw": "霧裡觀花",
+    "zh-cn": "雾里观花",
+    "ja": "霧中の花",
+    "ko": "안개속의 꽃구경"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Generate a Gate of Quandary in front, dealing Aero DMG. When bullets pass through the Gate of Quandary, they deal increased DMG. Gate of Quandary lasts for 10s.",
+    "zh-tw": "在面前生成【虛實之門】，造成氣動傷害且當攻擊穿過【虛實之門】時攻擊提升，【虛實之門】持續10秒。",
+    "zh-cn": "在面前生成【虚实之门】，造成气动伤害且当攻击穿过【虚实之门】时攻击提升，【虚实之门】持续10秒。",
+    "ja": "前方に【虚実の門】を生成し、気動ダメージを与える。さらに弾を【虚実の門】を通過させると、その攻撃力がアップ。【虚実の門】は10秒間持続。",
+    "ko": "앞에 「허공의 문」을 생성하여 기류 피해를 입히고, 공격이 「허공의 문」을 통과할 때 공격력이 증가되며, 「허공의 문」은 10초간 지속된다"
+   },
+   "summary": {
+    "en": "Generate a Gate of Quandary ahead, dealing Aero DMG. When bullets pass through the Gate of Quandary, they deal increased DMG.",
+    "zh-tw": "在面前生成【虛實之門】，造成氣動傷害且當攻擊穿過【虛實之門】時攻擊提升。",
+    "zh-cn": "在面前生成【虚实之门】，造成气动伤害且当攻击穿过【虚实之门】时攻击提升。",
+    "ja": "前方に【虚実の門】を生成し、気動ダメージを与える。さらに弾を【虚実の門】を通過させると、その攻撃力がアップ。",
+    "ko": "앞에 「허공의 문」을 생성하여 기류 피해를 입히고, 공격이 「허공의 문」을 통과할 때 공격력이 증가한다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "200%",
+      "216.4%",
+      "232.8%",
+      "255.76%",
+      "272.16%",
+      "291.02%",
+      "317.26%",
+      "343.5%",
+      "369.74%",
+      "397.62%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Gate Of Quandary ATK Increase",
+      "zh-tw": "虛實之門攻擊提升",
+      "zh-cn": "虚实之门攻击提升",
+      "ja": "虚実の門攻撃アップ",
+      "ko": "허공의 문에서 증가하는 공격"
+     },
+     "values": [
+      "10%",
+      "10%",
+      "10%",
+      "10%",
+      "10%",
+      "10%",
+      "10%",
+      "10%",
+      "10%",
+      "10%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "150",
+      "150",
+      "150",
+      "150",
+      "150",
+      "150",
+      "150",
+      "150",
+      "150",
+      "150"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001004,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Perfect Performance",
+    "zh-tw": "零失誤演繹",
+    "zh-cn": "零失误演绎",
+    "ja": "パーフェクトパフォーマンス",
+    "ko": "퍼펙트 퍼포먼스"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Aalto's Heavy Attack will always critically hit, triggered once every 30s.",
+    "zh-tw": "秋水的重擊必定暴擊，每30秒可觸發1次。",
+    "zh-cn": "秋水的重击必定暴击，每30秒可触发1次。",
+    "ja": "アールトの重撃は必ずクリティカルヒットになる。この効果は30秒ごとに1回発動可能。",
+    "ko": "알토의 강공격은 반드시 크리티컬을 발동하며, 30초마다 1번 발동할 수 있다"
+   },
+   "summary": {
+    "en": "Aalto's Heavy Attack will always be Critical. Can be triggered once every 30s.",
+    "zh-tw": "秋水的重擊必定暴擊，每30秒可觸發1次。",
+    "zh-cn": "秋水的重击必定暴击，每30秒可触发1次。",
+    "ja": "アールトの重撃は必ずクリティカルヒットになる。この効果は30秒ごとに1回発動可能。",
+    "ko": "알토의 강공격은 반드시 크리티컬을 발동하며, 30초마다 1회 발생할 수 있다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001005,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Mid-game Break",
+    "zh-tw": "中場休息時間",
+    "zh-cn": "中场休息时间",
+    "ja": "ハーフタイム",
+    "ko": "하프 타임"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Aalto will continuously recover STA when he is in the Forte Circuit Mistcloak Dash state.",
+    "zh-tw": "秋水進入共鳴回路迷霧潜行時會持續回復耐力。",
+    "zh-cn": "秋水进入共鸣回路迷雾潜行时会持续回复耐力。",
+    "ja": "アールトが共鳴回路霧の潜行を起動させると、継続的にスタミナが回復される。",
+    "ko": "알토가 공명 회로 안개의 잠복에 진입하면 스태미나가 지속적으로 회복된다"
+   },
+   "summary": {
+    "en": "Aalto will continuously recover STA when he is in the Forte Circuit Mistcloak Dash.",
+    "zh-tw": "秋水進入共鳴回路迷霧潛行時會持續回復耐力。",
+    "zh-cn": "秋水进入共鸣回路迷雾潜行时会持续回复耐力。",
+    "ja": "アールトが共鳴回路霧の潜行を発動させると、継続的にスタミナが回復される。",
+    "ko": "알토가 공명 회로 안개의 잠복에 진입하면 스태미나가 지속적으로 회복된다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001006,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Feint Shot",
+    "zh-tw": "虛晃一槍",
+    "zh-cn": "虚晃一枪",
+    "ja": "実否",
+    "ko": "허공 사격"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Aalto shows up out of thin air to perform rapid continuous shooting, dealing Aero DMG.",
+    "zh-tw": "秋水神出鬼沒，進行快速的連續射擊，造成氣動傷害。",
+    "zh-cn": "秋水神出鬼没，进行快速的连续射击，造成气动伤害。",
+    "ja": "アールトが読めない行動を取り、連続射撃を行い、気動ダメージを与える。",
+    "ko": "알토는 흔적을 남기지 않고, 빠른 연속 사격을 통해 기류 피해를 가한다"
+   },
+   "summary": {
+    "en": "Deal Aero DMG.",
+    "zh-tw": "造成氣動傷害。",
+    "zh-cn": "造成气动伤害。",
+    "ja": "気動ダメージを与える。",
+    "ko": "기류 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "33.34%*3",
+      "36.07%*3",
+      "38.8%*3",
+      "42.63%*3",
+      "45.36%*3",
+      "48.51%*3",
+      "52.88%*3",
+      "57.25%*3",
+      "61.63%*3",
+      "66.27%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001007,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Misty Cover",
+    "zh-tw": "霧色掩護",
+    "zh-cn": "雾色掩护",
+    "ja": "霧の援護",
+    "ko": "안개의 보호"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "When Aalto passes through \"Mist\" or \"Gate of Quandary\", he enters the Mistcloak Dash.\n\nMistcloak Dash\n-Movement speed increased;\n-During this period, \"Mist Drops\" are continuously consumed, and for each 1 \"Mist Drop\" consumed, 1 Mist Bullet(s) is generated.\n\nMist Drops\nAalto can hold up to 6 \"Mist Drops\".\nWhen Basic Attack or Mid-air Attack passes through \"Mist\" and hits the target, 1 \"Mist Drop\" is recovered.",
+    "zh-tw": "當秋水穿過【霧氣】或【虛實之門】時，會進入迷霧潜行狀態。\n\n迷霧潜行\n·移動速度提升；\n·期間可持續消耗【霧滴】，每消耗1點【霧滴】，生成1顆共鳴技能【霧化子彈】。\n\n霧滴獲取規則\n【霧滴】上限6點。\n普攻或空中攻擊穿過【霧氣】命中目標時，回復1點【霧滴】。",
+    "zh-cn": "当秋水穿过【雾气】或【虚实之门】时，会进入迷雾潜行状态。\n\n迷雾潜行\n·移动速度提升；\n·期间可持续消耗【雾滴】，每消耗1点【雾滴】，生成1颗共鸣技能【雾化子弹】。\n\n雾滴获取规则\n【雾滴】上限6点。\n普攻或空中攻击穿过【雾气】命中目标时，回复1点【雾滴】。",
+    "ja": "アールトが【スパイラル】または【虚実の門】を通過するたびに、【霧の潜行】状態に入る。\n\n霧の潜行\n·移動速度アップ；\n·継続的に【ドロップ】を消費し、【ドロップ】を1Pt消費するたびに、共鳴スキル【霧弾丸】1発生成。\n\nドロップ獲得方法\n【ドロップ】は最大6Pt。\n通常攻撃または空中攻撃が【スパイラル】を通過して敵に命中すると、【ドロップ】を1Pt獲得",
+    "ko": "알토가 「안개」 또는 「허공의 문」을 통과할 때 안개의 잠복 상태에 들어간다.\n\n안개의 잠복\n·이동 속도가 향상된다.\n·상태가 지속되는 동안 「안개 방울」을 지속적으로 소모하고, 「안개 방울」 1pt를 소모할 때마다 공명 스킬 「안개탄」 1개를 생성한다.\n\n「안개 방울」 획득 규칙\n「안개 방울」 최대 누적 가능: 6pt\n일반 공격 또는 공중 공격이 「안개」를 통과하여 목표를 명중시키면 「안개 방울」 1pt를 회복한다"
+   },
+   "summary": {
+    "en": "When Aalto passes through Mist or Gate of Quandary, he enters the Mistcloak Dash state.\n\nMistcloak Dash\n- Movement speed is increased.\n- During this period, Mist Drops are continuously consumed to generate Mist Bullets.\n\nMist Drops\nAalto can hold up to 6 Mist Drops.\nAalto gains Mist Drop when Basic Attack or Mid-air Attack passes through Mist and hits the target.",
+    "zh-tw": "當秋水穿過【霧氣】或【虛實之門】時，會進入迷霧潛行狀態。\n\n迷霧潛行\n·移動速度提升；\n·期間可持續消耗【霧滴】，生成【霧化子彈】。\n\n霧滴獲取規則\n【霧滴】上限6點。\n【霧滴】獲取途徑：普攻或空中攻擊穿過【霧氣】命中目標。",
+    "zh-cn": "当秋水穿过【雾气】或【虚实之门】时，会进入迷雾潜行状态。\n\n迷雾潜行\n·移动速度提升；\n·期间可持续消耗【雾滴】，生成【雾化子弹】。\n\n雾滴获取规则\n【雾滴】上限6点。\n【雾滴】获取途径：普攻或空中攻击穿过【雾气】命中目标。",
+    "ja": "アールトが【スパイラル】または【虚実の門】を通過するたびに、霧の潜行状態に入る。\n\n霧の潜行\n·移動速度アップ；\n·継続的に【ドロップ】を消費して【霧弾丸】を生成する。\n\nドロップの獲得について\n【ドロップ】は最大6Pt。\n【ドロップ】獲得方法：通常攻撃または空中攻撃が【スパイラル】を通過して敵に命中する。",
+    "ko": "알토가 「안개」 혹은 「허공의 문」을 통과할 때 안개의 잠복 상태에 들어간다.\n\n안개의 잠복\n· 이동 속도가 향상된다.\n· 상태가 지속되는 동안 「안개 방울」을 지속적으로 소모하고, 「안개탄」을 생성한다.\n\n「안개 방울」 획득 규칙\n「안개 방울」 최대 누적 가능: 6pt\n「안개 방울」 획득 방법: 일반 공격 혹은 공중 공격이 「안개」를 통과하여 목표에게 명중"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Mist Bullet DMG",
+      "zh-tw": "霧化子彈傷害",
+      "zh-cn": "雾化子弹伤害",
+      "ja": "霧弾丸ダメージ",
+      "ko": "안개탄 피해"
+     },
+     "values": [
+      "30%",
+      "32.46%",
+      "34.92%",
+      "38.37%",
+      "40.83%",
+      "43.66%",
+      "47.59%",
+      "51.53%",
+      "55.47%",
+      "59.65%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Movement Speed Increase",
+      "zh-tw": "移動速度提升",
+      "zh-cn": "移动速度提升",
+      "ja": "移動速度アップ",
+      "ko": "이동 속도 증가"
+     },
+     "values": [
+      "40%",
+      "40%",
+      "40%",
+      "40%",
+      "40%",
+      "40%",
+      "40%",
+      "40%",
+      "40%",
+      "40%"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100021,
+       "names": {
+        "en": "LF Howler Core",
+        "zh-tw": "低頻嘯叫聲核",
+        "zh-cn": "低频啸叫声核",
+        "ja": "低音・叫び音核",
+        "ko": "저주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100022,
+       "names": {
+        "en": "MF Howler Core",
+        "zh-tw": "中頻嘯叫聲核",
+        "zh-cn": "中频啸叫声核",
+        "ja": "中音・叫び音核",
+        "ko": "중주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100023,
+       "names": {
+        "en": "HF Howler Core",
+        "zh-tw": "高頻嘯叫聲核",
+        "zh-cn": "高频啸叫声核",
+        "ja": "高音・叫び音核",
+        "ko": "고주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100024,
+       "names": {
+        "en": "FF Howler Core",
+        "zh-tw": "全頻嘯叫聲核",
+        "zh-cn": "全频啸叫声核",
+        "ja": "広域・叫び音核",
+        "ko": "전주파수 포효 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001008,
+   "type": 7,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Skillful Cooking",
+    "zh-tw": "巧手烹調",
+    "zh-cn": "巧手烹调",
+    "ja": "調理の達人",
+    "ko": "요리의 달인"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Has a chance to produce special dishes when cooking.",
+    "zh-tw": "當前角色烹飪時有機率產出特色料理",
+    "zh-cn": "当前角色烹饪时有概率产出特色料理",
+    "ja": "料理を作成する時、一定の確率で特別な料理を獲得できる。",
+    "ko": "현재 캐릭터가 요리할 때 일정 확률로 특색 요리를 획득할 수 있다"
+   }
+  },
+  {
+   "id": 1001009,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Dissolving Mist",
+    "zh-tw": "霧解",
+    "zh-cn": "雾解",
+    "ja": "霧解",
+    "ko": "안개의 미로"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "The incoming Resonator has their Aero DMG Amplified by 23% for 14s or until they are switched out.",
+    "zh-tw": "下一位登場角色氣動傷害加深23%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "下一位登场角色气动伤害加深23%，效果持续14秒，若切换至其他角色则该效果提前结束。",
+    "ja": "次の登場キャラに23%の気動ダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。",
+    "ko": "다음 등장 캐릭터의 기류 피해가 23% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "summary": {
+    "en": "The incoming Resonator has their Aero DMG Amplified by 23%. Switching Resonators ends the effect early.",
+    "zh-tw": "下一位登場角色氣動傷害加深23%，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "下一位登场角色气动伤害加深23%，若切换至其他角色则该效果提前结束。",
+    "ja": "次の登場キャラに23%の気動ダメージブーストを付与する。他のキャラに切り替えると、この効果は消える。",
+    "ko": "다음 등장 캐릭터의 기류 피해를 23% 부스트 한다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "coopText": {
+    "en": "The Resonator on a nearby team that activates Aalto's Outro Skill has their Aero DMG Amplified by 23% for 14s or until they are switched out.",
+    "zh-tw": "附近隊伍中啟動秋水延奏技能的角色氣動傷害加深23%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "附近队伍中激活秋水延奏技能的角色气动伤害加深23%，效果持续14秒，若切换至其他角色则该效果提前结束。",
+    "ja": "近くにいるアールトの終奏スキルを発動させたキャラに23%の気動ダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。",
+    "ko": "알토 반주 스킬을 활성화하는 근처 파티 내 캐릭터의 기류 피해가 23% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1001010,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Pistols",
+    "zh-tw": "諧度破壞·佩槍",
+    "zh-cn": "谐度破坏·佩枪",
+    "ja": "協和破壊・拳銃",
+    "ko": "조화도 파괴 · 권총"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Aero DMG Bonus+",
+    "zh-tw": "氣動傷害加成提升",
+    "zh-cn": "气动伤害加成提升",
+    "ja": "気動ダメージアップ",
+    "ko": "기류 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Aero DMG Bonus increased by 1.80%.",
+    "zh-tw": "氣動傷害加成提升1.80%",
+    "zh-cn": "气动伤害加成提升1.80%",
+    "ja": "気動ダメージ1.80%アップ",
+    "ko": "기류 피해 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 25,
+    "key": "DamageChangeElement4",
+    "names": {
+     "en": "Aero DMG Bonus",
+     "zh-tw": "氣動傷害加成",
+     "zh-cn": "气动伤害加成",
+     "ja": "気動ダメージアップ",
+     "ko": "기류 피해 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020023,
+     "names": {
+      "en": "Refined Phlogiston",
+      "zh-tw": "精餾晶化燃素",
+      "zh-cn": "精馏晶化燃素",
+      "ja": "精錬結晶燃素",
+      "ko": "정류 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020023,
+     "names": {
+      "en": "Refined Phlogiston",
+      "zh-tw": "精餾晶化燃素",
+      "zh-cn": "精馏晶化燃素",
+      "ja": "精錬結晶燃素",
+      "ko": "정류 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020023,
+     "names": {
+      "en": "Refined Phlogiston",
+      "zh-tw": "精餾晶化燃素",
+      "zh-cn": "精馏晶化燃素",
+      "ja": "精錬結晶燃素",
+      "ko": "정류 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Aero DMG Bonus+",
+    "zh-tw": "氣動傷害加成提升",
+    "zh-cn": "气动伤害加成提升",
+    "ja": "気動ダメージアップ",
+    "ko": "기류 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Aero DMG Bonus increased by 1.80%.",
+    "zh-tw": "氣動傷害加成提升1.80%",
+    "zh-cn": "气动伤害加成提升1.80%",
+    "ja": "気動ダメージ1.80%アップ",
+    "ko": "기류 피해 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 25,
+    "key": "DamageChangeElement4",
+    "names": {
+     "en": "Aero DMG Bonus",
+     "zh-tw": "氣動傷害加成",
+     "zh-cn": "气动伤害加成",
+     "ja": "気動ダメージアップ",
+     "ko": "기류 피해 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020023,
+     "names": {
+      "en": "Refined Phlogiston",
+      "zh-tw": "精餾晶化燃素",
+      "zh-cn": "精馏晶化燃素",
+      "ja": "精錬結晶燃素",
+      "ko": "정류 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100023,
+     "names": {
+      "en": "HF Howler Core",
+      "zh-tw": "高頻嘯叫聲核",
+      "zh-cn": "高频啸叫声核",
+      "ja": "高音・叫び音核",
+      "ko": "고주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Aero DMG Bonus+",
+    "zh-tw": "氣動傷害加成提升",
+    "zh-cn": "气动伤害加成提升",
+    "ja": "気動ダメージアップ",
+    "ko": "기류 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Aero DMG Bonus increased by 4.20%.",
+    "zh-tw": "氣動傷害加成提升4.20%",
+    "zh-cn": "气动伤害加成提升4.20%",
+    "ja": "気動ダメージ4.20%アップ",
+    "ko": "기류 피해 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 25,
+    "key": "DamageChangeElement4",
+    "names": {
+     "en": "Aero DMG Bonus",
+     "zh-tw": "氣動傷害加成",
+     "zh-cn": "气动伤害加成",
+     "ja": "気動ダメージアップ",
+     "ko": "기류 피해 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020024,
+     "names": {
+      "en": "Flawless Phlogiston",
+      "zh-tw": "高純晶化燃素",
+      "zh-cn": "高纯晶化燃素",
+      "ja": "純粋結晶燃素",
+      "ko": "고순도 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020024,
+     "names": {
+      "en": "Flawless Phlogiston",
+      "zh-tw": "高純晶化燃素",
+      "zh-cn": "高纯晶化燃素",
+      "ja": "純粋結晶燃素",
+      "ko": "고순도 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020024,
+     "names": {
+      "en": "Flawless Phlogiston",
+      "zh-tw": "高純晶化燃素",
+      "zh-cn": "高纯晶化燃素",
+      "ja": "純粋結晶燃素",
+      "ko": "고순도 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Aero DMG Bonus+",
+    "zh-tw": "氣動傷害加成提升",
+    "zh-cn": "气动伤害加成提升",
+    "ja": "気動ダメージアップ",
+    "ko": "기류 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Aero DMG Bonus increased by 4.20%.",
+    "zh-tw": "氣動傷害加成提升4.20%",
+    "zh-cn": "气动伤害加成提升4.20%",
+    "ja": "気動ダメージ4.20%アップ",
+    "ko": "기류 피해 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 25,
+    "key": "DamageChangeElement4",
+    "names": {
+     "en": "Aero DMG Bonus",
+     "zh-tw": "氣動傷害加成",
+     "zh-cn": "气动伤害加成",
+     "ja": "気動ダメージアップ",
+     "ko": "기류 피해 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020024,
+     "names": {
+      "en": "Flawless Phlogiston",
+      "zh-tw": "高純晶化燃素",
+      "zh-cn": "高纯晶化燃素",
+      "ja": "純粋結晶燃素",
+      "ko": "고순도 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100024,
+     "names": {
+      "en": "FF Howler Core",
+      "zh-tw": "全頻嘯叫聲核",
+      "zh-cn": "全频啸叫声核",
+      "ja": "広域・叫び音核",
+      "ko": "전주파수 포효 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Trickster's Opening Show",
+    "zh-tw": "惡作劇開場",
+    "zh-cn": "恶作剧开场",
+    "ja": "最初のイタズラ",
+    "ko": "장난의 시작"
+   },
+   "text": {
+    "en": "The cooldown of Resonance Skill Shift Trick is reduced by 4s.",
+    "zh-tw": "共鳴技能移位戲法的冷卻時間減少4秒。",
+    "zh-cn": "共鸣技能移位戏法的冷却时间减少4秒。",
+    "ja": "共鳴スキル瞬間移動トリックのクールタイムが4秒減少。",
+    "ko": "공명 스킬 순간이동의 쿨타임이 4초 감소한다"
+   },
+   "materials": [
+    {
+     "id": 10001403,
+     "names": {
+      "en": "Aalto's Waveband",
+      "zh-tw": "秋水的回音頻段",
+      "zh-cn": "秋水的回音频段",
+      "ja": "アールトの反響の周波帯",
+      "ko": "알토의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Mistweaver's Debut",
+    "zh-tw": "織霧首秀",
+    "zh-cn": "织雾首秀",
+    "ja": "霧の手品",
+    "ko": "안개 매직 쇼타임"
+   },
+   "text": {
+    "en": "\"Mist Avatar\" inherits 100% more HP from Aalto. When Aalto attacks targets taunted by the \"Mist Avatar(s)\", his ATK is increased by 15%.",
+    "zh-tw": "【霧化分身】繼承的生命值提升100%，秋水攻擊被分身嘲諷的目標時，攻擊提升15%。",
+    "zh-cn": "【雾化分身】继承的生命值提升100%，秋水攻击被分身嘲讽的目标时，攻击提升15%。",
+    "ja": "【霧のフェイク】が継承するHPが100%アップ。【霧のフェイク】に挑発された敵を攻撃する場合、アールトの攻撃力が15%アップ。",
+    "ko": "「안개 분신」이 계승한 HP 100% 증가, 알토가 분신에 의해 도발당한 목표를 공격할 경우 공격력이 15% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001403,
+     "names": {
+      "en": "Aalto's Waveband",
+      "zh-tw": "秋水的回音頻段",
+      "zh-cn": "秋水的回音频段",
+      "ja": "アールトの反響の周波帯",
+      "ko": "알토의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Hazey Transition",
+    "zh-tw": "霧化轉場",
+    "zh-cn": "雾化转场",
+    "ja": "転々とフェイドアウト",
+    "ko": "안개의 마법"
+   },
+   "text": {
+    "en": "When Aalto's Basic Attack or Mid-air Attack passes through the Mist, 2 more bullets will be generated, dealing 50% of the DMG of Basic Attack or Mid-air Attack.",
+    "zh-tw": "秋水的普攻或空中攻擊穿過【霧氣】時，會額外生成2顆子彈，共造成普攻或空中攻擊的50%傷害。",
+    "zh-cn": "秋水的普攻或空中攻击穿过【雾气】时，会额外生成2颗子弹，共造成普攻或空中攻击的50%伤害。",
+    "ja": "アールトの通常攻撃、または空中攻撃が【スパイラル】を通ると、弾を追加で2発生成し、通常攻撃、または空中攻撃の50%のダメージを与える。",
+    "ko": "알토의 일반 공격 또는 공중 공격이 「안개」를 통과할 때 2개의 총알이 추가로 생성되어 총 일반 공격 또는 공중 공격 피해량의 50%에 해당하는 피해를 입힌다"
+   },
+   "materials": [
+    {
+     "id": 10001403,
+     "names": {
+      "en": "Aalto's Waveband",
+      "zh-tw": "秋水的回音頻段",
+      "zh-cn": "秋水的回音频段",
+      "ja": "アールトの反響の周波帯",
+      "ko": "알토의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Blake Bloom for Finale",
+    "zh-tw": "終幕的黑花",
+    "zh-cn": "终幕的黑花",
+    "ja": "終幕の黒花",
+    "ko": "종막의 검은 꽃"
+   },
+   "text": {
+    "en": "The damage of Resonance Skill Mist Bullets is increased by 30%; Aalto receives 30% less DMG in his Forte Circuit Mistcloak Dash state.",
+    "zh-tw": "共鳴技能霧化子彈傷害提升30%，共鳴回路迷霧潜行狀態下秋水受到的傷害降低30%。",
+    "zh-cn": "共鸣技能雾化子弹伤害提升30%，共鸣回路迷雾潜行状态下秋水受到的伤害降低30%。",
+    "ja": "共鳴スキル霧弾丸のダメージが30%アップ、共鳴回路霧の潜行状態で受けるダメージが30%ダウン。",
+    "ko": "공명 스킬 안개탄의 피해가 30% 증가하며, 공명 회로 안개의 잠복 상태 하에 알토가 받은 피해가 30% 감소한다"
+   },
+   "materials": [
+    {
+     "id": 10001403,
+     "names": {
+      "en": "Aalto's Waveband",
+      "zh-tw": "秋水的回音頻段",
+      "zh-cn": "秋水的回音频段",
+      "ja": "アールトの反響の周波帯",
+      "ko": "알토의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "Applause of the Lost",
+    "zh-tw": "迷途者喝彩",
+    "zh-cn": "迷途者喝彩",
+    "ja": "迷いし者の喝采",
+    "ko": "미로의 갈채"
+   },
+   "text": {
+    "en": "In the Forte Circuit Mistcloak Dash state, Aalto's Aero DMG Bonus is increased by 25% for 6s.",
+    "zh-tw": "處於共鳴回路迷霧潜行時，秋水的氣動傷害加成提升25%，效果持續6秒。",
+    "zh-cn": "处于共鸣回路迷雾潜行时，秋水的气动伤害加成提升25%，效果持续6秒。",
+    "ja": "共鳴回路霧の潜行状態へ移行すると、アールトの与える気動ダメージが25%アップ、6秒間持続。",
+    "ko": "공명 회로 안개의 잠복 상태에 있을 시, 알토의 기류 피해 보너스가 25% 증가하며, 6초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001403,
+     "names": {
+      "en": "Aalto's Waveband",
+      "zh-tw": "秋水的回音頻段",
+      "zh-cn": "秋水的回音频段",
+      "ja": "アールトの反響の周波帯",
+      "ko": "알토의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "Broker's Secrets",
+    "zh-tw": "幕後賣家",
+    "zh-cn": "幕后卖家",
+    "ja": "舞台裏の商売人",
+    "ko": "엘리트 상인"
+   },
+   "text": {
+    "en": "Resonance Liberation Flower in the Mist now additionally increases Crit. Rate by 8%. When Aalto's Heavy Attack passes through the Gate of Quandary, the damage dealt is additionally increased by 50%.",
+    "zh-tw": "共鳴解放霧裡觀花的效果會使暴擊額外提升8%，秋水的重擊穿過【虛實之門】時，傷害額外提升50%。",
+    "zh-cn": "共鸣解放雾里观花的效果会使暴击额外提升8%，秋水的重击穿过【虚实之门】时，伤害额外提升50%。",
+    "ja": "共鳴解放霧中の花がクリティカル8%アップの効果を追加、重撃が【虚実の門】を通ると、ダメージがさらに50%アップ。",
+    "ko": "공명 해방 안개속의 꽃구경의 효과로 크리티컬이 추가로 8% 증가되며 알토의 강공격이 「허공의 문」을 통과할 시 피해가 추가로 50% 증가된다"
+   },
+   "materials": [
+    {
+     "id": 10001403,
+     "names": {
+      "en": "Aalto's Waveband",
+      "zh-tw": "秋水的回音頻段",
+      "zh-cn": "秋水的回音频段",
+      "ja": "アールトの反響の周波帯",
+      "ko": "알토의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1403,
+   "profile": {
+    "birthday": {
+     "en": "June 11th",
+     "zh-tw": "6月11日",
+     "zh-cn": "6月11日",
+     "ja": "6月11日",
+     "ko": "6월 11일"
+    },
+    "gender": {
+     "en": "Male",
+     "zh-tw": "男",
+     "zh-cn": "男",
+     "ja": "男",
+     "ko": "남성"
+    },
+    "birthplace": {
+     "en": "New Federation",
+     "zh-tw": "新聯邦",
+     "zh-cn": "新联邦",
+     "ja": "ネオユニオン",
+     "ko": "신 연방"
+    },
+    "affiliation": {
+     "en": "The Black Shores",
+     "zh-tw": "黑海岸",
+     "zh-cn": "黑海岸",
+     "ja": "ブラックショア",
+     "ko": "검은 해안"
+    },
+    "introduction": {
+     "en": "Aalto is an enigmatic Information Broker, known for his elusive nature and welcoming smile. Underneath the facade, he is closely affiliated with the Black Shores.\nRumor has it he'll provide any information at the right price.",
+     "zh-tw": "秋水，如大霧一般令人捉摸不透。\n在霧的一面，他是笑臉相迎的情報商人，而另一面又與黑海岸有千絲萬縷的聯繫。\n據說只要開出好價錢，就能從他手上買到稱心如意的情報。",
+     "zh-cn": "秋水，如大雾一般令人捉摸不透。\n在雾的一面，他是笑脸相迎的情报商人，而另一面又与黑海岸有千丝万缕的联系。\n据说只要开出好价钱，就能从他手上买到称心如意的情报。",
+     "ja": "ブラックショアと繋がり、いつもニコニコして霧のように掴みどころがない情報屋。対価さえ払えばどんな情報でも提供してくれる、という噂も。",
+     "ko": "알토는 마치 변덕스러운 안개처럼 종잡을 수 없다.\n평소에 그는 웃는 얼굴로 손님을 맞이하는 정보 상인이지만, 사실 검은 해안과 긴밀히 연결되어 있다.\n후하게 값을 지불하여 그와 거래하면 원하는 정보를 살 수 있다고 한다"
+    },
+    "resonanceAbility": {
+     "en": "Mistcloak Strike",
+     "zh-tw": "隱霧迷蹤",
+     "zh-cn": "隐雾迷踪",
+     "ja": "霧に潜む迷走",
+     "ko": "안갯속의 미로"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Evaluation Basis: [Resonance Assessment 1617-G]\n\nAccording to Resonator Aalto's reports, there was a rare occurrence of heavy fog on the day of his birth. Aalto's Tacet Mark is located on the left side of his neck. Other than gaining the ability to briefly transform into a mist-like form, no significant physical changes have been observed in Aalto's body after his Awakening.\n\nResonator Aalto excels in the art of camouflage and transformation, often assuming an elusive and fluctuating physical state, akin to the characteristics of mist. Further tests conducted to ascertain the properties of the mist he conjures yielded inconclusive results.\n\nThe Resonance Spectrum Pattern of Aalto matches our known Spectrum Patterns of fog. Strong Syntony Reactions have been observed during testing, confirming the connection between fog and Aalto's Awakening.\nAdditionally, analysis of test samples has revealed a non-convergent Rabelle's Curve with a noticeable periodic waveform, which classifies Aalto as a Congenital Resonator.\n\n\nResearcher's Annotation: As stated in the report, this Resonator is cunning and a master of disguises, thus rendering the credibility of his recounts questionable.\n\nAnnotation to the annotation: As a broker honoring integrity. I, Aalto, solemnly swear that the recount I presented is 100% truth. Nothing more, nothing less.",
+     "zh-tw": "鑒定依據：【頻譜檢驗報告RA1617-G】\n主訴出生當日為多年未遇的大霧天氣，推測與之有關。\n對象聲痕位於頸部左側，共鳴後身體表徵未產生明顯變化，但本人可短暫化為霧氣形態。\n對象善偽裝變化，常呈現飄忽不定狀態，與霧氣有相似特性。測試結論：較難定性。\n\n共鳴頻譜檢驗圖與已知霧氣頻率波動區間接近，測試有較強的諧振反應，共鳴源確認為霧氣。\n受試樣本拉貝爾曲線不具收斂性，具有顯著週期性特徵，檢測結果判斷為先天型共鳴者\n\n研究員的備註：正如上述報告所言，對象圓滑善偽裝，故自述內容可信度有待考量。\n備註旁的備註：生意人最講究誠實，秋水本人作證，自述內容真實性100%。",
+     "zh-cn": "鉴定依据：【频谱检验报告RA1617-G】\n主诉出生当日为多年未遇的大雾天气，推测与之有关。\n对象声痕位于颈部左侧，共鸣后身体表征未产生明显变化，但本人可短暂化为雾气形态。\n对象善伪装变化，常呈现飘忽不定状态，与雾气有相似特性。测试结论：较难定性。\n\n共鸣频谱检验图与已知雾气频率波动区间接近，测试有较强的谐振反应，共鸣源确认为雾气。\n受试样本拉贝尔曲线不具收敛性，具有显著周期性特征，检测结果判断为先天型共鸣者\n\n研究员的备注：正如上述报告所言，对象圆滑善伪装，故自述内容可信度有待考量。\n备注旁的备注：生意人最讲究诚实，秋水本人作证，自述内容真实性100%。",
+     "ja": "測定材料：【周波数スペクトル報告RA1617-G】\n出生日が激しい濃霧の日であることが、被検体の能力に一定の関連性があると推測される。\n音痕は頚部左側にあり、共鳴後、恒常的な身体の変異は生じていないが、身を霧に変える能力を得た。\n変化を巧みに操り、自身の状態を偽装する。常に不定の状態を有しており、霧の性質と酷似している。結論：安定させることは困難。\n共鳴周波数スペクトルは既知の霧の周波数変動範囲に近い。テストでは強い共振現象を観測し、共鳴源は霧であることが確認された。\nラベル曲線に収束がなく、明らかな周期性の特徴を示す。検査結果から先天型共鳴者と判断する。\n\n\n研究員のコメント：上記の報告に記載されているように、被検体は変化によって状態を偽装する。従って、自己申告の信憑性は検討する必要がある。\nコメントへのコメント：商売人は誠実さが命だ。自己申告の内容は100％真実、このアールト本人が証言するよ。",
+     "ko": "감정 결과: 「공명 리포트 RA1617-G」\n대상의 말에 따르면 출생 당일 수년 동안 보지 못한 짙은 안개가 끼었으며 그 안개와 관련이 있을 것으로 추정된다.\n대상의 성흔은 목 왼쪽에 있으며 공명 후 신체 특성에는 큰 변화가 없지만 일시적으로 안개 형태로 변할 수 있다.\n대상은 위장 변화를 잘하지만 종종 불안정한 상태를 나타내며 안개와 유사한 특성을 가지고 있다. 테스트 결론: 성질을 단정하기가 어렵다.\n\n공명 스펙트럼 테스트 그래프는 알려진 안개 주파수 변동 범위에 가깝고 테스트 시 강력한 공진 반응을 가지며 공명 기원은 안개로 확인된다.\n라벨 곡선 그래프 그래프에 수렴성이 없고 주기성이 뚜렷한 것으로 보아 선천성 공명자로 판단된다.\n\n연구원의 메모: 위의 리포트에 언급한 바와 같이 대상의 성격이 둥글둥글하며 위장 실력이 뛰어나 자체 진술 내용의 신빙성을 따져봐야 한다.\n메모 옆의 메모: 정보 상인은 정직함을 가장 중요시는 바 알토 본인의 증언과 자술 내용의 진실성 확률은 100%로 판단된다"
+    },
+    "overclockDiagnosticReport": {
+     "en": "Resonator Aalto's waveform graph shows stable elliptical fluctuations in the Time Domain with no abnormal patterns. Upon examination, all results fall within normal parameters.\n\nResonant Criticality: Medium. Resonator Aalto's frequency displays high stability with a low risk of Overclocking.\n\nResonator Aalto disappeared halfway through the Overclock diagnosis, thus no Overclocking history records were obtained.",
+     "zh-tw": "波形檢驗圖呈橢圓形波動，時域表示穩定，未見異常波形。檢測結果判斷為正常階段，無超頻風險。\n診斷結果：超頻臨界值中等，穩定性較高，超頻風險較低。\n對象中途消失，暫未獲取超頻史記錄。",
+     "zh-cn": "波形检验图呈椭圆形波动，时域表示稳定，未见异常波形。检测结果判断为正常阶段，无超频风险。\n诊断结果：超频临界值中等，稳定性较高，超频风险较低。\n对象中途消失，暂未获取超频史记录。",
+     "ja": "波形は楕円状、時間領域表示は安定。異常波形なし。検査結果：正常、オーバークロックのリスクなし。\n診断結果：オーバークロック域は正常、安定性が高い、オーバークロック可能性は「低い」。\nただし、検査中に被検体が姿を消したため、オーバークロック歴の取得に失敗した。",
+     "ko": "파형 테스트 그래프는 타원형 파동을 나타내며, 시간 영역은 안정적이며 비정상적인 파형은 보이지 않는다. 테스트 결과를 보면 오버클럭 위험이 없는 정상 단계로 판단된다.\n진단 결과: 오버클럭 임계치는 중간이며 안정성이 높아 오버클럭 위험이 비교적 낮다.\n대상이 진단 과정 중간에 사라지며 오버클럭에 관한 기록은 파악하지 못하였다."
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Liang DaWei",
+      "zh-tw": "梁達偉",
+      "zh-cn": "梁达伟",
+      "ja": "Liang DaWei",
+      "ko": "Liang DaWei"
+     },
+     "ja": {
+      "en": "Iwasaki Ryota",
+      "zh-tw": "岩崎諒太",
+      "zh-cn": "岩崎谅太",
+      "ja": "岩崎諒太",
+      "ko": "Iwasaki Ryota"
+     },
+     "ko": {
+      "en": "Im Chae Bin",
+      "zh-tw": "Im Chae Bin",
+      "zh-cn": "Im Chae Bin",
+      "ja": "Im Chae Bin",
+      "ko": "임채빈"
+     },
+     "en": {
+      "en": "James Day",
+      "zh-tw": "James Day",
+      "zh-cn": "James Day",
+      "ja": "James Day",
+      "ko": "James Day"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 140301,
+     "title": {
+      "en": "A Bad Deal",
+      "zh-tw": "賠本買賣",
+      "zh-cn": "赔本买卖",
+      "ja": "損する商売",
+      "ko": "밑지는 장사"
+     },
+     "text": {
+      "en": "A bad deal.\n\nOr so it seemed.\n\nOne day, Aalto became known for the intel he had on some ancient treasure. From naughty children to old men in their sixties, many wanted to buy that intel from him, but he politely turned down every offer.\n\n\"Hey, little one. Better not spend your allowance on this. Let's get you home.\"\n\n\"Sorry, gramps. I don't accept retirement funds.\"\n\nThese people all assumed they didn't offer enough to pique Aalto's interest, but actually, he was simply waiting for the right buyer.\n\nThen, one day, that very buyer finally appeared, cloaked in layers. The man struck the deal with Aalto at a shockingly low price. Others were baffled by Aalto's willingness to accept such a bad offer.\n\nDays later, an electronic display in the New Federation police department office broadcasted the latest news: the long-sought theft ring had finally been caught.\n\nA cloud of mist crept into the police chief's office, obscuring the display.\n\n\"Enough TV. It's time to settle our deal.\"\n\nThe chief slammed a folder of files onto the desk, along with a suitcase filled with Credits.\n\n\"That's quite a trick you pulled off back there. Tell me, Mr. Aalto, how were you so sure they'd take the bait? Touting valuable intel about the legendary treasure in broad daylight, weren't you worried about catching their suspicion?\"\n\n\"Don't underestimate cash-chasing gamblers. They'll risk it all, even their lives. Profit is worth any danger to them.\"\n\nThe police chief pushed the files and suitcase towards Aalto.\n\n\"Here's your payment, and the list of names you requested. Pleasure doing business.\"\n\n\"Same to you.\"\n\nAalto opened the suitcase, took out a single piece of Shell Credit, and flipped it into the air. Before the Credit could touch the ground, he had already transformed into mist, vanishing from sight.",
+      "zh-tw": "這是一次賠本買賣。\n至少表面上是這樣。\n\n想要買到秋水手中古代秘寶情報的人很多，下至毛頭小孩，上至六旬老人紛紛前來報價。\n「小朋友，壓歲錢不是這麼用的，回家去吧。」\n「您這養老的錢，我不能收。」\n客人們都以為是自己給出的價格不如秋水心意，其實秋水只是在等人。\n直到有天，他等到了那位客人。一位包裹嚴實的客人以令人乍舌的低價拿到了這個情報。\n客人們紛紛感歎，秋水糊塗，怎麼還做虧本買賣。\n數日後，新聯邦警局的電子屏上正在播報城內熱點新聞，追捕多年的盜竊組織正式緝拿歸案。\n一團霧氣溜進局長的辦公室內，遮蔽了電子屏的畫面。\n「別看了，該結算我們的交易了。」\n局長將一沓文件扔到桌上，還有一個裝滿酬金的手提箱。\n「這招請君入甕一網打盡真是妙。但秋水先生，我很好奇，你怎麼斷定他們一定會找上門呢？大張旗鼓兜售假的秘寶情報，不擔心他們懷疑嗎？」\n「局長先生太小看追逐利益的賭徒了，為了利益，連命都可以捨棄，何況只是冒點風險呢？」\n局長將手提箱和文件往秋水面前一推。\n「秋水先生，這是說好的報酬，和你要的名單。合作愉快。」\n「合作愉快。」\n秋水從箱子中取出一枚酬金，輕輕拋起，待酬金落下，秋水已化作一團霧氣漸漸消散。",
+      "zh-cn": "这是一次赔本买卖。\n至少表面上是这样。\n\n想要买到秋水手中古代秘宝情报的人很多，下至毛头小孩，上至六旬老人纷纷前来报价。\n“小朋友，压岁钱不是这么用的，回家去吧。”\n“您这养老的钱，我不能收。”\n客人们都以为是自己给出的价格不如秋水心意，其实秋水只是在等人。\n直到有天，他等到了那位客人。一位包裹严实的客人以令人乍舌的低价拿到了这个情报。\n客人们纷纷感叹，秋水糊涂，怎么还做亏本买卖。\n数日后，新联邦警局的电子屏上正在播报城内热点新闻，追捕多年的盗窃组织正式缉拿归案。\n一团雾气溜进局长的办公室内，遮蔽了电子屏的画面。\n“别看了，该结算我们的交易了。”\n局长将一沓文件扔到桌上，还有一个装满酬金的手提箱。\n“这招请君入瓮一网打尽真是妙。但秋水先生，我很好奇，你怎么断定他们一定会找上门呢？大张旗鼓兜售假的秘宝情报，不担心他们怀疑吗？”\n“局长先生太小看追逐利益的赌徒了，为了利益，连命都可以舍弃，何况只是冒点风险呢？”\n局长将手提箱和文件往秋水面前一推。\n“秋水先生，这是说好的报酬，和你要的名单。合作愉快。”\n“合作愉快。”\n秋水从箱子中取出一枚酬金，轻轻抛起，待酬金落下，秋水已化作一团雾气渐渐消散。",
+      "ja": "損ばかりする商売だった。\n少なくとも、表向きには、な。\n\n青二才から還暦を迎えたお年寄りまで、アールトが持っている古代の秘宝に関する情報を手に入れたい人が行列をなしている。\n「若いお客さんよ、お年玉の使い道はここじゃないでしょ。さあ、帰った帰った」\n「大切な老後資金でしょう。さすがに受け取れませんよ」\nみんな、てっきりと自分たちの出した値段がアールトの要求を下回ったと思い込んでいるが、実はそうではない。アールトはただある客の訪れを待っているのだった。\nある日、肌の一点も露出させず、厳重に長丈の衣装で身を包んだ客が訪れ、驚くほどの安値でその情報を買い取った。\nその知らせに他の客は皆揃って「あのアールトでもこういう損する商売をするとはな…」と嘆くばかりだったという。\n数日後、ネオユニオン警察署の電子画面には「何年も警察が追いかけていた窃盗組織が逮捕された」という町の特報ニュースが映し出されていた。\n署長室に霧が流れこみ、そのニュースを遮る。\n「何時まで見るおつもりで？さ、会計の時間ですよ」\n署長は机の上に、報酬金が詰まったスーツケースと一冊の書類を放り投げた。\n「『キング』に対する罠を用意したのはいい手だが、気になることが一つだけある。アールト君、なぜその罠に獲物がかかると確信できた？ 秘宝の情報があるって嘘を散々周りに拡散したこと、その信憑性を疑われる可能性だってあっただろう？」\n「署長さんはギャンブラーたちを甘く見てるんじゃない？やつらは利益の亡者だ、儲けのためならリスクを負うことなど屁でもない、命をかけたって安いぐらいだ」\n署長はスーツケースと書類をアールトの方へ押し付けた。\n「アールト君、これが約束された報酬とご希望の名簿リストだ。受け取りたまえ」\n「どうも、これからも引き続きご愛顧を」\nアールトはスーツケースから報酬のコインを1枚取り出し、天井に向かって投げた。コインが落ちた時、霧はすでに消えていた。",
+      "ko": "이것은 밑지는 장사다.\n적어도 겉으로는 그렇다.\n\n알토가 가지고 있는 고대 보물 정보는 남녀노소를 불문하고 모두가 탐냈으며, 사람들은 이 정보를 사려고 끊임없이 알토를 찾아와 흥정했다.\n\"꼬마야, 세뱃돈은 이렇게 쓰는 게 아니니 집에 가렴\"\n\"노후 자금은 받지 않아요\"\n손님들은 자기가 부른 가격이 알토의 마음에 차지 않는다고 생각했지만 사실 알토는 적임자를 기다리는 것이었다.\n알토는 그 손님이 오는 날까지 기다렸다.\n무거운 짐을 지고 온 한 손님이 말도 안 되는 헐값에 이 정보를 입수했다.\n손님들은 알토가 웬일로 손해보는 장사를 한다며 깜짝 놀랐다.\n며칠 후 신연방의 전광판에는 수년간 추적해 온 절도 조직이 정식으로 검거되었다는 성내의 핫이슈가 방송되었다.\n안개가 국장 집무실에 퍼지며 전광판 화면을 가렸다.\n\"그만 보고 우리의 거래에 대한 결제부터 해줬으면 좋겠는데요?\"\n국장은 서류 뭉치를 책상 위에 던졌고 책상 위에는 사례금이 가득 든 여행 가방이 있었다.\n\"무리를 짓게 하여 일망타진하는 수법은 참 기발했네. 그런데 알토, 그들이 반드시 찾아올 거라고 어떻게 확신한 거지? 가짜 보물 정보를 대대적으로 판매하면 그들이 의심하지 않을까라는 걱정은 되지 않았나?\"\n\"이익을 쫓는 도박꾼의 습성을 잘 모르시네요, 그들은 이익을 위해서라면 목숨까지 버릴 수 있는 녀석들인데, 위험하다고 포기할까요?\"\n국장은 여행 가방과 서류를 알토 앞에 내민다.\n\"알토, 이건 약속한 보수와 자네가 원하는 명단이네, 앞으로도 잘 부탁하네\"\n\"잘 해봅시다\"\n알토는 가방에서 사례금 한 장을 꺼내 가볍게 던졌고, 사례금이 바닥에 떨어지는 순간 알토는 이미 안개가 되어 서서히 사라졌다"
+     }
+    },
+    {
+     "id": 140302,
+     "title": {
+      "en": "A Fair Exchange",
+      "zh-tw": "公平交易",
+      "zh-cn": "公平交易",
+      "ja": "公正取引",
+      "ko": "공정한 거래"
+     },
+     "text": {
+      "en": "A fair exchange.\n\nUnder Aalto's rules.\n\nAccording to Aalto, every customer is equal. Be it a high-ranking official, an aristocrat, a commoner on city streets, or an Exile shunned by society, they are no different. Aalto never categorizes his customers into ranks — no high and low; no rich and poor. Treating every customer equally has always been his unwavering principle.\n\nYet, there would always be those who try to test his limit.\n\n\"Aalto, right? You're comin' with us.\"\n\nAalto sensed the ill intention behind the visitor's approach, but he put on a welcoming smile as usual.\n\n\"Aww... Sorry, pal, but that's a no-can-do. This customer right here was in line first.\"\n\nSuddenly, the other client was shoved aside as the thugs barged in, causing chaos and panic in the crowded room. The other patrons all fled, fearful of injury.\n\nAalto quickly came to the victim's aid, guiding them to safety with a gentle hand. With a calm demeanor, he righted a toppled chair and casually draped an arm around the agitated thug's shoulder.\n\n\"Listen, buddy, everything has its rules. I've got mine written down right here, see? 'First come, first served. No pushing or shoving.' What am I supposed to do with you breaking two rules in one go?\"\n\nThe thug shook his arm off, \"If our boss wants to see someone, he gets what he wants. That's the rule we go by.\"\n\nMist obscured the crowd as Aalto's words ended. He swiftly incited chaos, causing the thugs to turn on each other in panic.\n\n\"Oops, my bad. I forgot to mention another rule: 'No hustling deals.' Let your boss know not to break any rules next time. Can't do business without them.\"\n\nWith their tails tucked between their legs, the thugs fled, leaving Aalto to return to his usual welcoming smile.\n\n\"Alrighty then! Let's pick up where we left off. What was it you wanted to inquire about again, good sir?\"",
+      "zh-tw": "這是一次公平交易。\n在秋水的規則之下。\n\n無論是身居高位的達官貴族，還是市井街頭的尋常百姓，又或者是萬人唾棄的流放之人，在秋水眼中，只是普通客戶而已。\n客戶不分高低貴賤，三六九等。平等對待每一位客戶，是秋水的原則。\n只是這份原則，總是會受到某些不守規矩之人的挑戰。\n「喂！你就是秋水吧？跟我們走一趟。」\n秋水深知來者不善，卻像往常一樣掛上笑容。\n「嘶……這個要求有點難辦啊，旁邊這位客人先來的。」\n只見領頭那人將秋水所指的客人一腳踹開，嚷嚷著這樣就沒其他客人了。\n秋水將摔倒的客人送到安全位置，又慢悠悠將倒下的椅子扶正，一手搭在那人的肩膀上。\n「這位客人，凡事都要講規矩，瞧這寫著呢！有序排隊，不能動粗，你一下就壞了兩條規矩該怎麼辦？」\n那人甩開秋水，兇神惡煞宣稱自家老闆要見誰，誰就得乖乖聽話，這就是規矩。\n一時間霧氣彌漫，遮蔽了眾人視線，秋水借著迷霧的掩護在那群人中製造混亂，引得他們互相攻擊。\n「抱歉抱歉，剛才忘了說，還有第三條規矩，不能強買強賣。回去告訴你們老闆，下次別再壞了規矩，不然生意都沒得做。」\n待那群人灰溜溜離開後，秋水又換上往常的迎客專屬笑臉。\n「這位客人，我們繼續，剛才你說想打聽什麼來著？」",
+      "zh-cn": "这是一次公平交易。\n在秋水的规则之下。\n\n无论是身居高位的达官贵族，还是市井街头的寻常百姓，又或者是万人唾弃的流放之人，在秋水眼中，只是普通客户而已。\n客户不分高低贵贱，三六九等。平等对待每一位客户，是秋水的原则。\n只是这份原则，总是会受到某些不守规矩之人的挑战。\n“喂！你就是秋水吧？跟我们走一趟。”\n秋水深知来者不善，却像往常一样挂上笑容。\n“嘶……这个要求有点难办啊，旁边这位客人先来的。”\n只见领头那人将秋水所指的客人一脚踹开，嚷嚷着这样就没其他客人了。\n秋水将摔倒的客人送到安全位置，又慢悠悠将倒下的椅子扶正，一手搭在那人的肩膀上。\n“这位客人，凡事都要讲规矩，瞧这写着呢！有序排队，不能动粗，你一下就坏了两条规矩该怎么办？”\n那人甩开秋水，凶神恶煞宣称自家老板要见谁，谁就得乖乖听话，这就是规矩。\n一时间雾气弥漫，遮蔽了众人视线，秋水借着迷雾的掩护在那群人中制造混乱，引得他们互相攻击。\n“抱歉抱歉，刚才忘了说，还有第三条规矩，不能强买强卖。回去告诉你们老板，下次别再坏了规矩，不然生意都没得做。“\n待那群人灰溜溜离开后，秋水又换上往常的迎客专属笑脸。\n“这位客人，我们继续，刚才你说想打听什么来着？”",
+      "ja": "公正かつ公平な取引だった。\nただし、アールトのルールを守ることが大前提。\n\n高位の官僚や貴族、普通の暮らしをする庶民、万人に忌み嫌われる追放者、アールトの目には誰であれ皆一様に「客」だ。\n客の格付けは決してしない。 すべての客を平等に扱うのがアールトの原則だ。\nしかし、それを破ろうとする無粋な者は、必ず現れる。\n「おい！ あんたがアールトか？今すぐついて来い」\nアールトはそんな不逞の輩にも、いつものように笑顔を見せた。\n「えっと…お客さん、そのご要望に添いかねます。まだこちらのお客さんの対応中ですので」\nリーダーの男がその客を蹴飛ばし、「どうやらそいつの用事は済んだみたいだな」と叫んだ。\nアールトが倒れた客を安全な場所に移動させ、倒れた椅子をゆっくりと戻すと、その男の肩に手を置いた。\n「お客さん、世の中にはルールってものがあります。ここにも書いてありますよ！順番を守ること、それに乱暴行為は禁止。お客さんはすでに2つ破っております。これは困りましたね」\n男はアールトの手を振り払い、凶悪な表情で叫んだ。「うちのボスがルールだ。てめえがルールを守る側なんだよ！」\n突然、霧が部屋を満たし、男たちの視界を奪った。アールトは霧を利用して混乱を引き起こし、味方同士で殴り合わせように仕向けた。\n「ごめんごめん、さっき言い忘れましたけど、3つ目のルールがありました、うちは力ずくでの取引は一切受け付けません。ボスとやらに、『今度ルールを破ったら、金輪際君とは商売をしない』とお伝えください」\n男たちが尻尾を巻いて立ち去った後、アールトの表情はいつもの笑顔に戻った。\n「お客さん、続けましょう。さっき、何をお聞きになりたいとおっしゃいましたか？」",
+      "ko": "이것은 공정한 거래다\n알토의 규칙 아래서는 그렇다.\n\n높은 지위에 있는 고관이든 귀족이든, 상인 거리의 평범한 사람이든, 만인이 싫어하는 추방된 사람이든, 알토의 눈에는 모두가 그저 평범한 고객일 뿐이다.\n고객의 등급이 높고 낮음을 가리지 않는다.\n모든 고객을 평등하게 대하는 것이 알토의 원칙이다.\n다만 이 원칙은 규칙을 지키지 않는 사람들의 도전을 받을 수 있다.\n\"야! 네가 알토지? 우리랑 같이 가줘야겠어\"\n고객의 의도가 나쁘다는 것을 잘 알면서도 알토는 늘 그렇듯 웃음을 머금고 있다.\n\"흠... 이 요구는 좀 어렵겠는데? 옆에 손님이 먼저 오셨거든\"\n그는 알토가 가리키는 손님을 발로 걷어차고 큰 소리를 내며 \"이러면 손님이 없군\"이라고 말한다.\n알토는 넘어진 손님을 안전한 곳으로 데려다주고, 느릿느릿하게 쓰러진 의자를 바로 세워 한 손을 그의 어깨에 걸친다.\n\"손님, 매사에 규칙을 잘 지켜야 하지 않을까? 질서 정연하게 줄을 서서 기다리지 못할 망정 이렇게 거칠게 굴다니, 갑자기 두 가지 규칙을 어기면 어떻게 해야할까?\n그 사람은 알토를 뿌리치더니, 사나운 모습으로 \"우리 두목이 만나고 싶어하면 그게 누구든 만나야한다.\" 이것이야 말로 규칙이다. 라고 말한다.\n순식간에 안개가 자욱하게 끼며 사람들의 시선을 가렸고, 알토는 안개의 엄호를 받으며 그 무리들 사이에서 혼란을 일으켜, 서로를 공격하게 만들었다.\n\"아, 미안미안, 세번째 규칙을 말하는 걸 잊어버렸네. 매매를 강요해서는 안된다. 돌아가서 자네들 두목에게 전해. 다음부터는 규칙을 어기지 말라고, 이러면 내가 장사를 할 수가 없잖아?\"\n그 무리들이 도망가자 알토는 다시 평소의 모습으로 웃으며 손님들을 맞이한다.\n\"손님, 계속하시죠. 아까 뭘 듣고 싶다고 하셨죠?\""
+     }
+    },
+    {
+     "id": 140303,
+     "title": {
+      "en": "A Perfect Duo",
+      "zh-tw": "最佳拍檔",
+      "zh-cn": "最佳拍档",
+      "ja": "最強コンビ",
+      "ko": "최고의 파트너"
+     },
+     "text": {
+      "en": "A perfect duo.\n\nThat's how they dub themselves.\n\nWhenever Aalto the information broker is brought up, people can't help but think of that little girl with pink ponytails. The two are almost inseparable, and their presence brings a burst of noise wherever they go.\n\nOutside a heavily guarded building, a man in sunglasses leaned casually against the wall, while the little girl next to him used her hands as binoculars to scan the area.\n\n\"See the target? The one we're after.\"\n\n\"Yuppers! Target sighted. Encore will get it done real quick, as long as Aalto doesn't drag behind me!\"\n\n\"Aw. Encore, you broke my heart. My plan is flawle—\"\n\nBefore he could finish, Encore had already dashed out with Cloudy and Cosmos, leaving Aalto's words hanging in the air.\n\nIn the distance, Aalto could see Encore talking to the guard, making big gestures in the air, and occasionally pointing at him.\n\nWhen Aalto got there, the guard let him in and patted his shoulder. He looked sympathetic.\n\n\"Buddy, must be hard raising your daughter alone all these years.\"\n\nAalto simply nodded along in silent camaraderie. He took Encore inside the building without encountering any problems.\n\n\"Why do people always believe your stories, Aalto? They all sound so fake!\"\n\n\"You see, my stories are tailor-made for each situation.\"\n\n\"What's that supposed to mean?\"\n\n\"He's a single dad. He'd find that heartbreaking family tale you told super relatable. Also, what do you mean my stories are fake? \"\n\nCloudy and Cosmos jumped onto Encore's shoulders and sang a chorus of \"Baa, baa baa.\"\n\n\"Look! The Woolies think they sound super fake, too.\"\n\n\"Well, fake or not, they got the job done just fine. Alright, here comes the real deal. Time to bring out your A game.\"\n\n\"Woolies Adventure time. Let's do this!\"",
+      "zh-tw": "這是一對最佳拍檔。\n當然是兩人自封的。\n\n說起情報商秋水，客人們印象深刻的還有那位粉色雙馬尾的小女孩，兩人總是結伴而行吵鬧不休。\n某戒備森嚴的建築外，戴墨鏡的男人倚靠在牆邊，旁邊的小女孩將兩只手圈成圓型當作望遠鏡專注地看著前方。\n「看見了嗎？那個人。」\n「嗯嗯，鎖定目標。只要秋水不拖後腿，安可就能順利完成任務。」\n「安可，你這樣說，我太傷心了。我的計畫可是……」\n話音未落，安可就帶著黑白羊咩跑開，把秋水那句「天衣無縫」遠遠甩在身後。\n只見遠處的安可對著守衛比比劃劃，不時還指向秋水的方向。等秋水趕到時，守衛沉重地拍了拍秋水的肩膀，打開了大門。\n「哥們兒，這麼多年你一個人帶孩子真不容易。」\n秋水極其配合地點了點頭，帶著安可順利進入建築內部。\n「秋水，為什麼你編的故事這麼假，每次大人們都會相信呢？」\n「故事，是要講給特定的人聽的。」\n「什麼意思？」\n「門衛大叔是個單親爸爸，聽你賣慘肯定會有共鳴啦。還有，我的故事哪裡假了？」\n黑白羊咩跳到安可肩頭，齊聲道：「咩咩咩。」\n「羊咩也覺得很假喔。」\n「假不假不重要，達到目的就好。好了，接下才是真正的任務，要認真了。」\n「黑白羊咩探索遊戲，開始！」",
+      "zh-cn": "这是一对最佳拍档。\n当然是两人自封的。\n\n说起情报商秋水，客人们印象深刻的还有那位粉色双马尾的小女孩，两人总是结伴而行吵闹不休。\n某戒备森严的建筑外，戴墨镜的男人倚靠在墙边，旁边的小女孩将两只手圈成圆型当作望远镜专注地看着前方。\n“看见了吗？那个人。”\n“嗯嗯，锁定目标。只要秋水不拖后腿，安可就能顺利完成任务。”\n“安可，你这样说，我太伤心了。我的计划可是……”\n话音未落，安可就带着黑白羊咩跑开，把秋水那句“天衣无缝”远远甩在身后。\n只见远处的安可对着守卫比比划划，不时还指向秋水的方向。等秋水赶到时，守卫沉重地拍了拍秋水的肩膀，打开了大门。\n“哥们儿，这么多年你一个人带孩子真不容易。”\n秋水极其配合地点了点头，带着安可顺利进入建筑内部。\n“秋水，为什么你编的故事这么假，每次大人们都会相信呢？”\n“故事，是要讲给特定的人听的。”\n“什么意思？”\n“门卫大叔是个单亲爸爸，听你卖惨肯定会有共鸣啦。还有，我的故事哪里假了？“\n黑白羊咩跳到安可肩头，齐声道：“咩咩咩。”\n“羊咩也觉得很假哦。”\n“假不假不重要，达到目的就好。好了，接下才是真正的任务，要认真了。”\n“黑白羊咩探索游戏，开始！”",
+      "ja": "二人は、最強コンビ。\nもちろん、自称である。\n\n情報屋のアールトといえば、いつも大騒ぎしながら一緒に行動しているピンク色のツインテールをしたあの少女が欠かせない。\nある厳重な警備が施された建物の外。サングラスをかけた男が壁にもたれかかる隣で、同行の少女が手で輪を作り、それを通じてじっと前方を見ていた。\n「見えた？例のターゲット」\n「うん、確認できた。アールトが足を引っ張らなければ、アンコひとりでもこんな任務、簡単なのに」\n「アンコ、そんなこと言われると俺、悲しいな。…で、俺の計画はだな…」\n話の途中で、アンコはメェーちゃんを連れて走り去った。それに伴い、アールトの「これだから、若さってやつは……」というため息は空気に散った。\nあっという間に入り口に着いたアンコ。彼女は衛兵にアールトを指さしながら手真似を交えて事情を説明し始めた。説明が終わる頃にアールトが2人の目の前に現れると、衛兵はアールトの肩を力を叩き、ゲートを開けてくれた。\n「兄ちゃん、何年もひとりで子供を育てるのは大変だよな」\nアールトはそれにうなずき、2人は何の疑いを抱かれることなく建物の中に足を踏み入れた。\n「どうして毎回毎回、大の大人がアールトの胡散臭い作り話を信じちゃうんだろう？」\n「話ってのは、相手に合わせて調整するものなんだよ」\n「どういうこと？」\n「門番のおじさんはシングルファーザーだ。アンコが自分の不幸を語ってやれば、間違いなく心に響くだろう。あと、俺の自信作は胡散臭くなんてありません」\n2匹のメェーちゃんがアンコの肩に飛び乗り、声をそろえて「メェー」と鳴った。\n「メェーちゃんも胡散臭いって」\n「そこはどうでもいいの、目的さえ達成できればいいの。…よし、こっからが本番だぞ、真面目にいけ！」\n「白黒メェーちゃんの大冒険、始まるよー！」",
+      "ko": "두 사람은 한 쌍의 베스트 파트너이다.\n두 사람은 서로를 그렇게 부른다.\n\n정보 상인 알토의 옆에는 늘 핑크색 양갈래 머리의 여자아이가 있었다. 두 사람은 늘 짝을 지어 다니며 티격태격했다.\n경비가 삼엄한 건물 밖, 선글라스를 낀 남자가 벽에 기대어 서 있고, 옆에 있던 소녀는 두 손을 동그랗게 말아 망원경 모양처럼 만들어 앞을 바라보고 있었다.\n\"봤어? 저 사람\"\n\"응 봤어! 목표물 탐지 완료. 알토만 발목을 잡지 않으면 앙코는 순조롭게 임무를 완수할 수 있어\"\n\"앙코, 그렇게 말하면 알토의 마음이 아프다고. 내 계획은...\"\n말이 채 끝나기도 전에 앙코는 그늘이와 구름이를 데리고 달려갔고, 알토의 \"자연스럽고 완벽해\"라는 뒷 말은 허공에 흩어졌다.\n멀리서 앙코가 경비병과 무언가 얘기하며 때때로 알토 쪽을 가리킨다.\n알토가 도착하자 경비병은 알토의 어깨를 두드리며 문을 열어주었다.\n\"알토, 혼자서 아이를 돌보기가 쉽지는 않지?\"\n알토는 고개를 끄덕이며 앙코를 데리고 건물 안으로 들어갔다.\n\"알토, 왜 어른들은 알토가 지어낸 거짓 이야기들을 믿는 거야?\"\n\"이야기는, 특정인에게 들려주는 거야\"\n\"그게 무슨 뜻이야?\"\n\"경비병 아저씨는 싱글대디거든, 그러니 내 이야기에 공감할 수밖에 없지. 그리고 내 이야기 어디가 거짓이란 거야?\"\n그늘이와 구름이는 앙코의 어깨 위로 뛰어오르더니 일제히 \"메에~\"라고 소리를 낸다.\n\"그늘이랑 구름이도 거짓이라고 생각한대\"\n\"거짓이든 아니든 그건 중요하지 않지. 자 이제 진짜 임무를 수행해보자고\"\n\"그늘이 구름이 탐사 게임 시작!\""
+     }
+    },
+    {
+     "id": 140304,
+     "title": {
+      "en": "A Free Service",
+      "zh-tw": "免費合作",
+      "zh-cn": "免费合作",
+      "ja": "無料サービス",
+      "ko": "무료 협력"
+     },
+     "text": {
+      "en": "A service free of charge.\n\nAt least, that's how Encore saw it.\n\nAalto is well-known to be a profit-driven broker. Pay enough money and he'd readily provide any information. And so, his potential customers always come with a hefty sum of money prepared.\n\nHowever, his desired payments can sometimes be unpredictable and bizarre — ranging from a black pearl to a cloud in the sky or even a piece of music.\n\nSome may throw a tantrum over the seemingly ridiculous request, but Aalto would simply show them the door with a polite smile.\n\n\"My dear customer, ever heard of the saying 'amiability makes you rich'? You really need to mind your language. Besides, it's just business, not charity. If you can't be bothered with the payment, then I'm afraid we'll just have to do business at another time.\"\n\nOnce, a ragged little boy paced back and forth of Aalto's door for several days.\n\n\"Howdy, little man, what's with the long face? Let me guess. Lost your puppy?\"\n\n\"Wow! You really know everything! So, do you know where Pebbles went?\"\n\n\"You know, there's no such thing as a free lunch. You want my help, then you'll have to pay up.\"\n\nThe boy shook his head, disappointed,\"But I don't have anything on me.\"\n\n\"Well, that's rather unfortunate... Let's see. How about you pay me after I find Pebbles for you?\"\n\nAalto's mist soon spread to every corner. Eventually, he found the lost puppy outside the city and safely brought it back.\n\nBeneath the twinkling night stars, a happy puppy ran to the little boy, wagging its tail in excitement.\n\nAs today's story came to an end, Encore couldn't help but ask, \"I didn't know you'd help people for free!\"\n\nAalto responded with a smile, idly twirling a small marble in his hand. On its surface was a roughly carved smiley face, reminiscent of a young boy's crafting.",
+      "zh-tw": "這是一次免費合作。\n安可是這麼認為的。\n\n眾人皆知秋水這人唯利是圖，只要報酬給夠，情報自然送上。因此，每次來打聽情報的客人，都會準備好充足的酬金。\n秋水偶爾也會指定報酬內容，一顆黑色的珍珠，一朵天邊的雲彩，一首曲子，諸如此類，千奇百怪，沒人能猜透他的心思。\n有時，客人聽完指定的報酬內容後，破口大罵。秋水仍舊保持客氣禮貌的笑容把客人「請」出去。\n「這位客人，和氣生財，怎麼能罵人呢。再說，小本經營，不做慈善，要是您給不到報酬，就只好下次合作啦。」\n有次，一位衣衫襤褸的小男孩連續幾日在門口徘徊許久。\n「嘿，這位小客人，愁眉苦臉會變醜噢。讓我猜猜，你是在找小狗嗎？」\n「你真的什麼都知道！那你知道我的豆豆去哪里了嗎？」\n「天下沒有免費的午餐，找我是要收費的。準備好報酬了嗎？」\n男孩失落地搖搖頭。\n「我給不起。」\n「給不起啊……這樣吧，等找到豆豆再找你要好了。」\n霧氣四下遊蕩，最終在城郊找到了迷路的豆豆，將它帶回了城裡。\n夜色下，一只搖尾的小狗歡快地朝小男孩跑去。\n\n故事講到尾聲，安可問道：「你居然會免費幫客人！」\n秋水笑笑沒有回應安可，只是摸了摸手中那枚小小的彩色彈珠，上面用稚嫩的手法刻下了一個歪歪的笑臉。",
+      "zh-cn": "这是一次免费合作。\n安可是这么认为的。\n\n众人皆知秋水这人唯利是图，只要报酬给够，情报自然送上。因此，每次来打听情报的客人，都会准备好充足的酬金。\n秋水偶尔也会指定报酬内容，一颗黑色的珍珠，一朵天边的云彩，一首曲子，诸如此类，千奇百怪，没人能猜透他的心思。\n有时，客人听完指定的报酬内容后，破口大骂。秋水仍旧保持客气礼貌的笑容把客人“请”出去。\n“这位客人，和气生财，怎么能骂人呢。再说，小本经营，不做慈善，要是您给不到报酬，就只好下次合作啦。”\n有次，一位衣衫褴褛的小男孩连续几日在门口徘徊许久。\n“嘿，这位小客人，愁眉苦脸会变丑噢。让我猜猜，你是在找小狗吗？”\n“你真的什么都知道！那你知道我的豆豆去哪里了吗？”\n“天下没有免费的午餐，找我是要收费的。准备好报酬了吗？“\n男孩失落地摇摇头。\n“我给不起。”\n“给不起啊……这样吧，等找到豆豆再找你要好了。”\n雾气四下游荡，最终在城郊找到了迷路的豆豆，将它带回了城里。\n夜色下，一只摇尾的小狗欢快地朝小男孩跑去。\n\n故事讲到尾声，安可问道：“你居然会免费帮客人！”\n秋水笑笑没有回应安可，只是摸了摸手中那枚小小的彩色弹珠，上面用稚嫩的手法刻下了一个歪歪的笑脸。",
+      "ja": "それは、無料サービスだった。\nとアンコは思った。\n\nアールトが金の亡者であることは周知の事実。報酬さえあれば、それ相応の情報は自然と手に入る。そのため、彼の元を訪れる客は、予め十分な報酬を用意する必要がある。\nしかし、相手が欲しい情報によって、アールトは報酬に訳の分からない物を指定する場合がある。黒い真珠、空に浮かぶ雲、一曲の歌など、誰も彼の気まぐれを看破することなどできない。\n時には、その指定された報酬を聞いて、我慢できず罵声をあげた客もいる。それでもアールトは笑顔のまま、丁寧に客を玄関先まで見送った。\n「お客さん、『笑う門には福来る』って聞いたことありますか？どうか怒らないでください。うちみたいな零細企業は利益が命綱ですので、それなりの報酬を提供してくれないのであれば、今回の取引は見送らせていただきます」\nある時、ボロボロの服の小さい男の子が何日も店の前を何時間うろうろしていた。\n「小さなお客さん、そんな表情をしていたら、折角のお顔が台無しです。その悩み、当てて差し上げましょう。さては、子犬お探しかな？」\n「君は本当に何でも知っているんだね！ 僕のビーニーちゃんの居場所を知ってる？」\n「うちは高くつきますよ。報酬のご用意はありますか？ 」\n男の子は落胆して首を横に振った。\n「お金は…ない」\n「そうですか。では、特別に後払いで承りましょう。」\nそう言って霧は四方八方を散っていった。やがて郊外で迷子になっていたビーニーを見つけ、男の子の元へ連れ帰った。\n子犬は尻尾を振りながら嬉しそうに男の子を目掛けて走っていく。そして、その姿は夜のそよ風に優しく包まれましたとさ。\n\nここでアールトは物語に終止符を打った。しかし、目の前には「あのアールトがただ働き？」と、首をかしげるアンコの顔。\nアールトは言葉でなく、ただ微笑みでそれに答えた。その手にある小さな模様の入ったビー玉には、拙く歪んだ笑顔が刻まれている。",
+      "ko": "이것은 무료 봉사다.\n앙코는 그렇게 생각한다.\n모두가 알토는 이익만을 추구하는 사람이라고 알고 있다. 알토에게는 비싼 돈을 주어야 정보를 얻을 수 있다고. 그래서 정보를 알아보러 오는 손님마다 사례금을 넉넉하게 가지고 온다.\n알토는 가끔 가격을 지정하기도 한다. 검은 진주 한 알, 하늘가의 구름 한 송이, 노래 한 곡, 종잡을 수 없는 이런 행동들 때문에 아무도 그의 마음을 짐작할 수가 없다.\n손님이 알토에게 가격을 듣고 욕설을 퍼붓는 경우도 있다. 하지만 알토는 한결같이 예의 바른 미소를 지으며 손님을 응대한다.\n\"흐음~ 웃는 얼굴이 부를 가져다주는데 욕을 하면 안 되겠지? 게다가 소자본 경영은 계산이 더 철저해야 한다고. 만약 대가을 지불하지 못한다면 거래는 다음으로 미룰 수밖에 없다고\"\n한 번은, 옷이 남루한 한 남자아이가 며칠 동안 문 앞에서 배회한 적이 있다.\n\"얼굴을 찌푸리면 못생겨지는데, 우리 꼬마 손님이 무슨 문제가 있는지 맞춰볼까? 혹시 강아지를 찾고 있니?\"\n\"어? 정말 모든 걸 다 알고 있네요. 우리 콩콩이가 어디로 갔는지 아세요?\"\n\"세상에는 공짜가 없지, 보수는 준비가 된 거니?\"\n남자아이는 힘 없이 고개를 저었다.\n\"아니요...\"\n\"보수가 없다... 그럼 이렇게 하자. 콩콩이를 찾고 나서 후불로 받을게\"\n안개가 사방으로 떠돌고 나더니 결국 성 밖에서 길을 잃은 콩콩이를 찾아 성안으로 데려왔다.\n야경 아래, 강아지가 꼬리를 흔들며 남자아이에게 달려갔다.\n이야기가 막바지에 이르자 앙코가 물었다. \"알토가 손님을 공짜로 돕기도 해?\"\n알토는 앙코의 질문에 대답하지 않고 손에 쥐어진 작은 구슬을 만지작거렸다. 구슬에는 웃는 얼굴 표정이 서툰 솜씨로 새겨져 있었다"
+     }
+    },
+    {
+     "id": 140305,
+     "title": {
+      "en": "Water the Flowers, Dear Guest",
+      "zh-tw": "澆花吧，客人",
+      "zh-cn": "浇花吧，客人",
+      "ja": "今日は何がご入用で？",
+      "ko": "손님, 꽃에 물을 주지 않을래?"
+     },
+     "text": {
+      "en": "\"Welcome to the Black Shores! Would you like to start by watering the flowers, or saving humanity?\"\n\nThe Black Shores is situated on a remote island. Aside from the regular monsoons, currents, and butterflies, the island is only ever visited by the rising and falling tides. This uncharted area is not found on any world map.\n\nThis secretive organization is dedicated to the lofty goals of world salvation: the kind people would only expect to see in tales.\n\nIt's no wonder that people often struggle to believe Aalto, a seemingly unserious and elusive figure, is tied to this enigmatic group.\n\nTo truly understand Aalto, one needs to see through his enigmatic exterior to uncover the kind and steadfast heart beating within.\n\nHe was well aware that his mist alone could never hide the permanent wounds inflicted by the Lament on this planet.\n\nThis is why he readily agreed to a long-term cooperation with the Black Shores upon first setting foot on the island through an invitation.\n\nSo far, he has provided the Black Shores with a wealth of intelligence and helped them recruit trustworthy candidates to bolster their Think Tank.\n\nHe will aid the Black Shores in putting together their plans... Until that person returns.",
+      "zh-tw": "「歡迎來到黑海岸！您想先澆花，還是先拯救世界呢？」\n黑海岸，一個孤寂的小島，除了季風、洋流、蝴蝶外，只剩下潮汐的韻律，甚至在公開的世界地圖中也難覓蹤跡。\n潮汐之上的神秘救世組織，彷若世界之外的存在。\n任誰都很難將吊兒郎當飄忽不定的秋水和救世組織這樣的詞語掛上鉤。\n但其實，想要真正了解秋水，只要輕輕撥開迷霧的表層，會發現那是一顆可靠而細膩的心。\n秋水深知，大霧可以掩蓋許多東西，唯獨無法掩蓋悲鳴給星球帶來的創傷。\n所以，當他被邀請上島，得知黑海岸成立的初衷後，便爽快地答應了這次長期合作。\n至今為止，他為黑海岸提供過大量情報，也為之招徠過值得信賴的智庫人選。\n他會協助黑海岸將計劃中的拼圖碎片集齊，直至那人歸來。",
+      "zh-cn": "“欢迎来到黑海岸！您想先浇花，还是先拯救世界呢？”\n黑海岸，一个孤寂的小岛，除了季风、洋流、蝴蝶外，只剩下潮汐的韵律，甚至在公开的世界地图中也难觅踪迹。\n潮汐之上的神秘救世组织，仿若世界之外的存在。\n任谁都很难将吊儿郎当飘忽不定的秋水和救世组织这样的词语挂上钩。\n但其实，想要真正了解秋水，只要轻轻拨开迷雾的表层，会发现那是一颗可靠而细腻的心。\n秋水深知，大雾可以掩盖许多东西，唯独无法掩盖悲鸣给星球带来的创伤。\n所以，当他被邀请上岛，得知黑海岸成立的初衷后，便爽快地答应了这次长期合作。\n至今为止，他为黑海岸提供过大量情报，也为之招徕过值得信赖的智库人选。\n他会协助黑海岸将计划中的拼图碎片集齐，直至那人归来。",
+      "ja": "「ブラックショアへようこそ！ 花への水やりと世界の救世主、どちらをご所望で？」ブラックショアは、季節風、海流、蝶々、潮汐の囁きからなる小さな島。市販の世界地図でそこを見つけることは至難の業だ。\n潮汐の上に立つ謎に包まれた、救世を目標とする組織。それはまるでこの世のものではないかのように秘匿された存在だ。\nそれに、上調子な若者と「救世」という単語を並べようだなんて誰も思わない。\nしかし、本当に彼を理解している者は知っている。彼の一番外の霧をそっと払いのければ、そこには信頼に値する繊細な心があることを。\n彼にとって、濃霧は多くのものを包み隠してくれるが、悲鳴がこの星の傷を癒すことができないということは分かり切ったことである。\nだからこそ、島に招待され、ブラックショア設立の目的を知ったとき、彼は長期的な協力関係を快諾した。\nこれまで、彼はブラックショアに多くの情報を提供すると共に、組織に引き込むべき有能な人材を探したりもしている。\n彼はあの方が戻ってくるまで、計画に必要なピースを全て揃えるまで、ブラックショアへの協力を続ける。",
+      "ko": "「검은 해안에 온 걸 환영해! 너에겐 꽃에 물을 주는 것과 세상을 구하는 것 중 무엇이 우선이지?」\n검은 해안은 외딴 섬으로 계절풍, 해류, 나비 외에 조석의 소리만 남아 있을 뿐 공개된 세계지도에서는 그 종적을 찾기 어렵다.\n조석 위의 신비로운 구원 조직은 마치 세상 밖의 존재와 같다.\n누구도 빈둥빈둥하는 알토와 구원 조직을 연결 지어 생각하지 못한다.\n하지만 안개 속을 가만히 들여다보면 알토가 얼마나 믿음직스럽고 섬세한 마음을 가지고 있는지를 알 수 있다.\n짙은 안개는 많은 것을 가릴 수 있지만, 비명이 행성에 가져온 상처만은 가릴 수 없다는 것을 알토는 잘 알고 있다.\n그래서 그는 섬에 초대되어 검은 해안의 설립 취지를 알게 되자 흔쾌히 장기 협력에 응하게 되었다.\n지금까지 그는 검은 해안에 많은 정보를 제공하고 신뢰할 만한 사람들을 불러 모았다.\n그는 검은 해안을 도와 계획된 퍼즐 조각을 모을 것이다. 그 사람이 돌아올 때까지"
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 140301,
+     "title": {
+      "en": "Wind Chimes",
+      "zh-tw": "留聲骨笛",
+      "zh-cn": "留声骨笛",
+      "ja": "音記録骨笛",
+      "ko": "뼈 호루라기"
+     },
+     "text": {
+      "en": "A seemingly inconspicuous bone flute that is, in fact, a tape recorder that Aalto has owned since he was a child. Aalto carries it with him on various occasions, and this small device has gathered a substantial amount of valuable intelligence for him.",
+      "zh-tw": "看似骨笛卻無法吹奏，實際上是秋水童年時期用來記錄各種事情的錄音機。時間一長，這些錄音便成為寶貴的情報，帶來不少收益。兒時不起眼的裝置，放到現在也是情報商人的好幫手。",
+      "zh-cn": "看似骨笛却无法吹奏，实际上是秋水童年时期用来记录各种事情的录音机。时间一长，这些录音便成为宝贵的情报，带来不少收益。儿时不起眼的装置，放到现在也是情报商人的好帮手。",
+      "ja": "響かない骨笛。幼少期のアールトはこれを使ってあらゆる物事を記録した。時間の進行とともに、これらのレコードは有益な情報に変わった。冴えないものでも、時に情報屋にとって便利なツールになれるかもしれない。",
+      "ko": "뼈 피리처럼 보이지만 불 수 없는 물건이다. 실제로는 알토가 어릴 때 다양한 일들을 기록하기 위해 사용한 녹음기다. 시간이 흐르면서 이 녹음들은 소중한 정보가 되어 많은 이익을 가져다줬다. 어릴 때는 눈에 띄지 않던 장치가 이제는 정보 상인들에게 좋은 도우미가 되었다"
+     }
+    },
+    {
+     "id": 140302,
+     "title": {
+      "en": "Intelligence Network",
+      "zh-tw": "無限節點",
+      "zh-cn": "无限节点",
+      "ja": "無限ネットワーク",
+      "ko": "무한 연결점"
+     },
+     "text": {
+      "en": "Aalto is a master at building connections and gathering information. He sees everyone as a potential asset in his intelligence network, making business cards highly valued. True friends are rare, but Aalto knows the key to success lies in knowing more people.",
+      "zh-tw": "八面玲瓏，廣結人緣。人，是情報的關鍵。\n大多數時候，對於秋水來說沒有陌生人，也沒有真朋友。\n每個人都可以成為情報網中的一個節點，名片可是珍稀資源。",
+      "zh-cn": "八面玲珑，广结人缘。人，是情报的关键。\n大多数时候，对于秋水来说没有陌生人，也没有真朋友。\n每个人都可以成为情报网中的一个节点，名片可是珍稀资源。",
+      "ja": "八方美人で、人脈を最優先にする。人が情報を勝手に運んでくれるからだ。\nアールトにとって、赤の他人も、真の友達も絶滅危惧種なのだ。\n誰でも彼の無限ネットワークのノードになり、それに貢献できる。名刺は貴重なリソースだからな。",
+      "ko": "팔면영롱하고, 사람들과 넓게 사귀어. 사람, 그것은 정보의 핵심이야.\n대부분의 경우, 알토에게는 낯선 사람이 없고, 진정한 친구도 없어.\n모든 사람은 정보 네트워크의 연결점이 될 수 있고, 명함은 소중한 자원이야"
+     }
+    },
+    {
+     "id": 140303,
+     "title": {
+      "en": "Vintage Console",
+      "zh-tw": "舊日遊戲機",
+      "zh-cn": "旧日游戏机",
+      "ja": "古いゲーム機",
+      "ko": "빈티지 게임기"
+     },
+     "text": {
+      "en": "A retro-style gaming console. This console may only offer simple, old-school pixel games, but it ignited the competitive spirit within Aalto and Encore. Both of them have been trying to seize every opportunity to secretly play and outdo each other's high scores on the console. However, for Aalto, the greatest joy comes from having his own records surpassed.",
+      "zh-tw": "樣式古老的遊戲機。雖然只能遊玩一些諸如「超級物流員」、「高維侵略者」、「鳴鬥羅」之類的簡易像素遊戲，但卻激發了秋水與安可兩人的好勝心，兩人為此經常會在彼此不注意時，趁機偷玩遊戲機打破對方遊戲記錄。但對於秋水而言，讓自己的記錄被打破，才是他最大的樂趣。",
+      "zh-cn": "样式古老的游戏机。虽然只能游玩一些诸如“超级物流员”、“高维侵略者”、“鸣斗罗”之类的简易像素游戏，但却激发了秋水与安可两人的好胜心，两人为此经常会在彼此不注意时，趁机偷玩游戏机打破对方游戏记录。但对于秋水而言，让自己的记录被打破，才是他最大的乐趣。",
+      "ja": "レトロな雰囲気が漂うゲーム機。「スーパー配達員」や、「次元インベーダー」、「鳴斗羅」といったレトロゲームしか遊べないが、アールトとアンコの闘争心を煽り、片方が不在時にベストスコアを破ろうとしている。アールトにとって、アンコに自分のレコードを破らせることこそが、一番の楽しみだ。",
+      "ko": "옛날 스타일의 게임기. 「슈퍼택배원」, 「다차원 침략자」, 「명트라」 같은 저화질 게임만 플레이할 수 있지만, 알토와 앙코의 승부욕을 자극하는 게임으로 승부를 위해 서로가 방심할 때마다 기록을 경신하여 상대방을 자극하고 재미를 느끼곤 한다.\n알토에게는 누군가 자신의 기록을 깨기 위해 도전하는 모습을 자신의 가장 큰 즐거움으로 삼는다"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 140301,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "Being a broker such as myself, it is essential to establish good relationships to maintain a stable customer base. You still have some uncertainties about this world, it seems. We should really establish a connection, you know? If there's ever anything you wish to know in the future, I'll make sure you receive the best price for my services.",
+      "zh-tw": "對於我這樣的商人來說，廣結善緣才能維持穩定的客源。這位客人，我看你對這個世界還有許多疑惑，不如和我交個朋友，以後要是有什麼想打聽的，一定給你友情價。",
+      "zh-cn": "对于我这样的商人来说，广结善缘才能维持稳定的客源。这位客人，我看你对这个世界还有许多疑惑，不如和我交个朋友，以后要是有什么想打听的，一定给你友情价。",
+      "ja": "俺みたいな商売人が、安定した顧客源を保つには、広く良好的な関係を築くことが要だ。お客さま、この世界についてまだ多くの疑問を抱えているようだね。俺とお友達になってみないか？それから、何か聞きたいことがあれば、特別価格でお答えしてあげよう。",
+      "ko": "나 같은 상인이 자수성가하기 위해선 좋은 인연과 넓은 인맥이 필수지! 그래야 끊임없이 손님을 맞이할 수 있다고! 자, 고객님! 아직도 이 세상에 대한 의구심이 많은 것 같은데... 어때? 나랑 친해지는 게! 원하는 정보는 싸게 해줄 테니까 잘 생각해 봐"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140302,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "Since we're buddies now, here's some quick business tips. Like they say in Huanglong, \"your sweet deal might be someone else's poison.\" It's all about perspective. You can sell the same intel for different prices depending on who you're selling to. Just a little bit of spin and you've got yourself a high-paying customer. Hmm? Nuh-uh, that's not lying! I'd like to call it reasonable strategy in meeting various demands.",
+      "zh-tw": "看在朋友的份上，告訴你一些情報技巧吧。瑝瓏有句話叫「彼之蜜糖，汝之砒霜」，用來形容情報最好不過，同樣的事情，對不同客戶來說價值不同。所以，一條情報只要用點技巧稍加包裝，就能賣出高價。嗯？你說這是欺騙？這應該叫合理洞察客戶需求。",
+      "zh-cn": "看在朋友的份上，告诉你一些情报技巧吧。瑝珑有句话叫“彼之蜜糖，汝之砒霜”，用来形容情报最好不过，同样的事情，对不同客户来说价值不同。所以，一条情报只要用点技巧稍加包装，就能卖出高价。嗯？你说这是欺骗？这应该叫合理洞察客户需求。",
+      "ja": "友達である以上、少しコツでも教えてやろう。「人への毒は、別人への薬」っていう瑝瓏の諺があってな……。情報とはつまりそういうもんで……違うお客さんには、違う価値が生まれる。だから少し手を加えれば、相場以上の値段で売れるってわけだ。騙す？とんでもない！これをビジネスって言うんだよ。",
+      "ko": "친구로서 정보에 대한 팁을 알려주지. 황룡에는 「누군가에겐 달콤하지만, 다른 이에겐 독이다」라는 말이 있어. 난 정보를 가장 잘 표현한 말이라고 생각해. 같은 정보라도 손님마다 그 가치가 달라진다는 말이지. 그래서, 정보는 조금의 포장만 덧붙이면 그 가치는 배가 된다는 말씀! 응? 사기라고? 노노! 이게 바로 신개념 맞춤 고객 서비스라고!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140303,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "Being \"popular\" attracts wealth… and sometimes unwanted attention. You get the occasional oddball who tries to push for a deal. Well, special customers call for special measures. If only all of 'em were as chill to talk to as you.",
+      "zh-tw": "「萬事通」這個稱呼帶來的不止是財源，還有一些小麻煩，偶爾也會遇上不講道理的客戶，強買強賣，纏人得很。好在對付這種「客戶」，還算容易。哎，要是個個客戶都像你一樣好溝通，那就萬事大吉了。",
+      "zh-cn": "“万事通”这个称呼带来的不止是财源，还有一些小麻烦，偶尔也会遇上不讲道理的客户，强买强卖，缠人得很。好在对付这种“客户”，还算容易。哎，要是个个客户都像你一样好沟通，那就万事大吉了。",
+      "ja": "「何でも屋」ってのは聞こえがいいが、しつこいお客さんには手を焼くよ。少し実力を見せてやれば収まるんだけど……君のような上客がもう少しいれば、うちの商売もやりやすくなるのにな……。",
+      "ko": "「척척박사」라는 호칭은 수익뿐만 아니라 번거로움도 함께 가져왔지. 때로는 강매하는 진상 손님을 만나서 골치가 아플 때도 있단 말씀이야. 그래도 다행히 그런 「진상 손님」은 처리하기가 쉬운 편이지! 어휴, 모든 손님이 너처럼 말이 잘 통하면 얼마나 좋을까!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140304,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "Info brokers love to play games with their words. You can't just believe everything they say, but you can't ignore them either. It's like trying to see through fog, but if you put in the effort, you'll uncover real gems hidden beneath their half-truths. But with me, it's easy. You know me, I've always been honest with you, buddy.",
+      "zh-tw": "情報商說的話就像一團霧氣，不能輕信，也不可不信。只有撥開虛虛實實的迷霧，才能窺見話語裡暗藏的真實。當然，我除外，畢竟我對你這位朋友向來坦誠相待噢。",
+      "zh-cn": "情报商说的话就像一团雾气，不能轻信，也不可不信。只有拨开虚虚实实的迷雾，才能窥见话语里暗藏的真实。当然，我除外，毕竟我对你这位朋友向来坦诚相待噢。",
+      "ja": "情報ってのはまさに霧だ……その中にある答えを自力で見つけなくちゃならない。……もちろん、君という友人には……いつも包み隠さず話してる……だよな？",
+      "ko": "정보 상인의 말은 본질을 파악할 수 없는 안개와도 같으니까 쉽게 믿지 않는 게 좋아! 허허실실의 안개를 걷어내야만 그 말속에 담긴 진실을 볼 수 있지. 하지만 나는 예외야! 왜냐고? 난 너 같은 진정한 친구를 대할 때 항상 진심이니까"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140305,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "I've been told I'm all about networking, not real friendships. Well, can't say I'd deny that. I don't want anything getting in the way of my judgment, so I tend to keep things strictly business with everyone. But now, I guess you're different. You always are. You have a way of swaying my decisions just by being around, as my friend or not.",
+      "zh-tw": "總有人說，在我眼中沒有真朋友，只有利益相關的客戶，此話不假，純粹的交易關係才能保證判斷的準確性。不過，你是特例，無論是朋友還是客戶，你的存在本身就能影響我的判斷。",
+      "zh-cn": "总有人说，在我眼中没有真朋友，只有利益相关的客户，此话不假，纯粹的交易关系才能保证判断的准确性。不过，你是特例，无论是朋友还是客户，你的存在本身就能影响我的判断。",
+      "ja": "「本当の友達を持っていない」とよく言われる。でも考えてみろ。純粋で簡単な関係が保たれているからこそ、儲かる商売ができる。だが君だけは特別だ……友人であれ、客であれ、君と一緒にいるだけで、俺は儲かるんだよ。",
+      "ko": "누군가는 날 보고 이해관계로 얽힌 손님만 있지 진정한 친구는 없다고 말하는데... 맞아, 사실이야. 순수한 비즈니스 관계는 거래를 진행하는 데 정확한 판단을 보장하거든! 하지만, 너처럼 특별한 존재는 늘 내 판단에 영향을 미칠 수 있어"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140306,
+     "title": {
+      "en": "Aalto's Hobby",
+      "zh-tw": "秋水的喜好",
+      "zh-cn": "秋水的喜好",
+      "ja": "好きなこと",
+      "ko": "알토의 취미"
+     },
+     "text": {
+      "en": "In our line of work, being too buddy-buddy with people and exposing weaknesses is a big no-no. Hmm… I can't say 'No' to you, I guess. I don't have anything in particular for hobbies, just some little mist tricks to give everyone a good laugh from time to time.",
+      "zh-tw": "做我們這行的，與人太過交心容易暴露弱點，嗯……如果是你的話，倒是可以放心聊聊。其實我沒什麼特別的愛好，只是喜歡用霧氣變變魔術，博大家一笑。",
+      "zh-cn": "做我们这行的，与人太过交心容易暴露弱点，嗯……如果是你的话，倒是可以放心聊聊。其实我没什么特别的爱好，只是喜欢用雾气变变魔术，博大家一笑。",
+      "ja": "情報商売をやる人間だ。喋りすぎてぼろが出ちゃうと困るんだけど……君なら……まぁ、大丈夫だろう。趣味ってほど大層なものじゃないが……人に手品を見せて笑わせるのは好き、かな。",
+      "ko": "정보 상인은 타인에게 너무 가깝게 다가가선 안 돼. 그건 자기 약점을 스스로 드러내는 것과 마찬가지거든. 음... 걱정 마. 너라면 마음 놓고 얘기할 수 있으니까. 딱히 취미는 없지만, 안개 마술로 모두를 웃게 만드는 걸 좋아해"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140307,
+     "title": {
+      "en": "Aalto's Trouble",
+      "zh-tw": "秋水的煩惱",
+      "zh-cn": "秋水的烦恼",
+      "ja": "悩み",
+      "ko": "알토의 고민"
+     },
+     "text": {
+      "en": "With everything in this world so unpredictable, why sweat yourself all the time? When you're feeling gloomy, just hit me up. I'll get you straightened out, no strings attached.",
+      "zh-tw": "世事無常，何必用煩惱困住自己，要是不開心的話，隨時來找我，保準讓你心情好起來，放心，這不是交易，不收費。",
+      "zh-cn": "世事无常，何必用烦恼困住自己，要是不开心的话，随时来找我，保准让你心情好起来，放心，这不是交易，不收费。",
+      "ja": "明日があるかも分からないこの世界において、思い悩むなんて時間の無駄だ。そんな時は俺に教えてくれ。一発で笑顔にさせてあげよう。……いくらかって？そんなことで金をとるつもりなんてないよ。",
+      "ko": "세상에는 영원한 게 없는데 왜 고민의 늪에 빠지는 거지? 기분이 안 좋으면 언제든지 날 찾아와! 반드시 웃게 만들어 줄 테니까. 이건 거래가 아니니까 비용은 걱정하지 말라고!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140308,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "Encore's Coral Bowl looks weird, but it sure tastes great. It practically dissolves on your tongue and leaves a nice, mellow flavor. You should give it a try. C'mon, what's up with the side eye? You've got to trust me on this one. The stuff may look like coral, but it's completely harmless, really.",
+      "zh-tw": "安可烹飪的珊瑚鈣飯賣相奇特，口感卻十分不錯。入口即化，餘味醇香，有機會的話，你也試試。嗯？你的眼神不會是在懷疑吧？放心放心，食材只是長得像珊瑚而已，絕對無害。",
+      "zh-cn": "安可烹饪的珊瑚钙饭卖相奇特，口感却十分不错。入口即化，余味醇香，有机会的话，你也试试。嗯？你的眼神不会是在怀疑吧？放心放心，食材只是长得像珊瑚而已，绝对无害。",
+      "ja": "アンコの作った珊瑚「回戦」丼はあんな見た目だけど、味は中々悪くない。舌でとろける食感と、癖になる後味……君も一度試すといいさ。うん？その目、疑ってるのか？心配せずとも、「珊瑚」ってのは食材の見た目が似てるってだけ。決して本物を使ってるわけじゃ……",
+      "ko": "앙코가 만든 「산호덮밥」은 좀 특이하게 생겼어도 식감이 괜찮아. 입에서 살살 녹고 뒷맛도 깔끔하니까 기회가 된다면 한번 먹어보라고! 응? 그 표정은 뭐야? 설마 날 의심하는 건 아니겠지? 걱정 마! 생긴 게 산호처럼 생겨서 그렇지... 몸에는 나쁠 게 없다니까"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140309,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "You know how some people make all kinds of excuses for their poor decisions? Take my old man, for example, pointing the finger at booze for his messed up life. Better stay away from things that numb your mind, don't you agree?",
+      "zh-tw": "人們總喜歡給事物冠以某種意義，好讓自己的行為合理化，就像我家那位醉鬼老爹喜歡用消愁的說辭來逃避現實。麻痹自我的東西，還是少碰吧。",
+      "zh-cn": "人们总喜欢给事物冠以某种意义，好让自己的行为合理化，就像我家那位醉鬼老爹喜欢用消愁的说辞来逃避现实。麻痹自我的东西，还是少碰吧。",
+      "ja": "御大層な名目でもつけてやれば、ただの自堕落だって許されるのさ。俺の酔っ払い親父も、現実逃避のために散々やってきたからね。感覚を麻痺させるもの、そういったものには触れない方がいい……。",
+      "ko": "사람들은 항상 자신의 행동을 합리화하기 위해 사물에 의미를 부여하는 걸 좋아하지. 마치 우리 아버지가 슬픔을 달랜다는 핑계로 술을 마시면서 현실을 도피하는 것처럼 말이야. 아무리 힘들더라도 술로 몸과 마음을 마비시키는 건 좋은 방법이 아니야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140310,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "To live free as the mist and enjoy life while it lasts. Sounds wonderful, doesn't it?",
+      "zh-tw": "像霧一樣自由自在，及時行樂，挺好的不是嗎？",
+      "zh-cn": "像雾一样自由自在，及时行乐，挺好的不是吗？",
+      "ja": "霧のように自由に、思いのまま楽しく——これでよくない？",
+      "ko": "무언가에 얽매이지 않는 안개처럼 가볍고 자유로운 삶. 누구나 원하는 게 아닐까?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140311,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "Hmm, curious about what this is? Nope—not a bone flute, it's a tape recorder. Funny little devices like this always come in handy in a pinch. Why don't we get you some next time?",
+      "zh-tw": "哦？你很好奇這個？不是骨笛，是答錄機。一些不足掛齒的偽裝道具，總是能在關鍵時刻派上用場。要不下次，也給你準備點什麼道具吧。",
+      "zh-cn": "哦？你很好奇这个？不是骨笛，是录音机。一些不足挂齿的伪装道具，总是能在关键时刻派上用场。要不下次，也给你准备点什么道具吧。",
+      "ja": "うん？こいつが気になる？違う違う、笛じゃなくてレコーダーなんだ。こんな小道具でも、ちゃんと使い道はある。そうだ！今度は面白い物でも用意してやろう。",
+      "ko": "어? 이게 궁금하다고? 이건 「뼈 피리」가 아니라 녹음기야. 눈에 띄지 않는 소품은 항상 중요한 순간에 유용하게 쓰이거든. 필요하면 말해! 다음에 하나 준비해 둘 테니까"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140312,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "Believe it or not but when I was young, our house was like a revolving door for debt collectors, thanks to my dad's gambling habit. Boy, did I hate my life having to put up with it all back then. So hey, don't you think your poor buddy deserves a few extra clients, after everything he's been through?",
+      "zh-tw": "說起來你可能不信，小時候因為老爹好賭的緣故，經常有討債人上門，為了和他們周旋費了不少功夫，那種受制於人的生活可真是過得提心吊膽啊。看在我生活這麼曲折的份上，為我多介紹點客戶如何？",
+      "zh-cn": "说起来你可能不信，小时候因为老爹好赌的缘故，经常有讨债人上门，为了和他们周旋费了不少功夫，那种受制于人的生活可真是过得提心吊胆啊。看在我生活这么曲折的份上，为我多介绍点客户如何？",
+      "ja": "信じられないかもしれないが……あの博打好きだった親父のお陰で、俺は色んな借金取りとやり合ってきた。でもやっぱり人の顔を伺いながら生きるのは……辛いよ。ってわけで、不憫なアールトのためにドンドン、上客を連れて来てくれよな？",
+      "ko": "믿기 힘들겠지만, 내가 어렸을 때 아버지는 늘 도박에만 빠져 있었어. 그래서 남은 가족들만 늘 빚쟁이의 횡포에 시달리면서 고생하고 살았지. 다시는 떠올리고 싶지 않은 기억 중 하나야... 어때? 나의 이 순탄치 않은 삶에 단비를 내려 주듯이, 손님을 더 많이 소개해 주지 않을래?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140353,
+     "title": {
+      "en": "About Encore",
+      "zh-tw": "關於安可",
+      "zh-cn": "关于安可",
+      "ja": "アンコについて",
+      "ko": "앙코에 관하여"
+     },
+     "text": {
+      "en": "Sometimes not even I can figure out just where Encore's getting all that energy from. As soon as we arrive somewhere, she's off making friends and sharing stories with the local kids in no time. I even got some of my intel from her buddies, believe it or not.",
+      "zh-tw": "有時候，就連我都搞不清楚，安可的精力究竟來自哪里。每次到達目的地後，她都能很快和當地的小孩成為朋友，興致勃勃地把一路見聞編織成自己的故事。有好幾次，我的情報也是安可結識的朋友提供的。",
+      "zh-cn": "有时候，就连我都搞不清楚，安可的精力究竟来自哪里。每次到达目的地后，她都能很快和当地的小孩成为朋友，兴致勃勃地把一路见闻编织成自己的故事。有好几次，我的情报也是安可结识的朋友提供的。",
+      "ja": "アンコの底なしの体力には毎度驚かされる。行く先々で、気づいた頃には友達を作ってるんだからな。その友達も貴重な情報源として、いつも利用させてもらってるよ。",
+      "ko": "가끔은 나조차도 앙코의 활기찬 에너지가 어디서 나오는지 짐작도 못 하겠어. 목적지에 도착하면 금방 거기 아이들과 친해지고, 길에서 겪은 일들에 상상력을 더해 흥미진진한 이야기를 꾸며내질 않나… 심지어, 친구들을 통해서 내가 필요한 정보를 캐오기까지 한다니까. 참 신기한 애야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140354,
+     "title": {
+      "en": "About Jiyan",
+      "zh-tw": "關於忌炎",
+      "zh-cn": "关于忌炎",
+      "ja": "忌炎について",
+      "ko": "기염에 관하여"
+     },
+     "text": {
+      "en": "Being the Jinzhou Garrison's General is no walk in the park. You gotta have that big-picture thinking, be on top of everything, and make decisions like they're nothing. Just take a look at General Jiyan—he's got all those boxes checked off and then some.",
+      "zh-tw": "今州的鎮戍將軍不是常人能勝任的，縱觀全局的視野，敏銳細膩的洞察，當機立斷的果決，缺一不可。只要和忌炎有過接觸，就會發現他全都做到了。",
+      "zh-cn": "今州的镇戍将军不是常人能胜任的，纵观全局的视野，敏锐细腻的洞察，当机立断的果决，缺一不可。只要和忌炎有过接触，就会发现他全都做到了。",
+      "ja": "今州で鎮戍軍の将軍を務めるのは簡単なことじゃない。全体を見渡す広い視野、本質を見抜く鋭い洞察力、そして決断を下す果敢な勇気。あの忌炎は……すべてを持っている、稀な人だ。",
+      "ko": "금주의 장군이란 아무나 될 수 있는 게 아냐. 모든 것을 볼 수 있는 시야, 민감하고 섬세한 통찰력, 확실한 결단력을 모두 갖추어야만 하지. 보통 사람은 감당도 못 하는 일이야. 근데 기염은 장군으로서 갖추어야 할 모든 것을 다 가지고 있지. 만나보면 바로 알게 될 거야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140355,
+     "title": {
+      "en": "About Chixia",
+      "zh-tw": "關於熾霞",
+      "zh-cn": "关于炽霞",
+      "ja": "熾霞について",
+      "ko": "치샤에 관하여"
+     },
+     "text": {
+      "en": "Oh, Miss Chixia. Our first convo didn't go quite as planned. I was doing some business in Jinzhou at the time, then she tried to arrest me, probably thought I was some crook. Lucky for me we worked it out later.",
+      "zh-tw": "啊哈哈，熾霞啊，我和她也算是不打不相識吧。之前在今州城行商，她一度認為我是江湖騙子，想要把我抓去巡寧所，還鬧了點誤會。",
+      "zh-cn": "啊哈哈，炽霞啊，我和她也算是不打不相识吧。之前在今州城行商，她一度认为我是江湖骗子，想要把我抓去巡宁所，还闹了点误会。",
+      "ja": "熾霞との出会い？あははっ、それはもう大変だったよ。今州城で商売してたら、怪しい人物だって思われて……危うく捕まるところだった。",
+      "ko": "하하하! 칼로 물 베기라는 말, 알지? 나랑 치샤도 그런 사이일 거야. 전에 금주에서 사업을 할 때 내가 사기꾼인 줄 알고 순찰소로 끌고 갈 뻔했거든... 약간의 오해가 있었달까"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140356,
+     "title": {
+      "en": "About Yangyang",
+      "zh-tw": "關於秧秧",
+      "zh-cn": "关于秧秧",
+      "ja": "秧秧について",
+      "ko": "양양에 관하여"
+     },
+     "text": {
+      "en": "Miss Yangyang? We haven't talked much, but the way she can tap into the \"Streams\" for intel is definitely something. As someone in the information game, that really sounds handy. I should see if she's interested in being my informant.",
+      "zh-tw": "秧秧？我們接觸不多，但我一直都想和她談點合作，感知流息中的訊息對我們情報商來說，十分重要。說不定還能邀請她成為我的線人。",
+      "zh-cn": "秧秧？我们接触不多，但我一直都想和她谈点合作，感知流息中的信息对我们情报商来说，十分重要。说不定还能邀请她成为我的线人。",
+      "ja": "秧秧か？商談を持ち掛けたいのは山々だけど、機会がなくてね。その「風」から情報を読み取る能力は素晴らしい。諜報員としてうちに来てくれないかな……",
+      "ko": "양양? 교집합이 많지는 않지만, 비즈니스 파트너로서는 퍼펙트하지! 「바람의 숨결」을 통해 정보를 감지하는 건 정보 상인에게는 필수적인 능력이니까... 어쩌면 정보원으로 초대할 수 있을지도 모르겠네"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140357,
+     "title": {
+      "en": "About Baizhi",
+      "zh-tw": "關於白芷",
+      "zh-cn": "关于白芷",
+      "ja": "白芷について",
+      "ko": "설지에 관하여"
+     },
+     "text": {
+      "en": "Hmm… Seems unlikely she'll ever be my client. She's the type of person to trust the conclusions from her own research over information provided by anyone else.",
+      "zh-tw": "嗯……她應該不會成為我的客戶，在她眼中，經他人之手獲得的情報，遠不如親自驗證得出的結論可靠。",
+      "zh-cn": "嗯……她应该不会成为我的客户，在她眼中，经他人之手获得的情报，远不如亲自验证得出的结论可靠。",
+      "ja": "彼女は……お客さんになれない人間だね。他人から聞くより、自ら探しに行くタイプなんだ。",
+      "ko": "음... 설지가 내 손님이 될 일은 절대 없을걸? 남한테서 얻은 정보보다는 자기가 직접 검증한 결론을 토대로 모든 것들을 판단하거든"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140358,
+     "title": {
+      "en": "About Mortefi",
+      "zh-tw": "關於莫特斐",
+      "zh-cn": "关于莫特斐",
+      "ja": "モルトフィーについて",
+      "ko": "모르테피에 관하여"
+     },
+     "text": {
+      "en": "The Academy's red-haired international research fellow? I heard he's got a way of handling difficult clients. Actually... I was thinking about asking him for some pointers.",
+      "zh-tw": "那位紅頭髮的外籍研究員？聽說他有一套對付古怪甲方的方法，其實……有時候挺想拜託他幫我打發下那種難纏的客戶。",
+      "zh-cn": "那位红头发的外籍研究员？听说他有一套对付古怪甲方的方法，其实……有时候挺想拜托他帮我打发下那种难缠的客户。",
+      "ja": "赤い髪の、あの派遣の事か？しつこいクライアントに対応する独自の術があるとか……うちの迷惑客にも、一度試したいものだね。",
+      "ko": "그 빨간 머리 외국인 연구원 말이지? 진상 클라이언트를 퇴치하는 데 일가견이 있다고 들었는데... 그래서 가끔 진상을 대할 때 모르테피한테 부탁하고 싶을 때가 있어!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140359,
+     "title": {
+      "en": "About Calcharo",
+      "zh-tw": "關於卡卡羅",
+      "zh-cn": "关于卡卡罗",
+      "ja": "カカロについて",
+      "ko": "카카루에 관하여"
+     },
+     "text": {
+      "en": "I always enjoy doing business with a Ghost Hound. They keep things clean, They're straightforward, and they don't goof around.",
+      "zh-tw": "我喜歡和幽靈獵犬打交道。講規矩，夠爽快，能節省不少時間。",
+      "zh-cn": "我喜欢和幽灵猎犬打交道。讲规矩，够爽快，能节省不少时间。",
+      "ja": "「幽霊猟犬」はお客さんとして一流だ。ルールを守るし、気前もいい……ありがたい限りだよ。",
+      "ko": "난 「유령사냥단」하고 같이 일하는 게 좋아! 철저한 규칙 준수, 시원시원한 스타일, 같이 일하면 시간을 많이 아낄 수 있거든!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140360,
+     "title": {
+      "en": "About Verina",
+      "zh-tw": "關於維里奈",
+      "zh-cn": "关于维里奈",
+      "ja": "ヴェリーナについて",
+      "ko": "벨리나에 관하여"
+     },
+     "text": {
+      "en": "That little girl from Rigg's Explorers? Yeah, I bumped into her once, back in the New Federation. Offered me a Starflower for the whereabouts of her mother. But the deal fell through, because she didn't have what I was asking for. And what was that, you ask? Well… I asked for a never-withering flower. In reply, she told me plants have their life cycle, and wilting is just a natural part of it. I remember telling her, \"The same can be said for humans.\"",
+      "zh-tw": "里格斯小隊的那個小女孩？我還在新聯邦的時候曾見過她。她送了我一朵星星花，想打聽母親的消息。不過，這筆交易沒談成，因為她給不到我想要的報酬。你問什麼報酬？嗯……一株永不凋零的真花。她說，植物有自己的生命規律，凋零也是生命的一部分。當時我好像告訴她，人也一樣。",
+      "zh-cn": "里格斯小队的那个小女孩儿？我还在新联邦的时候曾见过她。她送了我一朵星星花，想打听母亲的消息。不过，这笔交易没谈成，因为她给不到我想要的报酬。你问什么报酬？嗯……一株永不凋零的真花。她说，植物有自己的生命规律，凋零也是生命的一部分。当时我好像告诉她，人也一样。",
+      "ja": "リーグスチームのあの子？ネオユニオンにいた頃から面識ぐらいはあった。以前、彼女から綺羅花を条件に、母さんについて教えて欲しいと言われたんだが……俺が提示した報酬が払えないようだったから、商談自体もなかったことにした。提示したのは確か……「永遠に散らない花」……だっけか。その時あの子は、植物にも命があって散る事は命の定めだ、と言っていた。人も同じだと思わないか？",
+      "ko": "「리그스 소대」의 그 꼬마애? 신 연방에 있을 때 본 적이 있어. 어머니의 소식을 알아봐 달라고 나한테 별꽃 한 송이를 줬거든. 근데, 내가 바라던 보수는 아니라 거래가 성사되진 않았어. 뭘 바랐냐고? 음... 내가 원하는 건 「영원히 시들지 않는 꽃」이었는데, 나한테 식물은 정해진 법칙이 있고 시드는 것도 생명의 일부라고 말해주지 뭐야. 아! 그래서 걔한테 사람도 마찬가지라고 말했던 것 같아"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140313,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "Heya! Happy Birthday, my most special patron! Got you a custom-made mist-maker. It may not look like much, but all you have to do is give it a little twist to have mists of all shapes and sizes... And Voila! Here's a kitten for ya, how'd you like it? Now whenever you're feeling down, just turn your troubles into mist and watch them fade away.",
+      "zh-tw": "嘿，最特殊的客人，生日快樂！送你特製的造霧小道具，別看它其貌不揚，只要這樣一扭就能變出各種形狀的霧氣，瞧，一只調皮小貓。要是遇上煩心事，就打開它，把煩惱變成霧氣消散吧。",
+      "zh-cn": "嘿，最特殊的客人，生日快乐！送你特制的造雾小道具，别看它其貌不扬，只要这样一扭就能变出各种形状的雾气，瞧，一只调皮小猫。要是遇上烦心事，就打开它，把烦恼变成雾气消散吧。",
+      "ja": "やあやあ、お得意さん。お誕生日おめでとう。今日は特製の小道具を差し上げよう。見た目は普通、だけどここをこうしていじってやると……なんと色んな形の霧が出てくる！今回は可愛い猫ちゃんだね。悩める時も辛い時も、これを開けば嫌な事は霧のように全て消えてなくなるよ。",
+      "ko": "헤이! 내 특별 클라이언트, 생일 축하해! 널 위해 특별히 만든 「안개 제조기」야. 별 볼 일 없는 것처럼 보여도 살짝만 누르면 다양한 안개를 만들 수 있거든! 자, 봐봐... 뿅! 장난꾸러기 고양이 같지! 골치 아플 땐 이 안개로 고민을 싹 다 날려버리라고"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140314,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "Credibility in the name, and customer satisfaction is the game.",
+      "zh-tw": "誠信為本，顧客至上，多多惠顧喔。",
+      "zh-cn": "诚信为本，顾客至上，多多惠顾哦。",
+      "ja": "信用第一、お客さん至上主義。よろしくな。",
+      "ko": "신용은 기본으로, 손님은 왕으로. 언제든 찾아오라고"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140315,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "I never miss out on a good deal.",
+      "zh-tw": "在我手上可沒有虧本買賣。",
+      "zh-cn": "在我手上可没有亏本买卖。",
+      "ja": "損はさせないよ？俺に任せてくれればね。",
+      "ko": "수익성 없는 거래 같은 건... 절대 안 하지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140316,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "Here's a flower for ya.",
+      "zh-tw": "給你變個魔術吧。",
+      "zh-cn": "给你变个魔术吧。",
+      "ja": "ほれ、へこむなよ、こいつはどうだ？",
+      "ko": "에이. 고민하지 마, 마술 하나 보여줄게"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140317,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "Howdy! I'm Aalto, your go-to information broker. I've got all the info you need at fair prices. Knowledge about different places is key to staying ahead while you're out and about. Interested in a quote?",
+      "zh-tw": "喲——我是情報商人秋水，各種情報應有盡有，明碼標價，童叟無欺。出門在外，掌握各地情報就是掌握先機，怎麼樣？要買一份嗎？",
+      "zh-cn": "哟——我是情报商人秋水，各种情报应有尽有，明码标价，童叟无欺。出门在外，掌握各地情报就是掌握先机，怎么样？要买一份吗？",
+      "ja": "よう——情報屋の、アールトだ。うちはあらゆる情報を扱っていて、それでもって明朗会計。各地を旅するなら、情報は欠かせないと思うよ？どう、買ってみる？",
+      "ko": "후——, 반가워! 난 정보 상인 알토라고 해! 고객이 원하는 정보는 무엇이든 다 제공하고, 정확한 가격 명시와 성실한 정보의 거래를 위해 이 한 몸 불사르지! 팁 하나 드릴까? 언제 어디서든 정확한 정보만이 고지를 선점할 수 있다는 거! 자, 어때? 하나 사실래?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140361,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "G'day. What does our loyal client wish to inquire about today?",
+      "zh-tw": "喲，老顧客，今天想打聽什麼？",
+      "zh-cn": "哟，老顾客，今天想打听什么？",
+      "ja": "これはこれは御贔屓様。今日は何がご入用で？",
+      "ko": "유후! 우리 고객님, 오늘은 어떤 정보가 필요하실까?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140318,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "Any detail along the way could become valuable intel.",
+      "zh-tw": "沿途的任何細節，都有可能成為情報。",
+      "zh-cn": "沿途的任何细节，都有可能成为情报。",
+      "ja": "どんなに些細な事でも、情報となり得るさ。",
+      "ko": "사소한 부분도 언제든 중요한 정보가 될 수 있지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140319,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "Nice pick! You won't regret choosing Aalto's service.",
+      "zh-tw": "眼光不錯，和我交易不會吃虧。",
+      "zh-cn": "眼光不错，和我交易不会吃亏。",
+      "ja": "いいぜ？今回も、損はさせないさ。",
+      "ko": "센스가 있네! 나랑 거래하면 손해 따윈 절대 없어"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140320,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "It's go time! You'll have my mist for escort.",
+      "zh-tw": "出發吧，霧會為你護航。",
+      "zh-cn": "出发吧，雾会为你护航。",
+      "ja": "行こう。霧はいつも、君の傍にある。",
+      "ko": "출발하자! 안개가 항상 너를 지킬 거야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140321,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "Whew—I can make more mist now. Thanks, I'll offer you something extra next time.",
+      "zh-tw": "呼——造霧變得更容易了。作為交換，送你一份情報如何？",
+      "zh-cn": "呼——造雾变得更容易了。作为交换，送你一份情报如何？",
+      "ja": "ひゅ～なんか体が軽くなったね。代わりに、とっておきの情報でもどう？",
+      "ko": "오호—— 안개를 더 쉽게 만들 수 있게 됐어! 감사의 의미로 정보 하나 선물해 줄까?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140322,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "Hmm? You never fail to impress. My mist can reach even further now. Sweet! And that'll be another intel on the house for ya!",
+      "zh-tw": "嗯？你總能給我驚喜，霧氣的覆蓋範圍越來越廣了，謝啦！再送你一條價值連城的情報吧。",
+      "zh-cn": "嗯？你总能给我惊喜，雾气的覆盖范围越来越广了，谢啦！再送你一条价值连城的情报吧。",
+      "ja": "ん？君には驚かされるばかりだ……俺の霧が前より強くなってるよ。ありがとな！おまけに1つ貴重な情報を教えよう！",
+      "ko": "두 번째 서프라이즈인가? 안개가 점점 멀리 뻗어나가고 있어. 고마워! 이 정도면 값진 정보 하나쯤은 더 줘도 되겠는데!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140323,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "Now I can switch between any kind of mist as I please. Much appreciated, bud! If you need anything, just ask away. I'll do my best to oblige!",
+      "zh-tw": "濃霧薄霧變換自如，真是幫大忙啦！這次想知道什麼儘管問，我一定知無不言。",
+      "zh-cn": "浓雾薄雾变换自如，真是帮大忙啦！这次想知道什么尽管问，我一定知无不言。",
+      "ja": "今の俺はどんな霧にでも化ける。助かるぜ！今回は特別に、何でも答えてやろう。何でも、だ。",
+      "ko": "안개의 형태를 자유롭게 바꿀 수 있게 되다니... 정말 큰 도움이 됐어. 오, 알고 싶은 게 있으면 다 물어봐. 아는 정보는 다 알려줄 테니까!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140324,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "Whoa, talk about sincerity. I'll make this worth your while, of course. My mist will be with you at all times, you can trust me to have your back.",
+      "zh-tw": "哇，誠意十足，放心，我也不會讓你吃虧的。今後霧會一直在你身邊，把周圍交給我吧。",
+      "zh-cn": "哇，诚意十足，放心，我也不会让你吃亏的。今后雾会一直在你身边，把周围交给我吧。",
+      "ja": "わーお……これは、予想以上だね。心配しなくとも、キッチリ働くさ。君の背中、俺が預かるよ。霧は……いつも、君の傍にある。",
+      "ko": "하아... 이렇게까지 날 도와줬으니까 나도 보답을 해줘야 공정한 거래겠지? 앞으로 이 안개가 항상 네 곁에 있어 줄 거야! 주위는 걱정 말고 앞만 보라고"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140349,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "Say, buddy, we should probably take care of those bills you owe me. Let's see here… Hmm, you know what? I actually made a good chunk of change from the intel you asked for, so why don't we just call it even? Swing by anytime and let's do more business!",
+      "zh-tw": "老顧客，之前的情報帳單也該一次性付清了吧，讓我想想……從你需要的情報中我也收穫了不少，那就算扯平了，之後的生意還需你多多照顧唷。",
+      "zh-cn": "老顾客，之前的情报账单也该一次性付清了吧，让我想想……从你需要的情报中我也收获了不少，那就算扯平了，之后的生意还需你多多照顾哟。",
+      "ja": "御贔屓様……そろそろ、これまでの情報料を払っていただけると……あ、いや……よく考えてみれば、俺もこれまでのやり取りでたくさん儲けた事だし……。んじゃ、差し引いてタダってことで。これからもご愛顧のほど、よろしくお願いいたしますね？",
+      "ko": "우리 고객님, 이제 정산할 때가 된 것 같은데... 흠, 생각해 보니까... 나도 몰랐던 새로운 정보를 얻은 것 같기도 하고… 좋아, 이번 정산 건은 퉁치자고! 앞으로도 잘 부탁드릴게"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140325,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Hey, over here!",
+      "zh-tw": "嘿，是這邊！",
+      "zh-cn": "嘿，是这边！",
+      "ja": "こっちだ！",
+      "ko": "하이, 여기야!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140326,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Phew. In the nick of time.",
+      "zh-tw": "這次是……金蟬脫殼！",
+      "zh-cn": "这次是……金蝉脱壳！",
+      "ja": "金蝉、殻を脱す！",
+      "ko": "헤헤, 어디 있게?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140327,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "How's that for a magic trick?",
+      "zh-tw": "喜歡我的魔術嗎？",
+      "zh-cn": "喜欢我的魔术吗？",
+      "ja": "マジックはお好きかい？",
+      "ko": "마술 하나 보여줄까?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140363,
+     "title": {
+      "en": "Forte Circuit: I",
+      "zh-tw": "共鳴回路·一",
+      "zh-cn": "共鸣回路·一",
+      "ja": "共鳴回路・1",
+      "ko": "공명 회로 · Ⅰ"
+     },
+     "text": {
+      "en": "You blink, you miss.",
+      "zh-tw": "打不著我。",
+      "zh-cn": "打不着我。",
+      "ja": "当たらないよ！",
+      "ko": "어딜!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140364,
+     "title": {
+      "en": "Forte Circuit: II",
+      "zh-tw": "共鳴回路·二",
+      "zh-cn": "共鸣回路·二",
+      "ja": "共鳴回路・2",
+      "ko": "공명 회로 · Ⅱ"
+     },
+     "text": {
+      "en": "Better keep up.",
+      "zh-tw": "再快一點兒。",
+      "zh-cn": "再快一点儿。",
+      "ja": "もっと頑張りな？",
+      "ko": "더 빨리!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140365,
+     "title": {
+      "en": "Forte Circuit: III",
+      "zh-tw": "共鳴回路·三",
+      "zh-cn": "共鸣回路·三",
+      "ja": "共鳴回路・3",
+      "ko": "공명 회로 · Ⅲ"
+     },
+     "text": {
+      "en": "Thanks for watching!",
+      "zh-tw": "完美謝幕。",
+      "zh-cn": "完美谢幕。",
+      "ja": "決まった！",
+      "ko": "완벽했어"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140328,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "Let the bullets fly!",
+      "zh-tw": "讓子彈飛一會兒。",
+      "zh-cn": "让子弹飞一会儿。",
+      "ja": "とっておきだ！",
+      "ko": "한 방 쏴 볼까?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140329,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "Bang! Pleasure doing business!",
+      "zh-tw": "嘣！完美交易。",
+      "zh-cn": "嘣！完美交易。",
+      "ja": "……バァン！—パーフェクト。",
+      "ko": "빵야! 퍼펙트 샷!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140330,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Lost in the mist of time.",
+      "zh-tw": "霧裡看花。",
+      "zh-cn": "雾里看花。",
+      "ja": "見切れるかな？",
+      "ko": "안개 미로"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140331,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "Can't we just talk this out?",
+      "zh-tw": "有話好說，別動粗。",
+      "zh-cn": "有话好说，别动粗。",
+      "ja": "ちゃんと話し合おう？な？",
+      "ko": "윽...! 진정하고, 말로 하자!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140332,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "Easy there.",
+      "zh-tw": "哎，和氣生財嘛。",
+      "zh-cn": "哎，和气生财嘛。",
+      "ja": "やりすぎだって！",
+      "ko": "윽...! 좋게 좋게 지내자고"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140333,
+     "title": {
+      "en": "Hit: III",
+      "zh-tw": "受擊·三",
+      "zh-cn": "受击·三",
+      "ja": "ダメージ・3",
+      "ko": "피격 · Ⅲ"
+     },
+     "text": {
+      "en": "Whoa. Getting serious are ya?",
+      "zh-tw": "哇，來真的？",
+      "zh-cn": "哇，来真的？",
+      "ja": "あれ？本気？",
+      "ko": "아니... 진짜 이럴 거야?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140334,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "Just a scratch.",
+      "zh-tw": "小傷小傷。",
+      "zh-cn": "小伤小伤。",
+      "ja": "かすり傷だ！",
+      "ko": "아무렇지도 않아"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140335,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "Running out of mist.",
+      "zh-tw": "霧變薄了。",
+      "zh-cn": "雾变薄了。",
+      "ja": "参ったな、これ……",
+      "ko": "안개가 엷어졌어"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140336,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "Time to bring out my A-game.",
+      "zh-tw": "該認真了。",
+      "zh-cn": "该认真了。",
+      "ja": "本気出さねぇと……",
+      "ko": "진지해져 볼까..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140337,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "The mist never fades…",
+      "zh-tw": "霧，不會消散……",
+      "zh-cn": "雾，不会消散……",
+      "ja": "霧は……消えない……",
+      "ko": "안개는 사라지지 않아..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140338,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "Don't worry... Just a trick of the eye...",
+      "zh-tw": "別擔心，障眼法而已。",
+      "zh-cn": "别担心，障眼法而已。",
+      "ja": "これも……手品さ……",
+      "ko": "걱정 마, 속임수일 뿐이야..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140339,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "Time for tactical retreat.",
+      "zh-tw": "先保存實力。",
+      "zh-cn": "先保存实力。",
+      "ja": "一旦……退かせてもらおう……",
+      "ko": "힘을 아껴두자..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140340,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "Mind if I borrow this?",
+      "zh-tw": "借我用用。",
+      "zh-cn": "借我用用。",
+      "ja": "借りてくぜ！",
+      "ko": "부탁할게"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140341,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "Be right back!",
+      "zh-tw": "藏起來避避風頭。",
+      "zh-cn": "藏起来避避风头。",
+      "ja": "これぞ、「変化」！",
+      "ko": "태양을 피하는 법!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140342,
+     "title": {
+      "en": "Intro Skill",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Count me in!",
+      "zh-tw": "算我一個！",
+      "zh-cn": "算我一个！",
+      "ja": "俺も混ぜろ！",
+      "ko": "나도 끼워 줘!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140362,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "We've got company.",
+      "zh-tw": "來「客人」了。",
+      "zh-cn": "来“客人”了。",
+      "ja": "お客さんかな？",
+      "ko": "「손님」이 오셨구나"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140343,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "Wow. Ain't that a view?",
+      "zh-tw": "呼——換個角度。",
+      "zh-cn": "呼——换个角度。",
+      "ja": "ひゅ～気持ちいい—！",
+      "ko": "후——색다른데"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140344,
+     "title": {
+      "en": "Grapple",
+      "zh-tw": "鉤索",
+      "zh-cn": "钩索",
+      "ja": "鉤縄",
+      "ko": "로프"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140350,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Seems like a new lead.",
+      "zh-tw": "又是新的情報。",
+      "zh-cn": "又是新的情报。",
+      "ja": "新情報か……",
+      "ko": "오? 새로운 정보 접수!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140345,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140346,
+     "title": {
+      "en": "Wall Dash",
+      "zh-tw": "疾跑",
+      "zh-cn": "纵跑",
+      "ja": "壁走り",
+      "ko": "암벽 질주"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140348,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "Well, would you look at that! Easy money.",
+      "zh-tw": "意外之財，不錯不錯。",
+      "zh-cn": "意外之财，不错不错。",
+      "ja": "棚からなんとか……ああ、悪くない！",
+      "ko": "웬일이야, 운수가 좋네!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140351,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "Now, that's a total steal.",
+      "zh-tw": "又一筆穩賺不賠的買賣。",
+      "zh-cn": "又一笔稳赚不赔的买卖。",
+      "ja": "儲けるチャ～ンス！",
+      "ko": "난 역시 엘리트 상인이야"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140352,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "Aaand… What's inside mystery box No. 01!?",
+      "zh-tw": "讓我猜猜裡面有什麼好東西。",
+      "zh-cn": "让我猜猜里面有什么好东西。",
+      "ja": "さて……中身は、っと。",
+      "ko": "안에 뭐가 있나 내가 한 번 맞혀볼까?"
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6192 @@
+{
+ "ids": [
+  1109
+ ],
+ "slug": "lucilla",
+ "names": {
+  "en": "Lucilla",
+  "zh-tw": "洛瑟菈",
+  "zh-cn": "洛瑟菈",
+  "ja": "ルシラー",
+  "ko": "루실라"
+ },
+ "rarity": 5,
+ "attribute": {
+  "id": 1,
+  "names": {
+   "en": "Glacio",
+   "zh-tw": "冷凝",
+   "zh-cn": "冷凝",
+   "ja": "凝縮",
+   "ko": "응결"
+  }
+ },
+ "weaponType": {
+  "id": 5,
+  "names": {
+   "en": "Rectifier",
+   "zh-tw": "音感儀",
+   "zh-cn": "音感仪",
+   "ja": "増幅器",
+   "ko": "증폭기"
+  }
+ },
+ "tags": [
+  {
+   "id": 3,
+   "names": {
+    "en": "Concerto Efficiency",
+    "zh-tw": "快速協奏",
+    "zh-cn": "快速协奏",
+    "ja": "協奏効率",
+    "ko": "빠른 협주"
+   },
+   "descriptions": {
+    "en": "Quick concerto energy regeneration",
+    "zh-tw": "擁有較高的協奏效率",
+    "zh-cn": "拥有较高的协奏效率",
+    "ja": "高い協奏効率を持つ",
+    "ko": "짧은 시간에 비교적 높은 협주 효율 보유"
+   }
+  },
+  {
+   "id": 4,
+   "names": {
+    "en": "Basic Attack DMG",
+    "zh-tw": "普攻傷害",
+    "zh-cn": "普攻伤害",
+    "ja": "通常攻撃ダメージ",
+    "ko": "일반 공격 피해"
+   },
+   "descriptions": {
+    "en": "Deals higher Basic Attack DMG",
+    "zh-tw": "普攻傷害較高",
+    "zh-cn": "普攻伤害较高",
+    "ja": "通常攻撃のダメージが高い",
+    "ko": "비교적 높은 일반 공격 피해"
+   }
+  },
+  {
+   "id": 37,
+   "names": {
+    "en": "Echo Skill DMG",
+    "zh-tw": "聲骸技能傷害",
+    "zh-cn": "声骸技能伤害",
+    "ja": "音骸スキルダメージ",
+    "ko": "에코 어빌리티 피해"
+   },
+   "descriptions": {
+    "en": "Deals higher Echo Skill DMG",
+    "zh-tw": "聲骸技能傷害較高",
+    "zh-cn": "声骸技能伤害较高",
+    "ja": "音骸スキルダメージが高い",
+    "ko": "에코 어빌리티 피해 비교적 높음"
+   }
+  },
+  {
+   "id": 26,
+   "names": {
+    "en": "Glacio Chafe",
+    "zh-tw": "霜漸",
+    "zh-cn": "霜渐",
+    "ja": "結霜効果",
+    "ko": "서리"
+   },
+   "descriptions": {
+    "en": "Utilizes Glacio Chafe for combat advantage",
+    "zh-tw": "可以運用霜漸效應",
+    "zh-cn": "可以运用霜渐效应",
+    "ja": "結霜効果を付与できる",
+    "ko": "서리 효과 사용 가능"
+   }
+  },
+  {
+   "id": 32,
+   "names": {
+    "en": "Echo Skill DMG Amplification",
+    "zh-tw": "聲骸技能傷害加深",
+    "zh-cn": "声骸技能伤害加深",
+    "ja": "音骸スキルダメージブースト",
+    "ko": "에코 어빌리티 피해 부스트"
+   },
+   "descriptions": {
+    "en": "Provides Echo Skill DMG Amplification for a specific Resonator in the team",
+    "zh-tw": "可以使隊伍中特定角色聲骸技能傷害加深",
+    "zh-cn": "可以使队伍中特定角色声骸技能伤害加深",
+    "ja": "特定のチームメイトに音骸スキルダメージブースト効果を付与する",
+    "ko": "파티 내 특정 캐릭터의 에코 어빌리티 피해를 부스트시킨다"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 979,
+      "shown": "979"
+     },
+     "Atk": {
+      "value": 30,
+      "shown": "30"
+     },
+     "Def": {
+      "value": 98,
+      "shown": "98"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 2546.4769,
+      "shown": "2546"
+     },
+     "Atk": {
+      "value": 78.033,
+      "shown": "78"
+     },
+     "Def": {
+      "value": 251.419,
+      "shown": "251"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 3199.0783,
+      "shown": "3199"
+     },
+     "Atk": {
+      "value": 100.533,
+      "shown": "100"
+     },
+     "Def": {
+      "value": 314.9328,
+      "shown": "314"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 4849.0849,
+      "shown": "4849"
+     },
+     "Atk": {
+      "value": 151.095,
+      "shown": "151"
+     },
+     "Def": {
+      "value": 476.4368,
+      "shown": "476"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 5501.7842,
+      "shown": "5501"
+     },
+     "Atk": {
+      "value": 173.595,
+      "shown": "173"
+     },
+     "Def": {
+      "value": 539.9506,
+      "shown": "539"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 6326.7875,
+      "shown": "6326"
+     },
+     "Atk": {
+      "value": 198.876,
+      "shown": "198"
+     },
+     "Def": {
+      "value": 620.7026,
+      "shown": "620"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6979.4868,
+      "shown": "6979"
+     },
+     "Atk": {
+      "value": 221.376,
+      "shown": "221"
+     },
+     "Def": {
+      "value": 684.2164,
+      "shown": "684"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 7804.4901,
+      "shown": "7804"
+     },
+     "Atk": {
+      "value": 246.657,
+      "shown": "246"
+     },
+     "Def": {
+      "value": 764.9684,
+      "shown": "764"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 8457.0915,
+      "shown": "8457"
+     },
+     "Atk": {
+      "value": 269.157,
+      "shown": "269"
+     },
+     "Def": {
+      "value": 828.492,
+      "shown": "828"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 9282.0948,
+      "shown": "9282"
+     },
+     "Atk": {
+      "value": 294.438,
+      "shown": "294"
+     },
+     "Def": {
+      "value": 909.2342,
+      "shown": "909"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 9934.7941,
+      "shown": "9934"
+     },
+     "Atk": {
+      "value": 309.438,
+      "shown": "309"
+     },
+     "Def": {
+      "value": 972.7578,
+      "shown": "972"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 10759.7974,
+      "shown": "10759"
+     },
+     "Atk": {
+      "value": 334.719,
+      "shown": "334"
+     },
+     "Def": {
+      "value": 1053.5098,
+      "shown": "1053"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 11412.4967,
+      "shown": "11412"
+     },
+     "Atk": {
+      "value": 349.719,
+      "shown": "349"
+     },
+     "Def": {
+      "value": 1117.0236,
+      "shown": "1117"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 12237.5,
+      "shown": "12237"
+     },
+     "Atk": {
+      "value": 375,
+      "shown": "375"
+     },
+     "Def": {
+      "value": 1197.7756,
+      "shown": "1197"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100071,
+     "names": {
+      "en": "LF Mech Core",
+      "zh-tw": "低頻銳稜聲核",
+      "zh-cn": "低频锐棱声核",
+      "ja": "低音・鋭稜音核",
+      "ko": "저주파수 메카 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400264,
+     "names": {
+      "en": "Suncoveter's Reach",
+      "zh-tw": "覬日者的指尖",
+      "zh-cn": "觊日者的指尖",
+      "ja": "太陽を覬う者の指先",
+      "ko": "태양을 노리는 손끝"
+     },
+     "count": 3
+    },
+    {
+     "id": 42601500,
+     "names": {
+      "en": "Forget-Me-Not",
+      "zh-tw": "勿忘我",
+      "zh-cn": "勿忘我",
+      "ja": "ワスレナグサ",
+      "ko": "물망초"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100072,
+     "names": {
+      "en": "MF Mech Core",
+      "zh-tw": "中頻銳稜聲核",
+      "zh-cn": "中频锐棱声核",
+      "ja": "中音・鋭稜音核",
+      "ko": "중주파수 메카 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400264,
+     "names": {
+      "en": "Suncoveter's Reach",
+      "zh-tw": "覬日者的指尖",
+      "zh-cn": "觊日者的指尖",
+      "ja": "太陽を覬う者の指先",
+      "ko": "태양을 노리는 손끝"
+     },
+     "count": 6
+    },
+    {
+     "id": 42601500,
+     "names": {
+      "en": "Forget-Me-Not",
+      "zh-tw": "勿忘我",
+      "zh-cn": "勿忘我",
+      "ja": "ワスレナグサ",
+      "ko": "물망초"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100072,
+     "names": {
+      "en": "MF Mech Core",
+      "zh-tw": "中頻銳稜聲核",
+      "zh-cn": "中频锐棱声核",
+      "ja": "中音・鋭稜音核",
+      "ko": "중주파수 메카 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400264,
+     "names": {
+      "en": "Suncoveter's Reach",
+      "zh-tw": "覬日者的指尖",
+      "zh-cn": "觊日者的指尖",
+      "ja": "太陽を覬う者の指先",
+      "ko": "태양을 노리는 손끝"
+     },
+     "count": 9
+    },
+    {
+     "id": 42601500,
+     "names": {
+      "en": "Forget-Me-Not",
+      "zh-tw": "勿忘我",
+      "zh-cn": "勿忘我",
+      "ja": "ワスレナグサ",
+      "ko": "물망초"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100073,
+     "names": {
+      "en": "HF Mech Core",
+      "zh-tw": "高頻銳稜聲核",
+      "zh-cn": "高频锐棱声核",
+      "ja": "高音・鋭稜音核",
+      "ko": "고주파수 메카 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400264,
+     "names": {
+      "en": "Suncoveter's Reach",
+      "zh-tw": "覬日者的指尖",
+      "zh-cn": "觊日者的指尖",
+      "ja": "太陽を覬う者の指先",
+      "ko": "태양을 노리는 손끝"
+     },
+     "count": 12
+    },
+    {
+     "id": 42601500,
+     "names": {
+      "en": "Forget-Me-Not",
+      "zh-tw": "勿忘我",
+      "zh-cn": "勿忘我",
+      "ja": "ワスレナグサ",
+      "ko": "물망초"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100073,
+     "names": {
+      "en": "HF Mech Core",
+      "zh-tw": "高頻銳稜聲核",
+      "zh-cn": "高频锐棱声核",
+      "ja": "高音・鋭稜音核",
+      "ko": "고주파수 메카 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400264,
+     "names": {
+      "en": "Suncoveter's Reach",
+      "zh-tw": "覬日者的指尖",
+      "zh-cn": "觊日者的指尖",
+      "ja": "太陽を覬う者の指先",
+      "ko": "태양을 노리는 손끝"
+     },
+     "count": 16
+    },
+    {
+     "id": 42601500,
+     "names": {
+      "en": "Forget-Me-Not",
+      "zh-tw": "勿忘我",
+      "zh-cn": "勿忘我",
+      "ja": "ワスレナグサ",
+      "ko": "물망초"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100074,
+     "names": {
+      "en": "FF Mech Core",
+      "zh-tw": "全頻銳稜聲核",
+      "zh-cn": "全频锐棱声核",
+      "ja": "広域・鋭稜音核",
+      "ko": "전주파수 메카 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1005001,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Snapshot",
+    "zh-tw": "抓拍",
+    "zh-cn": "抓拍",
+    "ja": "スナップショット",
+    "ko": "스냅샷"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nPerform up to 3 consecutive attacks, dealing Glacio DMG.\nWhile casting Basic Attack Stage 3, hold Normal Attack to deploy Focus Ring. A cursor will move around the Focus Ring.\n- Releasing the Normal Attack button when the cursor falls outside of Perfect Focus will trigger Basic Attack Stage 3 - Unremarkable, dealing Glacio DMG and restoring Trace.\n- Releasing the Normal Attack button when the cursor falls within Perfect Focus will trigger Basic Attack Stage 3 - Commendable, dealing increased Glacio DMG and restoring additional Trace.\nPressing Normal Attack shortly after casting Basic Attack Stage 2 will trigger Basic Attack Stage 3 - Unremarkable instead of deploying Focus Ring.\nWhen Focus Ring is deployed, the Perfect Focus zone continues to fill the ring. Once Focus Ring is completely filled, it automatically collapses and triggers Basic Attack Stage 3 - Commendable.\nHold Normal Attack to cast Basic Attack Stage 1, 2, and 3 in sequence, and deploy Focus Ring during Basic Attack Stage 3.\n\nMid-air Attack\nConsume STA to perform Plunging Attack, dealing Glacio DMG. Press Normal Attack shortly after casting this skill to cast Basic Attack Stage 2.\n\nDodge Counter\nPress Normal Attack shortly after a successful Dodge to attack the target, dealing Glacio DMG. Shortly after performing this attack, press Normal Attack to perform Basic Attack Stage 3.",
+    "zh-tw": "普攻\n進行最多3段的連續攻擊，造成冷凝傷害。\n施放普攻第3段時，長按普攻，展開聚焦環，指針將在聚焦環上移動。\n·若指針不在完美焦距時抬起普攻，洛瑟菈將施放普攻第3段·乏善可陳，造成冷凝傷害並回復【印象】。\n·若指針在完美焦距時抬起普攻，洛瑟菈則將施放普攻第3段·可圈可點，造成更高的冷凝傷害並回復更多的【印象】。\n若施放普攻第2段後一定時間內短按普攻，則不會展開聚焦環，並直接施放普攻第3段·乏善可陳。\n展開聚焦環期間，完美焦距區域將逐漸擴大。完美焦距區域填滿聚焦環後則自動收起，洛瑟菈將直接施放普攻第3段·可圈可點。\n長按普攻時，可依次施放普攻第1、2、3段，且施放普攻第3段時將展開聚焦環。\n\n空中攻擊\n消耗耐力進行空中下落攻擊，造成冷凝傷害。\n施放該技能後在一定時間內短按普攻將會施放普攻第2段。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成冷凝傷害。\n施放該技能後在一定時間內短按普攻將會施放普攻第3段。",
+    "zh-cn": "普攻\n进行最多3段的连续攻击，造成冷凝伤害。\n施放普攻第3段时，长按普攻，展开聚焦环，指针将在聚焦环上移动。\n·若指针不在完美焦距时抬起普攻，洛瑟菈将施放普攻第3段·乏善可陈，造成冷凝伤害并回复【印象】。\n·若指针在完美焦距时抬起普攻，洛瑟菈则将施放普攻第3段·可圈可点，造成更高的冷凝伤害并回复更多的【印象】。\n若施放普攻第2段后一定时间内短按普攻，则不会展开聚焦环，并直接施放普攻第3段·乏善可陈。\n展开聚焦环期间，完美焦距区域将逐渐扩大。完美焦距区域填满聚焦环后则自动收起，洛瑟菈将直接施放普攻第3段·可圈可点。\n长按普攻时，可依次施放普攻第1、2、3段，且施放普攻第3段时将展开聚焦环。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成冷凝伤害。\n施放该技能后在一定时间内短按普攻将会施放普攻第2段。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成冷凝伤害。\n施放该技能后在一定时间内短按普攻将会施放普攻第3段。",
+    "ja": "通常攻撃\n最大3段の連続攻撃を行い、凝縮ダメージを与える。\n通常攻撃3段目を発動時、通常攻撃を長押しすると、フォーカスリングを展開し、指針がフォーカスリング上を移動する。\n· 指針がパーフェクトフォーカスでない時に通常攻撃を離すと、ルシラーは通常攻撃3段目・凡作の一枚を発動して凝縮ダメージを与え、【印象】を獲得する。\n· 指針がパーフェクトフォーカスとなった時に通常攻撃を離すと、ルシラーは通常攻撃3段目・会心の一枚を発動し、より高い凝縮ダメージを与え、より多くの【印象】を獲得する。\n通常攻撃2段目を発動した直後に通常攻撃を一回押しすると、フォーカスリングを展開せず、そのまま通常攻撃3段目・凡作の一枚を発動する。\n展開中のフォーカスリングは、パーフェクトフォーカスによって徐々に埋め尽くされ、フォーカスリングが完全に埋め尽くされると自動的に収束し、通常攻撃3段目・会心の一枚を発動する。\n通常攻撃を長押しすると、通常攻撃1、2、3段目を順に発動し、通常攻撃3段目を発動時にフォーカスリングを展開する。\n\n空中攻撃\nスタミナを消費して落下攻撃を行い、凝縮ダメージを与える。\nこのスキルを発動した直後に通常攻撃を一回押しすると、通常攻撃2段目を発動する。\n\n回避反撃\n回避に成功した直後に通常攻撃を一回押しすると、目標を攻撃して凝縮ダメージを与える。\nこのスキルを発動した直後に通常攻撃を一回押しすると、通常攻撃3段目を発動する。",
+    "ko": "일반 공격\n최대 3단 연속 공격을 가하고 응결 피해를 입힌다.\n일반 공격 3단 발동 시, 일반 공격을 길게 누르면 포커스 링을 펼치고, 바늘이 포커스 링에서 움직인다.\n· 바늘이 완벽한 초점 거리에 있지 않을 시, 일반 공격에서 손을 떼면 루실라는 일반 공격 3단 · 무색무취를 발동하고, 응결 피해를 입히며 「인상」을 회복한다.\n· 바늘이 완벽한 초점 거리에 있을 시, 일반 공격에서 손을 떼면 루실라는 일반 공격 3단 · 매력가득을 발동하고, 더 높은 응결 피해를 입히며 더 많은 「인상」을 회복한다.\n일반 공격 2단 발동 후 일정 시간 내에, 일반 공격을 짧게 누르면 포커스 링을 펼치지 않고, 즉시 일반 공격 3단 · 무색무취를 발동한다.\n포커스 링을 펼치는 기간 동안, 완벽한 초점 거리 구역이 점차 확대된다. 포커스 링이 완벽한 초점 거리 구역으로 가득 채워진 후 자동으로 접히고, 루실라는 즉시 일반 공격 3단 · 매력가득을 발동한다.\n일반 공격을 길게 누를 시 일반 공격 1, 2, 3단을 순차적으로 발동하고, 일반 공격 3단 발동 시 포커스 링을 펼친다.\n\n공중 공격\n스태미나를 소모하여 공중 낙하 공격을 가하고 응결 피해를 입힌다.\n해당 스킬 발동 후 일정 시간 내에, 일반 공격을 짧게 누르면 일반 공격 2단을 발동한다.\n\n회피 반격\n회피 성공 후 일정 시간 내에, 일반 공격을 짧게 누르면 목표를 공격하고 응결 피해를 입힌다.\n해당 스킬 발동 후 일정 시간 내에, 일반 공격을 짧게 누르면 일반 공격 3단을 발동한다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Glacio DMG\nCasting Basic Attack Stage 3 deploys a ring.\nLanding the cursor within the highlight area allows Lucilla to deal increased Glacio DMG and restore additional Forte Gauge.\n\nMid-air Attack\nConsume STA to perform Plunging Attack, dealing Glacio DMG.\n\nDodge Counter\nPress Normal Attack shortly after a successful Dodge to attack the target, dealing Glacio DMG.",
+    "zh-tw": "普攻\n造成冷凝傷害。\n施放普攻第3段可展開輪盤。\n指針成功落在高亮區間時，洛瑟菈將造成更高的冷凝傷害，並回復更多的【特殊能量】。\n\n空中攻擊\n消耗耐力進行空中下落攻擊，造成冷凝傷害。\n\n閃避反擊\n成功閃避後短按普攻，造成冷凝傷害。",
+    "zh-cn": "普攻\n造成冷凝伤害。\n施放普攻第3段可展开轮盘。\n指针成功落在高亮区间时，洛瑟菈将造成更高的冷凝伤害，并回复更多的【特殊能量】。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成冷凝伤害。\n\n闪避反击\n成功闪避后短按普攻，造成冷凝伤害。",
+    "ja": "通常攻撃\n凝縮ダメージを与える。\n通常攻撃3段目を発動するとルーレットを展開する。\n指針がハイライト区間に止まった時、ルシラーはより高い凝縮ダメージを与え、より多くの【特殊エネルギー】を獲得する。\n\n空中攻撃\nスタミナを消費して落下攻撃を行い、凝縮ダメージを与える。\n\n回避反撃\n回避成功後に通常攻撃を一回押しすると、凝縮ダメージを与える。",
+    "ko": "일반 공격\n응결 피해를 입힌다.\n일반 공격 3단을 발동하여 룰렛을 펼칠 수 있다.\n바늘이 성공적으로 하이라이트 구간에 멈출 시, 루실라는 더 높은 응결 피해를 입히고 더 많은 「특수 에너지」를 회복한다.\n\n공중 공격\n스태미나를 소모하여 공중 낙하 공격을 가하고 응결 피해를 입힌다.\n\n회피 반격\n회피 성공 후 일반 공격을 짧게 누르면 응결 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Basic Attack Stage 1 DMG",
+      "zh-tw": "普攻第一段傷害",
+      "zh-cn": "普攻第一段伤害",
+      "ja": "通常攻撃1段目ダメージ",
+      "ko": "일반 공격 1단 피해"
+     },
+     "values": [
+      "29.82%",
+      "32.27%",
+      "34.72%",
+      "38.14%",
+      "40.58%",
+      "43.40%",
+      "47.31%",
+      "51.22%",
+      "55.13%",
+      "59.29%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Basic Attack Stage 2 DMG",
+      "zh-tw": "普攻第二段傷害",
+      "zh-cn": "普攻第二段伤害",
+      "ja": "通常攻撃2段目ダメージ",
+      "ko": "일반 공격 2단 피해"
+     },
+     "values": [
+      "13.53%+20.29%",
+      "14.64%+21.95%",
+      "15.75%+23.62%",
+      "17.30%+25.95%",
+      "18.41%+27.61%",
+      "19.68%+29.52%",
+      "21.46%+32.18%",
+      "23.23%+34.85%",
+      "25.01%+37.51%",
+      "26.89%+40.34%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Basic Attack Stage 3 - Unremarkable DMG",
+      "zh-tw": "普攻第三段·乏善可陳傷害",
+      "zh-cn": "普攻第三段·乏善可陈伤害",
+      "ja": "通常攻撃3段目・凡作の一枚ダメージ",
+      "ko": "일반 공격 3단 · 무색무취 피해"
+     },
+     "values": [
+      "80.25%",
+      "86.83%",
+      "93.41%",
+      "102.63%",
+      "109.21%",
+      "116.77%",
+      "127.30%",
+      "137.83%",
+      "148.36%",
+      "159.55%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Basic Attack Stage 3 - Commendable DMG",
+      "zh-tw": "普攻第三段·可圈可點傷害",
+      "zh-cn": "普攻第三段·可圈可点伤害",
+      "ja": "通常攻撃3段目・会心の一枚ダメージ",
+      "ko": "일반 공격 3단 · 매력가득 피해"
+     },
+     "values": [
+      "118.34%",
+      "128.04%",
+      "137.75%",
+      "151.33%",
+      "161.04%",
+      "172.19%",
+      "187.72%",
+      "203.25%",
+      "218.77%",
+      "235.27%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack DMG",
+      "zh-tw": "空中攻擊傷害",
+      "zh-cn": "空中攻击伤害",
+      "ja": "空中攻撃ダメージ",
+      "ko": "공중 공격 피해"
+     },
+     "values": [
+      "43.40%",
+      "46.96%",
+      "50.52%",
+      "55.50%",
+      "59.06%",
+      "63.16%",
+      "68.85%",
+      "74.54%",
+      "80.24%",
+      "86.29%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "34.12%+41.70%",
+      "36.92%+45.12%",
+      "39.71%+48.54%",
+      "43.63%+53.33%",
+      "46.43%+56.74%",
+      "49.65%+60.68%",
+      "54.12%+66.15%",
+      "58.60%+71.62%",
+      "63.07%+77.09%",
+      "67.83%+82.90%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊耐力消耗",
+      "zh-cn": "空中攻击耐力消耗",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43021031,
+       "names": {
+        "en": "Spliced String",
+        "zh-tw": "拼湊的弦線",
+        "zh-cn": "拼凑的弦线",
+        "ja": "継ぎ接ぎの弦",
+        "ko": "긁어모은 현"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100071,
+       "names": {
+        "en": "LF Mech Core",
+        "zh-tw": "低頻銳稜聲核",
+        "zh-cn": "低频锐棱声核",
+        "ja": "低音・鋭稜音核",
+        "ko": "저주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43021031,
+       "names": {
+        "en": "Spliced String",
+        "zh-tw": "拼湊的弦線",
+        "zh-cn": "拼凑的弦线",
+        "ja": "継ぎ接ぎの弦",
+        "ko": "긁어모은 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100071,
+       "names": {
+        "en": "LF Mech Core",
+        "zh-tw": "低頻銳稜聲核",
+        "zh-cn": "低频锐棱声核",
+        "ja": "低音・鋭稜音核",
+        "ko": "저주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43021032,
+       "names": {
+        "en": "Broken String",
+        "zh-tw": "斷續的弦線",
+        "zh-cn": "断续的弦线",
+        "ja": "途切れた弦",
+        "ko": "끊어진 현"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100072,
+       "names": {
+        "en": "MF Mech Core",
+        "zh-tw": "中頻銳稜聲核",
+        "zh-cn": "中频锐棱声核",
+        "ja": "中音・鋭稜音核",
+        "ko": "중주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43021032,
+       "names": {
+        "en": "Broken String",
+        "zh-tw": "斷續的弦線",
+        "zh-cn": "断续的弦线",
+        "ja": "途切れた弦",
+        "ko": "끊어진 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100072,
+       "names": {
+        "en": "MF Mech Core",
+        "zh-tw": "中頻銳稜聲核",
+        "zh-cn": "中频锐棱声核",
+        "ja": "中音・鋭稜音核",
+        "ko": "중주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43021033,
+       "names": {
+        "en": "Solidified String",
+        "zh-tw": "凝固的弦線",
+        "zh-cn": "凝固的弦线",
+        "ja": "凝固した弦",
+        "ko": "응고된 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100073,
+       "names": {
+        "en": "HF Mech Core",
+        "zh-tw": "高頻銳稜聲核",
+        "zh-cn": "高频锐棱声核",
+        "ja": "高音・鋭稜音核",
+        "ko": "고주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43021033,
+       "names": {
+        "en": "Solidified String",
+        "zh-tw": "凝固的弦線",
+        "zh-cn": "凝固的弦线",
+        "ja": "凝固した弦",
+        "ko": "응고된 현"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100073,
+       "names": {
+        "en": "HF Mech Core",
+        "zh-tw": "高頻銳稜聲核",
+        "zh-cn": "高频锐棱声核",
+        "ja": "高音・鋭稜音核",
+        "ko": "고주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43021034,
+       "names": {
+        "en": "Melodic String",
+        "zh-tw": "如歌的弦線",
+        "zh-cn": "如歌的弦线",
+        "ja": "歌うような弦",
+        "ko": "노래하는 현"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100074,
+       "names": {
+        "en": "FF Mech Core",
+        "zh-tw": "全頻銳稜聲核",
+        "zh-cn": "全频锐棱声核",
+        "ja": "広域・鋭稜音核",
+        "ko": "전주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43021034,
+       "names": {
+        "en": "Melodic String",
+        "zh-tw": "如歌的弦線",
+        "zh-cn": "如歌的弦线",
+        "ja": "歌うような弦",
+        "ko": "노래하는 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100074,
+       "names": {
+        "en": "FF Mech Core",
+        "zh-tw": "全頻銳稜聲核",
+        "zh-cn": "全频锐棱声核",
+        "ja": "広域・鋭稜音核",
+        "ko": "전주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43021034,
+       "names": {
+        "en": "Melodic String",
+        "zh-tw": "如歌的弦線",
+        "zh-cn": "如歌的弦线",
+        "ja": "歌うような弦",
+        "ko": "노래하는 현"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100074,
+       "names": {
+        "en": "FF Mech Core",
+        "zh-tw": "全頻銳稜聲核",
+        "zh-cn": "全频锐棱声核",
+        "ja": "広域・鋭稜音核",
+        "ko": "전주파수 메카 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1005002,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Phantom Frame",
+    "zh-tw": "幻象定幀",
+    "zh-cn": "幻象定帧",
+    "ja": "ファントム・フリーズフレーム",
+    "ko": "환상 프레임"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Pull in nearby targets, dealing Glacio DMG.\nWhile casting this skill, hold Resonance Skill to deploy Focus Ring. A cursor will move around the Focus Ring.\n- Releasing the Resonance Skill button when the cursor falls outside of Perfect Focus will trigger Compensate, dealing Glacio DMG and restoring Trace.\n- Releasing the Resonance Skill button when the cursor falls within Perfect Focus will trigger Spotlight, dealing increased Glacio DMG and restoring additional Trace.\nIf Lucilla casts the skill on-field without holding Resonance Skill, she directly casts Compensate instead of deploying Focus Ring.\n\nCompensate\nAttack the target, dealing Glacio DMG and reducing the Cooldown of Lucilla's Resonance Skill by 8s.\nPress Normal Attack shortly after casting this skill to cast Basic Attack Stage 2.\n\nSpotlight\nAttack the target, dealing Glacio DMG.\nWhile casting Spotlight, Lucilla additionally restores 20 points of Concerto Energy, and inflicts 1 extra stack of Glacio Chafe onto the target if she is in Resonance Mode - Glacio Chafe.\nSpotlight is immune to interruptions. Switching to another Resonator while casting Spotlight ends the skill early.\nPress Normal Attack shortly after casting this skill to cast Basic Attack Stage 2.",
+    "zh-tw": "牽引周圍的目標，造成冷凝傷害。\n施放時，長按共鳴技能，展開聚焦環，指針將在聚焦環上移動。\n·若指針不在完美焦距時抬起共鳴技能，洛瑟菈將施放補光，造成冷凝傷害並回復【印象】。\n·若指針在完美焦距時抬起共鳴技能，洛瑟菈則將施放追光，造成更高的冷凝傷害並回復更多的【印象】。\n若施放時未長按共鳴技能且洛瑟菈為登場角色時，則不會展開聚焦環，並直接施放補光。\n\n補光\n攻擊目標，造成冷凝傷害，並使共鳴技能的冷卻時間減少8秒。\n施放該技能後在一定時間內短按普攻將會施放普攻第2段。\n\n追光\n攻擊目標，造成冷凝傷害。\n施放追光期間，洛瑟菈額外回復自身20點協奏能量，且洛瑟菈處於共鳴模態·霜漸時將會為命中目標附加1層【霜漸效應】。\n追光免疫打斷，施放追光期間切換至其他角色則提前退出。\n施放該技能後在一定時間內短按普攻將會施放普攻第2段。",
+    "zh-cn": "牵引周围的目标，造成冷凝伤害。\n施放时，长按共鸣技能，展开聚焦环，指针将在聚焦环上移动。\n·若指针不在完美焦距时抬起共鸣技能，洛瑟菈将施放补光，造成冷凝伤害并回复【印象】。\n·若指针在完美焦距时抬起共鸣技能，洛瑟菈则将施放追光，造成更高的冷凝伤害并回复更多的【印象】。\n若施放时未长按共鸣技能且洛瑟菈为登场角色时，则不会展开聚焦环，并直接施放补光。\n\n补光\n攻击目标，造成冷凝伤害，并使共鸣技能的冷却时间减少8秒。\n施放该技能后在一定时间内短按普攻将会施放普攻第2段。\n\n追光\n攻击目标，造成冷凝伤害。\n施放追光期间，洛瑟菈额外回复自身20点协奏能量，且洛瑟菈处于共鸣模态·霜渐时将会为命中目标附加1层【霜渐效应】。\n追光免疫打断，施放追光期间切换至其他角色则提前退出。\n施放该技能后在一定时间内短按普攻将会施放普攻第2段。",
+    "ja": "周囲の目標を牽引し、凝縮ダメージを与える。\n発動時に共鳴スキルを長押しすると、フォーカスリングを展開し、指針がフォーカスリング上を移動する。\n· 指針がパーフェクトフォーカスでない時に共鳴スキルを離すと、ルシラーはフィルライトを発動して凝縮ダメージを与え、【印象】を獲得する。\n· 指針がパーフェクトフォーカスとなった時に共鳴スキルを離すと、ルシラーはフォロースポットを発動し、より高い凝縮ダメージを与え、より多くの【印象】を獲得する。\n発動時に共鳴スキルを長押しせず、かつルシラーが登場キャラである場合、フォーカスリングは展開されず、そのままフィルライトを発動する。\n\nフィルライト\n目標を攻撃して凝縮ダメージを与え、共鳴スキルのクールタイムを8秒短縮する。\nこのスキルを発動した直後に通常攻撃を一回押しすると、通常攻撃2段目を発動する。\n\nフォロースポット\n目標を攻撃して凝縮ダメージを与える。\nフォロースポットの発動中、ルシラーは追加で協奏エネルギーを20Pt獲得し、さらに共鳴モダリティ・結霜状態である場合は、命中した目標に1スタックの【結霜効果】を付与する。\nフォロースポットは中断されず、他のキャラに切り替えると終了する。\nこのスキルを発動した直後に通常攻撃を一回押しすると、通常攻撃2段目を発動する。",
+    "ko": "주변 목표를 끌어당기고 응결 피해를 입힌다.\n발동 시, 공명 스킬을 길게 누르면 포커스 링을 펼치고 바늘이 포커스 링에서 움직인다.\n· 바늘이 완벽한 초점 거리에 있지 않을 시, 공명 스킬에서 손을 떼면 루실라는 필 라이트를 발동하고, 응결 피해를 입히며 「인상」을 회복한다.\n· 바늘이 완벽한 초점 거리에 있을 시, 공명 스킬에서 손을 떼면 루실라는 팔로우 스폿을 발동하고, 더 높은 응결 피해를 입히며 더 많은 「인상」을 회복한다.\n발동 시, 공명 스킬을 길게 누르지 않고 루실라가 등장 캐릭터일 경우, 포커스 링을 펼치지 않고, 즉시 필 라이트를 발동한다.\n\n필 라이트\n목표를 공격하고 응결 피해를 입히며 공명 스킬의 쿨타임을 8초 감소시킨다.\n해당 스킬 발동 후 일정 시간 내에, 일반 공격을 짧게 누르면 일반 공격 2단을 발동한다.\n\n팔로우 스폿\n목표를 공격하고 응결 피해를 입힌다.\n팔로우 스폿 발동 기간 동안, 루실라 자신의 협주 에너지가 추가로 20pt 회복되고 루실라가 공명 모드 · 서리에 있을 시, 명중된 목표에게 1스택의 「서리 효과」를 추가한다.\n팔로우 스폿은 적의 공격에 의해 중단되지 않으며, 팔로우 스폿 발동 기간 동안 다른 캐릭터로 전환하면 즉시 종료된다.\n해당 스킬 발동 후 일정 시간 내에, 일반 공격을 짧게 누르면 일반 공격 2단을 발동한다"
+   },
+   "summary": {
+    "en": "Hold Resonance Skill to deploy a ring, dealing Glacio DMG.\nLanding the cursor within the highlight area allows Lucilla to cast Enhanced Resonance Skill, dealing increased Glacio DMG and restoring additional Forte Gauge.\nWhile casting Enhanced Resonance Skill, Lucilla additionally restores Concerto Energy. While in Resonance Mode - Glacio Chafe, Lucilla can inflict Glacio Chafe on targets.",
+    "zh-tw": "按住共鳴技能，造成冷凝傷害，展開輪盤。\n指針成功落在高亮區間時，洛瑟菈將施放強化共鳴技能，造成更高的冷凝傷害，並回復更多的【特殊能量】。\n施放強化共鳴技能期間，洛瑟菈額外回復自身協奏能量。洛瑟菈處於共鳴模態·霜漸時，為命中目標附加【霜漸效應】。",
+    "zh-cn": "按住共鸣技能，造成冷凝伤害，展开轮盘。\n指针成功落在高亮区间时，洛瑟菈将施放强化共鸣技能，造成更高的冷凝伤害，并回复更多的【特殊能量】。\n施放强化共鸣技能期间，洛瑟菈额外回复自身协奏能量。洛瑟菈处于共鸣模态·霜渐时，为命中目标附加【霜渐效应】。",
+    "ja": "共鳴スキルを長押しすると、凝縮ダメージを与え、ルーレットを展開する。\n指針がハイライト区間に止まった時、ルシラーは強化共鳴スキルを発動し、より高い凝縮ダメージを与え、より多くの【特殊エネルギー】を獲得する。\n強化共鳴スキルの発動中、ルシラーは追加で協奏エネルギーを獲得し、さらに共鳴モダリティ・結霜状態である場合は、命中した目標に【結霜効果】を付与する。",
+    "ko": "공명 스킬을 길게 누르면 응결 피해를 입히고, 룰렛을 펼친다.\n바늘이 성공적으로 하이라이트 구간에 멈출 시, 루실라는 강화된 공명 스킬을 발동하고 더 높은 응결 피해를 입히며 더 많은 「특수 에너지」를 회복한다.\n강화된 공명 스킬 발동 기간 동안, 루실라 자신의 협주 에너지가 추가로 회복된다. 루실라가 공명 모드 · 서리에 있을 시, 명중된 목표에게 「서리 효과」를 추가한다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Phantom Frame DMG",
+      "zh-tw": "幻象定幀傷害",
+      "zh-cn": "幻象定帧伤害",
+      "ja": "ファントム・フリーズフレームダメージ",
+      "ko": "환상 프레임 피해"
+     },
+     "values": [
+      "6.67%*3",
+      "7.22%*3",
+      "7.76%*3",
+      "8.53%*3",
+      "9.08%*3",
+      "9.71%*3",
+      "10.58%*3",
+      "11.45%*3",
+      "12.33%*3",
+      "13.26%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Compensate DMG",
+      "zh-tw": "補光傷害",
+      "zh-cn": "补光伤害",
+      "ja": "フィルライトダメージ",
+      "ko": "필 라이트 피해"
+     },
+     "values": [
+      "125.28%",
+      "135.56%",
+      "145.83%",
+      "160.21%",
+      "170.49%",
+      "182.30%",
+      "198.74%",
+      "215.17%",
+      "231.61%",
+      "249.07%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Spotlight DMG",
+      "zh-tw": "追光傷害",
+      "zh-cn": "追光伤害",
+      "ja": "フォロースポットダメージ",
+      "ko": "팔로우 스폿 피해"
+     },
+     "values": [
+      "41.42%+41.42%+138.06%+55.23%",
+      "44.82%+44.82%+149.39%+59.76%",
+      "48.22%+48.22%+160.71%+64.29%",
+      "52.97%+52.97%+176.56%+70.63%",
+      "56.37%+56.37%+187.88%+75.15%",
+      "60.27%+60.27%+200.90%+80.36%",
+      "65.71%+65.71%+219.01%+87.61%",
+      "71.14%+71.14%+237.12%+94.85%",
+      "76.57%+76.57%+255.24%+102.10%",
+      "82.35%+82.35%+274.48%+109.80%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Skill Cooldown",
+      "zh-tw": "共鳴技能冷卻時間",
+      "zh-cn": "共鸣技能冷却时间",
+      "ja": "共鳴スキルクールタイム",
+      "ko": "공명 스킬 쿨타임"
+     },
+     "values": [
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      }
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43021031,
+       "names": {
+        "en": "Spliced String",
+        "zh-tw": "拼湊的弦線",
+        "zh-cn": "拼凑的弦线",
+        "ja": "継ぎ接ぎの弦",
+        "ko": "긁어모은 현"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100071,
+       "names": {
+        "en": "LF Mech Core",
+        "zh-tw": "低頻銳稜聲核",
+        "zh-cn": "低频锐棱声核",
+        "ja": "低音・鋭稜音核",
+        "ko": "저주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43021031,
+       "names": {
+        "en": "Spliced String",
+        "zh-tw": "拼湊的弦線",
+        "zh-cn": "拼凑的弦线",
+        "ja": "継ぎ接ぎの弦",
+        "ko": "긁어모은 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100071,
+       "names": {
+        "en": "LF Mech Core",
+        "zh-tw": "低頻銳稜聲核",
+        "zh-cn": "低频锐棱声核",
+        "ja": "低音・鋭稜音核",
+        "ko": "저주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43021032,
+       "names": {
+        "en": "Broken String",
+        "zh-tw": "斷續的弦線",
+        "zh-cn": "断续的弦线",
+        "ja": "途切れた弦",
+        "ko": "끊어진 현"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100072,
+       "names": {
+        "en": "MF Mech Core",
+        "zh-tw": "中頻銳稜聲核",
+        "zh-cn": "中频锐棱声核",
+        "ja": "中音・鋭稜音核",
+        "ko": "중주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43021032,
+       "names": {
+        "en": "Broken String",
+        "zh-tw": "斷續的弦線",
+        "zh-cn": "断续的弦线",
+        "ja": "途切れた弦",
+        "ko": "끊어진 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100072,
+       "names": {
+        "en": "MF Mech Core",
+        "zh-tw": "中頻銳稜聲核",
+        "zh-cn": "中频锐棱声核",
+        "ja": "中音・鋭稜音核",
+        "ko": "중주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43021033,
+       "names": {
+        "en": "Solidified String",
+        "zh-tw": "凝固的弦線",
+        "zh-cn": "凝固的弦线",
+        "ja": "凝固した弦",
+        "ko": "응고된 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100073,
+       "names": {
+        "en": "HF Mech Core",
+        "zh-tw": "高頻銳稜聲核",
+        "zh-cn": "高频锐棱声核",
+        "ja": "高音・鋭稜音核",
+        "ko": "고주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43021033,
+       "names": {
+        "en": "Solidified String",
+        "zh-tw": "凝固的弦線",
+        "zh-cn": "凝固的弦线",
+        "ja": "凝固した弦",
+        "ko": "응고된 현"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100073,
+       "names": {
+        "en": "HF Mech Core",
+        "zh-tw": "高頻銳稜聲核",
+        "zh-cn": "高频锐棱声核",
+        "ja": "高音・鋭稜音核",
+        "ko": "고주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43021034,
+       "names": {
+        "en": "Melodic String",
+        "zh-tw": "如歌的弦線",
+        "zh-cn": "如歌的弦线",
+        "ja": "歌うような弦",
+        "ko": "노래하는 현"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100074,
+       "names": {
+        "en": "FF Mech Core",
+        "zh-tw": "全頻銳稜聲核",
+        "zh-cn": "全频锐棱声核",
+        "ja": "広域・鋭稜音核",
+        "ko": "전주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43021034,
+       "names": {
+        "en": "Melodic String",
+        "zh-tw": "如歌的弦線",
+        "zh-cn": "如歌的弦线",
+        "ja": "歌うような弦",
+        "ko": "노래하는 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100074,
+       "names": {
+        "en": "FF Mech Core",
+        "zh-tw": "全頻銳稜聲核",
+        "zh-cn": "全频锐棱声核",
+        "ja": "広域・鋭稜音核",
+        "ko": "전주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43021034,
+       "names": {
+        "en": "Melodic String",
+        "zh-tw": "如歌的弦線",
+        "zh-cn": "如歌的弦线",
+        "ja": "歌うような弦",
+        "ko": "노래하는 현"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100074,
+       "names": {
+        "en": "FF Mech Core",
+        "zh-tw": "全頻銳稜聲核",
+        "zh-cn": "全频锐棱声核",
+        "ja": "広域・鋭稜音核",
+        "ko": "전주파수 메카 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1005003,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Clear As Day",
+    "zh-tw": "歷歷在目",
+    "zh-cn": "历历在目",
+    "ja": "鮮やかな追憶",
+    "ko": "생생한 기억"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Lucilla holds up to 0 Resonance Energy. Clear As Day consumes no Resonance Energy.\nClear As Day unlocks when Lucilla holds all 3 Photos.\n\nClear As Day\nDeal Glacio DMG and enter Reminiscence:\n- When in Resonance Mode - Glacio Chafe, the DMG dealt is considered Basic Attack DMG. Casting this skill grants Lucilla 30% Basic Attack DMG Bonus for 10s.\n- When in Resonance Mode - Echo, the DMG dealt is considered Echo Skill DMG. Casting this skill grants Lucilla 30% Echo Skill DMG Bonus for 10s.\nWhen in Reminiscence, Lucilla's resistance to interruption is increased, and she cannot cast Resonance Skill and Resonance Liberation. Her Basic Attack, Dodge Counter, Mid-air Attack, and Intro Skill - Clip It are replaced with Basic Attack - Tracing Forms, Dodge Counter - Reminiscence, Mid-air Attack - Reminiscence, and Intro Skill - Clip It: Hard Cut respectively.\nCan be performed in mid-air close to the ground.\n\nBasic Attack - Tracing Forms\nPerform up to 3 consecutive attacks, dealing Glacio DMG, considered Basic Attack DMG.\nHold Normal Attack to cast Basic Attack - Tracing Forms Stage 1, 2, & 3 consecutively.\nWhile casting Basic Attack - Tracing Forms Stage 3, consecutively press or hold Normal Attack to continuously attack the target.\nWhile casting Basic Attack - Tracing Forms Stage 3, release the Normal Attack button or finish the whole Basic Attack - Tracing Forms Stage 3 to automatically perform Letting It Go.\n\nLetting It Go\nDeal Glacio DMG to targets within the range. When in Resonance Mode - Glacio Chafe/Resonance Mode - Echo, DMG dealt is considered Basic Attack DMG/Echo Skill DMG.\nLucilla is immune to interruption and damage during Letting It Go, and Resonator switching is disabled while casting.\nWhile casting Letting It Go, Lucilla additionally restores 20 points of Concerto Energy.\nCasting Letting It Go ends Reminiscence.\n\nMid-air Attack - Reminiscence\nConsume STA to perform Plunging Attack, dealing Glacio DMG, considered Basic Attack DMG.\nPress Normal Attack shortly after casting this skill to cast Basic Attack - Tracing Forms Stage 2.\n\nDodge Counter - Reminiscence\nPress Normal Attack shortly after a successful Dodge to attack the target, dealing Glacio DMG, considered Basic Attack DMG.\nPress Normal Attack shortly after casting this skill to perform Basic Attack - Tracing Forms Stage 3.",
+    "zh-tw": "洛瑟菈共鳴能量上限為0，歷歷在目不消耗共鳴能量。\n擁有全部3張【照片】時，解鎖歷歷在目。\n\n歷歷在目\n造成冷凝傷害並進入追憶狀態：\n·處於共鳴模態·霜漸時，此次傷害為普攻傷害。施放該技能時洛瑟菈的普攻傷害加成提升30%，持續10秒。\n·處於共鳴模態·聲骸時，此次傷害為聲骸技能傷害。施放該技能時洛瑟菈的聲骸技能傷害加成提升30%，持續10秒。\n追憶狀態持續期間，洛瑟菈的抗打斷能力提升，無法施放共鳴技能、共鳴解放，普攻、閃避反擊、空中攻擊、變奏技能·剪輯替換為普攻·溯念留形、閃避反擊·追憶、空中攻擊·追憶、變奏技能·剪輯·硬切。\n可在低空中施放。\n\n普攻·溯念留形\n進行最多3段的連續攻擊，造成冷凝傷害，此次傷害為普攻傷害。\n長按普攻時，可依次施放普攻·溯念留形第1、2、3段。\n施放普攻·溯念留形第3段時，連續短按或長按普攻，可持續攻擊目標。\n施放普攻·溯念留形第3段時抬起普攻，或普攻·溯念留形第3段結束後，將會自動施放斷捨離。\n\n斷捨離\n對範圍內的目標造成冷凝傷害，洛瑟菈處於共鳴模態·霜漸/共鳴模態·聲骸時，此次傷害為普攻傷害/聲骸技能傷害。\n斷捨離免疫傷害和受擊，期間不能切換角色。\n施放斷捨離期間，洛瑟菈額外回復自身20點協奏能量。\n施放斷捨離後，退出追憶狀態。\n\n空中攻擊·追憶\n消耗耐力進行空中下落攻擊，造成冷凝傷害，此次傷害為普攻傷害。\n施放該技能後在一定時間內短按普攻將會施放普攻·溯念留形第2段。\n\n閃避反擊·追憶\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成冷凝傷害，此次傷害為普攻傷害。\n施放該技能後在一定時間內短按普攻將會施放普攻·溯念留形第3段。",
+    "zh-cn": "洛瑟菈共鸣能量上限为0，历历在目不消耗共鸣能量。\n拥有全部3张【照片】时，解锁历历在目。\n\n历历在目\n造成冷凝伤害并进入追忆状态：\n·处于共鸣模态·霜渐时，此次伤害为普攻伤害。施放该技能时洛瑟菈的普攻伤害加成提升30%，持续10秒。\n·处于共鸣模态·声骸时，此次伤害为声骸技能伤害。施放该技能时洛瑟菈的声骸技能伤害加成提升30%，持续10秒。\n追忆状态持续期间，洛瑟菈的抗打断能力提升，无法施放共鸣技能、共鸣解放，普攻、闪避反击、空中攻击、变奏技能·剪辑替换为普攻·溯念留形、闪避反击·追忆、空中攻击·追忆、变奏技能·剪辑·硬切。\n可在低空中施放。\n\n普攻·溯念留形\n进行最多3段的连续攻击，造成冷凝伤害，此次伤害为普攻伤害。\n长按普攻时，可依次施放普攻·溯念留形第1、2、3段。\n施放普攻·溯念留形第3段时，连续短按或长按普攻，可持续攻击目标。\n施放普攻·溯念留形第3段时抬起普攻，或普攻·溯念留形第3段结束后，将会自动施放断舍离。\n\n断舍离\n对范围内的目标造成冷凝伤害，洛瑟菈处于共鸣模态·霜渐/共鸣模态·声骸时，此次伤害为普攻伤害/声骸技能伤害。\n断舍离免疫伤害和受击，期间不能切换角色。\n施放断舍离期间，洛瑟菈额外回复自身20点协奏能量。\n施放断舍离后，退出追忆状态。\n\n空中攻击·追忆\n消耗耐力进行空中下落攻击，造成冷凝伤害，此次伤害为普攻伤害。\n施放该技能后在一定时间内短按普攻将会施放普攻·溯念留形第2段。\n\n闪避反击·追忆\n成功闪避后一定时间内短按普攻，将会攻击目标，造成冷凝伤害，此次伤害为普攻伤害。\n施放该技能后在一定时间内短按普攻将会施放普攻·溯念留形第3段。",
+    "ja": "ルシラーの共鳴エネルギー上限は0であり、鮮やかな追憶は共鳴エネルギーを消費しない。\n3枚すべての【写真】を所持している時、鮮やかな追憶が発動可能になる。\n\n鮮やかな追憶\n凝縮ダメージを与え、追憶状態に入る：\n· 共鳴モダリティ・結霜状態中、このダメージは通常攻撃ダメージと見なされる。このスキルを発動時、ルシラーの通常攻撃ダメージが30%アップ、10秒間持続。\n· 共鳴モダリティ・音骸状態中、このダメージは音骸スキルダメージと見なされる。このスキルを発動時、ルシラーの音骸スキルダメージが30%アップ、10秒間持続。\n追憶状態が持続している間、ルシラーは中断耐性がアップし、共鳴スキルおよび共鳴解放を発動できなくなる。また、通常攻撃、回避反撃、空中攻撃、変奏スキル・エディットはそれぞれ通常攻撃・フラッシュバック、回避反撃・追憶、空中攻撃・追憶、変奏スキル・エディット・ハードカットに代わる。\n低空でも発動可能。\n\n通常攻撃・フラッシュバック\n最大3段の連続攻撃を行い、凝縮ダメージを与える。このダメージは通常攻撃ダメージと見なされる。\n通常攻撃を長押しすると、順に通常攻撃・フラッシュバック1、2、3段目を発動する。\n通常攻撃・フラッシュバック3段目を発動時に通常攻撃を連続で一回押し、または長押しすると、目標を持続的に攻撃できる。\n通常攻撃・フラッシュバック3段目を発動時に通常攻撃を離す、または通常攻撃・フラッシュバック3段目が終了すると、断捨離を発動する。\n\n断捨離\n範囲内にいる目標に凝縮ダメージを与える。ルシラーが共鳴モダリティ・結霜/共鳴モダリティ・音骸状態中、このダメージは通常攻撃ダメージ/音骸スキルダメージと見なされる。\nルシラーは断捨離を発動中、受けた攻撃を無効化し、キャラを切り替えられない。\nルシラーは断捨離を発動中、追加で20Ptの協奏エネルギーを獲得する。\n断捨離を発動後、追憶状態を終了する。\n\n空中攻撃・追憶\nスタミナを消費して落下攻撃を行い、凝縮ダメージを与える。このダメージは通常攻撃ダメージと見なされる。\nこのスキルを発動した直後に通常攻撃を一回押しすると、通常攻撃・フラッシュバック2段目を発動する。\n\n回避反撃・追憶\n回避に成功した直後に通常攻撃を一回押しすると、目標を攻撃して凝縮ダメージを与える。このダメージは通常攻撃ダメージと見なされる。\nこのスキルを発動した直後に通常攻撃を一回押しすると、通常攻撃・フラッシュバック3段目を発動する。",
+    "ko": "루실라의 공명 에너지 최대치는 0이며, 생생한 기억은 공명 에너지를 소모하지 않는다.\n「사진」 3장을 모두 보유 시, 생생한 기억이 해제된다.\n\n생생한 기억\n응결 피해를 입히고 추억 상태에 진입한다.\n· 공명 모드 · 서리에 있을 시, 해당 피해는 일반 공격 피해로 적용된다. 해당 스킬 발동 시, 루실라의 일반 공격 피해 보너스가 30% 증가되고, 10초간 지속된다.\n· 공명 모드 · 에코에 있을 시, 해당 피해는 에코 어빌리티 피해로 적용된다. 해당 스킬 발동 시, 루실라의 에코 어빌리티 피해 보너스가 30% 증가되고, 10초간 지속된다.\n추억 상태 지속 기간 동안, 루실라의 경직 저항력이 증가되고 공명 스킬, 공명 해방을 발동할 수 없으며, 일반 공격, 회피 반격, 공중 공격, 변주 스킬 · 편집은 일반 공격 · 플래시 백, 회피 반격 · 추억, 공중 공격 · 추억, 변주 스킬 · 편집 · 하드 컷으로 대체된다.\n낮은 공중에서 발동 가능하다.\n\n일반 공격 · 플래시 백\n최대 3단 연속 공격을 가하여 응결 피해를 입히고, 해당 피해는 일반 공격 피해로 적용된다.\n일반 공격을 길게 누르면 일반 공격 · 플래시 백 1, 2, 3단을 순차적으로 발동할 수 있다.\n일반 공격 · 플래시 백 3단 발동 시, 일반 공격을 연속으로 짧게 누르거나 혹은 길게 누르면 지속적으로 목표를 공격할 수 있다.\n일반 공격 · 플래시 백 3단 발동 시, 일반 공격에서 손을 떼거나 혹은 일반 공격 · 플래시 백 3단 종료 후, 자동으로 내려놓기를 발동한다.\n\n내려놓기\n범위 내에 있는 목표에게 응결 피해를 입히고, 루실라가 공명 모드 · 서리 / 공명 모드 · 에코에 있을 시, 해당 피해는 일반 공격 피해 / 에코 어빌리티 피해로 적용된다.\n내려놓기는 피해와 공격에 면역되고, 해당 기간 동안 캐릭터를 전환할 수 없다.\n내려놓기 발동 기간 동안, 루실라 자신의 협주 에너지가 추가로 20pt 회복된다.\n내려놓기 발동 후, 추억 상태가 종료된다.\n\n공중 공격 · 추억\n스태미나를 소모하여 공중 낙하 공격을 가하고 응결 피해를 입히며, 해당 피해는 일반 공격 피해로 적용된다.\n해당 스킬 발동 후 일정 시간 내에, 일반 공격을 짧게 누르면 일반 공격 · 플래시 백 2단을 발동한다.\n\n회피 반격 · 추억\n회피 성공 후 일정 시간 내에, 일반 공격을 짧게 누르면 목표를 공격하고 응결 피해를 입히며, 해당 피해는 일반 공격 피해로 적용된다.\n해당 스킬 발동 후 일정 시간 내에, 일반 공격을 짧게 누르면 일반 공격 · 플래시 백 3단을 발동한다"
+   },
+   "summary": {
+    "en": "Resonance Liberation is unlocked with 3 Photos.\nDeal Glacio DMG and enter Enhanced State.\nWhile in Resonance Mode - Glacio Chafe/Resonance Mode - Echo, Lucilla gains Basic Attack DMG Bonus/Echo Skill DMG Bonus.\n\nBasic Attack - Enhanced State\nDeal Glacio DMG.\nBasic Attack - Enhanced State Stage 3 performs consecutive attacks. Basic Attack - Enhanced State: Finisher is automatically cast at the end of it, which ends Enhanced State.\n\nMid-air Attack - Enhanced State\nConsume STA to perform Plunging Attack, dealing Glacio DMG.\n\nDodge Counter - Enhanced State\nPress Normal Attack shortly after a successful Dodge to attack the target, dealing Glacio DMG.",
+    "zh-tw": "擁有3張【照片】時解鎖共鳴解放。\n造成冷凝傷害並進入強化狀態。\n處於共鳴模態·霜漸/共鳴模態·聲骸時，洛瑟菈的普攻傷害加成/聲骸技能傷害加成提升。\n\n普攻·強化狀態\n造成冷凝傷害。\n施放普攻·強化狀態第3段時可持續攻擊目標，結束時自動施放普攻·強化狀態·終結攻擊，隨後退出強化狀態。\n\n空中攻擊·強化狀態\n消耗耐力進行空中下落攻擊，造成冷凝傷害。\n\n閃避反擊·強化狀態\n成功閃避後短按普攻，造成冷凝傷害。",
+    "zh-cn": "拥有3张【照片】时解锁共鸣解放。\n造成冷凝伤害并进入强化状态。\n处于共鸣模态·霜渐/共鸣模态·声骸时，洛瑟菈的普攻伤害加成/声骸技能伤害加成提升。\n\n普攻·强化状态\n造成冷凝伤害。\n施放普攻·强化状态第3段时可持续攻击目标，结束时自动施放普攻·强化状态·终结攻击，随后退出强化状态。\n\n空中攻击·强化状态\n消耗耐力进行空中下落攻击，造成冷凝伤害。\n\n闪避反击·强化状态\n成功闪避后短按普攻，造成冷凝伤害。",
+    "ja": "【写真】を3枚所持時、共鳴解放が発動可能になる。\n凝縮ダメージを与え、強化状態に入る。\n共鳴モダリティ・結霜/共鳴モダリティ・音骸状態中、ルシラーの通常攻撃ダメージ/音骸スキルダメージがアップ。\n\n通常攻撃・強化状態\n凝縮ダメージを与える。\n通常攻撃・強化状態3段目を発動時、目標を持続的に攻撃できる。終了時に通常攻撃・強化状態・フィニッシュ攻撃を発動し、強化状態を終了する。\n\n空中攻撃・強化状態\nスタミナを消費して落下攻撃を行い、凝縮ダメージを与える。\n\n回避反撃・強化状態\n回避成功後に通常攻撃を一回押しすると、凝縮ダメージを与える。",
+    "ko": "「사진」 3장 보유 시, 공명 해방이 해제된다.\n응결 피해를 입히고 강화 상태에 진입한다.\n공명 모드 · 서리 / 공명 모드 · 에코에 있을 시, 루실라의 일반 공격 피해 보너스 / 에코 어빌리티 피해 보너스가 증가된다.\n\n일반 공격 · 강화 상태\n응결 피해를 입힌다.\n일반 공격 · 강화 상태 3단 발동 시 지속적으로 목표를 공격할 수 있으며, 종료 시 자동으로 일반 공격 · 강화 상태 · 최종 공격을 발동한다. 이후 강화 상태가 종료된다.\n\n공중 공격 · 강화 상태\n스태미나를 소모하여 공중 낙하 공격을 가하고 응결 피해를 입힌다.\n\n회피 반격 · 강화 상태\n회피 성공 후 일반 공격을 짧게 누르면 응결 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Clear As Day DMG",
+      "zh-tw": "歷歷在目傷害",
+      "zh-cn": "历历在目伤害",
+      "ja": "鮮やかな追憶ダメージ",
+      "ko": "생생한 기억 피해"
+     },
+     "values": [
+      "71.80%",
+      "77.69%",
+      "83.57%",
+      "91.82%",
+      "97.70%",
+      "104.47%",
+      "113.89%",
+      "123.31%",
+      "132.73%",
+      "142.74%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Basic Attack - Tracing Forms Stage 1 DMG",
+      "zh-tw": "普攻·溯念留形第一段傷害",
+      "zh-cn": "普攻·溯念留形第一段伤害",
+      "ja": "通常攻撃・フラッシュバック1段目ダメージ",
+      "ko": "일반 공격 · 플래시 백 1단 피해"
+     },
+     "values": [
+      "15.41%+23.12%",
+      "16.68%+25.01%",
+      "17.94%+26.91%",
+      "19.71%+29.56%",
+      "20.97%+31.46%",
+      "22.43%+33.64%",
+      "24.45%+36.67%",
+      "26.47%+39.70%",
+      "28.49%+42.73%",
+      "30.64%+45.95%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Basic Attack - Tracing Forms Stage 2 DMG",
+      "zh-tw": "普攻·溯念留形第二段傷害",
+      "zh-cn": "普攻·溯念留形第二段伤害",
+      "ja": "通常攻撃・フラッシュバック2段目ダメージ",
+      "ko": "일반 공격 · 플래시 백 2단 피해"
+     },
+     "values": [
+      "30.06%+45.09%",
+      "32.53%+48.79%",
+      "34.99%+52.49%",
+      "38.45%+57.67%",
+      "40.91%+61.36%",
+      "43.75%+65.62%",
+      "47.69%+71.53%",
+      "51.63%+77.45%",
+      "55.58%+83.36%",
+      "59.77%+89.65%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Basic Attack - Tracing Forms Stage 3 DMG",
+      "zh-tw": "普攻·溯念留形第三段傷害",
+      "zh-cn": "普攻·溯念留形第三段伤害",
+      "ja": "通常攻撃・フラッシュバック3段目ダメージ",
+      "ko": "일반 공격 · 플래시 백 3단 피해"
+     },
+     "values": [
+      "26.22%*8",
+      "28.37%*8",
+      "30.52%*8",
+      "33.53%*8",
+      "35.67%*8",
+      "38.15%*8",
+      "41.59%*8",
+      "45.02%*8",
+      "48.46%*8",
+      "52.12%*8"
+     ]
+    },
+    {
+     "label": {
+      "en": "Letting It Go DMG",
+      "zh-tw": "斷捨離傷害",
+      "zh-cn": "断舍离伤害",
+      "ja": "断捨離ダメージ",
+      "ko": "내려놓기 피해"
+     },
+     "values": [
+      "42.66%*3+298.60%",
+      "46.16%*3+323.08%",
+      "49.66%*3+347.57%",
+      "54.55%*3+381.84%",
+      "58.05%*3+406.33%",
+      "62.07%*3+434.49%",
+      "67.67%*3+473.66%",
+      "73.27%*3+512.84%",
+      "78.86%*3+552.01%",
+      "84.81%*3+593.64%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack - Reminiscence DMG",
+      "zh-tw": "空中攻擊·追憶傷害",
+      "zh-cn": "空中攻击·追忆伤害",
+      "ja": "空中攻撃・追憶ダメージ",
+      "ko": "공중 공격 · 추억 피해"
+     },
+     "values": [
+      "55.80%",
+      "60.38%",
+      "64.96%",
+      "71.36%",
+      "75.94%",
+      "81.20%",
+      "88.52%",
+      "95.84%",
+      "103.16%",
+      "110.94%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter - Reminiscence DMG",
+      "zh-tw": "閃避反擊·追憶傷害",
+      "zh-cn": "闪避反击·追忆伤害",
+      "ja": "回避反撃・追憶ダメージ",
+      "ko": "회피 반격 · 추억 피해"
+     },
+     "values": [
+      "58.12%+71.04%",
+      "62.89%+76.86%",
+      "67.65%+82.69%",
+      "74.33%+90.84%",
+      "79.09%+96.67%",
+      "84.57%+103.36%",
+      "92.20%+112.68%",
+      "99.82%+122.00%",
+      "107.45%+131.32%",
+      "115.55%+141.22%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack - Reminiscence STA Cost",
+      "zh-tw": "空中攻擊·追憶耐力消耗",
+      "zh-cn": "空中攻击·追忆耐力消耗",
+      "ja": "空中攻撃・追憶スタミナ消費",
+      "ko": "공중 공격 · 추억 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      },
+      {
+       "en": "25s",
+       "zh-tw": "25秒",
+       "zh-cn": "25秒",
+       "ja": "25秒",
+       "ko": "25초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43021031,
+       "names": {
+        "en": "Spliced String",
+        "zh-tw": "拼湊的弦線",
+        "zh-cn": "拼凑的弦线",
+        "ja": "継ぎ接ぎの弦",
+        "ko": "긁어모은 현"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100071,
+       "names": {
+        "en": "LF Mech Core",
+        "zh-tw": "低頻銳稜聲核",
+        "zh-cn": "低频锐棱声核",
+        "ja": "低音・鋭稜音核",
+        "ko": "저주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43021031,
+       "names": {
+        "en": "Spliced String",
+        "zh-tw": "拼湊的弦線",
+        "zh-cn": "拼凑的弦线",
+        "ja": "継ぎ接ぎの弦",
+        "ko": "긁어모은 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100071,
+       "names": {
+        "en": "LF Mech Core",
+        "zh-tw": "低頻銳稜聲核",
+        "zh-cn": "低频锐棱声核",
+        "ja": "低音・鋭稜音核",
+        "ko": "저주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43021032,
+       "names": {
+        "en": "Broken String",
+        "zh-tw": "斷續的弦線",
+        "zh-cn": "断续的弦线",
+        "ja": "途切れた弦",
+        "ko": "끊어진 현"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100072,
+       "names": {
+        "en": "MF Mech Core",
+        "zh-tw": "中頻銳稜聲核",
+        "zh-cn": "中频锐棱声核",
+        "ja": "中音・鋭稜音核",
+        "ko": "중주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43021032,
+       "names": {
+        "en": "Broken String",
+        "zh-tw": "斷續的弦線",
+        "zh-cn": "断续的弦线",
+        "ja": "途切れた弦",
+        "ko": "끊어진 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100072,
+       "names": {
+        "en": "MF Mech Core",
+        "zh-tw": "中頻銳稜聲核",
+        "zh-cn": "中频锐棱声核",
+        "ja": "中音・鋭稜音核",
+        "ko": "중주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43021033,
+       "names": {
+        "en": "Solidified String",
+        "zh-tw": "凝固的弦線",
+        "zh-cn": "凝固的弦线",
+        "ja": "凝固した弦",
+        "ko": "응고된 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100073,
+       "names": {
+        "en": "HF Mech Core",
+        "zh-tw": "高頻銳稜聲核",
+        "zh-cn": "高频锐棱声核",
+        "ja": "高音・鋭稜音核",
+        "ko": "고주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43021033,
+       "names": {
+        "en": "Solidified String",
+        "zh-tw": "凝固的弦線",
+        "zh-cn": "凝固的弦线",
+        "ja": "凝固した弦",
+        "ko": "응고된 현"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100073,
+       "names": {
+        "en": "HF Mech Core",
+        "zh-tw": "高頻銳稜聲核",
+        "zh-cn": "高频锐棱声核",
+        "ja": "高音・鋭稜音核",
+        "ko": "고주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43021034,
+       "names": {
+        "en": "Melodic String",
+        "zh-tw": "如歌的弦線",
+        "zh-cn": "如歌的弦线",
+        "ja": "歌うような弦",
+        "ko": "노래하는 현"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100074,
+       "names": {
+        "en": "FF Mech Core",
+        "zh-tw": "全頻銳稜聲核",
+        "zh-cn": "全频锐棱声核",
+        "ja": "広域・鋭稜音核",
+        "ko": "전주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43021034,
+       "names": {
+        "en": "Melodic String",
+        "zh-tw": "如歌的弦線",
+        "zh-cn": "如歌的弦线",
+        "ja": "歌うような弦",
+        "ko": "노래하는 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100074,
+       "names": {
+        "en": "FF Mech Core",
+        "zh-tw": "全頻銳稜聲核",
+        "zh-cn": "全频锐棱声核",
+        "ja": "広域・鋭稜音核",
+        "ko": "전주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43021034,
+       "names": {
+        "en": "Melodic String",
+        "zh-tw": "如歌的弦線",
+        "zh-cn": "如歌的弦线",
+        "ja": "歌うような弦",
+        "ko": "노래하는 현"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100074,
+       "names": {
+        "en": "FF Mech Core",
+        "zh-tw": "全頻銳稜聲核",
+        "zh-cn": "全频锐棱声核",
+        "ja": "広域・鋭稜音核",
+        "ko": "전주파수 메카 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1005004,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Slow Motion",
+    "zh-tw": "慢鏡頭",
+    "zh-cn": "慢镜头",
+    "ja": "スローモーション",
+    "ko": "슬로우 모션"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When Focus Ring is deployed, Lucilla slows targets within her shot.\nWhile casting Resonance Skill - Spotlight, Lucilla grants the following enhancements based on her Resonance Mode:\n- When in Resonance Mode - Glacio Chafe, Glacio RES of targets within a certain range around the active Resonator is reduced by 8% for 30s. If an enemy falls to Glacio Chafe DMG during this time, it counts as caused by the nearest active Resonator.\n- When in Resonance Mode - Echo, Resonators in the team gain 25% Echo Skill DMG Bonus for 30s.\nThese enhancements end when Lucilla switches the Resonance Mode.",
+    "zh-tw": "洛瑟菈展開聚焦環期間，減緩拍攝範圍內目標的時間流速。\n施放共鳴技能·追光時，洛瑟菈將根據共鳴模態提供不同的強化效果：\n·處於共鳴模態·霜漸時，隊伍中登場角色一定範圍內的目標冷凝抗性降低8%，持續30秒。期間敵人被【霜漸效應】的傷害擊敗，本次擊敗將視為距離其最近的登場角色造成。\n·處於共鳴模態·聲骸時，隊伍中的角色聲骸技能傷害加成提升25%，持續30秒。\n洛瑟菈切換模態時，上述效果提前結束。",
+    "zh-cn": "洛瑟菈展开聚焦环期间，减缓拍摄范围内目标的时间流速。\n施放共鸣技能·追光时，洛瑟菈将根据共鸣模态提供不同的强化效果：\n·处于共鸣模态·霜渐时，队伍中登场角色一定范围内的目标冷凝抗性降低8%，持续30秒。期间敌人被【霜渐效应】的伤害击败，本次击败将视为距离其最近的登场角色造成。\n·处于共鸣模态·声骸时，队伍中的角色声骸技能伤害加成提升25%，持续30秒。\n洛瑟菈切换模态时，上述效果提前结束。",
+    "ja": "ルシラーがフォーカスリングを展開中、撮影範囲内にいる目標の時間の流れが遅くなる。\n共鳴スキル・フォロースポット発動時、ルシラーは共鳴モダリティに応じて異なる強化効果を付与する：\n· 共鳴モダリティ・結霜状態中、チーム内登場キャラの一定範囲内にいる目標の凝縮耐性が8%ダウン、30秒間持続。期間中、敵が【結霜効果】ダメージによって倒された場合、その敵から最も近い登場キャラが倒したものと見なされる。\n· 共鳴モダリティ・音骸状態中、チーム内キャラの音骸スキルダメージが25%アップ、30秒間持続。\nルシラーの共鳴モダリティを切り替えた時、上記効果は消える。",
+    "ko": "루실라가 포커스 링을 펼치는 기간 동안, 촬영 범위 내 목표의 시간 흐름을 늦춘다.\n공명 스킬 · 팔로우 스폿 발동 시, 루실라는 공명 모드에 따라 서로 다른 강화 효과를 제공한다.\n· 공명 모드 · 서리에 있을 시, 파티 내 등장 캐릭터의 일정 범위 내에 있는 목표의 응결 저항이 8% 감소되고, 30초간 지속된다. 해당 기간 동안 적군이 「서리 효과」의 피해에 격파될 시, 이번 격파는 거리가 가장 가까운 등장 캐릭터가 격파한 것으로 간주된다.\n· 공명 모드 · 에코에 있을 시, 파티 내 캐릭터의 에코 어빌리티 피해 보너스가 25% 증가되고, 30초간 지속된다.\n루실라가 모드 전환 시, 위에 설명된 효과는 즉시 종료된다"
+   },
+   "summary": {
+    "en": "When ring is deployed, Lucilla slows targets within her shot.\nWhile casting Enhanced Resonance Skill, Lucilla grants the following enhancements based on her Resonance Mode:\n- When in Resonance Mode - Glacio Chafe, Glacio RES of targets within a certain range around the active Resonator is reduced.\n- When in Resonance Mode - Echo, Resonators in the team gain Echo Skill DMG Bonus.",
+    "zh-tw": "展開輪盤期間，洛瑟菈將減緩拍攝範圍內目標的時間流速。\n施放強化共鳴技能時，洛瑟菈將根據共鳴模態提供不同的強化效果：\n·處於共鳴模態·霜漸時，隊伍中登場角色一定範圍內的目標冷凝抗性降低。\n·處於共鳴模態·聲骸時，隊伍中的角色聲骸技能傷害加成提升。",
+    "zh-cn": "展开轮盘期间，洛瑟菈将减缓拍摄范围内目标的时间流速。\n施放强化共鸣技能时，洛瑟菈将根据共鸣模态提供不同的强化效果：\n·处于共鸣模态·霜渐时，队伍中登场角色一定范围内的目标冷凝抗性降低。\n·处于共鸣模态·声骸时，队伍中的角色声骸技能伤害加成提升。",
+    "ja": "ルーレットを展開中、撮影範囲内にいる目標の時間の流れが遅くなる。\n強化共鳴スキルを発動時、ルシラーは共鳴モダリティに応じて異なる強化効果を付与する：\n· 共鳴モダリティ・結霜状態中、チーム内登場キャラの一定範囲内にいる目標の凝縮耐性をダウンさせる。\n· 共鳴モダリティ・音骸状態中、チーム内キャラの音骸スキルダメージがアップ。",
+    "ko": "룰렛을 펼치는 기간 동안, 루실라는 촬영 범위 내 목표의 시간 흐름을 늦춘다.\n강화된 공명 스킬 발동 시, 루실라는 공명 모드에 따라 서로 다른 강화 효과를 제공한다.\n· 공명 모드 · 서리에 있을 시, 파티 내 등장 캐릭터의 일정 범위 내에 있는 목표의 응결 저항이 감소된다.\n· 공명 모드 · 에코에 있을 시, 파티 내 캐릭터의 에코 어빌리티 피해 보너스가 증가된다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43021032,
+       "names": {
+        "en": "Broken String",
+        "zh-tw": "斷續的弦線",
+        "zh-cn": "断续的弦线",
+        "ja": "途切れた弦",
+        "ko": "끊어진 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100072,
+       "names": {
+        "en": "MF Mech Core",
+        "zh-tw": "中頻銳稜聲核",
+        "zh-cn": "中频锐棱声核",
+        "ja": "中音・鋭稜音核",
+        "ko": "중주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1005005,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Remembrance",
+    "zh-tw": "銘記",
+    "zh-cn": "铭记",
+    "ja": "銘記",
+    "ko": "명심"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Film Roll can now be stacked up to 10 stacks, and Zoom up to 4 stacks.\nEach time Lucilla consumes Photo when in Resonance Mode - Glacio Chafe/Resonance Mode - Echo, she gains 2 stacks of Film Roll/1 stack of Zoom.",
+    "zh-tw": "底片的可疊加層數上限增加至10層，變焦的可疊加層數上限增加至4層。\n洛瑟菈每次消耗【照片】時，若處於共鳴模態·霜漸/共鳴模態·聲骸，獲得2層底片/1層變焦。",
+    "zh-cn": "胶卷的可叠加层数上限增加至10层，变焦的可叠加层数上限增加至4层。\n洛瑟菈每次消耗【照片】时，若处于共鸣模态·霜渐/共鸣模态·声骸，获得2层胶卷/1层变焦。",
+    "ja": "フィルムのスタック上限が10になり、ズームのスタック上限が4になる。\n共鳴モダリティ・結霜/共鳴モダリティ・音骸状態中、ルシラーは【写真】を消費するたびに、フィルムを2スタック/ズームを1スタック獲得する。",
+    "ko": "필름의 중첩 가능한 스택 최대치가 10스택까지 증가되고, 줌의 중첩 가능한 스택 최대치가 4스택까지 증가된다.\n루실라가 「사진」을 소모할 때마다 공명 모드 · 서리 / 공명 모드 · 에코에 있을 시, 2스택의 필름 / 1스택의 줌을 획득한다"
+   },
+   "summary": {
+    "en": "The max stack limits of Resonance Mode - Glacio Chafe: Enhancement and Resonance Mode - Echo: Enhancement are increased.\nEach time Lucilla consumes Photos, she gains certain stacks of Resonance Mode - Glacio Chafe: Enhancement or Resonance Mode - Echo: Enhancement.",
+    "zh-tw": "共鳴模態·霜漸增益和共鳴模態·聲骸增益的可疊加層數上限增加。\n洛瑟菈每次消耗【照片】時，獲得一定層數的共鳴模態·霜漸增益或共鳴模態·聲骸增益。",
+    "zh-cn": "共鸣模态·霜渐增益和共鸣模态·声骸增益的可叠加层数上限增加。\n洛瑟菈每次消耗【照片】时，获得一定层数的共鸣模态·霜渐增益或共鸣模态·声骸增益。",
+    "ja": "共鳴モダリティ・結霜強化と共鳴モダリティ・音骸強化のスタック上限が増加する。\nルシラーは【写真】を消費するたびに、一定スタック数の共鳴モダリティ・結霜強化または共鳴モダリティ・音骸強化を獲得する。",
+    "ko": "공명 모드 · 서리 버프와 공명 모드 · 에코 버프의 중첩 가능한 스택 최대치가 증가된다.\n루실라가 「사진」을 소모할 때마다, 일정 스택의 공명 모드 · 서리 버프 혹은 공명 모드 · 에코 버프를 획득한다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43021033,
+       "names": {
+        "en": "Solidified String",
+        "zh-tw": "凝固的弦線",
+        "zh-cn": "凝固的弦线",
+        "ja": "凝固した弦",
+        "ko": "응고된 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100073,
+       "names": {
+        "en": "HF Mech Core",
+        "zh-tw": "高頻銳稜聲核",
+        "zh-cn": "高频锐棱声核",
+        "ja": "高音・鋭稜音核",
+        "ko": "고주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1005006,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Clip It",
+    "zh-tw": "剪輯",
+    "zh-cn": "剪辑",
+    "ja": "エディット",
+    "ko": "편집"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Clip It\nAttack the target, dealing Glacio DMG and inflicting 1 stack of Glacio Chafe.\n\nClip It: Hard Cut\nWhen in Reminiscence, Intro Skill is replaced with Clip It: Hard Cut.\nAttack the target, dealing Glacio DMG and inflicting 1 stack of Glacio Chafe.\nPress Normal Attack shortly after casting this skill to cast Basic Attack - Tracing Forms Stage 3.",
+    "zh-tw": "剪輯\n攻擊目標，造成冷凝傷害，為目標附加1層【霜漸效應】。\n\n剪輯·硬切\n追憶狀態持續期間，變奏技能替換為剪輯·硬切。\n攻擊目標，造成冷凝傷害，為目標附加1層【霜漸效應】。\n施放該技能後在一定時間內短按普攻將會施放普攻·溯念留形第3段。",
+    "zh-cn": "剪辑\n攻击目标，造成冷凝伤害，为目标附加1层【霜渐效应】。\n\n剪辑·硬切\n追忆状态持续期间，变奏技能替换为剪辑·硬切。\n攻击目标，造成冷凝伤害，为目标附加1层【霜渐效应】。\n施放该技能后在一定时间内短按普攻将会施放普攻·溯念留形第3段。",
+    "ja": "エディット\n目標を攻撃して凝縮ダメージを与え、目標に1スタックの【結霜効果】を付与する。\n\nエディット・ハードカット\n追憶状態が持続している間、変奏スキルはエディット・ハードカットに代わる。\n目標を攻撃して凝縮ダメージを与え、目標に1スタックの【結霜効果】を付与する。\nこのスキルを発動した直後に通常攻撃を一回押しすると、通常攻撃・フラッシュバック3段目を発動する。",
+    "ko": "편집\n목표를 공격하여 응결 피해를 입히고, 목표에게 1스택의 「서리 효과」를 추가한다.\n\n편집 · 하드 컷\n추억 상태 지속 기간 동안, 변주 스킬은 편집 · 하드 컷으로 대체된다.\n목표를 공격하여 응결 피해를 입히고, 목표에게 1 스택의 「서리 효과」를 추가한다.\n해당 스킬 발동 후 일정 시간 내에, 일반 공격을 짧게 누르면 일반 공격 · 플래시 백 3단을 발동한다"
+   },
+   "summary": {
+    "en": "Attack the target, dealing Glacio DMG and inficting Glacio Chafe.",
+    "zh-tw": "攻擊目標，造成冷凝傷害，為目標附加【霜漸效應】。",
+    "zh-cn": "攻击目标，造成冷凝伤害，为目标附加【霜渐效应】。",
+    "ja": "目標を攻撃して凝縮ダメージを与え、目標に【結霜効果】を付与する。",
+    "ko": "목표를 공격하여 응결 피해를 입히고, 목표에게 「서리 효과」를 추가한다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Clip It DMG",
+      "zh-tw": "剪輯傷害",
+      "zh-cn": "剪辑伤害",
+      "ja": "エディットダメージ",
+      "ko": "편집 피해"
+     },
+     "values": [
+      "49.00%",
+      "53.02%",
+      "57.04%",
+      "62.67%",
+      "66.68%",
+      "71.30%",
+      "77.73%",
+      "84.16%",
+      "90.59%",
+      "97.42%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Clip It: Hard Cut DMG",
+      "zh-tw": "剪輯·硬切傷害",
+      "zh-cn": "剪辑·硬切伤害",
+      "ja": "エディット・ハードカットダメージ",
+      "ko": "편집 · 하드 컷 피해"
+     },
+     "values": [
+      "75.15%",
+      "81.32%",
+      "87.48%",
+      "96.11%",
+      "102.27%",
+      "109.36%",
+      "119.22%",
+      "129.08%",
+      "138.93%",
+      "149.41%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Clip It Concerto Regen",
+      "zh-tw": "剪輯回復協奏能量",
+      "zh-cn": "剪辑回复协奏能量",
+      "ja": "エディット協奏エネルギー獲得",
+      "ko": "편집으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    },
+    {
+     "label": {
+      "en": "Clip It: Hard Cut Concerto Regen",
+      "zh-tw": "剪輯·硬切回復協奏能量",
+      "zh-cn": "剪辑·硬切回复协奏能量",
+      "ja": "エディット・ハードカット協奏エネルギー獲得",
+      "ko": "편집 · 하드 컷으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43021031,
+       "names": {
+        "en": "Spliced String",
+        "zh-tw": "拼湊的弦線",
+        "zh-cn": "拼凑的弦线",
+        "ja": "継ぎ接ぎの弦",
+        "ko": "긁어모은 현"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100071,
+       "names": {
+        "en": "LF Mech Core",
+        "zh-tw": "低頻銳稜聲核",
+        "zh-cn": "低频锐棱声核",
+        "ja": "低音・鋭稜音核",
+        "ko": "저주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43021031,
+       "names": {
+        "en": "Spliced String",
+        "zh-tw": "拼湊的弦線",
+        "zh-cn": "拼凑的弦线",
+        "ja": "継ぎ接ぎの弦",
+        "ko": "긁어모은 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100071,
+       "names": {
+        "en": "LF Mech Core",
+        "zh-tw": "低頻銳稜聲核",
+        "zh-cn": "低频锐棱声核",
+        "ja": "低音・鋭稜音核",
+        "ko": "저주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43021032,
+       "names": {
+        "en": "Broken String",
+        "zh-tw": "斷續的弦線",
+        "zh-cn": "断续的弦线",
+        "ja": "途切れた弦",
+        "ko": "끊어진 현"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100072,
+       "names": {
+        "en": "MF Mech Core",
+        "zh-tw": "中頻銳稜聲核",
+        "zh-cn": "中频锐棱声核",
+        "ja": "中音・鋭稜音核",
+        "ko": "중주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43021032,
+       "names": {
+        "en": "Broken String",
+        "zh-tw": "斷續的弦線",
+        "zh-cn": "断续的弦线",
+        "ja": "途切れた弦",
+        "ko": "끊어진 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100072,
+       "names": {
+        "en": "MF Mech Core",
+        "zh-tw": "中頻銳稜聲核",
+        "zh-cn": "中频锐棱声核",
+        "ja": "中音・鋭稜音核",
+        "ko": "중주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43021033,
+       "names": {
+        "en": "Solidified String",
+        "zh-tw": "凝固的弦線",
+        "zh-cn": "凝固的弦线",
+        "ja": "凝固した弦",
+        "ko": "응고된 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100073,
+       "names": {
+        "en": "HF Mech Core",
+        "zh-tw": "高頻銳稜聲核",
+        "zh-cn": "高频锐棱声核",
+        "ja": "高音・鋭稜音核",
+        "ko": "고주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43021033,
+       "names": {
+        "en": "Solidified String",
+        "zh-tw": "凝固的弦線",
+        "zh-cn": "凝固的弦线",
+        "ja": "凝固した弦",
+        "ko": "응고된 현"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100073,
+       "names": {
+        "en": "HF Mech Core",
+        "zh-tw": "高頻銳稜聲核",
+        "zh-cn": "高频锐棱声核",
+        "ja": "高音・鋭稜音核",
+        "ko": "고주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43021034,
+       "names": {
+        "en": "Melodic String",
+        "zh-tw": "如歌的弦線",
+        "zh-cn": "如歌的弦线",
+        "ja": "歌うような弦",
+        "ko": "노래하는 현"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100074,
+       "names": {
+        "en": "FF Mech Core",
+        "zh-tw": "全頻銳稜聲核",
+        "zh-cn": "全频锐棱声核",
+        "ja": "広域・鋭稜音核",
+        "ko": "전주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43021034,
+       "names": {
+        "en": "Melodic String",
+        "zh-tw": "如歌的弦線",
+        "zh-cn": "如歌的弦线",
+        "ja": "歌うような弦",
+        "ko": "노래하는 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100074,
+       "names": {
+        "en": "FF Mech Core",
+        "zh-tw": "全頻銳稜聲核",
+        "zh-cn": "全频锐棱声核",
+        "ja": "広域・鋭稜音核",
+        "ko": "전주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43021034,
+       "names": {
+        "en": "Melodic String",
+        "zh-tw": "如歌的弦線",
+        "zh-cn": "如歌的弦线",
+        "ja": "歌うような弦",
+        "ko": "노래하는 현"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100074,
+       "names": {
+        "en": "FF Mech Core",
+        "zh-tw": "全頻銳稜聲核",
+        "zh-cn": "全频锐棱声核",
+        "ja": "広域・鋭稜音核",
+        "ko": "전주파수 메카 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1005007,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Memory Palace",
+    "zh-tw": "記憶宮殿",
+    "zh-cn": "记忆宫殿",
+    "ja": "メモリーパレス",
+    "ko": "기억 궁전"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Déjà Vu\nWhile casting Resonance Liberation - Clear As Day, Lucilla grants the following enhancements based on her Resonance Mode:\n- When in Resonance Mode - Glacio Chafe, gain 4 stacks of Film Roll for 30s, stacking up to 4 times. All stacks are removed when the duration ends.\n- When in Resonance Mode - Echo, gain 1 stack of Zoom for 30s. Max 1 stack, which is removed when the duration ends.\nThe above effects end early when Lucilla switches Resonance Mode.\n\nFilm Roll\nWhen an active Resonator in the team other than Lucilla inflicts Glacio Chafe onto the target, Lucilla consumes 1 stack of Film Roll to inflict Glacio Chafe 2 times on nearby targets. This effect can be triggered once every 0.5s.\n\nZoom\nEach stack of Zoom increases the Crit. DMG of the active Resonator's Echo Skill by 10%.\n\nOblivion\nDuring Basic Attack - Tracing Forms Stage 3, Lucilla consumes 1 Photo intermittently to perform Oblivion, dealing 1 instance of Glacio DMG:\n- When in Resonance Mode - Glacio Chafe, this instance of DMG is considered Basic Attack DMG. The skill inflicts 1 stack of Glacio Chafe on the target.\n- When in Resonance Mode - Echo, this instance of DMG is considered Echo Skill DMG. Each cast of Oblivion is considered as casting a different Echo Skill.\n\nQuick Glance\nPress Aim to enter the camera mode. During this mode, Reverberations, environmental collectibles, and special collectibles within a certain range of Lucilla's shot will be marked. Press the shutter button to capture the moment, and the marked items will be gathered.\n\nTrace\nLucilla can hold up to 150 points of Trace.\nRestore 100 points of Trace while casting Intro Skill - Clip It.\nRestore 50 points of Trace while casting Resonance Skill - Spotlight.\nRestore 50 points of Trace while casting Basic Attack Stage 3 - Commendable.\nRestore 25 points of Trace while casting Resonance Skill - Compensate or Basic Attack Stage 3 - Unremarkable.\n\nPhotos\nLucilla can hold up to 3 Photos.\nEvery 50 points of Trace restored generates 1 Photo.",
+    "zh-tw": "既視感\n施放共鳴解放·歷歷在目時，洛瑟菈將根據共鳴模態提供不同的強化效果：\n·處於共鳴模態·霜漸時，獲得4層底片，持續30秒，可疊加4層，持續時間結束清除全部層數。\n·處於共鳴模態·聲骸時，獲得1層變焦，持續30秒，可疊加1層，持續時間結束清除全部層數。\n洛瑟菈切換模態時，上述效果提前結束。\n\n底片\n隊伍中除洛瑟菈以外的登場角色為目標附加【霜漸效應】時，洛瑟菈將消耗1層底片，為周圍的目標附加2次【霜漸效應】，每0.5秒可觸發1次。\n\n變焦\n每層變焦使隊伍中登場角色造成聲骸技能傷害的暴擊傷害提升10%。\n\n遺忘\n施放普攻·溯念留形第3段期間，洛瑟菈每隔一段時間將消耗1張【照片】施放遺忘造成1次冷凝傷害:\n·處於共鳴模態·霜漸時，此次傷害為普攻傷害，並為命中目標附加1層【霜漸效應】。\n·處於共鳴模態·聲骸時，此次傷害為聲骸技能傷害。每次施放遺忘時，視為施放不同名的聲骸技能。\n\n走馬觀花\n短按瞄準鍵，洛瑟菈進入攝影狀態。攝影狀態下，洛瑟菈將標記鏡頭範圍內的殘響、環境採集物和部分收集品。按下快門時，洛瑟菈將拍攝當下值得紀念的瞬間，並收集上述內容。\n\n【印象】獲取規則\n【印象】上限150點。\n施放變奏技能·剪輯期間，回復100點【印象】。\n施放共鳴技能·追光期間，回復50點【印象】。\n施放普攻第3段·可圈可點期間，回復50點【印象】。\n施放共鳴技能·補光或普攻第3段·乏善可陳期間，回復25點【印象】。\n\n【照片】獲取規則\n【照片】上限3張。\n每回復50點【印象】，將自動沖洗為1張【照片】。",
+    "zh-cn": "既视感\n施放共鸣解放·历历在目时，洛瑟菈将根据共鸣模态提供不同的强化效果：\n·处于共鸣模态·霜渐时，获得4层胶卷，持续30秒，可叠加4层，持续时间结束清除全部层数。\n·处于共鸣模态·声骸时，获得1层变焦，持续30秒，可叠加1层，持续时间结束清除全部层数。\n洛瑟菈切换模态时，上述效果提前结束。\n\n胶卷\n队伍中除洛瑟菈以外的登场角色为目标附加【霜渐效应】时，洛瑟菈将消耗1层胶卷，为周围的目标附加2次【霜渐效应】，每0.5秒可触发1次。\n\n变焦\n每层变焦使队伍中登场角色造成声骸技能伤害的暴击伤害提升10%。\n\n遗忘\n施放普攻·溯念留形第3段期间，洛瑟菈每隔一段时间将消耗1张【照片】施放遗忘造成1次冷凝伤害:\n·处于共鸣模态·霜渐时，此次伤害为普攻伤害，并为命中目标附加1层【霜渐效应】。\n·处于共鸣模态·声骸时，此次伤害为声骸技能伤害。每次施放遗忘时，视为施放不同名的声骸技能。\n\n走马观花\n短按瞄准键，洛瑟菈进入摄影状态。摄影状态下，洛瑟菈将标记镜头范围内的残响、环境采集物和部分收集品。按下快门时，洛瑟菈将拍摄当下值得纪念的瞬间，并收集上述内容。\n\n【印象】获取规则\n【印象】上限150点。\n施放变奏技能·剪辑期间，回复100点【印象】。\n施放共鸣技能·追光期间，回复50点【印象】。\n施放普攻第3段·可圈可点期间，回复50点【印象】。\n施放共鸣技能·补光或普攻第3段·乏善可陈期间，回复25点【印象】。\n\n【照片】获取规则\n【照片】上限3张。\n每回复50点【印象】，将自动冲洗为1张【照片】。",
+    "ja": "デジャヴ\n共鳴解放・鮮やかな追憶を発動時、ルシラーは共鳴モダリティに応じて異なる強化効果を獲得する：\n· 共鳴モダリティ・結霜状態中、4スタックのフィルムを獲得、30秒間持続、最大4スタック。持続時間が終了すると全スタック数がリセットされる。\n· 共鳴モダリティ・音骸状態中、1スタックのズームを獲得、30秒間持続、最大1スタック。持続時間が終了すると全スタック数がリセットされる。\nルシラーの共鳴モダリティを切り替えた時、上記効果は消える。\n\nフィルム\nルシラー以外のチーム内登場キャラが目標に【結霜効果】を付与した時、ルシラーは1スタックのフィルムを消費し、周囲の目標に【結霜効果】を2回付与する。0.5秒ごとに1回発動可能。\n\nズーム\nズーム1スタックごとに、チーム内登場キャラが与える音骸スキルダメージのクリティカルダメージが10%アップ。\n\n忘却\n通常攻撃・フラッシュバック3段目を発動中、ルシラーは一定時間ごとに【写真】を1枚消費し、忘却を発動して凝縮ダメージを1回与える：\n· 共鳴モダリティ・結霜状態中、このダメージは通常攻撃ダメージと見なされ、命中した目標に1スタックの【結霜効果】を付与する。\n· 共鳴モダリティ・音骸状態中、このダメージは音骸スキルダメージと見なされる。忘却を発動するたびに、異なる名称の音骸スキルを発動したものと見なされる。\n\nファインダー散策\n照準キーを一回押しすると、ルシラーは撮影モードに入る。撮影モード中、ルシラーはレンズ内の残響、フィールド採取物および一部の収集品をマーキングする。シャッターを押すと、ルシラーは記念すべき瞬間としてその場面を撮影し、マーキングした対象を収集する。\n\n【印象】獲得方法\n【印象】は最大150Pt。\n変奏スキル・エディットを発動中、100Ptの【印象】を獲得する。\n共鳴スキル・フォロースポットを発動中、50Ptの【印象】を獲得する。\n通常攻撃3段目・会心の一枚を発動中、50Ptの【印象】を獲得する。\n共鳴スキル・フィルライトまたは通常攻撃3段目・凡作の一枚を発動中、25Ptの【印象】を獲得する。\n\n【写真】獲得方法\n【写真】は最大3枚。\n【印象】を50Pt獲得するたびに、自動的に1枚の【写真】に現像される。",
+    "ko": "기시감\n공명 해방 · 생생한 기억 발동 시, 루실라는 공명 모드에 따라 서로 다른 강화 효과를 제공한다.\n· 공명 모드 · 서리에 있을 시, 4스택의 필름을 획득하고 30초간 지속되며, 4스택 중첩이 가능하다. 지속 시간 종료 시 모든 스택이 제거된다.\n· 공명 모드 · 에코에 있을 시, 1스택의 줌을 획득하고 30초간 지속되며, 1스택 중첩이 가능하다. 지속 시간 종료 시 모든 스택이 제거된다.\n루실라가 모드 전환 시, 위에 설명된 효과는 즉시 종료된다.\n\n필름\n파티 내 루실라를 제외한 등장 캐릭터가 목표에게 「서리 효과」를 추가 시, 루실라는 1스택의 필름을 소모하여 주변 목표에게 「서리 효과」를 2회 추가하고, 0.5초마다 1회 발생할 수 있다.\n\n줌\n줌 1스택 당 파티 내 등장 캐릭터가 입히는 에코 어빌리티 피해의 크리티컬 피해를 10% 증가시킨다.\n\n망각\n일반 공격 · 플래시 백 3단 발동 기간 동안, 루실라는 일정 시간마다 「사진」 1장을 소모하여 망각을 발동하고 응결 피해를 1회 입힌다.\n· 공명 모드 · 서리에 있을 시, 해당 피해는 일반 공격 피해로 적용되고 명중된 목표에게 1스택의 「서리 효과」를 추가한다.\n· 공명 모드 · 에코에 있을 시, 해당 피해는 에코 어빌리티 피해로 적용된다. 망각을 발동할 때마다 서로 다른 이름의 에코 어빌리티를 발동한 것으로 간주한다.\n\n순간 포착\n조준 버튼을 짧게 누르면 루실라는 촬영 상태에 진입한다. 촬영 상태에서 루실라는 렌즈 범위 내의 잔향, 환경 채집물 및 일부 수집품을 표기한다. 셔터를 누를 시, 루실라는 현재의 기념할 만한 순간을 촬영하고 위의 내용을 수집한다.\n\n「인상」 획득 규칙\n「인상」 최대 누적 가능: 150pt\n변주 스킬 · 편집 발동 기간 동안, 100pt의 「인상」을 회복한다.\n공명 스킬 · 팔로우 스폿 발동 기간 동안, 50pt의 「인상」을 회복한다.\n일반 공격 3단 · 매력가득 발동 기간 동안, 50pt의 「인상」을 회복한다.\n공명 스킬 · 필 라이트 혹은 일반 공격 3단 · 무색무취 발동 기간 동안, 25pt의 「인상」을 회복한다.\n\n「사진」 획득 규칙\n「사진」 최대 누적 가능: 3장\n50pt의 「인상」을 회복할 때마다, 자동으로 1장의 「사진」으로 전환되어 인화된다"
+   },
+   "summary": {
+    "en": "Forte Gauge\nCasting Intro Skill restores Forte Gauge.\nCasting Resonance Skill and Basic Attack Stage 3 restores Forte Gauge. Landing the cursor within the highlight area increases the restoration amount.\nFor every certain amount of Forte Gauge restored, generate 1 Photo.\n\nResonance Mode Enhancements\nWhile casting Resonance Liberation, Lucilla grants the following enhancements based on her Resonance Mode:\n- When in Resonance Mode - Glacio Chafe, Lucilla gains certain stacks of Resonance Mode - Glacio Chafe: Enhancement. When an active Resonator other than Lucilla inflicts Glacio Chafe onto the target, Lucilla consumes Resonance Mode - Glacio Chafe: Enhancement to inflict additional Glacio Chafe on the target.\n- When in Resonance Mode - Echo, Lucilla gains certain stacks of Resonance Mode - Echo: Enhancement. Each stack of Resonance Mode - Echo: Enhancement increases the Crit. DMG of Echo Skill for the active Resonator in the team.\n\nPhoto Attack\nWhen casting Basic Attack - Enhanced State Stage 3, Lucilla consumes Photos to deal Glacio DMG:\n- When in Resonance Mode - Glacio Chafe, inflict Glacio Chafe onto the target hit.\n- When in Resonance Mode - Echo, each cast of this skill is considered as casting a different skill.",
+    "zh-tw": "【特殊能量】機制\n施放變奏技能時回復【特殊能量】。\n施放共鳴技能和普攻第3段時，回復【特殊能量】，指針成功落在高亮區間時回復更多能量。\n每回復一定的【特殊能量】，將自動轉化為1張【照片】。\n\n共鳴模態強化能力\n施放共鳴解放時，洛瑟菈將根據共鳴模態提供不同的強化效果：\n·處於共鳴模態·霜漸時，洛瑟菈獲得一定層數的共鳴模態·霜漸增益。隊伍中除洛瑟菈以外的登場角色為目標附加【霜漸效應】時，洛瑟菈將消耗共鳴模態·霜漸增益，為目標額外附加【霜漸效應】。\n·處於共鳴模態·聲骸時，洛瑟菈獲得一定層數的共鳴模態·聲骸增益。每層共鳴模態·聲骸增益使隊伍中登場角色造成聲骸技能傷害的暴擊傷害提升。\n\n 照片攻擊\n施放普攻·強化狀態第3段時，洛瑟菈將消耗【照片】造成冷凝傷害:\n·處於共鳴模態·霜漸時，為命中目標附加【霜漸效應】。\n·處於共鳴模態·聲骸時，視為施放不同名的聲骸技能。",
+    "zh-cn": "【特殊能量】机制\n施放变奏技能时回复【特殊能量】。\n施放共鸣技能和普攻第3段时，回复【特殊能量】，指针成功落在高亮区间时回复更多能量。\n每回复一定的【特殊能量】，将自动转化为1张【照片】。\n\n共鸣模态强化能力\n施放共鸣解放时，洛瑟菈将根据共鸣模态提供不同的强化效果：\n·处于共鸣模态·霜渐时，洛瑟菈获得一定层数的共鸣模态·霜渐增益。队伍中除洛瑟菈以外的登场角色为目标附加【霜渐效应】时，洛瑟菈将消耗共鸣模态·霜渐增益，为目标额外附加【霜渐效应】。\n·处于共鸣模态·声骸时，洛瑟菈获得一定层数的共鸣模态·声骸增益。每层共鸣模态·声骸增益使队伍中登场角色造成声骸技能伤害的暴击伤害提升。\n\n 照片攻击\n施放普攻·强化状态第3段时，洛瑟菈将消耗【照片】造成冷凝伤害:\n·处于共鸣模态·霜渐时，为命中目标附加【霜渐效应】。\n·处于共鸣模态·声骸时，视为施放不同名的声骸技能。",
+    "ja": "【特殊エネルギー】の仕組み\n変奏スキルを発動時、【特殊エネルギー】を獲得する。\n共鳴スキルおよび通常攻撃3段目を発動時、【特殊エネルギー】を獲得し、指針がハイライト区間に止まった時はより多くのエネルギーを獲得する。\n一定量の【特殊エネルギー】を獲得するたびに、自動的に1枚の【写真】に変換される。\n\n共鳴モダリティ強化能力\n共鳴解放を発動時、ルシラーは共鳴モダリティに応じて異なる強化効果を獲得する：\n· 共鳴モダリティ・結霜状態中、ルシラーは一定スタック数の共鳴モダリティ・結霜強化を獲得する。ルシラー以外のチーム内登場キャラが目標に【結霜効果】を付与時、ルシラーは共鳴モダリティ・結霜強化を消費し、目標に追加で【結霜効果】を付与する。\n· 共鳴モダリティ・音骸状態中、ルシラーは一定スタック数の共鳴モダリティ・音骸強化を獲得する。共鳴モダリティ・音骸強化1スタックごとに、チーム内登場キャラが与える音骸スキルダメージのクリティカルダメージがアップ。\n\n写真アタック\n通常攻撃・強化状態3段目を発動時、ルシラーは【写真】を消費して凝縮ダメージを与える：\n· 共鳴モダリティ・結霜状態中、命中した目標に【結霜効果】を付与する。\n· 共鳴モダリティ・音骸状態中、異なる名称の音骸スキルを発動したものと見なされる。",
+    "ko": "「특수 에너지」 메커니즘\n변주 스킬 발동 시, 「특수 에너지」를 회복한다.\n공명 스킬과 일반 공격 3단 발동 시, 「특수 에너지」를 회복하고, 바늘이 성공적으로 하이라이트 구간에 멈출 시 더 많은 에너지를 회복한다.\n일정량의 「특수 에너지」를 회복할 때마다 1장의 「사진」으로 자동 전환된다.\n\n공명 모드 강화 능력\n공명 해방 발동 시, 루실라는 공명 모드에 따라 서로 다른 강화 효과를 제공한다.\n· 공명 모드 · 서리에 있을 시, 루실라는 일정 스택의 공명 모드 · 서리 버프를 획득한다. 파티 내 루실라를 제외한 등장 캐릭터가 목표에게 「서리 효과」 추가 시, 루실라는 공명 모드 · 서리 버프를 소모하여 목표에게 추가로 「서리 효과」를 추가한다.\n· 공명 모드 · 에코에 있을 시, 루실라는 일정 스택의 공명 모드 · 에코 버프를 획득한다. 공명 모드 · 에코 버프 1스택 당 파티 내 등장 캐릭터가 입히는 에코 어빌리티 피해의 크리티컬 피해를 증가시킨다.\n\n사진 공격\n일반 공격 · 강화 상태 3단 발동 시, 루실라는 「사진」을 소모하고 응결 피해를 입힌다.\n· 공명 모드 · 서리에 있을 시, 명중된 목표에게 「서리 효과」를 추가한다.\n· 공명 모드 · 에코에 있을 시, 서로 다른 이름의 에코 어빌리티를 발동한 것으로 간주한다"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Oblivion DMG",
+      "zh-tw": "遺忘傷害",
+      "zh-cn": "遗忘伤害",
+      "ja": "忘却ダメージ",
+      "ko": "망각 피해"
+     },
+     "values": [
+      "143.59%",
+      "155.37%",
+      "167.14%",
+      "183.63%",
+      "195.40%",
+      "208.94%",
+      "227.78%",
+      "246.62%",
+      "265.46%",
+      "285.48%"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43021031,
+       "names": {
+        "en": "Spliced String",
+        "zh-tw": "拼湊的弦線",
+        "zh-cn": "拼凑的弦线",
+        "ja": "継ぎ接ぎの弦",
+        "ko": "긁어모은 현"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100071,
+       "names": {
+        "en": "LF Mech Core",
+        "zh-tw": "低頻銳稜聲核",
+        "zh-cn": "低频锐棱声核",
+        "ja": "低音・鋭稜音核",
+        "ko": "저주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43021031,
+       "names": {
+        "en": "Spliced String",
+        "zh-tw": "拼湊的弦線",
+        "zh-cn": "拼凑的弦线",
+        "ja": "継ぎ接ぎの弦",
+        "ko": "긁어모은 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100071,
+       "names": {
+        "en": "LF Mech Core",
+        "zh-tw": "低頻銳稜聲核",
+        "zh-cn": "低频锐棱声核",
+        "ja": "低音・鋭稜音核",
+        "ko": "저주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43021032,
+       "names": {
+        "en": "Broken String",
+        "zh-tw": "斷續的弦線",
+        "zh-cn": "断续的弦线",
+        "ja": "途切れた弦",
+        "ko": "끊어진 현"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100072,
+       "names": {
+        "en": "MF Mech Core",
+        "zh-tw": "中頻銳稜聲核",
+        "zh-cn": "中频锐棱声核",
+        "ja": "中音・鋭稜音核",
+        "ko": "중주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43021032,
+       "names": {
+        "en": "Broken String",
+        "zh-tw": "斷續的弦線",
+        "zh-cn": "断续的弦线",
+        "ja": "途切れた弦",
+        "ko": "끊어진 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100072,
+       "names": {
+        "en": "MF Mech Core",
+        "zh-tw": "中頻銳稜聲核",
+        "zh-cn": "中频锐棱声核",
+        "ja": "中音・鋭稜音核",
+        "ko": "중주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43021033,
+       "names": {
+        "en": "Solidified String",
+        "zh-tw": "凝固的弦線",
+        "zh-cn": "凝固的弦线",
+        "ja": "凝固した弦",
+        "ko": "응고된 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100073,
+       "names": {
+        "en": "HF Mech Core",
+        "zh-tw": "高頻銳稜聲核",
+        "zh-cn": "高频锐棱声核",
+        "ja": "高音・鋭稜音核",
+        "ko": "고주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43021033,
+       "names": {
+        "en": "Solidified String",
+        "zh-tw": "凝固的弦線",
+        "zh-cn": "凝固的弦线",
+        "ja": "凝固した弦",
+        "ko": "응고된 현"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100073,
+       "names": {
+        "en": "HF Mech Core",
+        "zh-tw": "高頻銳稜聲核",
+        "zh-cn": "高频锐棱声核",
+        "ja": "高音・鋭稜音核",
+        "ko": "고주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43021034,
+       "names": {
+        "en": "Melodic String",
+        "zh-tw": "如歌的弦線",
+        "zh-cn": "如歌的弦线",
+        "ja": "歌うような弦",
+        "ko": "노래하는 현"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100074,
+       "names": {
+        "en": "FF Mech Core",
+        "zh-tw": "全頻銳稜聲核",
+        "zh-cn": "全频锐棱声核",
+        "ja": "広域・鋭稜音核",
+        "ko": "전주파수 메카 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43021034,
+       "names": {
+        "en": "Melodic String",
+        "zh-tw": "如歌的弦線",
+        "zh-cn": "如歌的弦线",
+        "ja": "歌うような弦",
+        "ko": "노래하는 현"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100074,
+       "names": {
+        "en": "FF Mech Core",
+        "zh-tw": "全頻銳稜聲核",
+        "zh-cn": "全频锐棱声核",
+        "ja": "広域・鋭稜音核",
+        "ko": "전주파수 메카 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43021034,
+       "names": {
+        "en": "Melodic String",
+        "zh-tw": "如歌的弦線",
+        "zh-cn": "如歌的弦线",
+        "ja": "歌うような弦",
+        "ko": "노래하는 현"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100074,
+       "names": {
+        "en": "FF Mech Core",
+        "zh-tw": "全頻銳稜聲核",
+        "zh-cn": "全频锐棱声核",
+        "ja": "広域・鋭稜音核",
+        "ko": "전주파수 메카 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400304,
+       "names": {
+        "en": "We Who Question",
+        "zh-tw": "質問的我們",
+        "zh-cn": "质问的我们",
+        "ja": "問いかける私たち",
+        "ko": "되묻는 우리"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1005008,
+   "type": 7,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Skillful Cooking",
+    "zh-tw": "巧手烹調",
+    "zh-cn": "巧手烹调",
+    "ja": "調理の達人",
+    "ko": "요리의 달인"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Has a chance to produce special dishes when cooking.",
+    "zh-tw": "當前角色烹飪時有機率產出特色料理",
+    "zh-cn": "当前角色烹饪时有概率产出特色料理",
+    "ja": "料理を作成する時、一定の確率で特別な料理を獲得できる。",
+    "ko": "현재 캐릭터가 요리할 때 일정 확률로 특색 요리를 획득할 수 있다"
+   }
+  },
+  {
+   "id": 1005009,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Montage",
+    "zh-tw": "蒙太奇",
+    "zh-cn": "蒙太奇",
+    "ja": "モンタージュ",
+    "ko": "몽타주"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When in Resonance Mode - Glacio Chafe, Glacio Chafe DMG against targets within a certain range around the active Resonator is Amplified by 60% for 30s.\nThis effect ends when Lucilla switches Resonance Modes.\n\nWhen in Resonance Mode - Echo, grant 50% Echo Skill DMG Amplification to the incoming Resonator for 14s.\nThis effect ends when the incoming Resonator is switched off the field or when Lucilla switches Resonance Modes.",
+    "zh-tw": "處於共鳴模態·霜漸時，隊伍中登場角色一定範圍內的目標受到【霜漸效應】的傷害加深60%，持續30秒。\n洛瑟菈切換模態時，該效果提前結束。\n\n處於共鳴模態·聲骸時，下一個登場角色聲骸技能傷害加深50%，持續14秒。\n切換至其他角色或洛瑟菈切換模態時，該效果提前結束。",
+    "zh-cn": "处于共鸣模态·霜渐时，队伍中登场角色一定范围内的目标受到【霜渐效应】的伤害加深60%，持续30秒。\n洛瑟菈切换模态时，该效果提前结束。\n\n处于共鸣模态·声骸时，下一个登场角色声骸技能伤害加深50%，持续14秒。\n切换至其他角色或洛瑟菈切换模态时，该效果提前结束。",
+    "ja": "共鳴モダリティ・結霜状態中、チーム内登場キャラの一定範囲内にいる目標が受ける【結霜効果】ダメージに60%のダメージブーストを付与し、30秒間持続。\nルシラーの共鳴モダリティを切り替えた時、この効果は消える。\n\n共鳴モダリティ・音骸状態中、次の登場キャラの音骸スキルダメージに50%のダメージブーストを付与し、14秒間持続。\nルシラーの共鳴モダリティを切り替える、または他のキャラに切り替えた時、この効果は消える。",
+    "ko": "공명 모드 · 서리에 있을 시, 파티 내 등장 캐릭터의 일정 범위 내에 있는 목표가 받는 「서리 효과」의 피해가 60% 부스트되고, 30초간 지속된다.\n루실라가 모드 전환 시, 해당 효과는 즉시 종료된다.\n\n공명 모드 · 에코에 있을 시, 다음 등장 캐릭터의 에코 어빌리티 피해가 50% 부스트되고, 14초간 지속된다.\n다른 캐릭터로 전환하거나 혹은 루실라가 모드 전환 시, 해당 효과는 즉시 종료된다"
+   },
+   "summary": {
+    "en": "When in Resonance Mode - Glacio Chafe, Glacio Chafe DMG against targets within a certain rainge around the active Resonator is Amplified.\nWhen in Resonance Mode - Echo, grant Echo Skill DMG Amplification to the incoming Resonator.",
+    "zh-tw": "處於共鳴模態·霜漸時，隊伍中登場角色一定範圍內的目標受到【霜漸效應】的傷害加深。\n處於共鳴模態·聲骸時，下一個登場角色聲骸技能傷害加深。",
+    "zh-cn": "处于共鸣模态·霜渐时，队伍中登场角色一定范围内的目标受到【霜渐效应】的伤害加深。\n处于共鸣模态·声骸时，下一个登场角色声骸技能伤害加深。",
+    "ja": "共鳴モダリティ・結霜状態中、チーム内登場キャラの一定範囲内にいる目標が受ける【結霜効果】ダメージにダメージブーストが付く。\n共鳴モダリティ・音骸状態中、次の登場キャラの音骸スキルダメージにダメージブーストが付く。",
+    "ko": "공명 모드 · 서리에 있을 시, 파티 내 등장 캐릭터의 일정 범위 내에 있는 목표가 받는 「서리 효과」의 피해가 부스트된다.\n공명 모드 · 에코에 있을 시, 다음 등장 캐릭터의 에코 어빌리티 피해가 부스트된다"
+   },
+   "coopText": {
+    "en": "When in Resonance Mode - Glacio Chafe, Glacio Chafe DMG against targets within a certain range around the active Resonator is Amplified by 60% for 30s.\nThis effect ends when Lucilla switches Resonance Modes.\n\nWhen in Resonance Mode - Echo, Lucilla grants 50% Echo Skill DMG Amplification to the nearby Resonator in the team who triggers her Outro Skill for 14s.\nThis effect ends when that Resonator is switched off the field or when Lucilla switches Resonance Modes.",
+    "zh-tw": "處於共鳴模態·霜漸時，隊伍中登場角色一定範圍內的目標受到【霜漸效應】的傷害加深60%，持續30秒。\n洛瑟菈切換模態時，該效果提前結束。\n\n處於共鳴模態·聲骸時，附近隊伍中啟用洛瑟菈延奏技能的角色聲骸技能傷害加深50%，持續14秒。\n切換至其他角色或洛瑟菈切換模態時，該效果提前結束。",
+    "zh-cn": "处于共鸣模态·霜渐时，队伍中登场角色一定范围内的目标受到【霜渐效应】的伤害加深60%，持续30秒。\n洛瑟菈切换模态时，该效果提前结束。\n\n处于共鸣模态·声骸时，附近队伍中激活洛瑟菈延奏技能的角色声骸技能伤害加深50%，持续14秒。\n切换至其他角色或洛瑟菈切换模态时，该效果提前结束。",
+    "ja": "共鳴モダリティ・結霜状態中、チーム内登場キャラの一定範囲内にいる目標が受ける【結霜効果】ダメージに60%のダメージブーストを付与し、30秒間持続。\nルシラーの共鳴モダリティを切り替えた時、この効果は消える。\n\n共鳴モダリティ・音骸状態中、近くにいるルシラーの終奏スキルを発動させたキャラの音骸スキルダメージに50%のダメージブーストを付与し、14秒間持続。\nルシラーの共鳴モダリティを切り替える、または他のキャラに切り替えた時、この効果は消える。",
+    "ko": "공명 모드 · 서리에 있을 시, 파티 내 등장 캐릭터의 일정 범위 내에 있는 목표가 받는 「서리 효과」의 피해가 60% 부스트되고, 30초간 지속된다.\n루실라가 모드 전환 시, 해당 효과는 즉시 종료된다.\n\n공명 모드 · 에코에 있을 시, 근처 파티 내 루실라의 반주 스킬을 활성화하는 캐릭터의 에코 어빌리티 피해가 50% 부스트되고, 14초간 지속된다.\n다른 캐릭터로 전환하거나 혹은 루실라가 모드 전환 시, 해당 효과는 즉시 종료된다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1005010,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Rectifier",
+    "zh-tw": "諧度破壞·音感儀",
+    "zh-cn": "谐度破坏·音感仪",
+    "ja": "協和破壊・増幅器",
+    "ko": "조화도 파괴 · 증폭기"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 1.20%.",
+    "zh-tw": "暴擊提升1.20%",
+    "zh-cn": "暴击提升1.20%",
+    "ja": "クリティカル率1.20%アップ",
+    "ko": "크리티컬이 1.20% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 120,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43021033,
+     "names": {
+      "en": "Solidified String",
+      "zh-tw": "凝固的弦線",
+      "zh-cn": "凝固的弦线",
+      "ja": "凝固した弦",
+      "ko": "응고된 현"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100073,
+     "names": {
+      "en": "HF Mech Core",
+      "zh-tw": "高頻銳稜聲核",
+      "zh-cn": "高频锐棱声核",
+      "ja": "高音・鋭稜音核",
+      "ko": "고주파수 메카 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43021033,
+     "names": {
+      "en": "Solidified String",
+      "zh-tw": "凝固的弦線",
+      "zh-cn": "凝固的弦线",
+      "ja": "凝固した弦",
+      "ko": "응고된 현"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100073,
+     "names": {
+      "en": "HF Mech Core",
+      "zh-tw": "高頻銳稜聲核",
+      "zh-cn": "高频锐棱声核",
+      "ja": "高音・鋭稜音核",
+      "ko": "고주파수 메카 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43021033,
+     "names": {
+      "en": "Solidified String",
+      "zh-tw": "凝固的弦線",
+      "zh-cn": "凝固的弦线",
+      "ja": "凝固した弦",
+      "ko": "응고된 현"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100073,
+     "names": {
+      "en": "HF Mech Core",
+      "zh-tw": "高頻銳稜聲核",
+      "zh-cn": "高频锐棱声核",
+      "ja": "高音・鋭稜音核",
+      "ko": "고주파수 메카 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 1.20%.",
+    "zh-tw": "暴擊提升1.20%",
+    "zh-cn": "暴击提升1.20%",
+    "ja": "クリティカル率1.20%アップ",
+    "ko": "크리티컬이 1.20% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 120,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43021033,
+     "names": {
+      "en": "Solidified String",
+      "zh-tw": "凝固的弦線",
+      "zh-cn": "凝固的弦线",
+      "ja": "凝固した弦",
+      "ko": "응고된 현"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100073,
+     "names": {
+      "en": "HF Mech Core",
+      "zh-tw": "高頻銳稜聲核",
+      "zh-cn": "高频锐棱声核",
+      "ja": "高音・鋭稜音核",
+      "ko": "고주파수 메카 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 2.80%.",
+    "zh-tw": "暴擊提升2.80%",
+    "zh-cn": "暴击提升2.80%",
+    "ja": "クリティカル率2.80%アップ",
+    "ko": "크리티컬이 2.80% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 280,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43021034,
+     "names": {
+      "en": "Melodic String",
+      "zh-tw": "如歌的弦線",
+      "zh-cn": "如歌的弦线",
+      "ja": "歌うような弦",
+      "ko": "노래하는 현"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100074,
+     "names": {
+      "en": "FF Mech Core",
+      "zh-tw": "全頻銳稜聲核",
+      "zh-cn": "全频锐棱声核",
+      "ja": "広域・鋭稜音核",
+      "ko": "전주파수 메카 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400304,
+     "names": {
+      "en": "We Who Question",
+      "zh-tw": "質問的我們",
+      "zh-cn": "质问的我们",
+      "ja": "問いかける私たち",
+      "ko": "되묻는 우리"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43021034,
+     "names": {
+      "en": "Melodic String",
+      "zh-tw": "如歌的弦線",
+      "zh-cn": "如歌的弦线",
+      "ja": "歌うような弦",
+      "ko": "노래하는 현"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100074,
+     "names": {
+      "en": "FF Mech Core",
+      "zh-tw": "全頻銳稜聲核",
+      "zh-cn": "全频锐棱声核",
+      "ja": "広域・鋭稜音核",
+      "ko": "전주파수 메카 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400304,
+     "names": {
+      "en": "We Who Question",
+      "zh-tw": "質問的我們",
+      "zh-cn": "质问的我们",
+      "ja": "問いかける私たち",
+      "ko": "되묻는 우리"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43021034,
+     "names": {
+      "en": "Melodic String",
+      "zh-tw": "如歌的弦線",
+      "zh-cn": "如歌的弦线",
+      "ja": "歌うような弦",
+      "ko": "노래하는 현"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100074,
+     "names": {
+      "en": "FF Mech Core",
+      "zh-tw": "全頻銳稜聲核",
+      "zh-cn": "全频锐棱声核",
+      "ja": "広域・鋭稜音核",
+      "ko": "전주파수 메카 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400304,
+     "names": {
+      "en": "We Who Question",
+      "zh-tw": "質問的我們",
+      "zh-cn": "质问的我们",
+      "ja": "問いかける私たち",
+      "ko": "되묻는 우리"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 2.80%.",
+    "zh-tw": "暴擊提升2.80%",
+    "zh-cn": "暴击提升2.80%",
+    "ja": "クリティカル率2.80%アップ",
+    "ko": "크리티컬이 2.80% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 280,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43021034,
+     "names": {
+      "en": "Melodic String",
+      "zh-tw": "如歌的弦線",
+      "zh-cn": "如歌的弦线",
+      "ja": "歌うような弦",
+      "ko": "노래하는 현"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100074,
+     "names": {
+      "en": "FF Mech Core",
+      "zh-tw": "全頻銳稜聲核",
+      "zh-cn": "全频锐棱声核",
+      "ja": "広域・鋭稜音核",
+      "ko": "전주파수 메카 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400304,
+     "names": {
+      "en": "We Who Question",
+      "zh-tw": "質問的我們",
+      "zh-cn": "质问的我们",
+      "ja": "問いかける私たち",
+      "ko": "되묻는 우리"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Distant Noon",
+    "zh-tw": "遙遠的晌午",
+    "zh-cn": "遥远的晌午",
+    "ja": "遥か過ぎし真昼",
+    "ko": "아득한 한낮"
+   },
+   "text": {
+    "en": "While casting Resonance Skill - Phantom Frame to deploy Focus Ring, the first time landing the cursor within Perfect Focus will immediately expand Perfect Focus to fill up Focus Ring.\nLucilla's Crit. Rate increases by 20% for 10s when Resonance Skill - Spotlight is cast.\nLucilla is immune to interruptions while casting Resonance Skill - Phantom Frame and Basic Attack - Tracing Forms Stage 3.",
+    "zh-tw": "施放共鳴技能·幻象定幀展開聚焦環期間，指針首次進入完美焦距時將立即使完美焦距充滿聚焦環。\n施放共鳴技能·追光時，洛瑟菈的暴擊提升20%，持續10秒。\n共鳴技能·幻象定幀、普攻·溯念留形第3段免疫打斷。",
+    "zh-cn": "施放共鸣技能·幻象定帧展开聚焦环期间，指针首次进入完美焦距时将立即使完美焦距充满聚焦环。\n施放共鸣技能·追光时，洛瑟菈的暴击提升20%，持续10秒。\n共鸣技能·幻象定帧、普攻·溯念留形第3段免疫打断。",
+    "ja": "共鳴スキル・ファントム・フリーズフレームでフォーカスリングを展開中、指針が初めてパーフェクトフォーカスとなった時、即座にフォーカスリングが埋め尽くされる。\n共鳴スキル・フォロースポットを発動時、ルシラーのクリティカル率が20%アップ、10秒間持続。\n共鳴スキル・ファントム・フリーズフレーム、通常攻撃・フラッシュバック3段目は中断されない。",
+    "ko": "공명 스킬 · 환상 프레임을 발동하고 포커스 링을 펼치는 기간 동안, 바늘이 완벽한 초점 거리에 처음 진입 시, 포커스 링을 즉시 완벽한 초점 거리로 가득 채운다.\n공명 스킬 · 팔로우 스폿 발동 시, 루실라의 크리티컬이 20% 증가되고, 10초간 지속된다.\n공명 스킬 · 환상 프레임, 일반 공격 · 플래시 백 3단은 적의 공격에 의해 중단되지 않는다"
+   },
+   "materials": [
+    {
+     "id": 10001109,
+     "names": {
+      "en": "Lucilla's Waveband",
+      "zh-tw": "洛瑟菈的回音頻段",
+      "zh-cn": "洛瑟菈的回音频段",
+      "ja": "ルシラーの反響の周波帯",
+      "ko": "루실라의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Slumbering Moonlight",
+    "zh-tw": "酣睡的月光",
+    "zh-cn": "酣睡的月光",
+    "ja": "深き眠りの月光",
+    "ko": "깊이 잠든 달빛"
+   },
+   "text": {
+    "en": "While casting Resonance Liberation - Clear As Day, Lucilla grants the following enhancements based on her Resonance Mode:\n- When in Resonance Mode - Glacio Chafe, Glacio Chafe DMG against targets within a certain range around the active Resonator is Amplified by 80%.\n- When in Resonance Mode - Echo, grant 40% Echo Skill DMG Bonus to Resonators in the team.\nThese enhancements last as long as Reminiscence is active and remain effective for 30s after Reminiscence ends.\nThese effects end when Lucilla switches Resonance Modes.",
+    "zh-tw": "施放共鳴解放·歷歷在目時，洛瑟菈將根據共鳴模態提供額外的強化效果：\n·處於共鳴模態·霜漸時，隊伍中登場角色一定範圍內的目標受到【霜漸效應】的傷害加深80%。\n·處於共鳴模態·聲骸時，隊伍中角色的聲骸技能傷害加成提升40%。\n追憶狀態持續期間，上述效果持續存在。退出追憶狀態後，上述效果保留30秒。\n洛瑟菈切換模態時，上述效果提前結束。",
+    "zh-cn": "施放共鸣解放·历历在目时，洛瑟菈将根据共鸣模态提供额外的强化效果：\n·处于共鸣模态·霜渐时，队伍中登场角色一定范围内的目标受到【霜渐效应】的伤害加深80%。\n·处于共鸣模态·声骸时，队伍中角色的声骸技能伤害加成提升40%。\n追忆状态持续期间，上述效果持续存在。退出追忆状态后，上述效果保留30秒。\n洛瑟菈切换模态时，上述效果提前结束。",
+    "ja": "共鳴解放・鮮やかな追憶を発動時、ルシラーは共鳴モダリティに応じて追加の強化効果を付与する：\n· 共鳴モダリティ・結霜状態中、チーム内登場キャラの一定範囲内にいる目標が受ける【結霜効果】ダメージに80%のダメージブーストを付与する。\n· 共鳴モダリティ・音骸状態中、チーム内キャラの音骸スキルダメージが40%アップ。\n追憶状態が持続している間、上記効果は継続的に発動する。追憶状態終了後も、上記効果は30秒間持続する。\nルシラーの共鳴モダリティを切り替えた時、上記効果は消える。",
+    "ko": "공명 해방 · 생생한 기억 발동 시, 루실라는 공명 모드에 따라 추가 강화 효과를 제공한다.\n· 공명 모드 · 서리에 있을 시, 파티 내 등장 캐릭터의 일정 범위 내에 있는 목표가 받는 「서리 효과」의 피해가 80% 부스트된다.\n· 공명 모드 · 에코에 있을 시, 파티 내 캐릭터의 에코 어빌리티 피해 보너스가 40% 증가된다.\n추억 상태 지속 기간 동안, 위에 설명된 효과가 지속적으로 유지된다. 추억 상태 종료 후, 위에 설명된 효과가 30초간 유지된다.\n루실라가 모드 전환 시, 위에 설명된 효과가 즉시 종료된다"
+   },
+   "materials": [
+    {
+     "id": 10001109,
+     "names": {
+      "en": "Lucilla's Waveband",
+      "zh-tw": "洛瑟菈的回音頻段",
+      "zh-cn": "洛瑟菈的回音频段",
+      "ja": "ルシラーの反響の周波帯",
+      "ko": "루실라의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Days Fade Unheard",
+    "zh-tw": "時間自無聲處消逝",
+    "zh-cn": "时间自无声处消逝",
+    "ja": "時は静けさに消えゆき",
+    "ko": "소리 없는 곳에서 사라지는 시간"
+   },
+   "text": {
+    "en": "The DMG Multiplier of Letting It Go is increased by 100%.",
+    "zh-tw": "斷捨離的傷害倍率提升100%。",
+    "zh-cn": "断舍离的伤害倍率提升100%。",
+    "ja": "断捨離のダメージ倍率が100%アップ。",
+    "ko": "내려놓기의 피해 배율이 100% 상승된다"
+   },
+   "materials": [
+    {
+     "id": 10001109,
+     "names": {
+      "en": "Lucilla's Waveband",
+      "zh-tw": "洛瑟菈的回音頻段",
+      "zh-cn": "洛瑟菈的回音频段",
+      "ja": "ルシラーの反響の周波帯",
+      "ko": "루실라의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "The Past Fades Into Silence",
+    "zh-tw": "過去悄然沉默",
+    "zh-cn": "过去悄然沉默",
+    "ja": "音もなく過去は沈み",
+    "ko": "고요히 침묵하는 과거"
+   },
+   "text": {
+    "en": "Oblivion pulls in nearby targets on hit. While casting Oblivion, Lucilla's ATK is increased by 10% for 6s, stacking up 3 times. All stacks are removed when the duration ends.\nWhile casting Basic Attack - Tracing Forms Stage 3, Lucilla takes 30% less DMG.",
+    "zh-tw": "遺忘命中將牽引周圍的目標。施放遺忘時，洛瑟菈的攻擊提升10%，可疊加3層，持續6秒，持續時間結束清除全部層數。\n施放普攻·溯念留形第3段時，洛瑟菈受到的傷害降低30%。",
+    "zh-cn": "遗忘命中将牵引周围的目标。施放遗忘时，洛瑟菈的攻击提升10%，可叠加3层，持续6秒，持续时间结束清除全部层数。\n施放普攻·溯念留形第3段时，洛瑟菈受到的伤害降低30%。",
+    "ja": "忘却が命中すると、周囲の目標を牽引する。忘却を発動時、ルシラーの攻撃力が10%アップ、最大3スタック、6秒間持続。持続時間が終了すると全スタック数がリセットされる。\n通常攻撃・フラッシュバック3段目を発動時、ルシラーの被ダメージが30%軽減される。",
+    "ko": "망각 명중 시 주변 목표를 끌어당긴다. 망각 발동 시, 루실라의 공격력이 10% 증가되고 3스택 중첩이 가능하며, 6초간 지속된다. 지속 시간 종료 시, 모든 스택이 제거된다.\n일반 공격 · 플래시 백 3단 발동 시, 루실라가 받는 피해가 30% 감소된다"
+   },
+   "materials": [
+    {
+     "id": 10001109,
+     "names": {
+      "en": "Lucilla's Waveband",
+      "zh-tw": "洛瑟菈的回音頻段",
+      "zh-cn": "洛瑟菈的回音频段",
+      "ja": "ルシラーの反響の周波帯",
+      "ko": "루실라의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "Time is Like a Stream",
+    "zh-tw": "歲月如溪水",
+    "zh-cn": "岁月如溪水",
+    "ja": "歳月はせせらぎのごとく",
+    "ko": "시냇물 같은 세월"
+   },
+   "text": {
+    "en": "The DMG Multiplier of Oblivion is increased by 50%.",
+    "zh-tw": "遺忘的傷害倍率提升50%。",
+    "zh-cn": "遗忘的伤害倍率提升50%。",
+    "ja": "忘却のダメージ倍率が50%アップ。",
+    "ko": "망각의 피해 배율이 50% 상승된다"
+   },
+   "materials": [
+    {
+     "id": 10001109,
+     "names": {
+      "en": "Lucilla's Waveband",
+      "zh-tw": "洛瑟菈的回音頻段",
+      "zh-cn": "洛瑟菈的回音频段",
+      "ja": "ルシラーの反響の周波帯",
+      "ko": "루실라의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "Gazing In the Mist of Time",
+    "zh-tw": "在如煙的時間裡張望",
+    "zh-cn": "在如烟的时间里张望",
+    "ja": "霞ゆく刻の中で見つめて",
+    "ko": "아지랑이 같은 시간 속 바라보는 시선"
+   },
+   "text": {
+    "en": "When in Reminiscence, each time Lucilla consumes Photo, she gains 1 stack of Remembrance, stacking up to 3 times. Each stack of Remembrance increases Letting It Go's DMG dealt to the target by 200%, up to 600%. Casting Letting It Go removes all stacks of Remembrance.\nLucilla gains Longing if she has defeated a target while in Reminiscence: Upon ending Reminiscence while not in combat, consume Longing to restore 150 points of Trace.",
+    "zh-tw": "追憶狀態持續期間，洛瑟菈每次消耗【照片】將獲得1層銘記，可疊加3層。每層銘記使斷捨離造成的傷害提升200%，至多提升600%。施放斷捨離後清除全部的銘記層數。\n若洛瑟菈在追憶狀態持續期間擊敗了任意目標，將獲得懷戀：退出追憶狀態且處於非戰鬥狀態時，消耗懷戀，洛瑟菈回復150點【印象】。",
+    "zh-cn": "追忆状态持续期间，洛瑟菈每次消耗【照片】将获得1层铭记，可叠加3层。每层铭记使断舍离造成的伤害提升200%，至多提升600%。施放断舍离后清除全部的铭记层数。\n若洛瑟菈在追忆状态持续期间击败了任意目标，将获得怀恋：退出追忆状态且处于非战斗状态时，消耗怀恋，洛瑟菈回复150点【印象】。",
+    "ja": "追憶状態が持続している間、ルシラーは【写真】を消費するたびに1スタックの銘記を獲得、最大3スタック。銘記1スタックごとに、断捨離によるダメージが200%アップ、最大600%。断捨離を発動後、銘記の全スタック数がリセットされる。\nルシラーが追憶状態中に任意の目標を倒した場合、ノスタルジアを獲得する：追憶状態終了時、戦闘離脱状態である場合、ルシラーはノスタルジアを消費し、150Ptの【印象】を獲得する。",
+    "ko": "추억 상태 지속 기간 동안, 루실라가 「사진」을 소모할 때마다 1스택의 명심을 획득하고, 3스택 중첩이 가능하다. 명심 1스택 당 내려놓기로 입히는 피해를 200% 증가시키며 최대 600%까지 증가시킬 수 있다. 내려놓기 발동 후, 모든 명심 스택이 제거된다.\n루실라가 추억 상태 지속 기간 동안 임의 목표를 격파하면 그리움을 획득한다. 추억 상태가 종료되고 비전투 상태에 있을 시, 그리움을 소모하여 루실라는 150pt의 「인상」을 회복한다"
+   },
+   "materials": [
+    {
+     "id": 10001109,
+     "names": {
+      "en": "Lucilla's Waveband",
+      "zh-tw": "洛瑟菈的回音頻段",
+      "zh-cn": "洛瑟菈的回音频段",
+      "ja": "ルシラーの反響の周波帯",
+      "ko": "루실라의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1109,
+   "profile": {
+    "birthday": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알 수 없음"
+    },
+    "gender": {
+     "en": "Female",
+     "zh-tw": "女",
+     "zh-cn": "女",
+     "ja": "女",
+     "ko": "여성"
+    },
+    "birthplace": {
+     "en": "New Federation",
+     "zh-tw": "新聯邦",
+     "zh-cn": "新联邦",
+     "ja": "ネオユニオン",
+     "ko": "신 연방"
+    },
+    "affiliation": {
+     "en": "Startorch Academy",
+     "zh-tw": "星炬學院",
+     "zh-cn": "星炬学院",
+     "ja": "スタートーチ学園",
+     "ko": "스타토치 아카데미"
+    },
+    "introduction": {
+     "en": "Lucilla, President of Startorch Academy and idealist with both feet on the ground. She holds quiet vigil over her students as they rise to challenge the very sky.",
+     "zh-tw": "星炬學院的校長洛瑟菈，腳踏實地的理想主義者，默默守護學生，見證他們挑戰天空。",
+     "zh-cn": "星炬学院的校长洛瑟菈，脚踏实地的理想主义者，默默守护学生，见证他们挑战天空。",
+     "ja": "スタートーチ学園の学園長、ルシラー。地に足のついた理想主義者である彼女は、教え子たちが空へと挑む姿を静かに見守り続けている。",
+     "ko": "스타토치 아카데미의 교장 루실라. 현실적인 이상주의자.\n묵묵히 학생들의 뒤를 지키며, 그들이 하늘에 도전하는 모습을 바라본다"
+    },
+    "resonanceAbility": {
+     "en": "Memory Palace",
+     "zh-tw": "記憶宮殿",
+     "zh-cn": "记忆宫殿",
+     "ja": "メモリーパレス",
+     "ko": "기억 궁전"
+    },
+    "resonanceEvaluationReport": {
+     "en": "[Filed from: Spacetrek Collective: Startorch Academy Faculty Records]\n[Forte Examination Report RA2399-G]\nName: Lucilla\nForte Overview: Examination confirms the subject's Tacet Mark is located at the outer side of the right calf. Based on records from the New Federation, the subject is presumed to have awakened her Forte during a childhood birthday party after receiving a camera as a present. In addition to the memory regression ability common to memory-type Resonators, the subject possesses a unique ability to extract and materialize memories. Utilizing this ability, the subject can even \"construct\" previously experienced scenes and \"events\" to some degree within a limited time frame. ~~However, this reconstruction exhibits extreme instability, and the Overclock incidents reported by the subject are strongly correlated with her attempts to recreate memories.~~\n\nIn accordance with the Spacetrek Collective Information Security and Protection Act, further investigation into President Lucilla's Overclock history is hereby discontinued.\nSecond revision: Based on reports from the New Federation and evidence submitted by Lucilla's blood relatives, President Lucilla has never undergone Overclocking. Records pertaining to her Overclock history have been deleted.",
+     "zh-tw": "「調自深空聯合：星炬學院 教職人員檔案」\n「異能檢驗報告 RA2399-G」\n姓名：洛瑟菈\n共鳴能力概述：檢測結果顯示其聲痕位於右小腿外側，根據新聯邦方面的報告記錄推測，受試樣本於童年的一次生日宴會，在收到了一台相機作為禮物後覺醒了共鳴能力。受試樣本除了記憶系共鳴者常見的記憶回溯能力外，還具備一種獨特的，可以將記憶抽離並實體化的能力，利用這種能力，受試樣本甚至能在一定範圍內「搭建」曾經歷過的景象，甚至「事件」。~~但這種復現呈現極強的不穩定性，受試樣本所講述的幾次超頻經歷均與其嘗試復現回憶場景強相關。~~\n\n根據深空聯合資訊安全保障條例，不再針對洛瑟菈校長的超頻史進行調查。\n二次編輯，根據新聯邦方面報告與洛瑟菈血親提交的證明，洛瑟菈校長從未超頻，刪除有關其超頻史的紀錄。",
+     "zh-cn": "「调自深空联合：星炬学院 教职人员档案」\n「异能检验报告 RA2399-G」\n姓名：洛瑟菈\n共鸣能力概述：检测结果显示其声痕位于右小腿外侧，根据新联邦方面的报告记录推测，受试样本于童年的一次生日宴会，在收到了一台相机作为礼物后觉醒了共鸣能力。受试样本除了记忆系共鸣者常见的记忆回溯能力外，还具备一种独特的，可以将记忆抽离并实体化的能力，利用这种能力，受试样本甚至能在一定范围内「搭建」曾经历过的景象，甚至「事件」。~~但这种复现呈现极强的不稳定性，受试样本所讲述的几次超频经历均与其尝试复现回忆场景强相关。~~\n\n根据深空联合信息安全保障条例，不再针对洛瑟菈校长的超频史进行调查。\n二次编辑，根据新联邦方面报告与洛瑟菈血亲提交的证明，洛瑟菈校长从未超频，删除有关其超频史的记录。",
+     "ja": "「スペーストレック・コレクティブ：スタートーチ学園 教職員ファイルより」\n「共鳴能力測定報告 RA2399-G」\n\n氏名：ルシラー\n共鳴能力概要：検査の結果、被検者の音痕は右脚ふくらはぎの外側に確認された。ネオユニオン側の記録によれば、被検者は幼少期の誕生日パーティーでカメラを贈られた際に、共鳴能力が覚醒したものと推測される。\n\n被検者は、一般的な記憶に関する共鳴者の記憶溯行能力に加え、記憶を切り離して実体化させる独自の能力を有している。これにより、かつて体験した光景や「出来事」そのものを、一定範囲内に「構築」することすら可能としている。\n~~ただし、この再現には極めて強い不安定性が伴う。被検者が語った過去数回のオーバークロック体験は、いずれも記憶の再現を試みたことと強い相関関係にある。~~\n\nスペーストレック・コレクティブ情報安全保障条例に基づき、ルシラー学園長のオーバークロック歴に関する調査は打ち切りとする。\n二次編集：ネオユニオン側の報告および血縁者の証明書に基づき、ルシラー学園長がオーバークロックを起こした事実は存在しないと結論付ける。よって、本件に関する記録をすべて削除する。",
+     "ko": "「출처: 스페이스트렉 콜렉티브: 스타토치 아카데미 교직원 파일」\n「공명 어빌리티 검사 보고서 RA2399-G」\n이름: 루실라\n공명 어빌리티 개요: 검측 결과 성흔은 오른쪽 종아리 왼편에 있다. 신 연방 측의 보고서에 근거하여 추측건대, 해당 공명자는 어린 시절의 한 생일 파티에서 카메라를 선물 받은 후 공명 어빌리티를 각성했으며, 기억계 공명자에게서 흔히 발견되는 기억 회상 능력 외에도, 기억을 추출하여 실체화하는 독특한 어빌리티를 보유하고 있다. 해당 어빌리티를 이용해 일정 범위 내에 자신이 겪었던 광경이나 「사건」까지도 「구축」할 수 있다. ~~단, 이러한 재현은 극도의 불안정성을 보이며, 해당 공명자가 진술한 몇 차례의 오버클럭 경험은 모두 기억 장면을 재현하려는 시도와 밀접한 관련이 있다.~~\n\n스페이스트렉 콜렉티브 정보 보안 보장 조례에 따라, 루실라 교장의 오버클럭 이력에 대한 조사를 중단함.\n2차 편집, 신연방 측의 보고와 루실라의 직계 가족이 제출한 증명에 근거하여, 루실라 교장은 오버클럭 경험이 없으므로 이와 관련된 기록을 삭제"
+    },
+    "overclockDiagnosticReport": {
+     "en": "Analysis Performed: Rabelle's Curve Fluctuation Stability Test\nResult: Rabelle's Curve of the subject exhibits a fluctuating elliptical waveform and a stable Time Domain. No abnormal fluctuations were observed.\nAssessment: The subject shows no history or risk of Overclocking, and exhibits none of the long-term or short-term memory loss symptoms common to memory-type Resonators.\n\nIn accordance with the Spacetrek Collective Information Security and Protection Act, Rabelle's Curve Fluctuation Stability Test on President Lucilla is hereby discontinued.\nSecond revision: It is confirmed that President Lucilla meets New Federation requirements for the repatriation of elite and special talent advisors.",
+     "zh-tw": "檢測項目：拉貝爾曲線波動穩定性測試\n檢測結果：受試樣本拉貝爾曲線呈橢圓形波動，時域表示穩定，未見任何異常波動傾向。\n綜合判斷：受試樣本無超頻風險、無超頻史、未見記憶系共鳴者常見的長時、短時記憶損傷症狀。\n\n根據深空聯合特殊資訊安全保障條例，不再對洛瑟菈校長進行拉貝爾曲線穩定性測試。\n二次編輯，確認洛瑟菈校長符合新聯邦高等、特殊人才顧問回流標準。",
+     "zh-cn": "检测项目：拉贝尔曲线波动稳定性测试\n检测结果：受试样本拉贝尔曲线呈椭圆形波动，时域表示稳定，未见任何异常波动倾向。\n综合判断：受试样本无超频风险、无超频史、未见记忆系共鸣者常见的长时、短时记忆损伤症状。\n\n根据深空联合特殊信息安全保障条例，不再对洛瑟菈校长进行拉贝尔曲线稳定性测试。\n二次编辑，确认洛瑟菈校长符合新联邦高等、特殊人才顾问回流标准。",
+     "ja": "検査項目：ラベル曲線波動安定性テスト\n検査結果：被検サンプルのラベル曲線は楕円形の波動を呈し、時間領域において安定。異常な波動の傾向は一切見られない。\n総合判断：被検サンプルにおいて、オーバークロックのリスクや発生歴、記憶に関する共鳴者に特有の長期・短期記憶の損傷症状も確認されていない。\n\nスペーストレック・コレクティブ特殊情報セキュリティ保障条例に基づき、ルシラー学園長に対するラベル曲線安定性テストは、今後実施しないものとする。\n二次編集：ルシラー学園長が、ネオユニオン高度・特別人材アドバイザー帰還基準を満たしていることを確認済み。",
+     "ko": "검사 항목: 라벨 곡선 그래프 파동 안정성 테스트\n검사 결과: 해당 공명자의 파형 테스트 그래프는 타원형 파동을 나타내며, 시간 영역은 안정적이고, 비정상적인 파형은 보이지 않는다.\n종합 판단: 해당 공명자는 오버클럭 위험 및 오버클럭 이력이 없으며, 기억계 공명자에게서 흔히 나타나는 장기 및 단기 기억 손상 증상도 발견되지 않았다.\n\n스페이스트렉 콜렉티브 정보 보안 보장 조례에 따라, 루실라 교장에 대한 라벨 곡선 안정성 테스트를 더 이상 진행하지 않는다.\n2차 편집, 루실라 교장이 신 연방 고등 및 특수 인재 자문 선정 기준에 부합함을 확인"
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Inno",
+      "zh-tw": "劉頤諾",
+      "zh-cn": "刘颐诺",
+      "ja": "Inno",
+      "ko": "Inno"
+     },
+     "ja": {
+      "en": "Itoh Shizuka",
+      "zh-tw": "伊藤靜",
+      "zh-cn": "伊藤静",
+      "ja": "伊藤静",
+      "ko": "Itoh Shizuka"
+     },
+     "ko": {
+      "en": "Min Ah",
+      "zh-tw": "Min Ah",
+      "zh-cn": "Min Ah",
+      "ja": "Min Ah",
+      "ko": "민아"
+     },
+     "en": {
+      "en": "Luci Fish",
+      "zh-tw": "Luci Fish",
+      "zh-cn": "Luci Fish",
+      "ja": "Luci Fish",
+      "ko": "Luci Fish"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 110901,
+     "title": {
+      "en": "Unsent Letter from Home",
+      "zh-tw": "尚未寄出的家書",
+      "zh-cn": "尚未寄出的家书",
+      "ja": "まだ送られていない手紙",
+      "ko": "아직 보내지 않은 편지"
+     },
+     "text": {
+      "en": "A letter lies quietly in the files box, stamped with the seal of Lucilla's mother, Kamerel.\n\nFor a memory-type Resonator, diaries, notes, or other memo-keeping tools are dangerous media. They are the driftwood a drowning sailor clings to in a shipwreck. Faced with the crashing waves of memory fluctuation, you must rely on them lest you sink beneath the tide of recollection. But the moment you begin to unconsciously depend on external objects to fill the gaps in your memory, you also accept a certain risk. That someone, for instance, might tamper with your diary to rewrite who you think you are.\n\nTherefore, Lucilla, I forbid it. I forbid you to record your private matters by any means beyond your own mind. I forbid you to speak of them. I forbid you to form such a dependence. As a memory Resonator, you must become its master, the strongest, most dangerous being in your own sea of recollection. I wish for you a life without driftwood, without refuge. Without the need for me, or anyone else.\n\nAnd yet, as my own body began to fail, I found myself, without realizing it, keeping a diary. Perhaps memory-type Resonators are, in a way, premature inheritors of memory itself. The side effects you endure are merely a stage of life that every aging soul must inevitably experience.\n\nLucilla, by the time this letter reaches you, I will have likely passed. You should know that I am not rambling to you out of sentimentality. This is a warning, a precaution, lest you forget who you are over something trivial. I have prepared materials for you—records of your past, to help you rebuild your Memory Palace.\n\nOf course, whether you use them is your choice. As with every choice before this one, it is entirely voluntary.",
+      "zh-tw": "一封信靜靜躺在檔案盒中，信上印有洛瑟菈的母親，凱爾梅爾的印章。\n\n       對記憶系共鳴者來說，日記、便簽、或者其它備忘工具都是危險的媒介。它們就像落水者在海難中抓住的浮板，面對洶湧的記憶波動，你總是不得不依靠它們來避免溺死在回憶的浪潮裡。但當你開始下意識地去依賴外物補全缺失的記憶，你也就必須要承擔某種風險——比如某人透過修改你的日記來篡改你的人格。\n       因此，洛瑟菈，我禁止你使用任何能力外的方式去記錄自己的隱私，禁止你訴說，禁止你依賴。作為記憶的共鳴者，你必須要成為記憶的主宰，成為你記憶海洋中最強大、最危險的生物。我要你活下去，不需要什麼浮板或者寄託，不需要我或者其它任何人。\n       但隨著我身體機能的衰退，我竟然也下意識地開始寫日記。或許記憶系共鳴者某種意義上其實是記憶的早熟者，你們所承受的副作用，不過是每個蒼老的傢伙都不得不經歷的生命階段罷了。\n      洛瑟菈，當這些內容送到你手中時我大概已經死去。需要說明的是，我並非是出於某種多愁善感的目的在向你囉嗦。只是以防萬一，以防你因為一些愚蠢的原因連自己是誰都忘了。我在這裡給你準備了一些材料，這些材料記錄了你的過去，它們會幫你重新搭建你的「記憶宮殿」。\n       當然，是否要看這些東西由你決定。正如過去的每一次選擇一樣，完全的自願原則。",
+      "zh-cn": "一封信静静躺在档案盒中，信上印有洛瑟菈的母亲，凯尔梅尔的印章。\n\n       对记忆系共鸣者来说，日记、便签、或者其它备忘工具都是危险的媒介。它们就像落水者在海难中抓住的浮板，面对汹涌的记忆波动，你总是不得不依靠它们来避免溺死在回忆的浪潮里。但当你开始下意识地去依赖外物补全缺失的记忆，你也就必须要承担某种风险——比如某人通过修改你的日记来篡改你的人格。\n       因此，洛瑟菈，我禁止你使用任何能力外的方式去记录自己的隐私，禁止你诉说，禁止你依赖。作为记忆的共鸣者，你必须要成为记忆的主宰，成为你记忆海洋中最强大、最危险的生物。我要你活下去，不需要什么浮板或者寄托，不需要我或者其它任何人。\n       但随着我身体机能的衰退，我竟然也下意识地开始写日记。或许记忆系共鸣者某种意义上其实是记忆的早熟者，你们所承受的副作用，不过是每个苍老的家伙都不得不经历的生命阶段罢了。\n      洛瑟菈，当这些内容送到你手中时我大概已经死去。需要说明的是，我并非是出于某种多愁善感的目的在向你啰嗦。只是以防万一，以防你因为一些愚蠢的原因连自己是谁都忘了。我在这里给你准备了一些材料，这些材料记录了你的过去，它们会帮你重新搭建你的「记忆宫殿」。\n       当然，是否要看这些东西由你决定。正如过去的每一次选择一样，完全的自愿原则。",
+      "ja": "ファイルケースの中に、一通の手紙が静かに収められている。手紙には、ルシラーの母であるカメレルの印章が押されていた。\n\n記憶に関する共鳴者にとって、日記やメモなどの備忘録は、危険な媒体。海で溺れた者がすがる浮き板のようなもの──押し寄せる記憶の波に呑まれないよう、どうしてもそれに頼りたくなる。けれど、その欠け落ちた記憶を外側から補い始めた瞬間、大きなリスクを抱えることになる。たとえば、誰かに日記を書き換えられ、自分という人格そのものを塗り替えられてしまうといったリスクを。\n\nだからルシラー、私はこれまでずっと、あなたに厳しく言い聞かせてきたわね。能力以外の手段で個人的な記録を残すことも、誰かに弱みを打ち明けることも、何かに依存することも。記憶に関する共鳴者であるあなたは、記憶の支配者でなければならない。自身の記憶の海において、最も強く、最も恐るべき存在として。浮き板も、拠り所も必要とせず、私や他の誰にも頼らず、ただ独りで生き抜いてほしかったのよ。\n\nけれど、私自身の体が衰えていくにつれ、気づけば日記を書くようになっていた。もしかすると、あなたのような共鳴者とは、ある意味記憶の早熟者なのかもしれないわね。あなたたちが背負う副作用は、老いた者なら誰しも避けられず辿る、生の一段階に過ぎないのかもしれない。\n\nルシラー、この手紙が届く頃には、私はもうこの世にいないでしょう。とはいえ、別に感傷に浸って長々と書き連ねているわけじゃないの。ただ万が一、くだらない理由で、自分が誰なのかすら忘れてしまった時のために、ここにいくつか資料を残しておいたわ。あなたの過去を記録した資料よ。きっと、あなたの「記憶の宮殿」を建て直す助けになる。\n\nもちろん、目を通すかどうかはあなた次第。これまでと同じように、最後はあなた自身の意志で決めなさい。",
+      "ko": "서류함 안에 한 통의 편지가 단정히 놓여 있다. 그 편지에는 루실라의 어머니, 카메렐의 인장이 찍혀 있었다.\n\n기억계 공명자에게 일기나 메모, 혹은 그 밖의 기록 도구들은 전부 위험한 매개체야. 이런 것들은 마치 해난 사고를 당해 물에 빠진 이가 붙잡는 널빤지와 같지. 기억의 파동이 거세게 일어날 때, 자신이 파도에 삼켜지지 않기 위해 그것들에 의지할 수는 있지만, 없어진 기억을 되찾고자 무의식적으로 외부의 무언가에 의존하기 시작하는 순간, 그에 따르는 위험도 감수해야만 해. 예를 들면 누군가가 네 일기 내용을 고쳐 써서, 네 인격마저 조작해 버리는 것이라든지.\n그래서 루실라, 나는 네가 어빌리티 외의 어떤 방식으로도 사적인 일을 기록하는 것을 금지했어. 말을 털어놓는 것도, 무엇에 기대는 것도 금지야. 기억계 공명자로서, 반드시 기억의 주인이 되어, 네 기억의 바다에서 가장 강하고 가장 위험한 생물이 되어야만 해. 네가 널빤지 같은 것에 기댈 필요 없이, 나도, 그 누구도 필요 없이 살아가길 바라.\n하지만 신체 기능이 쇠퇴하면서, 나도 어느새 무의식적으로 일기를 쓰기 시작했어. 어쩌면 어떤 의미에서는 기억계 공명자란 기억 분야에서 조숙한 사람이고, 너희가 짊어진 부작용은 사실 모든 늙은이가 마지막엔 거쳐야만 하는 삶의 한 단계에 불과한 것일지도 몰라.\n루실라, 이 편지가 네게 전달될 때쯤이면, 난 이미 죽었겠지. 내가 결코 감성에 젖어 장황한 말을 늘어놓는 게 아니라, 그저 네가 어리석은 이유로 자기 자신이 누구인지조차 잊지 않길 바라서라는 걸, 다시 한번 분명히 강조할게. 여기 네 과거를 기록한 몇 가지 자료들을 남겨 두었어. 「기억 궁전」을 재건해야 할 때 이 자료들이 도움이 될 거야.\n물론 이것들을 볼지 말지는 네 선택이지. 과거의 모든 선택들처럼, 완전히 자발적일 것을 원칙으로"
+     }
+    },
+    {
+     "id": 110902,
+     "title": {
+      "en": "Surveillance Master Tape",
+      "zh-tw": "監控母帶",
+      "zh-cn": "监控母带",
+      "ja": "防犯カメラのマスターテープ",
+      "ko": "감시 카메라 테이프 원본"
+     },
+     "text": {
+      "en": "A surveillance master tape, carefully housed inside a protective case of excellent quality. But its time registration has been ripped off, and the faces of everyone captured on it have been erased. A strange, almost twisted way to preserve it. A note can be found along with it:\nThe Forte you awakened disrupted all the plans I had for you. By now, you should understand the challenge of protecting a \"gifted\" Resonator in the New Federation. I don't just want you to survive. You need to earn the right to live.\n\n\"This is Madam Kamerel. Just tell her what you just told me, and then you can go, Andy.\"\n\"Yes, sir. So, we received a report of a young girl who awakened her Forte...\"\n\"Just start from how you found her.\"\n\"Ah, of course! My apologies... Using the camera's location-tracking system, we were quick to track her to a park about five kilometers from the reported location.\"\n\"You're telling me a young girl ran five kilometers into the woods. Barefoot. In the middle of the night.\"\n\"I...\"\n\"Take your time, Andy. Answer her truthfully.\"\n\"Yes. When we found her, there was a bicycle. I'm certain I saw one. But then it just vanished. Turned into... a photograph.\"\n\"This photograph right here, Madam Kamerel.\"\n\"Are you sure you saw it? The bicycle turning into a photograph, I mean?\"\n\"Uh, I...\"\n\"Go get some rest, Andy. You've been up all night. You can go home.\"\n\"Yes, sir. Thank you, madam. Please excuse me!\"\n*Sound of door opening and closing*\n\"This photograph was taken the day she first learned to ride a bicycle.\"\n\"Luci's ability is a rare one even among memory-type Resonators. Try to remember, when did she awaken her Forte...?\"\n\"...I have no idea.\"\n\"Her gifts will draw too much attention. We can't even use our contacts inside the government to protect her.\"\n\"She has to leave.\"\n\"Leave? Kamerel, where do you want to send her?\"\n\"That will be her decision.\"",
+      "zh-tw": "一份套有精緻保護套，被妥善保管的監控母帶。但母帶的時間登記被撕毀，母帶中所有人員的長相也被抹除。所有者選擇了一種彆扭的方式將其留存了下來。母帶附有一則留言：\n你所覺醒的共鳴能力打亂了我為你做的所有規劃，如今的你應該能明白要在新聯邦保護一個「有天賦」的共鳴者所要面對的壓力。而我要你不只是生存，而是獲得生活的權利。\n\n「這位是凱爾梅爾夫人。把剛剛跟我說的再跟她複述一遍你就可以走了，安迪。」\n「好的長官，嗯，我們接到報案稱有一名小女孩從共鳴……」\n「從你們怎麼找到她開始說就好。」\n「好的！好的！抱歉……我們根據相機中的定位系統，很快就在距離報案地五公里左右的公園中找到了她。」\n「你是說，一個小女孩在深夜的林地中跑出去了五公里？她甚至是光腳跑出去的。」\n「這……」\n「慢慢說，安迪。照實回答夫人的問題。」\n「好的，夫人，我們在她身邊發現了一輛自行車——我確定看到了輛自行車！但是一轉眼就消失了，變成了，呃，一張照片……」\n「就是這張，凱爾梅爾夫人。」\n「你確定你看到了，看到一輛自行車變成了照片？」\n「呃，我……」\n「去休息一下吧，安迪，忙了一夜，你可以回家了。」\n「好的長官，謝謝夫人，我立刻離開！」\n*開關門的聲音*\n「這張照片，是她剛學會自行車那天我給她拍的。」\n「小洛的能力，在記憶系共鳴者中也是十分罕見的那一類。你回憶一下，她是在什麼情況下覺醒的……」\n「……我沒有頭緒。」\n「這能力太容易被盯上了，我們甚至沒辦法動用政府的關係保護她。」\n「她必須離開。」\n「離開？凱爾梅爾，你要送她去哪？」\n「讓她選吧。」",
+      "zh-cn": "一份套有精致保护套，被妥善保管的监控母带。但母带的时间登记被撕毁，母带中所有人员的长相也被抹除。所有者选择了一种别扭的方式将其留存了下来。母带附有一则留言：\n你所觉醒的共鸣能力打乱了我为你做的所有规划，如今的你应该能明白要在新联邦保护一个「有天赋」的共鸣者所要面对的压力。而我要你不只是生存，而是获得生活的权利。\n\n“这位是凯尔梅尔夫人。把刚刚跟我说的再跟她复述一遍你就可以走了，安迪。”\n“好的长官，嗯，我们接到报案称有一名小女孩从共鸣……”\n“从你们怎么找到她开始说就好。”\n“好的！好的！抱歉……我们根据相机中的定位系统，很快就在距离报案地五公里左右的公园中找到了她。”\n“你是说，一个小女孩在深夜的林地中跑出去了五公里？她甚至是光脚跑出去的。”\n“这……”\n“慢慢说，安迪。照实回答夫人的问题。”\n“好的，夫人，我们在她身边发现了一辆自行车——我确定看到了辆自行车！但是一转眼就消失了，变成了，呃，一张照片……”\n“就是这张，凯尔梅尔夫人。”\n“你确定你看到了，看到一辆自行车变成了照片？”\n“呃，我……”\n“去休息下吧，安迪，忙了一夜，你可以回家了。”\n“好的长官，谢谢夫人，我立刻离开！”\n*开关门的声音*\n“这张照片，是她刚学会自行车那天我给她拍的。”\n“小洛的能力，在记忆系共鸣者中也是十分罕见的那一类。你回忆一下，她是在什么情况下觉醒的……”\n“……我没有头绪。”\n“这能力太容易被盯上了，我们甚至没法动用政府的关系保护她。”\n“她必须离开。”\n“离开？凯尔梅尔，你要送她去哪？”\n“让她选吧。”",
+      "ja": "精巧な保護ケースに収められ、厳重に保管された防犯カメラのマスターテープ。ただし、日時を示すラベルは剥がされ、映っている人物の顔もすべて消去されている。持ち主は、不器用な方法でこの記録を遺したようだ。テープには、一通のメッセージが添えられている。\nルシラー。あなたの共鳴能力の覚醒は、私の計画をすべて狂わせた。今のあなたになら分かるはずよ──ネオユニオンにおいて、「才能ある」共鳴者を守ることが、どれほどのプレッシャーを伴うのか。私があなたに望んだのは、ただ生き延びることじゃない。人間らしく生きる権利を、自分の手で勝ち取ってほしかったのよ。\n\n「こちらがマダム・カメレルだ。先ほどの報告を、もう一度マダムに説明してくれ。終わったら下がっていい、アンディ」\n「承知しました。ええと……通報がありまして。ひとりの少女が、共鳴能力を……」\n「どうやってあの子を見つけたのか、そこから話してちょうだい」\n「あ、はい！失礼しました……カメラの位置情報を追跡し、通報現場から約5キロ離れた公園で、すぐに発見しました」\n「つまり、幼い子供が、深夜の林を裸足で5キロも走ったというの？」\n「それは……」\n「落ち着け、アンディ。見たままを話せばいい」\n「はい。あの子のそばに、自転車が1台あったんです。間違いありません。ですが次の瞬間、突然消えて……1枚の写真に変わったんです……」\n「こちらがその写真です、マダム・カメレル」\n「……本当に見たのね？ 自転車が、写真へ変わる瞬間を」\n「あ……その、自分は……」\n「もういい、アンディ。夜通しご苦労だった。もう下がっていい」\n「イエッサー。それでは、マダム。これで失礼いたします！」\n＊ドアの開閉音＊\n「この写真は……あの子が初めて自転車に乗れた日に、私が撮ったものだわ」\n「ルシラーの能力は、記憶に関する共鳴者の中でも極めて希少だ。少し思い出してみてくれ。どういう状況で覚醒した？」\n「……心当たりはないわ」\n「その能力は危険すぎる。政府のコネでも隠し切れん」\n「あの子を、ここから逃がさないと」\n「逃がすだと？カメレル、どこへ送るつもりだ？」\n「あの子自身に、選ばせましょう」",
+      "ko": "감시 카메라 녹화 영상 테이프 원본. 테이프는 정교한 보호 케이스에 담겨 잘 보관되어 있었지만, 시간 표기는 찢겨 나가 있었고, 그 안의 모든 인물의 얼굴 또한 지워져 있었다. 소유자는 이런 모순된 방식으로 그것을 남겨 두었다. 테이프에는 이런 메모가 덧붙여져 있었다.\n「네가 공명 어빌리티를 각성하면서, 내가 널 위해 세워 뒀던 모든 계획이 무너졌어. 지금의 너라면 신 연방에서 『타고난 재능을 지닌』 공명자를 보호하는 데 따르는 압박을 이해할 수 있겠지. 하지만 내가 바란 것은 네가 그저 살아남는 게 아니라, 잘 살아갈 권리까지 얻는 거였어.」\n\n「이분은 카메렐 부인이시다. 방금 내게 말한 내용을 다시 한번 부인께 설명해 드린 후 돌아가도 돼, 앤디.」\n「네! 음, 저희는 신고를 받고 출동했습니다. 한 어린 여자아이가 공명...」\n「어떻게 그 아이를 찾아냈는지, 거기서부터 말하도록.」\n「네! 알겠습니다! 죄송합니다... 저희는 카메라의 위치 추적 시스템을 이용해, 신고가 들어온 장소에서 약 5킬로미터 떨어진 공원에서 곧바로 그 아이를 찾아냈습니다.」\n「한밤중에 한 어린 여자아이가 숲을 5킬로미터나 달렸다는 말인가요? 그것도 맨발로?」\n「그...」\n「천천히, 앤디. 여사님의 질문에 사실대로 대답해.」\n「네. 그 아이 옆에는 자전거가 한 대 있었습니다. 이건 제가 똑똑히 봤습니다. 하지만, 눈 깜짝할 사이 사라져선, 그... 사진으로 변했습니다...」\n「바로 이 사진입니다, 카메렐 부인.」\n「확신할 수 있나요? 자전거가 사진으로 변한 걸 보았다고?」\n「그... 저는...」\n「가서 좀 쉬게, 앤디. 밤새 고생했으니 이제 집에 돌아가도 돼.」\n「네! 감사합니다, 여사님. 그럼, 이만 물러가겠습니다!」\n*문이 열리고 닫히는 소리*\n「이 사진은, 그 애가 처음 자전거를 탈 수 있게 된 날, 내가 찍어 준 거야.」\n「루실라의 어빌리티는 기억계 공명자들 사이에서도 극히 드물어. 생각해 봐. 그 아이가 어떤 상황에서 각성했는지...」\n「... 전혀 감을 잡을 수 없어.」\n「너무 눈에 띄는 어빌리티야. 정부의 연줄을 동원해서 그 아이를 보호할 수도 없어.」\n「그 아이는 떠나야만 해.」\n「떠나야 한다고? 카메렐, 그 아이를 어디로 보낼 생각이야?」\n「그건 루루 스스로 선택해야지」"
+     }
+    },
+    {
+     "id": 110903,
+     "title": {
+      "en": "A Letter from School",
+      "zh-tw": "學院來信",
+      "zh-cn": "学院来信",
+      "ja": "学校からの手紙",
+      "ko": "학교에서 온 편지"
+     },
+     "text": {
+      "en": "Two letters, one from a school in the New Federation, the other bearing Kamerel's seal. Her handwriting is so heavy that it nearly tears through the envelope. A small note is tucked inside:  Don't forget, the world is full of incompetent teachers.\n\n[Letter Received]\nDear Madam Kamerel,\n\nPlease forgive my presumptuous letter. In accordance with the school's guidelines, I am writing to report on Miss Lucilla's conduct over the past several months. Overall, the situation is rather concerning.\n\nWhile her academic performance is impeccable, we have received reports from several students that her behavior at school is somewhat... inexplicable. Most of the time, she appears very withdrawn, yet occasionally she will suddenly become overly intimate with certain peers, claiming false memories as though they had been close friends for years. When her classmates calmly point out that they are not well acquainted, she immediately becomes depressed and utterly distraught.\n\nMadam Kamerel, as we discussed during Miss Lucilla's enrollment, while the school does not discriminate against Resonator students, all of this is predicated on the stability of her Forte. Her current condition, I regret to say, leaves much to be desired.\n\n[Reply Letter]\nDear President Sofia,\n\nA presumptuous letter indeed.\n\nI am sorry to learn that your institution lacks the capacity to provide Lucilla with a sufficient, comprehensive education, as well as the basic awareness to guide students in normal social interaction. To my understanding, an educational institution that lacks even the fundamental ability to educate might be what is truly \"inexplicable.\"\n\nFurthermore, I am astonished that your institution would mistake a child's clumsy attempts at making friends for instability in her Forte. I will be conveying this inappropriate characterization to the school inspector as well.\n\nIt would appear your institution is not fit for Lucilla. Please have her belongings packed. I will be collecting her tomorrow.",
+      "zh-tw": "兩封信，一封新聯邦的一所學校，另一封則印有凱爾梅爾的印章。凱爾梅爾的去信筆跡很重，幾乎劃破信封。隨信附有一張小紙條：\n別忘了，這世上有的是不稱職的老師。\n\n【來信】\n       凱爾梅爾女士，請原諒我冒昧的來信。根據學院章程，我在此向您通報洛瑟菈小姐過去幾個月的在校情況。總的來說，令人擔憂：\n       雖然在成績方面洛瑟菈小姐的表現無可挑剔，但我們已經收到數位同學反映她在生活中舉止有些……怪異。她大多數時候都表現得十分孤僻，可有時又會突然與某些同學舉止親暱，產生錯誤的記憶，彷彿和對方是多年的好友一般。當對方委婉指出和她並不相熟後，她往往立刻陷入沮喪以至失魂落魄。\n       凱爾梅爾女士，正如我們在洛瑟菈小姐入學時就曾溝通過的，雖然本校不會對共鳴者學生有任何區別對待，但這一切的前提均建立在洛瑟菈小姐的共鳴能力表現穩定的情況下。然而，目前洛瑟菈的情況並不樂觀。\n\n【回信】\n       索菲亞校長，確實是非常冒昧的來信。\n       很遺憾得知貴方並沒有能力給予洛瑟菈足夠全面的教育，也缺乏引導學生間正常交流的意識。對我來說，一所教育機構連正確教育的能力都沒有或許才是真正「怪異」的事情。同時，我也很驚訝貴校竟然將一個小孩笨拙的交友行為視作共鳴能力的不穩定，這樣不妥的表述我也會向督學轉達。\n       看來貴校並不適合洛瑟菈，請幫她收拾一下吧，我明天就接她回來。",
+      "zh-cn": "两封信，一封新联邦的一所学校，另一封则印有凯尔梅尔的印章。凯尔梅尔的去信笔迹很重，几乎划破信封。随信附有一张小纸条：\n别忘了，这世上有的是不称职的老师。\n\n【来信】\n       凯尔梅尔女士，请原谅我冒昧的来信。根据学院章程，我在此向您通报洛瑟菈小姐过去几个月的在校情况。总的来说，令人担忧：\n       虽然在成绩方面洛瑟菈小姐的表现无可挑剔，但我们已经收到数位同学反映她在生活中举止有些……怪异。她大多数时候都表现得十分孤僻，可有时又会突然与某些同学举止亲昵，产生错误的记忆，仿佛和对方是多年的好友一般。当对方委婉指出和她并不相熟后，她往往立刻陷入沮丧以至失魂落魄。\n       凯尔梅尔女士，正如我们在洛瑟菈小姐入学时就曾沟通过的，虽然本校不会对共鸣者学生有任何区别对待，但这一切的前提均建立在洛瑟菈小姐的共鸣能力表现稳定的情况下。然而，目前洛瑟菈的情况并不乐观。\n\n【回信】\n       索菲亚校长，确实是非常冒昧的来信。\n       很遗憾得知贵方并没有能力给予洛瑟菈足够全面的教育，也缺乏引导学生间正常交流的意识。对我来说，一所教育机构连正确教育的能力都没有或许才是真正“怪异”的事情。同时，我也很惊讶贵校竟然将一个小孩笨拙的交友行为视作共鸣能力的不稳定，这样不妥的表述我也会向督学转达。\n       看来贵校并不适合洛瑟菈，请帮她收拾一下吧，我明天就接她回来。",
+      "ja": "二通の手紙。一通はネオユニオンのとある学校から送られたもので、もう一通にはカメレルの印章が押されている。返信の筆圧は凄まじく、今にも便箋を破りそうなほどだ。端には、小さくメモが添えられていた。\n 忘れないで。この世には、不適格な教師がいくらでも存在するということを。\n\n【来信】\nカメレル様\n\n突然のお手紙となりましたこと、どうかご容赦ください。本学の学則に基づき、ここ数か月におけるルシラーさんの在校状況についてご報告申し上げます。率直に申し上げて、いくつか看過できない懸念事項がございます。\n\n学業成績については申し分ありません。しかし複数の学友より、日頃の振る舞いがいささか……風変わりであるとの報告が寄せられております。普段は極めて内向的である一方、特定の同級生に対して突然親しげに接し、まるで長年の友人であるかのように振る舞うことがあるのです。相手から「そこまで親しくはない」と穏やかに指摘されると、著しく落ち込み、そのまま放心状態に陥る様子も確認されております。\n\n入学時にもお伝えした通り、本校は共鳴者の学生を区別して扱うことはございません。しかしそれは、ルシラーさんの共鳴能力が安定していることを前提としております。現在の状況は、決して楽観視できるものではありません。\n\n【返信】\nソフィア校長\n\nずいぶんと突然のお手紙ですこと。\n\n貴校には、ルシラーへ適切な教育を施す能力がなく、学生同士の正常な交流を導く意識すら欠如しているようで、大変残念に思います。私に言わせれば、教育機関でありながら正しい指導すら行えないこと――その方がよほど「風変わり」ではなくて？加えて、子供の不器用な友達づくりを「共鳴能力の不安定性」と短絡的に結び付ける、その不適切な判断についても、然るべき機関へ正式に報告させていただきます。\n\nどうやら貴校は、ルシラーには相応しくないようですね。荷物をまとめておいてください。明日、あの子を迎えに参ります",
+      "ko": "두 통의 편지. 한 통은 신 연방 어느 학교에서 온 것이며, 다른 한 통에는 카메렐의 인장이 찍혀 있다. 카메렐의 필체는 거의 편지지를 찢어 버릴 듯 힘이 들어간 느낌이다. 편지와 함께 작은 쪽지 한 장이 들어 있었다.\n「세상에 널린 게 자격 없는 교사라는 걸 잊지 마.」\n\n「학교에서 보낸 편지」\n카메렐 여사님께.\n무례를 무릅쓰고 이렇게 편지를 드리는 점 부디 양해 부탁드립니다. 학교 규정에 따라, 저는 이 편지를 통해 지난 몇 달간 루실라 학생의 교내 생활에 대해 알려드리고자 합니다. 총평하자면, 우려스럽습니다.\n루실라 학생의 성적은 매우 우수하나, 여러 학생으로부터 루실라 학생이 일상생활에서 다소... 괴이한 행동을 한다는 제보가 들어왔습니다. 루실라 학생은 대부분 매우 폐쇄적인 태도를 보이지만, 때로는 갑자기 특정 학생과 오랜 친구였던 것처럼 친밀하게 접촉하며, 잘못된 기억을 만들어 냅니다. 상대가 완곡하게 루실라 학생과 자신은 그다지 친한 사이가 아니라고 지적하면, 루실라 학생은 곧바로 낙담에 빠져 넋이 나간 듯한 상태가 되곤 합니다.\n카메렐 님, 루실라 학생이 입학할 당시 저희가 말씀드린 바와 같이, 본교는 공명자 학생들을 차별하지 않습니다. 그러나 이는 루실라 학생의 공명 어빌리티가 안정적인 상황을 전제로 한 것이며, 현재 루실라 학생의 상황은 결코 낙관적이지 않습니다.\n\n「카메렐의 답신」\n소피아 교장 선생님께.\n참으로 무례한 편지군요.\n귀교가 루실라에게 충분한 전면적인 교육을 제공할 능력도 없고, 학생들 사이의 정상적인 교류를 지도할 의식조차 부족하다는 사실을 알게 되어 매우 유감입니다. 교육기관이 제대로 교육할 능력조차 없다는 사실이야말로, 진정으로 「괴이한」 일이지 않을까 싶습니다. 또한 귀교가 아이가 서툴게 친구를 사귀는 행동을 공명 어빌리티의 불안정으로 간주했다는 점에도 몹시 놀랐습니다. 이처럼 부적절한 태도에 대해서는 장학사 측에 전달해 두겠습니다.\n보아하니 귀교는 루실라에게 어울리는 곳이 아닌 것 같군요. 내일 제가 직접 데리러 갈 테니 루실라의 짐을 정리해 주시기 바랍니다"
+     }
+    },
+    {
+     "id": 110904,
+     "title": {
+      "en": "Exploration Note",
+      "zh-tw": "探險筆記",
+      "zh-cn": "探险笔记",
+      "ja": "探検ノートの一節",
+      "ko": "탐험 노트"
+     },
+     "text": {
+      "en": "A scrap of paper carefully torn from a notebook. It bears the Spacetrek Collective's emblem. A short message is written on the back.\nI was very curious as to the kind of fortune that healed you, until I found that particular Roya man and asked him a few simple questions. If your old illness ever returns, his seemingly nonsensical remarks might help to stir your memory.\n\nI exhausted nearly every means of transport available to reach this remote Royan observation station mentioned in the report.\n\nI also confirmed once again that the one who saved her was nothing more than a shabby old man in his twilight years. No conspiracy. No hidden design. Her survival was purely by chance.\n\nThis Roya also showed me the objects Lucilla had used her ability to read—random trinkets, nothing more. I cannot fathom what magic these objects possessed that allowed Lucilla to escape the hysteria brought on by her ability. Naturally, I would not believe this old man understood memory-type Resonators better than the New Federation's finest doctors.\n\nTruly a pointless journey. My interest in this place was spent almost immediately.\n\n\n\"Madam, a simple truth, it is. If you only see through a camera lens, only observe through photographs, you will never grasp the cold of the frostlands, nor their vastness.\"\n\"Don't play coy with me.\"\n\"I am not. It was President Lucilla who told me this. After she laid her hands on these trivial little objects, she finally understood.\"\n\"Understood what?\"\n\"That life is not a photograph. Life is flesh. Life is blood. Life must not be survived, but lived.\"\n\"...Lucilla has always chosen her own way of living.\"\n\"I have a child too. That is why I understand why you fail to see it. Just as I observe the frostlands, President Lucilla observes others. Tell me, have you always watched her the same way you do now?\" the Roya asked me.\n\nAn arrogant question. One that presumed to understand me. I did not answer him.",
+      "zh-tw": "一張筆記，被人從某本筆記上小心撕下來，筆記使用的紙上有深空聯合的標記。筆記的背面有一則簡短留言。\n我非常好奇究竟是什麼樣的奇遇治癒了你，所以我找到了那個羅伊人，問了他一些簡單的問題。如果將來的某天你的舊病復發，他那些不明所以的發言或許能幫你想起什麼。\n\n       我幾乎使用了能調用的所有交通工具，終於從新聯邦抵達了報告中提到的這處偏遠羅伊人觀測站。\n       我也再次確認了，救下她的確實不過是一個邋遢且風燭殘年的老頭子，沒有什麼陰謀，她是純憑僥倖活下來的。\n       這個羅伊人也向我展示了洛瑟菈使用能力所讀取的物品，一些雜物。我看不出這些東西究竟有什麼魔力，竟讓洛瑟菈從能力帶來的癔症中走了出來——我自然也不會相信這個老頭子能比新聯邦的醫生更懂記憶系共鳴者。\n       真是一趟毫無意義的旅行，我很快對這個地方失去了興趣。\n\n       「女士，很簡單的道理，如果你永遠只是通過相機去拍攝，通過照片去觀察，你就永遠無法理解冰原的寒冷與遼闊。」\n       「不要裝神弄鬼。」\n       「不不，這其實是洛瑟菈校長告訴我的，在她觸摸了這些微不足道的小物件後，她終於感受到了。」\n       「感受到了什麼？」\n       「生命，不是照片，而是血肉。不是生存，而是生活。」\n       「……洛瑟菈一直在選擇自己的生活。」\n       「我也有孩子，明白您為什麼不能理解。就像我觀測冰原，洛瑟菈校長觀測旁人，你一直也像現在這樣觀測著她嗎？」那個羅伊人問我。\n       傲慢的提問，對我善加揣測。我沒有回答他。",
+      "zh-cn": "一张笔记，被人从某本笔记上小心撕下来，笔记使用的纸上有深空联合的标记。笔记的背面有一则简短留言。\n我非常好奇究竟是什么样的奇遇治愈了你，所以我找到了那个罗伊人，问了他一些简单的问题。如果将来的某天你的旧病复发，他那些不明所以的发言或许能帮你想起什么。\n\n       我几乎使用了能调用的所有交通工具，终于从新联邦抵达了报告中提到的这处偏远罗伊人观测站。\n       我也再次确认了，救下她的确实不过是一个邋遢且风烛残年的老头子，没有什么阴谋，她是纯凭侥幸活下来的。\n       这个罗伊人也向我展示了洛瑟菈使用能力所读取的物品，一些杂物。我看不出这些东西究竟有什么魔力，竟让洛瑟菈从能力带来的癔症中走了出来——我自然也不会相信这个老头子能比新联邦的医生更懂记忆系共鸣者。\n       真是一趟毫无意义的旅行，我很快对这个地方失去了兴趣。\n\n       “女士，很简单的道理，如果你永远只是通过相机去拍摄，通过照片去观察，你就永远无法理解冰原的寒冷与辽阔。”\n       “不要装神弄鬼。”\n       “不不，这其实是洛瑟菈校长告诉我的，在她触摸了这些微不足道的小物件后，她终于感受到了。”\n       “感受到了什么？”\n       “生命，不是照片，而是血肉。不是生存，而是生活。”\n       “……洛瑟菈一直在选择自己的生活。”\n       “我也有孩子，明白您为什么不能理解。就像我观测冰原，洛瑟菈校长观测旁人，你一直也像现在这样观测着她吗？”那个罗伊人问我。\n       傲慢的提问，对我善加揣测。我没有回答他。",
+      "ja": "一枚のメモ。ノートから丁寧に切り取られたもので、スペーストレック・コレクティブのエンブレムが記されている。裏面には、短い書き付けが残されていた。\nいったい何があなたを癒やしたのか。どうしても気になって、あのロイ人を訪ねていくつか質問をしたわ。もし今後、昔の症状が再びぶり返すことがあれば、あの老人の理解し難い戯言が、何かを思い出すきっかけになるかもしれない。\n\nありとあらゆる移動手段を使い、ネオユニオンから報告書に記されていた辺境のロイ人観測基地へ、ようやくたどり着いた。\nそこで改めて確認した。あの子を救ったのは、身なりにも構わない、風前の灯火のような老人——陰謀の類など一切なく、ただ運良く生き延びただけであったと。\n\nそのロイ人は、ルシラーが能力で読み取ったといういくつかのガラクタを見せてくれた。こんな物のどこに、能力によるトラウマからあの子を救い出せるほどの力があるというのか。私にはまるで理解できない。当然、ネオユニオンの医師たちより、この老人のほうが記憶に関する共鳴者へ精通しているなど、到底信じられる話ではなかった。\nまったく無意味な旅だった。私は早々に、この場所への興味を失った。\n\n「奥さん、とても単純な話なんですよ。カメラ越しに撮り、写真越しに眺めてばかりいては、氷原の寒さも、その広大さも、永遠に理解できません」\n「もったいぶらずに話してちょうだい」\n「いえいえ。これは、ルシラー学園長が教えてくれたことです。この取るに足らない小物に触れた時、ようやく感じ取れたのだと」\n「何を感じたというの？？」\n「命ですよ。写真ではなく、血の通った体を。ただ生き延びるのではなく、生活を営むということを」\n「……ルシラーはずっと、自分の生き方を自分で選んできたわ」\n「私も親ですからな。奥さんが理解できない理由は分かります。私がこの氷原を観察するように。学園長が他人を観察するように。奥さんもまた、ずっとあの子を外側から『観察』してきたのではありませんか？」\n\n傲慢な問いだ。私に向かって、勝手な推測を口にするなんて。老人の問いに、私は答えなかった。",
+      "ko": "누군가가 어느 노트에서 조심스럽게 찢어 낸 종이 한 장. 종이에는 스페이스트렉 콜렉티브의 마크가 찍혀 있었고, 뒷면에는 짧은 글이 덧붙여져 있었다.\n「도대체 어떤 기이한 만남이 너를 치유했는지 너무 궁금해서, 그 로야인을 찾아가 몇 가지 간단한 걸 물어봤어. 만약 네 병이 다시 도진다면, 이해할 수 없는 그의 말들이 네가 무언가를 떠올리게 해 줄지도 몰라.」\n\n나는 동원할 수 있는 거의 모든 교통수단을 탄 후에야, 신 연방이 받은 보고서에 언급된 그 외딴 로야인 관측소에 도착했다.\n그리고 그 아이를 구한 건 그저 정말로 초라하고 늙고 쇠약한 노인이었다는 걸 다시 한번 확인했다. 아무런 음모도 없었다. 루실라가 살아남은 것은 순전히 운이 좋았기 때문이었다.\n그 로야인은 루실라가 어빌리티로 읽은 물건들, 즉 잡동사니들을 보여 주었다. 그런 것들에 대체 무슨 마력이 있기에 그 아이가 어빌리티가 불러온 히스테리 상태에서 빠져나올 수 있었는지는 도무지 알 수 없었다. 물론 그 늙은이가 신 연방의 의사들보다 기억계 공명자에 대해 더 잘 안다고 믿을 생각도 없었고.\n참으로 아무 의미 없는 여행이었다. 난 금세 이곳에 흥미를 잃었다.\n\n「여사님, 아주 간단합니다. 영원히 카메라로만 찍고 사진으로만 관찰한다면, 빙원의 차가움과 광활함을 영원히 이해할 수 없을 겁니다.」\n「저를 현혹하려 하지 마세요.」\n「현혹하려는 게 아닙니다. 사실 이건 루실라 교장 선생님이 제게 해 준 말입니다. 그 하찮은 물건들을 만진 뒤에야, 교장 선생님도 마침내 느끼신 거죠.」\n「무엇을 말이죠?」\n「생명은 사진이 아니라, 피와 살이며, 살아남는 것이 아니라, 살아가는 것이라는걸.」\n「... 루실라는 줄곧 자기 삶을 스스로 선택해 왔어요.」\n「저에게도 아이가 있습니다. 왜 여사님께서 이해하지 못하시는지 압니다. 제가 빙원을 관측하듯, 루실라 교장 선생님이 타인을 관측하듯, 여사님께서도 지금처럼 늘 교장 선생님을 관측해 오신 겁니까?」 그 로야인이 내게 물었다.\n멋대로 나를 넘겨짚다니, 오만한 질문이었다. 난 그에게 대답하지 않았다"
+     }
+    },
+    {
+     "id": 110905,
+     "title": {
+      "en": "Within Pitch Black",
+      "zh-tw": "在漆黑中",
+      "zh-cn": "在漆黑中",
+      "ja": "暗闇の中で",
+      "ko": "어둠 속"
+     },
+     "text": {
+      "en": "Inside a heavy safe box lies a roll of film with no descriptive labeling. Only its material gives away its age. It appears only readable and playable through a device in Lucilla's posession.\nUpon playback, the screen stays pitch black, audio only.\n\n\"It's so dark!\"\n\"You need to pop the lens cap off first to see anything.\"\n\"Oh. Then I'll just leave it on for now.\"\n\"Why?\"\n\"I'm not ready yet. I want my first photo to be you looking pretty!\"\n\"I don't need pictures to remember how I am. I have you.\"\n\"Okay!\"\n\"Make a wish, Lucilla.\"\n……\n……\n\"I wish... I can remember these moments forever.\"",
+      "zh-tw": "厚重的保險盒裡放置著一卷沒有標記任何參數的底片，僅從材質可以看出年代久遠，似乎只可以通過洛瑟菈所持有的設備讀取、播放。\n播放後，畫面一片漆黑，只有聲音。\n\n「好黑！」\n「你要把鏡頭蓋打開才能拍到東西。」\n「哦，那我先不打開了。」\n「為什麼？」\n「我還沒準備好，我想第一張照片就把您拍得美美的~」\n「我不需要相片記錄我如何，我有你。」\n「好哦！」\n「許個願吧，洛瑟菈。」\n……\n……\n「我希望，能永遠記住這些時光。」",
+      "zh-cn": "厚重的保险盒里放置着一卷没有标记任何参数的胶片，仅从材质可以看出年代久远，似乎只可以通过洛瑟菈所持有的设备读取、播放。\n播放后，画面一片漆黑，只有声音。\n\n“好黑！”\n“你要把镜头盖打开才能拍到东西。”\n“哦，那我先不打开了。”\n“为什么？”\n“我还没准备好，我想第一张照片就把您拍得美美的~”\n“我不需要相片记录我如何，我有你。”\n“好哦！”\n“许个愿吧，洛瑟菈。”\n……\n……\n“我希望，能永远记住这些时光。”",
+      "ja": "頑丈な金庫の中に、スペックの記載されていない一巻のフィルムが収められている。素材からして相当な年代物であり、ルシラーの所有する機材でしか再生できないようだ。\n再生すると、画面は真っ暗なまま、音声だけが流れ出す。\n\n「まっくら！」\n「レンズキャップを外さないと、何も撮れないわよ」\n「あ、そしたらまだ外さなくていいかな」\n「どうして？」\n「まだ準備できてないの。一枚目は、お母さんをすっごくきれいに撮りたいから〜」\n「写真なんて必要ないわ。あなたがいるんだもの」\n「うんっ！」\n「さあ、お願い事をしなさい、ルシラー」\n……\n……\n「ずっと、この瞬間を覚えていられますように」",
+      "ko": "두꺼운 보관함 안에는 아무 정보도 표시되지 않은 필름 한 통이 들어 있다. 재질만 보아도 상당히 오래된 물건 같다. 루실라의 장비로만 판독하고 재생할 수 있을 듯하다.\n필름을 재생하자 새까만 화면에서, 소리만 흘러나왔다.\n\n「너무 깜깜해요!」\n「렌즈캡을 열어야 찍히지.」\n「아, 그럼 일단은 열지 않을래요.」\n「왜?」\n「아직 준비가 안 됐거든요. 첫 번째 사진에는 어머니를 가장 아름답게 담고 싶어서요~」\n「내가 어떤 모습인지 사진으로 굳이 남길 필요는 없어. 나에겐 네가 있으니까.」\n「좋아요!」\n「소원을 빌자, 루실라.」\n......\n......\n「이 시간을 영원히 마음에 새기고, 잊지 않기를」"
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 110901,
+     "title": {
+      "en": "Old Action Camera",
+      "zh-tw": "老舊的運動攝影機",
+      "zh-cn": "老旧的运动摄影机",
+      "ja": "年季の入ったアクションカメラ",
+      "ko": "오래된 액션캠"
+     },
+     "text": {
+      "en": "An action camera Lucilla used during her time in the Pioneer Association. Though her own abilities far surpass the camera's performance, she still enjoys recording through a physical lens. Particularly on lonely nights, when she silently revisits small, unguarded moments she overlooked at the time.",
+      "zh-tw": "洛瑟菈在先行公約時期所佩戴的運動相機。雖然她的能力完全是運動相機的上位替代，但她依舊喜歡通過鏡頭去記錄，並在無人的夜裡，默默回顧那些被她忽視的，不經意的瞬間。",
+      "zh-cn": "洛瑟菈在先行公约时期所佩戴的运动相机。虽然她的能力完全是运动相机的上位替代，但她依旧喜欢通过镜头去记录，并在无人的夜里，默默回顾那些被她忽视的，不经意的瞬间。",
+      "ja": "ルシラーが先駆条約時代に身に着けていたアクションカメラ。\nその完全な上位互換にあたる能力を持ちながらも、彼女はなお、レンズ越しに記録することを好んでいる。誰もいない夜にひとり、見落としていたさりげない瞬間をそっと振り返る。",
+      "ko": "루실라가 선행 공약 시기에 착용했던 액션캠. 그녀의 능력은 액션캠의 완벽한 상위 호환이지만, 그녀는 여전히 렌즈를 통해 기록하기를 좋아한다. 그리고 아무도 없는 밤이면, 자신이 미처 발견하지 못하고 지나쳤던 사소한 순간들을 묵묵히 되돌아보곤 한다"
+     }
+    },
+    {
+     "id": 110902,
+     "title": {
+      "en": "\"Golden Age\" Film Roll Copies",
+      "zh-tw": "「流金歲月」底片集",
+      "zh-cn": "「流金岁月」拷贝胶片集",
+      "ja": "フィルムの複製コレクション『流れる黄金のような歳月』",
+      "ko": "「빛나던 시절」 복제 필름 컬렉션"
+     },
+     "text": {
+      "en": "Lucilla loves to immerse herself in the lives of characters on screen. These old film rolls of classic movies were the one thing she could not bear to part with when she left the New Federation.\nAfter becoming President of the Academy, she rarely found the time to watch movies. That changed the day she noticed one of her students had appeared on a movie poster.\nNow, Lucilla cherishes these film rolls more than ever.",
+      "zh-tw": "洛瑟菈喜歡透過電影去體驗不一樣的人生，在她離開新聯邦時，唯獨這些經典老片的底片難以割捨。\n當上校長後洛瑟菈很少能抽出時間去看電影，直到有天，她發現自己的學生出現在了一張電影海報上。\n如今，洛瑟菈比以往更愛這些電影底片了。",
+      "zh-cn": "洛瑟菈喜欢通过电影去体验不一样的人生，在她离开新联邦时，唯独这些经典老片的胶片拷贝难以割舍。\n当上校长后洛瑟菈很少能抽出时间去看电影，直到有天，她发现自己的学生出现在了一张电影海报上。\n如今，洛瑟菈比以往更爱这些电影胶片了。",
+      "ja": "ルシラーは、映画を通じてさまざまな人生を追体験することを好む。ネオユニオンを去る際、どうしても手放せなかった唯一の品が、これら名作フィルムのコピーだった。\n学園長に就任してからは、ゆっくり映画を観る時間すら取れなくなっていた。だがある日、映画のポスターに映る教え子の姿を目にする。\n今では、以前にも増してこのフィルムを愛おしく感じている。",
+      "ko": "루실라는 영화를 통해 색다른 삶을 경험하는 것을 즐긴다. 그녀가 신 연방을 떠날 때도, 유독 이 고전 명작 영화들의 복제 필름들은 차마 두고 올 수 없었다.\n교장이 된 후 루실라는 영화를 볼 시간이 거의 없었다. 그러던 어느 날, 제자 중 한 명이 영화 포스터에 등장한 것을 발견했다.\n이제 루실라는 예전보다 이 영화 필름들을 더 아끼고 사랑하게 되었다"
+     }
+    },
+    {
+     "id": 110903,
+     "title": {
+      "en": "All-in-One Makeup Kit",
+      "zh-tw": "隨身化妝套組",
+      "zh-cn": "随身化妆套组",
+      "ja": "携帯用メイクセット",
+      "ko": "휴대용 메이크업 세트"
+     },
+     "text": {
+      "en": "Why take time out of a busy day to put on makeup?\nOnce, the answer might have been to fit the image others expected of her. But now, Lucilla simply does it to please herself.\nJust as she tells her students, \"Never mind what others think. Become the person you imagine yourself to be.\"",
+      "zh-tw": "為什麼要在繁忙的工作中抽出寶貴的時間化妝呢？\n或許，過往也曾有過「便於融入旁人目光」的時期，但如今，洛瑟菈女士只是為了取悅她自己。\n如同她對學生們傳遞的那樣，不必在意他人，去尋求你眼中期望的自己吧。",
+      "zh-cn": "为什么要在繁忙的工作中抽出宝贵的时间化妆呢？\n或许，过往也曾有过“便于融入旁人目光”的时期，但如今，洛瑟菈女士只是为了取悦她自己。\n如同她对学生们传递的那样，不必在意他人，去寻求你眼中期望的自己吧。",
+      "ja": "なぜ多忙な業務の合間を縫ってまで、化粧をするのか。\nかつては、周囲に合わせるためだった時期もあったかもしれない。だが今のルシラーは、ただ自分自身を喜ばせるためだけに化粧をしている。\n学生たちにも、常々こう伝えている。\n「他人の目など気にしなくていいの。あなた自身の目に映る、なりたい自分を見つけなさい」",
+      "ko": "바쁜 업무 중에도 소중한 시간을 내어 화장하는 이유는 뭘까?\n과거에는 「타인의 시선에 녹아들기 위해서」였던 때도 있었지만, 지금 루실라가 화장하는 이유는 오로지 자기 자신을 즐거움을 위해서이다.\n그녀가 학생들에게 늘 말하는 것처럼.「타인을 신경 쓰지 말고, 네가 원하는 네 자신을 찾아」"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 1109101,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "male": {
+       "en": "Sometimes, it feels a little strange when you call me \"Professor.\" Feels like since you enrolled, I've been the one taking instruction. In any case, glad to have you around, Rover. Or should I say, \"Professor Rover\"?",
+       "zh-tw": "有時候，你叫我老師總讓我感覺怪怪的。畢竟似乎自你入學，反倒是我受了你不少幫助。總之多多關照囉，漂泊者同學，漂泊者老師~",
+       "zh-cn": "有时候，你叫我老师总让我感觉怪怪的。毕竟似乎自你入学，反倒是我受了你不少帮助。总之多多关照咯，漂泊者同学，漂泊者老师~",
+       "ja": "あなたに「先生」って呼ばれるのって、なんだか変な感じね。だって、あなたが入学してきてから、助けられてるのはいつも私の方だもの。とにかく、これからもよろしくね、漂泊者君。……ううん、漂泊者先生～",
+       "ko": "가끔 네가 날 「선생님」이라고 부르면 왠지 기분이 좀 묘하더라. 입학하고 나서 오히려 내가 신세를 더 많이 진 것 같아. 어쨌든 잘 부탁해. 방랑자 학생, 방랑자 선생님~"
+      },
+      "female": {
+       "en": "Sometimes, it feels a little strange when you call me \"Professor.\" Feels like since you enrolled, I've been the one taking instruction. In any case, glad to have you around, Rover. Or should I say, \"Professor Rover\"?",
+       "zh-tw": "有時候，你叫我老師總讓我感覺怪怪的。畢竟似乎自你入學，反倒是我受了你不少幫助。總之多多關照囉，漂泊者同學，漂泊者老師~",
+       "zh-cn": "有时候，你叫我老师总让我感觉怪怪的。毕竟似乎自你入学，反倒是我受了你不少帮助。总之多多关照咯，漂泊者同学，漂泊者老师~",
+       "ja": "あなたに「先生」って呼ばれるのって、なんだか変な感じね。だって、あなたが入学してきてから、助けられてるのはいつも私の方だもの。とにかく、これからもよろしくね、漂泊者さん。……ううん、漂泊者先生～",
+       "ko": "가끔 네가 날 「선생님」이라고 부르면 왠지 기분이 좀 묘하더라. 입학하고 나서 오히려 내가 신세를 더 많이 진 것 같아. 어쨌든 잘 부탁해. 방랑자 학생, 방랑자 선생님~"
+      }
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109102,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "Seeing you takes me back to my Pioneer Association days. Oh, the anticipation of setting foot on one strange land after another. Sometimes you'd stumble onto something wonderful. More often? Brutal challenges. Absurd misadventures. Lying flat on your back in camp, staring up at the stars, too exhausted to move... What do you think would cross your mind? Who would you think of?",
+      "zh-tw": "看到你，我總是會想起自己在先行公約的日子。懷著期待踏上一片又一片陌生的土地，有時會收獲意外之喜，但大多時候是嚴苛的挑戰或者哭笑不得的經歷。當你身心俱疲地躺在營地裡仰望星空時，一般會想些什麼，又會想起誰呢？",
+      "zh-cn": "看到你，我总是会想起自己在先行公约的日子。怀着期待踏上一片又一片陌生的土地，有时会收获意外之喜，但大多时候是严苛的挑战或者哭笑不得的经历。当你身心俱疲地躺在营地里仰望星空时，一般会想些什么，又会想起谁呢？",
+      "ja": "あなたを見ていると、先駆条約にいた頃を思い出すわ。期待を抱いて、見知らぬ土地へ次々と踏み出していった、あの頃を。思いがけない喜びもあったけれど、そのほとんどは厳しい試練や、笑えない出来事ばかりだったわ。あなたが心身ともに疲れ果てて、キャンプで寝転がりながら星空を見上げる時……何を考えて、誰を思い出すのかしら？",
+      "ko": "너를 보면 자꾸 선행 공약 시절이 떠올라. 기대를 품고 낯선 땅에 발을 내디딜 때마다 대부분은 힘든 도전이나 어쩔 수 없는 상황을 마주했었지. 가끔은 뜻밖의 기쁨이 찾아오긴 했지만 말이야. 몸도 마음도 지쳐버린 채 캠프에 누워 밤하늘을 올려다볼 때, 넌 무슨 생각을 했을까? 그리고 누굴 떠올렸을까?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109103,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "When I first joined the Pioneer Association, it was pure rebellion. A way to spite my mother's plans. A little \"self-sabotage\" just to get under her skin. \"Look,\" I wanted to say, \"your carefully cultivated protege just joined an organization with zero political capital.\" Feels arrogant now, looking back. She raised me too well. Made me just like her...",
+      "zh-tw": "最開始加入先行公約，我不過是單純希望忤逆母親所安排的規劃。我甚至將自己加入先行公約的行為看作是一種「自毀」來刺激她——「你所精心培養的幼苗，加入了一個毫無政治資本的組織。」如今看這真是傲慢的想法，她把我教得太好了，讓我成為了和她一樣的人……",
+      "zh-cn": "最开始加入先行公约，我不过是单纯希望忤逆母亲所安排的规划。我甚至将自己加入先行公约的行为看作是一种「自毁」来刺激她——“你所精心培养的幼苗，加入了一个毫无政治资本的组织。”如今看这真是傲慢的想法，她把我教得太好了，让我成为了和她一样的人……",
+      "ja": "最初に先駆条約へ入ったのは、ただ単に母親の敷いたレールに逆らいたかっただけなの。自分がそこへ入ることを、彼女を刺激するための「自己破壊」だとすら思っていたわ。「あなたが丹精込めて育てた苗は、政治家としてのキャリアに何の役にも立たない組織に入ったのよ」ってね。今思えば、本当に傲慢だったわ。彼女の教育が完璧すぎたせいで、結局、私も同じような人間になってしまっていたのね……",
+      "ko": "처음 선행 공약에 들어간 건 그저 어머니가 정해둔 길을 벗어나고 싶었기 때문이었어. 심지어 선행 공약에 합류하는 일종의 「자기 파괴」 방식으로, 어머니를 자극하려던 거였지. 「당신이 심혈을 기울여 키운 아이가, 정치적 자본조차 없는 조직에 들어갔어요」라고 말이야. 지금 돌아보면 참 오만한 생각이었어. 어머니는 나를 너무 잘 가르치셨고, 결국 나는 어머니와 닮은 사람이 되었을 뿐이야..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109104,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "Coming to Startorch Academy was mostly by chance. I was first dispatched to Lahai-Roi for an extended expedition. Then one thing led to another, and I was reassigned to the Spacetrek Collective, eventually ending up here at the Academy. At first, they wanted me to use my Forte to trace ancient memories buried in Exostrider material. But how was a small life form such as myself ever to resonate with an alien civilization?",
+      "zh-tw": "來到星炬學院，則更多是一種偶然。因為工作的原因我被派往拉海洛進行長期考察，因緣際會下又被調入了深空聯合，繼而來到了學院。他們一開始期待用我的能力去回溯寄託於隧者材料上的久遠記憶，但像我這樣渺小的生命又怎麼能跟一個陌生的文明發生共鳴呢？",
+      "zh-cn": "来到星炬学院，则更多是一种偶然。因为工作的原因我被派往拉海洛进行长期考察，因缘际会下又被调入了深空联合，继而来到了学院。他们一开始期待用我的能力去回溯寄托于隧者材料上的久远记忆，但像我这样渺小的生命又怎么能跟一个陌生的文明发生共鸣呢？",
+      "ja": "スタートーチ学園に来たのは、ほとんど偶然みたいなものなの。仕事でラハイロイへ派遣されて、その巡り合わせでコレクティブに異動になり、この学園にやって来たわ。最初、彼らはエクソストライダーの素材に宿る遠い過去の記憶を、私の能力で遡れるんじゃないかって期待していたみたいだけど……私みたいなちっぽけな命が、見知らぬ文明と共鳴できるなんて、どうしてそう思えるのかしらね？",
+      "ko": "스타토치 아카데미에 오게 된 건 어떻게 보면 우연이었어. 업무 때문에 라하이 로이로 장기 답사를 갔다가, 우연히 스페이스트렉 콜렉티브에 배치되었고, 결국 여기까지 오게 됐지. 처음에 사람들은 내 공명 어빌리티로 엑소스트라이더 부품에 남은 아주 오래된 기억들을 되살려내길 기대했어. 하지만 나 같은 보잘것없는 생명이 어떻게 미지의 문명과 공명할 수 있겠어?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109105,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "I left that cold home. Left the New Federation. Left the Pioneer Association, too. Back then, I was just running for the sake of running. I loathed where I had come from so much that I tried to erase my memories of it. But you can't erase who you are... I thought the Academy would be another stop on the road. Then the views here took hold of me. And now, when I look back, all I see is them.",
+      "zh-tw": "遠離那個散發生冷氣息的家庭，遠離新聯邦，最終也離開了先行公約，那段日子裡我似乎一直為了逃離而逃離。厭惡自己的過往，刪除自己的記憶，卻改變不了自己是誰……我曾以為學院也不過是我又一個路過的地方，直到我被這裡的風景吸引，再回首全是有關他們的時光。",
+      "zh-cn": "远离那个散发生冷气息的家庭，远离新联邦，最终也离开了先行公约，那段日子里我似乎一直为了逃离而逃离。厌恶自己的过往，删除自己的记忆，却改变不了自己是谁……我曾以为学院也不过是我又一个路过的地方，直到我被这里的风景吸引，再回首全是有关他们的时光。",
+      "ja": "張り詰めた空気が漂うあの家から離れ、ネオユニオンから遠ざかり、最後には先駆条約からも去った。あの頃の私は、ただ逃げるためだけに逃げ続けていたような気がするわ。自分の過去を嫌っても、たとえ記憶を消し去ったとしても、自分が何者であるかは変えられないのにね……この学園も、ただの通り道に過ぎないと思っていたけれど、いつの間にかここの風景に惹かれていて……振り返ってみれば、ここの人たちと過ごした愛おしい時間ばかりになっていたわ。",
+      "ko": "마음 붙일 곳 없던 집과 신 연방을 떠나, 마지막엔 선행 공약마저 떠났어... 그 시절의 나는 그저 현실을 외면하고 싶어서 도망쳤던 것 같아. 내 과거를 혐오하고 기억을 지워봐도, 나라는 존재를 끝내 바꿀 수 없었어... 아카데미 역시 그냥 스쳐 지나갈 곳이라 생각했지만, 이곳의 풍경에 빠져버렸지, 어느새 내 기억은 온통 아이들과 함께한 시간으로 가득 차 있었어"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109106,
+     "title": {
+      "en": "Lucilla's Hobby",
+      "zh-tw": "洛瑟菈的喜好",
+      "zh-cn": "洛瑟菈的喜好",
+      "ja": "好きなこと",
+      "ko": "루실라의 취미"
+     },
+     "text": {
+      "en": "Busy afternoons on the first day of the semester. Hosting orientations, listening to reports, and delivering speeches at ceremonies. Then heading straight back to my office, lying face down on the cold desk, and listening to the little gremlins chattering and laughing away outside. Those are my favorite moments.",
+      "zh-tw": "開學日繁忙的午後，主持儀式、聽取報告，在典禮上演講。接著回到辦公室，趴在冰涼的辦公桌上，聽屋外小傢伙們嘰嘰喳喳的說笑聲。那是我最愛的時光~",
+      "zh-cn": "开学日繁忙的午后，主持仪式、听取报告，在典礼上演讲。接着回到办公室，趴在冰凉的办公桌上，听屋外小家伙们叽叽喳喳的说笑声。那是我最爱的时光~",
+      "ja": "慌ただしい入学式の日の午後。式典を取り仕切り、報告に耳を傾け、スピーチをこなす。その後、学園長室のひんやりしたデスクにうつ伏せになりながら、外で小鳥のようにはしゃぐ教え子たちの笑い声を聞くの。それが、私の大好きな時間よ～",
+      "ko": "개학 날 바쁜 오후, 입학식 진행, 보고회 참석, 연설 등 업무를 마친 뒤 교장실로 돌아와, 차가운 책상 위에 엎드려 창밖 아이들의 시끌벅적한 웃음소리를 듣는 것, 내겐 더할 나위 없는 완벽한 시간이야~"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109107,
+     "title": {
+      "en": "Lucilla's Trouble",
+      "zh-tw": "洛瑟菈的煩惱",
+      "zh-cn": "洛瑟菈的烦恼",
+      "ja": "悩み",
+      "ko": "루실라의 고민"
+     },
+     "text": {
+      "en": "I swear, the new jokes and memes around campus are evolving faster than I can keep up...",
+      "zh-tw": "最近學院裡的新梗越來越搞不懂了……",
+      "zh-cn": "最近学院里的新梗越来越搞不懂了……",
+      "ja": "ここ最近学園で流行りだした話題には、ますますついていけなくなってきたわ……",
+      "ko": "갈수록 아카데미 유행어를 따라잡기 힘들어지네..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109108,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "Burnt cookies, soggy instant noodles, desserts where someone confused salt with sugar... If they made it for me, I love it.",
+      "zh-tw": "烤糊的餅乾、泡軟的杯麵、把糖和鹽搞混的小甜品……他們送我的我都喜歡~",
+      "zh-cn": "烤糊的饼干、泡软的杯面、把糖和盐搞混的小甜品……他们送我的我都喜欢~",
+      "ja": "焦げたクッキーに、伸びきったカップ麺。それと、砂糖と塩を間違えたデザート……教え子たちがくれたものなら、なんだって好きよ～",
+      "ko": "새카맣게 탄 쿠키, 불어버린 컵라면, 실수로 설탕 대신 소금을 넣은 디저트... 학생들이 준 거라면 난 뭐든 다 좋아~"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109109,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "I like to think I'm quite open-minded about how each department runs things. But, how shall I put this... Sometimes I do feel the cafeteria's canned foods are a bit of a letdown.",
+      "zh-tw": "我對本校各職能部門的理念一直持開放態度，但，怎麼說呢……有時候我也會覺得食堂的罐裝食品多少有些掃興了。",
+      "zh-cn": "我对本校各职能部门的理念一直持开放态度，但，怎么说呢……有时候我也会觉得食堂的罐装食品多少有些扫兴了。",
+      "ja": "学園の各部署が掲げる理念には、常に寛容でいるつもりだけれど……なんて言うのかしらね。たまに学食で出る缶詰のメニューには、少し興醒めしちゃうこともあるわ。",
+      "ko": "아카데미 각 부서의 운영 방침에 대해선 늘 열린 마음으로 받아들이려고 하는데, 뭐랄까... 가끔은 식당의 통조림 맛이 좀 아쉽더라고"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109110,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "My dream now is just to see all my students' dreams come true.",
+      "zh-tw": "我現在的夢想，就是希望我學生的夢想都能實現。",
+      "zh-cn": "我现在的梦想，就是希望我学生的梦想都能实现。",
+      "ja": "今の私の願いは、教え子たちの夢がみんな叶うことよ。",
+      "ko": "지금 내 꿈은 말이야, 학생들의 꿈이 모두 이뤄지는 거야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109111,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "That camera, or rather that gun, has always existed in my memories. It seemed to have been with me ever since I awakened my Forte. Was it a present from someone? Or is it a \"gift\" from my memories? I can't quite remember.",
+      "zh-tw": "那台相機、或者說那把手槍，它一直存在於我的記憶中，似乎從覺醒共鳴力的那一刻便一直陪伴著我。它是誰送我的禮物？還是來自記憶的「饋贈」？想不起來了~",
+      "zh-cn": "那台相机、或者说那把手枪，它一直存在于我的记忆中，似乎从觉醒共鸣力的那一刻便一直陪伴着我。它是谁送我的礼物？还是来自记忆的「馈赠」？想不起来了~",
+      "ja": "あのカメラも、あの拳銃も、ずっと記憶の奥底にある。まるで、共鳴能力に目覚めた瞬間から、私に寄り添ってくれているみたい。誰からの贈り物なのかしら？ それとも、記憶からの「授かりもの」？ ……もう思い出せないわね～",
+      "ko": "그 카메라, 혹은 그 권총은 내 기억 속에 항상 존재했고, 공명 어빌리티를 각성하던 순간부터 줄곧 나와 함께였던 것 같아. 누군가 내게 준 선물이었나? 아니면 기억이 내게 「선사」한 건가? 음, 전혀 떠오르지 않네~"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109112,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "I have to admit, being editor-in-chief, a researcher, and President all at the same time probably means I didn't escape her plans for me. Which is all the more reason for me to be the kind of President students adore and bigwigs can't stand. Perhaps this is my \"rebellious phase.\"",
+      "zh-tw": "如今我不得不承認，主編、研究員、校長，這些身分恐怕並沒有逃出她的安排。所以，我要做最讓學生喜歡，最讓大人物頭疼的那個校長——可能這就是我的叛逆期吧~",
+      "zh-cn": "如今我不得不承认，主编、研究员、校长，这些身份恐怕并没有逃出她的安排。所以，我要做最让学生喜欢，最让大人物头疼的那个校长——可能这就是我的叛逆期吧~",
+      "ja": "今となっては認めざるを得ないわ。編集長に研究員に学園長……こうした肩書きも、結局は彼女の思い描いたシナリオ通りだったんでしょうね。だから、私は学生に一番好かれて、お偉いさん方を一番悩ませる学園長になってやるの。――これが、私の遅めの反抗期かもしれないわね～",
+      "ko": "이젠 인정할 수밖에 없겠어. 편집장, 연구원, 그리고 교장까지... 이 모든 역할은 결국 어머니가 정해둔 길에서 벗어나지 못했다는 걸 말이야. 그래서 난 학생들이 가장 사랑하면서도, 동시에 윗선들이 가장 골치 아파하는 그런 교장이 되고 싶어—— 나름 늦게 찾아온 사춘기일지도~"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109113,
+     "title": {
+      "en": "About Hiyuki",
+      "zh-tw": "關於緋雪",
+      "zh-cn": "关于绯雪",
+      "ja": "緋雪について",
+      "ko": "히유키에 관하여"
+     },
+     "text": {
+      "en": "You, me, and Hiyuki. If I may, I'd like to presume we're \"cut from the same cloth.\" Each of us had our reasons for starting down the path we're on now. Difference is, I journey to stay, whereas you and Hiyuki...",
+      "zh-tw": "緋雪、我、還有你，請允許我擅自把我們劃成「同一類人」，都因為某些原因而不得不開啟旅程。但區別在於，我的旅程是為了留下，而你們的旅程……",
+      "zh-cn": "绯雪、我、还有你，请允许我擅自把我们划成「同一类人」，都因为某些原因而不得不开启旅程。但区别在于，我的旅程是为了留下，而你们的旅程……",
+      "ja": "緋雪、私、そしてあなた。勝手に「同類」として括っちゃったけど、私たちみんな、何らかの理由で旅に出ざるを得なかった。でも違いがあるとすれば、私の旅はここに留まるためのもので、あなたたちの旅は……ふふっ。",
+      "ko": "히유키, 나, 그리고 너, 우리 모두 어떠한 이유로 여정을 떠나게 됐으니, 「결이 같은 사람」이라 생각해도 될까? 다만 내 여정은 머무르기 위한 것이고, 너희의 여정은..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109114,
+     "title": {
+      "en": "About Aemeath",
+      "zh-tw": "關於愛彌斯",
+      "zh-cn": "关于爱弥斯",
+      "ja": "エイメスについて",
+      "ko": "에이메스에 관하여"
+     },
+     "text": {
+      "en": "Behind that lovely smile is pure steel. I feel inspired just hearing her voice—Heh, see? You're a better teacher than I am!",
+      "zh-tw": "溫暖的笑容裡帶著決心，只是聽到她的聲音都感覺自己被鼓舞了——嗯，你比我會當老師！",
+      "zh-cn": "温暖的笑容里带着决心，只是听到她的声音都感觉自己被鼓舞了——嗯，你比我会当老师！",
+      "ja": "あの温かい笑顔の奥に秘めた、揺るぎない決意。あの子の声を聞くだけで、なんだか励まされるような気がするの。――ふふっ、教育者として優秀なのは、どうやらあなたの方みたいね！",
+      "ko": "따뜻한 미소에 결심을 담고 있지. 그 아이의 목소리를 듣는 것만으로도 힘이 나—— 음, 네가 나보다 더 훌륭한 스승인 것 같아!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109115,
+     "title": {
+      "en": "About Luuk Herssen",
+      "zh-tw": "關於陸·赫斯",
+      "zh-cn": "关于陆·赫斯",
+      "ja": "リューク・ヘルセンについて",
+      "ko": "루크 · 헤르센에 관하여"
+     },
+     "text": {
+      "en": "He's got just a few too many mysteries for a doctor... But as a colleague, his skills speak for themselves. And that's what I trust.",
+      "zh-tw": "雖然作為醫生來說他身上的謎團多了點，但作為同事他的能力是值得信賴的。",
+      "zh-cn": "虽然作为医生来说他身上的谜团多了点，但作为同事他的能力是值得信赖的。",
+      "ja": "医者にしては謎が多いけれど、同僚としては確かに頼りになるわ。",
+      "ko": "의사라기엔 그를 둘러싼 수수께끼가 많긴 하지만, 동료로서 실력은 믿을 만해"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109116,
+     "title": {
+      "en": "About Sigrika",
+      "zh-tw": "關於西格莉卡",
+      "zh-cn": "关于西格莉卡",
+      "ja": "シグリカについて",
+      "ko": "시그리카에 관하여"
+     },
+     "text": {
+      "en": "She's just the cutest, isn't she? Pure, honest, trying so hard to carry the weight of the world on those tiny shoulders. Breaks my heart. But given my position, even a gentle pat on the cheek would likely only make her more anxious.",
+      "zh-tw": "多可愛的小姑娘啊，淳樸又真誠，努力像大人一樣背負使命的樣子真的很惹人疼。可惜以我的身分，哪怕是去揉揉她的臉也只會讓她更加緊張吧。",
+      "zh-cn": "多可爱的小姑娘啊，淳朴又真诚，努力像大人一样背负使命的样子真的很惹人疼。可惜以我的身份，哪怕是去揉揉她的脸也只会让她更加紧张吧。",
+      "ja": "本当に可愛い子ね。純朴で誠実で、使命を背負おうと大人顔負けに頑張る姿は、本当に愛おしくなるわ。残念ながら私の立場じゃ、ほっぺたを撫でてあげても、余計に緊張させちゃうだけでしょうけど。",
+      "ko": "정말 사랑스러운 아이야. 순진하고 성실한 데다, 어린 나이에 어른처럼 사명을 짊어지려고 애쓰는 모습이 기특하면서도 가슴이 아파. 아쉽지만, 교장인 내가 그 아이의 볼을 살짝 쓰다듬으면 오히려 긴장하겠지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109117,
+     "title": {
+      "en": "About Denia",
+      "zh-tw": "關於達妮婭",
+      "zh-cn": "关于达妮娅",
+      "ja": "ダーニャについて",
+      "ko": "데니아에 관하여"
+     },
+     "text": {
+      "en": "She's kept it hidden so well, for so long. That just makes me blame myself and my heart ache for her more.",
+      "zh-tw": "長久以來她一直掩飾得很好——這更讓我自責，也更讓我心疼。",
+      "zh-cn": "长久以来她一直掩饰得很好——这更让我自责，也更让我心疼。",
+      "ja": "彼女は長い間、ずっと上手く隠し通していたのね……そのせいで、私は余計に自分を責めてしまうし、胸が痛むわ。",
+      "ko": "오랫동안 줄곧 잘 숨겨왔더라고—— 그게 날 더 자책하게 만들고, 더 가슴 아프게 해"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109118,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "male": {
+       "en": "Happy birthday, Rover.\nAs your instructor, I hope you've taken something from every challenge we've faced together. Experience. Strength. For a dream like yours, you can never be too prepared.\nBut as your friend, my selfish wish is that you'd let yourself live a little more freely. At least today on your birthday, step out of the shadows of the past and look toward the future!",
+       "zh-tw": "生日快樂呀，漂泊者同學。\n作為你的老師，我希望你能從我們過往所經歷的一切挑戰中收獲經驗和力量。畢竟對於你的夢想而言，我們怎麼準備都不嫌多。\n但作為你的朋友，我的私心還是希望你能過得更瀟灑一些。至少在生日這天，能從容地從往日的回憶中抽身，向未來去~",
+       "zh-cn": "生日快乐呀，漂泊者同学。\n作为你的老师，我希望你能从我们过往所经历的一切挑战中收获经验和力量。毕竟对于你的梦想而言，我们怎么准备都不嫌多。\n但作为你的朋友，我的私心还是希望你能过得更潇洒一些。至少在生日这天，能从容地从往日的回忆中抽身，向未来去~",
+       "ja": "誕生日おめでとう、漂泊者君。\n先生としては、これまで経験してきたすべての試練を糧にして、もっと力をつけてほしいと願っているわ。何しろ、あなたの夢を叶えるためには、いくら準備してもしすぎることはないのだから。\nでも、友人として言わせてもらえば、もう少し自由に、のびのびとしていてほしいわね。少なくとも、誕生日の今日くらいは、過去の思い出からそっと抜け出して、未来へ向かって歩んでほしいわ～",
+       "ko": "생일 축하해, 방랑자 학생.\n네 스승으로서, 우리가 함께 겪어온 모든 도전 속에서 값진 경험과 힘을 얻었으면 좋겠어. 네 꿈을 위해서라면 우리는 언제나 아낌없이 응원할게.\n하지만 친구로서는, 솔직히 네가 조금 더 자유롭고 즐겁게 지냈으면 해. 적어도 생일인 오늘만큼은 추억에 갇히지 말고, 가벼운 마음으로 미래를 향해 나아가길 바랄게~"
+      },
+      "female": {
+       "en": "Happy birthday, Rover.\nAs your instructor, I hope you've taken something from every challenge we've faced together. Experience. Strength. For a dream like yours, you can never be too prepared.\nBut as your friend, my selfish wish is that you'd let yourself live a little more freely. At least today on your birthday, step out of the shadows of the past and look toward the future!",
+       "zh-tw": "生日快樂呀，漂泊者同學。\n作為你的老師，我希望你能從我們過往所經歷的一切挑戰中收獲經驗和力量。畢竟對於你的夢想而言，我們怎麼準備都不嫌多。\n但作為你的朋友，我的私心還是希望你能過得更瀟灑一些。至少在生日這天，能從容地從往日的回憶中抽身，向未來去~",
+       "zh-cn": "生日快乐呀，漂泊者同学。\n作为你的老师，我希望你能从我们过往所经历的一切挑战中收获经验和力量。毕竟对于你的梦想而言，我们怎么准备都不嫌多。\n但作为你的朋友，我的私心还是希望你能过得更潇洒一些。至少在生日这天，能从容地从往日的回忆中抽身，向未来去~",
+       "ja": "誕生日おめでとう、漂泊者さん。\n先生としては、これまで経験してきたすべての試練を糧にして、もっと力をつけてほしいと願っているわ。何しろ、あなたの夢を叶えるためには、いくら準備してもしすぎることはないのだから。\nでも、友人として言わせてもらえば、もう少し自由に、のびのびとしていてほしいわね。少なくとも、誕生日の今日くらいは、過去の思い出からそっと抜け出して、未来へ向かって歩んでほしいわ～",
+       "ko": "생일 축하해, 방랑자 학생.\n네 스승으로서, 우리가 함께 겪어온 모든 도전 속에서 값진 경험과 힘을 얻었으면 좋겠어. 네 꿈을 위해서라면 우리는 언제나 아낌없이 응원할게.\n하지만 친구로서는, 솔직히 네가 조금 더 자유롭고 즐겁게 지냈으면 해. 적어도 생일인 오늘만큼은 추억에 갇히지 말고, 가벼운 마음으로 미래를 향해 나아가길 바랄게~"
+      }
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109119,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閒趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "I believe it's this one? ...How nice.",
+      "zh-tw": "我記得是這一條？……真好啊。",
+      "zh-cn": "我记得是这一条？……真好啊。",
+      "ja": "確かこれだったかしら？……懐かしいわ。",
+      "ko": "그 기억이... 이거였나?... 참 좋았지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109120,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閒趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "...Yes, I'm here. Of course. Proceed as planned. Bye-bye.",
+      "zh-tw": "……嗯，我在，沒問題，按原計劃推進吧。拜拜。",
+      "zh-cn": "……嗯，我在，没问题，按原计划推进吧。拜拜。",
+      "ja": "……ええ、聞いてるわ。予定通り進めてちょうだい。それじゃあね。",
+      "ko": "... 응, 나야. 문제없어. 원래 계획대로 추진해. 그럼"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109121,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閒趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "Hm...?",
+      "zh-tw": "嗯？……",
+      "zh-cn": "嗯？……",
+      "ja": "あら？……",
+      "ko": "응?..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109122,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "Lucilla, President of Startorch Academy. What surprises do you have in store for me today?",
+      "zh-tw": "星炬學院校長，洛瑟菈。今天，你又會帶給我什麼驚喜呢？",
+      "zh-cn": "星炬学院校长，洛瑟菈。今天，你又会带给我什么惊喜呢？",
+      "ja": "スタートーチ学園の学園長、ルシラーよ。今日は、どんなことで驚かせてくれるのかしら？",
+      "ko": "스타토치 아카데미 교장, 루실라라고 해. 오늘은 또 어떤 서프라이즈를 줄 생각이야?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109123,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "Life's a reel of memories. And memories? Life, recut.",
+      "zh-tw": "人生是不斷的回憶，回憶是剪輯的人生。",
+      "zh-cn": "人生是不断的回忆，回忆是剪辑的人生。",
+      "ja": "人生は絶え間ない思い出の連続。そして思い出は、繋ぎ合わされた人生そのものよ。",
+      "ko": "인생은 추억의 연속이고, 추억은 편집된 인생이지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109124,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "Field work? Love it.",
+      "zh-tw": "外勤任務？我喜歡~",
+      "zh-cn": "外勤任务？我喜欢~",
+      "ja": "今日はフィールドワーク？ ふふっ、そういうの好きよ～",
+      "ko": "외근 업무? 난 좋아~"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109125,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "Practicum time, everyone.",
+      "zh-tw": "接下來是實踐課。",
+      "zh-cn": "接下来是实践课。",
+      "ja": "次の授業は実践ね。",
+      "ko": "다음은 실습수업이야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109126,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "Tell me there's no sweating involved.",
+      "zh-tw": "不會出很多汗吧？",
+      "zh-cn": "不会出很多汗吧？",
+      "ja": "あんまり汗をかかずに済むといいのだけれど。",
+      "ko": "땀이 많이 나진 않겠지?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109127,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "So it's my turn to be the student this time?",
+      "zh-tw": "這次輪到我當學生了嗎？",
+      "zh-cn": "这次轮到我当学生了吗？",
+      "ja": "今回は、私が学生になる番かしら？",
+      "ko": "이번엔 내가 학생이 될 차례인가?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109128,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "Never too old to learn!",
+      "zh-tw": "活到老，學到老~",
+      "zh-cn": "活到老，学到老~",
+      "ja": "生涯学習ってやつね～",
+      "ko": "배움에는 끝이 없는 법~"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109129,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "Slow and steady. Let's not bite off more than we can chew.",
+      "zh-tw": "慢慢來，貪多嚼不爛。",
+      "zh-cn": "慢慢来，贪多嚼不烂。",
+      "ja": "焦らないで。欲張っても消化しきれないわよ。",
+      "ko": "천천히 해, 너무 서두르면 체한다고"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109130,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "You may not have memories of power, but you can always draw strength from memories.",
+      "zh-tw": "從沒有關於力量的回憶，但我們可以從回憶中汲取力量。",
+      "zh-cn": "从没有关于力量的回忆，但我们可以从回忆中汲取力量。",
+      "ja": "「力」の記憶なんてものはないけれど、私たちは思い出から力を汲み取ることができるわ。",
+      "ko": "힘에 대한 추억은 없지만, 우린 그 추억 속에서 힘을 얻을 수 있어"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109131,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "Every challenge we've faced, every obstacle we've overcome, and every memory we've shared... All of it has become my strength.",
+      "zh-tw": "我們所經歷的挑戰，我們所邁過的難關，我們所共同分享的回憶，都將成為我的力量。",
+      "zh-cn": "我们所经历的挑战，我们所迈过的难关，我们所共同分享的回忆，都将成为我的力量。",
+      "ja": "あなたと経験した試練、乗り越えてきた難関、共に分かち合った思い出。そのすべてが、私の力になるの。",
+      "ko": "우리가 함께한 도전, 함께 넘은 고난, 그리고 서로 나누었던 추억들은 모두 내게 힘이 될 거야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 1109132,
+     "title": {
+      "en": "Basic Attack: I",
+      "zh-tw": "普攻·一",
+      "zh-cn": "普攻·一",
+      "ja": "通常攻撃・1",
+      "ko": "일반 공격 · Ⅰ"
+     },
+     "text": {
+      "en": "Look at the camera!",
+      "zh-tw": "看鏡頭！",
+      "zh-cn": "看镜头！",
+      "ja": "こっち向いて！",
+      "ko": "여기 봐!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109133,
+     "title": {
+      "en": "Basic Attack: II",
+      "zh-tw": "普攻·二",
+      "zh-cn": "普攻·二",
+      "ja": "通常攻撃・2",
+      "ko": "일반 공격 · Ⅱ"
+     },
+     "text": {
+      "en": "Smile!",
+      "zh-tw": "笑一個~",
+      "zh-cn": "笑一个~",
+      "ja": "笑って～",
+      "ko": "웃어~"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109134,
+     "title": {
+      "en": "Basic Attack: III",
+      "zh-tw": "普攻·三",
+      "zh-cn": "普攻·三",
+      "ja": "通常攻撃・3",
+      "ko": "일반 공격 · Ⅲ"
+     },
+     "text": {
+      "en": "Say cheese!",
+      "zh-tw": "茄子~",
+      "zh-cn": "茄子~",
+      "ja": "はい、チーズ～！",
+      "ko": "치즈~"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109135,
+     "title": {
+      "en": "Basic Attack: IV",
+      "zh-tw": "普攻·四",
+      "zh-cn": "普攻·四",
+      "ja": "通常攻撃・4",
+      "ko": "일반 공격 · Ⅳ"
+     },
+     "text": {
+      "en": "Mm-hmm.",
+      "zh-tw": "嗯。",
+      "zh-cn": "嗯。",
+      "ja": "ふふん～",
+      "ko": "응"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109136,
+     "title": {
+      "en": "Basic Attack: V",
+      "zh-tw": "普攻·五",
+      "zh-cn": "普攻·五",
+      "ja": "通常攻撃・5",
+      "ko": "일반 공격 · V"
+     },
+     "text": {
+      "en": "Not bad.",
+      "zh-tw": "不錯。",
+      "zh-cn": "不错。",
+      "ja": "素敵よ。",
+      "ko": "좋네"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109137,
+     "title": {
+      "en": "Basic Attack: VI",
+      "zh-tw": "普攻·六",
+      "zh-cn": "普攻·六",
+      "ja": "通常攻撃・6",
+      "ko": "일반 공격 · VI"
+     },
+     "text": {
+      "en": "Aren't you photogenic!",
+      "zh-tw": "很上相嘛~",
+      "zh-cn": "很上相嘛~",
+      "ja": "映えるじゃない～",
+      "ko": "잘 나왔네~"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109142,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "C'mon, get in the shot.",
+      "zh-tw": "來合影吧~",
+      "zh-cn": "来合影吧~",
+      "ja": "記念にどうかしら？",
+      "ko": "한 장 찍을까?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109143,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Hold still.",
+      "zh-tw": "別亂動哦~",
+      "zh-cn": "别乱动哦~",
+      "ja": "動いちゃダメよ〜",
+      "ko": "움직이지 마~"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109144,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "Huh?",
+      "zh-tw": "咦？",
+      "zh-cn": "咦？",
+      "ja": "え〜っ？",
+      "ko": "어?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109145,
+     "title": {
+      "en": "Resonance Skill: IV",
+      "zh-tw": "共鳴技能·四",
+      "zh-cn": "共鸣技能·四",
+      "ja": "共鳴スキル・4",
+      "ko": "공명 스킬 · IV"
+     },
+     "text": {
+      "en": "Oh, my!",
+      "zh-tw": "哎呀！",
+      "zh-cn": "哎呀！",
+      "ja": "あらっ！",
+      "ko": "이런!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109146,
+     "title": {
+      "en": "Resonance Skill: V",
+      "zh-tw": "共鳴技能·五",
+      "zh-cn": "共鸣技能·五",
+      "ja": "共鳴スキル・5",
+      "ko": "공명 스킬 · V"
+     },
+     "text": {
+      "en": "Perfect lighting!",
+      "zh-tw": "追光！",
+      "zh-cn": "追光！",
+      "ja": "フラッシュライト！",
+      "ko": "빛을 쫓아!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109147,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "Illusions of the past... Step forward!",
+      "zh-tw": "往日的幻影……顯現！",
+      "zh-cn": "往日的幻影……显现！",
+      "ja": "過去の幻よ……現れなさい！",
+      "ko": "과거의 환영을... 드러내!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109148,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "Mediocre foes... Dismissed!",
+      "zh-tw": "無趣的對手……消散！",
+      "zh-cn": "无趣的对手……消散！",
+      "ja": "退屈な相手ね……消えなさい！",
+      "ko": "시시한 것들... 사라져!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109149,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Scattered memories... Take shape!",
+      "zh-tw": "紛亂的回憶……塑形！",
+      "zh-cn": "纷乱的回忆……塑形！",
+      "ja": "乱れた記憶よ……形となって！",
+      "ko": "뒤엉킨 추억을... 풀어내!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109138,
+     "title": {
+      "en": "Resonance Liberation: IV",
+      "zh-tw": "共鳴解放·四",
+      "zh-cn": "共鸣解放·四",
+      "ja": "共鳴解放・4",
+      "ko": "공명 해방 · IV"
+     },
+     "text": {
+      "en": "I protect…",
+      "zh-tw": "我所守護的……",
+      "zh-cn": "我所守护的……",
+      "ja": "守り抜くわ……",
+      "ko": "내가 지켜온..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109139,
+     "title": {
+      "en": "Resonance Liberation: V",
+      "zh-tw": "共鳴解放·五",
+      "zh-cn": "共鸣解放·五",
+      "ja": "共鳴解放・5",
+      "ko": "공명 해방 · V"
+     },
+     "text": {
+      "en": "I inscribe...",
+      "zh-tw": "我所銘記的……",
+      "zh-cn": "我所铭记的……",
+      "ja": "刻み込むわ……",
+      "ko": "내가 기억하는..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109167,
+     "title": {
+      "en": "Resonance Liberation: VI",
+      "zh-tw": "共鳴解放·六",
+      "zh-cn": "共鸣解放·六",
+      "ja": "共鳴解放・6",
+      "ko": "공명 해방 · VI"
+     },
+     "text": {
+      "en": "I witness...",
+      "zh-tw": "我所見證的……",
+      "zh-cn": "我所见证的……",
+      "ja": "見届けるわ……",
+      "ko": "내가 지켜본..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109140,
+     "title": {
+      "en": "Resonance Liberation: VII",
+      "zh-tw": "共鳴解放·七",
+      "zh-cn": "共鸣解放·七",
+      "ja": "共鳴解放・7",
+      "ko": "공명 해방 · Ⅶ"
+     },
+     "text": {
+      "en": "All that I have!",
+      "zh-tw": "一切！",
+      "zh-cn": "一切！",
+      "ja": "このすべてを！",
+      "ko": "모든 것!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109141,
+     "title": {
+      "en": "Resonance Liberation: VIII",
+      "zh-tw": "共鳴解放·八",
+      "zh-cn": "共鸣解放·八",
+      "ja": "共鳴解放・8",
+      "ko": "공명 해방 · Ⅷ"
+     },
+     "text": {
+      "en": "Every edge!",
+      "zh-tw": "鋒芒！",
+      "zh-cn": "锋芒！",
+      "ja": "この閃きを！",
+      "ko": "찬란함!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109168,
+     "title": {
+      "en": "Resonance Liberation: IX",
+      "zh-tw": "共鳴解放·九",
+      "zh-cn": "共鸣解放·九",
+      "ja": "共鳴解放・9",
+      "ko": "공명 해방 · Ⅸ"
+     },
+     "text": {
+      "en": "Every instant!",
+      "zh-tw": "瞬間！",
+      "zh-cn": "瞬间！",
+      "ja": "この瞬間を！",
+      "ko": "순간!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109150,
+     "title": {
+      "en": "Intro & Outro Skills",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Sit down!",
+      "zh-tw": "坐下！",
+      "zh-cn": "坐下！",
+      "ja": "席に着きなさい！",
+      "ko": "앉아!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109151,
+     "title": {
+      "en": "Hit",
+      "zh-tw": "受擊",
+      "zh-cn": "受击",
+      "ja": "ダメージ",
+      "ko": "피격"
+     },
+     "text": {
+      "en": "That was naughty.",
+      "zh-tw": "調皮。",
+      "zh-cn": "调皮。",
+      "ja": "やんちゃな子ね。",
+      "ko": "짓궂긴"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109152,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "That wasn't nice.",
+      "zh-tw": "不乖哦~",
+      "zh-cn": "不乖哦~",
+      "ja": "悪い子ね〜",
+      "ko": "말 들어~"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109153,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "You've upset your professor!",
+      "zh-tw": "老師很生氣！",
+      "zh-cn": "老师很生气！",
+      "ja": "先生、怒るわよ！",
+      "ko": "선생님 화났다!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109154,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "A little... undignified...",
+      "zh-tw": "有些……狼狽了呢……",
+      "zh-cn": "有些……狼狈了呢……",
+      "ja": "少し……みっともないわね……",
+      "ko": "좀... 형편없네..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109155,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "Memories... fading...",
+      "zh-tw": "回憶……消散了……",
+      "zh-cn": "回忆……消散了……",
+      "ja": "思い出が……消えていく……",
+      "ko": "추억이... 사라져..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109156,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "The final lesson...",
+      "zh-tw": "最後一課……",
+      "zh-cn": "最后一课……",
+      "ja": "最後の、授業よ……",
+      "ko": "마지막 수업..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109157,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "Can't remember... anything...",
+      "zh-tw": "什麼都……想不起……",
+      "zh-cn": "什么都……想不起……",
+      "ja": "何も……思い出せない……",
+      "ko": "기억나지 않아..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109158,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "Memories, take shape!",
+      "zh-tw": "記憶塑形！",
+      "zh-cn": "记忆塑形！",
+      "ja": "記憶よ、蘇りなさい！",
+      "ko": "기억 구체화!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109159,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "Memories, transform!",
+      "zh-tw": "記憶化形！",
+      "zh-cn": "记忆化形！",
+      "ja": "記憶よ、形を変えなさい！",
+      "ko": "기억 구현!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109160,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "Time for class.",
+      "zh-tw": "上課囉~",
+      "zh-cn": "上课咯~",
+      "ja": "授業を始めるわよ〜",
+      "ko": "수업하자~"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109161,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "Oh, this gadget has seen some upgrades.",
+      "zh-tw": "嗯，這工具比以前好用多了~",
+      "zh-cn": "嗯，这工具比以前好用多了~",
+      "ja": "あら、このモジュール、随分使いやすくなったわね〜",
+      "ko": "응, 이거 전보다 훨씬 좋아졌네~"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109162,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Well, well. What do we have here?",
+      "zh-tw": "來看看是什麼？",
+      "zh-cn": "来看看是什么？",
+      "ja": "何か引っかかったようね。",
+      "ko": "어디 한번 볼까?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109163,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "Let's pick up the pace, hm?",
+      "zh-tw": "小跑幾步吧~",
+      "zh-cn": "小跑几步吧~",
+      "ja": "少し急ぎましょう〜",
+      "ko": "살짝 달려볼까~"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109164,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "Ooh, pop quiz prizes.",
+      "zh-tw": "不錯，拿去當隨堂獎勵。",
+      "zh-cn": "不错，拿去当随堂奖励。",
+      "ja": "悪くないわね。次の抜き打ちテストのご褒美にでもしようかしら。",
+      "ko": "괜찮은걸, 수업 때 선물로 줘야겠다"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109165,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "Snap one for the album?",
+      "zh-tw": "拍照留念下吧~",
+      "zh-cn": "拍照留念下吧~",
+      "ja": "写真でも撮っておきましょうか〜",
+      "ko": "기념사진 찍자~"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 1109166,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "Nothing motivates like a little reward.",
+      "zh-tw": "獎勵是最受歡迎的老師~",
+      "zh-cn": "奖励是最受欢迎的老师~",
+      "ja": "ご褒美は、一番人気の先生よ〜",
+      "ko": "가장 인기 있는 선생님이야말로 보상이지~"
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

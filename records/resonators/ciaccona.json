@@ -1,0 +1,5909 @@
+{
+ "ids": [
+  1407
+ ],
+ "slug": "ciaccona",
+ "names": {
+  "en": "Ciaccona",
+  "zh-tw": "夏空",
+  "zh-cn": "夏空",
+  "ja": "シャコンヌ",
+  "ko": "샤콘"
+ },
+ "rarity": 5,
+ "attribute": {
+  "id": 4,
+  "names": {
+   "en": "Aero",
+   "zh-tw": "氣動",
+   "zh-cn": "气动",
+   "ja": "気動",
+   "ko": "기류"
+  }
+ },
+ "weaponType": {
+  "id": 3,
+  "names": {
+   "en": "Pistols",
+   "zh-tw": "佩槍",
+   "zh-cn": "佩枪",
+   "ja": "拳銃",
+   "ko": "권총"
+  }
+ },
+ "tags": [
+  {
+   "id": 3,
+   "names": {
+    "en": "Concerto Efficiency",
+    "zh-tw": "快速協奏",
+    "zh-cn": "快速协奏",
+    "ja": "協奏効率",
+    "ko": "빠른 협주"
+   },
+   "descriptions": {
+    "en": "Quick concerto energy regeneration",
+    "zh-tw": "擁有較高的協奏效率",
+    "zh-cn": "拥有较高的协奏效率",
+    "ja": "高い協奏効率を持つ",
+    "ko": "짧은 시간에 비교적 높은 협주 효율 보유"
+   }
+  },
+  {
+   "id": 8,
+   "names": {
+    "en": "Traction",
+    "zh-tw": "牽引",
+    "zh-cn": "牵引",
+    "ja": "牽引",
+    "ko": "견인"
+   },
+   "descriptions": {
+    "en": "Pulls targets within range towards a specific position",
+    "zh-tw": "可以將一定範圍內的目標牽引至特定位置",
+    "zh-cn": "可以将一定范围内的目标牵引至特定位置",
+    "ja": "一定範囲内の敵を特定の位置まで牽引できる",
+    "ko": "일정 범위 내의 목표를 특정 위치로 끌어당기기 가능"
+   }
+  },
+  {
+   "id": 24,
+   "names": {
+    "en": "Aero Erosion",
+    "zh-tw": "風蝕",
+    "zh-cn": "风蚀",
+    "ja": "風蝕効果",
+    "ko": "풍식"
+   },
+   "descriptions": {
+    "en": "Utilizes Aero Erosion for combat advantage",
+    "zh-tw": "可以運用風蝕效應",
+    "zh-cn": "可以运用风蚀效应",
+    "ja": "風蝕効果を付与できる",
+    "ko": "풍식 효과 사용 가능"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 979,
+      "shown": "979"
+     },
+     "Atk": {
+      "value": 30,
+      "shown": "30"
+     },
+     "Def": {
+      "value": 98,
+      "shown": "98"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 2546.4769,
+      "shown": "2546"
+     },
+     "Atk": {
+      "value": 78.033,
+      "shown": "78"
+     },
+     "Def": {
+      "value": 251.419,
+      "shown": "251"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 3199.0783,
+      "shown": "3199"
+     },
+     "Atk": {
+      "value": 100.533,
+      "shown": "100"
+     },
+     "Def": {
+      "value": 314.9328,
+      "shown": "314"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 4849.0849,
+      "shown": "4849"
+     },
+     "Atk": {
+      "value": 151.095,
+      "shown": "151"
+     },
+     "Def": {
+      "value": 476.4368,
+      "shown": "476"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 5501.7842,
+      "shown": "5501"
+     },
+     "Atk": {
+      "value": 173.595,
+      "shown": "173"
+     },
+     "Def": {
+      "value": 539.9506,
+      "shown": "539"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 6326.7875,
+      "shown": "6326"
+     },
+     "Atk": {
+      "value": 198.876,
+      "shown": "198"
+     },
+     "Def": {
+      "value": 620.7026,
+      "shown": "620"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6979.4868,
+      "shown": "6979"
+     },
+     "Atk": {
+      "value": 221.376,
+      "shown": "221"
+     },
+     "Def": {
+      "value": 684.2164,
+      "shown": "684"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 7804.4901,
+      "shown": "7804"
+     },
+     "Atk": {
+      "value": 246.657,
+      "shown": "246"
+     },
+     "Def": {
+      "value": 764.9684,
+      "shown": "764"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 8457.0915,
+      "shown": "8457"
+     },
+     "Atk": {
+      "value": 269.157,
+      "shown": "269"
+     },
+     "Def": {
+      "value": 828.492,
+      "shown": "828"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 9282.0948,
+      "shown": "9282"
+     },
+     "Atk": {
+      "value": 294.438,
+      "shown": "294"
+     },
+     "Def": {
+      "value": 909.2342,
+      "shown": "909"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 9934.7941,
+      "shown": "9934"
+     },
+     "Atk": {
+      "value": 309.438,
+      "shown": "309"
+     },
+     "Def": {
+      "value": 972.7578,
+      "shown": "972"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 10759.7974,
+      "shown": "10759"
+     },
+     "Atk": {
+      "value": 334.719,
+      "shown": "334"
+     },
+     "Def": {
+      "value": 1053.5098,
+      "shown": "1053"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 11412.4967,
+      "shown": "11412"
+     },
+     "Atk": {
+      "value": 349.719,
+      "shown": "349"
+     },
+     "Def": {
+      "value": 1117.0236,
+      "shown": "1117"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 12237.5,
+      "shown": "12237"
+     },
+     "Atk": {
+      "value": 375,
+      "shown": "375"
+     },
+     "Def": {
+      "value": 1197.7756,
+      "shown": "1197"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100051,
+     "names": {
+      "en": "LF Tidal Residuum",
+      "zh-tw": "低頻潮蝕帆核",
+      "zh-cn": "低频潮蚀帆核",
+      "ja": "低音・侵食セイル",
+      "ko": "저주파수 침식 선형 구조물"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400184,
+     "names": {
+      "en": "Blazing Bone",
+      "zh-tw": "焚磷厄骨",
+      "zh-cn": "焚磷厄骨",
+      "ja": "業火の竜骨",
+      "ko": "화염의 용뼈"
+     },
+     "count": 3
+    },
+    {
+     "id": 42601140,
+     "names": {
+      "en": "Golden Fleece",
+      "zh-tw": "「金羊毛」",
+      "zh-cn": "“金羊毛”",
+      "ja": "「ゴールデンフリース」",
+      "ko": "「황금 양모」"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100052,
+     "names": {
+      "en": "MF Tidal Residuum",
+      "zh-tw": "中頻潮蝕帆核",
+      "zh-cn": "中频潮蚀帆核",
+      "ja": "中音・侵食セイル",
+      "ko": "중주파수 침식 선형 구조물"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400184,
+     "names": {
+      "en": "Blazing Bone",
+      "zh-tw": "焚磷厄骨",
+      "zh-cn": "焚磷厄骨",
+      "ja": "業火の竜骨",
+      "ko": "화염의 용뼈"
+     },
+     "count": 6
+    },
+    {
+     "id": 42601140,
+     "names": {
+      "en": "Golden Fleece",
+      "zh-tw": "「金羊毛」",
+      "zh-cn": "“金羊毛”",
+      "ja": "「ゴールデンフリース」",
+      "ko": "「황금 양모」"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100052,
+     "names": {
+      "en": "MF Tidal Residuum",
+      "zh-tw": "中頻潮蝕帆核",
+      "zh-cn": "中频潮蚀帆核",
+      "ja": "中音・侵食セイル",
+      "ko": "중주파수 침식 선형 구조물"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400184,
+     "names": {
+      "en": "Blazing Bone",
+      "zh-tw": "焚磷厄骨",
+      "zh-cn": "焚磷厄骨",
+      "ja": "業火の竜骨",
+      "ko": "화염의 용뼈"
+     },
+     "count": 9
+    },
+    {
+     "id": 42601140,
+     "names": {
+      "en": "Golden Fleece",
+      "zh-tw": "「金羊毛」",
+      "zh-cn": "“金羊毛”",
+      "ja": "「ゴールデンフリース」",
+      "ko": "「황금 양모」"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100053,
+     "names": {
+      "en": "HF Tidal Residuum",
+      "zh-tw": "高頻潮蝕帆核",
+      "zh-cn": "高频潮蚀帆核",
+      "ja": "高音・侵食セイル",
+      "ko": "고주파수 침식 선형 구조물"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400184,
+     "names": {
+      "en": "Blazing Bone",
+      "zh-tw": "焚磷厄骨",
+      "zh-cn": "焚磷厄骨",
+      "ja": "業火の竜骨",
+      "ko": "화염의 용뼈"
+     },
+     "count": 12
+    },
+    {
+     "id": 42601140,
+     "names": {
+      "en": "Golden Fleece",
+      "zh-tw": "「金羊毛」",
+      "zh-cn": "“金羊毛”",
+      "ja": "「ゴールデンフリース」",
+      "ko": "「황금 양모」"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100053,
+     "names": {
+      "en": "HF Tidal Residuum",
+      "zh-tw": "高頻潮蝕帆核",
+      "zh-cn": "高频潮蚀帆核",
+      "ja": "高音・侵食セイル",
+      "ko": "고주파수 침식 선형 구조물"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400184,
+     "names": {
+      "en": "Blazing Bone",
+      "zh-tw": "焚磷厄骨",
+      "zh-cn": "焚磷厄骨",
+      "ja": "業火の竜骨",
+      "ko": "화염의 용뼈"
+     },
+     "count": 16
+    },
+    {
+     "id": 42601140,
+     "names": {
+      "en": "Golden Fleece",
+      "zh-tw": "「金羊毛」",
+      "zh-cn": "“金羊毛”",
+      "ja": "「ゴールデンフリース」",
+      "ko": "「황금 양모」"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100054,
+     "names": {
+      "en": "FF Tidal Residuum",
+      "zh-tw": "全頻潮蝕帆核",
+      "zh-cn": "全频潮蚀帆核",
+      "ja": "広域・侵食セイル",
+      "ko": "전주파수 침식 선형 구조물"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1003401,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Quadruple Time Steps",
+    "zh-tw": "四拍的舞曲",
+    "zh-cn": "四拍的舞曲",
+    "ja": "四拍子の舞曲",
+    "ko": "네박자 무도곡"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nPerform up to 4 consecutive attacks, dealing Aero DMG. Basic Attack Stage 4 inflicts 1 stack of Aero Erosion upon the target hit.\n- When the first three stages of Ciaccona's Basic Attack are interrupted by dodging, press Basic Attack in time to resume the attack cycle and cast the corresponding Basic Attack stage.\n- After Basic Attack Stage 4, Ciaccona starts a Solo Concert. If Ciaccona's Basic Attack Stage 4 or Solo Concert ends early (proactively or being interrupted), an Ensemble Sylph is generated.\n\nSolo Concert\nWhen Ciaccona or Ensemble Sylph performs Solo Concert, they give 24% Aero DMG Bonus to all nearby Resonators in the team. This effect is not stackable.\n\nEnsemble Sylph\nUp to 2 Ensemble Sylphs may exist simultaneously.\nIf Ciaccona's Basic Attack Stage 4 is interrupted, the Ensemble Sylphs generated will finish the attack for Ciaccona and enter Solo Concert.\nIf Ciaccona's Solo Concert is interrupted, the Ensemble Sylphs generated will continue the Solo Concert for Ciaccona.\nAside from the two situations mentioned above, Ensemble Sylphs generated by Resonance Skill will finish Ciaccona's current attack without entering Solo Concert.\n\nHeavy Attack\nConsume STA to jump into mid-air and attack the target, dealing Aero DMG.\n\nAimed Attack\nPress Aim to enter Aiming Mode to fire charged shots, dealing Aero DMG, considered Heavy Attack DMG.\n\nMid-air Attack\nConsume STA to perform up to 2 consecutive attacks, dealing Aero DMG.\nPress Normal Attack after Mid-air Attack Stage 2 to cast Basic Attack Stage 4.\n\nDodge Counter\nFollow up successful Dodges with Basic Attack to attack the target, dealing Aero DMG.",
+    "zh-tw": "普攻\n進行最多4段的連續攻擊，造成氣動傷害。普攻第4段可為命中的目標添加一層【風蝕效應】。\n·使用閃避打斷普攻前三段時，一定時間內短按普攻，將會施放對應段數的普攻。\n·普攻第4段結束後，夏空會進入音律獨奏狀態。夏空在主動或被動打斷普攻第4段或音律獨奏狀態時，會生成一個合奏音影。\n\n音律獨奏\n夏空或合奏音影在進入音律獨奏狀態時能夠以自身為中心，使附近隊伍中所有角色的氣動傷害加成提升24%，該效果不可疊加。\n\n合奏音影\n場上最多存在2個合奏音影。\n若夏空的普攻第4段被打斷，合奏音影將代替夏空完成這次攻擊，並進入音律獨奏狀態。\n若夏空的音律獨奏狀態被打斷，合奏音影將代替夏空繼續音律獨奏狀態。\n通過共鳴技能生成合奏音影時，除上述兩種情況外，合奏音影將代替夏空完成這次攻擊，但不進入音律獨奏狀態。\n\n重擊\n消耗耐力並躍向空中，攻擊目標，造成氣動傷害。\n\n瞄準攻擊\n短按瞄準鍵，進入瞄準狀態，可以進行射擊。\n蓄力完成後攻擊目標，造成氣動傷害，此次傷害為重擊傷害。\n\n空中攻擊\n消耗耐力進行最多2段的攻擊，造成氣動傷害。\n施放第2段空中攻擊後一定時間內短按普攻，將會施放第4段普攻。\n\n閃避反擊\n成功閃避時，一定時間內短按普攻，將會攻擊目標，造成氣動傷害。",
+    "zh-cn": "普攻\n进行最多4段的连续攻击，造成气动伤害。普攻第4段可为命中的目标添加一层【风蚀效应】。\n·使用闪避打断普攻前三段时，一定时间内短按普攻，将会施放对应段数的普攻。\n·普攻第4段结束后，夏空会进入音律独奏状态。夏空在主动或被动打断普攻第4段或音律独奏状态时，会生成一个合奏音影。\n\n音律独奏\n夏空或合奏音影在进入音律独奏状态时能够以自身为中心，使附近队伍中所有角色的气动伤害加成提升24%，该效果不可叠加。\n\n合奏音影\n场上最多存在2个合奏音影。\n若夏空的普攻第4段被打断，合奏音影将代替夏空完成这次攻击，并进入音律独奏状态。\n若夏空的音律独奏状态被打断，合奏音影将代替夏空继续音律独奏状态。\n通过共鸣技能生成合奏音影时，除上述两种情况外，合奏音影将代替夏空完成这次攻击，但不进入音律独奏状态。\n\n重击\n消耗耐力并跃向空中，攻击目标，造成气动伤害。\n\n瞄准攻击\n短按瞄准键，进入瞄准状态，可以进行射击。\n蓄力完成后攻击目标，造成气动伤害，此次伤害为重击伤害。\n\n空中攻击\n消耗耐力进行最多2段的攻击，造成气动伤害。\n施放第2段空中攻击后一定时间内短按普攻，将会施放第4段普攻。\n\n闪避反击\n成功闪避时，一定时间内短按普攻，将会攻击目标，造成气动伤害。",
+    "ja": "通常攻撃\n最大4段の連続攻撃を行い、気動ダメージを与える。通常攻撃4段目は命中した目標に【風蝕効果】を1スタック付与する。\n· 回避で通常攻撃1~3段目のいずれかを中断した場合、その直後に通常攻撃を一回押しすると、通常攻撃を中断された段数から再開できる。\n· 通常攻撃4段目終了後、シャコンヌはソロ演奏状態に入る。シャコンヌの通常攻撃4段目またはソロ演奏状態が手動で、もしくは受動的に中断された時、共奏の影が1体生成される。\n\nソロ演奏\nシャコンヌまたは共奏の影がソロ演奏状態に入ると、その近くにいるチーム内全員の気動ダメージが24%アップする。この効果は重複発動できない。\n\n共奏の影\n共奏の影は最大2体まで存在可能。\nシャコンヌの通常攻撃4段目が中断された場合、共奏の影はその代わりに今回の攻撃を完了してソロ演奏状態に入る。\nシャコンヌのソロ演奏状態が中断された場合、共奏の影はそのソロ演奏状態を引き継ぐ。\n上記以外の場合、共鳴スキルで生成された共奏の影は、シャコンヌの代わりに今回の攻撃を完了するが、ソロ演奏状態には入らない。\n\n重撃\nスタミナを消費して空中に飛び上がり、目標を攻撃して気動ダメージを与える。\n\n照準攻撃\n照準ボタンを一回押しすると、照準状態に入る。\n溜め完了後に目標を攻撃し、気動ダメージを与える。このダメージは重撃ダメージと見なされる。\n\n空中攻撃\nスタミナを消費して最大2段の攻撃を行い、気動ダメージを与える。\n空中攻撃2段目発動直後に通常攻撃を一回押しすると、通常攻撃4段目を発動する。\n\n回避反撃\n回避成功直後に通常攻撃を一回押しすると、目標を攻撃して気動ダメージを与える。",
+    "ko": "일반 공격\n최대 4단 연속 공격을 가하여 기류 피해를 입힌다. 일반 공격 4단은 명중된 목표에게 1스택의 「풍식 효과」를 추가한다.\n· 회피를 사용하여 일반 공격 1~3단을 중단할 경우, 일정 시간 내에 일반 공격을 짧게 누르면 해당되는 단수의 일반 공격을 발동한다.\n· 일반 공격 4단 종료 후, 샤콘은 음률의 독주 상태에 진입한다. 샤콘이 일반 공격 4단 혹은 음률의 독주 상태를 자발적으로 중단하거나 적의 공격에 의해 중단될 경우, 합주의 그림자 1개를 생성한다.\n\n음률의 독주\n샤콘 혹은 합주의 그림자가 음률의 독주 상태에 진입 시, 자신을 중심으로 근처 파티 내 모든 캐릭터의 기류 피해 보너스를 24% 증가시키고 해당 효과는 중첩이 불가하다.\n\n합주의 그림자\n필드에는 최대 2개의 합주의 그림자가 존재할 수 있다.\n만약 샤콘의 일반 공격 4단이 중단될 경우, 합주의 그림자는 샤콘을 대신해 이번 공격을 완성하고 음률의 독주 상태에 진입한다.\n만약 샤콘의 음률의 독주 상태가 중단될 경우, 합주의 그림자는 샤콘을 대신해 음률의 독주 상태를 지속한다.\n공명 스킬로 합주의 그림자를 생성할 경우, 이상 두 가지 상황 외에, 합주의 그림자는 샤콘을 대신해 이번 공격을 완성하지만, 음률의 독주 상태에 진입하지 않는다.\n\n강공격\n스태미나를 소모하여 공중으로 뛰어오른 후 목표를 공격하여 기류 피해를 입힌다.\n\n조준 공격\n조준 버튼을 짧게 눌러 조준 상태에 진입 후 사격을 진행할 수 있다.\n차지 완료 후 목표를 공격하여 기류 피해를 입히며, 해당 피해는 강공격 피해로 적용된다.\n\n공중 공격\n스태미나를 소모하여 최대 2단 공격을 가하고 기류 피해를 입힌다.\n공중 공격 2단 발동 후, 일정 시간 내에 일반 공격을 짧게 누르면 일반 공격 4단을 발동한다.\n\n회피 반격\n회피 성공 시, 일정 시간 내에 일반 공격을 짧게 누르면 목표를 공격하여 기류 피해를 입힌다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Aero DMG. Basic Attack 4 inflicts Aero Erosion on the target.\nInterruptions to Basic Attack 4 generate Ensemble Sylph.\n\nEnsemble Sylph\nFinishes Ciaccona's interrupted attack after being generated.\nAll nearby Resonators in the team gain Aero DMG bonus when a green light circle appears beneath Ciaccona or Ensemble Sylph.\n\nHeavy Attack\nDeal Aero DMG.\n\nAimed Attack\nDeal Aero DMG, considered Heavy Attack DMG.\n\nMid-air Attack\nDeal Aero DMG.\n\nDodge Counter\nDeal Aero DMG.",
+    "zh-tw": "普攻\n造成氣動傷害，普攻第4段可對目標附加【風蝕效應】。\n普攻第4段被打斷時會生成合奏音影。\n\n合奏音影\n生成時會代替夏空完成被打斷的攻擊。\n當夏空或合奏音影腳下出現綠色光圈時，可使附近隊伍中所有角色的氣動傷害加成提升。\n\n重擊\n造成氣動傷害。\n\n瞄準攻擊\n造成氣動傷害，此次傷害為重擊傷害。\n\n空中攻擊\n造成氣動傷害。\n\n閃避反擊\n造成氣動傷害。",
+    "zh-cn": "普攻\n造成气动伤害，普攻第4段可对目标附加【风蚀效应】。\n普攻第4段被打断时会生成合奏音影。\n\n合奏音影\n生成时会代替夏空完成被打断的攻击。\n当夏空或合奏音影脚下出现绿色光圈时，可使附近队伍中所有角色的气动伤害加成提升。\n\n重击\n造成气动伤害。\n\n瞄准攻击\n造成气动伤害，此次伤害为重击伤害。\n\n空中攻击\n造成气动伤害。\n\n闪避反击\n造成气动伤害。",
+    "ja": "通常攻撃\n気動ダメージを与え、通常攻撃4段目は目標に風蝕効果を付与する。\n通常攻撃4段目が中断された時、共奏の影を生成する。\n\n共奏の影\n共奏の影生成時はシャコンヌの代わりに、中断された攻撃を完了する。\nシャコンヌまたは共奏の影の足元に緑色の光輪が出現している間、近くにいるチーム内全員の気動ダメージがアップ。\n\n重撃\n気動ダメージを与える。\n\n照準攻撃\n気動ダメージを与える。このダメージは重撃ダメージと見なされる。\n\n空中攻撃\n気動ダメージを与える。\n\n回避反撃\n気動ダメージを与える。",
+    "ko": "일반 공격\n기류 피해를 입히고, 일반 공격 4단은 목표에게 「풍식 효과」를 추가한다.\n일반 공격 4단이 중단될 경우, 합주의 그림자가 생성된다.\n\n합주의 그림자\n생성 시, 샤콘을 대신해 중단된 공격을 완성한다.\n샤콘 혹은 합주의 그림자의 발 밑에 초록색 아이콘이 생길 경우, 근처 파티 내 모든 캐릭터의 기류 피해 보너스를 증가시킨다.\n\n강공격\n기류 피해를 입힌다.\n\n조준 공격\n기류 피해를 입히며, 해당 피해는 강공격 피해로 적용된다.\n\n공중 공격\n기류 피해를 입힌다.\n\n회피 반격\n기류 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "28.70%",
+      "31.06%",
+      "33.41%",
+      "36.71%",
+      "39.06%",
+      "41.77%",
+      "45.53%",
+      "49.30%",
+      "53.06%",
+      "57.06%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "24.60%+12.30%*2+32.80%",
+      "26.62%+13.31%*2+35.49%",
+      "28.64%+14.32%*2+38.18%",
+      "31.46%+15.73%*2+41.95%",
+      "33.48%+16.74%*2+44.64%",
+      "35.80%+17.90%*2+47.73%",
+      "39.03%+19.52%*2+52.04%",
+      "42.26%+21.13%*2+56.34%",
+      "45.48%+22.74%*2+60.64%",
+      "48.91%+24.46%*2+65.21%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "16.61%*4",
+      "17.97%*4",
+      "19.33%*4",
+      "21.24%*4",
+      "22.60%*4",
+      "24.17%*4",
+      "26.35%*4",
+      "28.52%*4",
+      "30.70%*4",
+      "33.02%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 4 DMG",
+      "zh-tw": "第四段傷害",
+      "zh-cn": "第四段伤害",
+      "ja": "4段目ダメージ",
+      "ko": "4단 피해"
+     },
+     "values": [
+      "30.75%*4",
+      "33.28%*4",
+      "35.80%*4",
+      "39.33%*4",
+      "41.85%*4",
+      "44.75%*4",
+      "48.78%*4",
+      "52.82%*4",
+      "56.85%*4",
+      "61.14%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "54.12%",
+      "58.56%",
+      "63.00%",
+      "69.21%",
+      "73.65%",
+      "78.76%",
+      "85.86%",
+      "92.96%",
+      "100.06%",
+      "107.60%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Aimed Shot DMG",
+      "zh-tw": "瞄準傷害",
+      "zh-cn": "瞄准伤害",
+      "ja": "照準ダメージ",
+      "ko": "조준 피해"
+     },
+     "values": [
+      "16.40%",
+      "17.75%",
+      "19.09%",
+      "20.98%",
+      "22.32%",
+      "23.87%",
+      "26.02%",
+      "28.17%",
+      "30.32%",
+      "32.61%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Fully Charged Aimed Shot DMG",
+      "zh-tw": "瞄準完全蓄力傷害",
+      "zh-cn": "瞄准完全蓄力伤害",
+      "ja": "照準完全溜めダメージ",
+      "ko": "조준 풀 차지 피해"
+     },
+     "values": [
+      "36.90%",
+      "39.93%",
+      "42.96%",
+      "47.19%",
+      "50.22%",
+      "53.70%",
+      "58.54%",
+      "63.38%",
+      "68.22%",
+      "73.37%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack Stage 1 DMG",
+      "zh-tw": "空中攻擊第一段傷害",
+      "zh-cn": "空中攻击第一段伤害",
+      "ja": "空中攻撃1段目ダメージ",
+      "ko": "공중 공격 1단 피해"
+     },
+     "values": [
+      "27.88%*2",
+      "30.17%*2",
+      "32.46%*2",
+      "35.66%*2",
+      "37.94%*2",
+      "40.57%*2",
+      "44.23%*2",
+      "47.89%*2",
+      "51.55%*2",
+      "55.43%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack Stage 2 DMG",
+      "zh-tw": "空中攻擊第二段傷害",
+      "zh-cn": "空中攻击第二段伤害",
+      "ja": "空中攻撃2段目ダメージ",
+      "ko": "공중 공격 2단 피해"
+     },
+     "values": [
+      "12.30%*4",
+      "13.31%*4",
+      "14.32%*4",
+      "15.73%*4",
+      "16.74%*4",
+      "17.90%*4",
+      "19.52%*4",
+      "21.13%*4",
+      "22.74%*4",
+      "24.46%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "28.76%*4",
+      "31.12%*4",
+      "33.48%*4",
+      "36.78%*4",
+      "39.13%*4",
+      "41.85%*4",
+      "45.62%*4",
+      "49.39%*4",
+      "53.16%*4",
+      "57.17%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack STA Cost",
+      "zh-tw": "重擊耐力消耗",
+      "zh-cn": "重击耐力消耗",
+      "ja": "重撃スタミナ消費",
+      "ko": "강공격 스태미나 소모"
+     },
+     "values": [
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack Stage 1 STA Cost",
+      "zh-tw": "空中攻擊第一段耐力消耗",
+      "zh-cn": "空中攻击第一段耐力消耗",
+      "ja": "空中攻撃1段目スタミナ消費",
+      "ko": "공중 공격 1단 스태미나 소모"
+     },
+     "values": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack Stage 2 STA Cost",
+      "zh-tw": "空中攻擊第二段耐力消耗",
+      "zh-cn": "空中攻击第二段耐力消耗",
+      "ja": "空中攻撃2段目スタミナ消費",
+      "ko": "공중 공격 2단 스태미나 소모"
+     },
+     "values": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1003402,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Harmonic Allegro",
+    "zh-tw": "諧律速奏",
+    "zh-cn": "谐律速奏",
+    "ja": "調和の速弾き",
+    "ko": "하모니의 속주"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Move a certain distance, dealing Aero DMG and inflicting 1 stack of Aero Erosion on the target upon hit.\nPress Normal Attack in time to cast Basic Attack Stage 2.\n- When Ciaccona interrupts Basic Attack, Heavy Attack, Mid-air Attack, or Solo Concert with Resonance Skill, an Ensemble Sylph is generated.\n- Ciaccona's Resonance Skill can be cast in mid-air.",
+    "zh-tw": "進行一段位移，對目標造成氣動傷害，為命中的目標添加一層【風蝕效應】。\n施放後一定時間內短按普攻，將會施放第2段普攻。\n·夏空使用共鳴技能打斷普攻、重擊、空中攻擊和音律獨奏狀態時，可生成一個合奏音影。\n·夏空的共鳴技能可以在空中施放。",
+    "zh-cn": "进行一段位移，对目标造成气动伤害，为命中的目标添加一层【风蚀效应】。\n施放后一定时间内短按普攻，将会施放第2段普攻。\n·夏空使用共鸣技能打断普攻、重击、空中攻击和音律独奏状态时，可生成一个合奏音影。\n·夏空的共鸣技能可以在空中施放。",
+    "ja": "一定距離突進し、目標に気動ダメージを与え、命中した目標に【風蝕効果】を1スタック付与する。\n発動直後に通常攻撃を一回押しすると、通常攻撃2段目を発動する。\n· シャコンヌが共鳴スキルを発動して、通常攻撃、重撃、空中攻撃またはソロ演奏状態を中断させた時、共奏の影を1体生成する。\n· シャコンヌの共鳴スキルは空中で発動可能。",
+    "ko": "일정 거리를 이동하여 목표에게 기류 피해를 입히고, 목표 명중 시 1스택의 「풍식 효과」를 추가한다.\n발동 후 일정 시간 내에 일반 공격을 짧게 누르면 일반 공격 2단을 발동할 수 있다.\n· 샤콘이 공명 스킬로 일반 공격, 강공격, 공중 공격과 음률의 독주 상태를 중단할 경우 합주의 그림자 1개를 생성할 수 있다.\n· 샤콘의 공명 스킬은 공중에서 발동할 수 있다"
+   },
+   "summary": {
+    "en": "Deal Aero DMG and inflict Aero Erosion on the target.\nInterruptions to some of the Normal Attacks generate Ensemble Sylph.",
+    "zh-tw": "造成氣動傷害，對目標附加【風蝕效應】。\n打斷部分常態攻擊時，會生成合奏音影。",
+    "zh-cn": "造成气动伤害，对目标附加【风蚀效应】。\n打断部分常态攻击时，会生成合奏音影。",
+    "ja": "気動ダメージを与え、目標に【風蝕効果】を付与する。\n一部の基本攻撃を中断した時、共奏の影を生成する。",
+    "ko": "기류 피해를 입히고 목표에게 「풍식 효과」를 추가한다.\n일부 기본 공격을 중단할 경우, 합주의 그림자를 생성한다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "20.32%*4",
+      "21.98%*4",
+      "23.65%*4",
+      "25.98%*4",
+      "27.65%*4",
+      "29.56%*4",
+      "32.23%*4",
+      "34.89%*4",
+      "37.56%*4",
+      "40.39%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1003403,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Singer's Triple Cadenza",
+    "zh-tw": "歌者的三重華彩",
+    "zh-cn": "歌者的三重华彩",
+    "ja": "歌い手のトリプル・カデンツァ",
+    "ko": "트리오의 카덴차"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Ciaccona and Ensemble Sylphs perform an Improvised Symphonic Poem together, dealing Aero DMG once to the nearby targets and entering Recital.\n\nRecital\nWhen in Recital, sound waves will periodically radiate around Ciaccona. When the sound wave overlaps with the circle indicator, press the green or yellow buttons to generate Symphonic Poem: Tonic of the corresponding color and recover a certain amount of Concerto Energy.\nDuring Recital:\n- Switching to another Resonator doesn't end Recital, but automatically generates a Symphonic Poem: Tonic matching the color of the last generated Tonic before switching. A green Symphonic Poem: Tonic is generated by default if no interaction input is given before switching to another Resonator.\n- Ciaccona is immune to interruptions and takes 50% less DMG.\n- Exit Recital by pressing Resonance Liberation again or switching Ciaccona back onto the field.\n- Ensemble Sylphs can now directly grant Aero DMG Bonus provided by Solo Concert.\n\nSymphonic Poem: Tonic\nGreen Tonic: Deal Aero DMG to nearby targets and inflict a stack of Aero Erosion on targets hit.\nYellow Tonic: Deal Aero DMG to nearby targets and inflict a stack of Spectro Frazzle on targets hit.",
+    "zh-tw": "夏空與合奏音影共同演繹即興的交響詩，對周圍目標造成一次氣動傷害並進入演繹狀態。\n\n 演繹狀態\n演繹狀態下，當音波進入判定圈範圍時，短按綠色或黃色按鈕可生成對應顏色的交響詩·主音，並回復一定協奏能量。\n·演繹狀態持續期間，切換至其他角色不會結束演繹狀態並可自動生成交響詩·主音，自動生成的主音的顏色由切換角色前最後一個生成的主音的顏色決定。在未通過按鈕交互生成交響詩·主音時直接切換至其他角色，默認自動生成綠色的主音。\n·演繹狀態持續期間，夏空免疫受擊，受到的傷害降低50%。\n·演繹狀態持續期間，再次短按共鳴解放，或在切換至其他角色後再切換至夏空，可提前結束演繹狀態。\n·演繹狀態下的合奏音影可觸發音律獨奏的氣動傷害加成提升效果。\n\n 交響詩·主音\n主音為綠色時：對周圍的目標造成氣動傷害，並為命中的目標添加一層【風蝕效應】。\n主音為黃色時：對周圍的目標造成氣動傷害，並為命中的目標添加一層【光噪效應】。",
+    "zh-cn": "夏空与合奏音影共同演绎即兴的交响诗，对周围目标造成一次气动伤害并进入演绎状态。\n\n 演绎状态\n演绎状态下，当音波进入判定圈范围时，短按绿色或黄色按钮可生成对应颜色的交响诗·主音，并回复一定协奏能量。\n·演绎状态持续期间，切换至其他角色不会结束演绎状态并可自动生成交响诗·主音，自动生成的主音的颜色由切换角色前最后一个生成的主音的颜色决定。在未通过按钮交互生成交响诗·主音时直接切换至其他角色，默认自动生成绿色的主音。\n·演绎状态持续期间，夏空免疫受击，受到的伤害降低50%。\n·演绎状态持续期间，再次短按共鸣解放，或在切换至其他角色后再切换至夏空，可提前结束演绎状态。\n·演绎状态下的合奏音影可触发音律独奏的气动伤害加成提升效果。\n\n 交响诗·主音\n主音为绿色时：对周围的目标造成气动伤害，并为命中的目标添加一层【风蚀效应】。\n主音为黄色时：对周围的目标造成气动伤害，并为命中的目标添加一层【光噪效应】。",
+    "ja": "シャコンヌと共奏の影が共に即興のシンフォニアを演奏し、周囲の目標に気動ダメージを1回与え、そしてリサイタル状態に入る。\n\nリサイタル状態\nリサイタル状態中、音波が判定エリアの範囲内に入った時、緑色または黄色のボタンを一回押しすると、対応する色のシンフォニア・主音を生成でき、さらに一定量の協奏エネルギーを獲得する。\n· リサイタル状態発動中、他のキャラに切り替えてもリサイタル状態は終了せず、自動的にシンフォニア・主音を生成できる。自動生成される主音の色は、キャラを切り替える前に最後に生成された主音の色によって決まる。ボタン操作でシンフォニア・主音を生成せずに直接他のキャラに切り替えた場合、デフォルトで緑色の主音が自動生成される。\n· リサイタル状態発動中、シャコンヌへの行動妨害を無効化し、被ダメージが50%軽減される。\n· リサイタル状態発動中、再度共鳴解放を一回押しする、または他のキャラに切り替えた後、再度シャコンヌに切り替えることで、リサイタル状態を終了できる。\n· リサイタル状態中の共奏の影は、ソロ演奏による気動ダメージアップ効果を発動できる。\n\n シンフォニア・主音\n主音が緑色の時：周囲の目標に気動ダメージを与え、さらに命中した目標に【風蝕効果】を1スタック付与する。\n主音が黄色の時：周囲の目標に気動ダメージを与え、さらに命中した目標に【騒光効果】を1スタック付与する。",
+    "ko": "샤콘과 합주의 그림자는 함께 즉흥 교향시를 연출하여 주변 목표에게 기류 피해를 1회 입히고 연출 상태에 진입한다.\n\n연출 상태\n연출 상태에서 음파가 판정 범위에 진입할 경우, 초록색 혹은 노란색 버튼을 짧게 누르면 해당하는 색깔의 교향시 · 주음을 생성하고, 일정량의 협주 에너지를 회복할 수 있다.\n· 연출 상태가 지속되는 동안, 다른 캐릭터로 전환하여도 연출 상태는 종료되지 않으며 자동으로 교향시 · 주음을 생성할 수 있고, 자동 생성된 주음의 색상은 캐릭터 전환 전 마지막으로 생성된 주음의 색상에 의해 결정된다. 버튼을 클릭하지 않고 교향시 · 주음을 생성 시, 즉시 다른 캐릭터로 전환하면 자동으로 초록색 주음이 생성된다.\n· 연출 상태가 지속되는 동안, 샤콘은 적의 공격에 의해 중단되거나 제어를 받지 않으며 받는 피해가 50% 감소된다.\n· 연출 상태가 지속되는 동안, 공명 해방을 다시 한 번 짧게 누르거나 다른 캐릭터로 전환 후 다시 샤콘으로 전환하면 연출 상태가 즉시 종료된다.\n· 연출 상태에서 합주의 그림자는 음률의 독주의 기류 피해 보너스 증가 효과를 발생시킬 수 있다.\n\n교향시 · 주음\n초록색 주음: 주변의 목표에게 기류 피해를 입히고 명중한 목표에게 1스택의 「풍식 효과」를 추가한다.\n노란색 주음: 주변의 목표에게 기류 피해를 입히고 명중한 목표에게 1스택의 「광학 효과」를 추가한다"
+   },
+   "summary": {
+    "en": "Resonance Liberation\nDeal Aero DMG and enter an Enhanced State.\n\nEnhanced State\nPress the interactive button at the right time to deal Aero DMG and trigger different effects based on the color of the button hit:\n- Green: Inflict Aero Erosion.\n- Yellow: Inflict Spectro Frazzle.\nCiaccona will stay in the Enhanced State after switching to other Resonators, and will trigger the effect of the last hit button again before the switch.\nEnsemble Sylphs' Aero DMG Bonus effect can be triggered in the Enhanced State.",
+    "zh-tw": "共鳴解放\n造成氣動傷害，進入強化狀態。\n\n強化狀態\n在恰當時機點擊按鈕可造成氣動傷害，並根據點擊按鈕顏色附加效果：\n·綠色：對目標附加【風蝕效應】。\n·黃色：對目標附加【光噪效應】。\n切換至其他角色，夏空將保持強化狀態，自動觸發切換前最後一次點擊按鈕的效果。\n強化狀態下可觸發合奏音影的氣動傷害加成提升效果。",
+    "zh-cn": "共鸣解放\n造成气动伤害，进入强化状态。\n\n强化状态\n在恰当时机点击按钮可造成气动伤害，并根据点击按钮颜色附加效果：\n·绿色：对目标附加【风蚀效应】。\n·黄色：对目标附加【光噪效应】。\n切换至其他角色，夏空将保持强化状态，自动触发切换前最后一次点击按钮的效果。\n强化状态下可触发合奏音影的气动伤害加成提升效果。",
+    "ja": "共鳴解放\n気動ダメージを与え、強化状態に入る。\n\n強化状態\n適切なタイミングでボタンを押すと気動ダメージを与え、ボタンの色に応じて目標に以下の効果を付与する。\n· 緑色：目標に【風蝕効果】を付与する。\n· 黄色：目標に【騒光効果】を付与する。\n他のキャラに切り替えると、シャコンヌは強化状態を維持したまま、切り替え直前に押されたボタンに応じた効果が自動的に発動される。\n強化状態中でも、共奏の影による気動ダメージアップ効果が発動可能。",
+    "ko": "공명 해방\n기류 피해를 입히고 강화 상태에 진입한다.\n\n강화 상태\n적당한 타이밍에 버튼을 클릭하면 기류 피해를 입히고 클릭한 버튼의 색깔에 따라 다른 효과를 추가한다.\n· 초록색: 목표에게 「풍식 효과」를 추가한다.\n· 노란색: 목표에게 「광학 효과」를 추가한다.\n다른 캐릭터로 전환 시 샤콘은 강화 상태를 유지하며, 자동으로 전환 전 마지막으로 클릭한 버튼의 효과가 발동된다.\n강화 상태에 있을 경우 합주의 그림자의 기류 피해 보너스 증가 효과를 발생시킬 수 있다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Improvised Symphonic Poem Skill DMG",
+      "zh-tw": "即興的交響詩傷害",
+      "zh-cn": "即兴的交响诗伤害",
+      "ja": "即興のシンフォニアダメージ",
+      "ko": "즉흥 교향시 피해"
+     },
+     "values": [
+      "553.50%",
+      "598.89%",
+      "644.28%",
+      "707.82%",
+      "753.21%",
+      "805.40%",
+      "878.02%",
+      "950.64%",
+      "1023.26%",
+      "1100.42%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Symphonic Poem: Tonic DMG",
+      "zh-tw": "交響詩·主音傷害",
+      "zh-cn": "交响诗·主音伤害",
+      "ja": "シンフォニア・主音ダメージ",
+      "ko": "교향시 · 주음 피해"
+     },
+     "values": [
+      "3.08%*20",
+      "3.33%*20",
+      "3.58%*20",
+      "3.94%*20",
+      "4.19%*20",
+      "4.48%*20",
+      "4.88%*20",
+      "5.29%*20",
+      "5.69%*20",
+      "6.12%*20"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    },
+    {
+     "label": {
+      "en": "Successful Interaction Concerto Regen",
+      "zh-tw": "互動成功時回復協奏能量",
+      "zh-cn": "交互成功时回复协奏能量",
+      "ja": "QTE成功時の協奏エネルギー獲得",
+      "ko": "상호작용 성공 시 협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1003404,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Interlude Tune",
+    "zh-tw": "幕間伴奏",
+    "zh-cn": "幕间伴奏",
+    "ja": "幕間の伴奏",
+    "ko": "막간의 반주"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Casting Resonance Liberation Singer's Triple Cadenza grants Ciaccona a Shield equal to 100% of her Max HP for 4s. Switching out Ciaccona removes the Shield.",
+    "zh-tw": "夏空施放共鳴解放歌者的三重華彩時，獲得一個自身生命上限100%的護盾，持續4秒，該護盾在切換至其他角色時不會繼承。",
+    "zh-cn": "夏空施放共鸣解放歌者的三重华彩时，获得一个自身生命上限100%的护盾，持续4秒，该护盾在切换至其他角色时不会继承。",
+    "ja": "シャコンヌが共鳴解放歌い手のトリプル・カデンツァを発動時、自身のHP上限の100%のシールドを獲得し、4秒間持続。このシールドは、他のキャラに切り替える時に引き継がれない。",
+    "ko": "샤콘이 공명 해방 트리오의 카덴차 발동 시, 자신의 HP 최대치 100%에 해당하는 실드를 획득하고, 4초간 지속되며, 다른 캐릭터는 해당 실드를 이어받을 수 없다"
+   },
+   "summary": {
+    "en": "Casting Resonance Liberation grants a Shield.",
+    "zh-tw": "施放共鳴解放時，獲得護盾。",
+    "zh-cn": "施放共鸣解放时，获得护盾。",
+    "ja": "共鳴解放発動時、シールドを獲得する。",
+    "ko": "공명 해방 발동 시 실드를 획득한다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1003405,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Winds of Rinascita",
+    "zh-tw": "黎那汐塔之風",
+    "zh-cn": "黎那汐塔之风",
+    "ja": "リナシータの風",
+    "ko": "리나시타의 바람"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Increase Heavy Attack - Quadruple Downbeat's DMG by 30%.",
+    "zh-tw": "重擊·四拍重奏造成的傷害提升30%。",
+    "zh-cn": "重击·四拍重奏造成的伤害提升30%。",
+    "ja": "重撃・四拍子の強拍によるダメージが30%アップ。",
+    "ko": "강공격 · 네박자 중주가 입히는 피해가 30% 증가된다"
+   },
+   "summary": {
+    "en": "Enhanced Heavy Attack deals higher DMG.",
+    "zh-tw": "強化重擊造成的傷害提升。",
+    "zh-cn": "强化重击造成的伤害提升。",
+    "ja": "強化重撃によるダメージがアップ。",
+    "ko": "강화된 강공격이 입히는 피해가 증가된다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1003406,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Roaming with the Wind",
+    "zh-tw": "攜風吟遊",
+    "zh-cn": "携风吟游",
+    "ja": "風をまとう旅",
+    "ko": "바람 속의 음유시인"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Attack the target to deal Aero DMG and inflict a stack of Aero Erosion.\nFollow up with Basic Attack in time to cast Basic Attack Stage 3.",
+    "zh-tw": "攻擊目標，造成氣動傷害，為目標附加一層【風蝕效應】。\n施放後一定時間內短按普攻，將會施放第3段普攻。",
+    "zh-cn": "攻击目标，造成气动伤害，为目标附加一层【风蚀效应】。\n施放后一定时间内短按普攻，将会施放第3段普攻。",
+    "ja": "目標を攻撃し、気動ダメージを与え、目標に【風蝕効果】を1スタック付与する。\n発動直後に通常攻撃を一回押しすると、通常攻撃3段目を発動する。",
+    "ko": "목표를 공격하여 기류 피해를 입히고, 목표에게 1스택의 「풍식 효과」를 추가한다.\n발동 후 일정 시간 내에 일반 공격을 짧게 누르면 일반 공격 3단을 발동할 수 있다"
+   },
+   "summary": {
+    "en": "Deal Aero DMG and inflict Aero Erosion on the target.",
+    "zh-tw": "造成氣動傷害，對目標附加【風蝕效應】。",
+    "zh-cn": "造成气动伤害，对目标附加【风蚀效应】。",
+    "ja": "気動ダメージを与え、目標に【風蝕効果】を付与する。",
+    "ko": "기류 피해를 입히고 목표에게 「풍식 효과」를 추가한다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "95.12%",
+      "102.92%",
+      "110.72%",
+      "121.64%",
+      "129.44%",
+      "138.41%",
+      "150.89%",
+      "163.37%",
+      "175.85%",
+      "189.11%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1003407,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Symphony of Wind and Verse",
+    "zh-tw": "風與詩樂的交響",
+    "zh-cn": "风与诗乐的交响",
+    "ja": "風と詩のシンフォニー",
+    "ko": "바람과 시의 심포니"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Heavy Attack - Quadruple Downbeat\nWhen there are 3 segments of Musical Essence, Heavy Attack is replaced with Heavy Attack - Quadruple Downbeat.\nConsume all Musical Essence to shoot Downbeat Notes forward to deal Aero DMG, pulling in the nearby targets and inflicting 1 stack of Aero Erosion on the target hit.\nHeavy Attack - Quadruple Downbeat can be cast in mid-air close to the ground.\n\nMusical Essence\nCiaccona can hold up to 3 segments of Musical Essence.\nCasting Basic Attack Stage 4 or Intro Skill recovers 1 segment of Musical Essence.",
+    "zh-tw": "重擊·四拍重奏\n持有3格【音律】時，夏空的重擊替換為重擊·四拍重奏。\n向前射出重奏音符，消耗所有【音律】，造成氣動傷害，持續牽引周圍的目標，並為命中的目標添加一層【風蝕效應】。\n重擊·四拍重奏可在低空施放。\n\n 【音律】的獲取規則\n【音律】上限3格。\n施放普攻第4段和變奏技能時，可獲得1格【音律】。",
+    "zh-cn": "重击·四拍重奏\n持有3格【音律】时，夏空的重击替换为重击·四拍重奏。\n向前射出重奏音符，消耗所有【音律】，造成气动伤害，持续牵引周围的目标，并为命中的目标添加一层【风蚀效应】。\n重击·四拍重奏可在低空施放。\n\n 【音律】的获取规则\n【音律】上限3格。\n施放普攻第4段和变奏技能时，可获得1格【音律】。",
+    "ja": "重撃・四拍子の強拍\n【音律】を3Pt所持時、シャコンヌの重撃が重撃・四拍子の強拍に代わる。\n【音律】をすべて消費して前方に重い音符を発射し、気動ダメージを与え、周囲の目標を持続的に牽引し、さらに命中した目標に【風蝕効果】を1スタック付与する。\n重撃・四拍子の強拍は低空で発動可能。\n\n【音律】獲得方法\n【音律】は最大3Pt。\n通常攻撃4段目、または変奏スキル発動時、【音律】を1Pt獲得。",
+    "ko": "강공격 · 네박자 중주\n「음률」 3칸 보유 시, 샤콘의 강공격은 강공격 · 네박자 중주로 대체된다.\n전방에 중주 음표를 발사하고, 모든 「음률」을 소모하여 기류 피해를 입히며, 주변 목표를 지속적으로 끌어당겨 명중한 목표에게 1스택의 「풍식 효과」를 추가한다.\n강공격 · 네박자 중주는 낮은 공중에서 발동할 수 있다.\n\n「음률」 획득 규칙\n「음률」 최대 누적 가능: 3칸\n일반 공격 4단과 변주 스킬 발동 시, 「음률」 1칸을 획득할 수 있다"
+   },
+   "summary": {
+    "en": "Forte Gauge\nBasic Attacks and Intro Skill restore Forte Gauge.\nWhen Forte Gauge is full, Enhanced Heavy Attack is enabled.\n\nEnhanced Heavy Attack\nDeal Aero DMG and inflict Aero Erosion on the target, continuously pulling in nearby targets.",
+    "zh-tw": "特殊能量機制\n普攻和變奏技能可獲得特殊能量。\n特殊能量滿時，可施放強化重擊。\n\n強化重擊\n造成氣動傷害，對目標附加【風蝕效應】，並持續牽引周圍目標。",
+    "zh-cn": "特殊能量机制\n普攻和变奏技能可获得特殊能量。\n特殊能量满时，可施放强化重击。\n\n强化重击\n造成气动伤害，对目标附加【风蚀效应】，并持续牵引周围目标。",
+    "ja": "特殊エネルギーについて\n通常攻撃と変奏スキルを発動すると特殊エネルギーを獲得できる。\n特殊エネルギーが満タンの時、強化重撃を発動できる。\n\n強化重撃\n気動ダメージを与え、目標に【風蝕効果】を付与し、周囲の目標を持続的に牽引する。",
+    "ko": "특수 에너지 메커니즘\n일반 공격과 변주 스킬을 발동하면 특수 에너지를 획득할 수 있다.\n특수 에너지가 가득 찰 시, 강화된 강공격을 발동할 수 있다.\n\n강화된 강공격\n기류 피해를 입히고, 목표에게 「풍식 효과」를 추가하며, 주변 목표를 지속적으로 끌어당긴다"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Quadruple Downbeat DMG",
+      "zh-tw": "四拍重奏傷害",
+      "zh-cn": "四拍重奏伤害",
+      "ja": "四拍子の強拍ダメージ",
+      "ko": "네박자 중주 피해"
+     },
+     "values": [
+      "15.80%*10+157.95%",
+      "17.10%*10+170.91%",
+      "18.39%*10+183.86%",
+      "20.20%*10+201.99%",
+      "21.50%*10+214.94%",
+      "22.99%*10+229.84%",
+      "25.06%*10+250.56%",
+      "27.13%*10+271.28%",
+      "29.21%*10+292.01%",
+      "31.41%*10+314.03%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100051,
+       "names": {
+        "en": "LF Tidal Residuum",
+        "zh-tw": "低頻潮蝕帆核",
+        "zh-cn": "低频潮蚀帆核",
+        "ja": "低音・侵食セイル",
+        "ko": "저주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100052,
+       "names": {
+        "en": "MF Tidal Residuum",
+        "zh-tw": "中頻潮蝕帆核",
+        "zh-cn": "中频潮蚀帆核",
+        "ja": "中音・侵食セイル",
+        "ko": "중주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100053,
+       "names": {
+        "en": "HF Tidal Residuum",
+        "zh-tw": "高頻潮蝕帆核",
+        "zh-cn": "高频潮蚀帆核",
+        "ja": "高音・侵食セイル",
+        "ko": "고주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100054,
+       "names": {
+        "en": "FF Tidal Residuum",
+        "zh-tw": "全頻潮蝕帆核",
+        "zh-cn": "全频潮蚀帆核",
+        "ja": "広域・侵食セイル",
+        "ko": "전주파수 침식 선형 구조물"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400204,
+       "names": {
+        "en": "When Irises Bloom",
+        "zh-tw": "鳶尾盛開之日",
+        "zh-cn": "鸢尾盛开之日",
+        "ja": "アイリスが咲き誇る日",
+        "ko": "붓꽃이 만발하던 날"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1003409,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Windcalling Tune",
+    "zh-tw": "和聲引風",
+    "zh-cn": "和声引风",
+    "ja": "風を呼ぶハーモニー",
+    "ko": "화음이 부르는 바람"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Aero Erosion DMG dealt to targets near the active Resonator is Amplified by 100% for 30s.",
+    "zh-tw": "隊伍中登場角色周圍的目標受到【風蝕效應】的傷害加深100%，持續30秒。",
+    "zh-cn": "队伍中登场角色周围的目标受到【风蚀效应】的伤害加深100%，持续30秒。",
+    "ja": "チーム内登場キャラ近くの目標が受ける【風蝕効果】ダメージに、100%のダメージブーストを付与、30秒間持続。",
+    "ko": "파티 내 등장 캐릭터의 주변 목표가 받는 풍식 효과 피해가 100% 부스트되고, 30초간 지속된다"
+   },
+   "summary": {
+    "en": "Amplify Aero Erosion DMG taken by nearby targets.",
+    "zh-tw": "附近範圍內的目標受到【風蝕效應】傷害加深。",
+    "zh-cn": "附近范围内的目标受到【风蚀效应】伤害加深。",
+    "ja": "範囲内にいる目標が受ける【風蝕効果】によるダメージに、ダメージブーストを付与する。",
+    "ko": "근처 범위 내의 목표가 받는 「풍식 효과」 피해가 부스트된다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1003410,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Pistols",
+    "zh-tw": "諧度破壞·佩槍",
+    "zh-cn": "谐度破坏·佩枪",
+    "ja": "協和破壊・拳銃",
+    "ko": "조화도 파괴 · 권총"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 2.40%.",
+    "zh-tw": "暴擊傷害提升2.40%",
+    "zh-cn": "暴击伤害提升2.40%",
+    "ja": "クリティカルダメージ2.40%アップ",
+    "ko": "크리티컬 피해가 2.40% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 240,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020023,
+     "names": {
+      "en": "Refined Phlogiston",
+      "zh-tw": "精餾晶化燃素",
+      "zh-cn": "精馏晶化燃素",
+      "ja": "精錬結晶燃素",
+      "ko": "정류 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100053,
+     "names": {
+      "en": "HF Tidal Residuum",
+      "zh-tw": "高頻潮蝕帆核",
+      "zh-cn": "高频潮蚀帆核",
+      "ja": "高音・侵食セイル",
+      "ko": "고주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020023,
+     "names": {
+      "en": "Refined Phlogiston",
+      "zh-tw": "精餾晶化燃素",
+      "zh-cn": "精馏晶化燃素",
+      "ja": "精錬結晶燃素",
+      "ko": "정류 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100053,
+     "names": {
+      "en": "HF Tidal Residuum",
+      "zh-tw": "高頻潮蝕帆核",
+      "zh-cn": "高频潮蚀帆核",
+      "ja": "高音・侵食セイル",
+      "ko": "고주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020023,
+     "names": {
+      "en": "Refined Phlogiston",
+      "zh-tw": "精餾晶化燃素",
+      "zh-cn": "精馏晶化燃素",
+      "ja": "精錬結晶燃素",
+      "ko": "정류 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100053,
+     "names": {
+      "en": "HF Tidal Residuum",
+      "zh-tw": "高頻潮蝕帆核",
+      "zh-cn": "高频潮蚀帆核",
+      "ja": "高音・侵食セイル",
+      "ko": "고주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 2.40%.",
+    "zh-tw": "暴擊傷害提升2.40%",
+    "zh-cn": "暴击伤害提升2.40%",
+    "ja": "クリティカルダメージ2.40%アップ",
+    "ko": "크리티컬 피해가 2.40% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 240,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020023,
+     "names": {
+      "en": "Refined Phlogiston",
+      "zh-tw": "精餾晶化燃素",
+      "zh-cn": "精馏晶化燃素",
+      "ja": "精錬結晶燃素",
+      "ko": "정류 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100053,
+     "names": {
+      "en": "HF Tidal Residuum",
+      "zh-tw": "高頻潮蝕帆核",
+      "zh-cn": "高频潮蚀帆核",
+      "ja": "高音・侵食セイル",
+      "ko": "고주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 5.60%.",
+    "zh-tw": "暴擊傷害提升5.60%",
+    "zh-cn": "暴击伤害提升5.60%",
+    "ja": "クリティカルダメージ5.60%アップ",
+    "ko": "크리티컬 피해가 5.60% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 560,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020024,
+     "names": {
+      "en": "Flawless Phlogiston",
+      "zh-tw": "高純晶化燃素",
+      "zh-cn": "高纯晶化燃素",
+      "ja": "純粋結晶燃素",
+      "ko": "고순도 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100054,
+     "names": {
+      "en": "FF Tidal Residuum",
+      "zh-tw": "全頻潮蝕帆核",
+      "zh-cn": "全频潮蚀帆核",
+      "ja": "広域・侵食セイル",
+      "ko": "전주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400204,
+     "names": {
+      "en": "When Irises Bloom",
+      "zh-tw": "鳶尾盛開之日",
+      "zh-cn": "鸢尾盛开之日",
+      "ja": "アイリスが咲き誇る日",
+      "ko": "붓꽃이 만발하던 날"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020024,
+     "names": {
+      "en": "Flawless Phlogiston",
+      "zh-tw": "高純晶化燃素",
+      "zh-cn": "高纯晶化燃素",
+      "ja": "純粋結晶燃素",
+      "ko": "고순도 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100054,
+     "names": {
+      "en": "FF Tidal Residuum",
+      "zh-tw": "全頻潮蝕帆核",
+      "zh-cn": "全频潮蚀帆核",
+      "ja": "広域・侵食セイル",
+      "ko": "전주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400204,
+     "names": {
+      "en": "When Irises Bloom",
+      "zh-tw": "鳶尾盛開之日",
+      "zh-cn": "鸢尾盛开之日",
+      "ja": "アイリスが咲き誇る日",
+      "ko": "붓꽃이 만발하던 날"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020024,
+     "names": {
+      "en": "Flawless Phlogiston",
+      "zh-tw": "高純晶化燃素",
+      "zh-cn": "高纯晶化燃素",
+      "ja": "純粋結晶燃素",
+      "ko": "고순도 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100054,
+     "names": {
+      "en": "FF Tidal Residuum",
+      "zh-tw": "全頻潮蝕帆核",
+      "zh-cn": "全频潮蚀帆核",
+      "ja": "広域・侵食セイル",
+      "ko": "전주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400204,
+     "names": {
+      "en": "When Irises Bloom",
+      "zh-tw": "鳶尾盛開之日",
+      "zh-cn": "鸢尾盛开之日",
+      "ja": "アイリスが咲き誇る日",
+      "ko": "붓꽃이 만발하던 날"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Crit. DMG+",
+    "zh-tw": "暴擊傷害提升",
+    "zh-cn": "暴击伤害提升",
+    "ja": "クリティカルダメージアップ",
+    "ko": "크리티컬 피해 증가"
+   },
+   "text": {
+    "en": "Crit. DMG increased by 5.60%.",
+    "zh-tw": "暴擊傷害提升5.60%",
+    "zh-cn": "暴击伤害提升5.60%",
+    "ja": "クリティカルダメージ5.60%アップ",
+    "ko": "크리티컬 피해가 5.60% 증가한다"
+   },
+   "property": {
+    "id": 9,
+    "key": "CritDamage",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    },
+    "value": 560,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020024,
+     "names": {
+      "en": "Flawless Phlogiston",
+      "zh-tw": "高純晶化燃素",
+      "zh-cn": "高纯晶化燃素",
+      "ja": "純粋結晶燃素",
+      "ko": "고순도 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100054,
+     "names": {
+      "en": "FF Tidal Residuum",
+      "zh-tw": "全頻潮蝕帆核",
+      "zh-cn": "全频潮蚀帆核",
+      "ja": "広域・侵食セイル",
+      "ko": "전주파수 침식 선형 구조물"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400204,
+     "names": {
+      "en": "When Irises Bloom",
+      "zh-tw": "鳶尾盛開之日",
+      "zh-cn": "鸢尾盛开之日",
+      "ja": "アイリスが咲き誇る日",
+      "ko": "붓꽃이 만발하던 날"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Where Wind Sings",
+    "zh-tw": "故風的吟遊序曲",
+    "zh-cn": "故风的吟游序曲",
+    "ja": "追憶の風、口ずさむプロローグ",
+    "ko": "옛 바람의 음유 전주곡"
+   },
+   "text": {
+    "en": "Casting Resonance Skill Harmonic Allegro grants Ciaccona immunity to interruption for 3s. Casting Basic Attack increases Ciaccona's ATK by 35% for 10s.",
+    "zh-tw": "施放共鳴技能諧律速奏時，夏空獲得免疫打斷的效果，持續3秒；施放普攻時，夏空的攻擊提升35%，持續10秒。",
+    "zh-cn": "施放共鸣技能谐律速奏时，夏空获得免疫打断的效果，持续3秒；施放普攻时，夏空的攻击提升35%，持续10秒。",
+    "ja": "共鳴スキル調和の速弾き発動時、シャコンヌは3秒間持続する中断無効効果を獲得。通常攻撃発動時、シャコンヌの攻撃力が35%アップ、10秒間持続。",
+    "ko": "공명 스킬 하모니의 속주 발동 시, 샤콘은 적의 공격에 의해 중단되지 않는 효과를 획득하며, 3초간 지속된다. 일반 공격 발동 시, 샤콘의 공격력이 35% 증가되고, 10초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001407,
+     "names": {
+      "en": "Ciaccona's Waveband",
+      "zh-tw": "夏空的回音頻段",
+      "zh-cn": "夏空的回音频段",
+      "ja": "シャコンヌの反響の周波帯",
+      "ko": "샤콘의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Song of the Four Seasons",
+    "zh-tw": "四季的連奏之音",
+    "zh-cn": "四季的连奏之音",
+    "ja": "四季を繋ぐ調べ",
+    "ko": "사계절의 레가토"
+   },
+   "text": {
+    "en": "During Resonance Liberation Singer's Triple Cadenza, Resonators in the team gain 40% Aero DMG Bonus.",
+    "zh-tw": "共鳴解放歌者的三重華彩持續期間隊伍中的角色氣動傷害加成提升40%。",
+    "zh-cn": "共鸣解放歌者的三重华彩持续期间队伍中的角色气动伤害加成提升40%。",
+    "ja": "共鳴解放歌い手のトリプル・カデンツァの発動中、チーム内全員の気動ダメージが40%アップ。",
+    "ko": "공명 해방 트리오의 카덴차 지속 기간 동안, 파티 내 캐릭터의 기류 피해 보너스가 40% 증가된다"
+   },
+   "materials": [
+    {
+     "id": 10001407,
+     "names": {
+      "en": "Ciaccona's Waveband",
+      "zh-tw": "夏空的回音頻段",
+      "zh-cn": "夏空的回音频段",
+      "ja": "シャコンヌの反響の周波帯",
+      "ko": "샤콘의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Starlit Improv",
+    "zh-tw": "星爍此時的即興演奏",
+    "zh-cn": "星烁此时的即兴演奏",
+    "ja": "星煌めく時の即興曲",
+    "ko": "별빛이 쏟아지는 즉흥 연주"
+   },
+   "text": {
+    "en": "Casting Basic Attack Stage 4 additionally grants 1 segment of Musical Essence. Resonance Skill Harmonic Allegro gains 1 more charge.",
+    "zh-tw": "施放普攻第4段時可額外獲得1格【音律】；共鳴技能諧律速奏可使用次數增加1次。",
+    "zh-cn": "施放普攻第4段时可额外获得1格【音律】；共鸣技能谐律速奏可使用次数增加1次。",
+    "ja": "通常攻撃4段目発動時、追加で【音律】を1Pt獲得する。共鳴スキル調和の速弾きの使用可能回数+1。",
+    "ko": "일반 공격 4단 발동 시, 1칸의 「음률」을 추가로 획득하며, 공명 스킬 하모니의 속주 사용 횟수가 1회 증가된다"
+   },
+   "materials": [
+    {
+     "id": 10001407,
+     "names": {
+      "en": "Ciaccona's Waveband",
+      "zh-tw": "夏空的回音頻段",
+      "zh-cn": "夏空的回音频段",
+      "ja": "シャコンヌの反響の周波帯",
+      "ko": "샤콘의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Toccata and Fugue",
+    "zh-tw": "托卡塔與賦格",
+    "zh-cn": "托卡塔与赋格",
+    "ja": "トッカータとフーガ",
+    "ko": "토카타와 푸가"
+   },
+   "text": {
+    "en": "Ciaccona ignores 45% of the targets' DEF when dealing damage with Heavy Attack Quadruple Downbeat;\nCiaccona ignores 45% of the targets' DEF when dealing Resonance Liberation DMG.",
+    "zh-tw": "夏空重擊四拍重奏造成傷害時無視敵人45%的防禦；\n夏空造成共鳴解放傷害時無視敵人45%的防禦。",
+    "zh-cn": "夏空重击四拍重奏造成伤害时无视敌人45%的防御；\n夏空造成共鸣解放伤害时无视敌人45%的防御。",
+    "ja": "シャコンヌが重撃四拍子の強拍でダメージを与える時、敵の防御力を45%無視する。\nシャコンヌが共鳴解放ダメージを与える時、敵の防御力を45%無視する。",
+    "ko": "샤콘이 강공격 네박자 중주로 피해를 입힐 시, 적 방어력의 45%를 무시한다.\n샤콘이 공명 해방 피해를 입힐 시, 적의 방어력의 45%를 무시한다"
+   },
+   "materials": [
+    {
+     "id": 10001407,
+     "names": {
+      "en": "Ciaccona's Waveband",
+      "zh-tw": "夏空的回音頻段",
+      "zh-cn": "夏空的回音频段",
+      "ja": "シャコンヌの反響の周波帯",
+      "ko": "샤콘의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "Eternal Idyll to Lasting Summer",
+    "zh-tw": "獻予長夏的永恆敘詩",
+    "zh-cn": "献予长夏的永恒叙诗",
+    "ja": "常夏に捧ぐ叙事詩",
+    "ko": "한여름에 바치는 시"
+   },
+   "text": {
+    "en": "Gain 40% Resonance Liberation DMG Bonus;\nDMG taken by Resonators within and around the range of Resonance Liberation Singer's Triple Cadenza is reduced by 30%.",
+    "zh-tw": "夏空共鳴解放傷害加成提升40%；\n夏空共鳴解放歌者的三重華彩附近範圍內的角色受到的傷害降低30%。",
+    "zh-cn": "夏空共鸣解放伤害加成提升40%；\n夏空共鸣解放歌者的三重华彩附近范围内的角色受到的伤害降低30%。",
+    "ja": "シャコンヌによる共鳴解放ダメージが40%アップ。\n共鳴解放歌い手のトリプル・カデンツァの効果範囲内にいるキャラクターの被ダメージが30%軽減。",
+    "ko": "샤콘의 공명 해방 피해 보너스가 40% 증가한다.\n샤콘의 공명 해방 트리오의 카덴차의 근처 범위 내에 있는 캐릭터가 받는 피해가 30% 감소된다"
+   },
+   "materials": [
+    {
+     "id": 10001407,
+     "names": {
+      "en": "Ciaccona's Waveband",
+      "zh-tw": "夏空的回音頻段",
+      "zh-cn": "夏空的回音频段",
+      "ja": "シャコンヌの反響の周波帯",
+      "ko": "샤콘의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "Unending Cadence",
+    "zh-tw": "終曲未終",
+    "zh-cn": "终曲未终",
+    "ja": "未完のフィナーレ",
+    "ko": "끝나지 않은 피날레"
+   },
+   "text": {
+    "en": "When in Solo Concert, Ciaccona or Ensemble Sylph deals Aero DMG equal to 220% of Ciaccona's ATK to nearby targets, considered Resonance Liberation DMG.",
+    "zh-tw": "夏空或合奏音影在進入音律獨奏狀態時可以對周圍目標造成220%的氣動傷害，該傷害視為共鳴解放傷害。",
+    "zh-cn": "夏空或合奏音影在进入音律独奏状态时可以对周围目标造成220%的气动伤害，该伤害视为共鸣解放伤害。",
+    "ja": "シャコンヌまたは共奏の影がソロ演奏状態に入る時、周囲の目標に220%の気動ダメージを与える。このダメージは共鳴解放ダメージと見なされる。",
+    "ko": "샤콘 혹은 합주의 그림자가 음률의 독주 상태에 진입 시 주변 목표에게 220%의 기류 피해를 입힐 수 있으며, 해당 피해는 공명 해방 피해로 간주된다"
+   },
+   "materials": [
+    {
+     "id": 10001407,
+     "names": {
+      "en": "Ciaccona's Waveband",
+      "zh-tw": "夏空的回音頻段",
+      "zh-cn": "夏空的回音频段",
+      "ja": "シャコンヌの反響の周波帯",
+      "ko": "샤콘의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1407,
+   "profile": {
+    "birthday": {
+     "en": "Unknown",
+     "zh-tw": "未知",
+     "zh-cn": "未知",
+     "ja": "不明",
+     "ko": "알 수 없음"
+    },
+    "gender": {
+     "en": "Female",
+     "zh-tw": "女",
+     "zh-cn": "女",
+     "ja": "女",
+     "ko": "여성"
+    },
+    "birthplace": {
+     "en": "Rinascita",
+     "zh-tw": "黎那汐塔",
+     "zh-cn": "黎那汐塔",
+     "ja": "リナシータ",
+     "ko": "리나시타"
+    },
+    "affiliation": {
+     "en": "Ragunna",
+     "zh-tw": "拉古那",
+     "zh-cn": "拉古那",
+     "ja": "ラグーナ",
+     "ko": "라군나"
+    },
+    "introduction": {
+     "en": "A wandering bard from Rinascita, Ciaccona. She sings not only for the Divinity, but also for the common folk.\nShe records stories along her journeys, turning them into songs that evoke laughter, emotion, and tears in both the storytellers and the audience.",
+     "zh-tw": "黎那汐塔的吟遊詩人——夏空。她為神明而歌，也為平凡的人類而歌。\n她於旅途中記錄著故事，傳唱著故事，與故事的主人，故事的觀眾一同歡笑、感動、流淚。",
+     "zh-cn": "黎那汐塔的吟游诗人——夏空。她为神明而歌，也为平凡的人类而歌。\n她于旅途中记录着故事，传唱着故事，与故事的主人，故事的观众一同欢笑、感动、流泪。",
+     "ja": "リナシータの吟遊詩人――シャコンヌ。神のため、そして平凡な人々のため歌う女性。 旅の途中で物語を記録し、それを歌い継ぐ彼女は、物語の主人公や、物語の聞き手に深く共感し、彼らと共に泣いたり笑ったりする。",
+     "ko": "리나시타의 음유시인, 샤콘. 그녀는 신과 평범한 인간 모두를 위해 노래한다.\n그녀는 여행을 통해 이야기를 기록하고 노래하며 이야기의 주인공, 그리고 관객과 함께 웃고 감동의 눈물을 흘린다"
+    },
+    "resonanceAbility": {
+     "en": "Woven Melodies",
+     "zh-tw": "律繪之詩",
+     "zh-cn": "律绘之诗",
+     "ja": "万物を象る詩",
+     "ko": "멜로디로 그려진 시"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Journal Entry of Veron Toccata—Head of Toccata Family\nI do not know if this is a blessing or a curse that has befallen my child.\nThe child has mastered numerous instruments with ease. She tells me that the melodies in the music sheets appear not just as notes to her, but also as a series of scenes: they are stories of the instruments and their performers... She took my hand and shared this perception with me, and that is when I discovered that Ciaccona can recreate aspects of the world through melodies. It is a realm of her own making.\nAs long as she can sense these melodies, Ciaccona can transform her poetry and music into anything. The child has an innate curiosity about everything, making it easy for her to empathize with the stories and experiences of others. I fear this gift may bring her misfortune. That she will hear the echoes that hide within the darkness of shadows.",
+     "zh-tw": "「托卡塔家主——維綸·托卡塔日誌舊錄」\n我不知道這種能力究竟是神明的恩賜，還是降臨在我孩子身上的詛咒。\n那孩子能熟練地駕馭各類樂器，她告訴我樂譜上的旋律在她眼中不止是音符，而是一幅幅連續的畫面，有樂器的故事，也有演奏者的故事……她牽著我的手，將這份感知傳遞給了我，我才發現夏空她能透過旋律重現萬物，那是屬於她的世界。\n只要能夠感知到這些旋律，夏空就能使自己的詩和音樂化作萬物。那孩子本身就對萬物好奇，對故事和他人的遭遇容易共情，我害怕這樣的能力會為她帶來不幸，我害怕她會聽見那些陰暗之地的回音。",
+     "zh-cn": "「托卡塔家主——维纶·托卡塔日志旧录」\n我不知道这种能力究竟是神明的恩赐，还是降临在我孩子身上的诅咒。\n那孩子能熟练地驾驭各类乐器，她告诉我乐谱上的旋律在她眼中不止是音符，而是一幅幅连续的画面，有乐器的故事，也有演奏者的故事……她牵着我的手，将这份感知传递给了我，我才发现夏空她能透过旋律重现万物，那是属于她的世界。\n只要能够感知到这些旋律，夏空就能使自己的诗和音乐化作万物。那孩子本身就对万物好奇，对故事和他人的遭遇容易共情，我害怕这样的能力会为她带来不幸，我害怕她会听见那些阴暗之地的回音。",
+     "ja": "「トッカータファミリーの当主——ビエレン・トッカータの日誌」\n この能力は神の恩寵か、それとも我が子に降りかかった呪いか。\nシャコンヌはあらゆる楽器を巧みに操ることができた。楽譜の記号は単なる音符ではなく、生々しい絵に見えると言うのは彼女の言葉。楽器の物語、そして演奏者の物語が再現された、絵……。あの子は私の手を握り、その感覚を私にも伝えてくれた。その時初めて、彼女がメロディーを通して万物を再現できるのだと知った。そう、それは彼女だけの世界だ。\nそのもののメロディーを感じ取ることができれば、シャコンヌは詩と音楽でそれを再現する。あの子は元来、様々な物事に好奇心を抱き、物語や他人の境遇に共感しやすい子だった。だからこそ、この能力は彼女に不幸をもたらすのではないか。聞いてはいけないあの暗闇からの反響を、彼女が聞いてしまうのではないか。",
+     "ko": "「토카타 가문의 가주——윌렌 · 토카타 일지의 오래된 기록」\n우리 아이의 능력은 과연 신의 은혜일까, 저주일까.\n아이는 각종 악기를 능숙하게 다루고, 악보 위의 멜로디가 단지 음표가 아니라, 이어지는 화면이라고 말하며, 악기의 이야기와 연주자의 이야기가 있다고 한다... 아이는 나의 손을 잡고 자신이 감지한 것들을 나에게 보여주었다. 난 그제야 샤콘이 멜로디를 통해 만물을 재현할 수 있다는 것을 알게 됐다. 그건 그 아이만의 세계였다.\n멜로디를 감지하기만 한다면, 샤콘은 자신의 시와 음악을 만물로 만들 수 있다. 만물에 호기심이 많은 그 아이는 타인의 이야기와 처지에 쉽게 공감한다. 난 이런 능력이 아이에게 불행을 가져다줄까 봐 두렵고, 아이가 어두운 곳의 울림을 들을까봐 두렵다"
+    },
+    "overclockDiagnosticReport": {
+     "en": "Journal Entry of Veron Toccata—Head of Toccata Family\n\nThe Order was inevitably made aware of Ciaccona's ability. They deemed her destined to become the Toccata Family's most radiant chorister. Per protocol, they conducted a Forte examination on her. These were the results:\n\nThis member's waveform graph shows elliptical fluctuations with a stable Time Domain. No signs of abnormal fluctuations were observed. The test results are assessed as being within the normal phase.\n\nResonant Criticality: High. This member possesses high stability with minimal risk of Overclocking.\n\nRecords indicate no history of Overclocking.\n\nThere is no current need for psychological counseling.\n\nAll data appears to be normal, likely due to her perception of melodies being filled with wonder and hope. As she grows older, I sometimes wish she could be happy like this forever... Yet I know that became impossible the moment she took that key.",
+     "zh-tw": "「托卡塔家主——維綸·托卡塔日誌舊錄」\n修會還是察覺到了那孩子的能力，稱讚她一定能成為托卡塔家族最耀眼的歌頌者。按照規定，他們對夏空做了共鳴能力檢測，結論如下：\n受試成員樣本波形檢測圖呈橢圓形波動，時域表示穩定，未見任何異常波動傾向。檢測結果判斷為正常階段。\n當前超頻臨界值高，穩定性高，無超頻風險。\n無過往超頻史。\n無需心理輔導。\n一切正常，也許她現在感知到的旋律都是充滿著美好與希望。隨著她的長大，我有時奢侈著她能像現在一樣幸福地長大，但……我知道，我知道從接過那把鑰匙後就不可能了。",
+     "zh-cn": "「托卡塔家主——维纶·托卡塔日志旧录」\n修会还是察觉到了那孩子的能力，称赞她一定能成为托卡塔家族最耀眼的歌颂者。按照规定，他们对夏空做了共鸣能力检测，结论如下：\n受试成员样本波形检测图呈椭圆形波动，时域表示稳定，未见任何异常波动倾向。检测结果判断为正常阶段。\n当前超频临界值高，稳定性高，无超频风险。\n无过往超频史。\n无需心理辅导。\n一切正常，也许她现在感知到的旋律都是充满着美好与希望。随着她的长大，我有时奢侈着她能像现在一样幸福地长大，但……我知道，我知道从接过那把钥匙后就不可能了。",
+     "ja": "「トッカータファミリーの当主——ビエレン・トッカータの日誌」\n 結局、あの子の能力は教団に知られてしまった。教団は、彼女は必ずやトッカータファミリーで最も輝かしい讃美歌の歌い手になるだろうと称賛した。規定に従い、彼らはシャコンヌに共鳴能力の検査を行い、結論は以下の通りであった。\n被験者のサンプル波形検査図は、楕円形の変動を示している。時間領域は安定しており、異常な波動は見られない。よって、検査結果は正常値にあると判断。\n現在、オーバークロック閾値も安定性も高い。オーバークロックのリスク、オーバークロック歴もなし。\n心理カウンセリングは不要。\n異常はなかった。きっと、彼女が今感じているメロディーが、美しさと希望に満ちているからだろう。どうか幸せなまま成長してほしい、そう願うばかりだが……あの鍵を受け取った時から、心の中では分かっている。それはもう叶わないと。",
+     "ko": "「토카타 가문의 가주——윌렌 · 토카타 일지의 오래된 기록」\n수도회는 결국 아이의 능력을 알아차리고 토카타 가문의 가장 눈부신 찬양자가 될 것이라 칭찬하였다. 규정에 따라 그들은 샤콘에게 공명 어빌리티 검사를 진행했다.\n검사 결과는...\n테스트 샘플의 파형 테스트 그래프는 타원형 파동을 나타낸다. 시간 영역은 안정적이며 비정상적인 파형은 보이지 않는다. 진단 결과 정상 단계로 판단된다.\n현재 오버클럭 임계치가 높고 안정성이 우수하며 오버클럭 위험이 없다.\n오버클럭 기록 없음.\n심리 상담은 필요 없다.\n모든 것이 정상이었다. 아마도 아이가 그동안 아름다움과 희망으로 가득 찬 멜로디만 감지했었기 때문일 거다. 아이가 항상 지금처럼 행복하게 자랐으면 좋겠지만... 난 알고 있다. 내가 그 열쇠를 받은 이후로 그건 불가능 해졌다는 걸"
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Ye Zhiqiu",
+      "zh-tw": "葉知秋",
+      "zh-cn": "叶知秋",
+      "ja": "Ye Zhiqiu",
+      "ko": "Ye Zhiqiu"
+     },
+     "ja": {
+      "en": "Hasegawa Ikumi",
+      "zh-tw": "長谷川育美",
+      "zh-cn": "长谷川育美",
+      "ja": "長谷川育美",
+      "ko": "Hasegawa Ikumi"
+     },
+     "ko": {
+      "en": "Kim Ye Rim",
+      "zh-tw": "Kim Ye Rim",
+      "zh-cn": "Kim Ye Rim",
+      "ja": "Kim Ye Rim",
+      "ko": "김예림"
+     },
+     "en": {
+      "en": "Rebecca Hanssen",
+      "zh-tw": "Rebecca Hanssen",
+      "zh-cn": "Rebecca Hanssen",
+      "ja": "Rebecca Hanssen",
+      "ko": "Rebecca Hanssen"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 140701,
+     "title": {
+      "en": "Music and the World",
+      "zh-tw": "音與世界",
+      "zh-cn": "音与世界",
+      "ja": "音と世界",
+      "ko": "음악과 세상"
+     },
+     "text": {
+      "en": "The little girl always loved to look up. Whether at the clear blue of day or the glittering blue of night. She once wondered to herself why, but the words she knew couldn't express how she felt. All she knew was a sense of awe at the great unknown and the mysteries that lay beyond... Eventually, she stopped wondering, for she had discovered that gazing at the skies was an inexplicable beauty in itself.\n\nWith this discovery, she began to look up while reading, while sleeping, even while walking...\n\n\"Hey, hey. Eyes up front, Ms. Ciaccona. Why do you keep staring at the ceiling? Watch where you're going!\" After taking a hard bump to the head, young Ciaccona decided it would be best not to stare at the sky so much... at least not while walking. The next time she looked up, she saw something that would become her lifelong passion.\n\nIt was an ordinary afternoon when Ciaccona pushed open the door of her father's study. The object tucked away on top of the cabinet was the first thing she noticed after looking up. She took it down nice and slowly—it was a violin and her first encounter with an instrument. Picturing how her father had played it before, she decided to give it a try.\n\n\"Screech...\"\n\nIt was undoubtedly a harsh sound. Yet she felt a peculiar sensation, like she was sinking toward the bottom of the sea. All sounds but the violin began to fade away. The light and shadows of the setting sun blurred. The world before her eyes seemed to draw its curtains, and by the time they opened again, a new world appeared before her. The air was filled with dancing music notes, and in the distance, a group of people played music.\n\n\"H-Hello?\"\n\nNo one responded to the young girl. She walked closer, and though their faces were blurry, the melody seemed familiar.\n\n\"It's a piece Father often plays. Composed by our family.\" Young Ciaccona recalled the music's origins.\n\nThe group seemed unaware of her presence as they played, surrounding the girl with melodies that sounded of cries of newborn babies, and life's joys and tragedies...\n\n\"Thud.\" The music came to an abrupt stop at the sound of a door opening. Noticing the violin in Ciaccona's hands, her father gently patted her head with a slight look of resignation before putting it away.\n\n\"I'll teach you how to play when you're a bit older,\" he said, taking Ciaccona's hand and leading her out of the room. Just before the door closed behind them, Ciaccona turned around and waved goodbye to the violin.\n\nFrom that day on, Ciaccona began searching for information about the music. The more she learned, the clearer her visions became whenever she touched an instrument.\n\nShe never told anyone what she saw that day. It wasn't until much later that Ciaccona learned it was due to her Forte: the power to recreate the past through melodies.\n\nPeople of different times, brought together through music and poetry. It was the greatest miracle the girl could have ever imagined.",
+      "zh-tw": "小女孩總喜歡仰望，無論是白日晴空，還是璀璨夜空。她問過自己為什麼？但貧瘠的詞彙無法描述出自己面對天空的感受，她只能隱隱約約感受到未知和神秘帶來的衝動……後來她不再思考為什麼，因為她發現了仰望本身，就是一種不可思議的美麗。\n所以她讀書時開始仰望，睡覺時開始仰望，走路時也開始仰望……\n「欸欸欸，夏空小姐，你走路時總看天花板幹嘛，腳下的路可要看好啊。」碰到頭的小夏空決定將仰望的頻率減少下來，至少……走路時不再仰望。等到下一次抬頭時，她遇見了自己熱愛一生的事物。\n那是一個尋常的下午，夏空推開父親工作室的門，抬頭看見櫃子頂端竟藏著一把樂器。她小心翼翼地將樂器取了下來，是一把小提琴，這是她第一次接觸到樂器。小夏空曾見過父親拉動小提琴的模樣，於是她學著父親試著拉響樂器——\n「嘶……」\n毫無疑問，是刺耳的雜音。不過她卻有種奇妙的感受，如同落入海底一般，周圍其它的聲音在遠去，斜陽下的光影模糊地流動，世界在她眼裡彷彿拉上了帷幕，等帷幕再次拉開時，一個新的世界在她眼中呈現了出來。空中流動著音符，不遠處一群人在演奏著樂曲。\n「你們是？」\n沒有人回應小女孩的問題，小女孩靠近他們，雖然看不清他們的臉，但他們演奏的樂曲卻有些耳熟。\n「這是父親常常演奏的樂曲，是我們家族創作的樂曲……」小夏空努力回想起樂曲的來歷。\n而他們似乎都看不見自己，音律環繞著女孩，她聽見了新生嬰兒墜地的啼哭，人生的歡愉與悲劇……\n「砰」——音樂隨著開門聲戛然而止，父親望向拿著小提琴的夏空有些無奈，摸摸她的頭後將小提琴收納了起來。\n「等你再長大一些，我就教你吧。」父親牽著夏空的手離開房間，即將關上門時，夏空還不忘回頭朝著小提琴揮手告別。\n夏空開始尋找這首樂曲的資料，了解得越多，她觸碰樂器後，看得就越清楚。\n她沒有把剛剛見到的一切告訴任何人，後來夏空才知道這是屬於自己的共鳴能力，透過旋律復現過去。\n不在同一個時代，人們卻能透過音樂和詩相見，這是女孩心中最偉大的奇蹟。",
+      "zh-cn": "小女孩总喜欢仰望，无论是白日晴空，还是璀璨夜空。她问过自己为什么？但贫瘠的词汇无法描述出自己面对天空的感受，她只能隐隐约约感受到未知和神秘带来的冲动……后来她不再思考为什么，因为她发现了仰望本身，就是一种不可思议的美丽。\n所以她读书时开始仰望，睡觉时开始仰望，走路时也开始仰望……\n“诶诶诶，夏空小姐，你走路时老看天花板干嘛，脚下的路可要看好啊。”碰到头的小夏空决定将仰望的频率减少下来，至少……走路时不再仰望。等到下一次抬头时，她遇见了自己热爱一生的事物。\n那是一个寻常的下午，夏空推开父亲工作室的门，抬头看见柜子顶端竟藏着一把乐器。她小心翼翼地将乐器取了下来，是一把小提琴，这是她第一次接触到乐器。小夏空曾见过父亲拉动小提琴的模样，于是她学着父亲试着拉响乐器——\n“嘶……”\n毫无疑问，是刺耳的杂音。不过她却有种奇妙的感受，如同落入海底一般，周围其它的声音在远去，斜阳下的光影模糊地流动，世界在她眼里仿佛拉上了帷幕，等帷幕再次拉开时，一个新的世界在她眼中呈现了出来，空中流动的音符，不远处一群人在演奏着乐曲。\n“你们是？”\n没有人回应小女孩的问题，小女孩靠近他们，虽然看不清他们的脸，但他们演奏的乐曲却有些耳熟。\n“这是父亲常常演奏的乐曲，是我们家族创作的乐曲……”小夏空努力回想起乐曲的来历。\n而他们似乎都看不见自己，音律环绕着女孩，她听见了新生婴儿坠地的啼哭，人生的欢愉与悲剧……\n“砰”——音乐随着开门声戛然而止，父亲望向拿着小提琴的夏空有些无奈，摸摸她的头后将小提琴收纳了起来。\n“等你再长大一些，我就教你吧。”父亲牵着夏空的手离开房间，即将关上门时，夏空还不忘回头朝着小提琴挥手告别。\n夏空开始寻找这首乐曲的资料，了解得越多，她触碰乐器后，看得就越清楚。\n她没有把刚刚见到的一切告诉任何人，后来夏空才知道这是属于自己的共鸣能力，通过旋律复现过去。\n不在同一个时代，人们却能通过音乐和诗相见，这是女孩心中最伟大的奇迹。",
+      "ja": "女の子は、空を見上げるのが好きだった。晴れ渡った昼の空も、星屑が煌めく夜の空も。じゃあ、どうして好きなのだろう……そう自分に聞くこともあったけれど、幼い彼女の乏しい語彙では、うまく言葉にできない。ただ漠然と、未知なるものへの衝動を感じ……やがて彼女は、理由を考えることをやめた。見上げること自体が、言葉にできないほど美しい行為だと気づいたからだ。\nそれから彼女は、本を読む時も、寝る時も、そして道を歩く時でさえ、空を見上げるようになった……\n「あ、あの、シャコンヌお嬢さま、歩く時に天井ばかり見ていたら危ないですよ。足元にも気を付けてくださいね」頭をぶつけてしまったシャコンヌは、見上げる頻度を減らすことを決めた。少なくとも……歩いている時は、もう見上げないと。そして次に顔を上げた時、彼女は生涯愛するものに出会うことになる。\nそれは、あるありふれた午後のこと。シャコンヌが父親の工房のドアを開けると、棚の上に楽器が置かれていた。そっと手に取ってみると、それは小さなバイオリンだった。これが彼女と楽器の出会い。シャコンヌは、以前父親がバイオリンを弾く姿を見よう見まねで音を出してみた——\n「ギィ…」\n当然のことながら、耳障りな雑音だった。しかし彼女は、奇妙な感覚を覚えた。まるで海底に沈んでいくように、周りの音が遠ざかっていく。夕陽の光と影がぼんやりと揺らめき、世界は彼女の前で幕を下ろしたかのようだった。そして幕が再び上がると、目の前には新しい世界が広がっていた。そこには宙を舞う音符と、遠くで演奏する人々の姿があった。\n「あなたたちは、誰？」\n少女の問いかけに、誰も答えない。少女は彼らに近づいた。顔は見えないけれど、彼らが奏でる音楽に、どこか聞き覚えがあった。\n「これは、お父さんがよく弾いていた曲。ファミリーが作った曲……」シャコンヌは、曲のことを懸命に思い出す。\nしかし、彼らにはまるで彼女の姿が見えていないかのようだ。メロディーが少女を取り囲む。生まれたばかりの赤ん坊の泣き声や、人生の歓びと哀しみのメロディーが……\n「バンッ」とドアが開く音と共に、音楽は突然途絶えた。父親は、バイオリンを手にしたシャコンヌを見て、少し困ったように笑いながら、彼女の頭を撫でてバイオリンを元の場所に戻した。\n「もう少し大きくなったら、教えてあげるよ」と、父親はシャコンヌの手を引いて部屋を出た。ドアを閉める直前、シャコンヌはバイオリンに向かって、名残惜しそうに手を振った。\nシャコンヌは、あそこで聞いた曲について調べ始めた。調べれば調べるほど、楽器に触れた時に見える光景が、はっきりとしてくる。\n彼女は、先ほど見た光景のことを誰にも話さなかった。後にシャコンヌは、これが自分自身の共鳴能力であり、メロディーを通して過去を再現できるのだと知る。\n異なる時代を生きる人々は音楽と詩を通して出会える。それが、女の子にとって、この上なく偉大な奇跡だった。",
+      "ko": "맑은 하늘이든 눈부신 별이 가득한 밤하늘이든 소녀는 늘 올려다보기를 좋아했다. 왜 좋아하는지 스스로 물어봤지만 하늘을 마주할 때의 감정을 몇몇 단어만으론 표현할 수 없었고, 그저 미지와 신비가 가져다 주는 충동만이 어렴풋이 느껴졌다... 결국 그녀는 그 답을 찾지 않기로 했다. 왜냐하면 올려다보는 것 그 자체가 상상할 수 없는 아름다움이기 때문이다.\n그래서 그녀는 책 읽을 때도 올려다보고, 잠잘 때도 올려다보며 심지어 걸을 때도 올려다보았다...\n「아이고, 샤콘 아가씨. 길을 걸을 땐 발밑의 길을 봐야죠, 왜 천장을 올려다보는 거예요?」 머리를 부딪친 어린 샤콘은 올려다보는 횟수를 줄이기로 하였다. 적어도... 길을 걸을 때는 올려다보지 않으려 했다. 다음으로 고개를 들어 올려다볼 때, 그녀는 평생 사랑할 것을 만나게 됐다.\n평범한 오후였다. 샤콘은 아버지의 작업실 문을 열고 수납장 위에 숨은 악기 하나를 발견하였다. 그녀는 악기를 조심스럽게 내려놨는데, 작은 바이올린이었고 처음으로 접한 악기였다. 샤콘은 연주하던 아버지의 모습이 생각나 따라 연주를 해봤지만,\n「음...」\n역시나 귀를 찌르는 잡음만 울렸다. 하지만 마치 바다 밑으로 가라앉은 것처럼 신기한 느낌이 들었다. 주위의 소리가 점점 멀어지고 석양 아래의 빛과 그림자가 모호하게 흐르며 세계가 막을 올리는 것 같았다. 그 막이 다시 열릴 때, 새로운 세계가 나타났다. 음표가 공중에서 떠다니고 멀리서 여러 사람들이 곡을 연주하고 있다.\n「너희들은 누구야?」\n누구도 소녀의 물음에 답하지 않자, 소녀는 가까이 다가갔다. 비록 그들의 얼굴은 잘 보이지 않았지만, 연주하고 있는 곡이 왠지 익숙했다.\n「이건 아버지가 연주하던 곡이잖아, 우리 가문이 만든 곡이고...」 어린 샤콘은 곡의 출처를 열심히 생각해냈다.\n그러나 그 사람들은 모두 어린 샤콘을 볼 수 없는 것 같았다. 음률이 소녀를 둘러싸자 갓 태여난 아기의 울음소리와 인생의 유쾌와 비극이 들려왔다...\n「펑」—— 음악은 문이 열리는 소리와 함께 뚝 그쳤다. 아버지는 바이올린을 든 샤콘을 보고 한숨을 내쉬며 머리를 쓰다듬으며 바이올린을 가져갔다.\n「네가 좀 더 크면 내가 가르쳐 주마」 아버지가 샤콘의 손을 잡고 방에서 나가며 문을 닫으려 할 때, 샤콘은 잊지 않고 고개를 돌려 바이올린을 향해 손을 흔들며 작별 인사를 했다.\n샤콘은 이 곡의 자료를 찾기 시작했고 알면 알수록 악기를 다룰 때 보이는 것도 많아졌다. 그녀는 방금 본 것을 아무에게도 알리지 않았다. 나중에 샤콘은 멜로디를 통해 과거를 재현하는 것이 자신만의 공명 어빌리티라는 것을 알게 됐다.\n음악과 시를 통해 다른 시대 사람을 만날 수 있다는 건 소녀에게 있어서 가장 위대한 기적이었다"
+     }
+    },
+    {
+     "id": 140702,
+     "title": {
+      "en": "Poems and the World",
+      "zh-tw": "詩與世界",
+      "zh-cn": "诗与世界",
+      "ja": "詩と世界",
+      "ko": "시와 세상"
+     },
+     "text": {
+      "en": "With a quill in hand, the young girl leaned on her desk, feeling the nib's metallic cold against her fingertips as her thoughts withered away in the barren deserts of inspiration.\n\nOutside her window were busy crowds, birds, the wind, and Acolytes in prayer... In Ciaccona's eyes, they were scenes that could be transformed into words and punctuations, yet they refused to string together into sentences. The words were hollow and lifeless when placed side by side. That was... far from poetry.\n\n\"Lady Ciaccona. May I trouble you for a moment?\" A maid knocked on the door, entering the room after receiving a nod from the girl.\n\n\"I was wondering if I could ask for a favor, since you have a way with words. Could you help me write a letter? It's for my family.\"\n\nCiaccona motioned for the maid to sit down and began to write on a blank sheet of paper: \"Dear...\"\n\nWhen the maid received a return letter from home, she shared it with Ciaccona. Together, they began to write a second letter...\n\nWhat poured forth were heartfelt snippets of the maid's life and thoughts. Ciaccona smiled with the maid's joy and wept with her sorrow.\n\nWord of Ciaccona's prowess spread, and more people came to her to write letters. She grew to understand each person's intents more deeply. For those seeking to send a letter to the sailor at sea, her quill carried the salty taste of the sea. For those seeking to send a letter to the father working in wheat fields, her ink bore the scent of wheat. She kept everyone's stories a secret, of course.\n\nBefore she knew it, she discovered the words in her letters were becoming more like poetry, forming a soul.\n\nShe picked up her quill and glanced out the window once again, but the scenery remained stubbornly unchanged, and the piece of paper before her remained blank. A knock sounded at the door, likely someone with another letter request. As the girl got up to answer, the voice of the visitor blended with the sound of the creaking floor, and at that moment, she understood what had been holding her back for so long. Before she could write, she needed to first listen.\n\n\"Coming! Who would you like to write to today?\"\n\nCiaccona smoothed out the creases on the paper as the wind carried the prayers from the Cathedral of Mercury into the room. She continued to be moved by the joys and sorrows of countless stories, all the while searching for the romance and soul within their verses.",
+      "zh-tw": "少女握著羽毛筆趴在桌上，指尖摩挲筆桿時只能感受到金屬筆尖的涼意，而思緒卻乾涸在了靈感的荒漠中。\n少女將頭探向窗外，熙攘的人群、飛鳥、風、禱告的教士……在夏空眼裡，這一幅幅畫面能變作獨立的文字和標點，但無法串聯成一個句子，文字緊靠在一起空洞無味，這離詩……差遠了。\n「夏空小姐，能打擾一下你嗎？」女僕敲了敲門，得到少女的回應後，走了進來。\n「我有件事想請小姐幫忙，我知道小姐你的文筆很好，能不能請你幫我捎一封信，是寫給我家人的……」\n夏空讓女僕坐下，在白紙的第一行寫下：致以……\n女僕收到了家裡的回信，與少女一同分享，她們開始寫下第二封信件……\n女僕真摯地訴說著生活與自己的思緒，講到高興處時少女也跟著高興，講到悲傷時少女也跟著難過。\n因為夏空出色的文筆，越來越多的人來找她寫信，她也越來越了解寫信者。有人要寫給遠航的水手，夏空的筆尖便沾上了海鹽的味道；有人要寫給麥田裡的父親，墨水便混入了麥香。當然，她會為所有人的故事保密。\n不知不覺間，她發現信中的文字越來越像詩，詩的靈魂正在慢慢被補全。\n她拿起筆再次望向窗外，還是一成不變的風景，白紙上寫不出一個字來。敲門聲再次響起，應該又是新的信件委託人，少女向門走去，委託人的聲音、木板發出的嘎吱聲交錯在一起，她突然明白了自己一直以來的瓶頸——在寫下文字之前，還需要真摯地傾聽。\n「來了，今天的信您想要寫給誰？」\n夏空撫平信箋的褶皺，風吹來水星天大教堂的祈禱聲，她繼續在千萬個故事裡與故事的主人一同感動，歡笑，也繼續在故事裡尋找浪漫富有靈魂的詩句。",
+      "zh-cn": "少女握着羽毛笔趴在桌上，指尖摩挲笔杆时只能感受到金属笔尖的凉意，而思绪却干涸在了灵感的荒漠中。\n少女将头探向窗外，熙攘的人群、飞鸟、风、祷告的教士……在夏空眼里，这一幅幅画面能变作独立的文字和标点，但无法串联成一个句子，文字紧挨在一起空洞无味，这离诗……差远了。\n“夏空小姐，能打扰一下你吗？”女仆敲了敲门，得到少女的回应后，走了进来。\n“我有件事想请小姐帮忙，我知道小姐你的文笔很好，能不能请你帮我捎一封信，是写给我家人的……”\n夏空让女仆坐下，在白纸的第一行写下：致以……\n女仆收到了家里的回信，与少女一同分享，她们开始写下第二封信件……\n女仆真挚地诉说着生活与自己的思绪，讲到高兴处时少女也跟着高兴，讲到悲伤时少女也跟着难过。\n因为夏空出色的文笔，越来越多的人来找她写信，她也越来越了解写信者。有人要写给远航的水手，夏空的笔尖便沾上了海盐的味道；有人要写给麦田里的父亲，墨水便混入了麦香。当然，她会为所有人的故事保密。\n不知不觉间，她发现信中的文字越来越像诗，诗的灵魂正在慢慢被补全。\n她拿起笔再次望向窗外，还是一成不变的风景，白纸上写不出一个字来。敲门声再次响起，应该又是新的信件委托人，少女向门走去，委托人的声音、木板发出的嘎吱声交错在一起，她突然明白了自己一直以来的瓶颈——在写下文字之前，还需要真挚地倾听。\n“来了，今天的信您想要写给谁？”\n夏空抚平信笺的褶皱，风吹来水星天大教堂的祈祷声，她继续在千万个故事里与故事的主人一同感动，欢笑，也继续在故事里寻找浪漫富有灵魂的诗句。",
+      "ja": "少女は羽根ペンを握りしめ、机に突っ伏していた。指先で胴軸を撫でても、伝わってくるのは金属製の筆先の冷たさばかり。インスピレーションは、干からびた砂漠のようにちっとも湧いてこない。\n窓の外に目をやってみる。行き交う人々、飛び交う鳥、風と共に祈りを捧げている侍祭……シャコンヌの目にはその一つ一つの光景が、言葉や記号として映っている。しかし、それらを繋ぎ合わせることができない。虚ろで味気ないただの文字列。そんなもの、詩とは呼べない。\n「シャコンヌお嬢様、少しよろしいでしょうか？」ノックをしたメイドが、少女の返事を待ってから部屋に入ってきた。\n「お嬢様は文章がお上手ですから、手紙を代筆していただけないでしょうか。家族に宛てた手紙なのですが…」\nシャコンヌはメイドを座らせ、紙の一行目に書き出す「拝啓……」\nメイドは家族からの返書を受け取り、少女と喜びを分かち合った。そして、二通目の手紙を書き始める……\nメイドは、少女に日々の暮らしに感じた想いを打ち明けた。嬉しいことも、悲しいことも。\nそして、シャコンヌが優れた文章力を持つ噂が広がり、彼女に手紙の代筆を依頼する人は増えていった。彼女は依頼人たちのことを、より深く理解するようになっていく。ある人が遠洋航海に出ている船乗りへの手紙を頼んだ時、シャコンヌの筆先は潮風の香りを纏った。またある人が、麦畑で働く父親への手紙を頼んだ時、シャコンヌのインクからは、麦の香りがした。もちろん、それらの物語はすべて彼女だけの秘密である。\n彼女が書いた文章が、次第に詩に近づいていく。彼女の文字には、詩の魂がゆっくりと宿っていくのだった。\n彼女は羽根ペンを手に取りながら、再び窓の外を見た。いつもと変わらない風景。いつもと変わらない、空白の紙。再びノックの音が響く。きっと、新しい依頼人だろう。少女はドアへと向かった。依頼人の声と、床板の軋む音が重なり合う。その時、彼女はスランプの解決策に気づいた——いい文章を書くためには、まずは真摯に耳を傾けることが必要だと。\n「やあ、今日は誰への手紙だい？」\nシャコンヌは手紙の折り目をそっと撫でた。風が、マーキュリー礼拝堂の祈りの声を運んでくる。彼女はこれからも、幾千もの物語の中で、主人公たちと共に感情を分かち合いながら、物語の中からロマン溢れる詩の欠片を探し続けるのだろう。",
+      "ko": "깃털 펜을 잡고 책상 위에 엎드린 소녀의 감정은 영감이란 사막에서 메마른지 오래였다. 느낄 수 있는 건 오직 손끝과 펜대가 서로 접촉할 때 전해오는 금속 펜촉의 차가움뿐이었다.\n소녀는 창밖으로 머리를 내밀었다. 북적이는 사람들, 새들, 바람, 기도하는 성직자자... 샤콘의 눈에는, 이 하나하나의 장면들이 독립된 문자와 부호로 변할 순 있지만 문장으로 만들어지진 못했다. 글자를 함께 나열해도 무미건조한 게, 시라고 하긴 부족했다.\n「샤콘 아가씨, 잠시 실례해도 될까요?」 하녀는 문을 두드리고 소녀의 응답을 받은 후 들어왔다.\n「아가씨께 부탁드리고 싶은 일이 있는데요. 아가씨는 글솜씨가 좋으시니까, 저 대신 저희 가족에게 편지를 써주실 수 있나요?」\n샤콘은 하녀를 앉혀두고 편지지에 글을 쓰기 시작했다. 사랑하는...\n하녀는 가족의 회신을 받고 소녀에게 다시 보여줬고, 소녀는 두 번째 편지를 쓰기 시작했다...\n하녀는 자신의 생활과 생각들을 진지하게 이야기했다. 기쁜 얘기를 하면 소녀도 같이 기뻐하고, 슬픈 얘기를 하면 소녀도 같이 슬퍼했다.\n샤콘의 뛰어난 글솜씨 때문에, 갈수록 많은 사람들이 그녀를 찾아와 편지를 부탁했다. 그녀도 편지를 부탁하는 사람에 대해 점점 더 깊게 이해할 수 있었다. 먼 곳에서 항해 중인 선원에게 보내는 편지를 써줄 때엔 샤콘은 필촉에 바닷소금의 냄새를 묻혔고, 보리밭에 있는 아버지에게 보내는 편지를 써줄 때엔 먹물에 보리향을 섞었다. 물론 그들의 이야기는 전부 비밀로 했다.\n어느새 편지의 글자가 점점 시로 변하고, 시의 영혼도 점차 채워져갔다.\n그녀는 펜을 들고 다시 창밖을 바라보았다. 풍경은 늘 한결같았고 한 글자도 쓰지 못했다. 또 노크 소리가 들렸다. 아마도 새로운 의뢰인인 것 같다. 소녀는 문을 향해 걸어갔다. 의뢰인의 목소리와 나무판의 삐걱거리는 소리가 함께 어우러지자 소녀는 문득 깨달았다. 그래, 글을 쓰기 전에 더 진지하게 경청하자.\n「그럼, 오늘의 편지는 누구에게 전하고 싶은 거야?」\n샤콘은 구겨진 편지지를 폈다. 머큐리 성당의 기도 소리가 바람을 타고 들려왔다. 그녀는 수천 개의 이야기 속에서 이야기의 주인과 함께 감동하고 웃을 것이며, 또 그 속에서 낭만적이며 영혼을 담은 시구를 찾을 것이다"
+     }
+    },
+    {
+     "id": 140703,
+     "title": {
+      "en": "Fate and the Door",
+      "zh-tw": "命運與門",
+      "zh-cn": "命运与门",
+      "ja": "運命と扉",
+      "ko": "운명과 문"
+     },
+     "text": {
+      "en": "The young girl stood anxiously before the door. Still, she stood on tiptoes and slid the key into the lock.\n\nWith her father and the rest of the family preoccupied with choir rehearsals, and no one around to keep an eye on her, Ciaccona knew this was her only chance at opening this door.\n\nThe door slowly creaked open, revealing nothing but darkness inside. Ciaccona braced against the wall and felt her way to the light switch.\n\nHer father had forbidden anyone from entering this room. He told her it was his abandoned study, one he never had the time to clean out. He warned that the floorboards were so rotten they might break underfoot. But this wasn't enough to deter young Ciaccona's curiosity. Just as she had read in a poetry book: \"Do not go gentle into that good night. Rage, rage against the dying of the light...\"\n\nThe lights flickered on, lighting up the room. Immediately, Ciaccona knew her father had lied. It was indeed a study, but it was immaculate.\n\nBookshelves towered along the walls and various instruments slept in corners. It was a paradise for a girl with so much love for poetry and music.\n\nShe gently touched the instruments, waking them from their long slumber, and began to skip and sing. Right, then left... until she collided with a bookshelf. A book fell at her feet, and Ciaccona opened the first page.\n\n\"This anthology is attributed to the Golden Anthem. May these poems bring a glimmer of hope for those strayed from their destined paths...\"\n\nCiaccona repeated the preface, captivated by the words. She quietly sat down, turning page after page, and as she did, her own destiny began to turn as well...",
+      "zh-tw": "少女站在門前，內心有些忐忑，但還是墊著腳將鑰匙插進了鎖孔裡。\n夏空知道這是唯一打開這道門的機會，因為父親和家裡其他人都在為唱詩班的合唱做準備，今天沒有人會顧及到自己。\n門緩緩地被推動了，門縫的世界一片漆黑，夏空扶著牆壁努力摸著開關。\n父親不讓任何人接近這間屋子，他說那是自己廢棄的書房，一直沒有時間清理便擱置在了這裡，說不定屋子的地板早已被腐蝕，一踩便會斷裂。但小夏空那與生俱來的好奇遠不會被一塊地板阻擋，就像她曾閱讀的一本詩集裡所說——「不要溫和地走進那良夜，該怒斥、怒斥那光明的消散……」\n燈，被點亮了，光明回到了屋子內，夏空知道父親是在說謊，這的確是一間書房，但一切都被打理得乾乾淨淨。\n龐大的書架、沉睡在角落裡的各類樂器，這裡對熱愛詩和音樂的女孩來說，簡直就是樂土。\n她輕輕撥動著樂器，將它們喚醒，在房間內奔跑而歌，向左，向右…直至她撞到書架，一本書落在她眼前，夏空打開了第一頁。\n「此詩集由「黃金之歌」所著，願此詩能予以命運迷途之人一些微光……」\n夏空重複著卷首語，似乎被其中的文字吸引，安靜地坐了下來，手中的書翻過一頁又一頁，而她的命運也隨之轉動起來……",
+      "zh-cn": "少女站在门前，内心有些忐忑，但还是垫着脚将钥匙插进了锁孔里。\n夏空知道这是唯一打开这道门的机会，因为父亲和家里其他人都在为唱诗班的合唱做准备，今天没有人会顾及到自己。\n门缓缓地被推动了，门缝的世界一片漆黑，夏空扶着墙壁努力摸着开关。\n父亲不让任何人接近这间屋子，他说那是自己废弃的书房，一直没有时间清理便搁置在了这里，说不定屋子的地板早已被腐蚀，一踩便会断裂。但小夏空那与生俱来的好奇远不会被一块地板阻挡，就像她曾阅读的一本诗集里所说——“不要温和地走进那良夜，该怒斥、怒斥那光明的消散……”\n灯，被点亮了，光明回到了屋子内，夏空知道父亲是在说谎，这的确是一间书房，但一切都被打理得干干净净。\n庞大的书架、沉睡在角落里的各类乐器，这里对热爱诗和音乐的女孩来说，简直就是乐土。\n她轻轻拨动着乐器，将它们唤醒，在房间内奔跑而歌，向左，向右…直至她撞到书架，一本书落在她眼前，夏空打开了第一页。\n“此诗集由「黄金之歌」所著，愿此诗能予以命运迷途之人一些微光……”\n夏空重复着卷首语，似乎被其中的文字吸引，安静地坐了下来，手中的书翻过一页又一页，而她的命运也随之转动起来……",
+      "ja": "少女は少し不安を感じながらも、つま先立ちをして鍵を差し込んだ。\nこれがこの扉を開ける唯一の機会だ。今日は父も他の家族も皆、聖歌隊の合唱の準備で忙しく、誰も自分に構ってなどいられない。\n扉がゆっくりと押し開かれる。隙間から見える空間は真っ暗で、シャコンヌは壁に手をつきながら、懸命にスイッチを探した。\n父はこの部屋に誰も近づけさせない。ここは使わなくなった書斎で、片付ける暇もないためずっと放置しているのだと言う。床板は腐りきっていて、踏んだら穴が開くかもしれない、と。しかし、彼女の生まれ持った好奇心は、床板一枚ごときで抑えつけられるものではない。かつて読んだ詩の一節にあるようにやるのだ——「穏やかな夜に身を任せるな。暮れゆく日に燃え上がり、怒るべきだ」と。\n父の嘘が部屋と共に明らかにされた。ここは確かに書斎だが、全てがきちんと整理整頓されている。\n巨大な本棚に、片隅で眠る様々な楽器たち。詩と音楽を愛する少女にとって、ここはまさに楽園だった。\n彼女はそっと眠っていた楽器を爪弾き、部屋の中を駆け回りながら歌う。そして、興奮し過ぎてしまったのか本棚にぶつかると、彼女の前に一冊の本が落ちてきた。シャコンヌは、その本の最初のページを開いた。\n「この詩集は“黄金の歌”によって書かれた。運命に迷う人々に、この本が微かな光を与えんことを……」\nシャコンヌは巻頭言を繰り返しながら、その言葉に惹きつけられたかのように、静かに座り込んだ。本のページが次々とめくられていくと同時に、彼女の運命もまた、動き出したのだ……",
+      "ko": "문 앞에 선 소녀는 조마조마한 마음으로 까치발을 하며 열쇠를 구멍에 밀어 넣었다.\n샤콘은 아버지와 가문의 다른 사람들이 모두 찬송반의 합창 준비를 하기 위해 자리를 비운 이때만이 이 문을 열 수 있는 유일한 기회인 걸 알고 있었다.\n천천히 문이 열렸다. 문틈 사이의 세계는 캄캄했다. 샤콘은 벽에 기대어 조명의 스위치를 찾으려 애썼다.\n아버지는 누구도 이 방에 접근하지 못하게 하였다. 이 방은 자신이 폐기한 서재라며, 줄곧 청소할 시간이 없어서 방치해 두었기 때문에 방안의 마루가 부식되어 밟으면 끊어질 수도 있다고 하였다. 하지만 샤콘이 읽었던 시집에 있는, 「어두운 밤을 쉬이 받아들이지 마세요. 꺼져가는 빛을 향해 분노하고, 또 분노하세요.」란 문장처럼, 어린 샤콘의 타고난 호기심은 결코 부식된 마루 따위에 사라지지 않았다.\n조명이 켜지자 방 안이 밝은 빛으로 가득 찼다. 이곳은 서재가 맞았지만, 모든 것이 말끔히 정리되어 있었다. 아버지의 말은 거짓이었다.\n거대한 책장과 구석에서 놓인 각종 악기들... 이곳은 시와 음악을 좋아하는 소녀에게는 더없는 낙원이었다.\n그녀는 깊게 잠든 악기들을 연주해 깨우고선, 방 안을 달리며 노래하였다. 왼쪽으로, 오른쪽으로... 그러다 결국 책장에 부딪쳤고 한 권의 책이 그녀의 눈앞에 떨어졌다. 샤콘은 첫 페이지를 열었다.\n「이 시집은 「황금의 노래」가 작성했으며, 이 시가 운명 속에서 헤매는 자에게 한줄기의 희미한 빛을 주길 바랍니다...」\n샤콘은 머리말을 계속 반복하며, 마치 그 속의 문장에 홀린 듯 책을 읽었다. 그렇게 그녀의 운명도 따라 움직이기 시작했다"
+     }
+    },
+    {
+     "id": 140704,
+     "title": {
+      "en": "For the Stories, She Shall Sing",
+      "zh-tw": "為故事而歌",
+      "zh-cn": "为故事而歌",
+      "ja": "物語のための歌",
+      "ko": "이야기를 위한 노래"
+     },
+     "text": {
+      "en": "\"The knight, clad in battered armor, stumbles toward his homeland. Step by step, he leaves behind one footprint of determination after the other along the path ordained by the Divinity. What is destiny? The knight did not know. In this very moment, if the Divinity were to grant him a blessing, he would have but one wish—To return home a hero, and live the simple life he once knew...\"\n\nCiaccona's narration ended as the music faded. Applause erupted around her like sparks leaping from a bonfire.\n\n\"Ciaccona, are you going somewhere else tomorrow?\" The children gathered around her, eager for more stories.\n\nCiaccona had grown into a wandering bard, planting the seeds of poetry and music wherever her journey took her.\n\nThe fair winds guided the shepherds home, while the rolling clouds carried their thoughts across distant lands. The gentle rain, veiling tears, awaited the dawn.\n\nThe knight, with courage unyielding, charged toward the river's edge. The loaves of bread, heavy with parting, bore the family's silent sorrow.\n\nThe birds in the sky were the souls of Rinascita, striving, wings spread boldly even through the storm.\n\nCiaccona sang of tales far and wide but never once spoke of her own. When asked about her past and why she became a bard, she would always smile and reply, \"Let the past stay where it belongs.\"\n\nWhen the time comes for Ciaccona to finally unveil her past, the stories hidden behind her family name may become the most heart-wrenching chapters of her life.",
+      "zh-tw": "「那位騎士披著破敗的盔甲，跌跌撞撞地朝著故鄉的方向前進，一步一步……他在這條被神明裁定好的宿命之路留下一個又一個堅韌的腳印，命運是什麼，騎士並不知道。如果神明此時降下恩賜，那騎士他也許只有一個心願——榮歸故里，做回以前那個普通的自己……」\n夏空的敘述隨著樂聲的消失也停了下來，周圍的掌聲如篝火裡的點點火星爆炸開來。\n「夏空姐姐，明天你又要去其它地方了嗎？」小孩子們圍在夏空身邊，希望還能聽聽更多的故事。\n長大後的夏空成為了四方旅行的吟遊詩人，將詩和音樂的種子播種在旅途中的每一處。\n風，是牧羊人歸途的風；雲，是思緒托予遠方的雲；雨，是遮蓋淚水迎接明日朝陽的雨。\n騎士，是向水畔無畏衝鋒的勇氣；麵包，是離別時家人送予騎士的不捨。\n飛鳥，飛鳥意味著黎那汐塔這片大地上努力生活的每一個人，即使在風暴之中，也勇敢地向高天振翅而飛。\n她一路傳唱，但卻從未提及過自己的故事，曾有人問及她的過去，為什麼會變成了吟遊詩人，她總是笑著說：「過去的事就讓它一直停留在過去吧。」\n等到夏空決定揭開過往，那些隱藏在家族姓氏背後的故事，或許會成為她一生中最動人心弦的篇章。",
+      "zh-cn": "“那位骑士披着破败的盔甲，跌跌撞撞地朝着故乡的方向前进，一步一步……他在这条被神明裁定好的宿命之路留下一个又一个坚韧的脚印，命运是什么，骑士并不知道。如果神明此时降下恩赐，那骑士他也许只有一个心愿——荣归故里，做回以前那个普通的自己……”\n夏空的叙述随着乐声的消失也停了下来，周围的掌声如篝火里的点点火星爆炸开来。\n“夏空姐姐，明天你又要去其它地方了吗？”小孩子们围在夏空身边，希望还能听听更多的故事。\n长大后的夏空成为了四方旅行的吟游诗人，将诗和音乐的种子播种在旅途中的每一处。\n风，是牧羊人归途的风；云，是思绪托予远方的云；雨，是遮盖泪水迎接明日朝阳的雨。\n骑士，是向水畔无畏冲锋的勇气；面包，是离别时家人送予骑士的不舍。\n飞鸟，飞鸟意味着黎那汐塔这片大地上努力生活的每一个人，即使在风暴之中，也勇敢地向高天振翅而飞。\n她一路传唱，但却从未提及过自己的故事，曾有人问及她的过去，为什么会变成了吟游诗人，她总是笑着说：“过去的事就让它一直停留在过去吧。”\n等到夏空决定揭开过往，那些隐藏在家族姓氏背后的故事，或许会成为她一生中最动人心弦的篇章。",
+      "ja": "「騎士はぼろぼろの鎧を身にまとい、よろめきながら故郷へと向かっていた。一歩、また一歩……神々によって定められた宿命の道に、彼は一つ、また一つ、不屈の足跡を残していく。運命とは何か、騎士にはわからない。もし今、神が恩寵を授けてくれるというのなら、騎士の願いはただ一つ——故郷に帰り、かつての平凡な自分に戻るのだと……」\nシャコンヌの語りは、音楽の終わりと共に静かに幕を下ろした。周囲からは焚き火の中の火の粉が弾けるように、拍手が沸き起こる。\n「シャコンヌお姉ちゃん、明日また行っちゃうの？」子供たちはシャコンヌの周りに集まり、もっとたくさんの物語を聞きたいとせがんだ。\n大きくなったシャコンヌは各地を旅する吟遊詩人となり、詩と音楽の種を旅路の至る所に蒔いていた。\n風は羊飼いが家路を辿る時の気分。雲はまだ見ぬ遠方へ託す想い。雨は涙を洗い流し、朝日を迎えるための祈り。\n騎士は、ヘイヴンに向かって恐れを知らずに突進する勇気。パンは、別れの際に家族が騎士に持たせる、名残惜しさ。\nそして、飛ぶ鳥はリナシータの大地で懸命に生きる一人一人。たとえ嵐の中にあっても、勇気を持って高みへと羽ばたくのだ。\n彼女が旅の途中で歌うことをやめたことは一度もないが、自身については語ろうとしなかった。彼女の過去について、なぜ吟遊詩人になったのかと尋ねる者もいたが、彼女はいつも笑顔でこう答えた。「過ぎたことは、記憶の彼方に置いておこう」\nいつかシャコンヌが過去を紐解く決意をした時、ファミリーの名に隠された物語は、彼女の人生の中で最も心を動かせる一節となるのかもしれない。",
+      "ko": "「그 기사는 낡은 갑옷을 걸치고 비틀거리며 고향이 있는 방향으로 한걸음 한걸음 전진했다. 그는 신이 정해준 숙명의 길에서 한걸음 한걸음 강인한 발자국을 남겼다. 기사는 운명이 무엇인지 모른다. 만약 신이 지금 이 순간에 은혜를 베푼다면 기사의 소원은 오직 하나일 것이다. 금의환향하여 다시 평범한 자신이 되는 것...」\n샤콘의 설명은 곡이 사라지면서 함께 멈췄다. 사람들의 박수 소리가 모닥불의 불꽃처럼 터져 나왔다.\n「샤콘 언니, 내일은 또 다른 곳으로 가는 거야?」 아이들은 더 많은 이야기를 듣기 위해 샤콘의 주위를 둘러쌌다.\n성장한 샤콘은 곳곳을 여행하는 음유시인이 되어 시와 음악의 씨앗을 여행길 곳곳에 뿌렸다.\n바람은 양치기가 돌아올 시의 바람이고, 구름은 그리움을 멀리 보내는 구름이며, 비는 눈물을 가리고 내일의 태양을 맞이하는 비다.\n기사는 물가를 향한 거침없는 돌격의 용기이고, 빵은 가족들이 기사와 이별하며 건네는 아쉬움이다.\n나는 새, 하늘을 나는 새는 리나시타란 땅에서 열심히 살아가는 모든 사람을 뜻하며, 폭풍 속에서도 날개를 펴고 하늘로 용감히 날아오를 것이다.\n그녀는 여태껏 노래를 불러왔지만 자신의 이야기에 대해서는 한 번도 언급한 적이 없다. 왜 음유시인이 되었는가라는 누군가의 질문에 그녀는 늘 웃으며, 「지나간 일은 그냥 과거에 머물게 하자고」라고 답한다.\n샤콘이 과거를 다시 풀어낼 때엔, 가문의 성씨 뒤에 숨겨진 이야기가 그녀의 일생에서 가장 심금을 울리는 이야기가 될 것이다"
+     }
+    },
+    {
+     "id": 140705,
+     "title": {
+      "en": "For Herself, She Shall Sing",
+      "zh-tw": "為自己而歌",
+      "zh-cn": "为自己而歌",
+      "ja": "自分のための歌",
+      "ko": "자신을 위한 노래"
+     },
+     "text": {
+      "en": "\"Music itself holds no emotion. It's the heart that grants it meaning. So, dear listener, tell me. What feelings did my piece evoke in you?\"\n\nIn Egla Town, countless people may meet and part with every passing moment. As a wandering bard, Ciaccona had always been an observer of stories, witnessing their beginnings, progression, and endings...\n\nUntil one morning, when she glimpsed an outlander from afar in the morning light, she knew that a new melody was about to sound.\n\nThat was Ciaccona's first conversation with you. But to her, it may not have been the first time the two of you met.\n\nUnder the night sky ablaze with fireworks, she witnessed the masked outlander claim the Laurel, outshining the stars and sparks amid the crowd's cheers.\n\nWhat defines a hero praised in legends? Is it strength? Courage? Kindness? Or justice...?\n\nThose qualities all converged on the radiant silhouette standing before her.\n\n\"If given the opportunity, I'd like to write a poem for you, Laureate.\"\n\nThe gentle breeze of Whisperwind Haven silently rides along the tides, passing over windmills and chimneys, then sweeping across the wilderness until it reaches a red-haired girl with antlers. She plays her lute among dancing birds, and the lingering wind soon carries her song to distant places.\n\n\"In her world, poetry and music each hold equal sway...\"\n\nAs the girl with antlers watches you and Carlotta emerge from the wind, something tells her she too might soon be swept into a story.\n\nBards have always remained in the shadows as observers of another's legend. But stepping out from the pages, Ciaccona finds herself drawn into a story. There is both excitement and a hint of unease.\n\nThis time. For herself, she shall sing.",
+      "zh-tw": "「音律本沒有情緒，是人的心賦予了它們的意義，這位聽眾，你覺得剛才的曲子中，有什麼樣的感情呢？」\n也許埃格拉鎮每時每刻都有不同的人在相遇、離別，作為吟遊詩人的夏空一直以來旁觀著故事的開始、經過、結束……\n直至她透過晨光瞥見了那遠道而來的異鄉之人，一段新的旋律即將奏響。\n這是夏空與你的第一次交談，但對她來說，見面……也許並不是第一次。\n絢麗煙火的夜空下，她曾目睹著那位異鄉之人戴著假面摘得「桂冠」，在眾人的歡呼聲中比天上的星辰、煙火更為絢爛。\n故事裡稱頌的英雄究竟是什麼樣子？力量、勇氣、善良、公正……\n而這些品質此刻都聚攏在眼前這道帶有溫度的廓影。\n「桂冠，如果有機會的話，我也想為你寫一首詩 」\n拂風水畔的風是溫柔的，它撥開水浪，無聲地渡過水岸，從風車和炊煙的頭頂吹過，沿著曠野一直向前，直至遇見一個紅髮的鹿角女孩，她手中彈奏著琉特琴，飛鳥為她而舞，而停留的風將她的歌聲帶去各處。\n「在她的世界裡，詩和音樂占了一半……」\n鹿角少女看向你和珂萊塔從風中走來，她察覺到了或許自己也將被捲入某個故事當中。\n吟遊詩人永遠站在篝火的陰影處記錄英雄傳奇，可當自己走出書頁停駐在故事中時，有興奮，也有些不安。\n她，這次將為自己而歌。",
+      "zh-cn": "“音律本没有情绪，是人的心赋予了它们的意义，这位听众，你觉得刚才的曲子中，有什么样的感情呢？”\n也许埃格拉镇每时每刻都有不同的人在相遇、离别，作为吟游诗人的夏空一直以来旁观着故事的开始、经过、结束……\n直至她透过晨光瞥见了那远道而来的异乡之人，一段新的旋律即将奏响。\n这是夏空与你的第一次交谈，但对她来说，见面……也许并不是第一次。\n绚丽烟火的夜空下，她曾目睹着那位异乡之人戴着假面摘得「桂冠」，在众人的欢呼声中比天上的星辰、烟花更为绚烂。\n故事里称颂的英雄究竟是什么样子？力量、勇气、善良、公正……\n而这些品质此刻都聚拢在眼前这道带有温度的廓影。\n“桂冠，如果有机会的话，我也想为你写一首诗 ”\n拂风水畔的风是温柔的，它拨开水浪，无声地渡过水岸，从风车和炊烟的头顶吹过，沿着旷野一直向前，直至遇见一个红发的鹿角女孩，她手中弹奏着琉特琴，飞鸟为她而舞，而停留的风将她的歌声带去各处。\n“在她的世界里，诗和音乐占了一半……”\n鹿角少女看向你和珂莱塔从风中走来，她察觉到了或许自己也将被卷入某个故事当中。\n吟游诗人永远站在篝火的阴影处记录英雄传奇，可当自己走出书页停驻在故事中时，有兴奋，也有些不安。\n她，这次将为自己而歌。",
+      "ja": "「音楽そのものに感情はなく、人の心が意味を与えてくれる。君は、今の曲を聴いてどう感じたんだい？」\nエグラの町では、おそらく一分一秒ごとに、人々が出会い、そして別れていく。吟遊詩人であるシャコンヌは、これまでずっと、物語の一部始終を、傍観者の立場で見つめてきた……\n夜明けの光の中に、遠方からの異邦人の姿を捉えるまでは。新たなメロディーが、まさに今、奏でられようとしている。\nこれが、シャコンヌとあなたとの初めての会話。しかし彼女にとっては、初めてではないのかもしれない。\n華やかな花火が夜空を彩る中、彼女は仮面をつけた異邦人が、「月桂冠」を勝ち取る姿を目の当たりにした。歓声を浴びるその姿は、星々や花火よりも、なお一層輝いていた。\n物語の中で称賛される英雄とは、一体どのような存在なのだろう？ 力、勇気、優しさ、正義……\nそして今、それらの資質全てが、目の前の温もりを持った影の中に集約されている。\n「もし機会があれば、君のためにも詩を書きたいな。『戴冠せし者』さん」\nそよ風のヘイヴンを、風が吹き抜けていく。それは水面を掠めて音も立てずに対岸へと渡り、風車とかまどから立ち上る煙を通り過ぎ、広い荒野をも越えて、やがて赤い髪と鹿の角の少女の元へ。少女はリュートを奏で、鳥たちが空に舞い上がると、風は彼女の歌声を運び去る。\n「彼女の世界の半分は、詩が占めています、残りの半分は、音楽」\n風が鹿角の少女に、あなたとカルロッタの来訪を知らせた。そして、もしかしたら自分も、何かの物語に巻き込まれることになるのかもしれない、と予感した。\n吟遊詩人は、常に焚き火の影で英雄たちの伝説を記録する。しかし、自分も本のページから抜け出し、物語の中に身を置く時、やはり高揚感と共に、一抹の不安もある。\n今度こそ、彼女は自分自身のために歌うのだ。",
+      "ko": "「음악의 선율에는 감정이 없고, 의미를 부여하는 건 인간의 마음이라고들 하지. 방금 들은 노래에서 느낀 게 있을까?」\n에글라 타운은 항상 만남과 이별로 가득 차 있으며, 음유시인인 샤콘은 늘 이야기의 시작, 과정, 결말을 방관하고 있었다...\n하지만 그녀가 아침 햇살을 넘어 먼 곳에서 온 이방인을 보는 순간, 드디어 새로운 선율이 울려 퍼졌다.\n이건 샤콘이 당신과 나눈 첫 대화였다. 하지만 그녀에겐 이번이 첫 번째 만남이... 아니었다.\n화려한 불꽃이 가득한 밤하늘 아래에, 그녀는 이방인이 가면을 쓰고 「월계관」을 쟁취한 것을 목격했었다. 많은 사람들의 외침 속에서 그 이방인은 하늘의 별과 불꽃보다 더 화려했다.\n이야기에서 칭송한 영웅은 어떤 모습일까? 힘, 용기, 올바름, 공정...\n이런 품성들이 지금 이 순간에 눈앞의 존재 곁으로 모여들고 있었다.\n「월계관을 쟁취한 자여, 기회가 된다면 너에게 시를 한 편 써주고 싶어.」\n바람 부는 물가의 부드러운 바람은 빨간 머리의 사슴뿔을 한 소녀를 만날 때까지 파도를 헤치고, 소리 없이 해안을 건너며, 풍차와 마을의 굴뚝 연기 위를 지나 광야를 따라 계속 앞으로 나아갔다. 그녀는 류트를 연주하고, 새들은 그녀를 위해 춤을 춘다. 그녀 곁에 머물던 바람은 노랫소리를 곳곳으로 데려간다.\n「그 친구의 세계는 시와 음악으로 가득해...」\n사슴뿔 소녀는 당신과 카를로타가 바람 속에서 걸어오는 것을 보고 자신도 어떤 이야기에 휘말릴지도 모른다는 것을 알아차렸다.\n음유시인은 늘 모닥불의 그림자 속에서 영웅의 전설 이야기를 기록한다. 하지만 자신이 책 속에서 걸어 나와 이야기에 머물 때면, 흥분과 불안함도 함께 찾아오게 된다.\n이번에 그녀는 자신을 위한 노래를 부를 것이다"
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 140701,
+     "title": {
+      "en": "Quill of Poetry",
+      "zh-tw": "詩之羽",
+      "zh-cn": "诗之羽",
+      "ja": "詩の羽根",
+      "ko": "시의 깃털"
+     },
+     "text": {
+      "en": "An exquisitely crafted quill that speaks through its feather. In the hands of a poet, it gives rise to endless inspiration, recounting lively tavern tales of thousand-year glaciers, the grand ruins of underground cities, and enchanted forests.\n\nWhere will the hero's legend unfold this time?",
+      "zh-tw": "一支精美的羽毛筆，以羽訴語。它在詩人的手中，生出無限靈感，訴說著酒館餐廳熱議的趣事——千年的冰川、地下城宏偉的遺跡，還有那奇幻的森林。\n那英雄的傳奇故事，這一次會發生在哪裡呢？",
+      "zh-cn": "一支精美的羽毛笔，以羽诉语。它在诗人的手中，生出无限灵感，诉说着酒馆餐厅热议的趣事——千年的冰川、地下城宏伟的遗迹，还有那奇幻的森林。\n那英雄的传奇故事，这一次会发生在哪里呢？",
+      "ja": "綺麗な形をした羽根ペン。羽をもって言葉を紡ぐ。詩人の手の中で、無限のインスピレーションを生み出し、酒場や食事場で興味深い噂話を語りかける——千年の氷河、地下都市の遺跡、そして神秘の森。\n次の英雄の伝説は、どこで生まれるのだろうか？",
+      "ko": "깃털로 이야기를 전하는 정교한 깃털 펜. 그것은 시인의 손에서 무한한 영감을 얻어, 술집과 레스토랑에서 화제가 될만한 것들을 이야기하고 있다. 천년의 빙하, 지하 성에 위치한 웅장한 유적 그리고 몽환적인 숲.\n그렇다면 영웅의 전설적인 이야기는 이번엔 어디에서 일어날까?"
+     }
+    },
+    {
+     "id": 140702,
+     "title": {
+      "en": "Miniature Instrument",
+      "zh-tw": "迷你奏音",
+      "zh-cn": "迷你奏音",
+      "ja": "ミニチュア楽器",
+      "ko": "작은 연주 소리"
+     },
+     "text": {
+      "en": "A trinket Ciaccona bought from a marketplace. She was told it was a miniature instrument capable of producing sound.\n\nShe often says that a performer's state of mind is intimately tied to the music, and that an instrument is not defined by its price. Not even if it is a tiny one...\n\nWith eyes wide open, the crowd waits for this young girl to bring forth sounds that create miracles.",
+      "zh-tw": "夏空從市集上買來的玩件，據說是一把能發聲的迷你樂器。\n她常說演奏者持有的心境與音樂息息相關，樂器無論貴賤，即使是這把迷你的小樂器……\n所有人瞪大了雙眼，期待著人群中的少女彈奏出奇跡的聲音。",
+      "zh-cn": "夏空从市集上买来的玩件，据说是一把能发声的迷你乐器。\n她常说演奏者持有的心境与音乐息息相关，乐器无论贵贱，即使是这把迷你的小乐器……\n所有人瞪大了双眼，期待着人群中的少女弹奏出奇迹的声音。",
+      "ja": "シャコンヌが市場で買ったおもちゃ。音が出る小さな楽器らしい。彼女は常々、音楽は演奏者の心持ちが決めるものであり、楽器の価格とは関係ないと言う。たとえ、この小さなミニチュア楽器であっても……聞き手は皆、目を大きく見開き、人々に囲まれる少女が奇跡の音を奏でるのを期待していた。",
+      "ko": "샤콘이 시장에서 사 온 장난감. 소리를 낼 수 있는 작은 악기라고 한다.\n그녀는 늘 연주자의 감정이 음악과 밀접한 관계가 있다고 말했다. 악기에는 귀하고 천함이 없으며, 이 작은 악기도 그렇다...\n사람들은 두 눈을 크게 뜨고 소녀가 기적의 소리를 연주하길 기대하고 있다"
+     }
+    },
+    {
+     "id": 140703,
+     "title": {
+      "en": "Musical Remembrance",
+      "zh-tw": "音樂記憶",
+      "zh-cn": "音乐记忆",
+      "ja": "ミュジカル・メモリア",
+      "ko": "음악의 기억"
+     },
+     "text": {
+      "en": "A music box of fine craftsmanship, gifted to Ciaccona by a merchant after hearing her performance. Ciaccona's melodies can be recreated at a gentle turn of the handle. This made her realize that music can exist forever in another form.",
+      "zh-tw": "工藝精美的音樂盒，是一位商人聽完夏空的演奏，作為謝禮送給她的。只需緩緩轉動機關，夏空曾演奏的樂聲便能再次復現，這讓她意識到聲音另一種永恆存在的方式。",
+      "zh-cn": "工艺精美的八音盒，是一位商人听完夏空的演奏，作为谢礼送给她的。只需缓缓转动机关，夏空曾演奏的乐声便能再次复现，这让她意识到声音另一种永恒存在的方式。",
+      "ja": "精巧な作りのオルゴール。ある商人から贈られた、シャコンヌの演奏への謝礼品。ゆっくりとハンドルを回せば、シャコンヌのかつての演奏が再び蘇る。彼女はそれに、音を永遠に存在させる、もう一つの方法があると思い知らされた。",
+      "ko": "정교한 오르골, 한 상인이 샤콘의 연주를 듣고 답례로 준 것이다. 오르골의 손잡이를 천천히 돌리기만 하면 샤콘이 연주했던 음악이 다시 재현된다. 덕분에 샤콘은 소리를 영원히 존재하게 만드는 또 다른 방식을 알게 되었다"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 140701,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "You must be exhausted from your long journey. Well, time to sit down, take a break, and enjoy some poetry and music. What do you have in mind today? A heroic epic, or a simple jolly tale of rural life?",
+      "zh-tw": "長途跋涉後也累了吧？那就坐下來好好休息一下吧。今天你想聽怎樣的詩和音樂？是那英雄的史詩，還是那鄉間充滿著笑語的平凡生活。",
+      "zh-cn": "长途跋涉后也累了吧？那就坐下来好好休息一下吧。今天你想听怎样的诗和音乐？是那英雄的史诗，还是那乡间充满着笑语的平凡生活。",
+      "ja": "長旅で疲れたのかい？それなら、座ってゆっくり休もう。今日はどんな詩や音楽がお望みかな？英雄の叙事詩？それとも、笑いに満ちた平凡な田舎の暮らし？",
+      "ko": "먼 길 걷느라 힘들었지? 앉아서 푹 쉬어. 오늘은 어떤 시와 음악이 듣고 싶어? 영웅의 서사시? 아니면 웃음으로 가득 찬 평범한 시골 이야기는 어때?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140702,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "While reality may not have those magical swords and spells flying around in stories, that doesn't mean they have no meaning. The enduring goodness and beauty we find in those tales help us love the world even more.",
+      "zh-tw": "雖然現實沒有故事裡劍與魔法的交織，但不存在並不意味著毫無意義。因為故事傳遞的美好與良善會讓你更加熱愛現實。",
+      "zh-cn": "虽然现实没有故事里剑与魔法的交织，但不存在并不意味着毫无意义。因为故事传递的美好与良善会让你更加热爱现实。",
+      "ja": "物語に出てくるような剣と魔法の幻想は、現実には存在しない。でも、だからといって無意味なわけじゃない。そこで感じ取った美しさや温もりは、現実を愛おしく感じさせてくれるからね。",
+      "ko": "현실엔 이야기 속의 검이나 마법 같은 건 없지만, 그렇다고 해서 아무런 의미가 없는 건 아냐. 이야기가 전해주는 아름다움과 선량함 덕분에 현실을 더 사랑하게 될 테니까"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140703,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "Want to find me quickly? Let's see... You might catch me at restaurants late at night, on a random street corner, or up on the rooftops... Oh, that doesn't sound very helpful... Anyway, just follow the poetry and music, and we shall meet again.",
+      "zh-tw": "怎樣才能快速找到我嗎？我想想……我經常待在夜晚的餐廳、街道的轉角，還有房子的屋頂……壞了，光這麼說也……但不管怎樣，只要循著詩和音樂，我們終會相遇。",
+      "zh-cn": "怎样才能快速找到我吗？我想想……我经常呆在夜晚的餐厅，街道的转角，还有房子的屋顶……坏了，光这么说也……但不管怎样，只要循着诗和音乐，我们终会相遇。",
+      "ja": "どうやったら、すぐに私を見つけられるのか、って？ええっと……夜のトラットリアや通りの角、それから屋根の上なんかにも……ああっ、場所を挙げていってもキリがないね。大丈夫だよ、詩と音楽を辿れば、きっと会えるはずさ。",
+      "ko": "날 빨리 찾아내는 방법이 궁금하다고? 음... 난 야밤의 식당이나, 길모퉁이나... 아, 지붕 위에서도 만날 수 있어. 아하하, 내가 생각해도 쉽지 않은 것 같네. 아무튼, 시와 음악을 따라가면, 우린 언젠가 만날 수 있을 거야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140704,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "So, you've noticed I never mention any goodbyes or farewells in my poems. That's because, to me, goodbyes are just preludes to reunions. If I made the endings all sad and teary, it would be awkward when we meet again, don't you think?",
+      "zh-tw": "你察覺到了呀，這些詩裡從來沒有告別、再見的字眼，因為……在我眼中，告別是為了再次相遇，結尾如果弄得這麼傷感、哭哭啼啼，再見面時不就會很難為情嗎？",
+      "zh-cn": "你察觉到了呀，这些诗里从来没有告别、再见的字眼，因为……在我眼中，告别是为了再次相遇，结尾如果弄得这么伤感、哭哭啼啼，再见面时不就会很难为情吗？",
+      "ja": "気づいてたんだね。これらの詩には、別れの言葉がひとつもないことに。だって……別れは再会の始まりでもあるからね。それに悲しい別れ方をしたら、再会する時に気まずいだろう。",
+      "ko": "너도 알아챘겠지만, 내 시에 작별이나 이별 같은 말은 없어. 왜냐하면... 나한테 작별은 다시 만나기 위한 과정이거든. 결말이 너무 슬퍼서 눈물을 흘리면, 다시 만날 때 좀 민망하지 않겠어?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140705,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "A stranger sailed from distant shores and, after a grand debut, was crowned Laureate of the Carnevale. How's that for a story? This tale will be sung through the ages. I'll have the wind carry it across time's endless sea, echoing in eternity.",
+      "zh-tw": "從遠海而來的異鄉人，初次登場就奪下狂歡節的桂冠，怎麼樣？很精彩的故事吧，我會將你的故事繼續傳唱下去，讓它和風一樣，跨過時間的海洋，在永恆中迴響。",
+      "zh-cn": "从远海而来的异乡人，初次登场就夺下狂欢节的桂冠，怎么样？很精彩的故事吧，我会将你的故事继续传唱下去，让它和风一样，跨过时间的海洋，在永恒中回响。",
+      "ja": "遥か海の向こうからやってきた異邦人が、初めての舞台でカルネヴァーレの月桂冠を手に入れた。どうだい、素敵な物語だろう？この物語は、私が語り継いでいく。風のように海を越え、果てしない時の中で響き渡らせるよ。",
+      "ko": "먼바다에서 온 이방인이, 바람처럼 나타나 카니발의 월계관을 쟁취했도다... 어때? 근사하지 않아? 난 네 이야기를 계속 이어 부를 거야. 그렇게 바람처럼, 시간의 바다를 넘어... 영원 속에서 울리도록"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140706,
+     "title": {
+      "en": "Ciaccona's Hobby",
+      "zh-tw": "夏空的喜好",
+      "zh-cn": "夏空的喜好",
+      "ja": "好きなこと",
+      "ko": "샤콘의 취미"
+     },
+     "text": {
+      "en": "I really love a polyphonic form of music called the \"chaconne.\" It captures the fleeting journey of life. From the cries of birth, to the drama and joy of living, and finally the melancholy of aging and loss. I believe my poems should follow a similar style. Triumphs deserve celebration, but suffering must also be recognized. Only by embracing both the light and the dark can we truly learn to love the world.",
+      "zh-tw": "我很喜歡一種複調的音樂形式，叫做「夏康」。它演繹著人短暫的一生，開頭是啼哭，緊接著是戲劇變化和生活的歡愉，轉調之後又變成了衰老與悲傷……我想，屬於我的詩篇也應當如此，不僅要吟唱那光輝燦爛的史詩，還有生命中被忽視的傷痛和離別，唯有正視一切才能真正地熱愛世界。",
+      "zh-cn": "我很喜欢一种复调的音乐形式，叫做“恰空”。它演绎着人短暂的一生，开头是啼哭，紧接着是戏剧变化和生活的欢愉，转调之后又变成了衰老与悲伤……我想，属于我的诗篇也应当如此，不仅要吟唱那光辉灿烂的史诗，还有生命中被忽视的伤痛和离别，唯有正视一切才能真正地热爱世界。",
+      "ja": "私は「チャコーナ」と呼ばれる、ポリフォニーの楽曲形式が好きなんだ。あれには人の短い一生が、ぎゅっと詰まっている。産声から始まり、老いの過程で喜びから悲しみへ劇的な変化を遂げる。私の詩も、そうありたいね。輝かしい叙事詩だけでなく、見過ごされてしまう痛みや別れも歌っていきたい。すべてと真っ直ぐ向き合ってこそ、世界を真に愛すことができるはずだ。",
+      "ko": "난 「샤콘느」라는 음악을 정말 좋아해. 흐느끼듯이 시작하지만, 금방 극적으로 바뀌면서 삶의 기쁨을 노래하다가, 조를 바꾸면서 노쇠함과 슬픔으로 이어지거든... 난 내가 만드는 시도 그래야 한다고 생각해. 휘황찬란한 서사시뿐만 아니라 삶에서 스쳐 지나가기 쉬운 아픔과 이별까지 소리 높여 불러야 하거든. 이 모든 걸 똑바로 볼 줄 알아야 세상을 사랑할 수 있게 되는 거야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140707,
+     "title": {
+      "en": "Ciaccona's Trouble",
+      "zh-tw": "夏空的煩惱",
+      "zh-cn": "夏空的烦恼",
+      "ja": "悩み",
+      "ko": "샤콘의 고민"
+     },
+     "text": {
+      "en": "I've slept in all sorts of \"beds\" while wandering from one place to another. Tents, treehouses, mountain rocks, you name it. I'm not really picky about the environment. What bothers me the most is that whenever I try to switch sleeping positions, my horns always get in the way. Ugh, a perfect-size nightcap or horn covers would be nice.",
+      "zh-tw": "旅途中我曾睡過各式各樣的「床」，帳篷啊，樹屋，石板……環境倒沒有什麼大不了，麻煩的是我躺下去後，偶爾想換個睡姿側身時，頭頂的犄角就會……呼，要是有完美尺寸的睡帽和角套就好了。",
+      "zh-cn": "旅途中我曾睡过各式各样的“床”，帐篷啊，树屋，石板……环境倒没有什么大不了，麻烦的是我躺下去后，偶尔想换个睡姿侧身时，头顶的犄角就会……呼，要是有完美尺寸的睡帽和角套就好了。",
+      "ja": "旅の途中で、色々な「ベッド」で寝てきたよ。テントにツリーハウス、石畳……それ自体はどうってことなかったけど、寝返りを打つ時にツノがね……はぁ、これに合うナイトキャップかツノカバーはないかな？",
+      "ko": "여행하면서 온갖 「누울 곳」에는 다 누워봤어. 텐트는 물론이고, 나무 밑이나 동굴까지... 잠자리를 가리는 편은 아닌데, 옆으로 돌아누우려고 할 때마다 머리에 난 뿔이 엄청 불편한 거 있지... 후, 딱 맞는 수면용 모자랑 뿔 커버가 있었다면 얼마나 좋을까?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140708,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "Any food can taste more delicious when paired with poems or music. How about we grab some wine and pizza, my friend? Add a side of \"Poetry & Music Sauce,\" and when you hear the first few notes, you'll know it's time to dig in and enjoy.",
+      "zh-tw": "無論怎樣的食物，只要有詩歌和音樂，都會變得更加美味。來吧，我的朋友，點上一杯酒和一盤披薩，再配上詩與音樂的「調味醬」，然後耐心等待，當第一個音符響起時，就是品嘗它們的最好時機了。",
+      "zh-cn": "无论怎样的食物，只要有诗歌和音乐，都会变得更加美味。来吧，我的朋友，点上一杯酒和一盘披萨，再配上诗与音乐的“调味酱”，然后耐心等待，当第一个音符响起时，就是品尝它们的最好时机了。",
+      "ja": "どんな食べ物も、詩と音楽と一緒なら美味しくなるんだ。さあ、友よ。お酒とピザを注文したら、「特製調味料」の詩と音楽を添えて待とう。最初の音が鳴ったら、それが最高の食べ頃さ。",
+      "ko": "그 어떤 음식이든 시와 음악만 있다면, 더욱 맛있는 음식이 될 거야. 자, 나의 친구. 술 한 잔이랑 피자 한 판을 주문하고, 거기에 시와 음악의 「소스」까지 곁들인 다음 잠시만 기다려 줘. 첫음절이 울려 퍼지는 순간이야말로, 이 모든 걸 맛보기 딱 좋은 때거든"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140709,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "Food names can be misleading sometimes. I once met a merchant who taught me how to make a \"gourmet treat\" called \"Deer Crackers.\" It was a type of biscuit made with breadcrumbs and flours. The name sounded cute, and I thought it would have a fresh, natural taste. But when I gave it a bite all I got was just dry and bland. Right as the merchant noticed and snatched the crackers from my hand, a deer popped out of the bushes and started enjoying them. So, as the name suggests, \"Deer Crackers\" are really just crackers for deers.",
+      "zh-tw": "有時候啊，食物的名字總是有迷惑性。有個旅行商人曾教過我一種「美食」的製作方法。用米糠和麵粉做成餅乾，商人叫它「鹿餅」。多可愛的名字，難道這種餅乾是貼近自然、清新的味道？我咬下第一口，乾巴巴，並沒有什麼味道……商人趕緊跑過來搶過我手中的餅乾，一頭小鹿從叢林裡冒了出來。鹿餅鹿餅，原來是小鹿吃的餅。",
+      "zh-cn": "有时候啊，食物的名字总是有迷惑性。有个旅行商人曾教过我一种“美食”的制作方法。用米糠和面粉做成饼干，商人叫它“鹿饼”。多可爱的名字，难道这种饼干是贴近自然，清新的味道？我咬下第一口，干巴巴，并没有什么味道……商人赶紧跑过来，抢过我手中的饼干，一头小鹿从丛林里冒了出来。鹿饼鹿饼，原来是小鹿吃的饼。",
+      "ja": "食べ物の名前って、時々紛らわしいと思わないかい？ある旅商人が、「絶品料理」の作り方を教えてくれたんだ。米ぬかと小麦粉で作ったビスケットで、その人は「鹿ビスケット」って呼んでたよ。なんて可愛い名前なんだ！爽やかで自然な味なのかな、と思って一口食べてみたら、パサパサで味は薄くて不思議に思っていると……商人が慌てて駆け寄ってきて、ビスケットを奪い取ったんだ。そしたら、茂みから小さな鹿が顔を出してきて、合点がいったよ。鹿ビスケットは、「鹿が食べるビスケット」って意味だったんだね。",
+      "ko": "가끔, 음식 이름에 깜빡 속아 넘어갈 때가 있어. 하루는 어떤 떠돌이 상인이 나한테 「맛있는 음식」을 만드는 방법을 가르쳐 줬거든? 쌀겨랑 밀가루로 만든 과자인데, 그 사람 말로는 「사슴 전병」이라나 뭐라나...? 너무 귀여운 이름이라, 싱그러운 자연의 맛이 나는 과자일 줄 알았는데... 한입 딱 베어 문 순간, 너무 퍽퍽하고 아무 맛도 안 나는 거야! 그걸 본 상인이 급하게 달려와서 전병을 뺏어갔는데, 갑자기 수풀 속에서 아기 사슴 한 마리가 튀어나오더라고. 알고 보니까, 이름 그대로 진짜 사슴이 먹는 전병이었지 뭐야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140710,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "I wish I could travel forever. A child's journey, a crazy journey, a colorful journey, a wanderer's journey... Any journey. Being on the road, I get to meet all sorts of people and hear their stories. Their tales of love for life, random chatter, and wild dreams and ideas are like fireworks bursting with colors and excitement.",
+      "zh-tw": "我希望能一直走在路上。孩子的路，瘋子的路，五彩的路，浪蕩遊子的路……在路上，我會遇見形形色色的人與故事。他們熱愛生活，愛聊天，從不講些無趣的東西，那些奇思妙想就像煙火筒不停地噴發火球、火花，然後砰的一聲爆裂……",
+      "zh-cn": "我希望能一直走在路上。孩子的路，疯子的路，五彩的路，浪荡游子的路……在路上，我会遇见形形色色的人与故事。他们热爱生活，爱聊天，从不讲些无趣的东西，那些奇思妙想就像烟火筒不停地喷发火球、火花，然后砰的一声爆裂……",
+      "ja": "これからも、ずっと旅を続けたい。子どもの道、狂人の道、色とりどりの道、さすらいの道……そこで私は、様々な人や物語と出会う。人生を謳歌している彼らは皆、話好きで聞き手を退屈させない。その人たちの奇想天外なアイデアは、まるで花火のように空へ打ち上がり、パッと弾けるんだ……",
+      "ko": "난 항상 길을 걷고 싶어. 어린아이의 길, 광인의 길, 알록달록한 길, 떠돌이의 길... 그 길을 거닐면서 다양한 사람들과 이야기를 만날 수 있을 거야. 그 사람들은 삶을 사랑하고, 대화를 나누길 좋아하고, 절대로 지루한 이야기를 하지도 않겠지... 그들의 입에서 나오는 반짝이는 생각들은 마치 불꽃놀이처럼 끊임없이 불꽃을 내뿜다가 펑 하고 터질 거야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140711,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "This is the first musical instrument I ever had. It can no longer make the sounds it used to, but thanks to my Forte, I can still feel the joys it once brought me from time to time... A young girl basking in the setting sun on stage, performing all by herself for an imaginary audience.",
+      "zh-tw": "這是我的第一把樂器，雖然它現在彈不出聲音，但因為共鳴能力，我偶爾還能感知到它曾在我手中的模樣……天真爛漫的女孩在斜陽的映襯下，於沒有觀眾的舞台上表演。",
+      "zh-cn": "这是我的第一把乐器，虽然它现在弹不出声音，但因为共鸣能力，我偶尔还能感知到它曾在我手中的模样……天真烂漫的女孩在斜阳的映衬下，于没有观众的舞台上表演。",
+      "ja": "これは、私が初めて手にした楽器さ。もう音は出ないけど、共鳴能力を通じて、昔の姿を感じ取れるんだ……無邪気な少女は誰もいないステージの上で、夕日に背を向け演奏をしている。",
+      "ko": "이건 내가 처음으로 갖게 된 악기야. 비록 더 이상 소리는 나지 않지만, 공명 어빌리티를 쓰면 가끔 내가 연주할 때의 모습을 느낄 수 있어. 석양을 등지고, 관객 없는 무대에서 연주하는 천진난만한 여자아이 말이야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140712,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "When I was little, my father wanted me to stay far away from poetry and music. I didn't understand why, especially when he was a choir master himself. But as they became a bigger part of my life, I began to see the other side—the often overlooked tragedies. Tragedies that can even harm the performers themselves.",
+      "zh-tw": "小時候，父親曾反對過我學習詩和音樂，我不明白為什麼，明明父親自己都擔任著唱詩班的指揮。直到詩和音樂在我的世界裡占比越來越大，我才看清它們美麗之外的另一面——那些被人忽視的悲劇，而這些悲劇甚至會傷害到演奏者自己。",
+      "zh-cn": "小时候，父亲曾反对过我学习诗和音乐，我不明白为什么，明明父亲自己都担任着唱诗班的指挥。直到诗和音乐在我的世界里占比越来越大，我才看清它们美丽之外的另一面——那些被人忽视的悲剧，而这些悲剧甚至会伤害到演奏者自己。",
+      "ja": "私が小さい頃、父は詩や音楽を学ぶことに一時期反対していた。聖歌隊のコンダクターを務めていた父が、なぜ反対するのか……あの時は理由が分からなかった。でも、私の世界が詩と音楽で満ちていくにつれて、ようやく分かったんだ。美しさの裏側――人々が見過ごしてしまう悲劇を。そして、それらは時に演奏者自身を傷つけてしまうのだと。",
+      "ko": "어릴 적, 아버지께선 내가 시와 음악을 배우는 걸 반대하셨어. 그땐 왜 그랬는지 이해가 안 갔지. 그분도 찬송반의 지휘자로 일하셨는데 말이야. 나중에 시와 음악이 내 세상에서 차지하는 비중이 점점 커지면서, 그 아름다움의 이면에 있는 비극을 봤어. 연주하는 사람마저 다치게 할 수 있는 비극이었지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140713,
+     "title": {
+      "en": "About Carlotta",
+      "zh-tw": "關於珂萊塔",
+      "zh-cn": "关于珂莱塔",
+      "ja": "カルロッタについて",
+      "ko": "카를로타에 관하여"
+     },
+     "text": {
+      "en": "She's a discerning buyer and a skilled seller. Whether modern or vintage, Carlotta always appraises art with a fair and thoughtful eye. She taught me that the beauty of art transcends time, and that every artist will eventually find an audience that appreciates their vision.",
+      "zh-tw": "她是一位好買家，也是一位好賣家。無論是新潮還是復古的藝術品，珂萊塔她都會帶著平等的眼光去審視作品本身。也是她讓我明白藝術的「美」不會束縛於時代，總會有觀眾聽得見你的聲音。",
+      "zh-cn": "她是一位好买家，也是一位好卖家。无论是新潮还是复古的艺术品，珂莱塔她都会带着平等的眼光去审视作品本身。也是她让我明白艺术的“美”不会束缚于时代，总会有观众听得见你的声音。",
+      "ja": "カルロッタは良い買い手でもあり、良い売り手でもある。アバンギャルドなアートからヴィンテージ品まで、平等に作品そのものを評価するんだ。私は彼女から、「美」とは時代に縛られるものではなく、いつか必ず理解する人が現れることを教わった。",
+      "ko": "카를로타는 훌륭한 구매자이자 판매자야. 최신 유행하는 물건이든 오래된 예술품이든 똑같은 시선에서 작품을 대하지. 카를로타 덕분에 「아름다움」은 시대에 구애받지 않는다는 걸 깨달았어. 그리고... 언제 어디서든 항상 내 이야기를 들어줄 누군가가 존재한다는 것도 말이야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140714,
+     "title": {
+      "en": "About Phoebe",
+      "zh-tw": "關於菲比",
+      "zh-cn": "关于菲比",
+      "ja": "フィービーについて",
+      "ko": "페비에 관하여"
+     },
+     "text": {
+      "en": "There was a time when I thought about telling her the truths about the Order, but after seeing her devotion as she stood in front of the Sentinel's statue, praying for the people of Ragunna, I abandoned the idea. For an Acolyte as kind as she is, perhaps the truth may do more harm than good, just as it did to me.",
+      "zh-tw": "我曾想把關於修會的真相直接告訴她，但看見她虔誠地站在歲主雕像前，為拉古那每個人祈禱時，我便打消了這個念頭。也許真相對這位善良的教士是一種傷害，就和我身上發生的一樣。",
+      "zh-cn": "我曾想把关于修会的真相直接告诉她，但看见她虔诚地站在岁主雕像前，为拉古那每个人祈祷时，我便打消了这个念头。也许真相对这位善良的教士是一种伤害，就和我身上发生的一样。",
+      "ja": "教団の真実を、彼女に直接伝えようと思った日もあった。けれど、ラグーナのすべての人々のために、歳主像の前で敬虔に祈りを捧げる姿を見ていたら、気が変わったよ。私は知っている。たとえ真実であろうと、それが時には劇薬になることを。",
+      "ko": "전에 수도회에 대한 진실을 직접 페비한테 말해주려고 했던 적이 있어. 그런데... 수호신의 조각상 앞에 경건하게 서서 모든 라군나 사람들을 위해 기도하는 모습을 보니까, 그럴 마음이 사라지더라고. 그 착한 성직자 아가씨한테 진실은 상처가 될 거야. 나한테 그랬던 것처럼"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140715,
+     "title": {
+      "en": "About Brant",
+      "zh-tw": "關於布蘭特",
+      "zh-cn": "关于布兰特",
+      "ja": "ブラントについて",
+      "ko": "브렌트에 관하여"
+     },
+     "text": {
+      "en": "He's a captivating performer on stage. Sometimes I wonder about Brant's fate. Will he be written into the pages of history after countless adventures? Or will he spend his retirement years recounting his legendary tales on a ship somewhere, holding a bottle of Troupe Strength?",
+      "zh-tw": "他在舞台上是一位極具感染力的表演家。我有時會想像布蘭特究竟會迎來怎樣的結局？是經歷無數冒險後，某一天忽然消失在人們的視野中……還是頭髮花白的他，抱著「劇團烈度」的酒瓶在船上一角講述自己的傳奇一生呢？",
+      "zh-cn": "他在舞台上是一位极具感染力的表演家。我有时会想象布兰特究竟会迎来怎样的结局？是经历无数冒险后，某一天忽然消失在人们的视野中……还是头发花白的他，抱着“剧团烈度”的酒瓶在船上一角讲述自己的传奇一生。",
+      "ja": "ステージ上で、誰もが注目するパフォーマー。私は時々、そんなブラントの最期を思わず想像してしまう。数え切れないほどの冒険の果てに、ある日、忽然と人々の前から姿を消すのか……それとも白髪頭になっても、「トゥループストレングス」を片手に、船の隅で自分の伝説を語り続けるのか。",
+      "ko": "브렌트는 무대를 사로잡는 연기자라고 할 수 있지. 난 가끔 브렌트가 어떤 결말을 맞이할지 상상해 봐. 수없이 많은 모험을 겪고, 어느 날 갑자기 사람들 시야에서 사라질지... 아니면 백발이 성성한 모습으로 「극단 열도」 술병을 안은 채 갑판 구석에서 자신의 전설 같은 삶을 이야기할지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140716,
+     "title": {
+      "en": "About Cartethyia",
+      "zh-tw": "關於卡提希婭",
+      "zh-cn": "关于卡提希娅",
+      "ja": "カルテジアについて",
+      "ko": "카르티시아에 관하여"
+     },
+     "text": {
+      "en": "The Blessed Maiden? Or a villain? There are still many unanswered questions in Cartethyia's story. I would never sing an incomplete story. A tale must have a proper ending for a bard to make it truly resonate through history.",
+      "zh-tw": "聖女？罪人？關於卡提希婭的故事還存在著許多疑點，像這樣不完整的故事，我絕不會向他人傳唱，畢竟故事要畫上句號才會成為吟遊詩人傳頌的「歷史」。",
+      "zh-cn": "圣女，罪人？关于卡提希娅的故事还存在着许多疑点，像这样不完整的故事，我绝不会向他人传唱，毕竟故事要划上句号才会成为吟游诗人传颂的“历史”。",
+      "ja": "聖女なのか、それとも罪人なのか……カルテジアの物語には、多くの謎が残されている。だから今は、彼女の物語を語るつもりはないよ。物語は結末を迎えることで初めて、吟遊詩人が語り継ぐ「歴史」になるんだ。",
+      "ko": "성녀인가, 죄인인가... 카르티시아의 이야기에 관해선 아직 수많은 의문점이 남아있어. 이렇게 불완전한 이야기는 절대 다른 사람한테 불러줄 수 없지. 이야기란 마침표가 있어야 음유시인이 칭송하는 「역사」가 될 수 있거든"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140717,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "On this night of twinkling stars, I give my best wishes to the lucky star born on this day. Have you thought of a birthday wish yet? Wait, don't say it out loud. Once you have it, come sit down. The performance is about to begin.",
+      "zh-tw": "在這星光燦爛的夜晚，我向那位今日誕生的幸運之子獻上最誠摯的祝福。想好生日願望了嗎？等等，千萬不要說出來。想好的話就坐下吧，演奏就要開始了。",
+      "zh-cn": "在这星光灿烂的夜晚，我向那位今日诞生的幸运之子献上最诚挚的祝福。想好生日愿望了吗？等等，千万不要说出来。想好的话就坐下来吧，演奏就要开始了。",
+      "ja": "星屑が輝く夜空に、そして今日という日を迎えた幸運な君に、心からの祝福を。誕生日のお願い事は、もう決まったかい？待って、大丈夫……うん、そこに座って。私がどんな曲でも奏でるよ。",
+      "ko": "이 별이 빛나는 밤에, 바로 오늘 탄생한 행운아에게 가장 진심 어린 축복을 보내. 생일 소원은 빌었어? 잠깐만, 절대 말하면 안 돼. 다 빌었으면 앉아봐, 연주가 곧 시작될 거야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140718,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "Hmm, something's missing… yes...",
+      "zh-tw": "似乎還缺了點什麼……",
+      "zh-cn": "似乎还缺了点什么……",
+      "ja": "うーん、まだ何かが足りない……",
+      "ko": "뭔가 부족한 것 같은데..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140719,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "Perfect now.",
+      "zh-tw": "完美地協調。",
+      "zh-cn": "完美地协调。",
+      "ja": "これで完璧だね。",
+      "ko": "완벽한 협주야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140720,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "(Effort Sounds)",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140721,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "Bards are the couriers of heroes' tales. No need for applause or flowers. I'm just a storyteller like any other. Nice to meet you, great hero. You can call me Ciaccona.",
+      "zh-tw": "英雄的故事將被吟遊詩人一直傳唱下去，不必為我喝彩和獻上鮮花，我不過是傳唱者的普通一員。初次見面，傳聞中的大英雄，你可以叫我夏空。",
+      "zh-cn": "英雄的故事将被吟游诗人一直传唱下去，不必为我喝彩和献上鲜花，我不过是传唱者的普通一员，初次见面，传闻中的大英雄，你可以叫我夏空。",
+      "ja": "英雄の物語は、吟遊詩人が語り継いでいくものさ。でも、そこに喝采や花束は必要ない。なぜなら私は、ただの語り部に過ぎないからね。はじめまして、伝説の大英雄さん。私のことはシャコンヌと呼んでほしい。",
+      "ko": "박수갈채나 꽃은 필요 없어. 영웅의 이야기는 음유시인의 목소리로 영원히 이어지는 법이고, 난 그런 수많은 음유시인 중 하나일 뿐이야. 그럼, 전설 속 영웅님. 처음 인사드리네? 난 샤콘이라고 해"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140722,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "Hear that? A twinkling star just tinkled to the ground!",
+      "zh-tw": "聽，一顆星星落地作響！",
+      "zh-cn": "听，一颗星星落地作响！",
+      "ja": "聴こえたかい？それは、星が大地に落ちる音さ！",
+      "ko": "들려? 별빛이 땅에 떨어지는 소리가"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140723,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "Off we go! May my poems light the way on your path ahead!",
+      "zh-tw": "啟程吧！讓我的詩為你照亮前進的道路！",
+      "zh-cn": "启程吧！让我的诗为你照亮前进的道路！",
+      "ja": "旅に出よう！私の歌で、君の道を照らすよ！",
+      "ko": "가자! 시로 모두의 앞길을 밝혀 줄게!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140724,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "Some say, the storyteller will end up being part of the story as well.",
+      "zh-tw": "有人說，故事的傳唱者最終也會成為故事的一部分。",
+      "zh-cn": "有人说，故事的传唱者最终也会成为故事的一部分。",
+      "ja": "いつかは語り部も物語の一部になる、なんて言う人もいるね。",
+      "ko": "이야기를 이어가는 사람도 언젠가 그 이야기의 일부가 된다고 하지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140725,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "Now my inspiration is flowing!",
+      "zh-tw": "詩篇的靈感正在湧現！",
+      "zh-cn": "诗篇的灵感正在涌现！",
+      "ja": "詩のインスピレーションが湧いてきた！",
+      "ko": "시의 영감이 떠오르고 있어!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140726,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "Isn't it amazing what miracles words and music can bring?",
+      "zh-tw": "很奇妙吧，文字和音樂帶來的力量也是一種奇跡。",
+      "zh-cn": "很奇妙吧，文字和音乐带来的力量也是一种奇迹。",
+      "ja": "不思議だね。文字と音楽が、私たちに力をもたらしてくれるんだ……まるで奇跡のように。",
+      "ko": "신기하지? 글자와 선율이 가져다주는 힘도 하나의 기적이야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140727,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "It's a type of vocal exercise. Want to join me?",
+      "zh-tw": "……這是一種發聲練習，要不要跟著我一起做？",
+      "zh-cn": "……这是一种发声练习，要不要跟着我一起做？",
+      "ja": "……これは、発声練習だよ。一緒にやってみるかい？",
+      "ko": "발성 연습을 하고 있었어. 같이 해보지 않을래?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140728,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "Look, a mandolin made from a cookie jar! And a maraca made with a water bottle filled with beans. Amazing, right? We define what a musical instrument is. Performers never worry about being out of tune when expressing genuine emotions.",
+      "zh-tw": "餅乾盒曼陀鈴！裝滿豆子的水瓶沙錘！有趣吧？樂器的意義是由我們去賦予的，演奏者想要傳達的情感永遠不會「走調」。",
+      "zh-cn": "饼干盒曼陀铃！装满豆子的水瓶沙锤……有趣吧，乐器的意义是由我们去赋予的，演奏者想要传达的情感永远不会“跑调”。",
+      "ja": "クッキーの空き箱で作ったマンドリンに、豆をいっぱい入れたボトルのマラカス！工夫次第で、なんだって楽器になるんだ……面白いだろう。演奏者が伝えたい想いは、決して「音程」を外れない。",
+      "ko": "쿠키 통으로 만든 만돌린, 콩을 채워서 만든 물병 마라카스... 재밌지? 악기의 의미는 우리가 부여하기 나름이거든. 그래도 연주자가 전달하고 싶은 감정만큼은 절대로 「음 이탈」이 나지 않아"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140729,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "In a vast world, we journeyed across plains and explored ancient underground ruins. Finally, we pushed open the heavy doors of a tavern, dropped bags of Shell Credits on the table, and began singing our legends. As for whether the story is artistically embellished... Ha, I believe we should approach life with a romantic outlook.",
+      "zh-tw": "那是一個遼闊的世界，我們越過廣袤的平原，探索地下的迷宮遺跡。最後，一路向前的我們推開了餐廳厚重的大門，丟下幾袋貝幣開始歌唱我們的傳奇。至於內容有沒有藝術加工過……哈哈，用浪漫迎接現實可是一種獨特的生活方式。",
+      "zh-cn": "那是一个辽阔的世界，我们越过广袤的平原，探索地下的迷宫遗迹。最后，一路向前的我们推开了餐厅厚重的大门，丢下几袋贝币开始歌唱我们的传奇。至于内容有没有艺术加工过……哈哈，用浪漫迎接现实可是一种独特的生活方式。",
+      "ja": "そこは無限に広がる広大な世界。私たちは開けた平原を越え、地下迷宮を探検する。そして、ひたすら前に進み続けた二人は、トラットリアの重い扉を押し開け、シェルコインが詰まった袋を足元に放り投げると、自分たちの伝説を歌い始めるんだ。伝説だなんて大げさじゃないか、って？ははっ、私は悪くないと思うよ。ロマン溢れるフィルターを通して現実を見るのも。",
+      "ko": "끝없이 넓은 세상에서, 우린 광활한 평원을 넘고 지하 미로속의 유적을 탐색했어. 그리고, 마침내 무거운 식당 문을 열고 들어가서 클램 코인으로 가득한 자루를 던져놓고 우리의 전설을 노래하기 시작했지! 너무 과장된 얘기 아니냐고...? 아하하, 낭만적으로 현실을 맞이하는 것도 색다르게 삶을 살아가는 방식이라고 할 수 있지 않겠어?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140730,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "Time to end this story, the tale of all our adventures together. And there it is, the title of the final chapter: \"To be Continued.\"",
+      "zh-tw": "該給這篇故事寫上結尾了，寫給你我旅途中經歷的一切，最終章的標題就叫——未完待續。",
+      "zh-cn": "该给这篇故事写上结尾了，写给你我旅途中经历的一切，最终章的标题就叫——未完待续。",
+      "ja": "この物語にも、区切りをつける時が来た。そうだね……君と私が経験してきた、旅のすべてを語る最終章のタイトルは――「未完」にしよう。",
+      "ko": "이번 이야기도 마침표를 찍을 때가 온 것 같네. 우리의 여정 속에서 있었던 모든 것을 너에게 전해줄게. 마지막 장의 제목은 바로—— 끝나지 않은 이야기"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 140731,
+     "title": {
+      "en": "Basic Attack: I",
+      "zh-tw": "普攻·一",
+      "zh-cn": "普攻·一",
+      "ja": "通常攻撃・1",
+      "ko": "일반 공격 · Ⅰ"
+     },
+     "text": {
+      "en": "Tada! A grand overture.",
+      "zh-tw": "華麗的序曲。",
+      "zh-cn": "华丽的序曲。",
+      "ja": "そう、プレリュードは華麗に。",
+      "ko": "서곡은 화려하게"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140732,
+     "title": {
+      "en": "Basic Attack: II",
+      "zh-tw": "普攻·二",
+      "zh-cn": "普攻·二",
+      "ja": "通常攻撃・2",
+      "ko": "일반 공격 · Ⅱ"
+     },
+     "text": {
+      "en": "Solo time.",
+      "zh-tw": "獨奏時間。",
+      "zh-cn": "独奏时间。",
+      "ja": "さあ、ソロの時間だ。",
+      "ko": "독주 시간이네"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140733,
+     "title": {
+      "en": "Basic Attack: III",
+      "zh-tw": "普攻·三",
+      "zh-cn": "普攻·三",
+      "ja": "通常攻撃・3",
+      "ko": "일반 공격 · Ⅲ"
+     },
+     "text": {
+      "en": "Perfect wrap-up.",
+      "zh-tw": "完美收尾。",
+      "zh-cn": "完美收尾。",
+      "ja": "完璧なフィナーレ。",
+      "ko": "완벽한 피날레!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140734,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Overture.",
+      "zh-tw": "前奏。",
+      "zh-cn": "前奏。",
+      "ja": "プレリュード。",
+      "ko": "서곡"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140735,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Polyphony.",
+      "zh-tw": "複調。",
+      "zh-cn": "复调。",
+      "ja": "ポリフォニー。",
+      "ko": "푸가"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140736,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "Faster.",
+      "zh-tw": "快一點。",
+      "zh-cn": "快一点。",
+      "ja": "アレグロ。",
+      "ko": "빠르게"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140737,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "Let the show begin.",
+      "zh-tw": "開演時間到。",
+      "zh-cn": "开演时间到。",
+      "ja": "開演の時間だ。",
+      "ko": "연주를 시작할게"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140738,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "Listen. The Trio of Destiny.",
+      "zh-tw": "聽，命運的多重奏。",
+      "zh-cn": "听，命运的多重奏。",
+      "ja": "これが運命のアンサンブル。",
+      "ko": "들려? 운명의 하모니!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140739,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Now presenting, a poem of finale.",
+      "zh-tw": "為你獻上，詩與終曲。",
+      "zh-cn": "为你献上，诗与终曲。",
+      "ja": "この詩をフィナーレに捧げよう。",
+      "ko": "널 위한 시와 마지막 한 곡이야!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140740,
+     "title": {
+      "en": "Intro Skill",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Thanks for watching.",
+      "zh-tw": "謝謝你的欣賞。",
+      "zh-cn": "谢谢你的欣赏。",
+      "ja": "ご清聴、ありがとう！",
+      "ko": "찬사 고마워!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140741,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "Oops. Bum note.",
+      "zh-tw": "呃，錯音了。",
+      "zh-cn": "呃，错音了。",
+      "ja": "あぁ……音がズレてしまった。",
+      "ko": "이 음이 아니야"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140742,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "Better get serious.",
+      "zh-tw": "該認真了。",
+      "zh-cn": "该认真了。",
+      "ja": "本気を出さないと。",
+      "ko": "정신 차리자"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140743,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "The pitch is lowered.",
+      "zh-tw": "音調變低了。",
+      "zh-cn": "音调变低了。",
+      "ja": "ピッチが低くなってる。",
+      "ko": "선율이 낮아졌어"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140744,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "Wonders and tragedies go together.",
+      "zh-tw": "美好與悲劇共存。",
+      "zh-cn": "美好与悲剧共存。",
+      "ja": "悲劇は美しさを孕む。",
+      "ko": "아름다움과 슬픔은 공존하지"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140745,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "Playing the last note...",
+      "zh-tw": "最後一個音符……",
+      "zh-cn": "最后一个音符……",
+      "ja": "これが、最後の音符……",
+      "ko": "마지막 음표야..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140746,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "I hear the weeping aria…",
+      "zh-tw": "詠嘆調，在哭泣……",
+      "zh-cn": "咏叹调，在哭泣……",
+      "ja": "アリアが、泣いている……",
+      "ko": "아리아가... 울고 있어..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140747,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "The poems will be sung again…",
+      "zh-tw": "詩篇，終會再次唱響。",
+      "zh-cn": "诗篇，终会再次唱响。",
+      "ja": "どんな詩も、いつの日か歌われる。",
+      "ko": "언젠간, 이 시가 다시 울릴 거야..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140748,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "The melodies... have faded...",
+      "zh-tw": "旋律，消散了。",
+      "zh-cn": "旋律，消散了。",
+      "ja": "メロディーが、消えていく。",
+      "ko": "선율이, 사라져..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140749,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "A perfect chord.",
+      "zh-tw": "優美的和聲。",
+      "zh-cn": "优美的和声。",
+      "ja": "美しいハーモニー。",
+      "ko": "멋진 하모니야"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140750,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "Seeing is believing.",
+      "zh-tw": "眼見為實。",
+      "zh-cn": "眼见为实。",
+      "ja": "百聞は一見に如かず、だね。",
+      "ko": "눈으로 봐야 믿을 수 있지"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140751,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "Tuning in.",
+      "zh-tw": "開始調音。",
+      "zh-cn": "开始调音。",
+      "ja": "チューニングを始めよう。",
+      "ko": "조율을 시작할까?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140752,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "Nice and easy.",
+      "zh-tw": "放輕鬆~",
+      "zh-cn": "放轻松~",
+      "ja": "リラックスしていこう。",
+      "ko": "가벼운 마음으로..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140753,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "A pleasant surprise.",
+      "zh-tw": "別樣的驚喜。",
+      "zh-cn": "别样的惊喜。",
+      "ja": "ほう、サプライズだね。",
+      "ko": "색다른 기쁨이네"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140754,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "Mind the tempo.",
+      "zh-tw": "把握好節奏。",
+      "zh-cn": "把握好节奏。",
+      "ja": "リズムに乗って。",
+      "ko": "리듬에 맞춰"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140755,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "Phew. Not a mimic from the stories this time.",
+      "zh-tw": "這次可不是故事裡的「寶箱怪」。",
+      "zh-cn": "这次可不是故事里的“宝箱怪”。",
+      "ja": "物語に出てくるような「宝箱のお化け」ではなかったね。",
+      "ko": "이번엔 이야기 속 「미믹」은 아니네"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140756,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "Well, look who's also got an eye for inspiration.",
+      "zh-tw": "你也有一雙抓住靈感的眼睛嘛。",
+      "zh-cn": "你也有一双抓住灵感的眼睛嘛。",
+      "ja": "君はインスピレーションもバッチリだ。",
+      "ko": "너도 영감을 보는 눈이 있구나?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 140757,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "Fortune's singing.",
+      "zh-tw": "幸運的旋律。",
+      "zh-cn": "幸运的旋律。",
+      "ja": "幸運のメロディー。",
+      "ko": "행운의 선율이야"
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

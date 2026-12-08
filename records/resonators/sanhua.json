@@ -1,0 +1,6285 @@
+{
+ "ids": [
+  1102
+ ],
+ "slug": "sanhua",
+ "names": {
+  "en": "Sanhua",
+  "zh-tw": "散華",
+  "zh-cn": "散华",
+  "ja": "散華",
+  "ko": "산화"
+ },
+ "rarity": 4,
+ "attribute": {
+  "id": 1,
+  "names": {
+   "en": "Glacio",
+   "zh-tw": "冷凝",
+   "zh-cn": "冷凝",
+   "ja": "凝縮",
+   "ko": "응결"
+  }
+ },
+ "weaponType": {
+  "id": 2,
+  "names": {
+   "en": "Sword",
+   "zh-tw": "迅刀",
+   "zh-cn": "迅刀",
+   "ja": "迅刀",
+   "ko": "직검"
+  }
+ },
+ "tags": [
+  {
+   "id": 3,
+   "names": {
+    "en": "Concerto Efficiency",
+    "zh-tw": "快速協奏",
+    "zh-cn": "快速协奏",
+    "ja": "協奏効率",
+    "ko": "빠른 협주"
+   },
+   "descriptions": {
+    "en": "Quick concerto energy regeneration",
+    "zh-tw": "擁有較高的協奏效率",
+    "zh-cn": "拥有较高的协奏效率",
+    "ja": "高い協奏効率を持つ",
+    "ko": "짧은 시간에 비교적 높은 협주 효율 보유"
+   }
+  },
+  {
+   "id": 20,
+   "names": {
+    "en": "Basic Attack DMG Amplification",
+    "zh-tw": "普攻傷害加深",
+    "zh-cn": "普攻伤害加深",
+    "ja": "通常攻撃ダメージブースト",
+    "ko": "일반 공격 피해 부스트"
+   },
+   "descriptions": {
+    "en": "Provides Basic Attack DMG Amplification for a specific Resonator in the team",
+    "zh-tw": "可以使隊伍中特定角色普攻傷害加深",
+    "zh-cn": "可以使队伍中特定角色普攻伤害加深",
+    "ja": "特定のチームメイトに通常攻撃ダメージブースト効果を付与する",
+    "ko": "파티 내 특정 캐릭터의 일반 공격 피해 부스트 가능"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 805,
+      "shown": "805"
+     },
+     "Atk": {
+      "value": 22,
+      "shown": "22"
+     },
+     "Def": {
+      "value": 77,
+      "shown": "77"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 2093.8855,
+      "shown": "2093"
+     },
+     "Atk": {
+      "value": 57.2242,
+      "shown": "57"
+     },
+     "Def": {
+      "value": 197.5435,
+      "shown": "197"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 2630.4985,
+      "shown": "2630"
+     },
+     "Atk": {
+      "value": 73.7242,
+      "shown": "73"
+     },
+     "Def": {
+      "value": 247.4472,
+      "shown": "247"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 3987.2455,
+      "shown": "3987"
+     },
+     "Atk": {
+      "value": 110.803,
+      "shown": "110"
+     },
+     "Def": {
+      "value": 374.3432,
+      "shown": "374"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 4523.939,
+      "shown": "4523"
+     },
+     "Atk": {
+      "value": 127.303,
+      "shown": "127"
+     },
+     "Def": {
+      "value": 424.2469,
+      "shown": "424"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 5202.3125,
+      "shown": "5202"
+     },
+     "Atk": {
+      "value": 145.8424,
+      "shown": "145"
+     },
+     "Def": {
+      "value": 487.6949,
+      "shown": "487"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 5739.006,
+      "shown": "5739"
+     },
+     "Atk": {
+      "value": 162.3424,
+      "shown": "162"
+     },
+     "Def": {
+      "value": 537.5986,
+      "shown": "537"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6417.3795,
+      "shown": "6417"
+     },
+     "Atk": {
+      "value": 180.8818,
+      "shown": "180"
+     },
+     "Def": {
+      "value": 601.0466,
+      "shown": "601"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 6953.9925,
+      "shown": "6953"
+     },
+     "Atk": {
+      "value": 197.3818,
+      "shown": "197"
+     },
+     "Def": {
+      "value": 650.958,
+      "shown": "650"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 7632.366,
+      "shown": "7632"
+     },
+     "Atk": {
+      "value": 215.9212,
+      "shown": "215"
+     },
+     "Def": {
+      "value": 714.3983,
+      "shown": "714"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 8169.0595,
+      "shown": "8169"
+     },
+     "Atk": {
+      "value": 226.9212,
+      "shown": "226"
+     },
+     "Def": {
+      "value": 764.3097,
+      "shown": "764"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 8847.433,
+      "shown": "8847"
+     },
+     "Atk": {
+      "value": 245.4606,
+      "shown": "245"
+     },
+     "Def": {
+      "value": 827.7577,
+      "shown": "827"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 9384.1265,
+      "shown": "9384"
+     },
+     "Atk": {
+      "value": 256.4606,
+      "shown": "256"
+     },
+     "Def": {
+      "value": 877.6614,
+      "shown": "877"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 10062.5,
+      "shown": "10062"
+     },
+     "Atk": {
+      "value": 275,
+      "shown": "275"
+     },
+     "Def": {
+      "value": 941.1094,
+      "shown": "941"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100011,
+     "names": {
+      "en": "LF Whisperin Core",
+      "zh-tw": "低頻囈語聲核",
+      "zh-cn": "低频呓语声核",
+      "ja": "低音・唸り音核",
+      "ko": "저주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400074,
+     "names": {
+      "en": "Sound-Keeping Tacet Core",
+      "zh-tw": "留音聲核",
+      "zh-cn": "留音声核",
+      "ja": "留声音核",
+      "ko": "음향의 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 42300090,
+     "names": {
+      "en": "Wintry Bell",
+      "zh-tw": "傲寒鐘",
+      "zh-cn": "傲寒钟",
+      "ja": "傲寒鐘（ヤグルマギク）",
+      "ko": "인동국화"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100012,
+     "names": {
+      "en": "MF Whisperin Core",
+      "zh-tw": "中頻囈語聲核",
+      "zh-cn": "中频呓语声核",
+      "ja": "中音・唸り音核",
+      "ko": "중주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400074,
+     "names": {
+      "en": "Sound-Keeping Tacet Core",
+      "zh-tw": "留音聲核",
+      "zh-cn": "留音声核",
+      "ja": "留声音核",
+      "ko": "음향의 성핵"
+     },
+     "count": 6
+    },
+    {
+     "id": 42300090,
+     "names": {
+      "en": "Wintry Bell",
+      "zh-tw": "傲寒鐘",
+      "zh-cn": "傲寒钟",
+      "ja": "傲寒鐘（ヤグルマギク）",
+      "ko": "인동국화"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100012,
+     "names": {
+      "en": "MF Whisperin Core",
+      "zh-tw": "中頻囈語聲核",
+      "zh-cn": "中频呓语声核",
+      "ja": "中音・唸り音核",
+      "ko": "중주파수 의음 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400074,
+     "names": {
+      "en": "Sound-Keeping Tacet Core",
+      "zh-tw": "留音聲核",
+      "zh-cn": "留音声核",
+      "ja": "留声音核",
+      "ko": "음향의 성핵"
+     },
+     "count": 9
+    },
+    {
+     "id": 42300090,
+     "names": {
+      "en": "Wintry Bell",
+      "zh-tw": "傲寒鐘",
+      "zh-cn": "傲寒钟",
+      "ja": "傲寒鐘（ヤグルマギク）",
+      "ko": "인동국화"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400074,
+     "names": {
+      "en": "Sound-Keeping Tacet Core",
+      "zh-tw": "留音聲核",
+      "zh-cn": "留音声核",
+      "ja": "留声音核",
+      "ko": "음향의 성핵"
+     },
+     "count": 12
+    },
+    {
+     "id": 42300090,
+     "names": {
+      "en": "Wintry Bell",
+      "zh-tw": "傲寒鐘",
+      "zh-cn": "傲寒钟",
+      "ja": "傲寒鐘（ヤグルマギク）",
+      "ko": "인동국화"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400074,
+     "names": {
+      "en": "Sound-Keeping Tacet Core",
+      "zh-tw": "留音聲核",
+      "zh-cn": "留音声核",
+      "ja": "留声音核",
+      "ko": "음향의 성핵"
+     },
+     "count": 16
+    },
+    {
+     "id": 42300090,
+     "names": {
+      "en": "Wintry Bell",
+      "zh-tw": "傲寒鐘",
+      "zh-cn": "傲寒钟",
+      "ja": "傲寒鐘（ヤグルマギク）",
+      "ko": "인동국화"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1000501,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Frigid Light",
+    "zh-tw": "寒光",
+    "zh-cn": "寒光",
+    "ja": "冷徹な光",
+    "ko": "차가운 빛"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nSanhua performs up to 5 consecutive attacks, dealing Glacio DMG.\n\nHeavy Attack\nSanhua consumes STA to launch attacks, dealing Glacio DMG.\n\nMid-air Attack\nSanhua consumes STA to perform a Mid-Air Plunging Attack, dealing Glacio DMG.\n\nDodge Counter\nUse Basic Attack after a successful Dodge to attack the target, dealing Glacio DMG.",
+    "zh-tw": "普攻\n進行最多5段的連續攻擊，造成冷凝傷害。\n\n重擊\n消耗耐力發動攻擊，造成冷凝傷害。\n\n空中攻擊\n消耗耐力進行空中下落攻擊，造成冷凝傷害。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成冷凝傷害。",
+    "zh-cn": "普攻\n进行最多5段的连续攻击，造成冷凝伤害。\n\n重击\n消耗耐力发动攻击，造成冷凝伤害。\n\n空中攻击\n消耗耐力进行空中下落攻击，造成冷凝伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成冷凝伤害。",
+    "ja": "通常攻撃\n最大5段の連続攻撃で凝縮ダメージを与える。\n\n重撃\nスタミナを消費して攻撃し、凝縮ダメージを与える。\n\n空中攻撃\nスタミナを消費して落下攻撃し、凝縮ダメージを与える。\n\n回避反撃\n回避に成功後一定時間内に通常攻撃を使うと、攻撃を行い、凝縮ダメージを与える。",
+    "ko": "일반 공격\n최대 5단 연속 공격을 하여 응결 피해를 가한다.\n\n강공격\n스태미나를 소모하여 공격을 진행하며 응결 피해를 가한다.\n\n공중 공격\n스태미나를 소모하여 공중 낙하 공격을 하여 응결 피해를 가한다.\n\n회피 반격\n회피 성공 후 일정 시간 동안 일반 공격을 짧게 누르면 목표를 공격하고 응결 피해를 가한다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Glacio DMG.\n\nHeavy Attack\nConsume STA to deal Glacio DMG.\n\nMid-air Attack\nConsume STA to deal Glacio DMG.\n\nDodge Counter\nDeal Glacio DMG.",
+    "zh-tw": "普攻\n造成冷凝傷害。\n\n重擊\n消耗耐力，造成冷凝傷害。\n\n空中攻擊\n消耗耐力，造成冷凝傷害。\n\n閃避反擊\n造成冷凝傷害。",
+    "zh-cn": "普攻\n造成冷凝伤害。\n\n重击\n消耗耐力，造成冷凝伤害。\n\n空中攻击\n消耗耐力，造成冷凝伤害。\n\n闪避反击\n造成冷凝伤害。",
+    "ja": "通常攻撃\n凝縮ダメージを与える。\n\n重撃\nスタミナを消費して凝縮ダメージを与える。\n\n空中攻撃\nスタミナを消費して凝縮ダメージを与える。\n\n回避反撃\n凝縮ダメージを与える。",
+    "ko": "일반 공격\n응결 피해를 입힌다.\n\n강공격\n스태미나를 소모하여 응결 피해를 입힌다.\n\n공중 공격\n스태미나를 소모하여 응결 피해를 입힌다.\n\n회피 반격\n응결 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "24.50%",
+      "26.51%",
+      "28.52%",
+      "31.34%",
+      "33.34%",
+      "35.65%",
+      "38.87%",
+      "42.08%",
+      "45.30%",
+      "48.71%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "37.10%",
+      "40.15%",
+      "43.19%",
+      "47.45%",
+      "50.49%",
+      "53.99%",
+      "58.86%",
+      "63.72%",
+      "68.59%",
+      "73.76%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "10.85%*4",
+      "11.74%*4",
+      "12.63%*4",
+      "13.88%*4",
+      "14.77%*4",
+      "15.79%*4",
+      "17.22%*4",
+      "18.64%*4",
+      "20.06%*4",
+      "21.58%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 4 DMG",
+      "zh-tw": "第四段傷害",
+      "zh-cn": "第四段伤害",
+      "ja": "4段目ダメージ",
+      "ko": "4단 피해"
+     },
+     "values": [
+      "19.95%*2",
+      "21.59%*2",
+      "23.23%*2",
+      "25.52%*2",
+      "27.15%*2",
+      "29.03%*2",
+      "31.65%*2",
+      "34.27%*2",
+      "36.89%*2",
+      "39.67%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 5 DMG",
+      "zh-tw": "第五段傷害",
+      "zh-cn": "第五段伤害",
+      "ja": "5段目ダメージ",
+      "ko": "5단 피해"
+     },
+     "values": [
+      "117.60%",
+      "127.25%",
+      "136.89%",
+      "150.39%",
+      "160.04%",
+      "171.12%",
+      "186.55%",
+      "201.98%",
+      "217.41%",
+      "233.81%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "11.20%*5",
+      "12.12%*5",
+      "13.04%*5",
+      "14.33%*5",
+      "15.25%*5",
+      "16.30%*5",
+      "17.77%*5",
+      "19.24%*5",
+      "20.71%*5",
+      "22.27%*5"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack DMG",
+      "zh-tw": "空中攻擊傷害",
+      "zh-cn": "空中攻击伤害",
+      "ja": "空中攻撃ダメージ",
+      "ko": "공중 공격 피해"
+     },
+     "values": [
+      "43.40%",
+      "46.96%",
+      "50.52%",
+      "55.50%",
+      "59.06%",
+      "63.16%",
+      "68.85%",
+      "74.54%",
+      "80.24%",
+      "86.29%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "84.00%",
+      "90.89%",
+      "97.78%",
+      "107.42%",
+      "114.31%",
+      "122.23%",
+      "133.25%",
+      "144.27%",
+      "155.30%",
+      "167.01%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack STA Cost",
+      "zh-tw": "重擊耐力消耗",
+      "zh-cn": "重击耐力消耗",
+      "ja": "重撃スタミナ消費",
+      "ko": "강공격 스태미나 소모"
+     },
+     "values": [
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊耐力消耗",
+      "zh-cn": "空中攻击耐力消耗",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000502,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Eternal Frost",
+    "zh-tw": "朔雪永凍",
+    "zh-cn": "朔雪永冻",
+    "ja": "永劫新雪",
+    "ko": "만년적설"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Sanhua sends an air blade to create 1 Ice Prism on the ground, dealing Glacio DMG.",
+    "zh-tw": "造成冷凝傷害，劍氣會留下1道【冰稜】。",
+    "zh-cn": "造成冷凝伤害，剑气会留下1道【冰棱】。",
+    "ja": "凝縮ダメージを与える。放った剣気になぞって【氷稜】を1つ生成。",
+    "ko": "응결 피해를 입히며, 검기는 1개의 「얼음 기둥」을 남긴다"
+   },
+   "summary": {
+    "en": "Deal Glacio DMG and create 1 Ice Prism.",
+    "zh-tw": "造成冷凝傷害，劍氣會留下1道【冰棱】。",
+    "zh-cn": "造成冷凝伤害，剑气会留下1道【冰棱】。",
+    "ja": "凝縮ダメージを与える。放った剣気になぞって【氷稜】を1つ生成。",
+    "ko": "응결 피해를 입히며, 검기는 1개의「얼음 기둥」을 남긴다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "181.00%",
+      "195.85%",
+      "210.69%",
+      "231.47%",
+      "246.31%",
+      "263.38%",
+      "287.13%",
+      "310.87%",
+      "334.62%",
+      "359.85%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000503,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Glacial Gaze",
+    "zh-tw": "焦瞑凍土",
+    "zh-cn": "焦瞑冻土",
+    "ja": "赤瞳凍土",
+    "ko": "죽음의 눈보라"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Sanhua deals Glacio DMG and creates 1 Glacier.",
+    "zh-tw": "造成冷凝傷害，並形成1道【冰川】。",
+    "zh-cn": "造成冷凝伤害，并形成1道【冰川】。",
+    "ja": "凝縮ダメージを与え、【氷山】を1つ生成。",
+    "ko": "응결 피해를 입히며, 1개의 「얼음산」을 형성한다"
+   },
+   "summary": {
+    "en": "Deal Glacio DMG and create 1 Glacier.",
+    "zh-tw": "造成冷凝傷害，並形成1道【冰川】。",
+    "zh-cn": "造成冷凝伤害，并形成1道【冰川】。",
+    "ja": "凝縮ダメージを与え、【氷山】を1つ生成。",
+    "ko": "응결 피해을 입히며, 1개의 「얼음산」을 형성한다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "407.16%",
+      "440.55%",
+      "473.94%",
+      "520.68%",
+      "554.07%",
+      "592.46%",
+      "645.88%",
+      "699.30%",
+      "752.72%",
+      "809.48%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "100",
+      "100",
+      "100",
+      "100",
+      "100",
+      "100",
+      "100",
+      "100",
+      "100",
+      "100"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000504,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Condensation",
+    "zh-tw": "凝冰",
+    "zh-cn": "凝冰",
+    "ja": "氷気集結",
+    "ko": "빙결"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Damage dealt by Sanhua's Resonance Skill is increased by 20% for 8s after casting her Intro Skill.",
+    "zh-tw": "施放變奏技能時，散華的共鳴技能傷害提升20%，持續8秒。",
+    "zh-cn": "施放变奏技能时，散华的共鸣技能伤害提升20%，持续8秒。",
+    "ja": "変奏スキル発動時、散華の共鳴スキルダメージが20%アップ、8秒間持続。",
+    "ko": "변주 스킬 발동 시, 산화의 공명 스킬 피해가 20% 증가하며, 8초간 지속된다"
+   },
+   "summary": {
+    "en": "Damage dealt by Sanhua's Resonance Skill is increased by 20% for 8s after casting her Intro Skill.",
+    "zh-tw": "施放變奏技能時，散華的共鳴技能傷害提升20%，持續8秒。",
+    "zh-cn": "施放变奏技能时，散华的共鸣技能伤害提升20%，持续8秒。",
+    "ja": "変奏スキル発動時、散華の共鳴スキルダメージが20%アップ、8秒間持続。",
+    "ko": "변주 스킬 발동 시, 산화의 공명 스킬 피해가 20% 증가되며, 8초간 지속된다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000505,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Avalanche",
+    "zh-tw": "瀑雪",
+    "zh-cn": "瀑雪",
+    "ja": "満天の雪",
+    "ko": "폭설"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Damage dealt by Sanhua's Forte Circuit Ice Burst is increased by 20% for 8s after casting Basic Attack 5.",
+    "zh-tw": "施放第5段普攻後，散華共鳴回路冰綻造成的傷害提升20%，持續8秒。",
+    "zh-cn": "施放第5段普攻后，散华共鸣回路冰绽造成的伤害提升20%，持续8秒。",
+    "ja": "通常攻撃5段目を使った後、散華の共鳴回路氷砕によるダメージが20%アップ、8秒間持続。",
+    "ko": "5단 일반 공격 발동 후，산화의 공명 회로 얼음 파편으로 인한 피해가 20% 증가하며, 8초간 지속된다"
+   },
+   "summary": {
+    "en": "Damage dealt by Sanhua's Forte Circuit Ice Burst is increased by 20% for 8s after casting Basic Attack 5.",
+    "zh-tw": "施放第5段普攻後，散華共鳴回路冰綻造成的傷害提升20%，持續8秒。",
+    "zh-cn": "施放第5段普攻后，散华共鸣回路冰绽造成的伤害提升20%，持续8秒。",
+    "ja": "通常攻撃5段目を使った後、散華の共鳴回路氷砕によるダメージが20%アップ、8秒間持続。",
+    "ko": "일반 공격 5단 발동 후, 산화의 공명 회로얼음 파편으로 입히는 피해가 20% 증가되며, 8초간 지속된다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000506,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Freezing Thorns",
+    "zh-tw": "凜刺",
+    "zh-cn": "凛刺",
+    "ja": "凛然穿撃",
+    "ko": "매서운 가시"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Sanhua swings her blade downward and creates 1 Ice Thorn, dealing Glacio DMG.",
+    "zh-tw": "揮刀墜擊 ，造成冷凝傷害，留下1道【冰棘】。",
+    "zh-cn": "挥刀坠击 ，造成冷凝伤害，留下1道【冰棘】。",
+    "ja": "下に突き刺し、凝縮ダメージを与える。【氷棘】を1つ生成。",
+    "ko": "칼을 휘둘러 아래로 찌르며, 응결 피해를 입히고, 1개의 「얼음 가시」를 남긴다"
+   },
+   "summary": {
+    "en": "Deal Glacio DMG and create 1 Ice Thorn.",
+    "zh-tw": "造成冷凝傷害，留下1道【冰棘】。",
+    "zh-cn": "造成冷凝伤害，留下1道【冰棘】。",
+    "ja": "凝縮ダメージを与えて【氷棘】を1つ生成。",
+    "ko": "응결 피해를 입히고, 1개의 「얼음 가시」를 남긴다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "70.00%",
+      "75.74%",
+      "81.48%",
+      "89.52%",
+      "95.26%",
+      "101.86%",
+      "111.05%",
+      "120.23%",
+      "129.41%",
+      "139.17%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000507,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Clarity of Mind",
+    "zh-tw": "無明心音",
+    "zh-cn": "无明心音",
+    "ja": "無明の心",
+    "ko": "무명심음"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Heavy Attack: Detonate\nWhen holding Basic Attack, a cursor moves back and forth on the Forte Gauge. Release Basic Attack while cursor falls in the \"Frostbite\" area, to perform Heavy Attack Detonate, dealing Glacio DMG considered as Heavy Attack DMG.\n\nIce Burst\nSanhua's Heavy Attack Detonate detonates all \"Ice Thorns\", \"Ice Prisms\" and \"Glaciers\" within her attack range, dealing Glacio DMG. Ice Burst deals Resonance Skill DMG.\n\nFrostbite Area\nThe \"Frostbite\" area expands with every 1 stack of \"Clarity\". \"Clarity\" stacks up to 2 times.\nSanhua obtains 1 stack of \"Clarity\" upon performing Basic Attack 5.\nSanhua obtains 1 stack of \"Clarity\" upon casting Intro Skill Freezing Thorns.\nSanhua obtains 1 stack of \"Clarity\" upon casting Resonance Skill Eternal Frost.\nSanhua obtains 2 stack(s) of \"Clarity\" upon casting Resonance Liberation Glacial Gaze.\nUpon casting Heavy Attack Detonate, all \"Clarity\" is removed.",
+    "zh-tw": "重擊·爆裂\n按住普攻時，指針將會移動，若指針在【冰痕】區域時鬆開普攻，散華將施放重擊爆裂攻擊目標，造成冷凝傷害，此次傷害為重擊傷害。\n\n冰綻\n重擊爆裂會引爆攻擊範圍內的【冰棘】、【冰棱】和【冰川】，造成冷凝傷害，冰綻造成的傷害為共鳴技能傷害。\n\n冰痕區域擴大規則\n每擁有1層【透視】都會擴大【冰痕】區域，最多可擁有2層【透視】。\n施放第5段普攻時，獲得1層【透視】。\n施放變奏技能凜刺時，獲得1層【透視】。\n施放共鳴技能朔雪永凍時，獲得1層【透視】。\n施放共鳴解放焦瞑凍土時，獲得2層【透視】。\n施放重擊爆裂時，移除所有【透視】。",
+    "zh-cn": "重击·爆裂\n按住普攻时，指针将会移动，若指针在【冰痕】区域时松开普攻，散华将施放重击爆裂攻击目标，造成冷凝伤害，此次伤害为重击伤害。\n\n冰绽\n重击爆裂会引爆攻击范围内的【冰棘】、【冰棱】和【冰川】，造成冷凝伤害，冰绽造成的伤害为共鸣技能伤害。\n\n冰痕区域扩大规则\n每拥有1层【透视】都会扩大【冰痕】区域，最多可拥有2层【透视】。\n施放第5段普攻时，获得1层【透视】。\n施放变奏技能凛刺时，获得1层【透视】。\n施放共鸣技能朔雪永冻时，获得1层【透视】。\n施放共鸣解放焦瞑冻土时，获得2层【透视】。\n施放重击爆裂时，移除所有【透视】。",
+    "ja": "重撃・爆砕\n通常攻撃を長押して指針が【氷の視野】の範囲内で離すと、重撃爆砕を発動し、敵に突き刺し、凝縮ダメージを与える。このダメージは重撃と見なされる。\n\n氷砕\n重撃爆砕は攻撃範囲内の【氷棘】、【氷稜】と【氷山】を炸裂させ、凝縮ダメージを与える。氷砕によるダメージは共鳴スキルダメージと見なされる。\n\n【氷の視野】の判定範囲拡大方法\n【看破】を1Pt獲得ごとに、【氷の視野】の判定範囲が拡大する。【看破】は最大2Pt。\n通常攻撃5段目を使うと、【看破】を1Pt獲得。\n変奏スキル凛然穿撃を使うと、【看破】を1Pt獲得。\n共鳴スキル永劫新雪を使うと、【看破】を1Pt獲得。\n共鳴解放赤瞳凍土を使うと、【看破】を2Pt獲得。\n重撃爆砕発動後、【看破】を解除する。",
+    "ko": "강공격·폭발\n 일반 공격을 길게 누르면 지침이 이동하게 되고 지침이 「얼음 흔적」 구역에 있을 시 일반 공격을 떼면 산화는 강공격 폭발을 발동하여 목표를 공격하고 응결 피해를 가한다. 해당 피해는 강공격 피해로 적용된다.\n\n 얼음 파편\n 강공격 폭발은 공격 경로 내의 「얼음 가시」, 「얼음 기둥」 및 「얼음산」을 폭발시켜 응결 피해를 유발하며, 얼음 파편으로 인한 피해는 공명 스킬 피해로 적용된다.\n\n 「얼음 흔적」 구역 확대 규칙\n 1스택 「투시」를 보유할 때마다 「얼음 흔적」 구역이 확대되며, 최대 2스택의 「투시」를 보유할 수 있다.\n 5단 일반 공격을 발동 시, 1스택 「투시」를 획득한다.\n 변주 스킬 매서운 가시를 발동하면 1스택 「투시」를 획득한다.\n 공명 스킬 만년적설을 발동하면 1스택 「투시」를 획득한다.\n 공명 해방 죽음의 눈보라를 발동하면 2스택 「투시」를 획득한다.\n 강공격 폭발을 발동하면 모든 「투시」가 소모된다"
+   },
+   "summary": {
+    "en": "Heavy Attack: Detonate\nWhen holding Basic Attack, a cursor moves back and forth on the Forte Gauge. Release Basic Attack when the cursor is in the Frostbite area to perform Heavy Attack Detonate, dealing Glacio DMG.\n\nIce Burst\nSanhua's Heavy Attack Detonate detonates all Ice Thorns, Ice Prisms, and Glaciers within her attack range, dealing Glacio DMG.\n\nFrostbite Area\nThe Frostbite area expands with every 1 stack of Clarity, up to 2 stacks.\nSanhua gains Clarity through Basic Attack 5, Intro Skill, Resonance Skill, and Resonance Liberation.\nAll Clarity is removed upon casting Heavy Attack: Detonate.",
+    "zh-tw": "重擊·爆裂\n按住普攻時，指針將會移動，若指針在【冰痕】區域時鬆開普攻，散華將施放重擊爆裂，造成冷凝傷害。\n\n冰綻\n重擊爆裂會引爆攻擊範圍內的【冰棘】、【冰棱】和【冰川】，造成冷凝傷害。\n\n冰痕區域擴大規則\n每擁有1層【透視】都會擴大【冰痕】區域，最多可擁有2層【透視】。\n【透視】獲取途徑：第5段普攻、變奏技能、共鳴技能、共鳴解放。\n施放重擊爆裂時，移除所有【透視】。",
+    "zh-cn": "重击·爆裂\n按住普攻时，指针将会移动，若指针在【冰痕】区域时松开普攻，散华将施放重击爆裂，造成冷凝伤害。\n\n冰绽\n重击爆裂会引爆攻击范围内的【冰棘】、【冰棱】和【冰川】，造成冷凝伤害。\n\n冰痕区域扩大规则\n每拥有1层【透视】都会扩大【冰痕】区域，最多可拥有2层【透视】。\n【透视】获取途径：第5段普攻、变奏技能、共鸣技能、共鸣解放。\n施放重击爆裂时，移除所有【透视】。",
+    "ja": "重撃・爆砕\n通常攻撃を長押して指針が【氷の視野】の範囲内で離すと、重撃爆砕を発動して凝縮ダメージを与える。\n\n氷砕\n重撃爆砕は攻撃範囲内の【氷棘】、【氷稜】と【氷山】を炸裂させ、凝縮ダメージを与える。\n\n【氷の視野】の判定範囲について\n【看破】を1Pt獲得ごとに、【氷の視野】の判定範囲が拡大する。【看破】は最大2Pt。\n【看破】の獲得方法：通常攻撃5段目、変奏スキル、共鳴スキル、共鳴解放。\n重撃爆砕発動時、【看破】は全部消費される。",
+    "ko": "강공격·폭발\n일반 공격을 길게 누르면 지침이 이동하게 되고, 지침이 「얼음 흔적」 구역에 있을 시 일반 공격을 떼면 산화는 강공격 폭발을 발동하여 응결 피해를 입힌다.\n\n얼음 파편\n강공격 폭발은 공격 경로 내의 「얼음 가시」 및 「얼음 기둥」 및 「얼음산」을 폭발시켜 응결 피해를 입힌다.\n\n「얼음 흔적」 구역 확대 규칙\n1스택 「투시」를 보유할 때마다 「얼음 흔적」 구역이 확대되며, 최대 2스택의 「투시」를 보유할 수 있다.\n「투시」 획득 방법: 일반 공격 5단, 변주 스킬, 공명 스킬, 공명 해방.\n강공격 폭발 발동 시, 모든「투시」가 소모된다"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Detonate Damage",
+      "zh-tw": "爆裂傷害",
+      "zh-cn": "爆裂伤害",
+      "ja": "爆砕ダメージ",
+      "ko": "폭발 피해"
+     },
+     "values": [
+      "93.70%*2",
+      "101.39%*2",
+      "109.07%*2",
+      "119.83%*2",
+      "127.51%*2",
+      "136.35%*2",
+      "148.64%*2",
+      "160.93%*2",
+      "173.23%*2",
+      "186.29%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Glacier Burst Damage",
+      "zh-tw": "冰川爆炸傷害",
+      "zh-cn": "冰川爆炸伤害",
+      "ja": "氷山氷雪炸裂ダメージ",
+      "ko": "얼음산 폭발 피해"
+     },
+     "values": [
+      "70.00%",
+      "75.74%",
+      "81.48%",
+      "89.52%",
+      "95.26%",
+      "101.86%",
+      "111.05%",
+      "120.23%",
+      "129.41%",
+      "139.17%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Ice Prism Burst Damage",
+      "zh-tw": "冰棱爆炸傷害",
+      "zh-cn": "冰棱爆炸伤害",
+      "ja": "氷稜氷雪炸裂ダメージ",
+      "ko": "얼음 기둥 폭발 피해"
+     },
+     "values": [
+      "40.00%",
+      "43.28%",
+      "46.56%",
+      "51.16%",
+      "54.44%",
+      "58.21%",
+      "63.46%",
+      "68.70%",
+      "73.95%",
+      "79.53%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Ice Thorn Burst Damage",
+      "zh-tw": "冰棘爆炸傷害",
+      "zh-cn": "冰棘爆炸伤害",
+      "ja": "氷棘氷雪炸裂ダメージ",
+      "ko": "얼음 가시 폭발 피해"
+     },
+     "values": [
+      "30.00%",
+      "32.46%",
+      "34.92%",
+      "38.37%",
+      "40.83%",
+      "43.66%",
+      "47.59%",
+      "51.53%",
+      "55.47%",
+      "59.65%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Clarity Duration",
+      "zh-tw": "每層透視持續時間",
+      "zh-cn": "每层透视持续时间",
+      "ja": "看破持続時間（1Ptごと）",
+      "ko": "각 스택의 투시 지속 시간"
+     },
+     "values": [
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Glacier Duration",
+      "zh-tw": "冰川持續時間",
+      "zh-cn": "冰川持续时间",
+      "ja": "氷山持続時間",
+      "ko": "얼음산 지속 시간"
+     },
+     "values": [
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Ice Prism Duration",
+      "zh-tw": "冰棱持續時間",
+      "zh-cn": "冰棱持续时间",
+      "ja": "氷稜持続時間",
+      "ko": "얼음 기둥 지속 시간"
+     },
+     "values": [
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      },
+      {
+       "en": "5s",
+       "zh-tw": "5秒",
+       "zh-cn": "5秒",
+       "ja": "5秒",
+       "ko": "5초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Ice Thorn Duration",
+      "zh-tw": "冰棘持續時間",
+      "zh-cn": "冰棘持续时间",
+      "ja": "氷棘持続時間",
+      "ko": "얼음 가시 지속 시간"
+     },
+     "values": [
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      },
+      {
+       "en": "8s",
+       "zh-tw": "8秒",
+       "zh-cn": "8秒",
+       "ja": "8秒",
+       "ko": "8초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Detonate Concerto Energy",
+      "zh-tw": "爆裂回復協奏能量",
+      "zh-cn": "爆裂回复协奏能量",
+      "ja": "爆砕協奏エネルギー獲得",
+      "ko": "폭발로 회복하는 협주 에너지"
+     },
+     "values": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15"
+     ]
+    },
+    {
+     "label": {
+      "en": "Glacier Burst Concerto Regen",
+      "zh-tw": "冰川爆炸回復協奏能量",
+      "zh-cn": "冰川爆炸回复协奏能量",
+      "ja": "氷山爆発協奏エネルギー獲得",
+      "ko": "얼음산 폭발로 회복하는 협주 에너지"
+     },
+     "values": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15"
+     ]
+    },
+    {
+     "label": {
+      "en": "Ice Prism Burst Concerto Regen",
+      "zh-tw": "冰棱爆炸回復協奏能量",
+      "zh-cn": "冰棱爆炸回复协奏能量",
+      "ja": "氷稜爆発協奏エネルギー獲得",
+      "ko": "얼음 기둥 폭발로 회복하는 협주 에너지"
+     },
+     "values": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020011,
+       "names": {
+        "en": "Inert Metallic Drip",
+        "zh-tw": "惰性金屬液滴",
+        "zh-cn": "惰性金属液滴",
+        "ja": "沈滞金属ドロップ",
+        "ko": "비활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020012,
+       "names": {
+        "en": "Reactive Metallic Drip",
+        "zh-tw": "活性金屬液滴",
+        "zh-cn": "活性金属液滴",
+        "ja": "活性金属ドロップ",
+        "ko": "활성 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020013,
+       "names": {
+        "en": "Polarized Metallic Drip",
+        "zh-tw": "極化金屬液滴",
+        "zh-cn": "极化金属液滴",
+        "ja": "極化金属ドロップ",
+        "ko": "분극 금속 액적"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020014,
+       "names": {
+        "en": "Heterized Metallic Drip",
+        "zh-tw": "異構金屬液滴",
+        "zh-cn": "异构金属液滴",
+        "ja": "異体金属ドロップ",
+        "ko": "이성질화 금속 액적"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400114,
+       "names": {
+        "en": "Unending Destruction",
+        "zh-tw": "不息壞滅",
+        "zh-cn": "不息坏灭",
+        "ja": "永劫壊滅",
+        "ko": "끊임없는 파괴"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000508,
+   "type": 7,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Skillful Cooking",
+    "zh-tw": "巧手烹調",
+    "zh-cn": "巧手烹调",
+    "ja": "調理の達人",
+    "ko": "요리의 달인"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Has a chance to produce special dishes when cooking.",
+    "zh-tw": "當前角色烹飪時有機率產出特色料理",
+    "zh-cn": "当前角色烹饪时有概率产出特色料理",
+    "ja": "料理を作成する時、一定の確率で特別な料理を獲得できる。",
+    "ko": "현재 캐릭터가 요리할 때 일정 확률로 특색 요리를 획득할 수 있다"
+   }
+  },
+  {
+   "id": 1000509,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Silversnow",
+    "zh-tw": "凜絜",
+    "zh-cn": "凛絜",
+    "ja": "凛然浄化",
+    "ko": "차가운 눈꽃"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "The incoming Resonator has their Basic Attack DMG Amplified by 38% for 14s or until they are switched out.",
+    "zh-tw": "下一位登場角色普攻傷害加深38%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "下一位登场角色普攻伤害加深38%，效果持续14秒，若切换至其他角色则该效果提前结束。",
+    "ja": "次の登場キャラに38%の通常攻撃ダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。",
+    "ko": "다음 등장 캐릭터의 일반 공격 피해가 38% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "summary": {
+    "en": "The incoming Resonator has their Basic Attack DMG Amplified by 38%. Switching Resonators ends the effect.",
+    "zh-tw": "下一位登場角色普攻傷害加深38%，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "下一位登场角色普攻伤害加深38%，若切换至其他角色则该效果提前结束。",
+    "ja": "次の登場キャラに38%の通常攻撃ダメージブーストを付与する。他のキャラに切り替えると、この効果は消える。",
+    "ko": "다음 등장 캐릭터의 일반 공격 피해를 38% 부스트한다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "coopText": {
+    "en": "The Resonator on a nearby team that activates Sanhua's Outro Skill has their Basic Attack DMG Amplified by 38% for 14s or until they are switched out.",
+    "zh-tw": "附近隊伍中啟動散華延奏技能的角色普攻傷害加深38%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "附近队伍中激活散华延奏技能的角色普攻伤害加深38%，效果持续14秒，若切换至其他角色则该效果提前结束。",
+    "ja": "近くにいる散華の終奏スキルを発動させたキャラに38%の通常攻撃ダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。",
+    "ko": "산화 반주 스킬을 활성화하는 근처 파티 내 캐릭터의 일반 공격 피해가 38% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1000510,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Sword",
+    "zh-tw": "諧度破壞·迅刀",
+    "zh-cn": "谐度破坏·迅刀",
+    "ja": "協和破壊・迅刀",
+    "ko": "조화도 파괴 · 직검"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Glacio DMG Bonus+",
+    "zh-tw": "冷凝傷害加成提升",
+    "zh-cn": "冷凝伤害加成提升",
+    "ja": "凝縮ダメージアップ",
+    "ko": "응결 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Glacio DMG Bonus increased by 1.80%.",
+    "zh-tw": "冷凝傷害加成提升1.80%",
+    "zh-cn": "冷凝伤害加成提升1.80%",
+    "ja": "凝縮ダメージ1.80%アップ",
+    "ko": "응결 피해 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 22,
+    "key": "DamageChangeElement1",
+    "names": {
+     "en": "Glacio DMG Bonus",
+     "zh-tw": "冷凝傷害加成",
+     "zh-cn": "冷凝伤害加成",
+     "ja": "凝縮ダメージアップ",
+     "ko": "응결 피해 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Glacio DMG Bonus+",
+    "zh-tw": "冷凝傷害加成提升",
+    "zh-cn": "冷凝伤害加成提升",
+    "ja": "凝縮ダメージアップ",
+    "ko": "응결 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Glacio DMG Bonus increased by 1.80%.",
+    "zh-tw": "冷凝傷害加成提升1.80%",
+    "zh-cn": "冷凝伤害加成提升1.80%",
+    "ja": "凝縮ダメージ1.80%アップ",
+    "ko": "응결 피해 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 22,
+    "key": "DamageChangeElement1",
+    "names": {
+     "en": "Glacio DMG Bonus",
+     "zh-tw": "冷凝傷害加成",
+     "zh-cn": "冷凝伤害加成",
+     "ja": "凝縮ダメージアップ",
+     "ko": "응결 피해 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020013,
+     "names": {
+      "en": "Polarized Metallic Drip",
+      "zh-tw": "極化金屬液滴",
+      "zh-cn": "极化金属液滴",
+      "ja": "極化金属ドロップ",
+      "ko": "분극 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Glacio DMG Bonus+",
+    "zh-tw": "冷凝傷害加成提升",
+    "zh-cn": "冷凝伤害加成提升",
+    "ja": "凝縮ダメージアップ",
+    "ko": "응결 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Glacio DMG Bonus increased by 4.20%.",
+    "zh-tw": "冷凝傷害加成提升4.20%",
+    "zh-cn": "冷凝伤害加成提升4.20%",
+    "ja": "凝縮ダメージ4.20%アップ",
+    "ko": "응결 피해 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 22,
+    "key": "DamageChangeElement1",
+    "names": {
+     "en": "Glacio DMG Bonus",
+     "zh-tw": "冷凝傷害加成",
+     "zh-cn": "冷凝伤害加成",
+     "ja": "凝縮ダメージアップ",
+     "ko": "응결 피해 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Glacio DMG Bonus+",
+    "zh-tw": "冷凝傷害加成提升",
+    "zh-cn": "冷凝伤害加成提升",
+    "ja": "凝縮ダメージアップ",
+    "ko": "응결 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Glacio DMG Bonus increased by 4.20%.",
+    "zh-tw": "冷凝傷害加成提升4.20%",
+    "zh-cn": "冷凝伤害加成提升4.20%",
+    "ja": "凝縮ダメージ4.20%アップ",
+    "ko": "응결 피해 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 22,
+    "key": "DamageChangeElement1",
+    "names": {
+     "en": "Glacio DMG Bonus",
+     "zh-tw": "冷凝傷害加成",
+     "zh-cn": "冷凝伤害加成",
+     "ja": "凝縮ダメージアップ",
+     "ko": "응결 피해 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020014,
+     "names": {
+      "en": "Heterized Metallic Drip",
+      "zh-tw": "異構金屬液滴",
+      "zh-cn": "异构金属液滴",
+      "ja": "異体金属ドロップ",
+      "ko": "이성질화 금속 액적"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400114,
+     "names": {
+      "en": "Unending Destruction",
+      "zh-tw": "不息壞滅",
+      "zh-cn": "不息坏灭",
+      "ja": "永劫壊滅",
+      "ko": "끊임없는 파괴"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Solitude's Embrace",
+    "zh-tw": "孤身孑然",
+    "zh-cn": "孤身孑然",
+    "ja": "当たり前の孤独",
+    "ko": "고독한 자"
+   },
+   "text": {
+    "en": "Basic Attack V increases Sanhua's Crit. Rate by 15% for 10s.",
+    "zh-tw": "施放普攻第5段後，散華自身暴擊提升15%，持續10秒。",
+    "zh-cn": "施放第5段普攻时，散华自身暴击提升15%，持续10秒。",
+    "ja": "通常攻撃・5段目の後、散華のクリティカル率が15%アップ、10秒間持続。",
+    "ko": "일반 공격 제5단계 발동 후, 산화 자신의 크리티컬이 15% 증가하며, 10초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001102,
+     "names": {
+      "en": "Sanhua's Waveband",
+      "zh-tw": "散華的回音頻段",
+      "zh-cn": "散华的回音频段",
+      "ja": "散華の反響の周波帯",
+      "ko": "산화의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Snowy Clarity",
+    "zh-tw": "淨雪明心",
+    "zh-cn": "净雪明心",
+    "ja": "雪の積もれた心",
+    "ko": "순결한 눈 결정"
+   },
+   "text": {
+    "en": "Heavy Attack Detonate STA cost is reduced by 10. When Sanhua casts Resonance Skill Eternal Frost, her resistance to interruption is enhanced for 10s.",
+    "zh-tw": "重擊爆裂消耗的耐力降低10點，施放共鳴技能朔雪永凍時散華抗打斷能力提升，持續5秒。",
+    "zh-cn": "重击爆裂消耗的耐力降低10点，施放共鸣技能朔雪永冻时散华抗打断能力提升，持续5秒。",
+    "ja": "重撃爆砕の消費スタミナが10点減少し、共鳴スキル永劫新雪を発動すると中断耐性アップ、5秒間持続。",
+    "ko": "강공격 폭발로 소모되는 스태미나가 10pt 감소한다. 공명 스킬 만년적설 발동 시, 산화의 경직 저항력이 증가하며, 5초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001102,
+     "names": {
+      "en": "Sanhua's Waveband",
+      "zh-tw": "散華的回音頻段",
+      "zh-cn": "散华的回音频段",
+      "ja": "散華の反響の周波帯",
+      "ko": "산화의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Anomalous Vision",
+    "zh-tw": "目視異常",
+    "zh-cn": "目视异常",
+    "ja": "異と立ち向かう瞳",
+    "ko": "통찰의 눈동자"
+   },
+   "text": {
+    "en": "Sanhua's damage dealt is increased by 35% against targets with HP below 70%.",
+    "zh-tw": "散華攻擊生命低於70%的目標時，造成的傷害提升35%。",
+    "zh-cn": "散华攻击生命低于70%的目标时，造成的伤害提升35%。",
+    "ja": "散華がHP70%以下の敵にダメージを与える時、ダメージが35%アップ。",
+    "ko": "산화는 HP가 70%보다 낮은 목표 공격 시, 가하는 피해가 35% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001102,
+     "names": {
+      "en": "Sanhua's Waveband",
+      "zh-tw": "散華的回音頻段",
+      "zh-cn": "散华的回音频段",
+      "ja": "散華の反響の周波帯",
+      "ko": "산화의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Blade Mastery",
+    "zh-tw": "劍修五蘊",
+    "zh-cn": "剑修五蕴",
+    "ja": "五蘊を断つ剣",
+    "ko": "오온의 수행"
+   },
+   "text": {
+    "en": "Resonance Liberation Glacial Gaze restores 10 Resonance Energy.\nDMG of the next Heavy Attack Detonate within 5s is increased by 120%.",
+    "zh-tw": "施放共鳴解放焦瞑凍土時，回復10點共鳴能量。\n並且5秒內的下次重擊爆裂傷害提升120%。",
+    "zh-cn": "施放共鸣解放焦瞑冻土时，回复10点共鸣能量。\n并且5秒内的下次重击爆裂伤害提升120%。",
+    "ja": "共鳴解放赤瞳凍土発動時、共鳴エネルギーを10Pt獲得。\n5秒以内に、次の重撃爆砕ダメージが120%アップ。",
+    "ko": "공명 해방 죽음의 눈보라 발동 시, 공명 에너지 10pt를 회복한다.\n5초내의 다음 강공격 폭발의 피해가 120% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001102,
+     "names": {
+      "en": "Sanhua's Waveband",
+      "zh-tw": "散華的回音頻段",
+      "zh-cn": "散华的回音频段",
+      "ja": "散華の反響の周波帯",
+      "ko": "산화의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "Unraveling Fate",
+    "zh-tw": "顛覆無常",
+    "zh-cn": "颠覆无常",
+    "ja": "無常を覆す識",
+    "ko": "끊이지 않는 변화"
+   },
+   "text": {
+    "en": "Crit. DMG of Forte Circuit Ice Burst is increased by 100%. Ice Creations (Ice Thorn, Ice Prism, and Glacier) will explode even if they are not detonated.",
+    "zh-tw": "共鳴回路冰綻的暴擊傷害提升100%。\n即使沒有成功引爆，【冰棘】、【冰稜】、【冰川】也會在消失時直接爆炸。",
+    "zh-cn": "共鸣回路冰绽的暴击伤害提升100%。\n即使没有成功引爆，【冰棘】、【冰棱】、【冰川】也会在消失时直接爆炸。",
+    "ja": "共鳴回路氷砕のクリティカルダメージが100%アップ。\n手動で起爆しなくとも、【氷棘】、【氷稜】、【氷山】は消える時に自動的に炸裂するようになる。",
+    "ko": "공명 회로 얼음 파편의 크리티컬 피해가 100% 증가된다.\n폭발에 성공하지 못했더라도 「얼음 가시」, 「얼음 기둥」, 「얼음산」은 사라질 때 바로 폭발한다"
+   },
+   "materials": [
+    {
+     "id": 10001102,
+     "names": {
+      "en": "Sanhua's Waveband",
+      "zh-tw": "散華的回音頻段",
+      "zh-cn": "散华的回音频段",
+      "ja": "散華の反響の周波帯",
+      "ko": "산화의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "Daybreak Radiance",
+    "zh-tw": "曙色天光",
+    "zh-cn": "曙色天光",
+    "ja": "瑠璃色の天光",
+    "ko": "새벽의 햇빛"
+   },
+   "text": {
+    "en": "After an Ice Prism or a Glacier is detonated, all team members' ATK is increased by 10% for 20s, stacking up to 2 times.",
+    "zh-tw": "引爆【冰稜】或【冰川】後，隊伍中的角色攻擊提升10%，持續20秒，可疊加2層。",
+    "zh-cn": "引爆【冰棱】或【冰川】后，队伍中的角色攻击提升10%，持续20秒，可叠加2层。",
+    "ja": "【氷稜】または【氷山】が炸裂すると、チーム内全員の攻撃力が10%アップ、20秒間持続、最大2スタック。",
+    "ko": "「얼음 기둥」 또는 「얼음산」을 폭발시킨 후, 파티 내 캐릭터의 공격력이 10% 증가되고, 최대 2스택 중첩이 가능하며, 20초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001102,
+     "names": {
+      "en": "Sanhua's Waveband",
+      "zh-tw": "散華的回音頻段",
+      "zh-cn": "散华的回音频段",
+      "ja": "散華の反響の周波帯",
+      "ko": "산화의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1102,
+   "profile": {
+    "birthday": {
+     "en": "January 20th",
+     "zh-tw": "1月20日",
+     "zh-cn": "1月20日",
+     "ja": "1月20日",
+     "ko": "1월 20일"
+    },
+    "gender": {
+     "en": "Female",
+     "zh-tw": "女",
+     "zh-cn": "女",
+     "ja": "女",
+     "ko": "여성"
+    },
+    "birthplace": {
+     "en": "Huanglong",
+     "zh-tw": "瑝瓏",
+     "zh-cn": "瑝珑",
+     "ja": "瑝瓏",
+     "ko": "황룡"
+    },
+    "affiliation": {
+     "en": "Jinzhou",
+     "zh-tw": "今州",
+     "zh-cn": "今州",
+     "ja": "今州",
+     "ko": "금주"
+    },
+    "introduction": {
+     "en": "The bodyguard of Jinzhou's Magistrate, known for having an icy personality.\nOnce regarded as the Asura of Calamity, Sanhua is now a taciturn guardian. She has learned to maintain inner calmness amidst the chaotic frequencies, and the things that once frightened her now fuel her determination.",
+     "zh-tw": "隸屬於今州邊庭的令尹近衛，散華。曾是帶來災難、可洞穿世間萬物的修羅，如今將肆虐風雪化為守護的力量，成為了寡言的守護者。",
+     "zh-cn": "隶属于今州边庭的令尹近卫，散华。曾是带来灾难、可洞穿世间万物的修罗，如今将肆虐风雪化为守护的力量，成为了寡言的守护者。",
+     "ja": "今州辺庭所属の令尹近衛。災厄をもたらす修羅だった散華は、残虐の風雪を力と化し、寡黙な守護者になった。",
+     "ko": "산화는 금주의 변정에서 영윤의 호위 직을 맡고 있다. 과거에 그녀는 재앙을 불러오고 세상 만물을 꿰뚫는 아수라였지만, 현재는 무자비한 눈보라를 수호의 힘으로 전환시켜 과묵한 수호자가 되었다"
+    },
+    "resonanceAbility": {
+     "en": "Snow Waltz",
+     "zh-tw": "雪舞芳華",
+     "zh-cn": "雪舞芳华",
+     "ja": "舞い散る雪華",
+     "ko": "흩날리는 눈꽃"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Evaluation Basis: [Resonance Assessment 2105-G]\n\nBased on Resonator Sanhua's reports, Sanhua was born with abnormal eye structure resulting in blindness of both eyes. The later Tacet Discord encounter during a blizzard caused by Waveworn Phenomenon left frequency erosions to her right eye, leading to Sanhua's abnormal vision and the subsequent Awakening of Forte.\n\nResonator Sanhua's Tacet Mark is located in her right pupil, only visible when she exerts her Forte. After analyzing Sanhua's testimonies and medical tests, we've pinpointed physical changes following her Awakening. These include a chaotic frequency reaction of her right pupil near the Tacet Mark, appearing red. The erosion is also advancing, evident in the color shift from grey to red in her left pupil.\n\nSanhua has gained abnormal vision and control over snow through her Forte, its strength tied to her focus. After analyzing her explanations, our initial conclusion is that her sight differs from the norm, allowing her to perceive object frequencies directly. Frequency tests show 99.64% accuracy in her visualization.\n\nSanhua's Resonance Spectrum Pattern is identical to that of the snow. Additionally, the spectrum patterns of her pupils are identical to the Frequency Fluctuation interval of known TDs. Both tests revealed strong Syntony reactions, and the exact cause of her Awakening remains unclear.\n\nAnalysis of test samples has revealed a non-convergent Rabelle's Curve with a steep rise in its middle section. Therefore, Sanhua is classified as a Mutant Resonator.",
+     "zh-tw": "鑒定依據：【頻譜檢驗報告RA2105-G】\n共鳴前主訴遭遇海蝕異象，天生眼球結構異常，無視力，在異象大雪中被殘象侵蝕右眼頻率，產生異常視覺，同時伴隨異能覺醒。\n對象聲痕位於右眼瞳孔，僅在使用共鳴能力時顯現。據對象闡述及鑑定結果佐證，共鳴後部分體徵產生異化，右瞳聲痕處頻率反應混沌無序，呈赤紅色，該頻率侵蝕反應持續蔓延中，該侵蝕反應具體表現為對象左瞳已由灰轉紅。\n對象擁有操縱風雪及異常視界的共鳴能力，氣象劇烈程度與對象精神集中力呈正相關，結合主訴經歷，初步判斷其所觀測到的視界與常人不同，能直接觀測到事物頻率。共鳴能力測試結論：頻率觀測準確率高達99.64%。\n共鳴頻譜檢驗圖與已知自然存在的風雪氣象頻率波動區間相接近；瞳孔局部共鳴頻譜檢驗圖結果與已知殘象頻率波動區間接近。測試均有較強諧振反應，無法完全確認其共鳴源。\n受試樣本拉貝爾曲線不具收斂性，中段出現陡升變化，檢測結果判斷為突變型共鳴者。",
+     "zh-cn": "鉴定依据：【频谱检验报告RA2105-G】\n共鸣前主诉遭遇海蚀异象，天生眼球结构异常，无视力，在异象大雪中被残象侵蚀右眼频率，产生异常视觉，同时伴随异能觉醒。\n对象声痕位于右眼瞳孔，仅在使用共鸣能力时显现。据对象阐述及鉴定结果佐证，共鸣后部分体征产生异化，右瞳声痕处频率反应混沌无序，呈赤红色，该频率侵蚀反应持续蔓延中，该侵蚀反应具体表现为对象左瞳已由灰转红。\n对象拥有操纵风雪及异常视界的共鸣能力，气象剧烈程度与对象精神集中力呈正相关，结合主诉经历，初步判断其所观测到的视界与常人不同，能直接观测到事物频率。共鸣能力测试结论：频率观测准确率高达99.64%。\n共鸣频谱检验图与已知自然存在的风雪气象频率波动区间相接近；瞳孔局部共鸣频谱检验图结果与已知残象频率波动区间接近。测试均有较强谐振反应，无法完全确认其共鸣源。\n受试样本拉贝尔曲线不具收敛性，中段出现陡升变化，检测结果判断为突变型共鸣者。",
+     "ja": "測定材料：【周波数スペクトル報告RA2105-G】\n先天性視覚障害者。海蝕現象に遭遇したことにより、降雪と共に現れた「残像」に右目が侵蝕され、異常視界を得たと同時に異能力に目覚めた。\n音痕が右目瞳孔にあり、共鳴能力を発動すると顕現する。\n共鳴後、右目音痕辺りから強い不安定周波数を発するようになり、その影響で左目が灰色から赤色に変異した。\n雪を操る共鳴能力を有しており、その力は精神力に影響される。\nさらに異変による異常視界で周波数を「観測」できることが確認された。共鳴周波数スペクトルは「風」や「雪」など現存の気象と近い。また瞳孔部位のみ「残像」のものと近い。両方に強い反応をしたため、共鳴源の完全特定は不可。ラベル曲線に収束がなく、中段では急上昇を見せたため、突然変異型共鳴者と認定する。",
+     "ko": "감정 결과: 「공명 리포트 RA2105-G」\n대상의 진술에 의하면 공명 전 비명 이상 이상 현상을 겪으며, 선천적 안구 구조 이상과 실명을 일으켰다고 한다. 괴상한 폭설 중 잔상에 의해 오른쪽 눈의 주파수가 침식되어 시각에 이상이 생김과 동시에 어빌리티가 각성되었다.\n오른쪽 눈동자에 성흔이 있으며, 공명 어빌리티를 사용할 때만 나타난다.\n대상의 진술 및 감정 결과 증빙에 의하면, 공명 후 부분적으로 변이의 징후가 나타나며, 오른쪽 눈동자 성흔의 주파수가 혼란과 무질서함을 나타내며 적홍색을 띤다고 한다. 이 주파수의 침식 반응은 계속 퍼지는 중이며, 침식 반응의 구체적인 징후는 왼쪽 눈동자가 회색에서 적홍색으로 변하게 된다.\n대상은 눈바람과 특별한 시야를 조작하는 공명 어빌리티를 가지고 있으며, 이상 기후 정도와 대상의 정신집중력은 상관관계를 가지고 있다.\n대상의 경험과 연결지어 초기 판단을 내린 결과, 대상의 시각에서 본 세상은 정상적인 세상과 다르며 사물의 주파수를 직접 관찰 할 수 있다는 것을 알 수 있었다. 공명 어빌리티 테스트 결과 : 주파수 관측 정확도는 99.64%로 높은 편이다.\n공명 주파수 스펙트럼 테스트 그래프에 따르면 자연적으로 발생하는 눈보라 기상 주파수의 변동 범위와 비슷하며, 눈동자의 주파수 테스트 패턴은 잔상 주파수의 변동 범위와 비슷한 것으로 확인되었다. 테스트 시 강한 합진 반응을 보이지만, 정확한 공명의 기원은 확인할 수 없었다.\n테스트 샘플의 라벨 곡선 그래프는 수렴성이 없고, 중간에 급상승 변화가 있는 것으로 보아 돌연변이형 공명자로 확인된다."
+    },
+    "overclockDiagnosticReport": {
+     "en": "The waveform graph for Resonator Sanhua displays elliptical fluctuations. The pattern of Time Domain is stable with no abnormal waveforms. Examination results are determined to be within normal parameters. However, Sanhua's risk of Overclocking persists.\n\nResonant Criticality: Very stable. Yet constantly verges on the Criticality level. Risk of Overclocking remains high.\n\nResonator Sanhua has a documented history of Overclocking. Maximum Overclock rating: Moderate.\n\nSanhua's past Overclocks caused Level 2 blizzards due to her extended periods of verging on Resonance Criticality and extreme Frequency Fluctuation reactions. No civilian casualties were reported in these incidents. This series of events is currently documented under code EX01521, classified as Class 3 hazard events.\n\nSanhua's frequency fluctuates due to erosion, causing energy outbursts and altered perception. Her Overclocking leads to quicker erosion spread and changes her left pupil from grey to red.\n\nDue to Resonator Sanhua's past Overclocking tendencies, close monitoring of her psychological and physical condition is advised. Routine counseling and examinations are required.",
+     "zh-tw": "波形檢驗圖呈橢圓形波動，時域表示穩定，未見異常波形。檢測結果判斷為正常階段，但存在超頻風險。\n診斷結果：超頻臨界值較低，但穩定性高，超頻風險較大。\n存在過往超頻史，最高等級：中\n超頻時對象長期處於臨界值邊緣，數次造成橙色警報二級暴雪氣象，頻率波動反應極高，無法控制頻率能量外溢現象，曾引發暴雪災害，但未造成人員傷亡，系列事件歸檔編號EX01521，定義為三級危害事件。\n診斷原因為殘象頻率侵蝕造成的對象感知混亂，引起頻率波動，無法控制頻率能量溢出。超頻後遺症為頻率侵蝕反應增強，左瞳由原灰色轉為赤紅。\n結合對象異能力表現與過往超頻史判斷，對象存在一定超頻風險，建議密切關注對象心理狀況及生理健康，進行定期檢查及心理輔導。",
+     "zh-cn": "波形检验图呈椭圆形波动，时域表示稳定，未见异常波形。检测结果判断为正常阶段，但存在超频风险。\n诊断结果：超频临界值较低，但稳定性高，超频风险较大。\n存在过往超频史，最高等级：中\n超频时对象长期处于临界值边缘，数次造成橙色警报二级暴雪气象，频率波动反应极高，无法控制频率能量外溢现象，曾引发暴雪灾害，但未造成人员伤亡，系列事件归档编号EX01521，定义为三级危害事件。\n诊断原因为残象频率侵蚀造成的对象感知混乱，引起频率波动，无法控制频率能量溢出。超频后遗症为频率侵蚀反应增强，左瞳由原灰色转为赤红。\n结合对象异能力表现与过往超频史判断，对象存在一定超频风险，建议密切关注对象心理状况及生理健康，进行定期检查及心理辅导。",
+     "ja": "波形は楕円状、時間領域表示は安定。異常波形なし。検査結果：正常、オーバークロックのリスクあり。\n診断結果：安定性が高いが、オーバークロック域が狭い。オーバークロック可能性は「やや高い」。\nオーバークロック歴あり。最高レベル：中。\n被検体は長期的に臨界値までオーバークロックする傾向にあるため、数回レベル2オレンジ警報を発令させた吹雪を引き起こしたことがある。オーバークロック時、周波数反応が極めて強くなり、制御不能レベルのエネルギー漏洩が発生。かつて野外区域で強い雪を引き起こしただが、死傷者はないため、レベル3事件としてEX01521に収録した。\n診断でエネルギー漏洩は残像周波数の侵食に起因することが判明した。それは侵食が被検体の知覚をかく乱させ、周波数反応を引き起こしたからである。オーバークロックの後遺症として、周波数の侵食反応が悪化し、左の瞳孔が元の灰色から赤色に変異した。\n異能力とオーバークロック歴から判断すると、被検体はオーバークロックによるリスクがあり、彼女の心理と生理的健康に細心の注意を払い、定期検診と心理カウンセリングを行うことを推奨する。",
+     "ko": "파형 패턴은 타원형의 변동을 띠고 있으며 시간 영역 특성은 안정적이고 비정상적인 파형은 없으며 테스트 결과는 정상 단계로 판단되지만 오버클럭 위험이 있다.\n진단 결과 : 오버클럭 임계치가 낮지만 안정성이 높은 편이며, 오버클럭의 위험이 크다.\n오버클럭 기록 있음, 최고 등급: 중간.\n오버클럭 시 대상의 주파수가 장기간 임계치에 근접하며 주황색 경보인 2급 폭설 기상 현상을 여러 차례 발생시켰고, 극도로 강해진 주파수의 변동 반응으로 인해 주파수 에너지의 유출 현상을 제어하지 못하며 폭설 재해를 일으켰지만 다행히 인명피해는 발생하지 않았다. 이 일련의 사건은 파일 번호 EX01521로 보존되었으며, 3단계 위험 사건으로 지정되어 있다.\n진단 원인은 잔상 주파수의 침식으로 인한 대상의 인식 혼란으로 인해 주파수 변동이 발생하여 주파수 에너지가 제어할 수 없는 상태로 도달하여 유출된 것으로 진단 되었다.\n오버클럭 후유증은 주파수 침식 반응이 심해지고 왼쪽 눈동자가 회색에서 적홍색으로 변하게 된다.\n대상의 어빌리티 상태와 과거 오버클럭 발생 사건을 종합하여 판단한 결과, 대상은 어느 정도의 오버클럭 위험이 있으므로 심리 상태와 건강 상태에 세심한 주의를 기울이고 정기적인 검사 및 심리 상담을 받는 것을 추천한다."
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Song Yuanyuan",
+      "zh-tw": "宋媛媛",
+      "zh-cn": "宋媛媛",
+      "ja": "Song Yuanyuan",
+      "ko": "Song Yuanyuan"
+     },
+     "ja": {
+      "en": "Matsuda Risae",
+      "zh-tw": "松田利冴",
+      "zh-cn": "松田利冴",
+      "ja": "松田利冴",
+      "ko": "Matsuda Risae"
+     },
+     "ko": {
+      "en": "Yu Yeong",
+      "zh-tw": "Yu Yeong",
+      "zh-cn": "Yu Yeong",
+      "ja": "Yu Yeong",
+      "ko": "유영"
+     },
+     "en": {
+      "en": "Jennifer Armour",
+      "zh-tw": "Jennifer Armour",
+      "zh-cn": "Jennifer Armour",
+      "ja": "Jennifer Armour",
+      "ko": "Jennifer Armour"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 110201,
+     "title": {
+      "en": "The Magistrate's Bodyguard",
+      "zh-tw": "令尹近衛之名",
+      "zh-cn": "令尹近卫之名",
+      "ja": "令尹の近衛",
+      "ko": "영윤 호위의 이름"
+     },
+     "text": {
+      "en": "Instead of her name, Sanhua is more commonly referred to as \"the Magistrate's Bodyguard.\"\n\nSanhua is always seen standing silently behind Jinhsi, maintaining an adequate distance. She stands tall and poised, hidden in the periphery of others' gazes, like a sharp blade ready to be unsheathed at any moment.\n\nAlthough the majority of voices opposing Jinhsi have already subsided, there are still a handful of individuals who would attempt to challenge her authority. Because Jinhsi still held the title of Jinzhou's Magistrate, the seemingly blunt and inflexible bodyguard by her side seemed the easier target for pressure. Or so they assumed.\n\nRegardless of how impossible the ill-intended demands sounded, Sanhua can always flawlessly execute them to the utmost perfection.\n\nWith her impeccable time management, sharp intellect, cool under-pressure demeanor, and savvy negotiation skills... even the harshest critics were left stunned.\n\n\nAs the Magistrate's bodyguard, Sanhua handles both unruly daytime guests, and those uninvited guests who lurk in the shadows.\n\nBeing Jinzhou's Magistrate, Jinhsi is a prime target with a high price on her head. Unwelcome guests sought more than just a cup of tea, but they would soon learn their mistake: instead of hot tea, they were met with the razor-sharp blade of her bodyguard. The crimson-eyed bodyguard seemed to possess an uncanny ability to detect lies. Within seconds, she transformed into a fearsome Asura ready to strike.\n\nOne quick slash revealed shivering limbs as severed trouser legs fell in the cold air. This alone was enough to scare off most of the unwanted guests. Naturally, once the blade returned to its sheath, all shadows and shady dealings would be erased. Jinhsi's radiance would remain untainted, free from contamination.\n\n\nBut sometimes, even Sanhua meets surprises in life...\n\n\"Hello. You must be Madam Magistrate's bodyguard?\"\n\nSo asked the strange resonator standing before her, who bears the same beautiful human-shaped frequency as Jinhsi.\n\nHer world was suddenly filled with new ripples.",
+      "zh-tw": "比起「散華」，他人對她更為常用的稱呼是「那位令尹近衛」。\n當人們見到她時，她總緘默地站在今州年輕的令尹今汐的身後，保持著不遠不近的距離，宛如一柄利刃，在必要時以鋒芒逼人，更多時候只是低調地隱藏在他人的余光中。\n儘管大多反對今令尹的聲音已經消弭，但偶爾仍有人試圖挑戰她的權威，礙於今州令尹的官職權威，她身邊這個看起來不近人情、又不懂變通的近衛，正是最合適的施壓對象。\n然而這些人的如意算盤一次都沒能打響，無論不懷好意的來客提出多麼苛刻的訴求，散華都能分毫不差地完成到極致。\n永遠嚴謹的時間觀念，對答如流的知識儲備，冷靜靈活的應急處理，縝密圓滑的談判手段……讓最吹毛求疵的人都無法從她身上挑出任何問題。\n作為「令尹近衛」，除了要應付在陽光之下的刁難來客，散華更加重要的工作是「接待」那些陰影之下的不速之客。\n令尹的地位有多高貴，今汐的命就有多值錢，為錢而來的客人，貪圖的可不止一杯熱茶。\n但他們很快就會發現自己的失算，迎接他們的不是熱茶，而是凜冽的刀鋒，那名近衛有一雙似乎能輕易洞察一切謊言的赤瞳，殺意讓她瞬間化為可怖的修羅——\n刀出，刃閃，對方被俐落整齊割斷的褲腿便簌簌滑到鞋邊，露出在驟降的冷空氣中不斷打顫的小腿。\n僅此一舉，便足以處理掉大部分不速之客。\n當然，在歸刀入鞘之後，這一切便不復存在，陰影再次歸於陰影，無法撼動今汐的任何一縷光輝。\n但也許，凡事也總有意外……\n「這位是令尹近衛？」\n眼前與今汐一樣有著漂亮且清晰的人形頻率的共鳴者詢問道。\n——那位令尹近衛的世界，再次產生了漣漪。",
+      "zh-cn": "比起“散华”，他人对她更为常用的称呼是“那位令尹近卫”。\n当人们见到她时，她总缄默地站在今州年轻的令尹今汐的身后，保持着不远不近的距离，宛如一柄利刃，在必要时以锋芒逼人，更多时候只是低调地隐藏在他人的余光中。\n尽管大多反对今令尹的声音已经消弭，但偶尔仍有人试图挑战她的权威，碍于今州令尹的官职权威，她身边这个看起来不近人情、又不懂变通的近卫，正是最合适的施压对象。\n然而这些人的如意算盘一次都没能打响，无论不怀好意的来客提出多么苛刻的诉求，散华都能分毫不差地完成到极致。\n永远严谨的时间观念，对答如流的知识储备，冷静灵活的应急处理，缜密圆滑的谈判手段……让最吹毛求疵的人都无法从她身上挑出任何问题。\n作为“令尹近卫”，除了要应付在阳光之下的刁难来客，散华更加重要的工作是“接待”那些阴影之下的不速之客。\n令尹的地位有多高贵，今汐的命就有多值钱，为钱而来的客人，贪图的可不止一杯热茶。\n但他们很快就会发现自己的失算，迎接他们的不是热茶，而是凛冽的刀锋，那名近卫有一双似乎能轻易洞察一切谎言的赤瞳，杀意让她瞬间化为可怖的修罗——\n刀出，刃闪，对方被利落整齐割断的裤腿便簌簌滑到鞋边，露出在骤降的冷空气中不断打颤的小腿。\n仅此一举，便足以处理掉大部分不速之客。\n当然，在归刀入鞘之后，这一切便不复存在，阴影再次归于阴影，无法撼动今汐的任何一缕光辉。\n但也许，凡事也总有意外……\n“这位是令尹近卫？”\n眼前与今汐一样有着漂亮且清晰的人形频率的共鸣者询问道。\n——那位令尹近卫的世界，再次产生了涟漪。",
+      "ja": "名前の「散華」よりも、「あの令尹の近衛」と呼ばれることが多い。\n人から見ると、彼女はいつも適切な距離を保ちながら、今州の若い令尹・今汐の後ろに立つという印象が強いからだ。必要な時だけに、自分の刃を見せる刀のように、それ以外の時は鞘に納まるかのように他人の目線から自分の存在を消す。\n今や令尹に反対の声を上げる者はあまりいないが、いまだに彼女の権威に挑もうとする者がいる。しかし、令尹の威厳と権力がゆえに、直接彼女に圧をかけることができない。なので、このように愛想がなく、融通も効かなさそうに見える近衛はまさに彼女の代わりとして最適だ。\nしかし、彼らの思惑が的を射ることはなかった。悪意をもつ来客の要望がどんなに厳しいものであったとしても、散華は寸分違わずにそれを満たしてあげたのだ。\nいつも精確に時間を守ってくれる、すらすらと受け答えができる、緊急時は柔軟で冷静に善処できる、円滑で洗練された交渉術まで習得している…どれほど相手に厳しい人でも、彼女の対処に何一つ問題を見出すことはできなかった。\n令尹近衛として、表舞台に立って見える客を招待することだけが仕事ではなく、舞台の裏で招かれざる「客」の対処はそれより大事だ。\nまた、令尹という身分の高さが故に、大金を払うまで今汐の命を狙う人がいる。金目当ての「客」が欲しいのは、当然熱いお茶ではない。\nしかし、やつらはすぐに自分の誤算に気づくことになる。熱いお茶ではなく研ぎ澄まされた刃に迎えられた時、その近衛は恐ろしい修羅へと変貌し、何もかもを見透かすような、赤い瞳で彼らを見つめていた。そして、ちらっと何か鋭いものが光り、突然自分の足が急に冷たい空気に包まれて震え始めることで我に返る。足元まで落ち、綺麗に切り落とされたズボンの股下の部分だった布だけがさっきの光の正体を物語ることとなる。\nたいていの「客」は、これだけで撤退する。\nもちろん、刀を鞘に納めた後は、再び静寂が訪れる。影は再び影に戻り、今汐の光は変わらず揺るがない。\nしかし、予想を裏切ることこそが、この世の常…\n「この方が令尹の近衛ですか？」\n目の前に、今汐と同じく綺麗で鮮明な人型の周波数が見られる共鳴者がそう問いかけた。\n――それは令尹近衛の世界に、再び波紋を呼んだ。",
+      "ko": "그녀는 「산화」라는 이름보다 「영윤의 호위」라고 더 많이 불린다.\n사람들이 볼 때 그녀는 항상 금주의 젊은 영윤 금희의 뒤에서 침묵을 지킨 채 멀지도 가깝지도 않은 거리를 유지하고 있다. 날카로운 칼날처럼 필요할 때는 서슬이 푸르지만, 대부분은 다른 사람의 그늘에 조용히 숨어 있다.\n비록 금주 영윤에 대한 반대의 목소리는 대부분 사라졌지만, 간혹 그녀의 권위에 도전하려는 시도가 있었다. 하지만 금주 영윤이라는 무게감 앞에 함부로 굴 수 없었던 그들은 그녀 곁에 있는 인정도 없고 융통성도 없어 보이는 호위를 가장 적합한 압박 대상으로 여겼다.\n그러나 이들의 속셈은 단 한 번도 성공하지 못했다. 호의적이지 않은 손님들이 아무리 가혹한 요구를 해도 산화는 한 치의 오차도 없이 모두 해냈기 때문이다.\n언제나 빈틈없는 시간관념, 물 흐르듯 대답하는 방대한 지식, 냉정하고 유연한 대처능력, 치밀하고 매끄러운 협상 능력까지... 생트집 잡기에 능통한 사람도 그녀에게서는 어떠한 문제도 찾아낼 수 없었다.\n「영윤의 호위」로서 공식적인 진상 손님을 대응하는 것 외에, 산화의 더 중요한 임무는 그림자 뒤에 숨어 있는 불청객을 「접대」하는 것이다.\n영윤의 지위가 높고 고귀한 만큼 금희의 목숨도 값어치를 지닌다. 돈을 노린 「손님」이 원하는 것은 당연히 접대용 차 그 이상이었다.\n하지만 그들은 곧 자신의 오산을 깨닫게 되고 따뜻한 차가 아니라 매서운 칼날을 맞이한다. 그 호위는 무서운 아수라로 변모해, 모든 것을 꿰뚫어 보는 듯한 붉은 눈동자로 그들을 바라본다. 산화가 칼을 뽑고 칼날이 번쩍거리자 깔끔하게 잘린 상대의 바짓가랑이가 신발 쪽으로 주르르 미끄러져 떨어지며 차가운 공기에 떨리는 종아리가 드러난다.\n이 한 가지만으로도 대부분의 불청객을 처리할 수 있었다.\n물론 칼을 칼집에 넣은 후에는 언제 그랬냐는 듯 그녀는 다시 그림자로 돌아가고 감히 그 누구도 금희의 털끝 하나 건들 생각조차 하지 못한다.\n하지만 모든 일에는 항상 예외가 있다...\n「이분이 영윤의 호위인가요?「\n눈앞에서 금희와 같이 아름답고 또렷한 인간형 주파수를 가진 공명자가 묻는다.\n그것은 영윤 호위의 세계에 다시 한번 파도를 일으켰다"
+     }
+    },
+    {
+     "id": 110202,
+     "title": {
+      "en": "Sudden Snowfall",
+      "zh-tw": "驟雪",
+      "zh-cn": "骤雪",
+      "ja": "驟雪",
+      "ko": "갑작스러운 눈"
+     },
+     "text": {
+      "en": "Sanhua's story began with the snow.\n\nHer birthplace was destroyed by a Waveworn disaster, fueled by an unforgiving blizzard and the emergence of deadly Tacet Discords.\n\nWithin moments, all forms of life were crushed by the anomalous blizzard, only to be reshaped into a colossal TD standing atop the snowy mountain-turned-Tacet Field. The sight was both awe-inspiring and horrendous, as the entrenched TD loomed over the devastated landscape, both divine and demonic in its presence. It resembled a giant statue of the Asura.\n\nThe Midnight Rangers did everything in their power to finally defeat the colossal TD. Finally, it collapsed and disintegrated in piercing roars. While cleaning the battlefield, they were shocked to find a frozen infant amidst the wreckage, her body cold and tinted blue.\n\nThe infant was still breathing faintly.\n\nNo one could imagine how she could have survived such a cataclysm, nor did anyone have the time to ponder such thoughts. The Rangers wiped the bloodstains from their hands and carefully lifted her from the rubble. They shouted, \"We found a baby! A survivor! She's alive!\"\n\nTheir excited cries echoed far beyond the frontlines, instilling courage in every soldier and spreading their love for life across the battlefield, a comforting balm for their worn-out spirits. People believed this to be \"a miracle of divine favor\".\n\nSeveral days later, the girl rescued from the depths of hell opened her captivating odd-colored eyes for the first time. Tacet Discords did not take her life, but instead corroded her right eye. The lingering frequencies miraculously reconfigured themselves into a new eye, allowing her, who was born blind, to directly see the frequencies of all things in the world.\n\n— Unbeknownst to everyone back then, it was also a \"Curse of the Lament\".\nThe curse distorted everything in her eyes into grotesque, eerie, and cacophonous apparitions, disturbing her senses and shattering her perception of existence in the world. She saw no lies, but neither did she ever see light.\n\n\nShe relived that snowy night endlessly, struggling to escape hell only to fall back into it again, until she became an Asura herself. In a way, she was never truly rescued from that battlefield. Her world was a painting of purgatory, and she was doomed to be haunted by the Tacet Discords for the rest of her life, unable to break free.",
+      "zh-tw": "散華的故事始於雪。\n一場突如其來爆發的海蝕異象吞噬了散華所在的城鎮，大雪封山，殘象異動，生靈塗炭，聚集所中的人類、草木、動物，一切生靈與無機物，短短數時便在異象暴雪中被擊潰、碾碎，奇異地重組為巨大的殘象，矗立在已化為無音區的雪山頂上，好像一尊寶象莊嚴、又詭譎妖異的非天像。\n全力以赴抵達現場的夜歸軍擊敗了殘象，詭譎的巨型殘象在尖嘯中坍塌、消解。清掃戰場時，有人驚奇地在戰場殘骸中發現一個渾身落雪、冰凍青紫的女嬰，尚有一絲呼吸。\n沒有人能想像嬰孩如何在這般煉獄中活下來，也沒有人來得及去想這樣的事，夜歸的戰士擦拭掉手上的血汙，小心翼翼地將躺在一片狼藉之中的女嬰抱起，朝後方高呼著「這裡有個小嬰兒！還有人活著，還有人活著！」\n戰士的喊聲遠遠傳到戰線的後方，夜歸們鼓舞起來，對生命的眷戀與感激之情隨著吶喊傳遍了戰場，撫慰了戰士們疲倦的心靈。\n人們以為這是「神明恩澤的奇蹟」——\n數日後，被從地獄中奪回的嬰孩初次睜開了那雙攝人心魂的赤色異瞳。殘象沒有奪走她的生命，而是侵蝕了她的右目，殘響的頻率奇蹟般重組成一隻新生的眼睛，令天生無法視物的她，從此用這隻眼睛便能夠洞穿世間萬物頻率本質。\n——殊不知，這也是「來自悲鳴的詛咒」。\n詛咒將萬物扭曲成姿態怪異可怖、嘈雜不堪的鬼怪，擾亂她的感官，碾碎她對世間一切的認知。沒有謊言，卻也沒有光芒。\n她只能陷在當初那個雪夜的無盡輪迴當中，不斷重複地從地獄中踏入世間，再墜回煉獄，直至成為修羅惡鬼。她從未從戰場中被解救。\n\n自此，她的世界成為煉獄繪圖，此生都將於殘象糾纏共生，無法解脫。",
+      "zh-cn": "散华的故事始于雪。\n一场突如其来爆发的海蚀异象吞噬了散华所在的城镇，大雪封山，残象异动，生灵涂炭，聚集所中的人类、草木、动物，一切生灵与无机物，短短数时便在异象暴雪中被击溃、碾碎，奇异地重组为巨大的残象，矗立在已化为无音区的雪山顶上，貌似一尊宝象庄严、又诡谲妖异的非天像。\n全力以赴抵达现场的夜归军击败了残象，诡谲的巨型残象在尖啸中坍塌、消解。清扫战场时，有人惊奇地在战场残骸中发现一个浑身落雪、冰冻青紫的女婴，尚有一丝呼吸。\n没有人能想象婴孩如何在这般炼狱中活下来，也没有人来得及去想这样的事，夜归的战士擦拭掉手上的血污，小心翼翼地将躺在一片狼藉之中的女婴抱起，朝后方高呼着“这里有个小婴儿！还有人活着，还有人活着！”\n战士的喊声远远传到战线的后方，夜归们鼓舞起来，对生命的眷恋与感激之情随着呐喊传遍了战场，抚慰了战士们疲倦的心灵。\n人们以为这是“神明恩泽的奇迹”——\n数日后，被从地狱中夺回的婴孩初次睁开了那双摄人心魂的赤色异瞳。残象没有夺走她的生命，而是侵蚀了她的右目，残响的频率奇迹般重组成一只新生的眼睛，令天生无法视物的她，从此用这只眼睛便能够洞穿世间万物频率本质。\n——殊不知，这也是“来自悲鸣的诅咒”。\n诅咒将万物扭曲成姿态怪异可怖、嘈杂不堪的鬼怪，扰乱她的感官，碾碎她对世间一切的认知。没有谎言，却也没有光芒。\n她只能陷在当初那个雪夜的无尽轮回当中，不断重复地从地狱中踏入世间，再坠回炼狱，直至成为修罗恶鬼。她从未从战场中被解救。\n\n自此，她的世界成为炼狱绘图，此生都将于残象纠缠共生，无法解脱。",
+      "ja": "それは雪から始まる物語であった。\n突如爆発した海蝕異変が散華がいる町を呑み込んだ。山は雪に覆われ、残像が動き出し、町は一瞬にして煉獄と化した。集落にいる人間も草木も動物も、有象無象の活物も死物も、わずか数時間のうちに吹雪の異変に押し潰された。そして、奇しくも巨大な残像に再構築され、すでに無音区になった雪山の頂にそびえ立ち、厳かで奇妙な阿修羅像のような姿を取った。\n現場に駆けつけた夜帰軍の戦士たちがその残像を撃破した。その奇妙で巨大な残像が甲高い悲鳴をあげながら倒れて瓦解した後、 戦士たちが戦場を片付けていると、雪に覆われて、凍えた青白い顔の女の子の赤ちゃんが見つかった。\nなぜその赤ん坊が煉獄を生き抜いたかを考える暇もなく、その戦士たちは手についた血を拭いて、残骸の中に横たわっていた女の子を慎重に抱き上げた。そして、後方に向かって「ここに赤ちゃんがいる！生存者がいる！生存者がいるぞ！」と高らかに叫んだ。\nその叫び声は戦線の後方まで届いた。夜帰軍の戦士は鼓舞され、生命への愛情と感激の気持ちが叫び声に乗って戦場に広がり、戦士たちの疲れた心を癒した。\nこのことは「神が授けた奇跡」と思われた。\n数日後、煉獄から連れ戻された赤ん坊は、人の魂をも動揺させるような赤い瞳を初めて開いた。残像は彼女の命を奪わなかったが、その左の目を侵食し、奇跡的に新たな目を再構築した。生まれつき盲目だった彼女は、それからはこの目で万物の本質的な周波数を洞察できるようになった。\n——あの時、彼女はまだこれが「悲鳴による呪い」であると認識できなかった。\nこの呪いは、あらゆるものを恐ろしく喧騒な化け物に歪め、彼女の感覚をかく乱させ、人が持つ従来の認知を押し潰した。確かにそこに偽りはないが、光も当然存在しない。\n結局、彼女はあの雪の夜の終わりなき輪廻に囚われ続けることになった。地獄から人の世に足を踏み入れ、再び煉獄に落ちるということを何度も何度も繰り返し、修羅悪鬼となるまで。彼女は戦場から救出されてなどいない。\n\nそれ以来、彼女の世界は地獄絵図と化し、生涯残像との共存から解放されることはない。",
+      "ko": "산화에 대한 이야기는 눈에서 시작된다.\n갑자기 발생한 비명 이상 현상은 산화가 있는 마을을 삼켰고, 폭설로 인해 산까지 막혔다. 잔상의 이동과 함께 사람들은 도탄에 빠졌고, 그 안에 있던 사람, 초목, 동물 등 모든 생명과 무기물들이 단 몇 시간 만에 이상 폭설로 인해 무너지고 부서졌으며, 기이한 현상이 거대한 잔상으로 재조직되어 무음구역으로 변한 설산의 정상에 서 있었다. 그 모습이 마치 기이한 아수라상과 같았다.\n전력을 다해 현장에 도착한 야귀군은 잔상을 물리쳤고, 기이하고 거대한 잔상은 날카롭게 소리 내어 울부짖으며 무너져 내렸다.\n전쟁터를 청소하던 중, 전장의 잔해 속에서 눈에 흠뻑 젖어 있는 온 몸이 얼어붙은 여자 아이를 발견했는데 다행히도 아직 약간의 호흡이 있는 상태였다.\n아무도 아기가 어떻게 이런 지옥에서 살아남을 수 있었는지 알 수 없었고, 자초지종을 생각할 겨를도 없이, 야귀군은 손에 묻은 핏자국을 닦아내고 여자 아이를 조심스럽게 안아올린 후 뒤쪽을 향해 소리쳤다. 「여기 아기가 살아 있어! 생존자를 찾았어!」\n병사의 함성은 전선의 후방 멀리까지 전해졌고, 야귀군은 생존자가 있다는 소리에 모두가 기운을 되찾으며, 생명에 대한 그리움과 감격은 이 함성에 의해 전장에 울려 퍼지며 병사들의 고단한 마음을 어루만져 주었다.\n사람들은 이것이 「신이 내린 기적」인 줄 알았다.\n며칠 후, 지옥에서 구한 아기는 처음으로 사람의 마음을 사로잡는 듯한 붉은색의 눈을 떴다.\n잔상은 그녀의 생명을 빼앗지 않고 그녀의 왼쪽 눈을 침식하였고 잔향의 주파수는 기적처럼 새로운 눈을 형성하였다. 천성적으로 사물을 볼 수 없는 그녀는 이 눈으로 세상 만물의 주파수의 본질을 꿰뚫을 수 있었다.\n그녀는 이것이 「비명」이라고 인식하지 못했다.\n이 저주는 모든 만물을 끔찍하고 시끄러운 괴물로 왜곡하고, 그녀의 감각을 교란시키며, 사람이 가진 기존의 인지를 무너뜨렸다. 분명 거기에 거짓은 없지만 빛도 당연히 존재하지 않았다.\n결국 그녀는 그 눈오는 밤의 끝없는 윤회에 빠져 지옥에서 세상 속으로 발을 들여놓고 다시 지옥으로 내려가 수라의 악귀가 되는 일을 반복했다. 그녀는 전쟁터에서 구출되지 않았다.\n그 이후, 그녀의 세계는 지옥과 다를 바 없으며, 평생 잔상과의 공존으로부터 해방되지 못했다"
+     }
+    },
+    {
+     "id": 110203,
+     "title": {
+      "en": "Lingering Coldness",
+      "zh-tw": "餘寒",
+      "zh-cn": "余寒",
+      "ja": "余寒",
+      "ko": "늦추위"
+     },
+     "text": {
+      "en": "Sanhua occasionally dreamt of the snow.\n\nSince a young age, Sanhua had been silent and reserved, and not particularly good at social interactions. A chilling aura always enveloped her, cutting her off from others. Passersby were wary of the inexplicable frostbite it caused.\n\nShe was vigilant, dangerous, and unreadable. It might be hard for others to imagine that someone like Sanhua would have recurring nightmares about snow.\n\nIn her dreams, she was always lost in endless darkness, searching for a field of snow, or a glimmer of light. But in the next instant, she would be lying on the snowy ground, surrounded by twisted monsters. They gnawed at her as she lay among hundreds of shattered corpses. As they gouged out her eyes, darkness descended and only their flickering shadows remained. And then she woke up with a start.\n\nAs she grew older, her Forte became increasingly powerful. The restless demon lurked within her, urging her to follow TDs' instinctive hunger to consume frequencies: the power of snow became harder for her to contain, and even the frequencies between humans and TDs grew ever so challenging to distinguish.\n\nAt times, Sanhua thought she had escaped the nightmare, only to realize she was still trapped within and had been transformed into a monster. Was it her lack of compassion or the harshness of the snow that caused this? Or maybe, she was simply a part of the snow all along.\n\nConfronting an inevitable fate entwined with demons, Sanhua embarked on a journey of self-imposed exile.\n\n\nRecently, Sanhua still dreamt of the snow.\n\n\nSanhua never needed lights in her room; she could see perfectly in the darkness. So when she was jostled awake from another nightmare and noticed the presence of light, she immediately realized that it must be Jinhsi still working on her documents.\n\n\"Forgive me, my lady...\" Sanhua apologized for not fulfilling her duty.\n\nA young woman was writing vigorously at the lamp. Noticing movement, she raised her head, \"I believe I asked you to rest up, Sanhua. I couldn't finish half by tomorrow morning without your help. You stayed up all night sorting them out.\"\n\n\"My lady, you must rest. Please let me handle these.\"\n\n\"Please, Sanhua. Would I really let you handle those boring papers alone? Not a chance.\" Jinhsi pondered for a moment, then offered a mischievous smile, \"If you want to help, just stay and chat with me for a while. I'll be finishing up soon.\"\n\n\"Of course. What would you like to talk about? Shall I recite the Heart Sutra for you?\"\n\n\"Oh, then tell me what you dreamt of? I believe I heard you mumbling in your sleep.\"\n\n\"Perhaps I was reciting the Heart Sutra in my dream, then.\"\n\n\"...Do we have to keep going back to that? Truth be told, working on these documents does begin to tire me...\"\n\n\"Hmm... I dreamt of you, my lady. You were standing in the snow... You looked beautiful.\"\n\nSanhua responded with a warm smile. Her journey ahead was no longer alone.",
+      "zh-tw": "散華偶爾會夢見雪。\n散華年幼時便沉默寡言，不擅與他人來往。她周身總不受控地裹挾著令人冷顫的冰凍寒氣，行走在路上如同一把尖刀割開空氣，將她與他人隔絕開，無辜過路的人也要提防自己被無故凍傷。\n她警惕，危險，難以捉摸。他人大抵難以想像，這樣的散華也會反覆做一個關於雪的噩夢。\n在那個夢境中，她似乎迷失了，行走在無盡漆黑中追尋一片雪原、或是一縷微光。轉瞬她發覺自己躺在雪地上，數個扭曲的怪物圍著她啃噬她，她孤零零躺在數百具支零破碎的屍首上，眼睜睜看著那些怪物挖出她的眼睛，直到她眼前陷入一片黑暗，只剩下怪物的影子簌簌動著，這時她便會驚醒。\n隨著年齡增長，她的共鳴能力日趨強大，蠢蠢欲動的惡鬼蟄伏在她的體內，殘象渴望侵蝕頻率的本能驅使著她——風雪氣象愈加難以受她抑制，她連人與殘象的頻率也要區分不開了。\n有時，她認為自己醒來卻仍在夢中，低頭再看，自己也是怪物的模樣。\n究竟是她無情，還是風雪無情，抑或她正是風雪？\n面臨必定與惡鬼同行的結局，散華踏上了自我流放的旅途。\n\n如今散華仍然會夢見雪。\n她不需要在黑夜中開燈也能視物，因此當從她夢中驚醒，察覺到房內有光源時，就知道那是今汐仍在忙著處理公文事務。\n「抱歉，令尹……」她因失職而歉意。\n燈下少女伏案疾書，察覺到動靜後抬起頭，「都讓你先去休息了。沒有你昨夜通宵幫我整理好，我辦到明早也做不完一半。」\n「令尹請去休息吧，將這些交給我就好。」\n「又像昨晚那樣讓你獨自做完這些繁瑣的公文嗎？」今汐思索片刻，又露出略帶調皮的笑，「你陪我說話解解悶就好，我就快處理完了。」\n「好的，令尹想要說什麼？需要我為您念誦心經嗎？」\n「哎呀，你方才是做夢了嗎？似乎聽到你在嘟嘟嚷嚷說一些夢話。」\n「應該是在夢中念心經吧。」\n「……如何還是心經！實不相瞞，處理這些公文的確有些疲了……」\n「……嗯。我夢到今汐大人了，今汐大人站在一片雪地中……很美。」\n散華回應少女以微笑。如今，她的旅途已不再是獨自一人。",
+      "zh-cn": "散华偶尔会梦见雪。\n散华年幼时便沉默寡言，不擅与他人来往。她周身总不受控地裹挟着令人寒颤的冰冻寒气，行走在路上如同一把尖刀割开空气，将她与他人隔绝开，无辜过路的人也要提防自己被无故冻伤。\n她警惕，危险，难以捉摸。他人大抵难以想象，这样的散华也会反复做一个关于雪的噩梦。\n在那个梦境中，她似乎迷失了，行走在无尽漆黑中追寻一片雪原、或是一缕微光。转瞬她发觉自己躺在雪地上，数个扭曲的怪物围着她啃噬她，她孤零零躺在数百具支零破碎的尸首上，眼睁睁看着那些怪物挖出她的眼睛，直到她眼前陷入一片黑暗，只剩下怪物的影子簌簌动着，这时她便会惊醒。\n随着年龄增长，她的共鸣能力日趋强大，蠢蠢欲动的恶鬼蛰伏在她的体内，残象渴望侵蚀频率的本能驱使着她——风雪气象愈加难以受她抑制，她连人与残象的频率也要区分不开了。\n有时，她认为自己醒来却仍在梦中，低头再看，自己也是怪物的模样。\n究竟是她无情，还是风雪无情，抑或她正是风雪？\n面临必定与恶鬼同行的结局，散华踏上了自我流放的旅途。\n\n如今散华仍然会梦见雪。\n她不需要在黑夜中开灯也能视物，因此当从她梦中惊醒，察觉到房内有光源时，就知道那是今汐仍在忙着处理公文事务。\n“抱歉，令尹……”她因失职而歉意。\n灯下少女伏案疾书，察觉到动静后抬起头，“都让你先去休息了。没有你昨夜通宵帮我整理好，我办到明早也做不完一半。”\n“令尹请去休息吧，将这些交给我就好。”\n“又像昨晚那样让你独自做完这些繁琐的公文吗？”今汐思索片刻，又露出略带调皮的笑，“你陪我说话解解闷就好，我就快处理完了。”\n“好的，令尹想要说什么？需要我为您念诵心经吗？”\n“哎呀，你方才是做梦了吗？似乎听到你在嘟嘟嚷嚷说一些梦话。”\n“应该是在梦中念心经吧。”\n“……如何还是心经！实不相瞒，处理这些公文的确有些疲了……”\n“……嗯。我梦到今汐大人了，今汐大人站在一片雪地中……很美。”\n散华回应少女以微笑。如今，她的旅途已不再是独自一人。",
+      "ja": "散華はたまに、雪の夢を見る。\n幼い頃から、散華は寡黙で、他人と接することが苦手だった。彼女の周りは、いつも自分にも制御できない人を凍えさせる冷気に包まれている。それはまるで彼女と他人を隔てる鋭い刃のように空気を切り裂く。彼女の周りを通る人は凍傷にならないよう、それに気を配らなければならなかった。\n警戒心が強く、危険で、予測できない彼女のことだから。誰も彼女が雪の降る悪夢を繰り返し見ることなど、想像もできなかっただろう。\nその夢の中で、彼女は道に迷いながら、雪原を、一筋の光を求めて、果てしない暗闇の中をただ歩み続ける。気がつくと彼女は、雪の中で何匹もの歪な形をした怪物に囲まれながら横たわり、体を食い千切られようとしていた。彼女は数百の欠損した死体の山に積み上げられた一つ。怪物が彼女の目をえぐり出している。何もかも暗闇へと落ち、怪物の影だけがざわざわと動くようになると、彼女は驚いて目を覚ます。\n成長していくにつれ、彼女の共鳴能力は強くなった。彼女の中に蠢く残像の悪鬼は周波数を侵食するという渇いた本能に駆られ、彼女にその影を落とした。風雪の制御はより困難になり、人間と残像の周波数の見分けすらつかなくなってしまった。\n時に、目が覚めると、まだ夢の中ではないかと錯覚することがある。下を向いて自分の姿を見ると、それも怪物の形をしている。\n無情なのは彼女なのか、風雪なのか、それとも彼女自身こそが風雪そのものなのか。\n悪鬼と共存する結末を知り、散華は自分を追放する旅路についた。\n\n今もなお、彼女は雪の夢を見る。\n暗闇で明かりをつけなくても物が見えるので、夢から驚いて覚める時に、部屋の中に光源があることに気づく。まだ政務処理に励んでいる今汐だ。\n「申し訳ございません。令尹さま…」 彼女は自分の不覚と過失を詫びた。\n灯りの元で走り書きをしていた少女がその動きに気づいて、顔を上げた。「先に休みなさいって伝えたはずよ。昨夜徹夜で文書の整理を手伝ってくれなかったら、日が昇るまでこの半分も終わらなかったでしょうね」\n「令尹さまこそ、どうかお早めにお休みください。残った分は私にお任せを」\n「また昨夜のように、煩わしい公文を全部一人で処理するつもりなの？」 しばらく考え込んだ後、今汐はいたずらっぽく微笑みを浮かべた。「話し相手になってくれない？もうじき終わるから」\n「左様ですか。ならば、令尹さまは何がお聞きしたいですか？心経なんていかがでしょうか？」\n「…そういえば、さっき夢でも見ていたのかしら？ 何か寝言を聞いたような気がするのだけど」\n「恐らく夢の中で心経を唱えていたかと存じます」\n「…寝言まで心経なのね！ …それにしても、この量の公文の処理、流石に応えるわね…」\n「…そうですね。実は先ほどは、今汐さまのことを夢見ていました。雪原に立つ今汐さま…それはただただ、美しい眺めでした」\n散華は少女に温かい笑顔を見せた。今、彼女の旅路には仲間がいる。",
+      "ko": "산화는 가끔 눈 오는 꿈을 꾼다.\n산화는 어릴 때부터 과묵하고 남과 잘 어울리지 못했다.\n그녀는 항상 걷잡을 수 없이 차가운 냉기를 감싸고 길을 걷는데 그 냉기는 마치 날카로운 칼로 공기를 가르는 것처럼 그녀를 다른 사람으로부터 격리시켰고, 지나가던 무고한 사람들도 이유 없이 동상에 걸리지 않도록 조심해야 했다.\n그녀는 항상 경계심을 갑옷처럼 두르고 있으며 어떤 생각을 하는지 파악하기가 어렵다.\n다른 사람들은 아마 상상하기 어려울 것이다. 이렇게 강해만 보이는 산화가 눈에 관한 악몽을 반복해서 꾼다는 것을 말이다.\n그 꿈속에서, 그녀는 길을 잃은 듯, 끝없이 캄캄한 어둠 속을 걸으며 설원을 찾거나, 한 줄기 희미한 빛을 쫓았다.\n순식간에 그녀는 자신이 눈 위에 누워 있는 것을 발견했고, 여러 개의 뒤틀린 괴물이 자신을 갉아먹는 것을 보았다. 그녀는 수백 구의 산산조각 난 시체 위에 홀로 누워 괴물이 그녀의 눈을 파내는 것을 지켜보았다. 그녀의 눈앞이 어둠에 잠기고 괴물의 그림자만 바스락거릴 때쯤 그녀는 깨어났다.\n나이가 들수록, 그녀의 공명력은 점점 더 강해졌고, 사악한 악귀는 그녀의 몸속에서 칩거하며 마치 잔상이 주파수를 침식하고 싶어 하듯이 점점 더 그녀를 삼키려 들었다. 그녀는 점점 눈보라를 통제하기 어려워하면서 사람과 잔상의 주파수도 구별할 수 없게 되었다.\n가끔 깨어났는데도 꿈속에 있는 것 같고 고개를 숙여 다시 보면 자신도 괴물의 모습이었다.\n그녀가 매정한가, 아니면 눈보라가 냉혹한가, 아니면 그녀 자신이 바로 눈보라인가?\n반드시 악귀와 동행해야 하는 결말을 앞두고, 산화는 스스로 유배길에 올랐다.\n\n지금도 산화는 꿈에서 눈을 본다.\n그녀는 어두운 밤에 불을 켜지 않고도 사물을 볼 수 있었기에, 꿈에서 깨어나 방 안에 빛을 보자마자 금희가 공문서 처리로 밤새워 일하고 있다는 것을 알 수 있었다.\n「죄송합니다. 영윤 대인...」 그녀는 직책을 다하지 못했다며 사과를 하였다.\n등불 아래 소녀는 책상 앞에서 글을 쓰다가 기척을 눈치채고 고개를 들어 「먼저 쉬세요. 당신이 어젯밤에 밤새 정리하지 않았다면 내일 아침까지 해도 절반도 못 했을 거예요」라고 말했다.\n「영윤 대인도 좀 쉬세요, 제가 하겠습니다」\n「또 어젯밤처럼 번거로운 공문서를 혼자 다 쓰려는 건가요?」\n금희는 잠시 생각하더니, 다시 약간의 장난기 섞인 웃음을 보였다. 「그럼 심심풀이로 나랑 이야기를 나눠요, 일도 거의 다 처리했어요」\n「알겠어요, 영윤 대인은 하고 싶은 말이라도 있나요? 아니면 제가 대인을 위해 심경을 외워 드릴까요?」\n「방금 혹시 꿈을 꿨나요? 잠꼬대를 하는 소리가 들린 것 같았는데요」\n「꿈속에서 심경을 읽었나 봐요」\n「... 또 심경이라니! 솔직히 이 공문서들을 처리하는 일은 지루해요...」\n「... 네, 꿈에서 금희 대인을 봤어요. 금희 대인이 눈밭에 서 계셨는데... 아름다웠어요」\n산화는 소녀에게 답하며 미소를 지었다. 이제 그녀의 여정은 더 이상 혼자가 아니었다"
+     }
+    },
+    {
+     "id": 110204,
+     "title": {
+      "en": "Falling Petals",
+      "zh-tw": "落華",
+      "zh-cn": "落华",
+      "ja": "落華",
+      "ko": "낙화"
+     },
+     "text": {
+      "en": "Sanhua had seen the snow before.\n\nSanhua traversed various places during her exile. She journeyed to remote mountains and plains, gazing over a desolate, uncharted expanse from a cliff.\n\nShe witnessed star-shaped fissures spread across the land — The Tacet Marks, from which TDs continuously were hatched. They corroded the land humanity relies on for survival, like how they once corroded her eyes.\n\nSanhua tried to slay the monsters but found no solace. The never-ending chaos of noise tormented her, day and night. Her only motivation was survival, pushing her forward despite the constant assault on her senses.\n\nShe was like a kite floating atop the wilderness, guided only by a thin thread that would seem to break at any moment. She let the snow pummel her, lost and directionless. Wherever she roamed, blizzards would ravage everything in their path. She became a calamity.\n\nAs word of Sanhua's notoriety spread, people came after her. She didn't know who they were, or why they were trying to kill her. She somehow realized she must contain the devil within, but panic always prevailed and she would always fight before fleeing in distress.\n\nUntil one day, she was cornered and trapped in the mountains. It was then that she finally \"saw\" the snow – a golden shower of radiant snowflakes, like petals falling from the sky.\n\nThe sight was mesmerizing. She forgot her dilemma and pain, drawn by a deep, magical voice that calmed her mind. As the blizzard cleared, she found herself surrounded by golden snow. A man appeared and revealed himself to be the abbot. She soon realized it was all an illusion meant to enlighten her.\n\n\"All conditioned phenomena are like a dream, an illusion, a bubble, a shadow; like dew or a flash of lightning. Thus one should contemplate them in this way. What you perceive as suffering, yet you do not know that suffering leads to salvation... Only with one's karma, may one's cause and outcome arise.\"\n\nSanhua barely understood the meaning of those words, yet she did not attempt to escape. The abbot accepted her... or rather, she was captured and taken into the temple, like a stray cat. No one could have predicted that she would be tamed not by force, but by the silent falling flowers and a piece of advice.\n\nIn the temple, she was bestowed the dharma name \"Sanhua\". She practiced swordsmanship and recited the Heart Sutra daily with the other monks.\n\nSanhua wondered: If karma helps hatching every cause into its fated outcome, then to what outcome will her own karma lead her?",
+      "zh-tw": "散華曾見過雪。\n她在流放之旅中輾轉多地，向人煙稀少的山林、平原出發，站在懸崖上俯瞰漆黑的無際大地。\n她看見星痕狀的裂縫盤橫在這顆星球上，殘象自其中源源不斷地孵化，浩蕩成軍，如同曾侵蝕她的雙眼一般侵蝕這片人類賴以生存的土地。\n她企圖在斬斷殘象中獲得解脫，卻奪不回任何平靜。無序且瘋狂的頻率的嘈雜聲仍然日夜在她耳畔尖嘯，唯有生存的本能支撐著她、逼迫她繼續前行。\n她像是一隻由細線牽引的風箏漂浮在荒野上，直至那根細線也要堪堪斷掉，她任由風雪肆虐，漫無目的地遊行，所及之處皆被暴雪卷席。她成為災難本身。\n她的惡名傳開，陸續有追捕她的人，她不清楚是誰，也不知為何，一線理智令她意識到要將惡鬼關入囚籠中，可慌亂與本能又令她下意識地狼狽逃竄。\n直到在一次包圍中，她被趕至山中，身陷囹圄之間，她「看」見了雪——\n金色的雪，絢爛如花瓣灑落漫天之中。\n她不由自主地被吸引前去，忘卻了處境與傷痛。隨即她聽見低沉的吟誦響起，那聲音彷彿有種魔力，令人心神逐漸平靜，待她回過神來，自己已站在那片金色的雪中，周身的風雪也逐漸消散了。\n站在她面前的人自稱住持，那時她才知道，原來眼前景象不過是菩提落花。\n「一切有為法，如夢幻泡影。如露亦如電，應做如是觀。你所視為苦，殊不知知苦求出離……緣者，助因成果。」\n她似懂非懂，卻沒有再逃走。寺廟的主持收留了她……或者說，她被抓入了寺廟中，如同一隻被捉起來的鄉間野貓。無人料到最終馴服她的不是武力，而是一場無聲落花與一句勸誡。\n她被賜法號「散華」，此後便作為「散華」與廟中其餘人一同修習練劍、念誦心經。\n她思考，若緣者助因成果，那麼她的因緣，究竟要將她引向何果？",
+      "zh-cn": "散华曾见过雪。\n她在流放之旅中辗转多地，向人烟稀少的山林、平原出发，站在悬崖上俯瞰漆黑的无际大地。\n她看见星痕状的裂缝盘横在这颗星球上，残象自其中源源不断地孵化，浩荡成军，如同曾侵蚀她的双眼一般侵蚀这片人类赖以生存的土地。\n她企图在斩断残象中获得解脱，却夺不回任何平静。无序且疯狂的频率的嘈杂声仍然日夜在她耳畔尖啸，唯有生存的本能支撑着她、逼迫她继续前行。\n她像是一只由细线牵引的风筝漂浮在荒野上，直至那根细线也要堪堪断掉，她任由风雪肆虐，漫无目的地游行，所及之处皆被暴雪卷席。她成为灾难本身。\n她的恶名传开，陆续有追捕她的人，她不清楚是谁，也不知为何，一线理智令她意识到要将恶鬼关入囚笼中，可慌乱与本能又令她下意识地狼狈逃窜。\n直到在一次包围中，她被赶至山中，身陷囹圄之间，她“看”见了雪——\n金色的雪，绚烂如花瓣洒落漫天之中。\n她不由自主地被吸引前去，忘却了处境与伤痛。随即她听见低沉的吟诵响起，那声音仿佛有种魔力，令人心神逐渐平静，待她回过神来，自己已站在那片金色的雪中，周身的风雪也逐渐消散了。\n站在她面前的人自称住持，那时她才知道，原来眼前景象不过是菩提落花。\n“一切有为法，如梦幻泡影。如露亦如电，应做如是观。你所视为苦，殊不知知苦求出离……缘者，助因成果。”\n她似懂非懂，却没有再逃走。寺庙的主持收留了她……或者说，她被抓入了寺庙中，如同一只被捉起来的乡间野猫。无人料到最终驯服她的不是武力，而是一场无声落花与一句劝诫。\n她被赐法号“散华”，此后便作为“散华”与庙中其余人一同修习练剑、念诵心经。\n她思考，若缘者助因成果，那么她的因缘，究竟要将她引向何果？",
+      "ja": "散華は、雪を見たことがある。\n流浪の身として各地を転々とし、人気のない山奥や荒野を目指し、果てしない漆黒の大地を崖の上から見下ろしたこともある。\n彼女はこの惑星を亘って続くような星痕の亀裂を見たことがある。そこからは残像が絶えることなく孵化し、群れをなして軍となり、かつて彼女の目を侵食したように、人類が住むこの大地を侵食していく。\n彼女は残像を切ることで安らぎを手に入れようとしたが、それに失敗した。不安定で狂った周波数によるノイズが昼も夜も彼女の耳元で甲高く鳴り響く。彼女を支え、前へ進ませたのは生き残るための本能だけだった。\n彼女は細い糸に引っ張られた凧のように荒野を漂った。いつしかその糸さえ切れそうになって、彼女はただ風雪に身を委ね、目的もなく彷徨った。しかし、 彼女の至る場所は、吹雪に覆われる。彼女は災いそのものなのだ。\nこうして彼女の悪名が広まった。彼女を追う人は後を絶えない。それは何者なのか、その目的すらわからないまま。理性という名の糸を手繰って、彼女は悪鬼を檻に閉じ込めると決意したが。本能に取り乱され、彼女は無意識的に逃避という道を辿った。\n追手に山奥まで追い込まれた彼女は窮地で雪を見た。\n\n金色の雪が、華やかな花びらのように空を舞う。\n状況も怪我も忘れてしまうほど、その雪に惹かれた。その時、彼女は低い詠唱の声を聞いた。それはまるで魔法のような、人の心を落ち着かせる声だった。我に返った時に彼女はすでに黄金の雪の中に立っており、風雪も止んでいた。\nその声の持ち主は住職と名乗った時、彼女は目の前の光景が菩提樹の落花だということに初めて気が付いた。\n「一切の有為法は、夢幻泡影の如く、露の如く、亦た、電の如し。まさに、かくの如くき観をなすべし。苦しみとして見るものから遠ざかるために、それを知る必要があるのです。これからあなたはある『縁』と巡り合い、その『縁』が、あなたの『因』を『果』へと至らせるのです」\n彼女はその言葉を理解できなかったが、逃げ出そうとはしなかった。住職と名乗った人が彼女を引き取ってくれた…というより、彼女という野良猫を飼いならすために寺に連れて行かれたと言うべきか。彼女を大人しくさせたのが武力ではなく、無音の落花と戒めの言葉だったのは誰も予想していなかった。\n「散華」という戒名を与えられた彼女は、それからは「散華」として寺の僧侶たちとともに剣術の稽古をし、心経を唱える日々を過ごしていた。もし「縁」を迎えることにより、「因」が実るのであれば、私は果たしてどこにその「縁」を求めるべきであろうか、と新たな問いを抱きながら。",
+      "ko": "산화는 눈을 본 적이 있다.\n그녀는 추방의 여정에서 여러 곳을 전전하며 인적이 드문 숲과 평원을 향해 가다가 절벽 위에 서서 캄캄하고 끝없는 대지를 내려다보았다.\n그녀는 별 자국 모양의 틈새가 행성에 가로놓여 있는 것을 보았다. 잔상은 그 속에서 끊임없이 부화하고, 거대한 무리를 이루며, 마치 그녀의 두 눈을 갉아먹듯 인류가 살고 있는 이 땅을 침식하였다.\n그녀는 잔상을 잘라내고 해탈을 얻으려고 했지만, 어떠한 평온도 되찾을 수 없었다. 무질서하고 광적인 주파수의 시끄러운 소리는 여전히 밤낮으로 그녀의 귓가에 울부짖었고, 오직 생존 본능만이 그녀를 지탱하며 계속 나아가도록 강요했다.\n가는 실에 끌리는 연처럼 황야에 떠다니고, 그 가는 실이 끊어질 때까지 눈보라가 휘몰아치는 대로 무작정 행진했고, 가는 곳마다 폭설에 휩싸였다. 그녀는 재난 그 자체가 되었다.\n그녀의 악명이 널리 퍼지고 그녀를 쫓는 사람들이 속속 생겨나고 있었다.\n그녀는 자신이 누구인지도 잘 몰랐다. 그리고 왜인지도 몰랐다. 한 줄기의 이성으로 인해 그녀는 악귀를 우리에 가두어야 한다는 것을 깨달았다. 하지만 혼란과 본능으로 인해 그녀는 무의식적으로 황급히 도망쳤다.\n한차례의 포위 속에서, 산 속으로 쫓겨가 갇혀 버렸을 때, 그녀는 눈을 보았다.\n황금빛 눈이 꽃잎처럼 하늘에서 쏟아졌다.\n그녀는 그 광경에 사로잡혀 자신의 처지와 아픔을 잊었다.\n그리고 그녀는 나지막한 읊조리는 소리를 들었고, 그 소리는 마치 마력이 있는 것 같이 사람의 마음을 차분하게 했다.\n그녀가 정신을 차렸을 때는, 이미 그 금빛 눈 속에 서 있었고 주위의 눈보라도 점차 흩어졌다.\n그녀의 앞에 선 사람은 자신을 주지라고 불렀고, 그제야 그녀는 눈앞에 풍경이 보리 낙화에 불과하다는 것을 알았다.\n「세상 모든 것, 당신이 집착하는 것, 그것은 본질적으로는 아무것도 아니지만, 당신은 그것에 집착하기 때문에 힘든 것입니다. 고통도 일시적이며 행복도 또한 일시적이라는 것을 알아야 합니다. 당신 스스로를 괴로움으로 여기고, 세상에 이별을 고하지 마세요. 인연은 사람의 성과를 돕기 마련입니다」\n그녀는 알듯 말듯 했지만, 다시 도망가지 않았다.\n그녀가 시골 길고양이처럼 잡혀서 끌려갔는지는 모르겠지만... 절의 주지는 그녀를 받아들였다.\n그녀를 길들인 것은 무력이 아니라 소리 없는 낙화와 훈계였다.\n그녀는 「산화」라는 법호를 하사받았고, 그 후 「산화」로써 절의 나머지 사람들과 함께 검을 수련하고 심경을 외웠다.\n그녀는 만약 인연이 성과를 돕는다면, 그녀의 인연은 도대체 그녀를 어떤 성과로 이끌지 생각하였다"
+     }
+    },
+    {
+     "id": 110205,
+     "title": {
+      "en": "Thawing Frost",
+      "zh-tw": "初霽",
+      "zh-cn": "初霁",
+      "ja": "凍晴",
+      "ko": "처음 마주친 빛"
+     },
+     "text": {
+      "en": "Sanhua stood once again on the battlefield, where blood and fire intertwined, ready to fight for what was taken from her. Years ago, they took her eyes and her once-home, when she couldn't fight back. But now, she was on the battlefield as a warrior, with the snow as her curse, as her blade.\n\nHer eyes were starting to strain from the overwhelming TD frequencies, and her ears were filled with deafening screams. Through the blizzard, she saw a horrific sight that resembled her previous nightmare, one that she hadn't dreamed of in years.\n\nHundreds of corpses piled together to form a massive Asura before her, but upon closer inspection, she recognized the faces of those she called companions...\n\nShe was trapped in an illusion, watching helplessly as the demon within her consumed her with vicious force. Her abilities, once a source of power, now controlled and devoured her. The curse that gave her strength seemed futile against the overwhelming force of the Lament.\n\n\"...In the end, nothing ever changed.\"\n\nSanhua collapsed from exhaustion, overwhelmed by monsters and hallucinations. She muttered quietly to herself as she hit the ground.\n\nShe lost count of how many injuries she had sustained, only feeling warmth slipping away from her. She was back in the nightmare of her childhood, lying once again on that snow field. Coldness consumed her body as she melted into the icy ground.\n\nAs the world descended into a state of complete silence and darkness, a fleck of white entered her blurry vision.\n\n\"...Snow...\"\n\nSanhua reached out, longing to touch that coldness, but her fingertips were greeted by warmth instead.\n\n...No, it was not a snowflake.\n\nSanhua struggled to blink as the clear sight of a young woman gradually emerged in her vision. It was a frequency she had never seen before.\n\nThe young woman stood before Sanhua, shielding her from harm. Lightning seemed to flow at her fingertips. The chaotic blizzard that swirled around Sanhua was drawn towards her, and she guided those frequencies, gradually bringing them to stability. The seasons changed around them, distant thunder and winds signaling its arrival. Like a divine child responding to prayers, she eradicated all the Tacet Discords with her dazzling lightning.\n\nFollowing the melting of ice, the piercing cries in Sanhua's ears gradually subsided. She no longer heard the painful screams of the battlefield, but the sounds of blowing wind, chirping birds, and the rejuvenating earth. It was at that moment when she finally broke free from that snowy night, and the once-frozen time started flowing again in her life.\n\nThat was when Sanhua finally understood what karma had in store for her.\n\"Only with one's karma, may one's cause and outcome arise.\" Jinhsi has shown Sanhua the power of rebirth in destruction. Jinhsi... She may be the guiding light for all people during this devastating time.\n\nThe future Jinhsi has demonstrated is precisely where her fate lies. The light she has been pursuing in the darkness all this time.\n\nSanhua took up her blade again. This time, she has transformed her demons into the power for protection.",
+      "zh-tw": "散華再次站在血火交融的戰場裡，為了那些又一次被從她身邊奪走的事物。\n多年前，是她的眼睛，她的村落，當時她尚且沒有反抗的能力；而如今她矗立戰陣之中，風雪是她的詛咒、也是她的武器。\n她雙目被烏泱泱的殘象刺痛，耳邊唯聞頻率失真的尖嘯，在風雪肆虐中，眼前的景象逐漸與許多年不再出現的那場噩夢重合了。\n她看見數十……乃至數百具屍首堆疊一起，似是一尊巨大可怖的修羅相，而與此前的夢不同的是，她定睛一看，認出其中面孔都來自她身邊之人——\n幻境中，她體內的惡鬼撕破了她這具如今空蕩蕩的軀殼，裹挾著暴雪狂亂而至。\n不再是她操縱能力，而是能力反噬她、驅使著她毀滅。她那來自詛咒的力量，在悲鳴面前微不足道得像個笑話。\n「……原來一切都不曾改變過。」\n直至她不敵殘象與異象，精疲力竭倒在地上，她喃喃自語，無力地嘆息著。\n散華不知自己身上有多少傷，只覺得僅有的溫暖也在離她遠去，她回到了年幼的夢中，又躺在那塊雪地上，冰冷包裹著她，身體彷彿要融化到雪地中。\n在世界即將回歸全寂與漆黑之時，一片白色落入了她模糊的視野中。\n「……雪……」\n她伸出手去，想要觸碰那一片冰冷，指尖卻被裹入溫暖之中。\n——不，那不是雪花。\n散華吃力地眨著眼，視線中逐漸浮現的是一道清晰的少女的身形，她從未見過這樣的頻率。\n少女擋在她身前，似有雷光在她指尖流動。散華周身毫無章法四處肆掠的暴雪被引至少女身側，混沌無序的頻率在引導中逐漸趨於穩定，天邊春雷乍動，氣節流轉，四季輪換，少女如同回應祈願而降臨的神子，眩目雷光頃刻間便將戰場殘象瓦解。\n冰消雪融，散華耳中的尖嘯逐漸平息，聽到的不再是戰場上的哭號與悲鳴，而是風吹，鳥鳴，大地復甦的聲音，這一刻，她似乎終於踏出了多年前的那個雪夜，歲月時光再次在她生命中流動起來。\n\n自那一瞬起，散華明了了她的因果。\n緣者，助因成果。今汐讓她見證毀滅中也會有新生，而今汐……也許正是能在這樣的世道下護存庇佑新生，引領子民的人。\n今汐所引向的那個未來，正是她所尋求的緣果；是她一直以來在漆黑中追尋的光芒。\n\n——這一次，她執起刃，將環繞在她身邊的惡鬼，化為了守護的力量。",
+      "zh-cn": "散华再次站在血火交融的战场里，为了那些又一次被从她身边夺走的事物。\n多年前，是她的眼睛，她的村落，当时她尚且没有反抗的能力；而如今她矗立战阵之中，风雪是她的诅咒、也是她的武器。\n她双目被乌泱泱的残象刺痛，耳边唯闻频率失真的尖啸，在风雪肆虐中，眼前的景象逐渐与许多年不再出现的那场噩梦重合了。\n她看见数十……乃至数百具尸首堆叠一起，似是一尊巨大可怖的修罗相，而与此前的梦不同的是，她定睛一看，认出其中面孔都来自她身边之人——\n幻境中，她体内的恶鬼撕破了她这具如今空荡荡的躯壳，裹挟着暴雪狂乱而至。\n不再是她操纵能力，而是能力反噬她、驱使着她毁灭。她那来自诅咒的力量，在悲鸣面前微不足道得像个笑话。\n“……原来一切都不曾改变过。”\n直至她不敌残象与异象，精疲力竭倒在地上，她喃喃自语，无力地叹息着。\n散华不知自己身上有多少伤，只觉得仅有的温暖也在离她远去，她回到了年幼的梦中，又躺在那块雪地上，冰冷包裹着她，身体仿佛要融化到雪地中。\n在世界即将回归全寂与漆黑之时，一片白色落入了她模糊的视野中。\n“……雪……”\n她伸出手去，想要触碰那一片冰冷，指尖却被裹入温暖之中。\n——不，那不是雪花。\n散华吃力地眨着眼，视线中逐渐浮现的是一道清晰的少女的身形，她从未见过这样的频率。\n少女挡在她身前，似有雷光在她指尖流动。散华周身毫无章法四处肆掠的暴雪被引至少女身侧，混沌无序的频率在引导中逐渐趋于稳定，天边春雷乍动，气节流转，四季轮换，少女如同回应祈愿而降临的神子，眩目雷光顷刻间便将战场残象瓦解。\n冰消雪融，散华耳中的尖啸逐渐平息，听到的不再是战场上的哭号与悲鸣，而是风吹，鸟鸣，大地复苏的声音，这一刻，她似乎终于踏出了多年前的那个雪夜，岁月时光再次在她生命中流动起来。\n\n自那一瞬起，散华明了了她的因果。\n缘者，助因成果。今汐让她见证毁灭中也会有新生，而今汐……也许正是能在这样的世道下护存庇佑新生，引领子民的人。\n今汐所引向的那个未来，正是她所寻求的缘果；是她一直以来在漆黑中追寻的光芒。\n\n——这一次，她执起刃，将环绕在她身边的恶鬼，化为了守护的力量。",
+      "ja": "散華は、再び血と炎に満ち溢れる戦場の真ん中に立った。その身から奪われたもののために。\nあの時に侵食されたのは、彼女の目と、彼女の町。あの時の彼女は無力だったが、今の彼女は戦の渦の中でも動じない力を持っている。風雪は彼女が背負う呪いであり、武器でもある。\n押し寄せる残像に目が疼く。甲高く歪んだ周波数の音が耳元を掠っていく。荒れ狂う風雪の中、彼女が見た光景は、何年も見なかった悪夢と徐々に重なっていった。\n何十、いや、何百もの屍が積み重なった山が、巨大でおぞましい修羅の相に見える。夢と違って、瞳に映ったそれは、全て見知った顔からできていた。\n幻覚の中で、彼女の中に潜む悪鬼が、今や空っぽになった彼女という殻を破り、狂ったかのように猛烈な吹雪を呼び込んだ。\nもはやその力は彼女の御を離れ、彼女自身に牙をむき破滅へと追いやった。呪いに由来するその力は、悲鳴の前ではまるで冗談のように、取るに足らないものであった。\n「…あれから…何も変わらなかったね」\n残像と異変に敵わず、疲れ果てて地面に倒れ込んだ。彼女は無気力に呟き、ため息をついた。\n自分がどれだけの怪我をしているのかすら分からない。ただ、唯一の温もりさえ自分から離れていこうとしていることだけは確かだった。まるで幼き日に見た夢に戻ったようだ。雪原に横たわり、凍り付いた冷気と氷に包まれ、体が雪と一つになってしまいそう。\n世界が完全なる静寂と漆黒に落ちようとしたその瞬間、ぼんやりと、彼女の視界に一片の白が落ちてきた。\n「…雪…」\nその冷たさに触れようと手を伸ばしたが、何故か指先は温かさに包まれた。\n——いや、「これ」は雪ではない。\n力いっぱい目を見開くと、視界に鮮明な少女の輪郭が浮かんだ。いままで見たことのない周波数だ。\n\n少女は彼女の前に立ち、指先から流れる稲妻を煌めかせた。散華の全身を巡る吹雪は少女の周りに導かれ、無秩序な周波数に徐々に安定がもたらされる。空から降りた雷は春の訪れを告げた。天気が変わり、季節が流れ始めた。少女は自分の祈りに応えてくれた御子として降臨してきたのだろうか。雷のまばゆい光は、瞬きする間に戦場にある残像を粉々に打ち砕いたのだった。\n氷雪が解け、散華の耳に響く甲高い音は次第に収まっていく。彼女の耳に聞こえてきたのは、もはや戦場の絶叫や慟哭ではなく、風の吹く音、鳥のさえずり、大地に命が芽吹く音。彼女はようやくあの雪の夜から抜け出した。彼女の人生に、再び時間が流れ始めたのだ。\n\n散華は、その瞬間から、自分の因果を理解した。\n「縁」は「因」を実らせる。今汐は破滅の中にも新しい命が生まれることを彼女に見せた。今汐こそが、こんな世の中でも新たな命を守り、祝福し、人々を導くことができる人なのかもしれない。\n今汐が導くその未来は、彼女が求める「果」そのものであり、暗闇の中で追い求めてきた光そのものだ。\n\n——今度こそ、彼女は刃を取り、彼女の身を纏う悪鬼を守る力へと変えた。",
+      "ko": "산화는 다시 피와 불꽃이 뒤섞인 전쟁터에 섰는데, 그 이유는 자신이 빼앗긴 것들을 위해서였다.\n몇 년 전, 그녀의 눈과 그녀의 마을을 빼앗겼다. 당시 그녀는 저항할 능력이 없었다. 그러나 지금 그녀는 전쟁터에 서 있었고, 눈보라는 그녀의 저주이자 무기가 되었다.\n새까만 잔상이 그녀의 두 눈을 찌르고, 귓가에는 왜곡된 주파수의 날카로운 소리만 들리고, 눈보라가 기승을 부리는 가운데, 눈앞의 광경은 점차 몇 년 간은 꾸지 않았던 그 악몽과 겹쳐졌다.\n그녀는 수십에서 수백 구의 시신이 쌓여 있는 것을 보았고, 그 모습은 마치 거대한 아수라상처럼 보였다.\n그간의 꿈과는 달리 눈여겨보니 그 얼굴들이 모두 그녀의 주변 사람의 얼굴임을 알아챘다.\n환상의 세계 속에서, 그녀 몸속의 악귀가 지금 텅 빈 그녀의 몸을 찢고, 폭설과 함께 광란 속에 들어왔다.\n더 이상 그녀가 조종하는 능력이 아니라, 능력이 그녀를 죽이고 파멸시킬 것이다. 저주에서 오는 그녀의 힘은 비명 앞에서 우스꽝스러울 정도로 하찮았다.\n「... 역시 변한 게 없었구나」\n그녀는 잔상과 이상에 못 이겨 기진맥진하며 땅바닥에 쓰러질 때까지 중얼거리며 힘없이 탄식했다.\n산화는 자신의 몸에 얼마나 많은 상처가 있는지 모른다. 단지 따뜻함도 그녀에게서 멀어지고 있다고 생각했다. 그녀는 어린 시절의 꿈으로 돌아가 눈 위에 누웠다. 얼음은 그녀를 감싸고 있었고, 몸은 눈 속으로 녹아내릴 것만 같았다.\n세상이 완전히 고요해지고 어두워질 무렵, 희미한 시야에 하얀 빛이 들어왔다.\n「... 눈...」\n그녀가 손을 내밀자 차갑게 식어가는 손끝에 따뜻함이 느껴졌다.\n아니, 그것은 눈송이가 아니었다.\n힘겹게 눈을 깜빡이는 산화의 시야에 선명한 소녀의 모습이 비쳤다. 그녀는 이런 주파수를 본 적이 없었다.\n소녀는 그녀의 앞을 가로막았고, 뇌광이 그녀의 손끝에서 흐르는 것 같았다.\n산화의 온몸에서 무법천지로 휘몰아치는 폭설은 소녀의 곁으로 인도되었고, 혼잡하고 무질서한 주파수는 소녀의 인도 속에서 점차 안정되어 가며, 하늘가에 천둥번개가 치고, 절기가 회전하며, 사계절이 생겼다.\n소녀는 기원에 응답해 강림한 신과 같았고, 눈부신 뇌광은 순식간에 전장의 잔상을 와해시켰다.\n얼음과 눈이 녹고, 산화의 귓가에 울리는 날카로운 비명도 점차 가라앉았다. 들리는 것은 더 이상 전쟁터의 울음소리와 비명이 아니라 바람 소리, 새소리, 대지가 되살아나는 소리였다. 이 순간, 그녀는 마침내 몇 년 전의 그 눈 내리는 밤을 밟은 것 같았고, 세월은 다시 그녀의 삶에 흐르기 시작했다.\n그 순간부터 산화는 그녀의 인과를 알게 되었다.\n인연은 사람의 성과를 돕는 것이다.\n금희는 그녀에게 파멸의 한가운데에서도 새로운 탄생을 할 수 있다는 것을 보여주었다. 금희는... 아마도 이런 세상에서 태어난 생명을 보호하고, 사람들을 이끌어 갈 수 있는 사람일 것이다.\n금희가 이끄는 미래는 바로 그녀가 찾는 인연이자 그녀가 줄곧 어둠 속에서 추구해 온 빛이었다.\n금희를 만난 후 그녀를 옭아매던 악귀들은 더 이상 족쇄가 아닌 그녀의 곁을 지켜주는 힘이 되었다"
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 110201,
+     "title": {
+      "en": "Mala Beads",
+      "zh-tw": "常界",
+      "zh-cn": "常界",
+      "ja": "常界",
+      "ko": "상계"
+     },
+     "text": {
+      "en": "Before leaving the temple, Sanhua received a string of Mala beads from the abbot.\nThese precious beads hold the blessing and guidance of the abbot, serving as a constant reminder for Sanhua. In times of turmoil, she finds comfort in running her fingers over the smooth beads, using them as a meditative tool to recite the Heart Sutra and bring peace to her mind.",
+      "zh-tw": "散華離開寺廟時，住持贈予散華的項鏈。\n其蘊含著住持對散華的勸誡與祝福，散華十分珍惜，從未摘取。偶爾心神不定時，散華便會不由自主地摩挲「常界」，同念誦心經一般，它擁有能讓散華靜下心來的能力。",
+      "zh-cn": "散华离开寺庙时，住持赠予散华的项链。\n其蕴含着住持对散华的劝诫与祝福，散华十分珍惜，从未摘取。偶尔心神不定时，散华便会不由自主地摩挲“常界”，同念诵心经一般，它拥有能让散华静下心来的能力。",
+      "ja": "散華が寺を去った時に、住持からもらった数珠のネックレス。\n住持からの戒めと祝福が込められた、散華にとって大切なものであり、首から外したことはない。心が落ち着かない時に、「常界」を優しく摩ると、心経を唱えるように不思議に散華を落ち着かせる。",
+      "ko": "산화가 절을 떠날 때 주지께서 주신 목걸이다.\n그것은 산화에 대한 주지의 권계와 축복을 담고 있으며, 산화는 그것을 매우 소중히 여기고 항상 지니고 다닌다. 가끔 마음이 안정되지 않을 때 산화는 자신도 모르게 「상계」를 문지르며, 그것은 심경을 읽는 것과 마찬가지로 산화를 진정시키는 능력을 가지고 있다"
+     }
+    },
+    {
+     "id": 110202,
+     "title": {
+      "en": "The Amorphous",
+      "zh-tw": "無相",
+      "zh-cn": "无相",
+      "ja": "無相",
+      "ko": "무상(가죽 인형)"
+     },
+     "text": {
+      "en": "Jinhsi wanted to see the world through Sanhua's eyes, so Sanhua sought the guidance of a famous shadow play master in Huanglong to show Jinhsi a glimpse of the hellish sight she witnessed. But this bizarre world unexpectedly captured Jinhsi's interest, which occasionally gave Sanhua the illusion that she could also one day live with this hell.\nUnlike the rough monster shadow puppets, there is also a pair of delicate human shadow puppets that Sanhua keeps as a private collection.",
+      "zh-tw": "今汐想要看到散華眼中的世界，散華便去向瑝瓏一位有名的皮影戲大師求教，以這種形式向今汐展示她所見到的地獄一隅。但這個光怪陸離的世界卻意外得到今汐的喜愛，這讓散華偶爾會產生，自己也能喜歡上這個地獄的錯覺。\n與粗獷的怪物皮影不同，另有一對精緻的人形皮影為散華私藏之物。",
+      "zh-cn": "今汐想要看到散华眼中的世界，散华便去向瑝珑一位有名的皮影戏大师求教，以这种形式向今汐展示她所见到的地狱一隅。可这个光怪陆离的世界却意外得到今汐的喜爱，这让散华偶尔会产生，自己也能喜欢上这个地狱的错觉。\n与粗犷的怪物皮影不同，另有一对精致的人形皮影为散华私藏之物。",
+      "ja": "今汐は、散華の目に映る世界を見てみたい。その願いを叶えるために、散華はある瑝瓏の影絵の達人を訪ね、このような形で彼女の見た地獄の一角を今汐に見せた。その奇怪な地獄絵図が、奇しくも今汐に好かれたせいで、いつか自分もこの地獄の景色と仲良くなると散華にたまに錯覚させる。\nこのような荒っぽい化け物の影絵の他に、散華は対を成す人型の影絵を大切に持っている。",
+      "ko": "금희가 산화의 눈에 비친 세상을 보고 싶어 하자 산화는 황룡의 유명한 그림자극의 대가에게 가르침을 받아 그녀가 본 지옥의 일부를 금희에게 보여주었다. 산화가 보여준 기이한 세상은 뜻밖에도 금희의 호감과 관심을 받게 되었고, 이로 인해 산화는 가끔 자신이 이 지옥을 좋아할 수도 있겠다는착각을 하게 된다.\n거칠고 난폭한 괴물 형태의 가죽 인형과 달리 정교한 인간 형태의 가죽 인형은 산화에게 있어 소중함이 깃든 비밀 물건이다"
+     }
+    },
+    {
+     "id": 110203,
+     "title": {
+      "en": "Ksana",
+      "zh-tw": "刹那",
+      "zh-cn": "刹那",
+      "ja": "刹那",
+      "ko": "찰나의 순간"
+     },
+     "text": {
+      "en": "Sanhua used to believe that transience was the root of all beauty in the world. Just like snow and ice, so pure and captivating, but destined to melt. But sometimes, as she holds a frozen flower in her hand, she wonders - is she admiring its fleeting beauty or mourning its inevitable demise? She freezes the frosty blossom, determined to preserve it for just a little longer. Just like this moment with all its precious memories and beauty that she vows to protect forever.",
+      "zh-tw": "散華曾認為「終將消逝」是一切美麗事物之所以美麗的根源，就如同冰雪如此潔淨美麗，最終卻總會消融。\n但偶爾……當她在掌心凝結出一片冰雪，望其出神之時，她是在感歎這刹那的美麗，還是在為終將到來的消逝而傷感？\n散華將這霜花凍存起來。正如此刻，她已擁有想要永遠銘記的刹那，以及決心保護的美麗。",
+      "zh-cn": "散华曾认为“终将消逝”是一切美丽事物之所以美丽的根源，就如同冰雪如此洁净美丽，最终却总会消融。\n但偶尔……当她在掌心凝结出一片冰雪，望其出神之时，她是在感叹这刹那的美丽，还是在为终将到来的消逝而伤感？\n散华将这霜花冻存起来。正如此刻，她已拥有想要永远铭记的刹那，以及决心保护的美丽。",
+      "ja": "「散る運命にある」ことこそが美さの本質であると、散華は思う。純潔な氷雪がいずれ溶けて消え去るように。\nたまに……彼女が手のひらに氷雪を作り、それを見つめる。それはその美しさに感心しているのか、それともその散りゆく定めに感傷しているのか？\nこの霜の花を凍結し、大切に保存した。それが彼女が今永遠に記憶にとどめたい刹那の刻と、守ろうとしている美しさと重なっているから。",
+      "ko": "산화는 한때 얼음과 눈이 너무 깨끗하고 아름답지만 결국 녹는 것처럼 '결국 사라질 것'으로 여겼고 이것이 아름다움의 근본 원인 이라고 믿었다.\n하지만 가끔...그녀가 손바닥에 얼음과 눈을 맺으며 넋을 잃고 있을 때, 그녀는 이 순간의 아름다움에 감탄하고 있는건지, 아니면 곧 다가올 소멸에 슬퍼하고 있는 것인지 알 수 없는 표정을 짓고 있다\n산화는 이 서리꽃을 얼려 보관한다. 영원히 기억되고 싶은 순간, 그리고 지키기로 결심한 아름다움이 그녀에게는 바로 지금 있다"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 110201,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "...Ah, apologies, I got sidetracked. My eyes... They see the original frequencies of all living beings. To me, every life appears blurry and chaotic, in the shape of their souls... I knew you were special the moment I laid eyes on you. Other than my lady Jinhsi, you are the only person who looks so clear and true. I just... I haven't gotten used to the sight of you.",
+      "zh-tw": "……啊，抱歉，我走神了。我的雙眼……能夠看見世間生靈本源的頻率，在我眼中，一切生靈如同魂魄般以模糊、喧雜的姿態出現……而我看到你的第一眼便知道，你是特別的。你是我遇到的，除了今汐大人以外，唯二如此清晰而真實的存在。我只是……不太習慣。",
+      "zh-cn": "……啊，抱歉，我走神了。我的双眼……能够看见世间生灵本源的频率，在我眼中，一切生灵如同魂魄般以模糊、喧杂的姿态出现……而我看到你的第一眼便知道，你是特别的。你是我遇到的，除了今汐大人以外，唯二如此清晰而真实的存在。我只是……不太习惯。",
+      "ja": "…申し訳ない、少し驚いてしまった。私の目には…世にある生命の本質を映す周波数が見える。すべての命は霞み、ノイズがかった姿で私の視界に映る…初めて見た瞬間、あなたが特別であることがわかった。今汐様以外で、私の目にここまで鮮明に見える存在はないもの。だから…少々慣れなかっただけ。",
+      "ko": "...아 미안해요! 잠시 정신을 딴 곳에 두고 있었네요. 제 두 눈은... 세상의 생명 본연의 주파수를 볼 수 있어요. 제 눈에는 모든 생명체가 영혼처럼 희미하고 괴상한 모습으로 나타나는데... 당신을 처음 본 그 순간부터 특별하다는 걸 느끼게 되었어요. 금희님을 제외하고 이렇게 또렷하고 진실한 존재는 당신이 두 번째네요. 저는 단지... 익숙하지 않을 뿐이에요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110202,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "We are all caught in an invisible wheel of karma. We live, we die, and we live again. As time passes, some are bound to leave us behind, having reached their journey's end. All we can do is keep them in our memories and continue forward, until our end comes... What is driving you forward on your journey, Rover?",
+      "zh-tw": "生命會在我們看不見的地方不斷輪回……生生不息，輪回不止。對於逝去之物，現世者所能做的只有銘記，然後出發，這樣就夠了。漂泊者，你又是為了什麼而出發的？",
+      "zh-cn": "生命会在我们看不见的地方不断轮回……生生不息，轮回不止。对于逝去之物，现世者所能做的只有铭记，然后出发，这样就够了。漂泊者，你又是为了什么而出发的？",
+      "ja": "命は私たちの目に見えないところで輪廻し続ける…その流転は止まらず、輪廻が絶たれることも決してない。この世から去る者に対して、留まる者がすべき事は、その存在を心に刻み前に進む、これだけでいい。漂泊者、あなたは何のために旅を始めたの？",
+      "ko": "인생은 우리가 볼 수 없는 곳에서 끊임없이 순환해요... 끊임없이 성장하고 번성하며 순환을 멈추지 않죠. 때문에 지나간 것들에 대해선 사람들이 할수 있는 일은 기억하고 다시 출발하는 것, 그것이면 충분해요. 방랑자, 당신은 또 무엇을 위해 출발할 예정이죠?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110203,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "What will I do if I can no longer stay with my lady? Should the day come, either I will have perished, or she will have accomplished her goals, and my service is no longer required. When the hour truly arrives, perhaps I will choose to live like you—as a roving traveler. It should be nice to join you on your journey.",
+      "zh-tw": "若是無法繼續呆在今汐大人身旁？如果有那樣一天到來，只可能是我不在了，或是今汐大人已達成了她想要做到的事，不再需要我。真有那一天，也許我會選擇和你一樣……流離世間，成為漂泊者吧。到時若能與你為伴，也是不錯的選擇。",
+      "zh-cn": "若是无法继续呆在今汐大人身旁？如果有那样一天到来，只可能是我不在了，或是今汐大人已达成了她想要做到的事，不再需要我。真有那一天，也许我会选择和你一样……流离世间，成为漂泊者吧。到时若能与你为伴，也是不错的选择。",
+      "ja": "今汐様のお傍にいられなくなる？そんな日が来るとしたら、それは私がこの世を去ったか、今汐様が宿願を果たして私を必要としなくなったかのどちらか。本当にそうなった場合、私もあなたのように…この世を放浪し、もう一人の漂泊者になるかもしれない。その時の旅の仲間があなたなら、それも悪くない選択になろう。",
+      "ko": "만약... 더 이상 금희님의 곁에 있을 수 없다면? 언젠가 그런 날이 온다면 그건 아마도 제가 사라졌거나 아니면 금희님이 원하던 꿈을 이루었다는 것이니 아마 더 이상 제가 필요 없을 거예요. 정말 그날이 온다면 저는 아마도 방랑자처럼... 세상을 여행하는 사람이 되고 싶네요. 그때도 방랑자와 함께 할 수 있다면, 그것도 좋은 선택이겠죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110204,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "Hmm? What am I thinking about, you ask? I'm wondering what is on your mind at the moment, Rover… I cannot tell your thoughts by observing your frequencies, because you look the way you are to me. Surprisingly... it feels good to not know what you're thinking.",
+      "zh-tw": "嗯？我在思索什麼？我正在想，漂泊者你此刻在想些什麼呢……畢竟我無法通過頻率推測你的思緒，但這樣的感覺，竟也不錯。",
+      "zh-cn": "嗯？我在思索什么？我正在想，漂泊者你此刻在想些什么呢……毕竟我无法通过频率推测你的思绪，但这样的感觉，竟也不错。",
+      "ja": "ん？何を考えている？私がか？今は漂泊者が考えている事について、思索に耽けっているところよ。周波数ではあなたの考えを読み取れないもの。でもこんな感覚も、意外と悪くない。",
+      "ko": "네? 제가 고민이 있어 보이나요? 전 지금 방랑자가 과연 무슨 생각을 하고 있을까...하고 생각하고 있었어요. 주파수로 당신의 마음을 짐작할 수 없었지만... 이런 느낌도 나쁘지는 않네요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110205,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "There is karma in everything we do. The karma you plant at this moment will surely blossom and bear fruit sometime in the future… And for me? I am of course no exception. I believe it is no coincidence that we find ourselves here, together at this very moment.",
+      "zh-tw": "萬物皆有因果，你此刻種下的因緣，一定會在未來的某天開花結果……你說我？當然也是一樣的，我相信我們會在此相遇，絕非偶然。",
+      "zh-cn": "万物皆有因果，你此刻种下的因缘，一定会在未来的某天开花结果……你说我？当然也是一样的，我相信我们会在此相遇，绝非偶然。",
+      "ja": "物事にはすべて因果があるの。今植え付けた縁も、いずれ花を咲かせ、果実となる…私？私も同じよ。ここで出会ったのも、決して偶然ではないと信じている。",
+      "ko": "만물은 모두 인과가 존재해요. 당신이 지금 심은 인연은 반드시 미래에 언젠가 꽃이 피고 열매를 맺을 거예요... 저요? 저 또한 마찬가지겠죠. 우리가 여기서 만난 것은 우연이 아니라고 믿어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110206,
+     "title": {
+      "en": "Sanhua's Hobby",
+      "zh-tw": "散華的喜好",
+      "zh-cn": "散华的喜好",
+      "ja": "好きなこと",
+      "ko": "산화의 취미"
+     },
+     "text": {
+      "en": "Reciting the Heart Sutra brings calmness and enlightenment. Occasionally I would recite it for my lady Jinhsi, but she always started to grow sleepy after a while... You want to hear me recite the Sutra, too? But... you're not going to fall asleep as well, are you?",
+      "zh-tw": "念誦心經能使人心境平靜、開悟得法，偶爾我也會為今汐大人念誦心經，只是念不了多久，她就會感到困意……你也有興趣？但……你該不會也睡著吧？",
+      "zh-cn": "念诵心经能使人心境平静、开悟得法，偶尔我也会为今汐大人念诵心经，只是念不了多久，她就会感到困意……你也有兴趣？但……你该不会也睡着吧？",
+      "ja": "心経を唱えると、人は心を落ち着かせ、悟りを開くことができる。何度か今汐様に心経を唱えてあげたことがあるけれど、すぐ今汐様は眠気を催すので…あなたも興味がある？…あなた、何だか眠そうね…",
+      "ko": "심경을 읽으면 마음이 평온해지고 깨달음을 얻을 수 있어요. 가끔 금희님을 위해 심경을 읽기도 해요! 금희님이 심경을 읽으시는걸 본 적이 있는데 얼마 못 읽은 상태에서 꾸벅꾸벅 졸으시는 거 있죠... 혹시 심경을 읽는 것에 관심이 있나요? 앗 근데... 설마 금희님처럼 자는 건 아니겠죠?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110207,
+     "title": {
+      "en": "Sanhua's Trouble",
+      "zh-tw": "散華的煩惱",
+      "zh-cn": "散华的烦恼",
+      "ja": "悩み",
+      "ko": "산화의 고민"
+     },
+     "text": {
+      "en": "You're feeling cold? It's not that easy to keep my power in check—especially when I'm unable to suppress my emotions. Though it doesn't bring much harm, the coldness sometimes inevitably causes trouble for others. Do you not mind? Or... would you prefer to have me share the coldness with you?",
+      "zh-tw": "感覺有一陣寒氣？嗯，對我而言，這股風雪的力量難以完全掌控……尤其是當我抑制不住自己的思緒時。儘管不會造成什麼傷害，但難免也會給他人帶來困擾……你不介意嗎？還是說，你想要分享這一片冰冷？",
+      "zh-cn": "感觉有一阵寒气？嗯，对我而言，这股风雪的力量难以完全掌控……尤其是当我抑制不住自己的思绪时。尽管不会造成什么伤害，但难免也会给他人带来困扰……你不介意吗？还是说，你想要分享这一片冰冷？",
+      "ja": "冷気を感じた？そう…私はこの力を完全に御する事ができない…自分の感情を抑え込めなかった時ならなおさら。別にこれで傷を負うことはないけれど、一緒にいる人に迷惑をかけてしまう…気にしてない？え…この寒さを私と分かち合いたい？",
+      "ko": "혹시 많이 추우신가요? 휴~ 지금의 저는 눈보라가 휘몰아치는 힘을 완전히 통제할 수가 없어요... 특히나 제 자신의 생각을 억제할 수 없을 때는 더더욱… 큰 피해를 주진 않겠지만, 때때로 타인에게 폐를 끼칠 수도 있어요... 이런 저라도 괜찮으시겠어요? 아니면... 저와 함께 이 극한을 느껴보고 싶으세요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110208,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "There is a beverage in Jinzhou, brewed with the petals of a special kind of flower from the Central Plains. I find its mellow sweetness refreshing. People should consume it moderately, though, as dizziness is a common side effect. Me? Oh, I'm immune to that, of course.",
+      "zh-tw": "今州有一種甘露，是以中曲台地的一種特殊花瓣製作而成。其味醇厚清甜，十分可口，只是常人不可多飲，易頭昏腦脹、難辨東西。我？我自然不會受到這種飲品的影響。",
+      "zh-cn": "今州有一种甘露，是以中曲台地的一种特殊花瓣制作而成。其味醇厚清甜，十分可口，只是常人不可多饮，易头昏脑胀、难辨东西。我？我自然不会受到这种饮品的影响。",
+      "ja": "今州には特産品の甘露という飲み物がある。中部台地特有の花の花びらから作られていて、芳醇で繊細な甘みを楽しめるの。ただ、一般人はこれを飲みすぎると、激しい目眩や平衡感覚の狂いが生じかねないので注意が必要よ。私？たかが飲み物の副作用なんて私に効くわけないでしょう。",
+      "ko": "금주에는 중부 평원의 특별한 꽃잎으로 만든 감로가 있어요. 그 맛은 부드럽고 달콤해서 엄청 맛있지만 일반인은 많이 마시면 안 돼요! 머리가 어지럽고 사물을 구별하기 어려워지거든요. 아, 저요? 저는 당연히 이런 영향을 받지 않죠"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110209,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "If I must say, I'm not used to spicy foods... Hmm? You were planning to invite me to dine at Panhua Restaurant? Then to Panhua Restaurant, it is. I may not be fond of it, but I can still overcome mere spices.",
+      "zh-tw": "如果一定要說，我其實吃不來太辣的食物……嗯？你之前還想邀請我去攀花飯館吃飯？那走吧。只是吃不太來，但區區辣意，我還是能夠克服的。",
+      "zh-cn": "如果一定要说，我其实吃不来太辣的食物……嗯？你之前还想邀请我去攀花饭馆吃饭？那走吧。只是吃不太来，但区区辣意，我还是能够克服的。",
+      "ja": "強いて言うのなら、辛い食べ物が苦手…ん？攀花食堂に誘いたかった？じゃあ行こう。少々苦手なだけ。辛さなんて些細なことよ。容易く克服できる。",
+      "ko": "굳이 말하자면, 저 사실 매운 음식을 잘 못 먹어요. 음? 전에 저한테 「판화반점」에서 음식을 사주신다고 하지 않았나요? 그럼 성의를 봐서 가야겠네요. 비록 매운 음식을 잘 못 먹지만 매운 맛을 이겨낼 수는 있어요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110210,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "This vision... is both a miracle and a curse. If I could ever get rid of it… No, there is no such possibility. If I must endure it for life, then I will turn it into a weapon for my use.",
+      "zh-tw": "這雙眼睛……既是奇跡，也是詛咒。如果有可能擺脫……不，沒有這樣的可能。如果必定終身與它如影相隨，那麼我就壓制它一生，將它變成為己所用的武器。",
+      "zh-cn": "这双眼睛……既是奇迹，也是诅咒。如果有可能摆脱……不，没有这样的可能。如果必定终身与它如影相随，那么我就压制它一生，将它变成为己所用的武器。",
+      "ja": "この目は…奇跡であり、呪縛でもある。もし解けるのなら…いや、そんな可能性は一縷もない。生涯これと付き合う定めなら、私の武器として使い倒してやる。",
+      "ko": "이 눈은... 저에게 기적이면서 저주이기도 해요. 벗어날 수 있다면.. 아니, 그럴 가능성은 없어요. 만약 평생을 그림자처럼 따라다닌다면, 저는 평생 그것을 억누르고, 자신만의 유일한 무기로 삼을 거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110211,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "The delusion one feeds comes back to them in kind... This is what the abbot told me when he gave me these prayer beads. It was a warning for me, but moreso a reminder that everyone has their own demons to fight. Between good and evil lies a thin veil; it takes just one thought to pierce it. I should not be swayed by what others think of me, and instead focus on my spiritual growth to find liberation.",
+      "zh-tw": "自妄所招，還自來受……這是住持將這串項鏈贈予我時告訴我的。但這並非僅僅為了告誡我，更是想讓我記住，世人皆有雜念，善惡只在一念間。我不應受他人雜念左右，專注於自身修行，才是我的解脫之道。",
+      "zh-cn": "自妄所招，还自来受……这是住持将这串项链赠予我时告诉我的。但这并非仅仅为了告诫我，更是想让我记住，世人皆有杂念，善恶只在一念间。我不应受他人杂念左右，专注于自身修行，才是我的解脱之道。",
+      "ja": "自分の愚行によって招いた応報は、その人自身に還る…それはご住職様がこの数珠を私に贈った時に教えてくれたこと。でもそれは単なる戒めではない。善悪不二の理念を改めて私の肝に銘じさせたかった、ということよ。だから、私は他人の雑念に左右されずに、己の修行に専念する。それこそが、私の解脱への道だから。",
+      "ko": "과거의 행동이 본인에게 과보로 돌아오는것.. 주지스님이 이 목걸이를 저에게 줄 때 알려주신 거예요. 하지만 이것은 단지 저에게 경고하기 위해서 가 아니라, 모든 사람에게는 본인의 행동에 따른 책임이 있다는 것을 기억하게 하기 위해서에요. 다른 사람의 편견에 휘둘리지 않고 제 수행에 전념하는 것이 제 해탈의 길 이에요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110212,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "They once called me the \"Demon of Calamity\"... Now, I wield this demonic power to protect those dear to me. Rover... do you perceive me as an demon, too? I suppose it doesn't matter either way. No matter what you think of me, I am always ready to cut down any obstacles in your way, as my duty dictates.",
+      "zh-tw": "我曾被稱作「帶來災厄的修羅」……如今這股惡鬼的力量被我握在手中，化為守護的利刃。漂泊者，你也認為我是惡鬼修羅嗎？沒關係，不論你如何看待我，我都會遵循自己的職責，為你斬斷阻礙。",
+      "zh-cn": "我曾被称作“带来灾厄的修罗”……如今这股恶鬼的力量被我握在手中，化为守护的利刃。漂泊者，你也认为我是恶鬼修罗吗？没关系，不论你如何看待我，我都会遵循自己的职责，为你斩断阻碍。",
+      "ja": "私は一時「災いをもたらす修羅」と呼ばれていた…けれど、今はこの悪鬼の力も私の手に収められ、護りの刃となった。漂泊者、あなたも私が悪鬼修羅に見える？大丈夫。あなたがどう捉えようとも、私は自分の責務を全うして、邪魔なものを断ち切ってあげる。",
+      "ko": "저는 한때 '재앙을 가져오는 아수라'라고 불렸지만... 이제 이 아수라의 힘은 제 손에 쥐어져 수호의 칼날이 되었어요. 방랑자, 당신도 저를 아수라라고 생각하나요? 하지만 괜찮아요. 당신이 어떻게 생각하든, 저는 제 직책에 따라 당신의 앞길을 막는 장애물들을 제거해 드릴 거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110249,
+     "title": {
+      "en": "About Jinhsi",
+      "zh-tw": "關於今汐",
+      "zh-cn": "关于今汐",
+      "ja": "今汐について",
+      "ko": "금희에 관하여"
+     },
+     "text": {
+      "en": "Lately, my lady prefers to wake up earlier, so I've been waking her up on time every day… Huh? She sometimes prefer to stay in bed a bit longer?! Is that what she told you? What else did she say? Please, do tell me in detail.",
+      "zh-tw": "最近今汐大人喜歡早起，所以我每天都會準時將她叫醒……什麼？她和你說過偶爾也會想睡個懶覺！？這樣嗎……她還對你說過些什麼？請詳細告訴我。",
+      "zh-cn": "最近今汐大人喜欢早起，所以我每天都会准时将她叫醒……什么？她和你说过偶尔也会想睡个懒觉！？这样吗……她还对你说过些什么？请详细告诉我。",
+      "ja": "近頃の今汐様は早起きを好まれるので、毎日定刻通りに起こしに参って…えっ？たまには寝坊したいと今汐様から聞いた！？そうなのか…他に何かあなたに話したことは？一言一句違わず私に教えて…！",
+      "ko": "요즘 금희님께서 일찍 일어나는 것을 좋아하셔서 저는 매일 정각에 금희님을 깨우곤 해요... 네? 금희님이 당신에게 가끔 늦잠을 자고 싶다고 말하셨다고요!? 정… 정말요? 또 무슨 말을 하셨나요? 조금 더 자세히 말해주시겠어요?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110250,
+     "title": {
+      "en": "About Jianxin",
+      "zh-tw": "關於鑒心",
+      "zh-cn": "关于鉴心",
+      "ja": "鑑心について",
+      "ko": "감심에 관하여"
+     },
+     "text": {
+      "en": "Jianxin... her soul has a beautiful golden hue, and she is a person of respectable character.",
+      "zh-tw": "擁有相當漂亮的金色的靈魂，其品行和境界也令人尊敬。",
+      "zh-cn": "拥有相当漂亮的金色的灵魂，其品行和境界也令人尊敬。",
+      "ja": "綺麗な金色の魂の持ち主だ。品性と人間性の高さも尊敬に値する。",
+      "ko": "상당히 아름다운 금빛 영혼을 가지고 있어요. 또한, 그녀의 품행과 경지는 존경스러울 정도예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110251,
+     "title": {
+      "en": "About Lingyang",
+      "zh-tw": "關於凌陽",
+      "zh-cn": "关于凌阳",
+      "ja": "凌陽について",
+      "ko": "능양에 관하여"
+     },
+     "text": {
+      "en": "That young liondancer? His soul appears in a unique shape, similar to that of an animal... I'm a little ashamed to admit that I once mistook him for a beast from the wild... Ahem. Don't worry, I have since made a formal apology to him, and we've cleared up the misunderstanding.",
+      "zh-tw": "那名舞獅的少年？他有著十分獨特、獸類模樣的靈魂……說來有些慚愧，我曾將他錯認為從山林間跑到城內的猛獸……咳，我後來向他進行了正式的賠禮道歉，解除了誤會，不必擔心。",
+      "zh-cn": "那名舞狮的少年？他有着十分独特、兽类模样的灵魂……说来有些惭愧，我曾将他错认为从山林间跑到城内的猛兽……咳，我后来向他进行了正式的赔礼道歉，解除了误会，不必担心。",
+      "ja": "あの獅子舞の少年？他にない、獣のような魂を持っているな…恥ずかしいことではあるが、山から下りてきた猛獣が街で暴れている、と勘違いしたことがある…ゴホン、後ほどきちんとお詫びをして誤解を解いたので、心配には及ばない。",
+      "ko": "사자춤을 추는 그 소년이요? 그는 매우 독특하고 야수 같은 영혼을 가지고 있어요. 말하기는 부끄럽지만 숲에서 성안으로 달려온 맹수로 착각한 적이 있어요... 크흠! 나중에 찾아가 정식으로 사과하고 오해를 풀었으니 걱정 안 해도 돼요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110252,
+     "title": {
+      "en": "About Baizhi",
+      "zh-tw": "關於白芷",
+      "zh-cn": "关于白芷",
+      "ja": "白芷について",
+      "ko": "설지에 관하여"
+     },
+     "text": {
+      "en": "Baizhi is a brilliant scholar. I once worked with her on a collaborative project, assigned by Madam Magistrate. She will no doubt become a prominent scholar at the Huaxu Academy, and eventually a significant contributor to the study of Remnant Ecoacoustics in Huanglong.",
+      "zh-tw": "一位出色的學者，今令尹曾指派我與她洽談項目合作。假以時日，她一定能夠成為華胥研究院、乃至瑝瓏回音學研究的中流砥柱。",
+      "zh-cn": "一位出色的学者，今令尹曾指派我与她洽谈项目合作。假以时日，她一定能够成为华胥研究院、乃至瑝珑回音学研究的中流砥柱。",
+      "ja": "立派な学者ね。過去に一度今令尹の指示で彼女とあるプロジェクトの連携について相談したことがある。そう遠くない未来、彼女は華胥研究院、ひいては瑝瓏反響学研究を支える大黒柱になるでしょう。",
+      "ko": "그분은 뛰어난 학자예요. 금주 영윤께서 저에게 그녀와 프로젝트 협력을 논의하게 한 적이 있어요. 머지않아 그녀는 분명히 화서연구소와 심지어 황룡의 울림학 연구의 중추가 될 거예요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110213,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "Is this your real date of birth? The anniversary of your birth is very much worth celebrating, indeed. From that moment, your life started to unfold; countless karmic events have eventually led you here, standing right before me. This, perhaps, can be called a miracle—Happy Birthday, Rover.",
+      "zh-tw": "這是你真正的生日嗎？能夠有屬於自己的紀念日，是十分值得慶祝的事情，你的生命從那一刻開始流轉，無數的因果讓你此刻站在這裡，而這，或許也能被稱作一種奇跡——漂泊者，生日快樂。",
+      "zh-cn": "这是你真正的生日吗？能够有属于自己的纪念日，是十分值得庆祝的事情，你的生命从那一刻开始流转，无数的因果让你此刻站在这里，而这，或许也能被称作一种奇迹——漂泊者，生日快乐。",
+      "ja": "今日はあなたの誕生日なのか？この記念日は、特別めでたい日だと私は思う。誕生した瞬間に命の流転が始まり、数多の因果に作用され、今こうしてここにあなたがいる。それは、一種の奇跡と呼ぶことができるでしょう。漂泊者、お誕生日おめでとう。",
+      "ko": "진짜 당신의 생일인가요? 자기만의 기념일이 있다는 건 매우 축하 받을 만한 일이에요. 당신의 삶은 그 순간부터 흐르기 시작하여 수많은 인과로 인해 지금 이 자리에 서게 되죠! 어쩌면 일종의 기적이라고도 할 수 있겠네요! 방랑자, 생일 축하해요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110214,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "Beautiful beings are beautiful... precisely because of their transiency.",
+      "zh-tw": "美麗的事物之所以美麗……正是因為它終究會消逝。",
+      "zh-cn": "美丽的事物之所以美丽……正是因为它终究会消逝。",
+      "ja": "散りゆく運命にあるからこそ、人はそれを美しく思う。",
+      "ko": "눈꽃이 아름다운 이유는... 지는 때가 있기 때문이에요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110215,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "What do I think of you? Your smile... It looks warm.",
+      "zh-tw": "對你的印象？你笑起來……很溫暖。",
+      "zh-cn": "对你的印象？你笑起来……很温暖。",
+      "ja": "あなたに対するイメージ？そうね……温かな笑顔の人……かしら。",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110216,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "I should try to smile more, you say? ...Like this? No? ...Maybe like this? Hmm... I may have overdone it. Forget about it.",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし。",
+      "ko": "(호흡)"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110217,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "I am Sanhua, the bodyguard of Magistrate Jinhsi. If you plan to visit dangerous areas, please be sure to bring me along. I will ensure your safety.",
+      "zh-tw": "令尹近衛，散華。若是要出發去危險的地方，請務必帶我一起去，我會保護您的安全。",
+      "zh-cn": "令尹近卫，散华。若是要出发去危险的地方，请务必带上我，我会保护您的安全。",
+      "ja": "令尹の近衛、散華。危険な場所に行くのなら、ぜひ私を同行させて、身の安全を保障する。",
+      "ko": "영윤의 호위, 산화입니다. 위험한 곳으로 출발하시려면 저를 꼭 데려가 주세요. 반드시 당신을 지켜낼 거예요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110253,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "Greetings, Rover. I will escort you for the time being.",
+      "zh-tw": "別來無恙，漂泊者。這段時間，由我來擔任您的護衛。",
+      "zh-cn": "别来无恙，漂泊者。这段时间，由我来担任您的护卫。",
+      "ja": "漂泊者、久方振りね。これからしばらくの間、護衛役を担当させてもらうわ。",
+      "ko": "잘 지냈나요, 방랑자? 한동안 호위를 맡게 됐어요."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110218,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "Please don't stay too far away from me.",
+      "zh-tw": "請不要離我太遠。",
+      "zh-cn": "请不要离我太远。",
+      "ja": "私からあまり離れないように。",
+      "ko": "제 곁에서 멀어지지 마세요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110219,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "You can trust me to keep you safe.",
+      "zh-tw": "護衛的職責，放心交給我吧。",
+      "zh-cn": "护卫的职责，放心交给我吧。",
+      "ja": "護衛の役目なら、安心して私に任せなさい。",
+      "ko": "호위는 저에게 맡기세요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110220,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "I will cut down any threat in your way.",
+      "zh-tw": "我會為你斬斷一切威脅。",
+      "zh-cn": "我会为你斩断一切威胁。",
+      "ja": "脅威となるものは、すべて断ち切ってあげる。",
+      "ko": "당신을 위해 모든 위험을 제거할 거예요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110221,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "The souls... They look clearer to me.",
+      "zh-tw": "靈魂的輪廓……更加清晰了。",
+      "zh-cn": "灵魂的轮廓……更加清晰了。",
+      "ja": "魂の輪郭が…よりはっきり見える。",
+      "ko": "영혼의 모습이... 더욱 선명해졌어요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110222,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "Enlightenment lies in tireless pursuit.",
+      "zh-tw": "練心於法，名之為精。",
+      "zh-cn": "练心于法，名之为精。",
+      "ja": "心を込めて法を修練していくこと、それを“精”と呼ぶ。",
+      "ko": "엄격한 마음의 수련만이 맑은 정신을 유지해 주죠!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110223,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "Liberation comes from accepting change and transience.",
+      "zh-tw": "精心務達，名之為進。",
+      "zh-cn": "精心务达，名之为进。",
+      "ja": "心を込めて上達を求めていくこと、それを“進”と呼ぶ。",
+      "ko": "성심성의를 다한 노력은 앞으로 나아간다는 뜻이라고 하죠!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110224,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "Now, I am confident to not let you get harmed in the slightest.",
+      "zh-tw": "如今，我有把握，此後絕不會讓你被傷及分毫。",
+      "zh-cn": "如今，我有把握，此后绝不会让你被伤及分毫。",
+      "ja": "あなたが傷つくことは、もう二度とないわ。",
+      "ko": "이제는 절대 당신을 위험에 다치게 하지 않을 자신이 있어요!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110254,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "Rover. I joined your side because of my lady's orders, and I will continue to stay with you for the days to come... It has nothing to do with my duties now. I make this vow of my own volition, just for you.",
+      "zh-tw": "漂泊者，我曾受命於今令尹來到你的身邊，今後，我也將一直伴你左右……與命令無關，這是我對你做出的，只屬於你的承諾。",
+      "zh-cn": "漂泊者，我曾受命于今令尹来到你的身边，今后，我也将一直伴你左右……与命令无关，这是我对你做出的，只属于你的承诺。",
+      "ja": "漂泊者の護衛という令尹の命令はすでに完了した……。これからの同行は、誰からの指示でもない、私自身の意思で決めたあなたとの約束。こんな約束をしたのは、あなただけよ。",
+      "ko": "방랑자, 사실 전 금주 영윤  대인의 명령에 따라 방랑자의 곁을 지키고 있는 거지만, 앞으로 전 저의 의지에 따라 방랑자의 곁에 있을 거예요. 이건 방랑자에게만 하는 약속이에요"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 110255,
+     "title": {
+      "en": "Heavy Attack: Detonate",
+      "zh-tw": "重擊·爆裂",
+      "zh-cn": "重击·爆裂",
+      "ja": "重撃・爆砕",
+      "ko": "강공격 · 폭발"
+     },
+     "text": {
+      "en": "Extinguish!",
+      "zh-tw": "六出盡滅！",
+      "zh-cn": "六出尽灭！",
+      "ja": "雪花よ、尽く消し去れ！",
+      "ko": "얼어붙어라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110225,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Frost Bloom!",
+      "zh-tw": "凜冰綻放。",
+      "zh-cn": "凛冰绽放。",
+      "ja": "凍てつく氷よ、咲け。",
+      "ko": "피어나라! 얼음의 꽃이여!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110226,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Engrave.",
+      "zh-tw": "蝕骨深寒。",
+      "zh-cn": "蚀骨深寒。",
+      "ja": "骨をも蝕む酷寒よ。",
+      "ko": "극한의 한기를 느껴라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110227,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "Cycle of corruption!",
+      "zh-tw": "重墮輪回吧！",
+      "zh-cn": "重堕轮回吧！",
+      "ja": "輪廻に還れ！",
+      "ko": "생사윤회!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110228,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "Shackles begone!",
+      "zh-tw": "桎梏已破！",
+      "zh-cn": "桎梏已破！",
+      "ja": "その枷を解き放て！",
+      "ko": "어둠을 거두리"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110229,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "Like frigid depths!",
+      "zh-tw": "逝如朝霜！",
+      "zh-cn": "逝如朝霜！",
+      "ja": "朝日に煌めく霜の如く！",
+      "ko": "서리처럼 산개하라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110230,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Lotus pervade!",
+      "zh-tw": "大紅蓮華！",
+      "zh-cn": "大红莲华！",
+      "ja": "大紅蓮華！",
+      "ko": "홍련 지옥에 빠져라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110256,
+     "title": {
+      "en": "Dodge",
+      "zh-tw": "成功閃避",
+      "zh-cn": "成功闪避",
+      "ja": "回避",
+      "ko": "회피 성공"
+     },
+     "text": {
+      "en": "Be alert.",
+      "zh-tw": "當心。",
+      "zh-cn": "当心。",
+      "ja": "気をつけて。",
+      "ko": "조심해!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110231,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110232,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "You stay back.",
+      "zh-tw": "退後。",
+      "zh-cn": "退后。",
+      "ja": "くっ、下がって。",
+      "ko": "으읏, 일단 후퇴하자"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110233,
+     "title": {
+      "en": "Hit: III",
+      "zh-tw": "受擊·三",
+      "zh-cn": "受击·三",
+      "ja": "ダメージ・3",
+      "ko": "피격 · Ⅲ"
+     },
+     "text": {
+      "en": "My oversight.",
+      "zh-tw": "我的疏忽。",
+      "zh-cn": "我的疏忽。",
+      "ja": "不覚っ。",
+      "ko": "윽, 방심했네"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110234,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "Not worth mentioning.",
+      "zh-tw": "無需掛礙。",
+      "zh-cn": "无需挂碍。",
+      "ja": "配慮をしないで。",
+      "ko": "걱정할 필요없어!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110235,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "I can keep going.",
+      "zh-tw": "還能繼續。",
+      "zh-cn": "还能继续。",
+      "ja": "まだ行ける。",
+      "ko": "흥, 더 할 수 있어!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110236,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "I won't... back down.",
+      "zh-tw": "我……不會退縮。",
+      "zh-cn": "我……不会退缩。",
+      "ja": "私は…これ以上引かない。",
+      "ko": "이대로… 물러서지 않아!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110237,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "Suffering... transcends.",
+      "zh-tw": "苦厄皆空……",
+      "zh-cn": "苦厄皆空……",
+      "ja": "苦厄…皆空……",
+      "ko": "고난은 아무것도... 아니에요..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110238,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "Karma has caught up to me...",
+      "zh-tw": "這就是我的因果……",
+      "zh-cn": "这就是我的因果……",
+      "ja": "これが…私の因果…",
+      "ko": "이게 마지막인가?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110239,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "I have failed you...",
+      "zh-tw": "沒能保護好你……",
+      "zh-cn": "没能保护好你……",
+      "ja": "あなたを…守れなかった…",
+      "ko": "지켜주지 못해서..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110240,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "行け。",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110241,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "A change of perception.",
+      "zh-tw": "別有洞天。",
+      "zh-cn": "别有洞天。",
+      "ja": "壷中の天。",
+      "ko": "신비한 모습으로!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110242,
+     "title": {
+      "en": "Intro Skill",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Stay behind me.",
+      "zh-tw": "到我身後。",
+      "zh-cn": "到我身后。",
+      "ja": "私の後ろに。",
+      "ko": "물러서세요!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110257,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "Caution is advised.",
+      "zh-tw": "請務必小心。",
+      "zh-cn": "请务必小心。",
+      "ja": "どうか慎重に。",
+      "ko": "조심 해야해요!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110243,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "A good vantage point.",
+      "zh-tw": "不錯的視野。",
+      "zh-cn": "不错的视野。",
+      "ja": "いい眺めね。",
+      "ko": "시야가 좋네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110244,
+     "title": {
+      "en": "Grapple",
+      "zh-tw": "鉤索",
+      "zh-cn": "钩索",
+      "ja": "鉤縄",
+      "ko": "로프"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110258,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Unexpected discovery?",
+      "zh-tw": "意外收獲？",
+      "zh-cn": "意外收获？",
+      "ja": "予想外の収穫ね。",
+      "ko": "예상치 못한 발견이네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110245,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110246,
+     "title": {
+      "en": "Wall Dash",
+      "zh-tw": "疾跑",
+      "zh-cn": "纵跑",
+      "ja": "壁走り",
+      "ko": "암벽 질주"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110248,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "A worthwhile expedition.",
+      "zh-tw": "嗯，不虛此行。",
+      "zh-cn": "嗯，不虚此行。",
+      "ja": "ここまで来た甲斐があった。",
+      "ko": "훗~ 헛걸음은 아니네요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110259,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "My luck seems better with you around.",
+      "zh-tw": "在你身旁，運氣似乎也變好了。",
+      "zh-cn": "在你身旁，运气似乎也变好了。",
+      "ja": "あなたのそばにいると、運が良くなった気がする。",
+      "ko": "당신의 곁에 있으니 운이 좋아진 것 같아요"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 110260,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "Found something you like? Keep them as you will.",
+      "zh-tw": "你會喜歡這些吧？那麼你收著就好。",
+      "zh-cn": "你会喜欢这些吧？那么你收着就好。",
+      "ja": "この手のものが好きでしょう？持っていきなさい。",
+      "ko": "마음에 드는 게 있나요? 그럼 챙겨두시면 돼요"
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

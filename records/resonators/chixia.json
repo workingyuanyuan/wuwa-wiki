@@ -1,0 +1,6076 @@
+{
+ "ids": [
+  1202
+ ],
+ "slug": "chixia",
+ "names": {
+  "en": "Chixia",
+  "zh-tw": "熾霞",
+  "zh-cn": "炽霞",
+  "ja": "熾霞",
+  "ko": "치샤"
+ },
+ "rarity": 4,
+ "attribute": {
+  "id": 2,
+  "names": {
+   "en": "Fusion",
+   "zh-tw": "熱熔",
+   "zh-cn": "热熔",
+   "ja": "焦熱",
+   "ko": "용융"
+  }
+ },
+ "weaponType": {
+  "id": 3,
+  "names": {
+   "en": "Pistols",
+   "zh-tw": "佩槍",
+   "zh-cn": "佩枪",
+   "ja": "拳銃",
+   "ko": "권총"
+  }
+ },
+ "tags": [
+  {
+   "id": 2,
+   "names": {
+    "en": "Main Damage Dealer",
+    "zh-tw": "主力輸出",
+    "zh-cn": "主力输出",
+    "ja": "メインアタッカー",
+    "ko": "메인 딜러"
+   },
+   "descriptions": {
+    "en": "Powerful damage dealer",
+    "zh-tw": "擁有較強的輸出能力",
+    "zh-cn": "拥有较强的输出能力",
+    "ja": "高いダメージを出せる",
+    "ko": "비교적 강한 피해 부여 가능"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 727,
+      "shown": "727"
+     },
+     "Atk": {
+      "value": 24,
+      "shown": "24"
+     },
+     "Def": {
+      "value": 78,
+      "shown": "78"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 1890.9997,
+      "shown": "1890"
+     },
+     "Atk": {
+      "value": 62.4264,
+      "shown": "62"
+     },
+     "Def": {
+      "value": 200.109,
+      "shown": "200"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 2375.6179,
+      "shown": "2375"
+     },
+     "Atk": {
+      "value": 80.4264,
+      "shown": "80"
+     },
+     "Def": {
+      "value": 250.6608,
+      "shown": "250"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 3600.9037,
+      "shown": "3600"
+     },
+     "Atk": {
+      "value": 120.876,
+      "shown": "120"
+     },
+     "Def": {
+      "value": 379.2048,
+      "shown": "379"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 4085.5946,
+      "shown": "4085"
+     },
+     "Atk": {
+      "value": 138.876,
+      "shown": "138"
+     },
+     "Def": {
+      "value": 429.7566,
+      "shown": "429"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 4698.2375,
+      "shown": "4698"
+     },
+     "Atk": {
+      "value": 159.1008,
+      "shown": "159"
+     },
+     "Def": {
+      "value": 494.0286,
+      "shown": "494"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 5182.9284,
+      "shown": "5182"
+     },
+     "Atk": {
+      "value": 177.1008,
+      "shown": "177"
+     },
+     "Def": {
+      "value": 544.5804,
+      "shown": "544"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 5795.5713,
+      "shown": "5795"
+     },
+     "Atk": {
+      "value": 197.3256,
+      "shown": "197"
+     },
+     "Def": {
+      "value": 608.8524,
+      "shown": "608"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 6280.1895,
+      "shown": "6280"
+     },
+     "Atk": {
+      "value": 215.3256,
+      "shown": "215"
+     },
+     "Def": {
+      "value": 659.412,
+      "shown": "659"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 6892.8324,
+      "shown": "6892"
+     },
+     "Atk": {
+      "value": 235.5504,
+      "shown": "235"
+     },
+     "Def": {
+      "value": 723.6762,
+      "shown": "723"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 7377.5233,
+      "shown": "7377"
+     },
+     "Atk": {
+      "value": 247.5504,
+      "shown": "247"
+     },
+     "Def": {
+      "value": 774.2358,
+      "shown": "774"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 7990.1662,
+      "shown": "7990"
+     },
+     "Atk": {
+      "value": 267.7752,
+      "shown": "267"
+     },
+     "Def": {
+      "value": 838.5078,
+      "shown": "838"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 8474.8571,
+      "shown": "8474"
+     },
+     "Atk": {
+      "value": 279.7752,
+      "shown": "279"
+     },
+     "Def": {
+      "value": 889.0596,
+      "shown": "889"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 9087.5,
+      "shown": "9087"
+     },
+     "Atk": {
+      "value": 300,
+      "shown": "300"
+     },
+     "Def": {
+      "value": 953.3316,
+      "shown": "953"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100011,
+     "names": {
+      "en": "LF Whisperin Core",
+      "zh-tw": "低頻囈語聲核",
+      "zh-cn": "低频呓语声核",
+      "ja": "低音・唸り音核",
+      "ko": "저주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400044,
+     "names": {
+      "en": "Rage Tacet Core",
+      "zh-tw": "怒號聲核",
+      "zh-cn": "怒号声核",
+      "ja": "怒声音核",
+      "ko": "분노의 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 42300070,
+     "names": {
+      "en": "Belle Poppy",
+      "zh-tw": "妙弋花",
+      "zh-cn": "妙弋花",
+      "ja": "妙姿花（グビジン）",
+      "ko": "개양귀비"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100012,
+     "names": {
+      "en": "MF Whisperin Core",
+      "zh-tw": "中頻囈語聲核",
+      "zh-cn": "中频呓语声核",
+      "ja": "中音・唸り音核",
+      "ko": "중주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400044,
+     "names": {
+      "en": "Rage Tacet Core",
+      "zh-tw": "怒號聲核",
+      "zh-cn": "怒号声核",
+      "ja": "怒声音核",
+      "ko": "분노의 성핵"
+     },
+     "count": 6
+    },
+    {
+     "id": 42300070,
+     "names": {
+      "en": "Belle Poppy",
+      "zh-tw": "妙弋花",
+      "zh-cn": "妙弋花",
+      "ja": "妙姿花（グビジン）",
+      "ko": "개양귀비"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100012,
+     "names": {
+      "en": "MF Whisperin Core",
+      "zh-tw": "中頻囈語聲核",
+      "zh-cn": "中频呓语声核",
+      "ja": "中音・唸り音核",
+      "ko": "중주파수 의음 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400044,
+     "names": {
+      "en": "Rage Tacet Core",
+      "zh-tw": "怒號聲核",
+      "zh-cn": "怒号声核",
+      "ja": "怒声音核",
+      "ko": "분노의 성핵"
+     },
+     "count": 9
+    },
+    {
+     "id": 42300070,
+     "names": {
+      "en": "Belle Poppy",
+      "zh-tw": "妙弋花",
+      "zh-cn": "妙弋花",
+      "ja": "妙姿花（グビジン）",
+      "ko": "개양귀비"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400044,
+     "names": {
+      "en": "Rage Tacet Core",
+      "zh-tw": "怒號聲核",
+      "zh-cn": "怒号声核",
+      "ja": "怒声音核",
+      "ko": "분노의 성핵"
+     },
+     "count": 12
+    },
+    {
+     "id": 42300070,
+     "names": {
+      "en": "Belle Poppy",
+      "zh-tw": "妙弋花",
+      "zh-cn": "妙弋花",
+      "ja": "妙姿花（グビジン）",
+      "ko": "개양귀비"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400044,
+     "names": {
+      "en": "Rage Tacet Core",
+      "zh-tw": "怒號聲核",
+      "zh-cn": "怒号声核",
+      "ja": "怒声音核",
+      "ko": "분노의 성핵"
+     },
+     "count": 16
+    },
+    {
+     "id": 42300070,
+     "names": {
+      "en": "Belle Poppy",
+      "zh-tw": "妙弋花",
+      "zh-cn": "妙弋花",
+      "ja": "妙姿花（グビジン）",
+      "ko": "개양귀비"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1000201,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "POW POW",
+    "zh-tw": "砰砰",
+    "zh-cn": "砰砰",
+    "ja": "ババン！",
+    "ko": "펑펑"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nChixia fires up to 4 consecutive shots, dealing Fusion DMG.\n\nHeavy Attack\nChixia enters the aiming state for a more powerful shot.\nThe aimed shot fired after charging finishes deals Fusion DMG.\n\nMid-air Attack\nChixia consumes STA to perform consecutive shots at the target in mid-air, dealing Fusion DMG.\n\nDodge Counter\nUse Basic Attack after a successful Dodge to attack the target, dealing Fusion DMG.",
+    "zh-tw": "普攻\n進行最多4段連續射擊，造成熱熔傷害。\n\n重擊\n進入瞄準狀態，可以進行更强力的射擊。\n蓄力完成後攻擊目標，造成熱熔傷害。\n\n空中攻擊\n消耗耐力，在空中進行連續攻擊，造成熱熔傷害。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成熱熔傷害。",
+    "zh-cn": "普攻\n进行最多4段连续射击，造成热熔伤害。\n\n重击\n进入瞄准状态，可以进行更强力的射击。\n蓄力完成后攻击目标，造成热熔伤害。\n\n空中攻击\n消耗耐力，在空中进行连续攻击，造成热熔伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成热熔伤害。",
+    "ja": "通常攻撃\n最大4段で、焦熱ダメージを与える。\n\n重撃\n照準モードに入り、より強力な射撃を行える。\n溜め完了後に射撃を行うと、焦熱ダメージを与える。\n\n空中攻撃\nスタミナを消費し、空中から連続射撃を行い、焦熱ダメージを与える。\n\n回避反撃\n回避直後に通常攻撃を使うと、敵を攻撃し、焦熱ダメージを与える。",
+    "ko": "일반 공격\n최대 4단 연속 사격을 가하여 용융 피해를 가한다.\n\n강공격\n조준 상태 진입 시, 강화된 사격을 할 수 있다.\n차지 완료 후 목표를 공격하면 용융 피해를 가한다.\n\n공중 공격\n스태미나를 소모하여 공중에서 목표에게 연속 사격을 가하여 용융 피해를 가한다.\n\n회피 반격\n회피 성공 후 일정 기간 내 일반 공격을 짧게 누르면 목표를 공격하고 용융 피해를 가한다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Fusion DMG.\n\nHeavy Attack\nEnter the aiming state to deal Fusion DMG.\n\nMid-air Attack\nConsume STA to deal Fusion DMG.\n\nDodge Counter\nDeal Fusion DMG.",
+    "zh-tw": "普攻\n造成熱熔傷害。\n\n重擊\n進入瞄準狀態，造成熱熔傷害。\n\n空中攻擊\n消耗耐力，造成熱熔傷害。\n\n閃避反擊\n造成熱熔傷害。",
+    "zh-cn": "普攻\n造成热熔伤害。\n\n重击\n进入瞄准状态，造成热熔伤害。\n\n空中攻击\n消耗耐力，造成热熔伤害。\n\n闪避反击\n造成热熔伤害。",
+    "ja": "通常攻撃\n焦熱ダメージを与える。\n\n重撃\n照準モードに入り、焦熱ダメージを与える。\n\n空中攻撃\nスタミナを消費し、焦熱ダメージを与える。\n\n回避反撃\n焦熱ダメージを与える。",
+    "ko": "일반 공격\n용융 피해를 입힌다.\n\n강공격\n조준 상태 진입 시, 용융 피해를 입힌다.\n\n공중 공격\n스태미나를 소모하여 용융 피해를 입힌다.\n\n회피 반격\n용융 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "33.30%",
+      "36.04%",
+      "38.77%",
+      "42.59%",
+      "45.32%",
+      "48.46%",
+      "52.83%",
+      "57.20%",
+      "61.57%",
+      "66.21%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "24.30%*2",
+      "26.30%*2",
+      "28.29%*2",
+      "31.08%*2",
+      "33.07%*2",
+      "35.36%*2",
+      "38.55%*2",
+      "41.74%*2",
+      "44.93%*2",
+      "48.32%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "16.88%*4",
+      "18.26%*4",
+      "19.65%*4",
+      "21.58%*4",
+      "22.97%*4",
+      "24.56%*4",
+      "26.77%*4",
+      "28.99%*4",
+      "31.20%*4",
+      "33.55%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 4 DMG",
+      "zh-tw": "第四段傷害",
+      "zh-cn": "第四段伤害",
+      "ja": "4段目ダメージ",
+      "ko": "4단 피해"
+     },
+     "values": [
+      "117.00%",
+      "126.60%",
+      "136.19%",
+      "149.62%",
+      "159.22%",
+      "170.25%",
+      "185.60%",
+      "200.95%",
+      "216.30%",
+      "232.61%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "18.00%",
+      "19.48%",
+      "20.96%",
+      "23.02%",
+      "24.50%",
+      "26.20%",
+      "28.56%",
+      "30.92%",
+      "33.28%",
+      "35.79%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Full Charge Heavy Attack DMG",
+      "zh-tw": "滿蓄力重擊傷害",
+      "zh-cn": "满蓄力重击伤害",
+      "ja": "完全溜め重撃ダメージ",
+      "ko": "풀 차지 강공격 피해"
+     },
+     "values": [
+      "40.50%",
+      "43.83%",
+      "47.15%",
+      "51.80%",
+      "55.12%",
+      "58.94%",
+      "64.25%",
+      "69.56%",
+      "74.88%",
+      "80.52%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack DMG",
+      "zh-tw": "空中攻擊傷害",
+      "zh-cn": "空中攻击伤害",
+      "ja": "空中攻撃ダメージ",
+      "ko": "공중 공격 피해"
+     },
+     "values": [
+      "16.20%",
+      "17.53%",
+      "18.86%",
+      "20.72%",
+      "22.05%",
+      "23.58%",
+      "25.70%",
+      "27.83%",
+      "29.95%",
+      "32.21%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "171.00%",
+      "185.03%",
+      "199.05%",
+      "218.68%",
+      "232.70%",
+      "248.83%",
+      "271.26%",
+      "293.70%",
+      "316.13%",
+      "339.97%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊耐力消耗",
+      "zh-cn": "空中攻击耐力消耗",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000202,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Whizzing Fight Spirit",
+    "zh-tw": "咻咻鬥意",
+    "zh-cn": "咻咻斗意",
+    "ja": "燃える闘志",
+    "ko": "투쟁의 마음"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Chixia unleashes a flurry of shots, dealing Fusion DMG.\n\nWhizzing Fight Spirit has 2 initial charges.",
+    "zh-tw": "燃起鬥志對目標進行高速連射，造成熱熔傷害。\n\n咻咻鬥意初始擁有2次可使用次數。",
+    "zh-cn": "燃起斗志对目标进行高速连射，造成热熔伤害。\n\n咻咻斗意初始拥有2次可使用次数。",
+    "ja": "闘志が湧いて敵に高速連続射撃を仕掛け、焦熱ダメージを与える。\n\n 燃える闘志の発動可能回数は2回まで溜め可能で、最初から2回溜まった状態になる。",
+    "ko": "투지를 불태워 목표를 향해 고속으로 연사하고 용융 피해를 가한다.\n\n투쟁의 마음은 초기 2회 사용 가능 횟수를 보유한다"
+   },
+   "summary": {
+    "en": "Unleash a flurry of shots, dealing Fusion DMG.\n\nWhizzing Fight Spirit has 2 initial charges.",
+    "zh-tw": "高速連射，造成熱熔傷害。\n\n咻咻鬥意初始擁有2次可使用次數。",
+    "zh-cn": "高速连射，造成热熔伤害。\n\n咻咻斗意初始拥有2次可使用次数。",
+    "ja": "敵に高速連続射撃を仕掛け、焦熱ダメージを与える。\n\n燃える闘志は最初から2回溜まった状態になる。",
+    "ko": "고속으로 연속 발사하여 용융 피해를 입힌다.\n\n투쟁의 마음은 초기 2회 사용 가능 횟수를 보유한다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "16.00%*8",
+      "17.32%*8",
+      "18.63%*8",
+      "20.47%*8",
+      "21.78%*8",
+      "23.29%*8",
+      "25.39%*8",
+      "27.48%*8",
+      "29.58%*8",
+      "31.81%*8"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "9s",
+       "zh-tw": "9秒",
+       "zh-cn": "9秒",
+       "ja": "9秒",
+       "ko": "9초"
+      },
+      {
+       "en": "9s",
+       "zh-tw": "9秒",
+       "zh-cn": "9秒",
+       "ja": "9秒",
+       "ko": "9초"
+      },
+      {
+       "en": "9s",
+       "zh-tw": "9秒",
+       "zh-cn": "9秒",
+       "ja": "9秒",
+       "ko": "9초"
+      },
+      {
+       "en": "9s",
+       "zh-tw": "9秒",
+       "zh-cn": "9秒",
+       "ja": "9秒",
+       "ko": "9초"
+      },
+      {
+       "en": "9s",
+       "zh-tw": "9秒",
+       "zh-cn": "9秒",
+       "ja": "9秒",
+       "ko": "9초"
+      },
+      {
+       "en": "9s",
+       "zh-tw": "9秒",
+       "zh-cn": "9秒",
+       "ja": "9秒",
+       "ko": "9초"
+      },
+      {
+       "en": "9s",
+       "zh-tw": "9秒",
+       "zh-cn": "9秒",
+       "ja": "9秒",
+       "ko": "9초"
+      },
+      {
+       "en": "9s",
+       "zh-tw": "9秒",
+       "zh-cn": "9秒",
+       "ja": "9秒",
+       "ko": "9초"
+      },
+      {
+       "en": "9s",
+       "zh-tw": "9秒",
+       "zh-cn": "9秒",
+       "ja": "9秒",
+       "ko": "9초"
+      },
+      {
+       "en": "9s",
+       "zh-tw": "9秒",
+       "zh-cn": "9秒",
+       "ja": "9秒",
+       "ko": "9초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000203,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Blazing Flames",
+    "zh-tw": "熾烈焰火",
+    "zh-cn": "炽烈焰火",
+    "ja": "燃える烈火",
+    "ko": "뜨거운 불길"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Chixia fires up fast shots at nearby enemies, dealing Fusion DMG.",
+    "zh-tw": "體內熱流湧現，對附近目標進行快速射擊，造成熱熔傷害。",
+    "zh-cn": "体内热流涌现，对附近目标进行快速射击，造成热熔伤害。",
+    "ja": "体内に熱を巡らせ、周囲の敵を素早く射撃して焦熱ダメージを与える。",
+    "ko": "체내 열 흐름이 나타나고 주변 목표를 빠르게 사격하여 용융 피해를 가한다"
+   },
+   "summary": {
+    "en": "Deal Fusion DMG.",
+    "zh-tw": "造成熱熔傷害。",
+    "zh-cn": "造成热熔伤害。",
+    "ja": "焦熱ダメージを与える。",
+    "ko": "용융 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "480.00%+29.10%*11",
+      "519.36%+31.48%*11",
+      "558.72%+33.87%*11",
+      "613.83%+37.21%*11",
+      "653.19%+39.59%*11",
+      "698.45%+42.34%*11",
+      "761.43%+46.15%*11",
+      "824.40%+49.97%*11",
+      "887.38%+53.79%*11",
+      "954.29%+57.84%*11"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      },
+      {
+       "en": "20s",
+       "zh-tw": "20秒",
+       "zh-cn": "20秒",
+       "ja": "20秒",
+       "ko": "20초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "150",
+      "150",
+      "150",
+      "150",
+      "150",
+      "150",
+      "150",
+      "150",
+      "150",
+      "150"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000204,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Scorching Magazine",
+    "zh-tw": "灼熱彈匣",
+    "zh-cn": "灼热弹匣",
+    "ja": "灼熱の弾倉",
+    "ko": "뜨거운 탄창"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Max Thermobaric Bullets is increased by 10 rounds. The damage of Resonance Skill Boom Boom is increased by 50%.",
+    "zh-tw": "【熱壓彈】容量上限擴充10發，共鳴技能轟轟傷害提升50%。",
+    "zh-cn": "【热压弹】容量上限扩充10发，共鸣技能轰轰伤害提升50%。",
+    "ja": "【熾炎弾】の容量上限が10発増加。共鳴スキルドカン！のダメージが50%アップ。",
+    "ko": "「열압탄」의 최대 용량이 10발 증가하고, 공명 스킬 폭격의 천둥소리의 피해가 50% 증가된다"
+   },
+   "summary": {
+    "en": "Increase Max Thermobaric Bullets by 10 rounds. Increase damage from Resonance Skill Boom Boom by 50%.",
+    "zh-tw": "【熱壓彈】容量上限擴充10發，共鳴技能轟轟傷害提升50%。",
+    "zh-cn": "【热压弹】容量上限扩充10发，共鸣技能轰轰伤害提升50%。",
+    "ja": "【熾炎弾】の容量上限が10発増加、共鳴スキルドカン！のダメージが50%アップ。",
+    "ko": "「열압탄」의 최대 용량이 10발 증가하고, 공명 스킬 폭격의 천둥소리의 피해가 50% 증가된다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000205,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Numbingly Spicy!",
+    "zh-tw": "加麻加辣",
+    "zh-cn": "加麻加辣",
+    "ja": "辛さ増し増し",
+    "ko": "극도로 매운맛"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Each Thermobaric Bullet that hits a target during Resonance Skill DAKA DAKA! increases ATK by 1% for 10s, stacking up to 30 times.",
+    "zh-tw": "共鳴技能咔咔壓制持續期間，每發【熱壓彈】命中可使攻擊提升1%，持續10秒，可疊加30層。",
+    "zh-cn": "共鸣技能咔咔压制持续期间，每发【热压弹】命中可使攻击提升1%，持续10秒，可叠加30层。",
+    "ja": "共鳴スキルドカンカン制圧時間中、【熾炎弾】が敵に命中すると、1発につき攻撃力が1%アップ、10秒間持続。最大30スタック。",
+    "ko": "공명 스킬 억압 지속 기간 동안, 「열압탄」을 발사해 명중할 때마다 공격력이 1% 증가되고, 10초간 지속되며, 최대 30스택 중첩이 가능하다"
+   },
+   "summary": {
+    "en": "Each Thermobaric Bullet that hits a target during Resonance Skill DAKA DAKA! increases ATK by 1% for 10s, stacking up to 30 times.",
+    "zh-tw": "共鳴技能咔咔壓制持續期間，每發【熱壓彈】命中可使攻擊提升1%，持續10秒，可疊加30層。",
+    "zh-cn": "共鸣技能咔咔压制持续期间，每发【热压弹】命中可使攻击提升1%，持续10秒，可叠加30层。",
+    "ja": "共鳴スキルドカンカン制圧時間中、【熾炎弾】が敵に命中すると、1発につき攻撃力が1%アップ、10秒間持続、最大30スタック。",
+    "ko": "공명 스킬 억압 지속 기간 동안, 「열압탄」을 발사해 명중할 때마다 공격력이 1% 증가되고, 10초 동안 지속하며, 최대 30스택 중첩이 가능하다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000206,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Grand Entrance",
+    "zh-tw": "堂堂登場",
+    "zh-cn": "堂堂登场",
+    "ja": "颯爽登場",
+    "ko": "당당히 등장"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Chixia makes a heroic entrance and fires rapidly with her dual pistols at the target, dealing Fusion DMG.",
+    "zh-tw": "颯爽登場，對目標進行快速射擊，造成熱熔傷害。",
+    "zh-cn": "飒爽登场，对目标进行快速射击，造成热熔伤害。",
+    "ja": "颯爽登場し、敵に連続射撃を行い、焦熱ダメージを与える。",
+    "ko": "씩씩하게 등장하여 목표를 빠르게 사격하여 용융 피해를 가한다"
+   },
+   "summary": {
+    "en": "Deal Fusion DMG.",
+    "zh-tw": "造成熱熔傷害。",
+    "zh-cn": "造成热熔伤害。",
+    "ja": "焦熱ダメージを与える。",
+    "ko": "용융 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "24.75%*2+12.38%*4",
+      "26.78%*2+13.39%*4",
+      "28.81%*2+14.41%*4",
+      "31.66%*2+15.83%*4",
+      "33.68%*2+16.84%*4",
+      "36.02%*2+18.01%*4",
+      "39.27%*2+19.64%*4",
+      "42.51%*2+21.26%*4",
+      "45.76%*2+22.88%*4",
+      "49.21%*2+24.61%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000207,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Heroic Bullets",
+    "zh-tw": "英魂熾火流",
+    "zh-cn": "英魂炽火流",
+    "ja": "流れる烈火の英魂",
+    "ko": "영웅의 불길"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Resonance Skill: DAKA DAKA!\nHold Resonance Skill Whizzing Fight Spirit to enter DAKA DAKA!. In this state:\n- Chixia continuously consumes \"Thermobaric Bullets\" to attack the target, dealing Fusion DMG, considered as Resonance Skill DMG.\n- Tap Basic Attack to cast Basic Attack 4, dealing Fusion DMG, considered as Basic Attack DMG. Then she exits the \"DAKA DAKA!\" state.\n- If 30 \"Thermobaric Bullets\" have been fired when Basic Attack is activated, Chixia will cast Resonance Skill Boom Boom and exit \"DAKA DAKA!\" state.\n- Chixia exits the \"DAKA DAKA!\" state when all \"Thermobaric Bullets\" are consumed.\n\nResonance Skill: Boom Boom\nDeal Fusion DMG, considered as Resonance Skill DMG.\n\nThermobaric Bullets\nChixia can hold up to 60 \"Thermobaric Bullets\".\nInherent Skill Scorching Magazine increases Max \"Thermobaric Bullets\" by 10.\nChixia obtains \"Thermobaric Bullets\" for every Normal Attack POW POW on hit.\nChixia obtains \"Thermobaric Bullets\" upon casting Intro Skill Grand Entrance and Resonance Skill Whizzing Fight Spirit.",
+    "zh-tw": "共鳴技能·咔咔壓制\n長按共鳴技能咻咻鬥意，進入咔咔壓制狀態，在該狀態下：\n·持續消耗【熱壓彈】攻擊目標，造成熱熔傷害，此次傷害為共鳴技能傷害；\n·短按普攻，將會施放第4段普攻攻擊目標，造成熱熔傷害，此次傷害為普攻傷害，並退出咔咔壓制；\n·若短按普攻時已消耗30發【熱壓彈】，將會施放共鳴技能轟轟，並退出咔咔壓制；\n·當【熱壓彈】消耗完畢後，退出咔咔壓制。\n\n共鳴技能·轟轟\n造成熱熔傷害，此次傷害為共鳴技能傷害。\n\n熱壓彈獲取規則\n【熱壓彈】容量上限60發。\n固有技能灼熱彈匣可將【熱壓彈】容量上限擴充10發。\n常態攻擊砰砰命中目標時，可積攢【熱壓彈】。\n施放變奏技能堂堂登場時，可積攢【熱壓彈】。\n施放共鳴技能咻咻鬥意時，可積攢【熱壓彈】。",
+    "zh-cn": "共鸣技能·咔咔压制\n长按共鸣技能咻咻斗意，进入咔咔压制状态，在该状态下：\n·持续消耗【热压弹】攻击目标，造成热熔伤害，此次伤害为共鸣技能伤害；\n·短按普攻，将会施放第4段普攻攻击目标，造成热熔伤害，此次伤害为普攻伤害，并退出咔咔压制；\n·若短按普攻时已消耗30发【热压弹】，将会施放共鸣技能轰轰，并退出咔咔压制；\n·当【热压弹】消耗完毕后，退出咔咔压制。\n\n共鸣技能·轰轰\n造成热熔伤害，此次伤害为共鸣技能伤害。\n\n热压弹获取规则\n【热压弹】容量上限60发。\n固有技能灼热弹匣可将【热压弹】容量上限扩充10发。\n常态攻击砰砰命中目标时，可积攒【热压弹】。\n施放变奏技能堂堂登场时，可积攒【热压弹】。\n施放共鸣技能咻咻斗意时，可积攒【热压弹】。",
+    "ja": "共鳴スキル・ドカンカン制圧\n共鳴スキル燃える闘志を長押しすると、熾霞は制圧射撃状態になる。この状態では：\n·【熾炎弾】を継続的に消費し、敵を攻撃し、焦熱ダメージを与える。このダメージは共鳴スキルダメージと見なされる。\n·制圧射撃中、通常攻撃を押すと通常攻撃4段目を行い、焦熱ダメージを与えて、制圧射撃を終了する。このダメージは通常攻撃ダメージと見なされる。\n·通常攻撃を押す時、すでに【熾炎弾】を30発使った場合、【ドカン！】を発動し、制圧射撃を終了する。\n·【熾炎弾】を使い切ると、制圧射撃が終了する。\n\n共鳴スキル・ドカン！\n焦熱ダメージを与える。このダメージは共鳴スキルダメージと見なされる。\n\n熾炎弾獲得方法\n【熾炎弾】最大容量60発。\n固有スキル灼熱の弾倉は、最大容量を10発増加させることが可能。\n基本攻撃【ババン！】が敵に命中すると、【熾炎弾】を獲得。\n変奏スキル【颯爽登場】、共鳴スキル【燃える闘志】を使うと、【熾炎弾】を獲得。",
+    "ko": "공명 스킬·억압\n공명 스킬 투쟁의 마음을 길게 눌러 억압 상태로 진입한다.\n해당 상태 진입 시:\n · 지속적으로 「열압탄」을 소모한 후 목표를 공격하여 용융 피해를 입힌다. 해당 피해는 공명 스킬 피해로 적용된다.\n · 일반 공격을 짧게 누르면 4단 일반 공격이 발동되어 용융 피해를 가하며 억압 상태가 종료된다. 해당 피해는 일반 공격 피해로 적용된다.\n · 일반 공격을 짧게 누를 시 이미「열압탄」 30발이 소모된 경우, 공명 스킬 폭격의 천둥소리가 발동되며, 억압 상태가 종료된다.\n · 「열압탄」이 전부 소모되면 억압 상태가 종료된다.\n\n공명 스킬·폭격의 천둥소리\n용융 피해를 입히며 해당 피해는 공명 스킬 피해로 적용된다.\n\n「열압탄」 획득 규칙\n「열압탄」 최대 누적 가능: 60발\n고유 스킬 뜨거운 탄창이  「열압탄」 용량 최대치를 10발까지 확장할 수 있다.\n기본 공격 펑펑이 목표에 명중될 시, 「열압탄」을 적립할 수 있다.\n변주 스킬 당당히 등장 발동 시, 「열압탄」을 적립할 수 있다.\n공명 스킬 투쟁의 마음 발동 시, 「열압탄」을 적립할 수 있다"
+   },
+   "summary": {
+    "en": "Resonance Skill: DAKA DAKA!\nHold Resonance Skill Whizzing Fight Spirit to enter DAKA DAKA!. In this state:\n-Chixia continuously fires Thermobaric Bullets to attack the target, dealing Fusion DMG.\n-Use Basic Attack to cast Basic Attack 4, dealing Fusion DMG and exiting the DAKA DAKA! state.\n-If 30 Thermobaric Bullets have been fired when Basic Attack is used, Chixia will cast Resonance Skill Boom Boom and exit the DAKA DAKA! state.\n-Chixia exits the DAKA DAKA! state when all Thermobaric Bullets are fired.\n\nResonance Skill: Boom Boom\nDeal Fusion DMG.\n\nThermobaric Bullets\nChixia can hold up to 60 Thermobaric Bullets.\nInherent Skill Scorching Magazine increases Max Thermobaric Bullets by 10.\nChixia gains Thermobaric Bullets through Normal Attack, Intro Skill, and Resonance Skill.",
+    "zh-tw": "共鳴技能·咔咔壓制\n長按共鳴技能咻咻鬥意，進入咔咔壓制狀態，在該狀態下：\n\n·持續消耗【熱壓彈】攻擊目標，造成熱熔傷害；\n·短按普攻，將會施放第4段普攻攻擊目標，造成熱熔傷害，並退出咔咔壓制；\n·若短按普攻時已消耗30發【熱壓彈】，將會施放共鳴技能轟轟，並退出咔咔壓制；\n·當【熱壓彈】消耗完畢後，退出咔咔壓制。\n\n共鳴技能·轟轟\n造成熱熔傷害。\n\n熱壓彈獲取規則\n【熱壓彈】容量上限60發。\n固有技能灼熱彈匣可將【熱壓彈】容量上限擴充10發。\n【熱壓彈】獲取途徑：常態攻擊、變奏技能、共鳴技能。",
+    "zh-cn": "共鸣技能·咔咔压制\n长按共鸣技能咻咻斗意，进入咔咔压制状态，在该状态下：\n\n·持续消耗【热压弹】攻击目标，造成热熔伤害；\n·短按普攻，将会施放第4段普攻攻击目标，造成热熔伤害，并退出咔咔压制；\n·若短按普攻时已消耗30发【热压弹】，将会施放共鸣技能轰轰，并退出咔咔压制；\n·当【热压弹】消耗完毕后，退出咔咔压制。\n\n共鸣技能·轰轰\n造成热熔伤害。\n\n热压弹获取规则\n【热压弹】容量上限60发。\n固有技能灼热弹匣可将【热压弹】容量上限扩充10发。\n【热压弹】获取途径：常态攻击、变奏技能、共鸣技能。",
+    "ja": "共鳴スキル・ドカンカン制圧\n共鳴スキル燃える闘志を長押しすると、制圧射撃状態になる、この状態では：\n·【熾炎弾】を継続的に消費し、敵を攻撃し、焦熱ダメージを与える。\n·通常攻撃を押すと通常攻撃4段目を行い、焦熱ダメージを与えて、制圧射撃を終了する。\n·通常攻撃時にすでに【熾炎弾】を30発使った場合、共鳴スキル【ドカン！】を発動し、制圧射撃を終了する。\n·【熾炎弾】を使い切ると、制圧射撃が終了する。\n\n共鳴スキル・ドカン！\n焦熱ダメージを与える。\n\n【熾炎弾】の獲得について\n【熾炎弾】最大容量60発。\n固有スキル灼熱の弾倉は、最大容量を10発増加させることが可能。\n【熾炎弾】の獲得方法：基本攻撃、変奏スキル、共鳴スキル。",
+    "ko": "공명 스킬·억압\n공명 스킬투쟁의 마음을 길게 눌러 억압상태로 진입한다.\n해당 상태 진입 시:\n\n· 지속적으로 「열압탄」을 소모한 후 목표를 공격하여 용융 피해를 입힌다.\n· 일반 공격을 짧게 누르면 일반 공격 4단이 발동되어 용융 피해를 입히며 억압 상태가 종료된다.\n· 일반 공격을 짧게 누를 시 이미 「열압탄」 30발이 소모된 경우, 공명 스킬 폭격의 천둥소리가 발동되며, 억압 상태가 종료된다.\n·「열압탄」이 모두 소모되면 억압 상태가 종료된다.\n\n공명 스킬·폭격의 천둥소리\n용융 피해를 입힌다.\n\n열압탄 획득 규칙\n「열압탄」 최대 누적 가능: 60발\n고유 스킬뜨거운 탄창이 「열압탄」 용량 최대치를 10발까지 확장할 수 있다.\n「열압탄」 획득 방법 : 기본 공격, 변주 스킬, 공명 스킬"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Thermobaric Bullets Damage",
+      "zh-tw": "熱壓彈傷害",
+      "zh-cn": "热压弹伤害",
+      "ja": "熾炎弾ダメージ",
+      "ko": "열압탄 피해"
+     },
+     "values": [
+      "10.00%",
+      "10.82%",
+      "11.64%",
+      "12.79%",
+      "13.61%",
+      "14.56%",
+      "15.87%",
+      "17.18%",
+      "18.49%",
+      "19.89%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Boom Boom Damage",
+      "zh-tw": "轟轟傷害",
+      "zh-cn": "轰轰伤害",
+      "ja": "ドカン！ダメージ",
+      "ko": "폭격의 천둥소리 피해"
+     },
+     "values": [
+      "220.00%",
+      "238.04%",
+      "256.08%",
+      "281.34%",
+      "299.38%",
+      "320.13%",
+      "348.99%",
+      "377.85%",
+      "406.72%",
+      "437.39%"
+     ]
+    },
+    {
+     "label": {
+      "en": "DAKA DAKA! Concerto Regen",
+      "zh-tw": "咔咔壓制回復協奏能量",
+      "zh-cn": "咔咔压制回复协奏能量",
+      "ja": "ドカンカン制圧協奏エネルギー獲得",
+      "ko": "억압으로 회복하는 협주 에너지"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    },
+    {
+     "label": {
+      "en": "Thermobaric Bullet Concerto Regen",
+      "zh-tw": "每發熱壓彈回復協奏能量",
+      "zh-cn": "每发热压弹回复协奏能量",
+      "ja": "熾炎弾単発協奏エネルギー獲得",
+      "ko": "열압탄 1발 당 회복하는 협주 에너지"
+     },
+     "values": [
+      "0.5",
+      "0.5",
+      "0.5",
+      "0.5",
+      "0.5",
+      "0.5",
+      "0.5",
+      "0.5",
+      "0.5",
+      "0.5"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020021,
+       "names": {
+        "en": "Impure Phlogiston",
+        "zh-tw": "含雜晶化燃素",
+        "zh-cn": "含杂晶化燃素",
+        "ja": "不純結晶燃素",
+        "ko": "헤테로 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020022,
+       "names": {
+        "en": "Extracted Phlogiston",
+        "zh-tw": "粗萃晶化燃素",
+        "zh-cn": "粗萃晶化燃素",
+        "ja": "粗品結晶燃素",
+        "ko": "조추출 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020023,
+       "names": {
+        "en": "Refined Phlogiston",
+        "zh-tw": "精餾晶化燃素",
+        "zh-cn": "精馏晶化燃素",
+        "ja": "精錬結晶燃素",
+        "ko": "정류 결정화 연소"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020024,
+       "names": {
+        "en": "Flawless Phlogiston",
+        "zh-tw": "高純晶化燃素",
+        "zh-cn": "高纯晶化燃素",
+        "ja": "純粋結晶燃素",
+        "ko": "고순도 결정화 연소"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400094,
+       "names": {
+        "en": "Monument Bell",
+        "zh-tw": "碑趺古鐘",
+        "zh-cn": "碑趺古钟",
+        "ja": "石碑古鐘",
+        "ko": "비문 고종"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1000208,
+   "type": 7,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Skillful Cooking",
+    "zh-tw": "巧手烹調",
+    "zh-cn": "巧手烹调",
+    "ja": "調理の達人",
+    "ko": "요리의 달인"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Has a chance to produce special dishes when cooking.",
+    "zh-tw": "當前角色烹飪時有機率產出特色料理",
+    "zh-cn": "当前角色烹饪时有概率产出特色料理",
+    "ja": "料理を作成する時、一定の確率で特別な料理を獲得できる。",
+    "ko": "현재 캐릭터가 요리할 때 일정 확률로 특색 요리를 획득할 수 있다"
+   }
+  },
+  {
+   "id": 1000209,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Leaping Flames",
+    "zh-tw": "躍焰",
+    "zh-cn": "跃焰",
+    "ja": "躍動する炎",
+    "ko": "도약의 불빛"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Chixia releases a shock wave surrounding the target, dealing Fusion DMG equal to 530.00% of Chixia's ATK to enemies within the range.",
+    "zh-tw": "以技能目標為中心，釋放衝擊波，對範圍內的目標造成熾霞530.00%攻擊的熱熔傷害。",
+    "zh-cn": "以技能目标为中心，释放冲击波，对范围内的目标造成炽霞530.00%攻击的热熔伤害。",
+    "ja": "スキルの目標を中心に衝撃波を放つ。範囲内の敵に、熾霞の攻撃力530.00%の焦熱ダメージを与える。",
+    "ko": "스킬 목표를 중심으로 충격파를 방출하여 범위 내의 목표에 치샤 공격력의 530.00%에 해당하는 용융 피해를 가한다"
+   },
+   "summary": {
+    "en": "Deal Fusion DMG equal to 530.00% of Chixia's ATK to enemies within range.",
+    "zh-tw": "對範圍內的目標造成熾霞530.00%攻擊的熱熔傷害。",
+    "zh-cn": "对范围内的目标造成炽霞530.00%攻击的热熔伤害。",
+    "ja": "範囲内の敵に、熾霞の攻撃力530.00%の焦熱ダメージを与える。",
+    "ko": "범위내의 목표에게 치샤 공격력의 530.00%에 해당하는 용융 피해를 입힌다"
+   },
+   "coopText": {
+    "en": "Release a shock wave centered around the target, dealing Fusion DMG equal to 530.00% of Chixia's ATK to the enemies within the range.",
+    "zh-tw": "以技能目標為中心，釋放衝擊波，對範圍內的目標造成熾霞530.00%攻擊的熱熔傷害。",
+    "zh-cn": "以技能目标为中心，释放冲击波，对范围内的目标造成炽霞530.00%攻击的热熔伤害。",
+    "ja": "スキルの目標を中心に衝撃波を放ち、範囲内の敵に熾霞攻撃力530.00%分の焦熱ダメージを与える。",
+    "ko": "스킬 목표를 중심으로 충격파를 방출하여 범위 내의 목표에 치샤 공격력의 530.00%에 해당하는 용융 피해를 가한다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1000210,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Pistols",
+    "zh-tw": "諧度破壞·佩槍",
+    "zh-cn": "谐度破坏·佩枪",
+    "ja": "協和破壊・拳銃",
+    "ko": "조화도 파괴 · 권총"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Fusion DMG Bonus+",
+    "zh-tw": "熱熔傷害加成提升",
+    "zh-cn": "热熔伤害加成提升",
+    "ja": "焦熱ダメージアップ",
+    "ko": "용융 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Fusion DMG Bonus increased by 1.80%.",
+    "zh-tw": "熱熔傷害加成提升1.80%",
+    "zh-cn": "热熔伤害加成提升1.80%",
+    "ja": "焦熱ダメージ1.80%アップ",
+    "ko": "용융 피해 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 23,
+    "key": "DamageChangeElement2",
+    "names": {
+     "en": "Fusion DMG Bonus",
+     "zh-tw": "熱熔傷害加成",
+     "zh-cn": "热熔伤害加成",
+     "ja": "焦熱ダメージアップ",
+     "ko": "용융 피해 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020023,
+     "names": {
+      "en": "Refined Phlogiston",
+      "zh-tw": "精餾晶化燃素",
+      "zh-cn": "精馏晶化燃素",
+      "ja": "精錬結晶燃素",
+      "ko": "정류 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020023,
+     "names": {
+      "en": "Refined Phlogiston",
+      "zh-tw": "精餾晶化燃素",
+      "zh-cn": "精馏晶化燃素",
+      "ja": "精錬結晶燃素",
+      "ko": "정류 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020023,
+     "names": {
+      "en": "Refined Phlogiston",
+      "zh-tw": "精餾晶化燃素",
+      "zh-cn": "精馏晶化燃素",
+      "ja": "精錬結晶燃素",
+      "ko": "정류 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Fusion DMG Bonus+",
+    "zh-tw": "熱熔傷害加成提升",
+    "zh-cn": "热熔伤害加成提升",
+    "ja": "焦熱ダメージアップ",
+    "ko": "용융 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Fusion DMG Bonus increased by 1.80%.",
+    "zh-tw": "熱熔傷害加成提升1.80%",
+    "zh-cn": "热熔伤害加成提升1.80%",
+    "ja": "焦熱ダメージ1.80%アップ",
+    "ko": "용융 피해 보너스가 1.80% 증가한다"
+   },
+   "property": {
+    "id": 23,
+    "key": "DamageChangeElement2",
+    "names": {
+     "en": "Fusion DMG Bonus",
+     "zh-tw": "熱熔傷害加成",
+     "zh-cn": "热熔伤害加成",
+     "ja": "焦熱ダメージアップ",
+     "ko": "용융 피해 보너스"
+    },
+    "value": 180,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020023,
+     "names": {
+      "en": "Refined Phlogiston",
+      "zh-tw": "精餾晶化燃素",
+      "zh-cn": "精馏晶化燃素",
+      "ja": "精錬結晶燃素",
+      "ko": "정류 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Fusion DMG Bonus+",
+    "zh-tw": "熱熔傷害加成提升",
+    "zh-cn": "热熔伤害加成提升",
+    "ja": "焦熱ダメージアップ",
+    "ko": "용융 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Fusion DMG Bonus increased by 4.20%.",
+    "zh-tw": "熱熔傷害加成提升4.20%",
+    "zh-cn": "热熔伤害加成提升4.20%",
+    "ja": "焦熱ダメージ4.20%アップ",
+    "ko": "용융 피해 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 23,
+    "key": "DamageChangeElement2",
+    "names": {
+     "en": "Fusion DMG Bonus",
+     "zh-tw": "熱熔傷害加成",
+     "zh-cn": "热熔伤害加成",
+     "ja": "焦熱ダメージアップ",
+     "ko": "용융 피해 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020024,
+     "names": {
+      "en": "Flawless Phlogiston",
+      "zh-tw": "高純晶化燃素",
+      "zh-cn": "高纯晶化燃素",
+      "ja": "純粋結晶燃素",
+      "ko": "고순도 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020024,
+     "names": {
+      "en": "Flawless Phlogiston",
+      "zh-tw": "高純晶化燃素",
+      "zh-cn": "高纯晶化燃素",
+      "ja": "純粋結晶燃素",
+      "ko": "고순도 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020024,
+     "names": {
+      "en": "Flawless Phlogiston",
+      "zh-tw": "高純晶化燃素",
+      "zh-cn": "高纯晶化燃素",
+      "ja": "純粋結晶燃素",
+      "ko": "고순도 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Fusion DMG Bonus+",
+    "zh-tw": "熱熔傷害加成提升",
+    "zh-cn": "热熔伤害加成提升",
+    "ja": "焦熱ダメージアップ",
+    "ko": "용융 피해 보너스 증가"
+   },
+   "text": {
+    "en": "Fusion DMG Bonus increased by 4.20%.",
+    "zh-tw": "熱熔傷害加成提升4.20%",
+    "zh-cn": "热熔伤害加成提升4.20%",
+    "ja": "焦熱ダメージ4.20%アップ",
+    "ko": "용융 피해 보너스가 4.20% 증가한다"
+   },
+   "property": {
+    "id": 23,
+    "key": "DamageChangeElement2",
+    "names": {
+     "en": "Fusion DMG Bonus",
+     "zh-tw": "熱熔傷害加成",
+     "zh-cn": "热熔伤害加成",
+     "ja": "焦熱ダメージアップ",
+     "ko": "용융 피해 보너스"
+    },
+    "value": 420,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020024,
+     "names": {
+      "en": "Flawless Phlogiston",
+      "zh-tw": "高純晶化燃素",
+      "zh-cn": "高纯晶化燃素",
+      "ja": "純粋結晶燃素",
+      "ko": "고순도 결정화 연소"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400094,
+     "names": {
+      "en": "Monument Bell",
+      "zh-tw": "碑趺古鐘",
+      "zh-cn": "碑趺古钟",
+      "ja": "石碑古鐘",
+      "ko": "비문 고종"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "No.1 Hero Play Fan",
+    "zh-tw": "劇院的英雄戲",
+    "zh-cn": "剧院的英雄戏",
+    "ja": "劇場のヒーローショー",
+    "ko": "극장의 영웅극"
+   },
+   "text": {
+    "en": "Resonance Skill Boom Boom hits will always be Critical Hits.",
+    "zh-tw": "施放共鳴技能轟轟時，必定暴擊。",
+    "zh-cn": "施放共鸣技能轰轰时，必定暴击。",
+    "ja": "共鳴スキルドカン！が必ずクリティカルヒットになる。",
+    "ko": "공명 스킬 폭격의 천둥소리 발동 시, 반드시 크리티컬이 발동한다"
+   },
+   "materials": [
+    {
+     "id": 10001202,
+     "names": {
+      "en": "Chixia's Waveband",
+      "zh-tw": "熾霞的回音頻段",
+      "zh-cn": "炽霞的回音频段",
+      "ja": "熾霞の反響の周波帯",
+      "ko": "치샤의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Leaping Sparkles",
+    "zh-tw": "躍動的火星",
+    "zh-cn": "跃动的火星",
+    "ja": "揺れ動く灯り",
+    "ko": "도약의 불꽃"
+   },
+   "text": {
+    "en": "During Resonance Liberation Blazing Flames, for every 1 target defeated, Chixia recovers 5 Resonance Energy, up to 20 each time.",
+    "zh-tw": "施放共鳴解放熾烈焰火期間，每擊敗1個目標，回復5點共鳴能量，每次最多可回復20點。",
+    "zh-cn": "施放共鸣解放炽烈焰火期间，每击败1个目标，回复5点共鸣能量，每次最多可回复20点。",
+    "ja": "共鳴解放燃える烈火発動中、敵を1体倒すたびに、共鳴エネルギーを5Pt獲得する。毎回最大20Pt獲得できる。",
+    "ko": "공명 해방 뜨거운 불길 기간에 목표 1개 격파할 때마다 5pt 공명 에너지 회복, 매번 최대 20pt 회복 가능하다"
+   },
+   "materials": [
+    {
+     "id": 10001202,
+     "names": {
+      "en": "Chixia's Waveband",
+      "zh-tw": "熾霞的回音頻段",
+      "zh-cn": "炽霞的回音频段",
+      "ja": "熾霞の反響の周波帯",
+      "ko": "치샤의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Eternal Flames",
+    "zh-tw": "不滅的火把",
+    "zh-cn": "不灭的火把",
+    "ja": "不滅の松明",
+    "ko": "불멸의 횃불"
+   },
+   "text": {
+    "en": "Resonance Liberation Blazing Flames deals 40% more DMG to targets whose HP is below 50%.",
+    "zh-tw": "共鳴解放熾烈焰火對生命值低於50%的目標，傷害提升40%。",
+    "zh-cn": "共鸣解放炽烈焰火对生命值低于50%的目标，伤害提升40%。",
+    "ja": "共鳴解放燃える烈火がHP50%未満の敵に与えるダメージが40%アップ。",
+    "ko": "공명 해방 뜨거운 불길은 HP가 50%보다 낮은 목표에 대한 피해가 40%증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001202,
+     "names": {
+      "en": "Chixia's Waveband",
+      "zh-tw": "熾霞的回音頻段",
+      "zh-cn": "炽霞的回音频段",
+      "ja": "熾霞の反響の周波帯",
+      "ko": "치샤의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Hero’s Ultimate Move",
+    "zh-tw": "英雄的絕招",
+    "zh-cn": "英雄的绝招",
+    "ja": "ヒーローの必殺技",
+    "ko": "영웅의 필살기"
+   },
+   "text": {
+    "en": "Resonance Liberation Blazing Flames grants 60 \"Thermobaric Bullets\" and immediately resets the Cooldown of Resonance Skill Whizzing Fight Spirit.",
+    "zh-tw": "施放共鳴解放熾烈焰火時，熾霞獲得60發【熱壓彈】，並立即重置一次共鳴技能咻咻鬥意的冷卻時間。",
+    "zh-cn": "施放共鸣解放炽烈焰火时，炽霞获得60发【热压弹】，并立即重置一次共鸣技能咻咻斗意的冷却时间。",
+    "ja": "共鳴解放燃える烈火発動時、60枚の【熾炎弾】を獲得し、共鳴スキル燃える闘志のクールタイムがリセットされる。",
+    "ko": "공명 해방 뜨거운 불길 발동 시, 치샤는 60발 「열압탄」을 획득하고 공명 스킬 투쟁의 마음의 쿨타임을 1회 즉시 리셋한다"
+   },
+   "materials": [
+    {
+     "id": 10001202,
+     "names": {
+      "en": "Chixia's Waveband",
+      "zh-tw": "熾霞的回音頻段",
+      "zh-cn": "炽霞的回音频段",
+      "ja": "熾霞の反響の周波帯",
+      "ko": "치샤의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "Triumphant Explosions",
+    "zh-tw": "勝利的槍彈焰火",
+    "zh-cn": "胜利的枪弹焰火",
+    "ja": "勝利を告げる弾丸",
+    "ko": "승리의 불꽃 총알"
+   },
+   "text": {
+    "en": "When the Inherent Skill Numbingly Spicy! reaches max stacks, ATK is additionally increased by 30%.",
+    "zh-tw": "固有技能加麻加辣疊加至滿層時，攻擊額外提升30%。",
+    "zh-cn": "固有技能加麻加辣叠加至满层时，攻击额外提升30%。",
+    "ja": "固有スキル辛さ増し増しが最大スタックになった時、攻撃力が追加で30%アップ。",
+    "ko": "고유 스킬 극도로 매운맛이 스택 최대치까지 중첩 시 공격력이 추가로 30% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001202,
+     "names": {
+      "en": "Chixia's Waveband",
+      "zh-tw": "熾霞的回音頻段",
+      "zh-cn": "炽霞的回音频段",
+      "ja": "熾霞の反響の周波帯",
+      "ko": "치샤의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "Easter Egg Performance",
+    "zh-tw": "劇終的回歸彩蛋",
+    "zh-cn": "剧终的回归彩蛋",
+    "ja": "大詰めのおまけ",
+    "ko": "종영의 컴백 쿠키영상"
+   },
+   "text": {
+    "en": "Resonance Skill Boom Boom increases the Basic Attack DMG Bonus of all team members by 25% for 15s.",
+    "zh-tw": "觸發共鳴技能轟轟後，隊伍中的角色普攻傷害加成提升25%，持續15秒。",
+    "zh-cn": "触发共鸣技能轰轰后，队伍中的角色普攻伤害加成提升25%，持续15秒。",
+    "ja": "共鳴スキル・ドカン！発動後、チーム内全員の通常攻撃ダメージが25%アップ、持続時間15秒。",
+    "ko": "공명 스킬 폭격의 천둥소리 발동 후, 파티 내의 캐릭터의 일반 공격 피해 보너스가 25% 증가하며, 15초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001202,
+     "names": {
+      "en": "Chixia's Waveband",
+      "zh-tw": "熾霞的回音頻段",
+      "zh-cn": "炽霞的回音频段",
+      "ja": "熾霞の反響の周波帯",
+      "ko": "치샤의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1202,
+   "profile": {
+    "birthday": {
+     "en": "April 18th",
+     "zh-tw": "4月18日",
+     "zh-cn": "4月18日",
+     "ja": "4月18日",
+     "ko": "4월 18일"
+    },
+    "gender": {
+     "en": "Female",
+     "zh-tw": "女",
+     "zh-cn": "女",
+     "ja": "女",
+     "ko": "여성"
+    },
+    "birthplace": {
+     "en": "Huanglong",
+     "zh-tw": "瑝瓏",
+     "zh-cn": "瑝珑",
+     "ja": "瑝瓏",
+     "ko": "황룡"
+    },
+    "affiliation": {
+     "en": "Jinzhou",
+     "zh-tw": "今州",
+     "zh-cn": "今州",
+     "ja": "今州",
+     "ko": "금주"
+    },
+    "introduction": {
+     "en": "Chixia is a spirited young Jinzhou Patroller who lights up the streets of Jinzhou. She's always ready to be the hero someone needs.\nShe fuses such passion into the bullets that blast out of her fingertips.",
+     "zh-tw": "今巡尉熾霞，她的熱情就像燃不盡的熾火，永遠活力滿滿地躍動在今州的大街小巷。\n她能將這份熱情化作源源不斷的子彈，從指尖傾瀉而出。",
+     "zh-cn": "今巡尉炽霞，她的热情就像燃不尽的炽火，永远活力满满地跃动在今州的大街小巷。\n她能将这份热情化作源源不断的子弹，从指尖倾泻而出。",
+     "ja": "いつも今州の街で走り回っている今州の若き巡尉。\n尽きることなく滾る情熱を弾丸に変え、その手にある銃から叩き込む。",
+     "ko": "금주 순찰관 치샤. 그녀는 끝없이 샘솟는 열정처럼, 넘쳐흐르는 에너지로 금주의 거리를 활보한다.\n그녀는 이 열정을 손끝으로 끌어내어 총알로 변환하며, 적에게 끝없는 총알을 쏘아낸다"
+    },
+    "resonanceAbility": {
+     "en": "Gallant Blaze",
+     "zh-tw": "熾焰躍火",
+     "zh-cn": "炽焰跃火",
+     "ja": "熾炎動火",
+     "ko": "타오르는 불꽃"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Evaluation Basis: [Resonance Assessment 2893-G]\n\nResonator Chixia experienced her Awakening 6 years ago after being exposed to extreme temperatures and blazing flames.\n\nResonator Chixia's Tacet Mark is located in her lower left abdomen. Post-Awakening observations found a change in hair color to red and a significant increase in body temperature.\n\nShe is capable of converting the frequencies of high-temperature substances into tangible flame ammunition.\nThe Resonance Spectrum Pattern of Chixia has been observed to align closely with that of flames. A strong Syntony reaction has been observed, yet the cause of Chixia's Awakening remains unclear.\n\n\nAnalysis of test samples has revealed a non-convergent Rabelle's Curve with a steep rise in the middle section. Resonator Chixia is thereby classified as a Mutant Resonator.",
+     "zh-tw": "鑒定依據：【頻譜檢驗報告RA2893-G】\n共鳴史6年，共鳴時處於高火高熱的環境中。\n對象聲痕位於左側下腹部，共鳴後部分體徵產生變化，髮色變為紅色，體溫明顯高於常人，並始終維持在一個較高的溫度。\n對象可以吸收高熱事物的頻率，並將其轉化為實體火焰彈藥，從手中發出。\n\n共鳴頻譜檢驗圖與已知火焰頻率波動區間接近，測試有較強的諧振反應，但無法完全確認共鳴源。\n受試樣本拉貝爾曲線不具收斂性，中段出現陡升變化，檢測結果判斷為突變型共鳴者。",
+     "zh-cn": "鉴定依据：【频谱检验报告RA2893-G】\n共鸣史6年，共鸣时处于高火高热的环境中。\n对象声痕位于左侧下腹部，共鸣后部分体征产生变化，发色变为红色，体温明显高于常人，并始终维持在一个较高的温度。\n对象可以吸收高热事物的频率，并将其转化为实体火焰弹药，从手中发出。\n\n共鸣频谱检验图与已知火焰频率波动区间接近，测试有较强的谐振反应，但无法完全确认共鸣源。\n受试样本拉贝尔曲线不具收敛性，中段出现陡升变化，检测结果判断为突变型共鸣者。",
+     "ja": "測定材料：【周波数スペクトル報告RA2893-G】\n共鳴発生から6年経過、高熱の環境下で共鳴を果たした。\n音痕が左下腹部にある。共鳴後、髪色は赤色に変換、体温が著しく上昇し、現在は常人より高い状態を保っている。\n\n「温度が高い」物と共鳴でき、そのエネルギーを「弾丸」に変換することができる。\n共鳴周波数スペクトルは既知の火炎の周波数変動範囲に近い。テストでは強い共振反応を観測したが、共鳴源を完全特定するには至っていない。\nラベル曲線に収束がなく、中段では急上昇を示したため、突然変異型共鳴者と認定する。",
+     "ko": "감정 결과:「공명 리포트 RA2893-G」\n공명의 역사 6년, 공명 시기 폭염의 고열 환경에 처하게 된다.\n고열 환경에서 왼쪽 하복부에 성흔이 생겼으며, 공명 후 외형적 징후에는 큰 변화가 없지만, 체온이 일반인보다 훨씬 높으며 항상 높은 범위를 유지한다.\n대상은 고열 사물의 주파수를 흡수하고 이를 화염 탄약으로 변환하여 발사할 수 있다.\n테스트 결론 : 열 전환율은 92.53%로 높은 편이다.\n\n공명 주파수 스펙트럼 테스트 그래프는 이미 알려진 화염 주파수 변동 범위에 가깝고, 테스트 시 공진 반응이 강하지만 공명의 기원을 파악할 수는 없었다.\n라벨 곡선 그래프 그래프에 수렴성이 없고 중기에 급상승 변화가 나타난 것으로 보아 돌연변이형 공명자로 식별된다."
+    },
+    "overclockDiagnosticReport": {
+     "en": "The waveform graph for Resonator Chixia displays stable elliptical fluctuations in the Time Domain with no abnormal patterns. Upon examination, all results fall within normal parameters.\n\nResonant Criticality: High. Resonator Chixia's frequency displays high stability with a minimal risk of Overclocking.\n\nResonator Chixia has no documented history of Overclocking. Routine examinations are recommended, while psychological counseling is currently deemed unnecessary.",
+     "zh-tw": "波形檢驗圖呈橢圓形波動，時域表示穩定，未見異常波形。\n診斷結果：超頻臨界值較高，穩定性較高，暫無超頻風險。\n無過往超頻史。\n建議按時進行定期檢查，暫無需心理輔導。",
+     "zh-cn": "波形检验图呈椭圆形波动，时域表示稳定，未见异常波形。\n诊断结果：超频临界值较高，稳定性较高，暂无超频风险。\n无过往超频史。\n建议按时进行定期检查，暂无需心理辅导。",
+     "ja": "【オーバークロック診断報告】\n波形は楕円形、時間領域表示は安定している。異常波形なし。\n診断結果：オーバークロック域は広く、安定性も高い、オーバークロックリスクなし。\nオーバークロック歴なし。\n定期検診を推奨する、メンタルケアの必要はなし。",
+     "ko": "파형 테스트 그래프는 타원형 파동을 나타내는데, 파형의 기복이 적으며 비정상적인 파형은 없다.\n진단 결과 : 오버클럭 임계치 높음, 안정성이 높으며 오버클럭 위험이 낮다.\n오버클럭 기록 없음.\n심리 상담이 아직 필요하지 않지만, 정기 점검을 받을 것을 권장한다"
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Cai Na",
+      "zh-tw": "蔡娜",
+      "zh-cn": "蔡娜",
+      "ja": "Cai Na",
+      "ko": "Cai Na"
+     },
+     "ja": {
+      "en": "Nagase Anna",
+      "zh-tw": "永瀨安奈",
+      "zh-cn": "永濑安奈",
+      "ja": "永瀬アンナ",
+      "ko": "Nagase Anna"
+     },
+     "ko": {
+      "en": "Kang Eun Ae",
+      "zh-tw": "Kang Eun Ae",
+      "zh-cn": "Kang Eun Ae",
+      "ja": "Kang Eun Ae",
+      "ko": "강은애"
+     },
+     "en": {
+      "en": "Harriet Carmichael",
+      "zh-tw": "Harriet Carmichael",
+      "zh-cn": "Harriet Carmichael",
+      "ja": "Harriet Carmichael",
+      "ko": "Harriet Carmichael"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 120201,
+     "title": {
+      "en": "Morning Routine",
+      "zh-tw": "熱身運動",
+      "zh-cn": "热身运动",
+      "ja": "準備運動？",
+      "ko": "준비 운동"
+     },
+     "text": {
+      "en": "Chixia's ancestors were migrants to Jinzhou from the Central Plains, with their later generations settling in the city ever since. The family is well-known for their deep passion and expertise in the world of spices.\n\nAs the sun painted the Jinzhou skyline with its morning light, the first sign of activity would always come from Panhua's Kitchen, where plumes of smoke billow from its chimney.\n\n\"Mornin', Mrs. Panhua. A bowl of handmade noodles, please. Extra numb and spicy.\" A loud and clear voice overshadowed the rising hustle and bustle of the city outside the kitchen, immediately capturing the attention of several children nearby, their eyes lighting up with admiration.\n\n\"Miss Chixia, when are we having today's Overdash lessons?\" one of the children asked eagerly.\n\n\"Your students look more psyched than you are,\" Panhua teased as she served Chixia and the children their breakfast.\n\n\"What's the hurry, I'm not even warmed up yet! Plus, ya can't work on an empty stomach,\" Chixia replied between mouthfuls of spicy noodles.\n\nFor her, an energetic day begins with a spicy tingle to the taste buds.\n\nChixia relished each bite of spicy chili peppers, washing them down with steaming soup. Her body glowed with warmth as the food settled in her stomach.\n\nWith the last slurp of noodles, Chixia wiped her mouth in satisfaction.\n\n\"Now I'm all fired up!\"",
+      "zh-tw": "熾霞的祖輩是從中曲台地遷來今州的，這一支親繫在今州留下不少旁支。\n他們的特點是口味喜辣，極善吃辣。\n每當今州的天蒙蒙亮，最先恢復煙火氣的當屬攀花飯館的早餐攤。\n「早啊攀花姨，和往常一樣，來碗手打小面，加麻加辣的。」\n一聲嘹亮的吆喝蓋過了店外城市復甦的喧囂，跟在這聲吆喝聲後，幾雙亮晶晶的眼睛也冒了出來。\n「熾霞姐姐，今天的飛簷課堂什麼時候開始呀？」\n「你徒弟真是比你還閒不住。」\n攀花揶揄了兩聲，給熾霞和孩子們各自端上了熱騰騰的早餐。\n「急什麼嘛，還沒開始熱身呢。先吃早餐，吃飽了才有力氣嘛！」\n熾霞一邊熱情地回應著孩子們，一邊把一碗熱辣鮮香的麻辣小面滑下肚。\n活力滿滿的一天，由舌蕾上跳動的麻辣開始。\n辣椒的酥麻熱烈由唇齒咀嚼，順著食管滑進胃裡。再喝上一口熱騰騰的麵湯，整個身子由內而外散發著暖意。\n吸溜完最後一根麵條，熾霞滿足地抹了抹嘴：\n「這下，就準備好了！」",
+      "zh-cn": "炽霞的祖辈是从中曲台地迁来今州的，这一支亲系在今州留下不少旁支。\n他们的特点是口味喜辣，极善吃辣。\n每当今州的天蒙蒙亮，最先恢复烟火气的当属攀花饭馆的早餐摊。\n“早啊攀花姨，和往常一样，来碗手打小面，加麻加辣的。”\n一声嘹亮的吆喝盖过了店外城市复苏的喧嚣，跟在这声吆喝声后，几双亮晶晶的眼睛也冒了出来。\n“炽霞姐姐，今天的飞檐课堂什么时候开始呀？”\n“你徒弟真是比你还闲不住。”\n攀花揶揄了两声，给炽霞和孩子们各自端上了热腾腾的早餐。\n“急什么嘛，还没开始热身呢。先吃早饭，吃饱了才有力气嘛！”\n炽霞一边热情地回应着孩子们，一边把一碗热辣鲜香的麻辣小面滑下肚。\n活力满满的一天，由舌蕾上跳动的麻辣开始。\n辣椒的酥麻热烈由唇齿咀嚼，顺着食管滑进胃里。再喝上一口热腾腾的面汤，整个身子由内而外散发着暖意。\n吸溜完最后一根面条，炽霞满足地抹了抹嘴：\n“这下，就准备好了！”",
+      "ja": "中部台地から今州に移住した熾霞の先祖たちは皆、ある特徴を持っている。\nとにかく辛い物に強い。そして辛い物が大好き。\n夜が明ける頃には、攀花食堂の営業はとっくに始まっている。\n「おはよう攀花さん！いつもの手打ち麵辛めで！」\n明るい挨拶を聞いた途端、子供たちは目をキラキラと輝かせた。\n「熾霞お姉さん。今日の天翔け授業はいつ始まるの？」\n「流石、あんたの弟子ね。せっかちな所も師匠そっくりだよ。」\n熱々の朝食を次々と出しながら攀花はため息をついた。\n「ほら、そんな急かさないで！準備運動だって必要なんだ。\nまずは朝ごはん。食べなきゃ元気出ないじゃん！」\n熾霞は辛い手打ち麵を啜る。唐辛子が血流を全身に行き渡らせる感覚を味わいながら。\nスープまで飲み干した彼女は軽く口を拭った。\n「よしっ！準備オッケー！」",
+      "ko": "치샤의 조상들은 중부 평원에서 금주로 이주하였으며, 이 혈통들은 금주에 많은 방계 집단을 형성하였으며, 그들은 매운 맛의 음식을 좋아하고 즐겨 먹는 특징이 있다.\n금주의 동이 틀 무렵 가장 먼저 연기를 뿜어내는 곳은 단연 판화의 조식 노점이다.\n「좋은 아침! 판화 이모, 여느 때처럼 매운맛 듬뿍 넣은 마라수타면으로 부탁해요!」\n우렁찬 외침이 가게 밖 도시의 소음까지 잠재우고 외침이 잠잠해지면서 반짝이는 눈동자들이 나타난다.\n「치샤 언니! 오늘 비첨 수업은 언제 시작해요?」\n「제자가 스승보다 바쁜 것 같네.」\n판화는 한두 마디 농담을 한 후 치샤와 아이들에게 따뜻한 아침 식사를 제공한다.\n「뭐가 그리 급해, 아직 땀 한 방울 안 흘렀구만! 아침을 배불리 먹어야지 힘이 솟는 거야!」\n치샤는 아이들에게 친절하게 대답하면서 맵고 맛있는 마라수타면 한 그릇을 뱃속으로 다이빙 시킨다.\n활기찬 하루는 혀끝의 얼얼함과 함께 시작한다.\n고추의 짜릿한 매운맛은 입술과 치아의 음미를 거쳐 식도를 타고 위 속으로 미끄러져 내려가고 따뜻한 국물까지 한 모급 마시면 몸 전체가 내부부터 바깥까지 따뜻함을 발산한다.\n마지막 국수를 먹고 나서, 치샤는 만족스럽게 입을 닦는다.\n「후~ 됐다! 준비 끝!」"
+     }
+    },
+    {
+     "id": 120202,
+     "title": {
+      "en": "The Famous Hero",
+      "zh-tw": "有名英雄",
+      "zh-cn": "有名英雄",
+      "ja": "その名を呼べ！",
+      "ko": "유명 영웅"
+     },
+     "text": {
+      "en": "A saying in Huanglong goes: \"One should do good deeds anonymously.\" Chixia, however, doesn't like that.\n\n\"If we all stay anonymous, how will people know who to call for help next time they're in danger?\"\n\n\"A hero must shout their name loud and clear for everyone to remember!\"\n\nShe set this goal on her first day of aspiring to become a hero.\n\nSince childhood, Chixia has been enamored by superheroes like Speedster and Fiamma from Hero Plays. Their names invoked courage and comfort. She dreamed of making her own heroic name, one that would be remembered. Whenever she helped someone, Chixia always made sure to leave her mark, even teaching children to write down her name one stroke at a time.\n\nAnd just like that, her name has spread throughout Jinzhou like wildfire. Her name has become a staple in the city, with people constantly calling out \"Chixia\" wherever they need help. Foreign merchants, unable to speak the local language, mistook \"Chixia\" as a customary greeting. Since everyone is shouting it, so why not follow the trend?\n\nDespite her unwavering determination and fiery passion, Chixia still has her worries. She has been bravely battling bandits, Tacet Discords, and those suspicious figures in red on the outskirts of Jinzhou. But dangers always surface in unexpected ways, despite her efforts to protect the city.\n\nHas she truly lived up to the standards of a hero in everyone's eyes? Despite her doubts, Chixia finds solace in the smiles of those she protects. In that moment, all worries dissipate in an instant.\n\nOn the other hand, the children of Jinzhou don't care about all of that. In their games of play-pretend, they have already given the hero's role to their fiery big sister Chixia.",
+      "zh-tw": "瑝瓏有句俗語，叫「做好事不留名」。熾霞不喜歡。\n「要是不留下自己的名字，那他們下次遇到危險，怎麼知道叫誰來幫忙呢？」\n「沒錯，英雄就要把名字響亮地喊出來，留在所有人的心裡！」\n這是熾霞決心做英雄的第一天起，就給自己樹立下的信條。\n她打小就嚮往英雄戲裡聽到的飛羽俠、火焰英雄……這些名字只是唸出來，就有保護別人的力量。\n要是熾霞也能成為這樣的名字就好了……她每次挺身而出幫助別人，都會格外認真地留下名字，如果對方是小朋友，還會教對方一筆一畫寫下來。\n就這樣，她的名號像火種一樣燃遍今州。久而久之，無論行走到何處，聽到長長短短呼叫「熾霞」的聲音，簡直是今州的一大特色。不懂瑝瓏話的外來商人天真地以為「熾霞」是新興的問候語，也跟著到處叫嚷，畢竟看到人人都在喊呢！\n然而熾霞的煩惱並未完全解除。雖然自己跟一團迸發著火星的烈火一樣在今州城裡燃燒，有時還會燃到郊外，教訓那些逾距的流寇、殘象、還有鬼鬼祟祟的紅衣人……她努力將這些危險隔絕在今州城外，但這些危險並沒有完全根除呀？\n自己的願望到底算不算實現了呢？熾霞這兩個字在大家心裡，究竟擔不擔當得起英雄的頭銜？好在無論她有多糾結，一旦看到大家的笑臉，這份糾結就瞬間煙消雲散了。\n相比之下，童稚未退的孩子們則沒有那麼多顧慮。他們信口編著玩的英雄戲裡，已經把主角位給了這個風風火火的熾霞姐姐。",
+      "zh-cn": "瑝珑有句俗语，叫“做好事不留名”。炽霞不喜欢。\n“要是不留下自己的名字，那他们下次遇到危险，怎么知道喊谁来帮忙呢？”\n“没错，英雄就要把名字响亮地喊出来，留在所有人的心里！”\n这是炽霞决心做英雄的第一天起，就给自己树立下的信条。\n她打小就向往英雄戏里听到的飞羽侠、火焰英雄……这些名字只是念出来，就有保护别人的力量。\n要是炽霞也能成为这样的名字就好了……她每次挺身而出帮助别人，都会格外认真地留下名字，如果对方是小朋友，还会教对方一笔一画写下来。\n就这样，她的名号像火种一样燃遍今州。久而久之，无论行走到何处，听到长长短短呼叫“炽霞”的声音，简直是今州的一大特色。不懂瑝珑话的外来商人天真地以为“炽霞”是新兴的问候语，也跟着到处叫嚷，毕竟看到人人都在喊呢！\n然而炽霞的烦恼并未完全解除。虽然自己跟一团迸发着火星的烈火一样在今州城里燃烧，有时还会燃到郊外，教训那些逾距的流寇、残象、还有鬼鬼祟祟的红衣人……她努力将这些危险隔绝在今州城外，但这些危险并没有完全根除呀？\n自己的愿望到底算不算实现了呢？炽霞这两个字在大家心里，究竟担不担当得起英雄的头衔？好在无论她有多纠结，一旦看到大家的笑脸，这份纠结就瞬间烟消云散了。\n相比之下，童稚未退的孩子们则没有那么多顾虑。他们信口编着玩的英雄戏里，已经把主角位给了这个风风火火的炽霞姐姐。",
+      "ja": "「人助けに名前を教えるべからず」という瑝瓏の諺がある。熾霞の最も、気に入らない諺だ。\n名前を教えなかったら、次危険な目に合った時に誰を呼べばいいか分からないじゃないか。\n「英雄は、高らかに名乗る方が絶対にいい！誰からも覚えられるくらい！」\n昔から、ヒーローショーに登場する英雄たちは彼女の憧れ。ただ名前を呼ぶだけで勇気が貰えるような、強い英雄たち。\n「熾霞」も、そんな名前になれるといいな……そう決めた彼女は人助けをする度に、自分の名前を必ず大声で唱える。\n子供相手だったら、ついでに漢字の書き方も手取り足取り教える。\nこうして彼女の名前は、今州中に響き渡った。揉め事に合わせて「熾霞！」と呼ぶ声もすっかり住民たちの日常になり、\n瑝瓏語を知らない外の商人たちもこれで助けを求めるとか。\n\nしかし当の熾霞は、まだ悩んでいる。確かに自分の努力で今州城の、時には郊外の安寧をも守った。追放者や残像、卑劣な赤い服の人たちを何度も懲らしめた。悪党は倒された。だが滅んだ訳ではない。こんなので……本物の「英雄」を名乗れるのか？そんな悩みを抱えながら今日も人助けのため全力で奔走する。しかし、そんな彼女の知らないことがある。子供たちのおままごとに出る「熾霞」という名前は、すっかり彼らの憧れになっているということだ。",
+      "ko": "황룡에는 「좋은 일을 해도 이름을 남기지 않는다.」라는 속담이 있지만, 치샤는 이 속담을 좋아하지 않는다.\n「이름을 남기지 않으면 그들이 다음에 위험에 처했을 때 누구에게 도움을 요청할지 어떻게 알아?」\n「그치 그치! 영웅은 이름을 크게 외쳐야 해! 그래야 모두의 마음에 똑똑히 새겨진다닌까!」\n이것은 치샤가 영웅이 되기로 결심한 첫날부터 자신에게 세운 신조이다.\n그녀는 어렸을 때부터 영웅극에서 들은 「윙스맨」, 「화염 영웅」을 동경했다.\n이 이름들은 읽기만 해도 다른 사람을 보호할 힘이 솟는다.\n치샤도 이런 이름이 되었으면 좋겠다고 생각하기에... 그녀는 남을 돕겠다고 나설 때마다 남달리 열심히 자신의 이름을 남긴다.\n상대방이 어린아이일 경우 한 획 한 획 적어주기도 한다.\n그렇게 그녀의 명성은 불씨처럼 금주를 통해 타올랐다. 오랜시간이 지나도 가는 곳마다 「치샤」를 부르는 길고 짧은 소리가 들리는 것이 금주의 특색 중 하나이다. 황룡의 언어를 모르는 외지 상인은 순진하게도 이곳저곳에서 다들 외치는 「치샤」가 요즘 유행 인사말인 줄 알고 따라한다. 하지만 치샤의 고민은 완전히 풀리지 않았다. 비록 자신의 불꽃이 금주를 기점으로 타오르기 시작했지만, 때로는 멀리 떨어진 타 지역으로 나가 도적과 잔상, 그리고 빨간 옷의 신비인을 혼내줘야 하기 때문이다... 그녀는 이 위험한 존재들을 금주성 밖에서 차단하려고 노력하지만, 이런 위험들이 완전히 근절된 것은 아니다...\n과연 자신의 소원은 도대체 성취된 것일까? 치샤라는 두 글자는 모두의 마음 속에 있는데 과연 영웅의 직함을 감당할 수 있을까?\n다행히 그녀가 아무리 고민해도 사람들의 웃는 얼굴을 보는 순간 그 고민은 순식간에 사라진다.\n이에 비해 어린아이들은 이런 고민이 없다. 아이들의 입에서 나오는 대로 꾸며낸 영웅극의 주인공은 이미 치샤가 담당하고 있다"
+     }
+    },
+    {
+     "id": 120203,
+     "title": {
+      "en": "Ignite the Shadows",
+      "zh-tw": "逐暗之火",
+      "zh-cn": "逐暗之火",
+      "ja": "闇を照らす火",
+      "ko": "어둠을 쫓는 불길"
+     },
+     "text": {
+      "en": "Jinzhou is known for its spectacular Hero Plays, and Chixia can't get enough of them. The drum beats, poised actors, and graceful water sleeve movements never fail to impress. But her favorite technique is the Kindlefire move, symbolizing Fiamma's grand entrance. A torch is lit in darkness, shooting a fiery ball into the sky and igniting surrounding candles. The audience is mesmerized by this stunning display, as the faint smell of burning wood fills the air.\n\nIt was a familiar light and a familiar smell, one that always takes Chixia back to her childhood. She remembers journeying in the wild with her parents, setting up camps as they migrated to Jinzhou. At night, the wilderness was treacherous. The silent darkness swallowed everything in its path, including Chixia's small tent where she huddled for safety. In the dark, Chixia clung to her blankets and recited the hero stories mother read her before bed, hoping for Fiamma's protection against the lurking Tacet Discords. Soon, a small fire flickered in her mind. Little Chixia's gaze fixed on the tent's fabric wall, captivated as the flame grew brighter and brighter...\n\n\"Look! It's Fiamma!\" Jiu in the seat next to her shouted excitedly as he tugged at the corner of Chixia's shirt, bringing her attention back to the stage.\nAnd lo, the majestic Fiamma descended from the sky with a triumphant wave of his torch, causing the wicked Fluffernox to flee in a hurry. The crowd erupted in applause, with Chixia clapping the loudest of all.\n\nAfter returning home from the theater, Chixia readied for patrol and grabbed a plain torch before heading out.\n\n\"You're still holdin' on to that doodad? I've lost count of the years you've had it. Didn't the department give you a lot of new equipment and stuff?\" Chixia's mother remarked as she spooned a generous scoop of hot sauce into her stir-fry.\n\"No worries! This one's bright enough to last another hundred years!\"",
+      "zh-tw": "英雄戲是今州的特色之一，也是熾霞最喜歡的娛樂活動。\n起勢的鼓點那麼一打，演員的架勢那麼一擺，絢麗的水袖那麼一轉，時而明艷壯美、時而哀婉啁啾。\n在諸多演戲的技法中，熾霞最喜歡的是灼火，每次火焰英雄出場前，總要灼火作為告示。火把被點燃的一瞬間，一股沖天的火苗從黑暗中迸發而出，火星四散而下，燭焰明滅閃動，周圍暈開層層火光，空氣中傳來木枝被點燃的炭香味兒。\n熟悉的光，熟悉的味道。\n熾霞想起了自己小時候。那時的她跟隨父母遷移，常在野外安營紮寨。野外並不安全，特別是夜幕降臨後，幽靜而深邃的黑暗裡好像藏著什麼，一個不留神就會吞噬一切，包括熾霞安身的那頂小小帳篷。每當這時，她就會緊緊裹住自己的被子，默唸著睡前媽媽給她講的英雄故事——火焰英雄會及時出現，驅趕黑暗裡那些傷人的殘象。\n不一會，一抹微弱的火光點亮了黑暗。小熾霞緊緊盯著帳篷布，直到火光越來越旺，越來越多——\n「火焰英雄來囉！」鄰座的小九激動得拉了拉熾霞的衣角，她的注意力又回到舞台上。\n火焰英雄從天而降，威風凜凜地揮舞火把，氣懸妖倉皇逃走。台下掌聲雷動，熾霞鼓得尤為大聲。\n\n看完英雄戲回到家，熾霞收拾起巡夜的裝備——今天她值夜班。臨行前，她又順手抄起家裡那支不起眼的火把。\n「還拿這個呢？都用多少年了，你們那治安署不是發了很多新東西嗎？」媽媽一邊說著，一邊往菜裡擱了一大勺辣醬。\n「這個夠亮堂，還能再用一百年呢！」",
+      "zh-cn": "英雄戏是今州的特色之一，也是炽霞最喜欢的娱乐活动。\n起势的鼓点那么一打，演员的架势那么一摆，绚丽的水袖那么一转，时而明艳壮美、时而哀婉啁啾。\n在诸多演戏的技法中，炽霞最喜欢的是灼火，每次火焰英雄出场前，总要灼火作为告示。火把被点燃的一瞬间，一股冲天的火苗从黑暗中迸发而出，火星四散而下，烛焰明灭闪动，周围晕开层层火光，空气中传来木枝被点燃的炭香味儿。\n熟悉的光，熟悉的味道。\n炽霞想起了自己小时候。那时的她跟随父母迁移，常在野外安营扎寨。野外并不安全，特别是夜幕降临后，幽静而深邃的黑暗里好像藏着什么，一个不留神就会吞噬一切，包括炽霞安身的那顶小小帐篷。每当这时，她就会紧紧裹住自己的被子，默念着睡前妈妈给她讲的英雄故事——火焰英雄会及时出现，驱赶黑暗里那些伤人的残象。\n不一会儿，一抹微弱的火光点亮了黑暗。小炽霞紧紧盯着帐篷布，直到火光越来越旺，越来越多——\n“火焰英雄来咯！”邻座的小九激动得拉了拉炽霞的衣角，她的注意力又回到舞台上。\n火焰英雄从天而降，威风凛凛地挥舞火把，气悬妖仓皇逃走。台下掌声雷动，炽霞鼓得尤为大声。\n\n看完英雄戏回到家，炽霞收拾起巡夜的装备——今天她值夜班。临行前，她又顺手抄起家里那支不起眼的火把。\n“还拿这个呢？都用多少年了，你们那治安署不是发了很多新玩意吗？”妈妈一边说着，一边往菜里搁了一大勺辣酱。\n“这个够亮堂，还能再用一百年呢！”",
+      "ja": "ヒーローショーは今州の伝統文化であり、熾霞が大好きなイベントでもある。\n彼女は様々な演出の中でも、「灼」と呼ばれるものを特に気に入っている。\nそれは「火の英雄」、彼が登場する前に必ず行われるものだ。大量の松明を点けたその瞬間に、\n真っ暗な舞台を照らす火花が一斉に飛び散り、木炭の癖のある匂いが一帯に満ちる。\n懐かしい輝き、懐かしい匂い。\n\n熾霞は小さい頃、両親と共に各地を転々としており、野外でテント張って寝ることも度々あった。\nもちろん、それには危険が伴う。特に夜、あの漆黒の、洞洞とした闇の中に何かが居るように感じた。\n少しでも気を抜けばテントごと飲み込んでしまう、恐ろしい何かが。\nこんな時は、いつも母さんが言っていた英雄の話を思い出した。「火の英雄がやって来る。」\n彼は颯爽と現れては、闇に潜む残像を一匹残らず打ち倒すという。\nすると、テントの外に火が見えた。次々と、燃え盛るような火が……\n\n「火の英雄さんだ！見て見て！」隣の九ちゃんに袖を引っ張られ現実に戻った熾霞は、もう一度舞台の上に目を投じた。\n丁度降臨した英雄が松明を持って派手に舞い、妖怪を退ける真っ最中だった。\n轟く喝采の中、熾霞は特に大きな拍手をした。\n\nショーが終わり、家に戻った熾霞は装備を点検し始めた——今日は夜番だ。\n彼女は家を出る前に、あの使い慣れた松明を手にした。\n「まだ使うの？あんたら治安署にいっぱい新品置いてるじゃないか！」\n熾霞の母さんは調理をしながら声を上げる。\n「こいつでいい。まだまだ百年ぐらい使えそうだしな！」",
+      "ko": "영웅극은 금주의 특색 중 하나이며 치샤가 가장 좋아하는 취미 활동 중 하나이다.\n기세를 내뿜듯 북의 리듬에 맞춰 북을 치고, 배우의 율동에 맞춰 화려한 소매가 휘날리며 때로는 아름답게 때로는 슬프게 지저귄다.\n많은 연기 기법 중 치샤가 가장 좋아하는 것은 불놀이로, 매번 불꽃 영웅은 등장하기 전에 항상 불꽃을 쏘며 등장을 알린다.\n횃불에 불이 붙는 순간, 하늘로 치솟는 불꽃이 어둠 속에서 뿜어져 나오며, 불똥이 사방으로 흩어지고 촛불이 번쩍이며 불빛이 주위를 덮으면 공기 중에 숯 냄새가 퍼져나간다.\n익숙한 빛, 익숙한 느낌\n치샤는 자신의 어린 시절을 떠올리는데 그때 그녀는 부모님을 따라 이주하여 늘 야외에 텐트를 치고 살았다.\n야외는 안전하지 않았으며 특히 어둠이 내린 후의 야외는 조용하고 깊은 어둠 속에 뭔가 숨어 있는 것 같은 느낌을 들게 하며 조심하지 않으면 치샤가 있는 텐트를 포함 모든 것을 집어삼킬 것 같았다.\n그때마다 그녀는 자신의 이불을 꼭 감싸 안고 잠자리에 들기 전 엄마가 들려준 영웅담을 생각한다.\n화염 영웅은 항시 제때에 나타나 어둠 속의 사람을 해치는 잔상을 쫓아낸다.\n이윽고 희미한 불빛이 어둠을 밝히며, 어린 치샤는 불빛이 점점 커지는 텐트 천을 응시한다.\n「화염 영웅이 온다!」 옆자리의 아홉이는 흥분해서 치샤의 옷자락을 잡아당겼고, 그녀의 관심은 다시 무대로 돌아간다.\n화염 영웅이 하늘에서 내려와 위풍당당하게 횃불을 흔드니 안개유령은 황급히 도망쳐 버렸다.\n무대 아래서 들리는 박수 소리는 우레와 같았고, 특히 치샤의 박수가 가장 크게 울린다.\n\n영웅극을 보고 집에 돌아온 치샤는 야간 순찰 장비를 챙기며, 야근을 준비한다.\n떠나기 전에, 그녀는 집안의 볼품없는 횃불을 집어 든다.\n「아직도 이걸 가지고 다녀? 도대체 몇 년을 사용 하는거야! 보안서에서 새로운 물건을 많이 보내지 않았니?」\n엄마는 말을 하며 요리에 고추장 한 스푼을 추가한다.\n「이 정도면 백 년은 더 쓸 수 있다고!」"
+     }
+    },
+    {
+     "id": 120204,
+     "title": {
+      "en": "Rooftop Encounter",
+      "zh-tw": "屋頂奇遇",
+      "zh-cn": "屋顶奇遇",
+      "ja": "屋上の出会い",
+      "ko": "지붕위의 인연"
+     },
+     "text": {
+      "en": "Chixia encountered Jiu during one of her nightly patrols. She was investigating a strange case where residents complained of weird noises on their roofs for several nights in a row, but whenever they went outside to check, nothing was there.\n\nArmed with a torch and shrouded in darkness, Chixia climbed the roofs. As she scanned the area, a crumpled Fiamma clipart caught her eye, hidden between roof tiles.\n\n\"...?\"\n\n\"...Score!\"\n\nAs Chixia was about to crouch down for a closer look, an unexpected shadow leaped out of nowhere, giving her a startle. She quickly directed her torch toward the stranger, only to see the face of a small child. Taking advantage of Chixia's moment of confusion, the child snatched the clipart from her hand before quickly disappearing into the boundless dim of night.\n\nChixia rushed over for a quick check, but that child was already gone without a trace.\n\nShe continued her search all night until the break of dawn, when she reached a half-open window and heard a child singing, \"Once I pick up the Torch Sword...\"\nThat's one of Fiamma's lines! Chixia followed, \"I will eradicate that monster!\"\n\nA small head poked out of the window, his bright eyes shining with the excitement of finding a fellow fan.\n\nSince they were both Fiamma admirers, it made things a lot easier. After all, a person who loves Fiamma can't be a bad person!\n\nJiu's family had recently moved to Jinzhou, and with his parents working long hours, he and his sister were often left alone at home. His sister was timid and always worried that there was a Fluffernox on their roof. Therefore, to protect his sister, Jiu would patrol the rooftops every night.\n\n\"It's a shame I never got to see Fiamma in person,\" Jiu said with a hint of embarrassment, \"I've only heard those lines from outside the theater. I didn't get them wrong, did I?\"\n\n\"Not at all. You nailed it!\" Chixia reassured him. \"You should definitely take your sister to the theater and see how Fiamma kicks Fluffernox butts for yourselves. I guarantee you she won't be scared afterward.\"\n\n\"I... I'll pass. Mom and dad are already having a hard time as it is...\"\n\n\"Here, promise me you'll stay away from the roofs from now on. It'll make my job a whole lot easier, and in return, I'll get you tickets to the plays. Deal?\"\n\n\"Yes, ma'am!\"",
+      "zh-tw": "小九是熾霞在一次巡夜中認識的孩子。\n那時熾霞正在調查一樁離奇的事件。有居民連續數晚聽到自家樓上有響聲，出門去看又空空如也。\n熾霞拿著火把，迎著黑暗爬上屋頂，左看右看，終於在縫隙裡發現了一張皺巴巴的火焰英雄剪貼畫。\n「……？」\n「……哇！」\n熾霞正準備蹲下來仔細查看，卻被突然躍出的黑影嚇了一大跳。\n火光搖曳中，一張稚氣的小臉露了出來。這孩子趁熾霞不注意，一把拿起剪貼畫，隨即輕巧一躍，消失在無邊夜色中。\n熾霞趕忙過去查看，但哪裡都沒有這個孩子的身影。\n\n她在附近找了一夜，直到天蒙蒙亮，一扇半開著的窗戶裡傳來稚嫩的唱腔：「待我撿起炬火劍……」\n是火焰英雄的唱詞！熾霞跟著哼唱：「定把那妖怪除！」。\n一顆小小的腦袋從窗戶裡探出來，亮晶晶的眼睛裡閃爍著找到同好的欣喜。\n既然都喜歡火焰英雄，那話就好說多了。畢竟，喜歡火焰英雄的怎麼會有壞人呢！\n小九一家剛搬來今州，父母為了改善生活，夜以繼日地在外工作賺錢，家中常常只有小九和妹妹兩人。妹妹膽小，總是擔心屋頂上有氣懸妖。小九為了保護妹妹，每夜都在外面巡邏。\n「可惜沒親眼看過火焰英雄。」他不好意思地笑了笑，「這幾句唱詞，也是場外聽來的，沒唱錯吧？」\n「沒錯沒錯，唱得挺好。你還是得帶妹妹去現場看看火焰英雄是怎麼打敗氣懸妖的，看了就不怕了。」\n「不，不了，爸爸媽媽工作不容易……」\n「你以後別上屋頂就成。減少我的工作量，就算抵了門票錢，如何？」\n「嗯，嗯！」",
+      "zh-cn": "小九是炽霞在一次巡夜中认识的孩子。\n那时炽霞正在调查一桩离奇的事件。有居民连续数晚听到自家楼上有响声，出门去看又空空如也。\n炽霞拿着火把，迎着黑暗爬上屋顶，左看右看，终于在缝隙里发现了一张皱巴巴的火焰英雄剪贴画。\n“……？”\n“……哇！”\n炽霞正准备蹲下来仔细查看，却被突然跃出的黑影吓了一大跳。\n火光摇曳中，一张稚气的小脸露了出来。这孩子趁炽霞不注意，一把拿起剪贴画，随即轻巧一跃，消失在无边夜色中。\n炽霞赶忙过去查看，但哪里都没有这个孩子的身影。\n\n她在附近找了一夜，直到天蒙蒙亮，一扇半开着的窗户里传来稚嫩的唱腔：“待我拾起炬火剑……”\n是火焰英雄的唱词！炽霞跟着哼唱：“定把那妖怪除！”。\n一颗小小的脑袋从窗户里探出来，亮晶晶的眼睛里闪烁着找到同好的欣喜。\n既然都喜欢火焰英雄，那话就好说多了。毕竟，喜欢火焰英雄的怎么会有坏人呢！\n小九一家刚搬来今州，父母为了改善生活，夜以继日地在外工作赚钱，家中常常只有小九和妹妹两人。妹妹胆小，总是担心屋顶上有气悬妖。小九为了保护妹妹，每夜都在外面巡逻。\n“可惜没亲眼看过火焰英雄。”他不好意思地笑了笑，“这几句唱词，也是场外听来的，没唱错吧？”\n“没错没错，唱得挺好。你还是得带妹妹去现场看看火焰英雄是怎么打败气悬妖的，看了就不怕了。”\n“不，不了，爸爸妈妈工作不容易……”\n“你以后别上屋顶就成。减少我的工作量，就算抵了门票钱，如何？”\n“嗯，嗯！”",
+      "ja": "九ちゃんと知り合ったのは、予想外の出来事からだ。\n当時、熾霞はある事件を追っていた。幾晩も天井から変な声が聞こえていたが、いくら探しても何も見つからなかったという奇怪な事件。\n松明を構えながら屋上で探していた熾霞は、隙間からしわしわになった「火の英雄」のポスターを見つけた。\nどうしてこんな所に？\n「……うわぁ！」\nポスターに手を伸ばすと、突然目の前に人が現れた。体型を見るに、まだ子供だ。\n声の主はそそくさとポスターを手に取り、飛び跳ねるようにして遠方に消えて行った。\n\n「炎～の剣を、手にした時は～」\n一晩中あの子を探していた熾霞は立ち止まった。\n近くの家の半開きの窓から、「火の英雄」のセリフが聞こえたからだ。それも、幼い声の。\n「悪～の妖怪、打ち倒す～」\nしばらく経つと、窓から小さな頭が出て、熾霞に驚きの視線を向けた。\n\n二人は「火の英雄」好きという仲間意識からか、すぐ仲良しになった。\n九ちゃん一家は今州に引っ越してきたばかりで、両親は食い扶持を稼ぐために深夜まで働かなければいけないようだ。\nだから夜の屋上に妖怪が出ると友達に吹き込まれて怖がる妹を安心させるために、\n九ちゃんはこうして見回りをしている。\n「火の英雄を劇場で見れなかったけどね。」彼は残念そうに笑った。\n「このセリフも外で盗み聞きしてたんだ。」\n「でもなかなか様になってるね。今度妹ちゃんも連れて、劇場で本物の火の英雄を見てよ。\nそしたら、夜でもちゃんと眠れるようになるからさ！」\n「そ、そんな金ないよ。父さんも母さんも頑張ってるから……」\n「じゃこうしよう。これから屋上に二度と行かない。約束してくれたらチケットを買ってあげる。どう？」\n「うん……うん！」",
+      "ko": "아홉이는 치샤가 야간 순찰 중에 알게 된 아이로 그때 치샤는 기이한 사건을 조사하고 있었다.\n한 주민이 며칠 밤낮으로 위층에서 이상한 소리를 들었고, 이에 소리가 날 때마다 밖에 나가봤지만 아무것도 없었다.\n이에 치샤는 횃불을 든 채 어둠을 헤치고 지붕에 올라 이리저리 살펴보다 마침내 틈새에서 꼬깃꼬깃한 화염 영웅 포스터 한 장을 발견한다.\n「...?」\n「...허엇!」\n쭈그리고 앉아 자세히 살펴보려던 치샤는 갑자기 튀어나온 검은 그림자에 깜짝 놀랐다. 불빛이 아른거리는 가운데 앳된 얼굴 하나가 드러났다.\n이 아이는 치샤가 놀란 틈을 타 포스터를 집어 들더니, 가볍게 뛰어올라 끝없는 어둠 속으로 사라진다.\n치샤가 급히 쫓아갔지만 어디에도 그 아이의 모습은 보이지 않았다.\n\n치샤는 동이 틀 무렵까지 밤새 근처를 찾아다녔고, 그러던 중 반쯤 열린 창문에서 여린 노랫소리가 들었다.\n「내가 불타는 검을 주우면...」 화염 영웅의 노래 가사였다.\n치샤는 노랫소리에 맞춰 함께 흥얼거렸다. 「그 요괴는 내가 반드시 없애겠어!」\n작은 머리가 창문 밖으로 빼꼼 튀어나왔다. 동료를 찾았다는 듯 반짝이는 눈동자에는 기쁨이 가득했다.\n화염 영웅을 좋아한다면 훨씬 쉽게 설득할 수 있다. 화염 영웅을 좋아하는 사람 중에는 나쁜 사람이 있을리가 없다!\n아홉이의 가족은 얼마 전 금주로 이사왔다.\n부모님은 생활을 위해 밤낮으로 밖에서 일하며 돈을 벌었고, 집에는 늘 아홉이와 여동생 둘만 남아 있었다.\n동생은 겁이 많아 늘 지붕 위에 요괴가 있다고 걱정하였고, 이에 아홉이는 여동생을 보호하기 위해 매일 밤 밖을 순찰하였던 것이다.\n「아쉽지만 화염 영웅을 직접 본 적은 없어...」 아홉이는 부끄러운 듯 웃었다. 「이 가사 극장 너머로 들은거야. 가사 안 틀렸지?」\n「응 맞아! 잘 불렀어. 여동생을 데리고 극장에 가서 화염 영웅이 어떻게 요괴를 물리치는지 보게 해준다면, 더이상 무서워하지 않을 텐데」\n「아니야... 아빠 엄마가 돈을 벌기 위해 매일 힘들게 일하고 계시단 말이야...」\n「그럼 앞으로 옥상에 올라가지 마. 내 일이 줄었으니, 입장료라고 퉁치면 될 것 같은데, 어때?」\n「우와~ 응 좋아」"
+     }
+    },
+    {
+     "id": 120205,
+     "title": {
+      "en": "Thunder and Flames",
+      "zh-tw": "閃電與明火",
+      "zh-cn": "闪电与明火",
+      "ja": "雷電と炎",
+      "ko": "번개와 불꽃"
+     },
+     "text": {
+      "en": "Chixia's colleagues were surprised by her decision to become a Community Patroller on the day of her graduation from training.\n\nShe went through a lot of trouble to finally join the Public Security Bureau, after multiple failed attempts at the entrance exam. She was also well-known for her unwavering pursuit of heroism. Many people were under the impression that Chixia was aiming at a higher position, and her choice left them scratching their heads.\n\nWhen asked about her decision, Chixi would simply respond with a wide smile, \"I just can't leave Jinzhou. The spicy noodles, the theater, and my friends: Jiu, Qianqian, Ali...\"\n\nBut the real reason behind her choice was a tale too intricate for words. Only Chixia knew the depths of her decision.\n\nThe spark of her dedication was ignited during her childhood, fueled by her family's torches, and intensified by the heroic images she saw in the theater. On a particularly dark and stormy night, that spark almost went out, but it was reignited to its brightest by a bolt of lightning.\n\nThat day, young Chixia bravely wielded a torch, pretending to be Fiamma as she tried to scare off the bandits. But her attempts were futile as one of them picked her up and threw her next to her captive friend, Ali. Chixia opened her arms to shield Ali with her body, her eyes shut in fear. Suddenly, a deafening bolt struck, and when she timidly opened her eyes, lightning crashed down on the bandits, causing them to tumble and fall.\n\nIn the midst of lightning flashes, she saw the bright badge her savior wore.\nYears later, Chixia finally passed the entrance exam for the Public Security Bureau, hoping to follow in those heroic footsteps. However, the enigmatic person who wielded that lightning had vanished without a trace. As time passed, she came to understand why that person must stay hidden, and why she wasn't suited to become one of them.\n\nAnd so, she looked at the option for \"Community Patroller,\" the least sought-after role, and placed a resolute checkmark next to it. Though she couldn't become the lightning, there is still something she is best suited to do: to safeguard the simple yet precious everyday lives of civilians.",
+      "zh-tw": "結業那天，同僚們都很意外，熾霞竟然主動選擇成為基層社區今巡尉。\n大家都知道熾霞考了好幾次，大費周章才考上今巡尉，又成天嚷著要當英雄，尋思她肯定有什麼大抱負，想立什麼大功勞。結果結業就選了個社區今巡尉，真是令人摸不著頭腦。\n如果去問熾霞本人，她則會大大剌剌地笑著：「我可捨不得今州，捨不得麻辣小面，捨不得劇院，捨不得小九、芊芊、阿黎……」\n真實的原因只有熾霞自己知道，那並不是用一兩句話就能說清楚的故事。\n\n火苗從熾霞的童年開始，被父母族人手中的火把點燃，經由戲劇中的英雄形象放大燒旺。在一個月黑風高的夜晚，這股火苗差點被掐滅，又被強烈的雷光照亮，重新燃至頂峰。\n年幼的熾霞拿著火把，隔著帳篷布扮演火焰英雄，此舉只拖住了流寇數秒。高大粗魯的成年人根本不吃這套，像拎小雞一樣把熾霞拎起來，丟到被綁的阿黎旁邊。小熾霞張開雙手拚命護住阿黎，自己卻也害怕地不禁閉上雙眼。霎時，耳邊傳來巨響，熾霞睜開雙眼，空中雷光閃爍，流寇倒下一片。\n電光石火之間，一閃而過的今巡尉徽章格外耀眼。\n\n數年後，熾霞終於考上了今巡尉。她試圖追尋那道閃電，那道閃電卻消失得無聲無息。\n後來，她知道了閃電時隱時顯的理由，也清楚火焰明快又熾熱，注定無法成為暗處的閃電。\n於是，她看著報名人數最少的「社區今巡尉」一欄，重重打上了一個勾號。\n既然無法成為閃電，那就順應著前行至今的自己的心意，選擇守護平凡而珍貴的日常吧。",
+      "zh-cn": "结业那天，同僚们都很意外，炽霞竟然主动选择成为基层社区今巡尉。\n大家都知道炽霞考了好几次，大费周章才考上今巡尉，又成天嚷着要当英雄，寻思她肯定有什么大抱负，想立什么大功劳。结果结业就选了个社区今巡尉，真是令人摸不着头脑。\n如果去问炽霞本人，她则会大大咧咧地笑着：“我可舍不得今州，舍不得麻辣小面，舍不得剧院，舍不得小九、芊芊、阿黎……”\n真实的原因只有炽霞自己知道，那并不是用一两句话就能说清楚的故事。\n\n火苗从炽霞的童年开始，被父母族人手中的火把点燃，经由戏剧中的英雄形象放大烧旺。在一个月黑风高的夜晚，这股火苗差点被掐灭，又被强烈的雷光照亮，重新燃至顶峰。\n年幼的炽霞拿着火把，隔着帐篷布扮演火焰英雄，此举只拖住了流寇数秒。高大粗鲁的成年人根本不吃这套，像拎小鸡一样把炽霞拎起来，丢到被绑的阿黎旁边。小炽霞张开双手拼命护住阿黎，自己却也害怕地不禁闭上双眼。霎时，耳边传来巨响，炽霞睁开双眼，空中雷光闪烁，流寇倒下一片。\n电光火石之间，一闪而过的今巡尉徽章格外耀眼。\n\n数年后，炽霞终于考上了今巡尉。她试图追寻那道闪电，那道闪电却消失得无声无息。\n后来，她知道了闪电时隐时显的理由，也清楚火焰明快又炽热，注定无法成为暗处的闪电。\n于是，她看着报名人数最少的“社区今巡尉”一栏，重重打上了一个勾号。\n既然无法成为闪电，那就顺应着前行至今的自己的心意，选择守护平凡而珍贵的日常吧。",
+      "ja": "自ら在地巡尉を志願する熾霞に、同級生たちは誰もが驚きを隠せなかった。\n何度も試験を受け、苦労の末にようやく巡尉に合格した彼女の口癖は「英雄になりたい！」。\nきっと何か大きい夢を抱えているに違いないと皆は確信していたが、まさか在地巡尉を志望するとは。\n本人曰く「あたしは今州が好きだからね！手打ち麵も、劇場も、それに子供たちも……」\nしかし本当の理由は、別にある。\n\nある暗い夜、まだ幼かった熾霞は追放者と対峙した。\nしかし、「火の英雄」のように松明を高く掲げる彼女は、彼らにはただ滑稽に見えただけだった。\n城内に潜り込んだ追放者たちは、城主の息子を攫うつもりで侵入したという。\n熾霞は彼らの悪事を防ぐため、そして仲間を守るため、乱暴にふっ飛ばされても、力を振り絞って立ち上がり続けた。\n彼らはそんな彼女の姿にいら立ち、そして殺意を剥き出しにして襲い掛かってきたのだ。\n熾霞は眼前に迫る凶器の恐ろしさに思わず目を閉じてしまう。\nだがその瞬間、空の色を変えるほどの雷鳴が轟き、追放者たちは一瞬のうちに倒された。\n恐る恐る目を開けた彼女の目に映ったのは、閃光に照らされた巡尉の勲章だった。\n\n時が過ぎ、熾霞も大きくなった。\n雷光の正体を見つけたいという願いは中々叶わずにいるが、\n彼女のすべきことは定まりつつあった。\nいつも熱く燃える炎は、暗闇に潜みながら裁きを下す雷電にはなれない。\nならば本心に従って、自分のやり方で大事な日常を守ろうじゃないか！\n心を決めた彼女は、志願者数が一番少ない「在地巡尉」に名前を強く記した。",
+      "ko": "수료하는 날, 동료들은 모두 그녀의 선택에 의아해했다. 치샤는 뜻밖에도 자발적으로 하부조직인 금주 순찰관을 선택했기 때문이다.\n다들 치샤가 많은 시간을 들여 여러 차례 시험을 본 후에야 순위에 합격했다는 걸 알고 있었다. 영웅이 되겠다고 하루 종일 외치던 치샤는 분명 큰 포부를 가지고 큰 공을 세우려고 할 거라고 믿었다. 하지만 수료를 하는 현재 그녀는 말단에 속하는 지역 경찰을 지원한 그녀에 대해 종잡을 수가 없었다.\n치샤 본인에게 물어보면 그녀는 털털하게 웃으며 말한다.\n「금주를 떠나기 아쉽고, 마라소면도 못 먹고, 극장도 못 가고, 아홉이... 그리고 가영이, 아리... 모두 못 보게 되잖아」\n진실은 오직 치샤 자신만 알고 있을 뿐, 그것은 한두 마디 말로 다 말할 수 있는 이야기가 아니다.\n\n작은 불꽃은 치샤의 어린 시절부터 부모들의 손에 쥐어진 횃불에 의해 타올랐고, 연극 속 영웅의 이미지의 영향으로 점차 맹렬한 불꽃이 되었다.\n어느 달밤에 이 불꽃은 거의 꺼질 뻔하다가 강한 뇌광에 의해 밝혀져 다시 정상으로 타올라 갔다.\n어린 치샤는 횃불을 들고 텐트 천을 사이에 두고 화염 영웅처럼 연극하였지만 이 조치는 도적떼를 몇 초 밖에 붙잡아 두지 못했다.\n덩치가 큰 어른들은 이런 수법이 전혀 먹히지 않았고, 병아리 들듯 치샤를 들어 포박 당한 아리 옆에 던져버렸다.\n어린 치샤는 두 손을 벌려 필사적으로 아리를 감싸 안으며 두려운 듯 두 눈을 질끈 감았다.\n순간 귓가에 큰 소리가 들려왔고, 치샤가 눈을 뜨며 하늘에서 뇌광이 번쩍였고 도적들이 모두 쓰러졌다.\n번개같이 스쳐가는 순찰관 뱃지가 유난히 빛이 났다.\n\n몇 년 후, 치샤는 마침내 지금의 순찰관에 합격했다. 그녀는 번개를 쫓으려고 했지만 번개는 소리 없이 사라진 후였다.\n나중에 그녀는 번개가 깜빡이는 이유를 알게 되었고, 또 깨닫게 됐다.\n화염은 명랑하고 쾌활할 뿐만 아니라 타오를 듯 뜨거워서, 어둠 속의 번개가 될 수 없는 운명이라는 것을.\n그래서 그녀는 지원자가 가장 적은 「동네 순찰관」의 항목에 체크 표시를 했다.\n번개가 될 수 없는 이상 지금까지 걸어온 자신의 마음에 순응하며 평범하고 소중한 일상을 지키는 것을 선택한 것이다."
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 120201,
+     "title": {
+      "en": "Headline Screenshots",
+      "zh-tw": "好人好事",
+      "zh-cn": "好人好事",
+      "ja": "人々の笑顔",
+      "ko": "남을 돕는 일을 가장 많이 한 좋은 사람"
+     },
+     "text": {
+      "en": "Chixia's heroic actions have made her a celebrated figure in Jinzhou. Though she doesn't seek fame, the heartfelt praise she receives motivate her to continue chasing her dreams.",
+      "zh-tw": "熾霞幫助鄰里、行俠仗義獲得的大量表彰報導。雖然並不是為了榮譽才成為英雄，但大家的認可和誇讚，無疑讓熾霞在成為英雄的道路上前進得更有動力。",
+      "zh-cn": "炽霞帮助邻里、行侠仗义获得的大量表彰报道。虽然并不是为了荣誉才成为英雄，但大家的认可和夸赞，无疑让炽霞在成为英雄的道路上前进得更有动力。",
+      "ja": "熾霞の奉仕活動が記載された新聞記事。報道されるために英雄になりたくなったわけではないが、皆からの称賛と支持も、英雄になる長い道程を行く動機の一つになっている。",
+      "ko": "치샤는 투철한 의협심으로 늘 주변 사람을 도우며 의를 행했고 그로 인해 많은 표창을 받았다. 명예를 위해 영웅이 되는 것은 아니지만, 모두의 인정과 칭찬은 치샤가 영웅을 향해 나아가는 길을 더 힘차게 전진하게 만든다."
+     }
+    },
+    {
+     "id": 120202,
+     "title": {
+      "en": "Victor Savor",
+      "zh-tw": "冠軍辣醬",
+      "zh-cn": "冠军辣酱",
+      "ja": "王者ラージャン",
+      "ko": "챔피언 고추장"
+     },
+     "text": {
+      "en": "A jar of special hot sauce, made according to Chixia's secret family recipe, served in a trophy that Chixia had won before. Chixia cherished this trophy a lot, but this amazing sauce certainly deserves to be put in here. Its flavor is fresh, salty, tangy, and numbing, and in Chixia's words, \"That sauce is so good, you'll munch an old shoe with it.\"",
+      "zh-tw": "一罐特製辣醬，按照熾霞的家傳秘方製成，被裝在熾霞曾經獲得的獎杯中。熾霞十分珍惜榮譽，但這罐辣醬無疑值得一個冠軍獎杯。其味鮮鹹香麻，用熾霞的話說：「拿來煮鞋底都好吃。」",
+      "zh-cn": "一罐特制辣酱，按照炽霞的家传秘方制成，被装在炽霞曾经获得的奖杯中。炽霞十分珍惜荣誉，但这罐辣酱无疑值得一个冠军奖杯。其味鲜咸香麻，用炽霞的话说：“拿来煮鞋底都好吃。”",
+      "ja": "門外不出のレシピで作られた特製のラージャン。熾霞のトロフィーに盛られている。誉を大切に思っている熾霞は、チャンピオンのトロフィーこそこのラージャンに相応しいと思っているから。「付ければ何でもおいしくなれる！」と彼女がいつも言う。",
+      "ko": "치샤가 가전 비법에 따라 만든 특제 고추장, 치샤가 이전에 획득한 트로피에 담겨 있다. 치샤는 명예를 소중히 여기지만, 이 매운 고추장은 의심할 여지 없이 우승 트로피를 받을 가치가 있다. 그 맛은 신선하고 짜고, 향긋하며, 치샤의 말로는 \"어떤 음식이랑 비벼 먹어도 맛있다.\"라고 말한다"
+     }
+    },
+    {
+     "id": 120203,
+     "title": {
+      "en": "Badge of Hero",
+      "zh-tw": "英雄之證",
+      "zh-cn": "英雄之证",
+      "ja": "英雄の証",
+      "ko": "영웅의 증표"
+     },
+     "text": {
+      "en": "A Patroller badge and a Fiamma merchandise.\nThe badge has been meticulously decorated, and the merchandise has many signs of wear and tear.\nBoth have been polished to a gleaming shine.",
+      "zh-tw": "一個今巡尉徽章和一個火焰英雄周邊。\n徽章被精心裝飾過，周邊則布滿了歲月的痕跡。\n無論哪個，都被擦拭得閃閃發亮。",
+      "zh-cn": "一个今巡尉徽章和一个火焰英雄周边。\n徽章被精心装饰过，周边则布满了岁月的痕迹。\n无论哪个，都被擦拭得闪闪发亮。",
+      "ja": "今巡尉のバッジと火の英雄の公式グッズ。\nバッジの状態はいいが、グッズにはどうしても歳月の跡が残っている。\nでもどれも大切に扱われており、良く手入れされている。",
+      "ko": "금주 순찰관 배지 1개와 불꽃 영웅 굿즈 1개.\n배지는 정교하게 장식되어 있고 굿즈는 세월의 흔적이 가득했다.\n어느 것이든 모두 깨끗이 닦여있어 반짝반짝 빛이 난다"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 120201,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "It sucks that you can't remember your past, there must've been a lot of unforgettable memories. But no worries, we can create new ones. You and I, together!",
+      "zh-tw": "你是不是不記得以前的事了？真可惜，肯定有很多難忘的回憶吧……不過沒關係，新的回憶，我可以和你一起創造！",
+      "zh-cn": "你是不是不记得以前的事了？真可惜，肯定有很多难忘的回忆吧……不过没关系，新的回忆，我可以和你一起创造！",
+      "ja": "昔のことを覚えてない？……それは悲しいことだよね。きっと大切な思い出も、たくさんあったはずなのに……でも大丈夫！あたしと一緒に新しい思い出、たくさん作っちゃお！",
+      "ko": "혹시 아무것도 기억하지 못하는거야? 힝...아쉽네! 분명 잊지못할 추억들이 많을텐데… 하지만 괜찮아! 우리 함께 새로운 추억을 만들어 가면되지!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120202,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "You should check out Uncle Mahe's for freshest groceries and Auntie Panhua's for the best cuisines. Oh, I'm not saying this because we're related. The food's just that good! Say, I'll bring you over so you can give 'em a try yourself when we have the time.",
+      "zh-tw": "馬和叔那兒可以買到最新鮮的食材，攀花姨那兒可以吃到最美味的食物。啊，不是因為他倆是我親戚才這麼說的，是真的很好吃！得空，我帶你嚐嚐。",
+      "zh-cn": "马和叔那儿可以买到最新鲜的食材，攀花姨那儿可以吃到最美味的食物。啊，不是因为他俩是我亲戚才这么说的，是真的很好吃！得空，我带你尝尝。",
+      "ja": "馬さんのとこなら、とびっきり新鮮な食材が手に入るし、攀花さんのとこだと、すんごく美味しい料理が食べられる！あ、親戚だから贔屓してるとかじゃないよ！本当に美味しいんだから！今度一緒に食べに行こ！",
+      "ko": "마화 삼촌한테는 가장 신선한 식재료를 살 수 있고, 판화 이모한테는 가장 맛있는 음식을 얻어 먹을 수 있어! 아! 저 두분이 내 친척이라서 그런 게 아니라 진짜 진짜 맛있다구! 시간나면 같이 먹으러 가자!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120203,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "Auntie Panhua always told me how tastebuds can store memories. Maybe the taste of a familiar dish could jog your memory? Even if that fails, a yummy meal will certainly lift your spirits! I want to make everyone happy, especially you.",
+      "zh-tw": "攀花姨常說，味蕾是有記憶的，要是吃到熟悉的菜，說不定能想起些什麼？想不起來也沒關係，香噴噴的美食下肚，心情總會變好的！我希望每個人都開開心心的，特別是你。",
+      "zh-cn": "攀花姨常说，味蕾是有记忆的，要是吃到熟悉的菜，说不定能想起些什么？想不起来也没关系，香喷喷的美食下肚，心情总会变好的！我希望每个人都开开心心的，特别是你。",
+      "ja": "攀花さんが言ってたんだ。「味覚は記憶を持っている。もしかしたら、懐かしいものを食べたら思い出すかもしれない」って。けど、思い出せなくても大丈夫。美味しい料理を食べれば、絶対に気分が上がるから！やっぱみんなには楽しく過ごして欲しいじゃん？あんたには特にね。",
+      "ko": "판화 이모는 항상 미뢰는 기억이 있다고 말하는데, 만약 익숙한 음식을 먹는다면 무엇이 떠오를까? 생각나지 않아도 괜찮아! 맛있는 음식을 먹으면 기분이 좋아지거든! 나는 모든 사람이 즐거웠으면 좋겠어! 특히 너 말야!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120204,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "Overdash racing, hero plays, plus the secret bases out in the suburbs... There are so many more places that I want to take you to. I've never been hyped for days off like this before you came. It's amazing how time flies when we're together!",
+      "zh-tw": "飛簷賽、英雄戲、城郊的秘密基地……還有好多好多地方想和你一起去。唉，認識你之後，我第一次期盼起休息日——沒辦法，我也不明白，為什麼和你在一起的時間總是過得那麼快！",
+      "zh-cn": "飞檐赛、英雄戏、城郊的秘密基地……还有好多好多地方想和你一起去。唉，认识你之后，我第一次期盼起休息日——没办法，我也不明白，为什么和你在一起的时间总是过得那么快！",
+      "ja": "壁走りレース、ヒーローショー、それに城外の秘密基地……まだまだ一緒に行きたい場所がたくさんあるんだ。ああ、こんなに休日が待ち遠しいなんて、生まれて初めてだよ！何でだろうな……あんたと一緒にいる時間はあっという間に過ぎちゃうんだ！",
+      "ko": "비첨 경주, 영웅 연극, 교외의 아지트... 난 아직도 너와 함께 가고 싶은 곳이 아주 많아! 휴우, 너를 알게 된 후 처음으로 휴일만 기다리고 있어!—— 어쩔수 없어 나도 이해가 잘 안 가거든! 어째서 너와 함께하는 시간은 이렇게 빨리 가는지 참!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120205,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "Even I can tell you're different from us... One day you'll leave for somewhere far away, right? Well, when the day comes, do take this Fiamma sticker, this wristlet I made, plus this jar of homemade Victor Savor... What? That's too much to carry? I-I just want you to think of me when we're not together!",
+      "zh-tw": "就算是我也知道，你和我們不一樣……你以後應該會去很遠的地方吧？嗯……那到時候，你一定要帶上這個火焰英雄的貼紙、這條我親手編的手繩、這罐我親手做的冠軍辣醬……東西太多了？可，可是，我想讓你在別的地方，也能想起我嘛！",
+      "zh-cn": "就算是我也知道，你和我们不一样……你以后应该会去很远的地方吧？嗯……那到时候，你一定要带上这个火焰英雄的贴纸、这条我亲手编的手绳、这罐我亲手做的冠军辣酱……东西太多了？可，可是，我想让你在别的地方，也能想起我嘛！",
+      "ja": "あたしだってわかるよ……あんたとあたしが違うことくらい……また遠い場所に行くんでしょ？だから……その時には、絶対この「火の英雄」のステッカーと、あたしが手編みしたブレスレット……それからあたし特製の「王者ラージャン」を持ってってほしい……お節介だって思われるかもしれないけど……遠くに行っても……あたしのこと、思い出してくれよな！",
+      "ko": "나도 알아... 너는 우리와 달리… 아주 먼 곳으로 떠나겠지? 음… 그때가 되면 너 반드시 이 화염 영웅 스티커랑 내가 직접 짠 손팔찌를 가지고 가야 해! 그리고 내가 직접 만든 챔피언 고추장... 너무 많나? 하지만... 그렇지만 나는 너가 다른 곳에 있어도 나를 떠올렸으면 좋겠거든!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120206,
+     "title": {
+      "en": "Chixia's Hobby",
+      "zh-tw": "熾霞的喜好",
+      "zh-cn": "炽霞的喜好",
+      "ja": "好きなこと",
+      "ko": "치샤의 취미"
+     },
+     "text": {
+      "en": "The hero plays at Jinzhou Theater are the bee's knees! Especially during New Years, everyone would gather around to enjoy the plays, havin' a whale of a time.",
+      "zh-tw": "劇院的英雄戲可好看啦！特別是過年的時候，大家熱熱鬧鬧坐在一塊兒看戲，每個人的臉上都帶著笑呢。",
+      "zh-cn": "剧院的英雄戏可好看啦！特别是过年的时候，大家热热闹闹坐在一块儿看戏，每个人的脸上都带着笑呢。",
+      "ja": "今州劇場のヒーローショーは本当にすごいんだよ！特にお正月の時なんかは賑やかで、笑顔が溢れるんだ！",
+      "ko": "극장에서 하는 영웅극은 정말 최고야! 특히 황룡 명절에 다들 모여 떠들썩한 분위기에서 연극을 보고 있으면 모두의 얼굴에 행복한 웃음꽃이 핀다고! 상상만 해도 너무 좋아"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120207,
+     "title": {
+      "en": "Chixia's Trouble",
+      "zh-tw": "熾霞的煩惱",
+      "zh-cn": "炽霞的烦恼",
+      "ja": "悩み",
+      "ko": "치샤의 고민"
+     },
+     "text": {
+      "en": "You see, heroes can defeat bad guys with just a few whams 'n' bams in plays. But that isn't so easy in real life. They're like those pesky Excarats, you whack one here and another pops up somewhere else, like those TDs in the wilds, those no-good bandits, and those weirdos in red... Ahem. Anyway, just keep 'em comin' alright. I'll take 'em all on!",
+      "zh-tw": "戲裡的英雄只要「哐哐」兩下，就能搞定壞蛋。現實中可沒這麼簡單，壞蛋一茬一茬的，東邊打完又從西邊冒出來……城郊的殘象啦、不懷好意的流寇啦、紅衣服的神秘人啦……哼，無論重來多少次，我都會把他們打倒！",
+      "zh-cn": "戏里的英雄只要“哐哐”两下，就能搞定坏蛋。现实中可没这么简单，坏蛋一茬一茬的，东边打完又从西边冒出来……城郊的残象啦、不怀好意的流寇啦、红衣服的神秘人啦……哼，无论重来多少次，我都会把他们打倒！",
+      "ja": "ヒーローショーの主人公は「バン！バン！」だけで悪者をやっつける。でも、現実じゃそんな簡単にいかないよね。悪者は次から次へと、あっちでもこっちでも現れる。城外の残像に山賊、赤い服の謎の男……それでも、あたしが何度だって倒してみせる！",
+      "ko": "극 중 영웅은 「쾅쾅」 두 번만 하면 나쁜 놈을 잡을 수 있지만 현실에서는 그렇게 간단하지 않아! 나쁜 놈들이 이곳저곳에서 튀어나오거든... 도시 외곽의 잔상들, 호의를 품지 않는 도적들, 빨간 옷의 신비인들... (콜록콜록) 하지만, 몇번을 마주친다 해도 나는 그들을 모두 쓰러뜨릴거야!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120208,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "Victor Savor! That sauce is so good, you'll munch an old shoe with it.",
+      "zh-tw": "冠軍辣醬，煮鞋底都好吃。",
+      "zh-cn": "冠军辣酱，煮鞋底都好吃。",
+      "ja": "「王者ラージャン」！付ければ何でもおいしくなる！",
+      "ko": "챔피언 고추장, 어떤 음식이랑 비벼 먹어도 맛있더라"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120209,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "What's there to be picky about? I'm good with any food, as long as it fills my tummy.",
+      "zh-tw": "挑啥挑嘛，有的吃就不錯咯。",
+      "zh-cn": "挑啥挑嘛，有的吃就不错咯。",
+      "ja": "好き嫌いはダメ！口に入れられるモノがあるだけいいと思え！",
+      "ko": "고르긴 뭘 골라! 먹을 수 있으면 장땡이야!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120210,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "I've always wanted to become a hero! A hero matching Speedster and Fiamma, bringing hope and courage to all!",
+      "zh-tw": "成為英雄！成為和飛羽俠、火焰英雄並列的，能幫大家驅散黑暗和恐懼的英雄！",
+      "zh-cn": "成为英雄！成为和飞羽侠、火焰英雄并列的，能帮大家驱散黑暗和恐惧的英雄！",
+      "ja": "ヒーローになる！「羽の英雄」や「火の英雄」みたいに、闇と恐怖からみんなを救うヒーローになるんだ！",
+      "ko": "영웅이 될 거야! 윙스맨과 불꽃 영웅처럼 어둠과 공포를 몰아내는 진정한 영웅이 될 거야!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120211,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "I used to fight with nothing more than my flames, but now I have these pistols. I'll hold on tight to whatever weapon I can have, so I can protect everyone!",
+      "zh-tw": "以前是火，現在是槍。無論哪種東西，只要能保護大家，我都會緊緊握在手裡！",
+      "zh-cn": "以前是火，现在是枪。无论哪种东西，只要能保护大家，我都会紧紧握在手里！",
+      "ja": "昔は火、今は銃。何であれ、みんなを守れるなら、あたしはこの手から離さない！",
+      "ko": "예전에는 불이였지만 지금은 총이야! 어떤 것이든 모두를 보호할 수 있다면 나는 무엇이든 손에 쥐겠어!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120212,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "I was really scared of the dark when I was little, but \"Fiamma\" would always arrive in time to drive it away. Now that I'm all grown up, I'm not scared anymore. I can be my own torch!",
+      "zh-tw": "小時候我很怕黑，「火焰英雄」總會及時出現驅散黑暗。後來我就不怕了，畢竟，火把就在我自己手中嘛！",
+      "zh-cn": "小时候我很怕黑，“火焰英雄”总会及时出现驱散黑暗。后来我就不怕了，毕竟，火把就在我自己手中嘛！",
+      "ja": "子供の頃は暗闇が怖かったけど、いつも「火の英雄」が現れて、それを払ってくれた。今はもうなんてことないよ。だって今のあたしは、火を操れるんだから！",
+      "ko": "어렸을 때는 어둠이 너무 무서웠는데! \"화염 영웅\"이 항상 제때에 나타나 어둠을 물리쳐줬어! 그래서 이제 어둠따위는 두렵지 않아! 내 손에도 불꽃이 있으니까!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120268,
+     "title": {
+      "en": "About Yangyang",
+      "zh-tw": "關於秧秧",
+      "zh-cn": "关于秧秧",
+      "ja": "秧秧について",
+      "ko": "양양에 관하여"
+     },
+     "text": {
+      "en": "Yangyang's such a darling, even her words sound pretty! Sometimes I can't quite get what she says though. Whatcha call those again? Ah, poems, I think!",
+      "zh-tw": "秧秧又溫柔又漂亮，說的話也很好聽！就是有時候她會說一些我聽不懂的漂亮句子，叫什麼來著，詩？",
+      "zh-cn": "秧秧又温柔又漂亮，说的话也很好听！就是有时候她会说一些我听不懂的漂亮句子，叫什么来着，诗？",
+      "ja": "秧秧は優しくて美人で、声もうっとりするぐらい素敵なんだ！ただ、たまにあたしにはよくわからない、綺麗なフレーズを口にするんだよね。詩、みたいな感じ？",
+      "ko": "양양은 순진하고 예쁘고 말도 참 착하게 해! 가끔 내가 못 알아듣는 예쁜 문장들을 뭐라고 하던데? 아 맞다! 시였나?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120269,
+     "title": {
+      "en": "About Baizhi",
+      "zh-tw": "關於白芷",
+      "zh-cn": "关于白芷",
+      "ja": "白芷について",
+      "ko": "설지에 관하여"
+     },
+     "text": {
+      "en": "Speaking of Baizhi, she's not the talkative type. Don't get me wrong, she's not an Ice Queen! She just has her own ways of expressing emotions. You'll get it once you've spent enough time with her.",
+      "zh-tw": "白芷啊，她不太愛說話……但請不要誤會，她絕對不是冷冰冰的人！你多和她相處就會明白，她有她自己表達熱情的方式。",
+      "zh-cn": "白芷啊，她不太爱说话……但请不要误会，她绝对不是冷冰冰的人！你多和她相处就会明白，她有她自己表达热情的方式。",
+      "ja": "たしかに白芷の口数は少ないけど……誤解しないで。決して冷たい人じゃないんだ！たくさん一緒にいたら、絶対にわかると思う……白芷には白芷なりの思いやりを表現する方法があるんだって。",
+      "ko": "설지 평소에는 말이 별로없긴 한데... 그렇다고 오해하지는 마! 절대 차가운 사람은 아니야! 그녀와 함께 지내다 보면 너도 설지가 어떻게 열정을 표현하는지 알게 될거야!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120270,
+     "title": {
+      "en": "About Yinlin",
+      "zh-tw": "關於吟霖",
+      "zh-cn": "关于吟霖",
+      "ja": "吟霖について",
+      "ko": "음림에 관하여"
+     },
+     "text": {
+      "en": "She was once the thunder that lit up my path ahead. I've always wanted to be like her, until I realized not everyone had that power. Now, I am happy with being a small flicker of flame, doing what I can to help people around me.",
+      "zh-tw": "劃破夜空的閃電曾經照亮了我前進的方向……後來我明白了，不是每個人都能成為閃電的。那麼，做一株小小的火苗也好，也能驅散黑暗，照亮夜空。",
+      "zh-cn": "划破夜空的闪电曾经照亮了我前进的方向……后来我明白了，不是每个人都能成为闪电的。那么，做一株小小的火苗也好，也能驱散黑暗，照亮夜空。",
+      "ja": "夜空を切り裂く稲妻が、あたしの行く先を照らしてくれた。けど、誰もがその稲妻になれるわけじゃない。だったらあたしは、小さな炎でも構わない。あたしはあたしなりに、暗闇を払って、夜空を照らしてみせる。",
+      "ko": "밤하늘을 가르는 번개가 내가 가야할 길을 밝혀주었어...나중에야 알았어. 모든 사람이 번개가 될 수 있는 것이 아니라는 걸! 그렇다면 작은 불꽃이라도 좋으니 어둠을 몰아내고 밤하늘을 밝혀보자!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120271,
+     "title": {
+      "en": "About Lingyang",
+      "zh-tw": "關於凌陽",
+      "zh-cn": "关于凌阳",
+      "ja": "凌陽について",
+      "ko": "능양에 관하여"
+     },
+     "text": {
+      "en": "Sometimes they'd perform liondance between hero plays. That leading dancer, Lingyang, can put on quite a show for a small guy like him! The way he moves and swings around really makes for an awesome lion!",
+      "zh-tw": "看英雄戲的劇場裡，偶爾會有獅子舞表演。領頭的小個子凌陽跳得可好了，那一擺一動，就像活生生的獅子呢！",
+      "zh-cn": "看英雄戏的剧场里，偶尔会有狮子舞表演。领头的小个子凌阳跳得可好了，那一摆一动，就像活生生的狮子呢！",
+      "ja": "ヒーローショーを観る劇場で、たまに獅子舞のパフォーマンスがあるんだ。先頭の凌陽は小柄な体格だけど、踊りはすっごくカッコいいんだ！あの動き、まるで本物の獅子みたい！",
+      "ko": "영웅극을 보는 극장에서는 가끔 사자춤도 공연해! 저기 선두에 키가 작은 능양은 춤을 정말 잘 춰! 그 몸짓이 마치 살아있는 사자 같아!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120272,
+     "title": {
+      "en": "About Rover",
+      "zh-tw": "關於漂泊者",
+      "zh-cn": "关于漂泊者",
+      "ja": "漂泊者について",
+      "ko": "방랑자에 관하여"
+     },
+     "text": {
+      "en": "You don't talk much, but you're so strong in battle. There's a good old Huanglong saying, \"A cat that catches mice doesn't meow.\" Fits perfectly on you, doesn't it?",
+      "zh-tw": "人又厲害，話又少。瑝瓏有句諺語「會捉鼠的貓不叫」，說的就是你吧！",
+      "zh-cn": "人又厉害，话又少。瑝珑有句谚语“会捉鼠的猫不叫”，说的就是你吧！",
+      "ja": "強いけど、口数は少ない……瑝瓏にこんな諺があるんだ。「鼠をとる猫はやたらに鳴かぬ」……それってあんたにピッタリじゃない？",
+      "ko": "황룡에 「쥐를 잡을 줄 아는 고양이는 울지 않는다.」라는 속담이 있어! 실력이 뛰어날 뿐만 아니라 말수도 적은게... 꼭 당신을 말하는 것 같군!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120213,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "Happy Birthday! Try this, I made this bow of Maocai all by myself, with extra Victor Savor added just for you. Eat up while it's still steamin'! Don't worry about the spiciness, it's a good omen!",
+      "zh-tw": "生日快樂！喏，這是我親手做的冒菜，特意加了好多好多冠軍辣醬哦。趕緊趁熱吃了，別怕辣嘛，辣才好啊，紅紅火火！",
+      "zh-cn": "生日快乐！喏，这是我亲手做的冒菜，特意加了好多好多冠军辣酱哦。赶紧趁热吃了，别怕辣嘛，辣才好啊，红红火火！",
+      "ja": "誕生日おめでとう！これ、あたしが作ったごった煮！特別に「王者ラージャン」増し増しにしたよ。熱いうちに食べて、辛さを味わってほしいな！辛い物が一番美味しいからね！",
+      "ko": "생일 축하축하! 자~ 이건 내가 너를 위해 만든 샤브샤브야! 특별히 땡초 고추장을 듬뿍 넣었다구! 뜨거울 때 빨리 먹어봐! 맵다고 겁내지 말고~ 얼큰한 시원함을 느끼게 될거야! 하하하하..."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120214,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "Another day, another heroic me!",
+      "zh-tw": "今天，也有好好行俠仗義！",
+      "zh-cn": "今天，也有好好行侠仗义！",
+      "ja": "今日も今日とて人助け！",
+      "ko": "오늘도, 이 몸이 나가신다!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120215,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "Everyone's safe and sound? Looks like I didn't practice for nothing, then!",
+      "zh-tw": "只要大家都平平安安的，我這槍就算沒白耍。",
+      "zh-cn": "只要大家都平平安安的，我这枪就算没白耍。",
+      "ja": "みんなが無事なら、あたしも頑張った甲斐があるってもんだ。",
+      "ko": "내가 총을 든 이유는, 모두의 안전을 지키기 위해서야!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120216,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "Ready to roll out anytime!",
+      "zh-tw": "今巡尉熾霞，時刻準備著！",
+      "zh-cn": "今巡尉炽霞，时刻准备着！",
+      "ja": "今巡尉熾霞、いつでも準備オッケー。",
+      "ko": "금주 순찰관 치샤, 항상 대기 중!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120217,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "Jinzhou Patroller, Chixia. You can always call on me if you ever find yourself in a pickle!",
+      "zh-tw": "今巡尉熾霞，要是遇到什麼需要幫忙的事，就找我吧！",
+      "zh-cn": "今巡尉炽霞，要是遇到什么需要帮忙的事儿，就找我吧！",
+      "ja": "今巡尉の熾霞だよ！何か手助けが必要なら、いつでも呼んで！",
+      "ko": "금주 순찰관 치샤 출동! 도움이 필요하면 언제든 치샤를 호출하라구!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120249,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "Chixia, Ally of Justice, at your service! Are you the one in need of a hero?",
+      "zh-tw": "正義夥伴熾霞，回應呼喚前來！",
+      "zh-cn": "正义伙伴炽霞，回应呼唤前来！",
+      "ja": "正義の味方、熾霞！ここに参上！",
+      "ko": "정의의 영웅 치샤! 바람같이 도착~"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120218,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "You can count on me!",
+      "zh-tw": "放心交給我吧！",
+      "zh-cn": "放心交给我吧！",
+      "ja": "あたしに任せて！",
+      "ko": "안심하고 맡겨만 달라고!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120219,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "We're in this together!",
+      "zh-tw": "來，並肩作戰吧！",
+      "zh-cn": "来，并肩作战吧！",
+      "ja": "さあ、一緒に戦おう！",
+      "ko": "자, 함께 싸우자!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120220,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "I'll save the day!",
+      "zh-tw": "閃亮登場！",
+      "zh-cn": "闪亮登场！",
+      "ja": "ジャジャーン！",
+      "ko": "정의의 영웅 치샤, 반짝 등장!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120221,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "Haha, feelin' generous are ya?",
+      "zh-tw": "嘿嘿，你還挺夠意思嘛！",
+      "zh-cn": "嘿嘿，你还挺够意思嘛！",
+      "ja": "へへ、あんた、いいやつだな！",
+      "ko": "히힛, 너 정말 의리 있구나!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120222,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "Huggghhh... I can feel the power! And the flames rising!",
+      "zh-tw": "嘿——渾身起勁兒，狀態絕佳！讓火苗燃燒得更旺盛一些吧！",
+      "zh-cn": "嘿——浑身起劲儿，状态绝佳！让火苗燃烧得更旺盛一些吧！",
+      "ja": "うおー！やる気満々、調子も最高！もっと火力をあげるぞ！",
+      "ko": "훗—— 온몸에 힘이 넘치고 컨디션이 최고야! 불꽃이여 더 활활 타올라라!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120223,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "At this rate, the entire Jinzhou City... No wait. The entirety of Huanglong shall be known to the heroic Chixia's name!",
+      "zh-tw": "照這個勢頭下去，很快就能成為聞名今州……哦不，聞名整個瑝瓏的大英雄了吧？",
+      "zh-cn": "照这个势头下去，很快就能成为闻名今州……哦不，闻名整个瑝珑的大英雄了吧？",
+      "ja": "このまま行けば、今州の、いや、瑝瓏で名を馳せるスーパーヒーローになっちゃうかも？",
+      "ko": "이 추세라면 금주에도 금방 나의 이름을 날릴 수 있겠는데...오 아니지! 황룡에 새로운 영웅의 탄생인가?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120224,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "I've become a Human Torch! I am flame! With this power, I can now protect everyone, including someone as strong as you!",
+      "zh-tw": "渾身燃起了熱烈又溫暖的火焰，一股溫和的力量充盈全身……這就是你的力量嗎！",
+      "zh-cn": "浑身燃起了热烈又温暖的火焰，一股温和的力量充盈全身……这就是你的力量吗！",
+      "ja": "身体中で優しくて暖かい炎が燃え上がるのを感じる……これが、あんたの力なのか？",
+      "ko": "온몸에 뜨겁고 따스한 불길이 휘감기고 있어... 지금의 나는 너를 보호할 수 있을 만큼 강해진 거겠지?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120250,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "Whoa! You've made me so much stronger than I could have ever imagined! Now I'm finally the superhero I've always wanted to be! You've been here for me every step of the way, and you'll forever be the one I want to protect the most!",
+      "zh-tw": "哦哦！變得比我想像的還要厲害，終於成為大英雄了呢！而指引我前進至此的你，是我最想要保護的人！",
+      "zh-cn": "哦哦！变得比我想象的还要厉害，终于成为大英雄了呢！而指引我前进至此的你，是我最想要保护的人！",
+      "ja": "おお……！あたしにこれほどの力が……ようやくヒーローになれたんだな、あたし！\nこれも全部、あんたのおかげだ。これからも、あんたと皆を守るために戦うよ！",
+      "ko": "뭐야? 나 더 강해진 거야? 이제야 진짜로 영웅의 면모를 갖춘 거 같은데! 이제부터는 내가 널 지켜줄게!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 120225,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Check this one out!",
+      "zh-tw": "看我的！",
+      "zh-cn": "看我的！",
+      "ja": "これでどう？",
+      "ko": "내 실력을 보여줄게!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120226,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "DAKKA DAKKA DAKKA DAKKA!",
+      "zh-tw": "砰砰砰——！",
+      "zh-cn": "砰砰砰——！",
+      "ja": "バンバンバン——！",
+      "ko": "빵야빵야~!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120227,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "ドーン！",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120251,
+     "title": {
+      "en": "Resonance Skill: IV",
+      "zh-tw": "共鳴技能·四",
+      "zh-cn": "共鸣技能·四",
+      "ja": "共鳴スキル・4",
+      "ko": "공명 스킬 · IV"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "フーッ",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120252,
+     "title": {
+      "en": "Resonance Skill: V",
+      "zh-tw": "共鳴技能·五",
+      "zh-cn": "共鸣技能·五",
+      "ja": "共鳴スキル・5",
+      "ko": "공명 스킬 · V"
+     },
+     "text": {
+      "en": "Makin' 'em count!",
+      "zh-tw": "彈無虛發！",
+      "zh-cn": "弹无虚发！",
+      "ja": "百発百中！",
+      "ko": "백발백중!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120253,
+     "title": {
+      "en": "Resonance Skill: VI",
+      "zh-tw": "共鳴技能·六",
+      "zh-cn": "共鸣技能·六",
+      "ja": "共鳴スキル・6",
+      "ko": "공명 스킬 · VI"
+     },
+     "text": {
+      "en": "Easy peasy. Lemon squeezy!",
+      "zh-tw": "輕輕鬆鬆！",
+      "zh-cn": "轻轻松松！",
+      "ja": "楽勝楽勝！",
+      "ko": "이까짓게!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120254,
+     "title": {
+      "en": "Resonance Skill: VII",
+      "zh-tw": "共鳴技能·七",
+      "zh-cn": "共鸣技能·七",
+      "ja": "共鳴スキル・7",
+      "ko": "공명 스킬 · VII"
+     },
+     "text": {
+      "en": "Heads up!",
+      "zh-tw": "看招！",
+      "zh-cn": "看招！",
+      "ja": "くらえ！",
+      "ko": "이건 어때?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120255,
+     "title": {
+      "en": "Resonance Skill: VIII",
+      "zh-tw": "共鳴技能·八",
+      "zh-cn": "共鸣技能·八",
+      "ja": "共鳴スキル・8",
+      "ko": "공명 스킬 · VIII"
+     },
+     "text": {
+      "en": "All fired up!",
+      "zh-tw": "燃起來了！",
+      "zh-cn": "燃起来了！",
+      "ja": "いい感じ！",
+      "ko": "불꽃처럼 타올라라!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120256,
+     "title": {
+      "en": "Resonance Skill: IX",
+      "zh-tw": "共鳴技能·九",
+      "zh-cn": "共鸣技能·九",
+      "ja": "共鳴スキル・9",
+      "ko": "공명 스킬 · IX"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "まだまだ！",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120257,
+     "title": {
+      "en": "Resonance Skill: X",
+      "zh-tw": "共鳴技能·十",
+      "zh-cn": "共鸣技能·十",
+      "ja": "共鳴スキル・10",
+      "ko": "공명 스킬 · X"
+     },
+     "text": {
+      "en": "One shot, one kill!",
+      "zh-tw": "一擊制勝！",
+      "zh-cn": "一击制胜！",
+      "ja": "一撃必殺！",
+      "ko": "원샷 원킬!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120258,
+     "title": {
+      "en": "Resonance Skill: XI",
+      "zh-tw": "共鳴技能·十一",
+      "zh-cn": "共鸣技能·十一",
+      "ja": "共鳴スキル・11",
+      "ko": "공명 스킬 · XI"
+     },
+     "text": {
+      "en": "Boom! Headshot!",
+      "zh-tw": "正中要害！",
+      "zh-cn": "正中要害！",
+      "ja": "当たり！",
+      "ko": "만점 사격!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120259,
+     "title": {
+      "en": "Resonance Skill: XII",
+      "zh-tw": "共鳴技能·十二",
+      "zh-cn": "共鸣技能·十二",
+      "ja": "共鳴スキル・12",
+      "ko": "공명 스킬 · XII"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "よっしゃ！",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120260,
+     "title": {
+      "en": "Resonance Skill: XIII",
+      "zh-tw": "共鳴技能·十三",
+      "zh-cn": "共鸣技能·十三",
+      "ja": "共鳴スキル・13",
+      "ko": "공명 스킬 · XIII"
+     },
+     "text": {
+      "en": "PEW PEW PEW!",
+      "zh-tw": "biubiubiu——！",
+      "zh-cn": "biubiubiu——！",
+      "ja": "いけいけっ！",
+      "ko": "슛슈~슛!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120261,
+     "title": {
+      "en": "Resonance Skill: XIV",
+      "zh-tw": "共鳴技能·十四",
+      "zh-cn": "共鸣技能·十四",
+      "ja": "共鳴スキル・14",
+      "ko": "공명 스킬 · XIV"
+     },
+     "text": {
+      "en": "Sucks to be you!",
+      "zh-tw": "算你倒楣！",
+      "zh-cn": "算你倒霉！",
+      "ja": "ついてなかったね。",
+      "ko": "흣, 운이 없다고 생각해!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120262,
+     "title": {
+      "en": "Resonance Skill: XV",
+      "zh-tw": "共鳴技能·十五",
+      "zh-cn": "共鸣技能·十五",
+      "ja": "共鳴スキル・15",
+      "ko": "공명 스킬 · XV"
+     },
+     "text": {
+      "en": "Comin' in hot!",
+      "zh-tw": "熱身運動！",
+      "zh-cn": "热身运动！",
+      "ja": "こんなもんじゃないよ！",
+      "ko": "몸 좀 풀어볼까?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120228,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "Watch and learn!",
+      "zh-tw": "看好了！",
+      "zh-cn": "看好了！",
+      "ja": "ほらほら！",
+      "ko": "잘 보라구!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120229,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "Flame on!",
+      "zh-tw": "火力全開！",
+      "zh-cn": "火力全开！",
+      "ja": "火力全開！",
+      "ko": "화력 폭발!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120230,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Time for some hot action!",
+      "zh-tw": "狀態絕佳！",
+      "zh-cn": "状态绝佳！",
+      "ja": "絶好調だよ！",
+      "ko": "오늘 컨디션 최고인데!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120263,
+     "title": {
+      "en": "Dodge",
+      "zh-tw": "成功閃避",
+      "zh-cn": "成功闪避",
+      "ja": "回避",
+      "ko": "회피 성공"
+     },
+     "text": {
+      "en": "Close one!",
+      "zh-tw": "好險！",
+      "zh-cn": "好险！",
+      "ja": "危なかった！",
+      "ko": "큰일 날 뻔했어!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120231,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120232,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "Hmph! Won't happen again.",
+      "zh-tw": "哼，大意了。",
+      "zh-cn": "哼，大意了。",
+      "ja": "ちょっと油断した。",
+      "ko": "흥, 방심했을 뿐이야"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120233,
+     "title": {
+      "en": "Hit: III",
+      "zh-tw": "受擊·三",
+      "zh-cn": "受击·三",
+      "ja": "ダメージ・3",
+      "ko": "피격 · Ⅲ"
+     },
+     "text": {
+      "en": "Play nice, will ya!",
+      "zh-tw": "輕點嘛！",
+      "zh-cn": "轻点嘛！",
+      "ja": "痛いって！",
+      "ko": "아얏! 좀 살살해"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120234,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "Tch... No biggie!",
+      "zh-tw": "嘁……區區小傷！",
+      "zh-cn": "嘁……区区小伤！",
+      "ja": "チッ掠り傷だ！",
+      "ko": "칫…이깟 상처쯤이야!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120235,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "Still fine and dandy!",
+      "zh-tw": "沒事啦！",
+      "zh-cn": "没事啦！",
+      "ja": "平気だよ！",
+      "ko": "별거 아니야!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120236,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "I can do this all day!",
+      "zh-tw": "別小看我！",
+      "zh-cn": "别小看我！",
+      "ja": "なめんなよ！",
+      "ko": "얕보지 말라구!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120237,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "I must... protect...",
+      "zh-tw": "要......保護大家......",
+      "zh-cn": "要......保护大家......",
+      "ja": "みんなを…守らないと…",
+      "ko": "모두를 지켜야 하는데..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120238,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "Ugh...",
+      "zh-tw": "呃啊——",
+      "zh-cn": "呃啊——",
+      "ja": "あぁ――",
+      "ko": "으윽——"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120239,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "A hero... will not...",
+      "zh-tw": "本英雄……才不會……",
+      "zh-cn": "本英雄……才不会……",
+      "ja": "あたしは…ヒーローだから…",
+      "ko": "영웅은… 쓰러지지 않을 텐데"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120240,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "Ally of Justice!",
+      "zh-tw": "正義夥伴！",
+      "zh-cn": "正义伙伴！",
+      "ja": "正義の味方、登場！",
+      "ko": "나와라, 정의의 친구여!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120241,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "It's morphin' time!",
+      "zh-tw": "英雄變身！",
+      "zh-cn": "英雄变身！",
+      "ja": "変身！",
+      "ko": "영웅 변신!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120242,
+     "title": {
+      "en": "Intro Skill",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬"
+     },
+     "text": {
+      "en": "Ooh, bring it on!",
+      "zh-tw": "該我上場了！",
+      "zh-cn": "该我上场了！",
+      "ja": "あたしの出番のようだね！",
+      "ko": "영웅 등장!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120264,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "Let's give 'em hell!",
+      "zh-tw": "一口氣上吧！",
+      "zh-cn": "一口气上吧！",
+      "ja": "一気に行こうか！",
+      "ko": "다 덤벼보라구!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120243,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "Up, up, and away!",
+      "zh-tw": "飛咯——",
+      "zh-cn": "飞咯——",
+      "ja": "飛べ――",
+      "ko": "날아가자~"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120244,
+     "title": {
+      "en": "Grapple",
+      "zh-tw": "鉤索",
+      "zh-cn": "钩索",
+      "ja": "鉤縄",
+      "ko": "로프"
+     },
+     "text": {
+      "en": "Fhwip！",
+      "zh-tw": "咻——！",
+      "zh-cn": "咻——！",
+      "ja": "ヒュ――",
+      "ko": "휴우——"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120265,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "Ooh! What's that!",
+      "zh-tw": "哦？什麼什麼！",
+      "zh-cn": "哦？什么什么！",
+      "ja": "おお！こ、これは！？",
+      "ko": "오? 뭐야뭐야!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120245,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "Think you can catch up?",
+      "zh-tw": "能跟上嗎？",
+      "zh-cn": "能跟上吗？",
+      "ja": "付いて来れる？",
+      "ko": "따라올수 있겠어?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120246,
+     "title": {
+      "en": "Wall Dash",
+      "zh-tw": "疾跑",
+      "zh-cn": "纵跑",
+      "ja": "壁走り",
+      "ko": "암벽 질주"
+     },
+     "text": {
+      "en": "Takin' the high road!",
+      "zh-tw": "飛簷走壁！",
+      "zh-cn": "飞檐走壁！",
+      "ja": "壁走り！",
+      "ko": "나 완전 날렵하지!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120248,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "Now, what do we have here? Ya can't hide from me!",
+      "zh-tw": "有啥好東西，我看看？",
+      "zh-cn": "有啥好东西，我看看？",
+      "ja": "おっ！大漁じゃん！何かいいモノない？見せて見せて。",
+      "ko": "우와! 푸짐하네! 뭐가 있는지 확인해보자!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120266,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "Lucky me, lucky you!",
+      "zh-tw": "運氣不錯嘛！",
+      "zh-cn": "运气不错嘛！",
+      "ja": "ラッキー！",
+      "ko": "운이 좋은걸!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 120267,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "Ohhh... please have something good this time!",
+      "zh-tw": "這次一定能開出好東西！",
+      "zh-cn": "这次一定能开出好东西！",
+      "ja": "レアモノの予感！",
+      "ko": "이번에는 분명히 좋은 물건이 나올거야!"
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}

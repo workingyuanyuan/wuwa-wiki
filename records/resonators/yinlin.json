@@ -1,0 +1,6152 @@
+{
+ "ids": [
+  1302
+ ],
+ "slug": "yinlin",
+ "names": {
+  "en": "Yinlin",
+  "zh-tw": "吟霖",
+  "zh-cn": "吟霖",
+  "ja": "吟霖",
+  "ko": "음림"
+ },
+ "rarity": 5,
+ "attribute": {
+  "id": 3,
+  "names": {
+   "en": "Electro",
+   "zh-tw": "導電",
+   "zh-cn": "导电",
+   "ja": "電導",
+   "ko": "전도"
+  }
+ },
+ "weaponType": {
+  "id": 5,
+  "names": {
+   "en": "Rectifier",
+   "zh-tw": "音感儀",
+   "zh-cn": "音感仪",
+   "ja": "増幅器",
+   "ko": "증폭기"
+  }
+ },
+ "tags": [
+  {
+   "id": 3,
+   "names": {
+    "en": "Concerto Efficiency",
+    "zh-tw": "快速協奏",
+    "zh-cn": "快速协奏",
+    "ja": "協奏効率",
+    "ko": "빠른 협주"
+   },
+   "descriptions": {
+    "en": "Quick concerto energy regeneration",
+    "zh-tw": "擁有較高的協奏效率",
+    "zh-cn": "拥有较高的协奏效率",
+    "ja": "高い協奏効率を持つ",
+    "ko": "짧은 시간에 비교적 높은 협주 효율 보유"
+   }
+  },
+  {
+   "id": 6,
+   "names": {
+    "en": "Resonance Skill DMG",
+    "zh-tw": "共鳴技能傷害",
+    "zh-cn": "共鸣技能伤害",
+    "ja": "共鳴スキルダメージ",
+    "ko": "공명 스킬 피해"
+   },
+   "descriptions": {
+    "en": "Deals higher Resonance Skill DMG",
+    "zh-tw": "共鳴技能傷害較高",
+    "zh-cn": "共鸣技能伤害较高",
+    "ja": "共鳴スキルのダメージが高い",
+    "ko": "비교적 높은 공명 스킬 피해"
+   }
+  },
+  {
+   "id": 9,
+   "names": {
+    "en": "Coordinated Attack",
+    "zh-tw": "協同攻擊",
+    "zh-cn": "协同攻击",
+    "ja": "協同攻撃",
+    "ko": "협동 공격"
+   },
+   "descriptions": {
+    "en": "Excels at Coordinated Attacks",
+    "zh-tw": "擁有較強的協同攻擊能力",
+    "zh-cn": "拥有较强的协同攻击能力",
+    "ja": "特定の状況で協同攻撃を行う",
+    "ko": "비교적 강한 협동 공격 능력 보유"
+   }
+  },
+  {
+   "id": 16,
+   "names": {
+    "en": "Electro DMG Amplification",
+    "zh-tw": "導電傷害加深",
+    "zh-cn": "导电伤害加深",
+    "ja": "電導ダメージブースト",
+    "ko": "전도 피해 부스트"
+   },
+   "descriptions": {
+    "en": "Provides Electro DMG Amplification for a specific Resonator in the team",
+    "zh-tw": "可以使隊伍中特定角色導電傷害加深",
+    "zh-cn": "可以使队伍中特定角色导电伤害加深",
+    "ja": "特定のチームメイトに電導ダメージブースト効果を付与する",
+    "ko": "파티 내 특정 캐릭터의 전도 피해 부스트 가능"
+   }
+  },
+  {
+   "id": 23,
+   "names": {
+    "en": "Resonance Liberation DMG Amplification",
+    "zh-tw": "共鳴解放傷害加深",
+    "zh-cn": "共鸣解放伤害加深",
+    "ja": "共鳴解放ダメージブースト",
+    "ko": "공명 해방 피해 부스트"
+   },
+   "descriptions": {
+    "en": "Provides Resonance Liberation DMG Amplification for a specific Resonator in the team",
+    "zh-tw": "可以使隊伍中特定角色共鳴解放傷害加深",
+    "zh-cn": "可以使队伍中特定角色共鸣解放伤害加深",
+    "ja": "特定のチームメイトに共鳴解放ダメージブースト効果を付与する",
+    "ko": "파티 내 특정 캐릭터의 공명 해방 피해 부스트 가능"
+   }
+  }
+ ],
+ "stats": {
+  "labels": {
+   "LifeMax": {
+    "propertyId": 2,
+    "kind": "flat",
+    "names": {
+     "en": "HP",
+     "zh-tw": "生命",
+     "zh-cn": "生命",
+     "ja": "HP",
+     "ko": "HP"
+    }
+   },
+   "Atk": {
+    "propertyId": 7,
+    "kind": "flat",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    }
+   },
+   "Def": {
+    "propertyId": 10,
+    "kind": "flat",
+    "names": {
+     "en": "DEF",
+     "zh-tw": "防禦",
+     "zh-cn": "防御",
+     "ja": "防御力",
+     "ko": "방어력"
+    }
+   },
+   "Crit": {
+    "propertyId": 8,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    }
+   },
+   "CritDamage": {
+    "propertyId": 9,
+    "kind": "percent",
+    "names": {
+     "en": "Crit. DMG",
+     "zh-tw": "暴擊傷害",
+     "zh-cn": "暴击伤害",
+     "ja": "クリティカルダメージ",
+     "ko": "크리티컬 피해"
+    }
+   },
+   "EnergyEfficiency": {
+    "propertyId": 11,
+    "kind": "percent",
+    "names": {
+     "en": "Energy Regen",
+     "zh-tw": "共鳴效率",
+     "zh-cn": "共鸣效率",
+     "ja": "共鳴効率",
+     "ko": "공명 효율"
+    }
+   }
+  },
+  "levels": [
+   {
+    "level": 1,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 880,
+      "shown": "880"
+     },
+     "Atk": {
+      "value": 32,
+      "shown": "32"
+     },
+     "Def": {
+      "value": 105,
+      "shown": "105"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 0,
+    "values": {
+     "LifeMax": {
+      "value": 2288.968,
+      "shown": "2288"
+     },
+     "Atk": {
+      "value": 83.2352,
+      "shown": "83"
+     },
+     "Def": {
+      "value": 269.3775,
+      "shown": "269"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 20,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 2875.576,
+      "shown": "2875"
+     },
+     "Atk": {
+      "value": 107.2352,
+      "shown": "107"
+     },
+     "Def": {
+      "value": 337.428,
+      "shown": "337"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 1,
+    "values": {
+     "LifeMax": {
+      "value": 4358.728,
+      "shown": "4358"
+     },
+     "Atk": {
+      "value": 161.168,
+      "shown": "161"
+     },
+     "Def": {
+      "value": 510.468,
+      "shown": "510"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 40,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 4945.424,
+      "shown": "4945"
+     },
+     "Atk": {
+      "value": 185.168,
+      "shown": "185"
+     },
+     "Def": {
+      "value": 578.5185,
+      "shown": "578"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 2,
+    "values": {
+     "LifeMax": {
+      "value": 5687,
+      "shown": "5687"
+     },
+     "Atk": {
+      "value": 212.1344,
+      "shown": "212"
+     },
+     "Def": {
+      "value": 665.0385,
+      "shown": "665"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 50,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 6273.696,
+      "shown": "6273"
+     },
+     "Atk": {
+      "value": 236.1344,
+      "shown": "236"
+     },
+     "Def": {
+      "value": 733.089,
+      "shown": "733"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 3,
+    "values": {
+     "LifeMax": {
+      "value": 7015.272,
+      "shown": "7015"
+     },
+     "Atk": {
+      "value": 263.1008,
+      "shown": "263"
+     },
+     "Def": {
+      "value": 819.609,
+      "shown": "819"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 60,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 7601.88,
+      "shown": "7601"
+     },
+     "Atk": {
+      "value": 287.1008,
+      "shown": "287"
+     },
+     "Def": {
+      "value": 887.67,
+      "shown": "887"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 4,
+    "values": {
+     "LifeMax": {
+      "value": 8343.456,
+      "shown": "8343"
+     },
+     "Atk": {
+      "value": 314.0672,
+      "shown": "314"
+     },
+     "Def": {
+      "value": 974.1795,
+      "shown": "974"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 70,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 8930.152,
+      "shown": "8930"
+     },
+     "Atk": {
+      "value": 330.0672,
+      "shown": "330"
+     },
+     "Def": {
+      "value": 1042.2405,
+      "shown": "1042"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 5,
+    "values": {
+     "LifeMax": {
+      "value": 9671.728,
+      "shown": "9671"
+     },
+     "Atk": {
+      "value": 357.0336,
+      "shown": "357"
+     },
+     "Def": {
+      "value": 1128.7605,
+      "shown": "1128"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 80,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 10258.424,
+      "shown": "10258"
+     },
+     "Atk": {
+      "value": 373.0336,
+      "shown": "373"
+     },
+     "Def": {
+      "value": 1196.811,
+      "shown": "1196"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   },
+   {
+    "level": 90,
+    "rank": 6,
+    "values": {
+     "LifeMax": {
+      "value": 11000,
+      "shown": "11000"
+     },
+     "Atk": {
+      "value": 400,
+      "shown": "400"
+     },
+     "Def": {
+      "value": 1283.331,
+      "shown": "1283"
+     },
+     "Crit": {
+      "value": 5
+     },
+     "CritDamage": {
+      "value": 150
+     },
+     "EnergyEfficiency": {
+      "value": 100
+     }
+    }
+   }
+  ]
+ },
+ "ascension": [
+  {
+   "rank": 1,
+   "atLevel": 20,
+   "maxLevel": 40,
+   "materials": [
+    {
+     "id": 41100011,
+     "names": {
+      "en": "LF Whisperin Core",
+      "zh-tw": "低頻囈語聲核",
+      "zh-cn": "低频呓语声核",
+      "ja": "低音・唸り音核",
+      "ko": "저주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 5000
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "atLevel": 40,
+   "maxLevel": 50,
+   "materials": [
+    {
+     "id": 41400084,
+     "names": {
+      "en": "Group Abomination Tacet Core",
+      "zh-tw": "群孽異核",
+      "zh-cn": "群孽异核",
+      "ja": "機械コア",
+      "ko": "악의 이종 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 42300080,
+     "names": {
+      "en": "Coriolus",
+      "zh-tw": "雲芝",
+      "zh-cn": "云芝",
+      "ja": "雲芝（カワラタケ）",
+      "ko": "구름버섯"
+     },
+     "count": 4
+    },
+    {
+     "id": 41100012,
+     "names": {
+      "en": "MF Whisperin Core",
+      "zh-tw": "中頻囈語聲核",
+      "zh-cn": "中频呓语声核",
+      "ja": "中音・唸り音核",
+      "ko": "중주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "atLevel": 50,
+   "maxLevel": 60,
+   "materials": [
+    {
+     "id": 41400084,
+     "names": {
+      "en": "Group Abomination Tacet Core",
+      "zh-tw": "群孽異核",
+      "zh-cn": "群孽异核",
+      "ja": "機械コア",
+      "ko": "악의 이종 성핵"
+     },
+     "count": 6
+    },
+    {
+     "id": 42300080,
+     "names": {
+      "en": "Coriolus",
+      "zh-tw": "雲芝",
+      "zh-cn": "云芝",
+      "ja": "雲芝（カワラタケ）",
+      "ko": "구름버섯"
+     },
+     "count": 8
+    },
+    {
+     "id": 41100012,
+     "names": {
+      "en": "MF Whisperin Core",
+      "zh-tw": "中頻囈語聲核",
+      "zh-cn": "中频呓语声核",
+      "ja": "中音・唸り音核",
+      "ko": "중주파수 의음 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "atLevel": 60,
+   "maxLevel": 70,
+   "materials": [
+    {
+     "id": 41400084,
+     "names": {
+      "en": "Group Abomination Tacet Core",
+      "zh-tw": "群孽異核",
+      "zh-cn": "群孽异核",
+      "ja": "機械コア",
+      "ko": "악의 이종 성핵"
+     },
+     "count": 9
+    },
+    {
+     "id": 42300080,
+     "names": {
+      "en": "Coriolus",
+      "zh-tw": "雲芝",
+      "zh-cn": "云芝",
+      "ja": "雲芝（カワラタケ）",
+      "ko": "구름버섯"
+     },
+     "count": 12
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 20000
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "atLevel": 70,
+   "maxLevel": 80,
+   "materials": [
+    {
+     "id": 41400084,
+     "names": {
+      "en": "Group Abomination Tacet Core",
+      "zh-tw": "群孽異核",
+      "zh-cn": "群孽异核",
+      "ja": "機械コア",
+      "ko": "악의 이종 성핵"
+     },
+     "count": 12
+    },
+    {
+     "id": 42300080,
+     "names": {
+      "en": "Coriolus",
+      "zh-tw": "雲芝",
+      "zh-cn": "云芝",
+      "ja": "雲芝（カワラタケ）",
+      "ko": "구름버섯"
+     },
+     "count": 16
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 8
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 40000
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "atLevel": 80,
+   "maxLevel": 90,
+   "materials": [
+    {
+     "id": 41400084,
+     "names": {
+      "en": "Group Abomination Tacet Core",
+      "zh-tw": "群孽異核",
+      "zh-cn": "群孽异核",
+      "ja": "機械コア",
+      "ko": "악의 이종 성핵"
+     },
+     "count": 16
+    },
+    {
+     "id": 42300080,
+     "names": {
+      "en": "Coriolus",
+      "zh-tw": "雲芝",
+      "zh-cn": "云芝",
+      "ja": "雲芝（カワラタケ）",
+      "ko": "구름버섯"
+     },
+     "count": 20
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 4
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 80000
+    }
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": 1001501,
+   "type": 1,
+   "typeNames": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   },
+   "name": {
+    "en": "Zapstring's Dance",
+    "zh-tw": "懸絲華刃舞",
+    "zh-cn": "悬丝华刃舞",
+    "ja": "懸糸華刃舞",
+    "ko": "현사의 칼춤"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Basic Attack\nYinlin controls the puppet \"Zapstring\" to perform up to 4 attacks, dealing Electro DMG.\n\nHeavy Attack\nYinlin consumes STA to control \"Zapstring\", dealing Electro DMG.\n\nMid-air Attack\nYinlin consumes STA to control \"Zapstring\" to perform a Mid-air Plunging Attack, dealing Electro DMG.\n\nDodge Counter\nUse Basic Attack after a successful Dodge to attack the target, dealing Electro DMG.",
+    "zh-tw": "普攻\n控制人偶「懸絲」，進行最多4段的連續攻擊，造成導電傷害。\n\n重擊\n消耗耐力操縱人偶「懸絲」攻擊目標，造成導電傷害。\n\n空中攻擊\n消耗耐力，操控人偶「懸絲」進行空中下落攻擊，造成導電傷害。\n\n閃避反擊\n成功閃避後一定時間內短按普攻，將會攻擊目標，造成導電傷害。",
+    "zh-cn": "普攻\n控制人偶“悬丝”，进行最多4段的连续攻击，造成导电伤害。\n\n重击\n消耗耐力操纵人偶“悬丝”攻击目标，造成导电伤害。\n\n空中攻击\n消耗耐力，操控人偶“悬丝”进行空中下落攻击，造成导电伤害。\n\n闪避反击\n成功闪避后一定时间内短按普攻，将会攻击目标，造成导电伤害。",
+    "ja": "通常攻撃\n人形「ケンシ」を操り、最大4段攻撃をさせ、電導ダメージを与える。\n\n重撃\nスタミナを消費し、人形「ケンシ」を操って攻撃させ、電導ダメージを与える。\n\n空中攻撃\nスタミナを消費し、人形「ケンシ」で空中から落下攻撃を行い、電導ダメージを与える。\n\n回避反撃\n回避に成功直後に通常攻撃を使うと、敵を攻撃し、電導ダメージを与える。",
+    "ko": "일반 공격\n 「현사」를 조종하여 최대 4단 공격을 가하여 전도 피해를 가한다.\n\n강공격\n스태미나를 소모하여 「현사」를 조종하며 공격을 가하여 전도 피해를 가한다.\n\n공중 공격\n스태미나를 소모하여 「현사」를 조종하고 공중 낙하 공격을 하여 전도 피해를 가한다.\n\n회피 반격\n회피 성공 후 일정 시간 내 일반 공격을 짧게 누르면 목표를 공격하여 전도 피해를 가한다"
+   },
+   "summary": {
+    "en": "Basic Attack\nDeal Electro DMG.\n\nHeavy Attack\nConsume STA to deal Electro DMG.\n\nMid-air Attack\nConsume STA to deal Electro DMG.\n\nDodge Counter\nDeal Electro DMG.",
+    "zh-tw": "普攻\n造成導電傷害。\n\n重擊\n消耗耐力，造成導電傷害。\n\n空中攻擊\n消耗耐力，造成導電傷害。\n\n閃避反擊\n造成導電傷害。",
+    "zh-cn": "普攻\n造成导电伤害。\n\n重击\n消耗耐力，造成导电伤害。\n\n空中攻击\n消耗耐力，造成导电伤害。\n\n闪避反击\n造成导电伤害。",
+    "ja": "通常攻撃\n電導ダメージを与える。\n\n重撃\nスタミナを消費して電導ダメージを与える。\n\n空中攻撃\nスタミナを消費して電導ダメージを与える。\n\n回避反撃\n電導ダメージを与える。",
+    "ko": "일반 공격\n전도 피해를 입힌다.\n\n강공격\n스태미나를 소모하여 전도 피해를 입힌다.\n\n공중 공격\n스태미나를 소모하여 전도 피해를 입힌다.\n\n회피 반격\n전도 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 1,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Stage 1 DMG",
+      "zh-tw": "第一段傷害",
+      "zh-cn": "第一段伤害",
+      "ja": "1段目ダメージ",
+      "ko": "1단 피해"
+     },
+     "values": [
+      "14.49%",
+      "15.68%",
+      "16.87%",
+      "18.53%",
+      "19.72%",
+      "21.09%",
+      "22.99%",
+      "24.89%",
+      "26.79%",
+      "28.81%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 2 DMG",
+      "zh-tw": "第二段傷害",
+      "zh-cn": "第二段伤害",
+      "ja": "2段目ダメージ",
+      "ko": "2단 피해"
+     },
+     "values": [
+      "17.01%*2",
+      "18.41%*2",
+      "19.8%*2",
+      "21.76%*2",
+      "23.15%*2",
+      "24.76%*2",
+      "26.99%*2",
+      "29.22%*2",
+      "31.45%*2",
+      "33.82%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 3 DMG",
+      "zh-tw": "第三段傷害",
+      "zh-cn": "第三段伤害",
+      "ja": "3段目ダメージ",
+      "ko": "3단 피해"
+     },
+     "values": [
+      "7.04%*7",
+      "7.62%*7",
+      "8.19%*7",
+      "9%*7",
+      "9.58%*7",
+      "10.24%*7",
+      "11.16%*7",
+      "12.09%*7",
+      "13.01%*7",
+      "13.99%*7"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stage 4 DMG",
+      "zh-tw": "第四段傷害",
+      "zh-cn": "第四段伤害",
+      "ja": "4段目ダメージ",
+      "ko": "4단 피해"
+     },
+     "values": [
+      "37.8%",
+      "40.9%",
+      "44%",
+      "48.34%",
+      "51.44%",
+      "55.01%",
+      "59.97%",
+      "64.93%",
+      "69.89%",
+      "75.16%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack DMG",
+      "zh-tw": "重擊傷害",
+      "zh-cn": "重击伤害",
+      "ja": "重撃ダメージ",
+      "ko": "강공격 피해"
+     },
+     "values": [
+      "15%*2",
+      "16.23%*2",
+      "17.46%*2",
+      "19.19%*2",
+      "20.42%*2",
+      "21.83%*2",
+      "23.8%*2",
+      "25.77%*2",
+      "27.74%*2",
+      "29.83%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack DMG",
+      "zh-tw": "空中攻擊傷害",
+      "zh-cn": "空中攻击伤害",
+      "ja": "空中攻撃ダメージ",
+      "ko": "공중 공격 피해"
+     },
+     "values": [
+      "62%",
+      "67.09%",
+      "72.17%",
+      "79.29%",
+      "84.37%",
+      "90.22%",
+      "98.36%",
+      "106.49%",
+      "114.62%",
+      "123.27%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Dodge Counter DMG",
+      "zh-tw": "閃避反擊傷害",
+      "zh-cn": "闪避反击伤害",
+      "ja": "回避反撃ダメージ",
+      "ko": "회피 반격 피해"
+     },
+     "values": [
+      "12.18%*7",
+      "13.18%*7",
+      "14.18%*7",
+      "15.58%*7",
+      "16.58%*7",
+      "17.72%*7",
+      "19.32%*7",
+      "20.92%*7",
+      "22.52%*7",
+      "24.22%*7"
+     ]
+    },
+    {
+     "label": {
+      "en": "Heavy Attack STA Consumption",
+      "zh-tw": "重擊消耗耐力",
+      "zh-cn": "重击消耗耐力",
+      "ja": "重撃スタミナ消費",
+      "ko": "강공격 스태미나 소모"
+     },
+     "values": [
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25",
+      "25"
+     ]
+    },
+    {
+     "label": {
+      "en": "Mid-air Attack STA Cost",
+      "zh-tw": "空中攻擊消耗耐力",
+      "zh-cn": "空中攻击消耗耐力",
+      "ja": "空中攻撃スタミナ消費",
+      "ko": "공중 공격 스태미나 소모"
+     },
+     "values": [
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30",
+      "30"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001502,
+   "type": 2,
+   "typeNames": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "name": {
+    "en": "Magnetic Roar",
+    "zh-tw": "磁殛咆哮",
+    "zh-cn": "磁殛咆哮",
+    "ja": "磁極咆哮",
+    "ko": "자기장의 포효"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Magnetic Roar\nThe puppet \"Zapstring\" deals Electro DMG to the target, and puts Yinlin in Resonance Skill Execution Mode.\n\nExecution Mode\nBasic Attack and Dodge Counter will trigger 1 Electromagnetic Blast when hitting a target.\nEach stage of Basic Attack or Dodge Counter can only trigger 1 Electromagnetic Blast, up to 4 times.\n\nElectromagnetic Blast\nAttack all targets marked with Forte Circuit Sinner's Mark, dealing Electro DMG.\n\nLightning Execution\nUse Resonance Skill after casting Resonance Skill Magnetic Roar to cast Lightning Execution to attack the target, dealing Electro DMG.\nIf Resonance Skill Lightning Execution is not activated in a while or this Character is switched, this Skill will be put on Cooldown.",
+    "zh-tw": "磁殛咆哮\n人偶「懸絲」對目標造成導電傷害，並使吟霖進入共鳴技能磁殛狀態。\n\n磁殛狀態\n·普攻和閃避反擊命中目標時，觸發1次磁殛爆發；\n·每段普攻和閃避反擊僅可觸發1次磁殛爆發，最多可觸發4次。\n\n磁殛爆發\n攻擊所有攜帶共鳴回路縛罪標記的目標，造成導電傷害。\n\n召雷磁爆\n施放共鳴技能磁殛咆哮後一定時間內，短按共鳴技能，將會施放召雷磁爆攻擊目標，造成導電傷害。\n若一定時間內沒有施放共鳴技能召雷磁爆或者切換至其他角色，則技能進入冷卻狀態。",
+    "zh-cn": "磁殛咆哮\n人偶“悬丝”对目标造成导电伤害，并使吟霖进入共鸣技能磁殛状态。\n\n磁殛状态\n·普攻和闪避反击命中目标时，触发1次磁殛爆发；\n·每段普攻和闪避反击仅可触发1次磁殛爆发，最多可触发4次。\n\n磁殛爆发\n攻击所有携带共鸣回路缚罪标记的目标，造成导电伤害。\n\n召雷磁爆\n施放共鸣技能磁殛咆哮后一定时间内，短按共鸣技能，将会施放召雷磁爆攻击目标，造成导电伤害。\n若一定时间内没有施放共鸣技能召雷磁爆或者切换至其他角色，则技能进入冷却状态。",
+    "ja": "磁極咆哮\n人形を操り敵に電導ダメージを与えながら、吟霖は共鳴スキル磁極状態になる。\n\n磁極状態\n·通常攻撃または回避反撃が命中すると、磁極爆発が1回発動される。\n·通常攻撃または回避反撃は1段につき、最大1回磁極爆発を発動可能。磁極爆発は合計で最大4回まで発動可能。\n\n磁極爆発\n共鳴回路罪のマークが付与された全ての敵に電導ダメージを与える。\n\n召雷磁爆\n共鳴スキル磁極咆哮発動直後、共鳴スキルボタンを押すと、召雷磁爆を発動して敵を攻撃し、電導ダメージを与える。\n一定時間内に共鳴スキル召雷磁爆を発動しなかった、もしくは他のキャラクターに切り替えた場合、スキルはクールタイムに入る。",
+    "ko": "자기장의 포효\n「현사」가 주변 목표에게 전도 피해를 입히며, 음림은 공명 스킬 「죽음의 자석」 상태에 진입한다.\n\n「죽음의 자석」 상태\n· 일반 공격과 회피 반격이 목표에 명중 시, 1회의 자기장의 폭발이 발생된다.\n· 단계마다 일반 공격과 회피 반격은 1회의 자기장의 폭발이 발생되고, 최대 4회 발생한다.\n\n자기장의 폭발\n공명 회로 죄악의 표식을 보유한 목표를 공격하고 전도 피해를 입힌다.\n\n천둥의 폭발\n공명 스킬 자기장의 포효 발동 후, 일정 시간 내에 공명 스킬을 짧게 누르면 천둥의 폭발이 발동되며 목표를 공격하여 전도 피해를 입힌다.\n일정 시간 내에 공명 스킬 천둥의 폭발을 발동하지 않거나 다른 캐릭터로 교체하면 쿨타임 상태에 진입한다"
+   },
+   "summary": {
+    "en": "Magnetic Roar\nDeal Electro DMG to the target, and put Yinlin in Execution Mode.\n\nExecution Mode\nBasic Attack and Dodge Counter will trigger Electromagnetic Blast when hitting a target.\nElectromagnetic Blast can be triggered up to 4 times.\n\nElectromagnetic Blast\nDeal Electro DMG to all targets marked with Sinner's Mark.\n\nLightning Execution\nUse Resonance Skill after casting Resonance Skill Magnetic Roar to cast Lightning Execution, dealing Electro DMG.",
+    "zh-tw": "磁殛咆哮\n造成導電傷害，並使吟霖進入磁殛狀態。\n\n磁殛狀態\n·普攻和閃避反擊命中目標時，觸發磁殛爆發；\n·磁殛爆發可觸發4次。\n\n磁殛爆發\n對所有攜帶縛罪標記的目標，造成導電傷害。\n\n召雷磁爆\n施放共鳴技能磁殛咆哮後一定時間內，短按共鳴技能，將會施放召雷磁爆攻擊目標，造成導電傷害。",
+    "zh-cn": "磁殛咆哮\n造成导电伤害，并使吟霖进入磁殛状态。\n\n磁殛状态\n·普攻和闪避反击命中目标时，触发磁殛爆发；\n·磁殛爆发可触发4次。\n\n磁殛爆发\n对所有携带缚罪标记的目标，造成导电伤害。\n\n召雷磁爆\n施放共鸣技能磁殛咆哮后一定时间内，短按共鸣技能，将会施放召雷磁爆攻击目标，造成导电伤害。",
+    "ja": "磁極咆哮\n電導ダメージを与える他、磁極状態になる。\n\n磁極状態\n·通常攻撃または回避反撃が命中すると、磁極爆発が発動。\n·最大4回まで発動可能。\n\n磁極爆発\n共鳴回路罪のマークが付与された全ての敵に電導ダメージを与える。\n\n召雷磁爆\n共鳴スキル磁極咆哮発動直後、共鳴スキルボタンを押すと、召雷磁爆を発動して敵を攻撃し、電導ダメージを与える。",
+    "ko": "자기장의 포효\n전도 피해를 입히며, 음림은 공명 스킬 「죽음의 자석」 상태에 진입한다.\n\n죽음의 자석 상태\n· 일반 공격과 회피 반격으로 목표 명중 시 자기장의 폭발을 발생시킨다\n· 자기장의 폭발은 최대 4회 발생할 수 있다.\n\n자기장의 폭발\n죄악의 표식을 보유한 목표에게 전도 피해를 입힌다.\n\n천둥의 폭발\n공명 스킬 자기장의 포효 발동 후, 일정 시간 내에 공명 스킬을 짧게 누르면 천둥의 폭발이 발동되며 목표를 공격하여 전도 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 2,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Magnetic Roar Damage",
+      "zh-tw": "磁殛咆哮傷害",
+      "zh-cn": "磁殛咆哮伤害",
+      "ja": "磁極咆哮ダメージ",
+      "ko": "자기장의 포효 피해"
+     },
+     "values": [
+      "30%*3",
+      "32.46%*3",
+      "34.92%*3",
+      "38.37%*3",
+      "40.83%*3",
+      "43.66%*3",
+      "47.59%*3",
+      "51.53%*3",
+      "55.47%*3",
+      "59.65%*3"
+     ]
+    },
+    {
+     "label": {
+      "en": "Lightning Execution Damage",
+      "zh-tw": "召雷磁爆傷害",
+      "zh-cn": "召雷磁爆伤害",
+      "ja": "召雷磁爆ダメージ",
+      "ko": "천둥의 폭발 피해"
+     },
+     "values": [
+      "45%*4",
+      "48.69%*4",
+      "52.38%*4",
+      "57.55%*4",
+      "61.24%*4",
+      "65.48%*4",
+      "71.39%*4",
+      "77.29%*4",
+      "83.2%*4",
+      "89.47%*4"
+     ]
+    },
+    {
+     "label": {
+      "en": "Electromagnetic Blast Damage",
+      "zh-tw": "磁殛爆發傷害",
+      "zh-cn": "磁殛爆发伤害",
+      "ja": "磁極爆発ダメージ",
+      "ko": "자기장의 폭발 피해"
+     },
+     "values": [
+      "10%",
+      "10.82%",
+      "11.64%",
+      "12.79%",
+      "13.61%",
+      "14.56%",
+      "15.87%",
+      "17.18%",
+      "18.49%",
+      "19.89%"
+     ]
+    },
+    {
+     "label": {
+      "en": "Execution Mode Duration",
+      "zh-tw": "磁殛狀態持續時間",
+      "zh-cn": "磁殛状态持续时间",
+      "ja": "磁極状態持続時間",
+      "ko": "「죽음의 자석」 상태 지속 시간"
+     },
+     "values": [
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      },
+      {
+       "en": "10s",
+       "zh-tw": "10秒",
+       "zh-cn": "10秒",
+       "ja": "10秒",
+       "ko": "10초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      },
+      {
+       "en": "12s",
+       "zh-tw": "12秒",
+       "zh-cn": "12秒",
+       "ja": "12秒",
+       "ko": "12초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Magnetic Roar Concerto Regen",
+      "zh-tw": "磁殛咆哮回復協奏能量",
+      "zh-cn": "磁殛咆哮回复协奏能量",
+      "ja": "磁極咆哮協奏エネルギー獲得",
+      "ko": "자기장의 포효로 회복하는 협주 에너지"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    },
+    {
+     "label": {
+      "en": "Lightning Execution Concerto Regen",
+      "zh-tw": "召雷磁爆回復協奏能量",
+      "zh-cn": "召雷磁爆回复协奏能量",
+      "ja": "召雷磁爆協奏エネルギー獲得",
+      "ko": "천둥의 폭발로 회복하는 협주 에너지"
+     },
+     "values": [
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15",
+      "15"
+     ]
+    },
+    {
+     "label": {
+      "en": "Electromagnetic Blast Concerto Regen",
+      "zh-tw": "磁殛爆發回復協奏能量",
+      "zh-cn": "磁殛爆发回复协奏能量",
+      "ja": "磁極爆発協奏エネルギー獲得",
+      "ko": "자기장의 폭발로 회복하는 협주 에너지"
+     },
+     "values": [
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5",
+      "5"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001503,
+   "type": 3,
+   "typeNames": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "name": {
+    "en": "Thundering Wrath",
+    "zh-tw": "破天雷滅擊",
+    "zh-cn": "破天雷灭击",
+    "ja": "破天雷滅撃",
+    "ko": "파천의 뇌격"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Command \"Zapstring\" to call for thunder to fall upon a large range, dealing Electro DMG.",
+    "zh-tw": "指揮「懸絲」引下天雷，轟擊敵人，造成大範圍導電傷害。",
+    "zh-cn": "指挥“悬丝”引下天雷，轰击敌人，造成大范围导电伤害。",
+    "ja": "人形に雷を振り落とさせ、広範囲に電導ダメージを与える。",
+    "ko": "「현사」를 지휘해 천둥을 치고 적을 공격하여  광범위한 전도 피해를 가한다"
+   },
+   "summary": {
+    "en": "Deal Electro DMG.",
+    "zh-tw": "造成導電傷害。",
+    "zh-cn": "造成导电伤害。",
+    "ja": "電導ダメージを与える。",
+    "ko": "전도 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 3,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "58.63%*7",
+      "63.44%*7",
+      "68.25%*7",
+      "74.98%*7",
+      "79.79%*7",
+      "85.32%*7",
+      "93.01%*7",
+      "100.7%*7",
+      "108.39%*7",
+      "116.56%*7"
+     ]
+    },
+    {
+     "label": {
+      "en": "Cooldown",
+      "zh-tw": "冷卻時間",
+      "zh-cn": "冷却时间",
+      "ja": "クールタイム",
+      "ko": "쿨타임"
+     },
+     "values": [
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      },
+      {
+       "en": "16s",
+       "zh-tw": "16秒",
+       "zh-cn": "16秒",
+       "ja": "16秒",
+       "ko": "16초"
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Resonance Cost",
+      "zh-tw": "消耗共鳴能量",
+      "zh-cn": "消耗共鸣能量",
+      "ja": "共鳴エネルギー消費",
+      "ko": "공명 에너지 소모"
+     },
+     "values": [
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125",
+      "125"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20",
+      "20"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001504,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Pain Immersion",
+    "zh-tw": "浸漬痛楚",
+    "zh-cn": "浸渍痛楚",
+    "ja": "痛みに浸す",
+    "ko": "과도한 통증"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "After using Resonance Skill Magnetic Roar, Yinlin's Crit. Rate is increased by 15% for 5s.",
+    "zh-tw": "使用共鳴技能磁殛咆哮後，暴擊提升15%，持續5秒。",
+    "zh-cn": "使用共鸣技能磁殛咆哮后，暴击提升15%，持续5秒。",
+    "ja": "共鳴スキル磁極咆哮発動後、クリティカル率が15%アップ、5秒間持続。",
+    "ko": "공명 스킬 자기장의 포효 사용 후, 크리티컬이 15% 증가하며, 5초간 지속된다"
+   },
+   "treeNode": {
+    "index": 4,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 10000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001505,
+   "type": 4,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Deadly Focus",
+    "zh-tw": "目標專注",
+    "zh-cn": "目标专注",
+    "ja": "一意専心",
+    "ko": "명확한 목표"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "The damage of Resonance Skill Lightning Execution is increased by 10% when hitting targets marked with Sinner's Mark, and Yinlin's ATK is increased by 10% for 4s when this is triggered.",
+    "zh-tw": "共鳴技能召雷磁爆命中帶有縛罪標記的目標傷害提升10%，並且觸發該效果時攻擊提升10%，持續4秒。",
+    "zh-cn": "共鸣技能召雷磁爆命中带有缚罪标记的目标伤害提升10%，并且触发该效果时攻击提升10%，持续4秒。",
+    "ja": "共鳴スキル召雷磁爆が罪のマークの付いた敵に対するダメージが10%アップ、この効果が発動すると、攻撃力も同時に10%アップ、4秒間持続。",
+    "ko": "공명 스킬 천둥의 폭발이 죄악의 표식을 지닌 목표를 명중 시 피해가 10% 증가되며, 이 효과가 발생될 시 공격력이 10% 증가되고 4초간 지속된다"
+   },
+   "summary": {
+    "en": "Damage from Resonance Skill Lightning Execution is increased by 10% when hitting targets marked with Sinner's Mark, and Yinlin's ATK is increased by 10% for 4s when this effect is triggered.",
+    "zh-tw": "共鳴技能召雷磁爆命中帶有縛罪標記的目標傷害提升10%，並且觸發該效果時攻擊提升10%，持續4秒。",
+    "zh-cn": "共鸣技能召雷磁爆命中带有缚罪标记的目标伤害提升10%，并且触发该效果时攻击提升10%，持续4秒。",
+    "ja": "共鳴スキル召雷磁爆が罪のマークの付いた敵に対するダメージが10%アップ、この効果が発動すると、攻撃力も10%アップ、4秒間持続。",
+    "ko": "공명 스킬 천둥의 폭발이 죄악의 표식을 지닌 목표를 명중 시 피해가 10% 증가하며, 이 효과가 발동될 시 공격력이 10% 증가하고 4초간 지속된다"
+   },
+   "treeNode": {
+    "index": 5,
+    "nodeType": 3
+   },
+   "upgrade": [
+    {
+     "level": 1,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 20000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001506,
+   "type": 5,
+   "typeNames": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   },
+   "name": {
+    "en": "Raging Storm",
+    "zh-tw": "狂雷颶風",
+    "zh-cn": "狂雷飓风",
+    "ja": "狂雷狂風",
+    "ko": "광풍의 뇌정"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Command puppet \"Zapstring\" to attack, dealing Electro DMG in a large range.",
+    "zh-tw": "利用人偶「懸絲」進行攻擊，造成大範圍的導電傷害。",
+    "zh-cn": "利用人偶“悬丝”进行攻击，造成大范围的导电伤害。",
+    "ja": "人形「ケンシ」を操り攻撃を行い、広範囲に電導ダメージを与える。",
+    "ko": "인형 「현사」를 이용해 공격하며, 광범위한 전도 피해를 가한다"
+   },
+   "summary": {
+    "en": "Deal Electro DMG.",
+    "zh-tw": "造成導電傷害。",
+    "zh-cn": "造成导电伤害。",
+    "ja": "電導ダメージを与える。",
+    "ko": "전도 피해를 입힌다"
+   },
+   "treeNode": {
+    "index": 6,
+    "nodeType": 2
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Skill DMG",
+      "zh-tw": "技能傷害",
+      "zh-cn": "技能伤害",
+      "ja": "スキルダメージ",
+      "ko": "스킬 피해"
+     },
+     "values": [
+      "7.2%*10",
+      "7.8%*10",
+      "8.39%*10",
+      "9.21%*10",
+      "9.8%*10",
+      "10.48%*10",
+      "11.43%*10",
+      "12.37%*10",
+      "13.32%*10",
+      "14.32%*10"
+     ]
+    },
+    {
+     "label": {
+      "en": "Concerto Regen",
+      "zh-tw": "回復協奏能量",
+      "zh-cn": "回复协奏能量",
+      "ja": "協奏エネルギー獲得",
+      "ko": "협주 에너지 회복"
+     },
+     "values": [
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10",
+      "10"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001507,
+   "type": 6,
+   "typeNames": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   },
+   "name": {
+    "en": "Chameleon Cipher",
+    "zh-tw": "千面魅影",
+    "zh-cn": "千面魅影",
+    "ja": "千の顔を持つ",
+    "ko": "천면 매혹"
+   },
+   "maxLevel": 10,
+   "text": {
+    "en": "Chameleon Cipher\nWhen Yinlin's Judgment Points are full, her Heavy Attack is replaced with Chameleon Cipher, which consumes all Judgment Points to attack the target, dealing Electro DMG. When it hits a target marked with Sinner's Mark, the Sinner's Mark is replaced with Punishment Mark, lasting for 18s. Chameleon Cipher deals Heavy Attack DMG.\n\nSinner's Mark\nBasic Attack Zapstring's Dance, Resonance Liberation Thundering Wrath, and Intro Skill Roaring Storm apply Sinner's Mark to the target on hit.\nSinner's Mark is removed when Yinlin is switched out.\n\nPunishment Mark\nWhen a target marked with Punishment Mark takes damage, Judgement Strike will fall, triggering Coordinated Attacks to all targets marked with Punishment Mark, dealing Electro DMG. This can be triggered up to 1 time per second. Judgement Strike deals Resonance Skill DMG.\n\nJudgment Points\nYinlin can hold up to 100 Judgement Points. Yinlin gains Judgement Points through the following ways:\nUpon casting Intro Skill Raging Storm\nWhen Basic Attack Zapstring's Dance hits a target\nUpon casting Resonance Skill Magnetic Roar;\nWhen Resonance Skill Electromagnetic Blast hits a target;\nUpon casting Resonance Skill Lightning Execution.",
+    "zh-tw": "千面魅影\n當吟霖【審判值】滿時，重擊將替換為千面魅影，消耗所有【審判值】攻擊目標，造成導電傷害，命中攜帶縛罪標記的目標時，縛罪標記被替換為懲罰印記，持續18秒。千面魅影造成的傷害為重擊傷害。\n\n縛罪標記\n常態攻擊懸絲華刃舞、共鳴解放破天雷滅擊或變奏技能狂雷颶風命中目標時，附加縛罪標記。\n吟霖離場時縛罪標記消失。\n\n懲罰印記\n攜帶懲罰印記的目標受到傷害時會降下審判之雷，對所有攜帶懲罰印記的目標造成導電傷害，每秒最多可觸發1次。審判之雷造成的傷害為共鳴技能傷害。\n\n審判值\n【審判值】上限100點。\n施放變奏技能狂雷颶風時，回復【審判值】。\n常態攻擊懸絲華刃舞命中目標時，回復【審判值】。\n施放共鳴技能磁殛咆哮時，回復【審判值】。\n共鳴技能磁殛爆發命中目標時，回復【審判值】。\n施放共鳴技能召雷磁爆時，回復【審判值】。",
+    "zh-cn": "千面魅影\n当吟霖【审判值】满时，重击将替换为千面魅影，消耗所有【审判值】攻击目标，造成导电伤害，命中携带缚罪标记的目标时，缚罪标记被替换为惩罚印记，持续18秒。千面魅影造成的伤害为重击伤害。\n\n缚罪标记\n常态攻击悬丝华刃舞、共鸣解放破天雷灭击或变奏技能狂雷飓风命中目标时，附加缚罪标记。\n吟霖离场时缚罪标记消失。\n\n惩罚印记\n携带惩罚印记的目标受到伤害时会降下审判之雷，对所有携带惩罚印记的目标造成导电伤害，每秒最多可触发1次。审判之雷造成的伤害为共鸣技能伤害。\n\n审判值\n【审判值】上限100点。\n施放变奏技能狂雷飓风时，回复【审判值】。\n常态攻击悬丝华刃舞命中目标时，回复【审判值】。\n施放共鸣技能磁殛咆哮时，回复【审判值】。\n共鸣技能磁殛爆发命中目标时，回复【审判值】。\n施放共鸣技能召雷磁爆时，回复【审判值】。",
+    "ja": "千の顔を持つ\n【裁判値】が上限に達した場合、重撃が千の顔を持つに代わり、すべての【裁判値】を消費して電導ダメージを与える。罪のマークが付与された敵に命中すると、罪のマークが罰のマークに代わり、18秒間持続。千の顔を持つのダメージは重撃ダメージと見なされる。\n\n罪のマーク\n基本攻撃懸糸華刃舞、共鳴解放破天雷滅撃または変奏スキル狂雷狂風が命中すると敵に罪のマークを付与する。\n吟霖が退場する際に罪のマークが消える。\n\n罰のマーク\n罰のマークが付与された敵がダメージを受けると、裁判の雷が落下し、すべて罰のマークが付与された敵に電導ダメージを与える、1秒に最大1回発動可能。裁判の雷のダメージは共鳴スキルダメージと見なされる。\n\n裁判値の獲得方法\n【裁判値】は最大100Pt。\n変奏スキル狂雷狂風を発動すると、【裁判値】を獲得。\n基本攻撃懸糸華刃舞で敵に命中すると、【裁判値】を獲得。\n共鳴スキル磁極咆哮を発動すると、【裁判値】を獲得。\n共鳴スキル磁極爆発で敵に命中すると、【裁判値】を獲得。\n共鳴スキル召雷磁爆を発動すると、【裁判値】を獲得。",
+    "ko": "천면 매혹\n음림의 「심판 게이지」가 가득찰 시, 강공격은 천면 매혹으로 대체되며, 모든 「심판 게이지」를 소모하여 목표를 공격하고 전도 피해를 가한다. 죄악의 표식을 가진 목표를 명중 시, 죄악의 표식은 징벌의 인장으로 대체되며 18초간 지속된다. 천면 매혹이 입히는 피해는 강공격 피해로 적용된다.\n\n죄악의 표식\n기본 공격 현사의 칼춤, 공명 해방 파천의 뇌격, 변주 스킬 광풍의 뇌정이 목표를 명중 시, 죄악의 표식이 추가되고 음림이 퇴장하면 죄악의 표식이 사라진다.\n\n징벌의 인장\n징벌의 인장을 가진 목표가 피해를 받을 시 심판의 뇌전이 내리며, 징벌의 인장을 가진 모든 목표에게 전도 피해를 입히고, 초당 최대 1회 발생한다. 심판의 뇌전이 입히는 피해는 공명 스킬 피해로 적용된다.\n\n「심판 게이지」\n「심판 게이지」 최대 누적 가능: 100pt\n변주 스킬 광풍의 뇌정 발동 시, 「심판 게이지」가 회복된다.\n기본 공격 현사의 칼춤이 목표에 명중 시, 「심판 게이지」가 회복된다.\n공명 스킬 자기장의 포효 발동 시, 「심판 게이지」가 회복된다.\n공명 스킬 자기장의 폭발이 목표에 명중 시, 「심판 게이지」가 회복된다.\n공명 스킬 천둥의 폭발 발동 시, 「심판 게이지」가 회복된다"
+   },
+   "summary": {
+    "en": "Chameleon Cipher\nWhen Yinlin's Judgment Points are full, her Heavy Attack becomes Chameleon Cipher, which consumes all Judgment Points to attack the targets, dealing Electro DMG. It replaces the Sinner's Mark on the targets with Punishment Mark.\n\nSinner's Mark\nNormal Attack Zapstring's Dance, Resonance Liberation Thundering Wrath, and Intro Skill Raging Storm will apply Sinner's Mark on hit.\nSinner's Mark is removed when Yinlin leaves the field.\n\nPunishment Mark\nTargets marked with Punishment Mark will take additional Electro DMG when hit.\n\nJudgment Points\nYinlin can hold up to 100 Judgement Points.\nYinlin gains Judgement Point through Intro Skill, Normal Attack, and Resonance Skill.",
+    "zh-tw": "千面魅影\n【審判值】滿時，重擊將替換為千面魅影，消耗所有【審判值】攻擊目標，造成導電傷害，將命中目標的縛罪標記替換為懲罰印記。\n\n縛罪標記\n常態攻擊懸絲華刃舞、共鳴解放破天雷滅擊或變奏技能狂雷颶風命中目標時，附加縛罪標記。\n吟霖離場時縛罪標記消失。\n\n懲罰印記\n攜帶懲罰印記的目標受到傷害時會受到額外的導電傷害。\n\n審判值的獲取規則\n【審判值】上限100點。\n【審判值】的獲取途徑：變奏技能、常態攻擊、共鳴技能。",
+    "zh-cn": "千面魅影\n【审判值】满时，重击将替换为千面魅影，消耗所有【审判值】攻击目标，造成导电伤害，将命中目标的缚罪标记替换为惩罚印记。\n\n缚罪标记\n常态攻击悬丝华刃舞、共鸣解放破天雷灭击或变奏技能狂雷飓风命中目标时，附加缚罪标记。\n吟霖离场时缚罪标记消失。\n\n惩罚印记\n携带惩罚印记的目标受到伤害时会受到额外的导电伤害。\n\n审判值的获取规则\n【审判值】上限100点。\n【审判值】的获取途径：变奏技能、常态攻击、共鸣技能。",
+    "ja": "千の顔を持つ\n【裁判値】満タン時、重撃が千の顔を持つに代わる。発動するとすべての【裁判値】を消費して電導ダメージを与える。罪のマークが付与された敵に命中すると、罪のマークが罰のマークに代わる。\n\n罪のマーク\n基本攻撃懸糸華刃舞、共鳴解放破天雷滅撃または変奏スキル狂雷狂風が命中すると敵に罪のマークを付与する。\n吟霖が退場する際に罪のマークが消える。\n\n罰のマーク\n罰のマークが付与された敵がダメージを受けると、追加で電導ダメージを与える。\n\n裁判値の獲得について\n【裁判値】は最大100Pt。\n【裁判値】獲得方法：基本攻撃、共鳴スキル、変奏スキル。",
+    "ko": "천면 매혹\n「심판 게이지」가 가득찰 시, 강공격은 천면 매혹으로 대체되며, 모든 「심판 게이지」를 소모하여 목표를 공격하고 전도 피해를 입히며, 적 명중 시 적이 가진 죄악의 표식은 징벌의 인장으로 대체된다.\n\n죄악의 표식\n기본 공격 현사의 칼춤, 공명 해방 파천의 뇌격, 변주 스킬 광풍의 뇌정으로 목표 명중 시, 죄악의 표식이 추가된다.\n음림이 퇴장하면 죄악의 표식이 사라진다.\n\n징벌의 인장\n징벌의 인장을 가진 목표가 피해를 받을 시 추가로 전도 피해를 받게 된다.\n\n「심판 게이지」 획득 규칙\n「심판 게이지」 최대 누적 가능: 100pt\n「심판 게이지」 획득 방법: 변주 스킬, 기본 공격, 공명 스킬"
+   },
+   "treeNode": {
+    "index": 7,
+    "nodeType": 1
+   },
+   "levels": [
+    {
+     "label": {
+      "en": "Chameleon Cipher Damage",
+      "zh-tw": "千面魅影傷害",
+      "zh-cn": "千面魅影伤害",
+      "ja": "千の顔を持つダメージ",
+      "ko": "천면 매혹 피해"
+     },
+     "values": [
+      "90%*2",
+      "97.38%*2",
+      "104.76%*2",
+      "115.1%*2",
+      "122.48%*2",
+      "130.96%*2",
+      "142.77%*2",
+      "154.58%*2",
+      "166.39%*2",
+      "178.93%*2"
+     ]
+    },
+    {
+     "label": {
+      "en": "Judgment Strike Damage",
+      "zh-tw": "審判之雷傷害",
+      "zh-cn": "审判之雷伤害",
+      "ja": "裁判の雷ダメージ",
+      "ko": "심판의 뇌전 피해"
+     },
+     "values": [
+      "39.56%",
+      "42.8%",
+      "46.05%",
+      "50.59%",
+      "53.83%",
+      "57.56%",
+      "62.75%",
+      "67.94%",
+      "73.13%",
+      "78.64%"
+     ]
+    }
+   ],
+   "upgrade": [
+    {
+     "level": 2,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 1500
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "materials": [
+      {
+       "id": 43020031,
+       "names": {
+        "en": "Lento Helix",
+        "zh-tw": "慢板渦流",
+        "zh-cn": "慢板涡流",
+        "ja": "レント螺旋",
+        "ko": "렌토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100011,
+       "names": {
+        "en": "LF Whisperin Core",
+        "zh-tw": "低頻囈語聲核",
+        "zh-cn": "低频呓语声核",
+        "ja": "低音・唸り音核",
+        "ko": "저주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 2000
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 4500
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "materials": [
+      {
+       "id": 43020032,
+       "names": {
+        "en": "Adagio Helix",
+        "zh-tw": "柔板渦流",
+        "zh-cn": "柔板涡流",
+        "ja": "アダージョ螺旋",
+        "ko": "아다지오 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100012,
+       "names": {
+        "en": "MF Whisperin Core",
+        "zh-tw": "中頻囈語聲核",
+        "zh-cn": "中频呓语声核",
+        "ja": "中音・唸り音核",
+        "ko": "중주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 6000
+      }
+     ]
+    },
+    {
+     "level": 6,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 16000
+      }
+     ]
+    },
+    {
+     "level": 7,
+     "materials": [
+      {
+       "id": 43020033,
+       "names": {
+        "en": "Andante Helix",
+        "zh-tw": "行板渦流",
+        "zh-cn": "行板涡流",
+        "ja": "アンダンテ螺旋",
+        "ko": "안단테 와전류"
+       },
+       "count": 5
+      },
+      {
+       "id": 41100013,
+       "names": {
+        "en": "HF Whisperin Core",
+        "zh-tw": "高頻囈語聲核",
+        "zh-cn": "高频呓语声核",
+        "ja": "高音・唸り音核",
+        "ko": "고주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 30000
+      }
+     ]
+    },
+    {
+     "level": 8,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 2
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 2
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 50000
+      }
+     ]
+    },
+    {
+     "level": 9,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 3
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 3
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 70000
+      }
+     ]
+    },
+    {
+     "level": 10,
+     "materials": [
+      {
+       "id": 43020034,
+       "names": {
+        "en": "Presto Helix",
+        "zh-tw": "急板渦流",
+        "zh-cn": "急板涡流",
+        "ja": "プレスト螺旋",
+        "ko": "프레스토 와전류"
+       },
+       "count": 6
+      },
+      {
+       "id": 41100014,
+       "names": {
+        "en": "FF Whisperin Core",
+        "zh-tw": "全頻囈語聲核",
+        "zh-cn": "全频呓语声核",
+        "ja": "広域・唸り音核",
+        "ko": "전주파수 의음 성핵"
+       },
+       "count": 4
+      },
+      {
+       "id": 41400124,
+       "names": {
+        "en": "Dreamless Feather",
+        "zh-tw": "無妄之羽",
+        "zh-cn": "无妄之羽",
+        "ja": "無妄の羽",
+        "ko": "무망의 깃털"
+       },
+       "count": 1
+      },
+      {
+       "id": 2,
+       "names": {
+        "en": "Shell Credit",
+        "zh-tw": "貝幣",
+        "zh-cn": "贝币",
+        "ja": "シェルコイン",
+        "ko": "클램 코인"
+       },
+       "count": 100000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1001508,
+   "type": 7,
+   "typeNames": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   },
+   "name": {
+    "en": "Skillful Cooking",
+    "zh-tw": "巧手烹調",
+    "zh-cn": "巧手烹调",
+    "ja": "調理の達人",
+    "ko": "요리의 달인"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "Has a chance to produce special dishes when cooking.",
+    "zh-tw": "當前角色烹飪時有機率產出特色料理",
+    "zh-cn": "当前角色烹饪时有概率产出特色料理",
+    "ja": "料理を作成する時、一定の確率で特別な料理を獲得できる。",
+    "ko": "현재 캐릭터가 요리할 때 일정 확률로 특색 요리를 획득할 수 있다"
+   }
+  },
+  {
+   "id": 1001509,
+   "type": 11,
+   "typeNames": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   },
+   "name": {
+    "en": "Strategist",
+    "zh-tw": "策電",
+    "zh-cn": "策电",
+    "ja": "電導の操手",
+    "ko": "전기의 편달"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "The incoming Resonator has their Electro DMG Amplified by 20% and Resonance Liberation DMG Amplified by 25% for 14s or until they are switched out.",
+    "zh-tw": "下一位登場角色導電傷害加深20%，共鳴解放傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "下一位登场角色导电伤害加深20%，共鸣解放伤害加深25%，效果持续14秒，若切换至其他角色则该效果提前结束。",
+    "ja": "次の登場キャラに20%の電導ダメージブーストと25%の共鳴解放ダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。",
+    "ko": "다음 등장 캐릭터의 전도 피해가 20% 부스트하고, 공명 해방 피해가 25% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "summary": {
+    "en": "The incoming Resonator has their Electro DMG Amplified by 20% and Resonance Liberation DMG Amplified by 25%. Switching Resonators ends the effect.",
+    "zh-tw": "下一位登場角色導電傷害加深20%，共鳴解放傷害加深25%，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "下一位登场角色导电伤害加深20%，共鸣解放伤害加深25%，若切换至其他角色则该效果提前结束。",
+    "ja": "次の登場キャラに20%の電導ダメージブースト、25%の共鳴解放ダメージブーストを付与する。他のキャラに切り替えると、この効果は消える。",
+    "ko": "다음 등장 캐릭터의 전도 피해를 20% 부스트하고, 공명 해방 피해를 25% 부스트 한다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "coopText": {
+    "en": "The Resonator on a nearby team that activates Yinlin's Outro Skill has their Electro DMG Amplified by 20% and Resonance Liberation DMG Amplified by 25% for 14s or until they are switched out.",
+    "zh-tw": "附近隊伍中啟動吟霖延奏技能的角色導電傷害加深20%，共鳴解放傷害加深25%，效果持續14秒，若切換至其他角色則該效果提前結束。",
+    "zh-cn": "附近队伍中激活吟霖延奏技能的角色导电伤害加深20%，共鸣解放伤害加深25%，效果持续14秒，若切换至其他角色则该效果提前结束。",
+    "ja": "近くにいる吟霖の終奏スキルを発動させたキャラに20%の電導ダメージブーストと25%の共鳴解放ダメージブーストを付与する。14秒間持続。他のキャラに切り替えると、この効果は消える。",
+    "ko": "음림 반주 스킬을 활성화하는 근처 파티 내 캐릭터의 전도 피해가 20% 부스트하고, 공명 해방 피해가 25% 부스트하며, 14초간 지속된다. 다른 캐릭터로 전환하면 효과가 즉시 종료된다"
+   },
+   "treeNode": {
+    "index": 8,
+    "nodeType": 3
+   }
+  },
+  {
+   "id": 1001510,
+   "type": 12,
+   "typeNames": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   },
+   "name": {
+    "en": "Tune Break: Rectifier",
+    "zh-tw": "諧度破壞·音感儀",
+    "zh-cn": "谐度破坏·音感仪",
+    "ja": "協和破壊・増幅器",
+    "ko": "조화도 파괴 · 증폭기"
+   },
+   "maxLevel": 1,
+   "text": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動することができる。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "summary": {
+    "en": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+    "zh-tw": "目標【偏諧值】滿時，可對其施放【諧度破壞】。",
+    "zh-cn": "目标【偏谐值】满时，可对其施放【谐度破坏】。",
+    "ja": "目標の【不協和値】が最大まで溜まった時、【協和破壊】を発動可能。",
+    "ko": "목표의 「부조화 수치」가 가득 찰 시, 해당 목표에게 「조화도 파괴」를 발동한다"
+   },
+   "treeNode": {
+    "index": 17,
+    "nodeType": 3
+   }
+  }
+ ],
+ "statNodes": [
+  {
+   "index": 9,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 1.20%.",
+    "zh-tw": "暴擊提升1.20%",
+    "zh-cn": "暴击提升1.20%",
+    "ja": "クリティカル率1.20%アップ",
+    "ko": "크리티컬이 1.20% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 120,
+    "isRatio": false
+   },
+   "parents": [
+    1
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    2
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 1.80%.",
+    "zh-tw": "攻擊提升1.80%",
+    "zh-cn": "攻击提升1.80%",
+    "ja": "攻撃力1.80%アップ",
+    "ko": "공격력이 1.80% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.017999999225139618,
+    "isRatio": true
+   },
+   "parents": [
+    3
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 1.20%.",
+    "zh-tw": "暴擊提升1.20%",
+    "zh-cn": "暴击提升1.20%",
+    "ja": "クリティカル率1.20%アップ",
+    "ko": "크리티컬이 1.20% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 120,
+    "isRatio": false
+   },
+   "parents": [
+    6
+   ],
+   "materials": [
+    {
+     "id": 43020033,
+     "names": {
+      "en": "Andante Helix",
+      "zh-tw": "行板渦流",
+      "zh-cn": "行板涡流",
+      "ja": "アンダンテ螺旋",
+      "ko": "안단테 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100013,
+     "names": {
+      "en": "HF Whisperin Core",
+      "zh-tw": "高頻囈語聲核",
+      "zh-cn": "高频呓语声核",
+      "ja": "高音・唸り音核",
+      "ko": "고주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 50000
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 2.80%.",
+    "zh-tw": "暴擊提升2.80%",
+    "zh-cn": "暴击提升2.80%",
+    "ja": "クリティカル率2.80%アップ",
+    "ko": "크리티컬이 2.80% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 280,
+    "isRatio": false
+   },
+   "parents": [
+    9
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400124,
+     "names": {
+      "en": "Dreamless Feather",
+      "zh-tw": "無妄之羽",
+      "zh-cn": "无妄之羽",
+      "ja": "無妄の羽",
+      "ko": "무망의 깃털"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    10
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400124,
+     "names": {
+      "en": "Dreamless Feather",
+      "zh-tw": "無妄之羽",
+      "zh-cn": "无妄之羽",
+      "ja": "無妄の羽",
+      "ko": "무망의 깃털"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "name": {
+    "en": "ATK+",
+    "zh-tw": "攻擊提升",
+    "zh-cn": "攻击提升",
+    "ja": "攻撃力アップ",
+    "ko": "공격력 증가"
+   },
+   "text": {
+    "en": "ATK increased by 4.20%.",
+    "zh-tw": "攻擊提升4.20%",
+    "zh-cn": "攻击提升4.20%",
+    "ja": "攻撃力4.20%アップ",
+    "ko": "공격력이 4.20% 증가한다"
+   },
+   "property": {
+    "id": 10007,
+    "key": "GreenAtk",
+    "names": {
+     "en": "ATK",
+     "zh-tw": "攻擊",
+     "zh-cn": "攻击",
+     "ja": "攻撃力",
+     "ko": "공격력"
+    },
+    "value": 0.041999999433755875,
+    "isRatio": true
+   },
+   "parents": [
+    11
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400124,
+     "names": {
+      "en": "Dreamless Feather",
+      "zh-tw": "無妄之羽",
+      "zh-cn": "无妄之羽",
+      "ja": "無妄の羽",
+      "ko": "무망의 깃털"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "name": {
+    "en": "Crit. Rate+",
+    "zh-tw": "暴擊提升",
+    "zh-cn": "暴击提升",
+    "ja": "クリティカル率アップ",
+    "ko": "크리티컬 증가"
+   },
+   "text": {
+    "en": "Crit. Rate increased by 2.80%.",
+    "zh-tw": "暴擊提升2.80%",
+    "zh-cn": "暴击提升2.80%",
+    "ja": "クリティカル率2.80%アップ",
+    "ko": "크리티컬이 2.80% 증가한다"
+   },
+   "property": {
+    "id": 8,
+    "key": "Crit",
+    "names": {
+     "en": "Crit. Rate",
+     "zh-tw": "暴擊",
+     "zh-cn": "暴击",
+     "ja": "クリティカル",
+     "ko": "크리티컬"
+    },
+    "value": 280,
+    "isRatio": false
+   },
+   "parents": [
+    12
+   ],
+   "materials": [
+    {
+     "id": 43020034,
+     "names": {
+      "en": "Presto Helix",
+      "zh-tw": "急板渦流",
+      "zh-cn": "急板涡流",
+      "ja": "プレスト螺旋",
+      "ko": "프레스토 와전류"
+     },
+     "count": 3
+    },
+    {
+     "id": 41100014,
+     "names": {
+      "en": "FF Whisperin Core",
+      "zh-tw": "全頻囈語聲核",
+      "zh-cn": "全频呓语声核",
+      "ja": "広域・唸り音核",
+      "ko": "전주파수 의음 성핵"
+     },
+     "count": 3
+    },
+    {
+     "id": 41400124,
+     "names": {
+      "en": "Dreamless Feather",
+      "zh-tw": "無妄之羽",
+      "zh-cn": "无妄之羽",
+      "ja": "無妄の羽",
+      "ko": "무망의 깃털"
+     },
+     "count": 1
+    },
+    {
+     "id": 2,
+     "names": {
+      "en": "Shell Credit",
+      "zh-tw": "貝幣",
+      "zh-cn": "贝币",
+      "ja": "シェルコイン",
+      "ko": "클램 코인"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ],
+ "chain": [
+  {
+   "index": 1,
+   "name": {
+    "en": "Morality's Crossroads",
+    "zh-tw": "矛盾的抉擇",
+    "zh-cn": "矛盾的抉择",
+    "ja": "矛盾の選択",
+    "ko": "양난의 선택"
+   },
+   "text": {
+    "en": "Resonance Skill Magnetic Roar and Lightning Execution deal 70% more DMG.",
+    "zh-tw": "共鳴技能磁殛咆哮和召雷磁爆傷害提升70%。",
+    "zh-cn": "共鸣技能磁殛咆哮和召雷磁爆伤害提升70%。",
+    "ja": "共鳴スキル磁極咆哮と召雷磁爆のダメージが70%アップ。",
+    "ko": "공명 스킬 자기장의 포효와 천둥의 폭발의 피해가 70% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001302,
+     "names": {
+      "en": "Yinlin's Waveband",
+      "zh-tw": "吟霖的回音頻段",
+      "zh-cn": "吟霖的回音频段",
+      "ja": "吟霖の反響の周波帯",
+      "ko": "음림의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "name": {
+    "en": "Ensnarled by Rapport",
+    "zh-tw": "牽絆的俘虜",
+    "zh-cn": "牵绊的俘虏",
+    "ja": "絆の囚人",
+    "ko": "뒤얽힌 포로"
+   },
+   "text": {
+    "en": "Resonance Skill Electromagnetic Blast recovers an additional 5 Judgement Point(s) and 5 Resonance Energy on hit.",
+    "zh-tw": "共鳴技能磁殛爆發命中時額外恢復5點【審判值】和5點共鳴能量。",
+    "zh-cn": "共鸣技能磁殛爆发命中时额外恢复5点【审判值】和5点共鸣能量。",
+    "ja": "共鳴スキル磁極爆発が命中すると、追加で5Ptの【裁判値】と5Ptの共鳴エネルギーを獲得する。",
+    "ko": "공명 스킬 자기장의 폭발로 목표 명중 시 추가로 5pt의 「심판 게이지」및 5pt의 공명 에너지를 회복한다"
+   },
+   "materials": [
+    {
+     "id": 10001302,
+     "names": {
+      "en": "Yinlin's Waveband",
+      "zh-tw": "吟霖的回音頻段",
+      "zh-cn": "吟霖的回音频段",
+      "ja": "吟霖の反響の周波帯",
+      "ko": "음림의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "name": {
+    "en": "Unyielding Verdict",
+    "zh-tw": "無情的斷罪",
+    "zh-cn": "无情的断罪",
+    "ja": "無情なる断罪",
+    "ko": "냉정한 판결"
+   },
+   "text": {
+    "en": "Forte Circuit Judgment Strike's DMG multiplier is increased by 55%.",
+    "zh-tw": "共鳴回路審判之雷傷害倍率提升55%。",
+    "zh-cn": "共鸣回路审判之雷伤害倍率提升55%。",
+    "ja": "共鳴回路裁判の雷のダメージ倍率が55%アップ。",
+    "ko": "공명 회로 심판의 뇌전의 피해 배율이 55% 상승한다"
+   },
+   "materials": [
+    {
+     "id": 10001302,
+     "names": {
+      "en": "Yinlin's Waveband",
+      "zh-tw": "吟霖的回音頻段",
+      "zh-cn": "吟霖的回音频段",
+      "ja": "吟霖の反響の周波帯",
+      "ko": "음림의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "name": {
+    "en": "Steadfast Conviction",
+    "zh-tw": "前行的鼓舞",
+    "zh-cn": "前行的鼓舞",
+    "ja": "進める勇気",
+    "ko": "전진의 격려"
+   },
+   "text": {
+    "en": "When Forte Circuit Judgment Strike hits a target, the ATK of all team members is increased by 20% for 12s.",
+    "zh-tw": "共鳴回路審判之雷命中時，隊伍中的角色攻擊提升20%，持續12秒。",
+    "zh-cn": "共鸣回路审判之雷命中时，队伍中的角色攻击提升20%，持续12秒。",
+    "ja": "共鳴回路裁判の雷命中時、チーム内全員の攻撃力が20%アップ、12秒間持続。",
+    "ko": "공명 회로 심판의 뇌전 명중 시, 파티 내 캐릭터의 공격력이 20% 증가하며, 12초간 지속된다"
+   },
+   "materials": [
+    {
+     "id": 10001302,
+     "names": {
+      "en": "Yinlin's Waveband",
+      "zh-tw": "吟霖的回音頻段",
+      "zh-cn": "吟霖的回音频段",
+      "ja": "吟霖の反響の周波帯",
+      "ko": "음림의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "name": {
+    "en": "Resounding Will",
+    "zh-tw": "決意的迴響",
+    "zh-cn": "决意的回响",
+    "ja": "決意の現し",
+    "ko": "결의의 울림"
+   },
+   "text": {
+    "en": "Resonance Liberation Thundering Wrath deals 100% extra DMG to targets with Forte Circuit's Sinner's Mark or Punishment Mark.",
+    "zh-tw": "共鳴解放破天雷滅擊命中帶有共鳴回路縛罪標記、懲罰印記的目標時，傷害提升100%。",
+    "zh-cn": "共鸣解放破天雷灭击命中带有共鸣回路缚罪标记、惩罚印记的目标时，伤害提升100%。",
+    "ja": "共鳴解放破天雷滅撃が共鳴回路罪のマーク、罰のマークの付与される敵に命中すると、ダメージが100%アップ。",
+    "ko": "공명 해방 파천의 뇌격이 공명 회로 죄악의 표식, 징벌의 인장을 가진 목표를 명중 시, 피해 100% 증가한다"
+   },
+   "materials": [
+    {
+     "id": 10001302,
+     "names": {
+      "en": "Yinlin's Waveband",
+      "zh-tw": "吟霖的回音頻段",
+      "zh-cn": "吟霖的回音频段",
+      "ja": "吟霖の反響の周波帯",
+      "ko": "음림의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "name": {
+    "en": "Pursuit of Justice",
+    "zh-tw": "正義的踐行",
+    "zh-cn": "正义的践行",
+    "ja": "正義は果たすもの",
+    "ko": "정의의 이행"
+   },
+   "text": {
+    "en": "In the first 30s after casting Resonance Liberation Thundering Wrath, when Yinlin's Basic Attack hits a target, Furious Thunder will be triggered, dealing Electro DMG equal to 419.59% of Yinlin's ATK. Every Basic Attack hit can trigger Furious Thunder 1 time, up to 4 times. This is considered Resonance Skill DMG.",
+    "zh-tw": "施放共鳴解放破天雷滅擊後的30秒內，吟霖的普攻命中目標時額外觸發疾霆昭彰，造成吟霖攻擊力419.59%的導電傷害，每段普攻可觸發1次，最多觸發4次，此次傷害為共鳴技能傷害。",
+    "zh-cn": "施放共鸣解放破天雷灭击后的30秒内，吟霖的普攻命中目标时额外触发疾霆昭彰，造成吟霖攻击力419.59%的导电伤害，每段普攻可触发1次，最多触发4次，此次伤害为共鸣技能伤害。",
+    "ja": "共鳴解放破天雷滅撃発動後30秒間、吟霖の通常攻撃が敵に命中すると、追加で疾走する雷閃を発動し、吟霖の攻撃力の419.59%の電導ダメージを与える。通常攻撃1段につき1回発動し、最大4回まで発動可能。このダメージは共鳴スキルダメージと見なされる。",
+    "ko": "공명 해방 파천의 뇌격을 발동 후 30초 이내, 음림의 일반 공격이 목표를 명중 시, 추가로 불길 같은 분노가 발동되며 음림 공격력 419.59%에 해당하는 전도 피해를 가한다. 매단 일반 공격 1회 발동 가능, 최대 4회 발동되며 해당 피해는 공명 스킬 피해로 적용된다"
+   },
+   "materials": [
+    {
+     "id": 10001302,
+     "names": {
+      "en": "Yinlin's Waveband",
+      "zh-tw": "吟霖的回音頻段",
+      "zh-cn": "吟霖的回音频段",
+      "ja": "吟霖の反響の周波帯",
+      "ko": "음림의 울림 주파수 대역"
+     },
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "archives": [
+  {
+   "roleId": 1302,
+   "profile": {
+    "birthday": {
+     "en": "September 17th",
+     "zh-tw": "9月17日",
+     "zh-cn": "9月17日",
+     "ja": "9月17日",
+     "ko": "9월 17일"
+    },
+    "gender": {
+     "en": "Female",
+     "zh-tw": "女",
+     "zh-cn": "女",
+     "ja": "女",
+     "ko": "여성"
+    },
+    "birthplace": {
+     "en": "Huanglong",
+     "zh-tw": "瑝瓏",
+     "zh-cn": "瑝珑",
+     "ja": "瑝瓏",
+     "ko": "황룡"
+    },
+    "affiliation": {
+     "en": "Jinzhou",
+     "zh-tw": "今州",
+     "zh-cn": "今州",
+     "ja": "今州",
+     "ko": "금주"
+    },
+    "introduction": {
+     "en": "Yinlin is a skilled Patroller and powerful Natural Resonator. After being suspended from her duties at the Public Security Bureau, she must now pursue hidden evils in secrecy.",
+     "zh-tw": "吟霖是天生的共鳴者，也曾是治安署的優秀巡尉。但現在卻因為一起案件被消去了夜歸身分，只能在暗處獨自調查著潛藏的罪惡。",
+     "zh-cn": "吟霖是天生的共鸣者，也曾是治安署的优秀巡尉。但现在却因为一起案件被消去了夜归身份，只能在暗处独自调查着潜藏的罪恶。",
+     "ja": "天性の共鳴者で、かつては治安署の巡尉。\nある事件で身分を全て消されたが、今も一人で闇に潜む悪を追っている。",
+     "ko": "음림은 선천형 공명자이자 보안서의 훌륭한 순찰관이었다. 그러나 지금은 한 사건으로 순찰관 신분을 말소하고 은밀한 곳에서 홀로 숨어 있는 죄악을 조사하고 있다"
+    },
+    "resonanceAbility": {
+     "en": "Enforcer Puppet",
+     "zh-tw": "誅惡傀儡",
+     "zh-cn": "诛恶傀儡",
+     "ja": "懲悪傀儡",
+     "ko": "악을 처단하는 인형"
+    },
+    "resonanceEvaluationReport": {
+     "en": "Evaluation Basis: [Resonance Assessment 2917-G]\n\nResonator Yinlin's Tacet Mark is located on the exterior side of her left thigh. No significant physical changes have been observed in Yinlin's body after her Awakening. A mild electrical current has been detected on the surface of her skin, but it has not resulted in any detectable adverse effects on her body.\n\nYinlin possesses the power to converge electric currents into thin threads. Her manipulation of these threads is extraordinarily proficient.\n\nHer Resonance Spectrum Pattern is found to be similar to the Spectrum Pattern of known conductive materials. Tests have found strong Syntony.\n\nAnalysis of test samples has revealed a non-convergent Rabelle's Curve with a noticeable periodic waveform, which classifies Yinlin as a Congenital Resonator.\n\nSIDENOTES: Yinlin has a preexisting arrhythmia that may or may not be related to her Forte. Blocking of her Forte could potentially increase the risk of atrial fibrillation.",
+     "zh-tw": "鑒定依據：【頻譜檢驗報告RA2917-G】\n對象聲痕處於左大腿外側，共鳴後外表體徵未產生顯著變化，皮膚表層有微弱電流通過，未見其對身體有負面影響。\n對象可將電流收束為細絲的形態存在，能極為熟練地操控異能。\n\n共鳴頻譜檢驗圖與已知導電頻率波動區間接近，測試有較強的諧振反應。\n受試樣本拉貝爾曲線波動規律、具有顯著週期性特徵，檢測結果判斷為先天型共鳴者。\n另外，對象曾有心律失常的病史記錄，尚不明確其與共鳴能力之間的相關性。若異能力被阻隔，有誘發心房顫動的風險，需謹慎留心。",
+     "zh-cn": "鉴定依据：【频谱检验报告RA2917-G】\n对象声痕处于左大腿外侧，共鸣后外表体征未产生显著变化，皮肤表层有微弱电流通过，未见其对身体有负面影响。\n对象可将电流收束为细丝的形态存在，能极为熟练地操控异能。\n\n共鸣频谱检验图与已知导电频率波动区间接近，测试有较强的谐振反应。\n受试样本拉贝尔曲线波动规律、具有显著周期性特征，检测结果判断为先天型共鸣者。\n另外，对象曾有心律失常的病史记录，尚不明确其与共鸣能力之间的相关性。若异能力被阻隔，有诱发心房颤动的风险，需谨慎留心。",
+     "ja": "測定材料：【周波数スペクトル報告RA2917-G】\n音痕は左太腿の外側にある。共鳴後、身体における物理的な変化はないが、\n皮膚表面に微量の電流を確認した。\n電流を糸状に収束させ操縦する、極めて高度な異能力制御を行うことができる。\n共鳴周波数スペクトルは電導周波帯に類似。テストでは強い共振反応を観測した。\nラベル曲線は安定な波形と、明確な周期性特徴を示したため、先天型共鳴者と認定する。\n追記：病歴を確認したところ、拍動異常の経験あり。共鳴能力との関係不明。能力が制限される場合、心房細動が起きる可能性あり。留意すべし。",
+     "ko": "감정 결과: 「주파수 그래프 리포트 RA2917-G」\n대상의 성흔은 왼쪽 허벅지 바깥쪽에 있으며 공명 후 뚜렷한 체질 변화는 없지만 피부 표면에 약한 전류가 흐르며 신체에 부정적인 영향은 미치지 않는다.\n대상은 전류를 가는 실 형태의 존재로 만들 수 있으며, 능숙한 솜씨로 어빌리티를 조종할 수 있다.\n\n공명 스펙트럼 테스트 그래프는 알려진 전도 주파수 파동 구간에 가깝고 테스트 시 강력한 공진 반응을 보인다.\n라벨 곡선 그래프 그래프의 파동 규칙이 뚜렷한 주기성을 나타내는 것으로 보아 선천성 공명자로 판단된다\n그 밖에, 대상은 부정맥의 병력이 있으며, 공명의 힘과의 상관관계는 아직 명확하지 않다.\n만약 어빌리티가 차단되면 심방세동이 유발될 위험이 있으므로 주의하여야 한다"
+    },
+    "overclockDiagnosticReport": {
+     "en": "Resonator Yinlin's waveform graph shows zigzag fluctuations. The pattern of Time Domain is irregular. Both the upper and lower peak values are high and manifest proximity to the Criticality level. The waveform displays segments of partial fuzziness and an abnormal waveform can be seen.\n\nResonant Criticality: Relatively low, with low stability. Risk of Overclocking remains.\n\nResonator Yinlin has no recorded history of Overclocking. Her body shows physical strength, but also signs of prolonged Overclock-inducing item exposure. Needs further monitoring.\n\nJudging from the observations so far, the risk of Overclocking is minimal. Resonator Yinlin is advised to avoid strenuous activity and erratic schedules.",
+     "zh-tw": "波形檢驗圖呈鋸齒形波動，時域表示無序，上下峰值較高，且峰值可接近臨界點，波形呈現部分模糊狀態，可見異常波形。\n診斷結果：超頻臨界值較低，穩定性較低，存在潛在超頻風險。\n無過往超頻史，身體機能優秀，但懷疑曾長期接觸超頻誘發因素，需要後續觀察。\n就目前觀測的結果顯示，對象暫無超頻風險，建議避免高強度工作和不規律的作息習慣。",
+     "zh-cn": "波形检验图呈锯齿形波动，时域表示无序，上下峰值较高，且峰值可接近临界点，波形呈现部分模糊状态，可见异常波形。\n诊断结果：超频临界值较低，稳定性较低，存在潜在超频风险。\n无过往超频史，身体机能优秀，但怀疑曾长期接触超频诱发因素，需要后续观察。\n就目前观测的结果显示，对象暂无超频风险，建议避免高强度工作和不规律的作息习惯。",
+     "ja": "【オーバークロック診断報告】\n波形はジグザグ状、時間領域表示不安定。波高値が高く、危険域に近い経験あり。波形に一部もやが観測され、異常波形あり。\n診断結果：オーバークロック域が狭く安定性は低い。オーバークロックリスクあり。\nオーバークロック歴なし。\n身体機能は優秀だが長期間オーバークロックを誘発できる要素と接触した可能性あり、更なる観察が必要。\n体に響く仕事をやめ、不規則なスケジュールを直す必要あり。",
+     "ko": "파형 테스트 그래프는 톱니 모양의 파동을 나타내며, 시간 영역은 무질서하고, 위아래 피크 값이 비교적 높고 임계치에 근접하며, 파형은 부분적으로 흐릿한 상태를 나타내며, 비정상적인 파형을 보인다.\n진단 결과: 오버클럭 임계치는 낮지만 안정성이 낮아 잠재적인 오버클럭 위험이 있다\n오버클럭 기록 없음, 신체 기능이 우수하나 오버클럭을 유발하는 요소에 장기간 노출된 것으로 의심되며, 추가 관찰이 필요하다.\n현재 관찰 결과에 따르면 대상은 오버클럭 위험이 없지만, 고강도 작업과 불규칙한 생활 습관은 피하는 것이 좋다"
+    },
+    "voiceActors": {
+     "zh": {
+      "en": "Mickey",
+      "zh-tw": "小連殺",
+      "zh-cn": "小连杀",
+      "ja": "Mickey",
+      "ko": "Mickey"
+     },
+     "ja": {
+      "en": "Koshimizu Ami",
+      "zh-tw": "小清水亞美",
+      "zh-cn": "小清水亚美",
+      "ja": "小清水亜美",
+      "ko": "Koshimizu Ami"
+     },
+     "ko": {
+      "en": "Kang Sae Bom",
+      "zh-tw": "Kang Sae Bom",
+      "zh-cn": "Kang Sae Bom",
+      "ja": "Kang Sae Bom",
+      "ko": "강새봄"
+     },
+     "en": {
+      "en": "Naomi McDonald",
+      "zh-tw": "Naomi McDonald",
+      "zh-cn": "Naomi McDonald",
+      "ja": "Naomi McDonald",
+      "ko": "Naomi McDonald"
+     }
+    }
+   },
+   "stories": [
+    {
+     "id": 130201,
+     "title": {
+      "en": "Scarlet in the Shadows",
+      "zh-tw": "陰影中的鮮紅",
+      "zh-cn": "阴影中的鲜红",
+      "ja": "影に隠れる赤",
+      "ko": "그림자 속의 선명한 선홍색"
+     },
+     "text": {
+      "en": "The Patrollers, dressed in a unified uniform, are well-known among the residents of Jinzhou. Their duty involves upholding law and order while ensuring the safety of individuals and their possessions.\n\nHowever, there are also select Patrollers who are not able to don uniforms. They are not permitted to easily disclose their identities.\n\nThese individuals, known as Secret Agents, work covertly to infiltrate criminal organizations, gather proof of criminal activities, or prevent unlawful behaviors, all while maintaining their anonymity.\n\nInstead of dealing with minor theft, they frequently confront dangerous and malevolent criminals, and if their identities are exposed, it often leads to failed missions or even loss of life.\n\n...\n\n\"Who in their right mind would want to be a Secret Agent?\" the Exile Leader exclaimed, punctuating his words with a sharp stab of a dagger into the broken table. Everyone around burst into raucous laughter in the dim warehouse.\n\n\"Any moles from the Patrollers here? Speak up now and I'll save myself a seat at the celebration party.\"\n\nThe group laughed again, though they couldn't help stealing a couple glances at each other.\n\n\"According to our intel, a convoy will depart from Jinchou tonight with valuable cargo. Thanks to the rumors we spread, the shipper didn't work with Lollo Logistics.\"\n\n\"Great job, Ming,\" the leader patted his sleazy-looking companion on the shoulder, who smirked in response.\n\n\"Still, he hired a group of Resonators as bodyguards…\"\n\n\"Don't worry about it. Hey newcomer, your turn is coming up soon.\"\n\nThe leader turned his attention to a corner, where a woman with striking scarlett hair and a subtle grin on her face sat.\n\n\"Boss... I've been meaning to ask, can this chick really hold her own in a fight? I'd hate for our crew to get taken down by someone who looks like they couldn't even beat me.\"\n\nMing's lips curled into a sly grin as he reached for the woman's arm. But just as his fingers were about to touch her smooth skin, he suddenly froze.\n\n\"W-What's happening? You wretched woman! What have you done to me?\"\n\nThe Exile Boss scowled and waved his hand in frustration, noticing the glowing threads of lightning enveloping Ming.\n\n\"Leave him be, for my sake. All he has left is his sharp tongue. Save your games for later.\"\n\nThe woman calmly brushed her hair and the threads of lightning disappeared from Ming's body.\n\n\"Alright, let's get this show on the road. Come on boys, it's time to make it big!\"\n\n...\n\nSome time later…\n\nMing lay on the ground, powerless and stunned as the convoy they were supposed to attack passed by in the distance. Memories of the events from earlier that day flooded his mind.\n\n(It's the same paralyzing feeling… That woman! She's the mole!)\n\nAs he struggled to get up and warn his team, he saw a horrifying puppet looming over him, causing him to let out a blood-curdling scream.\n\nBefore he could even process what was happening, a sudden flash of lightning drowned out his cries.",
+      "zh-tw": "今州居民沒有人不認識穿著整齊制服穿梭於街道上，為人們排憂解難的巡尉。\n他們維持著今州的治安，保障著今州居民的生命和財產安全。\n但也有一些特殊的巡尉，他們沒有機會穿著制服，也並不允許輕易表露自己的身分。\n他們被稱為潛入調查員，他們隱藏身分盡可能潛入到犯罪組織中，取得犯罪證據或者制止犯罪行為。\n比起小偷小摸，他們往往需要面對的是更加窮兇極惡的歹徒，暴露往往就意味著任務失敗，丟掉性命。\n……\n「就算是那些白痴巡尉，也不會有這麼蠢得去當潛入調查員這樣的人啊，你們說是吧？」\n一個粗魯的流放者首領將手中的匕首刺入眼前的破桌上，陰暗的破倉庫裡傳來了一陣陣放肆的笑聲。\n「我們這裡不會有巡尉的人吧？如果有的話記得現在就說，慶功宴我可以少訂一位了。」\n其他人再次發出了鬨笑，但難免還是不經意地互相多看了幾眼。\n「今天晚上我知道會有一隊車隊從今州出發，上面有不少『大貨』，因為那個老闆信了我們放出的謠言，沒有雇用嗚嗚物流。」\n首領拍了拍旁邊一個身材瘦高長相猥瑣的同伴。\n「蛇仔明，還得是你啊，做得好！」\n「嘿嘿……沒什麼，但是就算沒有嗚嗚物流的專業物流員，那個車隊還是請了一幫共鳴者當保鏢的。」\n「這個不用擔心，喂，到時候就輪到你出場了，新人。」\n首領看向了一個角落，一個有著亮麗紅色長髮的女子從陰影處走出，臉上帶著若有若無的淺笑。\n「首領……其實我早就想說，這個傢伙看起來連我都打不過，真的和你說的一樣能打嗎？別等會把兄弟們都折進去了……」\n蛇仔明露出了不懷好意的笑容，伸手想要抓住女子的手臂，但在快要觸碰到她如白雪一般的肌膚之前，便硬生生停住了。\n「這……這是怎麼回事……你這混蛋女人對我做了什麼！？」\n首領擺了擺手，沒好氣地嘆了口氣——只有他注意到了蛇仔明身上被纏繞上了由雷電構成的細絲。\n「新人，看來我的面上放了蛇仔明吧，他就只剩下嘴上厲害而已，今天行動之前就放過他好了。」\n女子沉默著撥了撥髮梢，蛇仔明身上纏繞著的細線便消失不見。\n「好了，差不多該出發了……我們走，幹他一票大的！」\n…………\n……\n全身麻痺倒在地上的蛇仔明，看著原本應該成為他們目標的車隊在遠處緩緩駛過，不知道為什麼想起了幾個小時之前的事情。\n（身上的麻痺感覺和那時候一模一樣……是那個女人！她是內鬼！！！）\n他掙扎著想要爬起來呼喊，但是卻在勉強轉頭的時候看到一副可怖的人偶面龐，發出了淒厲的慘叫。\n「啊啊啊啊……！！！「\n但蛇仔明的慘叫沒有持續多久，便淹沒在了剎那閃現的雷光之中。",
+      "zh-cn": "今州居民没有人不认识穿着整齐制服穿梭于街道上，为人们排忧解难的巡尉。\n他们维持着今州的治安，保障着今州居民的生命和财产安全。\n但也有一些特殊的巡尉，他们没有机会穿着制服，也并不允许轻易表露自己的身份。\n他们被称为潜入调查员，他们隐藏身份尽可能潜入到犯罪组织中，取得犯罪证据或者制止犯罪行为。\n比起小偷小摸，他们往往需要面对的是更加穷凶极恶的歹徒，暴露往往就意味着任务失败，丢掉性命。\n……\n“就算是那些白痴巡尉，也不会有这么蠢得去当潜入调查员这样的人啊，你们说是吧？”\n一个粗鲁的流放者首领将手中的匕首刺入眼前的破桌上，阴暗的破仓库里传来了一阵阵放肆的笑声。\n“我们这里不会有巡尉的人吧？如果有的话记得现在就说，庆功宴我可以少订一位了。”\n其他人再次发出了哄笑，但难免还是不经意地互相多看了几眼。\n“今天晚上我知道会有一队车队从今州出发，上面有不少‘大货’，因为那个老板信了我们放出的谣言，没有雇用呜呜物流。”\n首领拍了拍旁边一个身材瘦高长相猥琐的同伴。\n“蛇仔明，还得是你啊，干得好！”\n“嘿嘿……没什么，但是就算没有呜呜物流的专业物流员，那个车队还是请了一帮共鸣者当保镖的。”\n“这个不用担心，喂，到时候就轮到你出场了，新人。”\n首领看向了一个角落，一个有着亮丽红色长发的女子从阴影处走出，脸上带着若有若无的浅笑。\n“首领……其实我早就想说，这个家伙看起来连我都打不过，真的和你说的一样能打吗？别等会把兄弟们都折进去了……”\n蛇仔明露出了不怀好意的笑容，伸手想要抓住女子的手臂，但在快要触碰到她如白雪一般的肌肤之前，便硬生生停住了。\n“这……这是怎么回事……你这混蛋女人对我干了什么！？”\n首领摆了摆手，没好气地叹了口气——只有他注意到了蛇仔明身上被缠绕上了由雷电构成的细丝。\n“新人，看来我的面上放了蛇仔明吧，他就只剩下嘴上厉害而已，今天行动之前就放过他好了。”\n女子沉默着拨了拨发梢，蛇仔明身上缠绕着的细线便消失不见。\n“好了，差不多该出发了……我们走，干他一票大的！”\n…………\n……\n全身麻痹倒在地上的蛇仔明，看着原本应该成为他们目标的车队在远处缓缓驶过，不知道为什么想起了几个小时之前的事情。\n（身上的麻痹感觉和那时候一模一样……是那个女人！她是内鬼！！！）\n他挣扎着想要爬起来呼喊，但是却在勉强转头的时候看到一副可怖的人偶面庞，发出了凄厉的惨叫。\n“啊啊啊啊……！！！“\n但蛇仔明的惨叫没有持续多久，便淹没在了刹那闪现的雷光之中。",
+      "ja": "制服を着て街を巡回し、人々の困難を解決してくれる巡尉。今州で彼らを知らない人はいない。\nそれは、城内の治安、そして民の生命と財産を守る存在だ。\nしかし、制服を着ることもなく身分を明かさない巡尉もいる。\n「潜入調査員」。犯罪証拠の入手や犯罪の抑止を目的とし、正体を隠し犯罪組織に潜り込む人間。\n窃盗犯といった軽犯罪者とは比べようのない力を持つ犯罪者を共に行動する彼ら。まさに命懸け。正体を知られれば任務失敗、常に死と隣合せ……。\n\n「さすがにバカばっかりの巡尉でも、こんな仕事をする連中はいないんじゃないか？なあ？」\n無骨な追放者リーダーがそう言って手に持ったナイフを机に突き刺すと、暗いボロ倉庫の陰から軋んだ笑い声がした。\n「ここに巡尉はいないか？いたら真っ先に教えてくれ。打ち上げの出費を一人でも省きたいんだ」\n飛び交う笑い声の中に、疑う視線が混じり始める。\n「今夜は、今州から輸送隊が出るって知らせがあった。それも、『上物』をたくさん積んでるって話らしい。あの旦那、まんまとそそのかされ、ブブ物流を雇わなかったみてえだ」\n隣にいる背が高く瘦せた男の肩をリーダーが叩いた。\n「蛇明、よくやった。上出来だ！」\n「へへっ、大したことしてねぇって。だが、代わりに、共鳴者を雇っているらしい」\n「心配ないさ。そん時はあんたの出番だな。新入りちゃん」\nその声に応えるように綺麗な赤髪の女が陰から身を現し、少し笑顔を見せた。\n「ボス……正直前から思ってたんだが……こいつ俺より弱そうだぞ。本当に連れてくつもりか？万が一負けたら……」\n下品な笑いより早く、男が手を伸ばし女の腕を掴もうとしたが……透き通った白い肌に触れる直前、何故か動きが止まった。\n「こ……これは！？お前……何をした！？」\nリーダーが手を振って参った顔をした。この場で蛇明の体にまとわりつく雷電の糸に気づいたのはどうやら、彼だけのようだ。\n「新入りちゃん、ここは俺に免じて彼を許してやれ。こいつ、口だけはよく動くんだ。作戦前の内輪揉めは俺とて見逃せない」\n無言の女が髪を揺らすと男を縛った糸が消えた。\n「よし、時間だ……いくぞ。一発かましてやれぃ！」\n\n全身痺れて倒れていた蛇明は目標の輸送隊が目の前をのこのこと通り過ぎていくのを見た。ふと、数時間前の出来事を思い出す。\n（この痺れ方……あの女か！あいつがクロだ！！）\nせめてこの情報を伝えようと全力で体勢を変えてみる。しかし、頭を回した途端、人形の顔と鉢合わせた。\n「ぎぃああああ！！」\nこの悲鳴も数秒の後、激しい雷光の内に消えてしまった。",
+      "ko": "금주 주민들이라면 단정한 제복을 입고 거리를 누비며, 사람들의 고민을 해결해 주는 순찰관이라는 존재를 모르는 사람이 없다.\n순찰관들은 금주의 치안을 유지하고 있으며, 금주 주민의 생명과 재산을 보호하고 있다.\n하지만 제복을 입을 기회도 없고 쉽게 신분을 드러내지 못하는 특수 순찰관도 있다.\n이들을 잠입 수사관이라고 부른다. 신분을 숨기고 범죄 조직에 잠입해 범죄 증거를 확보하거나 범죄 행위를 막는다.\n그들은 좀도둑이 아닌 극악무도한 악당을 상대해야 하며, 신분 노출은 종종 임무 실패와 목숨을 잃는 것을 의미했다.\n...\n「아무리 멍청한 순찰관이라도 잠입 수사관의 일을 맡는 바보는 없을 것이다」\n우악스러운 추방자 두목이 손에 든 단도를 눈앞의 부서진 탁자 위로 찔러 넣자, 어둠침침하고 낡은 창고에서 방자한 웃음소리가 터져 나왔다.\n「우리 사이에 순찰관은 없겠지? 만약 있다면 지금 말해, 뒤풀이 파티에 한 명 덜 예약해도 되니까」\n다른 사람들은 다시 웃음을 터뜨렸지만, 무심코 서로를 몇 번 더 쳐다보았다.\n「오늘 밤 금주에서 화물차 운수팀 한 팀이 출발해. 안에는 대형 화물이 있지. 사장은 우리가 퍼뜨린 헛소문을 믿고 무무물류를 고용하지 않았거든」\n추방자 두목이 옆에 있는 호리호리하고 찌질함이 가득한 동료를 툭툭 쳤다.\n「사자명, 역시 넌 대단해!」\n「헤헤... 이 정도야 아무것도 아닙니다. 그런데 무무물류의 전문적인 배달원이 없어도, 그 운수팀은 공명자 경호원들을 고용했습니다「\n「그건 걱정 마, 어이 신입, 네 능력을 보여줘」\n두목은 한쪽 구석을 바라보았고, 밝은 빨간색 머리의 여자가 그늘에서 걸어 나오며 옅은 미소를 지었다.\n「두목... 솔직히 보면 이 녀석은 저를 이길 수 없어 보이는데, 정말 두목의 말대로 싸움을 잘할 수 있을까요? 이따가 우리도 같이 당하는 건 아니겠죠...」\n사자명은 시큰둥한 웃음을 지으며 여자의 팔을 잡으려고 손을 뻗었지만 눈처럼 하얀 피부에 닿기 전에 멈칫했다.\n「이... 이게 무슨... 이 녀석, 나한테 무슨 짓을 한거야!?」\n두목은 손을 내저으며 한숨을 내쉬었다. 오직 그 두목만이 사자명의 몸에 천둥과 번개로 이루어진 실로 감겨 있는 것을 발견했다.\n「신입, 내 체면을 봐서라도 사자명을 놓아줘. 입만 사나운 놈이니, 오늘 작전이 있기 전까지 봐달라고」\n여자가 침묵하고 머리끝을 만지자, 사자명의 몸에 감겨 있던 가는 실이 사라졌다.\n「자, 이제 출발하자... 큰일을 해보자고!」\n...\n...\n온몸이 마비된 채 쓰러져 있던 사자명은 그들의 타깃이 돼야 할 화물차 운수팀이 멀찌감치 지나가는 것을 보면서 몇 시간 전의 일을 떠올렸다.\n(몸의 마비감은 그때와 똑같았다... 그 여자였다... 그녀는 스파이다!!!)\n그는 발버둥을 치며 외치려고 했다. 간신히 고개를 돌리자 무서운 인형 얼굴을 보고 처절한 비명을 질렀다.\n「아아아아...!!!」\n사자명의 비명은 오래가지 못하고 찰나의 번개 빛 속에 파묻혔다"
+     }
+    },
+    {
+     "id": 130202,
+     "title": {
+      "en": "The Puppet Show",
+      "zh-tw": "人偶演出",
+      "zh-cn": "人偶演出",
+      "ja": "人形劇",
+      "ko": "인형극"
+     },
+     "text": {
+      "en": "In the bustling city of Jinzhou, a tall man in a hooded cloak walked through the crowded streets with a young boy in tow. They appeared to be a father and son enjoying a holiday outing, but observant onlookers could sense the fear hidden behind the boy’s facade.\n\n\"Yes, his beloved grandson is now in our hands... Once we send him out of Jinzhou, no one will find him.\"\n\nThe man stared at the little boy beside him as he talked through the contact, signaling him not to mess around.\n\nWith this boy and his grandpa around, even the Patrollers in Jinzhou gotta watch out for us a bit... Let’s get in touch after I leave the city.\"\n\nAs they approached the city gate with lax security, it was clear that the child’s grandpa had not reported the kidnapping — likely because he was also an outlaw himself.\n\nThe cloaked man hurried through many alleyways, but had to stop abruptly when he bumped into something.\n\nA woman dressed in vibrant attire with long scarlet hair, was performing a puppet show. Her captivating act drew a crowd of children and their parents. The flying puppets seemed so lifelike that all the children couldn’t take their eyes off them, including the young boy in his grasp.\n\nThe puppet show drew in a large crowd of children, making it difficult for him to maneuver through. But he didn’t have to rush, as the performance was coming to an end.\n\nAs expected, the woman with crimson hair took an elegant bow, amidst thundering applause and her puppet waving goodbye. Taking advantage of the break, he motioned for the boy to follow as they slipped through the bustling crowd.\n\n\"Alright everyone, who wants to join me for the next show? Raise your hand!\"\n\nSuddenly, the red-headed puppeteer asked with a dazzling smile, scanning the children in the audience. Almost all hands shot up in excitement.\n\n\"Yes, you in the back with your father. Come on down!\"\n\nAll eyes turned to the little boy with his hooded \"father\", both surprised to be chosen.\n\n\"Me...? Is she pointing at me?\"\n\nThe little boy looked up at the man with a mixture of excitement and fear. After some hesitation, the man made their way to the front.\n\n\"I’m sorry, but we’re in a hurry...\"\n\n\"It’s alright, it will be done soon... Will you join us too, mister?\"\n\n\"Me...? I’ll pass...\" The man instinctively refused, but he failed to notice how the little boy had already wriggled free from his grasp.\n\nHe went to grab the boy, but only grabbed a weird puppet instead. In that instant, a strong electric current knocked him unconscious.\n\n...\n\n...\n\n\"Boss! Bad news!\"\n\nA rough-looking man burst into the old mansion, shouting loudly.\n\n\"Idiot! Can’t you see I’m already annoyed?\"\n\nStartled, the elder man in the center of the hall scolded him for his rudeness. Stressed and worried about his kidnapped grandson, he lost his usual calm demeanor and angrily threw his teacup at the intruder in frustration.\n\n\"It’s that woman, that redhead woman returned... She had come back with our young master!\"\n\n\"What?\"\n\nBefore the old man could fully comprehend, the woman in question walked inside, accompanied by a young boy — his kidnapped grandson. She was none other than the puppeteer who had just performed in the alleyway.\n\n\"Grandpa!\"\n\nAt the sight of the old man, the boy burst into tears and ran towards him, seeking refuge in his embrace. The old man was both surprised and delighted.\n\n\"Oh, my sweet child...! Are you hurt? How did you make it?\"\n\nThe boy shook his head to indicate that he was not hurt, and then pointed to the red-haired woman not far away.\n\n\"This lady brought me back from the bad guys!\"\n\n\"Why are you here? A spy for the Patrollers, yet you want to help me?\"\n\nThe redhead woman only gestured to her puppet, which revealed a hooded man, captured.\n\n\"I’m only after them, they happen to be your enemy. I’m just using you,\" she said nonchalantly. \"But your grandson is innocent.\"\n\nShe scanned the crowd of gangsters filling the hall, a sly smile playing on her lips.\n\n\"Or do you really believe you can thwart me, the infamous mole, with your little crew?\"\n\nThe old man closed his eyes and sighed, signaling for his men to lower their weapons.\n\n\"Get out of here and don’t show your face again.\"\n\nWith graceful poise, the woman exited. The old man sighed once more and let out a bitter laugh.\n\n\"Grandpa, what are you laughing about?\"\n\n\"She's always in and out as if she knew I won't stop her, talking about we aren't the target 'yet'... Sounds like I'm never off the hook.\"\n\nAs he gazed at his grandson’s cherubic face, the old man silently lost himself in thoughts.",
+      "zh-tw": "在今州城的鬧市之中，一個帶著連帽斗篷的高大男人牽著一個小男孩在偏僻的窄巷中穿行，無論誰看到都會認為是一對趁著假日出來遊玩的父子吧——除非有人能夠注意到小男孩臉上隱藏起來的畏懼表情。\n「是的，他那個寶貝孫子已經在我們手上了……只要送出了今州城，那就別想有人能找到了。」\n男人在通訊的過程中盯著手邊的小男孩，示意他別想著亂動。\n「只要有這小子在，別說他爺爺，就算是今州那幫巡尉都得忌憚我們幾分吧……我出城之後再聯繫吧。」\n城門已經近在咫尺，周圍的警備都沒有加強，很明顯這小子的爺爺並沒有將自己孫子被綁架的事情報告給巡尉——這是自然，畢竟他自己身上也不乾淨。\n本來想快步穿過小巷，但卻出現了一點無傷大雅的意外讓他不得不停下了腳步。\n一個衣著艷麗，有著長長紅髮的女子在小巷中表演著人偶戲，吸引了大批的小孩子和他們的父母圍觀，翻飛的木偶栩栩如生，引得所有小孩子都目不轉睛地盯著不放，就連男人牽著的小男孩也一樣。\n因為專注看人偶戲的小孩子實在太多，如果強行擠過去的話，估計會太引人注目了，而且看樣子人偶戲應該快要結束了，也不急於一時。\n果然，一幕人偶戲很快就結束了，在滿場掌聲中，紅髮女子優雅地和手中的人偶一起鞠躬致謝。\n就是現在，趁著結束的這個空檔，就能很輕易地穿過人群了，男子盯了一眼小男孩，示意他跟著自己快步離開。\n「那麼下一幕人偶戲，我想邀請一個小朋友一起來和我表演，那麼誰有興趣呢~？」\n就在此時，紅髮的人偶師露出燦爛的笑容詢問著台下的小孩子，幾乎所有小孩子都踴躍地高高舉起了手。\n「好~那麼就遠處那個小男孩吧，對，牽著爸爸的那位！」\n眾人的目光聚焦到了人偶師所伸出手的方向，正是那個被連帽斗篷男子牽著的小男孩。\n「我……？我嗎？」\n小男孩既驚喜又恐懼地看向了斗篷男子，男子也沒想到居然會被點出來，思考再三之後還是牽著小男孩的手將他帶到了人偶師的前面。\n「不好意思……我們趕時間……」\n「沒關係，很快就能完事了……這位爸爸也要一起來嗎？」\n「我……？我就不用了……喂！」男子下意識地拒絕了，卻沒注意到小男孩已經迫不及待地掙脫了自己的手。\n他剛想伸手拉住小男孩，卻沒想到觸碰到的是那個奇奇怪怪的人偶，剎那間強烈的電流便貫穿了他的意識。\n…………\n……\n「老大！老大糟了糟了！」\n大宅之中，一個看起來是混混的傢伙跑了進來。\n「混帳！你還嫌我不夠心煩的嗎！！」\n坐在大堂中央的是一個頗具威嚴的老人，原本就因為孫子被綁架的事情焦頭爛額的他失去了原本的從容，對著叨擾的來者就把手中的茶杯直接砸了過去。\n「是那個女人，那個紅髮的女人回來了……她帶著少主回來了！」\n「什麼！？」\n還沒等老人回過神來，一個有著火紅頭髮的女人帶著一個小男孩緩緩地走進了大堂，她正是剛才在小巷裡表演的人偶師。\n「爺爺……！」\n在看到老人的一瞬間，小男孩便哭著衝向了老人的懷中，讓他又驚又喜。\n「啊啊，我的乖孫子……！你沒受傷吧……你是怎麼回來的！？」\n小男孩搖了搖頭示意自己沒受傷，又指了指不遠處的紅髮女子。\n「是這位姐姐把我從壞人手中帶回來的！」\n「是你……？你到底想幹什麼，你這夜歸派來的內鬼為什麼要幫助我。」\n紅髮女子甩了甩手，讓手邊的人偶將抓住的那個斗篷男人展示給老人看。\n「我的目標暫時只是你們對家的那幫傢伙，你們也不過是被我利用了而已。你們雖不能說是什麼善人，但……孩子不該被捲入這場混戰之中。」\n她掃視了一下整個大堂中的小混混，露出了微笑。\n「還是說……你們覺得憑你們能留得下我這個可惡的叛徒？」\n老人閉上了眼，嘆了口氣，示意手下的人收起武器。\n「你走吧，不要讓我再看到你……」\n女子優雅地告辭之後，老人嘆了口氣。\n「那傢伙能夠隨便進來又隨便離開，還說目標『暫時』不是我們而已……看來之後的清算是怎麼都避不過了。」\n老人望著孫子可愛的臉蛋，陷入長久的沉默之中。",
+      "zh-cn": "在今州城的闹市之中，一个带着连帽斗篷的高大男人牵着一个小男孩在偏僻的窄巷中穿行，无论谁看到都会认为是一对趁着假日出来游玩的父子吧——除非有人能够注意到小男孩脸上隐藏起来的畏惧表情。\n“是的，他那个宝贝孙子已经在我们手上了……只要送出了今州城，那就别想有人能找到了。”\n男人在通讯的过程中盯着手边的小男孩，示意他别想着乱动。\n“只要有这小子在，别说他爷爷，就算是今州那帮巡尉都得忌惮我们几分吧……我出城之后再联系吧。”\n城门已经近在咫尺，周围的警备都没有加强，很明显这小子的爷爷并没有将自己孙子被绑架的事情报告给巡尉——这是自然，毕竟他自己身上也不干净。\n本来想快步穿过小巷，但却出现了一点无伤大雅的意外让他不得不停下了脚步。\n一个衣着艳丽，有着长长红发的女子在小巷中表演着人偶戏，吸引了大批的小孩子和他们的父母围观，翻飞的木偶栩栩如生，引得所有小孩子都目不转睛地盯着不放，就连男人牵着的小男孩也一样。\n因为专注看人偶戏的小孩子实在太多，如果强行挤过去的话，估计会太引人注目了，而且看样子人偶戏应该快要结束了，也不急于一时。\n果然，一幕人偶戏很快就结束了，在满场掌声中，红发女子优雅地和手中的人偶一起鞠躬致谢。\n就是现在，趁着结束的这个空挡，就能很轻易地穿过人群了，男子盯了一眼小男孩，示意他跟着自己快步离开。\n“那么下一幕人偶戏，我想邀请一个小朋友一起来和我表演，那么谁有兴趣呢~？”\n就在此时，红发的人偶师露出灿烂的笑容询问着台下的小孩子，几乎所有小孩子都踊跃地高高举起了手。\n“好~那么就远处那个小男孩吧，对，牵着爸爸的那位！”\n众人的目光聚焦到了人偶师所伸出手的方向，正是那个被连帽斗篷男子牵着的小男孩。\n“我……？我吗？”\n小男孩既惊喜又恐惧地看向了斗篷男子，男子也没想到居然会被点出来，思考再三之后还是牵着小男孩的手将他带到了人偶师的前面。\n“不好意思……我们赶时间……”\n“没关系，很快就能完事了……这位爸爸也要一起来吗？”\n“我……？我就不用了……喂！”男子下意识地拒绝了，却没注意到小男孩已经迫不及待地挣脱了自己的手。\n他刚想伸手拉住小男孩，却没想到触碰到的是那个奇奇怪怪的人偶，刹那间强烈的电流便贯穿了他的意识。\n…………\n……\n“老大！老大糟了糟了！”\n大宅之中，一个看起来是混混的家伙跑了进来。\n“混账！你还嫌我不够心烦的吗！！”\n坐在大堂中央的是一个颇具威严的老人，原本就因为孙子被绑架的事情焦头烂额的他失去了原本的从容，对着叨扰的来者就把手中的茶杯直接砸了过去。\n“是那个女人，那个红发的女人回来了……她带着少主回来了！”\n“什么！？”\n还没等老人回过神来，一个有着火红头发的女人带着一个小男孩缓缓地走进了大堂，她正是刚才在小巷里表演的人偶师。\n“爷爷……！”\n在看到老人的一瞬间，小男孩便哭着冲向了老人的怀中，让他又惊又喜。\n“啊啊，我的乖孙子……！你没受伤吧……你是怎么回来的！？”\n小男孩摇了摇头示意自己没受伤，又指了指不远处的红发女子。\n“是这位姐姐把我从坏人手中带回来的！”\n“是你……？你到底想干什么，你这夜归派来的内鬼为什么要帮助我。”\n红发女子甩了甩手，让手边的人偶将抓住的那个斗篷男人展示给老人看。\n“我的目标暂时只是你们对家的那帮家伙，你们也不过是被我利用了而已。你们虽不能说是什么善人，但……孩子不该被卷入这场混战之中。”\n她扫视了一下整个大堂中的小混混，露出了微笑。\n“还是说……你们觉得凭你们能留得下我这个可恶的叛徒？”\n老人闭上了眼，叹了口气，示意手下的人收起武器。\n“你走吧，不要让我再看到你……”\n女子优雅地告辞之后，老人叹了口气。\n“那家伙能够随便进来又随便离开，还说目标‘暂时’不是我们而已……看来之后的清算是怎么都避不过了。”\n老人望着孙子可爱的脸蛋，陷入长久的沉默之中。",
+      "ja": "人混みの市場の中。フードの付いたマントで身を包んだ背の高い男が、男の子を一人連れて人気のない道を歩いている。誰の目から見ても、休日を過ごす親子だ……男の子の顔に浮かぶ、隠しきれない恐怖を除けば。\n「ああ、大事な人質はもう確保した。城外に無事逃げ切れば、誰も見つけられない」\n連絡を取りながらも、男は表情と視線で子供に圧を掛ける。\n「こいつがいる限り、じいさんどころか今州の巡尉も簡単には手を出せないはず……ああ、また後で」\n城門は目の前。警備も特に変化なし。あの老いぼれは誘拐の事を巡尉に言わない……いや、言えないのが正しいのだろう。てめぇの方も裏商売をやっていたわけだしな。\nこの道を抜けようとした。しかし、予想外の出来事に足を取られた。\n華麗な服装に、長い赤い髪の女が狭い道の真ん中で人形劇をやっている。大勢の子供と親が揃いも揃って見ているようだ。人形捌きは確かにいいもので、子供たちの目が全部釘付けになった……勿論、手を握ったこいつの目も。\n人が多い。無理やり通るには目立ちすぎる。だが、見た感じもうすぐ芝居が終わる。それなら、急ぐ必要もないか。\n予想通りに人形劇はすぐに終わった。拍手の中、赤い髪の女は人形と一緒に礼をしている。\n今だ。この機に人混みを抜ける……と男は、男の子に目つきで示した。\n「次は、誰かと一緒にやってみたいな。興味ある方は？」\n端正な顔に笑みを浮かべ、赤い髪の人形使いは子供たちに問いかけた。対して殆どの子供は手を挙げる。\n「よ～し。じゃあ、そこの男の子。はい、父さんの手を引いているあなた！」\n一瞬で視線が集まってきた。人形使いの手が指したのは間違いなく、マントの男が連れた男の子であった。\n「僕？僕が？」\n歓喜と恐怖を混じった顔で男の子は視線をマントの裏に向けた。しかし、男は一瞬の思慮の後、子供の手を握りながら人混みを分け、人形使いの前に進んだ。\n「すまない……急いでいるもので……」\n「ええ。すぐ終わるから……お父さんも、一緒にどう？」\n「俺？俺はいい……おい！」無意識に拒んだ男は、子供が手を離して壇上に上がった事に気づき声を荒げた。\n手を伸ばして引き戻そうとする。しかし、その先には何故かあの変な人形がいた。電流で貫かれた彼の意識は、そこで途切れた。\n\n「親っさん！親っさん大変だ！」\n広い部屋の中、どう見てもチンピラの男が急いで入った。\n「馬鹿者！まだ何があるというんだ！」\n中央に座っているのは、威厳のある老人。孫が誘拐され焦燥している彼は、手に取った茶杯を相手の前に全力で投げた。\n「あの女、赤い髪の女が帰った……若を連れて！」\n「なんだとっ？」\n老人の話が終わるや否や、話に出た赤い髪の女が男の子一人を連れて庭に来た。何と、街で人形劇をやってた、あの人形使いだ。\n「じっちゃん！」\n「おお、わしのいい子……！怪我はないか？どうやって戻った？」\n頭を横に振り無事を伝えた後、男の子が赤い髪の女に指差した。\n「この姉さんが僕を連れ出してくれたよ！」\n「お前さん……巡尉の差し金でこんな真似は一体……」\n赤い髪の女は少し手を振って、人形に捕まったマントの男を見せた。\n「私の『今の』狙いはあくまであんたたちの商売敵であるこいつら……だから、あなたたちを少し利用させてもらった。善人とは言えない連中だけど……若に罪はないから」\n庭に集まってきたチンピラたちを一瞥し、女は微笑んだ。\n「まさか……これだけの人数で、この憎き裏切り者を退治できるとでも？」\n目を閉じてため息の後、老人は視線で全員に武器を下ろすよう配った。\n「もう行くがよい。二度と顔を見せるな」\nお辞儀して去った女の背中を見て、老人は長くため息を漏らした。\n「ここを自由に出入りするやつ……うちが無事なのは『今』だけ、というわけか……」\n孫の顔を見ながら、老人はただ黙り込んだままであった。",
+      "ko": "금주성의 번화가에서 후드 망토를 두른 키 큰 남자가 한 소년을 끌고 외지고 좁은 골목을 누비고 다녔다. 누가 봐도 휴일을 맞이해 놀러 나온 아버지와 아들이라고 생각할 것이다. 어린 소년의 얼굴에 감춰진 겁에 질린 표정을 아무도 눈치채지 못한다면 말이다.\n「맞아, 그의 귀염둥이 손자가 우리의 손에 있다... 금주성에서 떠나보낸다면 아무도 찾을 수 없을 거야」\n남자는 통신하는 동안 옆에 있는 남자아이를 쳐다보며 움직이지 말라고 위협했다.\n「이 녀석만 있으면 할아버지는 물론이고, 금주 순찰관들도 우리를 함부로 하지 못할 테다... 일단 성을 나간 후에 다시 연락하지」\n성문이 이미 가까워졌는데 주위에 경비가 강화되지 않은 것을 보면, 이 녀석의 할아버지가 자신의 손자가 납치된 사실을 순찰관에 보고하지 않은 것이 분명했다. 어쨌든 그 자도 결백한 자가 아니니 어찌 보면 이건 당연한 것이었다.\n빠른 걸음으로 골목을 지나려다 작은 사고가 일어나 발걸음을 멈출 수밖에 없었다.\n긴 붉은 머리를 가진 아름다운 옷차림의 여자가 골목에서 인형극을 공연하고 있고, 많은 어린이들과 부모들의 관심을 끌었다.\n날아다니는 인형들은 마치 살아있는 것처럼, 모든 어린아이들의 시선을 떼지 못하게 하였다. 남자가 데리고 있는 어린 소년도 마찬가지였다.\n인형극을 집중해서 보는 아이들이 너무 많아 무리하게 밀어붙이면 주의를 끌 수 있을 것 같고, 인형극도 곧 끝날 것 같아 서두르지 않았다.\n역시 인형극은 금세 끝이 났고, 박수 속에 붉은 머리의 여자는 우아하게 손에 든 인형과 함께 감사의 인사를 전했다.\n바로 지금, 끝난 틈을 타서 사람들을 쉽게 지나갈 수 있었다. 남자는 어린 소년을 힐끗 쳐다보더니, 자신을 따라 빠른 걸음으로 이곳을 떠나야 한다고 하였다.\n「그럼 다음 인형극은 현장에서 어린이를 초대해서 같이 하고 싶은데, 하고 싶은 사람~?」\n빨간 머리의 인형사가 환하게 웃으며 무대 아래 어린아이들에게 묻자 거의 모든 아이들이 손을 번쩍 들었다.\n「자~ 그럼 저기 멀리 있는 저 남자아이, 그래 맞아, 아빠와 함께 온 저 남자아이!」\n모두의 시선이 인형사가 가리키는 방향으로 쏠렸고, 지목받은 건 바로 후드 망토 사내의 손에 이끌려 있는 소년이였다.\n「저...? 저요?」\n남자아이는 놀라면서도 겁에 질린 표정으로 망토를 두른 사내를 바라보았고, 남자도 당황했다. 고민 끝에 남자아이의 손을 잡고 인형사 앞으로 데리고 갔다.\n「죄송합니다... 저희가 시간이 없어서...」\n「괜찮아요. 금방 끝나요... 아버님도 같이 오시겠어요?」\n「저...? 전 괜찮습니다... 이 녀석이!」 남자는 무심코 거절했지만 어린 소년이 자신을 손을 놓고 있는 것을 눈치채지 못했다.\n그는 막 손을 뻗어 어린아이를 잡으려고 했지만 뜻밖에도 그 기괴한 인형에 닿았고, 순간 강렬한 전류가 그의 의식을 관통했다.\n...\n...\n「두목, 두목 큰일 났어요!」\n대저택에 건달로 보이는 녀석이 뛰어들어 왔다.\n「이런 멍청한 녀석, 넌 내가 지금 다른 걸 신경쓸 수 있다고 생각하냐?!」\n로비 중앙에 앉아 있던 위엄 있는 노인은, 그렇지 않아도 손자 납치 사건으로 골머리를 앓고 있다가 본래의 여유를 잃고, 귀찮게 구는 손님을 향해 손에 든 찻잔을 던져버렸다.\n「그 여자예요, 그 빨간 머리의 여자가 돌아왔어요... 그녀가 도련님을 데리고 돌아왔어요!」\n「뭐!?」\n노인이 정신을 차리기도 전에 빨간 머리를 한 여자가 어린 소년을 데리고 천천히 로비로 들어왔다. 그녀는 바로 방금 골목에서 공연하던 인형사였다.\n「할아버지...!」\n노인을 보는 순간 어린 소년이 울며 노인의 품으로 달려들었고, 노인은 한편으론 놀라움을 한편으론 기쁨을 느꼈다.\n「아이고, 우리 착한 손자....! 다친 곳은 없니...? 어떻게 돌아온 거야!?」\n사내아이는 고개를 저으며 자신은 다치지 않았음을 표현했고, 멀지 않은 곳에 있는 붉은 머리 여자를 가리켰다.\n「이 누나가 절 나쁜 놈들로부터 구해줬어요」\n「넌...? 도대체 뭘 하려는 거냐. 순찰관이 보낸 스파이가 왜 날 돕는 거지?」\n빨간 머리의 여자는 손을 내저었고, 옆에 있는 인형에게 그 망토를 쓴 남자를 보여주라고 했다.\n「내 목표는 단지 너희 상대 이 녀석들이야... 너희도 단지 나에게 이용당한 것에 불과해. 너희들이 착한 사람이라고 할 수는 없지만... 어린 꼬마는 죄가 없으니까.」\n그녀는 홀 전체의 건달들을 훑어보고 미소를 지었다.\n「설마... 너희들이 날 잡을 수 있다고 생각하는 건 아니지?」\n노인은 눈을 감고 한숨을 쉬며 부하들에게 무기를 거두라고 지시한다.\n「가라, 다시는 내 눈에 띄지 말고...」\n여자가 우아하게 작별을 고하자 노인은 한숨을 내쉬며 웃었다.\n「할아버지, 왜 웃으세요?」\n「저 녀석 자기 마음대로 들어오고 자기 마음대로 나가고... 지금의 타겟이 우리가 아닐뿐, 나중에 있을 정산을 아무래도 피할 수 없을 것 같네요.」\n노인은 손자의 귀여운 얼굴을 바라보며 깊은 생각에 빠지고 말았다"
+     }
+    },
+    {
+     "id": 130203,
+     "title": {
+      "en": "Names Born From Ashes",
+      "zh-tw": "灰燼中的名字",
+      "zh-cn": "灰烬中的名字",
+      "ja": "燃やされた名前",
+      "ko": "잿빛 속의 이름"
+     },
+     "text": {
+      "en": "\"I regret to inform you that 'Sparrow' and 'Canary' have been confirmed deceased. Their identities were compromised and the criminal organization took swift action.\"\n\"That can't be true! How could they...\"\nThe young man's anger caused him to knock over a bottle, startling the baby in the cradle. He quickly scooped her up.\n\"Speaking of which, they left behind a child who is also a Resonator. This could complicate matters... It seems she will be in your care from now on. But since you're currently suspended from work, you'll have plenty of time for her.\"\n\"I will take care of her. It's none of your business to worry about.\"\n\"Your mentor was investigating something before. Do you know about it?\"\n\"I don't have any information about that...\"\nThe young man knew the real question was about the mole in the Public Security Bureau, who might just be behind this dubious meeting tonight... He couldn't afford to say a single word.\n\"Our investigators will come to this house tomorrow for further investigation. Please cooperate.\"\nHe couldn't stop them, especially with a baby in tow.\n\"Tomorrow then. I'll pack tonight and find a new place to move to. Is that okay?\"\n\"Of course, feel free to use this opportunity for a fresh start.\"\nThe young man pretended to pack while secretly noticing the suspicious glint in the Patroller's eyes.\n...\n...\nAmidst the roaring flames, a young man held tightly to the baby in his arms. The child remained calm, gazing blankly as people rushed past them.\nAs a stranger approached, the young man lowered his hood and hid the baby deeper into his coat.\nFailing to notice him, the stranger passed by and disappeared into the shadows to make a report.\n\"It's done,\" the stranger said.\nThe young man smirked, knowing this was all part of their plan.\nHe had created puppets of himself and the baby using his Forte, fooling their enemies into thinking they were sound asleep. With this deception, they could escape through a hidden passage and disappear from their pursuers' reach. It was the only way to ensure their safety and protect the secrets hidden in his mentor's former home.\nFrom that day forward, he and the baby girl in his arms would no longer be known by their former names. They would adopt new identities: new faces, new names.\nSilently, he took out an ugly mask from his pocket and put it on his face. Then, shielding the child's eyes with his hand, they slipped away from the raging flames and vanished into the night without looking back.\n\"From this moment on... I will go by 'Dollmaker', and you shall answer to 'Yinlin' - a name your parents had long chosen for you.\"",
+      "zh-tw": "「很遺憾，『麻雀』和『金絲鳥』確認殉職了……他們失手暴露了自己的身分，所以被犯罪組織清除了。」\n「不可能！師父師母他們怎麼會這麼簡單地死去……」\n激動的青年碰倒了桌上的奶瓶，搖籃中的女嬰被吵醒，開始哭喊了起來，青年連忙將其抱在懷裡。\n「說起來，他們還有一個孩子啊，而且還是個不省心的共鳴者……看來今後必須要託付給你照顧了，不過反正你也被停職了，剛好有大把的時間不是嗎。」\n「我一定會照顧好她的，不用你們擔心。」\n「對了，你的師父他之前好像在暗中調查著什麼，你知道些什麼嗎？」\n「我不知道……」\n青年知道他想問的是關於治安署有內鬼的事情，而面前的人很可能就是他們派來的……決不能向他們透露半句資訊。\n「我們的調查員明天會來這房子裡進一步調查的，到時候請你配合一下。」\n他知道自己沒有辦法阻止他們，尤其是還需要帶著一個小嬰兒在身邊。\n「明天……好，那我們今晚收拾一下，明天就會找新的地方搬走，這樣可以了吧。」\n「當然，當然……趁這個機會找一個新的地方，開始一段新的人生吧，呵呵。」\n只是裝作低頭收拾東西的青年，自然沒有錯過那個巡尉眼中閃過的一絲異樣的兇光。\n…………\n……\n曾經的家被火海吞噬，仍在青年懷中的幼小生命卻並沒有再哭喊，只是望著匆忙走動的嘈雜人群發呆。\n有人從遠處走近，青年將戴著的兜帽帽簷進一步壓低，把懷中的女嬰再往大衣之中塞了塞。\n但那人越過了他，走到了陰影處用終端發起了通訊。\n「是的……已經確認過，兩個人都已經解決了。」\n青年相當肯定，眼前的這個人就是治安署裡面的內鬼所派來的，目的就是他和懷中女嬰的性命，還有他的師父師母住處中有可能存在的對他們不利的資料。\n（哼……這幫傢伙果然不打算放過我們，甚至還沒能等到第二天再動手。）\n幸好青年早有準備，使用他的共鳴能力製作了他和女嬰的人偶——雖然這樣製作出的人偶並不能作出應答，但讓他們以為是熟睡的兩人已經足夠了。\n這樣才能瞞天過海，帶上一切的資料從密道逃走，他們只有在檔案中永遠地變成死人才是最安全的。\n從今天開始，他和懷中女嬰將不能再以過去的身分活下去，他們需要一個新的名字，一個新的面孔。\n他默默從懷中拿出一個醜陋的面具戴在臉上，然後用手掩住了女嬰的雙眼，背對著熊熊火光走向了黑暗之中不再回頭。\n「從今天開始……我就是『偃師』，而你就叫『吟霖』——那是師父師母早就為你準備好的名字。」",
+      "zh-cn": "“很遗憾，‘麻雀’和‘金丝鸟’确认殉职了……他们失手暴露了自己的身份，所以被犯罪组织清除了。”\n“不可能！师父师母他们怎么会这么简单地死去……”\n激动的青年碰倒了桌上的奶瓶，摇篮中的女婴被吵醒，开始哭喊了起来，青年连忙将其抱在怀里。\n“说起来，他们还有一个孩子啊，而且还是个不省心的共鸣者……看来今后必须要托付给你照顾了，不过反正你也被停职了，刚好有大把的时间不是吗。”\n“我一定会照顾好她的，不用你们担心。”\n“对了，你的师父他之前好像在暗中调查着什么，你知道些什么吗？”\n“我不知道……”\n青年知道他想问的是关于治安署有内鬼的事情，而面前的人很可能就是他们派来的……决不能向他们透露半句信息。\n“我们的调查员明天会来这房子里进一步调查的，到时候请你配合一下。”\n他知道自己没有办法阻止他们，尤其是还需要带着一个小婴儿在身边。\n“明天……好，那我们今晚收拾一下，明天就会找新的地方搬走，这样可以了吧。”\n“当然，当然……趁这个机会找一个新的地方，开始一段新的人生吧，呵呵。”\n只是装作低头收拾东西的青年，自然没有错过那个巡尉眼中闪过的一丝异样的凶光。\n…………\n……\n曾经的家被火海吞噬，仍在青年怀中的幼小生命却并没有再哭喊，只是望着匆忙走动的嘈杂人群发呆。\n有人从远处走近，青年将戴着的兜帽帽檐进一步压低，把怀中的女婴再往大衣之中塞了塞。\n但那人越过了他，走到了阴影处用终端发起了通讯。\n“是的……已经确认过，两个人都已经解决了。”\n青年相当肯定，眼前的这个人就是治安署里面的内鬼所派来的，目的就是他和怀中女婴的性命，还有他的师父师母住处中有可能存在的对他们不利的资料。\n（哼……这帮家伙果然不打算放过我们，甚至还没能等到第二天再动手。）\n幸好青年早有准备，使用他的共鸣能力制作了他和女婴的人偶——虽然这样制作出的人偶并不能作出应答，但让他们以为是熟睡的两人已经足够了。\n这样才能瞒天过海，带上一切的资料从密道逃走，他们只有在档案中永远地变成死人才是最安全的。\n从今天开始，他和怀中女婴将不能再以过去的身份活下去，他们需要一个新的名字，一个新的面孔。\n他默默从怀中拿出一个丑陋的面具戴在脸上，然后用手掩住了女婴的双眼，背对着熊熊火光走向了黑暗之中不再回头。\n“从今天开始……我就是‘偃师’，而你就叫‘吟霖’——那是师父师母早就为你准备好的名字。”",
+      "ja": "「残念だ。スズメとカナリアは殉職……尻尾を掴まれ、消された」\n「バカな！お二人がそんな簡単に……」\n机の上の哺乳瓶が倒れる。驚いた揺り籠の中で眠った赤ちゃんは泣き始めた。\n青年は慌ただしく赤ちゃんを抱いてなだめる。\n「そういえば子供が一人いたね。よりによって共鳴者か……これからはあなたが面倒見る事になる。ちょうど停職処分にされた身であれば、適任だろうからね」\n「そいつはどうも。俺はちゃんと面倒見るから心配はいらない」\n「そうだ。あなたの師匠、前に何らかの調査を行っていたようだ。何か知らないか？」\n「知らない……」\n治安署に内通者がいるという話だ。目の前のこいつもクロの可能性があって……教えられない。\n「明日、調査員をここに向かわせる。その時は協力、よろしくね。」\n赤ん坊一人連れて、阻止する術がないのも向こうの思うつぼだ。\n「明日か……分かった。今夜は荷物まとめて、明日に引っ越す。それでいいな？」\n「勿論。この機に新しい人生でも始めようか。ふふっ……」\n荷物をまとめる素振りをした青年は、その巡尉の目に潜んだ一縷の殺意を見逃さなかった。\n\nかつての家が火に飲まれても、赤ちゃんは一切泣かなかった。まるでただ往来の人を見ているかのようだ。\nこっちに来ている人を確認し、青年はフードを深く被り、赤ちゃんを服の中に隠した。\nあの人が何者かに報告している。\n「はい……確認済みです。二人まとめて」\nやはりあいつは裏切り者の手下か。狙いは俺とこの子の命、そして、お二人が調査しまとめた資料。\n（連中は明日も待たずに実行するとは……）\nこの状況を見越して、共鳴能力で自分と赤ちゃんの人形を作ったのは正解だった。返事もできない人形だけど、熟睡中の二人に思わせるには充分だ。\nお陰で敵を欺いて、資料を持ち出して隠し通路で逃げることができた。プロフィール上の死者が一番安全だから。\n今日、俺もこの子も昔の身分を捨てた。だから、新しい名前と、新しい自分が必要だ。\n醜いマスクを顔に被り、青年は赤ちゃんの目を手で隠し、振り向かずに暗闇の中に溶けた。\n「今日から俺は『偃師』。そして君は『吟霖』……お二人が決めた名前だ」",
+      "ko": "「유감이야, 『참새』와 『카나리아』는 순직했다... 그들은 실수로 자신의 신분을 밝혀져서 범죄 조직에서 제거되었어.」\n「말도 안 돼! 사부님과 사모님 두 분은 쉽게 돌아가실 분들이 아니에요...」\n흥분한 청년이 탁자 위의 젖병을 넘어뜨리자 유모차에 있던 여자 아기가 깨어난 뒤 울부짖기 시작했고, 청년은 얼른 품에 아기를 안았다.\n「그나저나 이분들은 아이가 하나 있군, 게다가 손이 많이 가는 공명자... 보아하니 앞으로는 자네에게 부탁을 해야 될 것 같군, 어쨌든 자네도 정직을 당해서, 마침 시간이 많지 않나?」\n「제가 잘 돌볼 테니 걱정하지 마세요」\n「참, 자네의 사부님은 전에 뭔가를 뒷조사하고 있는 것 같았는데, 자네는 그것에 대해 알고 있나?」\n「모르겠습니다...」\n청년은 그의 질문이 무언가 떠보는 것임을 눈치챘고, 지금 앞에 있는 사람도 그들이 보낸 사람일 가능성이 높았다... 절대 그들에게 한 마디도 누설해서는 안 된다.\n「우리 측 수사관이 내일 이 집에 와서 추가 조사를 할 예정이니 협조 부탁하겠네.」\n그는 자신이 그들을 막을 방법이 없다는 것을 알고 있었고, 특히 어린 아기를 자신의 곁에 데리고 있어야 했다.\n「내일... 알겠어요. 그럼 오늘 저녁에 정리하고, 내일 새로운 곳을 찾아서 옮길게요. 이렇게 하면 되나요?」\n「그럼, 그럼... 이참에 새로운 곳을 찾아 새로운 인생을 시작하게, 하하」\n고개 숙인 척하며 물건을 챙기는 청년은 그 순찰관의 눈에 스치는 매서운 빛을 놓치지 않았다.\n...\n...\n옛날에 살던 집이 불바다가 되었지만 청년 품에 안겨 있는 어린 생명은 더 이상 울부짖지 않고 분주히 움직이는 사람들을 멍하니 바라보았다.\n누군가 멀리서 다가오자 청년은 쓰고 있던 후드의 모자를 더욱 낮추었고 품에 안긴 여자아이를 코트 속으로 밀어 넣었다.\n그러나 그 사람은 그를 넘어 그늘로 가서 단말기로 통신을 했다.\n「예... 이미 확인해 보니 둘 다 해결되었습니다」\n청년은 눈앞의 이 사람이 바로 보안서의 스파이가 보낸 사람이라는 것을 확신했다. 목적은 그와 그의 품에 안긴 여자아이의 목숨, 그리고 그의 사부님, 사모님의 거처에 있을 수 있는 그들에게 불리한 자료였다.\n(흥... 저 녀석들 역시 우리를 가만두지 않을 작정이었어, 심지어 다음 날까지 기다리지도 못하다니...)\n다행히 청년은 일찍이 준비를 하고 공명 어빌리티를 이용해 그와 여자아이의 인형을 만들었다. 인형은 대답을 할 수 없었지만 잠든 두 사람으로 속이기에는 충분했다.\n이렇게 해야만 그들을 속이고 모든 자료를 가지고 비밀 통로로 도망갈 수 있었다. 그들의 파일은 영원히 사망자로 남는 것이 가장 안전했다.\n오늘부터 그와 그의 품에 안긴 여자아이는 더 이상 과거의 신분으로 살 수 없었으며, 그들은 새로운 이름과 얼굴이 필요했다.\n그는 말없이 품에서 추한 가면을 꺼내 얼굴에 쓴 뒤, 손으로 여아의 눈을 가린 채 불빛을 등지고 어둠 속으로 걸어갔다.\n「오늘부터... 난 『언사』고 넌 『음림』이다. 그것은 사부님, 사모님이 이미 널 위해 준비한 이름이다」"
+     }
+    },
+    {
+     "id": 130204,
+     "title": {
+      "en": "Farewell to the Past",
+      "zh-tw": "向己告別",
+      "zh-cn": "向己告别",
+      "ja": "振り向かずに",
+      "ko": "자신에게 작별"
+     },
+     "text": {
+      "en": "\"Master Dollmaker, I want to join the Public Security Bureau,\" Yinlin declared.\n\nHer words were met with little surprise from Dollmaker, but the elderly woman beside him wore a worried expression. \"Miss Yinlin, you are like my own granddaughter. I don't want to see you put yourself in danger. The Public Security Bureau is not a place for us.\"\n\n\"Don't worry, no one knows who I really am. To them, I'm just an ordinary citizen. Master Dollmaker will create a fake identity for me.\"\n\n\"Maybe, but I don't want to lose my family again... Please stay here at the Séance Society. Don't go anywhere else.\"\n\nThe Dollmaker shut his notebook and gestured for Lady Guan to halt. \"Go for it, Yinlin. My research has reached a critical point and conflicts with the Jinzhou Public Security Bureau are inevitable. To have insiders among their high-ranking officials should prove beneficial to us all.\"\n\n\"No, I want to become a Secret Agent... just like my parents. I want to carry on their ideals in this way.\"\n\nShe couldn't see behind the Dollmaker's mask, which he never removed in her presence since as far back as she could remember. But she caught a glimpse of complex emotions shimmering in his eyes — something rare and elusive.\n\nAfter a long pause, he finally nodded. \"Before I bring your parents back with the puppets, you have the freedom to do whatever you please... Once my plan succeeds, we will seek revenge on the Public Security Bureau and eliminate all those who betrayed them in one swift strike!\"\n\nYinlin tried to say something but Dollmaker had already turned his attention back to the puppet he was working on. In the end, she silently nodded before turning and leaving, knowing that they were now going their separate ways.",
+      "zh-tw": "「偃師大人，我想去報名參加治安署的選拔。」\n聽到吟霖這麼說的偃師並沒有多驚訝，反而是身邊的一個年老的女性露出了擔心的表情。\n「吟霖小姐啊……老太婆我啊，一直都把你當成是自己的孫女，我真的不想看到你去那種危險的地方，治安署那裡是容不得我們的。」\n「館婆你放心，沒有人知道我的真正身分，對於治安署來說，我不過只是一個參加選拔的外來人而已，而且還有偃師大人給我偽造身分。」\n「但是啊……我真的不想再失去家人了，聽館婆的，留在歸魂互助會這裡，哪裡都別去了……」\n偃師合上手中的筆記本，擺擺手阻止了館婆繼續往下說。\n「去吧，剛好我的研究計劃也差不多該進行到下一步了，肯定免不了要和今州治安署產生衝突，如果在治安署的高層中有內應的話，也會更加的得心應手。」\n「不，我希望能夠成為一名潛入調查員……和我的父母他們一樣，我想用這種方式繼承他們的信念。」\n吟霖看不到偃師面具背後的表情，自從吟霖懂事開始，她就從來沒見過他摘下那副面具。\n但他的眼神裡少有地露出了複雜的感情，良久之後，才慢慢地點了點頭。\n「在我用人偶復活師父和師母之前，你可以盡情去了解一切你想要了解的……等到我成功之後，我們就會向治安署復仇，將所有陷害過他們的內鬼像垃圾一樣全部剷除！」\n吟霖還想說點什麼，但是偃師卻沒有再看向她，而是專注於手中正在製作的一具人偶。\n吟霖朝著偃師的背影點了點頭，便轉身離開了，她知道從現在開始，她和偃師注視的東西已經不再一致。",
+      "zh-cn": "“偃师大人，我想去报名参加治安署的选拔。”\n听到吟霖这么说的偃师并没有多惊讶，反而是身边的一个年老的女性露出了担心的表情。\n“吟霖小姐啊……老太婆我啊，一直都把你当成是自己的孙女，我真的不想看到你去那种危险的地方，治安署那里是容不得我们的。”\n“馆婆你放心，没有人知道我的真正身份，对于治安署来说，我不过只是一个参加选拔的外来人而已，而且还有偃师大人给我伪造身份。”\n“但是啊……我真的不想再失去家人了，听馆婆的，留在归魂互助会这里，哪里都别去了……”\n偃师合上手中的笔记本，摆摆手阻止了馆婆继续往下说。\n“去吧，刚好我的研究计划也差不多该进行到下一步了，肯定免不了要和今州治安署产生冲突，如果在治安署的高层中有内应的话，也会更加的得心应手。”\n“不，我希望能够成为一名潜入调查员……和我的父母他们一样，我想用这种方式继承他们的信念。”\n吟霖看不到偃师面具背后的表情，自从吟霖懂事开始，她就从来没见过他摘下那副面具。\n但他的眼神里少有地露出了复杂的感情，良久之后，才慢慢地点了点头。\n“在我用人偶复活师父和师母之前，你可以尽情去了解一切你想要了解的……等到我成功之后，我们就会向治安署复仇，将所有陷害过他们的内鬼像垃圾一样全部铲除！”\n吟霖还想说点什么，但是偃师却没有再看向她，而是专注于手中正在制作的一具人偶。\n吟霖朝着偃师的背影点了点头，便转身离开了，她知道从现在开始，她和偃师注视的东西已经不再一致。",
+      "ja": "「偃師さん。私、治安署の試験に挑戦してみたいです」\nその話を聞いて、偃師はさほど反応を示さなかった。代わりに彼の傍に立つ、老年の女性が口を開く。\n「吟霖さん……ばあは、あなたを自分の娘のように育てた。本当は、そんな危ない所に行かせたくない。治安署になんて、ろくなもんはいないんだから……」\n「安心して、館ばあ。私の正体を知る人はいない。治安署にとって私はただの外来者。何より偃師さんが用意した身分もあるから」\n「しかし……家族を失うのはもうごりごりだ。館ばあの話を聞いて、どこにもいかないでくれないか……」\n偃師は手に取ったノートを閉じ、手ぶりで館ばあの話を遮った。\n「行くがいい。私の研究もじきに次の段階に入り、今州治安署との衝突を避けられなくなる。ならば、内通者がいた方がやりやすいだろう」\n「いいえ。私は、潜入調査員になりたいんです。両親と同じ……私なりのやり方でその信念を貫きたい」\n偃師のマスクの下にある表情は読めない。何せ、物心がついた時からそれは一度も取れたことはない。\nそれでも、その目に潜んだ複雑な感情は隠せなかった。長い沈黙の後、彼は頷いた。\n「人形でお二人を復活させるまで、君は好きなだけ動いて構わん。私の実験が成功したら……治安署に復讐する。お二人を陥ったゴミどもを、一人残らず消す！」\nまだ何か言い出そうとする吟霖に、偃師は二度と目を上げる事なく人形作りに没頭した。\nその背中に少し頷き、彼女も離れた。この瞬間から、二人の目標は違った事を気付きながら。",
+      "ko": "「언사, 보안서 선발에 등록하고 싶어」\n음림의 말을 들은 언사는 별로 놀라지 않았고, 오히려 옆에 있던 한 늙은 여성이 걱정스러운 표정을 지었다.\n「음림 아가씨... 이 노파는, 아가씨를 줄곧 손녀처럼 여겼습니다. 전 아가씨가 그런 위험한 곳에 가는 것을 보고 싶지 않아요. 보안서는 저희를 용납하지 않을 거예요.」\n「관 할머니 안심해. 아무도 나의 진짜 신분을 몰라, 보안서로 말하자면 난 그저 선발에 참가한 외부인에 불과해, 게다가 언사가 날 위해 신분을 위조해 줬어.」\n「하지만... 노파는 정말 가족을 잃고 싶지 않아요, 노파의 말을 듣고, 귀혼상조회에 남아있으세요...」\n언사는 손에 든 노트를 덮고 손을 내저어 관 노파가 계속 말하는 것을 막았다.\n「가거라, 마침 내 연구 계획도 다음 단계로 넘어갈 때가 되었으니, 분명 금주 보안서와 충돌을 피할 수 없을거다. 보안서의 고위층 중에 내부 지원이 있다면, 더욱 순조롭게 진행될테니 걱정 말거라」\n「아니, 난 잠입 수사관이 되고 싶어... 내 부모님과 마찬가지로, 난 그런 식으로 그들의 신념을 계승하고 싶어.」\n음림은 언사의 탈 뒤에 있는 표정을 볼 수 없었다. 음림이 철이 들면서부터 그녀는 그가 그 탈을 벗는 것을 본 적이 없다.\n그러나 그의 눈빛은 보기 드물게 복잡한 감정을 드러냈고 한참 후에야 천천히 고개를 끄덕였다.\n「내가 인형으로 사부님과 사모님을 부활시키기 전에 네가 알고 싶은 모든 것을 알아보도록 해... 내가 성공하면 보안서에 복수하여 그들을 모함했던 내부 첩자, 그 쓰레기들을 모조리 제거할테니!」\n음림은 말을 더 하고 싶었지만 언사는 더 이상 그녀를 쳐다보지 않고 만들고 있는 인형에 집중했다.\n음림은 언사의 뒷모습을 향해 고개를 끄덕이고는 돌아서서 떠났다. 그녀는 지금부터는 자신과 언사가 주시하는 것이 더 이상 일치하지 않는다는 것을 알고 있었다"
+     }
+    },
+    {
+     "id": 130205,
+     "title": {
+      "en": "A Corner in Darkness",
+      "zh-tw": "黑暗的一角",
+      "zh-cn": "黑暗的一角",
+      "ja": "闇の一角",
+      "ko": "어둠의 한 구석"
+     },
+     "text": {
+      "en": "Grimacing through the pain in her side, Yinlin struggled to stand up using a nearby table for support.\n\nA figure emerged from the shadows, yanking out the sharp blades of a puppet embedded in his body and carelessly tossing them aside.\n\n\"I don't know why you risked everything to infiltrate our organization just for some records on two dead Patrollers... But it appears that I have emerged victorious,\" he taunted.\n\nWith great effort, Yinlin summoned a crackling whip of lightning to her fingertips and hurled it at the man, but her aim faltered due to the excruciating pain and it landed several meters away on the ground.\n\n\"My Forte can induce arrhythmia. As long as you're a human, there's no way you can avoid it.\"\n\nAs the Tacet Mark on the man's arm emitted another bright light, Yinlin lost her hold and collapsed to the ground, her body losing all strength.\n\n\"We don't have Resonators on your level on our team yet,\" the man continued. \"But we do have spies among the Patrollers. Hmm, how did you even...?\"\n\nAs he continued to speak, realization dawned on him and a smirk spread across his face.\n\n\"Aha, you're a Secret Agent, aren't you? How foolish to risk your life for something this trivial. Even if you were to uncover our secrets, what difference would it make?\"\n\nAs Yinlin's breathing grew fainter, the man knew her heart had stopped beating.\n\n\"Time to finish you off. What a pity. You should have known not to mess with the Fractsidus...\"\n\nBut just as his dagger was about to strike, a sudden surge of powerful lightning ran through it, paralyzing him in place.\n\n\"How... How did you...\"\n\nBefore he could pass out, he caught a glimpse of flickering lightning within Yinlin's chest. She had given herself an electric shock to bring her heart back from the brink of death.\n\nYinlin manipulated her puppet, \"Zapstring,\" with flicks of her hands to advance on the man as she was too drained to move herself. From his pockets, she retrieved a set of documents.\n\n\"The Fractsidus... It's time to uproot this hidden darkness.\"",
+      "zh-tw": "吟霖忍著側腹的劇痛站起身來，艱難地靠在桌子的邊緣。\n一個男人跌跌撞撞地從陰影處走出，將刺入他身體的人偶的鋒利雙手拔出，狠狠地丟在了一邊。\n「雖然不知道你為什麼冒險混入我們組織，卻只是想要調查那兩個死巡尉的資料，但現在看來是我贏了！」\n吟霖勉強在指尖匯聚起雷電的長鞭向著男人甩去，卻因為劇痛而失去了準頭，打在了距離男人數公尺遠的地面。\n「我的共鳴能力可以讓你的心率失常，引起心臟休克，只要你還是人類的話就不可能能躲過這招。」\n男人手臂上的聲痕再次發出亮光，吟霖連站立都維持不住，失去力量的軀體倒在了地上。\n「我們組織裡沒有你這麼強的共鳴者……夜歸那邊也有我們的內應，你到底是怎麼……」\n他好像想起什麼一樣，微笑了起來。\n「呵呵，我懂了……你是潛入調查員吧，真是蠢啊，居然還真有人為了這樣的事情而賣命，就算讓你查到我們的真相又能怎樣，世界會因此改變嗎？」\n吟霖的呼吸越來越微弱，男人知道她的心臟已經停跳。\n「是時候送你上路了，真是可惜啊，你早就應該知道殘星會是惹不得的吧……」\n正當男人的匕首快要刺入吟霖的咽喉的時候，一股強烈的雷擊順著匕首衝擊著他的全身，瞬間讓他失去了活動能力。\n「為……為什麼……」\n他在昏迷的前一瞬間，看到了吟霖胸膛跳動的雷光——她在最後的時刻用電擊刺激已經停跳的心臟，讓本來休克的心臟再次跳動。\n吟霖甩動雷電絲線，用人偶「懸絲」代替動彈不得的身體靠近男人，從他的懷中掏出了一份資料。\n「殘星會……果然是他們，我一定會讓這隱藏起來的黑暗……全部連根拔起。」",
+      "zh-cn": "吟霖忍着侧腹的剧痛站起身来，艰难地靠在桌子的边缘。\n一个男人跌跌撞撞地从阴影处走出，将刺入他身体的人偶的锋利双手拔出，狠狠地丢在了一边。\n“虽然不知道你为什么冒险混入我们组织，却只是想要调查那两个死巡尉的资料，但现在看来是我赢了！”\n吟霖勉强在指尖汇聚起雷电的长鞭向着男人甩去，却因为剧痛而失去了准头，打在了距离男人数米远的地面。\n“我的共鸣能力可以让你的心率失常，引起心脏休克，只要你还是人类的话就不可能能躲过这招。”\n男人手臂上的声痕再次发出亮光，吟霖连站立都维持不住，失去力量的躯体倒在了地上。\n“我们组织里没有你这么强的共鸣者……夜归那边也有我们的内应，你到底是怎么……”\n他好像想起什么一样，微笑了起来。\n“呵呵，我懂了……你是潜入调查员吧，真是蠢啊，居然还真有人为了这样的事情而卖命，就算让你查到我们的真相又能怎样，世界会因此改变吗？”\n吟霖的呼吸越来越微弱，男人知道她的心脏已经停跳。\n“是时候送你上路了，真是可惜啊，你早就应该知道残星会是惹不得的吧……”\n正当男人的匕首快要刺入吟霖的咽喉的时候，一股强烈的雷击顺着匕首冲击着他的全身，瞬间让他失去了活动能力。\n“为……为什么……”\n他在昏迷的前一瞬间，看到了吟霖胸膛跳动的雷光——她在最后的时刻用电击刺激已经停跳的心脏，让本来休克的心脏再次跳动。\n吟霖甩动雷电丝线，用人偶“悬丝”代替动弹不得的身体靠近男人，从他的怀中掏出了一份资料。\n“残星会……果然是他们，我一定会让这隐藏起来的黑暗……全部连根拔起。”",
+      "ja": "側腹部の痛みに耐え、吟霖は机にもたれかかった。\n一人の男が軽い足取りで近づいてくる。人形の鋭い両手を自分の肉体から抜き出し、地面に叩きつけた。\n「そんな危険を犯してまで組織に入り込むだなんてなあ。お前が死んだ巡尉二人の情報を掴みたい理由は知らねぇが……どうやら俺の勝ちだ！」\n彼女は雷電の鞭を振ろうとするが、激痛のため照準を合わせられずに男の数メートル先を打った。\n「俺の共鳴能力は生物の拍動を乱し、ショックを引き起す。人間である以上、勝てる訳がない」\n男の腕にある音痕はもう一度輝いた。すると吟霖は立つ力も失い、地面に倒れ込んだ。\n「うちにあんたほどの共鳴者はいないはずだ。巡尉にも内通者が何人かいるのだが……」\n何かに気づいたのか、男は笑った。\n「ははっ、さては潜入調査員か。バカだな。こんな事のために命を掛けるとは。真実なんて知って何になる。世界を変えられるのか？」\n彼女の呼吸は一段と弱くなる。これが最後だと男は確信した。\n「そろそろトドメか。残念だったな。よりにもよって、残星組織と敵に回すような真似を……」\nナイフが吟霖の喉に触れた瞬間、激しい雷電が手から全身を貫き、男は体の制御を完全に失った。\n「な……ぜ……」\n気絶する前に、彼はその心臓の位置で明滅した雷光を見た。彼女は停止した心臓を電撃で刺激し、心拍を取り戻したのだ。\n吟霖は雷電の糸を操って、動けそうにない体に代わって「ケンシ」で男の懐を探り、資料を一式取り出した。\n「残星組織……やはりか。この隠された闇を……私が暴いてみせる」",
+      "ko": "음림은 옆구리의 심한 통증을 참으며 일어나 책상 가장자리에 간신히 기대어 섰다.\n한 남자가 비틀거리며 그늘에서 걸어 나와 그의 몸을 찌른 인형의 날카로운 두 손을 뽑아내더니, 매섭게 한쪽에 내동댕이 쳤다.\n「당신이 왜 위험을 무릅쓰고 우리 조직에 뛰어들어, 그 죽은 두 순찰관의 자료를 조사하려고 했는지 모르겠지만, 이제 보니 내가 이긴 것 같군」\n음림은 간신히 손끝에 천둥번개를 일으키며 채찍을 모아 남자를 향해 던졌지만, 극심한 고통에 방향을 잃었고 남자로부터 수 미터 떨어진 곳에 맞았다.\n「나의 공명 어빌리티는 당신의 심장 박동 수를 조절하여 심장 쇼크를 일으킬 수 있어, 한낱 인간의 능력으로는 피할 수 없지」\n남자의 팔뚝에 난 성흔이 다시 빛을 발했고, 음림은 서 있기도 힘들어하다가 힘이 빠져 바닥에 쓰러진다.\n「우리 조직에는 당신만큼 강한 공명자가 없고... 순찰관 쪽에도 우리의 스파이가 있는데, 도대체 어떻게...」\n그는 무언가 생각났는지 미소를 지었다.\n「하하, 알겠다... 너 잠입 수사관이구나, 정말 바보로군, 이런 일로 목숨을 거는 사람이 있다니, 네가 우리의 진실을 알아낸다고 해서 뭘 어쩌려고, 이로 인해 세상이 바뀔 거라고 생각한 거야?」\n음림의 호흡이 점점 약해지고, 남자는 그녀의 심장이 멈췄다는 것을 알았다.\n「작별할 때가 됐는데 아쉽군, 잔성회를 건드리면 안 된다는 걸 진작에 알고 있었어야지...」\n남자의 비수가 음림의 목을 찌르려 할 때, 강한 벼락이 비수를 타고 그의 온몸을 때리며 순식간에 그를 움직일 수 없게 만들었다.\n「뭐... 왜지...」\n그는 정신을 잃기 직전 음림의 가슴이 뛰는 뇌광을 보게 되었다. 그녀는 마지막 순간에 정지된 심장을 전기 쇼크로 자극하여 쇼크로 인해 멈춘 심장을 다시 뛰게 하였다.\n음림은 뇌전 견사를 흔들며 꼼짝 못 하는 몸 대신 인형 「현사」로 남자에게 다가가 그의 품에서 자료를 꺼냈다.\n「잔성회... 역시 그들이었어, 난 반드시 이 숨겨진 어... 어둠을 송두리째 뽑아 버리겠어」"
+     }
+    }
+   ],
+   "cherishedItems": [
+    {
+     "id": 130201,
+     "title": {
+      "en": "Zapstring the Puppet",
+      "zh-tw": "機械人偶「懸絲」",
+      "zh-cn": "机械人偶“悬丝”",
+      "ja": "人形「ケンシ」",
+      "ko": "기계 인형 「현사」"
+     },
+     "text": {
+      "en": "Once a simple puppet, now a fierce weapon thanks to Yinlin's Resonance abilities. She may deny it, but her love for the doll is evident in every detail, despite its wear and tear from years of battle. It was once just a practice piece for a doll maker, but now it serves as Yinlin's trusted ally on the battlefield.",
+      "zh-tw": "最開始它不過是隨處都可以買到的機關人偶，是尋常人偶製作師的練手之作，但被吟霖改造成適合她發揮共鳴能力的戰鬥用形態。雖然經過長久的戰鬥已經很陳舊了，但是從細微處也可以看出來吟霖對它的喜愛——雖然她並不會開口承認。",
+      "zh-cn": "最开始它不过是随处都可以买到的机关人偶，是寻常人偶制作师的练手之作，但被吟霖改造成适合她发挥共鸣能力的战斗用形态。虽然经过长久的战斗已经很陈旧了，但是从细微处也可以看出来吟霖对它的喜爱——虽然她并不会开口承认。",
+      "ja": "最初はどこにでも買える機巧人形であり、どこにでも見かけそうな人形作家の練習作だったが、吟霖の共鳴能力を最大限に発揮できるように戦闘用人形に改造された。無数の戦いで使い込まれたから古びてはいるが、手入れ具合から吟霖が降り注いだ愛情が見られる。ただ、本人は決してそのようなことを口にしない。",
+      "ko": "처음에는 그저 어디서든 살 수 있는 기계 인형이었을 뿐이다. 그것은 보통 인형 제작자의 실력 향상을 위한 것이었지만, 음림이 그것을 그녀의 공명 능력을 발휘할 수 있는 전투용 형태로 변형했다. 장기간의 전투로 많이 노후화되었지만, 음림이 그것을 얼마나 좋아하는지는 세세한 부분에서도 알 수 있다. 그러나 그녀는 그것을 인정하는 말을 하지 않는다"
+     }
+    },
+    {
+     "id": 130202,
+     "title": {
+      "en": "Book on Qipao",
+      "zh-tw": "旗袍圖鑑",
+      "zh-cn": "旗袍图鉴",
+      "ja": "瑝瓏ドレスルックブック",
+      "ko": "치파오 도감"
+     },
+     "text": {
+      "en": "Yinlin's qipao may seem to be merely a fashion choice, but it actually serves as a secret codebook for communicating with her liaison. This book on qipao designs is constantly changing and filled with encrypted images and symbols, making it challenging even for experienced liaisons to use. In addition to its hidden equipment and weapons, the qipao also helps Yinlin move around undetected, but its distinctive appearance can sometimes draw unwanted attention.",
+      "zh-tw": "表面是吟霖鍾愛的服裝圖鑑，實際是與聯絡員交流的動態密碼本。上面的內容定期更換，用加密過的圖像和符號進行溝通，即便是資深的聯絡員，使用起來也會感覺到吃力。\n吟霖鍾愛旗袍，可以隱藏眾多裝備和武器，並且意外地方便活動，更重要的是……它足夠引人矚目。",
+      "zh-cn": "表面是吟霖钟爱的服装图鉴，实际是与联络员交流的动态密码本。上面的内容定期更换，用加密过的图像和符号进行沟通，即便是资深的联络员，使用起来也会感觉到吃力。\n吟霖钟爱旗袍，可以隐藏众多装备和武器，并且意外地方便活动，更重要的是……它足够引人瞩目。",
+      "ja": "表向きは吟霖愛読のルックブックだが、実は他の捜査官との連絡に使う動的暗号化された情報冊子である。定期に変更される暗号化された記号と画像を通じて情報交換の機能を果たしているが、その使いこなしが難しく、手練れの捜査官さえ苦労する。\nなぜ吟霖が瑝瓏ドレスを愛用するかというと、デバイスや武器を目立たずにたくさん収納できて、案外動きやすいからだけではなく、重要なのは……他人に注目されやすいからだ。",
+      "ko": "표면은 음림이 사랑하는 의상 도감이지만, 실제로는 연락원과 의사 소통하는 동적 암호 책이다. 위의 내용은 정기적으로 교체되며, 암호화된 이미지와 심볼로 의사 소통하며, 심지어는 경험 많은 연락원이 사용하면서도 어려움을 느낄 것이다\n음림은 치파오를 사랑하며, 많은 장비와 무기를 숨길 수 있을 뿐만 아니라, 놀랍게도 활동하기 편리하다. 더 중요한 것은... 그것은 충분히 눈길을 끌 수 있다"
+     }
+    },
+    {
+     "id": 130203,
+     "title": {
+      "en": "Magnifying Glass",
+      "zh-tw": "放大鏡",
+      "zh-cn": "放大镜",
+      "ja": "拡大鏡",
+      "ko": "돋보기"
+     },
+     "text": {
+      "en": "This Investigative Magnifying Glass is given to new Patrollers by the Public Security Bureau. It's small but powerful, helping them find hidden clues. Yinlin, as a secret agent, doesn't use it often. But it still holds significance for her: It is a tribute to her late parents and a reminder of her true identity.",
+      "zh-tw": "調查專用放大鏡，治安署派發給所有正式成為巡尉的新人。藉著它可發現肉眼難以察覺的蛛絲馬跡，被設計得非常小巧。\n吟霖作為潛入調查員，使用這個工具的機會並不多。因此放大鏡對她而言是信物，是為了紀念父母和提醒自己，不要忘記自己真正的身分。",
+      "zh-cn": "调查专用放大镜，治安署派发给所有正式成为巡尉的新人。借着它可发现肉眼难以察觉的蛛丝马迹，被设计得非常小巧。\n吟霖作为潜入调查员，使用这个工具的机会并不多。因此放大镜对她而言是信物，是为了纪念父母和提醒自己，不要忘记自己真正的身份。",
+      "ja": "治安署が新人今巡尉に支給する捜査用の拡大鏡。肉眼では発見できない手掛かりを発見できる。収納されやすいようにデザインされている。\n潜入捜査官として、これを使う機会はめったにないが、印としていつも持っている。両親の記念と、自分の本当の身分を思い出させるための印である。",
+      "ko": "조사 전용 돋보기, 보안서가 정식으로 순찰관가 된 모든 신입에게 배포한 것. 이를 통해 눈으로 보기 힘든 흔적을 발견할 수 있으며, 매우 작게 디자인되었다.\n음림은 잠입 조사원이기에, 이 도구를 사용할 기회가 많지 않다. 따라서 돋보기는 그녀에게 신물, 부모를 기리기 위한 것이며, 자신의 진짜 신분을 잊지 않기 위한 것이다"
+     }
+    }
+   ],
+   "voiceLines": [
+    {
+     "id": 130201,
+     "title": {
+      "en": "Thoughts: I",
+      "zh-tw": "心聲·一",
+      "zh-cn": "心声·一",
+      "ja": "心の声・その一",
+      "ko": "마음의 소리 · Ⅰ"
+     },
+     "text": {
+      "en": "Perhaps you haven't noticed, but you seem to always draw in some... rather interesting people. Not sure if it's a blessing or a curse for you, but it certainly makes my job easier... *chuckle* After all, my targets are usually the more peculiar types.",
+      "zh-tw": "可能你自己都沒有注意到，我發現你的身邊好像總是會聚集起一些並不尋常的人，真不知道說是幸運還是不幸。但這也讓我省了不少事……呵呵，因為我要找的人，多半也是這樣異常的傢伙。",
+      "zh-cn": "可能你自己都没有注意到，我发现你的身边好像总是会聚集起一些并不寻常的人，真不知道说是幸运还是不幸。但这也让我省了不少事……呵呵，因为我要找的人，多半也是这样异常的家伙。",
+      "ja": "自分では気づいてないみたいだが、あんたの周りには幸か不幸か、変なヤツらがやたら集まってくる。……まあ、少なくとも私は助かってるよ。私が探しているのは、そういうおかしなヤツばかりだからね。",
+      "ko": "넌 눈치 못 챘을 수도 있겠지만, 네 주변에는 항상 평범하지 않은 사람들이 모여드는 걸 깨달았어... 이게 행운인지 불행인지는 모르겠지만 말이야. 그래도 수고를 덜게 됐네... 하하, 내가 찾는 사람도 보통 일반적이진 않은 사람들이거든"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130202,
+     "title": {
+      "en": "Thoughts: II",
+      "zh-tw": "心聲·二",
+      "zh-cn": "心声·二",
+      "ja": "心の声・その二",
+      "ko": "마음의 소리 · Ⅱ"
+     },
+     "text": {
+      "en": "Contrary to what you may believe, many crimes are motivated by love and responsibility. Ironic, isn't it? The two fundamental values of human society can also lead to its downfall. When love becomes all-consuming and responsibility turns into obsession, crimes find fertile ground to thrive.",
+      "zh-tw": "也許與你的認知不一致，其實世界上的多數罪行，都源自於愛與責任。很滑稽吧……愛與責任是構成人類社會的基石，但同樣，愛會使人盲目，責任會令人偏執，也是罪行誕生的溫床。",
+      "zh-cn": "也许与你的认知不一致，其实世界上的多数罪行，都源自于爱与责任。很滑稽吧……爱与责任是构成人类社会的基石，但同样，爱会使人盲目，责任会令人偏执，也是罪行诞生的温床。",
+      "ja": "あんたの認識とは矛盾するかもしれないが、世間の犯罪のほとんどは、愛と責任から生じている……まったく滑稽だよ……。愛と責任は社会の基盤であるはずなのに、それらは人を偏執的な盲目者に変え……そして、過ちを繰り返させる。",
+      "ko": "네 생각과 다를 수도 있겠지만, 사실 세상에서 일어나는 범죄들은 대부분 사랑과 책임에서 비롯돼. 좀 웃기지...? 사랑과 책임은 사회를 구성하는 초석이지만, 때로 사랑은 사람을 맹목적으로 바꾸고, 책임은 사람을 편협하게 만들거든... 마치 죄가 자라나는 온실처럼 말이야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130203,
+     "title": {
+      "en": "Thoughts: III",
+      "zh-tw": "心聲·三",
+      "zh-cn": "心声·三",
+      "ja": "心の声・その三",
+      "ko": "마음의 소리 · Ⅲ"
+     },
+     "text": {
+      "en": "I've seen what you're capable of, so I'm not worried about you in a fair fight. That being said, not everyone plays fair. Just watch your back out there... wouldn't want you to get caught off your game.",
+      "zh-tw": "雖然我見識過你的本事，不擔心你會倒在堂堂正正的戰鬥之中……但是，這個世界上除了我之外，還有很多不按常理出牌的人，記得要小心不要在陰溝裡翻船哦~",
+      "zh-cn": "虽然我见识过你的本事，不担心你会倒在堂堂正正的战斗之中……但是，这个世界上除了我之外，还有很多不按常理出牌的人，记得要小心不要在阴沟里翻船哦~",
+      "ja": "あんたの実力はよく理解している。正々堂々のやり合いで倒されることはまずない……でも、世の中には私以外にも、理屈の通じないヤツがたくさんいる。……くれぐれも、くだらないイカサマなんかにやられないようにね。",
+      "ko": "난 이미 네 능력을 봤으니까 공정한 싸움에선 네가 질 거라고 생각하지 않지만... 이 세상에는 나 말고도 상식이 통하지 않는 사람들이 많아. 그러니까 항상 여러 가지 상황에 관해 판단을 내리는 게 좋을 거야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130204,
+     "title": {
+      "en": "Thoughts: IV",
+      "zh-tw": "心聲·四",
+      "zh-cn": "心声·四",
+      "ja": "心の声・その四",
+      "ko": "마음의 소리 · IV"
+     },
+     "text": {
+      "en": "The Fractsidus... You've dealt with them before, correct? Though we still don't know their origins or motives, I do know one thing from experience—criminals are most dangerous when we don't understand their intentions. You may run into them again anytime, so stay vigilant.",
+      "zh-tw": "殘星會，你應該認識他們的吧？不知道從何誕生，也不知道他們的目的是什麼。但根據我的經驗，這些目的不明的罪犯才最為危險，你說不定會再次遇到他們，到時候切記不要猶豫不要大意。",
+      "zh-cn": "残星会，你应该认识他们的吧？不知道从何诞生，也不知道他们的目的是什么。但根据我的经验，这些目的不明的罪犯才最为危险，你说不定会再次遇到他们，到时候切记不要犹豫不要大意。",
+      "ja": "残星組織（フラクトシデス）は知っているわよね？いつ出来たのか、目的すらもわからない組織。私の経験上、そういう得体の知れないヤツほど危険なものは無い。きっとあんたもまたヤツらと出会うことがあると思う。決して油断しないで。",
+      "ko": "잔성회에 대해선 너도 이미 알고 있겠지? 어디서 탄생했는지, 목적이 무엇인지도 알 수가 없어. 하지만 내 경험에 따르면, 정확한 목적을 알 수 없는 범죄자들만큼 위험한 게 없어. 만약 그들과 다시 마주친다면 망설이지도, 방심하지도 말아야 할 거야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130205,
+     "title": {
+      "en": "Thoughts: V",
+      "zh-tw": "心聲·五",
+      "zh-cn": "心声·五",
+      "ja": "心の声・その五",
+      "ko": "마음의 소리 · V"
+     },
+     "text": {
+      "en": "Being a secret agent means constantly adapting to new identities. When the situation calls for it, I'm ready to shed any of my current personas and slip into a new one. But with you, perhaps I can just be myself, Yinlin... and no one else. It doesn't feel awful... to have someone who knows and remembers me for who I truly am.",
+      "zh-tw": "作為巡尉的潛入調查員，我必須有無數的身分，在必要的時候我可以捨棄任何一個「我」，以完全不同的身分活下去。但可能對於你來說我就只是「吟霖」，獨一無二的「吟霖」……不過，能這樣一直存在於你的記憶之中，似乎也不錯。",
+      "zh-cn": "作为巡尉的潜入调查员，我必须有无数的身份，在必要的时候我可以舍弃任何一个“我”，以完全不同的身份活下去。但可能对于你来说我就只是“吟霖”，独一无二的“吟霖”……不过，能这样一直存在于你的记忆之中，似乎也不错。",
+      "ja": "巡尉の潜入捜査員として、私はいくつも顔を持つ必要がある。いざとなれば、この「私」も捨て、また別の「私」として生きていく……。でも、あんたにとっての私は単なる「吟霖」で……たった一人の「吟霖」……。ふふっ、そうやってあんたの記憶に残っていくのも、悪くない。",
+      "ko": "순찰관의 잠입 요원으로서 난 수많은 신분을 가지고 있어야 하지. 필요하다면 「나」라는 존재 자체도 버리고 완전히 새로운 신분으로 살아가야 할 수도 있어. 하지만 너에게 있어 난 그저 「음림」 그 자체이자, 단 하나뿐인 「음림」이겠지... 그래, 이렇게라도 너의 기억 속에 계속 존재하는 것도 나쁘지 않을 것 같아"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130206,
+     "title": {
+      "en": "Yinlin's Hobby",
+      "zh-tw": "吟霖的喜好",
+      "zh-cn": "吟霖的喜好",
+      "ja": "好きなこと",
+      "ko": "음림의 취미"
+     },
+     "text": {
+      "en": "Speaking of the puppet show... It's an old tradition in Huanglong, though not as popular here as in other places. Dollmaker taught me the tricks to help me manipulate my own puppet better. More importantly, it's a useful way to hide in plain sight while performing. I can teach you a move or two, if you're interested.",
+      "zh-tw": "人偶戲啊，也算是一種瑝瓏的傳統演出吧，只是在今州沒這麼流行而已……我曾經跟偃師學習過這門手藝，用來練習操縱人偶的技巧。但更重要的是，可以很自然地融入到鬧市人群之中，你也想學一下嗎？",
+      "zh-cn": "人偶戏啊，也算是一种瑝珑的传统演出吧，只是在今州没这么流行而已……我曾经跟偃师学习过这门手艺，用来练习操纵人偶的技巧。但更重要的是，可以很自然地融入到闹市人群之中，你也想学一下吗？",
+      "ja": "瑝瓏の伝統的な人形芝居が好き。でも、今の今州じゃあまり流行っていないようね……。私はかつて人形をよりうまく操るために、偃師からこの芸を学んだことがある。でも本当に任務で重要なのは、街中に自然な形で溶け込む技術。どう、あんたもやってみない？",
+      "ko": "인형극도 황룡의 전통 공연이라고 할 수 있어. 다만, 금주에서는 이렇게까지 유행하지 않았을 뿐... 예전에 언사한테 인형을 조종하는 법을 배운 적이 있어. 번화가에서 사람들 틈에 자연스럽게 녹아들 수 있다는 게 장점이지. 어때, 너도 한번 배워볼래?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130207,
+     "title": {
+      "en": "Yinlin's Trouble",
+      "zh-tw": "吟霖的煩惱",
+      "zh-cn": "吟霖的烦恼",
+      "ja": "悩み",
+      "ko": "음림의 고민"
+     },
+     "text": {
+      "en": "Lately, it seems I've been \"running into\" you a lot lately... Just a heads up, I like to stay under the radar, and being seen with someone as high profile as you tends to attract unwanted attention... *pause, sigh* Not that I don't want to see you, but you'll need to be more subtle than that.",
+      "zh-tw": "最近「偶遇」你的情況是不是變多了？我應該說過我的身份是需要保密的，被人看到我頻繁與你這樣被各方盯緊的傢伙碰面，很容易就會招來注意的吧……唉，不是讓你別來找我，我的意思是，你需要再「注意」一點。",
+      "zh-cn": "最近“偶遇”你的情况是不是变多了？我应该说过我的身份是需要保密的，被人看到我频繁与你这样被各方盯紧的家伙碰面，很容易就会招来注意的吧……唉，不是让你别来找我，我的意思是，你需要再“注意”一点。",
+      "ja": "ここ最近「ばったり」会う機会が増えた感じがしない？前にも言ったと思うけど、私の存在は内密にして。あんたみたいな「人気者」と接触してるところでも見られたら、私まで悪目立ちしちゃう……もう会わないなんて言ってないわ。でも、もう少し「慎重」に。",
+      "ko": "우연인지는 모르겠지만, 요즘 너와 자주 만나게 되는 것 같아. 업무상 신분은 비밀로 해야 한다고 말했을 텐데... 주변 사람들의 시선을 한 몸에 받는 너랑 자주 마주치게 되면 나한테도 영향이 오겠지... 흠, 내 말은 찾아오지 말라는 게 아니라, 좀 더 주의를 해야 한다는 거야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130208,
+     "title": {
+      "en": "Favorite Food",
+      "zh-tw": "喜歡的食物",
+      "zh-cn": "喜欢的食物",
+      "ja": "好きな食べ物",
+      "ko": "좋아하는 음식"
+     },
+     "text": {
+      "en": "I've tried many so-called delicacies through my job, but none has left a lasting impression like the plate of Aureate Fried Rice I once had. I believe it's not the fancy ingredients that make a dish truly special, but the skill and care put into its preparation.",
+      "zh-tw": "因為潛入調查的緣故，我品嘗過不少所謂的珍饈菜餚，但唯一讓我覺得能夠稱得上回味無窮的反而是一道簡單的碎金飯。比起材料的貴賤，還是製作者的手藝更加能夠賦予菜餚靈魂。",
+      "zh-cn": "因为潜入调查的缘故，我品尝过不少所谓的珍馐菜肴，但唯一让我觉得能够称得上回味无穷的反而是一道简单的碎金饭。比起材料的贵贱，还是制作者的手艺更加能够赋予菜肴灵魂。",
+      "ja": "潜入捜査を行う上で、様々な高級料理を食べてきたわ。でも、その中で唯一印象に残ったのは、ただの黄金チャーハン。やっぱり料理において注目すべきは、使った食材ではなく、料理人が注ぎ込んだ魂だと思うの。",
+      "ko": "잠입수사 덕분에 진수성찬이라 불리는 요리들을 수도 없이 먹어 봤어. 하지만 유일하게 기억나는 건 오히려 간단하게 만든 황금 볶음밥이야. 재료의 값어치보다 만드는 사람의 솜씨가 음식에 영혼을 불어넣거든"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130209,
+     "title": {
+      "en": "Disliked Food",
+      "zh-tw": "討厭的食物",
+      "zh-cn": "讨厌的食物",
+      "ja": "嫌いな食べ物",
+      "ko": "싫어하는 음식"
+     },
+     "text": {
+      "en": "Dining with a target requires always catering to their taste. When the food is subpar, I know how to choke it down with a grin. That's why there isn't any dishes I truly dislike... It's not the food that ruins a meal, but the company. With you by my side, I suppose I'd be pleased to eat anything.",
+      "zh-tw": "和調查目標一同進餐的話，必須要投其所好，就算吃到最令人厭惡的食物也必須露出微笑品嘗，所以與其說有什麼討厭的食物的話……還不如說我有不想一同進餐的討厭傢伙，但如果是和你的話，吃什麼都無所謂哦。",
+      "zh-cn": "和调查目标一同进餐的话，必须要投其所好，就算吃到最令人厌恶的食物也必须露出微笑品尝，所以与其说有什么讨厌的食物的话……还不如说我有不想一同进餐的讨厌家伙，但如果是和你的话，吃什么都无所谓哦。",
+      "ja": "調査対象と一緒に食事をする場合、行くお店、頼む料理は相手の好みに合わせる必要がある。つまり、嫌いなものでも、さぞ好物を食べているかのように振舞わなければいけない……だから、嫌いな食べ物は何かという問いに対しての答えは、一緒に食事をしたくない人、ね。でも、あんたとであれば、何を食べても問題ないわよ。",
+      "ko": "수사 대상과 함께 식사를 하면 반드시 그 사람의 비위를 맞춰야 하지. 제아무리 역겨운 음식을 먹더라도 미소를 지으면서 먹어야만 해. 싫어하는 음식은 없지만... 다른 사람과 식사하는 건 정말 싫어. 하지만 너와 함께라면 무엇을 먹든 행복한 식사 시간이 될 것 같네"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130210,
+     "title": {
+      "en": "Ideals",
+      "zh-tw": "抱負和理想",
+      "zh-cn": "抱负和理想",
+      "ja": "夢",
+      "ko": "포부와 이상"
+     },
+     "text": {
+      "en": "A utopia free of all vices and crimes may sound tempting, but once you think about it, it is nothing more than a naïve dream. That's why we exist—to uncover the hidden and unapproachable darkness that the majority refuse to acknowledge, and do the dirty work in their place.",
+      "zh-tw": "「根絕一切罪惡陰霾的世界……」就算想想都知道這不過是不切實際的幻想，所以才需要我們這些骯髒的背叛者，代替大多數人去挖出這些看不見摸不著的背後黑影。",
+      "zh-cn": "“根绝一切罪恶阴霾的世界……”就算想想都知道这不过是不切实际的幻想，所以才需要我们这些肮脏的背叛者，代替大多数人去挖出这些看不见摸不着的背后黑影。",
+      "ja": "「邪悪が根絶された世界」……それが非現実的な幻想だなんてことはわかってる。だからこそ私たちのような「汚い裏切り者」がいる。人々の目に代わり、見えない闇を探り出すために。",
+      "ko": "「모든 죄악의 그늘을 뿌리 뽑는 세상...」 비현실적인 환상에 불과하다고 생각하겠지. 그래서 우리 같은 잠입 요원이 필요한 거야. 사람들을 대신해서 보이지 않는 검은 그림자들을 파헤치거든"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130211,
+     "title": {
+      "en": "Chat: I",
+      "zh-tw": "凝音·一",
+      "zh-cn": "凝音·一",
+      "ja": "伝えたいこと・その一",
+      "ko": "나의 이야기 · Ⅰ"
+     },
+     "text": {
+      "en": "This puppet? I call it Zapstring. It used to be a basic puppet made by some novice, but I've revamped it for battle. It hasn't let me down yet, despite its wear and tear.",
+      "zh-tw": "這個人偶叫做懸絲，雖然本身其實是人偶製作師練習製作時候用的大路貨，但被我改造成適合戰鬥的樣子。雖然已經很舊了，但卻是用得最順手的。",
+      "zh-cn": "这个人偶叫做悬丝，虽然本身其实是人偶制作师练习制作时候用的大路货，但被我改造成适合战斗的样子。虽然已经很旧了，但却是用得最顺手的。",
+      "ja": "この人形は「懸糸（ケンシ）」。元々、人形作りの練習に使われていたありふれたモノだけど、私が戦闘用に改造したの。たしかに年季は入っているけれど、これ以上使いやすいものなんて後にも先にもきっと存在しないわ。",
+      "ko": "이 인형은 「현사」라고 해. 원래는 인형 제작사가 연습을 위해 만든 물건이지만, 전투에 적합하도록 내가 직접 개조했어. 비록 낡았지만, 나한텐 사용하기 가장 편한 인형이야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130212,
+     "title": {
+      "en": "Chat: II",
+      "zh-tw": "凝音·二",
+      "zh-cn": "凝音·二",
+      "ja": "伝えたいこと・その二",
+      "ko": "나의 이야기 · Ⅱ"
+     },
+     "text": {
+      "en": "Members of the Séance Society were lured in by Dollmaker's false promises, but they too must bear responsibility for what had transpired. I can only hope that upon their release, they will break from the illusions of the past... Despite the loss of loved ones, life must continue.",
+      "zh-tw": "歸魂互助會裡面那幫人，是被偃師所引誘參加到互助會裡面來的，雖然本身沒有犯下什麼大罪，但也不能說完全清白……我只希望他們也能明白，即使再痛苦也不要成為被過去束縛的人偶，能夠靠自己一個人奮力走下去。",
+      "zh-cn": "归魂互助会里面那帮人，是被偃师所引诱参加到互助会里面来的，虽然本身没有犯下什么大罪，但也不能说完全清白……我只希望他们也能明白，即使再痛苦也不要成为被过去束缚的人偶，能够靠自己一个人奋力走下去。",
+      "ja": "反魂互助会の連中……偃師に操られていたというだけで、彼ら自身が大きな罪を犯したわけじゃない。それでも、彼らに罪はないのかと聞かれれば、そうとは言いきれない。彼らには……過去に縛られる人形にならず、苦しみに耐え、自力で前に進んでほしい。私はただ、そう願っている。",
+      "ko": "「귀혼상조회」의 회원들은 언사에게 이끌려 상조회와 함께 한 거야. 그 자체로 큰 죄를 지은 것은 아니지만 그렇다고 완전히 죄가 없다고도 할 수는 없지... 난 단지 아무리 아프고 슬퍼도 그들이 과거에 얽매인 인형이 아니라 혼자 힘차게 나아갈 수 있는 존재라는 걸 깨달았으면 해"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130250,
+     "title": {
+      "en": "About Chixia",
+      "zh-tw": "關於熾霞",
+      "zh-cn": "关于炽霞",
+      "ja": "熾霞について",
+      "ko": "치샤에 관하여"
+     },
+     "text": {
+      "en": "I guess you can say Chixia is a younger colleague of mine. She is a natural fit for the Patroller position. With time and experience, she will surely excel in her role.",
+      "zh-tw": "嚴格來說，熾霞她算是我的後輩吧，她是個比我更適合當巡尉的傢伙，只要有足夠的經驗，她一定會成為一名優秀的巡尉吧。",
+      "zh-cn": "严格来说，炽霞她算是我的后辈吧，她是个比我更适合当巡尉的家伙，只要有足够的经验，她一定会成为一名优秀的巡尉吧。",
+      "ja": "厳密に言えば、私の後輩になるのか……。熾霞は私よりもよっぽどこの仕事に向いている。十分な経験を積めば、きっと立派な巡尉になれるわ。",
+      "ko": "엄밀히 말하자면, 치샤는 내 후배라고 할 수 있어. 물론 나보다 순찰관에 더 적합한 아이지. 경험만 충분히 쌓는다면 분명 훌륭한 순찰관이 될 거야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130251,
+     "title": {
+      "en": "About Rover",
+      "zh-tw": "關於漂泊者",
+      "zh-cn": "关于漂泊者",
+      "ja": "漂泊者について",
+      "ko": "방랑자에 관하여"
+     },
+     "text": {
+      "en": "Being skilled as a Patroller doesn't necessarily make one suited for undercover work, but curiously enough I see potential in you. Have you considered applying to the Bureau? Just kidding, unless you're interested.",
+      "zh-tw": "很多優秀的巡尉也未必能夠成為優秀的潛入調查員，反倒是你，我覺得還挺適合的，有沒有興趣去治安署報名應徵？呵呵，我開玩笑的。",
+      "zh-cn": "很多优秀的巡尉也未必能够成为优秀的潜入调查员，反倒是你，我觉得还挺适合的，有没有兴趣去治安署报名应征？呵呵，我开玩笑的。",
+      "ja": "優秀な巡尉が必ずしも優秀な潜入捜査員になれるとは限らない。でも、あんたはなかなか筋がいい。どう、あんたも目指してみる気はない？ふふっ、冗談よ。",
+      "ko": "훌륭한 순찰관이라도 잠입 요원 자리를 감당하지 못하는 경우가 많아. 오히려 네가 더 잠입 요원에 어울릴 것 같은데? 보안서에 지원이라도 해볼래? 훗, 농담이야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130213,
+     "title": {
+      "en": "Birthday Wishes",
+      "zh-tw": "生日祝福",
+      "zh-cn": "生日祝福",
+      "ja": "誕生日祝い",
+      "ko": "생일 축하"
+     },
+     "text": {
+      "en": "Happy birthday... What's with that look? Come on, I promise it's really your special day. And no, I'm not playing any games this time. Oh well. I can already tell you have nothing planned, so... Will you let me have you all to myself, for the entire day?",
+      "zh-tw": "生日快樂……瞧你一副懷疑的樣子，你以為我又在騙你？放心吧，今天真的是你生日，起碼在今天我不會對你說一句假話。總之我也猜到你大概什麼都沒準備的了，那麼，能把你今天的時間全部交給我嗎？",
+      "zh-cn": "生日快乐……瞧你一副怀疑的样子，你以为我又在骗你？放心吧，今天真的是你生日，起码在今天我不会对你说一句假话。总之我也猜到你大概什么都没准备的了，那么，能把你今天的时间全部交给我吗？",
+      "ja": "誕生日おめでとう。……なに？その疑わしい顔。嘘なんてついてないわよ。安心して、今日はせっかくの誕生日。そんな日に偽りの言葉なんて使わないわ。どうせ予定なんてないでしょう？今日は一日、私に付き合ってちょうだい。",
+      "ko": "생일 축하해. 의심하는 걸 보니까, 또 내가 널 속이고 있다고 생각하는 것 같네. 걱정 마! 생일날까지 속일 생각은 없으니까. 오늘만큼은 거짓말 같은 건 한마디도 하지 않을 거야. 그러니까... 오늘 약속은 있어? 만약 없다면 나랑 같이 보낼래?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130214,
+     "title": {
+      "en": "Idle: I",
+      "zh-tw": "閑趣·一",
+      "zh-cn": "闲趣·一",
+      "ja": "余暇・その一",
+      "ko": "대기 · Ⅰ"
+     },
+     "text": {
+      "en": "Hehe...",
+      "zh-tw": "呵……",
+      "zh-cn": "呵……",
+      "ja": "ふふ……",
+      "ko": "흡. …흥."
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130215,
+     "title": {
+      "en": "Idle: II",
+      "zh-tw": "閑趣·二",
+      "zh-cn": "闲趣·二",
+      "ja": "余暇・その二",
+      "ko": "대기 · Ⅱ"
+     },
+     "text": {
+      "en": "No rush. The impatient ones will fall right into our lap.",
+      "zh-tw": "不用急，總有按捺不住的敵人會送上門。",
+      "zh-cn": "不用急，总有按捺不住的敌人会送上门。",
+      "ja": "焦らないで。ゆっくり待てば、敵は自ずと現れる。",
+      "ko": "서두를 것 없어. 범인은 항상 스스로 먼저 나타나거든"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130216,
+     "title": {
+      "en": "Idle: III",
+      "zh-tw": "閑趣·三",
+      "zh-cn": "闲趣·三",
+      "ja": "余暇・その三",
+      "ko": "대기 · Ⅲ"
+     },
+     "text": {
+      "en": "Hmph... You done staring?",
+      "zh-tw": "哼……看夠了嗎？",
+      "zh-cn": "哼……看够了吗？",
+      "ja": "フン……じろじろ見すぎ。",
+      "ko": "흠... 어때, 충분히 봤어?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130217,
+     "title": {
+      "en": "Self-Introduction",
+      "zh-tw": "自我介紹",
+      "zh-cn": "自我介绍",
+      "ja": "自己紹介",
+      "ko": "자기 소개"
+     },
+     "text": {
+      "en": "Name's Yinlin. As for what I do... Shhh, we don't talk about that in public.",
+      "zh-tw": "吟霖，我的身份……噓，可不能隨便暴露喔。",
+      "zh-cn": "吟霖，我的身份……嘘，可不能随便暴露哦。",
+      "ja": "吟霖よ。私の正体は……どうか内密に。",
+      "ko": "내 이름은 음림, 신분은... 쉿, 함부로 말할 수 없지"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130252,
+     "title": {
+      "en": "Greeting",
+      "zh-tw": "初奏",
+      "zh-cn": "初奏",
+      "ja": "最初の音",
+      "ko": "시작의 연주"
+     },
+     "text": {
+      "en": "What's that look on your face? Surprised to see me?",
+      "zh-tw": "呵……見到我有這麼驚訝嗎？",
+      "zh-cn": "嗬……见到我有这么惊讶吗？",
+      "ja": "ホ……そんなに驚かないで頂戴。",
+      "ko": "하... 날 보고 그렇게 놀란 거야?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130218,
+     "title": {
+      "en": "Join Team: I",
+      "zh-tw": "入隊·一",
+      "zh-cn": "入队·一",
+      "ja": "チームに編入・その一",
+      "ko": "파티 가입 · Ⅰ"
+     },
+     "text": {
+      "en": "Anything you need me to deal with?",
+      "zh-tw": "有想要解決的麻煩？",
+      "zh-cn": "有想要解决的麻烦？",
+      "ja": "何か面倒事？",
+      "ko": "해결하고 싶은 고민이 있니?"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130219,
+     "title": {
+      "en": "Join Team: II",
+      "zh-tw": "入隊·二",
+      "zh-cn": "入队·二",
+      "ja": "チームに編入・その二",
+      "ko": "파티 가입 · Ⅱ"
+     },
+     "text": {
+      "en": "So we're teaming up? Fine, though I'm more used to fighting alone.",
+      "zh-tw": "組隊？也可以，雖然我習慣了單打獨鬥。",
+      "zh-cn": "组队？也可以，虽然我习惯了单打独斗。",
+      "ja": "チーム？まあ、いいわ、一人の方が慣れてるけど。",
+      "ko": "팀플레이? 흠, 혼자가 익숙하지만 이번만 특별히 함께해볼까"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130220,
+     "title": {
+      "en": "Join Team: III",
+      "zh-tw": "入隊·三",
+      "zh-cn": "入队·三",
+      "ja": "チームに編入・その三",
+      "ko": "파티 가입 · Ⅲ"
+     },
+     "text": {
+      "en": "My turn already?",
+      "zh-tw": "該我出場了嗎。",
+      "zh-cn": "该我出场了吗。",
+      "ja": "私の出番かしら。",
+      "ko": "흠, 드디어 내가 나설 차례네!"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130221,
+     "title": {
+      "en": "Ascension: I",
+      "zh-tw": "突破·一",
+      "zh-cn": "突破·一",
+      "ja": "突破・その一",
+      "ko": "돌파 · Ⅰ"
+     },
+     "text": {
+      "en": "Good. That did make me stronger... Should I start thinking about how to repay you?",
+      "zh-tw": "不錯，讓我變強了……是不是該想想怎麼答謝你呢？",
+      "zh-cn": "不错，让我变强了……是不是该想想怎么答谢你呢？",
+      "ja": "悪くない……強くなった気がするわ。何かお返しを考えないと。",
+      "ko": "좋은데, 좀 더 강해진 것 같아... 어떻게 답례할지는... 고민을 좀 해봐야겠지만"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130222,
+     "title": {
+      "en": "Ascension: II",
+      "zh-tw": "突破·二",
+      "zh-cn": "突破·二",
+      "ja": "突破・その二",
+      "ko": "돌파 · Ⅱ"
+     },
+     "text": {
+      "en": "For us undercover agents, fighting skills are just the bare minimum. The key to success is having an unbreakable will.",
+      "zh-tw": "對於潛入調查員來說，力量只是完成任務的基礎，重要的是強韌的精神。",
+      "zh-cn": "对于潜入调查员来说，力量只是完成任务的基础，重要的是强韧的精神。",
+      "ja": "潜入捜査員にとって、強さは任務を完遂するための基礎。その上で求められるのが強靭な精神。",
+      "ko": "잠입 요원에게 힘은 임무를 완수하는 기초일 뿐, 중요한 건 강인한 정신력이야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130223,
+     "title": {
+      "en": "Ascension: III",
+      "zh-tw": "突破·三",
+      "zh-cn": "突破·三",
+      "ja": "突破・その三",
+      "ko": "돌파 · Ⅲ"
+     },
+     "text": {
+      "en": "I have finer control over Zapstring now. It's all credit to you.",
+      "zh-tw": "能夠更好地操控懸絲了，這都是你的功勞。",
+      "zh-cn": "能够更好地操控悬丝了，这都是你的功劳。",
+      "ja": "ケンシの精度が上がった……あんたのおかげよ。",
+      "ko": "「현사」를 더 잘 조종할 수 있게 됐어, 다 네 덕분이야"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130224,
+     "title": {
+      "en": "Ascension: IV",
+      "zh-tw": "突破·四",
+      "zh-cn": "突破·四",
+      "ja": "突破・その四",
+      "ko": "돌파 · IV"
+     },
+     "text": {
+      "en": "I will make good use of this power and fight by your side... We'll confront evil, wherever it lies.",
+      "zh-tw": "為了對抗那些無處不在的罪惡……我會和你一起用好這份力量的。",
+      "zh-cn": "为了对抗那些无处不在的罪恶……我会和你一起用好这份力量的。",
+      "ja": "あらゆる場所に蔓延る悪と戦うため……この力、存分に使わせてもらうわ。もちろん、あんたと一緒にね。",
+      "ko": "어디에나 존재하는 죄악에 대항하기 위해... 널 도와서 최대한 이 힘을 발휘할 수 있도록 할게"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130253,
+     "title": {
+      "en": "Ascension: V",
+      "zh-tw": "突破·五",
+      "zh-cn": "突破·五",
+      "ja": "突破・その五",
+      "ko": "돌파 · V"
+     },
+     "text": {
+      "en": "This special power you have entrusted me... Should I take it as a sign of trust in my abilities? Or...perhaps a token of affection for me? Either way, I appreciate the gesture. Your straightforwardness is quite endearing.",
+      "zh-tw": "你給我這份特別的力量……我能當做是你對我實力的信任嗎？或者說……是對我的喜愛？不管是哪一種，我都覺得很高興——直白的情感，我並不討厭。",
+      "zh-cn": "你给我这份特别的力量……我能当做是你对我实力的信任吗？或者说……是对我的喜爱？不管是哪一种，我都觉得很高兴——直白的情感，我并不讨厌。",
+      "ja": "あんたがくれたこの特別な力……これは私の実力への信頼の証？それとも、私自身への友好の証？……どちらでも嬉しく思うわ。そういう直接的な感情、嫌いじゃない。",
+      "ko": "나한테 특별한 힘을 줬다는 건... 내 실력에 대한 너의 믿음이라고 생각해도 될까? 아니면 설마... 나를 향한 사랑? 어느 쪽이든 기분은 참 좋네. 직설적인 감정은 매력적이거든"
+     },
+     "type": "personal"
+    },
+    {
+     "id": 130254,
+     "title": {
+      "en": "Heavy Attack: I",
+      "zh-tw": "重擊·一",
+      "zh-cn": "重击·一",
+      "ja": "重撃・1",
+      "ko": "강공격 · Ⅰ"
+     },
+     "text": {
+      "en": "Cleave it!",
+      "zh-tw": "斬裂它！",
+      "zh-cn": "斩裂它！",
+      "ja": "切り裂く。",
+      "ko": "참살!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130255,
+     "title": {
+      "en": "Heavy Attack: II",
+      "zh-tw": "重擊·二",
+      "zh-cn": "重击·二",
+      "ja": "重撃・2",
+      "ko": "강공격 · Ⅱ"
+     },
+     "text": {
+      "en": "Begone!",
+      "zh-tw": "走開！",
+      "zh-cn": "走开！",
+      "ja": "どいてもらおうか。",
+      "ko": "비켜!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130256,
+     "title": {
+      "en": "Heavy Attack: III",
+      "zh-tw": "重擊·三",
+      "zh-cn": "重击·三",
+      "ja": "重撃・3",
+      "ko": "강공격 · Ⅲ"
+     },
+     "text": {
+      "en": "Back off!",
+      "zh-tw": "離遠點！",
+      "zh-cn": "离远点！",
+      "ja": "近づきすぎよ。",
+      "ko": "떨어져!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130257,
+     "title": {
+      "en": "Heavy Attack: IV",
+      "zh-tw": "重擊·四",
+      "zh-cn": "重击·四",
+      "ja": "重撃・4",
+      "ko": "강공격 · IV"
+     },
+     "text": {
+      "en": "*huff* Think you've got the permission?",
+      "zh-tw": "誰准你靠過來？",
+      "zh-cn": "谁准你靠过来？",
+      "ja": "誰が近づいていいって？",
+      "ko": "가까이 오지 마"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130258,
+     "title": {
+      "en": "Heavy Attack: V",
+      "zh-tw": "重擊·五",
+      "zh-cn": "重击·五",
+      "ja": "重撃・5",
+      "ko": "강공격 · V"
+     },
+     "text": {
+      "en": "You're not getting away.",
+      "zh-tw": "你別想逃了。",
+      "zh-cn": "你别想逃了。",
+      "ja": "逃げられると思うな。",
+      "ko": "어딜 가려고."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130259,
+     "title": {
+      "en": "Heavy Attack: VI",
+      "zh-tw": "重擊·六",
+      "zh-cn": "重击·六",
+      "ja": "重撃・6",
+      "ko": "강공격 · VI"
+     },
+     "text": {
+      "en": "Hmph... Now you'll behave.",
+      "zh-tw": "哼……乖乖別動。",
+      "zh-cn": "哼……乖乖别动。",
+      "ja": "フン……大人しくしろ。",
+      "ko": "흥… 움직이지 마"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130225,
+     "title": {
+      "en": "Aerial Attack",
+      "zh-tw": "空中攻擊",
+      "zh-cn": "空中攻击",
+      "ja": "空中攻撃",
+      "ko": "공중 공격"
+     },
+     "text": {
+      "en": "What are you looking at!",
+      "zh-tw": "看哪呢！",
+      "zh-cn": "看哪呢！",
+      "ja": "こっちだ！",
+      "ko": "어딜 봐!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130226,
+     "title": {
+      "en": "Resonance Skill: I",
+      "zh-tw": "共鳴技能·一",
+      "zh-cn": "共鸣技能·一",
+      "ja": "共鳴スキル・1",
+      "ko": "공명 스킬 · Ⅰ"
+     },
+     "text": {
+      "en": "Zapstring... the stage is yours.",
+      "zh-tw": "懸絲……該出場了。",
+      "zh-cn": "悬丝……该出场了。",
+      "ja": "ケンシ……出番よ",
+      "ko": "「현사」… 준비됐어?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130227,
+     "title": {
+      "en": "Resonance Skill: II",
+      "zh-tw": "共鳴技能·二",
+      "zh-cn": "共鸣技能·二",
+      "ja": "共鳴スキル・2",
+      "ko": "공명 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "No mercy.",
+      "zh-tw": "不用手下留情。",
+      "zh-cn": "不用手下留情。",
+      "ja": "容赦しない。",
+      "ko": "봐줄 필요 없어"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130228,
+     "title": {
+      "en": "Resonance Skill: III",
+      "zh-tw": "共鳴技能·三",
+      "zh-cn": "共鸣技能·三",
+      "ja": "共鳴スキル・3",
+      "ko": "공명 스킬 · Ⅲ"
+     },
+     "text": {
+      "en": "Watch and learn!",
+      "zh-tw": "給你上一課吧！",
+      "zh-cn": "给你上一课吧！",
+      "ja": "痛みつけて欲しい？",
+      "ko": "똑똑히 봐 둬!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130260,
+     "title": {
+      "en": "Resonance Skill: IV",
+      "zh-tw": "共鳴技能·四",
+      "zh-cn": "共鸣技能·四",
+      "ja": "共鳴スキル・4",
+      "ko": "공명 스킬 · IV"
+     },
+     "text": {
+      "en": "Crush them!",
+      "zh-tw": "……震碎它們！",
+      "zh-cn": "……震碎它们！",
+      "ja": "……ヤツらを潰しなさい！",
+      "ko": "부숴버려!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130261,
+     "title": {
+      "en": "Resonance Skill: V",
+      "zh-tw": "共鳴技能·五",
+      "zh-cn": "共鸣技能·五",
+      "ja": "共鳴スキル・5",
+      "ko": "공명 스킬 · V"
+     },
+     "text": {
+      "en": "Your time is over!",
+      "zh-tw": "它們該退場了！",
+      "zh-cn": "它们该退场了！",
+      "ja": "ご退場願おう。",
+      "ko": "내 앞에서 사라져"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130262,
+     "title": {
+      "en": "Resonance Skill: VI",
+      "zh-tw": "共鳴技能·六",
+      "zh-cn": "共鸣技能·六",
+      "ja": "共鳴スキル・6",
+      "ko": "공명 스킬 · VI"
+     },
+     "text": {
+      "en": "Don't blink!",
+      "zh-tw": "別眨眼喔~",
+      "zh-cn": "别眨眼哦~",
+      "ja": "目をそらしちゃダメよ。",
+      "ko": "잘 보라고."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130229,
+     "title": {
+      "en": "Resonance Liberation: I",
+      "zh-tw": "共鳴解放·一",
+      "zh-cn": "共鸣解放·一",
+      "ja": "共鳴解放・1",
+      "ko": "공명 해방 · Ⅰ"
+     },
+     "text": {
+      "en": "Time to wrap it up.",
+      "zh-tw": "差不多該結束了。",
+      "zh-cn": "差不多该结束了。",
+      "ja": "そろそろ終わりね。",
+      "ko": "이제 끝낼 시간이야"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130230,
+     "title": {
+      "en": "Resonance Liberation: II",
+      "zh-tw": "共鳴解放·二",
+      "zh-cn": "共鸣解放·二",
+      "ja": "共鳴解放・2",
+      "ko": "공명 해방 · Ⅱ"
+     },
+     "text": {
+      "en": "I've had enough. Get lost.",
+      "zh-tw": "真無聊，消失吧。",
+      "zh-cn": "真无聊，消失吧。",
+      "ja": "飽きたわ、さようなら。",
+      "ko": "지루해... 이제 끝내야겠어"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130231,
+     "title": {
+      "en": "Resonance Liberation: III",
+      "zh-tw": "共鳴解放·三",
+      "zh-cn": "共鸣解放·三",
+      "ja": "共鳴解放・3",
+      "ko": "공명 해방 · Ⅲ"
+     },
+     "text": {
+      "en": "Zapstring, it's our curtain call!",
+      "zh-tw": "懸絲，要謝幕了！",
+      "zh-cn": "悬丝，要谢幕了！",
+      "ja": "ケンシ、締めるわよ。",
+      "ko": "「현사」, 커튼콜이야"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130232,
+     "title": {
+      "en": "Hit: I",
+      "zh-tw": "受擊·一",
+      "zh-cn": "受击·一",
+      "ja": "ダメージ・1",
+      "ko": "피격 · Ⅰ"
+     },
+     "text": {
+      "en": "Tsk... Such nerve.",
+      "zh-tw": "嘖……膽子真不小。",
+      "zh-cn": "啧……胆子真不小。",
+      "ja": "ちっ…いい度胸ね。",
+      "ko": "칫… 건방지잖아"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130233,
+     "title": {
+      "en": "Hit: II",
+      "zh-tw": "受擊·二",
+      "zh-cn": "受击·二",
+      "ja": "ダメージ・2",
+      "ko": "피격 · Ⅱ"
+     },
+     "text": {
+      "en": "'s nothing...",
+      "zh-tw": "沒什麼……",
+      "zh-cn": "没什么……",
+      "ja": "大したことないわ。",
+      "ko": "괜찮아…"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130234,
+     "title": {
+      "en": "Hit: III",
+      "zh-tw": "受擊·三",
+      "zh-cn": "受击·三",
+      "ja": "ダメージ・3",
+      "ko": "피격 · Ⅲ"
+     },
+     "text": {
+      "en": "You'll pay for this...",
+      "zh-tw": "一定要還回去……",
+      "zh-cn": "一定要还回去……",
+      "ja": "覚えてろよ……",
+      "ko": "큭, 두고 보자..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130235,
+     "title": {
+      "en": "Injured: I",
+      "zh-tw": "重傷·一",
+      "zh-cn": "重伤·一",
+      "ja": "重傷・1",
+      "ko": "중상 · Ⅰ"
+     },
+     "text": {
+      "en": "I'll pay it back tenfold.",
+      "zh-tw": "我一定會十倍奉還。",
+      "zh-cn": "我一定会十倍奉还。",
+      "ja": "借りは返す……",
+      "ko": "너, 지켜보겠어"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130236,
+     "title": {
+      "en": "Injured: II",
+      "zh-tw": "重傷·二",
+      "zh-cn": "重伤·二",
+      "ja": "重傷・2",
+      "ko": "중상 · Ⅱ"
+     },
+     "text": {
+      "en": "You won't cast me down...",
+      "zh-tw": "這就想讓我放棄嗎……",
+      "zh-cn": "这就想让我放弃吗……",
+      "ja": "これで私が諦めるとでも……",
+      "ko": "쉽게 포기할 것 같아...?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130237,
+     "title": {
+      "en": "Injured: III",
+      "zh-tw": "重傷·三",
+      "zh-cn": "重伤·三",
+      "ja": "重傷・3",
+      "ko": "중상 · Ⅲ"
+     },
+     "text": {
+      "en": "*grunt*... I can keep going!",
+      "zh-tw": "呃……任務還能繼續！",
+      "zh-cn": "呃……任务还能继续！",
+      "ja": "くっ…まだ戦える……",
+      "ko": "윽… 여기서 멈추지 않아!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130238,
+     "title": {
+      "en": "Fallen: I",
+      "zh-tw": "力竭·一",
+      "zh-cn": "力竭·一",
+      "ja": "戦闘不能・1",
+      "ko": "전투불가 · Ⅰ"
+     },
+     "text": {
+      "en": "A temporary... setback...",
+      "zh-tw": "不過……只是一次失敗……",
+      "zh-cn": "不过……只是一次失败……",
+      "ja": "ただでは……死なない……",
+      "ko": "이번엔... 어쩔 수 없었어..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130239,
+     "title": {
+      "en": "Fallen: II",
+      "zh-tw": "力竭·二",
+      "zh-cn": "力竭·二",
+      "ja": "戦闘不能・2",
+      "ko": "전투불가 · Ⅱ"
+     },
+     "text": {
+      "en": "My oversight...",
+      "zh-tw": "這下大意了……",
+      "zh-cn": "这下大意了……",
+      "ja": "油断した……",
+      "ko": "내가 경솔했어…"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130240,
+     "title": {
+      "en": "Fallen: III",
+      "zh-tw": "力竭·三",
+      "zh-cn": "力竭·三",
+      "ja": "戦闘不能・3",
+      "ko": "전투불가 · Ⅲ"
+     },
+     "text": {
+      "en": "Obedience... is for weaklings...",
+      "zh-tw": "順從……是弱者的選擇。",
+      "zh-cn": "顺从……是弱者的选择。",
+      "ja": "服従は……弱者の証……",
+      "ko": "복종... 내 사전엔 없는 말인데..."
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130241,
+     "title": {
+      "en": "Echo Summon",
+      "zh-tw": "聲骸異能·召喚",
+      "zh-cn": "声骸异能·召唤",
+      "ja": "音骸スキル・召喚",
+      "ko": "에코 어빌리티 · 소환"
+     },
+     "text": {
+      "en": "Obey me.",
+      "zh-tw": "服從我。",
+      "zh-cn": "服从我。",
+      "ja": "私に従いなさい。",
+      "ko": "따르라"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130242,
+     "title": {
+      "en": "Echo Transform",
+      "zh-tw": "聲骸異能·變身",
+      "zh-cn": "声骸异能·变身",
+      "ja": "音骸スキル・変身",
+      "ko": "에코 어빌리티 · 변신"
+     },
+     "text": {
+      "en": "My field of expertise.",
+      "zh-tw": "這個我擅長。",
+      "zh-cn": "这个我擅长。",
+      "ja": "さあ、いくわよ。",
+      "ko": "별거 아냐"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130267,
+     "title": {
+      "en": "Intro Skill",
+      "zh-tw": "變奏技能",
+      "zh-cn": "变奏技能",
+      "ja": "変奏スキル",
+      "ko": "변주 스킬 · Ⅱ"
+     },
+     "text": {
+      "en": "Tear them to pieces.",
+      "zh-tw": "呵……切碎它們！",
+      "zh-cn": "呵……切碎它们！",
+      "ja": "どこを見ている？",
+      "ko": "흥... 썰어주지"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130263,
+     "title": {
+      "en": "Enemies Near",
+      "zh-tw": "進戰提醒",
+      "zh-cn": "进战提醒",
+      "ja": "敵に遭遇",
+      "ko": "전투 알림"
+     },
+     "text": {
+      "en": "Zapstring, our turn.",
+      "zh-tw": "懸絲，我們上吧。",
+      "zh-cn": "悬丝，我们上吧。",
+      "ja": "ケンシ、いくわよ。",
+      "ko": "「현사」, 우리 차례야!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130244,
+     "title": {
+      "en": "Glider",
+      "zh-tw": "滑翔",
+      "zh-cn": "滑翔",
+      "ja": "滑空",
+      "ko": "글라이딩 날개"
+     },
+     "text": {
+      "en": "Where's the destination?",
+      "zh-tw": "目的地呢？",
+      "zh-cn": "目的地呢？",
+      "ja": "目的地は？",
+      "ko": "목적지는?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130245,
+     "title": {
+      "en": "Grapple",
+      "zh-tw": "鉤索",
+      "zh-cn": "钩索",
+      "ja": "鉤縄",
+      "ko": "로프"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130266,
+     "title": {
+      "en": "Sensor",
+      "zh-tw": "感知",
+      "zh-cn": "感知",
+      "ja": "スキャン",
+      "ko": "스캔"
+     },
+     "text": {
+      "en": "*huff* Found it.",
+      "zh-tw": "哼……找到了。",
+      "zh-cn": "哼……找到了。",
+      "ja": "フ……見つけたわ。",
+      "ko": "흥... 찾았다"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130246,
+     "title": {
+      "en": "Dash",
+      "zh-tw": "衝刺",
+      "zh-cn": "冲刺",
+      "ja": "ダッシュ",
+      "ko": "돌진"
+     },
+     "text": {
+      "en": "Good. There's no time to waste.",
+      "zh-tw": "很好，沒磨蹭。",
+      "zh-cn": "很好，没磨蹭。",
+      "ja": "何事も素早く、いい心がけよ。",
+      "ko": "신속하게!"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130247,
+     "title": {
+      "en": "Wall Dash",
+      "zh-tw": "疾跑",
+      "zh-cn": "纵跑",
+      "ja": "壁走り",
+      "ko": "암벽 질주"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130249,
+     "title": {
+      "en": "Supply Chest: I",
+      "zh-tw": "獲得補給·一",
+      "zh-cn": "获得补给·一",
+      "ja": "補給獲得・1",
+      "ko": "보급 획득 · Ⅰ"
+     },
+     "text": {
+      "en": "Not bad. Found any keepers?",
+      "zh-tw": "不錯，有好東西嗎？",
+      "zh-cn": "不错，有好东西吗？",
+      "ja": "中々いいんじゃない？",
+      "ko": "그래, 좋은 거 있어?"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130264,
+     "title": {
+      "en": "Supply Chest: II",
+      "zh-tw": "獲得補給·二",
+      "zh-cn": "获得补给·二",
+      "ja": "補給獲得・2",
+      "ko": "보급 획득 · Ⅱ"
+     },
+     "text": {
+      "en": "All yours. You're welcome.",
+      "zh-tw": "拿走吧，不用客氣。",
+      "zh-cn": "拿走吧，不用客气。",
+      "ja": "遠慮せずもらっておきなさい。",
+      "ko": "하... 무겁네. 너 줄게"
+     },
+     "type": "battle"
+    },
+    {
+     "id": 130265,
+     "title": {
+      "en": "Supply Chest: III",
+      "zh-tw": "獲得補給·三",
+      "zh-cn": "获得补给·三",
+      "ja": "補給獲得・3",
+      "ko": "보급 획득 · Ⅲ"
+     },
+     "text": {
+      "en": "*Effort Sound*",
+      "zh-tw": "（語氣詞）",
+      "zh-cn": "（语气词）",
+      "ja": "台詞なし",
+      "ko": "(호흡)"
+     },
+     "type": "battle"
+    }
+   ]
+  }
+ ]
+}
