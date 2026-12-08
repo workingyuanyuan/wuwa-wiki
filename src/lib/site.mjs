@@ -3,14 +3,14 @@
 
 // The public address, including the sub-path of a GitHub Pages project site, without a
 // trailing slash. SITE_URL overrides it for local agent tests (see tests/agent-eval/README.md).
-export const SITE = (process.env.SITE_URL ?? 'https://yuanaruru.com/zzz-wiki').replace(/\/+$/, '');
+export const SITE = (process.env.SITE_URL ?? 'https://yuanaruru.com/wuwa-wiki').replace(/\/+$/, '');
 /** Scheme and host of SITE. */
 export const ORIGIN = new URL(SITE).origin;
-/** Sub-path the site is served under: `/zzz-wiki`, or the empty string at a domain root. */
+/** Sub-path the site is served under: `/wuwa-wiki`, or the empty string at a domain root. */
 export const BASE = new URL(SITE).pathname.replace(/\/+$/, '');
-export const TITLE = { en: 'ZZZ Wiki', 'zh-TW': '絕區零 Wiki', 'zh-CN': '绝区零 Wiki', ja: 'ゼンゼロ Wiki', ko: '젠레스 존 제로 Wiki' };
+export const TITLE = { en: 'WuWa Wiki', 'zh-TW': '鳴潮 Wiki', 'zh-CN': '鸣潮 Wiki', ja: '鳴潮 Wiki', ko: '명조 Wiki' };
 export const DESCRIPTION =
-	"Unofficial reference for the game Zenless Zone Zero (絕區零, ゼンレスゾーンゼロ, 젠레스 존 제로): agents, W-Engines, Drive Discs, versions and Signal Search channels, read from the official site.";
+	"Unofficial reference for the game Wuthering Waves (鳴潮, 鸣潮, 명조): resonators, weapons, echoes, Sonata effects, versions and Convene banners, read from the official notices and the game's own text.";
 
 /** Root-relative address for an `href` or `src` in HTML: the site path behind BASE. */
 export function withBase(path) {

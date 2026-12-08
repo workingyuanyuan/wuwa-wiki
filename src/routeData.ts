@@ -5,7 +5,7 @@ import { SITE, BASE, LOCALES, pageId, localeOf, idInLocale, htmlPath, mdPath, is
 /** Ids of every page that exists, in every language (`index`, `zh-tw`, `ja/agents/ellen`). */
 const existing = new Set((await getCollection('docs', (doc) => !doc.data.draft)).map((doc) => doc.id));
 
-/** Page id behind a site path such as `/zzz-wiki/ja/agents/` (with or without BASE). */
+/** Page id behind a site path such as `/wuwa-wiki/ja/resonators/` (with or without BASE). */
 function idFromPath(path: string): string {
 	const local = BASE && path.startsWith(BASE + '/') ? path.slice(BASE.length) : path;
 	const trimmed = local.replace(/^\/+|\/+$/g, '');
@@ -84,8 +84,8 @@ export const onRequest = defineRouteMiddleware((context) => {
 		...(data.aliases?.length ? { alternativeHeadline: data.aliases.join(', ') } : {}),
 		about: {
 			'@type': 'VideoGame',
-			name: 'Zenless Zone Zero',
-			alternateName: ['ZZZ', '絕區零', '绝区零', 'ゼンレスゾーンゼロ', '젠레스 존 제로'],
+			name: 'Wuthering Waves',
+			alternateName: ['WuWa', '鳴潮', '鸣潮', '명조: 워더링 웨이브', '명조'],
 		},
 		citation: data.sources.map((s: { url: string }) => s.url),
 		encoding: { '@type': 'MediaObject', encodingFormat: 'text/markdown', contentUrl: SITE + mdPath(id) },
