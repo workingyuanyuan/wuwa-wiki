@@ -1,24 +1,71 @@
-# Pipeline
+# Pipeline: records from the pinned client data
 
-Scripts that read the sources into `cache/` (not committed), write the records in `records/`, and write the pages from the records. `SOURCES.md` says what each source allows; `upstream/README.md` when to run what.
+Read this before running a script in this folder or changing a record. The game's facts, names and own text come from the datamined global release client in `github.com/Arikatsu/WutheringWaves_Data`, at the commit in `records/pins.json`. No file of that repository is committed: `cache/` (git-ignored) holds the copies, `records/` the facts and the text the pages show.
 
-| Order | Command | Writes |
+## Commands, in order
+
+```
+python3 -I pipeline/fetch_data.py       # the tables and text maps the builder reads -> cache/arikatsu/<commit>/ (skips cached files; --list prints the paths)
+python3 -I pipeline/build_records.py    # records/ from the cache, for the ids in records/released.json only; also cache/candidates.json
+python3 -I pipeline/check_records.py    # acceptance check of records/ (no network)
+```
+
+`fetch_data.py` exits 2 when a file could not be fetched; `build_records.py` exits 1 when a text or table could not be read as expected and then writes nothing; `check_records.py` exits 1 on any problem and prints the counts. `build_records.py` prints a `warning:` line for every text it left out (below) and every id of `released.json` the client has no playable entry for.
+
+## Fail closed: `records/released.json`
+
+`build_records.py` writes an entity record only for an id listed in `records/released.json` (written by hand from the official notices, not by any script here):
+
+```json
+{"resonators": {"1402": {"version": "1.0", "date": "2024-05-22", "notice": "<url>"}}, "weapons": {...}, "echoes": {...}, "sonatas": {...}}
+```
+
+Keys are the client's ids as strings: resonator `roleinfo.Id`, weapon `weaponconf.ItemId`, echo `phantomitem.MonsterId`, Sonata set `phantomfettergroup.Id`. A missing file, invalid JSON or a file that lists no id writes no entity record and removes those in `records/` (`terms.json` and `cache/candidates.json` are still written). A Rover record holds only the forms (role ids) that are listed. An echo record names only the Sonata sets that are listed.
+
+`cache/candidates.json` lists every resonator, weapon, echo and Sonata set the client holds, with English and Traditional Chinese name, rarity, the fields below and `playable`; it is the list to fill `released.json` from. `playable` does not mean released: the client carries entries ahead of their release.
+
+## Playable entries and trial or test copies
+
+| Kind | Playable when | Other entries in the client |
 | --- | --- | --- |
-| 1 | `python3 -I pipeline/fetch.py enka` | `cache/enka/<commit>/`: Enka store files at the commit in `records/pins.json` |
-| 1 | `python3 -I pipeline/fetch.py official` | `cache/official/`: characters, factions and announcement lists in four editions |
-| 1 | `python3 -I pipeline/fetch.py notices` | `cache/notices/`: full text of every notice in `records/notices.json` (run after step 2 when it adds one) |
-| 1 | `python3 -I pipeline/fetch.py gacha` | `cache/gacha/<day>/`: the Signal Search channels open that day, four editions, and the Bangboo channel (5001) also in `zh-cn` (`fetch.py gacha 5001 --edition=zh-cn` fetches that one file) |
-| 2 | `python3 -I pipeline/list_notices.py` | `records/notices.json`: version and banner notices |
-| 3 | `python3 -I pipeline/build_records.py --today="YYYY-MM-DD HH:MM:SS"` | `records/released.json`, `versions.json`, `banners.json`: what is released by that UTC+8 time, and nothing else |
-| 4 | `python3 -I pipeline/fetch_art.py` | `public/art/`: agent art and the key visual (needs `magick`) |
-| 5 | `uv run -q --with opencc-python-reimplemented python3 -I pipeline/build_entities.py` | `records/agents.json`, `w-engines.json`, `drive-discs.json` |
-| 5b | `uv run -q --with opencc-python-reimplemented python3 -I pipeline/build_version_content.py` | `records/version-content.json` (per version: Bangboo, main story chapters, agent stories, outfits, Drive Disc sets and where they drop, permanent modes, stable channel additions) and `records/bangboo.json` (every Bangboo, five languages); `--check` exits 1 when a record would change, `--show 1.1 2.0` prints what was read, side by side |
-| 6 | `uv run -q --with opencc-python-reimplemented python3 -I pipeline/build_pages.py` | the generated pages in four languages, `src/agent-order.json` |
-| 6b | `python3 -I pipeline/build_community.py` | `community/` in four languages from `records/community/`, `src/community-guides.json` (`--check <claims.json>` validates claims, writes nothing) |
-| 7 | `uv run -q --with opencc-python-reimplemented scripts/to-zh-cn.py` | every `zh-cn` page |
+| Resonator (`role/roleinfo`) | `RoleType` 1 and `IsTrial` false | `RoleType` 2 (echo-form and event characters), 3 (finishing-attack Rover copies 9990/9991), 4 and 5 (trial and story copies, `IsTrial` true, often `ParentId` = the playable id) |
+| Weapon (`weapon/weaponconf`) | `IsShow` true (all 125 at this pin) | trial weapons live in another table (`trial_role/trialweaponinfo`), not read |
+| Echo (`phantom/phantomitem`, one per `MonsterId`) | `PhantomType` 1 and `ParentMonsterId` 0; one item per quality (`QualityId` 2–5) | `PhantomType` 2: event and mode copies (one quality, other skills); `ParentMonsterId` ≠ 0: a Phantom appearance of another echo |
+| Sonata set (`phantom/phantomfettergroup`) | at least one playable echo carries it | — |
 
-Then `pnpm verify`. `build_records.py --check` and `list_notices.py --check` exit 1 when a record would change.
+Resonators that share skill set, Resonance Chain group and attribute are one record: the Rover's male and female form of each attribute (`rover-spectro` 1501/1502, `rover-havoc` 1604/1605, `rover-aero` 1406/1408, `rover-electro` 1309/1310). Their stats and ascension costs are the same (the builder checks); names, archive and voice actors are per form.
 
-`build_version_content.py` aligns the four editions of each version notice's "[New Content]" part by section and item and stops when a count differs; a requirement that names a story piece or stage no notice from 1.1 on adds needs an entry in its `PREREQ` table (names read from the four editions of the notice given there). It keeps nothing of an agent or W-Engine that `records/released.json` lacks.
+## Records
 
-Helpers: `notice_text.py` reads notices (update times, banner channels and their names in each edition, spelling fixes); `lint_page.py` checks one page without a build; `check_prose.py` flags citation phrases, hedges, timed content and sentences about the site. `records/terms.json` holds the game's terms (specialties, attributes and their special forms) in each language.
+All text values are `{"en", "zh-tw", "zh-cn", "ja", "ko"}` (client folders `en`, `zh-Hant`, `zh-Hans`, `ja`, `ko`), except a text that depends on the Rover's gender: `{"male": {five languages}, "female": {five languages}}`.
+
+- `records/resonators/<slug>.json`: `ids`, `slug` (official English name, lower case, hyphens: `yangyang`, `yangyang-xuanling`, `rover-havoc`), `names`, `forms` (Rover only: id, body `MaleM`/`FemaleM`, the form's own names, which the client does not always give alike), `rarity` (4/5), `attribute` and `weaponType` (id and names), `tags` (the combat roles of `role/roletag`, with descriptions), `stats` (`labels`: HP, ATK, DEF, Crit. Rate, Crit. DMG, Energy Regen with kind flat/percent; `levels`: level 1, each ascension level before and after, level 90; HP/ATK/DEF have `value` = base × growth ratio, exact, and `shown` = the integer below it; the percent stats have `value` in percent), `ascension` (rank, level it happens at, new max level, materials with counts), `skills` (id, `type` and `typeNames` from `skill/skilltype`, `name`, `text`, `summary` = the client's short form where it differs, `coopText` = the co-op version where it differs, `treeNode` in the Forte panel, `levels` = the scaling table: one row per label, one value per level up to `maxLevel`, a value is a five-language text when the client gives a format such as `{0}s`, `upgrade` = materials per level; for a one-level skill, level 1 is the cost to unlock it), `statNodes` (the Forte panel's stat bonuses: name, text, property, parent nodes, materials), `chain` (Resonance Chain nodes 1–6: name, text, Waveband cost), `archives` (one per form: `profile` = birthday, gender, birthplace, affiliation, introduction, resonance ability, Resonance Evaluation Report, Overclock Diagnostic Report, `voiceActors` per voice language `zh`/`ja`/`ko`/`en` with the name as each text language writes it; `stories`; `cherishedItems`; `voiceLines` with `type` personal or battle).
+- `records/weapons.json`: `id`, `slug`, `names`, `rarity`, `type`, `mainStat` and `secondaryStat` (property, kind, `ratioOfBase`, `levels` with `value` and `shown`: flat values floored, percent values truncated to one decimal), `passive` (name and text per rank 1–5), `ascension` (rank reached, at level, materials incl. Shell Credit).
+- `records/echoes.json`: `id` (MonsterId), `itemIds` per quality, `slug`, `names`, `cost`, `class` (`phantom/phantomrarity`: Common, Elite, Overlord, Calamity), `sonatas` it can carry, `skill` (`cooldown` in seconds, `levels` 1–5 as the client lists them, `summary`).
+- `records/sonatas.json`: `id`, `slug`, `names`, `effects` (piece count and text).
+- `records/terms.json`: labels the pages need, each with the text key it is read from: `ui` (Resonance Chain, Sonata Effect, archive labels …), `attributes`, `weaponTypes`, `skillTypes`, `echoClasses`, `stats`, `roleTags`, `rarity`.
+- `records/pins.json`: the pinned commit and the client's game and resource version.
+
+A text is left out (with a `warning:` line) when the client lacks it in one of the five languages or holds its error stub ("… contact Customer Service", 存在異常…, エラーが発生しました…, 오류 발생…): skills with no name or description in every language (the cooking skills of seven resonators, a Rover skill whose text reads `test/…`), summaries some language lacks, and the rank-5 passive of Solar Flame (21030104), whose parameter list stops at rank 4.
+
+## The game's text: placeholders and markup
+
+`gametext.py` fills and cleans every text; its header is the reference. In short:
+
+- `{0}`, `{1}` …: the parameter of that index exactly as the client gives it (`"15%"`, `"22.50%*2"`): skills `SkillDetailNum`, chain `AttributesDescriptionParams`, weapons `DescParams[i][rank]`, echoes `LevelDescStrArray[level]`, Sonata `EffectDescriptionParam`, scaling rows the row's `Description` format.
+- Presentation tags are dropped and their text kept: `<color>`, `<size>` (headings and spacer lines), `<i>`, `<b>`, `<u>`. Term links `<te href=…>` keep the term. Annotations `<ano=A>B</ano>` (furigana, double readings) keep B. Strikethrough `<s>B</s>` carries meaning (Denia's former affiliation) and becomes Markdown `~~B~~`, the one markup kept.
+- `<SapTag=X>V</SapTag>` with `{Cus:Sap,S=a P=b SapTag=X}`: singular a when V is 1, else plural b. `{Cus:Ipt,Touch=… PC=… Gamepad=…}`: the PC form.
+- `{Male=a;Female=b}` and Chinese `{TA}` (他/她): the text is recorded for both genders. `{PlayerName}`: the game's name for the player character in that language (Rover, 漂泊者, 방랑자; key `OccupationConfig_漂泊者_Name`).
+- `check_records.py` fails for any tag or brace left in a record.
+
+## Display of numbers
+
+Stats are computed from base values and growth curves with exact fractions. `shown` follows the game's display as the 库街区 wiki records it (compared 2026-12-08 for three weapons and three resonators; all values agreed but two resonator DEF values at level 40, where the wiki writes 230 and 533 for our 495 and 534): flat stats floored, weapon percent stats truncated to one decimal. Scaling values, chain and passive parameters are the client's own strings and are not recomputed.
+
+## Updating to a new pinned commit
+
+1. Put the new commit, `game_version`, `res_version` (from the commit message "GameVer … | ResVer …") and its date in `records/pins.json`.
+2. `fetch_data.py` (a new folder under `cache/arikatsu/`), then `build_records.py`. A new table layout shows up as a `FAILED:` line or a `KeyError`; a new markup as `markup left`; add it to `gametext.py` with its decision here.
+3. Compare `cache/candidates.json` with the previous one for new playable ids; add an id to `released.json` only after its release notice.
+4. `check_records.py`; read the `warning:` lines for texts newly left out.
+5. Checked at this pin and worth checking again: the weapon type labels are the keys `Mapping_10_Comment` … `Mapping_14_Comment` (types 1–5); `PropertyIndex_*` names; voice line types 1 (personal) and 2 (battle); the stat percent units (hundredths of a percent).

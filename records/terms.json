@@ -1,0 +1,857 @@
+{
+ "_about": "The game's own terms in five languages, each with the text key it is read from (records/pins.json gives the client version).",
+ "ui": {
+  "resonator": {
+   "key": "PrefabTextItem_3686672942_Text",
+   "names": {
+    "en": "Resonators",
+    "zh-tw": "共鳴者",
+    "zh-cn": "共鸣者",
+    "ja": "共鳴者",
+    "ko": "공명자"
+   }
+  },
+  "weapon": {
+   "key": "Text_Weapon_Text",
+   "names": {
+    "en": "Weapon",
+    "zh-tw": "武器",
+    "zh-cn": "武器",
+    "ja": "武器",
+    "ko": "무기"
+   }
+  },
+  "echo": {
+   "key": "PrefabTextItem_3481366710_Text",
+   "names": {
+    "en": "Echo",
+    "zh-tw": "聲骸",
+    "zh-cn": "声骸",
+    "ja": "音骸",
+    "ko": "에코"
+   }
+  },
+  "attribute": {
+   "key": "PrefabTextItem_1636358759_Text",
+   "names": {
+    "en": "Attribute",
+    "zh-tw": "屬性",
+    "zh-cn": "属性",
+    "ja": "属性",
+    "ko": "속성"
+   }
+  },
+  "level": {
+   "key": "PropertyIndex_1_Name",
+   "names": {
+    "en": "Level",
+    "zh-tw": "等級",
+    "zh-cn": "等级",
+    "ja": "レベル",
+    "ko": "레벨"
+   }
+  },
+  "ascension": {
+   "key": "PrefabTextItem_3338808768_Text",
+   "names": {
+    "en": "Ascension",
+    "zh-tw": "突破",
+    "zh-cn": "突破",
+    "ja": "突破",
+    "ko": "돌파"
+   }
+  },
+  "skillUpgrade": {
+   "key": "PrefabTextItem_2512930088_Text",
+   "names": {
+    "en": "Skill Upgrade",
+    "zh-tw": "技能升級",
+    "zh-cn": "技能升级",
+    "ja": "スキルレベルアップ",
+    "ko": "스킬 레벨 UP"
+   }
+  },
+  "forte": {
+   "key": "UiDynamicTab_2_TabName",
+   "names": {
+    "en": "Forte",
+    "zh-tw": "技能",
+    "zh-cn": "技能",
+    "ja": "スキル",
+    "ko": "스킬"
+   }
+  },
+  "resonanceChain": {
+   "key": "PrefabTextItem_278672591_Text",
+   "names": {
+    "en": "Resonance Chain",
+    "zh-tw": "共鳴鏈",
+    "zh-cn": "共鸣链",
+    "ja": "共鳴チェーン",
+    "ko": "공명 체인"
+   }
+  },
+  "syntonize": {
+   "key": "Text_WeaponResonanceText_Text",
+   "names": {
+    "en": "Syntonize",
+    "zh-tw": "諧振",
+    "zh-cn": "谐振",
+    "ja": "調律",
+    "ko": "공진"
+   }
+  },
+  "baseAtk": {
+   "key": "PropertyIndex_7_AnotherName",
+   "names": {
+    "en": "Base ATK",
+    "zh-tw": "基礎攻擊",
+    "zh-cn": "基础攻击",
+    "ja": "基礎攻撃力",
+    "ko": "기초 공격력"
+   }
+  },
+  "sonata": {
+   "key": "Text_Fetter_Text",
+   "names": {
+    "en": "Sonata",
+    "zh-tw": "合鳴",
+    "zh-cn": "合鸣",
+    "ja": "ハーモニー",
+    "ko": "화음"
+   }
+  },
+  "sonataEffect": {
+   "key": "Text_FetterEffectDescription_Text",
+   "names": {
+    "en": "Sonata Effect",
+    "zh-tw": "合鳴效果",
+    "zh-cn": "合鸣效果",
+    "ja": "ハーモニー効果",
+    "ko": "화음 이펙트"
+   }
+  },
+  "echoSkill": {
+   "key": "PrefabTextItem_2941793600_Text",
+   "names": {
+    "en": "Echo Skill",
+    "zh-tw": "聲骸技能",
+    "zh-cn": "声骸技能",
+    "ja": "音骸スキル",
+    "ko": "에코 어빌리티"
+   }
+  },
+  "cost": {
+   "key": "PrefabTextItem_PhantomCost_Text",
+   "names": {
+    "en": "COST",
+    "zh-tw": "COST",
+    "zh-cn": "COST",
+    "ja": "COST",
+    "ko": "COST"
+   }
+  },
+  "rarity": {
+   "key": "PrefabTextItem_HuluRarity_Text",
+   "names": {
+    "en": "Rarity",
+    "zh-tw": "品質",
+    "zh-cn": "品质",
+    "ja": "品質",
+    "ko": "품질"
+   }
+  },
+  "waveband": {
+   "key": "Text_RoleFragment_Text",
+   "names": {
+    "en": "Waveband",
+    "zh-tw": "回音頻段",
+    "zh-cn": "回音频段",
+    "ja": "反響の周波帯",
+    "ko": "울림 주파수 대역"
+   }
+  },
+  "shellCredit": {
+   "key": "ItemInfo_2_Name",
+   "names": {
+    "en": "Shell Credit",
+    "zh-tw": "貝幣",
+    "zh-cn": "贝币",
+    "ja": "シェルコイン",
+    "ko": "클램 코인"
+   }
+  },
+  "archives": {
+   "key": "Text_FavorRoleInfo_Text",
+   "names": {
+    "en": "Archives",
+    "zh-tw": "共鳴者檔案",
+    "zh-cn": "共鸣者档案",
+    "ja": "プロフィール",
+    "ko": "캐릭터 프로필"
+   }
+  },
+  "profile": {
+   "key": "PrefabTextItem_1463500458_Text",
+   "names": {
+    "en": "Profile",
+    "zh-tw": "角色檔案",
+    "zh-cn": "角色档案",
+    "ja": "プロフィール",
+    "ko": "캐릭터 프로필"
+   }
+  },
+  "basicInformation": {
+   "key": "Text_FavorBaseInfo_Text",
+   "names": {
+    "en": "Basic Information",
+    "zh-tw": "基礎資訊",
+    "zh-cn": "基础信息",
+    "ja": "基本情報",
+    "ko": "기본 정보"
+   }
+  },
+  "birthday": {
+   "key": "PrefabTextItem_1101596955_Text",
+   "names": {
+    "en": "Birthday",
+    "zh-tw": "生日",
+    "zh-cn": "生日",
+    "ja": "誕生日",
+    "ko": "생일"
+   }
+  },
+  "gender": {
+   "key": "PrefabTextItem_3159729083_Text",
+   "names": {
+    "en": "Gender",
+    "zh-tw": "性別",
+    "zh-cn": "性别",
+    "ja": "性別",
+    "ko": "성별"
+   }
+  },
+  "birthplace": {
+   "key": "PrefabTextItem_3969856612_Text",
+   "names": {
+    "en": "Birthplace",
+    "zh-tw": "出生",
+    "zh-cn": "出生",
+    "ja": "出身",
+    "ko": "출생"
+   }
+  },
+  "affiliation": {
+   "key": "PrefabTextItem_152395022_Text",
+   "names": {
+    "en": "Affiliation",
+    "zh-tw": "勢力",
+    "zh-cn": "势力",
+    "ja": "所属",
+    "ko": "세력"
+   }
+  },
+  "voiceActor": {
+   "key": "PrefabTextItem_1608637659_Text",
+   "names": {
+    "en": "Voice Actor",
+    "zh-tw": "CV",
+    "zh-cn": "CV",
+    "ja": "CV",
+    "ko": "성우"
+   }
+  },
+  "resonanceAbility": {
+   "key": "PrefabTextItem_2123493677_Text",
+   "names": {
+    "en": "Resonance Ability",
+    "zh-tw": "共鳴能力",
+    "zh-cn": "共鸣能力",
+    "ja": "共鳴能力",
+    "ko": "공명 어빌리티"
+   }
+  },
+  "resonanceEvaluationReport": {
+   "key": "PrefabTextItem_816523563_Text",
+   "names": {
+    "en": "Resonance Evaluation Report",
+    "zh-tw": "頻譜檢驗報告",
+    "zh-cn": "频谱检验报告",
+    "ja": "共鳴能力分析報告",
+    "ko": "주파수 그래프 리포트"
+   }
+  },
+  "overclockDiagnosticReport": {
+   "key": "PrefabTextItem_3851430801_Text",
+   "names": {
+    "en": "Overclock Diagnostic Report",
+    "zh-tw": "超頻診斷報告",
+    "zh-cn": "超频诊断报告",
+    "ja": "オーバークロック診断報告",
+    "ko": "오버클럭 리포트"
+   }
+  },
+  "characterStories": {
+   "key": "Text_FavorRoleStory_Text",
+   "names": {
+    "en": "Character Stories",
+    "zh-tw": "共鳴者故事",
+    "zh-cn": "共鸣者故事",
+    "ja": "ストーリー",
+    "ko": "캐릭터 스토리"
+   }
+  },
+  "cherishedItems": {
+   "key": "Text_FavorPreciousItem_Text",
+   "names": {
+    "en": "Cherished Items",
+    "zh-tw": "珍貴之物",
+    "zh-cn": "珍贵之物",
+    "ja": "大切な物",
+    "ko": "소중한 물건"
+   }
+  },
+  "personalVoicelines": {
+   "key": "Text_FavorNatureVoice_Text",
+   "names": {
+    "en": "Personal Voicelines",
+    "zh-tw": "個性語音",
+    "zh-cn": "个性语音",
+    "ja": "キャラボイス",
+    "ko": "캐릭터 음성"
+   }
+  },
+  "battleVoicelines": {
+   "key": "Text_FavorFightVoice_Text",
+   "names": {
+    "en": "Battle Voicelines",
+    "zh-tw": "戰鬥語音",
+    "zh-cn": "战斗语音",
+    "ja": "戦闘ボイス",
+    "ko": "전투 음성"
+   }
+  },
+  "rover": {
+   "key": "OccupationConfig_漂泊者_Name",
+   "names": {
+    "en": "Rover",
+    "zh-tw": "漂泊者",
+    "zh-cn": "漂泊者",
+    "ja": "漂泊者",
+    "ko": "방랑자"
+   }
+  }
+ },
+ "attributes": {
+  "1": {
+   "key": "ElementInfo_1_Name",
+   "names": {
+    "en": "Glacio",
+    "zh-tw": "冷凝",
+    "zh-cn": "冷凝",
+    "ja": "凝縮",
+    "ko": "응결"
+   }
+  },
+  "2": {
+   "key": "ElementInfo_2_Name",
+   "names": {
+    "en": "Fusion",
+    "zh-tw": "熱熔",
+    "zh-cn": "热熔",
+    "ja": "焦熱",
+    "ko": "용융"
+   }
+  },
+  "3": {
+   "key": "ElementInfo_3_Name",
+   "names": {
+    "en": "Electro",
+    "zh-tw": "導電",
+    "zh-cn": "导电",
+    "ja": "電導",
+    "ko": "전도"
+   }
+  },
+  "4": {
+   "key": "ElementInfo_4_Name",
+   "names": {
+    "en": "Aero",
+    "zh-tw": "氣動",
+    "zh-cn": "气动",
+    "ja": "気動",
+    "ko": "기류"
+   }
+  },
+  "5": {
+   "key": "ElementInfo_5_Name",
+   "names": {
+    "en": "Spectro",
+    "zh-tw": "衍射",
+    "zh-cn": "衍射",
+    "ja": "回折",
+    "ko": "회절"
+   }
+  },
+  "6": {
+   "key": "ElementInfo_6_Name",
+   "names": {
+    "en": "Havoc",
+    "zh-tw": "湮滅",
+    "zh-cn": "湮灭",
+    "ja": "消滅",
+    "ko": "인멸"
+   }
+  },
+  "0": {
+   "key": "ElementInfo_0_Name",
+   "names": {
+    "en": "Physical",
+    "zh-tw": "物理",
+    "zh-cn": "物理",
+    "ja": "物理",
+    "ko": "물리"
+   }
+  }
+ },
+ "weaponTypes": {
+  "1": {
+   "key": "Mapping_10_Comment",
+   "names": {
+    "en": "Broadblade",
+    "zh-tw": "長刃",
+    "zh-cn": "长刃",
+    "ja": "長刃",
+    "ko": "대검"
+   }
+  },
+  "2": {
+   "key": "Mapping_11_Comment",
+   "names": {
+    "en": "Sword",
+    "zh-tw": "迅刀",
+    "zh-cn": "迅刀",
+    "ja": "迅刀",
+    "ko": "직검"
+   }
+  },
+  "3": {
+   "key": "Mapping_12_Comment",
+   "names": {
+    "en": "Pistols",
+    "zh-tw": "佩槍",
+    "zh-cn": "佩枪",
+    "ja": "拳銃",
+    "ko": "권총"
+   }
+  },
+  "4": {
+   "key": "Mapping_13_Comment",
+   "names": {
+    "en": "Gauntlets",
+    "zh-tw": "臂鎧",
+    "zh-cn": "臂铠",
+    "ja": "手甲",
+    "ko": "권갑"
+   }
+  },
+  "5": {
+   "key": "Mapping_14_Comment",
+   "names": {
+    "en": "Rectifier",
+    "zh-tw": "音感儀",
+    "zh-cn": "音感仪",
+    "ja": "増幅器",
+    "ko": "증폭기"
+   }
+  }
+ },
+ "skillTypes": {
+  "1": {
+   "key": "SkillType_1_TypeName",
+   "names": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃",
+    "ko": "기본 공격"
+   }
+  },
+  "2": {
+   "key": "SkillType_2_TypeName",
+   "names": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   }
+  },
+  "3": {
+   "key": "SkillType_3_TypeName",
+   "names": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   }
+  },
+  "4": {
+   "key": "SkillType_4_TypeName",
+   "names": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   }
+  },
+  "5": {
+   "key": "SkillType_5_TypeName",
+   "names": {
+    "en": "Intro Skill",
+    "zh-tw": "變奏技能",
+    "zh-cn": "变奏技能",
+    "ja": "変奏スキル",
+    "ko": "변주 스킬"
+   }
+  },
+  "6": {
+   "key": "SkillType_6_TypeName",
+   "names": {
+    "en": "Forte Circuit",
+    "zh-tw": "共鳴回路",
+    "zh-cn": "共鸣回路",
+    "ja": "共鳴回路",
+    "ko": "공명 회로"
+   }
+  },
+  "7": {
+   "key": "SkillType_7_TypeName",
+   "names": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   }
+  },
+  "8": {
+   "key": "SkillType_8_TypeName",
+   "names": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   }
+  },
+  "9": {
+   "key": "SkillType_9_TypeName",
+   "names": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   }
+  },
+  "10": {
+   "key": "SkillType_10_TypeName",
+   "names": {
+    "en": "Inherent Skill",
+    "zh-tw": "固有技能",
+    "zh-cn": "固有技能",
+    "ja": "固有スキル",
+    "ko": "고유 스킬"
+   }
+  },
+  "11": {
+   "key": "SkillType_11_TypeName",
+   "names": {
+    "en": "Outro Skill",
+    "zh-tw": "延奏技能",
+    "zh-cn": "延奏技能",
+    "ja": "終奏スキル",
+    "ko": "반주 스킬"
+   }
+  },
+  "12": {
+   "key": "SkillType_12_TypeName",
+   "names": {
+    "en": "Tune Break",
+    "zh-tw": "諧度破壞",
+    "zh-cn": "谐度破坏",
+    "ja": "協和破壊",
+    "ko": "조화도 파괴"
+   }
+  }
+ },
+ "echoClasses": {
+  "0": {
+   "key": "Text_CalabashCatchGain_0_Text",
+   "names": {
+    "en": "Common Class",
+    "zh-tw": "輕波級",
+    "zh-cn": "轻波级",
+    "ja": "水風級",
+    "ko": "경파급"
+   }
+  },
+  "1": {
+   "key": "Text_CalabashCatchGain_1_Text",
+   "names": {
+    "en": "Elite Class",
+    "zh-tw": "巨浪級",
+    "zh-cn": "巨浪级",
+    "ja": "巨浪級",
+    "ko": "거랑급"
+   }
+  },
+  "2": {
+   "key": "Text_CalabashCatchGain_2_Text",
+   "names": {
+    "en": "Overlord Class",
+    "zh-tw": "怒濤級",
+    "zh-cn": "怒涛级",
+    "ja": "怒涛級",
+    "ko": "노도급"
+   }
+  },
+  "3": {
+   "key": "Text_CalabashCatchGain_3_Text",
+   "names": {
+    "en": "Calamity Class",
+    "zh-tw": "海嘯級",
+    "zh-cn": "海啸级",
+    "ja": "津波級",
+    "ko": "해일급"
+   }
+  }
+ },
+ "stats": {
+  "2": {
+   "key": "PropertyIndex_2_Name",
+   "names": {
+    "en": "HP",
+    "zh-tw": "生命",
+    "zh-cn": "生命",
+    "ja": "HP",
+    "ko": "HP"
+   }
+  },
+  "7": {
+   "key": "PropertyIndex_7_Name",
+   "names": {
+    "en": "ATK",
+    "zh-tw": "攻擊",
+    "zh-cn": "攻击",
+    "ja": "攻撃力",
+    "ko": "공격력"
+   }
+  },
+  "10": {
+   "key": "PropertyIndex_10_Name",
+   "names": {
+    "en": "DEF",
+    "zh-tw": "防禦",
+    "zh-cn": "防御",
+    "ja": "防御力",
+    "ko": "방어력"
+   }
+  },
+  "8": {
+   "key": "PropertyIndex_8_Name",
+   "names": {
+    "en": "Crit. Rate",
+    "zh-tw": "暴擊",
+    "zh-cn": "暴击",
+    "ja": "クリティカル",
+    "ko": "크리티컬"
+   }
+  },
+  "9": {
+   "key": "PropertyIndex_9_Name",
+   "names": {
+    "en": "Crit. DMG",
+    "zh-tw": "暴擊傷害",
+    "zh-cn": "暴击伤害",
+    "ja": "クリティカルダメージ",
+    "ko": "크리티컬 피해"
+   }
+  },
+  "11": {
+   "key": "PropertyIndex_11_Name",
+   "names": {
+    "en": "Energy Regen",
+    "zh-tw": "共鳴效率",
+    "zh-cn": "共鸣效率",
+    "ja": "共鳴効率",
+    "ko": "공명 효율"
+   }
+  },
+  "35": {
+   "key": "PropertyIndex_35_Name",
+   "names": {
+    "en": "Healing Bonus",
+    "zh-tw": "治療效果加成",
+    "zh-cn": "治疗效果加成",
+    "ja": "HP回復効果アップ",
+    "ko": "치료 효과 보너스"
+   }
+  },
+  "21": {
+   "key": "PropertyIndex_21_Name",
+   "names": {
+    "en": "Physical DMG Bonus",
+    "zh-tw": "物理傷害加成",
+    "zh-cn": "物理伤害加成",
+    "ja": "物理ダメージアップ",
+    "ko": "물리 피해 보너스"
+   }
+  },
+  "22": {
+   "key": "PropertyIndex_22_Name",
+   "names": {
+    "en": "Glacio DMG Bonus",
+    "zh-tw": "冷凝傷害加成",
+    "zh-cn": "冷凝伤害加成",
+    "ja": "凝縮ダメージアップ",
+    "ko": "응결 피해 보너스"
+   }
+  },
+  "23": {
+   "key": "PropertyIndex_23_Name",
+   "names": {
+    "en": "Fusion DMG Bonus",
+    "zh-tw": "熱熔傷害加成",
+    "zh-cn": "热熔伤害加成",
+    "ja": "焦熱ダメージアップ",
+    "ko": "용융 피해 보너스"
+   }
+  },
+  "24": {
+   "key": "PropertyIndex_24_Name",
+   "names": {
+    "en": "Electro DMG Bonus",
+    "zh-tw": "導電傷害加成",
+    "zh-cn": "导电伤害加成",
+    "ja": "電導ダメージアップ",
+    "ko": "전도 피해 보너스"
+   }
+  },
+  "25": {
+   "key": "PropertyIndex_25_Name",
+   "names": {
+    "en": "Aero DMG Bonus",
+    "zh-tw": "氣動傷害加成",
+    "zh-cn": "气动伤害加成",
+    "ja": "気動ダメージアップ",
+    "ko": "기류 피해 보너스"
+   }
+  },
+  "26": {
+   "key": "PropertyIndex_26_Name",
+   "names": {
+    "en": "Spectro DMG Bonus",
+    "zh-tw": "衍射傷害加成",
+    "zh-cn": "衍射伤害加成",
+    "ja": "回折ダメージアップ",
+    "ko": "회절 피해 보너스"
+   }
+  },
+  "27": {
+   "key": "PropertyIndex_27_Name",
+   "names": {
+    "en": "Havoc DMG Bonus",
+    "zh-tw": "湮滅傷害加成",
+    "zh-cn": "湮灭伤害加成",
+    "ja": "消滅ダメージアップ",
+    "ko": "인멸 피해 보너스"
+   }
+  },
+  "10002": {
+   "key": "PropertyIndex_10002_Name",
+   "names": {
+    "en": "HP",
+    "zh-tw": "生命",
+    "zh-cn": "生命",
+    "ja": "HP",
+    "ko": "HP"
+   }
+  },
+  "10007": {
+   "key": "PropertyIndex_10007_Name",
+   "names": {
+    "en": "ATK",
+    "zh-tw": "攻擊",
+    "zh-cn": "攻击",
+    "ja": "攻撃力",
+    "ko": "공격력"
+   }
+  },
+  "10010": {
+   "key": "PropertyIndex_10010_Name",
+   "names": {
+    "en": "DEF",
+    "zh-tw": "防禦",
+    "zh-cn": "防御",
+    "ja": "防御力",
+    "ko": "방어력"
+   }
+  }
+ },
+ "rarity": {
+  "1": {
+   "key": "QualityInfo_1_Name",
+   "names": {
+    "en": "1-Star",
+    "zh-tw": "一星",
+    "zh-cn": "一星",
+    "ja": "星1",
+    "ko": "1성"
+   }
+  },
+  "2": {
+   "key": "QualityInfo_2_Name",
+   "names": {
+    "en": "2-Star",
+    "zh-tw": "二星",
+    "zh-cn": "二星",
+    "ja": "星2",
+    "ko": "2성"
+   }
+  },
+  "3": {
+   "key": "QualityInfo_3_Name",
+   "names": {
+    "en": "3-Star",
+    "zh-tw": "三星",
+    "zh-cn": "三星",
+    "ja": "星3",
+    "ko": "3성"
+   }
+  },
+  "4": {
+   "key": "QualityInfo_4_Name",
+   "names": {
+    "en": "4-Star",
+    "zh-tw": "四星",
+    "zh-cn": "四星",
+    "ja": "星4",
+    "ko": "4성"
+   }
+  },
+  "5": {
+   "key": "QualityInfo_5_Name",
+   "names": {
+    "en": "5-Star",
+    "zh-tw": "五星",
+    "zh-cn": "五星",
+    "ja": "星5",
+    "ko": "5성"
+   }
+  }
+ }
+}
