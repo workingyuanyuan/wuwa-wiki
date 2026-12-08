@@ -1,0 +1,1238 @@
+"""Write the pages that come from records, in English, Traditional Chinese, Simplified Chinese,
+Japanese and Korean.
+
+Usage: python3 -I pipeline/build_pages.py
+Reads records/ only (no cache, no network) and writes, below src/content/docs/ and the same path
+under zh-tw/, zh-cn/, ja/ and ko/:
+  resonators/index.md, resonators/<slug>.md, resonators/<slug>/profile.md
+  weapons/index.md, weapons/<type>.md
+  echoes/index.md, echoes/cost-4.md, echoes/cost-3.md, echoes/cost-1.md
+  sonatas.md
+  versions/index.md, versions/<x-y>.md
+and src/resonator-order.json (slugs in release order) and src/sidebar.json (the lists the sidebar
+needs). Pages it wrote earlier that no record backs any more are removed. Do not edit the pages
+it writes: change the record or this script.
+
+The game's own text (skills, Resonance Chain, weapon passives, Echo Skills, Sonata effects,
+profiles, stories, cherished items, voice lines) is shown in each language's edition exactly as
+the record holds it, as block quotes (pipeline/pagetext.py); zh-cn pages take the zh-cn record
+text, not a conversion. Everything else on a page is a fact from the records in our own words.
+"""
+import glob
+import json
+import os
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pagetext import (LANGS, PRE, MAX_DESC, AND, OBJ, TOPIC, cell, frontmatter, headings, josa,  # noqa: E402
+                      quoted)
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DOCS = os.path.join(ROOT, 'src', 'content', 'docs')
+TODAY = '2026-12-08'
+EN, TW, CN, JA, KO = LANGS
+FOLDER = {EN: '', TW: 'zh-tw', CN: 'zh-cn', JA: 'ja', KO: 'ko'}
+GENERATED = ('resonators', 'weapons', 'echoes', 'versions', 'sonatas.md')
+NOTICE = {
+    EN: 'https://wutheringwaves.kurogames.com/en/main/news/detail/{}',
+    TW: 'https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/{}',
+    JA: 'https://wutheringwaves.kurogames.com/jp/main/news/detail/{}',
+    KO: 'https://wutheringwaves.kurogames.com/kr/main/news/detail/{}',
+    CN: 'https://mc.kurogames.com/main/news/detail/{}',
+}
+ART = {'url': 'https://wutheringwaves.kurogames.com/en/main#resonator',
+       'title': {EN: 'Official website: Resonators', TW: '官方網站：共鳴者', CN: '官方网站：共鸣者',
+                 JA: '公式サイト：共鳴者', KO: '공식 사이트: 공명자'}}
+
+
+def load(rel):
+    with open(os.path.join(ROOT, 'records', rel), encoding='utf8') as f:
+        return json.load(f)
+
+
+TERMS = load('terms.json')
+PIN = load('pins.json')['arikatsu']
+RELEASED = load('released.json')
+VERSIONS = load('versions.json')
+VNOTICES = {v['version']: v for v in load('version-notices.json')['versions']}
+BANNERS = load('banners.json')
+WEAPONS = load('weapons.json')
+ECHOES = load('echoes.json')
+SONATAS = load('sonatas.json')
+RES = [json.load(open(p, encoding='utf8')) for p in sorted(glob.glob(os.path.join(ROOT, 'records', 'resonators', '*.json')))]
+VBY = {v['version']: v for v in VERSIONS}
+GAME = {EN: 'Wuthering Waves', TW: '《鳴潮》', CN: '《鸣潮》', JA: '『鳴潮』', KO: '『명조: 워더링 웨이브』'}
+
+
+def ui(key, lang):
+    return TERMS['ui'][key]['names'][lang]
+
+
+def vslug(v):
+    return v.replace('.', '-')
+
+
+def vkey(v):
+    return [int(x) for x in v.split('.')]
+
+
+def link(lang, text, page, anchor=''):
+    return f"[{text}]({PRE[lang]}/{page}/{'#' + anchor if anchor else ''})"
+
+
+def sep(lang):
+    return ', ' if lang in (EN, KO) else '、'
+
+
+def norm(s):
+    """A name as a key (as pipeline/released.py folds it)."""
+    import unicodedata
+    s = unicodedata.normalize('NFKC', s or '').lower()
+    return re.sub(r"[\s·・•‧:：\-–()（）\[\]「」]", '', s)
+
+
+# ---------------------------------------------------------------- labels (our words)
+
+L = {
+    'basic': {lang: ui('basicInformation', lang) for lang in LANGS},
+    'rarity': {lang: ui('rarity', lang) for lang in LANGS},
+    'attribute': {lang: ui('attribute', lang) for lang in LANGS},
+    'weapon': {lang: ui('weapon', lang) for lang in LANGS},
+    'roles': {EN: 'Combat roles', TW: '戰鬥定位', CN: '战斗定位', JA: '戦闘での役割', KO: '전투 역할'},
+    'version': {EN: 'Version added', TW: '加入版本', CN: '加入版本', JA: '追加バージョン', KO: '추가 버전'},
+    'obtain': {EN: 'How obtained', TW: '取得方式', CN: '获取方式', JA: '入手方法', KO: '획득 방법'},
+    'birthday': {lang: ui('birthday', lang) for lang in LANGS},
+    'birthplace': {lang: ui('birthplace', lang) for lang in LANGS},
+    'affiliation': {lang: ui('affiliation', lang) for lang in LANGS},
+    'gender': {lang: ui('gender', lang) for lang in LANGS},
+    'ability': {lang: ui('resonanceAbility', lang) for lang in LANGS},
+    'va': {
+        'zh': {EN: 'Voice actor (Chinese)', TW: '中文配音', CN: '中文配音', JA: '中国語の声優', KO: '중국어 성우'},
+        'ja': {EN: 'Voice actor (Japanese)', TW: '日文配音', CN: '日语配音', JA: '日本語の声優', KO: '일본어 성우'},
+        'ko': {EN: 'Voice actor (Korean)', TW: '韓文配音', CN: '韩语配音', JA: '韓国語の声優', KO: '한국어 성우'},
+        'en': {EN: 'Voice actor (English)', TW: '英文配音', CN: '英语配音', JA: '英語の声優', KO: '영어 성우'},
+    },
+    'archives': {lang: ui('archives', lang) for lang in LANGS},
+    'item': {EN: 'Item', TW: '項目', CN: '项目', JA: '項目', KO: '항목'},
+    'value': {EN: 'Value', TW: '內容', CN: '内容', JA: '内容', KO: '내용'},
+    'stats': {EN: 'Base stats', TW: '基礎屬性', CN: '基础属性', JA: '基礎ステータス', KO: '기초 스탯'},
+    'level': {lang: ui('level', lang) for lang in LANGS},
+    'ascension': {lang: ui('ascension', lang) for lang in LANGS},
+    'skills': {EN: 'Skills', TW: '技能', CN: '技能', JA: 'スキル', KO: '스킬'},
+    'lv': {EN: 'Lv. {}', TW: '等級 {}', CN: '等级 {}', JA: 'Lv.{}', KO: 'Lv.{}'},
+    'coop': {EN: 'In co-op:', TW: '多人連線時：', CN: '联机时：', JA: 'マルチプレイ時：', KO: '멀티플레이 시:'},
+    'male': {EN: 'If the Rover is male:', TW: '漂泊者為男性時：', CN: '漂泊者为男性时：', JA: '漂泊者が男性の場合：', KO: '방랑자가 남성일 때:'},
+    'female': {EN: 'If the Rover is female:', TW: '漂泊者為女性時：', CN: '漂泊者为女性时：', JA: '漂泊者が女性の場合：', KO: '방랑자가 여성일 때:'},
+    'statNodes': {EN: 'Stat bonuses', TW: '屬性加成', CN: '属性加成', JA: 'ステータス強化', KO: '능력치 보너스'},
+    'bonus': {EN: 'Bonus', TW: '加成', CN: '加成', JA: '効果', KO: '효과'},
+    'name': {EN: 'Name', TW: '名稱', CN: '名称', JA: '名称', KO: '이름'},
+    'chain': {lang: ui('resonanceChain', lang) for lang in LANGS},
+    'ascMat': {EN: 'Ascension materials', TW: '突破材料', CN: '突破材料', JA: '突破素材', KO: '돌파 재료'},
+    'rank': {EN: 'Rank', TW: '階段', CN: '阶段', JA: '段階', KO: '단계'},
+    'atLevel': {EN: 'At level', TW: '突破等級', CN: '突破等级', JA: '突破時のレベル', KO: '돌파 레벨'},
+    'maxLevel': {EN: 'New level cap', TW: '新等級上限', CN: '新等级上限', JA: '新しいレベル上限', KO: '새 레벨 상한'},
+    'materials': {EN: 'Materials', TW: '材料', CN: '材料', JA: '素材', KO: '재료'},
+    'material': {EN: 'Material', TW: '材料', CN: '材料', JA: '素材', KO: '재료'},
+    'skillMat': {EN: 'Skill upgrade materials, total', TW: '技能升級材料總計', CN: '技能升级材料总计',
+                 JA: 'スキルレベルアップ素材の合計', KO: '스킬 레벨 UP 재료 합계'},
+    'skillMatCount': {EN: 'Count (skills Lv. 2–10, Inherent Skills, stat bonuses)', TW: '數量（技能 2–10 級、固有技能、屬性加成）',
+                      CN: '数量（技能 2–10 级、固有技能、属性加成）', JA: '数（スキルLv.2～10、固有スキル、ステータス強化）',
+                      KO: '수량(스킬 Lv.2~10, 고유 스킬, 능력치 보너스)'},
+    'intro': {EN: 'Introduction', TW: '簡介', CN: '简介', JA: '紹介', KO: '소개'},
+    'profile': {lang: ui('profile', lang) for lang in LANGS},
+    'stories': {lang: ui('characterStories', lang) for lang in LANGS},
+    'cherished': {lang: ui('cherishedItems', lang) for lang in LANGS},
+    'personal': {lang: ui('personalVoicelines', lang) for lang in LANGS},
+    'battle': {lang: ui('battleVoicelines', lang) for lang in LANGS},
+    'rer': {lang: ui('resonanceEvaluationReport', lang) for lang in LANGS},
+    'odr': {lang: ui('overclockDiagnosticReport', lang) for lang in LANGS},
+    'resonators': {lang: ui('resonator', lang) for lang in LANGS},
+    'mainStory': {EN: 'Main story', TW: '主線劇情', CN: '主线剧情', JA: 'メインストーリー', KO: '메인 스토리'},
+    'cooldown': {EN: 'Cooldown', TW: '冷卻', CN: '冷却', JA: 'クールタイム', KO: '쿨타임'},
+    'seconds': {EN: '{} s', TW: '{} 秒', CN: '{} 秒', JA: '{}秒', KO: '{}초'},
+    'class': {EN: 'Class', TW: '級別', CN: '级别', JA: '級別', KO: '등급'},
+    'sonata': {lang: TERMS['ui']['sonata']['names'][lang] for lang in LANGS},
+    'echoSkillLv': {EN: 'Echo Skill, level {}:', TW: '聲骸技能 {} 級：', CN: '声骸技能 {} 级：', JA: '音骸スキル レベル{}：', KO: '에코 어빌리티 레벨 {}:'},
+    'echoSkill': {EN: 'Echo Skill:', TW: '聲骸技能：', CN: '声骸技能：', JA: '音骸スキル：', KO: '에코 어빌리티:'},
+    'pieces': {EN: '{}-piece effect:', TW: '{} 件效果：', CN: '{} 件效果：', JA: '{}セット効果：', KO: '{}세트 효과:'},
+    'carriedBy': {EN: 'Echoes that carry it:', TW: '可帶有此合鳴的聲骸：', CN: '可带有此合鸣的声骸：', JA: 'このハーモニーを持つ音骸：', KO: '이 화음을 가진 에코:'},
+    'baseAtk': {lang: ui('baseAtk', lang) for lang in LANGS},
+    'secondary': {EN: 'Secondary stat', TW: '副屬性', CN: '副属性', JA: 'サブステータス', KO: '부가 스탯'},
+    'lv1to90': {EN: 'Lv. 1 → 90', TW: '1 → 90 級', CN: '1 → 90 级', JA: 'Lv.1 → 90', KO: 'Lv.1 → 90'},
+    'syntonize': {EN: '{}, Syntonize Rank {}:', TW: '{}，諧振 {} 階：', CN: '{}，谐振 {} 阶：', JA: '{}、調律ランク{}：', KO: '{}, 공진 {}단계:'},
+    'syntonizeOnly': {EN: 'Syntonize Rank {}:', TW: '諧振 {} 階：', CN: '谐振 {} 阶：', JA: '調律ランク{}：', KO: '공진 {}단계:'},
+    'passiveOnly': {EN: '{}:', TW: '{}：', CN: '{}：', JA: '{}：', KO: '{}:'},
+    'type': {EN: 'Type', TW: '類型', CN: '类型', JA: 'タイプ', KO: '유형'},
+    'count': {EN: 'Count', TW: '數量', CN: '数量', JA: '数', KO: '수'},
+    'cost': {EN: 'COST', TW: 'COST', CN: 'COST', JA: 'COST', KO: 'COST'},
+    'page': {EN: 'Page', TW: '頁面', CN: '页面', JA: 'ページ', KO: '페이지'},
+    'dates': {EN: 'Dates', TW: '日期', CN: '日期', JA: '日程', KO: '일정'},
+    'start': {EN: 'Start', TW: '開始', CN: '开始', JA: '開始', KO: '시작'},
+    'maint': {EN: 'Update maintenance', TW: '更新維護', CN: '更新维护', JA: 'アップデートメンテナンス', KO: '업데이트 점검'},
+    'release': {EN: 'Release', TW: '正式上線', CN: '正式上线', JA: '正式リリース', KO: '정식 출시'},
+    'newRes': {EN: 'New Resonators', TW: '新共鳴者', CN: '新共鸣者', JA: '新しい共鳴者', KO: '신규 공명자'},
+    'newWeapons': {EN: 'New weapons', TW: '新武器', CN: '新武器', JA: '新しい武器', KO: '신규 무기'},
+    'newEchoes': {EN: 'New Echoes', TW: '新聲骸', CN: '新声骸', JA: '新しい音骸', KO: '신규 에코'},
+    'newSonatas': {EN: 'New Sonata sets', TW: '新合鳴', CN: '新合鸣', JA: '新しいハーモニー', KO: '신규 화음'},
+    'newStories': {EN: 'New story quests', TW: '新劇情任務', CN: '新剧情任务', JA: '新しいストーリー任務', KO: '신규 스토리 임무'},
+    'newAreas': {EN: 'New areas', TW: '新區域', CN: '新区域', JA: '新しいエリア', KO: '신규 지역'},
+    'banners': {EN: 'Featured Convene banners', TW: '活動喚取', CN: '活动唤取', JA: 'ピックアップ集音', KO: '픽업 튜닝'},
+    'resBanners': {EN: 'Resonator banners', TW: '共鳴者喚取', CN: '共鸣者唤取', JA: '共鳴者の集音', KO: '공명자 튜닝'},
+    'weaponBanners': {EN: 'Weapon banners', TW: '武器喚取', CN: '武器唤取', JA: '武器の集音', KO: '무기 튜닝'},
+    'phase': {EN: 'Phase', TW: '期', CN: '期', JA: 'フェーズ', KO: '페이즈'},
+    'banner': {EN: 'Banner', TW: '喚取', CN: '唤取', JA: '集音', KO: '튜닝'},
+    'five': {EN: '5★', TW: '5★', CN: '5★', JA: '★5', KO: '5★'},
+    'four': {EN: '4★', TW: '4★', CN: '4★', JA: '★4', KO: '4★'},
+    'period': {EN: 'Period', TW: '期間', CN: '期间', JA: '期間', KO: '기간'},
+    'title': {EN: 'Title', TW: '標題', CN: '标题', JA: 'タイトル', KO: '제목'},
+    'serverTime': {EN: 'server time', TW: '伺服器時間', CN: '服务器时间', JA: 'サーバー時間', KO: '서버 시간'},
+    'afterUpdate': {EN: 'Version {} update', TW: '{} 版更新後', CN: '{} 版本更新后', JA: 'バージョン{}アップデート後', KO: '{} 버전 업데이트 이후'},
+    'versionCell': {EN: 'Version {}', TW: '{} 版', CN: '{} 版本', JA: 'バージョン{}', KO: '{} 버전'},
+}
+PHASE = {EN: 'Phase {}', TW: '第 {} 期', CN: '第 {} 期', JA: 'フェーズ{}', KO: '{}페이즈'}
+WEAPON_EN = {1: 'a Broadblade', 2: 'a Sword', 3: 'Pistols', 4: 'Gauntlets', 5: 'a Rectifier'}
+WEAPON_SLUG = {1: 'broadblades', 2: 'swords', 3: 'pistols', 4: 'gauntlets', 5: 'rectifiers'}
+CLOCK = {'server time': 'server', '伺服器時間': 'server', '서버 시간': 'server'}
+VNAME = {EN: 'Version {}', TW: '{} 版', CN: '{} 版本', JA: 'バージョン{}', KO: '{} 버전'}
+
+
+def fallback(names, lang):
+    """A name in the page's language, else in the first edition that has it."""
+    for k in (lang, EN, TW, JA, KO, CN):
+        if names.get(k):
+            return names[k]
+    return None
+
+
+# ---------------------------------------------------------------- records joined
+
+def release_of(ids, kind):
+    entries = [RELEASED[kind][str(i)] for i in ids if str(i) in RELEASED[kind]]
+    if not entries:
+        raise SystemExit(f'not in released.json: {kind} {ids}')
+    return min(entries, key=lambda e: (e['date'], vkey(e['version'])))
+
+
+for r in RES:
+    r['release'] = release_of(r['ids'], 'resonators')
+    r['order'] = (r['release']['date'], min(r['ids']))
+RES.sort(key=lambda r: r['order'])
+RES_BY = {r['slug']: r for r in RES}
+for w in WEAPONS:
+    w['release'] = release_of([w['id']], 'weapons')
+for e in ECHOES:
+    e['release'] = release_of([e['id']], 'echoes')
+for s in SONATAS:
+    s['release'] = release_of([s['id']], 'sonatas')
+WEAPONS.sort(key=lambda w: (w['release']['date'], w['id']))
+ECHOES.sort(key=lambda e: (e['release']['date'], e['id']))
+SONATAS.sort(key=lambda s: s['id'])
+
+
+def name_index(records, extra=lambda r: []):
+    idx = {}
+    for r in records:
+        for names in [r['names']] + extra(r):
+            for lang in LANGS:
+                if names.get(lang):
+                    idx.setdefault((lang, norm(names[lang])), r)
+    return idx
+
+
+IDX = {
+    'resonator': name_index(RES, lambda r: [f['names'] for f in r.get('forms', [])]),
+    'weapon': name_index(WEAPONS),
+    'echo': name_index(ECHOES),
+    'sonata': name_index(SONATAS),
+}
+
+
+def match(kind, names):
+    for lang in LANGS:
+        if names and names.get(lang):
+            hit = IDX[kind].get((lang, norm(names[lang])))
+            if hit:
+                return hit
+    return None
+
+
+def vstart(v):
+    return VBY[v]['start']
+
+
+def banner_start_date(b):
+    s = b.get('start')
+    if not s:
+        return vstart(b['version'])[:10]
+    if 'after_update' in s:
+        return vstart(s['after_update'])[:10]
+    return s['at'][:10]
+
+
+FEATURED = sorted(BANNERS['featured'], key=lambda b: (banner_start_date(b), vkey(b['version']), b['phase'] or 0))
+for b in FEATURED:
+    kind = 'resonator' if b['kind'] == 'resonator' else 'weapon'
+    b['five'] = [match(kind, x) for x in b['five_star']]
+    b['four'] = [match(kind, x) for x in b['four_star']]
+BEGINNER = next(s for s in BANNERS['standard'] if s['role'] == "beginner's choice")
+BEGINNER_FIVE = {id(match('resonator', x)) for x in BEGINNER['selectable_five_star']}
+
+
+def obtain(r):
+    """How the resonator is obtained, from the banner records; None where they hold nothing."""
+    if r['slug'] == 'rover-spectro':
+        return {'kind': 'main'}
+    if r['slug'].startswith('rover-'):
+        return None
+    if r['rarity'] == 5:
+        own = [b for b in FEATURED if b['kind'] == 'resonator' and any(x is r for x in b['five'])]
+        if own:
+            return {'kind': 'featured5', 'banner': own[0]}
+        if id(r) in BEGINNER_FIVE:
+            return {'kind': 'beginner'}
+        return None
+    four = [b for b in FEATURED if b['kind'] == 'resonator' and any(x is r for x in b['four'])]
+    if four:
+        return {'kind': 'featured4', 'banner': four[0]}
+    return None
+
+
+# ---------------------------------------------------------------- sources
+
+def notice_url(lang, ids_by_lang):
+    """The notice in the page language's edition, else the English one."""
+    for k in (lang, EN):
+        v = ids_by_lang.get(k)
+        if isinstance(v, list):
+            v = v[0] if v else None
+        if v:
+            return NOTICE[k].format(v)
+    for k in (TW, JA, KO, CN):
+        v = ids_by_lang.get(k)
+        if isinstance(v, list):
+            v = v[0] if v else None
+        if v:
+            return NOTICE[k].format(v)
+    return None
+
+
+SRC_T = {
+    'notes': {EN: 'Version {} patch notes', TW: '{} 版本更新說明', CN: '{} 版本更新说明', JA: 'バージョン{}アップデート内容', KO: '{} 버전 업데이트 내용'},
+    'launch': {EN: 'Pre-download notice with the release time (Version 1.0)', TW: '預先下載與公測時間公告（1.0 版）', CN: '预下载与公测时间公告（1.0 版本）',
+               JA: '事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）', KO: '사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)'},
+    'maint': {EN: 'Version {} update maintenance notice', TW: '{} 版本更新維護公告', CN: '{} 版本更新维护公告', JA: 'バージョン{}アップデートメンテナンスのお知らせ', KO: '{} 버전 업데이트 점검 공지'},
+    'standard': {EN: 'Convene Details (standard and Beginner\'s Choice Convene)', TW: '喚取說明（常駐與新手自選喚取）', CN: '唤取说明（常驻与新手自选唤取）',
+                 JA: '集音詳細（恒常・初心者応援セレクト集音）', KO: '튜닝 상세 정보(레귤러, 초보자 자유 선택 튜닝)'},
+    'banner': {EN: 'Convene notice: {}', TW: '喚取公告：{}', CN: '唤取公告：{}', JA: '集音のお知らせ：{}', KO: '튜닝 공지: {}'},
+    'bindata': {EN: 'Arikatsu/WutheringWaves_Data, game tables (BinData), client {}', TW: 'Arikatsu/WutheringWaves_Data 遊戲資料表（BinData），客戶端 {}',
+                CN: 'Arikatsu/WutheringWaves_Data 游戏数据表（BinData），客户端 {}', JA: 'Arikatsu/WutheringWaves_Data ゲームデータテーブル（BinData）、クライアント{}',
+                KO: 'Arikatsu/WutheringWaves_Data 게임 데이터 테이블(BinData), 클라이언트 {}'},
+    'textmaps': {EN: 'Arikatsu/WutheringWaves_Data, game text (Textmaps), client {}', TW: 'Arikatsu/WutheringWaves_Data 遊戲文字（Textmaps），客戶端 {}',
+                 CN: 'Arikatsu/WutheringWaves_Data 游戏文本（Textmaps），客户端 {}', JA: 'Arikatsu/WutheringWaves_Data ゲームテキスト（Textmaps）、クライアント{}',
+                 KO: 'Arikatsu/WutheringWaves_Data 게임 텍스트(Textmaps), 클라이언트 {}'},
+}
+
+
+def client_sources(lang):
+    base = f"https://github.com/Arikatsu/WutheringWaves_Data/tree/{PIN['commit']}"
+    gv = f"{PIN['game_version']} ({PIN['res_version']})" if lang in (EN, KO) else f"{PIN['game_version']}（{PIN['res_version']}）"
+    return [{'title': SRC_T['bindata'][lang].format(gv), 'url': f'{base}/BinData'},
+            {'title': SRC_T['textmaps'][lang].format(gv), 'url': f'{base}/Textmaps'}]
+
+
+def version_source(v, lang):
+    """The notice that dates what a version added: its patch notes, or for 1.0 the release notice."""
+    vn = VNOTICES[v]
+    if v == '1.0':
+        return {'title': SRC_T['launch'][lang], 'url': notice_url(lang, vn['launch'])}
+    return {'title': SRC_T['notes'][lang].format(v), 'url': notice_url(lang, vn['notes'])}
+
+
+def banner_source(b, lang):
+    url = notice_url(lang, b.get('notices') or {})
+    if not url:
+        return None
+    return {'title': SRC_T['banner'][lang].format(bname(b, lang)), 'url': url}
+
+
+def dedupe(sources):
+    seen, out = set(), []
+    for s in sources:
+        if s and s['url'] not in seen:
+            seen.add(s['url'])
+            out.append(s)
+    return out
+
+
+def applies(lang, what):
+    gv, rv, v = PIN['game_version'], PIN['res_version'], max((x['version'] for x in VERSIONS), key=vkey)
+    text = {
+        'skills': {EN: f'Wuthering Waves global service, version {v}; skill text and values from the game client {gv} (resources {rv})',
+                   TW: f'《鳴潮》國際服，{v} 版；技能文字與數值出自遊戲客戶端 {gv}（資源 {rv}）',
+                   CN: f'《鸣潮》国际服，{v} 版本；技能文本与数值来自游戏客户端 {gv}（资源 {rv}）',
+                   JA: f'『鳴潮』グローバル版、バージョン{v}。スキルのテキストと数値はゲームクライアント{gv}（リソース{rv}）のものである',
+                   KO: f'명조: 워더링 웨이브 글로벌 서비스 {v} 버전. 스킬 텍스트와 수치는 게임 클라이언트 {gv}(리소스 {rv}) 기준이다'},
+        'profile': {EN: f'Wuthering Waves global service, version {v}; archive text from the game client {gv} (resources {rv})',
+                    TW: f'《鳴潮》國際服，{v} 版；檔案文字出自遊戲客戶端 {gv}（資源 {rv}）',
+                    CN: f'《鸣潮》国际服，{v} 版本；档案文本来自游戏客户端 {gv}（资源 {rv}）',
+                    JA: f'『鳴潮』グローバル版、バージョン{v}。プロフィールのテキストはゲームクライアント{gv}（リソース{rv}）のものである',
+                    KO: f'명조: 워더링 웨이브 글로벌 서비스 {v} 버전. 프로필 텍스트는 게임 클라이언트 {gv}(리소스 {rv}) 기준이다'},
+        'gear': {EN: f'Wuthering Waves global service, version {v}; stats and effect text from the game client {gv} (resources {rv})',
+                 TW: f'《鳴潮》國際服，{v} 版；數值與效果文字出自遊戲客戶端 {gv}（資源 {rv}）',
+                 CN: f'《鸣潮》国际服，{v} 版本；数值与效果文本来自游戏客户端 {gv}（资源 {rv}）',
+                 JA: f'『鳴潮』グローバル版、バージョン{v}。数値と効果のテキストはゲームクライアント{gv}（リソース{rv}）のものである',
+                 KO: f'명조: 워더링 웨이브 글로벌 서비스 {v} 버전. 수치와 효과 텍스트는 게임 클라이언트 {gv}(리소스 {rv}) 기준이다'},
+        'versions': {EN: f'Wuthering Waves global service, Versions 1.0 to {v}; dates and new content from the official notices',
+                     TW: f'《鳴潮》國際服，1.0 至 {v} 版；日期與新內容出自官方公告',
+                     CN: f'《鸣潮》国际服，1.0 至 {v} 版本；日期与新内容来自官方公告',
+                     JA: f'『鳴潮』グローバル版、バージョン1.0～{v}。日程と新コンテンツは公式のお知らせによる',
+                     KO: f'명조: 워더링 웨이브 글로벌 서비스 1.0~{v} 버전. 일정과 신규 콘텐츠는 공식 공지 기준이다'},
+    }
+    return text[what][lang]
+
+
+# ---------------------------------------------------------------- shared bits
+
+def bname(b, lang):
+    """A banner's name in the page's language. A weapon banner that the record names only in
+    another edition carries its five-star weapon's name there; it then takes that weapon's name."""
+    if b['name'].get(lang):
+        return b['name'][lang]
+    if b.get('kind') == 'weapon' and len(b.get('five') or []) == 1 and b['five'][0] is not None:
+        other = next(k for k in LANGS if b['name'].get(k))
+        if b['name'][other] == b['five_star'][0].get(other):
+            return b['five'][0]['names'][lang]
+    return fallback(b['name'], lang) or '—'
+
+
+def rname(r, lang):
+    return r['names'][lang]
+
+
+def table(header, rows):
+    out = ['| ' + ' | '.join(header) + ' |', '|' + ' --- |' * len(header)]
+    out += ['| ' + ' | '.join(row) + ' |' for row in rows]
+    return '\n'.join(out)
+
+
+def mats(materials, lang):
+    return sep(lang).join(f"{cell(m['names'][lang])} ×{m['count']:,}" for m in materials)
+
+
+def text_of(t, lang):
+    """A game text in one language: (label key or None, text) pairs, both genders where they differ."""
+    if 'male' in t and 'female' in t:
+        m, f = t['male'][lang], t['female'][lang]
+        if m == f:
+            return [(None, m)]
+        return [('male', m), ('female', f)]
+    return [(None, t[lang])]
+
+
+def quote_block(t, lang):
+    parts = []
+    for label, text in text_of(t, lang):
+        if label:
+            parts.append(L[label][lang] + '\n\n' + quoted(text))
+        else:
+            parts.append(quoted(text))
+    return '\n\n'.join(parts)
+
+
+def aliases_of(all_titles, own):
+    out = []
+    for a in all_titles:
+        if a and a != own and a not in out:
+            out.append(a)
+    return out
+
+
+def point(p, lang):
+    """One end of a banner in our words: a version update, or a time with its clock."""
+    if 'after_update' in p:
+        return L['afterUpdate'][lang].format(p['after_update']), None
+    clock = L['serverTime'][lang] if CLOCK.get(p['clock']) == 'server' else p['clock']
+    return p['at'], clock
+
+
+def paren(text, lang):
+    return f' ({text})' if lang in (EN, KO) else f'（{text}）'
+
+
+_CLOCK_LABEL = re.compile(r'[（(](server time|伺服器時間|服务器时间|サーバー時間|日本標準時|서버 시간|한국 시간)[）)]\s*$')
+
+
+def agrees(text, b):
+    """Whether a schedule text gives the same days and times as the banner's start and end."""
+    found = ['{}-{:02d}-{:02d} {}'.format(y, int(mo), int(d), t) for y, mo, d, t in
+             re.findall(r'(20\d\d)[/年-](\d{1,2})[/月-](\d{1,2})日?(?:（.）)?\s*(\d\d:\d\d)', text)]
+    want = [p['at'] for p in (b.get('start'), b.get('end')) if p and 'at' in p]
+    return found == want
+
+
+def schedule(b, lang):
+    """The banner's period: the record's text in the page's language where it names its clock (and,
+    for the Simplified Chinese edition, of the mainland service, where it gives the global days);
+    else built from start and end."""
+    s = (b.get('schedule') or {}).get(lang)
+    if s and _CLOCK_LABEL.search(s) and (lang != CN or agrees(s, b)):
+        return cell(s)
+    start, end = b.get('start'), b.get('end')
+    if not start:
+        first = L['versionCell'][lang].format(b['version']) + paren(vstart(b['version'])[:10], lang)
+        return cell({EN: f'From {first}', TW: f'{first}起', CN: f'{first}起', JA: f'{first}から', KO: f'{first}부터'}[lang])
+    (a, ca), (z, cz) = point(start, lang), point(end, lang)
+    if ca and ca == cz:
+        return cell(f'{a} – {z}{paren(cz, lang)}')
+    return cell(f"{a}{paren(ca, lang) if ca else ''} – {z}{paren(cz, lang) if cz else ''}")
+
+
+# ---------------------------------------------------------------- anchors on the list pages
+
+ANCHOR = {}  # (kind, id, lang) -> (page, anchor)
+
+
+# ---------------------------------------------------------------- writing
+
+WRITTEN = set()
+
+
+def write(lang, rel, fm, body):
+    path = os.path.join(DOCS, FOLDER[lang], rel) if FOLDER[lang] else os.path.join(DOCS, rel)
+    desc = fm['description']
+    if len(desc) > MAX_DESC[lang]:
+        raise SystemExit(f'description too long ({len(desc)} > {MAX_DESC[lang]}) in {lang}/{rel}: {desc}')
+    fm.setdefault('lastVerified', TODAY)
+    text = frontmatter(fm) + '\n' + body.strip('\n') + '\n'
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    old = open(path, encoding='utf8').read() if os.path.exists(path) else None
+    if old != text:
+        with open(path, 'w', encoding='utf8') as f:
+            f.write(text)
+    WRITTEN.add(os.path.abspath(path))
+
+
+def remove_stale():
+    for lang in LANGS:
+        base = os.path.join(DOCS, FOLDER[lang]) if FOLDER[lang] else DOCS
+        for g in GENERATED:
+            p = os.path.join(base, g)
+            files = [p] if p.endswith('.md') else glob.glob(os.path.join(p, '**', '*.md'), recursive=True)
+            for f in files:
+                if os.path.exists(f) and os.path.abspath(f) not in WRITTEN:
+                    os.remove(f)
+                    print('removed', os.path.relpath(f, ROOT))
+
+
+def write_json(rel, data):
+    path = os.path.join(ROOT, 'src', rel)
+    text = json.dumps(data, ensure_ascii=False, indent=1) + '\n'
+    old = open(path, encoding='utf8').read() if os.path.exists(path) else None
+    if old != text:
+        with open(path, 'w', encoding='utf8') as f:
+            f.write(text)
+
+
+# ---------------------------------------------------------------- weapons
+
+STAT_CAVEAT = {
+    EN: 'Stats are shown as the game displays them: flat values rounded down, percentages cut to one decimal.',
+    TW: '數值依遊戲的顯示方式：固定值無條件捨去，百分比只取到小數點後一位。',
+    CN: '数值按游戏的显示方式：固定值向下取整，百分比只取到小数点后一位。',
+    JA: '数値はゲームの表示どおりで、固定値は切り捨て、百分率は小数第1位までで切り捨てである。',
+    KO: '수치는 게임 표시 방식을 따른다. 고정값은 내림이고, 백분율은 소수점 첫째 자리까지만 남긴다.',
+}
+
+
+def weapon_type_name(t, lang):
+    return TERMS['weaponTypes'][str(t)]['names'][lang]
+
+
+def rarity_name(r, lang):
+    return TERMS['rarity'][str(r)]['names'][lang]
+
+
+def version_sources(versions, lang):
+    return [version_source(v, lang) for v in sorted(set(versions), key=vkey)]
+
+
+def weapon_page(t, lang):
+    ws = [w for w in WEAPONS if w['type']['id'] == t]
+    name = weapon_type_name(t, lang)
+    n, n5 = len(ws), sum(1 for w in ws if w['rarity'] == 5)
+    desc = {EN: f'The {name} weapon type has {n} weapons, {n5} of them five-star.',
+            TW: f'{name}類武器共有 {n} 把，其中五星 {n5} 把。', CN: f'{name}类武器共有 {n} 把，其中五星 {n5} 把。',
+            JA: f'{name}の武器は{n}種で、そのうち星5は{n5}種である。', KO: f'{name} 무기는 {n}종이며, 그중 5성은 {n5}종이다.'}[lang]
+    parts, order = [], []
+    for rar in sorted({w['rarity'] for w in ws}, reverse=True):
+        group = [w for w in ws if w['rarity'] == rar]
+        parts.append(f'## {rarity_name(rar, lang)}')
+        rows = []
+        for w in group:
+            ms, ss = w['mainStat']['levels'], w['secondaryStat']['levels']
+            assert ms[0]['level'] == 1 and ms[-1]['level'] == 90 and ss[-1]['level'] == 90, w['id']
+            rows.append([cell(w['names'][lang]), f"{ms[0]['shown']} → {ms[-1]['shown']}", cell(w['secondaryStat']['names'][lang]),
+                         f"{ss[0]['shown']} → {ss[-1]['shown']}", w['release']['version']])
+        parts.append(table([L['name'][lang], f"{L['baseAtk'][lang]} ({L['lv1to90'][lang]})" if lang in (EN, KO) else f"{L['baseAtk'][lang]}（{L['lv1to90'][lang]}）",
+                            L['secondary'][lang], L['lv1to90'][lang], L['version'][lang]], rows))
+        for w in group:
+            order.append(w)
+            parts.append(f"### {cell(w['names'][lang])}")
+            p = w['passive']
+            ranks = p['ranks']
+            pname = cell(p['name'][lang])
+            first, last = ranks[0], ranks[-1]
+            if len(ranks) == 1 or first['text'][lang] == last['text'][lang]:
+                parts.append(L['passiveOnly'][lang].format(pname) + '\n\n' + quoted(first['text'][lang]))
+            else:
+                parts.append(L['syntonize'][lang].format(pname, first['rank']) + '\n\n' + quoted(first['text'][lang]))
+                parts.append(L['syntonizeOnly'][lang].format(last['rank']) + '\n\n' + quoted(last['text'][lang]))
+    body = '\n\n'.join(parts)
+    h3 = [h for h in headings(body) if h[0] == 3]
+    for w, h in zip(order, h3):
+        ANCHOR[('weapon', w['id'], lang)] = (f'weapons/{WEAPON_SLUG[t]}', h[2])
+    fm = {'title': name, 'description': desc, 'appliesTo': applies(lang, 'gear'), 'caveat': STAT_CAVEAT[lang],
+          'aliases': aliases_of([weapon_type_name(t, x) for x in LANGS], name),
+          'sources': dedupe(version_sources([w['release']['version'] for w in ws], lang) + client_sources(lang))}
+    write(lang, f'weapons/{WEAPON_SLUG[t]}.md', fm, body)
+
+
+WEAPONS_TITLE = {EN: 'Weapons', TW: '武器', CN: '武器', JA: '武器', KO: '무기'}
+
+
+def weapons_index(lang):
+    types = sorted({w['type']['id'] for w in WEAPONS})
+    n = len(WEAPONS)
+    names = [weapon_type_name(t, lang) for t in types]
+    listed = {EN: ', '.join(names[:-1]) + ' and ' + names[-1], TW: '、'.join(names), CN: '、'.join(names),
+              JA: '・'.join(names), KO: ', '.join(names)}[lang]
+    desc = {EN: f'Wuthering Waves has {n} weapons in five types: {listed}.',
+            TW: f'{GAME[TW]}共有 {n} 把武器，分為{listed}五類。', CN: f'{GAME[CN]}共有 {n} 把武器，分为{listed}五类。',
+            JA: f'{GAME[JA]}の武器は{n}種で、{listed}の5タイプに分かれる。', KO: f'{GAME[KO]}의 무기는 {n}종이며, {listed} 5가지 유형으로 나뉜다.'}[lang]
+    rars = sorted({w['rarity'] for w in WEAPONS}, reverse=True)
+    rows = []
+    for t in types:
+        ws = [w for w in WEAPONS if w['type']['id'] == t]
+        rows.append([link(lang, cell(weapon_type_name(t, lang)), f'weapons/{WEAPON_SLUG[t]}'), str(len(ws))] +
+                    [str(sum(1 for w in ws if w['rarity'] == r)) for r in rars])
+    body = table([L['type'][lang], L['count'][lang]] + [rarity_name(r, lang) for r in rars], rows)
+    fm = {'title': WEAPONS_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'gear'), 'caveat': STAT_CAVEAT[lang],
+          'aliases': aliases_of([WEAPONS_TITLE[x] for x in LANGS] + ['Weapon list'], WEAPONS_TITLE[lang]),
+          'sources': client_sources(lang)}
+    write(lang, 'weapons/index.md', fm, body)
+
+
+# ---------------------------------------------------------------- echoes and Sonata sets
+
+COSTS = {4: (2, 3), 3: (1,), 1: (0,)}
+ECHO_CAVEAT = {
+    EN: 'Echo Skill texts are given at skill levels 1 and 5; the five levels differ only in their numbers.',
+    TW: '聲骸技能文字列出 1 級與 5 級；五個等級只有數值不同。',
+    CN: '声骸技能文本列出 1 级与 5 级；五个等级只有数值不同。',
+    JA: '音骸スキルのテキストはレベル1とレベル5を載せる。5つのレベルは数値だけが異なる。',
+    KO: '에코 어빌리티 텍스트는 레벨 1과 레벨 5를 싣는다. 다섯 레벨은 수치만 다르다.',
+}
+
+
+def class_name(c, lang):
+    return TERMS['echoClasses'][str(c)]['names'][lang]
+
+
+def echo_title(c, lang):
+    return {EN: f'COST {c} Echoes', TW: f'COST {c} 聲骸', CN: f'COST {c} 声骸', JA: f'COST{c}の音骸', KO: f'COST {c} 에코'}[lang]
+
+
+def echo_page(c, lang):
+    classes = COSTS[c]
+    es = [e for cl in classes for e in ECHOES if e['cost'] == c and e['class']['id'] == cl]
+    assert len(es) == sum(1 for e in ECHOES if e['cost'] == c), c
+    n = len(es)
+    cls = [class_name(cl, lang) for cl in classes]
+    joined = {EN: ' and '.join(cls), TW: '與'.join(cls), CN: '与'.join(cls), JA: 'と'.join(cls), KO: ', '.join(cls)}[lang]
+    desc = {EN: f'COST {c} Echoes are the {n} Echoes of the {joined}.',
+            TW: f'COST {c} 聲骸共 {n} 種，屬於{joined}。', CN: f'COST {c} 声骸共 {n} 种，属于{joined}。',
+            JA: f'COST{c}の音骸は{joined}の{n}種である。', KO: f'COST {c} 에코는 {joined}의 {n}종이다.'}[lang]
+    rows = [[cell(e['names'][lang]), cell(e['class']['names'][lang]), sep(lang).join(cell(s['names'][lang]) for s in e['sonatas']),
+             L['seconds'][lang].format(f"{e['skill']['cooldown']:g}")] for e in es]
+    parts = [table([L['name'][lang], L['class'][lang], L['sonata'][lang], L['cooldown'][lang]], rows)]
+    for cl in classes:
+        parts.append(f'## {class_name(cl, lang)}')
+        for e in es:
+            if e['class']['id'] != cl:
+                continue
+            parts.append(f"### {cell(e['names'][lang])}")
+            lv = e['skill']['levels']
+            first, last = lv[0], lv[-1]
+            if first['text'][lang] == last['text'][lang]:
+                parts.append(L['echoSkill'][lang] + '\n\n' + quoted(first['text'][lang]))
+            else:
+                parts.append(L['echoSkillLv'][lang].format(first['level']) + '\n\n' + quoted(first['text'][lang]))
+                parts.append(L['echoSkillLv'][lang].format(last['level']) + '\n\n' + quoted(last['text'][lang]))
+    body = '\n\n'.join(parts)
+    h3 = [h for h in headings(body) if h[0] == 3]
+    for e, h in zip(es, h3):
+        ANCHOR[('echo', e['id'], lang)] = (f'echoes/cost-{c}', h[2])
+    fm = {'title': echo_title(c, lang), 'description': desc, 'appliesTo': applies(lang, 'gear'), 'caveat': ECHO_CAVEAT[lang],
+          'aliases': aliases_of([echo_title(c, x) for x in LANGS], echo_title(c, lang)), 'sources': client_sources(lang)}
+    write(lang, f'echoes/cost-{c}.md', fm, body)
+
+
+ECHOES_TITLE = {lang: ui('echo', lang) for lang in LANGS}
+ECHOES_TITLE[EN] = 'Echoes'
+
+
+def echoes_index(lang):
+    counts = {c: sum(1 for e in ECHOES if e['cost'] == c) for c in COSTS}
+    n = len(ECHOES)
+    desc = {EN: f'Wuthering Waves has {n} Echoes: {counts[4]} at COST 4, {counts[3]} at COST 3 and {counts[1]} at COST 1.',
+            TW: f'{GAME[TW]}共有 {n} 種聲骸：COST 4 有 {counts[4]} 種，COST 3 有 {counts[3]} 種，COST 1 有 {counts[1]} 種。',
+            CN: f'{GAME[CN]}共有 {n} 种声骸：COST 4 有 {counts[4]} 种，COST 3 有 {counts[3]} 种，COST 1 有 {counts[1]} 种。',
+            JA: f'{GAME[JA]}の音骸は{n}種で、COST4が{counts[4]}種、COST3が{counts[3]}種、COST1が{counts[1]}種である。',
+            KO: f'{GAME[KO]}의 에코는 {n}종으로, COST 4가 {counts[4]}종, COST 3이 {counts[3]}종, COST 1이 {counts[1]}종이다.'}[lang]
+    rows = [[link(lang, echo_title(c, lang), f'echoes/cost-{c}'), sep(lang).join(class_name(cl, lang) for cl in COSTS[c]), str(counts[c])] for c in COSTS]
+    body = table([L['cost'][lang], L['class'][lang], L['count'][lang]], rows)
+    body += '\n\n' + link(lang, SONATA_TITLE[lang], 'sonatas')
+    fm = {'title': ECHOES_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'gear'), 'caveat': ECHO_CAVEAT[lang],
+          'aliases': aliases_of([ECHOES_TITLE[x] for x in LANGS] + ['Echo list'], ECHOES_TITLE[lang]), 'sources': client_sources(lang)}
+    write(lang, 'echoes/index.md', fm, body)
+
+
+SONATA_TITLE = {EN: 'Sonata Effects', TW: ui('sonataEffect', TW), CN: ui('sonataEffect', CN), JA: ui('sonataEffect', JA), KO: ui('sonataEffect', KO)}
+
+
+def sonatas_page(lang):
+    n = len(SONATAS)
+    shapes = [tuple(f['pieces'] for f in s['effects']) for s in SONATAS]
+    two_five = sum(1 for x in shapes if x == (2, 5))
+    others = sorted({x for x in shapes if x != (2, 5)})
+    desc = {EN: f'Wuthering Waves has {n} Sonata sets; {two_five} of them have a 2-piece and a 5-piece effect.',
+            TW: f'{GAME[TW]}共有 {n} 種合鳴，其中 {two_five} 種有 2 件與 5 件效果。',
+            CN: f'{GAME[CN]}共有 {n} 种合鸣，其中 {two_five} 种有 2 件与 5 件效果。',
+            JA: f'{GAME[JA]}のハーモニーは{n}種で、うち{two_five}種に2セットと5セットの効果がある。',
+            KO: f'{GAME[KO]}의 화음은 {n}종이며, 그중 {two_five}종은 2세트와 5세트 효과가 있다.'}[lang]
+    other_txt = []
+    for shape in others:
+        k = shapes.count(shape)
+        p = ' + '.join(str(x) for x in shape)
+        other_txt.append({EN: f'{k} with a {p}-piece effect only', TW: f'{k} 種只有 {p} 件效果', CN: f'{k} 种只有 {p} 件效果',
+                          JA: f'{k}種は{p}セット効果のみ', KO: f'{k}종은 {p}세트 효과만'}[lang])
+    caveat = {EN: 'Not every set has 2-piece and 5-piece effects: ' + ', '.join(other_txt) + '.',
+              TW: '不是每種合鳴都有 2 件與 5 件效果：' + '，'.join(other_txt) + '。',
+              CN: '不是每种合鸣都有 2 件与 5 件效果：' + '，'.join(other_txt) + '。',
+              JA: 'すべてのハーモニーに2セットと5セットの効果があるわけではない。' + '、'.join(other_txt) + 'である。',
+              KO: '모든 화음에 2세트와 5세트 효과가 있는 것은 아니다. ' + ', '.join(other_txt) + ' 있다.'}[lang]
+    parts = []
+    for s in SONATAS:
+        parts.append(f"## {cell(s['names'][lang])}")
+        for f in s['effects']:
+            parts.append(L['pieces'][lang].format(f['pieces']) + '\n\n' + quoted(f['text'][lang]))
+        carriers = [e for e in ECHOES if any(x['id'] == s['id'] for x in e['sonatas'])]
+        carriers.sort(key=lambda e: (-e['cost'], e['release']['date'], e['id']))
+        links = [link(lang, cell(e['names'][lang]), *ANCHOR[('echo', e['id'], lang)]) for e in carriers]
+        parts.append(L['carriedBy'][lang] + ' ' + sep(lang).join(links))
+    body = '\n\n'.join(parts)
+    for s, h in zip(SONATAS, [h for h in headings(body) if h[0] == 2]):
+        ANCHOR[('sonata', s['id'], lang)] = ('sonatas', h[2])
+    fm = {'title': SONATA_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'gear'), 'caveat': caveat,
+          'aliases': aliases_of([SONATA_TITLE[x] for x in LANGS] + ['Sonata sets', 'Echo sets'], SONATA_TITLE[lang]),
+          'sources': client_sources(lang)}
+    write(lang, 'sonatas.md', fm, body)
+
+
+# ---------------------------------------------------------------- resonators
+
+def profile_title(r, lang):
+    n = rname(r, lang)
+    return {EN: f'{n}: Profile', TW: f'{n}的檔案', CN: f'{n}的档案', JA: f'{n}のプロフィール', KO: f'{n} 프로필'}[lang]
+
+
+def describe(r, lang):
+    n, rar, v = rname(r, lang), r['rarity'], r['release']['version']
+    attr, wt = r['attribute']['names'][lang], r['weaponType']['names'][lang]
+    return {EN: f"{n} is a {rar}-star {attr} Resonator who uses {WEAPON_EN[r['weaponType']['id']]}, added in Version {v}.",
+            TW: f'{n}是 {rar} 星{attr}共鳴者，使用{wt}，{v} 版加入。',
+            CN: f'{n}是 {rar} 星{attr}共鸣者，使用{wt}，{v} 版本加入。',
+            JA: f'{n}は{wt}を使う星{rar}・{attr}の共鳴者で、バージョン{v}で追加された。',
+            KO: f'{josa(n, TOPIC)} {josa(wt, OBJ)} 사용하는 {rar}성 {attr} 공명자로, {v} 버전에 추가되었다.'}[lang]
+
+
+def caveat_of(r, ob, lang):
+    n = rname(r, lang)
+    if r['slug'].startswith('rover-'):
+        return {EN: f'{n} has a female and a male form with the same stats, skills and Resonance Chain.',
+                TW: f'{n}有女性與男性兩種形態，屬性、技能與共鳴鏈相同。',
+                CN: f'{n}有女性与男性两种形态，属性、技能与共鸣链相同。',
+                JA: f'{n}には女性と男性の2つの姿があり、ステータス・スキル・共鳴チェーンは同じである。',
+                KO: f'{n}에게는 여성과 남성 두 가지 모습이 있으며, 스탯·스킬·공명 체인은 같다.'}[lang]
+    if ob and ob['kind'] == 'featured5':
+        cat = BEGINNER['category'][lang]
+        return {EN: f"{n} is obtained from featured Resonator Convene banners, which run on set dates; the {cat} does not offer {n}.",
+                TW: f'{n}在開放期間固定的活動喚取中取得；{cat}不提供{n}。',
+                CN: f'{n}在开放期间固定的活动唤取中获得；{cat}不提供{n}。',
+                JA: f'{n}は開催期間が決まったピックアップ集音で入手でき、{cat}では選べない。',
+                KO: f'{josa(n, TOPIC)} 기간이 정해진 픽업 튜닝에서 얻을 수 있으며, {cat}에서는 선택할 수 없다.'}[lang]
+    items = {tuple((m['id'], m['count']) for m in c['materials']) for c in r['chain']}
+    assert len(items) == 1 and len(r['chain']) == 6 and r['chain'][0]['materials'][0]['count'] == 1, r['slug']
+    item = r['chain'][0]['materials'][0]['names'][lang]
+    return {EN: f'Each of the six Resonance Chain nodes of {n} costs one {item}.',
+            TW: f'{n}的共鳴鏈六個節點各消耗 1 個「{item}」。',
+            CN: f'{n}的共鸣链六个节点各消耗 1 个「{item}」。',
+            JA: f'{n}の共鳴チェーンは6つのノードそれぞれに「{item}」を1つ消費する。',
+            KO: f'{n}의 공명 체인은 노드 6개가 각각 「{item}」 1개를 소모한다.'}[lang]
+
+
+def obtain_cell(ob, lang):
+    if ob['kind'] == 'main':
+        return L['mainStory'][lang]
+    if ob['kind'] == 'beginner':
+        return {EN: f"Selectable in the {BEGINNER['category'][EN]}", TW: f"{BEGINNER['category'][TW]}可選",
+                CN: f"{BEGINNER['category'][CN]}可选", JA: f"{BEGINNER['category'][JA]}で選択可能",
+                KO: f"{BEGINNER['category'][KO]}에서 선택 가능"}[lang]
+    b = ob['banner']
+    name, date = cell(bname(b, lang)), banner_start_date(b)
+    if ob['kind'] == 'featured5':
+        return {EN: f'Featured five-star of the Convene “{name}”, first from {date}', TW: f'「{name}」喚取的 5 星角色，首次於 {date} 開始',
+                CN: f'「{name}」唤取的 5 星角色，首次于 {date} 开始', JA: f'「{name}」の★5ピックアップ対象（初回は{date}から）',
+                KO: f'「{name}」 튜닝의 5성 픽업 대상(첫 회 {date}부터)'}[lang]
+    return {EN: f'Featured four-star of the Convene “{name}”, first from {date}', TW: f'「{name}」喚取的 4 星角色，首次於 {date} 開始',
+            CN: f'「{name}」唤取的 4 星角色，首次于 {date} 开始', JA: f'「{name}」の★4ピックアップ対象（初回は{date}から）',
+            KO: f'「{name}」 튜닝의 4성 픽업 대상(첫 회 {date}부터)'}[lang]
+
+
+VA_ORDER = ('zh', 'ja', 'ko', 'en')
+
+
+def basic_rows(r, ob, lang):
+    prof = r['archives'][0]['profile']
+    v = r['release']['version']
+    rows = [
+        [L['rarity'][lang], f"{r['rarity']}★"],
+        [L['attribute'][lang], cell(r['attribute']['names'][lang])],
+        [L['weapon'][lang], cell(r['weaponType']['names'][lang])],
+        [L['roles'][lang], sep(lang).join(cell(t['names'][lang]) for t in r['tags'])],
+        [L['version'][lang], f"{link(lang, v, f'versions/{vslug(v)}')} ({r['release']['date']})" if lang in (EN, KO)
+         else f"{link(lang, v, f'versions/{vslug(v)}')}（{r['release']['date']}）"],
+    ]
+    if ob:
+        rows.append([L['obtain'][lang], obtain_cell(ob, lang)])
+    for key in ('birthday', 'birthplace', 'affiliation'):
+        rows.append([L[key][lang], ' / '.join(cell(t) for _, t in text_of(prof[key], lang))])
+    for va in VA_ORDER:
+        if va not in prof['voiceActors']:
+            continue
+        if len(r['archives']) > 1:
+            # The Rover: each form has its own voice actors; the form's gender as the game writes it.
+            value = ' / '.join(f"{cell(a['profile']['voiceActors'][va][lang])}{paren(cell(a['profile']['gender'][lang]), lang)}"
+                               for a in r['archives'] if va in a['profile']['voiceActors'])
+        else:
+            value = cell(prof['voiceActors'][va][lang])
+        rows.append([L['va'][va][lang], value])
+    rows.append([L['archives'][lang], link(lang, cell(profile_title(r, lang)), f"resonators/{r['slug']}/profile")])
+    return rows
+
+
+def skill_heading(s, lang):
+    t, n = s['typeNames'][lang], s['name'][lang]
+    if n.startswith(t):
+        return n
+    return f'{t}: {n}' if lang in (EN, KO) else f'{t}：{n}'
+
+
+def level_value(v, lang):
+    return v[lang] if isinstance(v, dict) else v
+
+
+def skill_mats(r):
+    total, names = {}, {}
+    for s in r['skills']:
+        for up in s.get('upgrade') or []:
+            for m in up['materials']:
+                total[m['id']] = total.get(m['id'], 0) + m['count']
+                names[m['id']] = m['names']
+    for node in r['statNodes']:
+        for m in node['materials']:
+            total[m['id']] = total.get(m['id'], 0) + m['count']
+            names[m['id']] = m['names']
+    order = [i for i in total if i != 2] + ([2] if 2 in total else [])
+    return [(names[i], total[i]) for i in order]
+
+
+def resonator_page(r, lang):
+    ob = obtain(r)
+    n = rname(r, lang)
+    parts = [f"![{cell(n)}](/art/resonators/{r['slug']}.webp)"]
+    parts.append(f"## {L['basic'][lang]}\n\n" + table([L['item'][lang], L['value'][lang]], basic_rows(r, ob, lang)))
+    # base stats
+    lab = r['stats']['labels']
+    flat = ['LifeMax', 'Atk', 'Def']
+    pct = [k for k in lab if lab[k]['kind'] == 'percent']
+    rows = [[str(lv['level']), str(lv['rank'])] + [lv['values'][k]['shown'] for k in flat] for lv in r['stats']['levels']]
+    first = r['stats']['levels'][0]['values']
+    assert all(lv['values'][k]['value'] == first[k]['value'] for lv in r['stats']['levels'] for k in pct), r['slug']
+    parts.append(f"## {L['stats'][lang]}\n\n" + table([L['level'][lang], L['ascension'][lang]] + [lab[k]['names'][lang] for k in flat], rows)
+                 + '\n\n' + table([L['item'][lang], L['value'][lang]], [[lab[k]['names'][lang], f"{first[k]['value']:g}%"] for k in pct]))
+    # skills
+    parts.append(f"## {L['skills'][lang]}")
+    for s in r['skills']:
+        block = [f'### {cell(skill_heading(s, lang))}', quote_block(s['text'], lang)]
+        if s.get('coopText'):
+            block.append(L['coop'][lang] + '\n\n' + quote_block(s['coopText'], lang))
+        if s.get('levels'):
+            top = s['maxLevel']
+            cols = [1] + ([top] if top > 1 else [])
+            rows = [[cell(row['label'][lang])] + [cell(level_value(row['values'][c - 1], lang)) for c in cols] for row in s['levels']]
+            block.append(table([L['item'][lang]] + [L['lv'][lang].format(c) for c in cols], rows))
+        parts.append('\n\n'.join(block))
+    if r['statNodes']:
+        rows = [[cell(x['name'][lang]), cell(x['text'][lang])] for x in r['statNodes']]
+        parts.append(f"## {L['statNodes'][lang]}\n\n" + table([L['name'][lang], L['bonus'][lang]], rows))
+    # Resonance Chain
+    parts.append(f"## {L['chain'][lang]}")
+    for c in r['chain']:
+        parts.append(f"### {c['index']}. {cell(c['name'][lang])}\n\n" + quote_block(c['text'], lang))
+    # materials
+    rows = [[str(a['rank']), str(a['atLevel']), str(a['maxLevel']), mats(a['materials'], lang)] for a in r['ascension']]
+    parts.append(f"## {L['ascMat'][lang]}\n\n" + table([L['rank'][lang], L['atLevel'][lang], L['maxLevel'][lang], L['materials'][lang]], rows))
+    rows = [[cell(names[lang]), f'{count:,}'] for names, count in skill_mats(r)]
+    parts.append(f"## {L['skillMat'][lang]}\n\n" + table([L['material'][lang], L['skillMatCount'][lang]], rows))
+    body = '\n\n'.join(parts)
+
+    all_names = [r['names'][x] for x in LANGS] + [f['names'][x] for f in r.get('forms', []) for x in LANGS]
+    sources = [version_source(r['release']['version'], lang)]
+    if ob and ob.get('banner'):
+        sources.append(banner_source(ob['banner'], lang))
+    sources += client_sources(lang)
+    fm = {'title': n, 'description': describe(r, lang), 'appliesTo': applies(lang, 'skills'), 'caveat': caveat_of(r, ob, lang),
+          'effectiveDate': r['release']['date'], 'aliases': aliases_of(all_names, n),
+          'art': [{'title': ART['title'][lang], 'url': ART['url']}], 'sources': dedupe(sources)}
+    write(lang, f"resonators/{r['slug']}.md", fm, body)
+
+
+def has_gender(o):
+    if isinstance(o, dict):
+        return ('male' in o and 'female' in o) or any(has_gender(v) for v in o.values())
+    if isinstance(o, list):
+        return any(has_gender(v) for v in o)
+    return False
+
+
+def profile_page(r, lang):
+    a = r['archives'][0]
+    prof = a['profile']
+    n = rname(r, lang)
+    rows = [[L[k][lang], ' / '.join(cell(t) for _, t in text_of(prof[f], lang))]
+            for k, f in (('birthday', 'birthday'), ('gender', 'gender'), ('birthplace', 'birthplace'),
+                         ('affiliation', 'affiliation'), ('ability', 'resonanceAbility'))]
+    rows += [[L['va'][va][lang], cell(prof['voiceActors'][va][lang])] for va in VA_ORDER if va in prof['voiceActors']]
+    parts = [f"## {L['profile'][lang]}\n\n" + table([L['item'][lang], L['value'][lang]], rows)]
+    for key, field in (('intro', 'introduction'), ('rer', 'resonanceEvaluationReport'), ('odr', 'overclockDiagnosticReport')):
+        parts.append(f"## {L[key][lang]}\n\n" + quote_block(prof[field], lang))
+    for key, items in (('stories', a['stories']), ('cherished', a['cherishedItems'])):
+        if items:
+            parts.append(f"## {L[key][lang]}")
+            parts += [f"### {cell(x['title'][lang])}\n\n" + quote_block(x['text'], lang) for x in items]
+    for kind in ('personal', 'battle'):
+        lines = [x for x in a['voiceLines'] if x['type'] == kind]
+        if lines:
+            parts.append(f"## {L[kind][lang]}")
+            parts += [f"### {cell(x['title'][lang])}\n\n" + quote_block(x['text'], lang) for x in lines]
+    body = '\n\n'.join(parts)
+    counts = [(k, x) for k, x in (('s', len(a['stories'])), ('c', len(a['cherishedItems'])), ('v', len(a['voiceLines']))) if x]
+    word = {'s': {EN: '{} stories', TW: '{} 篇故事', CN: '{} 篇故事', JA: 'ストーリー{}編', KO: '스토리 {}편'},
+            'c': {EN: '{} Cherished Items', TW: '{} 件珍貴之物', CN: '{} 件珍贵之物', JA: '大切な物{}点', KO: '소중한 물건 {}개'},
+            'v': {EN: '{} voice lines', TW: '{} 條語音', CN: '{} 条语音', JA: 'ボイス{}件', KO: '음성 {}개'}}
+    held = [word[k][lang].format(x) for k, x in counts]
+    joined = {EN: ', '.join(held[:-1]) + (' and ' if len(held) > 1 else '') + held[-1],
+              TW: '、'.join(held[:-1]) + ('與 ' if len(held) > 1 else '') + held[-1],
+              CN: '、'.join(held[:-1]) + ('和 ' if len(held) > 1 else '') + held[-1],
+              JA: '、'.join(held), KO: ', '.join(held)}[lang]
+    desc = {EN: f"{n}'s archive holds {joined}.", TW: f'{n}的共鳴者檔案有 {joined}。', CN: f'{n}的共鸣者档案有 {joined}。',
+            JA: f'{n}のプロフィールには{joined}がある。', KO: f'{n}의 캐릭터 프로필에는 {joined}가 있다.'}[lang]
+    if r.get('forms'):
+        body_of = {f['id']: f['body'] for f in r['forms']}[a['roleId']]
+        fem = body_of.startswith('Female')
+        caveat = {EN: f"{n} has a female and a male form with different voice actors and voice lines; those given are the {'female' if fem else 'male'} form's.",
+                  TW: f"{n}的女性與男性形態配音員與語音不同；列出的是{'女性' if fem else '男性'}形態的。",
+                  CN: f"{n}的女性与男性形态配音演员与语音不同；列出的是{'女性' if fem else '男性'}形态的。",
+                  JA: f"{n}の女性と男性の姿は声優とボイスが異なり、載せているのは{'女性' if fem else '男性'}の姿のものである。",
+                  KO: f"{n}의 여성과 남성 모습은 성우와 음성이 다르며, 여기 실은 것은 {'여성' if fem else '남성'} 모습의 것이다."}[lang]
+    elif has_gender(a):
+        caveat = {EN: "Some texts change with the Rover's gender; both versions are given.",
+                  TW: '部分文字隨漂泊者的性別而不同，兩種版本都列出。', CN: '部分文本随漂泊者的性别而不同，两种版本均列出。',
+                  JA: '一部のテキストは漂泊者の性別によって変わり、両方の版を載せている。',
+                  KO: '일부 텍스트는 방랑자의 성별에 따라 달라지며, 두 버전을 모두 싣는다.'}[lang]
+    else:
+        caveat = {EN: 'Each voice language has its own voice actor: Chinese, Japanese, Korean and English.',
+                  TW: '中文、日文、韓文、英文四種語音各有不同的配音員。', CN: '中文、日语、韩语、英语四种语音各有不同的配音演员。',
+                  JA: '中国語・日本語・韓国語・英語の各ボイスにそれぞれ声優がいる。', KO: '중국어, 일본어, 한국어, 영어 음성마다 성우가 따로 있다.'}[lang]
+    title = profile_title(r, lang)
+    fm = {'title': title, 'description': desc, 'appliesTo': applies(lang, 'profile'), 'caveat': caveat,
+          'aliases': aliases_of([profile_title(r, x) for x in LANGS], title), 'sources': client_sources(lang)}
+    write(lang, f"resonators/{r['slug']}/profile.md", fm, body)
+
+
+RES_TITLE = {EN: 'Resonators', TW: ui('resonator', TW), CN: ui('resonator', CN), JA: ui('resonator', JA), KO: ui('resonator', KO)}
+
+
+def resonators_index(lang):
+    n = len(RES)
+    vs = sorted({r['release']['version'] for r in RES}, key=vkey)
+    desc = {EN: f'Wuthering Waves has {n} Resonators, added from Version {vs[0]} to {vs[-1]}.',
+            TW: f'{GAME[TW]}共有 {n} 名共鳴者，於 {vs[0]} 至 {vs[-1]} 版加入。',
+            CN: f'{GAME[CN]}共有 {n} 名共鸣者，于 {vs[0]} 至 {vs[-1]} 版本加入。',
+            JA: f'{GAME[JA]}の共鳴者は{n}人で、バージョン{vs[0]}～{vs[-1]}に追加された。',
+            KO: f'{GAME[KO]}의 공명자는 {n}명이며, {vs[0]}~{vs[-1]} 버전에 추가되었다.'}[lang]
+    caveat = {EN: "Each Rover attribute is one entry; the Rover's female and male forms share its stats and skills.",
+              TW: '漂泊者每種屬性各算一名；同一屬性的女性與男性形態屬性與技能相同。',
+              CN: '漂泊者每种属性各算一名；同一属性的女性与男性形态属性与技能相同。',
+              JA: '漂泊者は属性ごとに1人と数え、同じ属性の女性と男性の姿はステータスとスキルが同じである。',
+              KO: '방랑자는 속성마다 한 명으로 센다. 같은 속성의 여성과 남성 모습은 스탯과 스킬이 같다.'}[lang]
+    rows = [[link(lang, cell(rname(r, lang)), f"resonators/{r['slug']}"), f"{r['rarity']}★", cell(r['attribute']['names'][lang]),
+             cell(r['weaponType']['names'][lang]), r['release']['version']] for r in RES]
+    body = table([L['name'][lang], L['rarity'][lang], L['attribute'][lang], L['weapon'][lang], L['version'][lang]], rows)
+    fm = {'title': RES_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'skills'), 'caveat': caveat,
+          'aliases': aliases_of([RES_TITLE[x] for x in LANGS] + ['Characters', 'Character list'], RES_TITLE[lang]),
+          'sources': dedupe(version_sources(vs, lang) + client_sources(lang))}
+    write(lang, 'resonators/index.md', fm, body)
+
+
+# ---------------------------------------------------------------- versions
+
+def utc8(iso):
+    m = re.fullmatch(r'(\d{4}-\d\d-\d\d)T(\d\d:\d\d)\+08:00', iso)
+    return f'{m.group(1)} {m.group(2)} (UTC+8)'
+
+
+def maint_span(v):
+    en = (v.get('maintenance') or {}).get(EN, '')
+    m = re.search(r'(\d{4}-\d\d-\d\d \d\d:\d\d) ?- ?(\d{4}-\d\d-\d\d) (\d\d:\d\d) \(UTC\+8\)', en)
+    if not m:
+        return None
+    return f'{m.group(1)} – {m.group(2)} {m.group(3)} (UTC+8)'
+
+
+def vtitle(v, lang):
+    return VNAME[lang].format(v)
+
+
+def new_items(v, kind, rkind, records):
+    """(display names, record or None) for what a version added: the notes' list, then for
+    resonators any released record of that version the list lacks (a Rover attribute that a notice
+    states outside the list, records/released-extra.json). Weapons, Echoes and Sonata sets follow
+    the list alone: released.json dates a Sonata set by its first carrier, which can differ from
+    the notes (Wishes of Quiet Snowfall: 3.0 by carrier, new in the 3.3 notes)."""
+    out, seen = [], set()
+    for item in VBY[v]['new'].get(kind, []):
+        rec = match(rkind, item['names'])
+        out.append((item, rec))
+        if rec is not None:
+            seen.add(id(rec))
+    for rec in records if kind == 'resonators' else []:
+        if rec['release']['version'] == v and id(rec) not in seen and v != '1.0':
+            out.append(({'names': rec['names']}, rec))
+    return out
+
+
+def shown_name(item, rec, lang):
+    return item['names'].get(lang) or (rec['names'][lang] if rec else fallback(item['names'], lang))
+
+
+def banner_names(b, key, kind, lang):
+    out = []
+    for item, rec in zip(b[key + '_star'], b[key]):
+        if rec is None:
+            out.append(cell(fallback(item, lang) or '—'))
+        elif kind == 'resonator':
+            out.append(link(lang, cell(rec['names'][lang]), f"resonators/{rec['slug']}"))
+        else:
+            out.append(link(lang, cell(rec['names'][lang]), *ANCHOR[('weapon', rec['id'], lang)]))
+    return sep(lang).join(out)
+
+
+def unnamed_count(v):
+    u = VBY[v]['new'].get('echoes_unnamed')
+    if not u:
+        return None
+    m = re.search(r'(\d+)個全新COST ?(\d)', ''.join(u.get(TW, [])))
+    if not m:
+        raise SystemExit(f'echoes_unnamed of {v}: count not read')
+    return int(m.group(1)), int(m.group(2))
+
+
+def version_page(v, lang):
+    rec = VBY[v]
+    date = rec['start'][:10]
+    title = (rec['title'] or {}).get(lang) or (rec['title'] or {}).get(EN)
+    if v == '1.0':
+        desc = {EN: f'Version 1.0 is the release version of the game, which began on {date}.',
+                TW: f'1.0 版是公測版本，於 {date} 開始。', CN: f'1.0 版本是公测版本，于 {date} 开始。',
+                JA: f'バージョン1.0は正式リリース時のバージョンで、{date}に始まった。',
+                KO: f'1.0 버전은 정식 출시 버전으로, {date}에 시작되었다.'}[lang]
+    else:
+        desc = {EN: f'Version {v}, “{title}”, began on {date}.', TW: f'{v} 版「{title}」於 {date} 開始。',
+                CN: f'{v} 版本「{title}」于 {date} 开始。', JA: f'バージョン{v}「{title}」は{date}に始まった。',
+                KO: f'{v} 버전 「{title}」{josa(title, TOPIC)[-1]} {date}에 시작되었다.'}[lang]
+    parts = []
+    rows = [[L['release' if v == '1.0' else 'start'][lang], utc8(rec['start'])]]
+    span = maint_span(rec)
+    if span:
+        rows.append([L['maint'][lang], span])
+    if title:
+        rows.insert(0, [L['title'][lang], cell(title)])
+    parts.append(f"## {L['dates'][lang]}\n\n" + table([L['item'][lang], L['value'][lang]], rows))
+    sources = [version_source(v, lang)]
+    vn = VNOTICES[v]
+    if vn.get('maint') and notice_url(lang, vn['maint']):
+        sources.append({'title': SRC_T['maint'][lang].format(v), 'url': notice_url(lang, vn['maint'])})
+
+    res = new_items(v, 'resonators', 'resonator', RES)
+    if res:
+        rows = []
+        for item, r in res:
+            nm = cell(shown_name(item, r, lang))
+            if r:
+                rows.append([link(lang, nm, f"resonators/{r['slug']}"), f"{r['rarity']}★", cell(r['attribute']['names'][lang]), cell(r['weaponType']['names'][lang])])
+            else:
+                rows.append([nm, f"{item['rarity']}★", cell(fallback(item.get('attribute') or {}, lang) or '—'), cell(fallback(item.get('weapon') or {}, lang) or '—')])
+        parts.append(f"## {L['newRes'][lang]}\n\n" + table([L['name'][lang], L['rarity'][lang], L['attribute'][lang], L['weapon'][lang]], rows))
+    ws = new_items(v, 'weapons', 'weapon', WEAPONS)
+    if ws:
+        rows = []
+        for item, w in ws:
+            nm = cell(shown_name(item, w, lang))
+            if w:
+                rows.append([link(lang, nm, *ANCHOR[('weapon', w['id'], lang)]), f"{w['rarity']}★", cell(w['type']['names'][lang])])
+            else:
+                rows.append([nm, f"{item['rarity']}★", cell(fallback(item.get('type') or {}, lang) or '—')])
+        parts.append(f"## {L['newWeapons'][lang]}\n\n" + table([L['name'][lang], L['rarity'][lang], L['type'][lang]], rows))
+    es = new_items(v, 'echoes', 'echo', ECHOES)
+    extra = unnamed_count(v)
+    if es or extra:
+        block = []
+        if es:
+            rows = []
+            for item, e in es:
+                nm = cell(shown_name(item, e, lang))
+                if e:
+                    rows.append([link(lang, nm, *ANCHOR[('echo', e['id'], lang)]), str(e['cost']), cell(e['class']['names'][lang])])
+                else:
+                    rows.append([nm, '—', '—'])
+            block.append(table([L['name'][lang], L['cost'][lang], L['class'][lang]], rows))
+        if extra:
+            k, c = extra
+            block.append({EN: f"Also new: {k} more COST {c} Echo{'es' if k > 1 else ''}.", TW: f'另有 {k} 個全新 COST {c} 聲骸。',
+                          CN: f'另有 {k} 个全新 COST {c} 声骸。', JA: f'ほかに新しいCOST{c}の音骸が{k}種ある。',
+                          KO: f'그 밖에 신규 COST {c} 에코 {k}종이 있다.'}[lang])
+        parts.append(f"## {L['newEchoes'][lang]}\n\n" + '\n\n'.join(block))
+    ss = new_items(v, 'sonatas', 'sonata', SONATAS)
+    if ss:
+        lines = []
+        for item, s in ss:
+            nm = cell(shown_name(item, s, lang))
+            lines.append('- ' + (link(lang, nm, *ANCHOR[('sonata', s['id'], lang)]) if s else nm))
+        parts.append(f"## {L['newSonatas'][lang]}\n\n" + '\n'.join(lines))
+    for key, label in (('stories', 'newStories'), ('areas', 'newAreas')):
+        items = rec['new'].get(key) or []
+        if items:
+            parts.append(f"## {L[label][lang]}\n\n" + '\n'.join('- ' + cell(fallback(x['names'], lang)) for x in items))
+
+    bs = [b for b in FEATURED if b['version'] == v]
+    if bs:
+        block = [f"## {L['banners'][lang]}"]
+        for kind, label in (('resonator', 'resBanners'), ('weapon', 'weaponBanners')):
+            group = [b for b in bs if b['kind'] == kind]
+            if not group:
+                continue
+            rows = [[PHASE[lang].format(b['phase']) if b['phase'] else '—', cell(bname(b, lang)), banner_names(b, 'five', kind, lang),
+                     banner_names(b, 'four', kind, lang), schedule(b, lang)] for b in group]
+            block.append(f"### {L[label][lang]}\n\n" + table([L['phase'][lang], L['banner'][lang], L['five'][lang], L['four'][lang], L['period'][lang]], rows))
+            sources += [banner_source(b, lang) for b in group]
+        parts.append('\n\n'.join(block))
+    body = '\n\n'.join(parts)
+    at = utc8(rec['start'])
+    if v == '1.0':
+        began = {EN: f'Version 1.0 began at the release time, {at}', TW: f'1.0 版從公測時間 {at} 開始',
+                 CN: f'1.0 版本从公测时间 {at} 开始', JA: f'バージョン1.0は正式リリース日時の{at}に始まった',
+                 KO: f'1.0 버전은 정식 출시 시각인 {at}에 시작되었다'}[lang]
+    else:
+        began = {EN: f'Version {v} began at the end of the update maintenance, {at}', TW: f'{v} 版於更新維護結束時 {at} 開始',
+                 CN: f'{v} 版本于更新维护结束时 {at} 开始', JA: f'バージョン{v}はアップデートメンテナンス終了時の{at}に始まった',
+                 KO: f'{v} 버전은 업데이트 점검이 끝난 {at}에 시작되었다'}[lang]
+    clocks = {EN: '; banner times are server time.', TW: '；喚取時間為伺服器時間。', CN: '；唤取时间为服务器时间。',
+              JA: '。集音の日時は各欄に記した時間（サーバー時間または日本標準時）である。',
+              KO: '. 튜닝 기간은 각 칸에 적힌 시간(서버 시간 또는 한국 시간) 기준이다.'}
+    caveat = began + (clocks[lang] if bs else {EN: '.', TW: '。', CN: '。', JA: '。', KO: '.'}[lang])
+    t = vtitle(v, lang)
+    aliases = aliases_of([vtitle(v, x) for x in LANGS] + [(rec['title'] or {}).get(x) for x in LANGS], t)
+    fm = {'title': t, 'description': desc, 'appliesTo': applies(lang, 'versions'), 'caveat': caveat, 'effectiveDate': date,
+          'aliases': aliases, 'sources': dedupe(sources + client_sources(lang))}
+    write(lang, f'versions/{vslug(v)}.md', fm, body)
+
+
+VERSIONS_TITLE = {EN: 'Versions', TW: '版本列表', CN: '版本列表', JA: 'バージョン一覧', KO: '버전 목록'}
+
+
+def versions_index(lang):
+    vs = sorted(VBY, key=vkey, reverse=True)
+    n, first, last = len(vs), VBY[vs[-1]], VBY[vs[0]]
+    desc = {EN: f'Wuthering Waves has had {n} versions, from 1.0 on {first["start"][:10]} to {vs[0]} on {last["start"][:10]}.',
+            TW: f'{GAME[TW]}共有 {n} 個版本，從 {first["start"][:10]} 的 1.0 版到 {last["start"][:10]} 的 {vs[0]} 版。',
+            CN: f'{GAME[CN]}共有 {n} 个版本，从 {first["start"][:10]} 的 1.0 版本到 {last["start"][:10]} 的 {vs[0]} 版本。',
+            JA: f'{GAME[JA]}のバージョンは{n}個で、{first["start"][:10]}の1.0から{last["start"][:10]}の{vs[0]}まである。',
+            KO: f'{GAME[KO]}의 버전은 {n}개로, {first["start"][:10]}의 1.0부터 {last["start"][:10]}의 {vs[0]}까지다.'}[lang]
+    caveat = {EN: 'Start times are the end of each update maintenance in UTC+8; for Version 1.0, the release time.',
+              TW: '開始時間是各版本更新維護結束的時間（UTC+8）；1.0 版為公測時間。',
+              CN: '开始时间是各版本更新维护结束的时间（UTC+8）；1.0 版本为公测时间。',
+              JA: '開始日時は各アップデートメンテナンスの終了日時（UTC+8）で、バージョン1.0は正式リリース日時である。',
+              KO: '시작 시각은 각 업데이트 점검이 끝난 시각(UTC+8)이며, 1.0 버전은 정식 출시 시각이다.'}[lang]
+    rows = [[link(lang, v, f'versions/{vslug(v)}'), cell((VBY[v]['title'] or {}).get(lang) or (VBY[v]['title'] or {}).get(EN) or '—'), utc8(VBY[v]['start'])] for v in vs]
+    body = table([{EN: 'Version', TW: '版本', CN: '版本', JA: 'バージョン', KO: '버전'}[lang], L['title'][lang], L['start'][lang]], rows)
+    fm = {'title': VERSIONS_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'versions'), 'caveat': caveat,
+          'aliases': aliases_of([VERSIONS_TITLE[x] for x in LANGS] + ['Version history', 'Patch history'], VERSIONS_TITLE[lang]),
+          'sources': dedupe(version_sources(vs, lang))}
+    write(lang, 'versions/index.md', fm, body)
+
+
+# ---------------------------------------------------------------- main
+
+def main():
+    counts = {}
+    types = sorted({w['type']['id'] for w in WEAPONS})
+    for lang in LANGS:
+        for t in types:
+            weapon_page(t, lang)
+        weapons_index(lang)
+        for c in COSTS:
+            echo_page(c, lang)
+        echoes_index(lang)
+        sonatas_page(lang)
+        for r in RES:
+            resonator_page(r, lang)
+            profile_page(r, lang)
+        resonators_index(lang)
+        for v in VBY:
+            version_page(v, lang)
+        versions_index(lang)
+    remove_stale()
+    write_json('resonator-order.json', [r['slug'] for r in RES])
+    write_json('sidebar.json', {'versions': [vslug(v) for v in sorted(VBY, key=vkey, reverse=True)],
+                                'weaponTypes': [WEAPON_SLUG[t] for t in types],
+                                'echoPages': [f'cost-{c}' for c in COSTS]})
+    for p in sorted(WRITTEN):
+        rel = os.path.relpath(p, DOCS).split(os.sep)
+        lang = rel[0] if rel[0] in FOLDER.values() and rel[0] else 'en'
+        kind = rel[1 if lang != 'en' else 0] if len(rel) > 1 else rel[-1]
+        rest = rel[1:] if lang != 'en' else rel
+        kind = rest[0] if len(rest) > 1 else rest[0]
+        if kind == 'resonators' and rest[-1] == 'profile.md':
+            kind = 'resonators/profile'
+        counts.setdefault(kind, {}).setdefault(lang, 0)
+        counts[kind][lang] += 1
+    for kind, by in sorted(counts.items()):
+        print(f'{kind:22}', ' '.join(f'{k}={v}' for k, v in by.items()))
+    print('pages written:', len(WRITTEN))
+
+
+if __name__ == '__main__':
+    main()

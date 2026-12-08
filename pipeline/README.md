@@ -69,3 +69,19 @@ Stats are computed from base values and growth curves with exact fractions. `sho
 3. Compare `cache/candidates.json` with the previous one for new playable ids; add an id to `released.json` only after its release notice.
 4. `check_records.py`; read the `warning:` lines for texts newly left out.
 5. Checked at this pin and worth checking again: the weapon type labels are the keys `Mapping_10_Comment` … `Mapping_14_Comment` (types 1–5); `PropertyIndex_*` names; voice line types 1 (personal) and 2 (battle); the stat percent units (hundredths of a percent).
+
+## Pages from the records
+
+```
+python3 -I pipeline/build_pages.py                 # all pages below, in en (root), zh-tw, zh-cn, ja, ko
+python3 -I pipeline/lint_page.py <page.md> [...]   # check pages without a build
+```
+
+`build_pages.py` reads `records/` only and writes `resonators/` (index, one page per record, `<slug>/profile`), `weapons/` (index, one page per weapon type), `echoes/` (index, `cost-4`, `cost-3`, `cost-1`), `sonatas.md` and `versions/` (index, one page per version) in every language folder, plus `src/resonator-order.json` (release order) and `src/sidebar.json`. It rewrites only files whose text changed and removes pages in those folders that no record backs; a second run changes nothing. Never edit these pages by hand.
+
+- The game's text is a block quote of the record's text in the page's language (`zh-cn` from the zh-cn record, not converted). `pipeline/pagetext.py` escapes what Markdown would read as markup (`*`, `~`, a line that starts with `- ` or `1.`), keeps a line break with a trailing `\` and turns blank lines into a bare `>`. `lint_page.py` removes the escapes and fails a quote line that is not a line of a record text in that language.
+- Anchors to weapons, Echoes and Sonata sets are computed as github-slugger computes heading ids (`pagetext.slug`); `lint_page.py` fails a link to a page or an anchor that does not exist.
+- How a Resonator is obtained comes from `banners.json`: a five-star's first featured banner, the Beginner's Choice list, a four-star's first featured banner, the main story for `rover-spectro`; otherwise the row is left out. A banner named only in another edition shows that edition's name (a weapon banner takes its weapon's name).
+- A banner period is the record's `schedule` text in the page's language when it ends with its clock label (zh-cn only when its days match the global ones); otherwise it is built from `start` and `end`.
+- A version page lists the notes' `new` items. Only a Resonator that `released.json` dates to the version beyond that list is added (Rover: Electro, 3.5). `released.json` dates a Sonata set by its first carrier, which can disagree with the notes (Wishes of Quiet Snowfall, Reel of Spliced Memories: 3.0 by carrier, new in the 3.3 notes); version pages follow the notes.
+- The Rover's profile shows the first form of `archives`; the resonator page gives both forms' voice actors.

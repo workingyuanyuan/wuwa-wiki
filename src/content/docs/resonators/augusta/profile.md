@@ -1,0 +1,792 @@
+---
+title: "Augusta: Profile"
+description: "Augusta's archive holds 5 stories, 3 Cherished Items and 68 voice lines."
+appliesTo: "Wuthering Waves global service, version 3.8; archive text from the game client 3.8.0 (resources 3.8.9)"
+caveat: "Some texts change with the Rover's gender; both versions are given."
+lastVerified: 2026-12-08
+aliases:
+  - "奧古斯塔的檔案"
+  - "奥古斯塔的档案"
+  - "オーガスタのプロフィール"
+  - "아우구스타 프로필"
+sources:
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+---
+
+## Profile
+
+| Item | Value |
+| --- | --- |
+| Birthday | Unknown |
+| Gender | Female |
+| Birthplace | Rinascita |
+| Affiliation | Septimont |
+| Resonance Ability | Magnetism Before Light |
+| Voice actor (Chinese) | Mu Xueting |
+| Voice actor (Japanese) | Hikasa Yoko |
+| Voice actor (Korean) | Lee Ji Hyeon |
+| Voice actor (English) | Alix Wilton Regan |
+
+## Introduction
+
+> Ephor of Septimont. The undying sun eternally ablaze, and a banner under which defeat does not exist.\
+> She comes. She sees. She conquers.\
+> With blade held high, she awaits the next challenger or the fate that claims it cannot be defied.
+
+## Resonance Evaluation Report
+
+> \[Extracted from █████ Agon Participant Physical Report\]
+>
+> Name: Augusta\
+> This contender's Resonance history dates back to early childhood, nearly concurrent with her age. It is speculated that she is a Congenital Resonator.\
+> Contender Augusta's Tacet Mark is located on the back of her left hand. Upon activation, she can generate and manipulate a magnetic field with a radius of approximately ten meters, centered around herself. With increasing mastery of her Forte, she can freely control and reshape materials such as iron, cobalt, and nickel. However, based on both personal testimony and test data, her Forte appears to have reached its developmental ceiling, with the ten-meter radius marking its practical upper limit.
+>
+> "A rare Congenital Resonator, but her Forte offers little more than minor support in combat, and might, at best, be described as 'unremarkable.' For someone like her to stand out in the Agon? That's about as likely as the sun rising at midnight. Pure fantasy." —From a medical examiner's notes\
+> The Tacet Mark branded on the back of her hand since childhood was both a gift from above and a cruel joke. Her feeble Forte once bound her like shackles, but now, she has long since melted those chains away. Step by step, she climbs the stairs to the throne, proving to all that even one born of dust can shine with the brilliance of a blazing sun.
+
+## Overclock Diagnostic Report
+
+> \[Ephor's Palace Annual Medical Report—Access Verified\]
+>
+> The subject's waveform graph shows elliptical fluctuations. The Time Domain pattern is regular, and no signs of abnormal fluctuations are observed. The test results fall within the normal phase range.\
+> Resonant Criticality: This subject has a minimal risk of Overclocking. Based on waveform intensity, Overclocking potential is also ruled out.\
+> Records indicate no history of Overclocking, and psychological counseling is currently deemed unnecessary.\
+> "Every time we do this, it feels like checking your height as a grown woman, which is... a bit awkward..."\
+> "But when it gets to the physical tests, you never fail to surprise. Well, more like shock whoever designed the test equipment..."\
+> "Haha, is that so?"
+
+## Character Stories
+
+### The Whisper
+
+> "Clang!"
+>
+> As the sword was struck from her hand, the girl's consciousness was also cast into chaos.
+>
+> Heat pulsed through her limbs. Then, numbness. Nerves stretched too tight snapped one by one, plunging her into a cold, silent dark.
+>
+> She no longer remembered how many times she had been knocked down. She didn't know how many more times she would have to get back up.
+>
+> Fear began to take root in her chest. It wrapped around her unraveling will like a cocoon spun of silk.
+>
+> She was scared. Scared she'd collapse before achieving anything. Scared she'd fall on a path with no way back.
+>
+> "Accept this feeling, Augusta..."
+>
+> That voice rang in her ear, cutting through the dark like a match struck in a void.
+>
+> "Learn fear. Learn dread. This is your very first lesson..."
+>
+> "Learn to accept your weakness. Only by knowing weakness can you understand strength."
+>
+> "Only by tasting defeat can you grasp the worth of power..."
+>
+> "The path of glory wasn't paved for you. But if you reach its end, no one will care whose name you bore at the start."
+>
+> "The will to become a hero... That alone is enough to begin becoming one..."
+>
+> "So walk the path, Augusta... You have no other choice. And you need no other choice."
+>
+> "Don't chase the light like a moth. Be the blazing sun no one dares to look at."
+>
+> "Now rise, Augusta."
+>
+> The whisper tore through the cocoon of fear, leaving her bare again in the freezing dark.
+>
+> The cold stung what little will she had left, and then—
+>
+> She stood.
+>
+> Her legs shook. One foot dragged behind the other. She reached for her sword. Picked it up.
+>
+> And once more, she challenged the Gladiator named Cato.
+>
+> From that moment forward—
+>
+> She wielded her very first victory like a blade, carving out her path to glory.
+
+### The Right of the Strong
+
+> Confront. Assess. Deliver the blow. Then came the verdict, the applause, and the cheers.
+>
+> She ignored the burning gazes and turned to leave without a second glance.
+>
+> Somewhere along the way, Augusta had lost all passion for victories that came too easily.
+>
+> She wanted a whetstone. Someone who could sharpen her edge. But in all of Septimont, such opponents had grown scarce.
+>
+> "Not enough... Still far from enough..."
+>
+> "Two strikes to break their offense. One to crush their defense. One final blow to end it."
+>
+> "An opponent of this level... I should've ended that fight in four moves..."
+>
+> In the lounge, Augusta sat alone, reviewing the flaws in her performance.
+>
+> "No need to rush, Augusta..."
+>
+> "You already possess the mindset of the strong. That's good..."
+>
+> "Searching for openings, scraping for chances—that's how the weak fight. For the strong, victory is never the goal. It's only the beginning."
+>
+> As always, the whisper came.
+>
+> It was like a mentor, patient yet firm. A persuasive elder who showed up to offer insight whenever she needed it the most.
+>
+> "The strong...?" Augusta tightened her grip on her sword, uncertainty in her voice.
+>
+> "Have I... really become one of them?"
+>
+> "Without question, Augusta. You are no longer that helpless little girl."
+>
+> "Drain every ounce of worth from the weak. Let the stronger ones become your fuel."
+>
+> "Climb the stairs their bodies build and take the throne meant for you..."
+>
+> "...!"
+>
+> As if a spike of ice pierced her spine, Augusta's eyes shot open.
+>
+> "What is it, Augusta?"
+>
+> "Nothing... I just..." She pressed a hand to her face, brow furrowed, trying to remember.
+>
+> "I just... can't remember what today's opponent even looked like..."
+>
+> A few days later, Augusta received an invitation to attend the underground pits. Once, she stood there as a Gladiator. Now, they welcomed her as an esteemed guest, seated among the nobles.
+>
+> "Accept it, Augusta. Broaden your horizons. Only by stepping beyond that little cage can you rise to the summit of Septimont."
+>
+> She had meant to decline. But in the end, she listened to the whisper. So she sat stiffly in a plush seat she wasn't used to, replying to upper-class small talk with polite phrases that didn't sound like her. Discomfort tugged at her, so she shifted her gaze to the arena below.
+>
+> That's when she noticed, behind the iron bars, far more Gladiators than any standard match required.
+>
+> "Augusta, our brightest star!" said the noble beside her. "Everyone hopes a worthy challenger will rise to meet you. Alas, we've yet to find one."
+>
+> "So we've prepared something special. An Agon that no one has ever seen before. No rules, no limits. A huge free-for-all to the death!"
+>
+> A strange unease stirred in Augusta's chest, slipping quietly into her blood.
+>
+> "Look, Augusta! All those waiting to enter. They once fell to your blade. All of them."
+>
+> "Now, they've been granted a second chance. To fight again. To earn the right to challenge you once more."
+>
+> "And that right… belongs only to the last one standing."
+>
+> A buzzing filled her head. She heard her blood pounding against her eardrums.
+>
+> "Enjoy the show, Augusta…" The whisper murmured. "Enjoy the feast prepared for you. A right that only the strong possess…"
+>
+> "The right… of the strong…"
+>
+> Her murmur collided with the whisper's voice, two flints striking, and something inside her caught fire.
+>
+> It ignited her blood. It ignited her doubts and the questions she had long held.
+>
+> "No need for all that trouble…"
+>
+> Her Tacet Mark flared on the back of her hand. A streak of wind cut through the air. Her sword flew straight into her grip.
+>
+> The nobles gasped as Augusta rose from her seat and leapt down into the arena.
+>
+> "If you wish to challenge me, you need no right!" She drove her sword into the ground, her voice ringing across the arena.
+>
+> "If you share the same dream, then point your blade at the one you most want to defeat. Right now!"
+>
+> At her words, the iron gates creaked open. Gladiators stepped in, one by one, encircling her.
+>
+> In that instant, memories flooded Augusta's mind. She scanned the crowd. What seemed like nearly a hundred eyes stared her down. Not a single one was unfamiliar.
+>
+> She remembered their names. Their moves. Their strengths. And their weaknesses.
+>
+> She waited, calm and still, for the warhorn to sound.
+>
+> That day, she was the last one standing in the arena. But she took no lives.
+>
+> That day, she heard the roar of a thousand voices. But the whisper… was not among them.
+
+### The "Flawless" Hero
+
+> "Who is he?"
+>
+> "Are you kidding? That's Ephor Magno! There's not a soul in Septimont who doesn't know him."
+>
+> "Ephor..."
+>
+> In the shadow of a street corner, Augusta took the last bite of her dry bread, her eyes fixed on the tall figure speaking in the square. He looked to be in his thirties. His features were chiseled like marble, yet softened by a warm, open smile. As his speech rose to its peak, he spread his arms wide. The crowd erupted in thunderous applause.
+>
+> An undefeated champion of the public Agons. A once-in-a-generation Gladiator prodigy. He had slain seven Corrosauruses in the Sanguis Plateaus and returned alive, bathed in dragon's blood. They called him the "Dragon Slayer." At that time, tales of his deeds echoed throughout Septimont.
+>
+> He listened to the people. Never turned away a plea. He ruled without greed. An Ephor chosen by the will of the masses. Many believed he would rise as the prophesied Hero of Heroes of their era.
+>
+> To Augusta, that title had always felt distant and unreachable. But for the first time, she saw someone who might truly ascend to it.
+>
+> A fire lit in her chest. Those feats she once thought exaggerated, those soul-stirring legends... Someone in her own lifetime had actually lived them. That meant her dream wasn't just a fantasy. It could be within her reach.
+>
+> But slowly, that fire began to cool. She studied the man's face, her gaze lingering on that impeccably beautiful smile—
+>
+> "Why couldn't someone that strong... save Fabianum?"
+>
+> Not long after, Augusta stood face-to-face with that same man, those questions still heavy in her heart.
+>
+> "Congratulations, young one. You've earned Arsinosa's blessing. You shall be crowned the new Champion."
+>
+> On the medal platform, Augusta faced Magno as he prepared to pin the medal to her chest. But behind the smile he strained to maintain, she saw eyes dulled by weariness.
+>
+> The hero she once imagined no longer stood there. Nor did the fire. The warrior once hailed as the Dragon Slayer was gone.
+>
+> Augusta accepted the honor in silence. Then, just before stepping away, she whispered, low enough that only he could hear—
+>
+> "Were those legends about you... ever true?"
+>
+> He answered with the same silent smile.
+>
+> Sometime later, a nameless Gladiator appeared in the underground pits. He wore a helm that concealed his face, and armor black as obsidian. He fought like a man with nothing to lose. Sought out only the strongest. No flourish. No dignity. He didn't fight for honor. He fought like he was hunting death.
+>
+> "The Nameless" racked up wins at a terrifying pace, soon drawing Augusta's attention. Though she was already crowned Champion, she accepted his challenge.
+>
+> The moment their blades met, she knew. Helm or not, it couldn't hide those same clouded, exhausted eyes.
+>
+> She didn't know why a revered Ephor, a hero with nothing left to prove, would descend to the shadows to fight in a bloodstained cage. But in that moment, none of it mattered. All that mattered was the strong opponent before her and how to defeat him.
+>
+> Steel clashed, again and again. Neither yielded an inch. To break the standoff, the Nameless's sword sparked with electricity. Arcs of crimson lightning danced along the blade. Lightning forged into a weapon. His ultimate strike, one meant to end it all.
+>
+> And in that blinding flash, Augusta saw it. The legend. The warrior of the Sanguis Plateaus, lightning in hand, ripping through stormclouds and despair to bring hope to those behind him.
+>
+> Her Tacet Mark flared on the back of her hand. She could never summon lightning like his. Her Forte was a whisper compared to his roar. But even so—
+>
+> That faint flicker of resistance bent the lightning, just slightly.
+>
+> And in that breath of an opening, Augusta struck with everything she had. One final swing.
+>
+> After that day, the Nameless vanished from the pits. To the world, it was just another of Augusta's many victories. No one realized that a legend had quietly ended.
+>
+> Some time later, on an otherwise ordinary day, Augusta received a letter. A handwritten invitation from the Ephor's Palace.
+
+### Throne of Thorns
+
+> "Before you ask all your 'whys'... allow me one question first."
+>
+> "Are you... from Fabianum?"
+>
+> "Yes."
+>
+> "I thought so. To think an orphan from Fabianum would become the Champion of Septimont."
+>
+> "Are you surprised?"
+>
+> "No. Just... regretful."
+>
+> In the reception room of the Ephor's Palace, Magno's signature smile had faded. Though barely a decade older than Augusta, his expression, in contrast to her youthful fire, resembled that of a man already at death's door.
+>
+> "That strike of yours," he said suddenly, recalling their duel in the underground pit, "was beautiful. I doubt even my younger self could've parried it."
+>
+> "Why… even though everyone calls you a hero," Augusta asked, "can I only see resignation in you?"
+>
+> "I might have lived up to being a hero, but not to being Ephor."
+>
+> "As a hero, I could answer the hopes of ten... a hundred, even a thousand. But as Ephor, I could not realize a single true vision for Septimont."
+>
+> "You sit at the pinnacle of power. How can you claim to be powerless?"
+>
+> "I do not make excuses for myself. When I first took this role, I truly believed I could carry the weight of a thousand hopes."
+>
+> "But I can lie to myself, but not to reality. Young one... I knew who you were from the very beginning. The day you were brought to Septimont, I knew you were the last survivor of Fabianum."
+>
+> "Your existence was a blade hanging over me. And the day you became Champion… that blade finally fell. I could no longer hide from the mistake I made—turning a blind eye to Fabianum's fall, just to preserve my own pitiful crown."
+>
+> "Are you telling me this out of guilt?"
+>
+> "Maybe. Or maybe… hope." Magno rose and took out a glass from a drawer hidden beneath the desk.
+>
+> "The crown gave me immense power, but it also turned me into a coward. I am no longer the hero Septimont needs." He raised the empty glass toward her. "Wear the crown, Augusta. You've defeated every opponent you can see. Now it's time to face the ones you can't."
+>
+> "And you think I'm worthy just because I beat you?"
+>
+> "No. Nothing so shallow." Magno shook his head. "It's because I heard your name. From the heights of Septimont to its depths, from gilded halls to humble alleyways. Regardless of wealth, strength, class, or creed, the people have been connected by just one name. And I believe, one day, that connection will become the new force that drives Septimont forward."
+>
+> "I tested the weight of that name with my own sword. That... is the last thing I could offer as Ephor."
+>
+> "Even if your bones are burned to ash, do not go gentle into that false night." For the briefest moment, through the rim of his glass, a flicker of fire returned to Magno's eyes.
+>
+> Later that night, the cleaning servants found Magno seated upon the Ephor's throne. His face was pale, lips purple. Poison, they said. A shattered glass lay at his feet, the spilled liquid glistening as it streamed down the steps.
+>
+> Some said it was the work of rivals.
+>
+> Others said it was the Senate's gift. An elegant death in a glass.
+>
+> But most agreed that Septimont needed a new "hero."
+>
+> And just as Magno had foretold, Augusta's name began to spread across Septimont like a wind.
+>
+> Spring gave way to autumn, and the Ephor's throne welcomed its new occupant.
+>
+> Augusta stood where she once had only looked up. She gazed at the throne of thorns that had devoured so many heroes. She thought of Magno on that final night. And in her mind, she saw him raising his glass to the one who would one day sit here, and drinking deeply from the poison.
+>
+> Augusta didn't have many complicated thoughts in her mind. She hadn't borne hatred toward anyone. She had seen darkness for herself, but she also knew what light looked like.
+>
+> Her thoughts were simple—
+>
+> Only one who surpasses all heroes can be called a Hero of Heroes.
+>
+> And the throne's thorns were just another trial to overcome.
+>
+> She took her seat and, with steady hands, placed both the shackle and the crown upon her head.
+>
+> "Ephor Augusta, a message from the Senate. The Senators request an audience... to discuss urgent matters." The herald bowed before the throne.
+>
+> "Very well," Augusta said, smiling.
+>
+> She was eager to meet these "opponents" beyond the arena.
+>
+> "Lead the way."
+
+### One Day, In the Arena...
+
+If the Rover is male:
+
+> For Augusta, life as a Hero of Heroes was not so different from before.
+>
+> When the brief celebrations ended, the mountain of paperwork still remained. However long the thrill of victory lasted, it would always be swept away by the quiet tide of daily life.
+>
+> But Augusta didn't mind uneventful days like these. The Agons still roared with passion. No matter the era, Septimont remained a nation that burned with fervor.
+>
+> Everything was moving toward a brighter future. Everyone was moving forward.
+>
+> And yet, Augusta still had one small worry.
+>
+> As Septimont's Ephor, she was more than ready to envision a shining future for her people. But as Augusta, she found herself lingering at the footnote of her own story.
+>
+> From childhood to now, she had walked the path of glory. And now, she stood at its end.
+>
+> She had fulfilled the ancient prophecy and become the Hero of Heroes she once looked up to.
+>
+> She had met those destined to walk beside her and overcome trials she once thought impossible.
+>
+> If one were to write a tale to be passed down through the ages, this might well be its conclusion. The final chapter of Hero of Heroes, Augusta.
+>
+> A perfect ending. One that left no room for regret.
+>
+> But life is not a play. It doesn't end just because the climax has passed.
+>
+> She had to wonder, and she wanted to wonder—
+>
+> When Septimont no longer needed Augusta, when this land began to give birth to new legends—
+>
+> When this story truly came to an end... What could she become next?
+>
+> With that question nagging at her, Augusta slipped away from the Ephor's Palace.
+>
+> She didn't choose a direction. She let her instincts lead.
+>
+> As she wandered, she kept thinking—
+>
+> Should she pursue even greater strength? Seek out new, formidable foes? Explore lands beyond Septimont? Or perhaps, when all was settled, lay down her sword and live out a quiet, contented life?
+>
+> So many possibilities. So many roads stretched out before her.
+>
+> By the time Augusta came back to herself, she realized she had walked to the arena. The place that held so many of her memories.
+>
+> Today was a rest day. The arena, for once, stood empty.
+>
+> No, not completely empty.
+>
+> As if drawn by some silent agreement, someone else had wandered in as well.
+>
+> His eyes met Augusta's. And they both smiled, as if sharing a secret known only to the two of them.
+>
+> Just like that, all of Augusta's worries melted away.
+>
+> She didn't have the answer yet. But she still had time to find it.
+>
+> There was no need to rush.
+>
+> "It's been a while since I've stretched properly…"
+>
+> "Well, my dear friend—"
+>
+> "How about a long-overdue spar?"
+
+If the Rover is female:
+
+> For Augusta, life as a Hero of Heroes was not so different from before.
+>
+> When the brief celebrations ended, the mountain of paperwork still remained. However long the thrill of victory lasted, it would always be swept away by the quiet tide of daily life.
+>
+> But Augusta didn't mind uneventful days like these. The Agons still roared with passion. No matter the era, Septimont remained a nation that burned with fervor.
+>
+> Everything was moving toward a brighter future. Everyone was moving forward.
+>
+> And yet, Augusta still had one small worry.
+>
+> As Septimont's Ephor, she was more than ready to envision a shining future for her people. But as Augusta, she found herself lingering at the footnote of her own story.
+>
+> From childhood to now, she had walked the path of glory. And now, she stood at its end.
+>
+> She had fulfilled the ancient prophecy and become the Hero of Heroes she once looked up to.
+>
+> She had met those destined to walk beside her and overcome trials she once thought impossible.
+>
+> If one were to write a tale to be passed down through the ages, this might well be its conclusion. The final chapter of Hero of Heroes, Augusta.
+>
+> A perfect ending. One that left no room for regret.
+>
+> But life is not a play. It doesn't end just because the climax has passed.
+>
+> She had to wonder, and she wanted to wonder—
+>
+> When Septimont no longer needed Augusta, when this land began to give birth to new legends—
+>
+> When this story truly came to an end... What could she become next?
+>
+> With that question nagging at her, Augusta slipped away from the Ephor's Palace.
+>
+> She didn't choose a direction. She let her instincts lead.
+>
+> As she wandered, she kept thinking—
+>
+> Should she pursue even greater strength? Seek out new, formidable foes? Explore lands beyond Septimont? Or perhaps, when all was settled, lay down her sword and live out a quiet, contented life?
+>
+> So many possibilities. So many roads stretched out before her.
+>
+> By the time Augusta came back to herself, she realized she had walked to the arena. The place that held so many of her memories.
+>
+> Today was a rest day. The arena, for once, stood empty.
+>
+> No, not completely empty.
+>
+> As if drawn by some silent agreement, someone else had wandered in as well.
+>
+> Her eyes met Augusta's. And they both smiled, as if sharing a secret known only to the two of them.
+>
+> Just like that, all of Augusta's worries melted away.
+>
+> She didn't have the answer yet. But she still had time to find it.
+>
+> There was no need to rush.
+>
+> "It's been a while since I've stretched properly…"
+>
+> "Well, my dear friend—"
+>
+> "How about a long-overdue spar?"
+
+## Cherished Items
+
+### Seal of Sun and Gryphon
+
+> The stone used to craft this seal was quarried from the very mountains where Septimont's ancestors first set foot. Smooth and resilient, its pure white surface bears winding patterns carved by time itself, an indelible mark of history etched into the land.
+>
+> Adorning the seal are a gryphon and a sun, both forged from precious metals. The former represents valor and vision, while the latter represents eternity and glory. This small seal carries the hopes and dreams of Septimont's founders, a constant reminder to its bearer not to forget the resolve that began it all.
+>
+> Augusta still remembers the feel of it at her fingertips when she held it for the first time. It was cold yet tinged with a quiet heat. The heat of power. She knows well that behind that power lies more than just honor. The seal, though light enough to be tossed in the air, rests heavy in the palm, like the weight upon her shoulders, a burden that cannot be cast off.
+
+### Old Headband
+
+> Before Augusta made a name for herself, she scraped together earnings from odd jobs to buy this headband adorned with the traditional patterns of Septimont. Back then, she was just another nameless Gladiator living a hard life, unseen and unheard. Every time before stepping foot into the arena, she would tie this headband around her head. It bore witness to every battle she fought and quietly wiped away every silent tear she shed.
+>
+> On the eve of a bloody Agon, Augusta laid the headband flat across her knees. With clumsy hands, she stitched a single line of small words onto its underside:
+>
+> "May I never forget why I draw my blade when I bleed."
+>
+> The characters were crooked, the needlework rough. When the final thread was pulled, she stood and tied the headband tight once more.
+>
+> She didn't look back at the road that had brought her here.
+>
+> She didn't need to.
+
+### "Little Acorniator"
+
+> When Augusta was a child, she made a "playmate" out of an acorn. Just like its oddly shaped, ill-fated siblings, it too came from the great oak in Fabianum.
+>
+> Back then, Augusta hadn't yet learned the art of crafting. Most of the "Acorniators" she made were misshapen, some with broken legs, others with squashed heads. She gave each of those short-lived little fellows a name, then laid them to rest in the garden. Until one warm evening, she handed an unfinished Acorniator to her father. And in his hands, it came to "life." Solid. Handsome. Just like a real, mighty Gladiator.
+>
+> That's right. Little Acorniator was a decorated Gladiator. Its heroic feats included:
+>
+> —Defeating a spider that tried to spin a web on its helmet.\
+> —Defeating a storm that blew in through the window.\
+> —Defeating Acorniator "Chunky."\
+> —Defeating Acorniator "Lanky."
+>
+> In young Augusta's boundless imagination, Little Acorniator was the perfect image of a Hero of the Heroes.
+>
+> Years have passed. Now, Little Acorniator rests quietly in the corner of her study, like a weathered veteran enjoying a well-earned retirement. Meanwhile, the girl who once looked up to it still marches forward, steady as ever, down her own path to greatness.
+
+## Personal Voicelines
+
+### Thoughts: I
+
+> Strong—that was my first impression of you. Few have ever made me think that, but you were an intriguing exception. It was then I decided: when the time came, we would fight by each other's side. And as you know, I seized that opportunity when it came.
+
+### Thoughts: II
+
+> Deceit and vanity are the fragile facades I despise most. One must face their feelings in the light, be it joy, pain, ambition, or evil. That's why I admire you. You've never tried to hide the fire in your eyes. It's that honesty that made us comrades.
+
+### Thoughts: III
+
+> You hold special access to the Ephor's Palace. Therefore, its gates shall always stand open for you. Hm? You wish to know why? There is no need. I recognize you as a dear friend, and that is reason enough. Should you ever need me, I will stand by you on any journey. This I swear.
+
+### Thoughts: IV
+
+> As I said before, the title of ruler is almost too narrow to capture the depths of your humanity. And yet... I can't think of a title more fitting for you. Of course, it should and will never bind you, because only you can define who you are. Ragunna's Laureate, Septimont's Champion, Hero of Heroes... they're but fragments of your story, never the sum of your soul.
+
+### Thoughts: V
+
+> I know well that your path stretches far beyond Rinascita—that is what sets us apart. I, Augusta, Ephor of Septimont, was born of this land, and to its soil I shall one day return. My gaze reaches every hill and peak of Septimont, but it ends at the sea. You, however, are meant to embrace the world. So go. Seek the lands far and wide. That is where your true arena lies.
+
+### Augusta's Hobby
+
+> From the heights of the Ephor's Palace, one can overlook the entire City of Septimont. Whenever I finish my duties, I enjoy climbing up to the rooftop to feel the wind. At times, Griffrexes returning from the Sanguis Plateaus soar above the palace. I listen to their cries, eyes tracing their wings as they sweep across every inch of Septimont's land, a land that we, and our forebearers, reclaimed from the jaws of calamity. We Septimontians rarely dwell on the pain of struggle, for we understand that the road to victory is never smooth. And I will carry this glorious legacy forward. It is the promise I make to our people, and to this land that burns with pride.
+
+### Augusta's Trouble
+
+> Trouble? At the Ephor's Palace, it's not uncommon to encounter challenges, but as long as one is willing to "fight," everything will resolve in time. Heh, troubles that can be overcome aren't real troubles.
+
+### Favorite Food
+
+> My favorite food? Haha, that's a difficult question. The food in Septimont suits my taste just fine, though I do enjoy some foreign dishes as well. But if you ask me to recommend something, well, I'll spare you. Iuno always says my choice in food leaves much to be desired. Still, if you're in the mood for something, don't hesitate to speak up. I'll treat you. Good food is best shared with friends.
+
+### Disliked Food
+
+> Uhm, I'm not a picky eater. As long as it satisfies, I'm content with anything. As for sweets, I don't indulge much. When I was young, Angel had a great fondness for desserts, so I would often leave her the treats that the adults gave us. Over time, I grew indifferent to sweets. But I wouldn't say I dislike them, either.
+
+### Ideals
+
+> When I was appointed as Ephor, I swore to defend the glory of Septimont until my last breath. Since that moment, my conviction has never wavered for even an instant. The passage of time has not dulled my vow. On the contrary, with each clash of blades, each call of the hunt, my resolve has only grown steadier and stronger. This is the mission I have chosen, and the path I must conquer.
+
+### Chat: I
+
+> This greatsword is forged from the blades of countless Gladiators. You may have heard its tale. At first, I took those swords to spare the defeated a crueler fate. I took their blades, so they could live. I've always believed that a Gladiator's blood should be shed only for the greater good of Septimont. Of course, back then, I needed those blades to serve as my own fangs. Now, Gladiators no longer fight to the death in the Colosseum, and I no longer need a sword to prove myself. Yet somewhere along the way, this weapon became part of me, fused with my very flesh and blood. It bears witness to who I was... and shapes who I must become.
+
+### Chat: II
+
+> Not many know about my past, or rather, my whole past. It's not that there are dark secrets to hide, just... the things I did in my younger, more reckless days still make me cringe a little. But with you, I don't feel the need to hide anything. Honesty is the least I can offer in return for your trust.
+
+### About Avidius
+
+> A formidable opponent. His words and actions have indeed earned the Senate's favor. I'm well aware the Senate is far from clean, but I trust Avidius has no intention of sinking into its filth. What I do wonder, though, is how fiercely his ambition will burn… or whether the confusion I now see in his eyes will one day consume him, leaving only cold embers in the wake of a fire gone out.
+
+### About Lupa
+
+> A genius made for the arena whose passion burns pure. Had we met in the early days of the Colosseum, perhaps we would have fought side by side, as you two do now. Just watching her reminds me that my efforts to reform the arena were not in vain. The Colosseum is always meant to be a stage for passion and glory, not a mire of corruption and decay.
+
+### About Buling
+
+> Buling... Heh, just from the name alone, I can tell she's from Huanglong. From the moment we met, this remarkable young lady made an impression. I'm grateful she kept her promise and gave Septimont a fighting chance. For me, and for everyone in this land, her kindness is a debt we will never forget.
+
+### About Angel
+
+> Angel... I've never forgotten Fabianum, nor the past we shared. When our homeland fell... I don't know what kind of nightmare she faced that day in the depths of Oak Hollow. But there is a voice in my heart that never fades... it tells me she's still alive. And I believe, one day, Angel will find her way home, back to our land.
+
+### About Iuno
+
+> Iuno and I became friends because we're so alike—stubborn, headstrong, and relentless in the face of defeat. In many ways, we walked in each other's footsteps, each unwilling to fall behind, and so we ended up on the same path. Even so, there are times I wish she could live more freely. I know the pain she carries runs deeper than what she's ever told me. To others, she may seem arrogant or willful, but that defiance stems from her certainty that every step she takes must be the right one. And such certainty… always demands a price.
+
+### Birthday Wishes
+
+> Happy birthday, Rover. Take this, my dear friend. It's crafted by the finest blacksmiths of Septimont, a sword worthy of you. I know your hands are never without a sharp blade, but what true Gladiator would ever say they have too many? If this gift doesn't quite meet your expectations, just let me know. Any friend of mine deserves nothing less than the best.
+
+### Idle: I
+
+> The blade most worn is often the sharpest.
+
+### Idle: II
+
+> A faint power... but still, one that commands attention.
+
+### Idle: III
+
+> Hehe... Good boy. Go fetch it.
+
+### Self-Introduction
+
+> I am Augusta, Ephor of Septimont. Etch this name into your memory—it belongs to the one who stands above, and whose mark will never fade. Whether we meet as foes or friends, my sword and I await the fierce fight between us.
+
+### Greeting
+
+> With the blazing sun as witness... Glory, bow before us.
+
+### Join Team: I
+
+> All the sun touches is ours to fight for.
+
+### Join Team: II
+
+> March on toward destined victory.
+
+### Join Team: III
+
+> The hunt never ends.
+
+### Ascension: I
+
+> Strike relentlessly. Again, and again... Each battle reforges my blade. Its true strength lies not in the steel, but in the will that commands it.
+
+### Ascension: II
+
+> Septimont flows through me, but my blood answers to neither the Senate nor the Colosseum. My veins run deep in the soil of my hometown and spread wherever I go. Each battle I fight, each path I choose, makes them pulse stronger.
+
+### Ascension: III
+
+> I will not stop here... My hometown's fall revealed the truth: only with the everblazing sun can darkness have nowhere to hide.
+
+### Ascension: IV
+
+> When the rules are rigged, power turns into a weapon of destruction. Yet as I rewrite those rules with my own power, I realize just how much I still need to learn to keep Septimont balanced—and to lead as a true ruler.
+
+### Ascension: V
+
+> There was a time I felt lost atop Capitoline Hill. Not about the present, but the future. When age catches up to me, when the weight I carry is no longer mine to bear, no longer needed by Septimont... what then? Will I live a quiet life in a small town? Or maybe become a weaponsmith? It's hard to say. But if I had my way, I'd return to the arena with silver in my hair, facing worthy foes to the roar of the crowd... Hah, my blood will never grow old.
+
+## Battle Voicelines
+
+### Heavy Attack
+
+> Roars of conquest.
+
+### Resonance Skill: I
+
+> Pathetic struggle.
+
+### Resonance Skill: II
+
+> Sing of my triumph.
+
+### Resonance Skill: III
+
+> For Septimont.
+
+### Resonance Skill: IV
+
+> Moment of victory.
+
+### Resonance Skill: V
+
+> In one strike.
+
+### Resonance Skill: VI
+
+> Undying glory!
+
+### Resonance Liberation: I
+
+> Rulers rule. Winners win.
+
+### Resonance Liberation: II
+
+> Stand tall before the eternal sun!
+
+### Resonance Liberation: III
+
+> All glory to Septimont.
+
+### Resonance Liberation: IV
+
+> It ends now.
+
+### Resonance Liberation: V
+
+> One strike is enough.
+
+### Resonance Liberation: VI
+
+> My valor never fades.
+
+### Resonance Liberation: VII
+
+> Unmatched.
+
+### Resonance Liberation: VIII
+
+> Invincible.
+
+### Intro Skill: I
+
+> Conquest begins now.
+
+### Intro Skill: II
+
+> This is my moment.
+
+### Intro Skill: III
+
+> Fight by my side.
+
+### Intro Skill: IV
+
+> In the name of glory.
+
+### Intro Skill: V
+
+> Honor to you, my friend.
+
+### Hit: I
+
+> Well played.
+
+### Hit: II
+
+> A worthy opponent.
+
+### Injured: I
+
+> Barely felt it.
+
+### Injured: II
+
+> ...Never back down.
+
+### Fallen: I
+
+> The sun... never sets...
+
+### Fallen: II
+
+> I will not fall here...
+
+### Fallen: III
+
+> Fight... or fall...
+
+### Echo Summon
+
+> To arms.
+
+### Echo Transform
+
+> In control.
+
+### Enemies Near
+
+> Honor cannot be sullied.
+
+### Glider
+
+> To the lands afar.
+
+### Sensor
+
+> Call it precision.
+
+### Dash
+
+> Stay behind me.
+
+### Supply Chest: I
+
+> A hunt isn't complete without a prize.
+
+### Supply Chest: II
+
+> Worth the chase.
+
+### Supply Chest: III
+
+> Nice trophy.
+
+### Supply Chest: IV
+
+> Bounty of the sea.
