@@ -3,29 +3,29 @@
 // update the pages.
 //
 //   pnpm upstream            report. Exit 0: no difference. 1: differences. 2: the check could not be made
-//   pnpm upstream --write    also record the notices seen, the fingerprints of the cited notices and
-//                            the Signal Search channels in upstream/manifest.json (exit 0 whatever it reports)
+//   pnpm upstream --write    also record the notices seen and the fingerprints of the watched cited
+//                            notices in upstream/manifest.json (exit 0 whatever it reports)
 //
 // A line whose `kind: id` is a key of upstream/held.json is printed as `held: <line> — <reason>`,
 // does not count as a difference, and --write does not record its notice (upstream/README.md).
 //
-// A line names only a notice id, a channel id, a commit or one of our pages: never a title, which
-// can name an entry that is not released (AGENTS.md, Decisions).
+// A line names only a notice id, a commit or one of our pages: never a title, which can name an
+// entry that is not released (AGENTS.md, Decisions).
 //
-// Six things are watched:
+// Four things are watched:
 //
-//   1. The official announcement list (content API channel 296, Traditional Chinese edition, whose
-//      titles classify a notice as pipeline/list_notices.py does), newest first: a new version or
-//      banner notice is a difference, any other new notice a note.
-//   2. The text of the official notices that the pages cite from the current version on (the
-//      earliest notice of the newest version in records/notices.json): a SHA-256 of the English edition.
-//   3. The Enka.Network store (store/zzz/ of EnkaNetwork/API-docs): a commit after the one in
-//      records/pins.json.
-//   4. The official Signal Search details (gacha/list.json): a channel id not in the manifest.
-//   5. Dates in each page's caveat that were in the future when the page was verified and are
+//   1. The notice list of the global site, English edition (ArticleMenu.json on Kuro's CDN, the
+//      whole list in one file): a notice id that is not known. A version's patch notes or a Convene
+//      notice is a difference, any other new notice a note.
+//   2. The text of the official notices the pages cite that belong to the newest version in
+//      records/version-notices.json, or to no version there, or that are a standing Convene
+//      Details notice: a SHA-256 of each notice's JSON, in the edition the page cites (en, zh-tw,
+//      ja, ko on the global CDN, zh-cn on the mainland CDN).
+//   3. The client data Arikatsu/WutheringWaves_Data (GitHub API): the head of its default branch,
+//      and of any branch named after a version later than the pinned game version, when it is
+//      not the commit in records/pins.json.
+//   4. Dates in each page's caveat that were in the future when the page was verified and are
 //      past now. This needs no network.
-//   6. The items of the Bangboo channel (gacha type 5001): an id that records/bangboo.json lacks,
-//      holds with another rank, or holds and the channel no longer lists.
 
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
@@ -38,26 +38,39 @@ const MANIFEST = join(ROOT, 'upstream/manifest.json');
 const HELD = join(ROOT, 'upstream/held.json');
 const write = process.argv.includes('--write');
 
-const CONTENT = 'https://sg-public-api-static.hoyoverse.com/content_v2_user/app/3e9196a4b9274bd7';
-const ANNOUNCEMENTS = 296;
-const LIST_PAGES = 3;
-const PAGE_SIZE = 50;
-const NOTICE_URL = /^https:\/\/zenless\.hoyoverse\.com\/en-us\/news\/(\d+)$/;
-const GACHA = 'https://operation-webstatic.hoyoverse.com/gacha_info/nap/prod_gf_jp';
-const BANGBOO_CHANNEL = 5001;
-const ENKA_COMMITS = 'https://api.github.com/repos/EnkaNetwork/API-docs/commits?path=store/zzz&per_page=1';
-// As pipeline/list_notices.py classifies the Traditional Chinese titles.
-const VERSION_TITLE = /^(\d+\.\d+)版本(「[^」]+」)?更新(公告|說明)$/;
-const BANNER_TITLE = /調頻(說明|活動)|调频说明|限時頻道|獨家重映|音擎迴響/;
+// The notice JSON behind the official sites (pipeline/fetch_notices.py): one folder per edition.
+const GLOBAL = 'https://hw-media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/';
+const MAINLAND = 'https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/';
+// Our language -> the edition's folder on the CDN and the address of the page a reader opens.
+const EDITIONS = {
+	en: { json: `${GLOBAL}en/`, page: 'https://wutheringwaves.kurogames.com/en/main/news/detail/' },
+	'zh-tw': { json: `${GLOBAL}zh-tw/`, page: 'https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/' },
+	ja: { json: `${GLOBAL}jp/`, page: 'https://wutheringwaves.kurogames.com/jp/main/news/detail/' },
+	ko: { json: `${GLOBAL}kr/`, page: 'https://wutheringwaves.kurogames.com/kr/main/news/detail/' },
+	'zh-cn': { json: `${MAINLAND}zh/`, page: 'https://mc.kurogames.com/main/news/detail/' },
+};
+const NOTICE_URL = /^https:\/\/(?:wutheringwaves\.kurogames\.com\/(en|zh-tw|jp|kr)|mc\.kurogames\.com)\/main\/news\/detail\/(\d+)$/;
+const URL_LANG = { en: 'en', 'zh-tw': 'zh-tw', jp: 'ja', kr: 'ko' };
+// English titles of the notice list, checked against every notice records/version-notices.json
+// names (upstream/README.md). Patch notes: "Patch Notes for Version 3.8: …", "Version 2.3: … Patch
+// Notes", "Version 3.5 … Content Overview". Convene: "[Version 3.8 Featured Resonator/Weapon
+// Convene: Phase Ⅱ]", "[…] Featured Weapon Convene", "Convene Details". The update maintenance
+// notice ("Wuthering Waves Version 3.8 Update Maintenance Notice") is a note: nothing on the pages
+// can change before the patch notes, and the run for them records it.
+const PATCH_TITLE = /Patch Notes|^Version \d+\.\d+\b.*Content Overview$/i;
+const BANNER_TITLE = /Convene/i;
+const DATA_REPO = 'Arikatsu/WutheringWaves_Data';
 const LANGUAGE_DIRS = new Set(['zh-tw', 'zh-cn', 'ja', 'ko']);
-// A plain client name, without personal details (see the root AGENTS.md). The content API wants the site as referer.
-const HEADERS = { 'user-agent': 'Mozilla/5.0 (compatible; docs-site-upstream-check)', referer: 'https://zenless.hoyoverse.com/' };
+// A plain client name, without personal details (see the root AGENTS.md).
+const HEADERS = { 'user-agent': 'Mozilla/5.0 (compatible; docs-site-upstream-check)' };
 
 /** The key a line is held by: its kind and id, the first two fields. */
 const keyOf = (line) => line.split(': ').slice(0, 2).join(': ');
-const fingerprint = (text) => ({ sha256: createHash('sha256').update(text).digest('hex'), characters: text.length });
 const day = (value) => (value instanceof Date ? value.toISOString().slice(0, 10) : String(value ?? ''));
-const noticeUrl = (id) => `https://zenless.hoyoverse.com/en-us/news/${id}`;
+const noticeUrl = (lang, id) => `${EDITIONS[lang].page}${id}`;
+/** "3.10" -> [3, 10], or null for a name that is not a version. */
+const versionOf = (name) => (/^\d+\.\d+$/.test(name) ? name.split('.').map(Number) : null);
+const later = (a, b) => a[0] > b[0] || (a[0] === b[0] && a[1] > b[1]);
 
 /** Fetches a URL as text. Returns null for a 404, throws for any other failure; tries once more after a network error or a 5xx. */
 async function request(url, headers = HEADERS, tries = 2) {
@@ -68,7 +81,7 @@ async function request(url, headers = HEADERS, tries = 2) {
 		if (res.ok) body = await res.text();
 	} catch (error) {
 		if (tries > 1) return retry(url, headers, tries);
-		throw new Error(`${url}: ${error.cause?.code ?? error.name}`);
+		throw new Error(`${url}: ${error.cause?.code ?? error.cause?.message ?? error.name}`);
 	}
 	if (res.status === 404) return null;
 	if (res.status >= 500 && tries > 1) return retry(url, headers, tries);
@@ -80,16 +93,22 @@ async function retry(url, headers, tries) {
 	return request(url, headers, tries - 1);
 }
 
-/** The content API's data, or throws when it answers with an error code. */
-async function content(path) {
-	const text = await request(`${CONTENT}/${path}`);
-	if (text === null) throw new Error(`${path}: 404`);
-	const json = JSON.parse(text);
-	if (json.retcode !== 0) throw new Error(`${path}: retcode ${json.retcode} ${json.message ?? ''}`.trim());
-	return json.data;
+/** A GitHub API answer as JSON; a rate limit or any other error throws ("check not made"). */
+async function github(path) {
+	const headers = { ...HEADERS, accept: 'application/vnd.github+json' };
+	if (process.env.GITHUB_TOKEN) headers.authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+	const text = await request(`https://api.github.com/${path}`, headers);
+	if (text === null) throw new Error(`GitHub API ${path}: 404`);
+	return JSON.parse(text);
 }
 
-/** The English pages: id (`agents/ellen`) and frontmatter. */
+/** The fingerprint of one notice: a SHA-256 of its title, times and content as the CDN gives them. */
+function fingerprint(article) {
+	const text = JSON.stringify([article.articleTitle, article.startTime, article.endTime, article.articleContent]);
+	return { sha256: createHash('sha256').update(text).digest('hex'), characters: String(article.articleContent ?? '').length };
+}
+
+/** The English pages: id (`resonators/jinhsi`) and frontmatter. They cite the notices of every edition. */
 function englishPages(YAML) {
 	const pages = [];
 	const walk = (dir) => {
@@ -120,6 +139,14 @@ function caveatMoments(caveat) {
 
 const readJson = (rel) => JSON.parse(readFileSync(join(ROOT, rel), 'utf8'));
 
+/** Runs fn over items, at most n at a time. */
+async function each(items, n, fn) {
+	const queue = [...items];
+	await Promise.all(Array.from({ length: Math.min(n, queue.length) }, async () => {
+		while (queue.length) await fn(queue.shift());
+	}));
+}
+
 async function main() {
 	// Imported here, so that a failure to load it is "check not made" (exit 2), not exit 1.
 	const YAML = (await import('yaml')).default;
@@ -127,9 +154,8 @@ async function main() {
 	const old = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, 'utf8')) : {};
 	const oldNotices = old.notices ?? [];
 	const oldCited = old.cited ?? {};
-	const oldGacha = old.gacha ?? [];
 	const held = existsSync(HELD) ? JSON.parse(readFileSync(HELD, 'utf8')) : {};
-	// The ids of held lines: --write leaves their notices, fingerprints and channels as they were.
+	// The ids of held lines: --write leaves their notices and fingerprints as they were.
 	const heldIds = new Set(Object.keys(held).map((key) => key.split(': ')[1]));
 
 	const pages = englishPages(YAML);
@@ -137,7 +163,7 @@ async function main() {
 	const notes = [];
 	const failures = [];
 
-	// 5. Caveat dates. First, because it needs no network.
+	// 4. Caveat dates. First, because it needs no network.
 	// UPSTREAM_NOW (an ISO date and time) stands in for the present, to test this check.
 	const now = process.env.UPSTREAM_NOW ? Date.parse(process.env.UPSTREAM_NOW) : Date.now();
 	if (Number.isNaN(now)) throw new Error('UPSTREAM_NOW is not a date');
@@ -148,46 +174,43 @@ async function main() {
 		}
 	}
 
-	// What the pages cite.
+	// What the pages cite: `<lang>/<id>` -> pages.
 	const citedBy = new Map();
 	for (const { id, data } of pages) {
 		for (const { url } of data.sources ?? []) {
 			const m = String(url).match(NOTICE_URL);
-			if (m) citedBy.set(m[1], [...(citedBy.get(m[1]) ?? []), id]);
+			if (!m) continue;
+			const key = `${m[1] ? URL_LANG[m[1]] : 'zh-cn'}/${m[2]}`;
+			citedBy.set(key, [...new Set([...(citedBy.get(key) ?? []), id])]);
 		}
 	}
-	const versions = readJson('records/versions.json');
-	const current = versions[versions.length - 1];
-	const noticeList = readJson('records/notices.json');
-	const published = new Map(noticeList.map((n) => [String(n.id), n.published]));
-	// The current version starts at its earliest notice: the banner notice comes out before the update.
-	const since = noticeList.filter((n) => n.version === current.version).map((n) => n.published).sort()[0];
-	if (!since) throw new Error(`version ${current.version}: no notice of it in records/notices.json`);
+	// What records/version-notices.json says of each notice: `<lang>/<id>` -> { version, kind }.
+	const versionNotices = readJson('records/version-notices.json').versions;
+	const recorded = new Map();
+	for (const entry of versionNotices) {
+		for (const [kind, byLang] of Object.entries(entry)) {
+			if (kind === 'version' || !byLang || typeof byLang !== 'object') continue;
+			for (const [lang, ids] of Object.entries(byLang)) {
+				for (const id of [ids].flat()) if (id != null) recorded.set(`${lang}/${id}`, { version: entry.version, kind });
+			}
+		}
+	}
+	const newest = versionNotices.map((e) => e.version).reduce((a, b) => (later(versionOf(b), versionOf(a)) ? b : a));
 
-	// 1. The announcement list, newest first by its shown time. An edited notice can move back to
-	// the top, so a known notice does not end the reading: a page does when every notice on it is
-	// known or older than the oldest notice recorded (`floor`). Without a manifest, --write reads
-	// up to the page that holds the current version's notice and records every notice read.
-	const known = new Set([...oldNotices.map((n) => String(n.id)), ...citedBy.keys(), ...published.keys()]);
-	const floor = oldNotices.map((n) => n.published).sort()[0] ?? since;
-	const read = [];
+	// 1. The English notice list: every notice in one file, so any id not known is new.
+	const known = new Set([...oldNotices.map((n) => String(n.id)), ...[...citedBy.keys(), ...recorded.keys()].filter((k) => k.startsWith('en/')).map((k) => k.slice(3))]);
+	let menu = [];
 	const seen = [];
 	try {
-		let done = false;
-		for (let n = 1; n <= LIST_PAGES && !done; n++) {
-			const data = await content(`getContentList?iPageSize=${PAGE_SIZE}&iPage=${n}&sLangKey=zh-tw&iChanId=${ANNOUNCEMENTS}`);
-			const items = (data.list ?? []).map((x) => ({ id: String(x.iInfoId), published: x.dtStartTime, title: String(x.sTitle).trim() }));
-			if (items.length === 0) throw new Error(`announcement list page ${n}: no notices found`);
-			read.push(...items);
-			const fresh = items.filter((item) => !known.has(item.id) && item.published >= floor);
-			seen.push(...fresh);
-			done = fresh.length === 0 || items.some((item) => item.published < floor);
-		}
-		if (!done) throw new Error(`the announcement list did not reach known notices in ${LIST_PAGES} pages`);
+		const text = await request(`${EDITIONS.en.json}ArticleMenu.json`);
+		if (text === null) throw new Error('en/ArticleMenu.json: 404');
+		menu = JSON.parse(text).map((x) => ({ id: String(x.articleId), start: String(x.startTime), title: String(x.articleTitle ?? '').trim() }));
+		if (menu.length === 0) throw new Error('en/ArticleMenu.json: no notices found');
+		seen.push(...menu.filter((item) => !known.has(item.id)).sort((a, b) => b.start.localeCompare(a.start) || b.id.localeCompare(a.id)));
 		const community = existsSync(join(ROOT, 'records/community/sources.json'));
 		for (const item of seen) {
-			const line = `${item.id}: published ${item.published} (UTC+8), ${noticeUrl(item.id)}`;
-			if (VERSION_TITLE.test(item.title)) {
+			const line = `${item.id}: start ${item.start} (as the list gives it), ${noticeUrl('en', item.id)}`;
+			if (PATCH_TITLE.test(item.title)) {
 				differences.push(`new version notice: ${line}`);
 				if (community) {
 					// The community section holds the newest version's guides (../COMMUNITY.md): look for new ones.
@@ -201,99 +224,78 @@ async function main() {
 		failures.push(error.message);
 	}
 
-	// 2. The cited notices of the current version.
+	// 2. The watched cited notices: of the newest version, of no version, or the standing Convene Details.
+	const watched = [...citedBy.keys()].filter((key) => {
+		const r = recorded.get(key);
+		return !r || r.version === newest || r.kind === 'standard';
+	});
 	const cited = {};
-	for (const [id, ids] of citedBy) {
-		const at = published.get(id);
-		if (at && at < since) continue;
+	await each(watched, 4, async (key) => {
+		const [lang, id] = key.split('/');
+		const by = `cited by ${citedBy.get(key).join(', ')}`;
 		try {
-			const by = `cited by ${ids.join(', ')}`;
-			let data = null;
-			try {
-				data = await content(`getContent?iInfoId=${id}&sLangKey=en-us`);
-			} catch (error) {
-				if (!/retcode/.test(error.message)) throw error;
+			const text = await request(`${EDITIONS[lang].json}article/${id}.json`);
+			const article = text === null ? null : JSON.parse(text);
+			if (!article || !article.articleContent) {
+				differences.push(`cited notice gone: ${key}: ${noticeUrl(lang, id)}, ${by}`);
+				return;
 			}
-			if (!data || !data.sContent) {
-				differences.push(`cited notice gone: ${id}: ${noticeUrl(id)}, ${by}`);
-				continue;
-			}
-			cited[id] = fingerprint(String(data.sContent));
-			if (!oldCited[id]) differences.push(`not in the manifest: ${id}: ${noticeUrl(id)}, ${by}`);
-			else if (oldCited[id].sha256 !== cited[id].sha256) differences.push(`cited notice changed: ${id}: ${noticeUrl(id)}, ${by}`);
+			cited[key] = fingerprint(article);
+			if (!oldCited[key]) differences.push(`not in the manifest: ${key}: ${noticeUrl(lang, id)}, ${by}`);
+			else if (oldCited[key].sha256 !== cited[key].sha256) differences.push(`cited notice changed: ${key}: ${noticeUrl(lang, id)}, ${by}`);
 		} catch (error) {
 			failures.push(error.message);
 		}
-	}
+	});
 
-	// 3. The Enka store.
-	const pin = readJson('records/pins.json').enka;
+	// 3. The client data: the default branch, and branches named after a later version.
+	const pin = readJson('records/pins.json').arikatsu;
+	let branches = [];
 	try {
-		const headers = { 'user-agent': HEADERS['user-agent'], accept: 'application/vnd.github+json' };
-		if (process.env.GITHUB_TOKEN) headers.authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
-		const text = await request(ENKA_COMMITS, headers);
-		const [latest] = JSON.parse(text ?? '[]');
-		if (!latest?.sha) throw new Error('EnkaNetwork/API-docs: no commit for store/zzz');
-		if (latest.sha !== pin.commit_full && latest.sha !== pin.commit) {
-			differences.push(`new game data: ${latest.sha.slice(0, 12)}: store/zzz changed on ${day(latest.commit?.committer?.date).slice(0, 10)}; the pages use ${pin.commit.slice(0, 12)} (game version ${pin.game_version})`);
+		const repo = await github(`repos/${DATA_REPO}`);
+		for (let page = 1; ; page++) {
+			const list = await github(`repos/${DATA_REPO}/branches?per_page=100&page=${page}`);
+			branches.push(...list);
+			if (list.length < 100) break;
+		}
+		const pinned = versionOf(String(pin.game_version).split('.').slice(0, 2).join('.'));
+		const watch = branches.filter((b) => b.name === repo.default_branch || (versionOf(b.name) && pinned && later(versionOf(b.name), pinned)));
+		if (!watch.some((b) => b.name === repo.default_branch)) throw new Error(`${DATA_REPO}: default branch ${repo.default_branch} not in the branch list`);
+		const reported = new Set();
+		for (const b of watch) {
+			const sha = b.commit?.sha;
+			if (!sha) throw new Error(`${DATA_REPO}: branch ${b.name} has no commit`);
+			if (sha === pin.commit || reported.has(sha)) continue;
+			reported.add(sha);
+			const which = b.name === repo.default_branch ? `head of the default branch ${b.name}` : `head of branch ${b.name}`;
+			differences.push(`new game data: ${sha.slice(0, 12)}: ${which} of ${DATA_REPO}; the pages use ${pin.commit.slice(0, 12)} (game version ${pin.game_version})`);
 		}
 	} catch (error) {
 		failures.push(error.message);
 	}
 
-	// 4. The Signal Search channels.
-	let gacha = [];
-	try {
-		const text = await request(`${GACHA}/gacha/list.json`);
-		if (text === null) throw new Error('gacha/list.json: 404');
-		gacha = JSON.parse(text).data.list.map((g) => ({ id: g.gacha_id, type: g.gacha_type, begin: g.begin_time }));
-		const knownGacha = new Set(oldGacha.map((g) => g.id));
-		for (const g of gacha) {
-			if (!knownGacha.has(g.id)) differences.push(`new channel details: ${g.id}: channel type ${g.type}, open from ${g.begin} (systems/signal-search)`);
-		}
-	} catch (error) {
-		failures.push(error.message);
-	}
-
-	// 6. The Bangboo channel's items against records/bangboo.json. A line names the item id only.
-	try {
-		const channel = gacha.find((g) => g.type === BANGBOO_CHANNEL);
-		if (!channel) throw new Error(`gacha/list.json: no channel of type ${BANGBOO_CHANNEL}`);
-		const text = await request(`${GACHA}/${channel.id}/en-us.json`);
-		if (text === null) throw new Error(`${channel.id}/en-us.json: 404`);
-		const details = JSON.parse(text);
-		const data = details.data ?? details;
-		const live = new Map([...(data.items_pet_star_5 ?? []).map((i) => [i.origin_item_id, 'S']), ...(data.items_pet_star_4 ?? []).map((i) => [i.origin_item_id, 'A'])]);
-		const recorded = new Map(readJson('records/bangboo.json').entries.filter((b) => b.id != null).map((b) => [b.id, b.rank]));
-		for (const [id, rank] of live) {
-			if (!recorded.has(id)) differences.push(`new Bangboo: ${id}: ${rank}-Rank item of the Bangboo channel, not in records/bangboo.json (bangboo)`);
-			else if (recorded.get(id) !== rank) differences.push(`Bangboo rank changed: ${id}: ${recorded.get(id)} in records/bangboo.json, ${rank} in the channel (bangboo)`);
-		}
-		for (const id of recorded.keys()) if (!live.has(id)) differences.push(`Bangboo left the channel: ${id}: in records/bangboo.json, not in the channel (bangboo)`);
-	} catch (error) {
-		failures.push(error.message);
-	}
-
+	differences.sort((a, b) => a.localeCompare(b));
 	const holding = differences.filter((line) => Object.hasOwn(held, keyOf(line)));
 	const open = differences.filter((line) => !Object.hasOwn(held, keyOf(line)));
 	for (const key of Object.keys(held)) if (!differences.some((line) => keyOf(line) === key)) notes.push(`note: held, not reported: ${key}`);
 	for (const line of open) console.log(line);
 	for (const line of holding) console.log(`held: ${line} — ${held[keyOf(line)]}`);
 	for (const line of notes) console.log(line);
-	console.log(`${seen.length} new notices read, ${Object.keys(cited).length} cited notices of version ${current.version} read, ${gacha.length} channels, ${pages.length} pages; ${open.length} differences, ${notes.length} notes, ${holding.length} held.`);
+	console.log(`${seen.length} new notices of ${menu.length} listed, ${Object.keys(cited).length} of ${watched.length} watched cited notices read (newest version ${newest}), ${branches.length} data branches, ${pages.length} pages; ${open.length} differences, ${notes.length} notes, ${holding.length} held.`);
 	if (failures.length) throw new Error(failures.join('; '));
 
 	if (write) {
 		const knownIds = new Set(oldNotices.map((n) => String(n.id)));
-		const byId = new Map([...oldNotices, ...read.filter((n) => knownIds.has(n.id) || !heldIds.has(n.id)).map(({ id, published: p }) => ({ id, published: p }))].map((n) => [String(n.id), { id: String(n.id), published: n.published }]));
-		for (const id of Object.keys(cited)) {
-			if (!heldIds.has(id)) continue;
-			if (oldCited[id]) cited[id] = oldCited[id];
-			else delete cited[id];
+		const byId = new Map(oldNotices.map((n) => [String(n.id), { id: String(n.id), start: n.start }]));
+		for (const { id, start } of menu) if (knownIds.has(id) || !heldIds.has(id)) byId.set(id, { id, start });
+		for (const key of Object.keys(cited)) {
+			if (!heldIds.has(key)) continue;
+			if (oldCited[key]) cited[key] = oldCited[key];
+			else delete cited[key];
 		}
-		const notices = [...byId.values()].sort((a, b) => b.published.localeCompare(a.published) || b.id.localeCompare(a.id));
-		const channels = [...oldGacha.filter((g) => heldIds.has(g.id)), ...gacha.filter((g) => !heldIds.has(g.id))];
-		const manifest = { read: new Date().toISOString().slice(0, 10), notices, cited, gacha: channels };
+		const notices = [...byId.values()].sort((a, b) => b.start.localeCompare(a.start) || Number(b.id) - Number(a.id));
+		const sortedCited = Object.fromEntries(Object.entries(cited).sort(([a], [b]) => a.localeCompare(b)));
+		const manifest = { read: new Date().toISOString().slice(0, 10), notices, cited: sortedCited };
 		mkdirSync(dirname(MANIFEST), { recursive: true });
 		writeFileSync(MANIFEST, JSON.stringify(manifest, null, '\t') + '\n');
 		console.log('manifest updated.');

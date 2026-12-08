@@ -2,7 +2,7 @@
 title: "声骸"
 description: "《鸣潮》共有 183 种声骸：COST 4 有 40 种，COST 3 有 56 种，COST 1 有 87 种。"
 appliesTo: "《鸣潮》国际服，3.8 版本；数值与效果文本来自游戏客户端 3.8.0（资源 3.8.9）"
-caveat: "声骸技能文本列出 1 级与 5 级；五个等级只有数值不同。"
+caveat: "声骸技能有五个等级，各等级的文本只有数值不同。"
 lastVerified: 2026-12-08
 aliases:
   - "Echoes"

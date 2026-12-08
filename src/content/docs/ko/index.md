@@ -57,7 +57,7 @@ sources:
 
 ## 공명자, 장비, 버전과 시스템
 
-| 구역 | 수 |
+| 주제 | 수 |
 | --- | --- |
 | [공명자](/ko/resonators/) | 공명자 61명(5성 49, 4성 12) |
 | 속성별 공명자 | [응결](/ko/resonators/glacio/), [용융](/ko/resonators/fusion/), [전도](/ko/resonators/electro/), [기류](/ko/resonators/aero/), [회절](/ko/resonators/spectro/), [인멸](/ko/resonators/havoc/) |

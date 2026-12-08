@@ -2,7 +2,7 @@
 title: "COST 4 Echoes"
 description: "COST 4 Echoes are the 40 Echoes of the Overlord Class and Calamity Class."
 appliesTo: "Wuthering Waves global service, version 3.8; stats and effect text from the game client 3.8.0 (resources 3.8.9)"
-caveat: "Echo Skill texts are given at skill levels 1 and 5; the five levels differ only in their numbers."
+caveat: "An Echo Skill has five levels, whose texts differ only in their numbers."
 lastVerified: 2026-12-08
 aliases:
   - "COST 4 聲骸"

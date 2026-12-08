@@ -57,7 +57,7 @@ sources:
 
 ## 共鳴者、裝備、版本與系統
 
-| 分區 | 數量 |
+| 主題 | 數量 |
 | --- | --- |
 | [共鳴者](/zh-tw/resonators/) | 61 名共鳴者（五星 49、四星 12） |
 | 各屬性共鳴者 | [冷凝](/zh-tw/resonators/glacio/)、[熱熔](/zh-tw/resonators/fusion/)、[導電](/zh-tw/resonators/electro/)、[氣動](/zh-tw/resonators/aero/)、[衍射](/zh-tw/resonators/spectro/)、[湮滅](/zh-tw/resonators/havoc/) |

@@ -57,7 +57,7 @@ sources:
 
 ## Resonators, gear, versions and systems
 
-| Section | Count |
+| Topic | Count |
 | --- | --- |
 | [Resonators](/resonators/) | 61 resonators (49 five-star, 12 four-star) |
 | Resonators by attribute | [Glacio](/resonators/glacio/), [Fusion](/resonators/fusion/), [Electro](/resonators/electro/), [Aero](/resonators/aero/), [Spectro](/resonators/spectro/), [Havoc](/resonators/havoc/) |

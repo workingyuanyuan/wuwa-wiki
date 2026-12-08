@@ -1,7 +1,7 @@
 """Flag wording kept out of the visible text (owner, 2026-11-21).
 
 Usage: python3 -I pipeline/check_prose.py <page.md> [...]
-Pages in English, Traditional Chinese (zh-tw/), Japanese (ja/) and Korean (ko/).
+Pages in every language; Simplified Chinese (zh-cn/) is checked with the Chinese patterns.
 Checks the body only (the frontmatter may name sources). Exit code 1 when a page has a hit.
 Each hit is one of:
   SOURCE   the prose names a source; the page notes name it. Allowed only where two sources
@@ -14,9 +14,10 @@ Each hit is one of:
   SELF     a sentence about the site or the page instead of the game: who runs the site, what
            it covers, how many pages a section has. The header's "unofficial" label and
            llms.txt say it is unofficial; the description says what the page is about.
-With no argument (as in `pnpm verify`), checks every page except zh-cn/, which a script writes
-from zh-tw/. The site shows none of the game's own text, so every body line is checked except
-footnote lines.
+With no argument (as in `pnpm verify`), checks every page. The site shows the game's own text
+as given, which may say anything; it is left out before matching: a blockquote line, a name in
+「」 or 『』, a table cell that is a string of the game client (records/), and any longer client
+string (5 CJK or 15 Latin characters and up) inside a line. Footnote lines are not checked.
 A line that must keep a hit carries the marker <!-- keep --> nowhere: rewrite it instead, or
 add the page to ALLOW below with the reason.
 """
@@ -61,6 +62,57 @@ ALLOW = {
 
 
 ALL_PAGES = False
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+GAME = None
+
+
+def game_text():
+    """Every string of the records, in every language, split into lines: the game client's text."""
+    global GAME
+    if GAME is None:
+        import json
+        out = set()
+
+        def walk(o):
+            if isinstance(o, dict):
+                for k, v in o.items():
+                    if k in ('en', 'zh-tw', 'zh-cn', 'ja', 'ko') and isinstance(v, str):
+                        out.update(re.sub(r'<[^>]+>', '', x).strip() for x in v.split('\n'))
+                    else:
+                        walk(v)
+            elif isinstance(o, list):
+                for v in o:
+                    walk(v)
+        for f in sorted((ROOT / 'records').rglob('*.json')):
+            walk(json.loads(f.read_text(encoding='utf8')))
+        cjk = re.compile(r'[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]')
+        out.discard('')
+        GAME = (out, sorted((x for x in out if len(x) >= (5 if cjk.search(x) else 15)), key=len, reverse=True))
+    return GAME
+
+
+def own_text(line):
+    """A body line without the game's own text (see the docstring)."""
+    if line.lstrip().startswith('>'):
+        return ''
+    exact, long_ = game_text()
+    line = re.sub(r'「[^」]*」|『[^』]*』', '「」', line)
+    if line.lstrip().startswith('|'):
+        line = '|'.join('' if c.strip() in exact else c for c in line.split('|'))
+    return line
+
+
+BY_WORD = {}
+
+
+def without_game_text(line, word):
+    """The line without the longer client strings that contain the matched word."""
+    if word not in BY_WORD:
+        BY_WORD[word] = [x for x in game_text()[1] if word in x.lower()]
+    for x in BY_WORD[word]:
+        if x.lower() in line.lower():
+            line = re.sub(re.escape(x), ' ', line, flags=re.I)
+    return line
 
 
 def body_of(text):
@@ -70,18 +122,21 @@ def body_of(text):
 
 def check(path):
     norm = path.replace(os.sep, '/')
-    rel = re.sub(r'^.*?src/content/docs/(zh-tw/|ja/|ko/)?', '', norm)
+    rel = re.sub(r'^.*?src/content/docs/(zh-tw/|zh-cn/|ja/|ko/)?', '', norm)
     allowed = ALLOW.get(rel, set())
     jako = re.search(r'src/content/docs/(ja|ko)/', norm) is not None
     hits = []
     for n, line in enumerate(body_of(open(path, encoding='utf8').read()).split('\n'), 1):
         if re.match(r'\[\^\w+\]:', line):
             continue
+        line = own_text(line)
         for kind, pats in PATTERNS.items():
             if kind in allowed:
                 continue
             for p in pats + (PATTERNS_JAKO[kind] if jako else []):
                 m = re.search(p, line, flags=re.I)
+                if m:
+                    m = re.search(p, without_game_text(line, m.group(0).lower()), flags=re.I)
                 if m:
                     hits.append(f'{kind:6} {path}:{n}: "{m.group(0)}" in: {line.strip()[:90]}')
                     break
@@ -91,7 +146,7 @@ def check(path):
 if __name__ == '__main__':
     bad = False
     ALL_PAGES = not sys.argv[1:]
-    paths = sys.argv[1:] or sorted(str(f) for f in pathlib.Path('src/content/docs').rglob('*.md') if 'zh-cn' not in f.parts)
+    paths = sys.argv[1:] or sorted(str(f) for f in pathlib.Path('src/content/docs').rglob('*.md'))
     for path in paths:
         hits = check(path)
         for h in hits:

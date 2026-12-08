@@ -240,7 +240,7 @@ S = {
 		'Progress is shared across PC, Android, iOS, PlayStation 5 and Xbox on the same server, and is not shared between servers.',
 		'On PlayStation 5 the server follows the region of the PSN account.',
 	],
-	link='Every version\'s maintenance window is on [the version list](/versions/).'),
+),
 'zh-tw': dict(
 	title='伺服器與時間', description='國際服有 Asia、America、Europe、SEA、HMT 五個伺服器，進度只留在同一伺服器。',
 	appliesTo='《鳴潮》國際服，3.8 版時',
@@ -257,7 +257,7 @@ S = {
 		'同一伺服器內，PC、Android、iOS、PlayStation 5 與 Xbox 共用進度；不同伺服器之間不共用。',
 		'PlayStation 5 版的伺服器依 PSN 帳號所在地區決定。',
 	],
-	link='各版本的維護時段見[版本列表](/zh-tw/versions/)。'),
+),
 'zh-cn': dict(
 	title='服务器与时间', description='国际服有 Asia、America、Europe、SEA、HMT 五个服务器，进度只留在同一服务器。',
 	appliesTo='《鸣潮》国际服，3.8 版时',
@@ -274,7 +274,7 @@ S = {
 		'同一服务器内，PC、Android、iOS、PlayStation 5 与 Xbox 共用进度；不同服务器之间不共用。',
 		'PlayStation 5 版的服务器依 PSN 账号所在地区决定。',
 	],
-	link='各版本的维护时段见[版本列表](/zh-cn/versions/)。'),
+),
 'ja': dict(
 	title='サーバーと時間', description='グローバル版には Asia、America、Europe、SEA、HMT の 5 サーバーがあり、進行状況はサーバーごとに別である。',
 	appliesTo='『鳴潮』グローバル版、バージョン 3.8 時点',
@@ -291,7 +291,7 @@ S = {
 		'同じサーバーなら PC、Android、iOS、PlayStation 5、Xbox で進行状況を共有し、サーバー間では共有しない。',
 		'PlayStation 5 版のサーバーは PSN アカウントの地域で決まる。',
 	],
-	link='各バージョンのメンテナンス時間は[バージョン一覧](/ja/versions/)にある。'),
+),
 'ko': dict(
 	title='서버와 시간', description='글로벌 서비스에는 Asia, America, Europe, SEA, HMT 다섯 서버가 있고 진행 상황은 서버마다 따로다.',
 	appliesTo='《명조:워더링 웨이브》 글로벌 서비스, 버전 3.8 기준',
@@ -308,7 +308,7 @@ S = {
 		'같은 서버라면 PC, Android, iOS, PlayStation 5, Xbox가 진행 상황을 공유하며, 서버 간에는 공유하지 않는다.',
 		'PlayStation 5 버전의 서버는 PSN 계정 지역에 따라 정해진다.',
 	],
-	link='버전별 점검 시간은 [버전 목록](/ko/versions/)에 있다.'),
+),
 }
 
 NOTES38 = {'en': 5761, 'zh-tw': 5759, 'ja': 5760, 'ko': 5762}
@@ -335,7 +335,7 @@ def main():
 			f"## {c['h_extra']}", table(c['extra_head'], c['extra']), f"## {c['h_store']}", '\n'.join('- ' + x for x in c['store'])]
 		write(D / PRE[lang] / 'systems' / 'convene.md', c, '\n\n'.join(body))
 	for lang, c in same_set(S, SERVER_ALIASES).items():
-		body = [table(c['head'], c['rows']), f"## {c['h_time']}", table(c['time_head'], c['times']), c['link'],
+		body = [table(c['head'], c['rows']), f"## {c['h_time']}", table(c['time_head'], c['times']),
 			f"## {c['h_prog']}", '\n'.join('- ' + x for x in c['prog'])]
 		write(D / PRE[lang] / 'systems' / 'servers-and-time.md', c, '\n\n'.join(body))
 

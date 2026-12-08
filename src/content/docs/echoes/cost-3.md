@@ -2,7 +2,7 @@
 title: "COST 3 Echoes"
 description: "COST 3 Echoes are the 56 Echoes of the Elite Class."
 appliesTo: "Wuthering Waves global service, version 3.8; stats and effect text from the game client 3.8.0 (resources 3.8.9)"
-caveat: "Echo Skill texts are given at skill levels 1 and 5; the five levels differ only in their numbers."
+caveat: "An Echo Skill has five levels, whose texts differ only in their numbers."
 lastVerified: 2026-12-08
 aliases:
   - "COST 3 聲骸"

@@ -2,7 +2,7 @@
 title: "COST 3 聲骸"
 description: "COST 3 聲骸共 56 種，屬於巨浪級。"
 appliesTo: "《鳴潮》國際服，3.8 版；數值與效果文字出自遊戲客戶端 3.8.0（資源 3.8.9）"
-caveat: "聲骸技能文字列出 1 級與 5 級；五個等級只有數值不同。"
+caveat: "聲骸技能有五個等級，各等級的文字只有數值不同。"
 lastVerified: 2026-12-08
 aliases:
   - "COST 3 Echoes"

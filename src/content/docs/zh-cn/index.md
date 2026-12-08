@@ -57,7 +57,7 @@ sources:
 
 ## 共鸣者、装备、版本与系统
 
-| 分区 | 数量 |
+| 主题 | 数量 |
 | --- | --- |
 | [共鸣者](/zh-cn/resonators/) | 61 名共鸣者（五星 49、四星 12） |
 | 各属性共鸣者 | [冷凝](/zh-cn/resonators/glacio/)、[热熔](/zh-cn/resonators/fusion/)、[导电](/zh-cn/resonators/electro/)、[气动](/zh-cn/resonators/aero/)、[衍射](/zh-cn/resonators/spectro/)、[湮灭](/zh-cn/resonators/havoc/) |

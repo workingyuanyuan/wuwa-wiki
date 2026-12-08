@@ -2,7 +2,7 @@
 title: "Cantarella: Profile"
 description: "Cantarella's archive holds 5 stories, 3 Cherished Items and 65 voice lines."
 appliesTo: "Wuthering Waves global service, version 3.8; archive text from the game client 3.8.0 (resources 3.8.9)"
-caveat: "Some texts change with the Rover's gender; both versions are given."
+caveat: "Some of these texts differ for a female and a male Rover."
 lastVerified: 2026-12-08
 aliases:
   - "坎特蕾拉的檔案"

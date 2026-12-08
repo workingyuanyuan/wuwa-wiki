@@ -57,7 +57,7 @@ sources:
 
 ## 共鳴者、装備、バージョン、システム
 
-| 区分 | 数 |
+| 項目 | 数 |
 | --- | --- |
 | [共鳴者](/ja/resonators/) | 共鳴者 61 人（★5 が 49、★4 が 12） |
 | 属性別の共鳴者 | [凝縮](/ja/resonators/glacio/)、[焦熱](/ja/resonators/fusion/)、[電導](/ja/resonators/electro/)、[気動](/ja/resonators/aero/)、[回折](/ja/resonators/spectro/)、[消滅](/ja/resonators/havoc/) |

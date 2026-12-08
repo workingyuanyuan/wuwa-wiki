@@ -68,8 +68,6 @@ sources:
 | Daily refreshes of events | 04:00 server time |
 | Weekly limits (Targeted Merge) | Mondays at 04:00 server time |
 
-Every version's maintenance window is on [the version list](/versions/).
-
 ## Progress across platforms
 
 - Progress is shared across PC, Android, iOS, PlayStation 5 and Xbox on the same server, and is not shared between servers.

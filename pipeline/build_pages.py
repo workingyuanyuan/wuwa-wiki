@@ -650,11 +650,11 @@ def weapons_index(lang):
 
 COSTS = {4: (2, 3), 3: (1,), 1: (0,)}
 ECHO_CAVEAT = {
-    EN: 'Echo Skill texts are given at skill levels 1 and 5; the five levels differ only in their numbers.',
-    TW: '聲骸技能文字列出 1 級與 5 級；五個等級只有數值不同。',
-    CN: '声骸技能文本列出 1 级与 5 级；五个等级只有数值不同。',
-    JA: '音骸スキルのテキストはレベル1とレベル5を載せる。5つのレベルは数値だけが異なる。',
-    KO: '에코 어빌리티 텍스트는 레벨 1과 레벨 5를 싣는다. 다섯 레벨은 수치만 다르다.',
+    EN: 'An Echo Skill has five levels, whose texts differ only in their numbers.',
+    TW: '聲骸技能有五個等級，各等級的文字只有數值不同。',
+    CN: '声骸技能有五个等级，各等级的文本只有数值不同。',
+    JA: '音骸スキルにはレベルが5つあり、テキストは数値だけが異なる。',
+    KO: '에코 어빌리티에는 레벨이 5개 있으며, 레벨마다 텍스트는 수치만 다르다.',
 }
 
 
@@ -949,7 +949,11 @@ def profile_page(r, lang):
     rows = [[L[k][lang], ' / '.join(cell(t) for _, t in text_of(prof[f], lang))]
             for k, f in (('birthday', 'birthday'), ('gender', 'gender'), ('birthplace', 'birthplace'),
                          ('affiliation', 'affiliation'), ('ability', 'resonanceAbility'))]
-    rows += [[L['va'][va][lang], cell(prof['voiceActors'][va][lang])] for va in VA_ORDER if va in prof['voiceActors']]
+    many = len(r['archives']) > 1
+    form = lambda x: paren(cell(x['profile']['gender'][lang]), lang) if many else ''
+    rows += [[L['va'][va][lang], ' / '.join(f"{cell(x['profile']['voiceActors'][va][lang])}{form(x)}"
+                                             for x in r['archives'] if va in x['profile']['voiceActors'])]
+             for va in VA_ORDER if va in prof['voiceActors']]
     parts = [f"## {L['profile'][lang]}\n\n" + table([L['item'][lang], L['value'][lang]], rows)]
     for key, field in (('intro', 'introduction'), ('rer', 'resonanceEvaluationReport'), ('odr', 'overclockDiagnosticReport')):
         parts.append(f"## {L[key][lang]}\n\n" + quote_block(prof[field], lang))
@@ -957,13 +961,14 @@ def profile_page(r, lang):
         if items:
             parts.append(f"## {L[key][lang]}")
             parts += [f"### {cell(x['title'][lang])}\n\n" + quote_block(x['text'], lang) for x in items]
-    for kind in ('personal', 'battle'):
-        lines = [x for x in a['voiceLines'] if x['type'] == kind]
+    # The Rover: each form has its own voice actors and voice lines; each form's lines are given.
+    for x, kind in [(x, kind) for x in r['archives'] for kind in ('personal', 'battle')]:
+        lines = [v for v in x['voiceLines'] if v['type'] == kind]
         if lines:
-            parts.append(f"## {L[kind][lang]}")
+            parts.append(f"## {L[kind][lang]}{form(x)}")
             parts += [f"### {cell(x['title'][lang])}\n\n" + quote_block(x['text'], lang) for x in lines]
     body = '\n\n'.join(parts)
-    counts = [(k, x) for k, x in (('s', len(a['stories'])), ('c', len(a['cherishedItems'])), ('v', len(a['voiceLines']))) if x]
+    counts = [(k, x) for k, x in (('s', len(a['stories'])), ('c', len(a['cherishedItems'])), ('v', sum(len(x['voiceLines']) for x in r['archives']))) if x]
     word = {'s': {EN: '{} stories', TW: '{} 篇故事', CN: '{} 篇故事', JA: 'ストーリー{}編', KO: '스토리 {}편'},
             'c': {EN: '{} Cherished Items', TW: '{} 件珍貴之物', CN: '{} 件珍贵之物', JA: '大切な物{}点', KO: '소중한 물건 {}개'},
             'v': {EN: '{} voice lines', TW: '{} 條語音', CN: '{} 条语音', JA: 'ボイス{}件', KO: '음성 {}개'}}
@@ -975,18 +980,16 @@ def profile_page(r, lang):
     desc = {EN: f"{n}'s archive holds {joined}.", TW: f'{n}的共鳴者檔案有 {joined}。', CN: f'{n}的共鸣者档案有 {joined}。',
             JA: f'{n}のプロフィールには{joined}がある。', KO: f'{n}의 캐릭터 프로필에는 {joined}가 있다.'}[lang]
     if r.get('forms'):
-        body_of = {f['id']: f['body'] for f in r['forms']}[a['roleId']]
-        fem = body_of.startswith('Female')
-        caveat = {EN: f"{n} has a female and a male form with different voice actors and voice lines; those given are the {'female' if fem else 'male'} form's.",
-                  TW: f"{n}的女性與男性形態配音員與語音不同；列出的是{'女性' if fem else '男性'}形態的。",
-                  CN: f"{n}的女性与男性形态配音演员与语音不同；列出的是{'女性' if fem else '男性'}形态的。",
-                  JA: f"{n}の女性と男性の姿は声優とボイスが異なり、載せているのは{'女性' if fem else '男性'}の姿のものである。",
-                  KO: f"{n}의 여성과 남성 모습은 성우와 음성이 다르며, 여기 실은 것은 {'여성' if fem else '남성'} 모습의 것이다."}[lang]
+        caveat = {EN: f"{n} has a female and a male form, with different voice actors and voice lines.",
+                  TW: f"{n}有女性與男性兩種形態，配音員與語音各不相同。",
+                  CN: f"{n}有女性与男性两种形态，配音演员与语音各不相同。",
+                  JA: f"{n}には女性と男性の姿があり、声優とボイスはそれぞれ異なる。",
+                  KO: f"{n}에게는 여성과 남성 모습이 있으며, 성우와 음성이 서로 다르다."}[lang]
     elif has_gender(a):
-        caveat = {EN: "Some texts change with the Rover's gender; both versions are given.",
-                  TW: '部分文字隨漂泊者的性別而不同，兩種版本都列出。', CN: '部分文本随漂泊者的性别而不同，两种版本均列出。',
-                  JA: '一部のテキストは漂泊者の性別によって変わり、両方の版を載せている。',
-                  KO: '일부 텍스트는 방랑자의 성별에 따라 달라지며, 두 버전을 모두 싣는다.'}[lang]
+        caveat = {EN: "Some of these texts differ for a female and a male Rover.",
+                  TW: '部分文字隨漂泊者是女性或男性而不同。', CN: '部分文本随漂泊者是女性或男性而不同。',
+                  JA: '一部のテキストは漂泊者が女性か男性かによって異なる。',
+                  KO: '일부 텍스트는 방랑자가 여성인지 남성인지에 따라 다르다.'}[lang]
     else:
         caveat = {EN: 'Each voice language has its own voice actor: Chinese, Japanese, Korean and English.',
                   TW: '中文、日文、韓文、英文四種語音各有不同的配音員。', CN: '中文、日语、韩语、英语四种语音各有不同的配音演员。',

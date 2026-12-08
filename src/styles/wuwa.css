@@ -442,6 +442,14 @@ site-search button[data-open-modal] {
 		background: #ffffff;
 		color: #333946;
 	}
+	:root[data-theme='light'][data-has-sidebar] header site-search button[data-open-modal] > kbd {
+		background: rgb(22 26 38 / 0.06);
+		color: #333946;
+	}
+	:root[data-theme='light'][data-has-sidebar] header site-search button[data-open-modal] kbd kbd {
+		background: transparent;
+		color: inherit;
+	}
 }
 theme-buttons button {
 	border-radius: var(--ww-radius);

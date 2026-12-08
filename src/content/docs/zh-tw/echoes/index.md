@@ -2,7 +2,7 @@
 title: "聲骸"
 description: "《鳴潮》共有 183 種聲骸：COST 4 有 40 種，COST 3 有 56 種，COST 1 有 87 種。"
 appliesTo: "《鳴潮》國際服，3.8 版；數值與效果文字出自遊戲客戶端 3.8.0（資源 3.8.9）"
-caveat: "聲骸技能文字列出 1 級與 5 級；五個等級只有數值不同。"
+caveat: "聲骸技能有五個等級，各等級的文字只有數值不同。"
 lastVerified: 2026-12-08
 aliases:
   - "Echoes"
