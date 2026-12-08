@@ -13,15 +13,31 @@ aliases:
 art:
   - title: "공식 사이트: 공명자"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "이미지 파일"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/moning-b4fbd1f2.webp
 sources:
+  - title: "Version 3.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3920
+  - title: "Convene notice: Distant May the Starlights Be"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/4009
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "3.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3913
+  - title: "喚取公告：縱使星光於無窮遠"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4008
+  - title: "3.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/3922
+  - title: "バージョン3.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3915
+  - title: "集音のお知らせ：星に届かなかったとしても"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4010
   - title: "3.0 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3923
   - title: "튜닝 공지: 별빛이 닿을 수 없는 곳에 있다 해도"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4011
-  - title: "Arikatsu/WutheringWaves_Data 게임 데이터 테이블(BinData), 클라이언트 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data 게임 텍스트(Textmaps), 클라이언트 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
 ---
 
 ![모니에](/art/resonators/mornye.webp)

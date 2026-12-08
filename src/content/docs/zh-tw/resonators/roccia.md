@@ -12,15 +12,31 @@ aliases:
 art:
   - title: "官方網站：共鳴者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "圖檔"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/luokeke-1f77c64c.png
 sources:
+  - title: "Version 2.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/1912
+  - title: "Convene notice: Stage in the Box"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/2044
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
   - title: "2.0 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1927
   - title: "喚取公告：箱中舞台"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2025
-  - title: "Arikatsu/WutheringWaves_Data 遊戲資料表（BinData），客戶端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data 遊戲文字（Textmaps），客戶端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "2.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/2003
+  - title: "バージョン2.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1879
+  - title: "集音のお知らせ：リトルビッグスーツケース"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/2048
+  - title: "2.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1937
+  - title: "튜닝 공지: 상자 속 펼쳐지는 무대"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2053
 ---
 
 ![洛可可](/art/resonators/roccia.webp)

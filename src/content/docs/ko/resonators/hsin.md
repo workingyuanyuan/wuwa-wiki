@@ -11,15 +11,25 @@ aliases:
 art:
   - title: "공식 사이트: 공명자"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "이미지 파일"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/xin-e43e31a9.webp
 sources:
+  - title: "Version 3.7 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
+  - title: "Convene notice: 但願長圓如此夜"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5528
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "3.7 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
+  - title: "3.7 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/5569
+  - title: "バージョン3.7アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
   - title: "3.7 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
-  - title: "튜닝 공지: 但願長圓如此夜"
-    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5528
-  - title: "Arikatsu/WutheringWaves_Data 게임 데이터 테이블(BinData), 클라이언트 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data 게임 텍스트(Textmaps), 클라이언트 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
 ---
 
 ![여우의 별자리](/art/resonators/hsin.webp)

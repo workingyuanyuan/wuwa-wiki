@@ -13,6 +13,10 @@ aliases:
 art:
   - title: "Official website: Resonators"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "Image file (female)"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/rover2-70f2c27c.png
+  - title: "Image file (male)"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/rover1-262ecd38.png
 sources:
   - title: "Version 2.2 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/2381
@@ -20,9 +24,17 @@ sources:
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
   - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "2.2 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2365
+  - title: "2.2 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/2384
+  - title: "バージョン2.2アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/2370
+  - title: "2.2 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2386
 ---
 
-![Rover: Aero](/art/resonators/rover-aero.webp)
+![Rover: Aero (female)](/art/resonators/rover-female.webp) ![Rover: Aero (male)](/art/resonators/rover-male.webp)
 
 ## Basic Information
 

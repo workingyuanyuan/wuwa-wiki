@@ -60,7 +60,11 @@ export function checkSelfReference(doc, id, fail, extra = []) {
 	if (!main) return;
 	const copy = main.cloneNode(true);
 	for (const el of copy.querySelectorAll('pre, script, style')) el.remove();
-	const text = copy.textContent.replace(/\s+/g, ' ');
+	// A blockquote shows the source's own text as given (a story, a voice line), which may speak of
+	// its own page or book; it is not the site's text.
+	const unquoted = copy.cloneNode(true);
+	for (const el of unquoted.querySelectorAll('blockquote')) el.remove();
+	const text = unquoted.textContent.replace(/\s+/g, ' ');
 	for (const pattern of [...SELF_REFERENCE, ...extra]) {
 		const m = text.match(pattern);
 		if (m) {

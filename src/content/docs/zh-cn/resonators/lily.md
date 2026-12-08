@@ -12,13 +12,23 @@ aliases:
 art:
   - title: "官方网站：共鸣者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "图档"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/lily-68b9efef.webp
 sources:
+  - title: "Version 3.8 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "3.8 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
   - title: "3.8 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5779
-  - title: "Arikatsu/WutheringWaves_Data 游戏数据表（BinData），客户端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data 游戏文本（Textmaps），客户端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "バージョン3.8アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
+  - title: "3.8 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
 ---
 
 ![莉莉](/art/resonators/lily.webp)

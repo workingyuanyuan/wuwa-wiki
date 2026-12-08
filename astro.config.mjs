@@ -39,6 +39,9 @@ export default defineConfig({
 		// Added here so that it takes options; Starlight then leaves its own copy out.
 		sitemap(sitemapOptions()),
 		starlight({
+			// Profile pages have a heading per voice line; a TOC of every one pushes the article past the
+			// first 5,000 characters of the whole page text.
+			tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 2 },
 			title: TITLE,
 			description: DESCRIPTION,
 			defaultLocale: 'root',
@@ -53,7 +56,7 @@ export default defineConfig({
 				...group(
 					'Resonators',
 					{ 'zh-TW': '共鳴者', 'zh-CN': '共鸣者', ja: '共鳴者', ko: '공명자' },
-					['resonators', ...resonatorSlugs.map((s) => `resonators/${s}`)],
+					['resonators', ...['glacio', 'fusion', 'electro', 'aero', 'spectro', 'havoc'].map((a) => `resonators/${a}`), ...resonatorSlugs.map((s) => `resonators/${s}`)],
 					true,
 				),
 				...group(

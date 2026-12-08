@@ -233,7 +233,8 @@ for (const { id, data } of pages) {
 		const loc = localeOf(id);
 		const bare = loc.dir && id.startsWith(loc.dir + '/') ? id.slice(loc.dir.length + 1) : id;
 		const home = pages.find((p) => p.id === (loc.dir || 'index'))?.data;
-		if (home && /^(resonators|weapons|echoes|versions)\/./.test(bare)) {
+		// An attribute's list of resonators is an index page and keeps the name.
+		if (home && /^(resonators|weapons|echoes|versions)\/./.test(bare) && !/^resonators\/(glacio|fusion|electro|aero|spectro|havoc)$/.test(bare)) {
 			const names = [home.title, ...(home.aliases ?? [])].map((n) => String(n).replace(/\s*(wiki|위키)$/i, '')).filter((n) => n.length >= 3);
 			const hit = names.find((n) => String(data.description).includes(n));
 			if (hit) fail(id, `the answer line repeats the game's name (${hit}); the page is about one thing of the game`);
@@ -263,7 +264,8 @@ for (const { id, data } of pages) {
 	const mainEl = doc.querySelector('main');
 	const extracted = turndown.turndown(mainEl.innerHTML);
 	const mdBody = md.slice(md.indexOf('\n---\n') + 5);
-	const wantHeadings = headings(mdBody).map((h) => normalize(h.replace(/`/g, '')));
+	// The twin may escape Markdown punctuation in a heading (`\#2`); the page shows it unescaped.
+	const wantHeadings = headings(mdBody).map((h) => normalize(h.replace(/\\([!-/:-@[-`{-~])/g, '$1').replace(/\\/g, '').replace(/`/g, '')));
 	const gotHeadings = headings(extracted)
 		.filter((h) => !h.startsWith('1 '))
 		.map((h) => normalize(h.replace(/\\/g, '').replace(/`/g, '')));
@@ -435,7 +437,9 @@ if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal li
 	const slugs = new Set(resonators.map((r) => r.slug));
 	for (const { id } of pages) {
 		const m = /^resonators\/([a-z0-9-]+)(\/profile)?$/.exec(bareId(id));
-		if (m && m[1] !== 'index' && !slugs.has(m[1])) fail(id, 'resonator page without a released record');
+		// An attribute's index page (resonators/havoc) is named by the attribute, not a record.
+		const attrs = new Set(resonators.map((r) => r.attribute.names.en.toLowerCase()));
+		if (m && m[1] !== 'index' && !(attrs.has(m[1]) && !m[2]) && !slugs.has(m[1])) fail(id, 'resonator page without a released record');
 	}
 	const candidates = new URL('../cache/candidates.json', import.meta.url);
 	if (existsSync(candidates)) {
@@ -443,6 +447,10 @@ if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal li
 		const names = (kind, keep) => cand[kind].filter(keep).flatMap((x) => Object.values(x.names ?? {})).filter((n) => n && n.length >= 2);
 		const releasedNames = new Set(['resonators', 'weapons', 'echoes'].flatMap((k) => names(k, (x) => has(k, x.id))));
 		const unreleased = [...new Set(['resonators', 'weapons', 'echoes'].flatMap((k) => names(k, (x) => !has(k, x.id))))].filter((n) => !releasedNames.has(n));
+		// A name that the game text of a released entry itself uses (a summon named in a skill, an NPC
+		// form of a resonator in a story title) is released text, not a leak.
+		const releasedText = [JSON.stringify(resonators), ...['weapons.json', 'echoes.json', 'sonatas.json'].map((f) => JSON.stringify(rec(f)))].join('\n');
+		for (let i = unreleased.length - 1; i >= 0; i--) if (releasedText.includes(unreleased[i])) unreleased.splice(i, 1);
 		const outs = [...llmsTxt.values(), JSON.stringify(indexJson)];
 		for (const { id } of pages) outs.push(read(mdPath(id).slice(1)));
 		const found = new Set();

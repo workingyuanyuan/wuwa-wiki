@@ -13,15 +13,31 @@ aliases:
 art:
   - title: "公式サイト：共鳴者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "画像ファイル"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/augusta-87a7dace.webp
 sources:
+  - title: "Version 2.6 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3194
+  - title: "Convene notice: Eternal Radiance on the Crown"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3154
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "2.6 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3141
+  - title: "喚取公告：不墜烜冕"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3142
+  - title: "2.6 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/3211
   - title: "バージョン2.6アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3200
   - title: "集音のお知らせ：暉りゆく栄冠と共に"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3143
-  - title: "Arikatsu/WutheringWaves_Data ゲームデータテーブル（BinData）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data ゲームテキスト（Textmaps）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "2.6 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3213
+  - title: "튜닝 공지: 실추되지 않는 태양관"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3144
 ---
 
 ![オーガスタ](/art/resonators/augusta.webp)

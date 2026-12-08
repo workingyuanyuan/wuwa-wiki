@@ -2,7 +2,7 @@
 title: "鳴潮"
 description: "《鳴潮》是庫洛遊戲開發的開放世界動作 RPG，2024-05-23 上線。"
 appliesTo: "《鳴潮》國際服，3.8 版（用戶端 3.8.0）"
-caveat: "版本維護時間以 UTC+8 寫成，各伺服器相同；標為伺服器時間的時刻（如每日 04:00 重置）則依各伺服器自己的時鐘。"
+caveat: "版本維護時間以 UTC+8 寫成，各伺服器相同；標為伺服器時間的時刻（如活動的開始與結束）則依各伺服器自己的時鐘。"
 lastVerified: 2026-12-08
 aliases:
   - "WuWa"
@@ -14,18 +14,34 @@ art:
   - title: "官方網站"
     url: https://wutheringwaves.kurogames.com/zh-tw/
 sources:
-  - title: "官方網站"
+  - title: "Official website"
     url: https://wutheringwaves.kurogames.com/en/
+  - title: "Wuthering Waves Pre-download Instructions"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/748
+  - title: "FAQ – PlayStation®5"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/1858
+  - title: "FAQ – Xbox"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5113
+  - title: "Arikatsu/WutheringWaves_Data, game client 3.8.0"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563
   - title: "《鳴潮》預先下載開啟說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "常見問題FAQ - PlayStation®5"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1857
   - title: "常見問題FAQ - Xbox"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5112
-  - title: "[Bountiful Crescendo] Limited-Time Material Double Drop Event"
-    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3462
-  - title: "Arikatsu/WutheringWaves_Data，遊戲用戶端 3.8.0"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563
+  - title: "《鸣潮》预下载开启说明"
+    url: https://mc.kurogames.com/main/news/detail/749
+  - title: "『鳴潮』事前ダウンロードスタート"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
+  - title: "よくあるご質問（FAQ） - PlayStation®5"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1859
+  - title: "よくあるご質問（FAQ） - Xbox"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5114
+  - title: "『명조:워더링 웨이브』 사전 다운로드 개시 공지"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
+  - title: "FAQ - PlayStation®5"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1860
 ---
 
 ![《鳴潮》主視覺：今州一景](/art/key-visual.webp)
@@ -38,14 +54,16 @@ sources:
 | PlayStation 5 | 2025-01-02 |
 | Xbox | 2026-07-10 |
 | 伺服器 | Asia、America、Europe、SEA、HMT（港澳台） |
-| 每日重置 | 伺服器時間 04:00 |
 
-## 共鳴者、裝備與版本
+## 共鳴者、裝備、版本與系統
 
 | 分區 | 數量 |
 | --- | --- |
 | [共鳴者](/zh-tw/resonators/) | 61 名共鳴者（五星 49、四星 12） |
+| 各屬性共鳴者 | [冷凝](/zh-tw/resonators/glacio/)、[熱熔](/zh-tw/resonators/fusion/)、[導電](/zh-tw/resonators/electro/)、[氣動](/zh-tw/resonators/aero/)、[衍射](/zh-tw/resonators/spectro/)、[湮滅](/zh-tw/resonators/havoc/) |
 | [武器](/zh-tw/weapons/) | 5 種武器共 124 把 |
 | [聲骸](/zh-tw/echoes/) | 183 個聲骸（COST 4、3、1） |
 | [合鳴效果](/zh-tw/sonatas/) | 37 組合鳴 |
 | [版本](/zh-tw/versions/) | 23 個版本，1.0 至 3.8 |
+| [喚取](/zh-tw/systems/convene/) | 6 種卡池；80 次內必得 5 星 |
+| [伺服器與時間](/zh-tw/systems/servers-and-time/) | 5 個伺服器 |

@@ -11,13 +11,23 @@ aliases:
 art:
   - title: "公式サイト：共鳴者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "画像ファイル"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/jingran-d2d2acd8.webp
 sources:
+  - title: "Version 3.6 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5357
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "3.6 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5340
+  - title: "3.6 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/5354
   - title: "バージョン3.6アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5356
-  - title: "Arikatsu/WutheringWaves_Data ゲームデータテーブル（BinData）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data ゲームテキスト（Textmaps）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "3.6 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5358
 ---
 
 ![景燃](/art/resonators/jingran.webp)

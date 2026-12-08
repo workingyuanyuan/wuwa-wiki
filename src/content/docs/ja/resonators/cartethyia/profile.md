@@ -10,9 +10,9 @@ aliases:
   - "卡提希娅的档案"
   - "카르티시아 프로필"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data ゲームデータテーブル（BinData）、クライアント3.8.0（3.8.9）"
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data ゲームテキスト（Textmaps）、クライアント3.8.0（3.8.9）"
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
 ---
 

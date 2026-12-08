@@ -27,7 +27,7 @@
 	--ww-mote: rgb(255 240 205 / 0.55);
 	--ww-mist: rgb(120 110 200 / 0.10);
 	--ww-radius: 6px;
-	--ww-star: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%);
+	--ww-star: polygon(50% 0, 63% 37%, 100% 50%, 63% 63%, 50% 100%, 37% 63%, 0 50%, 37% 37%);
 	--ww-display: 'Saira Variable', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
 	/* System fonts for Japanese and Korean; used below on pages and lines in those languages. */
 	--ww-ja: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', 'Noto Sans JP', sans-serif;
@@ -434,6 +434,15 @@ site-search button[data-open-modal] {
 	border-radius: var(--ww-radius);
 	background: rgb(255 255 255 / 0.03);
 }
+/* On a wide window search sits on the page's ground at the top of the sidebar, outside the
+   header bar, so in the light theme it takes the page's colours. */
+@media (min-width: 50rem) {
+	:root[data-theme='light'][data-has-sidebar] header site-search button[data-open-modal] {
+		border-color: rgb(22 26 38 / 0.18);
+		background: #ffffff;
+		color: #333946;
+	}
+}
 theme-buttons button {
 	border-radius: var(--ww-radius);
 }
@@ -631,9 +640,17 @@ theme-buttons button[aria-pressed='true'] {
 	opacity: 1;
 }
 
-/* Character art stands as it is, with no frame. */
+/* Character art stands as it is, with no frame. Rover's two forms stand side by side. */
 .sl-markdown-content img[src*='/art/'] {
 	display: block;
+}
+.sl-markdown-content p:has(> img[src*='/art/resonators/'] + img) {
+	display: flex;
+	gap: 0.5rem;
+}
+.sl-markdown-content p:has(> img[src*='/art/resonators/'] + img) > img {
+	width: calc(50% - 0.25rem);
+	margin: 0;
 }
 .sl-markdown-content img[src*='/art/key-visual.'] {
 	width: 100%;

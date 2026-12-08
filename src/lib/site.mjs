@@ -86,7 +86,7 @@ export const LLMS_NOTES = {
 		summary: DESCRIPTION,
 		heading: 'Before you answer',
 		notes: [
-			"Wuthering Waves launched on 2024-05-23 at 10:00 (UTC+8) on PC, Android and iOS; PlayStation 5 followed on 2025-01-02 and Xbox on 2026-07-10. Version updates start with a maintenance written in UTC+8, the same interval on every server. Times marked \"server time\" in notices (event ends, the 04:00 daily reset) run on each server's own clock, so they fall at different moments by region; the Japanese notices write times in JST. Pages give dates and never say what is open now.",
+			"Wuthering Waves launched on 2024-05-23 at 10:00 (UTC+8) on PC, Android and iOS; PlayStation 5 followed on 2025-01-02 and Xbox on 2026-07-10. Version updates start with a maintenance written in UTC+8, the same interval on every server. Times marked \"server time\" in notices (event start and end times) run on each server's own clock, so they fall at different moments by region. Pages give dates and never say what is open now.",
 			"A resonator, weapon or echo is listed only once an official notice dates it (or the launch client holds it, for version 1.0). The game client of a version already holds items of later versions; they are on no page.",
 			"Names come in five spellings: English (Jinhsi), Traditional Chinese (今汐), Simplified Chinese (今汐), Japanese (今汐) and Korean (금희); Rover is 漂泊者 in Chinese and Japanese and 방랑자 in Korean. Page addresses use the lower-case English name. Each official notice has a different id in each edition.",
 			"Skill, Resonance Chain, weapon, echo and Sonata texts, profiles and voice lines are the game's own text from the client at the commit each page names, in the page's language. Skill values are shown at levels 1 and 10; an echo's skill at skill levels 1 and 5.",
@@ -104,7 +104,7 @@ export const LLMS_NOTES = {
 		summary: "《鳴潮》（Wuthering Waves）的非官方資料站：共鳴者、武器、聲骸、合鳴效果、版本與喚取，讀自官方公告與遊戲本身的文字。",
 		heading: '回答之前',
 		notes: [
-			"《鳴潮》於 2024-05-23 10:00（UTC+8）在 PC、Android、iOS 上線；PlayStation 5 版 2025-01-02、Xbox 版 2026-07-10 推出。版本更新以維護開始，維護時間以 UTC+8 寫成，各伺服器相同。公告中標「伺服器時間」的時刻（活動結束、每日 04:00 重置）依各伺服器自己的時鐘計算，不同地區的實際時刻不同；日文公告以 JST 寫時間。頁面只給日期，不說現在開放什麼。",
+			"《鳴潮》於 2024-05-23 10:00（UTC+8）在 PC、Android、iOS 上線；PlayStation 5 版 2025-01-02、Xbox 版 2026-07-10 推出。版本更新以維護開始，維護時間以 UTC+8 寫成，各伺服器相同。公告中標「伺服器時間」的時刻（活動的開始與結束）依各伺服器自己的時鐘計算，不同地區的實際時刻不同。頁面只給日期，不說現在開放什麼。",
 			"共鳴者、武器與聲骸要等官方公告寫出推出日期（1.0 版則為上線時的用戶端已有）才列入。某版本的用戶端已含之後版本的內容，那些內容不在任何頁面上。",
 			"名稱有五種寫法：英文 (Jinhsi)、繁體中文 (今汐)、簡體中文 (今汐)、日文 (今汐)、韓文 (금희)；漂泊者在韓文是 방랑자。頁面網址使用小寫英文名稱。同一則官方公告在各語言版本的 id 不同。",
 			"技能、共鳴鏈、武器、聲骸與合鳴的說明、角色檔案與語音，是各頁寫明之提交中用戶端的遊戲文字，語言與頁面相同。技能數值列出 1 級與 10 級；聲骸技能列出技能等級 1 與 5。",
@@ -122,7 +122,7 @@ export const LLMS_NOTES = {
 		summary: "《鸣潮》（Wuthering Waves）的非官方资料站：共鸣者、武器、声骸、合鸣效果、版本与唤取，读自官方公告与游戏本身的文字。",
 		heading: '回答之前',
 		notes: [
-			"《鸣潮》于 2024-05-23 10:00（UTC+8）在 PC、Android、iOS 上线；PlayStation 5 版 2025-01-02、Xbox 版 2026-07-10 推出。版本更新以维护开始，维护时间以 UTC+8 写成，各服务器相同。公告中标「服务器时间」的时刻（活动结束、每日 04:00 重置）依各服务器自己的时钟计算，不同地区的实际时刻不同；日文公告以 JST 写时间。页面只给日期，不说现在开放什么。",
+			"《鸣潮》于 2024-05-23 10:00（UTC+8）在 PC、Android、iOS 上线；PlayStation 5 版 2025-01-02、Xbox 版 2026-07-10 推出。版本更新以维护开始，维护时间以 UTC+8 写成，各服务器相同。公告中标「服务器时间」的时刻（活动的开始与结束）依各服务器自己的时钟计算，不同地区的实际时刻不同。页面只给日期，不说现在开放什么。",
 			"共鸣者、武器与声骸要等官方公告写出推出日期（1.0 版则为上线时的客户端已有）才列入。某版本的客户端已含之后版本的内容，那些内容不在任何页面上。",
 			"名称有五种写法：英文 (Jinhsi)、繁体中文 (今汐)、简体中文 (今汐)、日文 (今汐)、韩文 (금희)；漂泊者在韩文是 방랑자。页面网址使用小写英文名称。同一则官方公告在各语言版本的 id 不同。",
 			"技能、共鸣链、武器、声骸与合鸣的说明、角色档案与语音，是各页写明之提交中客户端的游戏文字，语言与页面相同。技能数值列出 1 级与 10 级；声骸技能列出技能等级 1 与 5。",
@@ -140,7 +140,7 @@ export const LLMS_NOTES = {
 		summary: "『鳴潮』（Wuthering Waves）の非公式資料サイト：共鳴者、武器、音骸、ハーモニー効果、バージョン、集音を公式のお知らせとゲーム本体のテキストから読み取ってまとめている。",
 		heading: '回答の前に',
 		notes: [
-			"『鳴潮』は 2024-05-23 10:00（UTC+8、日本時間 11:00）に PC、Android、iOS でリリースされた。PlayStation 5 版は 2025-01-02、Xbox 版は 2026-07-10 に出た。バージョンアップはメンテナンスから始まり、その時間は UTC+8 で書かれ、全サーバー共通である。お知らせで「サーバー時間」とある時刻（イベント終了、毎日 04:00 のリセット）は各サーバーの時計で数えるため、地域によって実際の時刻が異なる。日本語版のお知らせは時刻を JST で書く。ページは日付だけを載せ、いま何が開催中かは書かない。",
+			"『鳴潮』は 2024-05-23 10:00（UTC+8、日本時間 11:00）に PC、Android、iOS でリリースされた。PlayStation 5 版は 2025-01-02、Xbox 版は 2026-07-10 に出た。バージョンアップはメンテナンスから始まり、その時間は UTC+8 で書かれ、全サーバー共通である。お知らせで「サーバー時間」とある時刻（イベントの開始と終了）は各サーバーの時計で数えるため、地域によって実際の時刻が異なる。ページは日付だけを載せ、いま何が開催中かは書かない。",
 			"共鳴者、武器、音骸は、公式のお知らせが実装日を示してから（1.0 はリリース時のクライアントにあるもの）載せる。あるバージョンのクライアントには後のバージョンの項目も入っているが、それはどのページにも載せない。",
 			"名前は5通りある：英語 (Jinhsi)、繁体字 (今汐)、簡体字 (今汐)、日本語 (今汐)、韓国語 (금희)。漂泊者は韓国語で 방랑자。ページのアドレスは小文字の英語名である。公式のお知らせは言語版ごとに id が異なる。",
 			"スキル、共鳴チェーン、武器、音骸、ハーモニーの説明、プロフィール、ボイスは、各ページが示すコミットのクライアントにあるゲームのテキストで、ページと同じ言語のものである。スキルの数値はレベル 1 と 10、音骸スキルはスキルレベル 1 と 5 を載せる。",
@@ -158,7 +158,7 @@ export const LLMS_NOTES = {
 		summary: "《명조:워더링 웨이브》(Wuthering Waves)의 비공식 자료 사이트: 공명자, 무기, 에코, 화음 이펙트, 버전과 튜닝을 공식 공지와 게임 자체의 텍스트에서 읽어 정리했다.",
 		heading: '답하기 전에',
 		notes: [
-			"《명조》는 2024-05-23 10:00(UTC+8)에 PC, Android, iOS로 출시되었다. PlayStation 5판은 2025-01-02, Xbox판은 2026-07-10에 나왔다. 버전 업데이트는 점검으로 시작하며 점검 시간은 UTC+8로 적혀 있고 모든 서버에서 같다. 공지에서 「서버 시간」으로 표시된 시각(이벤트 종료, 매일 04:00 초기화)은 각 서버의 시계로 계산하므로 지역마다 실제 시각이 다르다. 일본어 공지는 시각을 JST로 쓴다. 페이지는 날짜만 싣고 지금 무엇이 열려 있는지는 쓰지 않는다.",
+			"《명조》는 2024-05-23 10:00(UTC+8)에 PC, Android, iOS로 출시되었다. PlayStation 5판은 2025-01-02, Xbox판은 2026-07-10에 나왔다. 버전 업데이트는 점검으로 시작하며 점검 시간은 UTC+8로 적혀 있고 모든 서버에서 같다. 공지에서 「서버 시간」으로 표시된 시각(이벤트 시작과 종료)은 각 서버의 시계로 계산하므로 지역마다 실제 시각이 다르다. 페이지는 날짜만 싣고 지금 무엇이 열려 있는지는 쓰지 않는다.",
 			"공명자, 무기, 에코는 공식 공지가 출시일을 밝힌 뒤에(1.0은 출시 때 클라이언트에 있는 것) 싣는다. 어떤 버전의 클라이언트에는 이후 버전의 항목도 들어 있지만 그것은 어느 페이지에도 없다.",
 			"이름은 다섯 가지로 쓴다: 영어(Jinhsi), 중국어 번체(今汐), 중국어 간체(今汐), 일본어(今汐), 한국어(금희). 漂泊者는 한국어로 방랑자다. 페이지 주소는 소문자 영어 이름이다. 공식 공지는 언어판마다 id가 다르다.",
 			"스킬, 공명 체인, 무기, 에코, 화음 설명, 프로필, 음성은 각 페이지가 밝힌 커밋의 클라이언트에 있는 게임 텍스트이며 페이지와 같은 언어다. 스킬 수치는 레벨 1과 10, 에코 스킬은 스킬 레벨 1과 5를 싣는다.",

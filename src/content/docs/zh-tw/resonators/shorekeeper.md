@@ -12,15 +12,29 @@ aliases:
 art:
   - title: "官方網站：共鳴者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "圖檔"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/shorekeeper-c37a3742.png
 sources:
+  - title: "Version 1.3 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/1454
+  - title: "Convene notice: Till the Sea Turns Clear"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/1420
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
   - title: "1.3 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1453
   - title: "喚取公告：直至海水褪色"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1426
-  - title: "Arikatsu/WutheringWaves_Data 遊戲資料表（BinData），客戶端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data 遊戲文字（Textmaps），客戶端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "バージョン1.3アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1455
+  - title: "集音のお知らせ：汐の色褪せる頃に"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1423
+  - title: "1.3 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1456
+  - title: "튜닝 공지: 그윽한 바닷물이 마를 때까지"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1434
 ---
 
 ![守岸人](/art/resonators/shorekeeper.webp)

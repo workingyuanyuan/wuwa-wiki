@@ -13,15 +13,31 @@ aliases:
 art:
   - title: "官方网站：共鸣者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "图档"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/luhesi-74e96552.webp
 sources:
+  - title: "Version 3.1 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/4188
+  - title: "Convene notice: When Winter Thaws"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/4321
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "3.1 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4187
+  - title: "喚取公告：逾此長冬"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4320
   - title: "3.1 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/4211
-  - title: "唤取公告：When Winter Thaws"
-    url: https://wutheringwaves.kurogames.com/en/main/news/detail/4321
-  - title: "Arikatsu/WutheringWaves_Data 游戏数据表（BinData），客户端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data 游戏文本（Textmaps），客户端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "バージョン3.1アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4189
+  - title: "集音のお知らせ：長き冬の果てに"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4322
+  - title: "3.1 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4212
+  - title: "튜닝 공지: 기나긴 겨울을 넘어"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4323
 ---
 
 ![陆·赫斯](/art/resonators/luuk-herssen.webp)

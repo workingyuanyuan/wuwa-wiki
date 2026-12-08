@@ -19,7 +19,7 @@ Not read, and why:
 ## How each source is read
 
 - `pipeline/fetch_notices.py` writes the notice JSON to `cache/official/<edition>/` (not committed); `pipeline/notice_text.py <edition> <id>` prints one as text. A notice has one id per edition; the `zh-tw`, `jp` and `kr` ids differ from the `en` id, so `records/version-notices.json` maps them.
-- Notice times are written with their zone in the notice: version maintenance "(UTC+8)" in every edition; the Japanese edition gives the launch as 11:00 (JST) where the others give 10:00 (UTC+8). Event times marked "(server time)" are each server's own clock. No notice gives the servers' UTC offsets.
+- Notice times are written with their zone in the notice: version maintenance "(UTC+8)" in every edition; the Japanese pre-download notice gives the launch as 11:00 (Japan time) where the others give 10:00 (UTC+8). Event times marked "(server time)" are each server's own clock. No notice gives the servers' UTC offsets.
 - `pipeline/fetch_data.py` reads `BinData/` tables and `Textmaps/<lang>/multi_text/MultiText.json` for `en`, `zh-Hant`, `zh-Hans`, `ja`, `ko` at the pinned commit. Text keeps the client's own markup until `pipeline/gametext.py` turns it into plain text; `{PlayerName}` is written as the language's name for Rover.
 - The release client can hold items of later versions; `records/released.json` (written by `pipeline/released.py`) lists only ids a notice or the launch client dates.
 - The official site's resonator art is listed in its script (`static4.0/assets/index-*.js`, `role/lihui/<pinyin>.png|webp`); the key visual is `static4.0/assets/main-bg-7d3fbb99.jpg` (1920×1080, a view of Jinzhou), resized only.

@@ -12,6 +12,8 @@ aliases:
 art:
   - title: "Official website: Resonators"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "Image file"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/luosela-444b7e5d.webp
 sources:
   - title: "Version 3.4 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/4819
@@ -21,6 +23,20 @@ sources:
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
   - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "3.4 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4788
+  - title: "喚取公告：顯影於明日"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4886
+  - title: "3.4 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/4826
+  - title: "バージョン3.4アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4821
+  - title: "集音のお知らせ：明日へ焼き付ける記憶"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4887
+  - title: "3.4 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
+  - title: "튜닝 공지: 내일에 인화될 기억"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4888
 ---
 
 ![Lucilla](/art/resonators/lucilla.webp)

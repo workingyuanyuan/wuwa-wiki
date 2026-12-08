@@ -13,15 +13,31 @@ aliases:
 art:
   - title: "官方網站：共鳴者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "圖檔"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/younuo-e2816fcf.webp
 sources:
+  - title: "Version 2.6 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3194
+  - title: "Convene notice: Across Time's Waxes and Wanes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3260
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
   - title: "2.6 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3141
   - title: "喚取公告：漫於盈缺時軸"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3259
-  - title: "Arikatsu/WutheringWaves_Data 遊戲資料表（BinData），客戶端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data 遊戲文字（Textmaps），客戶端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "2.6 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/3211
+  - title: "バージョン2.6アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3200
+  - title: "集音のお知らせ：移りゆく月相と共に"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3261
+  - title: "2.6 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3213
+  - title: "튜닝 공지: 영고성쇠한 달 속을 걷는 나"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3262
 ---
 
 ![尤諾](/art/resonators/iuno.webp)

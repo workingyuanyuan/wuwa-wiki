@@ -13,15 +13,31 @@ aliases:
 art:
   - title: "公式サイト：共鳴者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "画像ファイル"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/jiabeilina-a24019f6.webp
 sources:
+  - title: "Version 2.7 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3412
+  - title: "Convene notice: From Ashes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3380
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "2.7 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3407
+  - title: "喚取公告：於灰燼中"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3379
+  - title: "2.7 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/3414
   - title: "バージョン2.7アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3408
   - title: "集音のお知らせ：すべては灰の中より"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3381
-  - title: "Arikatsu/WutheringWaves_Data ゲームデータテーブル（BinData）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data ゲームテキスト（Textmaps）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "2.7 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3413
+  - title: "튜닝 공지: 잿더미 속에서"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3382
 ---
 
 ![ガルブレーナ](/art/resonators/galbrena.webp)

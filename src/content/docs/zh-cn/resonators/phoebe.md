@@ -12,15 +12,31 @@ aliases:
 art:
   - title: "官方网站：共鸣者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "图档"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/feibi-c031192f.png
 sources:
+  - title: "Version 2.1 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/2154
+  - title: "Convene notice: With Hushed Whispers"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/2141
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "2.1 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2152
+  - title: "喚取公告：於靜謐呢喃"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2131
   - title: "2.1 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/2160
-  - title: "唤取公告：With Hushed Whispers"
-    url: https://wutheringwaves.kurogames.com/en/main/news/detail/2141
-  - title: "Arikatsu/WutheringWaves_Data 游戏数据表（BinData），客户端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data 游戏文本（Textmaps），客户端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "バージョン2.1アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/2155
+  - title: "集音のお知らせ：静寂の中の呟き"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/2129
+  - title: "2.1 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2156
+  - title: "튜닝 공지: 고요 속에 들리는 속삭임"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2143
 ---
 
 ![菲比](/art/resonators/phoebe.webp)

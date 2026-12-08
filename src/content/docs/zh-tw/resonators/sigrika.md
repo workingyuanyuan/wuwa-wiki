@@ -12,15 +12,25 @@ aliases:
 art:
   - title: "官方網站：共鳴者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "圖檔"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/xigelika-b2752f6e.webp
 sources:
+  - title: "Version 3.2 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/4447
+  - title: "Convene notice: 룬이 반짝이는 찰나"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4453
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
   - title: "3.2 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4440
-  - title: "喚取公告：룬이 반짝이는 찰나"
-    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4453
-  - title: "Arikatsu/WutheringWaves_Data 遊戲資料表（BinData），客戶端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data 遊戲文字（Textmaps），客戶端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "3.2 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/4448
+  - title: "バージョン3.2アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4444
+  - title: "3.2 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4449
 ---
 
 ![西格莉卡](/art/resonators/sigrika.webp)

@@ -11,15 +11,33 @@ aliases:
 art:
   - title: "官方網站：共鳴者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "圖檔"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/yangyang-2302b3d0.png
 sources:
+  - title: "Pre-download notice with the release time (Version 1.0)"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/748
+  - title: "Convene notice: Thawborn Renewal"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/973
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "喚取公告：寒盡覺春生"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/970
-  - title: "Arikatsu/WutheringWaves_Data 遊戲資料表（BinData），客戶端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data 遊戲文字（Textmaps），客戶端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "预下载与公测时间公告（1.0 版本）"
+    url: https://mc.kurogames.com/main/news/detail/749
+  - title: "唤取公告：寒尽觉春生"
+    url: https://mc.kurogames.com/main/news/detail/984
+  - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
+  - title: "集音のお知らせ：冬尽きて、春息吹く"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/968
+  - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
+  - title: "튜닝 공지: 눈 속에 트는 새싹"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/982
 ---
 
 ![秧秧](/art/resonators/yangyang.webp)

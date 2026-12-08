@@ -2,7 +2,7 @@
 title: "Wuthering Waves"
 description: "Wuthering Waves is an open-world action RPG by Kuro Games, released on 2024-05-23."
 appliesTo: "Wuthering Waves, global service, version 3.8 (client 3.8.0)"
-caveat: "Version maintenance is written in UTC+8 and is the same for every server, but times marked server time, such as the 04:00 daily reset, follow each server's own clock."
+caveat: "Version maintenance is written in UTC+8 and is the same for every server, but times marked server time, such as event start and end times, follow each server's own clock."
 lastVerified: 2026-12-08
 aliases:
   - "WuWa"
@@ -22,10 +22,26 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/1858
   - title: "FAQ – Xbox"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5113
-  - title: "[Bountiful Crescendo] Limited-Time Material Double Drop Event"
-    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3462
   - title: "Arikatsu/WutheringWaves_Data, game client 3.8.0"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563
+  - title: "《鳴潮》預先下載開啟說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
+  - title: "常見問題FAQ - PlayStation®5"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1857
+  - title: "常見問題FAQ - Xbox"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5112
+  - title: "《鸣潮》预下载开启说明"
+    url: https://mc.kurogames.com/main/news/detail/749
+  - title: "『鳴潮』事前ダウンロードスタート"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
+  - title: "よくあるご質問（FAQ） - PlayStation®5"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1859
+  - title: "よくあるご質問（FAQ） - Xbox"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5114
+  - title: "『명조:워더링 웨이브』 사전 다운로드 개시 공지"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
+  - title: "FAQ - PlayStation®5"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1860
 ---
 
 ![Wuthering Waves key visual: a view of Jinzhou](/art/key-visual.webp)
@@ -38,14 +54,16 @@ sources:
 | PlayStation 5 | 2025-01-02 |
 | Xbox | 2026-07-10 |
 | Servers | Asia, America, Europe, SEA, HMT (Hong Kong, Macau, Taiwan) |
-| Daily reset | 04:00 server time |
 
-## Resonators, gear and versions
+## Resonators, gear, versions and systems
 
 | Section | Count |
 | --- | --- |
 | [Resonators](/resonators/) | 61 resonators (49 five-star, 12 four-star) |
+| Resonators by attribute | [Glacio](/resonators/glacio/), [Fusion](/resonators/fusion/), [Electro](/resonators/electro/), [Aero](/resonators/aero/), [Spectro](/resonators/spectro/), [Havoc](/resonators/havoc/) |
 | [Weapons](/weapons/) | 124 weapons of 5 types |
 | [Echoes](/echoes/) | 183 echoes (COST 4, 3 and 1) |
 | [Sonata effects](/sonatas/) | 37 Sonata sets |
 | [Versions](/versions/) | 23 versions, 1.0 to 3.8 |
+| [Convene](/systems/convene/) | 6 banner types; a 5-star within 80 Convenes |
+| [Servers and time](/systems/servers-and-time/) | 5 servers |

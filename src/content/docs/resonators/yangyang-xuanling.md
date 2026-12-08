@@ -12,6 +12,8 @@ aliases:
 art:
   - title: "Official website: Resonators"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "Image file"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/yangyang-2302b3d0.png
 sources:
   - title: "Version 3.5 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
@@ -21,6 +23,20 @@ sources:
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
   - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "3.5 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
+  - title: "喚取公告：牽翎祈萬聲"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5046
+  - title: "3.5 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/5110
+  - title: "バージョン3.5アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
+  - title: "集音のお知らせ：羽根が導くは数多の祈声"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5048
+  - title: "3.5 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
+  - title: "튜닝 공지: 깃털에 실은 만물의 소리"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5049
 ---
 
 ![Yangyang: Xuanling](/art/resonators/yangyang-xuanling.webp)

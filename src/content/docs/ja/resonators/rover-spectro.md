@@ -13,16 +13,28 @@ aliases:
 art:
   - title: "公式サイト：共鳴者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "画像ファイル (女性)"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/rover2-70f2c27c.png
+  - title: "画像ファイル (男性)"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/rover1-262ecd38.png
 sources:
+  - title: "Pre-download notice with the release time (Version 1.0)"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/748
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "預先下載與公測時間公告（1.0 版）"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
+  - title: "预下载与公测时间公告（1.0 版本）"
+    url: https://mc.kurogames.com/main/news/detail/749
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
-  - title: "Arikatsu/WutheringWaves_Data ゲームデータテーブル（BinData）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data ゲームテキスト（Textmaps）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
 ---
 
-![漂泊者・回折](/art/resonators/rover-spectro.webp)
+![漂泊者・回折 (女性)](/art/resonators/rover-female.webp) ![漂泊者・回折 (男性)](/art/resonators/rover-male.webp)
 
 ## 基本情報
 

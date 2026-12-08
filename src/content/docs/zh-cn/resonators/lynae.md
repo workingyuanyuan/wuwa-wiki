@@ -12,15 +12,31 @@ aliases:
 art:
   - title: "官方网站：共鸣者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "图档"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/linnai-4c2ff73b.webp
 sources:
+  - title: "Version 3.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3920
+  - title: "Convene notice: Undefined Spectrum"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3858
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "3.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3913
+  - title: "喚取公告：非定義光譜"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3864
   - title: "3.0 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/3922
-  - title: "唤取公告：Undefined Spectrum"
-    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3858
-  - title: "Arikatsu/WutheringWaves_Data 游戏数据表（BinData），客户端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data 游戏文本（Textmaps），客户端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "バージョン3.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3915
+  - title: "集音のお知らせ：スペクトルを超えた先へ"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3865
+  - title: "3.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3923
+  - title: "튜닝 공지: 언디파인드 스펙트럼"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3866
 ---
 
 ![琳奈](/art/resonators/lynae.webp)

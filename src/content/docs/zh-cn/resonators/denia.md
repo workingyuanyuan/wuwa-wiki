@@ -13,15 +13,31 @@ aliases:
 art:
   - title: "官方网站：共鸣者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "图档"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/daniya-75aaa333.webp
 sources:
+  - title: "Version 3.3 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/4613
+  - title: "Convene notice: False Promise for Tomorrow"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/4691
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "3.3 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4601
+  - title: "喚取公告：予明日以謊言"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4711
   - title: "3.3 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/4609
-  - title: "唤取公告：False Promise for Tomorrow"
-    url: https://wutheringwaves.kurogames.com/en/main/news/detail/4691
-  - title: "Arikatsu/WutheringWaves_Data 游戏数据表（BinData），客户端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data 游戏文本（Textmaps），客户端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "バージョン3.3アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4614
+  - title: "集音のお知らせ：明日に捧ぐ偽りの言葉"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4713
+  - title: "3.3 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4615
+  - title: "튜닝 공지: 내일에 바치는 거짓말"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4714
 ---
 
 ![达妮娅](/art/resonators/denia.webp)

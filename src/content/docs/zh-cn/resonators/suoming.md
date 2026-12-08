@@ -12,15 +12,25 @@ aliases:
 art:
   - title: "官方网站：共鸣者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "图档"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/suoming-d109487f.webp
 sources:
+  - title: "Version 3.7 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
+  - title: "Convene notice: 余心所向九死未悔"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5666
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "3.7 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
   - title: "3.7 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5569
-  - title: "唤取公告：余心所向九死未悔"
-    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5666
-  - title: "Arikatsu/WutheringWaves_Data 游戏数据表（BinData），客户端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data 游戏文本（Textmaps），客户端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "バージョン3.7アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
+  - title: "3.7 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
 ---
 
 ![锁暝](/art/resonators/suoming.webp)

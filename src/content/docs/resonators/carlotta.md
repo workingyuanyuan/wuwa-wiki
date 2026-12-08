@@ -13,6 +13,8 @@ aliases:
 art:
   - title: "Official website: Resonators"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "Image file"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/kelaita-83f15d78.png
 sources:
   - title: "Version 2.0 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/1912
@@ -22,6 +24,20 @@ sources:
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
   - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "2.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1927
+  - title: "喚取公告：另一種喧囂"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1922
+  - title: "2.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/2003
+  - title: "バージョン2.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1879
+  - title: "集音のお知らせ：もう一つの不協和音"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1900
+  - title: "2.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1937
+  - title: "튜닝 공지: 또 다른 불협화음"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1938
 ---
 
 ![Carlotta](/art/resonators/carlotta.webp)

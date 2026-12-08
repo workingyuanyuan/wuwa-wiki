@@ -12,15 +12,31 @@ aliases:
 art:
   - title: "公式サイト：共鳴者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "画像ファイル"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/lupa-367a7afb.webp
 sources:
+  - title: "Version 2.4 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/2801
+  - title: "Convene notice: Roar of Triumph"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/2867
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "2.4 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2794
+  - title: "喚取公告：勝利為我喝彩"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2866
+  - title: "2.4 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/2806
   - title: "バージョン2.4アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/2799
   - title: "集音のお知らせ：沸き起こる勝利の大歓声"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/2868
-  - title: "Arikatsu/WutheringWaves_Data ゲームデータテーブル（BinData）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data ゲームテキスト（Textmaps）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "2.4 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2813
+  - title: "튜닝 공지: 승리가 날 위해 보내는 환호"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2869
 ---
 
 ![ルパ](/art/resonators/lupa.webp)

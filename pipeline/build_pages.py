@@ -43,7 +43,12 @@ NOTICE = {
 }
 ART = {'url': 'https://wutheringwaves.kurogames.com/en/main#resonator',
        'title': {EN: 'Official website: Resonators', TW: '官方網站：共鳴者', CN: '官方网站：共鸣者',
-                 JA: '公式サイト：共鳴者', KO: '공식 사이트: 공명자'}}
+                 JA: '公式サイト：共鳴者', KO: '공식 사이트: 공명자'},
+       'file': {EN: 'Image file', TW: '圖檔', CN: '图档', JA: '画像ファイル', KO: '이미지 파일'},
+       'form': {'female': {EN: 'female', TW: '女性', CN: '女性', JA: '女性', KO: '여성'},
+                'male': {EN: 'male', TW: '男性', CN: '男性', JA: '男性', KO: '남성'}}}
+# The official art of each resonator (records/art.json; pipeline/fetch_art.py writes the files).
+ART_FILES = json.load(open(os.path.join(ROOT, 'records', 'art.json'), encoding='utf-8'))['resonators']
 
 
 def load(rel):
@@ -498,7 +503,25 @@ ANCHOR = {}  # (kind, id, lang) -> (page, anchor)
 WRITTEN = set()
 
 
+PENDING = {}
+
+
 def write(lang, rel, fm, body):
+    """Hold a page until every language has it: flush() gives each the same sources."""
+    PENDING.setdefault(rel, {})[lang] = (fm, body)
+
+
+def flush():
+    """Write the held pages. A page lists the same sources in every language (the root AGENTS.md,
+    Languages): the sources of all its languages, in the order of LANGS, without repeats."""
+    for rel, by in PENDING.items():
+        merged = dedupe([x for lang in LANGS if lang in by for x in by[lang][0]['sources']])
+        for lang, (fm, body) in by.items():
+            _write(lang, rel, dict(fm, sources=merged), body)
+    PENDING.clear()
+
+
+def _write(lang, rel, fm, body):
     path = os.path.join(DOCS, FOLDER[lang], rel) if FOLDER[lang] else os.path.join(DOCS, rel)
     desc = fm['description']
     if len(desc) > MAX_DESC[lang]:
@@ -861,7 +884,9 @@ def skill_mats(r):
 def resonator_page(r, lang):
     ob = obtain(r)
     n = rname(r, lang)
-    parts = [f"![{cell(n)}](/art/resonators/{r['slug']}.webp)"]
+    imgs = ART_FILES.get(r['slug'], [])
+    alt = lambda e: cell(n) + (f" ({ART['form'][e['form']][lang]})" if e.get('form') else '')
+    parts = [' '.join(f"![{alt(e)}](/art/resonators/{e['file']}.webp)" for e in imgs)] if imgs else []
     parts.append(f"## {L['basic'][lang]}\n\n" + table([L['item'][lang], L['value'][lang]], basic_rows(r, ob, lang)))
     # base stats
     lab = r['stats']['labels']
@@ -905,7 +930,7 @@ def resonator_page(r, lang):
     sources += client_sources(lang)
     fm = {'title': n, 'description': describe(r, lang), 'appliesTo': applies(lang, 'skills'), 'caveat': caveat_of(r, ob, lang),
           'effectiveDate': r['release']['date'], 'aliases': aliases_of(all_names, n),
-          'art': [{'title': ART['title'][lang], 'url': ART['url']}], 'sources': dedupe(sources)}
+          'art': [{'title': ART['title'][lang], 'url': ART['url']}] + [{'title': ART['file'][lang] + (f" ({ART['form'][e['form']][lang]})" if e.get('form') else ''), 'url': e['url']} for e in ART_FILES.get(r['slug'], [])], 'sources': dedupe(sources)}
     write(lang, f"resonators/{r['slug']}.md", fm, body)
 
 
@@ -972,6 +997,57 @@ def profile_page(r, lang):
     write(lang, f"resonators/{r['slug']}/profile.md", fm, body)
 
 
+def attr_slug(a):
+    return a['names'][EN].lower()
+
+
+def attributes():
+    seen = {}
+    for r in RES:
+        seen.setdefault(r['attribute']['id'], r['attribute'])
+    return [seen[k] for k in sorted(seen)]
+
+
+def attr_title(a, lang):
+    n = a['names'][lang]
+    return {EN: f'{n} Resonators', TW: f'{n}共鳴者', CN: f'{n}共鸣者', JA: f'{n}の共鳴者', KO: f'{n} 공명자'}[lang]
+
+
+def attribute_index(a, lang):
+    """One attribute's Resonators, each with its page and its archive. The full list of 61 does not
+    fit in the first 5,000 characters a fetch returns, so the home page links these pages, which
+    together list every resonator and archive page (the root AGENTS.md, Content contract)."""
+    rs = [r for r in RES if r['attribute']['id'] == a['id']]
+    n, an = len(rs), a['names'][lang]
+    five = sum(1 for r in rs if r['rarity'] == 5)
+    desc = {EN: f'{n} Resonators of Wuthering Waves have the {an} attribute: {five} five-star and {n - five} four-star.',
+            TW: f'{GAME[TW]}的{an}共鳴者有 {n} 名：五星 {five} 名、四星 {n - five} 名。',
+            CN: f'{GAME[CN]}的{an}共鸣者有 {n} 名：五星 {five} 名、四星 {n - five} 名。',
+            JA: f'{GAME[JA]}の{an}属性の共鳴者は{n}人で、星5が{five}人、星4が{n - five}人。',
+            KO: f'{GAME[KO]}의 {an} 속성 공명자는 {n}명으로, 5성 {five}명, 4성 {n - five}명이다.'}[lang]
+    caveat = {EN: "Each Rover attribute is one entry; the Rover's female and male forms share its stats and skills.",
+              TW: '漂泊者每種屬性算一名；同屬性的女性與男性形態數值與技能相同。',
+              CN: '漂泊者每种属性算一名；同属性的女性与男性形态数值与技能相同。',
+              JA: '漂泊者は属性ごとに1人と数え、同じ属性の女性と男性の姿はステータスとスキルが同じである。',
+              KO: '방랑자는 속성마다 한 명으로 센다. 같은 속성의 여성과 남성 모습은 스탯과 스킬이 같다.'}[lang]
+    if not any(r['slug'].startswith('rover') for r in rs):
+        v = max((x['version'] for x in VERSIONS), key=vkey)
+        caveat = {EN: f'The Rover has no {an} form up to Version {v}; its forms are Resonators of other attributes.',
+                  TW: f'到 {v} 版為止，漂泊者沒有{an}形態；漂泊者的各形態屬於其他屬性。',
+                  CN: f'到 {v} 版本为止，漂泊者没有{an}形态；漂泊者的各形态属于其他属性。',
+                  JA: f'バージョン{v}までに漂泊者には{an}の姿がなく、漂泊者の姿はいずれもほかの属性に属する。',
+                  KO: f'{v} 버전까지 방랑자의 {an} 속성은 없으며, 방랑자의 각 속성은 다른 속성에 속한다.'}[lang]
+    rows = [[link(lang, cell(rname(r, lang)), f"resonators/{r['slug']}"), f"{r['rarity']}★", cell(r['weaponType']['names'][lang]),
+             link(lang, L['profile'][lang], f"resonators/{r['slug']}/profile")] for r in rs]
+    body = table([L['name'][lang], L['rarity'][lang], L['weapon'][lang], L['archives'][lang]], rows)
+    title = attr_title(a, lang)
+    vs = sorted({r['release']['version'] for r in rs}, key=vkey)
+    fm = {'title': title, 'description': desc, 'appliesTo': applies(lang, 'skills'), 'caveat': caveat,
+          'aliases': aliases_of([attr_title(a, x) for x in LANGS] + [f"{a['names'][EN]} characters"], title),
+          'sources': dedupe(version_sources([vs[0], vs[-1]], lang) + client_sources(lang))}
+    write(lang, f'resonators/{attr_slug(a)}.md', fm, body)
+
+
 RES_TITLE = {EN: 'Resonators', TW: ui('resonator', TW), CN: ui('resonator', CN), JA: ui('resonator', JA), KO: ui('resonator', KO)}
 
 
@@ -988,12 +1064,14 @@ def resonators_index(lang):
               CN: '漂泊者每种属性各算一名；同一属性的女性与男性形态属性与技能相同。',
               JA: '漂泊者は属性ごとに1人と数え、同じ属性の女性と男性の姿はステータスとスキルが同じである。',
               KO: '방랑자는 속성마다 한 명으로 센다. 같은 속성의 여성과 남성 모습은 스탯과 스킬이 같다.'}[lang]
+    # No version column: the list must fit in the first 5,000 characters a fetch returns; each
+    # resonator's page and the version pages give the version.
     rows = [[link(lang, cell(rname(r, lang)), f"resonators/{r['slug']}"), f"{r['rarity']}★", cell(r['attribute']['names'][lang]),
-             cell(r['weaponType']['names'][lang]), r['release']['version']] for r in RES]
-    body = table([L['name'][lang], L['rarity'][lang], L['attribute'][lang], L['weapon'][lang], L['version'][lang]], rows)
+             cell(r['weaponType']['names'][lang])] for r in RES]
+    body = table([L['name'][lang], L['rarity'][lang], L['attribute'][lang], L['weapon'][lang]], rows)
     fm = {'title': RES_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'skills'), 'caveat': caveat,
           'aliases': aliases_of([RES_TITLE[x] for x in LANGS] + ['Characters', 'Character list'], RES_TITLE[lang]),
-          'sources': dedupe(version_sources(vs, lang) + client_sources(lang))}
+          'sources': dedupe(version_sources([vs[0], vs[-1]], lang) + client_sources(lang))}
     write(lang, 'resonators/index.md', fm, body)
 
 
@@ -1214,6 +1292,9 @@ def main():
         for v in VBY:
             version_page(v, lang)
         versions_index(lang)
+        for a in attributes():
+            attribute_index(a, lang)
+    flush()
     remove_stale()
     write_json('resonator-order.json', [r['slug'] for r in RES])
     write_json('sidebar.json', {'versions': [vslug(v) for v in sorted(VBY, key=vkey, reverse=True)],

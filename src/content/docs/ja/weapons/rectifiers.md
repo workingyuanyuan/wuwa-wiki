@@ -10,6 +10,86 @@ aliases:
   - "音感仪"
   - "증폭기"
 sources:
+  - title: "Pre-download notice with the release time (Version 1.0)"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/748
+  - title: "Version 1.2 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/1190
+  - title: "Version 1.3 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/1454
+  - title: "Version 2.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/1912
+  - title: "Version 2.1 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/2154
+  - title: "Version 2.2 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/2381
+  - title: "Version 2.5 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/2966
+  - title: "Version 2.6 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3194
+  - title: "Version 3.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3920
+  - title: "Version 3.3 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/4613
+  - title: "Version 3.4 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/4819
+  - title: "Version 3.5 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
+  - title: "Version 3.7 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "預先下載與公測時間公告（1.0 版）"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
+  - title: "1.2 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1188
+  - title: "1.3 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1453
+  - title: "2.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1927
+  - title: "2.1 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2152
+  - title: "2.2 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2365
+  - title: "2.5 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2964
+  - title: "2.6 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3141
+  - title: "3.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3913
+  - title: "3.3 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4601
+  - title: "3.4 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4788
+  - title: "3.5 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
+  - title: "3.7 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
+  - title: "预下载与公测时间公告（1.0 版本）"
+    url: https://mc.kurogames.com/main/news/detail/749
+  - title: "1.2 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/1193
+  - title: "2.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/2003
+  - title: "2.1 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/2160
+  - title: "2.2 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/2384
+  - title: "2.5 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/2979
+  - title: "2.6 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/3211
+  - title: "3.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/3922
+  - title: "3.3 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/4609
+  - title: "3.4 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/4826
+  - title: "3.5 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/5110
+  - title: "3.7 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/5569
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.2アップデート内容"
@@ -36,10 +116,32 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "バージョン3.7アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
-  - title: "Arikatsu/WutheringWaves_Data ゲームデータテーブル（BinData）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data ゲームテキスト（Textmaps）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
+  - title: "1.2 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1192
+  - title: "1.3 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1456
+  - title: "2.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1937
+  - title: "2.1 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2156
+  - title: "2.2 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2386
+  - title: "2.5 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2987
+  - title: "2.6 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3213
+  - title: "3.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3923
+  - title: "3.3 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4615
+  - title: "3.4 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
+  - title: "3.5 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
+  - title: "3.7 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
 ---
 
 ## 星5

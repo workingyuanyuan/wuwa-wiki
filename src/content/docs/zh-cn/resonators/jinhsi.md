@@ -11,15 +11,33 @@ aliases:
 art:
   - title: "官方网站：共鸣者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "图档"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/jinxi-422f1400.png
 sources:
+  - title: "Version 1.1 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/996
+  - title: "Convene notice: Thawborn Renewal"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/973
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "1.1 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/995
+  - title: "喚取公告：寒盡覺春生"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/970
   - title: "1.1 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/999
   - title: "唤取公告：寒尽觉春生"
     url: https://mc.kurogames.com/main/news/detail/984
-  - title: "Arikatsu/WutheringWaves_Data 游戏数据表（BinData），客户端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data 游戏文本（Textmaps），客户端 3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "バージョン1.1アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/997
+  - title: "集音のお知らせ：冬尽きて、春息吹く"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/968
+  - title: "1.1 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/998
+  - title: "튜닝 공지: 눈 속에 트는 새싹"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/982
 ---
 
 ![今汐](/art/resonators/jinhsi.webp)

@@ -2,7 +2,7 @@
 title: "명조:워더링 웨이브"
 description: "《명조:워더링 웨이브》는 Kuro Games가 개발한 오픈 월드 액션 RPG로, 2024-05-23에 출시되었다."
 appliesTo: "《명조:워더링 웨이브》 글로벌 서비스, 버전 3.8(클라이언트 3.8.0)"
-caveat: "버전 업데이트 점검 시간은 UTC+8로 적혀 있고 모든 서버에서 같지만, 매일 04:00 초기화처럼 서버 시간으로 표시된 시각은 각 서버의 시계를 따른다."
+caveat: "버전 업데이트 점검 시간은 UTC+8로 적혀 있고 모든 서버에서 같지만, 이벤트 시작과 종료처럼 서버 시간으로 표시된 시각은 각 서버의 시계를 따른다."
 lastVerified: 2026-12-08
 aliases:
   - "WuWa"
@@ -14,18 +14,34 @@ art:
   - title: "공식 사이트"
     url: https://wutheringwaves.kurogames.com/kr/
 sources:
-  - title: "공식 사이트"
+  - title: "Official website"
     url: https://wutheringwaves.kurogames.com/en/
+  - title: "Wuthering Waves Pre-download Instructions"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/748
+  - title: "FAQ – PlayStation®5"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/1858
+  - title: "FAQ – Xbox"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5113
+  - title: "Arikatsu/WutheringWaves_Data, game client 3.8.0"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563
+  - title: "《鳴潮》預先下載開啟說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
+  - title: "常見問題FAQ - PlayStation®5"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1857
+  - title: "常見問題FAQ - Xbox"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5112
+  - title: "《鸣潮》预下载开启说明"
+    url: https://mc.kurogames.com/main/news/detail/749
+  - title: "『鳴潮』事前ダウンロードスタート"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
+  - title: "よくあるご質問（FAQ） - PlayStation®5"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1859
+  - title: "よくあるご質問（FAQ） - Xbox"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5114
   - title: "『명조:워더링 웨이브』 사전 다운로드 개시 공지"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "FAQ - PlayStation®5"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1860
-  - title: "FAQ – Xbox"
-    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5113
-  - title: "[Bountiful Crescendo] Limited-Time Material Double Drop Event"
-    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3462
-  - title: "Arikatsu/WutheringWaves_Data, 게임 클라이언트 3.8.0"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563
 ---
 
 ![《명조:워더링 웨이브》 키 비주얼: 금주의 풍경](/art/key-visual.webp)
@@ -38,14 +54,16 @@ sources:
 | PlayStation 5 | 2025-01-02 |
 | Xbox | 2026-07-10 |
 | 서버 | Asia, America, Europe, SEA, HMT(홍콩·마카오·대만) |
-| 일일 초기화 | 서버 시간 04:00 |
 
-## 공명자, 장비와 버전
+## 공명자, 장비, 버전과 시스템
 
 | 구역 | 수 |
 | --- | --- |
 | [공명자](/ko/resonators/) | 공명자 61명(5성 49, 4성 12) |
+| 속성별 공명자 | [응결](/ko/resonators/glacio/), [용융](/ko/resonators/fusion/), [전도](/ko/resonators/electro/), [기류](/ko/resonators/aero/), [회절](/ko/resonators/spectro/), [인멸](/ko/resonators/havoc/) |
 | [무기](/ko/weapons/) | 5종 무기 124개 |
 | [에코](/ko/echoes/) | 에코 183개(COST 4, 3, 1) |
 | [화음 이펙트](/ko/sonatas/) | 화음 37종 |
 | [버전](/ko/versions/) | 23개 버전, 1.0~3.8 |
+| [튜닝](/ko/systems/convene/) | 6종, 80회 이내 5성 확정 |
+| [서버와 시간](/ko/systems/servers-and-time/) | 서버 5개 |

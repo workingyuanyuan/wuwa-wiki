@@ -11,6 +11,8 @@ aliases:
 art:
   - title: "Official website: Resonators"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "Image file"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/qianxiao-2d1286a8.webp
 sources:
   - title: "Version 2.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/3657
@@ -20,6 +22,20 @@ sources:
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
   - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "2.8 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3650
+  - title: "喚取公告：曙暮一線之間"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3615
+  - title: "2.8 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/3663
+  - title: "バージョン2.8アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3656
+  - title: "集音のお知らせ：黄昏時に落ちる糸"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3617
+  - title: "2.8 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3666
+  - title: "튜닝 공지: 여명의 지평선"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3618
 ---
 
 ![Chisa](/art/resonators/chisa.webp)

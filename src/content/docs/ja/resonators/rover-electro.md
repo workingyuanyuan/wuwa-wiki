@@ -13,16 +13,28 @@ aliases:
 art:
   - title: "公式サイト：共鳴者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "画像ファイル (女性)"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/rover2-70f2c27c.png
+  - title: "画像ファイル (男性)"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/rover1-262ecd38.png
 sources:
+  - title: "Version 3.5 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "3.5 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
+  - title: "3.5 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/5110
   - title: "バージョン3.5アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
-  - title: "Arikatsu/WutheringWaves_Data ゲームデータテーブル（BinData）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data ゲームテキスト（Textmaps）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "3.5 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
 ---
 
-![漂泊者・電導](/art/resonators/rover-electro.webp)
+![漂泊者・電導 (女性)](/art/resonators/rover-female.webp) ![漂泊者・電導 (男性)](/art/resonators/rover-male.webp)
 
 ## 基本情報
 

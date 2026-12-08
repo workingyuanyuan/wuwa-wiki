@@ -12,15 +12,31 @@ aliases:
 art:
   - title: "公式サイト：共鳴者"
     url: https://wutheringwaves.kurogames.com/en/main#resonator
+  - title: "画像ファイル"
+    url: https://wutheringwaves.kurogames.com/static4.0/assets/qiuyuan-25c2769d.webp
 sources:
+  - title: "Version 2.7 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3412
+  - title: "Convene notice: Wanderer Knows No Far and Near"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3494
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "2.7 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3407
+  - title: "喚取公告：倦客不知身近遠"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3493
+  - title: "2.7 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/3414
   - title: "バージョン2.7アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3408
   - title: "集音のお知らせ：終わりなき旅路、遠近も朧に"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3495
-  - title: "Arikatsu/WutheringWaves_Data ゲームデータテーブル（BinData）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data ゲームテキスト（Textmaps）、クライアント3.8.0（3.8.9）"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "2.7 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3413
+  - title: "튜닝 공지: 끝없는 여정 속 지친 검객"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3496
 ---
 
 ![仇遠](/art/resonators/qiuyuan.webp)
