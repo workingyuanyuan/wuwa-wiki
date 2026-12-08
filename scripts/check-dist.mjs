@@ -346,6 +346,10 @@ for (const { id, data } of pages) {
 	]) {
 		if (pattern.test(visible)) fail(id, `decoration leaked into page text: ${name}`);
 	}
+	// The skin numbers section headings with a CSS counter (01, 02, …); a number written into a heading's text would show twice.
+	for (const h of doc.querySelectorAll('.sl-markdown-content h2')) {
+		if (/^\s*0\d\b/.test(h.textContent)) fail(id, `decoration leaked into page text: section number in "${h.textContent.trim()}"`);
+	}
 
 	// 6. Language parity
 	const mine = localeOf(id);

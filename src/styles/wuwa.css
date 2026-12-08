@@ -1,54 +1,76 @@
-/* Skin for the Wuthering Waves wiki, taken from the game's own interface as the version 3.8
-   preview and its menus show it (settings, event info, the ascension planner, the launcher):
-   - dark translucent menu rows on a deep blue-black ground; the selected row has a thin white
-     outline and a small arrow at its start (the settings menu);
-   - white titles in a clean geometric sans, a thin rule under them (Event Info);
-   - gold for what is selected or rare, the four-pointed sparkle at the corners of frames and
-     before titles, a small diamond at the middle of a rule;
-   - frosted cards with a hairline border (the launcher's dialogs);
-   - teal for actions and links (the Download button).
-   No wordmark, image or font of the publisher is used: Saira (SIL OFL 1.1) stands in for the
-   game's own display face.
+/* Skin for the Wuthering Waves wiki, taken from the game's own menus as players see them in
+   versions 2.x to 3.8 (Terminal, Data Bank, Material Collection, Activity, Team, Echo, the
+   resonator Overview), not from its website:
+   - a misty steel-blue ground with a starry sky behind it (dark), or the pale mist of the
+     Team and Set Focus screens (light);
+   - a menu title top left in a plain humanist sans, regular weight, never capitals;
+   - steel-grey translucent bars with a label at the start and the value at the end (Data
+     Bank Info); the selected item turns into a pale card with dark text (Material
+     Collection), with a thin gold glow line beside it (the left icon rail);
+   - pale cards with dark text and a cluster of dots in a corner (the reward cards);
+   - pill buttons and tabs: the pressed one white with dark text (Daily / Weekly, Switch);
+   - large high-contrast serif numerals, gold for the current one (the Team screen's 01 02 03);
+   - a label followed by a hairline that ends in a small ring (Resonator List, Echo Skill);
+   - thin four-pointed sparkles with long rays, and hairlines with small rings at their ends
+     (the frames of the Team cards); pale gold for what is current or rare.
+   No wordmark, image or font of the publisher is used: Nunito Sans and Bodoni Moda (both
+   SIL OFL 1.1) stand in for the game's faces.
    Rule: every mark here is drawn with CSS and is never written into the page text, so the
    text an agent extracts from a page stays clean. Motion is at the end of this file. */
 
 :root,
 ::backdrop {
-	--ww-ground: #0b0d13;
-	--ww-panel: rgb(16 19 27 / 0.78);
-	--ww-row: rgb(255 255 255 / 0.05);
-	--ww-row-head: rgb(255 255 255 / 0.02);
-	--ww-line: rgb(255 255 255 / 0.13);
-	--ww-hair: rgb(255 255 255 / 0.82);
-	--ww-gold: #e4c47c;
-	--ww-gold-ink: #e4c47c;
-	--ww-teal: #7fe3d6;
-	--ww-muted: #9ba2ae;
-	--ww-mote: rgb(255 240 205 / 0.55);
-	--ww-mist: rgb(120 110 200 / 0.10);
-	--ww-radius: 6px;
-	--ww-star: polygon(50% 0, 63% 37%, 100% 50%, 63% 63%, 50% 100%, 37% 63%, 0 50%, 37% 37%);
-	--ww-display: 'Saira Variable', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+	--ww-ground-top: #111923;
+	--ww-ground-mid: #1a2531;
+	--ww-ground-low: #2a3846;
+	--ww-sky: rgb(96 132 166 / 0.22);
+	--ww-glow: rgb(110 190 200 / 0.10);
+	--ww-head: rgb(16 23 32 / 0.78);
+	--ww-row: rgb(64 80 97 / 0.50);
+	--ww-row-alt: rgb(64 80 97 / 0.36);
+	--ww-card: #e3e7eb;
+	--ww-card-2: #d3d9df;
+	--ww-card-ink: #1c2631;
+	--ww-card-muted: #5a6876;
+	--ww-note: #e3e7eb;
+	--ww-note-2: #d3d9df;
+	--ww-note-ink: #1c2631;
+	--ww-note-muted: #5a6876;
+	--ww-pill: rgb(255 255 255 / 0.08);
+	--ww-line: rgb(214 226 238 / 0.16);
+	--ww-hair: rgb(236 242 248 / 0.78);
+	--ww-gold: #e8d49a;
+	--ww-gold-ink: #ecdba5;
+	--ww-glowline: #f2dc95;
+	--ww-link: #f0e0ab;
+	--ww-muted: #a5b1bd;
+	--ww-star-dot: rgb(222 234 248 / 0.75);
+	--ww-radius: 8px;
+	/* A thin four-pointed sparkle with long rays. */
+	--ww-star: polygon(50% 0, 55% 45%, 100% 50%, 55% 55%, 50% 100%, 45% 55%, 0 50%, 45% 45%);
+	--ww-star-fat: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+	--ww-numeral: 'Bodoni Moda Variable', 'Didot', 'Bodoni 72', Georgia, serif;
+	--ww-display: 'Nunito Sans Variable', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
 	/* System fonts for Japanese and Korean; used below on pages and lines in those languages. */
 	--ww-ja: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', 'Noto Sans JP', sans-serif;
 	--ww-ko: 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
 
-	--sl-color-accent-low: #12302d;
-	--sl-color-accent: #4fbfb1;
-	--sl-color-accent-high: #7fe3d6;
-	--sl-color-white: #ffffff;
-	--sl-color-gray-1: #eceef2;
-	--sl-color-gray-2: #c8ccd4;
-	--sl-color-gray-3: #9ba2ae;
-	--sl-color-gray-4: #5d6370;
-	--sl-color-gray-5: #2f3440;
-	--sl-color-gray-6: #171a22;
-	--sl-color-black: #0b0d13;
+	--sl-color-accent-low: #2b3846;
+	--sl-color-accent: #e8d49a;
+	--sl-color-accent-high: #f2e4b6;
+	--sl-color-white: #f4f6f8;
+	--sl-color-gray-1: #e6eaee;
+	--sl-color-gray-2: #c6ced6;
+	--sl-color-gray-3: #a5b1bd;
+	--sl-color-gray-4: #6b7988;
+	--sl-color-gray-5: #3a4856;
+	--sl-color-gray-6: #1e2934;
+	--sl-color-black: #111923;
 
-	--sl-color-bg-nav: #06070b;
-	--sl-color-bg-sidebar: #0b0d13;
+	--sl-color-bg-nav: transparent;
+	--sl-color-bg-sidebar: #141d27;
 
-	--sl-font: 'Inter', 'Segoe UI', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+	--sl-font: 'Nunito Sans Variable', 'Segoe UI', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
 	--sl-content-width: 50rem;
 	--sl-text-h1: 1.9rem;
 	--sl-text-h2: 1.35rem;
@@ -58,81 +80,81 @@
 
 /* Simplified Chinese pages take Simplified fonts, so punctuation sits where mainland readers expect it. */
 :root[lang='zh-CN'] {
-	--sl-font: 'Inter', 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
-	--ww-display: 'Saira Variable', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+	--sl-font: 'Nunito Sans Variable', 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+	--ww-display: 'Nunito Sans Variable', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
 }
 /* Japanese and Korean pages take their own system fonts, so kanji never take Chinese glyph
    forms and hangul never falls back to a Chinese font. No web fonts are loaded for them. */
 :root[lang='ja'] {
-	--sl-font: 'Inter', 'Segoe UI', var(--ww-ja);
-	--ww-display: 'Saira Variable', var(--ww-ja);
+	--sl-font: 'Nunito Sans Variable', 'Segoe UI', var(--ww-ja);
+	--ww-display: 'Nunito Sans Variable', var(--ww-ja);
 	/* No line starts with small kana or a prolonged sound mark. */
 	line-break: strict;
 }
 :root[lang='ko'] {
-	--sl-font: 'Inter', 'Segoe UI', var(--ww-ko);
-	--ww-display: 'Saira Variable', var(--ww-ko);
+	--sl-font: 'Nunito Sans Variable', 'Segoe UI', var(--ww-ko);
+	--ww-display: 'Nunito Sans Variable', var(--ww-ko);
 	/* Korean wraps between words; a long word still breaks rather than push the page sideways. */
 	word-break: keep-all;
 	overflow-wrap: break-word;
 }
-/* Small labels are spaced for Latin capitals; kana and hangul read as separate letters at
-   that spacing, so Japanese and Korean pages space them only slightly. */
-:root:is([lang='ja'], [lang='ko'])
-	:is(
-		.unofficial,
-		.sidebar-content .large,
-		mobile-starlight-toc .toggle,
-		theme-buttons button,
-		site-search button[data-open-modal],
-		starlight-lang-select select,
-		.sl-markdown-content th,
-		.sl-markdown-content .facts dt
-	) {
-	letter-spacing: 0.02em;
-}
 /* A Japanese or Korean line on a page of another language (the 404 page). */
 body :not(:root)[lang='ja'] {
-	font-family: 'Inter', 'Segoe UI', var(--ww-ja);
+	font-family: 'Nunito Sans Variable', 'Segoe UI', var(--ww-ja);
 	line-break: strict;
 }
 body :not(:root)[lang='ko'] {
-	font-family: 'Inter', 'Segoe UI', var(--ww-ko);
+	font-family: 'Nunito Sans Variable', 'Segoe UI', var(--ww-ko);
 	word-break: keep-all;
 }
 
-/* The light theme: the pale frosted panels of the ascension planner, dark text on them. */
+/* The light theme: the pale mist of the Team and Set Focus screens; white cards, dark text. */
 :root[data-theme='light'],
 [data-theme='light'] ::backdrop {
-	--ww-ground: #eceef3;
-	--ww-panel: rgb(255 255 255 / 0.82);
-	--ww-row: rgb(255 255 255 / 0.78);
-	--ww-row-head: transparent;
-	--ww-line: rgb(22 26 38 / 0.13);
-	--ww-hair: rgb(22 26 38 / 0.75);
-	--ww-gold: #c99a36;
-	/* Gold cannot carry text on white; text marked gold takes a deeper shade. */
-	--ww-gold-ink: #85600f;
-	--ww-teal: #0b6c62;
-	--ww-muted: #5b6270;
-	--ww-mote: rgb(150 115 40 / 0.35);
-	--ww-mist: rgb(120 110 200 / 0.08);
+	--ww-ground-top: #eef2f5;
+	--ww-ground-mid: #e2e8ed;
+	--ww-ground-low: #cdd6de;
+	--ww-sky: rgb(150 175 200 / 0.30);
+	--ww-glow: rgb(255 255 255 / 0.55);
+	--ww-head: rgb(238 242 245 / 0.82);
+	--ww-row: rgb(255 255 255 / 0.62);
+	--ww-row-alt: rgb(255 255 255 / 0.45);
+	/* The selected item inverts: a steel card with light text. */
+	--ww-card: #34424f;
+	--ww-card-2: #3e4d5b;
+	--ww-card-ink: #f2f5f7;
+	--ww-card-muted: #b9c4ce;
+	/* The page notes stay a pale card: white on the pale ground. */
+	--ww-note: #ffffff;
+	--ww-note-2: #eef2f5;
+	--ww-note-ink: #1c2631;
+	--ww-note-muted: #5a6876;
+	--ww-pill: rgb(255 255 255 / 0.55);
+	--ww-line: rgb(28 42 56 / 0.16);
+	--ww-hair: rgb(28 40 52 / 0.62);
+	--ww-gold: #b38a2e;
+	/* Gold cannot carry text on a pale ground; text marked gold takes a deeper shade. */
+	--ww-gold-ink: #7a5a12;
+	--ww-glowline: #c9a13f;
+	--ww-link: #6e5110;
+	--ww-muted: #566472;
+	--ww-star-dot: rgb(70 96 122 / 0.35);
 
-	--sl-color-accent-low: #cdeee9;
-	--sl-color-accent: #0b6c62;
-	--sl-color-accent-high: #084f48;
-	--sl-color-white: #12151d;
-	--sl-color-gray-1: #1b1f29;
-	--sl-color-gray-2: #333946;
-	--sl-color-gray-3: #555c6a;
-	--sl-color-gray-4: #7d8492;
-	--sl-color-gray-5: #b8bdc8;
-	--sl-color-gray-6: #dfe2e8;
-	--sl-color-gray-7: #e9ebf0;
-	--sl-color-black: #eceef3;
+	--sl-color-accent-low: #f6efd8;
+	--sl-color-accent: #7a5a12;
+	--sl-color-accent-high: #5c430c;
+	--sl-color-white: #17212b;
+	--sl-color-gray-1: #1f2a35;
+	--sl-color-gray-2: #34414e;
+	--sl-color-gray-3: #566472;
+	--sl-color-gray-4: #7d8a97;
+	--sl-color-gray-5: #b4bec8;
+	--sl-color-gray-6: #d8dfe5;
+	--sl-color-gray-7: #e6ebef;
+	--sl-color-black: #eef2f5;
 
-	--sl-color-bg-nav: #06070b;
-	--sl-color-bg-sidebar: #eceef3;
+	--sl-color-bg-nav: transparent;
+	--sl-color-bg-sidebar: #e6ebef;
 }
 
 @media (min-width: 50em) {
@@ -144,11 +166,14 @@ body :not(:root)[lang='ko'] {
 	}
 }
 
-/* The ground: deep blue-black with a faint violet mist at the top, as behind the game's
-   menus; in the light theme a pale frost. */
+/* The ground: misty steel-blue, darker at the top, with a pale haze low on the screen and a
+   faint glow of sky at the top, as behind the game's menus. */
 body {
-	background-color: var(--sl-color-black);
-	background-image: radial-gradient(ellipse 80% 50% at 50% 0%, var(--ww-mist), transparent 70%);
+	background-color: var(--ww-ground-mid);
+	background-image:
+		radial-gradient(ellipse 70% 45% at 50% 0%, var(--ww-sky), transparent 70%),
+		radial-gradient(ellipse 90% 40% at 20% 100%, var(--ww-glow), transparent 70%),
+		linear-gradient(180deg, var(--ww-ground-top) 0%, var(--ww-ground-mid) 55%, var(--ww-ground-low) 100%);
 	background-attachment: fixed;
 }
 @media (min-width: 50rem) {
@@ -160,7 +185,7 @@ body {
 
 ::selection {
 	background: var(--ww-gold);
-	color: #0b0d13;
+	color: #111923;
 }
 :focus-visible {
 	outline: 2px solid var(--ww-gold);
@@ -400,24 +425,13 @@ starlight-toc a[aria-current='true'] {
 	}
 }
 
-/* Header: a near-black bar in both themes, as the game's own top bar; inside it the colours of
-   the dark theme hold. A hairline of gold fades out from the middle along its foot. */
+/* Header: lies on the ground as the game's menu titles do, frosted so the page scrolls under
+   it unseen; a hairline fades out from its start along its foot. */
 header.header {
 	border-bottom: 0;
-	--sl-color-white: #ffffff;
-	--sl-color-gray-1: #eceef2;
-	--sl-color-gray-2: #c8ccd4;
-	--sl-color-gray-3: #a3a9b4;
-	--sl-color-gray-5: #2f3440;
-	--sl-color-gray-6: #171a22;
-	--sl-color-black: #06070b;
-	--sl-color-text: #eceef2;
-	--sl-color-text-accent: #e4c47c;
-	--ww-line: rgb(255 255 255 / 0.14);
-	--ww-gold: #e4c47c;
-	--ww-gold-ink: #e4c47c;
-	color-scheme: dark;
-	background-image: linear-gradient(90deg, transparent, rgb(228 196 124 / 0.45), transparent);
+	background-color: var(--ww-head);
+	backdrop-filter: blur(12px);
+	background-image: linear-gradient(90deg, var(--ww-line), transparent 70%);
 	background-size: 100% 1px;
 	background-position: bottom;
 	background-repeat: no-repeat;
@@ -426,48 +440,44 @@ theme-buttons button,
 site-search button[data-open-modal],
 starlight-lang-select select {
 	font-family: var(--ww-display);
-	font-size: 0.78rem;
-	letter-spacing: 0.04em;
+	font-size: 0.8rem;
 }
+/* Search: a translucent pill, as the game's counters and the Sort by bar. */
 site-search button[data-open-modal] {
 	border: 1px solid var(--ww-line);
-	border-radius: var(--ww-radius);
-	background: rgb(255 255 255 / 0.03);
+	border-radius: 999px;
+	background: var(--ww-pill);
 }
-/* On a wide window search sits on the page's ground at the top of the sidebar, outside the
-   header bar, so in the light theme it takes the page's colours. */
-@media (min-width: 50rem) {
-	:root[data-theme='light'][data-has-sidebar] header site-search button[data-open-modal] {
-		border-color: rgb(22 26 38 / 0.18);
-		background: #ffffff;
-		color: #333946;
-	}
-	:root[data-theme='light'][data-has-sidebar] header site-search button[data-open-modal] > kbd {
-		background: rgb(22 26 38 / 0.06);
-		color: #333946;
-	}
-	:root[data-theme='light'][data-has-sidebar] header site-search button[data-open-modal] kbd kbd {
-		background: transparent;
-		color: inherit;
-	}
+site-search button[data-open-modal] > kbd {
+	border-radius: 999px;
+	background: var(--ww-pill);
 }
+site-search button[data-open-modal] kbd kbd {
+	background: transparent;
+	color: inherit;
+}
+/* Theme buttons: pill tabs; the pressed one is a white pill with dark text (Daily / Weekly). */
 theme-buttons button {
-	border-radius: var(--ww-radius);
+	border-radius: 999px;
+}
+theme-buttons button[aria-pressed='true'] {
+	background: #f1f3f5;
+	color: #1c2631;
+	box-shadow: 0 0 0 1px rgb(255 255 255 / 0.6);
+}
+:root[data-theme='light'] theme-buttons button[aria-pressed='true'] {
+	background: #ffffff;
+	box-shadow: 0 0 0 1px rgb(28 42 56 / 0.18), 0 1px 3px rgb(28 42 56 / 0.15);
 }
 /* The language menu takes the width of its longest name, so no name is cut. */
 starlight-lang-select select {
 	width: auto;
 }
-/* The pressed theme button: a selected menu row, thin white outline. */
-theme-buttons button[aria-pressed='true'] {
-	box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.8);
-	color: #ffffff;
-}
 
-/* Page title: white, in the display face, as the panel titles (Event Info). */
+/* Page title: as a menu title, a plain sans at regular weight. */
 .content-panel h1#_top {
 	font-family: var(--ww-display);
-	font-weight: 600;
+	font-weight: 500;
 	line-height: 1.2;
 	letter-spacing: 0.01em;
 }
@@ -475,8 +485,8 @@ theme-buttons button[aria-pressed='true'] {
 	border-top: 0;
 	padding-top: 0;
 }
-/* The rule under the title spans the text column: a hairline that fades at both ends, with a
-   small gold diamond at its middle. */
+/* The rule under the title spans the text column: a hairline with a small ring at each end,
+   as the frames of the Team cards, and a long-rayed sparkle at its start. */
 .content-panel + .content-panel > .sl-container {
 	position: relative;
 	padding-top: 1.5rem;
@@ -485,38 +495,45 @@ theme-buttons button[aria-pressed='true'] {
 	content: '';
 	position: absolute;
 	inset-inline: 0;
-	top: 0;
-	height: 1px;
-	background: linear-gradient(90deg, transparent, var(--ww-line) 12%, var(--ww-line) 88%, transparent);
+	top: -4px;
+	height: 9px;
+	background:
+		radial-gradient(circle, transparent 2.4px, var(--ww-hair) 2.9px 3.6px, transparent 4.1px) left center / 9px 9px no-repeat,
+		radial-gradient(circle, transparent 2.4px, var(--ww-hair) 2.9px 3.6px, transparent 4.1px) right center / 9px 9px no-repeat,
+		linear-gradient(90deg, var(--ww-hair), var(--ww-line) 30%, var(--ww-line) 80%, var(--ww-hair)) center / calc(100% - 18px) 1px no-repeat;
 }
 .content-panel + .content-panel > .sl-container::after {
 	content: '';
 	position: absolute;
-	top: -3.5px;
-	left: calc(50% - 4px);
-	width: 8px;
-	height: 8px;
+	top: -15px;
+	inset-inline-start: 1.6rem;
+	width: 31px;
+	height: 31px;
 	background: var(--ww-gold);
-	clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+	clip-path: var(--ww-star);
 }
 
-/* The one-sentence answer: a caption with a gold bar at its start, as the captions of the
-   version preview ("New Optimization"). */
+/* The one-sentence answer: a translucent bar with rounded ends, as the game's caption bars. */
 .sl-markdown-content .answer.answer {
-	border-inline-start: 2px solid var(--ww-gold);
-	background: linear-gradient(90deg, rgb(228 196 124 / 0.10), transparent 70%);
+	border: 1px solid var(--ww-line);
+	border-radius: var(--ww-radius);
+	background: var(--ww-row-alt);
+	color: var(--sl-color-white);
 }
 
-/* Section headings: a gold four-pointed sparkle before the label and a hairline under the
-   whole heading that fades towards the end. Each level is smaller than the one above. */
+/* Section headings: a large serif numeral before the label, as the Team screen numbers its
+   teams, on a band that fades out towards the end (the region bars of Material Collection).
+   The numeral is a CSS counter, never page text. Each level is smaller than the one above. */
+.sl-markdown-content {
+	counter-reset: ww-h2;
+}
 .sl-markdown-content .sl-heading-wrapper.level-h2 {
+	counter-increment: ww-h2;
 	margin-top: 2.75rem;
-	padding-bottom: 0.35rem;
+	padding: 0.2rem 0.9rem 0.25rem;
 	clear: both;
-	background-image: linear-gradient(90deg, var(--ww-hair), var(--ww-line) 30%, transparent);
-	background-size: 100% 1px;
-	background-position: left bottom;
-	background-repeat: no-repeat;
+	border-radius: var(--ww-radius);
+	background: linear-gradient(90deg, var(--ww-row), transparent 85%);
 }
 .sl-markdown-content :is(h2, h3, h4) {
 	font-family: var(--ww-display);
@@ -527,52 +544,58 @@ theme-buttons button[aria-pressed='true'] {
 	font-weight: 600;
 }
 .sl-markdown-content h2::before {
-	content: '';
+	content: counter(ww-h2, decimal-leading-zero);
 	display: inline-block;
-	width: 0.72em;
-	height: 0.72em;
-	margin-inline-end: 0.45em;
-	background: var(--ww-gold);
-	clip-path: var(--ww-star);
-	vertical-align: -0.02em;
+	min-width: 1.6em;
+	margin-inline-end: 0.35em;
+	color: var(--ww-gold-ink);
+	font-family: var(--ww-numeral);
+	font-size: 1.25em;
+	font-weight: 500;
+	line-height: 1;
+	vertical-align: -0.06em;
+	font-variant-numeric: lining-nums;
 }
+/* Third level: the label followed by a hairline that ends in a small ring (Resonator List). */
 .sl-markdown-content h3 {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
 	font-weight: 600;
 	color: var(--sl-color-gray-1);
 }
-/* Third level: a small gold diamond. */
-.sl-markdown-content h3::before {
+.sl-markdown-content h3::after {
 	content: '';
-	display: inline-block;
-	width: 0.42em;
-	height: 0.42em;
-	margin-inline-end: 0.5em;
-	background: var(--ww-gold);
-	clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
-	vertical-align: 0.12em;
+	flex: 1 1 2rem;
+	height: 9px;
+	background:
+		radial-gradient(circle, transparent 2px, var(--ww-hair) 2.5px 3.2px, transparent 3.7px) right center / 9px 9px no-repeat,
+		linear-gradient(90deg, var(--ww-line), var(--ww-hair)) left center / calc(100% - 9px) 1px no-repeat;
+	opacity: 0.8;
 }
 .sl-markdown-content h4 {
 	font-weight: 600;
 	color: var(--sl-color-gray-2);
 }
 
-/* Links in the text: teal, as the action buttons, with a thin underline that fills on hover. */
+/* Links in the text: pale gold, the colour of selected labels, with a thin underline that
+   fills on hover. */
 .sl-markdown-content a:not(:where(.not-content *)) {
-	color: var(--ww-teal);
+	color: var(--ww-link);
 	text-decoration: underline;
 	text-decoration-thickness: 1px;
 	text-underline-offset: 0.22em;
-	text-decoration-color: color-mix(in srgb, var(--ww-teal) 45%, transparent);
+	text-decoration-color: color-mix(in srgb, var(--ww-link) 45%, transparent);
 }
 .sl-markdown-content a:not(:where(.not-content *)):hover {
-	text-decoration-color: var(--ww-teal);
+	text-decoration-color: var(--ww-link);
 	text-decoration-thickness: 2px;
 }
 
-/* Tables: the rows of the settings menu. Each row is a dark translucent band with a little
-   space between bands; the header row is small spaced labels; the row under the pointer has a
-   thin outline and a small arrow at its start. A wide table scrolls inside itself, so the page
-   never scrolls sideways. */
+/* Tables: the bars of Data Bank Info. Each row is a steel-grey translucent bar with a little
+   space between bars; the header row is small plain labels; the row under the pointer turns
+   into the pale card of a selected item. A wide table scrolls inside itself, so the page never
+   scrolls sideways. */
 .sl-markdown-content table:not(:where(.not-content *)) {
 	display: block;
 	overflow-x: auto;
@@ -586,66 +609,47 @@ theme-buttons button[aria-pressed='true'] {
 }
 .sl-markdown-content :is(th, td):not(:where(.not-content *)) {
 	min-width: 5.5rem;
-	padding: 0.5rem 0.8rem;
+	padding: 0.5rem 0.85rem;
 	border: 0;
 	vertical-align: top;
 }
 .sl-markdown-content td:not(:where(.not-content *)) {
 	background: var(--ww-row);
 }
+.sl-markdown-content tbody tr:nth-child(even) td:not(:where(.not-content *)) {
+	background: var(--ww-row-alt);
+}
 .sl-markdown-content th:not(:where(.not-content *)) {
 	padding-block: 0.3rem;
-	background: var(--ww-row-head);
-	border-bottom: 1px solid var(--ww-line);
-	color: var(--ww-muted);
+	background: transparent;
+	color: var(--ww-gold-ink);
 	font-family: var(--ww-display);
-	font-size: 0.78rem;
+	font-size: 0.8rem;
 	font-weight: 600;
-	letter-spacing: 0.08em;
-	text-transform: uppercase;
+	letter-spacing: 0.02em;
 	text-align: start;
 	white-space: nowrap;
 }
 .sl-markdown-content :is(th, td):first-child:not(:where(.not-content *)) {
-	position: relative;
-	padding-inline-start: 1.25rem;
-	border-start-start-radius: 3px;
-	border-end-start-radius: 3px;
+	border-start-start-radius: 6px;
+	border-end-start-radius: 6px;
 }
 .sl-markdown-content :is(th, td):last-child:not(:where(.not-content *)) {
-	border-start-end-radius: 3px;
-	border-end-end-radius: 3px;
+	border-start-end-radius: 6px;
+	border-end-end-radius: 6px;
 }
 .sl-markdown-content td:first-child:not(:where(.not-content *)) {
-	font-weight: 600;
 	color: var(--sl-color-white);
 }
 .sl-markdown-content td code {
 	overflow-wrap: anywhere;
 }
-/* The row under the pointer: outline drawn on its cells, arrow inside the first cell. */
 .sl-markdown-content tbody tr:hover td:not(:where(.not-content *)) {
-	box-shadow: inset 0 1px 0 var(--ww-hair), inset 0 -1px 0 var(--ww-hair);
+	background: var(--ww-card);
+	color: var(--ww-card-ink);
 }
-.sl-markdown-content tbody tr:hover td:first-child:not(:where(.not-content *)) {
-	box-shadow: inset 0 1px 0 var(--ww-hair), inset 0 -1px 0 var(--ww-hair), inset 1px 0 0 var(--ww-hair);
-}
-.sl-markdown-content tbody tr:hover td:last-child:not(:where(.not-content *)) {
-	box-shadow: inset 0 1px 0 var(--ww-hair), inset 0 -1px 0 var(--ww-hair), inset -1px 0 0 var(--ww-hair);
-}
-.sl-markdown-content tbody td:first-child:not(:where(.not-content *))::before {
-	content: '';
-	position: absolute;
-	inset-inline-start: 0.45rem;
-	top: calc(0.5rem + 0.775em - 0.3rem);
-	width: 0.45rem;
-	height: 0.6rem;
-	background: var(--ww-gold);
-	clip-path: polygon(0 0, 100% 50%, 0 100%);
-	opacity: 0;
-}
-.sl-markdown-content tbody tr:hover td:first-child:not(:where(.not-content *))::before {
-	opacity: 1;
+.sl-markdown-content tbody tr:hover td:not(:where(.not-content *)) a {
+	color: var(--ww-card-ink);
 }
 
 /* Character art stands as it is, with no frame. Rover's two forms stand side by side. */
@@ -668,10 +672,10 @@ theme-buttons button[aria-pressed='true'] {
 @media (min-width: 50rem) {
 	.sl-markdown-content p:has(> img[src*='/art/resonators/']) {
 		float: right;
-		width: min(42%, 18rem);
+		width: min(40%, 24rem);
 		margin: 0.25rem 0 1.25rem 1.75rem;
 	}
-	/* The first section sits beside the portrait; flow-root keeps its rule from running under the picture. */
+	/* The first section sits beside the portrait; flow-root keeps its band from running under the picture. */
 	.sl-markdown-content p:has(> img[src*='/art/resonators/']) + .sl-heading-wrapper.level-h2 {
 		clear: none;
 		display: flow-root;
@@ -702,51 +706,59 @@ theme-buttons button[aria-pressed='true'] {
 	margin-top: 1.5rem;
 }
 
-/* The page notes: a frosted card with a hairline border and a gold sparkle at two corners,
-   as the launcher's dialogs and the frames of the version preview. */
+/* The page notes: a pale card with dark text, as the reward cards of Material Collection, with
+   a cluster of dots in its lower corner and a faint sparkle in its upper corner. */
 .sl-markdown-content .facts.facts {
 	clear: both;
 	position: relative;
-	border: 1px solid var(--ww-line);
-	border-radius: var(--ww-radius);
-	background: var(--ww-panel);
-	backdrop-filter: blur(10px);
+	border: 0;
+	border-radius: 12px;
+	background: linear-gradient(100deg, var(--ww-note) 60%, var(--ww-note-2));
+	color: var(--ww-note-ink);
+	box-shadow: 0 0 0 1px rgb(255 255 255 / 0.25) inset;
 }
-.sl-markdown-content .facts::before,
+.sl-markdown-content .facts::before {
+	content: '';
+	position: absolute;
+	inset-block-end: 0.7rem;
+	inset-inline-end: 0.9rem;
+	width: 14px;
+	height: 8px;
+	background: radial-gradient(circle, var(--ww-note-muted) 1.1px, transparent 1.5px) 0 0 / 4px 4px;
+	opacity: 0.8;
+}
 .sl-markdown-content .facts::after {
 	content: '';
 	position: absolute;
-	top: -0.45rem;
-	width: 0.9rem;
-	height: 0.9rem;
-	background: var(--ww-gold);
-	clip-path: var(--ww-star);
-}
-.sl-markdown-content .facts::before {
-	inset-inline-start: -0.45rem;
-}
-.sl-markdown-content .facts::after {
-	inset-inline-end: -0.45rem;
+	top: 0.9rem;
+	inset-inline-end: 1rem;
+	width: 3.2rem;
+	height: 3.2rem;
+	background: var(--ww-note-muted);
+	clip-path: var(--ww-star-fat);
+	opacity: 0.16;
 }
 .sl-markdown-content .facts dt {
-	color: var(--ww-gold-ink);
+	color: var(--ww-note-muted);
 	font-family: var(--ww-display);
-	font-size: 0.74rem;
+	font-size: 0.8rem;
 	font-weight: 600;
-	letter-spacing: 0.07em;
-	text-transform: uppercase;
 	line-height: 1.9;
 }
+.sl-markdown-content .facts dd {
+	color: var(--ww-note-ink);
+}
 .sl-markdown-content .facts a {
-	color: var(--sl-color-white);
+	color: var(--ww-note-ink);
 	text-decoration: underline;
-	text-decoration-color: var(--ww-muted);
+	text-decoration-color: var(--ww-note-muted);
 	text-underline-offset: 0.2em;
 }
 
-/* Sidebar: group names as small spaced labels; the current page is the selected menu row:
-   a light band, a thin outline and a gold arrow at its start. From 50rem it lies on the
-   page's own ground; below that it is the phone menu over the page and keeps its own. */
+/* Sidebar: group names as plain muted labels; the current page is the selected item: a pale
+   card with dark text and a thin gold glow line beside it, as the game's left icon rail. From
+   50rem it lies on the page's own ground; below that it is the phone menu over the page and
+   keeps its own. */
 @media (min-width: 50rem) {
 	.sidebar-pane {
 		background: transparent;
@@ -755,49 +767,45 @@ theme-buttons button[aria-pressed='true'] {
 .sidebar-content .large,
 .sidebar-content summary .large {
 	font-family: var(--ww-display);
-	font-size: 0.8rem;
+	font-size: 0.85rem;
 	font-weight: 600;
-	text-transform: uppercase;
-	letter-spacing: 0.1em;
 	color: var(--ww-muted);
 }
 .sidebar-content a {
 	position: relative;
 	font-size: var(--sl-text-sm);
-	border-radius: 3px;
+	border-radius: 6px;
 }
 .sidebar-content a[aria-current='page'],
 .sidebar-content a[aria-current='page']:hover,
 .sidebar-content a[aria-current='page']:focus {
-	background: var(--ww-row);
-	color: var(--sl-color-white);
+	background: var(--ww-card);
+	color: var(--ww-card-ink);
 	font-weight: 600;
-	box-shadow: inset 0 0 0 1px var(--ww-hair);
 }
 .sidebar-content a[aria-current='page']::before {
 	content: '';
 	position: absolute;
-	inset-inline-start: -0.7rem;
-	top: calc(50% - 0.3rem);
-	width: 0.42rem;
-	height: 0.6rem;
-	background: var(--ww-gold);
-	clip-path: polygon(0 0, 100% 50%, 0 100%);
+	inset-inline-start: -0.6rem;
+	top: -0.15rem;
+	bottom: -0.15rem;
+	width: 2px;
+	border-radius: 2px;
+	background: linear-gradient(180deg, transparent, var(--ww-glowline) 30%, var(--ww-glowline) 70%, transparent);
+	box-shadow: 0 0 6px var(--ww-glowline);
 }
 .sidebar-content a:not([aria-current='page']):hover {
 	background: var(--ww-row);
-	box-shadow: inset 0 0 0 1px var(--ww-line);
 }
 
 /* Table of contents. */
 mobile-starlight-toc .toggle {
 	font-family: var(--ww-display);
-	font-size: 0.78rem;
-	letter-spacing: 0.06em;
+	font-size: 0.8rem;
 	color: var(--ww-muted);
 }
 starlight-toc a[aria-current='true'] {
-	border-inline-start-color: var(--ww-gold);
+	border-inline-start-color: var(--ww-glowline);
 	color: var(--sl-color-white);
 	font-weight: 600;
 }
@@ -816,9 +824,9 @@ starlight-toc a[aria-current='true'] {
 .sl-markdown-content .data-footnote-backref { text-decoration: none; margin-inline-start: 0.4em; }
 .sl-markdown-content .data-footnote-backref::after { content: '↩'; }
 
-/* Motion, taken from the game's menus and the version preview: panels and rows fade in while
-   rising a few pixels, 0.5 s with an ease-out (cubic); a rule draws out from its start; sparkles
-   twinkle and motes of light drift upward without end. Entrances play once, on load or when
+/* Motion, taken from the game's menus: panels and rows fade in while rising a few pixels,
+   0.5 s with an ease-out (cubic); a section band wipes in from its start; sparkles twinkle and
+   the stars of the sky behind the menus drift slowly upward without end. Entrances play once, on load or when
    the element first scrolls into view (the script in SiteTitle.astro adds .ww-in). What keeps
    going is the sparkle before the site name and the motes behind the left sidebar and the
    table of contents; nothing moves in the text column, images never move, and all of it sits
@@ -835,22 +843,26 @@ starlight-toc a[aria-current='true'] {
 	from { opacity: 0; }
 	to { opacity: 1; }
 }
-@keyframes ww-draw {
-	from { background-size: 0% 1px; }
-	to { background-size: 100% 1px; }
+@keyframes ww-wipe {
+	from { clip-path: inset(0 100% 0 0); }
+	to { clip-path: inset(0 0 0 0); }
 }
 @keyframes ww-spin-in {
-	from { opacity: 0; transform: rotate(-90deg) scale(0.3); }
+	from { opacity: 0; transform: scale(0.3); }
 	to { opacity: 1; transform: none; }
 }
+/* The sparkle never turns: turned by 45 degrees it would read as the game's close button. */
 @keyframes ww-twinkle {
-	0%, 100% { opacity: 1; transform: scale(1) rotate(0deg); }
-	45% { opacity: 0.45; transform: scale(0.72) rotate(45deg); }
-	55% { opacity: 0.45; transform: scale(0.72) rotate(45deg); }
+	0%, 100% { opacity: 1; transform: scale(1); }
+	50% { opacity: 0.5; transform: scale(0.7); }
 }
 @keyframes ww-motes {
-	from { background-position: 0 0, 0 0; }
-	to { background-position: 0 -360px, 0 -240px; }
+	from { background-position: 0 0, 0 0, 0 0, 0 0; }
+	to { background-position: 0 -360px, 0 -240px, 0 -420px, 0 -300px; }
+}
+@keyframes ww-shimmer {
+	0%, 100% { opacity: 1; }
+	50% { opacity: 0.55; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -906,17 +918,17 @@ starlight-toc a[aria-current='true'] {
 			opacity: 0;
 		}
 	}
-	/* A section heading: the label rises in, its sparkle turns into place, its rule draws out. */
+	/* A section heading: its band wipes in from its start, the label rises in, the numeral fades in. */
 	.sl-markdown-content > .sl-heading-wrapper.level-h2.ww-in {
 		animation:
 			ww-fade 0.3s linear var(--ww-delay, 0s) both,
-			ww-draw 0.7s var(--ww-ease) var(--ww-delay, 0s) both;
+			ww-wipe 0.6s var(--ww-ease) var(--ww-delay, 0s) both;
 	}
 	.sl-markdown-content > .sl-heading-wrapper.level-h2.ww-in h2 {
 		animation: ww-rise 0.5s var(--ww-ease) var(--ww-delay, 0s) both;
 	}
 	.sl-markdown-content > .sl-heading-wrapper.level-h2.ww-in h2::before {
-		animation: ww-spin-in 0.6s var(--ww-ease) calc(var(--ww-delay, 0s) + 0.1s) both;
+		animation: ww-fade 0.6s var(--ww-ease) calc(var(--ww-delay, 0s) + 0.15s) both;
 	}
 	.sl-markdown-content > table.ww-in,
 	.sl-markdown-content > .facts.ww-in {
@@ -943,10 +955,14 @@ starlight-toc a[aria-current='true'] {
 			width: var(--sl-sidebar-width);
 			pointer-events: none;
 			background-image:
-				radial-gradient(1.5px 1.5px at 20% 30%, var(--ww-mote), transparent),
-				radial-gradient(1px 1px at 70% 80%, var(--ww-mote), transparent);
-			background-size: 160px 360px, 110px 240px;
-			animation: ww-motes 40s linear infinite;
+				radial-gradient(1.5px 1.5px at 20% 30%, var(--ww-star-dot), transparent),
+				radial-gradient(1px 1px at 70% 80%, var(--ww-star-dot), transparent),
+				radial-gradient(1px 1px at 45% 55%, var(--ww-star-dot), transparent),
+				radial-gradient(1.2px 1.2px at 85% 15%, var(--ww-star-dot), transparent);
+			background-size: 160px 360px, 110px 240px, 90px 420px, 130px 300px;
+			animation:
+				ww-motes 90s linear infinite,
+				ww-shimmer 5s ease-in-out infinite;
 		}
 		.sidebar-pane {
 			z-index: var(--sl-z-index-menu);
@@ -961,10 +977,14 @@ starlight-toc a[aria-current='true'] {
 			width: var(--sl-sidebar-width);
 			pointer-events: none;
 			background-image:
-				radial-gradient(1.5px 1.5px at 60% 40%, var(--ww-mote), transparent),
-				radial-gradient(1px 1px at 25% 75%, var(--ww-mote), transparent);
-			background-size: 170px 360px, 120px 240px;
-			animation: ww-motes 46s linear infinite;
+				radial-gradient(1.5px 1.5px at 60% 40%, var(--ww-star-dot), transparent),
+				radial-gradient(1px 1px at 25% 75%, var(--ww-star-dot), transparent),
+				radial-gradient(1px 1px at 80% 60%, var(--ww-star-dot), transparent),
+				radial-gradient(1.2px 1.2px at 10% 20%, var(--ww-star-dot), transparent);
+			background-size: 170px 360px, 120px 240px, 100px 420px, 140px 300px;
+			animation:
+				ww-motes 100s linear infinite,
+				ww-shimmer 6s ease-in-out 1s infinite;
 		}
 		.right-sidebar {
 			z-index: 1;

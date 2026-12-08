@@ -37,7 +37,11 @@ const choices = [
 <style>
 	theme-buttons {
 		display: inline-flex;
-		border: 1px solid var(--sl-color-gray-5);
+		gap: 2px;
+		padding: 2px;
+		border: 1px solid var(--ww-line);
+		border-radius: 999px;
+		background: var(--ww-pill);
 	}
 	button {
 		margin: 0;
@@ -51,15 +55,16 @@ const choices = [
 		white-space: nowrap;
 		cursor: pointer;
 	}
-	button + button {
-		border-inline-start: 1px solid var(--sl-color-gray-5);
+	button {
+		border-radius: 999px;
 	}
 	button:hover {
 		color: var(--sl-color-white);
 	}
+	/* The pressed choice: a white pill with dark text, as the game's pressed tab. */
 	button[aria-pressed='true'] {
-		background: var(--sl-color-text-accent);
-		color: var(--sl-color-black);
+		background: #ffffff;
+		color: #1c2631;
 	}
 </style>
 

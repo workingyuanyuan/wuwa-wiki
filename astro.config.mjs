@@ -86,7 +86,7 @@ export default defineConfig({
 					['community', ...guideSlugs.map((s) => `community/${s}`)],
 				),
 			],
-			customCss: ['@fontsource-variable/saira/index.css', './src/styles/wuwa.css'],
+			customCss: ['@fontsource-variable/nunito-sans/index.css', '@fontsource-variable/bodoni-moda/index.css', './src/styles/wuwa.css'],
 			components: {
 				// Three overrides: the site name with its links, the answer above the body with the page notes after it, and the theme buttons.
 				SiteTitle: './src/components/SiteTitle.astro',
