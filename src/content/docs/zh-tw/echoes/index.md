@@ -1,0 +1,26 @@
+---
+title: "聲骸"
+description: "《鳴潮》共有 183 種聲骸：COST 4 有 40 種，COST 3 有 56 種，COST 1 有 87 種。"
+appliesTo: "《鳴潮》國際服，3.8 版；數值與效果文字出自遊戲客戶端 3.8.0（資源 3.8.9）"
+caveat: "聲骸技能文字列出 1 級與 5 級；五個等級只有數值不同。"
+lastVerified: 2026-12-08
+aliases:
+  - "Echoes"
+  - "声骸"
+  - "音骸"
+  - "에코"
+  - "Echo list"
+sources:
+  - title: "Arikatsu/WutheringWaves_Data 遊戲資料表（BinData），客戶端 3.8.0（3.8.9）"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
+  - title: "Arikatsu/WutheringWaves_Data 遊戲文字（Textmaps），客戶端 3.8.0（3.8.9）"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+---
+
+| COST | 級別 | 數量 |
+| --- | --- | --- |
+| [COST 4 聲骸](/zh-tw/echoes/cost-4/) | 怒濤級、海嘯級 | 40 |
+| [COST 3 聲骸](/zh-tw/echoes/cost-3/) | 巨浪級 | 56 |
+| [COST 1 聲骸](/zh-tw/echoes/cost-1/) | 輕波級 | 87 |
+
+[合鳴效果](/zh-tw/sonatas/)

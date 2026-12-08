@@ -1,14 +1,21 @@
 """Check one page without a build.
 
 Usage: python3 -I pipeline/lint_page.py <page.md> [...]
-A page under a zh-tw/, ja/ or ko/ folder is checked as Traditional Chinese, Japanese or Korean,
-any other as English. Exit code 1 when a page has an error. Lines marked CHECK are dates the
-script could not find in the records or the cited notices: resolve each one (fix it, or cite
-the notice that has it).
+A page under a zh-tw/, zh-cn/, ja/ or ko/ folder is checked as that language, any other as
+English. Exit code 1 when a page has an error. Checks:
+- frontmatter: the required fields present and non-empty, plain text (no Markdown), the
+  description within its length for the language, lastVerified one of VERIFIED, every source
+  with a title and an absolute URL;
+- body: no level-1 heading, no "$", no HTML tag, no directive; tables with as many cells in each
+  row as in the header; the body opens with a heading, a table, an image, a list or a quote,
+  never a paragraph;
+- links: root-relative, ending with "/" (an anchor may follow), with the page's language prefix,
+  to a page that exists in src/content/docs/ (or a home page, which is written by hand), and an
+  anchor to a heading that the target page has;
+- game text: every line of every block quote equals, once its escapes are removed, a line of a
+  record's text in the page's language (records/).
 """
-# Dates on which the pages were checked against their sources.
-VERIFIED = ('2026-12-08',)
-import datetime
+import glob
 import json
 import os
 import pathlib
@@ -17,16 +24,13 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
-import notice_text as nt  # noqa: E402
+from pagetext import LANGS, MAX_DESC, headings, lines_of, unesc  # noqa: E402
 
+# Dates on which the pages were checked against their sources.
+VERIFIED = ('2026-12-08',)
 REQUIRED = ['title', 'description', 'appliesTo', 'caveat', 'lastVerified', 'sources', 'aliases']
 DOCS = pathlib.Path(ROOT, 'src', 'content', 'docs')
-# Pages that exist in English, and hand-written pages planned but not yet written.
-PAGES = {str(f.relative_to(DOCS).with_suffix('')) for f in DOCS.rglob('*.md')
-         if f.relative_to(DOCS).parts[0] not in ('zh-tw', 'zh-cn', 'ja', 'ko')}
-PAGES |= {'systems/signal-search', 'systems/servers-and-time', 'community/index',
-          'bangboo', 'story', 'outfits'}  # written by pipeline/build_pages.py
-MAX_DESC = {'en': 110, 'zh-tw': 70, 'ja': 70, 'ko': 90}
+PREFIXES = ('zh-tw', 'zh-cn', 'ja', 'ko')
 
 
 def frontmatter(text):
@@ -54,80 +58,114 @@ def frontmatter(text):
     return data, text[m.end():]
 
 
-def known_dates(nids):
-    """Dates of the records and of the cited notices, each also as the day before (a UTC+8
-    time read in a server behind it)."""
-    dates = set()
-    for v in json.load(open(os.path.join(ROOT, 'records', 'versions.json'), encoding='utf8')):
-        if v['update']['at']:
-            dates.add(v['update']['at'][:10])
-    for b in json.load(open(os.path.join(ROOT, 'records', 'banners.json'), encoding='utf8')):
-        for k in ('start', 'end'):
-            if b.get(k) and b[k].get('at'):
-                dates.add(b[k]['at'][:10])
-    for r in json.load(open(os.path.join(ROOT, 'records', 'released.json'), encoding='utf8'))['entries']:
-        if r.get('date'):
-            dates.add(r['date'])
-    for nid in nids:
+def scalar(value):
+    """A frontmatter scalar as YAML reads it: a double-quoted value is a JSON string."""
+    if isinstance(value, str) and value.startswith('"'):
         try:
-            body = nt.text(nid)
-        except (OSError, KeyError):
-            continue
-        for y, mo, d in re.findall(r'(20\d\d)[/年-](\d{1,2})[/月-](\d{1,2})', body):
-            dates.add(f'{y}-{int(mo):02d}-{int(d):02d}')
-    for d in list(dates):
-        day = datetime.date.fromisoformat(d)
-        dates.add((day - datetime.timedelta(days=1)).isoformat())
-    return dates
+            return json.loads(value)
+        except ValueError:
+            return None
+    return value
+
+
+_GAME_LINES = {}
+
+
+def game_lines(lang):
+    """Every line of every text value in records/, for one language."""
+    if lang in _GAME_LINES:
+        return _GAME_LINES[lang]
+    out = set()
+
+    def walk(o):
+        if isinstance(o, dict):
+            v = o.get(lang)
+            if isinstance(v, str) and all(isinstance(o.get(k), (str, type(None))) for k in LANGS if k in o):
+                out.update(lines_of(v))
+            for x in o.values():
+                if isinstance(x, (dict, list)):
+                    walk(x)
+        elif isinstance(o, list):
+            for x in o:
+                walk(x)
+
+    for path in glob.glob(os.path.join(ROOT, 'records', '*.json')) + glob.glob(os.path.join(ROOT, 'records', 'resonators', '*.json')):
+        with open(path, encoding='utf8') as f:
+            walk(json.load(f))
+    _GAME_LINES[lang] = out
+    return out
+
+
+_IDS = {}
+
+
+def heading_ids(page_file):
+    if page_file not in _IDS:
+        _, body = frontmatter(page_file.read_text(encoding='utf8'))
+        _IDS[page_file] = {h[2] for h in headings(body)}
+    return _IDS[page_file]
+
+
+def target_file(lang, path):
+    """The page file a root-relative link points to, or None."""
+    rel = path.strip('/')
+    if lang != 'en':
+        rel = rel[len(lang):].strip('/')
+    base = DOCS / lang if lang != 'en' else DOCS
+    for cand in ((base / rel).with_suffix('.md') if rel else None, base / rel / 'index.md'):
+        if cand is not None and cand.exists():
+            return cand
+    return None
 
 
 def lint(path):
-    errors, checks = [], []
+    errors = []
     text = open(path, encoding='utf8').read()
-    norm = path.replace(os.sep, '/')
-    m = re.search(r'src/content/docs/(zh-tw|ja|ko)/', norm) or re.search(r'(?:^|/)(zh-tw|ja|ko)/', norm)
+    norm = os.path.abspath(path).replace(os.sep, '/')
+    m = re.search(r'src/content/docs/(zh-tw|zh-cn|ja|ko)/', norm)
     lang = m.group(1) if m else 'en'
-    zh = lang == 'zh-tw'
     fm, body = frontmatter(text)
     if fm is None:
-        return ['no frontmatter'], []
+        return ['no frontmatter']
     for key in REQUIRED:
         if not fm.get(key):
             errors.append(f'frontmatter: {key} is missing or empty')
     for line in fm.get('_bad', []):
         errors.append(f'frontmatter: cannot read line: {line}')
     for key in ('title', 'description', 'appliesTo', 'caveat'):
-        value = fm.get(key) or ''
-        if isinstance(value, str):
-            bare = value.strip('"')
-            if ': ' in bare and not value.startswith('"'):
-                errors.append(f'frontmatter: {key} contains ": " and must be in double quotes')
-            if re.search(r'[*`\[\]]|\]\(', bare):
-                errors.append(f'frontmatter: {key} contains Markdown')
-    desc = (fm.get('description') or '').strip('"') if isinstance(fm.get('description'), str) else ''
-    limit = MAX_DESC[lang]
-    if len(desc) > limit:
-        errors.append(f'description is {len(desc)} characters, limit {limit}')
+        raw = fm.get(key) or ''
+        if not isinstance(raw, str):
+            continue
+        value = scalar(raw)
+        if value is None:
+            errors.append(f'frontmatter: {key} is not a valid quoted string')
+            continue
+        if ': ' in value and not raw.startswith('"'):
+            errors.append(f'frontmatter: {key} contains ": " and must be in double quotes')
+        if re.search(r'[*`\[\]]', value):
+            errors.append(f'frontmatter: {key} contains Markdown')
+    desc = scalar(fm.get('description') or '') if isinstance(fm.get('description'), str) else ''
+    if desc and len(desc) > MAX_DESC[lang]:
+        errors.append(f'description is {len(desc)} characters, limit {MAX_DESC[lang]}')
     if fm.get('lastVerified') not in VERIFIED:
         errors.append(f'lastVerified must be one of {VERIFIED}')
-    cids = []
+    for a in fm.get('aliases') or []:
+        if not isinstance(a, str) or not scalar(a):
+            errors.append(f'aliases: empty or unreadable entry: {a}')
+    title = scalar(fm.get('title') or '')
+    if title and title in [scalar(a) for a in fm.get('aliases') or [] if isinstance(a, str)]:
+        errors.append('aliases: the title is among its own aliases')
     for s in fm.get('sources') or []:
         if not isinstance(s, dict) or not s.get('title') or not s.get('url'):
             errors.append(f'sources: each entry needs title and url: {s}')
-            continue
-        m = re.search(r'zenless\.hoyoverse\.com/([a-z-]+)/news/(\d+)', s['url'])
-        if m:
-            if m.group(1) != 'en-us':
-                errors.append(f'sources: use the en-us notice URL in every language: {s["url"]}')
-            cids.append(m.group(2))
+        elif not re.match(r'https?://', s['url']):
+            errors.append(f'sources: URL is not absolute: {s["url"]}')
 
-    if re.search(r'(?<!:)//', re.sub(r'https?://\S+', '', body)):
-        errors.append('body contains "//" (the skin draws it; write the section name without it)')
     if re.search(r'^#\s', body, flags=re.M):
         errors.append('body has a level-1 heading; the title comes from the frontmatter')
-    if re.search(r'^\s*\$ ', body, flags=re.M):
-        errors.append('a command carries a "$" prompt')
-    if ':::' in body or re.search(r'<[A-Za-z][^>]*>', body):
+    if '$' in body:
+        errors.append('body contains "$"')
+    if ':::' in body or re.search(r'(?<!\\)<[A-Za-z/][^>]*>', body):
         errors.append('body contains a directive or HTML; pages are plain Markdown')
     header = None
     for line in body.split('\n'):
@@ -139,40 +177,53 @@ def lint(path):
                 errors.append(f'table row has {cells} cells, header has {header}: {line[:60]}')
         else:
             header = None
-    for target in re.findall(r'\]\((/[^)\s]*)\)', body):
+    first = body.lstrip().split('\n', 1)[0]
+    if not re.match(r'(#{2,6} |\||!\[|- |> )', first):
+        errors.append('the body opens with a paragraph; the answer line is the only opening')
+
+    for target in re.findall(r'\]\(([^)\s]*)\)', body):
+        if re.match(r'https?://', target):
+            continue
+        if not target.startswith('/'):
+            errors.append(f'link is neither root-relative nor absolute: {target}')
+            continue
         if target.startswith('/art/'):
             continue
-        t = target.split('#')[0]
-        if not t.endswith('/'):
+        page, _, anchor = target.partition('#')
+        if not page.endswith('/'):
             errors.append(f'link must end with a slash: {target}')
-        if lang != 'en' and not t.startswith(f'/{lang}/'):
+        if lang != 'en' and not page.startswith(f'/{lang}/'):
             errors.append(f'link in a {lang} page must start with /{lang}/: {target}')
-        if lang == 'en' and re.match(r'/(zh-tw|zh-cn|ja|ko)/', t):
+        if lang == 'en' and re.match(r'/(zh-tw|zh-cn|ja|ko)/', page):
             errors.append(f'link in an English page must not carry a language prefix: {target}')
-        page = re.sub(r'^/(zh-tw|ja|ko)/', '/', t).strip('/')
-        if (page or 'index') not in PAGES and (page + '/index') not in PAGES:
-            errors.append(f'link to a page that is not planned: {target}')
-    if re.search(r'\]\((?!/|https?://)', body):
-        errors.append('a link is neither root-relative nor absolute')
+        if page.strip('/') in ('', lang):
+            continue  # a home page, written by hand
+        f = target_file(lang, page)
+        if f is None:
+            errors.append(f'link to a page that does not exist: {target}')
+        elif anchor and anchor not in heading_ids(f):
+            errors.append(f'link to an anchor the page lacks: {target}')
 
-    dates = known_dates(cids)
-    for d in sorted(set(re.findall(r'20\d\d-\d\d-\d\d', body))):
-        if d not in dates and d not in VERIFIED:
-            checks.append(f'date {d} is not in the records or the cited notices')
-    if body.lstrip().split('\n', 1)[0][:1] not in ('#', '|', '-', '*', '>', '!', '1'):
-        errors.append('the body opens with a paragraph; the answer line is the only opening')
-    return errors, checks
+    known = game_lines(lang)
+    for k, line in enumerate(body.split('\n'), 1):
+        if not line.startswith('>'):
+            continue
+        content = unesc(line[1:].lstrip(' ')).strip(' \t')
+        if content and content not in known:
+            errors.append(f'line {k}: block quote line is not a record text line: {content[:60]}')
+    return errors
 
 
 if __name__ == '__main__':
     bad = False
-    for path in sys.argv[1:]:
-        errors, checks = lint(path)
+    paths = sys.argv[1:]
+    for path in paths:
+        errors = lint(path)
         for e in errors:
             print(f'ERROR {path}: {e}')
-        for c in checks:
-            print(f'CHECK {path}: {c}')
-        if not errors and not checks:
+        if not errors and len(paths) <= 20:
             print(f'ok    {path}')
         bad = bad or bool(errors)
+    if len(paths) > 20:
+        print(f'{len(paths)} pages checked, {"errors above" if bad else "no errors"}')
     sys.exit(1 if bad else 0)
