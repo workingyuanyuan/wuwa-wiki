@@ -20,14 +20,13 @@
 //  8. llms.txt: notes, bundles and other languages within the first 5,000 characters.
 //  9. The 404 page links each language's home page and page list.
 // 10. robots.txt names the sitemap and carries a Content-Signal line.
-// 11. The header links the first page of each sidebar section (agents, gear, versions,
-//     systems, community guides); the page notes link the Markdown twin, llms.txt and index.json; no text in <main>
+// 11. The header links the first page of each sidebar section (resonators, weapons, echoes,
+//     versions, systems, community guides); the page notes link the Markdown twin, llms.txt and index.json; no text in <main>
 //     is about the site or the page; the body does not open with a paragraph after the
 //     answer line; every footnote links a listed source; under community/ every judgment names
 //     its source (scripts/check-page-text.mjs).
-// 12. Released only: agent pages and records hold only ids of records/released.json (outfits, agent
-//     stories and stable channel additions of records/version-content.json included), and no output
-//     or record names an unreleased agent or W-Engine (when the Enka cache is present).
+// 12. Released only: resonator pages and records hold only ids of records/released.json, and no
+//     output names an unreleased resonator, weapon or echo (when cache/candidates.json is present).
 // 14. Prose ledger: every unit of the site's own prose has been read against
 //     scripts/prose-rubric.md and is recorded in reviews/prose-ledger.json (scripts/prose-review.mjs).
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
@@ -48,7 +47,8 @@ import { checkProse } from './prose-review.mjs';
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const LIMIT = 5000;
 // The top-level sidebar groups, in order, by the id of their first page (astro.config.mjs).
-const SECTIONS = ['agents', 'w-engines', 'versions', 'systems/signal-search', ...(existsSync(new URL('../src/content/docs/community/index.md', import.meta.url)) ? ['community'] : [])];
+const hasPage = (id) => ['.md', '/index.md'].some((ext) => existsSync(new URL(`../src/content/docs/${id}${ext}`, import.meta.url)));
+const SECTIONS = ['resonators', 'weapons', 'echoes', 'versions', 'systems/convene', 'community'].filter(hasPage);
 const failures = [];
 const fail = (page, message) => failures.push(`${page}: ${message}`);
 
@@ -233,7 +233,7 @@ for (const { id, data } of pages) {
 		const loc = localeOf(id);
 		const bare = loc.dir && id.startsWith(loc.dir + '/') ? id.slice(loc.dir.length + 1) : id;
 		const home = pages.find((p) => p.id === (loc.dir || 'index'))?.data;
-		if (home && /^(agents|versions)\/./.test(bare)) {
+		if (home && /^(resonators|weapons|echoes|versions)\/./.test(bare)) {
 			const names = [home.title, ...(home.aliases ?? [])].map((n) => String(n).replace(/\s*(wiki|위키)$/i, '')).filter((n) => n.length >= 3);
 			const hit = names.find((n) => String(data.description).includes(n));
 			if (hit) fail(id, `the answer line repeats the game's name (${hit}); the page is about one thing of the game`);
@@ -338,15 +338,11 @@ for (const { id, data } of pages) {
 	// 5. No decoration leak into extracted text.
 	const visible = normalize(doc.body.textContent);
 	for (const [name, pattern] of [
+		// Add a pattern here for every piece of text the skin draws with CSS `content`; its other
+		// marks (sparkles, diamonds, arrows) are shapes with empty content.
 		['footnote back-link glyph', /↩/],
-		// Add a pattern here for every piece of text the skin draws with CSS `content`.
-		['double slash before a section name', /(^|\s)\/\/\s?\S/],
 	]) {
 		if (pattern.test(visible)) fail(id, `decoration leaked into page text: ${name}`);
-	}
-	// The skin draws a double slash before each section heading. It may not be typed into one.
-	for (const h of doc.querySelectorAll('main h1, main h2, main h3')) {
-		if (/^\/\//.test(h.textContent.trim())) fail(id, `decoration typed into a heading: ${h.textContent.trim().slice(0, 40)}`);
 	}
 
 	// 6. Language parity
@@ -422,51 +418,38 @@ if (!robots.includes(`Sitemap: ${SITE}/sitemap-index.xml`)) fail('robots.txt', '
 if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal line');
 
 
-// 12. Released only (fail closed): every agent page and every agent or W-Engine record is an id of
-//     records/released.json. When cache/enka holds the store at the pinned commit (a local run;
-//     the deploy has no cache), no page text names an agent or W-Engine that released.json lacks.
+// 12. Released only (fail closed): every resonator, weapon, echo and Sonata record is an id of
+//     records/released.json, and every resonator page has a record. When cache/candidates.json is
+//     present (a local run; the deploy has no cache), no output names a resonator, weapon or echo
+//     of the client that released.json lacks.
 {
 	const rec = (f) => JSON.parse(readFileSync(new URL(`../records/${f}`, import.meta.url), 'utf8'));
-	const released = new Set(rec('released.json').entries.map((r) => `${r.kind}:${r.id}`));
-	for (const a of rec('agents.json')) if (!released.has(`agent:${a.id}`)) fail('records/agents.json', `id ${a.id} is not released`);
-	const weng = rec('w-engines.json');
-	for (const w of Array.isArray(weng) ? weng : weng.entries) if (!released.has(`w-engine:${w.id}`)) fail('records/w-engines.json', `id ${w.id} is not released`);
-	// What the version notices add (pipeline/build_version_content.py): every agent or W-Engine an
-	// outfit, an agent story or a stable channel addition names is released.
-	const content = rec('version-content.json');
-	for (const v of content.versions) {
-		for (const o of v.outfits) if (o.agent != null && !released.has(`agent:${o.agent}`)) fail('records/version-content.json', `${v.version}: outfit of agent ${o.agent}, which is not released`);
-		for (const st of v.agent_stories) if (!released.has(`agent:${st.agent}`)) fail('records/version-content.json', `${v.version}: agent story of agent ${st.agent}, which is not released`);
-		for (const st of v.stable) if (!released.has(`${st.kind}:${st.id}`)) fail('records/version-content.json', `${v.version}: stable channel addition ${st.kind} ${st.id}, which is not released`);
+	const released = rec('released.json');
+	const has = (kind, id) => Object.hasOwn(released[kind], String(id));
+	const resDir = new URL('../records/resonators/', import.meta.url);
+	const resonators = readdirSync(resDir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(new URL(f, resDir), 'utf8')));
+	for (const r of resonators) for (const i of r.ids) if (!has('resonators', i)) fail(`records/resonators/${r.slug}.json`, `id ${i} is not released`);
+	for (const [kind, file] of [['weapons', 'weapons.json'], ['echoes', 'echoes.json'], ['sonatas', 'sonatas.json']]) {
+		for (const x of rec(file)) if (!has(kind, x.id)) fail(`records/${file}`, `id ${x.id} is not released`);
 	}
-	const slugs = new Set(rec('agents.json').map((a) => a.slug));
+	const slugs = new Set(resonators.map((r) => r.slug));
 	for (const { id } of pages) {
-		const m = /^agents\/(?!index$)([a-z0-9-]+)$/.exec(bareId(id));
-		if (m && !slugs.has(m[1])) fail(id, 'agent page without a released record');
+		const m = /^resonators\/([a-z0-9-]+)(\/profile)?$/.exec(bareId(id));
+		if (m && m[1] !== 'index' && !slugs.has(m[1])) fail(id, 'resonator page without a released record');
 	}
-	const pin = rec('pins.json').enka.commit;
-	const store = new URL(`../cache/enka/${pin}/`, import.meta.url);
-	if (existsSync(store)) {
-		const enka = (f) => JSON.parse(readFileSync(new URL(f, store), 'utf8'));
-		const locs = enka('locs.json');
-		const unreleased = [];
-		for (const [kind, file] of [['agent', 'avatars.json'], ['w-engine', 'weapons.json']]) {
-			for (const [k, v] of Object.entries(enka(file))) {
-				if (released.has(`${kind}:${k}`)) continue;
-				for (const lang of ['en', 'zh-tw', 'zh-cn', 'ja', 'ko']) {
-					const name = locs[lang]?.[v.Name ?? v.ItemName];
-					if (name && name.length >= 2) unreleased.push(name);
-				}
-			}
-		}
-		const names = [...new Set(unreleased)];
-		const outs = [...llmsTxt.values(), JSON.stringify(indexJson), JSON.stringify(content), JSON.stringify(rec('bangboo.json'))];
+	const candidates = new URL('../cache/candidates.json', import.meta.url);
+	if (existsSync(candidates)) {
+		const cand = JSON.parse(readFileSync(candidates, 'utf8'));
+		const names = (kind, keep) => cand[kind].filter(keep).flatMap((x) => Object.values(x.names ?? {})).filter((n) => n && n.length >= 2);
+		const releasedNames = new Set(['resonators', 'weapons', 'echoes'].flatMap((k) => names(k, (x) => has(k, x.id))));
+		const unreleased = [...new Set(['resonators', 'weapons', 'echoes'].flatMap((k) => names(k, (x) => !has(k, x.id))))].filter((n) => !releasedNames.has(n));
+		const outs = [...llmsTxt.values(), JSON.stringify(indexJson)];
 		for (const { id } of pages) outs.push(read(mdPath(id).slice(1)));
-		for (const text of outs) {
-			for (const n of names) if (text.includes(n)) fail('dist', `names an entry that is not released: ${n}`);
-		}
+		const found = new Set();
+		for (const text of outs) for (const n of unreleased) if (text.includes(n)) found.add(n);
+		for (const n of found) fail('dist', `names an entry that is not released: ${n}`);
 	} else {
-		console.log(`note: cache/enka/${pin}/ is absent; the unreleased-name check did not run`);
+		console.log('note: cache/candidates.json is absent; the unreleased-name check did not run');
 	}
 }
 

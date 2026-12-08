@@ -85,7 +85,7 @@ export const onRequest = defineRouteMiddleware((context) => {
 		about: {
 			'@type': 'VideoGame',
 			name: 'Wuthering Waves',
-			alternateName: ['WuWa', '鳴潮', '鸣潮', '명조: 워더링 웨이브', '명조'],
+			alternateName: ['WuWa', '鳴潮', '鸣潮', '명조:워더링 웨이브', '명조'],
 		},
 		citation: data.sources.map((s: { url: string }) => s.url),
 		encoding: { '@type': 'MediaObject', encodingFormat: 'text/markdown', contentUrl: SITE + mdPath(id) },

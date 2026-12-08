@@ -1,6 +1,6 @@
 ---
 // Override of Starlight's SiteTitle: the site name, a mark that the site is not the
-// publisher's, and a link to the first page of each top-level sidebar group (agents,
+// publisher's, and a link to the first page of each top-level sidebar group (resonators,
 // gear, versions, systems, community), in the sidebar's order and labels. The Markdown twin,
 // llms.txt and index.json are linked from the page notes (MarkdownContent.astro).
 import { LABELS, pageId, localeOf } from '../lib/site.mjs';
@@ -29,11 +29,11 @@ const sections = sidebar
 
 <script is:inline>
 	// Entrance of section headings, tables and the page notes: each plays once, when it
-	// first comes into view (see the motion section of zzz.css). The class on <html>
+	// first comes into view (see the motion section of wuwa.css). The class on <html>
 	// is set here, in the header, before the body is parsed; without this script or
 	// without IntersectionObserver nothing is hidden.
 	const motion = matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window;
-	if (motion) document.documentElement.classList.add('zz-motion');
+	if (motion) document.documentElement.classList.add('ww-motion');
 	document.addEventListener('DOMContentLoaded', () => {
 		if (!motion) return;
 		const targets = document.querySelectorAll(
@@ -46,8 +46,8 @@ const sections = sidebar
 				if (!entry.isIntersecting) continue;
 				const el = entry.target;
 				// Blocks on the first screen follow the title in turn; later ones start at once.
-				if (first) el.style.setProperty('--zz-delay', `${0.35 + n++ * 0.08}s`);
-				el.classList.add('zz-in');
+				if (first) el.style.setProperty('--ww-delay', `${0.35 + n++ * 0.08}s`);
+				el.classList.add('ww-in');
 				io.unobserve(el);
 			}
 			first = false;
@@ -60,49 +60,45 @@ const sections = sidebar
 	.site-title {
 		display: inline-flex;
 		align-items: center;
-		gap: 0.6rem;
-		font-family: var(--zz-display);
-		font-style: italic;
-		font-synthesis: none;
-		font-size: 1.35rem;
-		font-weight: 800;
-		letter-spacing: -0.01em;
+		gap: 0.65rem;
+		font-family: var(--ww-display);
+		font-size: 1.3rem;
+		font-weight: 600;
+		letter-spacing: 0.02em;
 		line-height: 1;
 		color: var(--sl-color-white);
 		text-decoration: none;
-		text-transform: uppercase;
 		white-space: nowrap;
 	}
-	/* A slanted lime chip before the name, as on the labels of the official site. */
+	/* A gold four-pointed sparkle before the name, as at the corners of the game's frames. */
 	.name::before {
 		content: '';
 		display: inline-block;
-		width: 0.5em;
-		height: 0.9em;
+		width: 0.85em;
+		height: 0.85em;
 		margin-inline-end: 0.45em;
-		background: var(--zz-lime);
-		box-shadow: 0 0 0 1px var(--zz-ink);
+		background: var(--ww-gold);
+		clip-path: var(--ww-star);
 		vertical-align: -0.08em;
 	}
 	.unofficial {
-		padding: 0.25em 0.6em;
-		border-radius: 999px;
-		background: var(--sl-color-white);
-		color: var(--sl-color-black);
+		padding: 0.28em 0.6em;
+		border: 1px solid var(--ww-line);
+		border-radius: 3px;
+		color: var(--sl-color-gray-2);
 		font-size: 0.62rem;
 		font-weight: 500;
-		letter-spacing: 0.08em;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
 	}
 	.sections {
 		display: none;
-		gap: 1.4rem;
+		gap: 0.4rem;
 		margin-inline-start: 1.75rem;
-		font-family: var(--zz-display);
-		font-style: italic;
-		font-synthesis: none;
+		font-family: var(--ww-display);
 		font-size: 0.95rem;
-		font-weight: 800;
-		letter-spacing: 0.02em;
+		font-weight: 500;
+		letter-spacing: 0.03em;
 		white-space: nowrap;
 	}
 	@media (min-width: 72rem) {
@@ -110,31 +106,50 @@ const sections = sidebar
 			display: flex;
 		}
 	}
-	/* Just above 72rem the English links, the search and the buttons fill the one header row;
-	   closer spacing keeps the row inside the window. */
+	/* Just above 72rem the links, the search and the buttons fill the one header row; closer
+	   spacing keeps the row inside the window. */
 	@media (min-width: 72rem) and (max-width: 80rem) {
 		.sections {
-			gap: 0.9rem;
+			gap: 0.1rem;
 			margin-inline-start: 1.1rem;
-			letter-spacing: 0.03em;
 		}
 	}
 	.sections a {
-		padding: 0.35em 0.9em;
-		border-radius: 999px;
+		position: relative;
+		padding: 0.45em 0.8em;
 		color: var(--sl-color-gray-3);
 		text-decoration: none;
-		text-transform: uppercase;
 	}
-	/* The section of the current page, marked as the sidebar marks the current page. */
-	/* The current section is the lit tab: lime, black label (Drive Tuning). */
+	/* The section of the current page: gold label, and under it a short gold rule with a
+	   diamond at its middle, as under the selected tab of the game's menus. */
 	.sections a[aria-current] {
-		background: var(--zz-lime);
-		color: #000000;
+		color: var(--ww-gold);
+	}
+	.sections a[aria-current]::after {
+		content: '';
+		position: absolute;
+		inset-inline: 0.8em;
+		bottom: 0.05em;
+		height: 5px;
+		background:
+			linear-gradient(var(--ww-gold), var(--ww-gold)) center / 100% 1px no-repeat;
+		mask: none;
+	}
+	.sections a[aria-current]::before {
+		content: '';
+		position: absolute;
+		left: calc(50% - 3px);
+		bottom: calc(0.05em - 0.5px);
+		width: 6px;
+		height: 6px;
+		background: var(--ww-gold);
+		clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
 	}
 	.sections a:hover,
 	.sections a:focus-visible {
-		background: #ffffff;
-		color: #000000;
+		color: #ffffff;
+		background: rgb(255 255 255 / 0.06);
+		box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.7);
+		border-radius: 3px;
 	}
 </style>

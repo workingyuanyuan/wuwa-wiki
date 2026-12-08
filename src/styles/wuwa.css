@@ -1,0 +1,963 @@
+/* Skin for the Wuthering Waves wiki, taken from the game's own interface as the version 3.8
+   preview and its menus show it (settings, event info, the ascension planner, the launcher):
+   - dark translucent menu rows on a deep blue-black ground; the selected row has a thin white
+     outline and a small arrow at its start (the settings menu);
+   - white titles in a clean geometric sans, a thin rule under them (Event Info);
+   - gold for what is selected or rare, the four-pointed sparkle at the corners of frames and
+     before titles, a small diamond at the middle of a rule;
+   - frosted cards with a hairline border (the launcher's dialogs);
+   - teal for actions and links (the Download button).
+   No wordmark, image or font of the publisher is used: Saira (SIL OFL 1.1) stands in for the
+   game's own display face.
+   Rule: every mark here is drawn with CSS and is never written into the page text, so the
+   text an agent extracts from a page stays clean. Motion is at the end of this file. */
+
+:root,
+::backdrop {
+	--ww-ground: #0b0d13;
+	--ww-panel: rgb(16 19 27 / 0.78);
+	--ww-row: rgb(255 255 255 / 0.05);
+	--ww-row-head: rgb(255 255 255 / 0.02);
+	--ww-line: rgb(255 255 255 / 0.13);
+	--ww-hair: rgb(255 255 255 / 0.82);
+	--ww-gold: #e4c47c;
+	--ww-gold-ink: #e4c47c;
+	--ww-teal: #7fe3d6;
+	--ww-muted: #9ba2ae;
+	--ww-mote: rgb(255 240 205 / 0.55);
+	--ww-mist: rgb(120 110 200 / 0.10);
+	--ww-radius: 6px;
+	--ww-star: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%);
+	--ww-display: 'Saira Variable', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+	/* System fonts for Japanese and Korean; used below on pages and lines in those languages. */
+	--ww-ja: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', 'Noto Sans JP', sans-serif;
+	--ww-ko: 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+
+	--sl-color-accent-low: #12302d;
+	--sl-color-accent: #4fbfb1;
+	--sl-color-accent-high: #7fe3d6;
+	--sl-color-white: #ffffff;
+	--sl-color-gray-1: #eceef2;
+	--sl-color-gray-2: #c8ccd4;
+	--sl-color-gray-3: #9ba2ae;
+	--sl-color-gray-4: #5d6370;
+	--sl-color-gray-5: #2f3440;
+	--sl-color-gray-6: #171a22;
+	--sl-color-black: #0b0d13;
+
+	--sl-color-bg-nav: #06070b;
+	--sl-color-bg-sidebar: #0b0d13;
+
+	--sl-font: 'Inter', 'Segoe UI', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+	--sl-content-width: 50rem;
+	--sl-text-h1: 1.9rem;
+	--sl-text-h2: 1.35rem;
+	--sl-text-h3: 1.1rem;
+	--sl-text-h4: 1rem;
+}
+
+/* Simplified Chinese pages take Simplified fonts, so punctuation sits where mainland readers expect it. */
+:root[lang='zh-CN'] {
+	--sl-font: 'Inter', 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+	--ww-display: 'Saira Variable', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+}
+/* Japanese and Korean pages take their own system fonts, so kanji never take Chinese glyph
+   forms and hangul never falls back to a Chinese font. No web fonts are loaded for them. */
+:root[lang='ja'] {
+	--sl-font: 'Inter', 'Segoe UI', var(--ww-ja);
+	--ww-display: 'Saira Variable', var(--ww-ja);
+	/* No line starts with small kana or a prolonged sound mark. */
+	line-break: strict;
+}
+:root[lang='ko'] {
+	--sl-font: 'Inter', 'Segoe UI', var(--ww-ko);
+	--ww-display: 'Saira Variable', var(--ww-ko);
+	/* Korean wraps between words; a long word still breaks rather than push the page sideways. */
+	word-break: keep-all;
+	overflow-wrap: break-word;
+}
+/* Small labels are spaced for Latin capitals; kana and hangul read as separate letters at
+   that spacing, so Japanese and Korean pages space them only slightly. */
+:root:is([lang='ja'], [lang='ko'])
+	:is(
+		.unofficial,
+		.sidebar-content .large,
+		mobile-starlight-toc .toggle,
+		theme-buttons button,
+		site-search button[data-open-modal],
+		starlight-lang-select select,
+		.sl-markdown-content th,
+		.sl-markdown-content .facts dt
+	) {
+	letter-spacing: 0.02em;
+}
+/* A Japanese or Korean line on a page of another language (the 404 page). */
+body :not(:root)[lang='ja'] {
+	font-family: 'Inter', 'Segoe UI', var(--ww-ja);
+	line-break: strict;
+}
+body :not(:root)[lang='ko'] {
+	font-family: 'Inter', 'Segoe UI', var(--ww-ko);
+	word-break: keep-all;
+}
+
+/* The light theme: the pale frosted panels of the ascension planner, dark text on them. */
+:root[data-theme='light'],
+[data-theme='light'] ::backdrop {
+	--ww-ground: #eceef3;
+	--ww-panel: rgb(255 255 255 / 0.82);
+	--ww-row: rgb(255 255 255 / 0.78);
+	--ww-row-head: transparent;
+	--ww-line: rgb(22 26 38 / 0.13);
+	--ww-hair: rgb(22 26 38 / 0.75);
+	--ww-gold: #c99a36;
+	/* Gold cannot carry text on white; text marked gold takes a deeper shade. */
+	--ww-gold-ink: #85600f;
+	--ww-teal: #0b6c62;
+	--ww-muted: #5b6270;
+	--ww-mote: rgb(150 115 40 / 0.35);
+	--ww-mist: rgb(120 110 200 / 0.08);
+
+	--sl-color-accent-low: #cdeee9;
+	--sl-color-accent: #0b6c62;
+	--sl-color-accent-high: #084f48;
+	--sl-color-white: #12151d;
+	--sl-color-gray-1: #1b1f29;
+	--sl-color-gray-2: #333946;
+	--sl-color-gray-3: #555c6a;
+	--sl-color-gray-4: #7d8492;
+	--sl-color-gray-5: #b8bdc8;
+	--sl-color-gray-6: #dfe2e8;
+	--sl-color-gray-7: #e9ebf0;
+	--sl-color-black: #eceef3;
+
+	--sl-color-bg-nav: #06070b;
+	--sl-color-bg-sidebar: #eceef3;
+}
+
+@media (min-width: 50em) {
+	:root {
+		--sl-text-h1: 2.4rem;
+		--sl-text-h2: 1.5rem;
+		--sl-text-h3: 1.15rem;
+		--sl-text-h4: 1rem;
+	}
+}
+
+/* The ground: deep blue-black with a faint violet mist at the top, as behind the game's
+   menus; in the light theme a pale frost. */
+body {
+	background-color: var(--sl-color-black);
+	background-image: radial-gradient(ellipse 80% 50% at 50% 0%, var(--ww-mist), transparent 70%);
+	background-attachment: fixed;
+}
+@media (min-width: 50rem) {
+	.page > header.header + div,
+	.main-frame {
+		background: transparent;
+	}
+}
+
+::selection {
+	background: var(--ww-gold);
+	color: #0b0d13;
+}
+:focus-visible {
+	outline: 2px solid var(--ww-gold);
+	outline-offset: 2px;
+}
+
+/* Wide windows: the table of contents keeps the width of the left sidebar and the text
+   column sits in the middle of the space between the two. */
+@media (min-width: 72rem) {
+	.right-sidebar-container {
+		width: var(--sl-sidebar-width);
+	}
+	[data-has-sidebar][data-has-toc] .main-pane {
+		--sl-content-margin-inline: auto;
+		width: calc(100% - var(--sl-sidebar-width));
+	}
+}
+@media (min-width: 110rem) {
+	:root {
+		--sl-content-width: 60rem;
+	}
+}
+
+/* Frame (root AGENTS.md, Visible page): no line between the text and either sidebar or
+   beside nested sidebar items, no visible heading over the table of contents, sidebar
+   scrollbars only under the pointer, a fade on the edge that has more to scroll, one
+   header row, and one centred frame on very wide windows. Shared by every skin; see the
+   "Frame" row in STACK.md. The same block is in the reference site's tui.css. */
+@media (min-width: 50rem) {
+	.sidebar-pane {
+		border-inline-end: 0;
+		scroll-padding-block: 1rem;
+	}
+}
+.sidebar-content ul ul li {
+	border-inline-start: 0;
+}
+/* The heading names the nav for screen readers (aria-labelledby), so it is hidden, not removed.
+   The phone's "On this page" toggle is its only control and stays. */
+starlight-toc h2 {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+/* The current heading: a static bar at the list edge, drawn as a border so that it survives
+   forced colours. Indentation is padding, so the bar sits at the same edge at every depth. */
+starlight-toc a {
+	border-inline-start: 2px solid transparent;
+}
+starlight-toc a[aria-current='true'] {
+	border-inline-start-color: var(--sl-color-accent);
+}
+@media (forced-colors: active) {
+	starlight-toc a:not([aria-current='true']) {
+		border-inline-start-color: Canvas;
+	}
+}
+@media (min-width: 72rem) {
+	.right-sidebar {
+		border-inline-start: 0;
+		width: var(--sl-sidebar-width);
+		scroll-padding-block: calc(var(--sl-nav-height) + 1rem) 1rem;
+	}
+}
+/* Scrollbar only while the pointer is over a sidebar or focus is in it. Below 50rem the
+   pane is the phone menu and keeps the system scrollbar; the table of contents is a
+   sidebar from 72rem (Starlight hides its scrollbar altogether). Forced colours reset
+   scrollbar-color to the system scrollbar. */
+@media (min-width: 50rem) and (hover: hover) {
+	.sidebar-pane {
+		scrollbar-width: thin;
+		scrollbar-color: transparent transparent;
+	}
+	.sidebar-pane:is(:hover, :focus-within) {
+		scrollbar-color: var(--sl-color-gray-3) transparent;
+	}
+}
+@media (min-width: 72rem) and (hover: hover) {
+	.right-sidebar {
+		scrollbar-width: thin;
+		scrollbar-color: transparent transparent;
+		scrollbar-gutter: stable;
+	}
+	.right-sidebar:is(:hover, :focus-within) {
+		scrollbar-color: var(--sl-color-gray-3) transparent;
+	}
+}
+/* Edge fade, only where the browser drives it by scroll position: the top edge fades once
+   the list has moved, the bottom edge until its end. A list that does not scroll has no
+   timeline, keeps 0px and shows no fade. No static fallback: it would dim the last item. */
+@property --fade-top {
+	syntax: '<length>';
+	inherits: false;
+	initial-value: 0px;
+}
+@property --fade-bottom {
+	syntax: '<length>';
+	inherits: false;
+	initial-value: 0px;
+}
+@keyframes edge-fade {
+	0% {
+		--fade-top: 0px;
+		--fade-bottom: 1rem;
+	}
+	8% {
+		--fade-top: 1rem;
+	}
+	92% {
+		--fade-bottom: 1rem;
+	}
+	100% {
+		--fade-top: 1rem;
+		--fade-bottom: 0px;
+	}
+}
+/* The right sidebar only from 72rem: below that it holds the phone's fixed "On this page" bar
+   in a box of no height, and a mask on it hides the bar. */
+@supports (animation-timeline: scroll()) {
+	@media (min-width: 50rem) {
+		.sidebar-pane {
+			--fade-start: 0px;
+			mask-image: linear-gradient(
+				to bottom,
+				transparent var(--fade-start),
+				#000 calc(var(--fade-start) + var(--fade-top)),
+				#000 calc(100% - var(--fade-bottom)),
+				transparent
+			);
+			/* Longhands only: with the `animation` shorthand the build folds the timeline into it,
+			   which Chromium rejects, and the fade never runs. */
+			animation-name: edge-fade;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: scroll(self);
+		}
+	}
+	@media (min-width: 72rem) {
+		/* The table of contents starts behind the fixed header; its visible top edge is below it. */
+		.right-sidebar {
+			--fade-start: var(--sl-nav-height);
+			mask-image: linear-gradient(
+				to bottom,
+				transparent var(--fade-start),
+				#000 calc(var(--fade-start) + var(--fade-top)),
+				#000 calc(100% - var(--fade-bottom)),
+				transparent
+			);
+			animation-name: edge-fade;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: scroll(self);
+		}
+	}
+	/* Keyboard focus is never dimmed, and forced colours show the lists plain. */
+	.sidebar-pane:has(:focus-visible),
+	.right-sidebar:has(:focus-visible) {
+		mask-image: none;
+	}
+	@media (forced-colors: active) {
+		.sidebar-pane,
+		.right-sidebar {
+			mask-image: none;
+		}
+	}
+}
+/* Header: the site name on the left, the section links in the middle, the buttons on the right,
+   and search at the top of the left sidebar. The side tracks never shrink below their content,
+   so where the left side is wide the links move right instead of being cut. Search stays the
+   one instance Starlight renders (one dialog, one Ctrl+K), moved by position only: in the tab
+   order it follows the section links. The sidebar's ground is the page's (see above), so the
+   band under it needs none. Pages without a sidebar (404) keep search in the header's middle. */
+@media screen and (min-width: 50rem) {
+	:root[data-has-sidebar] {
+		--search-band: 3.5rem;
+	}
+	:root[data-has-sidebar] header.header > .header > :has(> site-search) {
+		position: absolute;
+		inset-block-start: var(--sl-nav-height);
+		inset-inline-start: var(--frame-gap, 0px);
+		box-sizing: border-box;
+		width: var(--sl-sidebar-width);
+		height: var(--search-band);
+		align-items: flex-end;
+		padding-inline: var(--sl-sidebar-pad-x);
+	}
+	:root[data-has-sidebar] header.header > .header > .right-group {
+		grid-column: 3;
+		justify-self: end;
+	}
+	:root[data-has-sidebar] .sidebar-pane {
+		inset-block-start: calc(var(--sl-nav-height) + var(--search-band));
+	}
+}
+@media (min-width: 72rem) {
+	header.header > .header {
+		grid-template-columns: minmax(max-content, 1fr) minmax(10rem, 22rem) minmax(max-content, 1fr);
+	}
+	header.header > .header > .right-group {
+		justify-self: end;
+	}
+}
+@media screen and (min-width: 72rem) {
+	:root[data-has-sidebar] header.header > .header {
+		grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
+	}
+	:root[data-has-sidebar] header.header > .header > .title-wrapper {
+		display: contents;
+	}
+	:root[data-has-sidebar] header.header > .header > .title-wrapper > .site-title {
+		grid-column: 1;
+		justify-self: start;
+	}
+	:root[data-has-sidebar] header.header > .header > .title-wrapper > nav {
+		grid-column: 2;
+		margin-inline: 0;
+	}
+}
+/* Very wide windows: header, sidebar, text and table of contents in one centred frame.
+   --frame-gap is 0 up to 120rem (1920 px); % resolves against the viewport (fixed boxes) or the page. */
+@media (min-width: 72rem) {
+	:root {
+		--frame-gap: max(0px, (100% - 120rem) / 2);
+	}
+	header.header {
+		padding-inline: calc(var(--sl-nav-pad-x) + var(--frame-gap));
+	}
+	.sidebar-pane {
+		inset-inline-start: var(--frame-gap);
+	}
+	.main-frame {
+		padding-inline: calc(var(--sl-content-inline-start, 0rem) + var(--frame-gap)) var(--frame-gap);
+	}
+}
+
+/* Header: a near-black bar in both themes, as the game's own top bar; inside it the colours of
+   the dark theme hold. A hairline of gold fades out from the middle along its foot. */
+header.header {
+	border-bottom: 0;
+	--sl-color-white: #ffffff;
+	--sl-color-gray-1: #eceef2;
+	--sl-color-gray-2: #c8ccd4;
+	--sl-color-gray-3: #a3a9b4;
+	--sl-color-gray-5: #2f3440;
+	--sl-color-gray-6: #171a22;
+	--sl-color-black: #06070b;
+	--sl-color-text: #eceef2;
+	--sl-color-text-accent: #e4c47c;
+	--ww-line: rgb(255 255 255 / 0.14);
+	--ww-gold: #e4c47c;
+	--ww-gold-ink: #e4c47c;
+	color-scheme: dark;
+	background-image: linear-gradient(90deg, transparent, rgb(228 196 124 / 0.45), transparent);
+	background-size: 100% 1px;
+	background-position: bottom;
+	background-repeat: no-repeat;
+}
+theme-buttons button,
+site-search button[data-open-modal],
+starlight-lang-select select {
+	font-family: var(--ww-display);
+	font-size: 0.78rem;
+	letter-spacing: 0.04em;
+}
+site-search button[data-open-modal] {
+	border: 1px solid var(--ww-line);
+	border-radius: var(--ww-radius);
+	background: rgb(255 255 255 / 0.03);
+}
+theme-buttons button {
+	border-radius: var(--ww-radius);
+}
+/* The language menu takes the width of its longest name, so no name is cut. */
+starlight-lang-select select {
+	width: auto;
+}
+/* The pressed theme button: a selected menu row, thin white outline. */
+theme-buttons button[aria-pressed='true'] {
+	box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.8);
+	color: #ffffff;
+}
+
+/* Page title: white, in the display face, as the panel titles (Event Info). */
+.content-panel h1#_top {
+	font-family: var(--ww-display);
+	font-weight: 600;
+	line-height: 1.2;
+	letter-spacing: 0.01em;
+}
+.content-panel + .content-panel {
+	border-top: 0;
+	padding-top: 0;
+}
+/* The rule under the title spans the text column: a hairline that fades at both ends, with a
+   small gold diamond at its middle. */
+.content-panel + .content-panel > .sl-container {
+	position: relative;
+	padding-top: 1.5rem;
+}
+.content-panel + .content-panel > .sl-container::before {
+	content: '';
+	position: absolute;
+	inset-inline: 0;
+	top: 0;
+	height: 1px;
+	background: linear-gradient(90deg, transparent, var(--ww-line) 12%, var(--ww-line) 88%, transparent);
+}
+.content-panel + .content-panel > .sl-container::after {
+	content: '';
+	position: absolute;
+	top: -3.5px;
+	left: calc(50% - 4px);
+	width: 8px;
+	height: 8px;
+	background: var(--ww-gold);
+	clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+
+/* The one-sentence answer: a caption with a gold bar at its start, as the captions of the
+   version preview ("New Optimization"). */
+.sl-markdown-content .answer.answer {
+	border-inline-start: 2px solid var(--ww-gold);
+	background: linear-gradient(90deg, rgb(228 196 124 / 0.10), transparent 70%);
+}
+
+/* Section headings: a gold four-pointed sparkle before the label and a hairline under the
+   whole heading that fades towards the end. Each level is smaller than the one above. */
+.sl-markdown-content .sl-heading-wrapper.level-h2 {
+	margin-top: 2.75rem;
+	padding-bottom: 0.35rem;
+	clear: both;
+	background-image: linear-gradient(90deg, var(--ww-hair), var(--ww-line) 30%, transparent);
+	background-size: 100% 1px;
+	background-position: left bottom;
+	background-repeat: no-repeat;
+}
+.sl-markdown-content :is(h2, h3, h4) {
+	font-family: var(--ww-display);
+	line-height: 1.3;
+	letter-spacing: 0.01em;
+}
+.sl-markdown-content h2 {
+	font-weight: 600;
+}
+.sl-markdown-content h2::before {
+	content: '';
+	display: inline-block;
+	width: 0.72em;
+	height: 0.72em;
+	margin-inline-end: 0.45em;
+	background: var(--ww-gold);
+	clip-path: var(--ww-star);
+	vertical-align: -0.02em;
+}
+.sl-markdown-content h3 {
+	font-weight: 600;
+	color: var(--sl-color-gray-1);
+}
+/* Third level: a small gold diamond. */
+.sl-markdown-content h3::before {
+	content: '';
+	display: inline-block;
+	width: 0.42em;
+	height: 0.42em;
+	margin-inline-end: 0.5em;
+	background: var(--ww-gold);
+	clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+	vertical-align: 0.12em;
+}
+.sl-markdown-content h4 {
+	font-weight: 600;
+	color: var(--sl-color-gray-2);
+}
+
+/* Links in the text: teal, as the action buttons, with a thin underline that fills on hover. */
+.sl-markdown-content a:not(:where(.not-content *)) {
+	color: var(--ww-teal);
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.22em;
+	text-decoration-color: color-mix(in srgb, var(--ww-teal) 45%, transparent);
+}
+.sl-markdown-content a:not(:where(.not-content *)):hover {
+	text-decoration-color: var(--ww-teal);
+	text-decoration-thickness: 2px;
+}
+
+/* Tables: the rows of the settings menu. Each row is a dark translucent band with a little
+   space between bands; the header row is small spaced labels; the row under the pointer has a
+   thin outline and a small arrow at its start. A wide table scrolls inside itself, so the page
+   never scrolls sideways. */
+.sl-markdown-content table:not(:where(.not-content *)) {
+	display: block;
+	overflow-x: auto;
+	width: fit-content;
+	max-width: 100%;
+	border: 0;
+	border-collapse: separate;
+	border-spacing: 0 3px;
+	font-size: var(--sl-text-sm);
+	line-height: 1.55;
+}
+.sl-markdown-content :is(th, td):not(:where(.not-content *)) {
+	min-width: 5.5rem;
+	padding: 0.5rem 0.8rem;
+	border: 0;
+	vertical-align: top;
+}
+.sl-markdown-content td:not(:where(.not-content *)) {
+	background: var(--ww-row);
+}
+.sl-markdown-content th:not(:where(.not-content *)) {
+	padding-block: 0.3rem;
+	background: var(--ww-row-head);
+	border-bottom: 1px solid var(--ww-line);
+	color: var(--ww-muted);
+	font-family: var(--ww-display);
+	font-size: 0.78rem;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	text-align: start;
+	white-space: nowrap;
+}
+.sl-markdown-content :is(th, td):first-child:not(:where(.not-content *)) {
+	position: relative;
+	padding-inline-start: 1.25rem;
+	border-start-start-radius: 3px;
+	border-end-start-radius: 3px;
+}
+.sl-markdown-content :is(th, td):last-child:not(:where(.not-content *)) {
+	border-start-end-radius: 3px;
+	border-end-end-radius: 3px;
+}
+.sl-markdown-content td:first-child:not(:where(.not-content *)) {
+	font-weight: 600;
+	color: var(--sl-color-white);
+}
+.sl-markdown-content td code {
+	overflow-wrap: anywhere;
+}
+/* The row under the pointer: outline drawn on its cells, arrow inside the first cell. */
+.sl-markdown-content tbody tr:hover td:not(:where(.not-content *)) {
+	box-shadow: inset 0 1px 0 var(--ww-hair), inset 0 -1px 0 var(--ww-hair);
+}
+.sl-markdown-content tbody tr:hover td:first-child:not(:where(.not-content *)) {
+	box-shadow: inset 0 1px 0 var(--ww-hair), inset 0 -1px 0 var(--ww-hair), inset 1px 0 0 var(--ww-hair);
+}
+.sl-markdown-content tbody tr:hover td:last-child:not(:where(.not-content *)) {
+	box-shadow: inset 0 1px 0 var(--ww-hair), inset 0 -1px 0 var(--ww-hair), inset -1px 0 0 var(--ww-hair);
+}
+.sl-markdown-content tbody td:first-child:not(:where(.not-content *))::before {
+	content: '';
+	position: absolute;
+	inset-inline-start: 0.45rem;
+	top: calc(0.5rem + 0.775em - 0.3rem);
+	width: 0.45rem;
+	height: 0.6rem;
+	background: var(--ww-gold);
+	clip-path: polygon(0 0, 100% 50%, 0 100%);
+	opacity: 0;
+}
+.sl-markdown-content tbody tr:hover td:first-child:not(:where(.not-content *))::before {
+	opacity: 1;
+}
+
+/* Character art stands as it is, with no frame. */
+.sl-markdown-content img[src*='/art/'] {
+	display: block;
+}
+.sl-markdown-content img[src*='/art/key-visual.'] {
+	width: 100%;
+	height: auto;
+	border-radius: var(--ww-radius);
+}
+@media (min-width: 50rem) {
+	.sl-markdown-content p:has(> img[src*='/art/resonators/']) {
+		float: right;
+		width: min(42%, 18rem);
+		margin: 0.25rem 0 1.25rem 1.75rem;
+	}
+	/* The first section sits beside the portrait; flow-root keeps its rule from running under the picture. */
+	.sl-markdown-content p:has(> img[src*='/art/resonators/']) + .sl-heading-wrapper.level-h2 {
+		clear: none;
+		display: flow-root;
+	}
+	/* The first table fills the width beside the picture, or the column once it is below it. */
+	.sl-markdown-content p:has(> img[src*='/art/resonators/']) ~ table:first-of-type:not(:where(.not-content *)) {
+		display: table;
+	}
+	/* One value per @supports: in one rule the build keeps only the last. */
+	@supports (width: -webkit-fill-available) {
+		.sl-markdown-content p:has(> img[src*='/art/resonators/']) ~ table:first-of-type:not(:where(.not-content *)) {
+			width: -webkit-fill-available;
+		}
+	}
+	@supports (width: -moz-available) {
+		.sl-markdown-content p:has(> img[src*='/art/resonators/']) ~ table:first-of-type:not(:where(.not-content *)) {
+			width: -moz-available;
+		}
+	}
+	@supports (width: stretch) {
+		.sl-markdown-content p:has(> img[src*='/art/resonators/']) ~ table:first-of-type:not(:where(.not-content *)) {
+			width: stretch;
+		}
+	}
+}
+/* The first section after the portrait follows the answer line with no rule above it. */
+.sl-markdown-content p:has(> img[src*='/art/resonators/']) + .sl-heading-wrapper.level-h2 {
+	margin-top: 1.5rem;
+}
+
+/* The page notes: a frosted card with a hairline border and a gold sparkle at two corners,
+   as the launcher's dialogs and the frames of the version preview. */
+.sl-markdown-content .facts.facts {
+	clear: both;
+	position: relative;
+	border: 1px solid var(--ww-line);
+	border-radius: var(--ww-radius);
+	background: var(--ww-panel);
+	backdrop-filter: blur(10px);
+}
+.sl-markdown-content .facts::before,
+.sl-markdown-content .facts::after {
+	content: '';
+	position: absolute;
+	top: -0.45rem;
+	width: 0.9rem;
+	height: 0.9rem;
+	background: var(--ww-gold);
+	clip-path: var(--ww-star);
+}
+.sl-markdown-content .facts::before {
+	inset-inline-start: -0.45rem;
+}
+.sl-markdown-content .facts::after {
+	inset-inline-end: -0.45rem;
+}
+.sl-markdown-content .facts dt {
+	color: var(--ww-gold-ink);
+	font-family: var(--ww-display);
+	font-size: 0.74rem;
+	font-weight: 600;
+	letter-spacing: 0.07em;
+	text-transform: uppercase;
+	line-height: 1.9;
+}
+.sl-markdown-content .facts a {
+	color: var(--sl-color-white);
+	text-decoration: underline;
+	text-decoration-color: var(--ww-muted);
+	text-underline-offset: 0.2em;
+}
+
+/* Sidebar: group names as small spaced labels; the current page is the selected menu row:
+   a light band, a thin outline and a gold arrow at its start. From 50rem it lies on the
+   page's own ground; below that it is the phone menu over the page and keeps its own. */
+@media (min-width: 50rem) {
+	.sidebar-pane {
+		background: transparent;
+	}
+}
+.sidebar-content .large,
+.sidebar-content summary .large {
+	font-family: var(--ww-display);
+	font-size: 0.8rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.1em;
+	color: var(--ww-muted);
+}
+.sidebar-content a {
+	position: relative;
+	font-size: var(--sl-text-sm);
+	border-radius: 3px;
+}
+.sidebar-content a[aria-current='page'],
+.sidebar-content a[aria-current='page']:hover,
+.sidebar-content a[aria-current='page']:focus {
+	background: var(--ww-row);
+	color: var(--sl-color-white);
+	font-weight: 600;
+	box-shadow: inset 0 0 0 1px var(--ww-hair);
+}
+.sidebar-content a[aria-current='page']::before {
+	content: '';
+	position: absolute;
+	inset-inline-start: -0.7rem;
+	top: calc(50% - 0.3rem);
+	width: 0.42rem;
+	height: 0.6rem;
+	background: var(--ww-gold);
+	clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.sidebar-content a:not([aria-current='page']):hover {
+	background: var(--ww-row);
+	box-shadow: inset 0 0 0 1px var(--ww-line);
+}
+
+/* Table of contents. */
+mobile-starlight-toc .toggle {
+	font-family: var(--ww-display);
+	font-size: 0.78rem;
+	letter-spacing: 0.06em;
+	color: var(--ww-muted);
+}
+starlight-toc a[aria-current='true'] {
+	border-inline-start-color: var(--ww-gold);
+	color: var(--sl-color-white);
+	font-weight: 600;
+}
+
+/* Footnotes (a fact from one secondary source): the brackets around the mark and the glyph of
+   the back link are drawn here, since the plugin in src/lib/hast-base.mjs leaves the link without text. */
+.sl-markdown-content section.footnotes {
+	margin-top: 2rem;
+	border-top: 1px solid var(--ww-line);
+	padding-top: 0.75rem;
+	font-size: var(--sl-text-sm);
+}
+.sl-markdown-content sup > a[data-footnote-ref] { text-decoration: none; padding-inline: 0.1em; }
+.sl-markdown-content sup > a[data-footnote-ref]::before { content: '['; }
+.sl-markdown-content sup > a[data-footnote-ref]::after { content: ']'; }
+.sl-markdown-content .data-footnote-backref { text-decoration: none; margin-inline-start: 0.4em; }
+.sl-markdown-content .data-footnote-backref::after { content: '↩'; }
+
+/* Motion, taken from the game's menus and the version preview: panels and rows fade in while
+   rising a few pixels, 0.5 s with an ease-out (cubic); a rule draws out from its start; sparkles
+   twinkle and motes of light drift upward without end. Entrances play once, on load or when
+   the element first scrolls into view (the script in SiteTitle.astro adds .ww-in). What keeps
+   going is the sparkle before the site name and the motes behind the left sidebar and the
+   table of contents; nothing moves in the text column, images never move, and all of it sits
+   inside prefers-reduced-motion: no-preference. A block waits unseen for its entrance only
+   while the script runs; without it, every block shows at once. */
+:root {
+	--ww-ease: cubic-bezier(0.33, 1, 0.68, 1);
+}
+@keyframes ww-rise {
+	from { opacity: 0; transform: translateY(8px); }
+	to { opacity: 1; transform: none; }
+}
+@keyframes ww-fade {
+	from { opacity: 0; }
+	to { opacity: 1; }
+}
+@keyframes ww-draw {
+	from { background-size: 0% 1px; }
+	to { background-size: 100% 1px; }
+}
+@keyframes ww-spin-in {
+	from { opacity: 0; transform: rotate(-90deg) scale(0.3); }
+	to { opacity: 1; transform: none; }
+}
+@keyframes ww-twinkle {
+	0%, 100% { opacity: 1; transform: scale(1) rotate(0deg); }
+	45% { opacity: 0.45; transform: scale(0.72) rotate(45deg); }
+	55% { opacity: 0.45; transform: scale(0.72) rotate(45deg); }
+}
+@keyframes ww-motes {
+	from { background-position: 0 0, 0 0; }
+	to { background-position: 0 -360px, 0 -240px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	/* Between pages the header and the sidebar stay put; only the page changes. */
+	@view-transition {
+		navigation: auto;
+	}
+	header.header {
+		view-transition-name: ww-header;
+	}
+	.sidebar-pane {
+		view-transition-name: ww-sidebar;
+	}
+	::view-transition-group(ww-header),
+	::view-transition-group(ww-sidebar),
+	::view-transition-old(ww-header),
+	::view-transition-new(ww-header),
+	::view-transition-old(ww-sidebar),
+	::view-transition-new(ww-sidebar) {
+		animation: none;
+	}
+	::view-transition-old(root),
+	::view-transition-new(root) {
+		animation-duration: 0.2s;
+	}
+
+	.content-panel h1#_top {
+		animation: ww-rise 0.5s var(--ww-ease) both;
+	}
+	.content-panel + .content-panel > .sl-container::after {
+		animation: ww-spin-in 0.6s var(--ww-ease) 0.15s both;
+	}
+	.sl-markdown-content .answer {
+		animation: ww-rise 0.5s var(--ww-ease) 0.12s both;
+	}
+	/* The first blocks of the body rise in one after another; headings, tables and the page
+	   notes have their own entrance below. */
+	.sl-markdown-content > :is(p, ul, ol, blockquote):not(.not-content, :has(img)):nth-child(-n + 9) {
+		animation: ww-rise 0.5s var(--ww-ease) both;
+		animation-delay: calc(0.25s + var(--ww-i, 0) * 0.05s);
+	}
+	.sl-markdown-content > :nth-child(4) { --ww-i: 1; }
+	.sl-markdown-content > :nth-child(5) { --ww-i: 2; }
+	.sl-markdown-content > :nth-child(6) { --ww-i: 3; }
+	.sl-markdown-content > :nth-child(7) { --ww-i: 4; }
+	.sl-markdown-content > :nth-child(8) { --ww-i: 5; }
+	.sl-markdown-content > :nth-child(9) { --ww-i: 6; }
+
+	/* Until its entrance a heading, table or the page notes waits unseen. Only on screen and
+	   only with the script running. */
+	@media screen {
+		.ww-motion .sl-markdown-content > :is(.sl-heading-wrapper.level-h2, table, .facts):not(.ww-in) {
+			opacity: 0;
+		}
+	}
+	/* A section heading: the label rises in, its sparkle turns into place, its rule draws out. */
+	.sl-markdown-content > .sl-heading-wrapper.level-h2.ww-in {
+		animation:
+			ww-fade 0.3s linear var(--ww-delay, 0s) both,
+			ww-draw 0.7s var(--ww-ease) var(--ww-delay, 0s) both;
+	}
+	.sl-markdown-content > .sl-heading-wrapper.level-h2.ww-in h2 {
+		animation: ww-rise 0.5s var(--ww-ease) var(--ww-delay, 0s) both;
+	}
+	.sl-markdown-content > .sl-heading-wrapper.level-h2.ww-in h2::before {
+		animation: ww-spin-in 0.6s var(--ww-ease) calc(var(--ww-delay, 0s) + 0.1s) both;
+	}
+	.sl-markdown-content > table.ww-in,
+	.sl-markdown-content > .facts.ww-in {
+		animation: ww-rise 0.5s var(--ww-ease) var(--ww-delay, 0s) both;
+	}
+
+	/* The sparkle before the site name turns in once, then twinkles slowly. */
+	.site-title .name::before {
+		animation:
+			ww-spin-in 0.6s var(--ww-ease) both,
+			ww-twinkle 3.2s ease-in-out 0.8s infinite;
+	}
+
+	/* Behind the left sidebar and the table of contents, sparse motes of light drift upward
+	   without end, as the particles over the game's menus. They are fixed layers of the page
+	   under the two sidebars (whose ground is the page's), so they stay out of the text column
+	   and add no element to the page. */
+	@media (min-width: 50rem) {
+		:root[data-has-sidebar] body::before {
+			content: '';
+			position: fixed;
+			inset-block: var(--sl-nav-height) 0;
+			inset-inline-start: var(--frame-gap, 0px);
+			width: var(--sl-sidebar-width);
+			pointer-events: none;
+			background-image:
+				radial-gradient(1.5px 1.5px at 20% 30%, var(--ww-mote), transparent),
+				radial-gradient(1px 1px at 70% 80%, var(--ww-mote), transparent);
+			background-size: 160px 360px, 110px 240px;
+			animation: ww-motes 40s linear infinite;
+		}
+		.sidebar-pane {
+			z-index: var(--sl-z-index-menu);
+		}
+	}
+	@media (min-width: 72rem) {
+		:root[data-has-toc] body::after {
+			content: '';
+			position: fixed;
+			inset-block: var(--sl-nav-height) 0;
+			inset-inline-end: var(--frame-gap, 0px);
+			width: var(--sl-sidebar-width);
+			pointer-events: none;
+			background-image:
+				radial-gradient(1.5px 1.5px at 60% 40%, var(--ww-mote), transparent),
+				radial-gradient(1px 1px at 25% 75%, var(--ww-mote), transparent);
+			background-size: 170px 360px, 120px 240px;
+			animation: ww-motes 46s linear infinite;
+		}
+		.right-sidebar {
+			z-index: 1;
+		}
+	}
+
+	/* Response to the pointer: 0.2 s. */
+	.sl-markdown-content a:not(:where(.not-content *)),
+	.sidebar-content a,
+	starlight-toc a,
+	theme-buttons button,
+	.sl-markdown-content :is(th, td),
+	.sl-markdown-content td::before {
+		transition:
+			background-color 0.2s ease,
+			color 0.2s ease,
+			box-shadow 0.2s ease,
+			opacity 0.2s ease,
+			text-decoration-color 0.2s ease;
+	}
+}

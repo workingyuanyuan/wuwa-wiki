@@ -7,19 +7,26 @@ import { sitemapOptions } from './src/lib/sitemap.mjs';
 import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { hastBase, hastFootnotes } from './src/lib/hast-base.mjs';
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 
-/** Page slugs in a folder of the English pages, without its index, in file-name order. */
-const slugsIn = (dir) =>
-	readdirSync(new URL(`./src/content/docs/${dir}/`, import.meta.url))
-		.filter((f) => f.endsWith('.md') && f !== 'index.md')
-		.map((f) => f.slice(0, -3))
-		.sort();
-// The agent pages, in the order pipeline/build_pages.py writes into src/agent-order.json (release order).
-const agentSlugs = JSON.parse(readFileSync(new URL('./src/agent-order.json', import.meta.url), 'utf-8'));
-const versionSlugs = slugsIn('versions').sort((a, b) => b.localeCompare(a, 'en', { numeric: true }));
+const has = (slug) =>
+	[`${slug}.md`, `${slug}/index.md`].some((f) => existsSync(new URL(`./src/content/docs/${f}`, import.meta.url)));
+const json = (file, fallback) => {
+	const url = new URL(file, import.meta.url);
+	return existsSync(url) ? JSON.parse(readFileSync(url, 'utf-8')) : fallback;
+};
+// Written by pipeline/build_pages.py: resonator slugs in release order, and the version,
+// weapon-type and echo pages the sidebar lists (versions newest first).
+const resonatorSlugs = json('./src/resonator-order.json', []);
+const lists = json('./src/sidebar.json', { versions: [], weaponTypes: [], echoPages: [] });
 // The guide pages of the community section (pipeline/build_community.py writes it).
-const guideSlugs = JSON.parse(readFileSync(new URL('./src/community-guides.json', import.meta.url), 'utf-8'));
+const guideSlugs = json('./src/community-guides.json', []);
+/** Sidebar items for the slugs whose page exists; a group without pages is left out. */
+const items = (slugs) => slugs.filter(has).map((slug) => ({ slug }));
+const group = (label, translations, slugs, collapsed = false) => {
+	const list = items(slugs);
+	return list.length ? [{ label, translations, collapsed, items: list }] : [];
+};
 
 export default defineConfig({
 	site: ORIGIN,
@@ -39,47 +46,44 @@ export default defineConfig({
 				root: { label: 'English', lang: 'en' },
 				'zh-tw': { label: '繁體中文', lang: 'zh-TW' },
 				'zh-cn': { label: '简体中文', lang: 'zh-CN' },
-				// Partial for now: records/pending.json lists the pages they lack. Starlight builds an
-				// English fallback at those addresses; src/routeData.ts marks it noindex and keeps it
-				// out of the sidebar and the hreflang links.
 				ja: { label: '日本語', lang: 'ja' },
 				ko: { label: '한국어', lang: 'ko' },
 			},
 			sidebar: [
-				{
-					label: 'Agents',
-					translations: { 'zh-TW': '代理人', 'zh-CN': '代理人', ja: 'エージェント', ko: '에이전트' },
-					collapsed: true,
-					items: [{ slug: 'agents' }, { slug: 'outfits' }, ...agentSlugs.map((s) => ({ slug: `agents/${s}` }))],
-				},
-				{
-					label: 'Gear',
-					translations: { 'zh-TW': '裝備', 'zh-CN': '装备', ja: '装備', ko: '장비' },
-					items: [{ slug: 'w-engines' }, { slug: 'drive-discs' }, { slug: 'bangboo' }],
-				},
-				{
-					label: 'Versions',
-					translations: { 'zh-TW': '版本', 'zh-CN': '版本', ja: 'バージョン', ko: '버전' },
-					collapsed: true,
-					items: [{ slug: 'versions' }, { slug: 'story' }, ...versionSlugs.map((s) => ({ slug: `versions/${s}` }))],
-				},
-				{
-					label: 'Systems',
-					translations: { 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' },
-					items: [{ slug: 'systems/signal-search' }, { slug: 'systems/servers-and-time' }, { slug: 'systems/attributes' }, { slug: 'systems/factions' }],
-				},
-				// The community section joins the sidebar once its index page is written.
-				...(existsSync(new URL('./src/content/docs/community/index.md', import.meta.url))
-					? [
-							{
-								label: 'Community guides',
-								translations: { 'zh-TW': '社群攻略', 'zh-CN': '社群攻略', ja: 'コミュニティ攻略', ko: '커뮤니티 공략' },
-								items: [{ slug: 'community' }, ...guideSlugs.map((s) => ({ slug: `community/${s}` }))],
-							},
-						]
-					: []),
+				...group(
+					'Resonators',
+					{ 'zh-TW': '共鳴者', 'zh-CN': '共鸣者', ja: '共鳴者', ko: '공명자' },
+					['resonators', ...resonatorSlugs.map((s) => `resonators/${s}`)],
+					true,
+				),
+				...group(
+					'Weapons',
+					{ 'zh-TW': '武器', 'zh-CN': '武器', ja: '武器', ko: '무기' },
+					['weapons', ...lists.weaponTypes.map((s) => `weapons/${s}`)],
+				),
+				...group(
+					'Echoes',
+					{ 'zh-TW': '聲骸', 'zh-CN': '声骸', ja: '音骸', ko: '에코' },
+					['echoes', ...lists.echoPages.map((s) => `echoes/${s}`), 'sonatas'],
+				),
+				...group(
+					'Versions',
+					{ 'zh-TW': '版本', 'zh-CN': '版本', ja: 'バージョン', ko: '버전' },
+					['versions', ...lists.versions.map((s) => `versions/${s}`)],
+					true,
+				),
+				...group(
+					'Systems',
+					{ 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' },
+					['systems/convene', 'systems/servers-and-time'],
+				),
+				...group(
+					'Community guides',
+					{ 'zh-TW': '社群攻略', 'zh-CN': '社群攻略', ja: 'コミュニティ攻略', ko: '커뮤니티 공략' },
+					['community', ...guideSlugs.map((s) => `community/${s}`)],
+				),
 			],
-			customCss: ['@fontsource/barlow-condensed/700-italic.css', '@fontsource/barlow-condensed/800-italic.css', './src/styles/zzz.css'],
+			customCss: ['@fontsource-variable/saira/index.css', './src/styles/wuwa.css'],
 			components: {
 				// Three overrides: the site name with its links, the answer above the body with the page notes after it, and the theme buttons.
 				SiteTitle: './src/components/SiteTitle.astro',
