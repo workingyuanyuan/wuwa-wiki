@@ -1,0 +1,353 @@
+{
+ "_about": "Game mechanics from the guide videos of records/community/sources.json that the client's text does not state, one fact per record, written onto the Resonator pages by pipeline/mechanics.py: `page`, `source`, `at` (second of the video) or `reply` (comment id), and `text` in en, zh-tw, zh-cn, ja and ko with the placeholders of build_community.py. Each text names its source's game version, and the creator test server for a source recorded there.",
+ "facts": [
+  {
+   "page": "resonators/hsin",
+   "source": "beizi-hsin",
+   "at": 970,
+   "text": {
+    "en": "In version 3.7 on the creator test server, after Hsin's Intro Skill in Resonance Mode - Unison, two Basic Attacks starting from Stage 3 fill Answering Heart.",
+    "zh-tw": "3.7 版創作體驗服中，共鳴模態·同奏下心施放變奏技能後，從普攻·應世相第3段起打兩下即可攢滿【應世心】。",
+    "zh-cn": "3.7 版创作体验服中，共鸣模态·同奏下心施放变奏技能后，从普攻·应世相第3段起打两下即可攒满【应世心】。",
+    "ja": "Ver.3.7 のクリエイター体験サーバーでは、共鳴モダリティ・同奏で心が変奏スキルを発動した後、通常攻撃・応世の相3段目から2回攻撃すると【応世の心】が満タンになる。",
+    "ko": "3.7 버전 크리에이터 체험 서버에서 공명 모드 · 합일의 여우의 별자리가 변주 스킬을 발동한 뒤 일반 공격 · 만상의 화응 3단부터 두 번 공격하면 「마음의 화응」이 가득 찬다."
+   }
+  },
+  {
+   "page": "resonators/hsin",
+   "source": "beizi-hsin",
+   "at": 975,
+   "text": {
+    "en": "In version 3.7 on the creator test server, after Hsin's Intro Skill in Resonance Mode - Electro Flare, the single follow-up Basic Attack (Stage 4) fills Answering Heart.",
+    "zh-tw": "3.7 版創作體驗服中，共鳴模態·電磁下心施放變奏技能後，接上的普攻·應世相第4段打一下即可攢滿【應世心】。",
+    "zh-cn": "3.7 版创作体验服中，共鸣模态·电磁下心施放变奏技能后，接上的普攻·应世相第4段打一下即可攒满【应世心】。",
+    "ja": "Ver.3.7 のクリエイター体験サーバーでは、共鳴モダリティ・電磁で心が変奏スキルを発動した後、続く通常攻撃・応世の相4段目1回で【応世の心】が満タンになる。",
+    "ko": "3.7 버전 크리에이터 체험 서버에서 공명 모드 · 전자의 여우의 별자리가 변주 스킬을 발동한 뒤 이어지는 일반 공격 · 만상의 화응 4단 1회로 「마음의 화응」이 가득 찬다."
+   }
+  },
+  {
+   "page": "resonators/hsin",
+   "source": "beizi-hsin",
+   "at": 1005,
+   "text": {
+    "en": "In version 3.7 on the creator test server, Heavy Attack - Answering Form: Realm Wanderer or Realm Protector stagnates enemies while it is cast, and Resonators cannot be switched during the action.",
+    "zh-tw": "3.7 版創作體驗服中，施放重擊·應世相·步紅塵或鎮紅塵期間會停滯敵人，動作期間無法切換角色。",
+    "zh-cn": "3.7 版创作体验服中，施放重击·应世相·步红尘或镇红尘期间会停滞敌人，动作期间无法切换角色。",
+    "ja": "Ver.3.7 のクリエイター体験サーバーでは、重撃・応世の相・紅塵を歩むまたは紅塵を鎮むの発動中は敵を停滞させ、モーション中はキャラを切り替えられない。",
+    "ko": "3.7 버전 크리에이터 체험 서버에서 강공격 · 만상의 화응 · 속세를 거니는 발걸음 또는 속세 평정을 발동하는 동안 적을 정체시키며, 동작 중에는 캐릭터를 교체할 수 없다."
+   }
+  },
+  {
+   "page": "resonators/hsin",
+   "source": "beizi-hsin",
+   "at": 1018,
+   "text": {
+    "en": "In version 3.7 on the creator test server, Resonance Liberation - Formshift deals no damage itself.",
+    "zh-tw": "3.7 版創作體驗服中，共鳴解放·轉相本身不造成傷害。",
+    "zh-cn": "3.7 版创作体验服中，共鸣解放·转相本身不造成伤害。",
+    "ja": "Ver.3.7 のクリエイター体験サーバーでは、共鳴解放・相の変化そのものはダメージを与えない。",
+    "ko": "3.7 버전 크리에이터 체험 서버에서 공명 해방 · 형상 전환 자체는 피해를 입히지 않는다."
+   }
+  },
+  {
+   "page": "resonators/hsin",
+   "source": "beizi-hsin",
+   "at": 1053,
+   "text": {
+    "en": "In version 3.7 on the creator test server, enemies are frozen in time during Resonance Skill - Illumining Form: Pillars Aligned, and Resonators cannot be switched during it.",
+    "zh-tw": "3.7 版創作體驗服中，施放共鳴技能·照世相·萬闕連衡期間敵人會被時停，此期間無法切換角色。",
+    "zh-cn": "3.7 版创作体验服中，施放共鸣技能·照世相·万阙连衡期间敌人会被时停，此期间无法切换角色。",
+    "ja": "Ver.3.7 のクリエイター体験サーバーでは、共鳴スキル・照世の相・連なる宮殿の発動中は敵の時間が止まり、その間キャラを切り替えられない。",
+    "ko": "3.7 버전 크리에이터 체험 서버에서 공명 스킬 · 만상의 비춤 · 무수히 이어진 궁궐을 발동하는 동안 적의 시간이 멈추며, 그동안 캐릭터를 교체할 수 없다."
+   }
+  },
+  {
+   "page": "resonators/hsin",
+   "source": "beizi-hsin",
+   "at": 1065,
+   "text": {
+    "en": "In version 3.7 on the creator test server, the Tower of Adversity challenge timer pauses during the animation of Heavy Attack - Illumining Form: Beholding All Horizons or Stilling All Horizons.",
+    "zh-tw": "3.7 版創作體驗服中，重擊·照世相·臨寰宇或鎮寰宇的動畫期間，逆境深塔的挑戰計時器會暫停。",
+    "zh-cn": "3.7 版创作体验服中，重击·照世相·临寰宇或镇寰宇的动画期间，逆境深塔的挑战计时器会暂停。",
+    "ja": "Ver.3.7 のクリエイター体験サーバーでは、重撃・照世の相・宇内に臨むまたは宇内を鎮むの演出中、逆境深塔の挑戦タイマーが停止する。",
+    "ko": "3.7 버전 크리에이터 체험 서버에서 강공격 · 만상의 비춤 · 천하 강림 또는 천하 평정의 연출 중에는 역경의 탑 도전 타이머가 멈춘다."
+   }
+  },
+  {
+   "page": "resonators/hsin",
+   "source": "beizi-hsin",
+   "at": 1126,
+   "text": {
+    "en": "In version 3.7 on the creator test server, the Modular Heartlock from Basic Attack - Illumining Form Stage 1 keeps enemies in its area under continuous control, similar to stagnation.",
+    "zh-tw": "3.7 版創作體驗服中，普攻·照世相第1段生成的活字心鎖會對範圍內敵人造成持續控制，效果類似停滯。",
+    "zh-cn": "3.7 版创作体验服中，普攻·照世相第1段生成的活字心锁会对范围内敌人造成持续控制，效果类似停滞。",
+    "ja": "Ver.3.7 のクリエイター体験サーバーでは、通常攻撃・照世の相1段目で生成される活字心機は範囲内の敵を継続的に拘束し、効果は停滞に近い。",
+    "ko": "3.7 버전 크리에이터 체험 서버에서 일반 공격 · 만상의 비춤 1단으로 생성되는 활자의 마음 자물쇠는 범위 내 적을 지속적으로 제어하며, 효과는 정체와 비슷하다."
+   }
+  },
+  {
+   "page": "resonators/hsin",
+   "source": "beizi-hsin",
+   "at": 1132,
+   "text": {
+    "en": "In version 3.7 on the creator test server, Basic Attack - Illumining Form Stage 3 keeps pulling enemies in for its whole duration, humanoid Elite Class enemies included.",
+    "zh-tw": "3.7 版創作體驗服中，普攻·照世相第3段持續期間會不斷吸附敵人，人形的巨浪級敵人也能被牽引。",
+    "zh-cn": "3.7 版创作体验服中，普攻·照世相第3段持续期间会不断吸附敌人，人形的巨浪级敌人也能被牵引。",
+    "ja": "Ver.3.7 のクリエイター体験サーバーでは、通常攻撃・照世の相3段目は持続中ずっと敵を引き寄せ続け、人型の巨浪級の敵も牽引できる。",
+    "ko": "3.7 버전 크리에이터 체험 서버에서 일반 공격 · 만상의 비춤 3단은 지속되는 동안 계속 적을 끌어당기며, 인간형 거랑급 적도 견인된다."
+   }
+  },
+  {
+   "page": "resonators/jingran",
+   "source": "beizi-jingran",
+   "at": 198,
+   "text": {
+    "en": "In version 3.6, Jingran's bonuses scale with his Max HP, but his damage is still calculated from his ATK, not his HP.",
+    "zh-tw": "3.6 版中，景燃的增益雖依生命上限而來，但他的傷害基礎仍是攻擊，而非生命。",
+    "zh-cn": "3.6 版中，景燃的增益虽依生命上限而来，但他的伤害基础仍是攻击，而非生命。",
+    "ja": "Ver.3.6 では、景燃のバフはHP上限に応じて得られるが、ダメージの基礎はHPではなく攻撃力である。",
+    "ko": "3.6 버전에서 경연의 버프는 HP 최대치에 따라 주어지지만, 피해의 기반은 HP가 아니라 공격력이다."
+   }
+  },
+  {
+   "page": "resonators/jingran",
+   "source": "beizi-jingran",
+   "at": 319,
+   "text": {
+    "en": "In version 3.6, Heavy Attack - Soul Raid and Heavy Attack - Stardome Meander come with a time stop when cast.",
+    "zh-tw": "3.6 版中，重擊·劫魄與重擊·踏罡施放時會產生時停效果。",
+    "zh-cn": "3.6 版中，重击·劫魄与重击·踏罡施放时会产生时停效果。",
+    "ja": "Ver.3.6 では、重撃・魂魄攫いと重撃・歩罡の発動時に時間停止が発生する。",
+    "ko": "3.6 버전에서 강공격 · 혼백 탈취와 강공격 · 보강(步罡)을 발동하면 시간 정지가 발생한다."
+   }
+  },
+  {
+   "page": "resonators/jingran",
+   "source": "beizi-jingran",
+   "at": 341,
+   "text": {
+    "en": "In version 3.6, when one segment of Jingran's Qi gauge is only half filled, its fish icon turns light grey; the next gain fills it.",
+    "zh-tw": "3.6 版中，景燃的【炁】只攢到半格時，該格的魚形圖示會呈淺灰色，再獲得一次即補滿。",
+    "zh-cn": "3.6 版中，景燃的【炁】只攒到半格时，该格的鱼形图标会呈浅灰色，再获得一次即补满。",
+    "ja": "Ver.3.6 では、景燃の【気】ゲージの1枠が半分だけたまると、その枠の魚のアイコンが薄い灰色になり、次の獲得で満タンになる。",
+    "ko": "3.6 버전에서 경연의 「기(炁)」 게이지 한 칸이 절반만 차면 그 칸의 물고기 아이콘이 옅은 회색이 되고, 다음 획득으로 가득 찬다."
+   }
+  },
+  {
+   "page": "resonators/jingran",
+   "source": "beizi-jingran",
+   "at": 366,
+   "text": {
+    "en": "In version 3.6, Resonance Skill - Encroaching Yin and Resonance Skill - Scorching Yang have their cooldowns counted separately, one per form.",
+    "zh-tw": "3.6 版中，共鳴技能·陰蝕骨與共鳴技能·陽焚身的冷卻時間依形態分別計算。",
+    "zh-cn": "3.6 版中，共鸣技能·阴蚀骨与共鸣技能·阳焚身的冷却时间按形态分别计算。",
+    "ja": "Ver.3.6 では、共鳴スキル・陰蝕骨と共鳴スキル・陽焼身のクールタイムは形態ごとに別々に計算される。",
+    "ko": "3.6 버전에서 공명 스킬 · 뼈를 갉는 음기와 공명 스킬 · 몸을 사르는 양기의 쿨타임은 형태별로 따로 계산된다."
+   }
+  },
+  {
+   "page": "resonators/jingran",
+   "source": "beizi-jingran",
+   "at": 373,
+   "text": {
+    "en": "In version 3.6, Jingran's Resonance Skill pulls Common Class enemies within range together.",
+    "zh-tw": "3.6 版中，景燃的共鳴技能會把範圍內的輕波級敵人聚攏到一起。",
+    "zh-cn": "3.6 版中，景燃的共鸣技能会把范围内的轻波级敌人聚拢到一起。",
+    "ja": "Ver.3.6 では、景燃の共鳴スキルは範囲内の水風級の敵を一か所に引き寄せる。",
+    "ko": "3.6 버전에서 경연의 공명 스킬은 범위 내의 경파급 적을 한데 끌어모은다."
+   }
+  },
+  {
+   "page": "resonators/jingran",
+   "source": "beizi-jingran",
+   "at": 904,
+   "text": {
+    "en": "In version 3.6, each Resonance Skill cast refreshes Earth Charm and resets its 0.5-second Shield interval, so Jingran can gain another Shield within a short time.",
+    "zh-tw": "3.6 版中，每次施放共鳴技能都會刷新畫地，重置護盾每0.5秒一次的間隔，可在短時間內再獲得一層護盾。",
+    "zh-cn": "3.6 版中，每次施放共鸣技能都会刷新画地，重置护盾每0.5秒一次的间隔，可在短时间内再获得一层护盾。",
+    "ja": "Ver.3.6 では、共鳴スキルを発動するたびに画地が更新されてシールドの0.5秒の間隔がリセットされ、短時間で再びシールドを獲得できる。",
+    "ko": "3.6 버전에서 공명 스킬을 발동할 때마다 대지에 그은 경계가 갱신되어 실드의 0.5초 간격이 초기화되므로, 짧은 시간 안에 실드를 다시 획득할 수 있다."
+   }
+  },
+  {
+   "page": "resonators/jingran",
+   "source": "beizi-jingran",
+   "at": 915,
+   "text": {
+    "en": "In version 3.6, a dodge or a jump can cancel Jingran's Basic Attack Stage 4 and the follow-up attack after his Resonance Skill.",
+    "zh-tw": "3.6 版中，景燃的普攻第4段與共鳴技能後的派生攻擊，都能以閃避或跳躍取消動作。",
+    "zh-cn": "3.6 版中，景燃的普攻第4段与共鸣技能后的派生攻击，都能用闪避或跳跃取消动作。",
+    "ja": "Ver.3.6 では、景燃の通常攻撃4段目と共鳴スキル後の派生攻撃は、回避またはジャンプでモーションをキャンセルできる。",
+    "ko": "3.6 버전에서 경연의 일반 공격 4단과 공명 스킬 후의 파생 공격은 회피나 점프로 동작을 캔슬할 수 있다."
+   }
+  },
+  {
+   "page": "resonators/jingran",
+   "source": "beizi-jingran",
+   "at": 928,
+   "text": {
+    "en": "In version 3.6, the dodge cancel does not carry over to Resonance Skill - Netherworld Traverse, the follow-up in the Yin Vessel state: cancelling it adds an extra falling motion.",
+    "zh-tw": "3.6 版中，閃避取消不適用於負陰狀態的技能派生共鳴技能·黃泉渡：取消時會多出一段下落動作。",
+    "zh-cn": "3.6 版中，闪避取消不适用于负阴状态的技能派生共鸣技能·黄泉渡：取消时会多出一段下落动作。",
+    "ja": "Ver.3.6 では、回避キャンセルは陰状態のスキル派生である共鳴スキル・黄泉渡しには使えず、キャンセルすると落下モーションが余分に一つ入る。",
+    "ko": "3.6 버전에서 회피 캔슬은 음 상태의 스킬 파생인 공명 스킬 · 황천을 건너는 길에는 통하지 않으며, 캔슬하면 낙하 동작이 하나 더 들어간다."
+   }
+  },
+  {
+   "page": "resonators/jingran",
+   "source": "mengxuan-jingran",
+   "at": 460,
+   "text": {
+    "en": "In version 3.6, Jingran's Resonance Skill carries him into the air on its own.",
+    "zh-tw": "3.6 版中，景燃施放共鳴技能後會自動升到空中。",
+    "zh-cn": "3.6 版中，景燃施放共鸣技能后会自动升至空中。",
+    "ja": "Ver.3.6 では、景燃は共鳴スキルを発動すると自動的に空中へ上がる。",
+    "ko": "3.6 버전에서 경연은 공명 스킬을 발동하면 자동으로 공중에 뜬다."
+   }
+  },
+  {
+   "page": "resonators/lily",
+   "source": "mengxuan-lily",
+   "at": 71,
+   "text": {
+    "en": "In version 3.8 on the creator test server, one full Basic Attack string exactly fills Lily's Dream Perfume.",
+    "zh-tw": "3.8 版創作體驗服中，莉莉打完一套完整的普攻，剛好能攢滿綺夢香息。",
+    "zh-cn": "3.8 版创作体验服中，莉莉打完一套完整的普攻，刚好能攒满绮梦香息。",
+    "ja": "Ver.3.8 のクリエイター体験サーバーでは、リリーが通常攻撃を一通り最後まで出すと、綺夢の香りがちょうど満タンになる。",
+    "ko": "3.8 버전 크리에이터 체험 서버에서 릴리가 일반 공격을 한 세트 끝까지 하면 꿈결에 숨 쉬는 향기가 딱 가득 찬다."
+   }
+  },
+  {
+   "page": "resonators/lily",
+   "source": "mengxuan-lily",
+   "at": 79,
+   "text": {
+    "en": "In version 3.8 on the creator test server, three Basic Attack stages followed by a Resonance Skill also fill Lily's Dream Perfume.",
+    "zh-tw": "3.8 版創作體驗服中，莉莉打出 3 段普攻後接共鳴技能，也能攢滿綺夢香息。",
+    "zh-cn": "3.8 版创作体验服中，莉莉打出 3 段普攻后接共鸣技能，也能攒满绮梦香息。",
+    "ja": "Ver.3.8 のクリエイター体験サーバーでは、リリーが通常攻撃を3段出した後に共鳴スキルを続けても、綺夢の香りが満タンになる。",
+    "ko": "3.8 버전 크리에이터 체험 서버에서 릴리가 일반 공격 3단 뒤에 공명 스킬을 이어도 꿈결에 숨 쉬는 향기가 가득 찬다."
+   }
+  },
+  {
+   "page": "resonators/qingxiao",
+   "source": "mengxuan-qingxiao",
+   "at": 129,
+   "text": {
+    "en": "In version 3.6 on the creator test server, Tonality Shift, all three Mid-air Attack - Stringblade stages, Basic Attack - Stringblade Stages 3 and 4, then Severing Note: Judgement fill Qin Heart and Sword Cadence exactly.",
+    "zh-tw": "3.6 版創作體驗服中，以改韻易調入場，打滿空中攻擊·弦劍三段、普攻·弦劍第3段與第4段，再施放浮聲一剎·行罰，【琴心】與【劍韻】正好充滿。",
+    "zh-cn": "3.6 版创作体验服中，以改韵易调入场，打满空中攻击·弦剑三段、普攻·弦剑第3段和第4段，再施放浮声一刹·行罚，【琴心】与【剑韵】正好充满。",
+    "ja": "Ver.3.6 クリエイター体験サーバーでは、調律転生で登場し、空中攻撃・奏弦の剣を3段すべて、通常攻撃・奏弦の剣3段目と4段目、刹那の浮き音・誅罰の順に発動すると、【琴心】と【剣韻】がちょうど満タンになる。",
+    "ko": "3.6 버전 크리에이터 체험 서버에서 선율 전환으로 등장한 뒤 공중 공격 · 현검(弦劍) 3단 전부, 일반 공격 · 현검(弦劍) 3단과 4단, 찰나의 울림 · 단죄를 차례로 발동하면 「금심(琴心)」과 「검운(劍韻)」이 정확히 가득 찬다."
+   }
+  },
+  {
+   "page": "resonators/qingxiao",
+   "source": "mengxuan-qingxiao",
+   "at": 227,
+   "text": {
+    "en": "In version 3.6 on the creator test server, Severing Note: Judgement and Severing Note: Ascendant have separate cooldowns, and Severing Note: Ascendant has no cooldown.",
+    "zh-tw": "3.6 版創作體驗服中，浮聲一剎·行罰與浮聲一剎·凌霄的冷卻時間互相獨立，浮聲一剎·凌霄沒有冷卻時間。",
+    "zh-cn": "3.6 版创作体验服中，浮声一刹·行罚与浮声一刹·凌霄的冷却时间相互独立，浮声一刹·凌霄没有冷却时间。",
+    "ja": "Ver.3.6 クリエイター体験サーバーでは、刹那の浮き音・誅罰と刹那の浮き音・飛天のクールタイムは独立しており、刹那の浮き音・飛天にはクールタイムがない。",
+    "ko": "3.6 버전 크리에이터 체험 서버에서 찰나의 울림 · 단죄와 찰나의 울림 · 비상의 쿨타임은 서로 독립적이며, 찰나의 울림 · 비상에는 쿨타임이 없다."
+   }
+  },
+  {
+   "page": "resonators/suoming",
+   "source": "beizi-suoming",
+   "at": 82,
+   "text": {
+    "en": "In version 3.7, once her Resonance Liberation and a second Intro Skill have filled half of Suoming's Delusion, three Basic Attacks fill the rest.",
+    "zh-tw": "3.7 版中，鎖暝的共鳴解放與第二次變奏技能攢滿一半【妄執】後，再打 3 下普攻就能攢滿剩下的部分。",
+    "zh-cn": "3.7 版中，锁暝的共鸣解放与第二次变奏技能攒满一半【妄执】后，再打 3 下普攻就能攒满剩下的部分。",
+    "ja": "Ver.3.7 では、鎖暝の共鳴解放と2回目の変奏スキルで【妄執】が半分たまった後、通常攻撃3回で残りが満タンになる。",
+    "ko": "3.7 버전에서 쇄명의 공명 해방과 두 번째 변주 스킬로 「그릇된 집착」이 절반 찬 뒤에는 일반 공격 3회로 나머지가 가득 찬다."
+   }
+  },
+  {
+   "page": "resonators/suoming",
+   "source": "beizi-suoming",
+   "at": 90,
+   "text": {
+    "en": "In version 3.7, while Suoming spins with Basic Attack - Umbral Canopy: Engraved Heart, enemies and the challenge timer are paused.",
+    "zh-tw": "3.7 版中，鎖暝施放普攻·暝傘形·刻心念旋轉期間，敵人與挑戰計時器都會暫停。",
+    "zh-cn": "3.7 版中，锁暝施放普攻·暝伞形·刻心念旋转期间，敌人和挑战计时器都会暂停。",
+    "ja": "Ver.3.7 では、鎖暝が通常攻撃・傘の形・暝・心刻みの念で回転している間、敵と挑戦のタイマーが停止する。",
+    "ko": "3.7 버전에서 쇄명이 일반 공격 · 어두운 우산 형태 · 새겨진 염원으로 회전하는 동안 적과 도전 타이머가 멈춘다."
+   }
+  },
+  {
+   "page": "resonators/suoming",
+   "source": "beizi-suoming",
+   "at": 346,
+   "text": {
+    "en": "In version 3.7, in a Unison team {weapon:裁春} gives Suoming 30% Basic Attack DMG Bonus.",
+    "zh-tw": "3.7 版中，在同奏隊裡{weapon:裁春}給鎖暝的普攻傷害加成是 30%。",
+    "zh-cn": "3.7 版中，在同奏队里{weapon:裁春}给锁暝的普攻伤害加成是 30%。",
+    "ja": "Ver.3.7 では、同奏編成の鎖暝が{weapon:裁春}から得る通常攻撃ダメージアップは30%。",
+    "ko": "3.7 버전에서 합일 파티의 쇄명이 {weapon:裁春}에서 얻는 일반 공격 피해 보너스는 30%다."
+   }
+  },
+  {
+   "page": "resonators/suoming",
+   "source": "beizi-suoming",
+   "at": 723,
+   "text": {
+    "en": "In version 3.7, the Deep Mind state unlocks Suoming's Resonance Liberation, but casting it still needs full Resonance Energy.",
+    "zh-tw": "3.7 版中，念深狀態會解鎖鎖暝的共鳴解放，但施放仍需共鳴能量全滿。",
+    "zh-cn": "3.7 版中，念深状态会解锁锁暝的共鸣解放，但释放仍需共鸣能量充满。",
+    "ja": "Ver.3.7 では、念深状態で鎖暝の共鳴解放がアンロックされるが、発動には共鳴エネルギーが満タンである必要がある。",
+    "ko": "3.7 버전에서 깊은 염원 상태가 쇄명의 공명 해방을 해제하지만, 발동하려면 여전히 공명 에너지가 가득 차야 한다."
+   }
+  },
+  {
+   "page": "resonators/suoming",
+   "source": "beizi-suoming",
+   "at": 785,
+   "text": {
+    "en": "In version 3.7, if Engraved Heart does not follow Resonance Skill - Unfurled Canopy: Unforsaken Mind in time, or Unforsaken Mind is interrupted, no Delusion is spent and Unforsaken Mind can be cast again.",
+    "zh-tw": "3.7 版中，共鳴技能·解傘形·無舍念後未及時銜接刻心念，或無舍念被打斷時，不會消耗【妄執】，可再次施放無舍念。",
+    "zh-cn": "3.7 版中，共鸣技能·解伞形·无舍念后未及时衔接刻心念，或无舍念被打断时，不会消耗【妄执】，可再次释放无舍念。",
+    "ja": "Ver.3.7 では、共鳴スキル・傘の形・解・名残りの念の後に心刻みの念を時間内につながなかった場合や、名残りの念が中断された場合、【妄執】は消費されず、名残りの念を再び発動できる。",
+    "ko": "3.7 버전에서 공명 스킬 · 펼친 우산 형태 · 불굴의 염원 후 제때 새겨진 염원으로 잇지 않거나 불굴의 염원이 끊기면 「그릇된 집착」이 소모되지 않으며 불굴의 염원을 다시 발동할 수 있다."
+   }
+  },
+  {
+   "page": "resonators/suoming",
+   "source": "beizi-suoming",
+   "at": 793,
+   "text": {
+    "en": "In version 3.7, the Engraved Heart spin keeps pulling enemies in for as long as it lasts.",
+    "zh-tw": "3.7 版中，刻心念旋轉期間會持續把敵人聚攏過來。",
+    "zh-cn": "3.7 版中，刻心念旋转期间会持续把敌人聚拢过来。",
+    "ja": "Ver.3.7 では、心刻みの念の回転中は敵を引き寄せ続ける。",
+    "ko": "3.7 버전에서 새겨진 염원으로 회전하는 동안 적을 계속 끌어모은다."
+   }
+  },
+  {
+   "page": "resonators/suoming",
+   "source": "beizi-suoming",
+   "at": 814,
+   "text": {
+    "en": "In version 3.7, {res:心} is the only Resonator who gains the 25% Resonance Skill DMG Amplification of Suoming's Outro Skill, which needs Unison Boon.",
+    "zh-tw": "3.7 版中，鎖暝延奏技能需【同奏增益】才生效的 25% 共鳴技能傷害加深，只有{res:心}能獲得。",
+    "zh-cn": "3.7 版中，锁暝延奏技能需【同奏增益】才生效的 25% 共鸣技能伤害加深，只有{res:心}能获得。",
+    "ja": "Ver.3.7 では、【同奏増幅】が必要な鎖暝の終奏スキルの共鳴スキルダメージブースト25%を得られるのは{res:心}だけである。",
+    "ko": "3.7 버전에서 「합일 버프」가 있어야 적용되는 쇄명 반주 스킬의 공명 스킬 피해 25% 부스트는 {res:心}만 얻을 수 있다."
+   }
+  },
+  {
+   "page": "resonators/suoming",
+   "source": "mengxuan-suoming",
+   "at": 350,
+   "text": {
+    "en": "In version 3.7, Suoming meets the condition of {weapon:沉冥}'s Yearning Mind (consuming fewer than 100 Concerto Energy) only by casting her Resonance Skill right after her Resonance Liberation.",
+    "zh-tw": "3.7 版中，鎖暝只有在共鳴解放後立刻施放共鳴技能，才會滿足{weapon:沉冥}【悵念】的條件（消耗低於 100 點協奏能量）。",
+    "zh-cn": "3.7 版中，锁暝只有在共鸣解放后马上释放共鸣技能，才会满足{weapon:沉冥}【怅念】的条件（消耗低于 100 点协奏能量）。",
+    "ja": "Ver.3.7 では、鎖暝が{weapon:沉冥}の【悵念】の条件（100Pt未満の協奏エネルギー消費）を満たすのは、共鳴解放の直後に共鳴スキルを発動した時だけである。",
+    "ko": "3.7 버전에서 쇄명은 공명 해방 직후 공명 스킬을 발동해야만 {weapon:沉冥}의 「애틋한 그리움」 조건(협주 에너지 100pt 미만 소모)을 충족한다."
+   }
+  }
+ ]
+}

@@ -31,6 +31,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
   - title: "3.7 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
+  - title: "【鸣潮】锁暝攻略！心月狐最佳队友 版本最强队 还能单C爽转陀螺！细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-10-22)"
+    url: https://www.bilibili.com/video/BV1UFnC69EZv/
+  - title: "【鸣潮】最强数值&机制？锁暝攻略！主副C全能+全环境通解！全部养成配队作业！锁暝抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.7攻略 (Bilibili, 梦轩dada, 2026-10-22)"
+    url: https://www.bilibili.com/video/BV1Ksnk6UEaa/
 ---
 
 ![Suoming](/art/resonators/suoming.webp)
@@ -340,3 +344,17 @@ In co-op:
 | Layered Wing Polarizer | 67 |
 | FF Howler Core | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.7, once her Resonance Liberation and a second Intro Skill have filled half of Suoming's Delusion, three Basic Attacks fill the rest.[^1]
+- In version 3.7, while Suoming spins with Basic Attack - Umbral Canopy: Engraved Heart, enemies and the challenge timer are paused.[^1]
+- In version 3.7, in a Unison team Red Spring gives Suoming 30% Basic Attack DMG Bonus.[^1]
+- In version 3.7, the Deep Mind state unlocks Suoming's Resonance Liberation, but casting it still needs full Resonance Energy.[^1]
+- In version 3.7, if Engraved Heart does not follow Resonance Skill - Unfurled Canopy: Unforsaken Mind in time, or Unforsaken Mind is interrupted, no Delusion is spent and Unforsaken Mind can be cast again.[^1]
+- In version 3.7, the Engraved Heart spin keeps pulling enemies in for as long as it lasts.[^1]
+- In version 3.7, Hsin is the only Resonator who gains the 25% Resonance Skill DMG Amplification of Suoming's Outro Skill, which needs Unison Boon.[^1]
+- In version 3.7, Suoming meets the condition of Unspoken Rue's Yearning Mind (consuming fewer than 100 Concerto Energy) only by casting her Resonance Skill right after her Resonance Liberation.[^2]
+
+[^1]: [【鸣潮】锁暝攻略！心月狐最佳队友 版本最强队 还能单C爽转陀螺！细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-10-22)](https://www.bilibili.com/video/BV1UFnC69EZv/)
+[^2]: [【鸣潮】最强数值&机制？锁暝攻略！主副C全能+全环境通解！全部养成配队作业！锁暝抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.7攻略 (Bilibili, 梦轩dada, 2026-10-22)](https://www.bilibili.com/video/BV1Ksnk6UEaa/)

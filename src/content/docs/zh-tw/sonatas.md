@@ -320,7 +320,7 @@ sources:
 
 > 角色為敵人添加【聚爆效應】時，自身獲得下述效果：熱熔傷害提升10%，持續15秒。持續期間內施放延奏技能後，下一個變奏技能登場的角色熱熔傷害提升25%，持續15秒。
 
-可帶有此合鳴的聲骸： [爐芯機骸](/zh-tw/echoes/cost-4/#爐芯機骸)、[雙極·星升輝銃](/zh-tw/echoes/cost-3/#雙極星升輝銃)、[探隧重機](/zh-tw/echoes/cost-3/#探隧重機)、[冠頂械隼](/zh-tw/echoes/cost-3/#冠頂械隼)、[共鳴迴響·冠頂蒼隼](/zh-tw/echoes/cost-3/#共鳴迴響冠頂蒼隼)、[顫慄戰士](/zh-tw/echoes/cost-1/#顫慄戰士)、[劈啪啪](/zh-tw/echoes/cost-1/#劈啪啪)、[影爍者](/zh-tw/echoes/cost-1/#影爍者)
+可帶有此合鳴的聲骸： [爐芯機骸](/zh-tw/echoes/cost-4/#爐芯機骸)、[共鳴迴響·達妮婭](/zh-tw/echoes/cost-4/#共鳴迴響達妮婭)、[雙極·星升輝銃](/zh-tw/echoes/cost-3/#雙極星升輝銃)、[探隧重機](/zh-tw/echoes/cost-3/#探隧重機)、[冠頂械隼](/zh-tw/echoes/cost-3/#冠頂械隼)、[共鳴迴響·冠頂蒼隼](/zh-tw/echoes/cost-3/#共鳴迴響冠頂蒼隼)、[顫慄戰士](/zh-tw/echoes/cost-1/#顫慄戰士)、[劈啪啪](/zh-tw/echoes/cost-1/#劈啪啪)、[影爍者](/zh-tw/echoes/cost-1/#影爍者)
 
 ## 聽喚語義之願
 
@@ -347,7 +347,7 @@ sources:
 > ·角色施放延奏技能時，將清除【落雪】效果，使下一個變奏技能登場的角色冷凝傷害提升25%，持續15秒。\
 > 每次清除【落雪】效果時，上述效果僅能同時觸發一個。
 
-可帶有此合鳴的聲骸： [重工鐵蹄](/zh-tw/echoes/cost-3/#重工鐵蹄)、[霜鱗蜃甲](/zh-tw/echoes/cost-3/#霜鱗蜃甲)、[風鱗蜃甲](/zh-tw/echoes/cost-3/#風鱗蜃甲)、[格洛獁圖](/zh-tw/echoes/cost-3/#格洛獁圖)、[顫慄戰士](/zh-tw/echoes/cost-1/#顫慄戰士)、[冰盈舞者](/zh-tw/echoes/cost-1/#冰盈舞者)、[影爍者](/zh-tw/echoes/cost-1/#影爍者)
+可帶有此合鳴的聲骸： [共鳴迴響·鳴式·虛造神型](/zh-tw/echoes/cost-4/#共鳴迴響鳴式虛造神型)、[重工鐵蹄](/zh-tw/echoes/cost-3/#重工鐵蹄)、[霜鱗蜃甲](/zh-tw/echoes/cost-3/#霜鱗蜃甲)、[風鱗蜃甲](/zh-tw/echoes/cost-3/#風鱗蜃甲)、[格洛獁圖](/zh-tw/echoes/cost-3/#格洛獁圖)、[顫慄戰士](/zh-tw/echoes/cost-1/#顫慄戰士)、[冰盈舞者](/zh-tw/echoes/cost-1/#冰盈舞者)、[影爍者](/zh-tw/echoes/cost-1/#影爍者)
 
 ## 剪心輯夢之影
 
@@ -416,7 +416,7 @@ sources:
 
 > 角色為敵人添加【電磁效應】時，或自身獲得同奏、響應同奏時，自身暴擊提升15%，導電傷害提升22.5%，持續30秒。
 
-可帶有此合鳴的聲骸： [解形煞](/zh-tw/echoes/cost-3/#解形煞)、[絕息魄](/zh-tw/echoes/cost-3/#絕息魄)、[心傀·喜](/zh-tw/echoes/cost-1/#心傀喜)、[霽息獸尊·身](/zh-tw/echoes/cost-1/#霽息獸尊身)、[霽息獸尊·首](/zh-tw/echoes/cost-1/#霽息獸尊首)、[玉冥蛇](/zh-tw/echoes/cost-1/#玉冥蛇)、[奇綻傀](/zh-tw/echoes/cost-1/#奇綻傀)
+可帶有此合鳴的聲骸： [共鳴迴響·天演溯心](/zh-tw/echoes/cost-4/#共鳴迴響天演溯心)、[解形煞](/zh-tw/echoes/cost-3/#解形煞)、[絕息魄](/zh-tw/echoes/cost-3/#絕息魄)、[心傀·喜](/zh-tw/echoes/cost-1/#心傀喜)、[霽息獸尊·身](/zh-tw/echoes/cost-1/#霽息獸尊身)、[霽息獸尊·首](/zh-tw/echoes/cost-1/#霽息獸尊首)、[玉冥蛇](/zh-tw/echoes/cost-1/#玉冥蛇)、[奇綻傀](/zh-tw/echoes/cost-1/#奇綻傀)
 
 ## 鏡影流電之瞬
 
@@ -428,7 +428,7 @@ sources:
 
 > 角色為敵人添加【電磁效應】時，自身獲得下述效果：導電傷害提升10%，持續15秒。持續期間內施放延奏技能後，下一個變奏技能登場的角色導電傷害提升25%，持續15秒。
 
-可帶有此合鳴的聲骸： [巡霄槍衛](/zh-tw/echoes/cost-3/#巡霄槍衛)、[絕息魄](/zh-tw/echoes/cost-3/#絕息魄)、[瓷庭候](/zh-tw/echoes/cost-1/#瓷庭候)、[石庭候](/zh-tw/echoes/cost-1/#石庭候)、[金庭候](/zh-tw/echoes/cost-1/#金庭候)、[心傀·憂](/zh-tw/echoes/cost-1/#心傀憂)
+可帶有此合鳴的聲骸： [共鳴迴響·天演溯心](/zh-tw/echoes/cost-4/#共鳴迴響天演溯心)、[巡霄槍衛](/zh-tw/echoes/cost-3/#巡霄槍衛)、[絕息魄](/zh-tw/echoes/cost-3/#絕息魄)、[瓷庭候](/zh-tw/echoes/cost-1/#瓷庭候)、[石庭候](/zh-tw/echoes/cost-1/#石庭候)、[金庭候](/zh-tw/echoes/cost-1/#金庭候)、[心傀·憂](/zh-tw/echoes/cost-1/#心傀憂)
 
 ## 茜染懷想之花
 

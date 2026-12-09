@@ -30,6 +30,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5356
   - title: "3.6 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5358
+  - title: "【鸣潮】偏谐大C！清霄全面攻略！空中战斗+御剑飞行！三端T0！DPS10W+！清宵抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.6攻略（Bilibili，梦轩dada，2026-08-20）"
+    url: https://www.bilibili.com/video/BV14qbo6LE4n/
 ---
 
 ![清宵](/art/resonators/qingxiao.webp)
@@ -371,3 +373,10 @@ sources:
 | 叠翼偏振体 | 67 |
 | 全频机傀枢芯 | 57 |
 | 贝币 | 2,030,000 |
+
+## 机制细节
+
+- 3.6 版创作体验服中，以改韵易调入场，打满空中攻击·弦剑三段、普攻·弦剑第3段和第4段，再施放浮声一刹·行罚，【琴心】与【剑韵】正好充满。[^1]
+- 3.6 版创作体验服中，浮声一刹·行罚与浮声一刹·凌霄的冷却时间相互独立，浮声一刹·凌霄没有冷却时间。[^1]
+
+[^1]: [【鸣潮】偏谐大C！清霄全面攻略！空中战斗+御剑飞行！三端T0！DPS10W+！清宵抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.6攻略（Bilibili，梦轩dada，2026-08-20）](https://www.bilibili.com/video/BV14qbo6LE4n/)

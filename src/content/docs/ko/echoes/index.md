@@ -1,6 +1,6 @@
 ---
 title: "에코"
-description: "『명조: 워더링 웨이브』의 에코는 183종으로, COST 4가 40종, COST 3이 56종, COST 1이 87종이다."
+description: "『명조: 워더링 웨이브』의 에코는 186종으로, COST 4가 43종, COST 3이 56종, COST 1이 87종이다."
 appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 수치와 효과 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
 caveat: "에코 어빌리티에는 레벨이 5개 있으며, 레벨마다 텍스트는 수치만 다르다."
 lastVerified: 2026-12-08
@@ -19,7 +19,7 @@ sources:
 
 | COST | 등급 | 수 |
 | --- | --- | --- |
-| [COST 4 에코](/ko/echoes/cost-4/) | 노도급, 해일급 | 40 |
+| [COST 4 에코](/ko/echoes/cost-4/) | 노도급, 해일급 | 43 |
 | [COST 3 에코](/ko/echoes/cost-3/) | 거랑급 | 56 |
 | [COST 1 에코](/ko/echoes/cost-1/) | 경파급 | 87 |
 

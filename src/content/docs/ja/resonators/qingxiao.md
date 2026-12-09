@@ -30,6 +30,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5356
   - title: "3.6 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5358
+  - title: "【鸣潮】偏谐大C！清霄全面攻略！空中战斗+御剑飞行！三端T0！DPS10W+！清宵抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.6攻略（Bilibili、梦轩dada、2026-08-20）"
+    url: https://www.bilibili.com/video/BV14qbo6LE4n/
 ---
 
 ![清宵](/art/resonators/qingxiao.webp)
@@ -371,3 +373,10 @@ sources:
 | 重翼の偏光体 | 67 |
 | 広域・機傀の機心 | 57 |
 | シェルコイン | 2,030,000 |
+
+## 仕様の詳細
+
+- Ver.3.6 クリエイター体験サーバーでは、調律転生で登場し、空中攻撃・奏弦の剣を3段すべて、通常攻撃・奏弦の剣3段目と4段目、刹那の浮き音・誅罰の順に発動すると、【琴心】と【剣韻】がちょうど満タンになる。[^1]
+- Ver.3.6 クリエイター体験サーバーでは、刹那の浮き音・誅罰と刹那の浮き音・飛天のクールタイムは独立しており、刹那の浮き音・飛天にはクールタイムがない。[^1]
+
+[^1]: [【鸣潮】偏谐大C！清霄全面攻略！空中战斗+御剑飞行！三端T0！DPS10W+！清宵抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.6攻略（Bilibili、梦轩dada、2026-08-20）](https://www.bilibili.com/video/BV14qbo6LE4n/)

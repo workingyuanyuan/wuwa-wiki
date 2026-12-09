@@ -246,6 +246,50 @@ class Names:
         return self._get(self.echoes, 'Echo', name)
 
 
+def fill_names(names):
+    """The function that fills a claim's placeholders with the names of the page's language."""
+    def fill(text, lang):
+        """{res:X}, {weapon:X}, {sonata:X}, {echo:X} and {chain:n} in a claim's sentence -> that name in the page's language."""
+        def one(m):
+            kind, arg = m.group(1), m.group(2)
+            if kind == 'res':
+                return names.res_name(arg, lang)
+            if kind == 'weapon':
+                return names.weapon(arg)[lang]
+            if kind == 'sonata':
+                return names.sonata(arg)[lang]
+            if kind == 'echo':
+                return names.echo(arg)[lang]
+            if not arg.isdigit():
+                die(f'{{chain:…}} needs a number: {arg!r}')
+            return CHAIN[lang].format(n=arg)
+        pat = r'\{(res|weapon|sonata|echo|chain):([^}]+)\}'
+        if lang == 'ko':  # a particle right after a name follows the Korean name's last syllable
+            def josa(m):
+                name = one(m)
+                p = m.group(3)
+                last = name.rstrip(')）]」』\'" ')[-1:]
+                if '0' <= last <= '9':  # a number read in Korean: 0 영, 1 일, 3 삼, 6 육, 7 칠, 8 팔 end in a consonant
+                    jong = 0 if last in '2459' else 1
+                elif '가' <= last <= '힣':
+                    jong = (ord(last) - 0xAC00) % 28
+                else:
+                    return name + p
+                if p in ('로', '으로'):
+                    return name + ('로' if jong in (0, 8) else '으로')  # 8: ㄹ
+                pair = KO_JOSA[p]
+                return name + (pair[0] if jong else pair[1])
+            text = re.sub(pat + r'(은|는|이|가|을|를|과|와|으로|로)(?![가-힣])', josa, text)
+        out = re.sub(pat, one, text)
+        if lang in ('zh-tw', 'zh-cn'):  # a space between a node's number and the Chinese word after it
+            out = re.sub(r'((?:共鳴鏈|共鸣链) \d)(?=[\u4e00-\u9fff])', r'\1 ', out)
+        if re.search(r'[{}]', out):
+            die(f'a brace left in {text!r}')
+        return out
+
+    return fill
+
+
 def order_of_resonators():
     return json.load(open(os.path.join(ROOT, 'src', 'resonator-order.json'), encoding='utf-8'))
 
@@ -347,44 +391,7 @@ def main():
     names = Names()
     order = [s for s in order_of_resonators() if s in names.res]
 
-    def fill(text, lang):
-        """{res:X}, {weapon:X}, {sonata:X}, {echo:X} and {chain:n} in a claim's sentence -> that name in the page's language."""
-        def one(m):
-            kind, arg = m.group(1), m.group(2)
-            if kind == 'res':
-                return names.res_name(arg, lang)
-            if kind == 'weapon':
-                return names.weapon(arg)[lang]
-            if kind == 'sonata':
-                return names.sonata(arg)[lang]
-            if kind == 'echo':
-                return names.echo(arg)[lang]
-            if not arg.isdigit():
-                die(f'{{chain:…}} needs a number: {arg!r}')
-            return CHAIN[lang].format(n=arg)
-        pat = r'\{(res|weapon|sonata|echo|chain):([^}]+)\}'
-        if lang == 'ko':  # a particle right after a name follows the Korean name's last syllable
-            def josa(m):
-                name = one(m)
-                p = m.group(3)
-                last = name.rstrip(')）]」』\'" ')[-1:]
-                if '0' <= last <= '9':  # a number read in Korean: 0 영, 1 일, 3 삼, 6 육, 7 칠, 8 팔 end in a consonant
-                    jong = 0 if last in '2459' else 1
-                elif '가' <= last <= '힣':
-                    jong = (ord(last) - 0xAC00) % 28
-                else:
-                    return name + p
-                if p in ('로', '으로'):
-                    return name + ('로' if jong in (0, 8) else '으로')  # 8: ㄹ
-                pair = KO_JOSA[p]
-                return name + (pair[0] if jong else pair[1])
-            text = re.sub(pat + r'(은|는|이|가|을|를|과|와|으로|로)(?![가-힣])', josa, text)
-        out = re.sub(pat, one, text)
-        if lang in ('zh-tw', 'zh-cn'):  # a space between a node's number and the Chinese word after it
-            out = re.sub(r'((?:共鳴鏈|共鸣链) \d)(?=[\u4e00-\u9fff])', r'\1 ', out)
-        if re.search(r'[{}]', out):
-            die(f'a brace left in {text!r}')
-        return out
+    fill = fill_names(names)
 
     for x in sources.values():
         if x.get('server') not in ('cn', 'cn_creator'):

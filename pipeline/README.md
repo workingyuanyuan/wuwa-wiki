@@ -78,7 +78,16 @@ python3 -I pipeline/build_community.py --check <claims.json> [<sources.json>]   
 pnpm scout watch | search <words> | read <BV> | seen | hold | release   # find and read guides (pipeline/scout_guides.py; ../COMMUNITY.md)
 ```
 
-Run `build_community.py` after `build_pages.py`. `records/community/sources.json` has one record per guide, `claims.json` one per rating or piece of advice (`_about` of each gives the fields). A claim's sentence is written in all five languages, `zh-cn` included; names inside it are placeholders (`{res:X}`, `{weapon:X}`, `{sonata:X}`, `{echo:X}` with the zh-cn name of a record, `{chain:n}`) that the script fills from the records in each language, and the build stops on a name the records lack. Each Resonator shows only the guides of the newest version that covers it; the tier list page shows the newest version's lists. Players' nicknames that a page should carry as aliases go in `NICKNAMES` of the script. `BILIBILI_COOKIES=~/.config/secrets/bilibili-cookies.txt` gives `scout` the creators' upload lists.
+Run `build_community.py` and `mechanics.py write` after `build_pages.py`. `records/community/sources.json` has one record per guide, `claims.json` one per rating or piece of advice (`_about` of each gives the fields). A claim's sentence is written in all five languages, `zh-cn` included; names inside it are placeholders (`{res:X}`, `{weapon:X}`, `{sonata:X}`, `{echo:X}` with the zh-cn name of a record, `{chain:n}`) that the script fills from the records in each language, and the build stops on a name the records lack. Each Resonator shows only the guides of the newest version that covers it; the tier list page shows the newest version's lists. Players' nicknames that a page should carry as aliases go in `NICKNAMES` of the script. `BILIBILI_COOKIES=~/.config/secrets/bilibili-cookies.txt` gives `scout` the creators' upload lists.
+
+## Mechanics from guide videos
+
+```
+python3 -I pipeline/mechanics.py write          # the section 機制細節 (Mechanics in detail) of each Resonator page named in records/mechanics.json
+python3 -I pipeline/mechanics.py check [<file>]  # validate the facts; writes nothing
+```
+
+A mechanic a guide states or tested that the client's text does not give (`../COMMUNITY.md`) is a record of `records/mechanics.json`: page, source of `records/community/sources.json`, second or comment, and the text in five languages with the placeholders of `build_community.py`; each text names its source's version, and the creator test server where the source was recorded there. The section comes last on the page, one footnote per video, and the video joins the page's `sources`. Run it after `build_pages.py`, which rewrites the Resonator pages whole.
 
 ## Pages from the records
 

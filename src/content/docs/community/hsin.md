@@ -55,6 +55,7 @@ sources:
 | Weapons ([叫我棉被](https://www.bilibili.com/video/BV1sHa966Eu6/)) | Blooming Jadehaven, Lethean Elegy |
 | --- | --- |
 | Sonata Effect | Heart of Sworn Vigil |
+| Main Echo | Reminiscence: Suhsin the Inevitable |
 | Main stats | 4-COST Crit. Rate or Crit. DMG; 3-COST Electro DMG Bonus ×2; 1-COST ATK% ×2 (4-3-3-1-1) |
 | Sub-stats | Crit. Rate/Crit. DMG > ATK% > Resonance Skill DMG Bonus > flat ATK > others; Energy Regen 120% (Unison team) or 125% (Electro Flare team) |
 | Note | Same set for both modes; Crit. Rate to Crit. DMG about 1:2 |
@@ -81,6 +82,7 @@ sources:
 | Weapons ([梦轩dada](https://www.bilibili.com/video/BV1XuaW6KEep/)) | Blooming Jadehaven, Stringmaster, Lethean Elegy, Forged Dwarf Star, Whispers of Sirens, Cosmic Ripples, Augment |
 | --- | --- |
 | Sonata Effect | Heart of Sworn Vigil |
+| Main Echo | Reminiscence: Suhsin the Inevitable |
 | Main stats | 4-COST Crit. DMG or Crit. Rate; 3-COST one Electro DMG Bonus and one ATK; 1-COST ATK% (4-3-3-1-1) |
 | Sub-stats | Crit. Rate / Crit. DMG > ATK% > Resonance Skill DMG Bonus > flat ATK > others; Energy Regen 120% |
 

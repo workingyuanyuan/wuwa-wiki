@@ -53,6 +53,7 @@ sources:
 | Weapons ([梦轩dada](https://www.bilibili.com/video/BV1Ksnk6UEaa/)) | Unspoken Rue, Red Spring, Emerald of Genesis, Lumingloss |
 | --- | --- |
 | Sonata Effect | Heart of Sworn Vigil |
+| Main Echo | Reminiscence: Suhsin the Inevitable |
 | Main stats | 4-COST Crit. Rate or Crit. DMG, chosen by the weapon toward a 2:1 ratio; 3-COST one Electro DMG Bonus and one ATK%; 1-COST ATK% (43311) |
 | Sub-stats | Crit. Rate and Crit. DMG > ATK% > Basic Attack DMG Bonus > Energy Regen > flat ATK; Energy Regen 120% for smoother play |
 | Note | As main DPS or at a high Resonance Chain |
@@ -100,6 +101,7 @@ sources:
 | Weapons (叫我棉被) | Unspoken Rue, Red Spring |
 | --- | --- |
 | Sonata Effect | Heart of Sworn Vigil |
+| Main Echo | Reminiscence: Suhsin the Inevitable |
 | Main stats | 4-COST Crit. Rate or Crit. DMG; 3-COST ATK ×2 with Lynae + Mornye, or Electro DMG Bonus + ATK with Sanhua + Shorekeeper; 1-COST ATK |
 | Sub-stats | Crit. Rate / Crit. DMG > ATK% > Basic Attack DMG Bonus > flat ATK > others; Energy Regen 118% with Lynae + Mornye, 120% with Sanhua + Shorekeeper |
 | Note | Main DPS; the main Echo is a 4-COST Echo with Crit. Rate or Crit. DMG |

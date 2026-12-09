@@ -29,6 +29,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
   - title: "3.8 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "【鸣潮】莉莉攻略！双体系增益奶！同奏完全体最后拼图！机制详解+配队心月狐锁瞑莉莉！抽取建议+技能解析+专武+声骸配装材料+共鸣链分析！鸣潮3.8攻略（Bilibili，夢軒dada，2026-11-12）"
+    url: https://www.bilibili.com/video/BV1HbWm6wEaP/
 ---
 
 ![莉莉](/art/resonators/lily.webp)
@@ -360,3 +362,10 @@ sources:
 | 回音聚燃體 | 67 |
 | 全頻隧花聲核 | 57 |
 | 貝幣 | 2,030,000 |
+
+## 機制細節
+
+- 3.8 版創作體驗服中，莉莉打完一套完整的普攻，剛好能攢滿綺夢香息。[^1]
+- 3.8 版創作體驗服中，莉莉打出 3 段普攻後接共鳴技能，也能攢滿綺夢香息。[^1]
+
+[^1]: [【鸣潮】莉莉攻略！双体系增益奶！同奏完全体最后拼图！机制详解+配队心月狐锁瞑莉莉！抽取建议+技能解析+专武+声骸配装材料+共鸣链分析！鸣潮3.8攻略（Bilibili，夢軒dada，2026-11-12）](https://www.bilibili.com/video/BV1HbWm6wEaP/)

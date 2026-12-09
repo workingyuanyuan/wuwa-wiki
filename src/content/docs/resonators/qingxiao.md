@@ -30,6 +30,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5356
   - title: "3.6 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5358
+  - title: "【鸣潮】偏谐大C！清霄全面攻略！空中战斗+御剑飞行！三端T0！DPS10W+！清宵抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.6攻略 (Bilibili, 梦轩dada, 2026-08-20)"
+    url: https://www.bilibili.com/video/BV14qbo6LE4n/
 ---
 
 ![Qingxiao](/art/resonators/qingxiao.webp)
@@ -371,3 +373,10 @@ sources:
 | Layered Wing Polarizer | 67 |
 | FF Autopuppet Kernel | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.6 on the creator test server, Tonality Shift, all three Mid-air Attack - Stringblade stages, Basic Attack - Stringblade Stages 3 and 4, then Severing Note: Judgement fill Qin Heart and Sword Cadence exactly.[^1]
+- In version 3.6 on the creator test server, Severing Note: Judgement and Severing Note: Ascendant have separate cooldowns, and Severing Note: Ascendant has no cooldown.[^1]
+
+[^1]: [【鸣潮】偏谐大C！清霄全面攻略！空中战斗+御剑飞行！三端T0！DPS10W+！清宵抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.6攻略 (Bilibili, 梦轩dada, 2026-08-20)](https://www.bilibili.com/video/BV14qbo6LE4n/)

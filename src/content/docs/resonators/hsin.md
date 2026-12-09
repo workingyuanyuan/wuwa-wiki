@@ -30,6 +30,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
   - title: "3.7 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
+  - title: "【鸣潮】心月狐攻略！双体系大C  完全体独断万古？！同奏体系讲解 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-09-30)"
+    url: https://www.bilibili.com/video/BV1sHa966Eu6/
 ---
 
 ![Hsin](/art/resonators/hsin.webp)
@@ -480,3 +482,16 @@ In co-op:
 | Melodic String | 67 |
 | FF Autopuppet Kernel | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.7 on the creator test server, after Hsin's Intro Skill in Resonance Mode - Unison, two Basic Attacks starting from Stage 3 fill Answering Heart.[^1]
+- In version 3.7 on the creator test server, after Hsin's Intro Skill in Resonance Mode - Electro Flare, the single follow-up Basic Attack (Stage 4) fills Answering Heart.[^1]
+- In version 3.7 on the creator test server, Heavy Attack - Answering Form: Realm Wanderer or Realm Protector stagnates enemies while it is cast, and Resonators cannot be switched during the action.[^1]
+- In version 3.7 on the creator test server, Resonance Liberation - Formshift deals no damage itself.[^1]
+- In version 3.7 on the creator test server, enemies are frozen in time during Resonance Skill - Illumining Form: Pillars Aligned, and Resonators cannot be switched during it.[^1]
+- In version 3.7 on the creator test server, the Tower of Adversity challenge timer pauses during the animation of Heavy Attack - Illumining Form: Beholding All Horizons or Stilling All Horizons.[^1]
+- In version 3.7 on the creator test server, the Modular Heartlock from Basic Attack - Illumining Form Stage 1 keeps enemies in its area under continuous control, similar to stagnation.[^1]
+- In version 3.7 on the creator test server, Basic Attack - Illumining Form Stage 3 keeps pulling enemies in for its whole duration, humanoid Elite Class enemies included.[^1]
+
+[^1]: [【鸣潮】心月狐攻略！双体系大C  完全体独断万古？！同奏体系讲解 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-09-30)](https://www.bilibili.com/video/BV1sHa966Eu6/)

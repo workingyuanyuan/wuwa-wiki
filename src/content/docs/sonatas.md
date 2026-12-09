@@ -321,7 +321,7 @@ Echoes that carry it: [Sigillum](/echoes/cost-4/#sigillum), [Twin Nova: Collapsa
 
 > When the Resonator inflicts Fusion Burst on the enemies, they gain the following effects: Gain 10% Fusion DMG Bonus for 15 s. While this effect is active, casting an Outro Skill grants the incoming Resonator 25% Fusion DMG Bonus for 15s.
 
-Echoes that carry it: [Reactor Husk](/echoes/cost-4/#reactor-husk), [Twin Nova: Nebulous Cannon](/echoes/cost-3/#twin-nova-nebulous-cannon), [Spacetrek Explorer](/echoes/cost-3/#spacetrek-explorer), [Kronablight](/echoes/cost-3/#kronablight), [Reminiscence: Kronaclaw](/echoes/cost-3/#reminiscence-kronaclaw), [Tremor Warrior](/echoes/cost-1/#tremor-warrior), [Zip Zap](/echoes/cost-1/#zip-zap), [Shadow Stepper](/echoes/cost-1/#shadow-stepper)
+Echoes that carry it: [Reactor Husk](/echoes/cost-4/#reactor-husk), [Reminiscence: Denia](/echoes/cost-4/#reminiscence-denia), [Twin Nova: Nebulous Cannon](/echoes/cost-3/#twin-nova-nebulous-cannon), [Spacetrek Explorer](/echoes/cost-3/#spacetrek-explorer), [Kronablight](/echoes/cost-3/#kronablight), [Reminiscence: Kronaclaw](/echoes/cost-3/#reminiscence-kronaclaw), [Tremor Warrior](/echoes/cost-1/#tremor-warrior), [Zip Zap](/echoes/cost-1/#zip-zap), [Shadow Stepper](/echoes/cost-1/#shadow-stepper)
 
 ## Sound of True Name
 
@@ -348,7 +348,7 @@ Echoes that carry it: [Nameless Explorer](/echoes/cost-4/#nameless-explorer), [T
 > \- Casting Outro Skill removes Snowfall and grants 25% Glacio DMG Bonus to the incoming Resonator for 15s.\
 > When Snowfall is removed, only one of the effects above can be triggered.
 
-Echoes that carry it: [Ironhoof](/echoes/cost-3/#ironhoof), [Frostbite Coleoid](/echoes/cost-3/#frostbite-coleoid), [Windlash Coleoid](/echoes/cost-3/#windlash-coleoid), [Glommoth](/echoes/cost-3/#glommoth), [Tremor Warrior](/echoes/cost-1/#tremor-warrior), [Iceglint Dancer](/echoes/cost-1/#iceglint-dancer), [Shadow Stepper](/echoes/cost-1/#shadow-stepper)
+Echoes that carry it: [Reminiscence: Threnodian - Voidborne Construct](/echoes/cost-4/#reminiscence-threnodian---voidborne-construct), [Ironhoof](/echoes/cost-3/#ironhoof), [Frostbite Coleoid](/echoes/cost-3/#frostbite-coleoid), [Windlash Coleoid](/echoes/cost-3/#windlash-coleoid), [Glommoth](/echoes/cost-3/#glommoth), [Tremor Warrior](/echoes/cost-1/#tremor-warrior), [Iceglint Dancer](/echoes/cost-1/#iceglint-dancer), [Shadow Stepper](/echoes/cost-1/#shadow-stepper)
 
 ## Reel of Spliced Memories
 
@@ -417,7 +417,7 @@ Echoes that carry it: [Myriad Snare: Rustfire Chassis](/echoes/cost-4/#myriad-sn
 
 > Inflicting Electro Flare on the target, obtaining Unison, or triggering Unison Response increases the Resonator's Crit. Rate by 15% and grants them 22.5% Electro DMG for 30s.
 
-Echoes that carry it: [Formrender](/echoes/cost-3/#formrender), [Soulfrayer](/echoes/cost-3/#soulfrayer), [Kernel Puppet: Joy](/echoes/cost-1/#kernel-puppet-joy), [Fog Lionarch: Body](/echoes/cost-1/#fog-lionarch-body), [Fog Lionarch: Head](/echoes/cost-1/#fog-lionarch-head), [Jade Nether Serpent](/echoes/cost-1/#jade-nether-serpent), [Bloomburst Puppet](/echoes/cost-1/#bloomburst-puppet)
+Echoes that carry it: [Reminiscence: Suhsin the Inevitable](/echoes/cost-4/#reminiscence-suhsin-the-inevitable), [Formrender](/echoes/cost-3/#formrender), [Soulfrayer](/echoes/cost-3/#soulfrayer), [Kernel Puppet: Joy](/echoes/cost-1/#kernel-puppet-joy), [Fog Lionarch: Body](/echoes/cost-1/#fog-lionarch-body), [Fog Lionarch: Head](/echoes/cost-1/#fog-lionarch-head), [Jade Nether Serpent](/echoes/cost-1/#jade-nether-serpent), [Bloomburst Puppet](/echoes/cost-1/#bloomburst-puppet)
 
 ## Flash of Electric Reflection
 
@@ -429,7 +429,7 @@ Echoes that carry it: [Formrender](/echoes/cost-3/#formrender), [Soulfrayer](/ec
 
 > When the Resonator inflicts Electro Flare on enemies, they gain the following effects: Gain 10% Electro DMG Bonus for 15s. While this effect is active, casting Outro Skill grants the incoming Resonator 25% Electro DMG Bonus for 15s.
 
-Echoes that carry it: [Skywatch Lancer](/echoes/cost-3/#skywatch-lancer), [Soulfrayer](/echoes/cost-3/#soulfrayer), [Porcelain Picket](/echoes/cost-1/#porcelain-picket), [Stone Picket](/echoes/cost-1/#stone-picket), [Aureate Picket](/echoes/cost-1/#aureate-picket), [Kernel Puppet: Worry](/echoes/cost-1/#kernel-puppet-worry)
+Echoes that carry it: [Reminiscence: Suhsin the Inevitable](/echoes/cost-4/#reminiscence-suhsin-the-inevitable), [Skywatch Lancer](/echoes/cost-3/#skywatch-lancer), [Soulfrayer](/echoes/cost-3/#soulfrayer), [Porcelain Picket](/echoes/cost-1/#porcelain-picket), [Stone Picket](/echoes/cost-1/#stone-picket), [Aureate Picket](/echoes/cost-1/#aureate-picket), [Kernel Puppet: Worry](/echoes/cost-1/#kernel-puppet-worry)
 
 ## Flower of Tinged Yearning
 

@@ -29,6 +29,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
   - title: "3.8 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "【鸣潮】莉莉攻略！双体系增益奶！同奏完全体最后拼图！机制详解+配队心月狐锁瞑莉莉！抽取建议+技能解析+专武+声骸配装材料+共鸣链分析！鸣潮3.8攻略 (Bilibili, 梦轩dada, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1HbWm6wEaP/
 ---
 
 ![릴리](/art/resonators/lily.webp)
@@ -360,3 +362,10 @@ sources:
 | 울림 응집 연소체 | 67 |
 | 전주파수 엑소스웜 성핵 | 57 |
 | 클램 코인 | 2,030,000 |
+
+## 세부 메커니즘
+
+- 3.8 버전 크리에이터 체험 서버에서 릴리가 일반 공격을 한 세트 끝까지 하면 꿈결에 숨 쉬는 향기가 딱 가득 찬다.[^1]
+- 3.8 버전 크리에이터 체험 서버에서 릴리가 일반 공격 3단 뒤에 공명 스킬을 이어도 꿈결에 숨 쉬는 향기가 가득 찬다.[^1]
+
+[^1]: [【鸣潮】莉莉攻略！双体系增益奶！同奏完全体最后拼图！机制详解+配队心月狐锁瞑莉莉！抽取建议+技能解析+专武+声骸配装材料+共鸣链分析！鸣潮3.8攻略 (Bilibili, 梦轩dada, 2026-11-12)](https://www.bilibili.com/video/BV1HbWm6wEaP/)

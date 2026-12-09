@@ -30,6 +30,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5356
   - title: "3.6 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5358
+  - title: "【鸣潮】偏谐大C！清霄全面攻略！空中战斗+御剑飞行！三端T0！DPS10W+！清宵抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.6攻略 (Bilibili, 梦轩dada, 2026-08-20)"
+    url: https://www.bilibili.com/video/BV14qbo6LE4n/
 ---
 
 ![청초](/art/resonators/qingxiao.webp)
@@ -371,3 +373,10 @@ sources:
 | 중첩 날개 편광체 | 67 |
 | 전주파수 기관 인형 중추 핵심 | 57 |
 | 클램 코인 | 2,030,000 |
+
+## 세부 메커니즘
+
+- 3.6 버전 크리에이터 체험 서버에서 선율 전환으로 등장한 뒤 공중 공격 · 현검(弦劍) 3단 전부, 일반 공격 · 현검(弦劍) 3단과 4단, 찰나의 울림 · 단죄를 차례로 발동하면 「금심(琴心)」과 「검운(劍韻)」이 정확히 가득 찬다.[^1]
+- 3.6 버전 크리에이터 체험 서버에서 찰나의 울림 · 단죄와 찰나의 울림 · 비상의 쿨타임은 서로 독립적이며, 찰나의 울림 · 비상에는 쿨타임이 없다.[^1]
+
+[^1]: [【鸣潮】偏谐大C！清霄全面攻略！空中战斗+御剑飞行！三端T0！DPS10W+！清宵抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.6攻略 (Bilibili, 梦轩dada, 2026-08-20)](https://www.bilibili.com/video/BV14qbo6LE4n/)

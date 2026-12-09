@@ -28,6 +28,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5356
   - title: "3.6 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5358
+  - title: "【鸣潮】景燃攻略 T0护盾大C 按住普攻就完事？ 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-09-10)"
+    url: https://www.bilibili.com/video/BV1B6Y86AEGU/
+  - title: "【鸣潮】景燃攻略！全环境通解+最易上手！生命热熔直伤大C！全部养成配队作业！景燃抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.6攻略 (Bilibili, 梦轩dada, 2026-09-10)"
+    url: https://www.bilibili.com/video/BV1HKY46fEgT/
 ---
 
 ![Jingran](/art/resonators/jingran.webp)
@@ -368,3 +372,18 @@ sources:
 | FF Carved Crystal | 67 |
 | FF Whisperin Core | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.6, Jingran's bonuses scale with his Max HP, but his damage is still calculated from his ATK, not his HP.[^1]
+- In version 3.6, Heavy Attack - Soul Raid and Heavy Attack - Stardome Meander come with a time stop when cast.[^1]
+- In version 3.6, when one segment of Jingran's Qi gauge is only half filled, its fish icon turns light grey; the next gain fills it.[^1]
+- In version 3.6, Resonance Skill - Encroaching Yin and Resonance Skill - Scorching Yang have their cooldowns counted separately, one per form.[^1]
+- In version 3.6, Jingran's Resonance Skill pulls Common Class enemies within range together.[^1]
+- In version 3.6, each Resonance Skill cast refreshes Earth Charm and resets its 0.5-second Shield interval, so Jingran can gain another Shield within a short time.[^1]
+- In version 3.6, a dodge or a jump can cancel Jingran's Basic Attack Stage 4 and the follow-up attack after his Resonance Skill.[^1]
+- In version 3.6, the dodge cancel does not carry over to Resonance Skill - Netherworld Traverse, the follow-up in the Yin Vessel state: cancelling it adds an extra falling motion.[^1]
+- In version 3.6, Jingran's Resonance Skill carries him into the air on its own.[^2]
+
+[^1]: [【鸣潮】景燃攻略 T0护盾大C 按住普攻就完事？ 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-09-10)](https://www.bilibili.com/video/BV1B6Y86AEGU/)
+[^2]: [【鸣潮】景燃攻略！全环境通解+最易上手！生命热熔直伤大C！全部养成配队作业！景燃抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.6攻略 (Bilibili, 梦轩dada, 2026-09-10)](https://www.bilibili.com/video/BV1HKY46fEgT/)

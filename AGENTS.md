@@ -39,7 +39,7 @@ After a change to a record or a new pin, run the scripts in the order `pipeline/
 ## Content rules
 
 - Pages live in `src/content/docs/` and its language folders. Addresses use the English name in lower case with hyphens: `resonators/jinhsi`, `versions/3-8`. A section's index page is `<section>/index.md`.
-- Written by script, never by hand: resonator and profile pages, `resonators/index`, `weapons/`, `echoes/`, `sonatas`, `versions/` (`pipeline/build_pages.py`) and `community/` (`pipeline/build_community.py`). Hand-written: the home pages and `systems/`.
+- Written by script, never by hand: resonator and profile pages, `resonators/index`, `weapons/`, `echoes/`, `sonatas`, `versions/` (`pipeline/build_pages.py`) and `community/` (`pipeline/build_community.py`); the section 機制細節 of a Resonator page, mechanics from guide videos with a footnote each, by `pipeline/mechanics.py` from `records/mechanics.json` (agent, 2026-12-09). Hand-written: the home pages and `systems/`.
 - Every page has `aliases`; title and aliases are the same set in every language.
 - Links and images are root-relative without the site's sub-path: `/resonators/jinhsi/`, `/art/resonators/jinhsi.webp`. Links in other languages start with `/zh-tw/`, `/zh-cn/`, `/ja/`, `/ko/`; image paths do not.
 - Description limits: English 110, Chinese 70, Japanese 70, Korean 90 characters.

@@ -1,6 +1,6 @@
 ---
 title: "COST 4 Echoes"
-description: "COST 4 Echoes are the 40 Echoes of the Overlord Class and Calamity Class."
+description: "COST 4 Echoes are the 43 Echoes of the Overlord Class and Calamity Class."
 appliesTo: "Wuthering Waves global service, version 3.8; stats and effect text from the game client 3.8.0 (resources 3.8.9)"
 caveat: "An Echo Skill has five levels, whose texts differ only in their numbers."
 lastVerified: 2026-12-08
@@ -57,7 +57,10 @@ sources:
 | Reminiscence: Fleurdelys | Calamity Class | Gusts of Welkin, Windward Pilgrimage | 20 s |
 | Nightmare: Hecate | Calamity Class | Dream of the Lost | 25 s |
 | Sigillum | Calamity Class | Trailblazing Star | 20 s |
+| Reminiscence: Threnodian - Voidborne Construct | Calamity Class | Wishes of Quiet Snowfall | 20 s |
+| Reminiscence: Denia | Calamity Class | Chromatic Foam | 20 s |
 | Thousand-Puppet Pavilion | Calamity Class | Song of Feathered Trace, Flower of Tinged Yearning | 20 s |
+| Reminiscence: Suhsin the Inevitable | Calamity Class | Heart of Sworn Vigil, Flash of Electric Reflection | 20 s |
 
 ## Overlord Class
 
@@ -701,6 +704,32 @@ Echo Skill, level 5:
 > When equipped in the main slot by Aemeath, it grants 25.00% Resonance Liberation DMG Bonus.\
 > CD: 20s
 
+### Reminiscence: Threnodian - Voidborne Construct
+
+Echo Skill, level 1:
+
+> Summon Aleph-1's Creation to deal 12.16% Glacio DMG 5 times and 91.20% Glacio DMG 1 time to enemies.\
+> The Resonator with this Echo equipped in the main slot gains 12.00% Glacio DMG Bonus and 12.00% Resonance Liberation DMG Bonus.\
+> CD: 20s
+
+Echo Skill, level 5:
+
+> Summon Aleph-1's Creation to deal 21.88% Glacio DMG 5 times and 164.16% Glacio DMG 1 time to enemies.\
+> The Resonator with this Echo equipped in the main slot gains 12.00% Glacio DMG Bonus and 12.00% Resonance Liberation DMG Bonus.\
+> CD: 20s
+
+### Reminiscence: Denia
+
+Echo Skill, level 1:
+
+> Summon "Trickster" to deal 152.00% Fusion DMG to enemies. Within the next 15s, casting Outro Skill grants the incoming Resonator 12.00% Fusion DMG Bonus for 15s.\
+> CD: 20s
+
+Echo Skill, level 5:
+
+> Summon "Trickster" to deal 273.60% Fusion DMG to enemies. Within the next 15s, casting Outro Skill grants the incoming Resonator 12.00% Fusion DMG Bonus for 15s.\
+> CD: 20s
+
 ### Thousand-Puppet Pavilion
 
 Echo Skill, level 1:
@@ -721,4 +750,20 @@ Echo Skill, level 5:
 >
 > Resonators with this Echo equipped in the main slot gain 12.00% Havoc DMG and 12.00% Heavy Attack DMG bonuses.
 >
+> CD: 20s
+
+### Reminiscence: Suhsin the Inevitable
+
+Echo Skill, level 1:
+
+> Cast Echo Skill to deal 4 instances of 15.20% Electro DMG and 1 instance of 91.20% Electro DMG.\
+> When equipped by Hsin, the Echo Skill instead deals 5 instances of 4.56% Electro DMG and 1 instance of 129.20% Electro DMG to targets within a larger range.\
+> The Resonator with this Echo equipped in their main slot gains 10.00% Electro DMG Bonus. Inflicting Electro Flare, gaining Unison, or triggering Unison Response grants the Resonator an extra 10.00% Electro DMG Bonus for 30s.\
+> CD: 20s
+
+Echo Skill, level 5:
+
+> Cast Echo Skill to deal 4 instances of 27.36% Electro DMG and 1 instance of 164.16% Electro DMG.\
+> When equipped by Hsin, the Echo Skill instead deals 5 instances of 8.20% Electro DMG and 1 instance of 232.56% Electro DMG to targets within a larger range.\
+> The Resonator with this Echo equipped in their main slot gains 10.00% Electro DMG Bonus. Inflicting Electro Flare, gaining Unison, or triggering Unison Response grants the Resonator an extra 10.00% Electro DMG Bonus for 30s.\
 > CD: 20s
