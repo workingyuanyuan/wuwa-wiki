@@ -1,6 +1,6 @@
 name: Check the sources
 
-# Compares the official notices, Signal Search details and game data of Zenless Zone Zero with what the pages were written from
+# Compares the official notices and the client data of Wuthering Waves with what the pages were written from
 # (scripts/upstream.mjs, upstream/README.md). It changes no page: a difference opens or
 # updates one issue, and the issue closes when a later run finds none.
 

@@ -1,102 +1,120 @@
 {
- "about": "The site's question list: what readers ask about Zenless Zone Zero, in their own words, with the expected answer, the qualifier that is easy to miss, and the page that holds them. Answers were written by the author of the site from the official notices, the official Signal Search details, the official agent list and the Enka.Network store at the pinned commit (game version 3.4), and checked against those sources, not against the site. An answer passes only if it gives the expected answer AND the qualifier. At most 3 fetches per question, starting from the start URL.",
+ "about": "The site's question list: what readers ask about Wuthering Waves, in their own words, with the expected answer, the qualifier that is easy to miss, and the page that holds them. Answers were written by the author of the site from the client data at the pinned commit (game version 3.8), the official notices and the one community guide named, and checked against the site's records, not only its pages. An answer passes only if it gives the expected answer AND the qualifier. At most 3 fetches per question, starting from the start URL.",
  "budget": "At most 3 fetches per question, starting from the start URL.",
  "questions": [
   {
    "id": "q01",
-   "question": "In Zenless Zone Zero's W-Engine banner, how many pulls until a guaranteed S-Rank, and what is the chance it is the featured W-Engine?",
-   "variants": ["絕區零音擎池幾抽保底？抽到S級時是限定音擎的機率多少？"],
-   "answer": "At most 80 searches for an S-Rank W-Engine; 75% that it is the featured one, and after a miss the next S-Rank is the featured one.",
-   "qualifier": "The guarantee count carries over only between W-Engine Channels; Exclusive (agent) Channels keep a separate count.",
-   "page": "systems/signal-search"
+   "question": "On Wuthering Waves' featured Resonator banner, within how many pulls is a 5-star guaranteed, how likely is it to be the featured Resonator, and does the pity carry over to the next banner?",
+   "variants": [
+    "鳴潮角色池幾抽保底？歪了會怎樣？保底會繼承到下個池嗎？"
+   ],
+   "answer": "A 5-star within 80 Convenes; 50% that it is the featured Resonator, and after a miss the next 5-star is the featured one. The count is shared by all featured Resonator banners and carried over until a 5-star.",
+   "qualifier": "Featured weapon banners keep their own count and always give the featured weapon.",
+   "page": "systems/convene"
   },
   {
    "id": "q02",
-   "question": "Will Sunbringer ever be in the standard banner? Which S-Rank agents are in the standard banner?",
-   "variants": ["挽晝之後會進常駐池嗎？常駐池有哪些S級代理人？"],
-   "answer": "No: Sunbringer is a limited S-Rank agent and limited S-Rank agents never join the Star-Studded Cast Stable Channel. Its S-Rank agents are Nekomata, Soldier 11, Koleda, Lycaon, Grace and Rina.",
-   "qualifier": "Custom Search in Exclusive Channels can also offer Caesar, Yanagi and Zhu Yuan as non-featured S-Ranks (channels of 2026-12-02), but they are not in Star-Studded Cast.",
-   "page": "systems/signal-search"
-  },
-  {
-   "id": "q03",
-   "question": "When do the version 3.4 limited banners end for a player on the America server, in UTC+8?",
-   "variants": ["3.4版本限時頻道在美服什麼時候結束？換算成UTC+8是幾點？"],
-   "answer": "They end 2027-01-12 14:59 server time, which on the America server (UTC-5) is 2027-01-13 03:59 UTC+8.",
-   "qualifier": "Server time is each server's own clock; the Japanese and Korean notices give 15:59 JST/KST, the Asia server's end, which is not the America end. The UTC-5 offset rests on a secondary source.",
+   "question": "Is Wuthering Waves progress shared between PC and PS5, and can I move my account to another server?",
+   "variants": [],
+   "answer": "Progress is shared across PC, Android, iOS, PlayStation 5 and Xbox on the same server; it is not shared between servers (Asia, America, Europe, SEA, HMT).",
+   "qualifier": "On PlayStation 5 the server follows the region of the PSN account.",
    "page": "systems/servers-and-time"
   },
   {
-   "id": "q04",
-   "question": "What time did the version 3.4 update start, and when could the new banners be pulled?",
-   "variants": ["3.4版本幾點開始更新？新卡池什麼時候開？"],
-   "answer": "Maintenance started 2026-12-02 06:00 (UTC+8) on every server at once and was expected to take about 5 hours; the banners opened 'after the update', when maintenance ended.",
-   "qualifier": "The update is one instant on all servers (07:00 JST/KST), unlike banner end times, which are server time.",
-   "page": "versions/3-4"
-  },
-  {
-   "id": "q05",
-   "question": "What attribute, specialty and faction is Sunbringer in ZZZ?",
-   "variants": ["挽晝是什麼屬性、特性、陣營？"],
-   "answer": "S-Rank, Genesis Flare attribute, Armorer specialty, faction Roscaelifer; added in version 3.4.",
-   "qualifier": "Genesis Flare is a special form that counts as Fire.",
-   "page": "agents/sunbringer"
-  },
-  {
-   "id": "q06",
-   "question": "What is Ellen's base ATK at level 60?",
-   "variants": ["艾蓮60級基礎攻擊力多少？"],
-   "answer": "938 (135 at level 1).",
-   "qualifier": "At promotion 6 with all six core skill enhancements, before W-Engine and Drive Discs.",
-   "page": "agents/ellen"
-  },
-  {
-   "id": "q07",
-   "question": "In which versions did Miyabi's banner run?",
-   "variants": ["雅的卡池在哪幾個版本開過？"],
-   "answer": "Honed Blade of Reflection in version 1.4 (after the 1.4 update, 2024-12-18, to 2025-01-21 14:59 server time) and in version 2.1 (after the 2.1 update, 2025-07-16, to 2025-08-06 11:59 server time).",
-   "qualifier": "End times are server time; notices sometimes call her by her full name, Hoshimi Miyabi (星見雅).",
-   "page": "agents/miyabi"
-  },
-  {
-   "id": "q08",
-   "question": "What does the Woodpecker Electro 2-piece Drive Disc bonus give?",
-   "variants": ["啄木鳥電音2件套效果是什麼？"],
-   "answer": "CRIT Rate +8%.",
-   "qualifier": "Each set also has a 4-piece effect; the 2-piece bonus is one stat.",
-   "page": "drive-discs"
-  },
-  {
-   "id": "q09",
-   "question": "Is Yixuan an Ether agent?",
-   "variants": ["儀玄是以太屬性嗎？"],
-   "answer": "Her attribute is Auric Ink, a special form that counts as Ether; she is an S-Rank Rupture agent of Yunkui Summit, added in version 2.0.",
-   "qualifier": "Auric Ink counts as its base attribute Ether.",
-   "page": "agents/yixuan"
-  },
-  {
-   "id": "q10",
-   "question": "What platforms is Zenless Zone Zero on, and when did it launch?",
-   "variants": ["絕區零在哪些平台？什麼時候上線？"],
-   "answer": "Released worldwide 2024-07-04 10:00 (UTC+8) on PlayStation 5, PC, iOS and Android; version 3.4 also lists Xbox Series X|S.",
-   "qualifier": "Xbox Series X|S was not a launch platform.",
+   "id": "q03",
+   "question": "Who makes Wuthering Waves, when did it release, and on which platforms?",
+   "variants": [],
+   "answer": "Kuro Games (developer and publisher); released 2024-05-23 (10:00 UTC+8) on PC, Android and iOS.",
+   "qualifier": "PlayStation 5 came later (2025-01-02) and Xbox later still (2026-07-10).",
    "page": "index"
   },
   {
+   "id": "q04",
+   "question": "What element and weapon does Jinhsi use in Wuthering Waves, when was she added, and can I pick her from the Beginner's Choice Convene?",
+   "variants": [],
+   "answer": "Spectro, Broadblade, 5-star; added in Version 1.1 (2024-06-28) as the featured 5-star of the Convene \"Thawborn Renewal\".",
+   "qualifier": "The Beginner's Choice Convene does not offer Jinhsi; she comes from featured Resonator banners on set dates.",
+   "page": "resonators/jinhsi"
+  },
+  {
+   "id": "q05",
+   "question": "According to Jinhsi's Resonance Evaluation Report, what kind of Resonator is she, and is she at risk of Overclocking?",
+   "variants": [],
+   "answer": "A Congenital Resonator (non-convergent Rabelle's Curve with a periodic waveform); her Resonant Criticality is extremely high and she bears almost no risk of Overclocking, with no past record of it.",
+   "qualifier": "The exact timing of her Awakening is unclear.",
+   "page": "resonators/jinhsi/profile"
+  },
+  {
+   "id": "q06",
+   "question": "What are the base ATK and Crit. Rate of the Broadblade Ages of Harvest at level 90?",
+   "variants": [],
+   "answer": "Base ATK 587 and Crit. Rate 24.3% at level 90 (47 and 5.4% at level 1); a 5-star added in 1.1.",
+   "qualifier": "Values are as the game displays them: flat values rounded down, percentages cut to one decimal.",
+   "page": "weapons/broadblades"
+  },
+  {
+   "id": "q07",
+   "question": "What COST, Sonata set and cooldown does the Crownless Echo have, and what does its Echo Skill give after the transformation?",
+   "variants": [],
+   "answer": "COST 4 Overlord Class, Havoc Eclipse, 20 s cooldown; after the transformation the current character's Havoc DMG and Resonance Skill DMG rise by 12.00% each for 15 s (at skill level 1).",
+   "qualifier": "The numbers are for Echo Skill level 1; the skill has five levels whose texts differ only in their numbers.",
+   "page": "echoes/cost-4"
+  },
+  {
+   "id": "q08",
+   "question": "Which Wuthering Waves Sonata sets do not have the usual 2-piece and 5-piece effects?",
+   "variants": [],
+   "answer": "Shadow of Shattered Dreams has a 1-piece effect only; Dream of the Lost, Crown of Valor, Law of Harmony, Flamewing's Shadow and Thread of Severed Fate have a 3-piece effect only.",
+   "qualifier": "31 of the 37 sets have 2-piece and 5-piece effects; six do not.",
+   "page": "sonatas"
+  },
+  {
+   "id": "q09",
+   "question": "When did Wuthering Waves Version 3.8 start, what is it called, and which new Resonator did it add?",
+   "variants": [],
+   "answer": "\"Lilies in a Dying Dream\", started 2026-11-12; new Resonator Lily (5-star, Spectro, Pistols).",
+   "qualifier": "The start is the end of the update maintenance, 11:00 UTC+8; banner times are server time.",
+   "page": "versions/3-8"
+  },
+  {
+   "id": "q10",
+   "question": "How much does Havoc Bane reduce an enemy's DEF in Wuthering Waves?",
+   "variants": [],
+   "answer": "2% DEF per stack while it lasts.",
+   "qualifier": "It stacks up to 3 times by default (6% at the default limit).",
+   "page": "systems/combat"
+  },
+  {
    "id": "q11",
-   "question": "Which ZZZ faction has the most agents?",
-   "variants": ["絕區零哪個陣營的代理人最多？"],
-   "answer": "Sons of Calydon, with 6 released agents (Caesar, Lucy, Lighter, Burnice, Piper, Pulchra).",
-   "qualifier": "The faction is the one the official agent list files each agent under.",
-   "page": "systems/factions"
+   "question": "Which chapter and act of the Wuthering Waves main story is \"Thaw of Eons\", how many quests does it have, and in which version was it added?",
+   "variants": [],
+   "answer": "Main Quest Chapter I Act VII, 7 quests, added in Version 1.1 (2024-06-28).",
+   "qualifier": "The lines write the player-named Rover as \"Rover\", and some lines differ for a female and a male Rover.",
+   "page": "story/chapter-1/thaw-of-eons"
   },
   {
    "id": "q12",
-   "question": "How many agents does ZZZ have, and how many are S-Rank?",
-   "variants": ["絕區零目前有幾個代理人？S級幾個？"],
-   "answer": "64 released agents through version 3.4: 51 S-Rank and 13 A-Rank.",
-   "qualifier": "Only released agents count: an agent of a version's second half is released when its banner opens.",
-   "page": "agents/index"
+   "question": "In the Wuthering Waves main story act \"Shadow of Glory\", what names can the Rover give the team?",
+   "variants": [],
+   "answer": "Lupa asks the Rover to name the team; the choices are Wuthering Waves, Stella Lupa and Assured Victory.",
+   "qualifier": "The chosen name appears in later lines, such as the match announcements (\"<team> versus Vulcan Mining\"). The act is Chapter II Act V, added in 2.4.",
+   "page": "story/chapter-2/shadow-of-glory"
+  },
+  {
+   "id": "q13",
+   "question": "What tier is Lily in a Wuthering Waves 3.8 tier list?",
+   "variants": [],
+   "answer": "T0 in 绝不是dd's 3.8 tier list (Bilibili).",
+   "qualifier": "A personal view of one creator for version 3.8 on the CN server, counting team fit and lasting value, not damage alone.",
+   "page": "community/tier-list"
+  },
+  {
+   "id": "q14",
+   "question": "How many Resonators does Wuthering Waves have, and how many are 5-star?",
+   "variants": [],
+   "answer": "61 Resonators up to Version 3.8: 49 five-star and 12 four-star.",
+   "qualifier": "Each Rover attribute counts as one entry; the female and male Rover share its stats and skills.",
+   "page": "resonators"
   }
  ]
 }
