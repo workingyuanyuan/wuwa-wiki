@@ -163,6 +163,17 @@ L = {
     'echoSkill': {EN: 'Echo Skill:', TW: '聲骸技能：', CN: '声骸技能：', JA: '音骸スキル：', KO: '에코 어빌리티:'},
     'terms': {EN: 'Terms', TW: '注釋', CN: '注释', JA: '用語', KO: '해설'},
     'colon': {EN: ': ', TW: '：', CN: '：', JA: '：', KO: ': '},
+    'mainQuest': {EN: 'Main Quest', TW: '潮汐任務', CN: '潮汐任务', JA: '潮汐任務', KO: '조수 임무'},
+    'chapterName': {EN: 'Chapter', TW: '章節', CN: '章节', JA: '章', KO: '장'},
+    'act': {EN: 'Act', TW: '幕', CN: '幕', JA: '幕', KO: '막'},
+    'quests': {EN: 'Quests', TW: '任務', CN: '任务', JA: '任務', KO: '임무'},
+    'speakers': {EN: 'Speakers', TW: '說話角色', CN: '说话角色', JA: '話者', KO: '화자'},
+    'prevAct': {EN: 'Previous act', TW: '上一幕', CN: '上一幕', JA: '前の幕', KO: '이전 막'},
+    'nextAct': {EN: 'Next act', TW: '下一幕', CN: '下一幕', JA: '次の幕', KO: '다음 막'},
+    'choice': {EN: 'Choice:', TW: '選項：', CN: '选项：', JA: '選択肢：', KO: '선택지:'},
+    'cutscene': {EN: 'Cutscene', TW: '過場動畫', CN: '过场动画', JA: 'ムービー', KO: '컷신'},
+    'otherDialogue': {EN: 'Other dialogue in this quest', TW: '任務中的其他對話', CN: '任务中的其他对话', JA: 'この任務のその他の会話', KO: '이 임무의 다른 대화'},
+    'title': {EN: 'Title', TW: '標題', CN: '标题', JA: 'タイトル', KO: '제목'},
     'pieces': {EN: '{}-piece effect:', TW: '{} 件效果：', CN: '{} 件效果：', JA: '{}セット効果：', KO: '{}세트 효과:'},
     'carriedBy': {EN: 'Echoes that carry it:', TW: '可帶有此合鳴的聲骸：', CN: '可带有此合鸣的声骸：', JA: 'このハーモニーを持つ音骸：', KO: '이 화음을 가진 에코:'},
     'baseAtk': {lang: ui('baseAtk', lang) for lang in LANGS},
@@ -396,6 +407,11 @@ def applies(lang, what):
                   CN: f'《鸣潮》国际服，{v} 版本；名词说明与战斗定位来自游戏客户端 {gv}（资源 {rv}）',
                   JA: f'『鳴潮』グローバル版、バージョン{v}。用語の説明と戦闘での役割はゲームクライアント{gv}（リソース{rv}）のものである',
                   KO: f'명조: 워더링 웨이브 글로벌 서비스 {v} 버전. 용어 설명과 전투 역할은 게임 클라이언트 {gv}(리소스 {rv}) 기준이다'},
+        'story': {EN: f'Wuthering Waves global service, version {v}; story text from the game client {gv} (resources {rv}), in the order of the in-game story review',
+                  TW: f'《鳴潮》國際服，{v} 版；劇情文字出自遊戲客戶端 {gv}（資源 {rv}），依遊戲內劇情回顧的順序',
+                  CN: f'《鸣潮》国际服，{v} 版本；剧情文本来自游戏客户端 {gv}（资源 {rv}），按游戏内剧情回顾的顺序',
+                  JA: f'『鳴潮』グローバル版、バージョン{v}。ストーリーのテキストはゲームクライアント{gv}（リソース{rv}）のもので、ゲーム内のストーリー回想の順に並ぶ',
+                  KO: f'명조: 워더링 웨이브 글로벌 서비스 {v} 버전. 스토리 텍스트는 게임 클라이언트 {gv}(리소스 {rv}) 기준이며 게임 내 스토리 회상 순서를 따른다'},
         'versions': {EN: f'Wuthering Waves global service, Versions 1.0 to {v}; dates and new content from the official notices',
                      TW: f'《鳴潮》國際服，1.0 至 {v} 版；日期與新內容出自官方公告',
                      CN: f'《鸣潮》国际服，1.0 至 {v} 版本；日期与新内容来自官方公告',
@@ -1367,6 +1383,197 @@ def versions_index(lang):
 
 # ---------------------------------------------------------------- main
 
+# ---------------------------------------------------------------- story
+
+STORY = sorted((json.load(open(p, encoding='utf8')) for p in glob.glob(os.path.join(ROOT, 'records', 'story', '*.json'))),
+               key=lambda r: r['order'])
+STORY_TITLE = {EN: 'Main Quests', TW: '潮汐任務', CN: '潮汐任务', JA: '潮汐任務', KO: '조수 임무'}
+
+
+def story_path(r):
+    return f"story/chapter-{r['chapter']['id']}/{r['slug']}"
+
+
+def plain(t, lang):
+    """A short game text (a name, a title) as one string: both forms joined where they differ."""
+    return ' / '.join(x for _, x in text_of(t, lang))
+
+
+def said(line, lang):
+    """One line of dialogue as Markdown: a list with one entry per form of the text (both where
+    it differs for a female and a male Rover, each after its label), each entry the lines of the
+    text, the first after the speaker in bold; a hard line break kept with a backslash."""
+    who = f"**{cell(plain(line['speaker'], lang))}**{L['colon'][lang]}" if line.get('speaker') else ''
+    out = []
+    for label, text in text_of(line['text'], lang):
+        q = [x[2:] for x in quoted(text).split('\n') if x != '>']
+        q[0] = (f"*{L[label][lang]}* " if label else '') + who + q[0]
+        out.append(q)
+    return out
+
+
+def option_lines(o, lang, pad, mark=''):
+    """An option as list items: one per form of its text, a gendered form after its label."""
+    return [f"> {pad}- {mark}" + (f"*{L[label][lang]}* " if label else '') + cell(x) for label, x in text_of(o['text'], lang)]
+
+
+def branch(lines, lang, depth):
+    """The lines of a branch as list items nested under its option."""
+    pad = '  ' * depth
+    out = []
+    for ln in lines:
+        if 'options' in ln:
+            for o in ln['options']:
+                out += option_lines(o, lang, pad, f'*{L["choice"][lang]}* ')
+                out += branch(o['lines'], lang, depth + 1)
+        elif 'movie' in ln:
+            out.append(f'> {pad}- *{L["cutscene"][lang]}*')
+            out += [f'> {pad}  - {cell(x)}' for c in ln['captions'] for _, x in text_of(c, lang)]
+        else:
+            for form in said(ln, lang):
+                out.append(f'> {pad}- {form[0]}')
+                out += [f'> {pad}  {x}' for x in form[1:]]
+    return out
+
+
+def dialogue(lines, lang):
+    """A flow's lines as Markdown blocks: runs of speech as block quotes; a choice as its label and
+    a quoted list of the options, each with its branch nested; a cutscene as its label and its
+    captions."""
+    blocks, run = [], []
+
+    def close():
+        if run:
+            blocks.append('\n>\n'.join(run))
+            run.clear()
+    for ln in lines:
+        if 'options' in ln:
+            close()
+            items = []
+            for o in ln['options']:
+                items += option_lines(o, lang, '')
+                items += branch(o['lines'], lang, 1)
+            blocks.append(L['choice'][lang] + '\n\n' + '\n'.join(items))
+        elif 'movie' in ln:
+            close()
+            caps = '\n>\n'.join(quoted(x) for c in ln['captions'] for _, x in text_of(c, lang))
+            blocks.append(L['cutscene'][lang] + ('\n\n' + caps if caps else ''))
+        else:
+            run += ['\n'.join('> ' + x for x in form) for form in said(ln, lang)]
+    close()
+    return blocks
+
+
+def walk_lines(lines):
+    for ln in lines:
+        yield ln
+        for o in ln.get('options', []):
+            yield from walk_lines(o['lines'])
+
+
+def act_lines(r):
+    for q in r['quests']:
+        for st in q['steps'] + q['other']:
+            yield from walk_lines(st.get('lines', []))
+
+
+def speaker_cell(sp, lang):
+    name = cell(plain(sp, lang))
+    for res in RES:
+        if res['names'][EN] == plain(sp, EN) and res['names'][TW] == plain(sp, TW):
+            return link(lang, name, f"resonators/{res['slug']}")
+    return name
+
+
+def act_page(r, k, lang):
+    title = plain(r['names'], lang)
+    label = plain(r['label'], lang)
+    v = r['release']['version']
+    nq = len(r['quests'])
+    desc = {EN: f"{title} is {L['mainQuest'][EN]} {label}, with {nq} quest{'s' if nq > 1 else ''}, added in Version {v}.",
+            TW: f"{title}是{L['mainQuest'][TW]}{label}，共 {nq} 個任務，{v} 版加入。",
+            CN: f"{title}是{L['mainQuest'][CN]}{label}，共 {nq} 个任务，{v} 版本加入。",
+            JA: f"{title}は{L['mainQuest'][JA]}{label}で、任務は{nq}個、バージョン{v}で追加された。",
+            KO: f"{josa(title, TOPIC)} {L['mainQuest'][KO]} {label}에 해당하며, 임무 {nq}개로 이루어져 있고 {v} 버전에 추가되었다."}[lang]
+    gendered = any('male' in ln.get('text', {}) for ln in act_lines(r))
+    player = {EN: 'Rover', TW: '漂泊者', CN: '漂泊者', JA: '漂泊者', KO: '방랑자'}[lang]
+    caveat = {EN: f"The player names the Rover; the lines write the name as {player}" + ("; some lines differ for a female and a male Rover." if gendered else "."),
+              TW: f"漂泊者的名字由玩家自訂，台詞中寫作「{player}」" + ("；部分台詞隨漂泊者的性別而不同。" if gendered else "。"),
+              CN: f"漂泊者的名字由玩家自定，台词中写作「{player}」" + ("；部分台词随漂泊者的性别而不同。" if gendered else "。"),
+              JA: f"漂泊者の名前はプレイヤーが決め、台詞では「{player}」と書く" + ("。一部の台詞は漂泊者の性別によって異なる。" if gendered else "。"),
+              KO: f"방랑자의 이름은 플레이어가 정하며, 대사에서는 「{player}」로 쓴다" + (". 일부 대사는 방랑자의 성별에 따라 다르다." if gendered else ".")}[lang]
+    # the speakers in the order of their first line
+    seen, speakers = set(), []
+    for ln in act_lines(r):
+        sp = ln.get('speaker')
+        if sp and plain(sp, lang) not in seen:
+            seen.add(plain(sp, lang))
+            speakers.append(sp)
+    parts = []
+    qhead = [f"## {cell(plain(q['names'], lang))}" for q in r['quests']]
+    ids = [h[2] for h in headings('\n\n'.join(qhead))]
+    rows = [[L['chapterName'][lang], cell(plain(r['chapter']['names'], lang))],
+            [L['act'][lang], cell(label)],
+            [L['quests'][lang], sep(lang).join(link(lang, cell(plain(q['names'], lang)), story_path(r), i) for q, i in zip(r['quests'], ids))],
+            [L['speakers'][lang], sep(lang).join(speaker_cell(sp, lang) for sp in speakers)],
+            [L['version'][lang], f"{link(lang, v, f'versions/{vslug(v)}')}{paren(r['release']['date'], lang)}"]]
+    if k > 0:
+        p = STORY[k - 1]
+        rows.append([L['prevAct'][lang], link(lang, cell(plain(p['names'], lang)), story_path(p))])
+    if k + 1 < len(STORY):
+        n = STORY[k + 1]
+        rows.append([L['nextAct'][lang], link(lang, cell(plain(n['names'], lang)), story_path(n))])
+    parts.append(table([L['item'][lang], L['value'][lang]], rows))
+    for q, h in zip(r['quests'], qhead):
+        parts.append(h)
+        last_tip = None
+        for st in q['steps']:
+            if 'tip' in st:
+                t = plain(st['tip'], lang)
+                if t != last_tip:
+                    parts.append(f'### {cell(t)}')
+                last_tip = t
+            else:
+                parts += dialogue(st['lines'], lang)
+                last_tip = None
+        if q['other']:
+            parts.append(f"### {L['otherDialogue'][lang]}")
+            for st in q['other']:
+                parts += dialogue(st['lines'], lang)
+    body = '\n\n'.join(parts)
+    all_titles = [plain(r['names'], x) for x in LANGS] + [f"{plain(r['label'], x)} {plain(r['names'], x)}" for x in LANGS]
+    fm = {'title': title, 'description': desc, 'appliesTo': applies(lang, 'story'), 'caveat': caveat,
+          'effectiveDate': r['release']['date'], 'aliases': aliases_of(all_titles, title),
+          'sources': dedupe([version_source(v, lang)] + client_sources(lang))}
+    write(lang, f'{story_path(r)}.md', fm, body)
+
+
+def story_index(lang):
+    vs = sorted({r['release']['version'] for r in STORY}, key=vkey)
+    n = len(STORY)
+    nch = len({r['chapter']['id'] for r in STORY})
+    desc = {EN: f"The Main Quests are the main story of Wuthering Waves, told in chapters and acts from Version {vs[0]} to {vs[-1]}.",
+            TW: f"潮汐任務是{GAME[TW]}的主線劇情，分章與幕，於 {vs[0]} 至 {vs[-1]} 版推出。",
+            CN: f"潮汐任务是{GAME[CN]}的主线剧情，分章与幕，于 {vs[0]} 至 {vs[-1]} 版本推出。",
+            JA: f"潮汐任務は{GAME[JA]}のメインストーリーで、章と幕に分かれ、バージョン{vs[0]}～{vs[-1]}に追加された。",
+            KO: f"조수 임무는 {GAME[KO]}의 메인 스토리로, 장과 막으로 나뉘며 {vs[0]}~{vs[-1]} 버전에 추가되었다."}[lang]
+    player = {EN: 'Rover', TW: '漂泊者', CN: '漂泊者', JA: '漂泊者', KO: '방랑자'}[lang]
+    caveat = {EN: f"The player names the Rover; the story's lines write the name as {player}.",
+              TW: f"漂泊者的名字由玩家自訂，劇情台詞中寫作「{player}」。", CN: f"漂泊者的名字由玩家自定，剧情台词中写作「{player}」。",
+              JA: f"漂泊者の名前はプレイヤーが決め、ストーリーの台詞では「{player}」と書く。",
+              KO: f"방랑자의 이름은 플레이어가 정하며, 스토리 대사에서는 「{player}」로 쓴다."}[lang]
+    parts = []
+    for cid in sorted({r['chapter']['id'] for r in STORY}):
+        acts = [r for r in STORY if r['chapter']['id'] == cid]
+        parts.append(f"## {cell(plain(acts[0]['chapter']['names'], lang))}")
+        rows = [[cell(plain(r['label'], lang)), link(lang, cell(plain(r['names'], lang)), story_path(r)), r['release']['version']] for r in acts]
+        parts.append(table([L['act'][lang], L['title'][lang], L['version'][lang]], rows))
+    fm = {'title': STORY_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'story'), 'caveat': caveat,
+          'aliases': aliases_of([STORY_TITLE[x] for x in LANGS] + ['Main Story', 'Story', '主線劇情', '主线剧情', 'メインストーリー', '메인 스토리'], STORY_TITLE[lang]),
+          'sources': dedupe(version_sources([vs[0], vs[-1]], lang) + client_sources(lang))}
+    write(lang, 'story/index.md', fm, '\n\n'.join(parts))
+
+
 def main():
     counts = {}
     types = sorted({w['type']['id'] for w in WEAPONS})
@@ -1388,12 +1595,17 @@ def main():
         versions_index(lang)
         for a in attributes():
             attribute_index(a, lang)
+        for k, r in enumerate(STORY):
+            act_page(r, k, lang)
+        if STORY:
+            story_index(lang)
     flush()
     remove_stale()
     write_json('resonator-order.json', [r['slug'] for r in RES])
     write_json('sidebar.json', {'versions': [vslug(v) for v in sorted(VBY, key=vkey, reverse=True)],
                                 'weaponTypes': [WEAPON_SLUG[t] for t in types],
-                                'echoPages': [f'cost-{c}' for c in COSTS]})
+                                'echoPages': [f'cost-{c}' for c in COSTS],
+                                'story': [story_path(r) for r in STORY]})
     for p in sorted(WRITTEN):
         rel = os.path.relpath(p, DOCS).split(os.sep)
         lang = rel[0] if rel[0] in FOLDER.values() and rel[0] else 'en'

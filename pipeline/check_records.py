@@ -71,6 +71,7 @@ def main():
 	released_path = RECORDS / 'released.json'
 	released = load(released_path) if released_path.exists() and released_path.read_text(encoding='utf8').strip() else {}
 	rel = {k: {str(i) for i in (released.get(k) or {})} for k in ('resonators', 'weapons', 'echoes', 'sonatas')}
+	rel_story = set((released.get('story') or {}).keys())
 	resonators = [(p, load(p)) for p in sorted((RECORDS / 'resonators').glob('*.json'))]
 	lists = {k: (load(RECORDS / f'{k}.json') if (RECORDS / f'{k}.json').exists() else []) for k in ('weapons', 'echoes', 'sonatas')}
 
@@ -145,6 +146,15 @@ def main():
 			unknown = [i for i in ids if i not in keys.get(kind, ())]
 			if unknown:
 				fail(f'{where}: usedBy {kind} {unknown} not in records')
+	story = [(p, load(p)) for p in sorted((RECORDS / 'story').glob('*.json'))]
+	for path, rec in story:
+		where = f'story/{path.name}'
+		walk_texts(rec, where)
+		check_markup(rec, where)
+		if str(rec.get('id')) not in rel_story:
+			fail(f'{where}: act not in released.json story')
+		if not rec.get('quests') or not all(q.get('steps') for q in rec['quests']):
+			fail(f'{where}: an act without quests, or a quest without steps')
 	held = {t.get('id') for t in glossary}
 	for path, rec in resonators:
 		for field in ('terms', 'profileTerms'):
@@ -152,7 +162,7 @@ def main():
 			if missing:
 				fail(f'{path.name}: {field} {missing} not in glossary.json')
 
-	counts = {'resonators': len(resonators), **{k: len(v) for k, v in lists.items()}, 'glossary': len(glossary),
+	counts = {'resonators': len(resonators), **{k: len(v) for k, v in lists.items()}, 'glossary': len(glossary), 'story acts': len(story),
 		'released ids': {k: len(v) for k, v in rel.items()}}
 	print('records:', json.dumps(counts))
 	for e in errors[:200]:

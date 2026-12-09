@@ -68,4 +68,5 @@ sources:
 | [Convene](/systems/convene/) | 6 banner types; a 5-star within 80 Convenes |
 | [Servers and time](/systems/servers-and-time/) | 5 servers |
 | [Combat mechanics](/systems/combat/) | 6 Negative Statuses; Tune Break; Unison |
+| [Main Quests](/story/) | 4 chapters, Versions 1.0 to 3.8 |
 | [Community guides](/community/) | 1 tier list; guides to 5 resonators from 10 videos |

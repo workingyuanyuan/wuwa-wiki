@@ -76,6 +76,12 @@ export default defineConfig({
 					true,
 				),
 				...group(
+					'Main Quests',
+					{ 'zh-TW': '潮汐任務', 'zh-CN': '潮汐任务', ja: '潮汐任務', ko: '조수 임무' },
+					['story', ...(lists.story || [])],
+					true,
+				),
+				...group(
 					'Systems',
 					{ 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' },
 					['systems/convene', 'systems/servers-and-time', 'systems/combat'],

@@ -10,6 +10,7 @@ An id is released only on evidence (fail closed):
   1.0.0 ResVer 1.0.14, commit LAUNCH below, published on launch day): released at launch,
   2024-05-23 (UTC+8), notice en 748. Entries of the launch client that a later version's notes
   list as new are that version's, not the launch's.
+- Main story acts: see story_acts().
 - Everything else in the pinned client is left out and listed on stderr: entries the notices do
   not name (e.g. echoes that a version's notes count without naming) and entries ahead of release.
 
@@ -67,6 +68,46 @@ def date_of(start, version_start):
     if not start or "after_update" in start:
         return version_start[:10]
     return start["at"][:10]
+
+
+def story_acts(versions):
+    """Main story acts (quest tree nodes of QuestType 1), keyed by node id. An act is released in
+    the version whose notes name it (the title inside 「」 of a main story item, zh-tw), else at
+    launch when the launch client holds every quest of the node; a node with the same quests as
+    an earlier node is the same act and left out."""
+    sys.path.insert(0, os.path.join(ROOT, "pipeline"))
+    from gametext import GameText
+    gt = GameText()
+    pin = load("records/pins.json")["arikatsu"]["commit"]
+    nodes = [x for x in load(f"cache/arikatsu/{pin}/BinData/QuestTree/questtreenode.json") if x["QuestType"] == 1]
+    named = {}
+    for v in versions:
+        for item in (v.get("new") or {}).get("stories", []):
+            m = re.search(r"「(.+?)」", item["names"].get("zh-tw") or "")
+            if item["kind"] == "main" and m:
+                named.setdefault(norm(m.group(1)), (v, item))
+    launch_quests = {q["QuestId"] for q in launch_table("BinData/QuestData/questdata.json")}
+    out, left, seen = {}, [], {}
+    for x in nodes:
+        title = gt.raw(x["Name"], "zh-tw") or ""
+        quests = tuple(sorted(x["QuestArray"]))
+        if quests in seen:
+            left.append(f'{x["Id"]} {title}: the quests of node {seen[quests]}')
+            continue
+        seen[quests] = x["Id"]
+        hit = named.get(norm(title))
+        if hit:
+            v = hit[0]
+            notes = v.get("notes") or {}
+            out[str(x["Id"])] = {"version": v["version"], "date": v["start"][:10],
+                                 "notice": NOTICE["en"].format(notes["en"]) if notes.get("en") else NOTICE["zh-tw"].format(notes["zh-tw"]),
+                                 "evidence": hit[1]["names"].get("zh-tw")}
+        elif all(q in launch_quests for q in quests):
+            out[str(x["Id"])] = {"version": "1.0", "date": LAUNCH_DATE, "notice": NOTICE["en"].format(748), "evidence": f"launch client {LAUNCH[:8]}"}
+        else:
+            left.append(f'{x["Id"]} {title}')
+    out["_left_out"] = left
+    return out
 
 
 def main():
@@ -151,7 +192,9 @@ def main():
                 if not cur or (e["date"], e["version"]) < (cur["date"], cur["version"]):
                     out["sonatas"][str(sid)] = {"version": e["version"], "date": e["date"], "notice": e["notice"], "evidence": f"carried by echo {eid}"}
 
-    unmatched = {k: sorted({json.dumps(r["names"], ensure_ascii=False) for kk, r in new[k].items() if kk not in matched_keys[k] and not any(norm(n) in matched_keys[k] for n in r["names"].values())}) for k in new}
+    out["story"], left_out["story"], new["story"] = story_acts(versions), [], {}
+    unmatched = {k: sorted({json.dumps(r["names"], ensure_ascii=False) for kk, r in new[k].items() if kk not in matched_keys[k] and not any(norm(n) in matched_keys[k] for n in r["names"].values())}) for k in new if k != "story"}
+    left_out["story"] = out["story"].pop("_left_out")
     with open(os.path.join(ROOT, "records", "released.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1, sort_keys=False)
         f.write("\n")

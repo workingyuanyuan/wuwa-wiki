@@ -13,7 +13,8 @@ English. Exit code 1 when a page has an error. Checks:
   to a page that exists in src/content/docs/ (or a home page, which is written by hand), and an
   anchor to a heading that the target page has;
 - game text: every line of every block quote equals, once its escapes are removed, a line of a
-  record's text in the page's language (records/).
+  record's text in the page's language (records/); on a story page, after a list marker, an
+  italic label and a speaker's name in bold (itself a record text line), as story_line() reads.
 """
 import glob
 import json
@@ -89,11 +90,30 @@ def game_lines(lang):
             for x in o:
                 walk(x)
 
-    for path in glob.glob(os.path.join(ROOT, 'records', '*.json')) + glob.glob(os.path.join(ROOT, 'records', 'resonators', '*.json')):
+    for path in (glob.glob(os.path.join(ROOT, 'records', '*.json')) + glob.glob(os.path.join(ROOT, 'records', 'resonators', '*.json'))
+                 + glob.glob(os.path.join(ROOT, 'records', 'story', '*.json'))):
         with open(path, encoding='utf8') as f:
             walk(json.load(f))
     _GAME_LINES[lang] = out
     return out
+
+
+# A story page's quote line: a list marker, then an italic label of ours (a Rover gender, a choice,
+# a cutscene), then a speaker's name in bold and a colon, then the line.
+_ITEM = re.compile(r'^\s*(?:- )?')
+_LABEL = re.compile(r'^\*[^*]+\* ?')
+_SPEAKER = re.compile(r'^\*\*(.+?)\*\*(?::|：) ?')
+
+
+def story_line(raw, known):
+    """The game text of a quote line, with what a story page puts before it removed; a speaker
+    name must itself be a record text line."""
+    s = _ITEM.sub('', raw.lstrip(' '), count=1)
+    s = _LABEL.sub('', _LABEL.sub('', s, count=1), count=1)  # a choice's label, then a Rover gender's
+    m = _SPEAKER.match(s)
+    if m and unesc(m.group(1)).strip() in known:
+        s = s[m.end():]
+    return unesc(s).strip(' \t')
 
 
 _IDS = {}
@@ -208,7 +228,7 @@ def lint(path):
     for k, line in enumerate(body.split('\n'), 1):
         if not line.startswith('>'):
             continue
-        content = unesc(line[1:].lstrip(' ')).strip(' \t')
+        content = story_line(line[1:], known)
         if content and content not in known:
             errors.append(f'line {k}: block quote line is not a record text line: {content[:60]}')
     return errors

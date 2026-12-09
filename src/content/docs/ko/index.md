@@ -68,4 +68,5 @@ sources:
 | [튜닝](/ko/systems/convene/) | 6종, 80회 이내 5성 확정 |
 | [서버와 시간](/ko/systems/servers-and-time/) | 서버 5개 |
 | [전투 시스템](/ko/systems/combat/) | 이상 효과 6종, 조화도 파괴, 합일 |
+| [조수 임무](/ko/story/) | 4장, 1.0~3.8 버전 |
 | [커뮤니티 공략](/ko/community/) | 티어표 1건, 영상 10편의 공명자 5명 공략 |

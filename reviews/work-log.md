@@ -38,3 +38,11 @@ Who wrote and checked what, with which model, and how much was checked.
 - Each Resonator record now also lists `profileTerms`: the terms its archive texts link (profile fields, stories, Cherished Items, voice lines), in page order; 607 in all, 0 to 22 per Resonator, none of them among its skill terms. Each profile page that has any (55 of 61) ends with a section 注釋 quoting the client's explanation of each. `check_records.py` now fails for a term id in a Resonator record that `records/glossary.json` lacks. Written by the main agent (Claude Opus 5.5).
 - Checked: none of these 109 terms has a placeholder, so the texts are the client's lines as given; every term on three pages (Aemeath in English, Galbrena in Japanese, Qiuyuan in Korean, 46 terms) matches the raw client text, ignoring markup and whitespace.
 - Prose ledger: 240 new units (term headings) read by Claude Sonnet 5.5, none flagged.
+
+## 2026-12-09: the main story, first act
+
+- Design reviewed before building by Claude Fable 5.2 (advisor, read only); adopted: dating each act from the notices (fail closed), no summary in our words, quote lines checked against the records with the speaker, branches nested under their options, one act built and shown before the rest.
+- `released.json` gains `story`: 42 acts dated (the act title in a version's notes, or every quest in the launch client); 6 nodes left out (one with the quests of Chapter I Act VII, five that no main story item of the notes names). The regenerated file differed in one weapon's `banner_notice`, unrelated to this change; the committed value was kept.
+- `build_story.py` writes 33 acts and holds back 9 (two quests without a story review entry, three missing flow states, a team-name variable, three texts missing in a global language); only Chapter I Act I (`110010`) is written for now, to be shown first. Written by the main agent (Claude Opus 5.5).
+- Checked: the record's lines against `lint_page.py` in five languages (every quote line is a record line, speaker names included); `check_records.py` on all 33 acts.
+- Prose ledger: 236 new units read by Claude Sonnet 5.5; 2 flags (the Japanese and Korean caveats described what the page gives for lines that differ by the Rover's gender), rewritten in all five languages as a fact about the lines.
