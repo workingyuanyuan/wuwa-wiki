@@ -338,6 +338,46 @@ In co-op:
 > \- When Augusta performs Heavy Attack - Thunderoar: Spinslash or Heavy Attack - Thunderoar: Uppercut, she obtains 2 stacks of Crown of Wills. Augusta can only obtain 2 stacks of Crown of Wills every 1s via Engraved in Radiant Light.\
 > \- While casting Heavy Attack - Thunderoar: Spinslash or Heavy Attack - Thunderoar: Uppercut, Thunder Rage is triggered at the spot, dealing two instances of Electro DMG, with each instance equal to 100% of Augusta's ATK, considered as Heavy Attack DMG.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Prowess
+
+> Augusta can hold up to 100 points of Prowess.\
+> \- Prowess is obtained when Basic Attack, Heavy Attack - Steelclash, Mid-air Attack, Mid-air Dodge Counter, Resonance Skill - Warrior's Blade, Dodge Counter, or Dodge Counter - Heavy Attack: Steelclash deal damage.\
+> \- Casting Intro Skill - Stride of Goldenflare fully restores Prowess.
+
+### Ascendancy
+
+> Augusta can hold up to 100 points of Ascendancy.\
+> \- Ascendancy is obtained when Normal Attacks deal damage.\
+> \- Casting Intro Skill - Stride of Goldenflare restores 20% Ascendancy.\
+> \- Casting Resonance Skill - Warrior's Blade restores 10% Ascendancy.\
+> \- Casting Resonance Liberation - Sword of Eternal Oath restores 40% Ascendancy.
+
+### Majesty
+
+> Augusta can hold up to 2 stacks of Majesty.\
+> \- 1 stack of Majesty is obtained when casting Resonance Skill - Undying Sunlight: Plunge.\
+> \- 1 stack of Majesty is obtained when Resonators in the team cast Outro Skills under the effect of Augusta's Outro Skill - Battlesong of the Unyielding.
+
+### Ruler's Realm
+
+> \- Ruler's Realm lasts for 30s.\
+> \- When Resonators in the team casts Intro Skill within Ruler's Realm, they gain a shield equal to 650 + 5% of Augusta's Max HP for 10s. This effect is unstackable. This Shield will not be passed on to the incoming Resonator.
+
+### Sworn Allegiance
+
+> \- In the Sworn Allegiance state, time is temporarily stopped, and Resonator switching is disabled. Only Sublime is the Sun - Sunborne, Sublime is the Sun - Everbright Protector, and Dodge can be performed in the Sworn Allegiance state. Mid-air Attacks can be performed in this state while airborne.\
+> \- In the Sworn Allegiance state, press or hold Normal Attack to cast Sublime is the Sun - Sunborne. Augusta can walk on water without consuming STA in this state.\
+> \- When Sworn Allegiance ends, cast Sublime is the Sun - Everbright Protector automatically.\
+> \- Performing environmental, gameplay, or other interactions ends Sworn Allegiance without triggering Sublime is the Sun - Everbright Protector.
+
+### Crown of Wills
+
+> Each stack grants 15% Electro DMG Bonus, stacking up to 1 time. When Resonance Liberation - Sublime is the Sun: Everbright Protector ends, all stacks of Crown of Wills are removed.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

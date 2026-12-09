@@ -232,6 +232,10 @@ In co-op:
 
 > After casting Mid-air Attack Feather Release, the ATK of all team members is increased by 20% for 20s.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

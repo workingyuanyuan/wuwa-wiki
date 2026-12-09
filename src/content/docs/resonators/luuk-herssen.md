@@ -319,6 +319,35 @@ sources:
 > Each stack of Endnotes on the Endgame additionally grants Resonance Liberation Rewritten in Winter's Margins 40% DMG Bonus, up to 120%.\
 > When Luuk Herssen deals damage to targets inflicted with Tune Strain - Interfered, the stack count of Tune Strain - Interfered on the target is increased by 2. This effect ignores the max stack limit.
 
+## Terms
+
+Combat mechanics: [Tune Strain - Shifting](/systems/combat/#tune-strain---shifting), [Tune Strain - Interfered](/systems/combat/#tune-strain---interfered), [Tune Break](/systems/combat/#tune-break)
+
+### Endnotes on the Endgame
+
+> Casting any form of Resonance Skill Aureole of Execution grants 1 stack of Endnotes on the Endgame, which increases the DMG Multiplier of Resonance Liberation Rewritten in Winter's Margins by 25%, stacking up to 3 times. Casting Resonance Liberation Rewritten in Winter's Margins or switching to another Resonator removes all stacks.
+
+### Ichor Blade
+
+> Deal fixed Spectro DMG, considered Basic Attack DMG that is not affected by any DMG Bonus.\
+> Only one Ichor Blade can exist at a time. It cannot trigger Counterattack.\
+> Ichor Blade cannot be launched without a nearby target.\
+> Ichor Blade disappears when Luuk Herssen casts other skills that deal damage or leaves the field.
+
+### Ichor Deposit
+
+> Ichor Deposit detonates automatically after 5s, dealing Spectro DMG, considered Basic Attack DMG.
+
+### Ichor Flow
+
+> Max 300 points.\
+> Normal Attacks, Resonance Skill Golden Reflux, Resonance Skill Aureole of Execution, Basic Attack - Golden Impale, and Mid-air Attack - Gavel of Earthshaker restores Ichor Flow on hit.\
+> Casting Intro Skill Before Injection of Dawn restores 100 points of Ichor Flow.
+
+### Dawnlit Keep
+
+> Max 1 stack. When taking damage from the enemies, consume 1 stack to reduce the DMG taken by 60% and gain immunity to interruptions for 1s. This effect can be triggered 1 time per second.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

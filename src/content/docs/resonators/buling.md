@@ -260,6 +260,25 @@ In co-op:
 
 > The Thunder Spell - Heaven, Earth, Mind state now grants 50% Resonance Skill DMG Bonus to the active Resonator in the team.
 
+## Terms
+
+Combat mechanics: [Electro Flare](/systems/combat/#electro-flare), [Tune Break](/systems/combat/#tune-break)
+
+### Yin-Yang Balance
+
+> When Buling obtains Minor Yin and Minor Yang, she enters the Yin-Yang Balance state, replacing her Resonance Liberation - Flashing Thunder Spell with Resonance Liberation - Flashing Thunder Spell: Harmony.
+
+### Five Thunders Spell Array
+
+> When Five Thunders Spell Array is active, all Resonators in the team enter the Thunder Spell - Primordial Qi state.\
+> \- While in the Thunder Spell - Primordial Qi state, when any Resonator in the team casts Intro Skill,  Thunder Spell - Primordial Qi becomes Thunder Spell - Yin and Yang.\
+> \- Thunder Spell - Yin and Yang grants 10% Resonance Skill DMG Bonus to active Resonators in the team. When any Resonator in the team casts Intro Skill during this state, Thunder Spell - Yin and Yang becomes Thunder Spell - Heaven, Earth, Mind.\
+> \- Thunder Spell - Heaven, Earth, Mind grants 25% Resonance Skill DMG Bonus to active Resonators in the team.
+
+### Thunder Spell - Heaven, Earth, Mind
+
+> Thunder Spell - Heaven, Earth, Mind grants 25% Resonance Skill DMG Bonus to active Resonators in the team.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

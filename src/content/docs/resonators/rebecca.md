@@ -357,6 +357,44 @@ In co-op:
 > When Rebecca takes a fatal blow, she does not fall to the damage and instead restores fixed 2077 HP for 5 times immediately. This effect is triggered once every 10 min.\
 > When Rebecca stays out of combat for more than 4s, she restores 120 points of Fervor. This effect is triggered once every 4s.
 
+## Terms
+
+Combat mechanics: [Hack - Shifting](/systems/combat/#hack---shifting), [Hack - Interfered](/systems/combat/#hack---interfered), [Tune Break](/systems/combat/#tune-break)
+
+### Huntress
+
+> While in the Huntress mode, Rebecca's Crit. DMG increases by 30%.
+
+### Guts
+
+> While in the Guts mode, Rebecca ignores 15% of the target's DEF.
+
+### Overload
+
+> Rebecca can hold up to 90 points of Overload.\
+> Hitting targets with the standard firepower Mk. 31 HMG grants 2 points.\
+> Hitting targets with the enhanced firepower Mk. 31 HMG grants 4 points.\
+> Hitting targets with the twice-enhanced firepower Mk. 31 HMG grants 6 points.
+
+### A Girl Gets What She Wants!
+
+> At 120 points of Hot Hand, casting Intro Skill - Yo, It's Big Boomin' Time!, Intro Skill - Hey, Leadhead, Come 'n' Get Me!, Resonance Skill -  It's Big Boomin' Time!, or Resonance Skill - Come 'n' Get Me! grants the following effects for 12s:\
+> Rebecca simultaneously gains the Stat Bonuses of both the Huntress and Guts modes, regardless of which mode she's currently in.\
+> Hot Hand cannot be restored during this period and consumes 10 points of Hot Hand per second.
+
+### Fervor
+
+> Rebecca can hold up to 120 points of Fervor.\
+> Normal Attacks restore Fervor upon damaging the target.\
+> Resonance Skill restores Fervor upon damaging the target.\
+> When A Girl Gets What She Wants! is gained by casting Intro Skill - Yo, It's Big Boomin' Time! or Intro Skill - Hey, Leadhead, Come 'n' Get Me!, Rebecca restores 50 points of Fervor.
+
+### Hot Hand
+
+> Rebecca can hold up to 120 points of Hot Hand.\
+> Regenerates over time at a rate of 10 points per second.\
+> Casting Heavy Attack- Rat-tat-tat!: Huntress or Heavy Attack- Bang-bang-bang!: Guts restores 40 points.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

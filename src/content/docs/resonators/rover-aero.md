@@ -242,6 +242,17 @@ sources:
 
 > The DMG Multiplier of Resonance Skill Unbound Flow is increased by 30%.
 
+## Terms
+
+Combat mechanics: [Spectro Frazzle](/systems/combat/#spectro-frazzle), [Havoc Bane](/systems/combat/#havoc-bane), [Fusion Burst](/systems/combat/#fusion-burst), [Glacio Chafe](/systems/combat/#glacio-chafe), [Electro Flare](/systems/combat/#electro-flare), [Aero Erosion](/systems/combat/#aero-erosion), [Tune Break](/systems/combat/#tune-break)
+
+### Windstring
+
+> Rover can hold up to 120 Windstrings.\
+> Each stage of Mid-air Attack Cloudburst Dance restores 25 Windstrings on hit.\
+> Casting Intro Skill restores 20 Windstrings.\
+> Hitting a target with Basic Attack Stage 3 or 4 or Dodge Counter restores 10 Windstrings.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

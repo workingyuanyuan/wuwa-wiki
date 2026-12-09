@@ -309,6 +309,50 @@ In co-op:
 > \- Each stack additionally grants Runic Outburst, Runic Chain Whip, Runic Soliskin, and Forte Circuit - Learn My True Name 15% DMG Amplification, up to 60%.\
 > \- Each stack causes Runic Outburst, Runic Chain Whip, Runic Soliskin, and Forte Circuit - Learn My True Name to ignore 7.5% of the target's DEF when dealing damage, up to 30%.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Full Stop
+
+> After casting Heavy Attack - Schemata of Runes, gain 50 points of Full Stop, up to 100 points.
+
+### Decipher
+
+> Enter the Decipher state after casting Basic Attack Stage 4 for 5s. This effect ends early when Sigrika is switched off the field.
+
+### Rune
+
+> Sigrika holds up to 4 Runes. Without Full Stop, Sigrika can only hold up to 2 Runes. When Sigrika gains a new Rune at max capacity, the existing Runes shift one slot to the left, removing the leftmost Rune. With at least 50 points of Full Stop, Sigrika can hold 2 additional Runes.\
+> Hitting a target directly with Basic Attack - Elucidated or Dodge Counter - Decipher in the duration of the moves grants one Rune: Trust.\
+> Hitting a target directly with Resonance Skill - BIG BOOMY BOOM! or Resonance Skill - Soliskin to the Aid in the duration of the moves grants one Rune: Answer.
+
+### Convergent
+
+> The next time Sigrika obtains a Rune, she additionally obtains a Rune of the same type and removes Convergent.\
+> When Sigrika holds Divergent and Convergent at the same time, Convergent takes priority.\
+> When Sigrika holds 100 points of Full Stop, Convergent doesn't take effect.
+
+### Divergent
+
+> The next time Sigrika obtains a Rune, she additionally obtains a Rune of the opposite type and removes Divergent.\
+> When Sigrika holds Divergent and Convergent at the same time, Convergent takes priority.\
+> When Sigrika holds 100 points of Full Stop, Divergent doesn't take effect.
+
+### Soliskin Vitality
+
+> When any nearby Resonators in the team cast Echo Skill, Sigrika gains 10 points of Soliskin Vitality, up to 60 points. Echoes with the same name can only trigger this effect once. Casting Outro Skill - In This Very Moment resets the record of Echo triggering this effect.
+
+### Innate Gift?
+
+> Sigrika can hold up to 2 stacks of Innate Gift?. Each stack grants Runic Outburst, Runic Chain Whip, Runic Soliskin and Forte Circuit - Learn My True Name 30% DMG Amplification.\
+> This effect ends after Sigrika casts Forte Circuit - Learn My True Name or is switched off the field.
+
+### Encapsulated
+
+> When any nearby Resonators in the team cast Echo Skills, Stagnate the target and consume 1 stack of Encapsulated. Encapsulated stacks up to 2 times.\
+> All stacks of Encapsulated are removed when Sigrika is removed from the lineup.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

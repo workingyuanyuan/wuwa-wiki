@@ -256,6 +256,18 @@ In co-op:
 
 > During Forte Circuit Heavy Attack: Primordial Qi Spiral, if Jianxin performs Pushing Punch, enhanced Resonance Skill Special Chi Counter can be used 1 time(s) in 5s.  Special Chi Counter: Deals Aero DMG equal to 556.67% of Jianxin's ATK, considered as Heavy Attack DMG. Obtain a Zhoutian Progress 4 Shield (Benefits from Inherent Skill Reflection's bonus effect.)
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Chi
+
+> Jianxin can hold up to 120 Chi.\
+> Chi is obtained when Normal Attack Fengyiquan hits the target.\
+> Chi is obtained when the Resonance Skill Calming Air is cast.\
+> Chi is obtained when the Resonance Skills Chi Counter or Chi Parry hits the target.\
+> Chi is obtained when the Intro Skill Essence of Tao hits the target.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

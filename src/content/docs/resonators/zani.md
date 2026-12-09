@@ -283,6 +283,45 @@ In co-op:
 > \- When Blaze is lower than 70, restore 70 Blazes immediately. This effect is triggered once in Inferno Mode.\
 > \- Within 8s after entering Inferno Mode, Zani will remain standing with at least 1 HP if hit by a fatal blow.
 
+## Terms
+
+Combat mechanics: [Spectro Frazzle](/systems/combat/#spectro-frazzle), [Tune Break](/systems/combat/#tune-break)
+
+### Redundant Energy
+
+> Zani can hold up to 100 Redundant Energy.\
+> Obtain Redundant Energy when Normal Attacks hit a target.\
+> Obtain Redundant Energy when Intro Skill Immediate Execution hits a target.\
+> Obtain Redundant Energy when casting Resonance Skill Standard Defense Protocol.\
+> Obtain Redundant Energy when casting Resonance Skill Pinpoint Strike.\
+> Cannot obtain Redundant Energy while in Inferno Mode.
+
+### Vibration Strength
+
+> When the Vibration Strength is depleted, the enemy is Immobilized and cannot take any action for a period of time.
+
+### Inferno Mode
+
+> Casting Resonance Liberation Rekindle sends Zani into Infernal Mode.
+
+### Heliacal Ember
+
+> When Zani is in the team and a nearby Resonator inflicts Spectro Frazzle upon a target, immediately trigger the DMG of all Spectro Frazzle stacks and convert Spectro Frazzle into an equal number of Heliacal Embers. Every time the conversion happens, Zani obtains Blaze based on the stacks of Heliacal Ember inflicted. Heliacal Ember is capped at 60 stacks, with each stack lasting for 6s. Heliacal Ember stacks are counted toward the Spectro Frazzle stacks for the Eternal Radiance Sonata Effect.
+
+### Blaze
+
+> Blaze is capped at 100 when not in Inferno Mode.\
+> Blaze is capped at 150 in Inferno Mode.\
+> Casting Resonance Skill Crisis Response Protocol grants 10 Blazes.\
+> Every stack of Heliacal Ember converted from Spectro Frazzle grants 5 Blazes.\
+> Casting Resonance Liberation Rekindle grants 50 Blazes.
+
+### Ready Stance
+
+> When Zani is under the following states, hold Resonance Skill to enter Ready Stance.\
+> \- While not in the Inferno Mode and Redundant Energy is full.\
+> \- While in the Inferno Mode.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

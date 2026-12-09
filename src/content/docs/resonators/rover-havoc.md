@@ -236,6 +236,19 @@ In co-op:
 
 > In the Dark Surge state, Rover's Crit. Rate is increased by 25%.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Dark Surge
+
+> After casting Devastation, Rover enters the Dark Surge state. In this state:\
+> \- Basic Attack is replaced with Enhanced Basic Attack, which performs up to 5 consecutive attacks, dealing Havoc DMG.\
+> \- Heavy Attack is replaced with Enhanced Heavy Attack;\
+> \- Use Basic Attack after casting Enhanced Heavy Attack to cast Heavy Attack Thwackblade to attack the target, dealing Havoc DMG, considered as Heavy Attack DMG.\
+> \- Use Basic Attack after casting Heavy Attack Thwackblade to cast Enhanced Basic Attack 3 to attack the target, dealing Havoc DMG;\
+> \- Resonance Skill Wingblade is replaced with Resonance Skill Lifetaker, transforming sounds into blades to attack the target, dealing Havoc DMG.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

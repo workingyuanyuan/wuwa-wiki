@@ -322,6 +322,35 @@ In co-op:
 > When in Reminiscence, each time Lucilla consumes Photo, she gains 1 stack of Remembrance, stacking up to 3 times. Each stack of Remembrance increases Letting It Go's DMG dealt to the target by 200%, up to 600%. Casting Letting It Go removes all stacks of Remembrance.\
 > Lucilla gains Longing if she has defeated a target while in Reminiscence: Upon ending Reminiscence while not in combat, consume Longing to restore 150 points of Trace.
 
+## Terms
+
+Combat mechanics: [Glacio Chafe](/systems/combat/#glacio-chafe), [Tune Break](/systems/combat/#tune-break)
+
+### Trace
+
+> Lucilla can hold up to 150 points of Trace.\
+> Restore 100 points of Trace while casting Intro Skill - Clip It.\
+> Restore 50 points of Trace while casting Resonance Skill - Spotlight.\
+> Restore 50 points of Trace while casting Basic Attack Stage 3 - Commendable.\
+> Restore 25 points of Trace while casting Resonance Skill - Compensate or Basic Attack Stage 3 - Unremarkable.
+
+### Photo
+
+> Lucilla can hold up to 3 Photos.\
+> Every 50 points of Trace restored generates 1 Photo.
+
+### Reminiscence
+
+> When in Reminiscence, Lucilla's resistance to interruption is increased, and she cannot cast Resonance Skill and Resonance Liberation. Her Basic Attack, Dodge Counter, Mid-air Attack, and Intro Skill - Clip It are replaced with Basic Attack - Tracing Forms, Dodge Counter - Reminiscence, Mid-air Attack - Reminiscence, and Intro Skill - Clip It: Hard Cut respectively.
+
+### Film Roll
+
+> When an active Resonator in the team other than Lucilla inflicts Glacio Chafe, Lucilla consumes 1 stack of Film Roll to inflict Glacio Chafe on nearby targets 2 times. This effect can be triggered once every 0.5s.
+
+### Zoom
+
+> Each stack of Zoom increases the Crit. DMG of the active Resonator's Echo Skill by 10%.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

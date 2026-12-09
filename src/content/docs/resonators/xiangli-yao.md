@@ -256,6 +256,18 @@ In co-op:
 
 > The Hypercubes obtained from Resonance Liberation Cogitation Model are enhanced, increasing the DMG Multiplier of Resonance Skill Law of Reigns by 76%.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Intuition
+
+> When in the Intuition state:\
+> \- Gain 3 Hypercubes. Each time Resonance Skill Law of Reigns is cast, consume 1 Hypercube. Intuition ends once all Hypercubes are consumed.\
+> \- Basic Attack and Heavy Attack are replaced with Basic Attack Pivot - Impale, dealing Electro DMG.\
+> \- Resonance Skill Deduction becomes Resonance Skill Divergence, dealing Electro DMG.\
+> \- Dodge Counter becomes Dodge Counter Unfathomed, dealing Resonance Liberation DMG.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

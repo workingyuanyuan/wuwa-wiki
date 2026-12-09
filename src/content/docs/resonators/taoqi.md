@@ -246,6 +246,14 @@ In co-op:
 
 > The damage of Taoqi's Basic Attack and Heavy Attack is increased by 40% while the Shield granted by Resonance Skill Rocksteady Shield holds.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Rocksteady Shield
+
+> When the active character on the team is attacked, 1 Rocksteady Shield is consumed to reduce the damage taken.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

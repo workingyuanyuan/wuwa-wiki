@@ -320,6 +320,60 @@ In co-op:
 
 > Resonance Liberation - Critical Protocol deals 400% more DMG. If Mornye has not engaged in combat for over 4s, she restores Resonance Energy equal to 10% of her Max Resonance Energy every 0.2s.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break), [Tune Rupture - Interfered](/systems/combat/#tune-rupture---interfered), [Tune Strain - Interfered](/systems/combat/#tune-strain---interfered)
+
+### Wide Field Observation Mode
+
+> Wide Field Observation Mode lasts for 30s.\
+> \- Upon entering Wide Field Observation Mode, Mornye generates a Syntony Field.\
+> \- While in Wide Field Observation Mode, Mornye gains Relative Momentum.\
+> \- If Relative Momentum is below 100 when holding Normal Attack, perform Basic Attack - Wide Field Observation Mode Stage 1 to 3 in sequence. If Relative Momentum reaches 100 during this time, cast Heavy Attack - Inversion instead.\
+> \- While moving, Mornye continuously consumes STA. STA cannot be recovered while in Wide Field Observation Mode.\
+> \- When Dodging with directional input, Mornye starts to fly at speed, which lasts for up to 10s or until STA is depleted or until the Wide Field Observation Mode ends.\
+> \- When Mornye is hit or launched into mid-air, press Dodge to immediately recover from the attack, which is considered a successful Dodge. This effect can be triggered up to 3 times, which resets when Wide Field Observation Mode ends.\
+> \- Press Jump and Mornye will slowly descend. Before she lands, Basic Attack - Wide Field Observation Mode, Resonance Skill - Distributed Array, and Heavy Attack - Inversion are unavailable. If Jump is pressed when Mornye runs out of STA, she will exit the Wide Field Observation Mode. She will leave the Wide Field Observation Mode also when she Dodges, Jumps, or performs Mid-air Attacks.\
+> Additionally, performing environmental interactions, using Utilities, or switching to another Resonator ends Wide Field Observation Mode. The state also ends when Mornye is no longer airborne.
+
+### Syntony Field
+
+> \- Syntony Field lasts for 25s.\
+> \- When the Syntony Field is generated, deal Fusion DMG, considered Resonance Liberation DMG.\
+> \- Continuously restores HP for all nearby Resonators in the team within the Syntony Field, triggered once every 3s.\
+> \- Increases the Off-Tune Buildup Rate of all nearby Resonators in the team within the Syntony Field by 50%.\
+> \- Enhances the resistance to interruption of all nearby Resonators in the team within the Syntony Field.
+
+### High Syntony Field
+
+> \- High Syntony Field lasts for 25s.\
+> \- Increases the DEF of all nearby Resonators in the team within the High Syntony Field by 20%.\
+> \- Inherits the Syntony Field's boost to resistance to interruption and Off-Tune Buildup Rate.\
+> \- Inherits the Syntony Field's healing effect and increases the Healing Multiplier by 40%.
+
+### Rest Mass Energy
+
+> Mornye can hold up to 100 points of Rest Mass Energy.\
+> While in Baseline Mode, she gains Rest Mass Energy when performing Basic Attack, Heavy Attack, or Dodge Counter, or when Resonance Skill - Optimal Solution hits a target.
+
+### Relative Momentum
+
+> Mornye can hold up to 100 points of Relative Momentum.\
+> While in Wide Field Observation Mode, she gains Relative Momentum when Basic Attack - Wide Field Observation Mode, Dodge Counter - Wide Field Observation Mode, or Resonance Skill - Distributed Array hits the target.\
+> Mornye cannot gain Relative Momentum during Heavy Attack - Inversion.
+
+### Observation Marker
+
+> When a Resonator in the team deals Tune Break DMG to a target inflicted with Observation Marker, Mornye inflicts an Interfered Marker on the target for 8s.
+
+### Interfered Marker
+
+> Targets affected by Tune Rupture - Interfered or Tune Strain - Interfered take increased DMG from all nearby Resonators in the team. For every 1% of Mornye's Energy Regen exceeding 100%, their DMG is increased by 0.25%, up to 40%.
+
+### Baseline Mode
+
+> While in her default Baseline Mode, Mornye gains Rest Mass Energy.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

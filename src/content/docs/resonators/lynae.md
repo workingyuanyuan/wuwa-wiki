@@ -351,6 +351,49 @@ In co-op:
 > The Lumiflow upper limit is increased from 120 to 360. At the max limit, Lynae's roller skating speed further increases.\
 > If Intro Skill is cast during Kaleidoscopic Parade, restore 120 points of Lumiflow.
 
+## Terms
+
+Combat mechanics: [Tune Rupture - Shifting](/systems/combat/#tune-rupture---shifting), [Tune Strain - Shifting](/systems/combat/#tune-strain---shifting), [Tune Rupture - Interfered](/systems/combat/#tune-rupture---interfered), [Tune Strain - Interfered](/systems/combat/#tune-strain---interfered), [Tune Break](/systems/combat/#tune-break)
+
+### Overflow
+
+> Max 120 points.\
+> While in Optical Sampling Stage, Overflow recovers during Basic Attack, Lynae-Style Palettes, Mid-air Attack, and Dodge Counter, or when Intro Skill is cast.\
+> When Overflow is full, Basic Attack - Spark Collision becomes available.\
+> Casting Basic Attack - Spark Collision removes all Overflow.
+
+### Optical Sampling Stage
+
+> Lynae is in Optical Sampling Stage by default. In this state, Overflow recovers during Basic Attack,  Lynae-Style Palettes, Mid-air Attack, and Dodge Counter, or when Intro Skill is cast.
+
+### Lumiflow
+
+> Max 120 points.\
+> During Kaleidoscopic Parade:\
+> \- Restore 20% of Lumiflow per second when Lynae is moving on the ground/climbing, or performs a successful Dodge on the ground, or within a certain time during Kaleidoscopic Parade - Basic Attack, Kaleidoscopic Parade - Ground Heavy Attack, Kaleidoscopic Parade - Mid-air Heavy Attack, Kaleidoscopic Parade - Dodge Counter, Additive Color, ground Dodge, Intro Skill, or Basic Attack - To a Vivid Tomorrow!.\
+> \- Lumiflow starts to deplete by 20% per second while Lynae is staying still on the ground/climbing/swimming or off the field, or after a certain time following the use of the skills listed above.\
+> \- Lumiflow does not change while Lynae is not in any of the states described above.\
+> Exiting Kaleidoscopic Parade removes all Lumiflow.\
+> With 120 points of Lumiflow, Lynae's roller skating speed further increases. Speed Skating consumes STA over time.
+
+### Kaleidoscopic Parade
+
+> Casting Basic Attack - Spark Collision sends Lynae into Kaleidoscopic Parade. In this state, Lynae moves faster and continuously recovers Lumiflow when she moves on the ground or casts Kaleidoscopic Parade - Basic Attack, Kaleidoscopic Parade - Ground Heavy Attack, Kaleidoscopic Parade - Mid-air Heavy Attack, Kaleidoscopic Parade - Mid-air Attack, Additive Color, Dodge, Intro Skill, or Basic Attack - To a Vivid Tomorrow!.
+
+### Spray Paint
+
+> When Inherent Skill Colors Never Fade! is activated, Lynae leaves Spray Paint on the ground after casting Basic Attack - Visual Impact, which continuously inflicts Photochromic Flux on targets within the Spray Paint area.
+
+### Photochromic Flux
+
+> Inflict Photochromic Flux when hitting a target with Basic Attack - Polychrome Leap, Basic Attack - Iridescent Splash, Basic Attack - Visual Impact and Intro Skill - Time to Show Some Colors!. Photochromic Flux inflicts Tune Rupture - Shifting/Tune Strain - Shifting on targets for 25s when Lynae is in Resonance Mode - Tune Rupture/Resonance Mode - Tune Strain.
+
+### True Color
+
+> Max 3 points.\
+> While in combat, Polychrome Leap grants 1 point of True Color each time it's cast. With 3 points of True Color, Basic Attack - Iridescent Splash and Basic Attack - Visual Impact become available.\
+> Exiting Kaleidoscopic Parade removes all True Color.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

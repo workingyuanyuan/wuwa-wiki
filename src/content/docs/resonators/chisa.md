@@ -379,6 +379,39 @@ sources:
 > \- Targets affected by Unseen Snare - Finality takes 30% Amplified DMG from Negative Statuses.\
 > \- Targets affected by Unseen Snare - Finality takes 40% increased DMG from Chisa.
 
+## Terms
+
+Combat mechanics: [Havoc Bane](/systems/combat/#havoc-bane), [Negative Status](/systems/combat/#negative-status), [Electro Rage](/systems/combat/#electro-rage), [Negative Status DMG](/systems/combat/#negative-status-dmg), [Tune Break](/systems/combat/#tune-break)
+
+### Ring of Chainsaw
+
+> Chisa can hold up to 100 points of Ring of Chainsaw.\
+> Hitting a target with Normal Attack  and Resonance Skill Eye of Unraveling grants Ring of Chainsaw.\
+> Casting Resonance Liberation Moment of Nihility grants 40 points of Ring of Chainsaw.\
+> Casting Intro Skill Reverberance - Return grants 20 points of Ring of Chainsaw.
+
+### Woven Myriad - Convergence
+
+> The DMG Multipliers of Sawring - Blitz, Chainsaw Mode - Dodge Counter, and Sawring - Eradication are increased by 120%.\
+> Ring of Chainsaw consumed by Sawring- Blitz and Chainsaw Mode - Dodge Counter additionally increases the DMG Multiplier of Sawring - Eradication by 120%.\
+> Casting Sawring - Eradication ends Woven Myriad - Convergence.
+
+### Unseen Snare
+
+> When targets marked by Unseen Snare take direct damage from Resonators, Chisa inflicts 1 stack of Havoc Bane on them. This effect can be triggered up to once every 2s.
+
+### Thread of Bane
+
+> When dealing damage to the targets affected by Unseen Snare, ignore 18% of their DEF.
+
+### Lifethread - Jetstream
+
+> Chisa can hold up to 100 points of Lifethread - Jetstream.\
+> Chisa continuously obtains Lifethread - Jetstream over time.\
+> Chisa obtains 100 points of Lifethread - Jetstream upon defeating a target.\
+> Exiting Chainsaw Mode resets Lifethread - Jetstream to the max limit.\
+> Chisa cannot obtain Lifethread - Jetstream passively for a short period of time after casting  Lifethread - Glide.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

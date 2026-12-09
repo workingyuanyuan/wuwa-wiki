@@ -268,6 +268,10 @@ In co-op:
 
 > Resonance Skill Resonating Slashes and Resonance Skill Resonating Spin reduces the target's Spectro RES by 10% on hit for 20s.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break), [Spectro Frazzle](/systems/combat/#spectro-frazzle)
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

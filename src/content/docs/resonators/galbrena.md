@@ -307,6 +307,48 @@ sources:
 >
 > When casting Resonance Skill - Ascent of Malice, for every 1 point of Afterflame consumed, Galbrena's Basic Attack - Seraphic Execution, Heavy Attack - Flamewing Verdict, Mid-air Attack - Hellsent Barrage, Resonance Skill - Ravage, and Dodge Counter -Purgatory Scourge gain 0.875% Fusion DMG Amplification, up to 35%, which is removed upon exiting Eternal Hypostasis.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Sinflame
+
+> Galbrena can hold up to 100 points of Sinflame.\
+> During Threshold State, Basic Attack, Heavy Attack - Volley of Death, Mid-air Attack - Ashfall Barrage, Resonance Skill - Encroach, and Intro Skill - Hellflare Overload restore Sinflame on hit.\
+> When Sinflame reaches 100 points, Resonance Skill is replaced with Resonance Skill - Ascent of Malice.\
+> Casting Resonance Skill - Ascent of Malice converts Sinflame into an equivalent amount of Purging Flame.
+
+### Demon Hypostasis
+
+> Casting Resonance Skill - Ascent of Malice sends Galbrena into Demon Hypostasis.\
+> While Demon Hypostasis lasts, Galbrena's Basic Attack, Heavy Attack - Volley of Death, Mid-air Attack - Ashfall Barrage, Dodge Counter - Blood for Blood, Resonance Skill - Encroach are replaced with Basic Attack - Seraphic Execution, Heavy Attack - Flamewing Verdict, Mid-air Attack - Hellsent Barrage, Dodge Counter - Purgatory Scourge and Resonance Skill - Ravage, which consume Purging Flame on hit.\
+> Demon Hypostasis ends when Purging Flame depletes or when Galbrena stays in Demon Hypostasis for over 50s.
+
+### Purging Flame
+
+> Galbrena can hold up to 100 points of Purging Flame.\
+> Casting Resonance Skill - Ascent of Malice converts Sinflame into an equivalent amount of Purging Flame\
+> While Demon Hypostasis lasts, Basic Attack - Seraphic Execution, Heavy Attack - Flamewing Verdict, Mid-air Attack - Hellsent Barrage, Dodge Counter - Purgatory Scourge, and Resonance Skill - Ravage consume Purging Flame on hit.
+
+### Threshold State
+
+> By default, Galbrena is in Threshold State, and in this state, she accumulates Afterflame and Sinflame.
+
+### Afterflame
+
+> Galbrena can hold up to 40 points of Afterflame.\
+> In Threshold State, Galbrena restores 8 points of Afterflame when nearby Resonators in the team casts Echo Skills. Echoes with the same name can only trigger this effect once. This effect resets when Galbrena exits Demon Hypostasis.\
+> While Demon Hypostasis lasts, each point of Afterflame increases the DMG dealt through Basic Attack - Seraphic Execution, Heavy Attack - Flamewing Verdict, Mid-air Attack - Hellsent Barrage, Resonance Skill - Ravage, and Dodge Counter - Purgatory Scourge  by 1.5%, up to 60%. This effect is removed upon exiting Demon Hypostasis.\
+> All Afterflame is removed when Galbrena exits Demon Hypostasis.
+
+### Burning Drive
+
+> Casting Intro Skill, Hellstride, Basic Attack - Seraphic Execution Stage 4, Resonance Skill - Encroach, Resonance Skill - Ascent of Malice, and Resonance Skill - Ravage increases Galbrena's ATK and resistance to interruption by 20% for 4s.
+
+### Eternal Hypostasis
+
+> When Resonance Chain Node I Remain Who I am, Eternal My Flame is activated, Demon Hypostasis becomes Eternal Hypostasis. Eternal Hypostasis retains all effects of Demon Hypostasis. Additionally, while Eternal Hypostasis lasts, the DMG Multipliers of Basic Attack - Seraphic Execution, Heavy Attack - Flamewing Verdict,  Mid-air Attack - Hellsent Barrage, and Dodge Counter - Purgatory Scourge are increased by 60%.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

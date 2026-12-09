@@ -360,6 +360,53 @@ sources:
 >
 > While Denia is in Resonance Mode - Tune Strain, when Resonators in the team deal Tune Break DMG to Mistuned enemies in Tune Strain - Shifting, they additionally inflict 1 stack of Tune Strain - Interfered on the target. This effect can only be triggered on the same target once every 3s.
 
+## Terms
+
+Combat mechanics: [Fusion Burst](/systems/combat/#fusion-burst), [Tune Strain - Shifting](/systems/combat/#tune-strain---shifting), [Tune Strain - Interfered](/systems/combat/#tune-strain---interfered), [Tune Break](/systems/combat/#tune-break)
+
+### Dark Core
+
+> \- When holding a Dark Core, replace Resonance Skill Beckon - Breakdown Form with Banish - Breakdown Form.\
+> \- Denia can hold up to 3 Dark Cores.\
+> \- While in the Entropy Shift  states, Denia obtains 1 Dark Core every 12s.\
+> \- Casting Intro Skill It's Been A While! and Intro Skill Knock Knock grants 1 Dark Core.
+
+### Entropy Shift: Breakdown Form
+
+> Increases ATK by 30%.\
+> Obtaining this effect removes the Entropy Shift: Stagecraft Form effect.
+
+### Conformal Charge
+
+> \- When Conformal Charge is full, consume all Conformal Charge and Void Particle to perform Resonance Liberation Final Act - Breakdown Form.\
+> \- Denia can hold up to 100 points of Conformal Charge.\
+> \- While in Breakdown Form, dealing damage through Normal Attack or Resonance Skill Beckon - Breakdown Form grants Conformal Charge.\
+> \- Casting Resonance Skill Banish - Breakdown Form Stage 2 grants 40 points of Conformal Charge.
+
+### Void Particle
+
+> When in Breakdown Form while holding Void Particle, Normal Attack consumes Void Particle on hit and grants the following effects:\
+> \- The skill DMG is considered Resonance Liberation DMG and the DMG Multiplier is increased by 50%.\
+> \- Conformal Charge regenerates 100% faster.\
+> Denia can hold up to 100 points of Void Particle.\
+> \- While in Stagecraft Form, dealing damage through Normal Attack grants Void Particle.\
+> \- Casting Intro Skill It's Been A While!, Intro Skill Knock Knock, or Resonance Skill Phantom Bubble - Stagecraft Form grants 25 points of Void Particle.
+
+### Entropy Shift: Stagecraft Form
+
+> Grants 1 point of Void Particle per second.\
+> Obtaining this effect removes the Entropy Shift: Breakdown Form  effect.
+
+### Entropy Shift
+
+> Entropy Shift: Stagecraft Form\
+> Grants 1 points of Void Particle per second.\
+> Obtaining this effect removes the Entropy Shift: Breakdown Form effect.
+>
+> Entropy Shift: Breakdown Form\
+> Increases ATK by 30%.\
+> Obtaining this effect removes the Entropy Shift: Stagecraft Form effect.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

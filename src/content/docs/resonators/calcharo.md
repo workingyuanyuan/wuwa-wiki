@@ -249,6 +249,10 @@ In co-op:
 
 > When casting Resonance Liberation "Death Messenger", Calcharo will summon 2 Phantoms to perform Coordinated Attacks. Each Phantom deals Electro DMG equal to 100.00% of Calcharo's ATK, which is considered Resonance Liberation DMG.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

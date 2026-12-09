@@ -361,6 +361,56 @@ sources:
 > At 2 stacks of Snow Rust, Hiyuki's Crit. DMG is increased by 40%.\
 > At 3 stacks of Snow Rust, the total Glacio Bite DMG taken by targets within a certain range of the active Resonator in the team is increased by 25%.
 
+## Terms
+
+Combat mechanics: [Glacio Chafe](/systems/combat/#glacio-chafe), [Havoc Bane](/systems/combat/#havoc-bane), [Glacio Bite](/systems/combat/#glacio-bite), [Tune Break](/systems/combat/#tune-break)
+
+### Dedication
+
+> Hiyuki holds up to 300 points of Dedication.\
+> While in Present Self, Dedication may be restored via the following ways:\
+> \- Casting Basic Attack - Present Self Stage 3 restores 100 points of Dedication.\
+> \- Casting Intro Skill - Frostedge restores 200 points of Dedication.\
+> Casting Resonance Skill - Present Self enhances the next Basic Attack - Present Self Stage 3, which now additionally restores 100 points of Dedication. This effect ends when Hiyuki is switched out.\
+> At max Dedication, Heavy Attack - Frost Splinter: Present Self becomes available.
+
+### Whiteout Bitterfrost
+
+> Whiteout Bitterfrost stacks up to 3 times.\
+> Each time Frostharden Iai is consumed through Basic Attack - Iai, gain 1 stack of Whiteout Bitterfrost.\
+> When Whiteout Bitterfrost is full, Heavy Attack - Foreclaimed Self is replaced with Heavy Attack - Bitterfrost: Foreclaimed Self.\
+> Casting Heavy Attack - Bitterfrost: Foreclaimed Self consumes 3 stacks of Whiteout Bitterfrost.
+
+### Snowforged Blade
+
+> Snowforged Blade stacks up to 3 times.\
+> Each time Heavy Attack - Bitterfrost: Foreclaimed Self is cast, gain 1 stack of Snowforged Blade.\
+> While in Foreclaimed Self, hold Resonance Liberation to enter a charging state by continuously consuming Snowforged Blade. Release Resonance Liberation to deal Glacio DMG. The attack's DMG Multiplier is increased for each point of Snowforged Blade consumed while charging the attack.
+
+### Frostbind
+
+> Targets in this state cannot perform any actions within the duration. The effect lasts for 2s.
+
+### Present Self
+
+> Hiyuki starts in Present Self. While in Present Self, casting Basic Attack - Present Self Stage 3 restores 100 points of Dedication. Casting Resonance Skill - Present Self enhances the next Basic Attack - Present Self Stage 3, which now additionally restore 100 points of Dedication. Switching to another Resonator ends this effect.
+
+### Frostharden Iai
+
+> Frostharden Iai has a maximum of 3 points.\
+> Casting Foreclaiming: Inward Vision grants 3 points of Frostharden Iai.\
+> Each time Basic Attack - Iai is cast, if Hiyuki has Frostharden Iai, consume 1 point of Frostharden Iai to apply 3 stacks of Glacio Chafe on hit, and gain 1 stack of Whiteout Bitterfrost.
+
+### Frostheart
+
+> Hiyuki holds up to 300 points of Frostheart.\
+> Frostheart is restored while casting Frostblight: Jade Cleave and Frostblight: Petalfall, or when Normal Attacks - Foreclaimed Self other than Heavy Attack - Bitterfrost: Foreclaimed Self hits the target.\
+> If Hiyuki has at least 100 points of Frostheart, Hiyuki may enter Iai Stance. While in Iai Stance, press Normal Attack and consume 100 points of Frostheart to cast Basic Attack - Iai.
+
+### Foreclaimed Self
+
+> Casting Foreclaiming: Inward Vision causes Hiyuki to enter Foreclaimed Self. While in Foreclaimed Self, Hiyuki unlocks new moves and restores Frostheart through certain attacks.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

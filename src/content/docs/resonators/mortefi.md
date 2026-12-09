@@ -237,6 +237,16 @@ In co-op:
 
 > When Resonance Liberation Violent Finale is cast, ATK of all team members is increased by 20% for 20s.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Burning Rhapsody
+
+> \- When the active Resonator's Basic Attack hits the target, Mortefi launches a Coordinated Attack, firing 1 Marcato.\
+> \- When the active Resonator's Heavy Attack hits the target, Mortefi launches a Coordinated Attack, firing 2 Marcato.\
+> Mortefi can launch one Coordinated Attack every 0.35s.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

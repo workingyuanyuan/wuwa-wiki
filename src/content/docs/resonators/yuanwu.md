@@ -253,6 +253,10 @@ In co-op:
 
 > All team members nearby within the range of Resonance Skill Thunder Wedge will gain a 32% DEF increase, lasting 3s.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

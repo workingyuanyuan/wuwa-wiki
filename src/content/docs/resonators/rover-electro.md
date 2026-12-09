@@ -275,6 +275,25 @@ In co-op:
 
 > The DMG Multiplier of Resonance Skill Thrum of All Sounds and Thunder Bane is increased by 20%.
 
+## Terms
+
+Combat mechanics: [Electro Flare](/systems/combat/#electro-flare), [Tune Break](/systems/combat/#tune-break)
+
+### Electric Surge
+
+> Max 120 points.\
+> Electric Surge is restored when Intro Skill - Thunderous Fury, Normal Attack - Deterrence, Resonance Skill - Thunderclap, or Basic Attack - Repel deals damage.
+
+### Apex Resonance
+
+> If Resonance Skill Overshock is cast by holding down the button, clear all Electric Surge and enter Apex Resonance.\
+> While in Apex Resonance, Resonance Skill Thrum of All Sounds is unlocked.
+
+### Thunder Rage
+
+> Max 100 points.\
+> Entering Apex Resonance restores Thunder Rage to the max limit. Thunder Rage is restored when Thrum of All Sounds deals damage.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

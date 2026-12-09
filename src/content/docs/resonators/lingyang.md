@@ -246,6 +246,21 @@ sources:
 
 > In the Forte Circuit Striding Lion state, during the first 3s after every Resonance Skill Mountain Roamer, the Basic Attack DMG Bonus for Lingyang's next Basic Attack is increased by 100%.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Striding Lion
+
+> In the Striding Lion state:\
+> \- Attacks can be launched in mid-air. If Lingyang is on the ground, use Heavy Attack Glorious Plunge to get back in the air.\
+> \- Lion's Spirit is continuously consumed before running out in 5s, and when it runs out, Striding Lion ends;\
+> \- If Lingyang is in the Resonance Liberation Lion's Vigor state, the consumption speed of Lion's Spirit is reduced by 50%, extending Striding Lion state by up to 10s.\
+> \- Lingyang's Basic Attack is replaced with Basic Attack Feral Gyrate, which performs up to 2 consecutive attacks, dealing Glacio DMG;\
+> \- Lingyang's Resonance Skill is replaced with Mountain Roamer, dealing Glacio DMG;\
+> \- When Lion's Spirit is less than 10, use Basic Attack to perform Stormy Kicks, dealing Glacio DMG; after performing Basic Attack Stormy Kicks, the Mid-air Attack Tail Strike becomes available.\
+> \- Concerto Energy is restored when Lion's Spirit is consumed.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

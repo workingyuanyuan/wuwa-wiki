@@ -319,6 +319,30 @@ In co-op:
 > The DMG Multiplier of Basic Attack - Umbral Canopy: Engraved Heart is increased by 50%.\
 > When Suoming has Seal Master, her Crit. DMG is further increased by 200%.
 
+## Terms
+
+Combat mechanics: [Unison](/systems/combat/#unison), [Unison Boon](/systems/combat/#unison-boon), [Unison Response](/systems/combat/#unison-response), [Tune Break](/systems/combat/#tune-break)
+
+### Aligned Seals
+
+> When Suoming has Unison and casts Outro Skill, she gains the Aligned Seals effect for 30s.\
+> Within 8s after Suoming casts Resonance Liberation or Basic Attack - Umbral Canopy: Engraved Heart, if she gains or has Aligned Seals, her Outro Skill grants the incoming Resonator 30% Electro DMG Bonus, plus an additional 20% for each stack of Unison Boon they have, up to 40%. This effect lasts for 8s or until the Resonator is switched out.
+
+### Delusion
+
+> Can hold up to 800 points of Delusion.\
+> \- Hitting a target with Basic Attack, Basic Attack - Unfurled Canopy, Basic Attack - Unfurled Canopy: Whirling Thunder, Dodge Counter, Dodge Counter - Unfurled Canopy, or Resonance Skill - Unfurled Canopy: Crimson Gleam grants Delusion if Suoming is the active Resonator.\
+> \- Casting Resonance Liberation grants 200 points of Delusion.\
+> \- Casting Intro Skill - Unfurled Canopy: Thunder Rending or Intro Skill - Unfurled Canopy: Whirling Thunder (Unison) grants 200 points of Delusion.
+
+### Seal Master
+
+> When Suoming has Unison, casting Resonance Skill - Furled Canopy: Rift Cleaver removes Unison and the Unison Boon on her, consumes 20 points of Concerto Energy, and clears all Delusion, granting the Seal Master effect: increases the DMG Multipliers of Basic Attack - Unfurled Canopy and Basic Attack - Unfurled Canopy: Whirling Thunder by 100%, makes each stage of the skills additionally restore 5 points of Concerto Energy on hit, and increases Suoming's Crit. DMG by 100%. This effect lasts for 12s or until the Resonator is switched out.\
+> \- Gaining Unison ends this effect early.\
+> \- Gaining the Aligned Seals effect ends this effect early.\
+> \- The Seal Master effect cannot be gained while the Aligned Seals effect is active.\
+> \- While the Seal Master effect is active, press or hold Normal Attack shortly after casting Basic Attack - Unfurled Canopy Stage 4 to chain into Basic Attack - Unfurled Canopy Stage 2.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

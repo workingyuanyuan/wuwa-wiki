@@ -261,6 +261,28 @@ In co-op:
 
 > Casting Resonance Skill Stroke of Genius or Resonance Skill Creation's Zenith summons an extra Ivory Herald to deal DMG equal to 120% of Resonance Skill Stroke of Genius's DMG, considered as Basic Attack DMG.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Afflatus
+
+> Zhezhi can hold up to 90 Afflatus.\
+> Normal Attacks grant Afflatus on hit.\
+> Casting Intro Skill grants Afflatus.
+
+### Phatasmic Imprint
+
+> Resonance Skill - Stroke of Genius\
+> When a Phatasmic Imprint is nearby, Zhezhi's Resonance Skill is replaced with Stroke of Genius, which can be cast while in mid-air. When it is cast, Zhezhi will:\
+> \- Move to the location of the Phatasmic Imprint, remove it, and then summon an Ivory Herald to attack the target, dealing Glacio DMG, considered as Basic Attack DMG. Refresh the mid-air Dodge attempts if the target Phatasmic Imprint is in mid-air.\
+> \- Gain 1 stack of Painter's Delight, lasting for 8s and stacking up to 2 times.
+>
+> Resonance Skill - Creation's Zenith\
+> When a Phantasmic Imprint is nearby and there are 2 stacks of Painter's Delight, Stroke of Genius is replaced with Creation's Zenith, which can be cast while in mid-air. When it is cast, Zhezhi will:\
+> \- Lose all stacks of Painter's Delight\
+> \- Move to the location of the Phantasmic Imprint, remove it, and then summon an Ivory Herald to attack the target, dealing greater Glacio DMG, considered as Basic Attack DMG, additionally increasing the Basic Attack DMG Bonus by 18% for 27s. Refresh the mid-air Dodge attempts if the target Phatasmic Imprint is in mid-air.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

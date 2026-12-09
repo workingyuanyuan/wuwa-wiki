@@ -232,6 +232,19 @@ In co-op:
 
 > Resonance Liberation Flower in the Mist now additionally increases Crit. Rate by 8%. When Aalto's Heavy Attack passes through the Gate of Quandary, the damage dealt is additionally increased by 50%.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Mist
+
+> \- When Aalto passes through Mist or Gate of Quandary, he enters the Mistcloak Dash.\
+> \- When Basic Attack or Mid-air Attack passes through Mist and hits the target, 1 Mist Drop is recovered.
+
+### Gate of Quandary
+
+> When Aalto passes through Mist or Gate of Quandary, he enters the Mistcloak Dash.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

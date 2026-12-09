@@ -253,6 +253,10 @@ In co-op:
 
 > During Resonance Liberation Cosmos Rave, Encore gains 1 stack(s) of "Lost Lamb" every time she deals damage, each stack increasing her ATK by 5% for 10s, stacking up to 5 time(s).
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

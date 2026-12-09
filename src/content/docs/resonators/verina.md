@@ -240,6 +240,17 @@ In co-op:
 
 > Heavy Attack Starflower Blooms and Mid-air Attack Starflower Blooms deal 20% more DMG. They will trigger Coordinated Attack 1 time and heal all characters nearby. The damage of this Coordinated Attack and the Healing are equal to those of the Resonance Liberation's Photosynthesis Mark.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Photosynthesis Energy
+
+> Verina can hold up to 4 stacks of Photosynthesis Energy.\
+> Verina obtains 1 stack of Photosynthesis Energy for every Basic Attack 5 on hit.\
+> Verina obtains 1 stack of Photosynthesis Energy after casting Resonance Skill Botany Experiment.\
+> Verina obtains 1 stack of Photosynthesis Energy after casting Intro Skill Verdant Growth.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

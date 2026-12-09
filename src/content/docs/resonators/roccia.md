@@ -248,6 +248,23 @@ In co-op:
 > \- When Roccia lands after performing Basic Attack Real Fantasy Stage 3, she is launched into mid-air, activating Beyond Imagination. In this state, Basic Attack becomes Basic Attack Reality Recreation, dealing DMG equal to 100% of Basic Attack Real Fantasy Stage 3 DMG, considered Heavy Attack DMG. Roccia is immune to interruptions while casting Basic Attack Reality Recreation.\
 > \- When Roccia lands after performing Basic Attack Reality Recreation, she is launched into mid-air, activating Beyond Imagination. Basic Attack Reality Recreation is only available in the Beyond Imagination state.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Imagination
+
+> Roccia can hold up to 300 Imagination.\
+> \- Dealing DMG with Normal Attacks restores Imagination.\
+> \- Hold Normal Attack to charge the next attack while restoring Imagination.\
+> \- Casting Resonance Skill Acrobatic Trick restores 100 Imagination.\
+> \- Casting Intro Skill Pero, Help restores 100 Imagination.
+
+### Beyond Imagination
+
+> \- When Roccia is in Beyond Imagination with at least 100 Imagination, press the Basic Attack button to consume 100 Imagination to cast Basic Attack Real Fantasy.\
+> \- Roccia exits this state when she is not airborne or when switched off the field.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

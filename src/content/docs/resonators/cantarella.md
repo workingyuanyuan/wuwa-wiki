@@ -288,6 +288,27 @@ In co-op:
 > Increase the DMG Multiplier of Basic Attack Phantom Sting by 80%. Casting Resonance Liberation Flowing Suffocation makes Cantarella's DMG ignore 30% of the target's DEF for 10s.\
 > For the first 1.2s of Hazy Dream, when the target takes an instance of DMG that does not inflict Hazy Dream, Jolt will not be triggered on the target.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Mirage
+
+> \- Basic Attack becomes Basic Attack Phantom Sting. Perform up to 3 consecutive attacks, dealing Havoc DMG. Can be cast in mid-air. When cast mid-air, Basic Attack Phantom Sting consumes STA, and the combo does not reset when Cantarella is airborne.\
+> \- Hitting the target with Basic Attack Phantom Sting consumes 1 point of Trance to obtain 1 point of Shiver and heal all nearby Resonators in the team.\
+> \- The third stage of Basic Attack Phantom Sting triggers 3 Coordinated Attacks, dealing Havoc DMG.\
+> \- Mid-air Attack becomes Abysmal Vortex. Press Jump to perform a Plunging Attack at the cost of STA, dealing Havoc DMG.\
+> \- Dodge Counter becomes Dodge Counter Shadowy Sweep. Attack the target, dealing Havoc DMG. Press Normal Attack right after casting the skill to cast Basic Attack Phantom Sting Stage 2.\
+> \- When Mid-air Attack Abysmal Vortex or Dodge Counter Shadowy Sweep hits a target, consume 1 point of Trance to obtain 1 point of Shiver and heal all nearby Resonators in the team.\
+> \- Mirage lasts for 8s.\
+> \- Mirage ends when Trance is depleted.
+
+### Hazy Dream
+
+> Reduce the target's movement speed for 6.5s. When the target takes damage, Jolt is triggered once, removing Hazy Dream to deal Havoc DMG, considered Basic Attack DMG.\
+> Attacks by other Resonators in the team will not Jolt a target influenced by Hazy Dream and will remove the Hazy Dream.\
+> Coordinated Attacks and damage from Utilities will not trigger Jolt.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

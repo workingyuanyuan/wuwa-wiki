@@ -253,6 +253,25 @@ sources:
 
 > When in Solo Concert, Ciaccona or Ensemble Sylph deals Aero DMG equal to 220% of Ciaccona's ATK to nearby targets, considered Resonance Liberation DMG.
 
+## Terms
+
+Combat mechanics: [Aero Erosion](/systems/combat/#aero-erosion), [Spectro Frazzle](/systems/combat/#spectro-frazzle), [Tune Break](/systems/combat/#tune-break)
+
+### Solo Concert
+
+> When Ciaccona or Ensemble Sylph performs Solo Concert, they give 24% Aero DMG Bonus to all nearby Resonators in the team. This effect is not stackable.
+
+### Ensemble Sylph
+
+> Up to 2 Ensemble Sylphs may exist simultaneously.\
+> If Ciaccona's Basic Attack Stage 4 is interrupted, the Ensemble Sylphs generated will finish the action for Ciaccona and send Ciaccona into Solo Concert.\
+> If Ciaccona's Solo Concert is interrupted, the Ensemble Sylphs generated will continue the Solo Concert for Ciaccona.
+
+### Musical Essence
+
+> Ciaccona can hold up to 3 segments of Musical Essence.\
+> Casting Basic Attack Stage 4 and Intro Skill recovers 1 segment of Musical Essence.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

@@ -288,6 +288,38 @@ sources:
 > Shots of Resonance Liberation Death Knell deal higher DMG and shoot out double the number of crystal shards, representing a total increase of 186.6% in the DMG Multiplier of Resonance Liberation Death Knell.\
 > Shots of Resonance Liberation Death Knell inflict Scattering on targets when hit, during which the target is immobilized. This effect is removed after 1.5s or when the target receives DMG.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Moldable Crystal
+
+> Carlotta can hold up to 6 Moldable Crystals.\
+> \- Cannot gain Moldable Crystal while in Twilight Tango triggered by Resonance Liberation.\
+> \- Restore 3 Moldable Crystals upon casting Basic Attack Stage 2.\
+> \- Restore 3 Moldable Crystals upon casting Heavy Attack.\
+> \- Restore 3 Moldable Crystals upon casting Mid-air Attack Customary Greetings.\
+> \- Restore 3 Moldable Crystals upon casting Intro Skill Wintertime Aria.\
+> \- Restore 3 Moldable Crystals upon casting Resonance Skill Art of Violence.\
+> \- Restore 3 Moldable Crystals upon a successful Dodge.
+
+### Substance
+
+> Carlotta can hold up to 120 points of Substance.\
+> \- Cannot gain Substance while in Twilight Tango triggered by Resonance Liberation.\
+> \- Restore 30 points of Substance upon casting Intro Skill Wintertime Aria.\
+> \- Restore 10 points of Substance for every 1 Moldable Crystal consumed upon casting Resonance Skill Chromatic Splendor.\
+> \- Restore 10 points of Substance for every 1 Moldable Crystal consumed upon casting Basic Attack Necessary Measures.\
+> \- Consume 1 Moldable Crystal and restore 10 points of Substance upon casting Dodge Counter.
+
+### Deconstruction
+
+> Dealing DMG to targets inflicted with Deconstruction ignores 18% of their DEF.
+
+### Dispersion
+
+> Targets with Dispersion are immobilized for 1.5s.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

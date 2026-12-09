@@ -277,6 +277,18 @@ In co-op:
 
 > Casting Resonance Liberation Squeakie Express increases all team members' ATK by 20% for 20s.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Red Light Mode
+
+> Perform melee attacks when in Red Light Mode.
+
+### Yellow Light Mode
+
+> Perform ranged attacks when in Yellow Light Mode.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

@@ -249,6 +249,19 @@ In co-op:
 
 > Heavy Attack Chaoscleave increases the ATK of all team members by 20% for 20s.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Ruby Blossom
+
+> Danjin can hold up to 120 Ruby Blossom.\
+> Danjin obtains Ruby Blossom when using Resonance Skill Crimson Fragment.
+
+### Incinerating Will
+
+> When Danjin attacks a target with Resonance Skill's Incinerating Will, her damage dealt is increased by 20%.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

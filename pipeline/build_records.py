@@ -339,6 +339,14 @@ class Builder:
 			'text': self.gt.text(c['AttributesDescription'], c['AttributesDescriptionParams'], f'{where} chain {c["Id"]}'),
 			'materials': self.materials(c['ActivateConsume'], where)} for c in chain]
 		rec['archives'] = [a for a in (self.archive(f['Id'], where) for f in forms) if a]
+		# The terms that the texts a Resonator page shows link: skill text and its co-op version,
+		# Forte nodes, Resonance Chain; in the order the page shows them. Pruned in main() to the
+		# terms the glossary holds.
+		rec['terms'] = []
+		for w, ids in self.gt.links.items():
+			words = w.split(' ')
+			if words[:2] == where.split(' ') and (words[-1] in ('text', 'coop') or words[2:3] in (['chain'], ['node'])):
+				rec['terms'] += [i for i in ids if i not in rec['terms']]
 		return rec
 
 	# ---- weapons ----
@@ -512,8 +520,9 @@ def glossary(b, resonators, weapons, echoes, sonatas):
 	owners.update({f'sonata {x["id"]}': ('sonatas', x['id']) for x in sonatas})
 	used = defaultdict(lambda: defaultdict(list))
 	for where, ids in list(b.gt.links.items()):
-		if where in owners:
-			kind, key = owners[where]
+		entity = ' '.join(where.split(' ')[:2])
+		if entity in owners and not where.endswith(' summary'):
+			kind, key = owners[entity]
 			for i in ids:
 				if key not in used[i][kind]:
 					used[i][kind].append(key)
@@ -587,6 +596,10 @@ def main():
 			write_json(RECORDS / f'{name}.json', data)
 	terms_linked = glossary(b, resonators, weapons, echoes, sonatas)
 	write_json(RECORDS / 'glossary.json', terms_linked)
+	held = {t['id'] for t in terms_linked}
+	for r in resonators:
+		r['terms'] = [i for i in r['terms'] if i in held]
+		write_json(RECORDS / 'resonators' / f'{r["slug"]}.json', r)
 	counts = {'resonators': len(resonators), 'weapons': len(weapons), 'echoes': len(echoes), 'sonatas': len(sonatas),
 		'glossary': len(terms_linked)}
 	print('written:', counts, '| text notes:', b.gt.notes)

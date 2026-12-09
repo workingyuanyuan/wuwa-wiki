@@ -242,6 +242,19 @@ In co-op:
 
 > When Euphonia is picked up, increase the Glacio DMG Bonus of all characters nearby by 12% for 20s.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Concentration
+
+> Baizhi can hold up to 4 Concentration.\
+> Baizhi obtains 1 Concentration for every Basic Attack on hit.
+
+### Euphonia
+
+> ATK of the Resonators who pick up Euphonia is increased by 15% for 20s.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

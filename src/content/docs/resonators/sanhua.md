@@ -240,6 +240,22 @@ In co-op:
 
 > After an Ice Prism or a Glacier is detonated, all team members' ATK is increased by 10% for 20s, stacking up to 2 times.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Ice Prism
+
+> Can be detonated by Heavy Attack Detonate, dealing Glacio DMG.
+
+### Glacier
+
+> Can be detonated by Heavy Attack Detonate, dealing Glacio DMG.
+
+### Ice Thorn
+
+> Can be detonated by Heavy Attack Detonate, dealing Glacio DMG.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

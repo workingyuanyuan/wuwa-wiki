@@ -309,6 +309,28 @@ In co-op:
 
 > The DMG Multiplier of Heavy Attack - Absolute Fullness is increased by 1600%. Upon casting this skill, Iuno re-enters Lunar Cycle - New Moon, gains 100 points of Sentience, and resets all the cooldown of Resonance Skill - Arc Beyond the Edge.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Lunar Cycle
+
+> Iuno can switch between Half Moon and New Moon states.\
+> Half Moon: Attacks recover Forte Gauge on hit.\
+> New Moon: Basic Attack, Resonance Skill, and Dodge Counter consume Forte Gauge to increase this skill's DMG Multiplier.
+
+### Blessing of the Wan Light
+
+> The receiving Resonator gains 4% all DMG Amplification for 10s, stacking up to 10 times. Gaining new stacks resets the duration. This effect ends early if the receiving Resonator is switched off the field.
+
+### Sentience
+
+> Iuno can hold up to 100 points of Sentience.\
+> Casting Intro Skill restores 40 points of Sentience.\
+> Casting Resonance Liberation restores 60 points of Sentience.\
+> Casting Closing Refrain or Unfinished Refrain restores 25 points of Sentience.\
+> When Iuno is in Lunar Cycle, Moonring - Basic Attack,  Moonring - Dodge Counter, and Mid-air Attack restore Sentience on hit.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

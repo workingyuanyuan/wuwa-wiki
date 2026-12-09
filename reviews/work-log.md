@@ -25,3 +25,10 @@ Who wrote and checked what, with which model, and how much was checked.
 - The guide leads that pointed here (Electro Flare halving its stacks and turning into Electro Rage at 10, Unison casting the Intro on a switch) are in these texts, so no secondary source was added.
 - Home pages: the Echo count was corrected from 183 to 186 (left behind by the three Echoes dated earlier that day).
 - Prose ledger: the new aliases changed the name masking, so 413 units were read again by Claude Sonnet 5.5; 15 flags, all community table cells whose header names the creator, accepted with that reason.
+
+## 2026-12-09: the section 注釋 on the Resonator pages
+
+- Each Resonator record now lists `terms`: the terms its skill texts (and their co-op versions), Forte nodes and Resonance Chain link, in page order. The page's section 注釋 quotes the client's explanation of each and links the ones `systems/combat` explains. Written by the main agent (Claude Opus 5.5).
+- Checked: all 272 placeholder values filled from `Term/termconfig` in the Resonators' terms also appear in that Resonator's own skill, node or chain text (a loose check: a small number can match by chance); for 心, 統御眾機 13 s, 應世心 100, 照世心 300 and the 24 s of 了塵願 and 承天則 were compared by hand.
+- `build_pages.py` imported no `SUBJ`, used since the combat page's Korean particles; the committed page text was unaffected and the import is fixed.
+- Prose ledger: 440 new units (mostly term headings) read by Claude Sonnet 5.5, none flagged.

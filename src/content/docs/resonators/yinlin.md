@@ -247,6 +247,24 @@ In co-op:
 
 > In the first 30s after casting Resonance Liberation Thundering Wrath, when Yinlin's Basic Attack hits a target, Furious Thunder will be triggered, dealing Electro DMG equal to 419.59% of Yinlin's ATK. Every Basic Attack hit can trigger Furious Thunder 1 time, up to 4 times. This is considered Resonance Skill DMG.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Sinner's Mark
+
+> Normal Attack Zapstring's Dance, Resonance Liberation Thundering Wrath, and Intro Skill Raging Storm will apply Sinner's Mark on hit.\
+> Sinner's Mark is removed when Yinlin leaves the field.
+
+### Judgement Points
+
+> Yinlin can hold up to 100 Judgement Points. Yinlin gains Judgement Points through the following ways:\
+> Upon casting Intro Skill Raging Storm;\
+> When Basic Attack Zapstring's Dance hits a target;\
+> Upon casting Resonance Skill Magnetic Roar;\
+> When Resonance Skill Electromagnetic Blast hits a target;\
+> Upon casting Resonance Skill Lightning Execution.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

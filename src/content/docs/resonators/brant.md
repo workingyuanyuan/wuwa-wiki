@@ -277,6 +277,29 @@ In co-op:
 
 > Mid-air Attack's DMG Multiplier is increased by 30%. Casting Returned from Ashes causes a secondary blast, dealing Fusion DMG equal to 30% of the DMG dealt by Returned from Ashes, considered Basic Attack DMG.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Bravo
+
+> Brant can hold up to 100 Bravo.\
+> \- Obtain Bravo when Normal Attacks hit the target.\
+> \- Obtain Bravo when Intro Skill hits the target.\
+> \- Obtain Bravo when Resonance Skill hits the target.
+
+### Theatrical Moment
+
+> Brant gains additional ATK based on his Energy Regen: For every 1% of his Energy Regen over 150%, Brant gains additional 12 points of ATK, up to 1560.
+
+### Waves of Acclaims
+
+> Heal all nearby Resonators in the team when Bravo reaches 25, 50, 75, and 100.
+
+### Aflame
+
+> The efficiency of gaining Bravo is increased by 100% when Normal Attack or Resonance Skill Anchors Aweigh! hits the target. Meanwhile, Forte Circuit Theatrical Moment is replaced by "My" Moment.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

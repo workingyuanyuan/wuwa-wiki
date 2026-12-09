@@ -365,6 +365,47 @@ In co-op:
 > Targets with Hack - Shifting or in the Hack - Interfered state take 60% increased Hack DMG from Lucy.\
 > The Stagnation triggered by Hack Response - Data Crash now lasts for 1.5s.
 
+## Terms
+
+Combat mechanics: [Hack - Shifting](/systems/combat/#hack---shifting), [Hack - Interfered](/systems/combat/#hack---interfered), [Tune Break](/systems/combat/#tune-break)
+
+### Algorithm Compaction
+
+> After casting Resonance Skill - Deadlock, Lucy enters Algorithm Compaction and gains 1 stack of SQL. Her Basic Attack is replaced with Basic Attack - Thread Shredding, and Heavy Attack is replaced with Heavy Attack - Single Threading. Lucy's Spectro DMG Bonus is increased by 65% for 8s.\
+> When in Algorithm Compaction, Lucy gains Root Access upon hitting a target with Basic Attack - Thread Shredding or Heavy Attack - Single Threading. Reaching 100 points of Root Access replaces Heavy Attack - Single Threading with Heavy Attack - Dual Threading. Press or hold Normal Attack shortly after casting Heavy Attack - Dual Threading to cast Heavy Attack - Multi-threading.\
+> After casting Heavy Attack - Multi-threading, Resonance Liberation - Netrunner is replaced with Resonance Liberation - Old Net Deep Dive.\
+> After casting Resonance Liberation - Netrunner or Resonance Liberation - Old Net Deep Dive, Lucy exits the Algorithm Compaction state.
+
+### Root Access
+
+> Root Access\
+> Lucy holds up to 100 points of Root Access.\
+> Lucy gains Root Access when she deals damage through Basic Attack - Thread Shredding, Heavy Attack - Single Threading, Mid-air Attack - Algorithm Compaction, and Dodge Counter - Algorithm Compaction.\
+> Reaching 100 points of Root Access replaces Heavy Attack - Single Threading with Heavy Attack - Dual Threading. Press or hold Normal Attack shortly after casting Heavy Attack - Dual Threading to cast Heavy Attack - Multi-threading.
+
+### SQL
+
+> After casting Resonance Skill - Deadlock, Lucy enters Algorithm Compaction and gains 1 stack of SQL.\
+> While in Algorithm Compaction, casting Resonance Skill - Deadlock will not grant SQL again.\
+> When casting Heavy Attack - Multi-threading, if Lucy has SQL, increase this attack's DMG Multiplier by 270% and remove SQL.\
+> When casting Heavy Attack - Multi-threading, if Lucy does not have SQL, she loses 20% of current HP. If Lucy's HP is below 1%, no HP is consumed.
+
+### TCP
+
+> TCP\
+> Lucy holds up to 100 points of TCP.\
+> Lucy gains TCP when she deals damage through Basic Attack, Heavy Attack, Mid-air Attack, or Dodge Counter.\
+> Lucy gains TCP when she deals damage through Resonance Skill - Payload and Resonance Skill - Pulse Interference.\
+> After casting Intro Skill - Outdated Hallucination, casting the next Resonance Skill - Pulse Interference additionally grants 20 points of TCP.\
+> When TCP reaches 100 points, Resonance Skill - Payload and Resonance Skill - Pulse Interference are replaced with Resonance Skill - Deadlock.
+
+### Spoofing Program
+
+> When Lucy casts Resonance Liberation - Netrunner or Resonance Liberation - Old Net Deep Dive, she pulls up a Protocol Interface. She can choose up to 7 different Spoofing Program effects from the following list, each requiring different RAM costs. Lucy starts with 24 points of RAM:\
+> Spoofing Program: Ping,\
+> Spoofing Program: Cyberware Malfunction,\
+> Spoofing Program: Breach Protocol, Spoofing Program: Synapse Burnout, Spoofing Program: Cripple Movement, Spoofing Program: Weapon Glitch, and Spoofing Program: Cyberpsychosis.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

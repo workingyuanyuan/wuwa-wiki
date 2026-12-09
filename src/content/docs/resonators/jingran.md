@@ -347,6 +347,45 @@ sources:
 > \- Cast Resonance Liberation - Burial of Thousand Souls.\
 > \- Yinghuo ends or is removed.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Qi
+
+> \- Max 300 points.\
+> \- Casting Basic Attack - Drink Soul Stage 3, Basic Attack - Drink Soul Stage 4, Basic Attack - Devil's Bane Stage 3, or Basic Attack - Devil's Bane Stage 4 restores 50 points of Qi.\
+> \- Casting Dodge Counter - Nether Dive, Dodge Counter - Light Watch, Resonance Skill - Netherworld Traverse, Resonance Skill - Afterlife's Guide, or Intro Skill - Question the Tombs restores 100 points of Qi.\
+> \- Casting Resonance Liberation - Burial of Thousand Souls or casting Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander with Wayfarer's Mark restores 200 points of Qi.\
+> \- With at least 300 points of Qi, hold Normal Attack to consume 300 points of Qi to cast Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander.
+
+### Fire of Life
+
+> Max 100 points.\
+> \- Casting Resonance Liberation - Burial of Thousand Souls grants 100 points of Fire of Life.\
+> \- All Fire of Life is cleared when Yinghuo ends.\
+> While in Yinghuo, if Fire of Life is not at 0, casting Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander consumes 25 points Fire of Life and the DMG Multiplier of this Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander is increased based Jingran's Max HP: The DMG Multiplier of this Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander is increased for every 1000 points of Jingran's Max HP over 25000. Up to 25000 points of Jingran's Max HP count towards this effect.
+
+### Yinghuo
+
+> After casting Resonance Liberation - Burial of Thousand Souls, enter the Yinghuo state for 15s.\
+> \- While in the Yinghuo state, dealing damage with Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander summons Chimei Wangliang to attack the targets, which deals Fusion DMG, considered Heavy Attack DMG. This effect can be triggered once per Heavy Attack - Soul Raid or Heavy Attack - Stardome Meander.\
+> \- All Fire of Life will be removed as Yinghuo ends.
+
+### Ghost Shroud
+
+> \- Max 50 points.\
+> \- When Jingran gains a Shield, he gains 1 point of Ghost Shroud. This effect can be triggered once every 0.5s.\
+> \- When Jingran casts Intro Skill - Question the Tombs, Ghost Shroud is turned into Fusion DMG Bonus.
+
+### Fixation
+
+> When nearby Resonators in the team other than Jingran gain a Shield, Jingran gains 15 points of Ghost Shroud and removes Fixation.
+
+### Yang Changes, Yin Unites
+
+> Jingran gains additional ATK based on Max HP: For every 1000 points of Max HP, Jingran gains 36 additional ATK, up to 1800.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

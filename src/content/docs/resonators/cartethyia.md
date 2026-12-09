@@ -341,6 +341,45 @@ sources:
 > Within 30s after casting Intro Skill - Sword to Mark Tide's Trace, Intro Skill - Sword to Call for Freedom, Resonance Liberation - A Knight's Heartfelt Prayers, and Resonance Liberation - Blade of Howling Squall, when any Resonator in the team inflicts Aero Erosion on the targets with max stacks of Aero Erosion, immediately trigger the Aero Erosion DMG once.\
 > The targets take 40% more DMG from Fleurdelys.
 
+## Terms
+
+Combat mechanics: [Aero Erosion](/systems/combat/#aero-erosion), [Negative Status](/systems/combat/#negative-status), [Tune Break](/systems/combat/#tune-break), [Havoc Bane](/systems/combat/#havoc-bane), [Fusion Burst](/systems/combat/#fusion-burst), [Spectro Frazzle](/systems/combat/#spectro-frazzle), [Electro Flare](/systems/combat/#electro-flare), [Glacio Chafe](/systems/combat/#glacio-chafe)
+
+### Sword of Divinity's Shadow
+
+> Casting Mid-air Attack - Cartethyia recalls all Sword Shadows and, based on the number and types of the Sword Shadows recalled, perform the specific forms of Plunging Attack and obtain the corresponding Heart of Virtue, Mandate of Divinity, and Power of Discord.
+
+### Sword of Discord's Shadow
+
+> Casting Mid-air Attack - Cartethyia recalls all Sword Shadows and, based on the number and types of the Sword Shadows recalled, perform the specific forms of Plunging Attack and obtain the corresponding Heart of Virtue, Mandate of Divinity, and Power of Discord.
+
+### Heart of Virtue
+
+> When Fleurdelys has Heart of Virtue in Manifest:\
+> \- Basic Attack - Fleurdelys Stage 4 will generate a force field to Stagnate the targets within the range.\
+> \- Fleurdelys's resistance to interruption increases.\
+> \- Heart of Virtue is removed when Manifest ends.
+
+### Mandate of Divinity
+
+> When Fleurdelys has Mandate of Divinity in Manifest:\
+> Aero Erosion DMG is Amplified by 50% and its damage interval is decreased by 50% for enemies within a certain distance from Fleurdelys.\
+> Mandate of Divinity is removed when Manifest ends.
+
+### Power of Discord
+
+> When Fleurdelys has Power of Discord in Manifest, gain the following effect:\
+> When casting Basic Attack - Fleurdelys Stage 5, Mid-air Attack - Fleurdelys Stage 2, Enhanced Heavy Attack - Fleurdelys, or after Resonance Skill - May Tempest Break the Tides deals damage, raise the Aero Erosion stacks on all nearby targets to the highest count among the targets.\
+> Power of Discord is removed when Manifest ends.
+
+### Sword of Virtue's Shadow
+
+> Casting Mid-air Attack - Cartethyia recalls all Sword Shadows and, based on the number and types of the Sword Shadows recalled, perform the specific forms of Plunging Attack and obtain the corresponding Heart of Virtue, Mandate of Divinity, and Power of Discord
+
+### Conviction
+
+> When Conviction reaches 120 points, press Resonance Liberation to cast Resonance Liberation - Blade of Howling Squall.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

@@ -262,6 +262,22 @@ In co-op:
 
 > Increase the DMG Multiplier of Intro Skill Discernment by 42%. Casting Intro Skill Discernment increases Shorekeeper's Crit. DMG by 500%.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Collapsed Core
+
+> Hitting a target with a Normal Attack generates a Collapsed Core, which transforms into a Flare Star Butterfly after 6s. Flare Star Butterflies automatically track and attack a target, dealing Spectro DMG. If there are already 5 Collapsed Cores, Shorekeeper's next Basic Attack hit will instantly convert a Collapsed Core into a Flare Star Butterfly.
+
+### Stellarealm
+
+> Generate a Stellarealm to restore HP for all party members within its effective range continuously. This effect can be triggered once every 3s.
+
+### Outer Stellarealm
+
+> Generate a Stellarealm to restore HP for all party members within its effective range continuously. This effect can be triggered once every 3s.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

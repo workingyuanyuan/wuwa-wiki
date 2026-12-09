@@ -234,6 +234,17 @@ In co-op:
 
 > Resonance Skill Boom Boom increases the Basic Attack DMG Bonus of all team members by 25% for 15s.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Thermobaric Bullets
+
+> Chixia can hold up to 60 Thermobaric Bullets.\
+> Inherent Skill Scorching Magazine increases Max Thermobaric Bullets by 10.\
+> Chixia obtains Thermobaric Bullets for every Normal Attack POW POW on hit.\
+> Chixia obtains Thermobaric Bullets upon casting Intro Skill Grand Entrance and Resonance Skill Whizzing Fight Spirit.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

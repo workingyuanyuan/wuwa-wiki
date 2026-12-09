@@ -281,6 +281,19 @@ In co-op:
 > Camellya enters Budding Mode after casting Perennial and removes all Crimson Buds. The bonus DMG Multiplier granted by Forte Circuit's Sweet Dream is increased to 250%.\
 > Immune to interruptions when casting Perennial.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Budding Mode
+
+> \- Sweet Dream: Increase the DMG Multiplier of Normal Attack, Basic Attack Vining Waltz, Basic Attack Blazing Waltz, Basic Attack Vining Ronde, Dodge Counter Atonement, Resonance Skill Crimson Blossom, and Resonance Skill Floral Ravage by 150%.\
+> \- Casting Ephemeral consumes all Crimson Buds. Each Crimson Bud consumed additionally increases the DMG Multiplier of Sweet Dream by 5%, up to 50%.\
+> \- When in Budding Mode, Camellya cannot gain Crimson Buds.\
+> \- When in Budding Mode, the Energy Regen Multiplier of Normal Attack, Basic Attack Vining Waltz, Basic Attack Blazing Waltz, Basic Attack Vining Ronde, Dodge Counter Atonement, Resonance Skill Crimson Blossom, and Resonance Skill Floral Ravage is reduced to 0%.\
+> \- Budding Mode ends when Camellya is switched off the field.\
+> \- Budding Mode ends when all Crimson Pistils are consumed.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

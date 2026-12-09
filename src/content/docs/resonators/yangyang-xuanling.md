@@ -339,6 +339,33 @@ sources:
 >
 > Shadow of Xuanling: Still as Withered Wood can be summoned once every 1s, and Still as Withered Wood expires after it is summoned 5 times. When Still as Withered Wood expires or is removed, reset the available summon charges of Shadow of Xuanling: Still as Withered Wood. Still as Withered Wood has a Cooldown of 25s.
 
+## Terms
+
+Combat mechanics: [Havoc Bane](/systems/combat/#havoc-bane), [Tune Break](/systems/combat/#tune-break), [Glacio Chafe](/systems/combat/#glacio-chafe), [Fusion Burst](/systems/combat/#fusion-burst), [Electro Flare](/systems/combat/#electro-flare), [Aero Erosion](/systems/combat/#aero-erosion), [Spectro Frazzle](/systems/combat/#spectro-frazzle)
+
+### Melody
+
+> Maximum of 100 points.\
+> Casting Resonance Skill - Sword Stance Flow: Azure or Resonance Skill - Sword Stance Flow: Feather restores 100 points of Melody.\
+> Casting Resonance Liberation Hush of a Thousand Voices consumes all Melody.\
+> Normal Attacks consumes Melody upon dealing damage.\
+> Successful Dodge can be triggered during the action of Resonance Skill - Sword Stance Switch: Azure, Resonance Skill - Sword Stance Switch: Feather, Resonance Skill - Sword Stance Flow: Azure, or Resonance Skill - Sword Stance Flow: Feather within a certain time of casting these skills, which consumes 50 points of Melody.
+
+### Azure Plume
+
+> Azure Plume has a maximum of 2 points.\
+> Casting Resonance Skill - Sword Stance Flow: Azure,  Resonance Skill - Sword Stance Flow: Feather, or Intro Skill - Skybound Feather restores 1 point of Azure Plume.\
+> Casting Resonance Liberation - Hush of a Thousand Voices restores 1 point of Azure Plume.\
+> Casting Heavy Attack - Azure Sword Stance or Mid-air Attack - Feather Fall consumes all Azure Plume.
+
+### Bated Breath
+
+> When casting Heavy Attack - Azure Sword Stance, gain Bated Breath: If Yangyang: Xuanling is the active Resonator in the field, the Crit. DMG of this Heavy Attack - Azure Sword Stance increases by 160%. When Heavy Attack - Azure Sword Stance ends, Bated Breath is removed. Bated Breath can be gained up to once every 25s.
+
+### Streaming Storm
+
+> When casting Heavy Attack - Feather Sword Stance, gain Streaming Storm, which lasts 15s. While Yangyang: Xuanling is the active Resonator in the team, the Crit. DMG of this Heavy Attack - Feather Sword Stance or the next Mid-air Attack - Feather Fall, Basic Attack - Havoc in Bloom, or Dodge Counter - Havoc in Bloom is increased by 160%. Streaming Storm is removed when Basic Attack - Havoc in Bloom Stage 3 or Dodge Counter - Havoc in Bloom Stage 3 ends. Streaming Storm can be gained up to once every 25s.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

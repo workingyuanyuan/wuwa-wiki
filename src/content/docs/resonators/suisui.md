@@ -353,6 +353,81 @@ In co-op:
 
 > The Crit. DMG of Intro Skill - Tinkling Jade and Resonance Skill - Awakening Spring is increased by 500%.
 
+## Terms
+
+Combat mechanics: [Glacio Chafe](/systems/combat/#glacio-chafe), [Spectro Frazzle](/systems/combat/#spectro-frazzle), [Fusion Burst](/systems/combat/#fusion-burst), [Aero Erosion](/systems/combat/#aero-erosion), [Negative Status](/systems/combat/#negative-status), [Electro Flare](/systems/combat/#electro-flare), [Electro Rage](/systems/combat/#electro-rage), [Havoc Bane](/systems/combat/#havoc-bane), [Tune Break](/systems/combat/#tune-break), [Negative Status DMG](/systems/combat/#negative-status-dmg)
+
+### Cloud Breath
+
+> Max 120 points.\
+> When in Zephyr Stance:\
+> \- Basic Attack - Zephyr Stance and Dodge Counter - Zephyr Stance restore Cloud Breath on hit.\
+> \- Casting Resonance Skill - Zephyr Stance restores 40 points of Cloud Breath when Suisui is the active Resonator in the team.\
+> \- Triggering a successful Dodge while casting Dodge - Parting Mist restores 35 points of Cloud Breath.\
+> Exiting Zephyr Stance clears all the Cloud Breath.
+
+### Zephyr Stance
+
+> Suisui is in Zephyr Stance by default. When in Zephyr Stance, Suisui can obtain Cloud Breath through certain skills.\
+> Casting Resonance Skill - Awakening Spring and Intro Skill - Tinkling Jade ends Zephyr Stance and sends Suisui into Drizzle Stance.
+
+### Drizzle Stance
+
+> Upon casting Resonance Skill - Awakening Spring and Intro Skill - Tinkling Jade, Suisui enters Drizzle Stance.\
+> Entering Drizzle Stance clears all Floral Epistle.\
+> During Drizzle Stance:\
+> \- Suisui unlocks new combat moves and restores Floral Epistle through certain skills.\
+> \-Suisui gains increased resistance to interruption.\
+> \- Press Normal Attack within a certain time after triggering a successful Dodge via Dodge skills to cast Basic Attack - Drizzle Stance Stage 1.\
+> After entering Drizzle Stance for 15s, or upon casting Outro Skill - Rippling Waters, Suisui ends Drizzle Stance and enters Zephyr Stance.
+
+### Enrichment
+
+> Casting Resonance Skill - Awakening Spring and Intro Skill - Tinkling Jade grants all nearby Resonators in the team 1 stack of Enrichment. This effect can be triggered once every 25s. Incoming Resonators receive healing from Suisui at the cost of Enrichment.
+
+### Floral Epistle
+
+> Max 600 points.\
+> When in Drizzle Stance:\
+> \- Basic Attack - Drizzle Stance and Heavy Attack - Drizzle Stance restore  Floral Epistle on hit.\
+> \- Casting Resonance Skill - Drizzle Stance restores 100 points of Floral Epistle when Suisui is the active Resonator in the team.\
+> \- Triggering a successful Dodge while casting Dodge - Parting Mist restores 102 points of Floral Epistle.\
+> Both entering and exiting Drizzle Stance clear all the Floral Epistle.
+
+### Ceaseless Landscape
+
+> Casting Resonance Liberation - Song of Thoroughfare deploys Ceaseless Landscape that lasts for 30s. When Ceaseless Landscape is active, Suisui enters the Roaming Transcendent state when casting Outro Skill - Rippling Waters.\
+> Ceaseless Landscape grants all nearby Resonators in the team the following enhancements:\
+> \- Inflicting Spectro Frazzle, Fusion Burst, Glacio Chafe, and Aero Erosion, or dealing the corresponding Negative Status DMG increases the max stack limit of the corresponding Negative Statuses the target can receive by 3 for 15s.\
+> \- Inflicting Electro Flare or dealing the corresponding Negative Status DMG increases the max stack limits of Electro Flare and Electro Rage the target can receive by 3 for 15s.\
+> \- Consuming Havoc Bane stacks on the target allows the Resonator's Havoc DMG to ignore the target's DEF by 6% and Havoc RES by 12% for 30s.
+
+### Roaming Transcendent
+
+> When Ceaseless Landscape is active, Suisui enters the Roaming Transcendent state for 30s upon casting Outro Skill - Rippling Waters. If Suisui is not the active Resonator in the team during this time, she will merge with the Ceaseless Landscape and start a Transcendent Dance and perform Plume Step at intervals based on the Floral Epistle consumed from casting Outro Skill - Rippling Waters.\
+> When Suisui is the active Resonator in the team, she stops the Transcendent Dance.\
+> Suisui leaves the Roaming Transcendent state when Ceaseless Landscape is not active.
+
+### Spring's Birth
+
+> After unlocking Inherent Skill - Sky Over Water, consuming Enrichment grants the Resonator 10 stacks of Spring's Birth, up to 10 stacks. When the Resonator with Spring's Birth is not at full HP, restore their HP by 62 + 0.34% of Suisui's Max HP at the cost of 1 stack of Spring's Birth every 2s.
+
+### Reflecting Shadows
+
+> Suisui grants Reflecting Shadows to all nearby Resonators in the team upon casting Outro Skill - Rippling Waters or when in Roaming Transcendent, increasing their resistance to interruption and granting extra bonuses of Roaming Transcendent.
+
+### Plume Step
+
+> When in Roaming Transcendent, Suisui periodically performs Plume Step based on the Floral Epistle consumed from casting Outro Skill - Rippling Waters.\
+> Performing Plume Step grants Reflecting Shadows to all nearby Resonators in the team for 6s, inflicts 1 stack of Glacio Chafe on all enemies within the Ceaseless Landscape, and heals the nearby active Resonators in the team within the Ceaseless Landscape.
+
+### Undulating Mist
+
+> Lasts for 14s.\
+> If at least 600 points of Floral Epistle is consumed by Outro Skill - Rippling Waters, when Suisui performs the first Plume Step, all nearby active Resonators in the team within the Ceaseless Landscape gain the following effects for the duration of this Roaming Transcendent:\
+> \- When they cast Outro Skill, Suisui grants the incoming Resonator Undulating Mist. After Resonators with Undulating Mist consume Negative Status or Electro Rage stacks on the target, they gain an ATK increase: For every 0.12% of Suisui's Energy Regen over 200%, the Resonator's ATK is increased by 0.1% for 6s, up to 50%.\
+> Undulating Mist ends when the Resonator is switched off the field. When Undulating Mist is removed, the ATK increase effect is also removed.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

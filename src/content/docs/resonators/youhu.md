@@ -254,6 +254,20 @@ In co-op:
 
 > When casting Resonance Skill Antique Appraisal, gain 1 stack of Sky Blue, stackable up to 4 times, lasting for 7s. Each stack increases Youhu's Crit. DMG by 15%.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Lucky Draw
+
+> Youhu obtains a random Antique after the Lucky Draw. With an Antique, her next Basic Attack will activate the corresponding Antique Appraisal.\
+> Only one Antique can exist at a time, and the newly drawn Antique will replace the existing one.
+
+### Antique
+
+> With an Antique, Youhu's next Basic Attack will activate the corresponding Antique Appraisal.\
+> Only one Antique can exist at a time, and the newly drawn Antique will replace the existing one.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

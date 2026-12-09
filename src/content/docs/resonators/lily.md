@@ -338,6 +338,33 @@ In co-op:
 > The Spectro DMG dealt by Heavy Attack - Fairytale's Finale and Heavy Attack - Phantasm's End is increased by 100%.\
 > The Spectro DMG dealt by Intro Skill - Eternal Bloom is increased by 700%.
 
+## Terms
+
+Combat mechanics: [Unison Boon](/systems/combat/#unison-boon), [Tune Break](/systems/combat/#tune-break)
+
+### Cradle Lullaby
+
+> Lasts for 25s. While this effect is active, each Intro Skill cast by a Resonator in the team other than Lily grants 1 stack of Dream Aroma. Cradle Lullaby is removed when Lily is the incoming Resonator.
+
+### Dream Aroma
+
+> Stacks up to 4 times. Each stack increases the ATK of all Resonators in the team by 0.1% for every 1% of Lily's Energy Regen exceeding 190%, up to 7%. This effect is removed when Lily is the incoming Resonator or when Cradle Lullaby ends.
+
+### Silvered Dream
+
+> Lasts for 30s.\
+> When the Resonator with this effect is the active Resonator and can trigger Unison Response, each stack of Unison Boon on the team increases their ATK by 0.1% for every 1% of Lily's Energy Regen exceeding 190%, up to 7%, counting up to 4 stacks of Unison Boon.\
+> The active Resonator's Echo Skill DMG gains more Crit. Rate and Crit. DMG. For every 0.7% of Lily's Energy Regen exceeding 190%, the Crit. Rate of Echo Skill DMG is increased by 0.1%, up to 10%, and the Crit. DMG of Echo Skill DMG is increased by 0.2%, up to 20%.\
+> All Resonators in the team gain increased resistance to interruption.
+
+### Dream Perfume
+
+> Can hold up to 300 points.\
+> Basic Attack, Mid-air Attack, and Dodge Counter restore Dream Perfume when dealing damage.\
+> Casting Resonance Skill - Reverie Blend or Resonance Skill - Nightmare Blend restores Dream Perfume.\
+> Casting Intro Skill - Eternal Bloom restores Dream Perfume.\
+> Casting Heavy Attack - Woven Fairytale or Heavy Attack - Woven Phantasm consumes all Dream Perfume.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

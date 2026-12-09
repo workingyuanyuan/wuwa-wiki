@@ -249,6 +249,25 @@ In co-op:
 
 > Resonance Skill Tripartite Flames, Heavy Attack Flaming Sacrifice, and Resonance Liberation Radiance of Fealty ignore an additional 40% of the target's DEF when dealing damage.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### True Sight
+
+> Basic Attack: True Sight - Conquest\
+> When in True Sight, if Changli uses Ground Basic Attack, she releases True Sight: Conquest, dashing towards the enemy and dealing Fusion DMG, considered as Resonance Skill DMG. After releasing True Sight: Conquest, True Sight ends.
+>
+> Basic Attack: True Sight - Charge\
+> When in True Sight, if Changli jumps or uses Basic Attack in mid-air, she releases True Sight: Charge, dashing towards the enemy and dealing Fusion DMG, considered as Resonance Skill DMG. After releasing True Sight: Charge, True Sight ends.
+
+### Enflamement
+
+> Changli can hold up to 4 stacks of Enflamement.\
+> Changli obtains 1 stack of Enflamement for every Basic Attack: True Sight - Conquest on hit.\
+> Changli obtains 1 stack of Enflamement for every Basic Attack: True Sight - Charge on hit.\
+> Changli obtains 4 stacks of Enflamement for every Resonance Liberation Radiance of Fealty.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

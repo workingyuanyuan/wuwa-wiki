@@ -348,6 +348,72 @@ sources:
 >
 > The effect of Qingxiao's response to Tune Strain - Interfered is increased by 20%.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break), [Tune Strain - Shifting](/systems/combat/#tune-strain---shifting), [Tune Strain - Interfered](/systems/combat/#tune-strain---interfered)
+
+### Qin Heart
+
+> Qingxiao can hold up to 100 points.\
+> Dealing damage with Sheathed Stance skills grants Qin Heart.\
+> Qin Heart cannot be gained while in the Ephemeral Transcendence state.
+
+### Sword Cadence
+
+> Qingxiao can hold up to 100 points.\
+> Dealing damage with Drawn Stance skills grants Sword Cadence.\
+> Sword Cadence cannot be gained while in the Ephemeral Transcendence state.
+
+### Ephemeral Transcendence
+
+> While Qingxiao is in the Ephemeral Transcendence state, Basic Attack - Ephemeral Transcendence and Dodge Counter - Ephemeral Transcendence become available.
+
+### Sword Flight
+
+> While in the Sword Flight state, Qingxiao moves with a special animation.\
+> Moving in Sword Flight continuously consumes Flight Qi.\
+> \- Casting the following skills sends Qingxiao into the Sword Flight state.\
+> Sword Glide, Heavy Attack - Stringblade, Mid-air Attack - Stringblade Stage 1, Mid-air Attack - Stringblade Stage 2, Severing Note: Ascendant, Basic Attack - Ephemeral Transcendence, Dodge Counter - Ephemeral Transcendence, Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence, and Intro Skill - Tonality Shift.\
+> \- Exit the Sword Flight state by:\
+> 1\. Casting Mid-air Attack - Stringblade Stage 3 or Plunging Attack.\
+> 2\. Triggering certain environmental interactions or Utilities.\
+> 3\. Returning to the ground.\
+> 4\. Switching to another Resonator.\
+> 5\. Depleting all Flight Qi.
+
+### Mindlock
+
+> Mindlock stacks up to 15 times.\
+> For each stack of Mindlock on the target, DMG taken from Qingxiao's following skills is Amplified by 2%, with an additional 5% per stack for the first 7 stacks.\
+> After unlocking Inherent Skill - To Know, To Banish, Qingxiao's following skills deal 2% more DMG per stack of Mindlock on the target, with an additional 5% per stack for the first 7 stacks.\
+> \- Heavy Attack - Stringblade, Basic Attack - Ephemeral Transcendence, Dodge Counter - Ephemeral Transcendence, Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence, Resonance Liberation - Billows Beneath Heaven.
+
+### Resonant Chime
+
+> Casting Resonance Skill - Severing Note: Judgement grants 30 points of Qin Heart and removes Resonant Chime.
+
+### Heart Sword Intent
+
+> Qingxiao can hold up to 100 points.\
+> Dealing damage with Basic Attack - Ephemeral Transcendence or Dodge Counter - Ephemeral Transcendence grants Heart Sword Intent.
+
+### Swordlight Ward
+
+> Casting Intro Skill - Tonality Shift or Heavy Attack - Stringblade grants 1 stack of Swordlight Ward.\
+> Swordlight Ward stacks up to 1 times. When taking DMG from an enemy's attack, 1 stack of Swordlight Ward can be consumed to grant immunity to interruption and reduce DMG taken by 60% for 1s. This effect can be triggered once per second.
+
+### Heaven's Clarity
+
+> Upon entering combat or casting Resonance Liberation Billows Beneath Heaven, gain Heaven's Clarity.\
+> When Sheathed Stance/Drawn Stance skills deal damage, the rates at which Qin Heart/Sword Cadence are obtained increase by 100%.\
+> When casting Heavy Attack - Stringblade, inflict 3 stacks of Mindlock on nearby targets, and enhance the next Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence: its DMG Multiplier is increased by 100% and it builds additional Off-Tune Level on the target. Switching to another Resonator ends the Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence enhancement.\
+> Casting Heavy Attack - Heaven's Reckoning: Ephemeral Transcendence removes Heaven's Clarity.
+
+### Exorcising Seal
+
+> After Basic Attack - Stringblade, Mid-air Attack - Stringblade, or Basic Attack - Ephemeral Transcendence deals damage, if Qingxiao has Exorcising Seal, remove Exorcising Seal and trigger Juque Perdition, dealing Aero DMG equal to 400% of Qingxiao's ATK, considered Basic Attack DMG. This effect can be triggered up to once per second. For each stack of Exorcising Seal removed, the target takes 4% more DMG from Juque Perdition for 2s.\
+> Exorcising Seal stacks up to 25 times.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

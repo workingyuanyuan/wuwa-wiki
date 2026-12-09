@@ -263,6 +263,19 @@ In co-op:
 > Targets entering the Ring of Mirrors are stagnated for an additional 2s. The stagnation effect affects all targets entering the Ring of Mirrors and can be applied to 12 targets max for each Ring of Mirrors. Each target will only be affected by this effect once.\
 > When in Absolution or Confession, summoning a Ring of Mirrors with Resonance Skill increases Phoebe's ATK by 10% for 20s, and triggers an extra Heavy Attack Starflash at the Ring of Mirrors' location. This Heavy Attack Starflash does not consume Divine Voice and is not considered as casting a Heavy Attack.
 
+## Terms
+
+Combat mechanics: [Spectro Frazzle](/systems/combat/#spectro-frazzle), [Tune Break](/systems/combat/#tune-break)
+
+### Ring of Mirrors
+
+> \- When Phoebe is outside of the Ring of Mirrors, any Basic Attack or Dodge Counter that hits the Ring of Mirrors will refract Holy Light, which deals Spectro DMG to targets inside the Ring of Mirrors and pulls them to the center of the ring. The DMG dealt is considered Basic Attack DMG. Can be triggered once every 0.5s.\
+> \- When Phoebe is inside the Ring of Mirrors, Basic Attack becomes Basic Attack Chamuel's Star, which performs up to 3 consecutive attacks, dealing Spectro DMG, considered as Basic Attack DMG.
+
+### Divine Voice
+
+> Casting Heavy Attack Absolution Litany or Resonance Skill Utter Confession restores 60 Divine Voice.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

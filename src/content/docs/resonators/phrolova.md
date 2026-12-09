@@ -312,6 +312,43 @@ In co-op:
 >
 > If Phrolova is not the active Resonator during the Maestro state, targets take 40% more DMG from Hecate and Phrolova. If Phrolova is the active Resonator during the Maestro state, gain 60% Havoc DMG Bonus.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Reincarnate
+
+> Basic Attack - Movement of Fate and Finality\
+> When in Reincarnate, press Normal Attack on the ground to cast Movement of Fate and Finality, which deals Havoc DMG (considered Resonance Skill DMG), Stagnates the target, and ends Reincarnate afterward.
+>
+> Resonance Skill - Murmurs in a Haunting Dream\
+> When in Reincarnate, press Resonance Skill on the ground to cast Murmurs in a Haunting Dream, dealing Havoc DMG (considered Resonance Skill DMG) and ending Reincarnate afterward.
+
+### Volatile Note
+
+> Phrolova can hold up to 6 Volatile Notes. When Volatile Notes reach the max number, all Volatile Notes shift one slot to the left, and the leftmost Volatile Note - Strings or Volatile Note - Winds will be removed.\
+> Hitting a target with Basic Attack Stage 3 or Movement of Fate and Finality grants 1 Volatile Note - Strings.\
+> Hitting a target with Resonance Skill Whispers in a Fleeting Dream or Resonance Skill Murmurs in a Haunting Dream grants 1 Volatile Note - Winds.\
+> When Inherent Skill - Accidental is activated, casting Suite of Quietus, Suite of Immortality, or Echo Skill turns the next Volatile Note into Volatile Note - Cadenza.\
+> Phrolova cannot obtain Volatile Notes during Resolving Chord.
+
+### Resolving Chord
+
+> Phrolova enters Resolving Chord after casting Scarlet Coda.\
+> When in the Resolving Chord state, Waltz of Forsaken Depths becomes available.
+
+### Aftersound
+
+> Max 24 stacks.\
+> When Phrolova is not on the field, casting Enhanced Attack - Hecate: Strings, Enhanced Attack - Hecate: Winds, and Enhanced Attack - Hecate: Cadenza grants 1 stack of Aftersound.\
+> When Phrolova is out of combat, all stacks of Aftersound are removed every 30s.
+
+### Maestro
+
+> Gain 120% ATK increase.\
+> Phrolova floats in the air and commands Hecate to fight. Hecate will share Phrolova's stats and statuses, and damage dealt by Hecate will be considered coming from Phrolova.\
+> During this period, Phrolova plays out the Volatile Notes in order. Each Volatile Note holds for 4s.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

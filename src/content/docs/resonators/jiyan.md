@@ -255,6 +255,22 @@ In co-op:
 > Every time Heavy Attack, Intro Skill Tactical Strike or Resonance Skill Windqueller is used, Jiyan gains 1 stack(s) of "Momentum", stacking up to 2 times.\
 > Resonance Liberation Emerald Storm: Finale will consume all "Momentum", and each stack consumed increases the DMG multiplier of Resonance Liberation Emerald Storm: Finale by 120%.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Qingloong Mode
+
+> \- Jiyan's resistance to interruption increases.\
+> \- Basic Attack, Heavy Attack, and Dodge Counter are replaced with Heavy Attack Lance of Qingloong.
+
+### Resolve
+
+> Jiyan can hold up to 60 Resolve.\
+> Jiyan gains Resolve when his Normal Attack Lone Lance hits the target.\
+> Jiyan gains Resolve when the Intro Skill Tactical Strike hits the target.\
+> Resolve will gradually decrease if Jiyan does not hit a target within 15s.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

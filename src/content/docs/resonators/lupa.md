@@ -315,6 +315,41 @@ In co-op:
 > \- Forte Circuit Dance With the Wolf is replaced with Dance With the Wolf: Climax. Dance With the Wolf: Climax can be performed when Lupa is not in Burning Matchpoint state.\
 > \- Casting Intro Skill Nowhere to Run! no longer ends Pack Hunt and Glory.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Wolflame
+
+> Wolflame\
+> Lupa can hold up to 100 points of Wolflame.\
+> \- Restore Wolflame when Normal Attacks hit the target.\
+> \- Restore Wolflame while casting Resonance Skill.\
+> \- Restore Wolflame while casting Resonance Liberation.
+
+### Wolfaith
+
+> Wolfaith\
+> Lupa can hold up to 2 points of Wolfaith.\
+> Wolfaith lasts for 10s. The duration is reset when Wolfaith is restored. At the end of its duration, each remaining point of Wolfaith yields 50 points of Wolflame.\
+> Gain1 point of Wolfaith when casting Heavy Attack - Wolf's Gnawing, Heavy Attack - Wolf's Claw, or Mid-air Attack - Firestrike.
+
+### Pack Hunt
+
+> Pack Hunt\
+> Resonators with Pack Hunt gain a 6% ATK increase, and 10% Fusion DMG Bonus when they attack Overlord Class or Calamity Class targets (Both are non-stackable). If there are 3 Fusion Resonators in the team, the Fusion DMG Bonus against Overlord Class or Calamity Class targets additionally increases by 10%. When the active Resonator casts Intro Skill, Pack Hunt is enhanced, granting an additional 6% ATK increase to all Resonators in the team, up to a maximum of 18%.\
+> If Lupa's Pack Hunt reaches its cap within its duration, she enters Wild Hunt and Intro Skill - Nowhere to Run! becomes available. Wild Hunt can be triggered once during Pack Hunt.
+
+### Glory
+
+> Resonance Liberation - Glory\
+> Casting Resonance Liberation Fire-Kissed Glory grants Glory. Within 35s:\
+> Attacks of all Resonators in the team ignore 3% Fusion RES. For each Fusion Resonator in the team other than Lupa, this effect increases by 3%, up to the maximum of 9%. When there are 3 Fusion Resonators in the team, Resonators' attacks further ignore 6% Fusion RES.
+
+### Burning Matchpoint
+
+> Normal Attacks increase Wolflame Regen by 500% on hit. Cannot perform Resonance Skill Shewolf's Hunt and Resonance Skill Feral Fang in this state.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

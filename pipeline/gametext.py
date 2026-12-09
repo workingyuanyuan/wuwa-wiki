@@ -19,7 +19,7 @@ What a text value becomes (decided per markup; README.md repeats it):
                       dropped, text kept; a spacer leaves an empty line.
   <i> <b> <u>         presentation: tag dropped, text kept.
   <te href=N>..</te>  a link to a term's explanation: tag dropped, the term kept; the
-                      term id is noted in self.links under the text's entity.
+                      term id is noted in self.links under the text's `where`.
   <ano=A>B</ano>      an annotation A drawn above B (furigana in Japanese, a second
                       reading elsewhere): B kept, A dropped, as ruby base text is kept.
   <s>B</s>            strikethrough carries meaning (an affiliation the character left):
@@ -81,7 +81,7 @@ class GameText:
 		self.player = {lang: self.maps[lang][PLAYER_NAME_KEY] for lang in LANGS}
 		self.notes = {'ano': 0, 'strike': 0, 'playerName': 0, 'gender': 0}
 		self.partial = []  # optional texts some language lacks, left out
-		self.links = {}  # first two words of `where` ("resonator 1402") -> ids of the terms its texts link
+		self.links = {}  # `where` of a text -> ids of the terms it links, in the order they appear
 
 	def raw(self, key, lang):
 		"""The client's string for a key in one language, or None when absent or a stub."""
@@ -153,9 +153,11 @@ class GameText:
 				raise TextError(f'{where}: {key} missing in {missing}')
 			self.partial.append(f'{where}: {key} missing in {missing}; left out')
 			return None
-		linked = {int(m.group(1)) for v in raws.values() for m in TERM.finditer(v)}
-		if linked:
-			self.links.setdefault(' '.join(where.split(' ')[:2]), set()).update(linked)
+		for v in raws.values():
+			for m in TERM.finditer(v):
+				ids = self.links.setdefault(where, [])
+				if int(m.group(1)) not in ids:
+					ids.append(int(m.group(1)))
 		gendered = any(GENDER.search(v) or '{TA}' in v for v in raws.values())
 		if not gendered:
 			return {lang: self._render(v, params, lang, 'male', where or key) for lang, v in raws.items()}

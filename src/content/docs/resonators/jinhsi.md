@@ -257,6 +257,27 @@ sources:
 
 > The DMG Multiplier of Resonance Skill Illuminous Epiphany is increased by 45% and the additional DMG Multiplier gained by consuming Incandescence is increased by 45%.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Incarnation
+
+> While in Incarnation:\
+> \- Alternative Basic Attack "Incarnation - Basic Attack" becomes available. Perform up to 4 consecutive strikes, dealing Spectro DMG considered as Resonance Skill DMG. The basic attack cycle of this will not be reset. Can be cast in mid-air.\
+> \- Alternative Resonance Skill "Crescent Divinity" becomes available. Deal Spectro DMG. Can be cast in mid-air.\
+> \- Alternative Heavy Attack "Incarnation - Heavy Attack" becomes available. Attack the target in mid-air at the cost of Stamina, dealing Spectro DMG.\
+> \- Alternative Dodge "Incarnation - Dodge" is available while in mid-air. Can be cast multiple times at the cost of Stamina.\
+> \- Alternative Dodge Counter "Incarnation - Dodge Counter" becomes available. Deal Spectro DMG.\
+> Can be cast in mid-air.
+
+### Incandescence
+
+> Jinhsi can hold up to 50 Incandescence.\
+> When Jinhsi is in the party, all nearby Resonators in the team gain Eras in Unity.\
+> Eras in Unity provides 2 independent effects:\
+> Jinhsi gains 1 Incandescence each time Resonators in the team inflict Attribute DMG. This effect may be triggered by the same Attribute DMG for up to 1 time every 3s. Additionally, Jinhsi gains 2 Incandescence when Resonators in the team deal damage with Coordinated Attacks. This effect may be triggered by Coordinated Attacks of the same Attribute for up to 1 time every 3s.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

@@ -415,6 +415,67 @@ sources:
 >
 > In Resonance Mode - Tune Rupture/Resonance Mode - Fusion Burst and in combat, the max stack limit of Rupturous Trail/Fusion Trail on the targets near the active Resonator in the team is increased to 60. While casting Resonance Skill Seraphic Duet, inflict 10 stacks of Rupturous Trail/Fusion Trail on targets within range for 30s.
 
+## Terms
+
+Combat mechanics: [Tune Rupture - Shifting](/systems/combat/#tune-rupture---shifting), [Fusion Burst](/systems/combat/#fusion-burst), [Tune Rupture - Interfered](/systems/combat/#tune-rupture---interfered), [Tune Break](/systems/combat/#tune-break)
+
+### Instant Response
+
+> While in Instant Response, Heavy Attack - Aemeath and Heavy Attack - Mech take less time to charge up fully.\
+> \- When in Instant Response and Heavenfall Edict: Unbound at the same time, casting Heavy Attack - Aemeath Charged II or Heavy Attack - Mech Charged II restores 200 points of Synchronization Rate.\
+> \- If Inherent Skill Before All Sounds is activated, while in Instant Response, Heavy Attack - Aemeath and Heavy Attack - Mech gain 200% DMG Amplification.
+
+### Stardust Resonance
+
+> Stardust Resonance enhances the effect of Resonance Skill Seraphic Duet based on Aemeath's current Resonance Mode:\
+> \- While in Resonance Mode - Tune Rupture, now up to 10 instances of Tune Rupture DMG can be triggered during Resonance Skill Seraphic Duet.\
+> \- While in Resonance Mode - Fusion Burst, the DMG Multiplier of Fusion Burst that is actively triggered during Resonance Skill Seraphic Duet against the main target of Fusion Burst is increased by 200%. This DMG Multiplier increase effect is stackable with that provided by Fusion Trail.
+
+### Heavenfall Edict: Unbound
+
+> Heavenfall Edict: Overdrive is replaced with Heavenfall Edict: Finale.\
+> When in Heavenfall Edict: Unbound and Resonance Rate reaches the limit, enter Instant Response. Instant Response is removed when the Heavenfall Edict: Unbound state ends.
+
+### Seraphic Duet
+
+> Includes Seraphic Duet: Overture and Seraphic Duet: Encore.
+
+### Rupturous Trail
+
+> \- When in Resonance Mode - Tune Rupture, Resonance Skill Seraphic Duet removes Rupturous Trail stacks on nearby targets and additionally deals 5 instances of Tune Rupture DMG, each time to a random target within range. For each stack of Rupturous Trail removed from a target, the DMG Multiplier of Tune Rupture triggered by Seraphic Duet against the target is increased by 4%. This effect lasts for 1s. The target's Off-Tune Level does not affect the triggering of these instances of Tune Rupture DMG.
+
+### Fusion Trail
+
+> \- When in Resonance Mode - Fusion Burst, Resonance Skill Seraphic Duet removes the Fusion Trail stacks on targets if they are inflicted with Fusion Trail, and trigger the Fusion Trail on the target based on its max stack limit without removing its stacks. Each stack of Fusion Trail removed from the target increases the DMG Multiplier of Fusion Trail on the main target by 10%.
+
+### Resonance Rate
+
+> Resonance Rate is capped at 4 points.\
+> \- Casting Resonance Skill Seraphic Duet recovers 1 point of Resonance Rate.\
+> \- Casting Resonance Liberation Heavenfall Edict: Overdrive recovers 1 point of Resonance Rate.\
+> \- When in Starlume Acceleration, casting Resonance Liberation Heavenfall Edict: Overdrive additionally recovers 1 point of Resonance Rate.
+
+### Synchronization Rate
+
+> Synchronization Rate is capped at 200 points.\
+> \- Dealing damage with Basic Attack - Aemeath, Mid-air Attack - Aemeath, Dodge Counter - Aemeath, Basic Attack - Mech, Mid-air Attack - Mech, Dodge Counter - Mech, Resonance Skill Sync Strike: Armament Merge, and Resonance Skill Sync Strike: Call of Dawn recovers Synchronization Rate.\
+> \- Casting Intro Skill Songs Across the Universe or Debut of Meteoric Radiance recovers 40 points of Synchronization Rate.\
+> \- Casting Resonance Liberation Heavenfall Edict: Overdrive recovers 30 points of Synchronization Rate.\
+> \- When in Instant Response and Heavenfall Edict: Unbound at the same time, casting Heavy Attack - Aemeath Charged II or Heavy Attack - Mech Charged II recovers 200 points of Synchronization Rate.
+
+### Starlume Acceleration
+
+> When in Starlume Acceleration, casting Resonance Liberation Heavenfall Edict: Overdrive additionally recovers Resonance Rate.
+
+### Starflux
+
+> Starflux is capped at 600 points.\
+> Starflux recovers naturally over time.
+
+### Sync Strike
+
+> Includes Sync Strike: Armament Merge and Sync Strike: Call of Dawn.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

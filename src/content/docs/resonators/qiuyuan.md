@@ -259,6 +259,30 @@ In co-op:
 > When Qiuyuan is the active Resonator in the team, upon exiting Inksplash of Mind, he deals Aero DMG equal to 600% of his ATK to all targets within range, considered Echo Skill DMG.\
 > Casting Resonance Skill Straw Cape in Drizzly Rain increases Qiuyuan's Crit. DMG by 100% for 6s. Switching to another Resonator ends this effect early.
 
+## Terms
+
+Combat mechanics: [Tune Break](/systems/combat/#tune-break)
+
+### Inksplash of Mind
+
+> When Swordster's Soliloquy is full, Qiuyuan enters the Inksplash of Mind state for 8s. During this state, Heavy Attack is replaced by Heavy Attack Thus Spoke the Blade: To Save.\
+> In this state, hold Normal Attack to consume Swordster's Soliloquy to perform Heavy Attack Thus Spoke the Blade: To Teach, Thus Spoke the Blade: To Save, and Thus Spoke the Blade: To Sacrifice in order, dealing Aero DMG, considered as Heavy Attack DMG.\
+> \- Inksplash of Mind ends when Swordster's Soliloquy is used up.
+
+### Swordster's Soliloquy
+
+> Qiuyuan can hold up to 600 points of Swordster's Soliloquy.\
+> \- 100 points of Swordster's Soliloquy is obtained when performing Basic Attack Stage 3.\
+> \- 100 points of Swordster's Soliloquy is obtained when performing each stage of Thus Spoke the Blade: Inkwash.\
+> \- 100 points of Swordster's Soliloquy is obtained when performing Dodge Counter.\
+> \- 400 points of Swordster's Soliloquy is obtained when performing Intro Skill.\
+> \- Swordster's Soliloquy cannot be obtained during the Inksplash of Mind state.\
+> \- Swordster's Soliloquy is cleared when the Inksplash of Mind state ends.
+
+### Bamboo's Shade
+
+> When Qiuyuan holds 400 points of Swordster's Soliloquy, he obtains the Bamboo's Shade effect, allowing all nearby active Resonators in the team to gain 30% Echo Skill DMG Bonus for 30s.
+
 ## Ascension materials
 
 | Rank | At level | New level cap | Materials |

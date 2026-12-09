@@ -25,7 +25,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from pagetext import (LANGS, PRE, MAX_DESC, AND, OBJ, TOPIC, cell, frontmatter, headings, josa,  # noqa: E402
+from pagetext import (LANGS, PRE, MAX_DESC, AND, OBJ, SUBJ, TOPIC, cell, frontmatter, headings, josa,  # noqa: E402
                       quoted)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -161,6 +161,8 @@ L = {
     'sonata': {lang: TERMS['ui']['sonata']['names'][lang] for lang in LANGS},
     'echoSkillLv': {EN: 'Echo Skill, level {}:', TW: '聲骸技能 {} 級：', CN: '声骸技能 {} 级：', JA: '音骸スキル レベル{}：', KO: '에코 어빌리티 레벨 {}:'},
     'echoSkill': {EN: 'Echo Skill:', TW: '聲骸技能：', CN: '声骸技能：', JA: '音骸スキル：', KO: '에코 어빌리티:'},
+    'terms': {EN: 'Terms', TW: '注釋', CN: '注释', JA: '用語', KO: '해설'},
+    'colon': {EN: ': ', TW: '：', CN: '：', JA: '：', KO: ': '},
     'pieces': {EN: '{}-piece effect:', TW: '{} 件效果：', CN: '{} 件效果：', JA: '{}セット効果：', KO: '{}세트 효과:'},
     'carriedBy': {EN: 'Echoes that carry it:', TW: '可帶有此合鳴的聲骸：', CN: '可带有此合鸣的声骸：', JA: 'このハーモニーを持つ音骸：', KO: '이 화음을 가진 에코:'},
     'baseAtk': {lang: ui('baseAtk', lang) for lang in LANGS},
@@ -825,7 +827,11 @@ def combat_page(lang):
     fm = {'title': COMBAT_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'terms'), 'caveat': caveat,
           'aliases': aliases_of([COMBAT_TITLE[x] for x in LANGS] + names + extra, COMBAT_TITLE[lang]),
           'sources': client_sources(lang)}
-    write(lang, 'systems/combat.md', fm, '\n\n'.join(parts))
+    body = '\n\n'.join(parts)
+    order = [i for sec in COMBAT for i in (sec[0],) + sec[2]]
+    for i, h in zip(order, [h for h in headings(body) if h[0] in (2, 3)]):
+        ANCHOR[('term', i, lang)] = ('systems/combat', h[2])
+    write(lang, 'systems/combat.md', fm, body)
 
 
 # ---------------------------------------------------------------- resonators
@@ -981,6 +987,17 @@ def resonator_page(r, lang):
     parts.append(f"## {L['chain'][lang]}")
     for c in r['chain']:
         parts.append(f"### {c['index']}. {cell(c['name'][lang])}\n\n" + quote_block(c['text'], lang))
+    # the terms these texts link: the client's explanation of each, or a link to the combat page
+    if r.get('terms'):
+        block = [f"## {L['terms'][lang]}"]
+        shared = [i for i in r['terms'] if ('term', i, lang) in ANCHOR]
+        if shared:
+            block.append(f'{COMBAT_TITLE[lang]}{L["colon"][lang]}' + sep(lang).join(
+                link(lang, cell(term_name(i, lang)), *ANCHOR[('term', i, lang)]) for i in shared))
+        for i in r['terms']:
+            if i not in shared:
+                block.append(f'### {cell(term_name(i, lang))}\n\n' + quote_block(GLOSSARY[i]['text'], lang))
+        parts.append('\n\n'.join(block))
     # materials
     rows = [[str(a['rank']), str(a['atLevel']), str(a['maxLevel']), mats(a['materials'], lang)] for a in r['ascension']]
     parts.append(f"## {L['ascMat'][lang]}\n\n" + table([L['rank'][lang], L['atLevel'][lang], L['maxLevel'][lang], L['materials'][lang]], rows))
