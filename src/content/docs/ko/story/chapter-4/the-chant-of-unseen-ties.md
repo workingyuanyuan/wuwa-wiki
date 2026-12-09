@@ -40,7 +40,7 @@ sources:
 | 화자 | 낙청, [양양](/ko/resonators/yangyang/), [수수](/ko/resonators/suisui/), ???, 방랑자 |
 | 추가 버전 | [3.5](/ko/versions/3-5/) (2026-07-10) |
 | 이전 막 | [골짜기를 뒤흔든 현령, 잠잠해진 물결](/ko/story/chapter-4/xuanling-sings-storm-quelled/) |
-| 다음 막 | [떠도는 유람객, 사라지는 잔향](/ko/story/chapter-4/the-nethermancer-s-requiem/) |
+| 다음 막 | [연운이 아득하니 심검이 우네](/ko/story/chapter-4/song-of-the-heart-sword/) |
 
 ## 신비로운 선율의 서약, 아득히 이어진 인연
 

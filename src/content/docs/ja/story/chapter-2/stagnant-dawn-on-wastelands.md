@@ -39,7 +39,7 @@ sources:
 | 任務 | [時の凍りついた街](/ja/story/chapter-2/stagnant-dawn-on-wastelands/#時の凍りついた街) |
 | 話者 | ワレンチナ、[ショアキーパー](/ja/resonators/shorekeeper/)、漂泊者、[卜霊（ボクレイ）](/ja/resonators/buling/)、リーヌ、エイドリアン、アブ、サラリーマン、女子高校生、元気な女の子、社畜、？？？、謎のカピバラ、[千咲（ちさ）](/ja/resonators/chisa/)、桔梗（キキョウ）、ナミポン、蝶結びエプロン執事、ラジオ、馬和（マーフー）、トップ販売員、怪我した青年、残星組織メンバー、ポンムズ、澄夏 |
 | 追加バージョン | [2.8](/ja/versions/2-8/)（2025-11-20） |
-| 前の幕 | [去りしものの帰還](/ja/story/chapter-2/the-bygone-shall-always-return/) |
+| 前の幕 | [暗き潮に映る夜明け](/ja/story/chapter-2/dawn-breaks-on-dark-tides/) |
 | 次の幕 | [瞳に輝く星々の光](/ja/story/chapter-2/flowing-starlight-in-the-iris/) |
 
 ## 時の凍りついた街

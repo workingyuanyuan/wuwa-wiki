@@ -129,6 +129,7 @@ L = {
     'lv': {EN: 'Lv. {}', TW: '等級 {}', CN: '等级 {}', JA: 'Lv.{}', KO: 'Lv.{}'},
     'coop': {EN: 'In co-op:', TW: '多人連線時：', CN: '联机时：', JA: 'マルチプレイ時：', KO: '멀티플레이 시:'},
     'male': {EN: 'If the Rover is male:', TW: '漂泊者為男性時：', CN: '漂泊者为男性时：', JA: '漂泊者が男性の場合：', KO: '방랑자가 남성일 때:'},
+    'chosen': {EN: 'If “{}” was chosen:', TW: '選擇「{}」時：', CN: '选择「{}」时：', JA: '「{}」を選んだ場合：', KO: '「{}」 선택 시:'},
     'female': {EN: 'If the Rover is female:', TW: '漂泊者為女性時：', CN: '漂泊者为女性时：', JA: '漂泊者が女性の場合：', KO: '방랑자가 여성일 때:'},
     'statNodes': {EN: 'Stat bonuses', TW: '屬性加成', CN: '属性加成', JA: 'ステータス強化', KO: '능력치 보너스'},
     'bonus': {EN: 'Bonus', TW: '加成', CN: '加成', JA: '効果', KO: '효과'},
@@ -452,12 +453,15 @@ def mats(materials, lang):
 
 
 def text_of(t, lang):
-    """A game text in one language: (label key or None, text) pairs, both genders where they differ."""
+    """A game text in one language: (label or None, text) pairs, both genders where they differ,
+    each value the player set (a team name picked from a choice) after the choice it comes from."""
     if 'male' in t and 'female' in t:
         m, f = t['male'][lang], t['female'][lang]
         if m == f:
             return [(None, m)]
-        return [('male', m), ('female', f)]
+        return [(L['male'][lang], m), (L['female'][lang], f)]
+    if 'forms' in t:
+        return [(L['chosen'][lang].format(f['when'][lang]), f['text'][lang]) for f in t['forms']]
     return [(None, t[lang])]
 
 
@@ -465,7 +469,7 @@ def quote_block(t, lang):
     parts = []
     for label, text in text_of(t, lang):
         if label:
-            parts.append(L[label][lang] + '\n\n' + quoted(text))
+            parts.append(label + '\n\n' + quoted(text))
         else:
             parts.append(quoted(text))
     return '\n\n'.join(parts)
@@ -1409,14 +1413,14 @@ def said(line, lang):
     out = []
     for label, text in text_of(line['text'], lang):
         q = [x[2:] for x in quoted(text).split('\n') if x != '>']
-        q[0] = (f"*{L[label][lang]}* " if label else '') + who + q[0]
+        q[0] = (f"*{cell(label)}* " if label else '') + who + q[0]
         out.append(q)
     return out
 
 
 def option_lines(o, lang, pad, mark=''):
     """An option as list items: one per form of its text, a gendered form after its label."""
-    return [f"> {pad}- {mark}" + (f"*{L[label][lang]}* " if label else '') + cell(x) for label, x in text_of(o['text'], lang)]
+    return [f"> {pad}- {mark}" + (f"*{cell(label)}* " if label else '') + cell(x) for label, x in text_of(o['text'], lang)]
 
 
 def branch(lines, lang, depth):

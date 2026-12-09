@@ -39,7 +39,7 @@ sources:
 | 임무 | [불타는 마음](/ko/story/chapter-2/flames-of-heart/#불타는-마음) |
 | 화자 | [루파](/ko/resonators/lupa/), 방랑자, 미아, [카르티시아](/ko/resonators/cartethyia/), ??, 이름 없는 자, 줄리아, 크리스토포로, [플로로](/ko/resonators/phrolova/), 바다의 여인, 아브 |
 | 추가 버전 | [2.4](/ko/versions/2-4/) (2025-06-12) |
-| 이전 막 | [밤과 낮, 모두 베일을 벗는다](/ko/story/chapter-2/veils-off-in-sun-or-shadow/) |
+| 이전 막 | [영광 속 그림자](/ko/story/chapter-2/shadow-of-glory/) |
 | 다음 막 | [비밀 정원에서 꿈을 좇아서](/ko/story/chapter-2/dreamcatchers-in-the-secret-gardens/) |
 
 ## 불타는 마음

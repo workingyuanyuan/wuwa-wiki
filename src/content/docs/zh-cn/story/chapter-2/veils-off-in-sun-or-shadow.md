@@ -40,7 +40,7 @@ sources:
 | 说话角色 | 终端来电、[赞妮](/zh-cn/resonators/zani/)、阿布、克里斯托弗、勇敢的孩子、文静的孩子、漂泊者、[菲比](/zh-cn/resonators/phoebe/)、吉尔贝、迷茫的声骸、港口管理员、？？？、声骸船、年轻的声音、饱经沧桑的声音、蒙面信徒、开心的信徒、雀跃的信徒、“米斯汀”、“云朵小妖”、罗蕾莱、1号演员、诺亚、激动的造匠、混乱的造匠、守门人、[珂莱塔](/zh-cn/resonators/carlotta/)、前台接待员、漂泊者（通讯中）、珂莱塔（通讯中）、弗朗西斯、认真的调音师、专业的调音师、金库警卫、修会使节、阿莱克斯司铎 |
 | 加入版本 | [2.0](/zh-cn/versions/2-0/)（2025-01-02） |
 | 上一幕 | [那神圣微风时常吹入](/zh-cn/story/chapter-2/the-sacred-breeze-so-often-breathes/) |
-| 下一幕 | [燃烧的心](/zh-cn/story/chapter-2/flames-of-heart/) |
+| 下一幕 | [昔我悲伤，今却歌唱](/zh-cn/story/chapter-2/what-yesterday-wept-today-doth-sing/) |
 
 ## 夜与昼，均请摘下面纱
 

@@ -38,7 +38,7 @@ sources:
 | 화자 | [기염](/ko/resonators/jiyan/), 야귀 병사, 군사, ???, 가서림, [양양](/ko/resonators/yangyang/), 금희 (통신 중), [치샤](/ko/resonators/chixia/), [알토](/ko/resonators/aalto/), [도기](/ko/resonators/taoqi/), [앙코](/ko/resonators/encore/), 「천공」 성원, 구출된 사병, [연무](/ko/resonators/yuanwu/), [벨리나](/ko/resonators/verina/), [능양](/ko/resonators/lingyang/), 병사들, 전투하는 사병, 도기 (통신 중), 생명이 위독한 야귀 병사, [감심](/ko/resonators/jianxin/), 공린 & 악휘, 방랑자, 모르테피 (통신 중), 설지 (통신 중), 야귀군 보초병, 중상을 입은 야귀 병사, 기염 & 금희 |
 | 추가 버전 | [1.0](/ko/versions/1-0/) (2024-05-23) |
 | 이전 막 | [곧 내리는 비](/ko/story/chapter-1/rewinding-raindrops/) |
-| 다음 막 | [망망대해를 누비는 작은 배처럼](/ko/story/chapter-2/through-the-sea-thou-break/) |
+| 다음 막 | [멀리 날아가는 군기 · 하](/ko/story/chapter-1/grand-warstorm-part-ii/) |
 
 ## 멀리 날아가는 군기
 

@@ -39,7 +39,7 @@ sources:
 | 任务 | [曙光停摆于荒地之上](/zh-cn/story/chapter-2/stagnant-dawn-on-wastelands/#曙光停摆于荒地之上) |
 | 说话角色 | 瓦莲京娜、[守岸人](/zh-cn/resonators/shorekeeper/)、漂泊者、[卜灵](/zh-cn/resonators/buling/)、丽露、阿德里安、阿布、上班族、女高中生、活泼的女生、打工人、？？？、神秘水豚、[千咲](/zh-cn/resonators/chisa/)、桔梗、波仔、蝴蝶结管家、收音机、马和、金牌销冠、受伤的青年、残星会成员、福尔波斯、澄夏 |
 | 加入版本 | [2.8](/zh-cn/versions/2-8/)（2025-11-20） |
-| 上一幕 | [已逝的必将归来](/zh-cn/story/chapter-2/the-bygone-shall-always-return/) |
+| 上一幕 | [暗潮将映的黎明](/zh-cn/story/chapter-2/dawn-breaks-on-dark-tides/) |
 | 下一幕 | [星光流转于眼眸之间](/zh-cn/story/chapter-2/flowing-starlight-in-the-iris/) |
 
 ## 曙光停摆于荒地之上

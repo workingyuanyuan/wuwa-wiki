@@ -38,7 +38,7 @@ sources:
 | Speakers | [Jiyan](/resonators/jiyan/), Midnight Ranger, Soldier, ???, Geshu Lin, [Yangyang](/resonators/yangyang/), Jinhsi, [Chixia](/resonators/chixia/), [Aalto](/resonators/aalto/), [Taoqi](/resonators/taoqi/), [Encore](/resonators/encore/), Staff from Ministry of Development, Rescued Soldier, [Yuanwu](/resonators/yuanwu/), [Verina](/resonators/verina/), [Lingyang](/resonators/lingyang/), Soldiers, Fighting Soldiers, Dying Midnight Ranger, [Jianxin](/resonators/jianxin/), Konglin & Yuehui, Rover, Mortefi, Baizhi, Guard of the Rangers, Heavily-injured Midnight Ranger, Jiyan & Jinhsi |
 | Version added | [1.0](/versions/1-0/) (2024-05-23) |
 | Previous act | [Rewinding Raindrops](/story/chapter-1/rewinding-raindrops/) |
-| Next act | [Through the Sea Thou Break](/story/chapter-2/through-the-sea-thou-break/) |
+| Next act | [Grand Warstorm: Part II](/story/chapter-1/grand-warstorm-part-ii/) |
 
 ## Grand Warstorm
 

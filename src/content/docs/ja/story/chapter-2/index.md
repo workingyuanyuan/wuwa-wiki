@@ -1,6 +1,6 @@
 ---
 title: "神が黙したままだとしても"
-description: "神が黙したままだとしてもは潮汐任務第二章で、全10幕、バージョン2.0～2.8で追加された。"
+description: "神が黙したままだとしてもは潮汐任務第二章で、全15幕、バージョン2.0～2.8で追加された。"
 appliesTo: "『鳴潮』グローバル版、バージョン3.8。ストーリーのテキストはゲームクライアント3.8.0（リソース3.8.9）のもので、ゲーム内のストーリー回想の順に並ぶ"
 caveat: "漂泊者の名前はプレイヤーが決め、ストーリーの台詞では「漂泊者」と書く。"
 lastVerified: 2026-12-08
@@ -17,6 +17,8 @@ aliases:
 sources:
   - title: "Version 2.0 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/1912
+  - title: "Version 2.2 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/2381
   - title: "Version 2.4 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/2801
   - title: "Version 2.5 patch notes"
@@ -33,6 +35,8 @@ sources:
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
   - title: "2.0 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1927
+  - title: "2.2 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2365
   - title: "2.4 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2794
   - title: "2.5 版本更新說明"
@@ -45,6 +49,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3650
   - title: "2.0 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/2003
+  - title: "2.2 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/2384
   - title: "2.4 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/2806
   - title: "2.5 版本更新说明"
@@ -57,6 +63,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/3663
   - title: "バージョン2.0アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1879
+  - title: "バージョン2.2アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/2370
   - title: "バージョン2.4アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/2799
   - title: "バージョン2.5アップデート内容"
@@ -69,6 +77,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3656
   - title: "2.0 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1937
+  - title: "2.2 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2386
   - title: "2.4 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2813
   - title: "2.5 버전 업데이트 내용"
@@ -86,10 +96,15 @@ sources:
 | 第二章・序幕 | [大洋を渡る小舟の如く](/ja/story/chapter-2/through-the-sea-thou-break/) | 2.0 |
 | 第二章・第一幕 | [神聖なるそよ風は常に吹き込む](/ja/story/chapter-2/the-sacred-breeze-so-often-breathes/) | 2.0 |
 | 第二章・第二幕 | [夜も昼も、ベールはお外しに](/ja/story/chapter-2/veils-off-in-sun-or-shadow/) | 2.0 |
+| 第二章・第三幕 | [悲しき過去を背負って、今歌う](/ja/story/chapter-2/what-yesterday-wept-today-doth-sing/) | 2.0 |
+| 第二章・第四幕 | [聖なる者、逆らう者、死を告げる者](/ja/story/chapter-2/the-maiden-the-defier-the-death-crier/) | 2.2 |
+| 第二章・第五幕 | [影を落とす栄光](/ja/story/chapter-2/shadow-of-glory/) | 2.4 |
 | 第二章・第六幕 | [燃え上がる心](/ja/story/chapter-2/flames-of-heart/) | 2.4 |
 | 第二章・第七幕 | [秘密の花園にて、夢を追う](/ja/story/chapter-2/dreamcatchers-in-the-secret-gardens/) | 2.5 |
 | 第二章・幕間 | [鉄錆、剣と烈日](/ja/story/chapter-2/rust-sword-and-the-sun/) | 2.5 |
 | 第二章・第八幕 | [赫耀の陽に灼かれて](/ja/story/chapter-2/by-sun-s-burning-hand/) | 2.6 |
+| 第二章・第九幕 | [今宵は月の手のもとに](/ja/story/chapter-2/by-moon-s-fated-light/) | 2.6 |
 | 第二章・第十幕 | [去りしものの帰還](/ja/story/chapter-2/the-bygone-shall-always-return/) | 2.7 |
+| 第二章・第十一幕 | [暗き潮に映る夜明け](/ja/story/chapter-2/dawn-breaks-on-dark-tides/) | 2.7 |
 | 第二章・第十二幕 | [時の凍りついた街](/ja/story/chapter-2/stagnant-dawn-on-wastelands/) | 2.8 |
 | 第二章・幕間 | [瞳に輝く星々の光](/ja/story/chapter-2/flowing-starlight-in-the-iris/) | 2.8 |

@@ -40,7 +40,7 @@ sources:
 | 說話角色 | 終端來電、[贊妮](/zh-tw/resonators/zani/)、阿布、克里斯托弗、勇敢的孩子、文靜的孩子、漂泊者、[菲比](/zh-tw/resonators/phoebe/)、吉爾貝、迷茫的聲骸、港口管理員、？？？、聲骸船、年輕的聲音、飽經滄桑的聲音、蒙面信徒、開心的信徒、雀躍的信徒、「米斯汀」、「雲朵小妖」、羅蕾萊、1號演員、諾亞、激動的造匠、混亂的造匠、守門人、[珂萊塔](/zh-tw/resonators/carlotta/)、前台接待員、漂泊者（通訊中）、珂萊塔（通訊中）、弗朗西斯、認真的調音師、專業的調音師、金庫警衛、修會使節、阿萊克斯司鐸 |
 | 加入版本 | [2.0](/zh-tw/versions/2-0/)（2025-01-02） |
 | 上一幕 | [那神聖微風時常吹入](/zh-tw/story/chapter-2/the-sacred-breeze-so-often-breathes/) |
-| 下一幕 | [燃燒的心](/zh-tw/story/chapter-2/flames-of-heart/) |
+| 下一幕 | [昔我悲傷，今卻歌唱](/zh-tw/story/chapter-2/what-yesterday-wept-today-doth-sing/) |
 
 ## 夜與晝，均請摘下面紗
 

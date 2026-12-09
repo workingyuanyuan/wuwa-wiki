@@ -39,7 +39,7 @@ sources:
 | Quests | [The Nethermancer's Requiem](/story/chapter-4/the-nethermancer-s-requiem/#the-nethermancers-requiem) |
 | Speakers | Liangyu, Rover, Yanshu, Abby, [Jingran](/resonators/jingran/), Mimi?, ???, Muyu, [Qiuyuan](/resonators/qiuyuan/), Suspicious Artisan, Calm Artisan, [Yinlin](/resonators/yinlin/), [Suoming](/resonators/suoming/) |
 | Version added | [3.6](/versions/3-6/) (2026-08-20) |
-| Previous act | [The Chant of Unseen Ties](/story/chapter-4/the-chant-of-unseen-ties/) |
+| Previous act | [Song of the Heart Sword](/story/chapter-4/song-of-the-heart-sword/) |
 | Next act | [Simulacrum of the Heart](/story/chapter-4/simulacrum-of-the-heart/) |
 
 ## The Nethermancer's Requiem

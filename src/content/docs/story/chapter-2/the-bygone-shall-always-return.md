@@ -39,8 +39,8 @@ sources:
 | Quests | [The Bygone Shall Always Return](/story/chapter-2/the-bygone-shall-always-return/#the-bygone-shall-always-return) |
 | Speakers | [Brant](/resonators/brant/), Abby, Rover, [Roccia](/resonators/roccia/), Onlookers, ???, Cristoforo?, Inscribed Words, Devotees, [Cantarella](/resonators/cantarella/), Avidius, Resident of Egla Town, Tidespawn: Thundering Mephis, Distorted Whispers, [Carlotta](/resonators/carlotta/), [Zani](/resonators/zani/), Montelli Member, Fenrico, [Galbrena](/resonators/galbrena/), Alpha Tidespawn, ??? (False Sovereign), Imperator, Devout Citizen, Praying Villager, Admiring Villager, Confused Villager, Deranged Villager, Delirious Villager, Cartethyia's Frequency, Fisalia Member, Gilberto, [Phoebe](/resonators/phoebe/), Resolute Acolyte, Fearless Acolyte, The Mad King: Caligula (Avidius), The Dark Tide's "Whispers", Girl Who Fell Into The Dark TIde, ??? (Cristoforo), Cristoforo, Scared Girl, Cartethyia?, Panicked Fisalia Member, Amedeo, [Ciaccona](/resonators/ciaccona/), Nevana, Vivian |
 | Version added | [2.7](/versions/2-7/) (2025-10-09) |
-| Previous act | [By Sun's Burning Hand](/story/chapter-2/by-sun-s-burning-hand/) |
-| Next act | [Stagnant Dawn on Wastelands](/story/chapter-2/stagnant-dawn-on-wastelands/) |
+| Previous act | [By Moon's Fated Light](/story/chapter-2/by-moon-s-fated-light/) |
+| Next act | [Dawn Breaks on Dark Tides](/story/chapter-2/dawn-breaks-on-dark-tides/) |
 
 ## The Bygone Shall Always Return
 

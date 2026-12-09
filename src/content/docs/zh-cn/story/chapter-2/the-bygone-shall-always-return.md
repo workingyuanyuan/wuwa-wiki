@@ -39,8 +39,8 @@ sources:
 | 任务 | [已逝的必将归来](/zh-cn/story/chapter-2/the-bygone-shall-always-return/#已逝的必将归来) |
 | 说话角色 | [布兰特](/zh-cn/resonators/brant/)、阿布、漂泊者、[洛可可](/zh-cn/resonators/roccia/)、围观的群众、？？？、克里斯托弗？、石碑上的铭文、苦信者集群、[坎特蕾拉](/zh-cn/resonators/cantarella/)、阿维狄亚、埃格拉小镇居民、黑潮造物·云闪之鳞、嘈杂的絮语、[珂莱塔](/zh-cn/resonators/carlotta/)、[赞妮](/zh-cn/resonators/zani/)、莫塔里的成员、芬莱克、[嘉贝莉娜](/zh-cn/resonators/galbrena/)、为首的黑潮造物、？？？（伪作的神王）、英白拉多、虔诚的民众、崇拜的民众、敬仰的民众、混乱的民众、失常的民众、疯癫的民众、卡提希娅的频率留言、翡萨烈的成员、吉尔贝、[菲比](/zh-cn/resonators/phoebe/)、坚毅的教士、无畏的教士、疯王·卡利古拉（阿维狄亚）、黑潮的“低语”、落入黑潮的女孩、？？？（克里斯托弗）、克里斯托弗、害怕的小女孩、卡提希娅？、恐慌的翡萨烈成员、阿梅代奥、[夏空](/zh-cn/resonators/ciaccona/)、涅瓦娜、薇薇安 |
 | 加入版本 | [2.7](/zh-cn/versions/2-7/)（2025-10-09） |
-| 上一幕 | [灼我以烈阳](/zh-cn/story/chapter-2/by-sun-s-burning-hand/) |
-| 下一幕 | [曙光停摆于荒地之上](/zh-cn/story/chapter-2/stagnant-dawn-on-wastelands/) |
+| 上一幕 | [今夜，注定属于月亮](/zh-cn/story/chapter-2/by-moon-s-fated-light/) |
+| 下一幕 | [暗潮将映的黎明](/zh-cn/story/chapter-2/dawn-breaks-on-dark-tides/) |
 
 ## 已逝的必将归来
 

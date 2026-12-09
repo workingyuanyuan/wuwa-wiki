@@ -39,7 +39,7 @@ sources:
 | Quests | [Flames of Heart](/story/chapter-2/flames-of-heart/#flames-of-heart) |
 | Speakers | [Lupa](/resonators/lupa/), Rover, Mya, [Cartethyia](/resonators/cartethyia/), ??, Nameless Girl, Julia, Cristoforo, [Phrolova](/resonators/phrolova/), Lady of the Sea, Abby |
 | Version added | [2.4](/versions/2-4/) (2025-06-12) |
-| Previous act | [Veils Off in Sun or Shadow](/story/chapter-2/veils-off-in-sun-or-shadow/) |
+| Previous act | [Shadow of Glory](/story/chapter-2/shadow-of-glory/) |
 | Next act | [Dreamcatchers in the Secret Gardens](/story/chapter-2/dreamcatchers-in-the-secret-gardens/) |
 
 ## Flames of Heart

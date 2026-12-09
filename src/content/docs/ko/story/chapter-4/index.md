@@ -1,6 +1,6 @@
 ---
 title: "새로운 탄생, 심연에서 깨어나"
-description: "새로운 탄생, 심연에서 깨어나는 조수 임무 제4장이며, 6개의 막으로 이루어져 있고 3.5~3.8 버전에 추가되었다."
+description: "새로운 탄생, 심연에서 깨어나는 조수 임무 제4장이며, 7개의 막으로 이루어져 있고 3.5~3.8 버전에 추가되었다."
 appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스토리 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이며 게임 내 스토리 회상 순서를 따른다"
 caveat: "방랑자의 이름은 플레이어가 정하며, 스토리 대사에서는 「방랑자」로 쓴다."
 lastVerified: 2026-12-08
@@ -66,6 +66,7 @@ sources:
 | 제4장 · 제1막 | [산비가 내리기 전, 누각을 채운 거센 바람](/ko/story/chapter-4/the-wind-before-the-storm/) | 3.5 |
 | 제4장 · 제2막 | [골짜기를 뒤흔든 현령, 잠잠해진 물결](/ko/story/chapter-4/xuanling-sings-storm-quelled/) | 3.5 |
 | 제4장 · 에필로그 | [신비로운 선율의 서약, 아득히 이어진 인연](/ko/story/chapter-4/the-chant-of-unseen-ties/) | 3.5 |
+| 제4장 · 제3막 | [연운이 아득하니 심검이 우네](/ko/story/chapter-4/song-of-the-heart-sword/) | 3.6 |
 | 제4장 · 에필로그 | [떠도는 유람객, 사라지는 잔향](/ko/story/chapter-4/the-nethermancer-s-requiem/) | 3.6 |
 | 제4장 · 제4막 | [몽주의 궤적, 마음이 그리는 대로](/ko/story/chapter-4/simulacrum-of-the-heart/) | 3.7 |
 | 제4장 · 제5막 | [내일에 부치는 꽃다발](/ko/story/chapter-4/a-bouquet-for-tomorrow/) | 3.8 |

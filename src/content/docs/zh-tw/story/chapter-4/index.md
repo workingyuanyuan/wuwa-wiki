@@ -1,6 +1,6 @@
 ---
 title: "新生之作，將湧於淵"
-description: "新生之作，將湧於淵是潮汐任務第四章，共 6 幕，3.5 至 3.8 版推出。"
+description: "新生之作，將湧於淵是潮汐任務第四章，共 7 幕，3.5 至 3.8 版推出。"
 appliesTo: "《鳴潮》國際服，3.8 版；劇情文字出自遊戲客戶端 3.8.0（資源 3.8.9），依遊戲內劇情回顧的順序"
 caveat: "漂泊者的名字由玩家自訂，劇情台詞中寫作「漂泊者」。"
 lastVerified: 2026-12-08
@@ -66,6 +66,7 @@ sources:
 | 第四章·第一幕 | [山雨欲來風滿樓](/zh-tw/story/chapter-4/the-wind-before-the-storm/) | 3.5 |
 | 第四章·第二幕 | [玄翎振壑定瀾音](/zh-tw/story/chapter-4/xuanling-sings-storm-quelled/) | 3.5 |
 | 第四章·幕間 | [靈籟之契冥相因](/zh-tw/story/chapter-4/the-chant-of-unseen-ties/) | 3.5 |
+| 第四章·第三幕 | [煙雲幽遠心劍鳴](/zh-tw/story/chapter-4/song-of-the-heart-sword/) | 3.6 |
 | 第四章·幕間 | [幽客銷殘聲](/zh-tw/story/chapter-4/the-nethermancer-s-requiem/) | 3.6 |
 | 第四章·第四幕 | [夢樞心相由心生](/zh-tw/story/chapter-4/simulacrum-of-the-heart/) | 3.7 |
 | 第四章·第五幕 | [予以明日的花束](/zh-tw/story/chapter-4/a-bouquet-for-tomorrow/) | 3.8 |

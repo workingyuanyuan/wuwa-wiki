@@ -40,7 +40,7 @@ sources:
 | 说话角色 | 阿布、总督宫侍从、漂泊者、[奥古斯塔](/zh-cn/resonators/augusta/)、？？？、阿维狄亚、[尤诺](/zh-cn/resonators/iuno/)、“低语”、奇雷利、布拉内蒂、扎罗、赫尔库斯、洛尔维诺、法尔科、米兰塔、里卡斯托、泽拉、梅丽娜、塞拉芙、内莉娅、莉莉贝、巴蒂斯特、费德里科、「暴君」、错愕的角斗士、托马斯、安娜丽莎、[卜灵](/zh-cn/resonators/buling/)、年长的角斗士、1号演员、总督宫侍卫、心怀胆怯的角斗士、众角斗士、声音熟悉的女孩、安吉尔、哭泣的孩子、年少的奥古斯塔、负伤的角斗士、精明的元老、奥古斯塔（通讯中）、2号演员、克里斯托弗 |
 | 加入版本 | [2.6](/zh-cn/versions/2-6/)（2025-08-28） |
 | 上一幕 | [铁锈，剑与烈阳](/zh-cn/story/chapter-2/rust-sword-and-the-sun/) |
-| 下一幕 | [已逝的必将归来](/zh-cn/story/chapter-2/the-bygone-shall-always-return/) |
+| 下一幕 | [今夜，注定属于月亮](/zh-cn/story/chapter-2/by-moon-s-fated-light/) |
 
 ## 灼我以烈阳
 

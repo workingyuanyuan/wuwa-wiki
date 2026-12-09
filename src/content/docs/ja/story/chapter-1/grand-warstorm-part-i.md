@@ -38,7 +38,7 @@ sources:
 | 話者 | [忌炎（キエン）](/ja/resonators/jiyan/)、夜帰兵士、軍曹、？？？、哥舒臨（カジョリン）、[秧秧（ヤンヤン）](/ja/resonators/yangyang/)、今汐（通信中）、[熾霞（シカ）](/ja/resonators/chixia/)、[アールト](/ja/resonators/aalto/)、[桃祈（タオキ）](/ja/resonators/taoqi/)、[アンコ](/ja/resonators/encore/)、天工メンバー、救助された兵士、[淵武（エンブ）](/ja/resonators/yuanwu/)、[ヴェリーナ](/ja/resonators/verina/)、[凌陽（リンヨウ）](/ja/resonators/lingyang/)、兵士たち、戦う兵士、桃祈（通信中）、瀕死の夜帰兵士、[鑑心（カンシン）](/ja/resonators/jianxin/)、空麟＆岳輝、漂泊者、モルトフィー（通信中）、白芷（通信中）、夜帰哨兵、忌炎＆今汐 |
 | 追加バージョン | [1.0](/ja/versions/1-0/)（2024-05-23） |
 | 前の幕 | [雨が空に墜ちる頃に](/ja/story/chapter-1/rewinding-raindrops/) |
-| 次の幕 | [大洋を渡る小舟の如く](/ja/story/chapter-2/through-the-sea-thou-break/) |
+| 次の幕 | [千里の猛襲・下](/ja/story/chapter-1/grand-warstorm-part-ii/) |
 
 ## 千里の猛襲
 

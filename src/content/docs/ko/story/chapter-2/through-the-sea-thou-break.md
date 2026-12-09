@@ -39,7 +39,7 @@ sources:
 | 임무 | [망망대해를 누비는 작은 배처럼](/ko/story/chapter-2/through-the-sea-thou-break/#망망대해를-누비는-작은-배처럼) |
 | 화자 | 파수인 (통신 중), [파수인](/ko/resonators/shorekeeper/), 방랑자, 향기가 나는 신비로운 초대장, 쿠 · 머니, [알토](/ko/resonators/aalto/), 아브, ???, [브렌트](/ko/resonators/brant/), 신비하고 커다란 에코, 이상한 상자, 라리오, 수도회 집행자, 안드레아, 크리스토포로, 뱃사공, 멀리 바라보는 주민, 불안한 주민, 마테오, 시몬, 엄숙한 성직자, 나이가 많은 성직자, [페비](/ko/resonators/phoebe/), 1호 연기자, 과거의 「나」 |
 | 추가 버전 | [2.0](/ko/versions/2-0/) (2025-01-02) |
-| 이전 막 | [멀리 날아가는 군기 · 상](/ko/story/chapter-1/grand-warstorm-part-i/) |
+| 이전 막 | [해안의 끝을 찾아서](/ko/story/chapter-1/to-the-shore-s-end/) |
 | 다음 막 | [늘 불어오는 신성한 바람](/ko/story/chapter-2/the-sacred-breeze-so-often-breathes/) |
 
 ## 망망대해를 누비는 작은 배처럼

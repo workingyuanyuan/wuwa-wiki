@@ -17,8 +17,14 @@ aliases:
 sources:
   - title: "Pre-download notice with the release time (Version 1.0)"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/748
+  - title: "Version 1.1 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/996
+  - title: "Version 1.3 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/1454
   - title: "Version 2.0 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/1912
+  - title: "Version 2.2 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/2381
   - title: "Version 2.4 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/2801
   - title: "Version 2.5 patch notes"
@@ -53,8 +59,14 @@ sources:
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
+  - title: "1.1 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/995
+  - title: "1.3 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1453
   - title: "2.0 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1927
+  - title: "2.2 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2365
   - title: "2.4 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2794
   - title: "2.5 版本更新說明"
@@ -85,8 +97,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
+  - title: "1.1 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/999
   - title: "2.0 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/2003
+  - title: "2.2 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/2384
   - title: "2.4 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/2806
   - title: "2.5 版本更新说明"
@@ -117,8 +133,14 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5779
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
+  - title: "バージョン1.1アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/997
+  - title: "バージョン1.3アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1455
   - title: "バージョン2.0アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1879
+  - title: "バージョン2.2アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/2370
   - title: "バージョン2.4アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/2799
   - title: "バージョン2.5アップデート内容"
@@ -149,8 +171,14 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
+  - title: "1.1 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/998
+  - title: "1.3 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1456
   - title: "2.0 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1937
+  - title: "2.2 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2386
   - title: "2.4 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2813
   - title: "2.5 버전 업데이트 내용"
@@ -183,7 +211,7 @@ sources:
 
 | 章節 | 名稱 | 幕數 | 推出版本 |
 | --- | --- | --- | --- |
-| 第一章 | [但覺今州勝舊州](/zh-tw/story/chapter-1/) | 8 | 1.0 |
-| 第二章 | [即使神明緘默不言](/zh-tw/story/chapter-2/) | 10 | 2.0 至 2.8 |
+| 第一章 | [但覺今州勝舊州](/zh-tw/story/chapter-1/) | 11 | 1.0 至 1.3 |
+| 第二章 | [即使神明緘默不言](/zh-tw/story/chapter-2/) | 15 | 2.0 至 2.8 |
 | 第三章 | [駛向尚未點亮之星](/zh-tw/story/chapter-3/) | 9 | 3.0 至 3.4 |
-| 第四章 | [新生之作，將湧於淵](/zh-tw/story/chapter-4/) | 6 | 3.5 至 3.8 |
+| 第四章 | [新生之作，將湧於淵](/zh-tw/story/chapter-4/) | 7 | 3.5 至 3.8 |

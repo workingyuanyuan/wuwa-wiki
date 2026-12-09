@@ -40,7 +40,7 @@ sources:
 | Speakers | Luoqing, [Yangyang](/resonators/yangyang/), [Suisui](/resonators/suisui/), ???, Rover |
 | Version added | [3.5](/versions/3-5/) (2026-07-10) |
 | Previous act | [Xuanling Sings, Storm Quelled](/story/chapter-4/xuanling-sings-storm-quelled/) |
-| Next act | [The Nethermancer's Requiem](/story/chapter-4/the-nethermancer-s-requiem/) |
+| Next act | [Song of the Heart Sword](/story/chapter-4/song-of-the-heart-sword/) |
 
 ## The Chant of Unseen Ties
 

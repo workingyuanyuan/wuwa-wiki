@@ -39,7 +39,7 @@ sources:
 | Quests | [Through the Sea Thou Break](/story/chapter-2/through-the-sea-thou-break/#through-the-sea-thou-break) |
 | Speakers | [Shorekeeper](/resonators/shorekeeper/), Rover, Mysterious Invitation with a Fragrance, KU-Money, [Aalto](/resonators/aalto/), Abby, ???, [Brant](/resonators/brant/), Giant Mysterious Echo, Strange Box, Lario, Order Deacon, Andreas, Cristoforo, Gondolier, Cheerful Resident, Nervous Resident, Matteo, Simone, Serious Acolyte, Senior Acolyte, [Phoebe](/resonators/phoebe/), Actor No. 1, "Rover" of the Past |
 | Version added | [2.0](/versions/2-0/) (2025-01-02) |
-| Previous act | [Grand Warstorm: Part I](/story/chapter-1/grand-warstorm-part-i/) |
+| Previous act | [To the Shore's End](/story/chapter-1/to-the-shore-s-end/) |
 | Next act | [The Sacred Breeze So Often Breathes](/story/chapter-2/the-sacred-breeze-so-often-breathes/) |
 
 ## Through the Sea Thou Break

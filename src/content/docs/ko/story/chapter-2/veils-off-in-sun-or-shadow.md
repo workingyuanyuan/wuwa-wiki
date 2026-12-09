@@ -40,7 +40,7 @@ sources:
 | 화자 | 단말기 통신, [젠니](/ko/resonators/zani/), 아브, 크리스토포로, 용감한 아이, 얌전한 아이, 방랑자, [페비](/ko/resonators/phoebe/), 질베르토, 멍한 에코, 항구 관리원, ???, 에코선, 젊은 목소리, 온갖 역경을 겪어 본 목소리, 복면 신도, 즐거운 신도, 기뻐서 뛰는 신도, 「미스텔테인」, 「클라우드몬」, 로렐라이, 1호 연기자, 노아, 흥분한 사이보그, 혼란한 사이보그, 게이트 수호자, [카를로타](/ko/resonators/carlotta/), 안내원, 방랑자(통신 중), 카를로타(통신 중), 프란치스코, 진지한 조율사, 전문 조율사, 금고 경비원, 수도회 사절, 알렉시스 사제 |
 | 추가 버전 | [2.0](/ko/versions/2-0/) (2025-01-02) |
 | 이전 막 | [늘 불어오는 신성한 바람](/ko/story/chapter-2/the-sacred-breeze-so-often-breathes/) |
-| 다음 막 | [불타는 마음](/ko/story/chapter-2/flames-of-heart/) |
+| 다음 막 | [슬펐던 내가 지금은 노래를 부르기로 한다](/ko/story/chapter-2/what-yesterday-wept-today-doth-sing/) |
 
 ## 밤과 낮, 모두 베일을 벗는다
 

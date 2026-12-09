@@ -40,7 +40,7 @@ sources:
 | 話者 | 洛傾（ラクケイ）、[秧秧（ヤンヤン）](/ja/resonators/yangyang/)、[穂穂（スイスイ）](/ja/resonators/suisui/)、？？？、漂泊者 |
 | 追加バージョン | [3.5](/ja/versions/3-5/)（2026-07-10） |
 | 前の幕 | [荒波鎮めるは玄翎の声](/ja/story/chapter-4/xuanling-sings-storm-quelled/) |
-| 次の幕 | [幽客の残り声](/ja/story/chapter-4/the-nethermancer-s-requiem/) |
+| 次の幕 | [心剣響けば煙雲棚引く](/ja/story/chapter-4/song-of-the-heart-sword/) |
 
 ## 霊響の契り、冥々の定め
 

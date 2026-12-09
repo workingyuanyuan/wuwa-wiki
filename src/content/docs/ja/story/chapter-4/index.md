@@ -1,6 +1,6 @@
 ---
 title: "新生なる作品は淵より"
-description: "新生なる作品は淵よりは潮汐任務第四章で、全6幕、バージョン3.5～3.8で追加された。"
+description: "新生なる作品は淵よりは潮汐任務第四章で、全7幕、バージョン3.5～3.8で追加された。"
 appliesTo: "『鳴潮』グローバル版、バージョン3.8。ストーリーのテキストはゲームクライアント3.8.0（リソース3.8.9）のもので、ゲーム内のストーリー回想の順に並ぶ"
 caveat: "漂泊者の名前はプレイヤーが決め、ストーリーの台詞では「漂泊者」と書く。"
 lastVerified: 2026-12-08
@@ -66,6 +66,7 @@ sources:
 | 第四章・第一幕 | [山雨来たらんと欲して風楼に満つ](/ja/story/chapter-4/the-wind-before-the-storm/) | 3.5 |
 | 第四章・第二幕 | [荒波鎮めるは玄翎の声](/ja/story/chapter-4/xuanling-sings-storm-quelled/) | 3.5 |
 | 第四章・幕間 | [霊響の契り、冥々の定め](/ja/story/chapter-4/the-chant-of-unseen-ties/) | 3.5 |
+| 第四章・第三幕 | [心剣響けば煙雲棚引く](/ja/story/chapter-4/song-of-the-heart-sword/) | 3.6 |
 | 第四章・幕間 | [幽客の残り声](/ja/story/chapter-4/the-nethermancer-s-requiem/) | 3.6 |
 | 第四章・第四幕 | [夢枢の有り様、心のまま生ず](/ja/story/chapter-4/simulacrum-of-the-heart/) | 3.7 |
 | 第四章・第五幕 | [明日へ捧ぐ花束](/ja/story/chapter-4/a-bouquet-for-tomorrow/) | 3.8 |

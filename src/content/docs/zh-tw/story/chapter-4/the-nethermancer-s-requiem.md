@@ -39,7 +39,7 @@ sources:
 | 任務 | [幽客銷殘聲](/zh-tw/story/chapter-4/the-nethermancer-s-requiem/#幽客銷殘聲) |
 | 說話角色 | 椋羽、漂泊者、煙舒、阿布、[景燃](/zh-tw/resonators/jingran/)、大咪？、？？？、木禺、[仇遠](/zh-tw/resonators/qiuyuan/)、多疑的工匠、冷靜的工匠、[吟霖](/zh-tw/resonators/yinlin/)、[鎖暝](/zh-tw/resonators/suoming/) |
 | 加入版本 | [3.6](/zh-tw/versions/3-6/)（2026-08-20） |
-| 上一幕 | [靈籟之契冥相因](/zh-tw/story/chapter-4/the-chant-of-unseen-ties/) |
+| 上一幕 | [煙雲幽遠心劍鳴](/zh-tw/story/chapter-4/song-of-the-heart-sword/) |
 | 下一幕 | [夢樞心相由心生](/zh-tw/story/chapter-4/simulacrum-of-the-heart/) |
 
 ## 幽客銷殘聲

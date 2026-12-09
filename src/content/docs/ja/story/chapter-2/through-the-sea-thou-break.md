@@ -39,7 +39,7 @@ sources:
 | 任務 | [大洋を渡る小舟の如く](/ja/story/chapter-2/through-the-sea-thou-break/#大洋を渡る小舟の如く) |
 | 話者 | [ショアキーパー](/ja/resonators/shorekeeper/)、漂泊者、香りの付いた招待状、クーモニ、[アールト](/ja/resonators/aalto/)、アブ、？？？、[ブラント](/ja/resonators/brant/)、巨躯をする謎の音骸、変わったスーツケース、ラリオ、教団助祭、アンドレア、クリストフォロ、船夫、遠く眺める住人、不安そうな住人、マッテオ、シモーネ、厳しい顔の侍祭、年寄りの侍祭、[フィービー](/ja/resonators/phoebe/)、1番演者、昔の「自分」 |
 | 追加バージョン | [2.0](/ja/versions/2-0/)（2025-01-02） |
-| 前の幕 | [千里の猛襲・上](/ja/story/chapter-1/grand-warstorm-part-i/) |
+| 前の幕 | [岸の最果てまで](/ja/story/chapter-1/to-the-shore-s-end/) |
 | 次の幕 | [神聖なるそよ風は常に吹き込む](/ja/story/chapter-2/the-sacred-breeze-so-often-breathes/) |
 
 ## 大洋を渡る小舟の如く

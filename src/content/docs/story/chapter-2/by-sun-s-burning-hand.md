@@ -40,7 +40,7 @@ sources:
 | Speakers | Abby, Ephor's Palace Attendant, Rover, [Augusta](/resonators/augusta/), ???, Avidius, [Iuno](/resonators/iuno/), "Whispers", Cileli, Brandis, Torro, Hercle, Lorreno, Falco, Malenta, Licastro, Zela, Melina, Seraph, Naria, Lillibet, Baptiste, Fredrico, Tyrannos, Stunned Gladiator, Tomas, Annalisa, [Buling](/resonators/buling/), Veteran Gladiator, Actor No. 1, Ephor's Palace Guard, Cowardly Gladiator, Gladiators, Familiar Sounding Girl, Angel, Crying Child, Young Augusta, Injured Gladiator, Shrewd Senator, Actor No. 2, Cristoforo |
 | Version added | [2.6](/versions/2-6/) (2025-08-28) |
 | Previous act | [Rust, Sword and the Sun](/story/chapter-2/rust-sword-and-the-sun/) |
-| Next act | [The Bygone Shall Always Return](/story/chapter-2/the-bygone-shall-always-return/) |
+| Next act | [By Moon's Fated Light](/story/chapter-2/by-moon-s-fated-light/) |
 
 ## By Sun's Burning Hand
 

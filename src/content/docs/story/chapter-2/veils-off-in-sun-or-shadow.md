@@ -40,7 +40,7 @@ sources:
 | Speakers | Terminal Call, [Zani](/resonators/zani/), Abby, Cristoforo, Brave Kid, Quiet Kid, Rover, [Phoebe](/resonators/phoebe/), Gilberto, Confused Echoes, Harbormaster, ???, Echo Boat, Young Voice, Mature Voice, Masked Follower, Happy Follower, Cheerful Follower, "Misteltein", "Pixie", Lorelei, Actor No. 1, Noah, Tense Artificer, Bewildered Artificer, Gate Keeper, [Carlotta](/resonators/carlotta/), Front Desk Attendant, Francesco, Serious Tuner, Professional Tuner, Vault Security, Order Envoy, Priest Alessio |
 | Version added | [2.0](/versions/2-0/) (2025-01-02) |
 | Previous act | [The Sacred Breeze So Often Breathes](/story/chapter-2/the-sacred-breeze-so-often-breathes/) |
-| Next act | [Flames of Heart](/story/chapter-2/flames-of-heart/) |
+| Next act | [What Yesterday Wept, Today Doth Sing](/story/chapter-2/what-yesterday-wept-today-doth-sing/) |
 
 ## Veils Off in Sun or Shadow
 

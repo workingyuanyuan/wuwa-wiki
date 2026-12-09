@@ -39,7 +39,7 @@ sources:
 | 任務 | [如一葉小舟穿行於茫茫海洋](/zh-tw/story/chapter-2/through-the-sea-thou-break/#如一葉小舟穿行於茫茫海洋) |
 | 說話角色 | 守岸人（通訊中）、[守岸人](/zh-tw/resonators/shorekeeper/)、漂泊者、附帶香氣的神秘邀請函、庫默尼、[秋水](/zh-tw/resonators/aalto/)、阿布、？？？、[布蘭特](/zh-tw/resonators/brant/)、神秘龐大的聲骸、奇怪的箱子、拉里奧、修會執行者、安德烈、克里斯托弗、船夫、遠眺的居民、不安的居民、馬修、西蒙、嚴肅的教士、年長的教士、[菲比](/zh-tw/resonators/phoebe/)、1號演員、過去的「我」 |
 | 加入版本 | [2.0](/zh-tw/versions/2-0/)（2025-01-02） |
-| 上一幕 | [千里卷戎旌·上](/zh-tw/story/chapter-1/grand-warstorm-part-i/) |
+| 上一幕 | [行至海岸盡頭](/zh-tw/story/chapter-1/to-the-shore-s-end/) |
 | 下一幕 | [那神聖微風時常吹入](/zh-tw/story/chapter-2/the-sacred-breeze-so-often-breathes/) |
 
 ## 如一葉小舟穿行於茫茫海洋

@@ -39,7 +39,7 @@ sources:
 | Quests | [Stagnant Dawn on Wastelands](/story/chapter-2/stagnant-dawn-on-wastelands/#stagnant-dawn-on-wastelands) |
 | Speakers | Valentina, [Shorekeeper](/resonators/shorekeeper/), Rover, [Buling](/resonators/buling/), Ria, Adrian, Abby, Office Worker, High School Girl, Cheerful Girl, Salaryman, ???, Mysterious Capybara, [Chisa](/resonators/chisa/), Platya, Namipon, Bowtie Butler, Radio, Mahe, Sales Champ, Injured Young Man, Fractsidus Member, Polmes, Sumika |
 | Version added | [2.8](/versions/2-8/) (2025-11-20) |
-| Previous act | [The Bygone Shall Always Return](/story/chapter-2/the-bygone-shall-always-return/) |
+| Previous act | [Dawn Breaks on Dark Tides](/story/chapter-2/dawn-breaks-on-dark-tides/) |
 | Next act | [Flowing Starlight in the Iris](/story/chapter-2/flowing-starlight-in-the-iris/) |
 
 ## Stagnant Dawn on Wastelands

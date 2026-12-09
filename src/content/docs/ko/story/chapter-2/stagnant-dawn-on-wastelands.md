@@ -39,7 +39,7 @@ sources:
 | 임무 | [새벽빛이 황야에 멈추자](/ko/story/chapter-2/stagnant-dawn-on-wastelands/#새벽빛이-황야에-멈추자) |
 | 화자 | 발렌티나, [파수인](/ko/resonators/shorekeeper/), 방랑자, [복링](/ko/resonators/buling/), 여로, 아드리안, 아브, 직장인, 여고생, 발랄한 소녀, 남성 직원, ???, 신비한 카피바라, [치사](/ko/resonators/chisa/), 키쿄우, 나미폰, 리본 집사, 라디오, 마화, 최고 판매원, 부상당한 청년, 잔성회 멤버, 셜록폰, 스미카 |
 | 추가 버전 | [2.8](/ko/versions/2-8/) (2025-11-20) |
-| 이전 막 | [지나간 것은 언젠가 돌아올테니](/ko/story/chapter-2/the-bygone-shall-always-return/) |
+| 이전 막 | [어두운 물결이 드리울 새벽](/ko/story/chapter-2/dawn-breaks-on-dark-tides/) |
 | 다음 막 | [눈 속에 흐르는 별빛](/ko/story/chapter-2/flowing-starlight-in-the-iris/) |
 
 ## 새벽빛이 황야에 멈추자

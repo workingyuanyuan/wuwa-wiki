@@ -43,7 +43,7 @@ TABLES = [
 	# the main story: the quest tree, its quests, the story review's order of each quest, the
 	# dialogue flows, speakers and cutscene captions (build_story.py)
 	'QuestTree/questtreechapter', 'QuestTree/questtreenode', 'QuestData/questdata', 'QuestNodeData/questnodedata',
-	'PlotHandBook/plothandbookconfig', 'flowState/flowstate', 'speaker/speaker', 'cgVedio/videocaption', 'cgVedio/videodata',
+	'PlotHandBook/plothandbookconfig', 'flow/flow', 'flowState/flowstate', 'speaker/speaker', 'cgVedio/videocaption', 'cgVedio/videodata',
 ]
 # multi_text_1sthalf holds the text of entries that multi_text marks RedirectDbIndex 1.
 TEXTMAPS = ['multi_text/MultiText', 'multi_text_1sthalf/MultiText']

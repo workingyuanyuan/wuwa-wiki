@@ -40,7 +40,7 @@ sources:
 | 說話角色 | 洛傾、[秧秧](/zh-tw/resonators/yangyang/)、[穗穗](/zh-tw/resonators/suisui/)、？？？、漂泊者 |
 | 加入版本 | [3.5](/zh-tw/versions/3-5/)（2026-07-10） |
 | 上一幕 | [玄翎振壑定瀾音](/zh-tw/story/chapter-4/xuanling-sings-storm-quelled/) |
-| 下一幕 | [幽客銷殘聲](/zh-tw/story/chapter-4/the-nethermancer-s-requiem/) |
+| 下一幕 | [煙雲幽遠心劍鳴](/zh-tw/story/chapter-4/song-of-the-heart-sword/) |
 
 ## 靈籟之契冥相因
 

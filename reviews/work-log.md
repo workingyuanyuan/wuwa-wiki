@@ -58,3 +58,16 @@ Who wrote and checked what, with which model, and how much was checked.
 - Speakers and repeated quest objectives are deduplicated so that every language lists the same speakers' pages and the same headings; a speaker of a released act counts as released text in the unreleased-name check; a heading or a link text that is a client string is game text for `check_prose.py`.
 - Prose ledger: 5,760 new units read by Claude Sonnet 5.5; 3 flags, all quest objectives that the reader took for headings restating the one before (distinct steps in the client's story review), accepted.
 - `pnpm verify` passes: 1,065 pages.
+
+## 2026-12-09: the main story, the nine held acts
+
+- All 42 dated acts written (47 story pages per language with the chapter indexes); none held back. The earlier 33 records are unchanged apart from `order`.
+- Story review steps naming a state that its flow lacks (`flow/flow.json`, now fetched): 11 in three acts; the client plays nothing for them, so they are skipped.
+- Chapter I Act VII: its seven quests have no story review entry of their own; the entry of quest 125900000, which no act lists, holds them. Each step goes to the quest whose objective or quest nodes name it; the steps split into one run per quest in the act's order. Seven steps of a dungeon that no quest node names stay with the quest before them.
+- Chapter I Act VI: its second quest has no review entry, no flow state and objectives empty in every language; it is left out of the act.
+- The team name in Chapter II (`{Cus:Var,...main_team_name}`) is set from a choice of three options; each of its four lines is recorded once per option, labelled with the option.
+- Talk items of type `NoTextItem` are skipped: the client shows them without text (one held line, 说点什么吧, was one).
+- Two objectives missing in some languages (developer notes marked `dnt/` in zh-Hans) are left out.
+- `check_prose.py` reads a table cell that lists client strings (the speakers of an act) as game text: 不明殘象 is a speaker's name.
+- Checked: `check_records.py`; `lint_page.py` on all 235 story pages. Prose ledger: 2,562 new units read by Claude Sonnet 5.5; 4 flags, all quest objectives that the reader took for headings restating the one before, accepted.
+- `pnpm verify` passes: 1,110 pages. `llms-full.txt` is 6.4 MB in English, 8.4 MB in Japanese.

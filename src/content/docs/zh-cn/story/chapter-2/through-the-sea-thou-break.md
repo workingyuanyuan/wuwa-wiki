@@ -39,7 +39,7 @@ sources:
 | 任务 | [如一叶小舟穿行于茫茫海洋](/zh-cn/story/chapter-2/through-the-sea-thou-break/#如一叶小舟穿行于茫茫海洋) |
 | 说话角色 | 守岸人（通讯中）、[守岸人](/zh-cn/resonators/shorekeeper/)、漂泊者、附带香气的神秘邀请函、库默尼、[秋水](/zh-cn/resonators/aalto/)、阿布、？？？、[布兰特](/zh-cn/resonators/brant/)、神秘庞大的声骸、奇怪的箱子、拉里奥、修会执行者、安德烈、克里斯托弗、船夫、远眺的居民、不安的居民、马修、西蒙、严肃的教士、年长的教士、[菲比](/zh-cn/resonators/phoebe/)、1号演员、过去的“我” |
 | 加入版本 | [2.0](/zh-cn/versions/2-0/)（2025-01-02） |
-| 上一幕 | [千里卷戎旌·上](/zh-cn/story/chapter-1/grand-warstorm-part-i/) |
+| 上一幕 | [行至海岸尽头](/zh-cn/story/chapter-1/to-the-shore-s-end/) |
 | 下一幕 | [那神圣微风时常吹入](/zh-cn/story/chapter-2/the-sacred-breeze-so-often-breathes/) |
 
 ## 如一叶小舟穿行于茫茫海洋

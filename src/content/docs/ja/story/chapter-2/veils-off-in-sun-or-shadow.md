@@ -40,7 +40,7 @@ sources:
 | 話者 | デバイスからの着信、[ザンニー](/ja/resonators/zani/)、アブ、クリストフォロ、勇ましい子ども、おとなしい子ども、漂泊者、[フィービー](/ja/resonators/phoebe/)、ジルベルト、迷える音骸、港の管理人、？？？、音骸船、若い声、歳を重ねた声、仮面をつけた信徒、うれしそうな信者、嬉々とした信者、「ミスティン」、「雲の妖精」、ローレライ、1番演者、ノア、興奮したアーティファイサー、混乱したアーティファイサー、門番、[カルロッタ](/ja/resonators/carlotta/)、フロントの受付、フランチェスコ、まじめな調律士、プロの調律士、金庫の警備員、教団の使節、アレッシオ司祭 |
 | 追加バージョン | [2.0](/ja/versions/2-0/)（2025-01-02） |
 | 前の幕 | [神聖なるそよ風は常に吹き込む](/ja/story/chapter-2/the-sacred-breeze-so-often-breathes/) |
-| 次の幕 | [燃え上がる心](/ja/story/chapter-2/flames-of-heart/) |
+| 次の幕 | [悲しき過去を背負って、今歌う](/ja/story/chapter-2/what-yesterday-wept-today-doth-sing/) |
 
 ## 夜も昼も、ベールはお外しに
 

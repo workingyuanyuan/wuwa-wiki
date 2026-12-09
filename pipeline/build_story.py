@@ -6,18 +6,30 @@ QuestArray, in that order. For each quest:
 
 - steps: the story review's order of the quest (BinData/PlotHandBook/plothandbookconfig.json):
   each step is either a quest objective (TidTip) or a flow state, whose ShowTalk actions give the
-  lines and whose PlayMovie actions give a cutscene with its captions (BinData/cgVedio).
+  lines and whose PlayMovie actions give a cutscene with its captions (BinData/cgVedio). A step
+  naming a state that its flow does not have (BinData/flow/flow.json lists each flow's states)
+  plays nothing in the client and is skipped. An objective missing in a language of the global
+  client is left out (a heading; the lines around it stay).
+  Where the act's quests have no story review entry of their own, an entry whose quest is in no
+  act gives them: each of its steps belongs to the quest of the act whose objective (the quest id
+  in the TidTip key) or quest nodes (the flow state) it names, in the act's order; a step that
+  names none stays with the quest before it.
 - other: the flow states that the quest's own nodes (BinData/QuestNodeData) play and the story
   review does not list, in the order of the quest's nodes.
 
-A line is {speaker, text}: the speaker's name is Speaker_<WhoId>_Name, absent for narration. A
+A line is {speaker, text}: the speaker's name is Speaker_<WhoId>_Name, absent for narration; a
+talk item of a type the client shows without text (NoTextItem) is skipped. A text that holds a
+value the player set ({Cus:Var...Key=K}) is recorded once per value that the flows' SetVar
+actions give K from a text (a team name picked from a choice). A
 choice is {options: [{text, lines}]}: each option with the lines of its branch up to the first
 line that every option reaches, where the dialogue goes on. Branches follow JumpTalk and
 FinishTalk; an option without either goes on to the next talk item.
 
-An act is held back (no record, a line on stdout) when a quest has no story review entry, when a
-flow state the story review names is not in flowstate.json, or when a text of the act is missing
-in a language. A text that only the mainland (zh-Hans) text map holds is left out: the global
+A quest with no story review entry, none from such an entry, no flow state with lines in its nodes
+and no objective text holds no story and is left out of its act. An act is held back (no record,
+a line on stdout) when another quest has no story review entry, when a flow state the story
+review names is in its flow but not in flowstate.json, or when a line of the act is missing in a
+language. A text that only the mainland (zh-Hans) text map holds is left out: the global
 client, whose four languages lack it, does not show it. Texts go through gametext.py like every
 other record.
 
@@ -35,6 +47,9 @@ from gametext import GameText, TextError  # noqa: E402
 
 STORY = RECORDS / 'story'
 GLOBAL = ('en', 'zh-tw', 'ja', 'ko')
+NO_TEXT = ('NoTextItem', 'VisualNovelNoTextItem')
+SETVAR = re.compile(r'"Name":"SetVar","Params":\{"VarLeft":\{"Type":"String","Source":"Global","Keyword":"(\w+)"\},'
+	r'"VarRight":\{"Type":"String","Source":"(\w+)","Value":"([^"]*)"\}')
 
 
 class Held(Exception):
@@ -45,7 +60,10 @@ class Story:
 	def __init__(self):
 		self.gt = GameText()
 		self.flows = {e['StateKey']: e['Actions'] for e in table('flowState/flowstate')}
+		self.flow_states = {f['Id']: set(f['States']) for f in table('flow/flow')}
 		self.review = {e['QuestId']: json.loads(e['Data']) for e in table('PlotHandBook/plothandbookconfig')}
+		in_act = {q for x in table('QuestTree/questtreenode') for q in x['QuestArray']}
+		self.orphans = sorted(q for q in self.review if q not in in_act)
 		self.quests = {e['QuestId']: e['Data'] for e in table('QuestData/questdata')}
 		self.qnodes = {}
 		for e in table('QuestNodeData/questnodedata'):
@@ -54,10 +72,32 @@ class Story:
 		for c in sorted(table('cgVedio/videocaption'), key=lambda c: (c['CgName'], c['ShowMoment'], c['CaptionId'])):
 			self.captions.setdefault(c['CgName'], []).append(c)
 		self.notes = Counter()
+		self.qflows = {q: set(flow_refs(ns)) for q, ns in self.qnodes.items()}
+		self.register_vars()
 
-	def text(self, key, where):
+	def register_vars(self):
+		"""The values a flow sets each global variable to, when every one is a text the five languages
+		hold; a variable set any other way is not registered, and a text naming it is an error."""
+		vals, bad = {}, set()
+		for raw in self.flows.values():
+			if '"SetVar"' not in raw:
+				continue
+			read = SETVAR.findall(raw)
+			for k, src, v in read:
+				t = self.gt.text(v, None, f'variable {k}', required=False) if src == 'Constant' else None
+				if t is None or not all(isinstance(x, str) for x in t.values()):
+					bad.add(k)
+				elif t not in vals.setdefault(k, []):
+					vals[k].append(t)
+			# a SetVar of another shape (not a global string) makes its variable unknown
+			every = Counter(re.findall(r'"Name":"SetVar","Params":\{"VarLeft":\{[^{}]*"Keyword":"(\w+)"', raw))
+			bad |= {k for k, n in every.items() if n != sum(1 for x in read if x[0] == k)}
+		self.gt.vars = {k: v for k, v in vals.items() if k not in bad}
+
+	def text(self, key, where, partial=None):
 		"""A five-language text, None when absent in every language of the global service (the
-		mainland text alone is not a line the global client shows); Held when some lack it."""
+		mainland text alone is not a line the global client shows); when some lack it, Held, or
+		None noted under `partial` when the caller names one."""
 		if all(self.gt.raw(key, lang) is None for lang in GLOBAL):
 			if self.gt.raw(key, 'zh-cn') is not None:
 				self.notes['mainland text only, left out'] += 1
@@ -65,6 +105,9 @@ class Story:
 		before = len(self.gt.partial)
 		t = self.gt.text(key, None, where, required=False)
 		if len(self.gt.partial) > before:
+			if partial:
+				self.notes[partial] += 1
+				return None
 			raise Held(self.gt.partial[-1])
 		return t
 
@@ -108,7 +151,9 @@ class Story:
 				seen.add(k)
 				t = items[k]
 				w = f'{where} item {t["Id"]}'
-				if t.get('TidTalk'):
+				if t.get('Type') in NO_TEXT:
+					self.notes['talk item the client shows without text'] += 1
+				elif t.get('TidTalk'):
 					line = self.text(t['TidTalk'], w)
 					if line is not None:
 						out.append({'speaker': self.speaker(t.get('WhoId'), w), 'text': line})
@@ -141,6 +186,10 @@ class Story:
 	def state(self, key, where):
 		raw = self.flows.get(key)
 		if raw is None:
+			flow, sid = key.rsplit('_', 1)
+			if flow in self.flow_states and int(sid) not in self.flow_states[flow]:
+				self.notes['review step naming a state its flow does not have'] += 1
+				return []
 			raise Held(f'{where}: flow state {key} is not in flowstate.json')
 		out = []
 		for a in json.loads(raw):
@@ -153,15 +202,56 @@ class Story:
 				self.notes['cutscene with captions' if caps else 'cutscene without captions'] += 1
 		return out
 
-	def quest(self, qid, where):
-		if qid not in self.review:
-			raise Held(f'{where}: quest {qid} has no story review entry')
+	def claim(self, step, qids, where):
+		"""The quest of the act that a story review step names, None when it names none."""
+		m = re.match(r'Quest_(\d+)_', step.get('TidTip') or '')
+		who = {int(m.group(1))} & set(qids) if m else set()
+		f = step['Flow']
+		if f['FlowListName']:
+			key = f"{f['FlowListName']}_{f['FlowId']}_{f['StateId']}"
+			who |= {q for q in qids if key in self.qflows.get(q, ())}
+		if len(who) > 1:
+			raise Held(f'{where}: a story review step names quests {sorted(who)}')
+		return next(iter(who), None)
+
+	def reviews(self, qids, where):
+		"""Each quest's story review steps: its own entry, else its part of an entry no act lists."""
+		out = {q: self.review[q] for q in qids if q in self.review}
+		lacking = {q for q in qids if q not in out}
+		for rid in self.orphans if lacking else []:
+			steps = self.review[rid]
+			owners = [self.claim(st, qids, f'{where} review {rid}') for st in steps]
+			if not lacking & set(owners):
+				continue
+			parts, cur = {}, None
+			for st, o in zip(steps, owners):
+				if o is not None:
+					if cur is not None and qids.index(o) < qids.index(cur):
+						raise Held(f'{where}: story review {rid} goes back from quest {cur} to {o}')
+					cur = o
+				if cur is None:
+					raise Held(f'{where}: story review {rid} opens with a step that names no quest of the act')
+				parts.setdefault(cur, []).append(st)
+			if set(parts) & set(out):
+				raise Held(f'{where}: story review {rid} gives steps to quests {sorted(set(parts) & set(out))}, which have their own')
+			out.update(parts)
+			self.notes['quests from a story review entry of no act'] += len(parts)
+		return out
+
+	def quest(self, qid, where, review):
 		w = f'{where} quest {qid}'
+		if review is None:
+			tips = [n['TidTip'] for n in self.qnodes.get(qid, []) if n.get('TidTip')]
+			if any(self.text(t, f'{w} tip', 'objective missing in some languages, left out') for t in tips) or \
+				any(self.flows.get(k) and self.state(k, w) for k in self.qflows.get(qid, ())):
+				raise Held(f'{where}: quest {qid} has no story review entry')
+			self.notes['quest without story text, left out'] += 1
+			return None
 		rec = {'id': qid, 'names': self.text(self.quests[qid]['TidName'], w), 'steps': [], 'other': []}
 		listed = set()
-		for s in self.review[qid]:
+		for s in review:
 			if s.get('TidTip'):
-				tip = self.text(s['TidTip'], f'{w} tip')
+				tip = self.text(s['TidTip'], f'{w} tip', 'objective missing in some languages, left out')
 				if tip is not None:
 					rec['steps'].append({'tip': tip})
 			f = s['Flow']
@@ -171,14 +261,13 @@ class Story:
 				lines = self.state(key, w)
 				if lines:
 					rec['steps'].append({'flow': key, 'lines': lines})
-		for node in self.qnodes.get(qid, []):
-			for key in flow_refs(node):
-				if key in listed or key not in self.flows:
-					continue
-				listed.add(key)
-				lines = self.state(key, w)
-				if lines:
-					rec['other'].append({'flow': key, 'lines': lines})
+		for key in flow_refs(self.qnodes.get(qid, [])):
+			if key in listed or key not in self.flows:
+				continue
+			listed.add(key)
+			lines = self.state(key, w)
+			if lines:
+				rec['other'].append({'flow': key, 'lines': lines})
 		return rec
 
 
@@ -233,7 +322,11 @@ def main():
 				'label': s.text(x['QuestChapterName'], f'{where} label'),
 				'names': s.text(x['Name'], f'{where} name'),
 				'release': released[str(x['Id'])],
-				'quests': [s.quest(q, where) for q in x['QuestArray']]}
+				'quests': []}
+			reviews = s.reviews(x['QuestArray'], where)
+			rec['quests'] = [q for q in (s.quest(q, where, reviews.get(q)) for q in x['QuestArray']) if q]
+			if not rec['quests']:
+				raise Held(f'{where}: no quest with story text')
 			if not all(rec[k] for k in ('names', 'label')) or not rec['chapter']['names']:
 				raise Held(f'{where}: no name, label or chapter name in some language')
 			if isinstance(rec['names'], dict) and 'male' in rec['names']:

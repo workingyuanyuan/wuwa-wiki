@@ -17,7 +17,8 @@ Each hit is one of:
 With no argument (as in `pnpm verify`), checks every page. The site shows the game's own text
 as given, which may say anything; it is left out before matching: a blockquote line, a heading
 that is a client string, a link's text read without its address, a name in
-「」 or 『』, a table cell that is a string of the game client (records/), and any longer client
+「」 or 『』, a table cell that is a string of the game client (records/) or a list of them
+(joined by 、 or ", ", as the speakers of an act), and any longer client
 string (5 CJK or 15 Latin characters and up) inside a line. Footnote lines are not checked.
 A line that must keep a hit carries the marker <!-- keep --> nowhere: rewrite it instead, or
 add the page to ALLOW below with the reason.
@@ -102,7 +103,7 @@ def own_text(line):
         return ''
     line = re.sub(r'「[^」]*」|『[^』]*』', '「」', line)
     if line.lstrip().startswith('|'):
-        line = '|'.join('' if c.strip() in exact else c for c in line.split('|'))
+        line = '|'.join('' if all(x.strip() in exact for x in re.split(r'、|, ', c)) else c for c in line.split('|'))
     return line
 
 

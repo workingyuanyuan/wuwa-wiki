@@ -1,0 +1,2080 @@
+{
+ "id": 110061,
+ "order": 8,
+ "chapter": {
+  "id": 1,
+  "names": {
+   "en": "Jinzhou Rising",
+   "zh-tw": "但覺今州勝舊州",
+   "zh-cn": "但觉今州胜旧州",
+   "ja": "今州の来訪者",
+   "ko": "과거보다 더욱 빛나는 금주"
+  }
+ },
+ "label": {
+  "en": "Chapter I Act VI",
+  "zh-tw": "第一章·第六幕",
+  "zh-cn": "第一章·第六幕",
+  "ja": "第一章・第六幕",
+  "ko": "제1장 · 제6막"
+ },
+ "names": {
+  "en": "Grand Warstorm: Part II",
+  "zh-tw": "千里卷戎旌·下",
+  "zh-cn": "千里卷戎旌·下",
+  "ja": "千里の猛襲・下",
+  "ko": "멀리 날아가는 군기 · 하"
+ },
+ "release": {
+  "version": "1.0",
+  "date": "2024-05-23",
+  "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/748",
+  "evidence": "launch client 2330710a"
+ },
+ "quests": [
+  {
+   "id": 102000000,
+   "names": {
+    "en": "Grand Warstorm",
+    "zh-tw": "千里卷戎旌",
+    "zh-cn": "千里卷戎旌",
+    "ja": "千里の猛襲",
+    "ko": "멀리 날아가는 군기"
+   },
+   "steps": [
+    {
+     "flow": "剧情_第八章_2_17",
+     "lines": [
+      {
+       "movie": "BLY01",
+       "captions": []
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Go deeper into the Norfall Valley",
+      "zh-tw": "進入「北落峽谷」",
+      "zh-cn": "进入「北落峡谷」",
+      "ja": "「北落谷」に入る",
+      "ko": "「북락 협곡」 진입"
+     }
+    },
+    {
+     "tip": {
+      "en": "Enter the Norfall Valley",
+      "zh-tw": "進入「北落峽谷」",
+      "zh-cn": "进入「北落峡谷」",
+      "ja": "北落谷に入る",
+      "ko": "「북락 협곡」 진입"
+     }
+    },
+    {
+     "flow": "剧情_第八章_2_26",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Rocks! One o'clock!",
+        "zh-tw": "一點鐘方向，注意落石！",
+        "zh-cn": "一点钟方向，注意落石！",
+        "ja": "1時の方向！落石だ！",
+        "ko": "1시 방향, 낙석 주의!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Watch out! Tacet Discords incoming!",
+        "zh-tw": "小心，有殘象出現了！",
+        "zh-cn": "小心，有残象出现了！",
+        "ja": "気をつけて……残像が！",
+        "ko": "조심하세요. 잔상이 나타났어요"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Defeat the enemies",
+      "zh-tw": "擊敗敵人",
+      "zh-cn": "击败敌人",
+      "ja": "敵を倒す",
+      "ko": "적군 격파"
+     }
+    },
+    {
+     "tip": {
+      "en": "Go deeper into the Norfall Valley",
+      "zh-tw": "深入「北落峽谷」",
+      "zh-cn": "深入「北落峡谷」",
+      "ja": "北落谷の深部に向かう",
+      "ko": "「북락 협곡」 진입"
+     }
+    },
+    {
+     "flow": "剧情_第八章_2_34",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "There's more of them!",
+        "zh-tw": "又有殘象包過來了！",
+        "zh-cn": "又有残象包过来了！",
+        "ja": "まだ来ます……！",
+        "ko": "잔상들이 또 포위해 오고 있어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Move! We're running out of time!",
+        "zh-tw": "這樣下去沒完沒了，沒有時間和他們戰鬥了！",
+        "zh-cn": "这样下去没完没了，没有时间和他们战斗了！",
+        "ja": "くっ、相手をしている暇はない！",
+        "ko": "이러다가는 끝이 나지 않겠군... 저들과 싸울 시간이 없어"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Defeat the enemies",
+      "zh-tw": "擊敗敵人",
+      "zh-cn": "击败敌人",
+      "ja": "敵を倒す",
+      "ko": "적군 격파"
+     }
+    },
+    {
+     "tip": {
+      "en": "Continue onward",
+      "zh-tw": "繼續前進",
+      "zh-cn": "继续前进",
+      "ja": "このまま進む",
+      "ko": "계속 전진하기"
+     }
+    },
+    {
+     "flow": "剧情_第八章_2_30",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "We’ll shake them off. Use your Grapple now!",
+        "zh-tw": "找機會從這裡突圍出去，在前方利用鉤索甩掉後方的殘象！",
+        "zh-cn": "找机会从这里突围出去，在前方利用钩索甩掉后方残象！",
+        "ja": "ここを突破するぞ！鉤縄で一気に振り切ろう！",
+        "ko": "기회를 틈타 포위망을 뚫고, 전방에서 로프를 이용해 후방 잔상을 물리치도록 하지"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Continue onward",
+      "zh-tw": "繼續前進",
+      "zh-cn": "继续前进",
+      "ja": "このまま進む",
+      "ko": "계속 전진하기"
+     }
+    },
+    {
+     "flow": "剧情_第八章_2_7",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Master Jianxin!",
+        "zh-tw": "鑒心！",
+        "zh-cn": "鉴心！",
+        "ja": "鑑心さん！",
+        "ko": "감심!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jianxin",
+        "zh-tw": "鑒心",
+        "zh-cn": "鉴心",
+        "ja": "鑑心（カンシン）",
+        "ko": "감심"
+       },
+       "text": {
+        "en": "There's too many of them. Someone must stay behind to keep them at bay.",
+        "zh-tw": "此處殘象來勢洶洶，必須有人斷後。",
+        "zh-cn": "此处残象来势汹汹，必须有人断后。",
+        "ja": "残像が多い！食い止める役が必要だ！",
+        "ko": "누군가는 여기 남아서… 막아야 돼요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jianxin",
+        "zh-tw": "鑒心",
+        "zh-cn": "鉴心",
+        "ja": "鑑心（カンシン）",
+        "ko": "감심"
+       },
+       "text": {
+        "en": "Everyone, let's part our ways here.",
+        "zh-tw": "諸位，小道就護送到這裡了。",
+        "zh-cn": "诸位，小道就护送到这里了。",
+        "ja": "皆の者、貧道に任せろ。",
+        "ko": "여러분, 제 호송은 여기까지입니다!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jianxin",
+        "zh-tw": "鑒心",
+        "zh-cn": "鉴心",
+        "ja": "鑑心（カンシン）",
+        "ko": "감심"
+       },
+       "text": {
+        "en": "Carry on with your mission. You can leave the rest to me.",
+        "zh-tw": "請各位，相信小道，繼續前進吧。",
+        "zh-cn": "请各位，相信小道，继续前进吧。",
+        "ja": "この程度、貧道にとってさしたる問題ではない。さあ、先へ進め！",
+        "ko": "다들, 저를 믿고… 전진하세요"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Slide down the steep slope",
+      "zh-tw": "滑下陡坡",
+      "zh-cn": "滑下陡坡",
+      "ja": "急斜面を滑り降りる",
+      "ko": "비탈길 내려가기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Slide down the steep slope",
+      "zh-tw": "滑下陡坡",
+      "zh-cn": "滑下陡坡",
+      "ja": "急斜面を滑り降りる",
+      "ko": "비탈길 내려가기"
+     }
+    },
+    {
+     "flow": "剧情_第八章_2_32",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Yangyang, Rover... Follow me! We're going down from here!",
+        "zh-tw": "秧秧，漂泊者……跟緊我！ 從這裡滑下去！",
+        "zh-cn": "秧秧，漂泊者……跟紧我！从这里滑下去！",
+        "ja": "二人とも、ここから行くぞ！俺に続け！",
+        "ko": "양양, 방랑자... 여길 타고 내려가야 하네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Mind the cliff!",
+        "zh-tw": "小心前面的斷崖！",
+        "zh-cn": "小心前面的断崖！",
+        "ja": "崖に気をつけろ！",
+        "ko": "앞에 절벽 조심하게"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Leap over the cliff",
+      "zh-tw": "躍過斷崖",
+      "zh-cn": "跃过断崖",
+      "ja": "断崖を飛び越える",
+      "ko": "절벽 뛰어넘기"
+     }
+    },
+    {
+     "flow": "剧情_第八章_2_33",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Rover, are you alright?",
+        "zh-tw": "漂泊者，沒事吧？",
+        "zh-cn": "漂泊者，没事吧？",
+        "ja": "漂泊者さん、大丈夫ですか？",
+        "ko": "방랑자, 괜찮아요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Stay sharp. More Tacet Discords incoming.",
+        "zh-tw": "不要放鬆警惕，有殘象攻過來了。",
+        "zh-cn": "不要放松警惕，有残象攻过来了。",
+        "ja": "気を緩めるな、残像が来る！",
+        "ko": "잔상들이 계속 공격하니 집중하게"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Defeat the enemies",
+      "zh-tw": "擊敗周圍的敵人",
+      "zh-cn": "击败周围的敌人",
+      "ja": "全ての敵を倒す",
+      "ko": "주변의 적군 격파"
+     }
+    },
+    {
+     "tip": {
+      "en": "Defeat the surrounding enemies",
+      "zh-tw": "擊敗周圍的敵人",
+      "zh-cn": "击败周围的敌人",
+      "ja": "周囲の敵を倒す",
+      "ko": "주변의 적군 격파"
+     }
+    },
+    {
+     "flow": "剧情_第八章_2_24",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "The Suspended Ruins are ahead of us.",
+        "zh-tw": "前面就是懸浮廢墟了。",
+        "zh-cn": "前面就是悬浮废墟了。",
+        "ja": "この先が空中廃墟だ。",
+        "ko": "바로 앞이 공중 폐허네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "The Resonance Beacon here is still functioning, and the defense feature is intact too. We can catch our breath here.",
+        "zh-tw": "這裡的信標還能夠使用……防護功能也很完整，我們可以在這稍作整備。",
+        "zh-cn": "这里的信标还能够使用……防护功能也很完整，我们可以在这稍作整备。",
+        "ja": "この信号塔はまだ使えるな……マップのデータも取り込めるようだし、軽くここで支度をしよう。",
+        "ko": "이곳의 비콘은 사용 가능하군... 보호 기능도 완벽하니, 여기서 정비하지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "The Ovathrax assault has been as brutal as expected. We've been cut off from our main forces.",
+        "zh-tw": "無相燹主的攻勢果然激進，我們的主力部隊也被阻斷了。",
+        "zh-cn": "无相燹主的攻势果然激进，我们的主力部队也被阻断了。",
+        "ja": "やはり無相燹主の攻勢は激しいな。主力部隊とも分断されてしまった……",
+        "ko": "「더 엑시온」의 공세는 역시 과격하군... 우리 주력 부대가 차단됐네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "It's the three of us against them all from here.",
+        "zh-tw": "接下來的戰鬥，只能靠我們自己了。",
+        "zh-cn": "接下来的战斗，只能靠我们自己了。",
+        "ja": "この先は俺たちだけで行くしかないようだ。",
+        "ko": "다음 전투는... 우리에게 달려있어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Master Jianxin... I hope she is okay...",
+        "zh-tw": "不知道鑒心那邊……",
+        "zh-cn": "不知道鉴心那边……",
+        "ja": "鑑心さんは大丈夫でしょうか……",
+        "ko": "감심은 괜찮을까요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "I tried to contact her and our base, but nothing came back. The Threnodian's power is possibly interfering with Terminal signals.",
+        "zh-tw": "我已嘗試過使用終端聯絡後方，但始終沒有響應，想來也是受到了鳴式力量影響的緣故。",
+        "zh-cn": "我已尝试过使用终端联络后方，但始终没有响应，想来也是受到了鸣式力量影响的缘故。",
+        "ja": "デバイスで連絡を試みたが、返事がなかった。これも鳴式の力が原因らしい。",
+        "ko": "단말기를 이용해 후방으로 연락을 시도했지만 응답이 없네. 명식의 힘에 영향을 받은 것 같군"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "We have no choice but to trust them now. Let's press on.",
+        "zh-tw": "事已至此，我們也只能選擇相信他們，繼續前進，將那頭怪物消滅。",
+        "zh-cn": "事已至此，我们也只能选择相信他们，继续前进，将那头怪物消灭。",
+        "ja": "斯くなる上は、後方にいるものを信じるしかない。",
+        "ko": "이렇게 된 이상… 그들을 믿고 전진하는 수밖에. 괴물을 없애는 거네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "We're bound to face a vicious fight.",
+        "zh-tw": "前方，定然少不了一番惡戰。",
+        "zh-cn": "前方，定然少不了一番恶战。",
+        "ja": "進もう、熾烈な戦いを乗り越え、あの化け物を倒すんだ。",
+        "ko": "전방에서 치열한 전투가 벌어질 거네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "We've reached the Suspended Ruins. We'll get going once you're ready.",
+        "zh-tw": "如果準備好了，我們就進入懸浮廢墟吧。",
+        "zh-cn": "如果准备好了，我们就进入悬浮废墟吧。",
+        "ja": "準備が整い次第、空中廃墟に入るぞ。",
+        "ko": "모두 준비됐으면, 공중 폐허로 들어가 보지"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Enter the Hovering Ruins",
+      "zh-tw": "進入「懸浮廢墟」",
+      "zh-cn": "进入「悬浮废墟」",
+      "ja": "「空中廃墟」に入る",
+      "ko": "「공중 폐허」 진입"
+     }
+    },
+    {
+     "tip": {
+      "en": "Enter the Hovering Ruins",
+      "zh-tw": "進入「懸浮廢墟」",
+      "zh-cn": "进入「悬浮废墟」",
+      "ja": "「空中廃墟」に入る",
+      "ko": "「공중 폐허」 진입"
+     }
+    },
+    {
+     "flow": "剧情_第八章_3_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "It's unusually quiet inside. Tread with caution.",
+        "zh-tw": "裡面有些過於安靜了，先四處探索一下吧，謹慎一些。",
+        "zh-cn": "里面有些过于安静了，先四处探索一下吧，谨慎一些。",
+        "ja": "静かすぎる。まずは慎重に周囲の状況を確認しよう。",
+        "ko": "건물이 조용하군. 주위를 탐색해 보지. 조심하게"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Find a way in",
+      "zh-tw": "尋找通路",
+      "zh-cn": "寻找通路",
+      "ja": "通路を探す",
+      "ko": "통로 찾기"
+     }
+    },
+    {
+     "flow": "剧情_第八章_3_5",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "This wall... We should be able to Pull it away with our Grapple.",
+        "zh-tw": "這面牆……應該可以使用鉤索，通過「拉取」移開。",
+        "zh-cn": "这面墙……应该可以用使用钩索，通过「拉取」移开。",
+        "ja": "この壁は……「牽引」すると動くみたいだ。",
+        "ko": "이 벽은... 로프를 사용하여 끌어내리면 치울 수 있을 것 같군"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Find a way in",
+      "zh-tw": "尋找通路",
+      "zh-cn": "寻找通路",
+      "ja": "通路を探す",
+      "ko": "통로 찾기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Explore the depths of the Hovering Ruins",
+      "zh-tw": "深入「懸浮廢墟」",
+      "zh-cn": "深入「悬浮废墟」",
+      "ja": "「空中廃墟」の深部へ",
+      "ko": "「공중 폐허」 진입"
+     }
+    },
+    {
+     "flow": "剧情_第八章_3_7",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Every path ahead has been cut off...",
+        "zh-tw": "果然，原有的道路都被破壞了……",
+        "zh-cn": "果然，原有的道路都被破坏了……",
+        "ja": "案の定、道は全て破壊されている、か……",
+        "ko": "역시… 기존 도로는 모두 파괴됐군…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "We're not seeing anything at the moment... Rover, be careful. Something bigger might be waiting for us ahead.",
+        "zh-tw": "附近也沒有敵人的身影……可能有更强大的敵人在前方等著我們。",
+        "zh-cn": "附近也没有敌人的身影……可能有更强大的敌人在前方等着我们。",
+        "ja": "この辺りに敵はいないようだな。だが油断はするなよ。",
+        "ko": "근처에도 적이 없는 걸 보면… 전방에 더 강력한 적이 기다리고 있을 테지"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Continue onward",
+      "zh-tw": "繼續前進",
+      "zh-cn": "继续前进",
+      "ja": "このまま進む",
+      "ko": "계속 전진하기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Defeat the enemies",
+      "zh-tw": "擊敗敵人",
+      "zh-cn": "击败敌人",
+      "ja": "敵を倒す",
+      "ko": "적군 격파"
+     }
+    },
+    {
+     "tip": {
+      "en": "Defeat the enemies",
+      "zh-tw": "擊敗敵人",
+      "zh-cn": "击败敌人",
+      "ja": "敵を倒す",
+      "ko": "적군 격파"
+     }
+    },
+    {
+     "flow": "剧情_第八章_3_8",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Creating a Tacet Discord of this level... But it won't stop us!",
+        "zh-tw": "連這種等級的殘象都能創造出來……但這可攔不住我們！",
+        "zh-cn": "连这种等级的残象都能创造出来……但这可拦不住我们！",
+        "ja": "なかなかに厄介なのが揃っている……だが、その程度では俺を止められないぞ！",
+        "ko": "이런 등급의 잔상까지 만들다니... 하지만 우릴 막을 순 없을 거다!"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_第八章_3_9",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "As expected, the enemies are increasingly strong as we approach the statue.",
+        "zh-tw": "果然，越靠近那尊雕像，出現的敵人也就越强大。",
+        "zh-cn": "果然，越靠近那尊雕像，出现的敌人也就越强大。",
+        "ja": "彫像に近づくほど、現れる敵も強くなるみたいだ。",
+        "ko": "역시, 그 조각상에 가까워질수록, 나타나는 적이 더 강해지고 있네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Have you been injured, Rover, Yangyang?",
+        "zh-tw": "二位，先前的戰鬥中有受傷嗎？",
+        "zh-cn": "二位，先前的战斗中有受伤吗？",
+        "ja": "2人とも、怪我はしてないか？",
+        "ko": "두 사람, 이전 전투에서 부상은 없었나?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "male": {
+         "en": "I'm okay, but Rover, he...",
+         "zh-tw": "我沒有，倒是漂泊者……",
+         "zh-cn": "我没有，倒是漂泊者……",
+         "ja": "いえ、私は大丈夫です。漂泊者さんは……",
+         "ko": "전 없어요, 방랑자는…"
+        },
+        "female": {
+         "en": "I'm okay, but Rover, she...",
+         "zh-tw": "我沒有，倒是漂泊者……",
+         "zh-cn": "我没有，倒是漂泊者……",
+         "ja": "いえ、私は大丈夫です。漂泊者さんは……",
+         "ko": "전 없어요, 방랑자는…"
+        }
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "I'm fine.",
+          "zh-tw": "沒有。",
+          "zh-cn": "没有。",
+          "ja": "大丈夫。",
+          "ko": "없어요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "It's nothing.",
+          "zh-tw": "有一點。",
+          "zh-cn": "有一点。",
+          "ja": "大したことない。",
+          "ko": "조금 다쳤어요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "...Give me your hand.",
+        "zh-tw": "……手伸過來一下。",
+        "zh-cn": "……手伸过来一下。",
+        "ja": "……手を出せ。",
+        "ko": "손을 내밀어 보게"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Hmm... Knew it. The battle has left you with a few scratches.",
+        "zh-tw": "嗯……果然，剛才的戰鬥還是給你造成了一些擦傷。",
+        "zh-cn": "嗯……果然，刚才的战斗还是给你造成了一些擦伤。",
+        "ja": "……かすり傷か。だが、怪我であることには変わりない。",
+        "ko": "음... 역시, 아까의 전투로 인해 약간의 찰과상을 입었군"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "I still have some first-aid with me. Please use them.",
+        "zh-tw": "我這有一些簡單的草藥，你先拿去敷上。",
+        "zh-cn": "我这有一些简单的草药，你先拿去敷上。",
+        "ja": "簡単な応急処置ができる薬草がある。使ってくれ。",
+        "ko": "여기 간단한 약초들이 있으니... 바르도록 하게"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "The upcoming battles will be even more dangerous. Should you get injured, you must let me know in time.",
+        "zh-tw": "之後的戰鬥只會越來越兇險，如果受傷，莫要逞强，一定要及時告知我。",
+        "zh-cn": "之后的战斗只会越来越凶险，如果受伤，莫要逞强，一定要及时告知我。",
+        "ja": "これからの戦いはより厳しくなる。傷を負ったら強がらず、すぐ俺に知らせろ。",
+        "ko": "앞으로의 전투는 더 격해질 테니, 부상을 당하면, 제때 내게 알려주게"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Let's keep moving.",
+        "zh-tw": "我們繼續前進吧。",
+        "zh-cn": "我们继续前进吧。",
+        "ja": "さあ、先に進むぞ。",
+        "ko": "그럼 계속 가지"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Head to the upper levels",
+      "zh-tw": "前往上層",
+      "zh-cn": "前往上层",
+      "ja": "上層部に向かう",
+      "ko": "위층으로 이동"
+     }
+    },
+    {
+     "tip": {
+      "en": "Reach the highest place in the Hovering Ruins",
+      "zh-tw": "前往「懸浮廢墟」最高處",
+      "zh-cn": "前往「悬浮废墟」最高处",
+      "ja": "「空中廃墟」の頂点に向かう",
+      "ko": "「공중 폐허」 정상으로 이동"
+     }
+    },
+    {
+     "flow": "剧情_第八章_6_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "The road ahead is completely blocked off.",
+        "zh-tw": "道路完全被切斷了。",
+        "zh-cn": "道路完全被切断了。",
+        "ja": "道が絶たれたか。",
+        "ko": "도로가 차단됐군"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "You choose where the Disruptor's last blast hits. Make it count, Rover.",
+        "zh-tw": "漂泊者，鑿空最後的轟擊方位，由你來决定吧。",
+        "zh-cn": "漂泊者，凿空最后的轰击方位，由你来决定吧。",
+        "ja": "漂泊者、裂空の最後の砲撃指示を頼む。",
+        "ko": "방랑자, 착공의 마지막 폭격 방향을, 결정해주게"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "May it cleave out a path for us.",
+        "zh-tw": "為我們創造出一條新的道路。",
+        "zh-cn": "为我们创造出一条新的道路。",
+        "ja": "道を切り拓いてくれ。",
+        "ko": "우릴 위해 새 길을 만들어 주게"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "This amount of enemies... We cannot fire the Disruptor again...",
+        "zh-tw": "如此之多的殘象……鑿空的能源又只能夠支持一次支援……",
+        "zh-cn": "如此之多的残象……凿空的能源又只能够支持一次支援……",
+        "ja": "残像が多い……裂空はあと一発しか撃てないというのに……",
+        "ko": "이렇게 많은 잔상이... 착공은 이제... 단 한 번의 지원밖에..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Yangyang, you...",
+        "zh-tw": "秧秧，你……",
+        "zh-cn": "秧秧，你……",
+        "ja": "秧秧、何故……",
+        "ko": "양양, 자네..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "The Threnodian is only going to summon more of them as we go. We need someone to keep them away and escort the others into the statue.",
+        "zh-tw": "受鳴式召喚而來的殘象源源不斷，必須有人留在最後肅清轟擊空間，護送其他人進入雕像內部。",
+        "zh-cn": "受鸣式召唤而来的残象源源不断，必须有人留在最后肃清轰击空间，护送其他人进入雕像内部。",
+        "ja": "鳴式が召喚する残像が途絶えないのであれば、誰かが砲撃位置周辺を掃討しなければなりません。",
+        "ko": "잔상이 끊이질 않아요. 누군가는 남아서 다른 사람들을 내부로 호송해야 해요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I understand you're planning to do it yourself, General, but I think I am better suited for this task.",
+        "zh-tw": "將軍，我明白你的想法。 但相比於將軍你……我想，我是更合適的人選。",
+        "zh-cn": "将军，我明白你的想法。但相比于将军你……我想，我是更合适的人选。",
+        "ja": "……その役目、私に任せてください。",
+        "ko": "장군의 생각은 이해해요. 하지만 장군보다는… 제가 더 적임자라고 생각해요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "We all want to beat the Threnodian once and for all.",
+        "zh-tw": "擊敗鳴式，是我們所有人共同的願望。",
+        "zh-cn": "击败鸣式，是我们所有人共同的愿望。",
+        "ja": "鳴式の打倒は、私たちの宿願……",
+        "ko": "명식을 격파하는 건 저희 모두의 간절한 바람이에요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I understand you don't want to leave anyone behind. But we all know you and Rover have the best chance against that monster.",
+        "zh-tw": "將軍，我知道你不想丟下任何一個人。 但你我都清楚，你與漂泊者，才是最有希望直接戰勝鳴式之人。",
+        "zh-cn": "将军，我知道你不想丢下任何一个人。但你我都清楚，你与漂泊者，才是最有希望直接战胜鸣式之人。",
+        "ja": "将軍が犠牲を嫌う優しい方だということも知っています。ですが、ここにはこうして、鳴式を倒す希望が揃っている……",
+        "ko": "장군이 아무도 버릴 수 없다는 걸 알지만… 명식을 쓰러뜨릴 수 있는 사람은 장군과 방랑자 뿐이라고요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Now that our shared goal is within hand's reach, I... I do not want to let it slip away.",
+        "zh-tw": "達成這一願望的機會，如今就擺在我的面前……我，不想任其流失。",
+        "zh-cn": "达成这一愿望的机会，如今就摆在我的面前……我，不想任其流失。",
+        "ja": "長年の悲願を叶える機会が、ようやくやって来たのです。私はこれを逃したくありません。",
+        "ko": "그 소망을 이룰 기회가 지금 제 앞에 놓여있어요… 저는 이대로 기회를 놓치고 싶지 않아요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "...Indeed, Yangyang. Turns out I was the one being indecisive.",
+        "zh-tw": "……呵，沒錯，這下反而顯得我優柔寡斷了。",
+        "zh-cn": "……呵，没错，这下反而显得我优柔寡断了。",
+        "ja": "……お前の言う通りだ。",
+        "ko": "하아… 자네가 맞네. 내가 너무 우유부단했군"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "...I see.",
+          "zh-tw": "我明白了。",
+          "zh-cn": "我明白了。",
+          "ja": "わかった。",
+          "ko": "알겠어요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Jiyan",
+            "zh-tw": "忌炎",
+            "zh-cn": "忌炎",
+            "ja": "忌炎（キエン）",
+            "ko": "기염"
+           },
+           "text": {
+            "en": "Now, Rover...",
+            "zh-tw": "既然如此……",
+            "zh-cn": "既然如此……",
+            "ja": "……その思い、確かに受け取った。",
+            "ko": "그렇다면…"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "Yangyang...",
+          "zh-tw": "秧秧……",
+          "zh-cn": "秧秧……",
+          "ja": "秧秧……",
+          "ko": "양양..."
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "I've witnessed the faith and fortitude of so many on our way here. It’s time I fulfill their trust.",
+            "zh-tw": "這一路上，我已經見證了無數人的信念與意志。 現在，是讓我回應他們的時候了。",
+            "zh-cn": "这一路上，我已经见证了无数人的信念与意志。现在，是让我回应他们的时候了。",
+            "ja": "これまで、皆さんの強い思いや決意を、この目で見てきました。今こそ、それに応える時です。",
+            "ko": "이 길에서 저는 이미 수많은 사람들의 신념과 의지를 목격했어요. 지금은 제가 그들에게 응답할 때예요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "Rover, please leave it to me. I'll have your back.",
+            "zh-tw": "漂泊者，這裡，就交給我吧。",
+            "zh-cn": "漂泊者，这里，就交给我吧。",
+            "ja": "漂泊者さん、ここは私に任せて。",
+            "ko": "방랑자, 이곳은 제게 맡겨주세요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Jiyan",
+            "zh-tw": "忌炎",
+            "zh-cn": "忌炎",
+            "ja": "忌炎（キエン）",
+            "ko": "기염"
+           },
+           "text": {
+            "en": "Now, Rover...",
+            "zh-tw": "既然如此……",
+            "zh-cn": "既然如此……",
+            "ja": "……その思い、確かに受け取った。",
+            "ko": "그렇다면..."
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Please make the call.",
+        "zh-tw": "漂泊者，下令開炮吧。",
+        "zh-cn": "漂泊者，下令开炮吧。",
+        "ja": "漂泊者、砲撃の指示を頼む。",
+        "ko": "발포를, 명령해 주게"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I will stand guard here. The Threnodian will not be able to draw more power from the monsters.",
+        "zh-tw": "我會守住這裡，防止鳴式從這些殘象之上汲取更多頻率。",
+        "zh-cn": "我会守住这里，防止鸣式从这些残象之上汲取更多频率。",
+        "ja": "ここは私が……もうやつらの好き勝手にはさせません。",
+        "ko": "제가 이곳에서 명식의 잔상 주파수 추출을 막을 게요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I'll leave the rest to you.",
+        "zh-tw": "那邊的戰場，就交給你們了。",
+        "zh-cn": "那边的战场，就交给你们了。",
+        "ja": "そちらはお願いします。",
+        "ko": "그쪽은 두 분이 맡아주세요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Right there!",
+          "zh-tw": "就是那裡！",
+          "zh-cn": "就是那里！",
+          "ja": "あそこ！",
+          "ko": "바로 저기에요!"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "Fire!",
+          "zh-tw": "開炮！",
+          "zh-cn": "开炮！",
+          "ja": "撃て！",
+          "ko": "발포!"
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "flow": "剧情_第八章_6_2",
+     "lines": [
+      {
+       "movie": "BLY02",
+       "captions": []
+      }
+     ]
+    },
+    {
+     "flow": "剧情_第八章_6_3",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "It seems the culprit is hidden deep within this statue.",
+        "zh-tw": "果然，敵人的源頭，就隱藏在這個雕像之中。",
+        "zh-cn": "果然，敌人的源头，就隐藏在这个雕像之中。",
+        "ja": "やはり敵の源はこの彫像の中か。",
+        "ko": "역시... 적의 근원은 조각상 속에 숨겨져 있군"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "This will be our final battle with the Threnodian. Rover, are you ready?",
+        "zh-tw": "前面，就是和鳴式的戰鬥了……漂泊者，你準備好了嗎？",
+        "zh-cn": "前面，就是和鸣式的战斗了……漂泊者，你准备好了吗？",
+        "ja": "……ここからは鳴式との戦いになる。漂泊者、準備はいいか？",
+        "ko": "이제, 명식과 싸워야 하네. 방랑자, 준비는 됐나?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Ready to kick some Threnodian arse!",
+          "zh-tw": "鳴式？ 打的就是鳴式！",
+          "zh-cn": "鸣式？打的就是鸣式！",
+          "ja": "計画通り進めるだけ。",
+          "ko": "명식? 명식이든 뭐든 싸워보죠"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Jiyan",
+            "zh-tw": "忌炎",
+            "zh-cn": "忌炎",
+            "ja": "忌炎（キエン）",
+            "ko": "기염"
+           },
+           "text": {
+            "en": "That's the spirit.",
+            "zh-tw": "不錯的氣勢。",
+            "zh-cn": "不错的气势。",
+            "ja": "自信があるようで何よりだ。",
+            "ko": "기세가 좋군"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "There's no turning back.",
+          "zh-tw": "沒有退路可言。",
+          "zh-cn": "没有退路可言。",
+          "ja": "後戻りはできない。",
+          "ko": "더 이상 물러설 곳이 없어요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Jiyan",
+            "zh-tw": "忌炎",
+            "zh-cn": "忌炎",
+            "ja": "忌炎（キエン）",
+            "ko": "기염"
+           },
+           "text": {
+            "en": "Indeed. We've come too far to turn back now.",
+            "zh-tw": "沒錯，我們已經走到了這裡，沒有理由再退縮了。",
+            "zh-cn": "没错，我们已经走到了这里，没有理由再退缩了。",
+            "ja": "そうだ、俺たちはここまで来た。やるしかない。",
+            "ko": "그래, 여기까지 와서… 물러설 이유가 없지"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "We must answer their expectations.",
+          "zh-tw": "不能辜負大家。",
+          "zh-cn": "不能辜负大家。",
+          "ja": "期待には応えないと。",
+          "ko": "모두의 노력을 저버리면 안 돼요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Jiyan",
+            "zh-tw": "忌炎",
+            "zh-cn": "忌炎",
+            "ja": "忌炎（キエン）",
+            "ko": "기염"
+           },
+           "text": {
+            "en": "Yes, so many have put their faith in us.",
+            "zh-tw": "嗯，我們已經背負了太多人的期望。",
+            "zh-cn": "嗯，我们已经背负了太多人的期望。",
+            "ja": "そうだ、俺たちは数多の期待を背負っている。",
+            "ko": "음… 우린 많은 기대를 짊어지고 있네"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "I'd be lying to say I'm not nervous.",
+          "zh-tw": "說實話，有點緊張。",
+          "zh-cn": "说实话，有点紧张。",
+          "ja": "正直、緊張する。",
+          "ko": "솔직히 좀 떨려요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Jiyan",
+            "zh-tw": "忌炎",
+            "zh-cn": "忌炎",
+            "ja": "忌炎（キエン）",
+            "ko": "기염"
+           },
+           "text": {
+            "en": "Being nervous is not necessarily detrimental; sometimes it helps you focus. Take a deep breath, and then...",
+            "zh-tw": "保持緊張，並非是一件完全的壞事，有時反而能使我們的精神更加集中。 調整下呼吸，接下來……",
+            "zh-cn": "保持紧张，并非是一件完全的坏事，有时反而能使我们的精神更加集中。调整下呼吸，接下来……",
+            "ja": "それでいい。適度な緊張は集中の証だ。",
+            "ko": "긴장하는 게 나쁜 것은 아니네. 때로는 더 집중하게 하니까. 호흡을 가다듬고… 이제…"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Let's bring an end to this war, once and for all.",
+        "zh-tw": "讓這場戰爭，就此結束吧。",
+        "zh-cn": "让这场战争，就此结束吧。",
+        "ja": "さあ、この戦争を終わらせよう。",
+        "ko": "이 전쟁을... 여기서 끝내야 하네"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Enter \"Warblade from Above\"",
+      "zh-tw": "進入「天懸烽火」",
+      "zh-cn": "进入「天悬烽火」",
+      "ja": "「天懸烽火」に入る",
+      "ko": "「하늘의 봉화」 진입"
+     }
+    },
+    {
+     "tip": {
+      "en": "Defeat the Monster in front of You",
+      "zh-tw": "擊敗眼前的怪物",
+      "zh-cn": "击败眼前的怪物",
+      "ja": "敵を倒す",
+      "ko": "눈앞의 몬스터를 처치하기"
+     }
+    },
+    {
+     "flow": "剧情_第八章_8_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "That's... another \"moon\"... What on earth is happening...",
+        "zh-tw": "這裡，竟然還藏著一輪「月亮」……這究竟是……",
+        "zh-cn": "这里，竟然还藏着一轮“月亮”……这究竟是……",
+        "ja": "こんな場所に「月」が……一体どういうことだ……",
+        "ko": "여기에... 「달」이 숨겨져 있다니... 어떻게..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "The Crownless... The Threnodian has reconstructed its frequencies.",
+        "zh-tw": "無冠者……它的頻率再次被鳴式重組了。",
+        "zh-cn": "无冠者……它的频率再次被鸣式重组了。",
+        "ja": "無冠者だと……やつの周波数まで組み直せるというのか……",
+        "ko": "크라운리스…! 주파수가 명식으로 재구성됐네"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Defeat the Crownless",
+      "zh-tw": "擊敗「無冠者」",
+      "zh-cn": "击败「无冠者」",
+      "ja": "無冠者を倒す",
+      "ko": "「크라운리스」격파하기"
+     }
+    },
+    {
+     "flow": "剧情_第八章_8_19",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Crownless",
+        "zh-tw": "無冠者",
+        "zh-cn": "无冠者",
+        "ja": "無冠者",
+        "ko": "「크라운리스」"
+       },
+       "text": {
+        "en": "FIGHT… ABSORB… EVOLVE…",
+        "zh-tw": "戰鬥……吸收……進化……",
+        "zh-cn": "战斗……吸收……进化……",
+        "ja": "戦争……吸収……進化……",
+        "ko": "전투... 흡수... 진화..."
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_第八章_8_21",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "It's been immobilized. Time to strike!",
+        "zh-tw": "它陷入了虛弱狀態，好機會！",
+        "zh-cn": "它陷入了虚弱状态，好机会！",
+        "ja": "無冠者が弱体化した！今だ！",
+        "ko": "허약 상태에 빠졌네, 지금이야!"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_第八章_8_20",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Those frequencies we just crashed... The \"moon\" is drawing them in?",
+        "zh-tw": "被我們擊散的頻率……在往「月亮」的方向匯集？",
+        "zh-cn": "被我们击散的频率……在往“月亮”的方向汇集？",
+        "ja": "砕かれた周波数が……あの「月」に集まっている？",
+        "ko": "우리에게 격파된 주파수가... 「달」로 모이는 건가?"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Defeat the Enemy",
+      "zh-tw": "擊敗敵人",
+      "zh-cn": "击败敌人",
+      "ja": "敵を倒す",
+      "ko": "적을 처치하기"
+     }
+    },
+    {
+     "flow": "剧情_第八章_8_23",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "That \"moon\" has cannibalized the Crownless's remaining frequencies to created another monster.",
+        "zh-tw": "那輪「月亮」吸收了無冠者的頻率，又創造出了另一頭怪物。",
+        "zh-cn": "那轮“月亮”吸收了无冠者的频率，又创造出了另一头怪物。",
+        "ja": "「月」が無冠者の周波数を吸収し、新たな化け物を作り出したというのか……",
+        "ko": "「달」이 크라운리스의 주파수를 흡수해서... 또 다른 괴물을 만들어냈군"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "I remember... I saw it during the Battle Beneath the Crescent...",
+        "zh-tw": "它是「彎刀之役」那時的……",
+        "zh-cn": "它是“弯刀之役”那时的……",
+        "ja": "まるで、湾刀の戦いの時のように……",
+        "ko": "이건 「곡도 전쟁」때의…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "DON'T YOU DARE... COME CLOSE...",
+        "zh-tw": "休想……靠近……",
+        "zh-cn": "休想……靠近……",
+        "ja": "近……寄るな……",
+        "ko": "단념하라... 접근하라..."
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Defeat the Enemy",
+      "zh-tw": "擊敗敵人",
+      "zh-cn": "击败敌人",
+      "ja": "敵を倒す",
+      "ko": "적을 처치하기"
+     }
+    },
+    {
+     "flow": "剧情_第八章_8_24",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "This is the swordsmanship we teach our new recruits... How dare you!",
+        "zh-tw": "這是……夜歸軍的劍術……荒謬！",
+        "zh-cn": "这是……夜归军的剑术……荒谬！",
+        "ja": "くっ、夜帰の剣術だと……ふざけやがって！",
+        "ko": "이건... 야귀군의 검술... 말도 안 돼!"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Defeat the Enemy",
+      "zh-tw": "擊敗敵人",
+      "zh-cn": "击败敌人",
+      "ja": "敵を倒す",
+      "ko": "적을 처치하기"
+     }
+    },
+    {
+     "flow": "剧情_第八章_8_18",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Watch out for its ranged attacks!",
+        "zh-tw": "小心它的遠程攻擊，暫避鋒芒，注意躲避！",
+        "zh-cn": "小心它的远程攻击，暂避锋芒，注意躲避！",
+        "ja": "やつの遠距離攻撃に気をつけろ！上手く回避するんだ！",
+        "ko": "원거리 공격을 조심하고, 칼끝을 조심해서 피하게!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Rover, have you noticed?",
+        "zh-tw": "漂泊者，你注意到了嗎？",
+        "zh-cn": "漂泊者，你注意到了吗？",
+        "ja": "漂泊者、気づいたか？",
+        "ko": "방랑자, 눈치챘나?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "It avoids attacking the \"moon\" behind. That \"moon\" must be the core of our enemy.",
+        "zh-tw": "它的所有攻擊都在有意避開身後的「月亮」……那輪「月亮」，可能才是敵人的核心。",
+        "zh-cn": "它的所有攻击都在有意避开身后的“月亮”……那轮“月亮”，可能才是敌人的核心。",
+        "ja": "やつらの攻撃……明らかに月を避けている。つまり、あの月こそ、やつの急所だ。",
+        "ko": "적의 공격이 뒤에 있는 「달」을 피하고 있네... 저 「달」이 핵심인 게 분명하네!"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Defeat the Enemy",
+      "zh-tw": "擊敗敵人",
+      "zh-cn": "击败敌人",
+      "ja": "敵を倒す",
+      "ko": "적을 처치하기"
+     }
+    },
+    {
+     "flow": "剧情_第八章_8_26",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "This thing is weakening. I'll shield you from its attacks!",
+        "zh-tw": "它的攻勢弱下來了。 這些攻擊，交給我來打破！",
+        "zh-cn": "它的攻势弱下来了。这些攻击，交给我来打破！",
+        "ja": "勢いが弱まった。ここは俺が食い止める！",
+        "ko": "공세가 약해졌네. 이제 나한테 맡기고, 핵심을 파괴하게!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Rover, find a chance to strike its core!",
+        "zh-tw": "漂泊者，等待機會，攻擊它的核心！",
+        "zh-cn": "漂泊者，等待机会，攻击它的核心！",
+        "ja": "お前は機を見てコアを攻撃するんだ！",
+        "ko": "방랑자. 기회를 노려, 핵심을 공격해!"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Defeat the Enemy",
+      "zh-tw": "擊敗敵人",
+      "zh-cn": "击败敌人",
+      "ja": "敵を倒す",
+      "ko": "적을 처치하기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Defeat the Enemy",
+      "zh-tw": "擊敗敵人",
+      "zh-cn": "击败敌人",
+      "ja": "敵を倒す",
+      "ko": "적을 처치하기"
+     }
+    },
+    {
+     "flow": "剧情_第八章_8_13",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "...Copied my weapon already, huh?",
+        "zh-tw": "……連我的龍槍都複製過去了嗎？",
+        "zh-cn": "……连我的龙枪都复制过去了吗？",
+        "ja": "……まさか、俺の龍槍まで再現するとはな。",
+        "ko": "내 용창까지 복사한 건가?"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Defeat the Enemy",
+      "zh-tw": "擊敗敵人",
+      "zh-cn": "击败敌人",
+      "ja": "敵を倒す",
+      "ko": "적을 처치하기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Defeat the Monster in front of You",
+      "zh-tw": "擊敗眼前的怪物",
+      "zh-cn": "击败眼前的怪物",
+      "ja": "敵を倒す",
+      "ko": "눈앞의 몬스터를 처치하기"
+     }
+    },
+    {
+     "flow": "剧情_第八章_8_27",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Dreamless: Blade of Extinction",
+        "zh-tw": "無妄者·絕滅的兵刃",
+        "zh-cn": "无妄者·绝灭的兵刃",
+        "ja": "無妄者・破壊兵器",
+        "ko": "무망자·절멸의 병기"
+       },
+       "text": {
+        "en": "You will meet... the same fate...",
+        "zh-tw": "賜給你們……同樣的結局……",
+        "zh-cn": "赐给你们……同样的结局……",
+        "ja": "あなたたちに……同じ結末を……",
+        "ko": "너희들에게... 같은 결말을..."
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_第八章_8_22",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Dreamless: Blade of Extinction",
+        "zh-tw": "無妄者·絕滅的兵刃",
+        "zh-cn": "无妄者·绝灭的兵刃",
+        "ja": "無妄者・破壊兵器",
+        "ko": "무망자·절멸의 병기"
+       },
+       "text": {
+        "en": "MOTHER... NEEDS WEAPONS...",
+        "zh-tw": "母親……需要兵器……",
+        "zh-cn": "母亲……需要兵器……",
+        "ja": "母には、兵器が必要だ……",
+        "ko": "어머니... 병기가 필요합니다..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Dreamless: Blade of Extinction",
+        "zh-tw": "無妄者·絕滅的兵刃",
+        "zh-cn": "无妄者·绝灭的兵刃",
+        "ja": "無妄者・破壊兵器",
+        "ko": "무망자·절멸의 병기"
+       },
+       "text": {
+        "en": "MORE WEAPONS... STRONGER... WEAPONS...",
+        "zh-tw": "更多……更强的……兵器……",
+        "zh-cn": "更多……更强的……兵器……",
+        "ja": "数も、質も、まだまだ足りない！",
+        "ko": "더 많은... 더 강한... 병기..."
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_第八章_8_28",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Dreamless: Blade of Extinction",
+        "zh-tw": "無妄者·絕滅的兵刃",
+        "zh-cn": "无妄者·绝灭的兵刃",
+        "ja": "無妄者・破壊兵器",
+        "ko": "무망자·절멸의 병기"
+       },
+       "text": {
+        "en": "Pay for your insurrection… in blood…",
+        "zh-tw": "必以鮮血……償還僭越……",
+        "zh-cn": "必以鲜血……偿还僭越……",
+        "ja": "血の代価で……僭越を……",
+        "ko": "반드시 피로... 처참한 복수를..."
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_第八章_8_29",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Dreamless: Blade of Extinction",
+        "zh-tw": "無妄者·絕滅的兵刃",
+        "zh-cn": "无妄者·绝灭的兵刃",
+        "ja": "無妄者・破壊兵器",
+        "ko": "무망자·절멸의 병기"
+       },
+       "text": {
+        "en": "The war… never cease… We… will return…",
+        "zh-tw": "戰火……不會停息……我們……必將歸來……",
+        "zh-cn": "战火……不会停息……我们……必将归来……",
+        "ja": "戦火は……絶えない……私たちは……必ず戻る……",
+        "ko": "전쟁의 불길은 멈추지 않으리라... 우리는... 반드시 돌아올 것이다..."
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_第八章_8_14",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Dreamless: Blade of Extinction",
+        "zh-tw": "無妄者·絕滅的兵刃",
+        "zh-cn": "无妄者·绝灭的兵刃",
+        "ja": "無妄者・破壊兵器",
+        "ko": "무망자·절멸의 병기"
+       },
+       "text": {
+        "en": "RETURN... THE WEAPONS... TO MOTHER...",
+        "zh-tw": "把……母親的……兵器……還回……",
+        "zh-cn": "把……母亲的……兵器……还回……",
+        "ja": "母の……兵器を……返せ……",
+        "ko": "어머니의... 병기를 돌려줘..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Dreamless: Blade of Extinction",
+        "zh-tw": "無妄者·絕滅的兵刃",
+        "zh-cn": "无妄者·绝灭的兵刃",
+        "ja": "無妄者・破壊兵器",
+        "ko": "무망자·절멸의 병기"
+       },
+       "text": {
+        "en": "YOU... MUST PAY...",
+        "zh-tw": "你……必須……償還……",
+        "zh-cn": "你……必须……偿还……",
+        "ja": "罪を……贖い……必ず……",
+        "ko": "넌... 반드시... 돌려줘야해..."
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_第八章_8_15",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Careful!",
+        "zh-tw": "當心！",
+        "zh-cn": "当心！",
+        "ja": "危ない！",
+        "ko": "방랑자!"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Defeat the Monster in front of You",
+      "zh-tw": "擊敗眼前的敵人",
+      "zh-cn": "击败眼前的敌人",
+      "ja": "敵を倒す",
+      "ko": "눈앞의 적을 격파하기"
+     }
+    },
+    {
+     "flow": "剧情_第八章_8_25",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "As the conceptualization of war... Somehow it opted to flee, instead of fighting us properly.",
+        "zh-tw": "身為戰爭的鳴式，不選擇戰鬥到底……反而選擇了逃跑嗎？",
+        "zh-cn": "身为战争的鸣式，不选择战斗到底……反而选择了逃跑吗？",
+        "ja": "あの戦争の鳴式が……逃げたのか？",
+        "ko": "전쟁의 명식이 끝까지 싸우지 않고... 오히려... 도망을 쳐버린 건가?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "It seemed weak.",
+          "zh-tw": "它看起來很虛弱。",
+          "zh-cn": "它看起来很虚弱。",
+          "ja": "やつの力は弱まっている。",
+          "ko": "매우 허약해 보여요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "It's intentionally avoiding us.",
+          "zh-tw": "它在有意避戰。",
+          "zh-cn": "它在有意避战。",
+          "ja": "やつは何かを避けている。",
+          "ko": "의도적으로 싸움을 피하고 있어요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "??",
+        "zh-tw": "？？",
+        "zh-cn": "？？",
+        "ja": "？？",
+        "ko": "??"
+       },
+       "text": {
+        "en": "Zzz... zzz...",
+        "zh-tw": "呼……呼……",
+        "zh-cn": "呼……呼……",
+        "ja": "ふ……ふぅ……",
+        "ko": "(자는 소리)"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "Rover, is that...",
+        "zh-tw": "漂泊者，這是……",
+        "zh-cn": "漂泊者，这是……",
+        "ja": "漂泊者、そいつは……",
+        "ko": "방랑자, 이건..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jiyan",
+        "zh-tw": "忌炎",
+        "zh-cn": "忌炎",
+        "ja": "忌炎（キエン）",
+        "ko": "기염"
+       },
+       "text": {
+        "en": "This place is collapsing soon... Let's get out of here first.",
+        "zh-tw": "這個地方要崩塌了……我們先離開這裡，其他事情出去再議。",
+        "zh-cn": "这个地方要崩塌了……我们先离开这里，其他事情出去再议。",
+        "ja": "もうここは持たない。詳しい話は出てからだ。",
+        "ko": "곧 무너지겠어. 일단 나가서, 다시 한번 의논해 보세"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Leave \"Warblade from Above\".",
+      "zh-tw": "離開「天懸烽火」",
+      "zh-cn": "离开「天悬烽火」",
+      "ja": "「天懸烽火」を出る",
+      "ko": "「하늘의 봉화」 떠나기"
+     }
+    }
+   ],
+   "other": []
+  }
+ ],
+ "slug": "grand-warstorm-part-ii"
+}

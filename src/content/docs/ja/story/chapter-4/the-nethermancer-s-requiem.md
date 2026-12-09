@@ -39,7 +39,7 @@ sources:
 | 任務 | [幽客の残り声](/ja/story/chapter-4/the-nethermancer-s-requiem/#幽客の残り声) |
 | 話者 | 椋羽（リョウウ）、漂泊者、煙舒（エンジョ）、アブ、[景燃（ジンラン）](/ja/resonators/jingran/)、にゃーちゃん？、？？？、木禺（モクユウ）、[仇遠（キュウエン）](/ja/resonators/qiuyuan/)、疑い深い職人、落ち着いた職人、[吟霖（インリン）](/ja/resonators/yinlin/)、[鎖暝（サメイ）](/ja/resonators/suoming/) |
 | 追加バージョン | [3.6](/ja/versions/3-6/)（2026-08-20） |
-| 前の幕 | [霊響の契り、冥々の定め](/ja/story/chapter-4/the-chant-of-unseen-ties/) |
+| 前の幕 | [心剣響けば煙雲棚引く](/ja/story/chapter-4/song-of-the-heart-sword/) |
 | 次の幕 | [夢枢の有り様、心のまま生ず](/ja/story/chapter-4/simulacrum-of-the-heart/) |
 
 ## 幽客の残り声

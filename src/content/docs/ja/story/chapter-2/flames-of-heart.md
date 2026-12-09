@@ -39,7 +39,7 @@ sources:
 | 任務 | [燃え上がる心](/ja/story/chapter-2/flames-of-heart/#燃え上がる心) |
 | 話者 | [ルパ](/ja/resonators/lupa/)、漂泊者、ミア、[カルテジア](/ja/resonators/cartethyia/)、？？、名もなき人、ユリア、クリストフォロ、[フローヴァ](/ja/resonators/phrolova/)、海の娘、アブ |
 | 追加バージョン | [2.4](/ja/versions/2-4/)（2025-06-12） |
-| 前の幕 | [夜も昼も、ベールはお外しに](/ja/story/chapter-2/veils-off-in-sun-or-shadow/) |
+| 前の幕 | [影を落とす栄光](/ja/story/chapter-2/shadow-of-glory/) |
 | 次の幕 | [秘密の花園にて、夢を追う](/ja/story/chapter-2/dreamcatchers-in-the-secret-gardens/) |
 
 ## 燃え上がる心

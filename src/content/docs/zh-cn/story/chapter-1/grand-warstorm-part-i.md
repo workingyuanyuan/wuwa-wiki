@@ -38,7 +38,7 @@ sources:
 | 说话角色 | [忌炎](/zh-cn/resonators/jiyan/)、夜归士兵、军士、？？？、哥舒临、[秧秧](/zh-cn/resonators/yangyang/)、今汐（通讯中）、[炽霞](/zh-cn/resonators/chixia/)、[秋水](/zh-cn/resonators/aalto/)、[桃祈](/zh-cn/resonators/taoqi/)、[安可](/zh-cn/resonators/encore/)、天工成员、被解救的士兵、[渊武](/zh-cn/resonators/yuanwu/)、[维里奈](/zh-cn/resonators/verina/)、[凌阳](/zh-cn/resonators/lingyang/)、众士兵、战斗的士兵、桃祈（通讯中）、奄奄一息的夜归士兵、[鉴心](/zh-cn/resonators/jianxin/)、空麟&岳辉、漂泊者、莫特斐（通讯中）、白芷（通讯中）、夜归哨兵、重伤的夜归士兵、忌炎&今汐 |
 | 加入版本 | [1.0](/zh-cn/versions/1-0/)（2024-05-23） |
 | 上一幕 | [欲知天将雨](/zh-cn/story/chapter-1/rewinding-raindrops/) |
-| 下一幕 | [如一叶小舟穿行于茫茫海洋](/zh-cn/story/chapter-2/through-the-sea-thou-break/) |
+| 下一幕 | [千里卷戎旌·下](/zh-cn/story/chapter-1/grand-warstorm-part-ii/) |
 
 ## 千里卷戎旌
 

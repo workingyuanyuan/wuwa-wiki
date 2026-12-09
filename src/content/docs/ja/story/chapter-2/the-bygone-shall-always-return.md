@@ -39,8 +39,8 @@ sources:
 | 任務 | [去りしものの帰還](/ja/story/chapter-2/the-bygone-shall-always-return/#去りしものの帰還) |
 | 話者 | [ブラント](/ja/resonators/brant/)、アブ、漂泊者、[ロココ](/ja/resonators/roccia/)、民衆、？？？、クリストフォロ？、石碑に刻まれた文字、狂信者の群れ、[カンタレラ](/ja/resonators/cantarella/)、アウィディウス、エグラの町の住民、黒潮の造物・雲閃のウロコ、煩わしい囁き声、[カルロッタ](/ja/resonators/carlotta/)、[ザンニー](/ja/resonators/zani/)、モンテリのメンバー、フェンリコ、[ガルブレーナ](/ja/resonators/galbrena/)、黒潮の造物を従えし者、？？？（偽りの神王）、インペラトル、信心深い市民、敬虔な民衆、理性を失った民衆、カルテジアからの周波数メッセージ、フィサリアのメンバー、ジルベルト、[フィービー](/ja/resonators/phoebe/)、毅然とした侍祭、勇敢な侍祭、狂王・カリグラ、「ささやき」、黒潮に堕ちた女の子、クリストフォロ、怯えている女の子、カルテジア？、パニックになっているフィサリアのメンバー、アメディオ、[シャコンヌ](/ja/resonators/ciaccona/)、ニルヴァーナ、ヴィヴィアン |
 | 追加バージョン | [2.7](/ja/versions/2-7/)（2025-10-09） |
-| 前の幕 | [赫耀の陽に灼かれて](/ja/story/chapter-2/by-sun-s-burning-hand/) |
-| 次の幕 | [時の凍りついた街](/ja/story/chapter-2/stagnant-dawn-on-wastelands/) |
+| 前の幕 | [今宵は月の手のもとに](/ja/story/chapter-2/by-moon-s-fated-light/) |
+| 次の幕 | [暗き潮に映る夜明け](/ja/story/chapter-2/dawn-breaks-on-dark-tides/) |
 
 ## 去りしものの帰還
 

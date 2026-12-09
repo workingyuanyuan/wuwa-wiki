@@ -39,7 +39,7 @@ sources:
 | 任务 | [燃烧的心](/zh-cn/story/chapter-2/flames-of-heart/#燃烧的心) |
 | 说话角色 | [露帕](/zh-cn/resonators/lupa/)、漂泊者、蜜芽、[卡提希娅](/zh-cn/resonators/cartethyia/)、？？、无名之人、尤利娅、克里斯托弗、[弗洛洛](/zh-cn/resonators/phrolova/)、海之女、阿布 |
 | 加入版本 | [2.4](/zh-cn/versions/2-4/)（2025-06-12） |
-| 上一幕 | [夜与昼，均请摘下面纱](/zh-cn/story/chapter-2/veils-off-in-sun-or-shadow/) |
+| 上一幕 | [荣耀暗面](/zh-cn/story/chapter-2/shadow-of-glory/) |
 | 下一幕 | [捕梦于神秘园中](/zh-cn/story/chapter-2/dreamcatchers-in-the-secret-gardens/) |
 
 ## 燃烧的心

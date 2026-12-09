@@ -32,6 +32,10 @@ What a text value becomes (decided per markup; README.md repeats it):
   {PlayerName}        the name the player chose: the game's own name for the player
                       character in that language (Rover / 漂泊者 / 방랑자), text key
                       OccupationConfig_漂泊者_Name.
+  {Cus:Var,VarType=Global Key=K}  a value the player set earlier (a team name picked
+                      from a choice): with the values the caller registered in self.vars[K]
+                      (five-language texts), the text is recorded once per value,
+                      {"forms": [{"when": value, "text": {...}}]}; without them, an error.
 A key whose text in a language is the client's error stub ("... contact Customer
 Service", 存在異常..., エラーが発生しました..., 오류 발생...) or empty counts as absent.
 """
@@ -54,6 +58,7 @@ NUM = re.compile(r'\{ ?(\d+) ?\}')
 SAPTAG = re.compile(r'<SapTag=(\w+)>(.*?)</SapTag>', re.S)
 SAP = re.compile(r'\{Cus:Sap,S=(.*?) P=(.*?) SapTag=(\w+)\}')
 IPT = re.compile(r'\{Cus:Ipt,Touch=(.*?) PC=(.*?) Gamepad=(.*?)\}')
+VAR = re.compile(r'\{Cus:Var,VarType=Global Key=(\w+)\}')
 ANO = re.compile(r'<ano=[^>]*>(.*?)</ano>', re.S)
 STRIKE = re.compile(r'<s>(.*?)</s>', re.S)
 TERM = re.compile(r'<te href=(\d+)>')
@@ -79,8 +84,9 @@ class GameText:
 				m[e['Id']] = first.get(e['Id'], e['Content']) if e.get('RedirectDbIndex') == 1 else e['Content']
 			self.maps[lang] = m
 		self.player = {lang: self.maps[lang][PLAYER_NAME_KEY] for lang in LANGS}
-		self.notes = {'ano': 0, 'strike': 0, 'playerName': 0, 'gender': 0}
+		self.notes = {'ano': 0, 'strike': 0, 'playerName': 0, 'gender': 0, 'var': 0}
 		self.partial = []  # optional texts some language lacks, left out
+		self.vars = {}  # K of {Cus:Var,...Key=K} -> the five-language values the player can set
 		self.links = {}  # `where` of a text -> ids of the terms it links, in the order they appear
 
 	def raw(self, key, lang):
@@ -140,7 +146,7 @@ class GameText:
 	def text(self, key, params=None, where='', required=True):
 		"""The text of a key in five languages, placeholders filled and markup removed:
 		{lang: str}, or {"male": {lang: str}, "female": {lang: str}} when the text
-		depends on the Rover's gender. None when the key is absent in a language: an
+		depends on the Rover's gender, {"forms": [...]} when it holds a value the player set. None when the key is absent in a language: an
 		error when required, else the text is left out and noted in self.partial."""
 		raws = {lang: self.raw(key, lang) for lang in LANGS}
 		if all(v is None for v in raws.values()):
@@ -159,6 +165,14 @@ class GameText:
 				if int(m.group(1)) not in ids:
 					ids.append(int(m.group(1)))
 		gendered = any(GENDER.search(v) or '{TA}' in v for v in raws.values())
+		var = {k for v in raws.values() for k in VAR.findall(v)}
+		if var:
+			k = var.pop()
+			if var or gendered or k not in self.vars:
+				raise TextError(f'{where}: variable {k} has no registered values, or the text also has another variable or the gender')
+			self.notes['var'] += 1
+			return {'forms': [{'when': val, 'text': {lang: self._render(VAR.sub(lambda m: val[lang], v), params, lang, 'male', where or key)
+				for lang, v in raws.items()}} for val in self.vars[k]]}
 		if not gendered:
 			return {lang: self._render(v, params, lang, 'male', where or key) for lang, v in raws.items()}
 		self.notes['gender'] += 1
@@ -182,9 +196,11 @@ def strings(value):
 
 
 def is_text(value):
-	"""True for a five-language text value, gendered or not."""
+	"""True for a five-language text value, gendered, with forms, or neither."""
 	if not isinstance(value, dict):
 		return False
+	if set(value) == {'forms'}:
+		return bool(value['forms']) and all(is_text(f['when']) and is_text(f['text']) for f in value['forms'])
 	if set(value) == {'male', 'female'}:
 		return all(is_text(v) for v in value.values())
 	return set(value) == set(LANGS) and all(isinstance(v, str) for v in value.values())

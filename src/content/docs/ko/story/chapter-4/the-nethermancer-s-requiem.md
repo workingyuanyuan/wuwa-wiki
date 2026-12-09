@@ -39,7 +39,7 @@ sources:
 | 임무 | [떠도는 유람객, 사라지는 잔향](/ko/story/chapter-4/the-nethermancer-s-requiem/#떠도는-유람객-사라지는-잔향) |
 | 화자 | 양우, 방랑자, 연서, 아브, [경연](/ko/resonators/jingran/), 큰냥이?, ???, 목우, [구원](/ko/resonators/qiuyuan/), 의심 많은 장인, 냉철한 장인, [음림](/ko/resonators/yinlin/), [쇄명](/ko/resonators/suoming/) |
 | 추가 버전 | [3.6](/ko/versions/3-6/) (2026-08-20) |
-| 이전 막 | [신비로운 선율의 서약, 아득히 이어진 인연](/ko/story/chapter-4/the-chant-of-unseen-ties/) |
+| 이전 막 | [연운이 아득하니 심검이 우네](/ko/story/chapter-4/song-of-the-heart-sword/) |
 | 다음 막 | [몽주의 궤적, 마음이 그리는 대로](/ko/story/chapter-4/simulacrum-of-the-heart/) |
 
 ## 떠도는 유람객, 사라지는 잔향

@@ -39,8 +39,8 @@ sources:
 | 임무 | [지나간 것은 언젠가 돌아올테니](/ko/story/chapter-2/the-bygone-shall-always-return/#지나간-것은-언젠가-돌아올테니) |
 | 화자 | [브렌트](/ko/resonators/brant/), 아브, 방랑자, [로코코](/ko/resonators/roccia/), 지켜보는 사람, ???, 크리스토포로?, 비석의 명문, 고행자 무리, [칸타렐라](/ko/resonators/cantarella/), 아비디우스, 에글라 타운 주민, 흑조의 창조물 · 뇌운의 비늘, 시끄러운 속삭임, [카를로타](/ko/resonators/carlotta/), [젠니](/ko/resonators/zani/), 몬텔리 사람, 펜리코, [갈브레나](/ko/resonators/galbrena/), 흑조의 창조물 우두머리, ??? (거짓의 신왕), 임페라토르, 경건한 시민, 숭배하는 시민, 경배하는 시민, 혼란스러운 시민, 정신이 나간 시민, 실성한 시민, 카르티시아의 주파수 메시지, 피살리아 사람, 질베르토, [페비](/ko/resonators/phoebe/), 의연한 성직자, 용맹한 성직자, 미치광이 왕 · 칼리굴라 (아비디우스), 흑조의 「속삭임」, 흑조에 빠진 여자아이, ??? (크리스토포로), 크리스토포로, 겁먹은 여자아이, 카르티시아?, 혼란에 빠진 피살리아 사람, 아마데오, [샤콘](/ko/resonators/ciaccona/), 네바나, 비비안 |
 | 추가 버전 | [2.7](/ko/versions/2-7/) (2025-10-09) |
-| 이전 막 | [나를 비추는 뜨거운 햇빛](/ko/story/chapter-2/by-sun-s-burning-hand/) |
-| 다음 막 | [새벽빛이 황야에 멈추자](/ko/story/chapter-2/stagnant-dawn-on-wastelands/) |
+| 이전 막 | [달빛에 바치는 오늘 같은 밤](/ko/story/chapter-2/by-moon-s-fated-light/) |
+| 다음 막 | [어두운 물결이 드리울 새벽](/ko/story/chapter-2/dawn-breaks-on-dark-tides/) |
 
 ## 지나간 것은 언젠가 돌아올테니
 
