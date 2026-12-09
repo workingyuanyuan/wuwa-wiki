@@ -71,14 +71,14 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
 ---
 
-| 막 | 제목 | 추가 버전 |
-| --- | --- | --- |
-| 제3장 · 서막 | [알 수 없는 예감](/ko/story/chapter-3/when-the-unknown-thrums/) | 3.0 |
-| 제3장 · 제1막 | [빙원 아래의 별빛 · 스타토치](/ko/story/chapter-3/what-burns-beneath-frostlands/) | 3.0 |
-| 제3장 · 제2막 | [두 번째 해돋이를 맞이하며](/ko/story/chapter-3/ode-to-the-second-sunrise/) | 3.0 |
-| 제3장 · 제3막 | [먼 길을 떠나는 별](/ko/story/chapter-3/the-star-that-voyages-far/) | 3.1 |
-| 제3장 · 제4막 | [그림자 아래 떨어지지 않는 황금](/ko/story/chapter-3/gold-suspended-in-shadows/) | 3.2 |
-| 제3장 · 에필로그 | [방울에 맺힌 소원](/ko/story/chapter-3/wishes-in-the-bell/) | 3.3 |
-| 제3장 · 제5막 | [어젯밤의 뭇별들](/ko/story/chapter-3/starlights-from-yesterdays/) | 3.3 |
-| 제3장 · 에필로그 | [녹아내린 밤하늘 아래](/ko/story/chapter-3/beneath-a-melting-night-sky/) | 3.3 |
-| 제3장 · 에필로그 | [우리의 선택은 하늘](/ko/story/chapter-3/we-choose-the-sky/) | 3.4 |
+| 막 | 제목 | 임무 | 추가 버전 |
+| --- | --- | --- | --- |
+| 제3장 · 서막 | [알 수 없는 예감](/ko/story/chapter-3/when-the-unknown-thrums/) | 1 | 3.0 |
+| 제3장 · 제1막 | [빙원 아래의 별빛 · 스타토치](/ko/story/chapter-3/what-burns-beneath-frostlands/) | 3 | 3.0 |
+| 제3장 · 제2막 | [두 번째 해돋이를 맞이하며](/ko/story/chapter-3/ode-to-the-second-sunrise/) | 3 | 3.0 |
+| 제3장 · 제3막 | [먼 길을 떠나는 별](/ko/story/chapter-3/the-star-that-voyages-far/) | 3 | 3.1 |
+| 제3장 · 제4막 | [그림자 아래 떨어지지 않는 황금](/ko/story/chapter-3/gold-suspended-in-shadows/) | 1 | 3.2 |
+| 제3장 · 에필로그 | [방울에 맺힌 소원](/ko/story/chapter-3/wishes-in-the-bell/) | 1 | 3.3 |
+| 제3장 · 제5막 | [어젯밤의 뭇별들](/ko/story/chapter-3/starlights-from-yesterdays/) | 1 | 3.3 |
+| 제3장 · 에필로그 | [녹아내린 밤하늘 아래](/ko/story/chapter-3/beneath-a-melting-night-sky/) | 1 | 3.3 |
+| 제3장 · 에필로그 | [우리의 선택은 하늘](/ko/story/chapter-3/we-choose-the-sky/) | 1 | 3.4 |

@@ -61,12 +61,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
 ---
 
-| 幕 | タイトル | 追加バージョン |
-| --- | --- | --- |
-| 第四章・第一幕 | [山雨来たらんと欲して風楼に満つ](/ja/story/chapter-4/the-wind-before-the-storm/) | 3.5 |
-| 第四章・第二幕 | [荒波鎮めるは玄翎の声](/ja/story/chapter-4/xuanling-sings-storm-quelled/) | 3.5 |
-| 第四章・幕間 | [霊響の契り、冥々の定め](/ja/story/chapter-4/the-chant-of-unseen-ties/) | 3.5 |
-| 第四章・第三幕 | [心剣響けば煙雲棚引く](/ja/story/chapter-4/song-of-the-heart-sword/) | 3.6 |
-| 第四章・幕間 | [幽客の残り声](/ja/story/chapter-4/the-nethermancer-s-requiem/) | 3.6 |
-| 第四章・第四幕 | [夢枢の有り様、心のまま生ず](/ja/story/chapter-4/simulacrum-of-the-heart/) | 3.7 |
-| 第四章・第五幕 | [明日へ捧ぐ花束](/ja/story/chapter-4/a-bouquet-for-tomorrow/) | 3.8 |
+| 幕 | タイトル | 任務 | 追加バージョン |
+| --- | --- | --- | --- |
+| 第四章・第一幕 | [山雨来たらんと欲して風楼に満つ](/ja/story/chapter-4/the-wind-before-the-storm/) | 2 | 3.5 |
+| 第四章・第二幕 | [荒波鎮めるは玄翎の声](/ja/story/chapter-4/xuanling-sings-storm-quelled/) | 3 | 3.5 |
+| 第四章・幕間 | [霊響の契り、冥々の定め](/ja/story/chapter-4/the-chant-of-unseen-ties/) | 1 | 3.5 |
+| 第四章・第三幕 | [心剣響けば煙雲棚引く](/ja/story/chapter-4/song-of-the-heart-sword/) | 4 | 3.6 |
+| 第四章・幕間 | [幽客の残り声](/ja/story/chapter-4/the-nethermancer-s-requiem/) | 1 | 3.6 |
+| 第四章・第四幕 | [夢枢の有り様、心のまま生ず](/ja/story/chapter-4/simulacrum-of-the-heart/) | 3 | 3.7 |
+| 第四章・第五幕 | [明日へ捧ぐ花束](/ja/story/chapter-4/a-bouquet-for-tomorrow/) | 2 | 3.8 |

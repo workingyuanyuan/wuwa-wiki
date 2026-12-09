@@ -61,12 +61,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
 ---
 
-| 막 | 제목 | 추가 버전 |
-| --- | --- | --- |
-| 제4장 · 제1막 | [산비가 내리기 전, 누각을 채운 거센 바람](/ko/story/chapter-4/the-wind-before-the-storm/) | 3.5 |
-| 제4장 · 제2막 | [골짜기를 뒤흔든 현령, 잠잠해진 물결](/ko/story/chapter-4/xuanling-sings-storm-quelled/) | 3.5 |
-| 제4장 · 에필로그 | [신비로운 선율의 서약, 아득히 이어진 인연](/ko/story/chapter-4/the-chant-of-unseen-ties/) | 3.5 |
-| 제4장 · 제3막 | [연운이 아득하니 심검이 우네](/ko/story/chapter-4/song-of-the-heart-sword/) | 3.6 |
-| 제4장 · 에필로그 | [떠도는 유람객, 사라지는 잔향](/ko/story/chapter-4/the-nethermancer-s-requiem/) | 3.6 |
-| 제4장 · 제4막 | [몽주의 궤적, 마음이 그리는 대로](/ko/story/chapter-4/simulacrum-of-the-heart/) | 3.7 |
-| 제4장 · 제5막 | [내일에 부치는 꽃다발](/ko/story/chapter-4/a-bouquet-for-tomorrow/) | 3.8 |
+| 막 | 제목 | 임무 | 추가 버전 |
+| --- | --- | --- | --- |
+| 제4장 · 제1막 | [산비가 내리기 전, 누각을 채운 거센 바람](/ko/story/chapter-4/the-wind-before-the-storm/) | 2 | 3.5 |
+| 제4장 · 제2막 | [골짜기를 뒤흔든 현령, 잠잠해진 물결](/ko/story/chapter-4/xuanling-sings-storm-quelled/) | 3 | 3.5 |
+| 제4장 · 에필로그 | [신비로운 선율의 서약, 아득히 이어진 인연](/ko/story/chapter-4/the-chant-of-unseen-ties/) | 1 | 3.5 |
+| 제4장 · 제3막 | [연운이 아득하니 심검이 우네](/ko/story/chapter-4/song-of-the-heart-sword/) | 4 | 3.6 |
+| 제4장 · 에필로그 | [떠도는 유람객, 사라지는 잔향](/ko/story/chapter-4/the-nethermancer-s-requiem/) | 1 | 3.6 |
+| 제4장 · 제4막 | [몽주의 궤적, 마음이 그리는 대로](/ko/story/chapter-4/simulacrum-of-the-heart/) | 3 | 3.7 |
+| 제4장 · 제5막 | [내일에 부치는 꽃다발](/ko/story/chapter-4/a-bouquet-for-tomorrow/) | 2 | 3.8 |

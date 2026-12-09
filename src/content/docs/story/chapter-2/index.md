@@ -91,20 +91,20 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3666
 ---
 
-| Act | Title | Version added |
-| --- | --- | --- |
-| Chapter II Prologue | [Through the Sea Thou Break](/story/chapter-2/through-the-sea-thou-break/) | 2.0 |
-| Chapter II Act I | [The Sacred Breeze So Often Breathes](/story/chapter-2/the-sacred-breeze-so-often-breathes/) | 2.0 |
-| Chapter II Act II | [Veils Off in Sun or Shadow](/story/chapter-2/veils-off-in-sun-or-shadow/) | 2.0 |
-| Chapter II Act III | [What Yesterday Wept, Today Doth Sing](/story/chapter-2/what-yesterday-wept-today-doth-sing/) | 2.0 |
-| Chapter II Act IV | [The Maiden, The Defier, The Death Crier](/story/chapter-2/the-maiden-the-defier-the-death-crier/) | 2.2 |
-| Chapter II Act V | [Shadow of Glory](/story/chapter-2/shadow-of-glory/) | 2.4 |
-| Chapter II Act VI | [Flames of Heart](/story/chapter-2/flames-of-heart/) | 2.4 |
-| Chapter II Act VII | [Dreamcatchers in the Secret Gardens](/story/chapter-2/dreamcatchers-in-the-secret-gardens/) | 2.5 |
-| Chapter II Segue | [Rust, Sword and the Sun](/story/chapter-2/rust-sword-and-the-sun/) | 2.5 |
-| Chapter II Act VIII | [By Sun's Burning Hand](/story/chapter-2/by-sun-s-burning-hand/) | 2.6 |
-| Chapter II Act IX | [By Moon's Fated Light](/story/chapter-2/by-moon-s-fated-light/) | 2.6 |
-| Chapter II Act X | [The Bygone Shall Always Return](/story/chapter-2/the-bygone-shall-always-return/) | 2.7 |
-| Chapter II Act XI | [Dawn Breaks on Dark Tides](/story/chapter-2/dawn-breaks-on-dark-tides/) | 2.7 |
-| Chapter II Act XII | [Stagnant Dawn on Wastelands](/story/chapter-2/stagnant-dawn-on-wastelands/) | 2.8 |
-| Chapter II Segue | [Flowing Starlight in the Iris](/story/chapter-2/flowing-starlight-in-the-iris/) | 2.8 |
+| Act | Title | Quests | Version added |
+| --- | --- | --- | --- |
+| Chapter II Prologue | [Through the Sea Thou Break](/story/chapter-2/through-the-sea-thou-break/) | 1 | 2.0 |
+| Chapter II Act I | [The Sacred Breeze So Often Breathes](/story/chapter-2/the-sacred-breeze-so-often-breathes/) | 1 | 2.0 |
+| Chapter II Act II | [Veils Off in Sun or Shadow](/story/chapter-2/veils-off-in-sun-or-shadow/) | 2 | 2.0 |
+| Chapter II Act III | [What Yesterday Wept, Today Doth Sing](/story/chapter-2/what-yesterday-wept-today-doth-sing/) | 2 | 2.0 |
+| Chapter II Act IV | [The Maiden, The Defier, The Death Crier](/story/chapter-2/the-maiden-the-defier-the-death-crier/) | 1 | 2.2 |
+| Chapter II Act V | [Shadow of Glory](/story/chapter-2/shadow-of-glory/) | 2 | 2.4 |
+| Chapter II Act VI | [Flames of Heart](/story/chapter-2/flames-of-heart/) | 1 | 2.4 |
+| Chapter II Act VII | [Dreamcatchers in the Secret Gardens](/story/chapter-2/dreamcatchers-in-the-secret-gardens/) | 7 | 2.5 |
+| Chapter II Segue | [Rust, Sword and the Sun](/story/chapter-2/rust-sword-and-the-sun/) | 1 | 2.5 |
+| Chapter II Act VIII | [By Sun's Burning Hand](/story/chapter-2/by-sun-s-burning-hand/) | 2 | 2.6 |
+| Chapter II Act IX | [By Moon's Fated Light](/story/chapter-2/by-moon-s-fated-light/) | 1 | 2.6 |
+| Chapter II Act X | [The Bygone Shall Always Return](/story/chapter-2/the-bygone-shall-always-return/) | 1 | 2.7 |
+| Chapter II Act XI | [Dawn Breaks on Dark Tides](/story/chapter-2/dawn-breaks-on-dark-tides/) | 1 | 2.7 |
+| Chapter II Act XII | [Stagnant Dawn on Wastelands](/story/chapter-2/stagnant-dawn-on-wastelands/) | 1 | 2.8 |
+| Chapter II Segue | [Flowing Starlight in the Iris](/story/chapter-2/flowing-starlight-in-the-iris/) | 1 | 2.8 |

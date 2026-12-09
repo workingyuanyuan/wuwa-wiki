@@ -49,16 +49,16 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1456
 ---
 
-| 막 | 제목 | 추가 버전 |
-| --- | --- | --- |
-| 서막 | [새로운 소리 · 상](/ko/story/chapter-1/utterance-of-marvels-i/) | 1.0 |
-| 서막 | [새로운 소리 · 하](/ko/story/chapter-1/utterance-of-marvels-ii/) | 1.0 |
-| 제1장 · 제1막 | [운명적인 첫 만남](/ko/story/chapter-1/first-resonance/) | 1.0 |
-| 제1장 · 제2막 | [퇴각의 북소리](/ko/story/chapter-1/echoing-marche/) | 1.0 |
-| 제1장 · 제3막 | [첫 마주치는 잔성](/ko/story/chapter-1/ominous-star/) | 1.0 |
-| 제1장 · 제4막 | [변정에서 울리는 칼날의 소리](/ko/story/chapter-1/clashing-blades/) | 1.0 |
-| 제1장 · 제5막 | [곧 내리는 비](/ko/story/chapter-1/rewinding-raindrops/) | 1.0 |
-| 제1장 · 제6막 | [멀리 날아가는 군기 · 상](/ko/story/chapter-1/grand-warstorm-part-i/) | 1.0 |
-| 제1장 · 제6막 | [멀리 날아가는 군기 · 하](/ko/story/chapter-1/grand-warstorm-part-ii/) | 1.0 |
-| 제1장 · 제7막 | [승소산에서 울렸던 경칩 소리](/ko/story/chapter-1/thaw-of-eons/) | 1.1 |
-| 제1장 · 제8막 | [해안의 끝을 찾아서](/ko/story/chapter-1/to-the-shore-s-end/) | 1.3 |
+| 막 | 제목 | 임무 | 추가 버전 |
+| --- | --- | --- | --- |
+| 서막 | [새로운 소리 · 상](/ko/story/chapter-1/utterance-of-marvels-i/) | 1 | 1.0 |
+| 서막 | [새로운 소리 · 하](/ko/story/chapter-1/utterance-of-marvels-ii/) | 1 | 1.0 |
+| 제1장 · 제1막 | [운명적인 첫 만남](/ko/story/chapter-1/first-resonance/) | 1 | 1.0 |
+| 제1장 · 제2막 | [퇴각의 북소리](/ko/story/chapter-1/echoing-marche/) | 1 | 1.0 |
+| 제1장 · 제3막 | [첫 마주치는 잔성](/ko/story/chapter-1/ominous-star/) | 1 | 1.0 |
+| 제1장 · 제4막 | [변정에서 울리는 칼날의 소리](/ko/story/chapter-1/clashing-blades/) | 1 | 1.0 |
+| 제1장 · 제5막 | [곧 내리는 비](/ko/story/chapter-1/rewinding-raindrops/) | 1 | 1.0 |
+| 제1장 · 제6막 | [멀리 날아가는 군기 · 상](/ko/story/chapter-1/grand-warstorm-part-i/) | 1 | 1.0 |
+| 제1장 · 제6막 | [멀리 날아가는 군기 · 하](/ko/story/chapter-1/grand-warstorm-part-ii/) | 1 | 1.0 |
+| 제1장 · 제7막 | [승소산에서 울렸던 경칩 소리](/ko/story/chapter-1/thaw-of-eons/) | 7 | 1.1 |
+| 제1장 · 제8막 | [해안의 끝을 찾아서](/ko/story/chapter-1/to-the-shore-s-end/) | 1 | 1.3 |

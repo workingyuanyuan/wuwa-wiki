@@ -49,16 +49,16 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1456
 ---
 
-| Act | Title | Version added |
-| --- | --- | --- |
-| Prologue | [Utterance of Marvels: I](/story/chapter-1/utterance-of-marvels-i/) | 1.0 |
-| Prologue | [Utterance of Marvels: II](/story/chapter-1/utterance-of-marvels-ii/) | 1.0 |
-| Chapter I Act I | [First Resonance](/story/chapter-1/first-resonance/) | 1.0 |
-| Chapter I Act II | [Echoing Marche](/story/chapter-1/echoing-marche/) | 1.0 |
-| Chapter I Act III | [Ominous Star](/story/chapter-1/ominous-star/) | 1.0 |
-| Chapter I Act IV | [Clashing Blades](/story/chapter-1/clashing-blades/) | 1.0 |
-| Chapter I Act V | [Rewinding Raindrops](/story/chapter-1/rewinding-raindrops/) | 1.0 |
-| Chapter I Act VI | [Grand Warstorm: Part I](/story/chapter-1/grand-warstorm-part-i/) | 1.0 |
-| Chapter I Act VI | [Grand Warstorm: Part II](/story/chapter-1/grand-warstorm-part-ii/) | 1.0 |
-| Chapter I Act VII | [Thaw of Eons](/story/chapter-1/thaw-of-eons/) | 1.1 |
-| Chapter I Act VIII | [To the Shore's End](/story/chapter-1/to-the-shore-s-end/) | 1.3 |
+| Act | Title | Quests | Version added |
+| --- | --- | --- | --- |
+| Prologue | [Utterance of Marvels: I](/story/chapter-1/utterance-of-marvels-i/) | 1 | 1.0 |
+| Prologue | [Utterance of Marvels: II](/story/chapter-1/utterance-of-marvels-ii/) | 1 | 1.0 |
+| Chapter I Act I | [First Resonance](/story/chapter-1/first-resonance/) | 1 | 1.0 |
+| Chapter I Act II | [Echoing Marche](/story/chapter-1/echoing-marche/) | 1 | 1.0 |
+| Chapter I Act III | [Ominous Star](/story/chapter-1/ominous-star/) | 1 | 1.0 |
+| Chapter I Act IV | [Clashing Blades](/story/chapter-1/clashing-blades/) | 1 | 1.0 |
+| Chapter I Act V | [Rewinding Raindrops](/story/chapter-1/rewinding-raindrops/) | 1 | 1.0 |
+| Chapter I Act VI | [Grand Warstorm: Part I](/story/chapter-1/grand-warstorm-part-i/) | 1 | 1.0 |
+| Chapter I Act VI | [Grand Warstorm: Part II](/story/chapter-1/grand-warstorm-part-ii/) | 1 | 1.0 |
+| Chapter I Act VII | [Thaw of Eons](/story/chapter-1/thaw-of-eons/) | 7 | 1.1 |
+| Chapter I Act VIII | [To the Shore's End](/story/chapter-1/to-the-shore-s-end/) | 1 | 1.3 |

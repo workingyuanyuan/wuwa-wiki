@@ -209,9 +209,9 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
 ---
 
-| Chapter | Name | Acts | Versions |
-| --- | --- | --- | --- |
-| Chapter I | [Jinzhou Rising](/story/chapter-1/) | 11 | 1.0 to 1.3 |
-| Chapter II | [Even When Divinity Remains Silent](/story/chapter-2/) | 15 | 2.0 to 2.8 |
-| Chapter III | [To the Stars Yet to Shine](/story/chapter-3/) | 9 | 3.0 to 3.4 |
-| Chapter IV | [Rebirth From the Depths](/story/chapter-4/) | 7 | 3.5 to 3.8 |
+| Chapter | Name | Acts | Versions | Act titles |
+| --- | --- | --- | --- | --- |
+| Chapter I | [Jinzhou Rising](/story/chapter-1/) | 11 | 1.0 to 1.3 | Utterance of Marvels: I, Utterance of Marvels: II, First Resonance, Echoing Marche, Ominous Star, Clashing Blades, Rewinding Raindrops, Grand Warstorm: Part I, Grand Warstorm: Part II, Thaw of Eons, To the Shore's End |
+| Chapter II | [Even When Divinity Remains Silent](/story/chapter-2/) | 15 | 2.0 to 2.8 | Through the Sea Thou Break, The Sacred Breeze So Often Breathes, Veils Off in Sun or Shadow, What Yesterday Wept, Today Doth Sing, The Maiden, The Defier, The Death Crier, Shadow of Glory, Flames of Heart, Dreamcatchers in the Secret Gardens, Rust, Sword and the Sun, By Sun's Burning Hand, By Moon's Fated Light, The Bygone Shall Always Return, Dawn Breaks on Dark Tides, Stagnant Dawn on Wastelands, Flowing Starlight in the Iris |
+| Chapter III | [To the Stars Yet to Shine](/story/chapter-3/) | 9 | 3.0 to 3.4 | When the Unknown Thrums, What Burns Beneath Frostlands, Ode to the Second Sunrise, The Star That Voyages Far, Gold Suspended in Shadows, Wishes in the Bell, Starlights from Yesterdays, Beneath a Melting Night Sky, We Choose the Sky |
+| Chapter IV | [Rebirth From the Depths](/story/chapter-4/) | 7 | 3.5 to 3.8 | The Wind Before the Storm, Xuanling Sings, Storm Quelled, The Chant of Unseen Ties, Song of the Heart Sword, The Nethermancer's Requiem, Simulacrum of the Heart, A Bouquet for Tomorrow |

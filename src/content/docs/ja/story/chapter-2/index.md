@@ -91,20 +91,20 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3666
 ---
 
-| 幕 | タイトル | 追加バージョン |
-| --- | --- | --- |
-| 第二章・序幕 | [大洋を渡る小舟の如く](/ja/story/chapter-2/through-the-sea-thou-break/) | 2.0 |
-| 第二章・第一幕 | [神聖なるそよ風は常に吹き込む](/ja/story/chapter-2/the-sacred-breeze-so-often-breathes/) | 2.0 |
-| 第二章・第二幕 | [夜も昼も、ベールはお外しに](/ja/story/chapter-2/veils-off-in-sun-or-shadow/) | 2.0 |
-| 第二章・第三幕 | [悲しき過去を背負って、今歌う](/ja/story/chapter-2/what-yesterday-wept-today-doth-sing/) | 2.0 |
-| 第二章・第四幕 | [聖なる者、逆らう者、死を告げる者](/ja/story/chapter-2/the-maiden-the-defier-the-death-crier/) | 2.2 |
-| 第二章・第五幕 | [影を落とす栄光](/ja/story/chapter-2/shadow-of-glory/) | 2.4 |
-| 第二章・第六幕 | [燃え上がる心](/ja/story/chapter-2/flames-of-heart/) | 2.4 |
-| 第二章・第七幕 | [秘密の花園にて、夢を追う](/ja/story/chapter-2/dreamcatchers-in-the-secret-gardens/) | 2.5 |
-| 第二章・幕間 | [鉄錆、剣と烈日](/ja/story/chapter-2/rust-sword-and-the-sun/) | 2.5 |
-| 第二章・第八幕 | [赫耀の陽に灼かれて](/ja/story/chapter-2/by-sun-s-burning-hand/) | 2.6 |
-| 第二章・第九幕 | [今宵は月の手のもとに](/ja/story/chapter-2/by-moon-s-fated-light/) | 2.6 |
-| 第二章・第十幕 | [去りしものの帰還](/ja/story/chapter-2/the-bygone-shall-always-return/) | 2.7 |
-| 第二章・第十一幕 | [暗き潮に映る夜明け](/ja/story/chapter-2/dawn-breaks-on-dark-tides/) | 2.7 |
-| 第二章・第十二幕 | [時の凍りついた街](/ja/story/chapter-2/stagnant-dawn-on-wastelands/) | 2.8 |
-| 第二章・幕間 | [瞳に輝く星々の光](/ja/story/chapter-2/flowing-starlight-in-the-iris/) | 2.8 |
+| 幕 | タイトル | 任務 | 追加バージョン |
+| --- | --- | --- | --- |
+| 第二章・序幕 | [大洋を渡る小舟の如く](/ja/story/chapter-2/through-the-sea-thou-break/) | 1 | 2.0 |
+| 第二章・第一幕 | [神聖なるそよ風は常に吹き込む](/ja/story/chapter-2/the-sacred-breeze-so-often-breathes/) | 1 | 2.0 |
+| 第二章・第二幕 | [夜も昼も、ベールはお外しに](/ja/story/chapter-2/veils-off-in-sun-or-shadow/) | 2 | 2.0 |
+| 第二章・第三幕 | [悲しき過去を背負って、今歌う](/ja/story/chapter-2/what-yesterday-wept-today-doth-sing/) | 2 | 2.0 |
+| 第二章・第四幕 | [聖なる者、逆らう者、死を告げる者](/ja/story/chapter-2/the-maiden-the-defier-the-death-crier/) | 1 | 2.2 |
+| 第二章・第五幕 | [影を落とす栄光](/ja/story/chapter-2/shadow-of-glory/) | 2 | 2.4 |
+| 第二章・第六幕 | [燃え上がる心](/ja/story/chapter-2/flames-of-heart/) | 1 | 2.4 |
+| 第二章・第七幕 | [秘密の花園にて、夢を追う](/ja/story/chapter-2/dreamcatchers-in-the-secret-gardens/) | 7 | 2.5 |
+| 第二章・幕間 | [鉄錆、剣と烈日](/ja/story/chapter-2/rust-sword-and-the-sun/) | 1 | 2.5 |
+| 第二章・第八幕 | [赫耀の陽に灼かれて](/ja/story/chapter-2/by-sun-s-burning-hand/) | 2 | 2.6 |
+| 第二章・第九幕 | [今宵は月の手のもとに](/ja/story/chapter-2/by-moon-s-fated-light/) | 1 | 2.6 |
+| 第二章・第十幕 | [去りしものの帰還](/ja/story/chapter-2/the-bygone-shall-always-return/) | 1 | 2.7 |
+| 第二章・第十一幕 | [暗き潮に映る夜明け](/ja/story/chapter-2/dawn-breaks-on-dark-tides/) | 1 | 2.7 |
+| 第二章・第十二幕 | [時の凍りついた街](/ja/story/chapter-2/stagnant-dawn-on-wastelands/) | 1 | 2.8 |
+| 第二章・幕間 | [瞳に輝く星々の光](/ja/story/chapter-2/flowing-starlight-in-the-iris/) | 1 | 2.8 |

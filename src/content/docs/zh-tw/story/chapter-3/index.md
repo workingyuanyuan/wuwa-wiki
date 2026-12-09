@@ -71,14 +71,14 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
 ---
 
-| 幕 | 標題 | 加入版本 |
-| --- | --- | --- |
-| 第三章·序幕 | [未知的既感](/zh-tw/story/chapter-3/when-the-unknown-thrums/) | 3.0 |
-| 第三章·第一幕 | [冰原下的星炬](/zh-tw/story/chapter-3/what-burns-beneath-frostlands/) | 3.0 |
-| 第三章·第二幕 | [致第二次日出](/zh-tw/story/chapter-3/ode-to-the-second-sunrise/) | 3.0 |
-| 第三章·第三幕 | [遠航星](/zh-tw/story/chapter-3/the-star-that-voyages-far/) | 3.1 |
-| 第三章·第四幕 | [影下不落的黃金](/zh-tw/story/chapter-3/gold-suspended-in-shadows/) | 3.2 |
-| 第三章·幕間 | [願繫鈴中](/zh-tw/story/chapter-3/wishes-in-the-bell/) | 3.3 |
-| 第三章·第五幕 | [昨夜群星](/zh-tw/story/chapter-3/starlights-from-yesterdays/) | 3.3 |
-| 第三章·幕間 | [在熔解的夜空下](/zh-tw/story/chapter-3/beneath-a-melting-night-sky/) | 3.3 |
-| 第三章·幕間 | [我們選擇天空](/zh-tw/story/chapter-3/we-choose-the-sky/) | 3.4 |
+| 幕 | 標題 | 任務 | 加入版本 |
+| --- | --- | --- | --- |
+| 第三章·序幕 | [未知的既感](/zh-tw/story/chapter-3/when-the-unknown-thrums/) | 1 | 3.0 |
+| 第三章·第一幕 | [冰原下的星炬](/zh-tw/story/chapter-3/what-burns-beneath-frostlands/) | 3 | 3.0 |
+| 第三章·第二幕 | [致第二次日出](/zh-tw/story/chapter-3/ode-to-the-second-sunrise/) | 3 | 3.0 |
+| 第三章·第三幕 | [遠航星](/zh-tw/story/chapter-3/the-star-that-voyages-far/) | 3 | 3.1 |
+| 第三章·第四幕 | [影下不落的黃金](/zh-tw/story/chapter-3/gold-suspended-in-shadows/) | 1 | 3.2 |
+| 第三章·幕間 | [願繫鈴中](/zh-tw/story/chapter-3/wishes-in-the-bell/) | 1 | 3.3 |
+| 第三章·第五幕 | [昨夜群星](/zh-tw/story/chapter-3/starlights-from-yesterdays/) | 1 | 3.3 |
+| 第三章·幕間 | [在熔解的夜空下](/zh-tw/story/chapter-3/beneath-a-melting-night-sky/) | 1 | 3.3 |
+| 第三章·幕間 | [我們選擇天空](/zh-tw/story/chapter-3/we-choose-the-sky/) | 1 | 3.4 |

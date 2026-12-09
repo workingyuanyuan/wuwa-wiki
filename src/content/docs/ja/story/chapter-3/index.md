@@ -71,14 +71,14 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
 ---
 
-| 幕 | タイトル | 追加バージョン |
-| --- | --- | --- |
-| 第三幕・序幕 | [未知の予感](/ja/story/chapter-3/when-the-unknown-thrums/) | 3.0 |
-| 第三章・第一幕 | [氷原の下に灯るトーチ](/ja/story/chapter-3/what-burns-beneath-frostlands/) | 3.0 |
-| 第三章・第二幕 | [二度目の日の出へ](/ja/story/chapter-3/ode-to-the-second-sunrise/) | 3.0 |
-| 第三章・第三幕 | [旅立つ星](/ja/story/chapter-3/the-star-that-voyages-far/) | 3.1 |
-| 第三章・第四幕 | [影に染まることのない黄金](/ja/story/chapter-3/gold-suspended-in-shadows/) | 3.2 |
-| 第三章・幕間 | [鈴の音に祈って](/ja/story/chapter-3/wishes-in-the-bell/) | 3.3 |
-| 第三章・第五幕 | [昨夜を照らす星々](/ja/story/chapter-3/starlights-from-yesterdays/) | 3.3 |
-| 第三章・幕間 | [溶けゆく夜空の下で](/ja/story/chapter-3/beneath-a-melting-night-sky/) | 3.3 |
-| 第三章・幕間 | [目指すは、空](/ja/story/chapter-3/we-choose-the-sky/) | 3.4 |
+| 幕 | タイトル | 任務 | 追加バージョン |
+| --- | --- | --- | --- |
+| 第三幕・序幕 | [未知の予感](/ja/story/chapter-3/when-the-unknown-thrums/) | 1 | 3.0 |
+| 第三章・第一幕 | [氷原の下に灯るトーチ](/ja/story/chapter-3/what-burns-beneath-frostlands/) | 3 | 3.0 |
+| 第三章・第二幕 | [二度目の日の出へ](/ja/story/chapter-3/ode-to-the-second-sunrise/) | 3 | 3.0 |
+| 第三章・第三幕 | [旅立つ星](/ja/story/chapter-3/the-star-that-voyages-far/) | 3 | 3.1 |
+| 第三章・第四幕 | [影に染まることのない黄金](/ja/story/chapter-3/gold-suspended-in-shadows/) | 1 | 3.2 |
+| 第三章・幕間 | [鈴の音に祈って](/ja/story/chapter-3/wishes-in-the-bell/) | 1 | 3.3 |
+| 第三章・第五幕 | [昨夜を照らす星々](/ja/story/chapter-3/starlights-from-yesterdays/) | 1 | 3.3 |
+| 第三章・幕間 | [溶けゆく夜空の下で](/ja/story/chapter-3/beneath-a-melting-night-sky/) | 1 | 3.3 |
+| 第三章・幕間 | [目指すは、空](/ja/story/chapter-3/we-choose-the-sky/) | 1 | 3.4 |

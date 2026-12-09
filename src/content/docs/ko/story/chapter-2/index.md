@@ -91,20 +91,20 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3666
 ---
 
-| 막 | 제목 | 추가 버전 |
-| --- | --- | --- |
-| 제2장 · 서막 | [망망대해를 누비는 작은 배처럼](/ko/story/chapter-2/through-the-sea-thou-break/) | 2.0 |
-| 제2장 · 제1막 | [늘 불어오는 신성한 바람](/ko/story/chapter-2/the-sacred-breeze-so-often-breathes/) | 2.0 |
-| 제2장 · 제2막 | [밤과 낮, 모두 베일을 벗는다](/ko/story/chapter-2/veils-off-in-sun-or-shadow/) | 2.0 |
-| 제2장 · 제3막 | [슬펐던 내가 지금은 노래를 부르기로 한다](/ko/story/chapter-2/what-yesterday-wept-today-doth-sing/) | 2.0 |
-| 제2장 · 제4막 | [성스러운 자, 거역하는 자, 죽음을 가져오는 자](/ko/story/chapter-2/the-maiden-the-defier-the-death-crier/) | 2.2 |
-| 제2장 · 제5막 | [영광 속 그림자](/ko/story/chapter-2/shadow-of-glory/) | 2.4 |
-| 제2장 · 제6막 | [불타는 마음](/ko/story/chapter-2/flames-of-heart/) | 2.4 |
-| 제2장 · 제7막 | [비밀 정원에서 꿈을 좇아서](/ko/story/chapter-2/dreamcatchers-in-the-secret-gardens/) | 2.5 |
-| 제2장 · 에필로그 | [녹슨 철, 검 그리고 뜨거운 태양](/ko/story/chapter-2/rust-sword-and-the-sun/) | 2.5 |
-| 제2장 · 제8막 | [나를 비추는 뜨거운 햇빛](/ko/story/chapter-2/by-sun-s-burning-hand/) | 2.6 |
-| 제2장 · 제9막 | [달빛에 바치는 오늘 같은 밤](/ko/story/chapter-2/by-moon-s-fated-light/) | 2.6 |
-| 제2장 · 제10막 | [지나간 것은 언젠가 돌아올테니](/ko/story/chapter-2/the-bygone-shall-always-return/) | 2.7 |
-| 제2장 · 제11막 | [어두운 물결이 드리울 새벽](/ko/story/chapter-2/dawn-breaks-on-dark-tides/) | 2.7 |
-| 제2장 · 제12막 | [새벽빛이 황야에 멈추자](/ko/story/chapter-2/stagnant-dawn-on-wastelands/) | 2.8 |
-| 제2장 · 에필로그 | [눈 속에 흐르는 별빛](/ko/story/chapter-2/flowing-starlight-in-the-iris/) | 2.8 |
+| 막 | 제목 | 임무 | 추가 버전 |
+| --- | --- | --- | --- |
+| 제2장 · 서막 | [망망대해를 누비는 작은 배처럼](/ko/story/chapter-2/through-the-sea-thou-break/) | 1 | 2.0 |
+| 제2장 · 제1막 | [늘 불어오는 신성한 바람](/ko/story/chapter-2/the-sacred-breeze-so-often-breathes/) | 1 | 2.0 |
+| 제2장 · 제2막 | [밤과 낮, 모두 베일을 벗는다](/ko/story/chapter-2/veils-off-in-sun-or-shadow/) | 2 | 2.0 |
+| 제2장 · 제3막 | [슬펐던 내가 지금은 노래를 부르기로 한다](/ko/story/chapter-2/what-yesterday-wept-today-doth-sing/) | 2 | 2.0 |
+| 제2장 · 제4막 | [성스러운 자, 거역하는 자, 죽음을 가져오는 자](/ko/story/chapter-2/the-maiden-the-defier-the-death-crier/) | 1 | 2.2 |
+| 제2장 · 제5막 | [영광 속 그림자](/ko/story/chapter-2/shadow-of-glory/) | 2 | 2.4 |
+| 제2장 · 제6막 | [불타는 마음](/ko/story/chapter-2/flames-of-heart/) | 1 | 2.4 |
+| 제2장 · 제7막 | [비밀 정원에서 꿈을 좇아서](/ko/story/chapter-2/dreamcatchers-in-the-secret-gardens/) | 7 | 2.5 |
+| 제2장 · 에필로그 | [녹슨 철, 검 그리고 뜨거운 태양](/ko/story/chapter-2/rust-sword-and-the-sun/) | 1 | 2.5 |
+| 제2장 · 제8막 | [나를 비추는 뜨거운 햇빛](/ko/story/chapter-2/by-sun-s-burning-hand/) | 2 | 2.6 |
+| 제2장 · 제9막 | [달빛에 바치는 오늘 같은 밤](/ko/story/chapter-2/by-moon-s-fated-light/) | 1 | 2.6 |
+| 제2장 · 제10막 | [지나간 것은 언젠가 돌아올테니](/ko/story/chapter-2/the-bygone-shall-always-return/) | 1 | 2.7 |
+| 제2장 · 제11막 | [어두운 물결이 드리울 새벽](/ko/story/chapter-2/dawn-breaks-on-dark-tides/) | 1 | 2.7 |
+| 제2장 · 제12막 | [새벽빛이 황야에 멈추자](/ko/story/chapter-2/stagnant-dawn-on-wastelands/) | 1 | 2.8 |
+| 제2장 · 에필로그 | [눈 속에 흐르는 별빛](/ko/story/chapter-2/flowing-starlight-in-the-iris/) | 1 | 2.8 |

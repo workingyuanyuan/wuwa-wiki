@@ -91,20 +91,20 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3666
 ---
 
-| 幕 | 标题 | 加入版本 |
-| --- | --- | --- |
-| 第二章·序幕 | [如一叶小舟穿行于茫茫海洋](/zh-cn/story/chapter-2/through-the-sea-thou-break/) | 2.0 |
-| 第二章·第一幕 | [那神圣微风时常吹入](/zh-cn/story/chapter-2/the-sacred-breeze-so-often-breathes/) | 2.0 |
-| 第二章·第二幕 | [夜与昼，均请摘下面纱](/zh-cn/story/chapter-2/veils-off-in-sun-or-shadow/) | 2.0 |
-| 第二章·第三幕 | [昔我悲伤，今却歌唱](/zh-cn/story/chapter-2/what-yesterday-wept-today-doth-sing/) | 2.0 |
-| 第二章·第四幕 | [圣者，忤逆者，告死者](/zh-cn/story/chapter-2/the-maiden-the-defier-the-death-crier/) | 2.2 |
-| 第二章·第五幕 | [荣耀暗面](/zh-cn/story/chapter-2/shadow-of-glory/) | 2.4 |
-| 第二章·第六幕 | [燃烧的心](/zh-cn/story/chapter-2/flames-of-heart/) | 2.4 |
-| 第二章·第七幕 | [捕梦于神秘园中](/zh-cn/story/chapter-2/dreamcatchers-in-the-secret-gardens/) | 2.5 |
-| 第二章·幕间 | [铁锈，剑与烈阳](/zh-cn/story/chapter-2/rust-sword-and-the-sun/) | 2.5 |
-| 第二章·第八幕 | [灼我以烈阳](/zh-cn/story/chapter-2/by-sun-s-burning-hand/) | 2.6 |
-| 第二章·第九幕 | [今夜，注定属于月亮](/zh-cn/story/chapter-2/by-moon-s-fated-light/) | 2.6 |
-| 第二章·第十幕 | [已逝的必将归来](/zh-cn/story/chapter-2/the-bygone-shall-always-return/) | 2.7 |
-| 第二章·第十一幕 | [暗潮将映的黎明](/zh-cn/story/chapter-2/dawn-breaks-on-dark-tides/) | 2.7 |
-| 第二章·第十二幕 | [曙光停摆于荒地之上](/zh-cn/story/chapter-2/stagnant-dawn-on-wastelands/) | 2.8 |
-| 第二章·幕间 | [星光流转于眼眸之间](/zh-cn/story/chapter-2/flowing-starlight-in-the-iris/) | 2.8 |
+| 幕 | 标题 | 任务 | 加入版本 |
+| --- | --- | --- | --- |
+| 第二章·序幕 | [如一叶小舟穿行于茫茫海洋](/zh-cn/story/chapter-2/through-the-sea-thou-break/) | 1 | 2.0 |
+| 第二章·第一幕 | [那神圣微风时常吹入](/zh-cn/story/chapter-2/the-sacred-breeze-so-often-breathes/) | 1 | 2.0 |
+| 第二章·第二幕 | [夜与昼，均请摘下面纱](/zh-cn/story/chapter-2/veils-off-in-sun-or-shadow/) | 2 | 2.0 |
+| 第二章·第三幕 | [昔我悲伤，今却歌唱](/zh-cn/story/chapter-2/what-yesterday-wept-today-doth-sing/) | 2 | 2.0 |
+| 第二章·第四幕 | [圣者，忤逆者，告死者](/zh-cn/story/chapter-2/the-maiden-the-defier-the-death-crier/) | 1 | 2.2 |
+| 第二章·第五幕 | [荣耀暗面](/zh-cn/story/chapter-2/shadow-of-glory/) | 2 | 2.4 |
+| 第二章·第六幕 | [燃烧的心](/zh-cn/story/chapter-2/flames-of-heart/) | 1 | 2.4 |
+| 第二章·第七幕 | [捕梦于神秘园中](/zh-cn/story/chapter-2/dreamcatchers-in-the-secret-gardens/) | 7 | 2.5 |
+| 第二章·幕间 | [铁锈，剑与烈阳](/zh-cn/story/chapter-2/rust-sword-and-the-sun/) | 1 | 2.5 |
+| 第二章·第八幕 | [灼我以烈阳](/zh-cn/story/chapter-2/by-sun-s-burning-hand/) | 2 | 2.6 |
+| 第二章·第九幕 | [今夜，注定属于月亮](/zh-cn/story/chapter-2/by-moon-s-fated-light/) | 1 | 2.6 |
+| 第二章·第十幕 | [已逝的必将归来](/zh-cn/story/chapter-2/the-bygone-shall-always-return/) | 1 | 2.7 |
+| 第二章·第十一幕 | [暗潮将映的黎明](/zh-cn/story/chapter-2/dawn-breaks-on-dark-tides/) | 1 | 2.7 |
+| 第二章·第十二幕 | [曙光停摆于荒地之上](/zh-cn/story/chapter-2/stagnant-dawn-on-wastelands/) | 1 | 2.8 |
+| 第二章·幕间 | [星光流转于眼眸之间](/zh-cn/story/chapter-2/flowing-starlight-in-the-iris/) | 1 | 2.8 |

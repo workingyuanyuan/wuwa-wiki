@@ -71,14 +71,14 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
 ---
 
-| Act | Title | Version added |
-| --- | --- | --- |
-| Chapter III Prologue | [When the Unknown Thrums](/story/chapter-3/when-the-unknown-thrums/) | 3.0 |
-| Chapter III Act I | [What Burns Beneath Frostlands](/story/chapter-3/what-burns-beneath-frostlands/) | 3.0 |
-| Chapter III Act II | [Ode to the Second Sunrise](/story/chapter-3/ode-to-the-second-sunrise/) | 3.0 |
-| Chapter III Act III | [The Star That Voyages Far](/story/chapter-3/the-star-that-voyages-far/) | 3.1 |
-| Chapter III Act IV | [Gold Suspended in Shadows](/story/chapter-3/gold-suspended-in-shadows/) | 3.2 |
-| Chapter III Segue | [Wishes in the Bell](/story/chapter-3/wishes-in-the-bell/) | 3.3 |
-| Chapter III Act V | [Starlights from Yesterdays](/story/chapter-3/starlights-from-yesterdays/) | 3.3 |
-| Chapter III Segue | [Beneath a Melting Night Sky](/story/chapter-3/beneath-a-melting-night-sky/) | 3.3 |
-| Chapter III Segue | [We Choose the Sky](/story/chapter-3/we-choose-the-sky/) | 3.4 |
+| Act | Title | Quests | Version added |
+| --- | --- | --- | --- |
+| Chapter III Prologue | [When the Unknown Thrums](/story/chapter-3/when-the-unknown-thrums/) | 1 | 3.0 |
+| Chapter III Act I | [What Burns Beneath Frostlands](/story/chapter-3/what-burns-beneath-frostlands/) | 3 | 3.0 |
+| Chapter III Act II | [Ode to the Second Sunrise](/story/chapter-3/ode-to-the-second-sunrise/) | 3 | 3.0 |
+| Chapter III Act III | [The Star That Voyages Far](/story/chapter-3/the-star-that-voyages-far/) | 3 | 3.1 |
+| Chapter III Act IV | [Gold Suspended in Shadows](/story/chapter-3/gold-suspended-in-shadows/) | 1 | 3.2 |
+| Chapter III Segue | [Wishes in the Bell](/story/chapter-3/wishes-in-the-bell/) | 1 | 3.3 |
+| Chapter III Act V | [Starlights from Yesterdays](/story/chapter-3/starlights-from-yesterdays/) | 1 | 3.3 |
+| Chapter III Segue | [Beneath a Melting Night Sky](/story/chapter-3/beneath-a-melting-night-sky/) | 1 | 3.3 |
+| Chapter III Segue | [We Choose the Sky](/story/chapter-3/we-choose-the-sky/) | 1 | 3.4 |

@@ -61,12 +61,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
 ---
 
-| 幕 | 標題 | 加入版本 |
-| --- | --- | --- |
-| 第四章·第一幕 | [山雨欲來風滿樓](/zh-tw/story/chapter-4/the-wind-before-the-storm/) | 3.5 |
-| 第四章·第二幕 | [玄翎振壑定瀾音](/zh-tw/story/chapter-4/xuanling-sings-storm-quelled/) | 3.5 |
-| 第四章·幕間 | [靈籟之契冥相因](/zh-tw/story/chapter-4/the-chant-of-unseen-ties/) | 3.5 |
-| 第四章·第三幕 | [煙雲幽遠心劍鳴](/zh-tw/story/chapter-4/song-of-the-heart-sword/) | 3.6 |
-| 第四章·幕間 | [幽客銷殘聲](/zh-tw/story/chapter-4/the-nethermancer-s-requiem/) | 3.6 |
-| 第四章·第四幕 | [夢樞心相由心生](/zh-tw/story/chapter-4/simulacrum-of-the-heart/) | 3.7 |
-| 第四章·第五幕 | [予以明日的花束](/zh-tw/story/chapter-4/a-bouquet-for-tomorrow/) | 3.8 |
+| 幕 | 標題 | 任務 | 加入版本 |
+| --- | --- | --- | --- |
+| 第四章·第一幕 | [山雨欲來風滿樓](/zh-tw/story/chapter-4/the-wind-before-the-storm/) | 2 | 3.5 |
+| 第四章·第二幕 | [玄翎振壑定瀾音](/zh-tw/story/chapter-4/xuanling-sings-storm-quelled/) | 3 | 3.5 |
+| 第四章·幕間 | [靈籟之契冥相因](/zh-tw/story/chapter-4/the-chant-of-unseen-ties/) | 1 | 3.5 |
+| 第四章·第三幕 | [煙雲幽遠心劍鳴](/zh-tw/story/chapter-4/song-of-the-heart-sword/) | 4 | 3.6 |
+| 第四章·幕間 | [幽客銷殘聲](/zh-tw/story/chapter-4/the-nethermancer-s-requiem/) | 1 | 3.6 |
+| 第四章·第四幕 | [夢樞心相由心生](/zh-tw/story/chapter-4/simulacrum-of-the-heart/) | 3 | 3.7 |
+| 第四章·第五幕 | [予以明日的花束](/zh-tw/story/chapter-4/a-bouquet-for-tomorrow/) | 2 | 3.8 |

@@ -61,12 +61,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
 ---
 
-| Act | Title | Version added |
-| --- | --- | --- |
-| Chapter IV Act I | [The Wind Before the Storm](/story/chapter-4/the-wind-before-the-storm/) | 3.5 |
-| Chapter IV Act II | [Xuanling Sings, Storm Quelled](/story/chapter-4/xuanling-sings-storm-quelled/) | 3.5 |
-| Chapter IV Segue | [The Chant of Unseen Ties](/story/chapter-4/the-chant-of-unseen-ties/) | 3.5 |
-| Chapter IV Act III | [Song of the Heart Sword](/story/chapter-4/song-of-the-heart-sword/) | 3.6 |
-| Chapter IV Segue | [The Nethermancer's Requiem](/story/chapter-4/the-nethermancer-s-requiem/) | 3.6 |
-| Chapter IV Act IV | [Simulacrum of the Heart](/story/chapter-4/simulacrum-of-the-heart/) | 3.7 |
-| Chapter IV Act V | [A Bouquet for Tomorrow](/story/chapter-4/a-bouquet-for-tomorrow/) | 3.8 |
+| Act | Title | Quests | Version added |
+| --- | --- | --- | --- |
+| Chapter IV Act I | [The Wind Before the Storm](/story/chapter-4/the-wind-before-the-storm/) | 2 | 3.5 |
+| Chapter IV Act II | [Xuanling Sings, Storm Quelled](/story/chapter-4/xuanling-sings-storm-quelled/) | 3 | 3.5 |
+| Chapter IV Segue | [The Chant of Unseen Ties](/story/chapter-4/the-chant-of-unseen-ties/) | 1 | 3.5 |
+| Chapter IV Act III | [Song of the Heart Sword](/story/chapter-4/song-of-the-heart-sword/) | 4 | 3.6 |
+| Chapter IV Segue | [The Nethermancer's Requiem](/story/chapter-4/the-nethermancer-s-requiem/) | 1 | 3.6 |
+| Chapter IV Act IV | [Simulacrum of the Heart](/story/chapter-4/simulacrum-of-the-heart/) | 3 | 3.7 |
+| Chapter IV Act V | [A Bouquet for Tomorrow](/story/chapter-4/a-bouquet-for-tomorrow/) | 2 | 3.8 |

@@ -49,16 +49,16 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1456
 ---
 
-| 幕 | 標題 | 加入版本 |
-| --- | --- | --- |
-| 序幕 | [萬象新聲·上](/zh-tw/story/chapter-1/utterance-of-marvels-i/) | 1.0 |
-| 序幕 | [萬象新聲·下](/zh-tw/story/chapter-1/utterance-of-marvels-ii/) | 1.0 |
-| 第一章·第一幕 | [嚶鳴初相召](/zh-tw/story/chapter-1/first-resonance/) | 1.0 |
-| 第一章·第二幕 | [撞金止行陣](/zh-tw/story/chapter-1/echoing-marche/) | 1.0 |
-| 第一章·第三幕 | [奔策候殘星](/zh-tw/story/chapter-1/ominous-star/) | 1.0 |
-| 第一章·第四幕 | [庭際刀刃鳴](/zh-tw/story/chapter-1/clashing-blades/) | 1.0 |
-| 第一章·第五幕 | [欲知天將雨](/zh-tw/story/chapter-1/rewinding-raindrops/) | 1.0 |
-| 第一章·第六幕 | [千里卷戎旌·上](/zh-tw/story/chapter-1/grand-warstorm-part-i/) | 1.0 |
-| 第一章·第六幕 | [千里卷戎旌·下](/zh-tw/story/chapter-1/grand-warstorm-part-ii/) | 1.0 |
-| 第一章·第七幕 | [往歲乘霄醒驚蟄](/zh-tw/story/chapter-1/thaw-of-eons/) | 1.1 |
-| 第一章·第八幕 | [行至海岸盡頭](/zh-tw/story/chapter-1/to-the-shore-s-end/) | 1.3 |
+| 幕 | 標題 | 任務 | 加入版本 |
+| --- | --- | --- | --- |
+| 序幕 | [萬象新聲·上](/zh-tw/story/chapter-1/utterance-of-marvels-i/) | 1 | 1.0 |
+| 序幕 | [萬象新聲·下](/zh-tw/story/chapter-1/utterance-of-marvels-ii/) | 1 | 1.0 |
+| 第一章·第一幕 | [嚶鳴初相召](/zh-tw/story/chapter-1/first-resonance/) | 1 | 1.0 |
+| 第一章·第二幕 | [撞金止行陣](/zh-tw/story/chapter-1/echoing-marche/) | 1 | 1.0 |
+| 第一章·第三幕 | [奔策候殘星](/zh-tw/story/chapter-1/ominous-star/) | 1 | 1.0 |
+| 第一章·第四幕 | [庭際刀刃鳴](/zh-tw/story/chapter-1/clashing-blades/) | 1 | 1.0 |
+| 第一章·第五幕 | [欲知天將雨](/zh-tw/story/chapter-1/rewinding-raindrops/) | 1 | 1.0 |
+| 第一章·第六幕 | [千里卷戎旌·上](/zh-tw/story/chapter-1/grand-warstorm-part-i/) | 1 | 1.0 |
+| 第一章·第六幕 | [千里卷戎旌·下](/zh-tw/story/chapter-1/grand-warstorm-part-ii/) | 1 | 1.0 |
+| 第一章·第七幕 | [往歲乘霄醒驚蟄](/zh-tw/story/chapter-1/thaw-of-eons/) | 7 | 1.1 |
+| 第一章·第八幕 | [行至海岸盡頭](/zh-tw/story/chapter-1/to-the-shore-s-end/) | 1 | 1.3 |

@@ -167,6 +167,7 @@ L = {
     'mainQuest': {EN: 'Main Quest', TW: '潮汐任務', CN: '潮汐任务', JA: '潮汐任務', KO: '조수 임무'},
     'chapterName': {EN: 'Chapter', TW: '章節', CN: '章节', JA: '章', KO: '장'},
     'act': {EN: 'Act', TW: '幕', CN: '幕', JA: '幕', KO: '막'},
+    'actTitles': {EN: 'Act titles', TW: '各幕名稱', CN: '各幕名称', JA: '各幕のタイトル', KO: '막 제목'},
     'acts': {EN: 'Acts', TW: '幕數', CN: '幕数', JA: '幕数', KO: '막 수'},
     'versionsAdded': {EN: 'Versions', TW: '推出版本', CN: '推出版本', JA: 'バージョン', KO: '버전'},
     'quests': {EN: 'Quests', TW: '任務', CN: '任务', JA: '任務', KO: '임무'},
@@ -766,15 +767,15 @@ def sonatas_page(lang):
             KO: f'{GAME[KO]}의 화음은 {n}종이며, 그중 {two_five}종은 2세트와 5세트 효과가 있다.'}[lang]
     other_txt = []
     for shape in others:
-        k = shapes.count(shape)
+        names = sep(lang).join(x['names'][lang] for x, y in zip(SONATAS, shapes) if y == shape)
         p = ' + '.join(str(x) for x in shape)
-        other_txt.append({EN: f'{k} with a {p}-piece effect only', TW: f'{k} 種只有 {p} 件效果', CN: f'{k} 种只有 {p} 件效果',
-                          JA: f'{k}種は{p}セット効果のみ', KO: f'{k}종은 {p}세트 효과만'}[lang])
-    caveat = {EN: 'Not every set has 2-piece and 5-piece effects: ' + ', '.join(other_txt) + '.',
-              TW: '不是每種合鳴都有 2 件與 5 件效果：' + '，'.join(other_txt) + '。',
-              CN: '不是每种合鸣都有 2 件与 5 件效果：' + '，'.join(other_txt) + '。',
-              JA: 'すべてのハーモニーに2セットと5セットの効果があるわけではない。' + '、'.join(other_txt) + 'である。',
-              KO: '모든 화음에 2세트와 5세트 효과가 있는 것은 아니다. ' + ', '.join(other_txt) + ' 있다.'}[lang]
+        other_txt.append({EN: f'{p}-piece effect only: {names}', TW: f'只有 {p} 件效果：{names}', CN: f'只有 {p} 件效果：{names}',
+                          JA: f'{p}セット効果のみ：{names}', KO: f'{p}세트 효과만: {names}'}[lang])
+    caveat = {EN: 'Not every set has 2-piece and 5-piece effects. ' + '; '.join(other_txt) + '.',
+              TW: '不是每種合鳴都有 2 件與 5 件效果。' + '；'.join(other_txt) + '。',
+              CN: '不是每种合鸣都有 2 件与 5 件效果。' + '；'.join(other_txt) + '。',
+              JA: 'すべてのハーモニーに2セットと5セットの効果があるわけではない。' + '。'.join(other_txt) + '。',
+              KO: '모든 화음에 2세트와 5세트 효과가 있는 것은 아니다. ' + '; '.join(other_txt) + '.'}[lang]
     parts = []
     for s in SONATAS:
         parts.append(f"## {cell(s['names'][lang])}")
@@ -1612,8 +1613,8 @@ def chapter_index(cid, acts, lang):
             CN: f"{name}是{L['mainQuest'][CN]}{label}，共 {n} 幕，{vr} 版本推出。",
             JA: f"{name}は{L['mainQuest'][JA]}{label}で、全{n}幕、バージョン{vr}で追加された。",
             KO: f"{josa(name, TOPIC)} {L['mainQuest'][KO]} {label}이며, {n}개의 막으로 이루어져 있고 {vr} 버전에 추가되었다."}[lang]
-    rows = [[cell(plain(r['label'], lang)), link(lang, cell(plain(r['names'], lang)), story_path(r)), r['release']['version']] for r in acts]
-    body = table([L['act'][lang], L['title'][lang], L['version'][lang]], rows)
+    rows = [[cell(plain(r['label'], lang)), link(lang, cell(plain(r['names'], lang)), story_path(r)), str(len(r['quests'])), r['release']['version']] for r in acts]
+    body = table([L['act'][lang], L['title'][lang], L['quests'][lang], L['version'][lang]], rows)
     fm = {'title': name, 'description': desc, 'appliesTo': applies(lang, 'story'), 'caveat': story_caveat(lang),
           'aliases': aliases_of([plain(acts[0]['chapter']['names'], x) for x in LANGS] + [f"{chapter_label(acts, x)} {plain(acts[0]['chapter']['names'], x)}" for x in LANGS], name),
           'sources': dedupe(version_sources([r['release']['version'] for r in acts], lang) + client_sources(lang))}
@@ -1630,8 +1631,9 @@ def story_index(lang):
     rows = []
     for cid, acts in chapters():
         cvs = sorted({r['release']['version'] for r in acts}, key=vkey)
-        rows.append([chapter_label(acts, lang), link(lang, cell(plain(acts[0]['chapter']['names'], lang)), chapter_path(cid)), str(len(acts)), vrange(cvs, lang)])
-    body = table([L['chapterName'][lang], L['name'][lang], L['acts'][lang], L['versionsAdded'][lang]], rows)
+        rows.append([chapter_label(acts, lang), link(lang, cell(plain(acts[0]['chapter']['names'], lang)), chapter_path(cid)), str(len(acts)), vrange(cvs, lang),
+                     sep(lang).join(cell(plain(r['names'], lang)) for r in acts)])
+    body = table([L['chapterName'][lang], L['name'][lang], L['acts'][lang], L['versionsAdded'][lang], L['actTitles'][lang]], rows)
     fm = {'title': STORY_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'story'), 'caveat': story_caveat(lang),
           'aliases': aliases_of([STORY_TITLE[x] for x in LANGS] + ['Main Story', 'Story', '主線劇情', '主线剧情', 'メインストーリー', '메인 스토리'], STORY_TITLE[lang]),
           'sources': dedupe(version_sources(vs, lang) + client_sources(lang))}

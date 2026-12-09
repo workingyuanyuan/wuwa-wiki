@@ -49,16 +49,16 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1456
 ---
 
-| 幕 | タイトル | 追加バージョン |
-| --- | --- | --- |
-| 序幕 | [とある漂泊する音の始まり・上](/ja/story/chapter-1/utterance-of-marvels-i/) | 1.0 |
-| 序幕 | [とある漂泊する音の始まり・下](/ja/story/chapter-1/utterance-of-marvels-ii/) | 1.0 |
-| 第一章・第一幕 | [惹かれ合う声](/ja/story/chapter-1/first-resonance/) | 1.0 |
-| 第一章・第二幕 | [止め鐘を撞く行陣](/ja/story/chapter-1/echoing-marche/) | 1.0 |
-| 第一章・第三幕 | [策を奔らせて残星を候ふ](/ja/story/chapter-1/ominous-star/) | 1.0 |
-| 第一章・第四幕 | [激突する辺庭](/ja/story/chapter-1/clashing-blades/) | 1.0 |
-| 第一章・第五幕 | [雨が空に墜ちる頃に](/ja/story/chapter-1/rewinding-raindrops/) | 1.0 |
-| 第一章・第六幕 | [千里の猛襲・上](/ja/story/chapter-1/grand-warstorm-part-i/) | 1.0 |
-| 第一章・第六幕 | [千里の猛襲・下](/ja/story/chapter-1/grand-warstorm-part-ii/) | 1.0 |
-| 第一章・第七幕 | [春雷明かす乗霄の暗雲](/ja/story/chapter-1/thaw-of-eons/) | 1.1 |
-| 第一章・第八幕 | [岸の最果てまで](/ja/story/chapter-1/to-the-shore-s-end/) | 1.3 |
+| 幕 | タイトル | 任務 | 追加バージョン |
+| --- | --- | --- | --- |
+| 序幕 | [とある漂泊する音の始まり・上](/ja/story/chapter-1/utterance-of-marvels-i/) | 1 | 1.0 |
+| 序幕 | [とある漂泊する音の始まり・下](/ja/story/chapter-1/utterance-of-marvels-ii/) | 1 | 1.0 |
+| 第一章・第一幕 | [惹かれ合う声](/ja/story/chapter-1/first-resonance/) | 1 | 1.0 |
+| 第一章・第二幕 | [止め鐘を撞く行陣](/ja/story/chapter-1/echoing-marche/) | 1 | 1.0 |
+| 第一章・第三幕 | [策を奔らせて残星を候ふ](/ja/story/chapter-1/ominous-star/) | 1 | 1.0 |
+| 第一章・第四幕 | [激突する辺庭](/ja/story/chapter-1/clashing-blades/) | 1 | 1.0 |
+| 第一章・第五幕 | [雨が空に墜ちる頃に](/ja/story/chapter-1/rewinding-raindrops/) | 1 | 1.0 |
+| 第一章・第六幕 | [千里の猛襲・上](/ja/story/chapter-1/grand-warstorm-part-i/) | 1 | 1.0 |
+| 第一章・第六幕 | [千里の猛襲・下](/ja/story/chapter-1/grand-warstorm-part-ii/) | 1 | 1.0 |
+| 第一章・第七幕 | [春雷明かす乗霄の暗雲](/ja/story/chapter-1/thaw-of-eons/) | 7 | 1.1 |
+| 第一章・第八幕 | [岸の最果てまで](/ja/story/chapter-1/to-the-shore-s-end/) | 1 | 1.3 |
