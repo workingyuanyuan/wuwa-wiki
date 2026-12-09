@@ -437,3 +437,56 @@ sources:
 ### Supply Chest: III
 
 > Fortune's singing.
+
+## Terms
+
+### Rinascita
+
+> A nation of independent city-states scattered across a vast archipelago, with no central administrative center. It is also known as the "Land of Echoes," which boasts unique natural and cultural landscapes.\
+> Legends speak of how Rinascita's founders fled their homelands and sailed to these islands to escape the Lament.
+
+### Remnant Energy
+
+> A form of pure energy with complete frequencies. The information it carries transcends time and space, enduring in a stable, unchanging state.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Acolyte
+
+> Religious people devoted themselves to the Order of the Deep.
+
+### Cathedral of Mercury
+
+> A two-tiered holy edifice in Ragunna City, devoted to the worship of the Sentinel's statue.
+
+### Golden Anthem
+
+> Once a renowned Poets Society of Ragunna, its three members—Faroll, Selena, and Rimbaud—wrote many poems praising the Sentinel and the Order.\
+> However, they were banished by the Order for blaspheme against the Divinity. Sent aboard a Pilgrim's Sail, they vanished without a trace, and their names were forbidden in Ragunna.
+
+### Laurel
+
+> At the peak of the Carnevale, the Sentinel is said to manifest and crown the finest performer with the "Laurel."\
+> This honor grants the bearer the privilege to commune with the Sentinel and hear Their wisdom.
+
+### Carnevale
+
+> The Carnevale is the grandest celebration of Ragunna, a time with never-ending masquerades, wine flowing like rivers, and music pulsing through the night.\
+> During this time, people cast aside the weight of the world and surrender to the wild, unrestrained joy of the festival.
+
+### Sentinel
+
+> Wherever there is civilization and history, there will be Sentinels. They serve as mankind's guardians and conductors. Their immortal existence has helped humanity through countless troubles, sharing wisdom and prophecies. As humanity embarks on a new journey after enduring the Lament, the Sentinels remain as the record keeper and beacon in times of disaster.
+
+### Ragunna
+
+> One of the city-states in Rinascita, Ragunna is a thriving port city on the edge of the sea, its districts linked by winding waterways.\
+> The Ragunnesi are devout followers of the Sentinel, who believe Common Echoes to be gifts from the Sentinel that carry Their divine will.
+
+### Shell Credit
+
+> The universal currency issued by Huanglong, officially recognized across many regions.\
+> In the ancient past, the ancestors of Huanglong utilized seashells as currency. Though the manufacturing techniques have evolved over time, the shell-like appearance of this currency has endured.

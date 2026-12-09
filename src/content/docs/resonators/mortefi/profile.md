@@ -430,3 +430,54 @@ sources:
 ### Supply Chest: III
 
 > Better than nothing.
+
+## Terms
+
+### Huaxu Academy
+
+> The state-run research institute of Huanglong, with branch organizations established in each city.
+
+### Tacet Mark
+
+> A mark found either on a Resonator's skin or the ground of a Tacet Field.\
+> For Resonators, these marks serve as conduits for their Forte, a sign of their rebirth after awakening.\
+> In Tacet Fields, the mark becomes the focal point where chaotic energy coalesces, forming the white Resonance Cord that births endless Tacet Discords into this world.
+
+### Rabelle's Curve
+
+> Developed by Dr. Scott Rabelle, this method was originally designed to examine Resonators. It is also known as "Rabelle's Test."\
+> Known for its safety, reliability, and ease of use, the test has since been adopted across multiple regions.
+
+### Mutant Resonator
+
+> A Resonator who awakened their Forte through a life-changing event.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Huanglong
+
+> Located at the edge of the continent, this country borders the sea to the east. It boasts a vast territory with one capital and six major cities.
+
+### Jinzhou
+
+> Jinzhou, a fortified city on the frontier, stands guard against the looming Tacet Discord crisis. As one of Huanglong's six major regions, it bears the weight of this responsibility as the youngest provincial capital. The Midnight Rangers defend its northern border without hesitation.
+
+### Ministry of Development
+
+> The Ministry of Development serves as the engineering and construction arm of the Central Office of State Affairs.\
+> It is comprised of three key divisions: the Ordnance and Defense Divisions, which handle all military applications. And the Infrastructure Division, tasked with public works and construction projects.
+
+### Tacet Discord
+
+> Tacet Discords, beings created by the Waveworn Phenomena bearing "Tacet Cores", are dangerous entities with ever-changing, amorphous forms, which feed on other frequencies to maintain stability and evolution. These creatures mimic their prey's abilities, shapes, and behaviors, influenced by the types of frequency they consume.
+
+### Midnight Rangers
+
+> The Midnight Rangers are a military force under the Jinzhou Ministry of War, commanded by General Jiyan. They consist of three divisions: Outriders (reconnaissance), Vanguard (offensive operations), and Rearguard (defensive operations).
+
+### Remnant Energy
+
+> A form of pure energy with complete frequencies. The information it carries transcends time and space, enduring in a stable, unchanging state.

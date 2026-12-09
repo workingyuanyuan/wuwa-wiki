@@ -145,6 +145,12 @@ def main():
 			unknown = [i for i in ids if i not in keys.get(kind, ())]
 			if unknown:
 				fail(f'{where}: usedBy {kind} {unknown} not in records')
+	held = {t.get('id') for t in glossary}
+	for path, rec in resonators:
+		for field in ('terms', 'profileTerms'):
+			missing = [i for i in rec.get(field, []) if i not in held]
+			if missing:
+				fail(f'{path.name}: {field} {missing} not in glossary.json')
 
 	counts = {'resonators': len(resonators), **{k: len(v) for k, v in lists.items()}, 'glossary': len(glossary),
 		'released ids': {k: len(v) for k, v in rel.items()}}

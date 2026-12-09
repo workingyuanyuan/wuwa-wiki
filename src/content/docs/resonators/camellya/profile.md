@@ -738,3 +738,56 @@ If the Rover is female:
 ### Supply Chest: III
 
 > Well... Please don't disappoint me.
+
+## Terms
+
+### The Black Shores
+
+> Solaris' foremost authority on observing the Lament cycle.\
+> Through constant observation and analysis of Lament's shifting patterns, this organization predicts and warns of impending manifestations before they occur.
+
+### Solaris
+
+> SOL-3, the third planet from the sun. A world of chaos and change, where old conventions are discarded and disasters run rampant. Human civilization struggles to survive in this new era of destruction and rebirth, facing uncharted challenges with unwavering determination.
+
+### Tacet Mark
+
+> A mark found either on a Resonator's skin or the ground of a Tacet Field.\
+> For Resonators, these marks serve as conduits for their Forte, a sign of their rebirth after awakening.\
+> In Tacet Fields, the mark becomes the focal point where chaotic energy coalesces, forming the white Resonance Cord that births endless Tacet Discords into this world.
+
+### Rabelle's Curve
+
+> Developed by Dr. Scott Rabelle, this method was originally designed to examine Resonators. It is also known as "Rabelle's Test."\
+> Known for its safety, reliability, and ease of use, the test has since been adopted across multiple regions.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Rinascita
+
+> A nation of independent city-states scattered across a vast archipelago, with no central administrative center. It is also known as the "Land of Echoes," which boasts unique natural and cultural landscapes.\
+> Legends speak of how Rinascita's founders fled their homelands and sailed to these islands to escape the Lament.
+
+### Tethys
+
+> Also known as the Civilization Simulation Sand Table, the Tethys System is a supercomputer unique to the Black Shores. By inputting Lament frequency data—collected both manually and via beacon access—into the system, the Black Shores can issue Lament warnings for locations worldwide within a 24 to 48-hour time range. This capability is the cornerstone of the Black Shores' extensive collaborations with countries across the globe.
+
+### Jinzhou
+
+> Jinzhou, a fortified city on the frontier, stands guard against the looming Tacet Discord crisis. As one of Huanglong's six major regions, it bears the weight of this responsibility as the youngest provincial capital. The Midnight Rangers defend its northern border without hesitation.
+
+### Lament
+
+> The term "Lament" refers to the ongoing catastrophic events on Solaris-3. Since the onset of the first Lament, the cycle of destruction has persisted relentlessly. The tide of devastation remains ceaseless, with no signs of stopping.
+
+### Tacet Discord
+
+> Tacet Discords, beings created by the Waveworn Phenomena bearing "Tacet Cores", are dangerous entities with ever-changing, amorphous forms, which feed on other frequencies to maintain stability and evolution. These creatures mimic their prey's abilities, shapes, and behaviors, influenced by the types of frequency they consume.
+
+### Modulator
+
+> Modulation is the process of adjusting frequencies. In Solaris-3, frequencies serve as a crucial tool for uncovering the truth about reality. By altering these frequencies, one can delve into the very core of existence.\
+> At the Black Shores, modulating Stellar Matrices is crucial for tracing and analyzing the Lament. Over the course of the Black Shores' history, only one individual has ever been honored with the title of "The Modulator"—Rover.

@@ -909,3 +909,37 @@ If the Rover is female:
 ### Supply Chest: III
 
 > Barely any Nether Qi. Tch. Lucky find.
+
+## Terms
+
+### Tacet Mark
+
+> A mark found either on a Resonator's skin or the ground of a Tacet Field.\
+> For Resonators, these marks serve as conduits for their Forte, a sign of their rebirth after awakening.\
+> In Tacet Fields, the mark becomes the focal point where chaotic energy coalesces, forming the white Resonance Cord that births endless Tacet Discords into this world.
+
+### Rabelle's Curve
+
+> Developed by Dr. Scott Rabelle, this method was originally designed to examine Resonators. It is also known as "Rabelle's Test."\
+> Known for its safety, reliability, and ease of use, the test has since been adopted across multiple regions.
+
+### Natural Resonator
+
+> A Resonator who naturally awakened their Forte during their growth.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Mengzhou
+
+> One of the six major cities in Huanglong, renowned for its abundant waterways, thriving greenery, and enchanting landscapes. Under the guidance of the local Sentinel, the Mengzhou people have developed unique Automata Mechanics.
+
+### Mingting
+
+> The capital of Huanglong. The nation's political, economic, and cultural center.
+
+### Sentinel
+
+> Wherever there is civilization and history, there will be Sentinels. They serve as mankind's guardians and conductors. Their immortal existence has helped humanity through countless troubles, sharing wisdom and prophecies. As humanity embarks on a new journey after enduring the Lament, the Sentinels remain as the record keeper and beacon in times of disaster.

@@ -472,3 +472,70 @@ sources:
 ### Supply Chest: III
 
 > Found something you like? Keep them as you will.
+
+## Terms
+
+### Magistrate's Bodyguard
+
+> A dedicated protector of the Magistrate, also serving as their personal secretary.
+
+### Jinzhou
+
+> Jinzhou, a fortified city on the frontier, stands guard against the looming Tacet Discord crisis. As one of Huanglong's six major regions, it bears the weight of this responsibility as the youngest provincial capital. The Midnight Rangers defend its northern border without hesitation.
+
+### Magistrate
+
+> The Magistrate is a governing official who oversees one of the major regions within Huanglong.
+
+### Waveworn Phenomena
+
+> The Lament's power causes destructive waves across the land of Solaris. Manifestations like the "Tacet Fields," "Tacet Discord Outbreaks," and the enigmatic "Tacetite" are part of what is collectively known as the "Waveworn Phenomena."
+
+### Tacet Mark
+
+> A mark found either on a Resonator's skin or the ground of a Tacet Field.\
+> For Resonators, these marks serve as conduits for their Forte, a sign of their rebirth after awakening.\
+> In Tacet Fields, the mark becomes the focal point where chaotic energy coalesces, forming the white Resonance Cord that births endless Tacet Discords into this world.
+
+### Rabelle's Curve
+
+> Developed by Dr. Scott Rabelle, this method was originally designed to examine Resonators. It is also known as "Rabelle's Test."\
+> Known for its safety, reliability, and ease of use, the test has since been adopted across multiple regions.
+
+### Mutant Resonator
+
+> A Resonator who awakened their Forte through a life-changing event.
+
+### Tacet Discord
+
+> Tacet Discords, beings created by the Waveworn Phenomena bearing "Tacet Cores", are dangerous entities with ever-changing, amorphous forms, which feed on other frequencies to maintain stability and evolution. These creatures mimic their prey's abilities, shapes, and behaviors, influenced by the types of frequency they consume.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Tacet Field
+
+> The "Tacet Fields" are thought to be where all Tacet Discords originate. These locations feature a sky of inverted seas and a deep cross-shaped Tacet Mark on the ground. Reverberations fill the air, linking our world to an unknown space through a white Resonance Cord. These areas attract gatherings of Tacet Discords.
+
+### Midnight Rangers
+
+> The Midnight Rangers are a military force under the Jinzhou Ministry of War, commanded by General Jiyan. They consist of three divisions: Outriders (reconnaissance), Vanguard (offensive operations), and Rearguard (defensive operations).
+
+### Lament
+
+> The term "Lament" refers to the ongoing catastrophic events on Solaris-3. Since the onset of the first Lament, the cycle of destruction has persisted relentlessly. The tide of devastation remains ceaseless, with no signs of stopping.
+
+### Huanglong
+
+> Located at the edge of the continent, this country borders the sea to the east. It boasts a vast territory with one capital and six major cities.
+
+### Huaxu Academy
+
+> The state-run research institute of Huanglong, with branch organizations established in each city.
+
+### Magistrate of Jinzhou
+
+> The head governor of Jinzhou.\
+> In Huanglong, when a Magistrate takes office, they adopt the region's name as their own. For example, Jinhsi was originally named Hsi but changed her name to Jinhsi after becoming the Magistrate of Jinzhou.

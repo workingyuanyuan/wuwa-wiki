@@ -398,3 +398,53 @@ sources:
 ### Supply Chest: III
 
 > Shiny stuff.
+
+## Terms
+
+### Troupe of Fools
+
+> A troupe formed by exiles drifted to the Penitent's End on the Pilgrim's Sails for their supposed "transgressions."\
+> To reveal the truth hidden by the Order, they wrote numerous plays and "danced in chains," performing tirelessly across the archipelago.
+
+### Pero
+
+> A strange being that resides within the Magic Box carried by Roccia. It appears to be born from the inspirations imbued in the collected objects inside the box.
+
+### Echo
+
+> A type of special frequency that can be captured by the Terminal to reproduce Tacet Discords' abilities.\
+> There's a chance for Tacet Discords to leave behind "Reverberations" when they are eliminated, which can then be transformed into "Echoes" through the Terminal's Data Bank, providing a useful advantage in battle.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Tacet Discord
+
+> Tacet Discords, beings created by the Waveworn Phenomena bearing "Tacet Cores", are dangerous entities with ever-changing, amorphous forms, which feed on other frequencies to maintain stability and evolution. These creatures mimic their prey's abilities, shapes, and behaviors, influenced by the types of frequency they consume.
+
+### Ragunna
+
+> One of the city-states in Rinascita, Ragunna is a thriving port city on the edge of the sea, its districts linked by winding waterways.\
+> The Ragunnesi are devout followers of the Sentinel, who believe Common Echoes to be gifts from the Sentinel that carry Their divine will.
+
+### Carnevale
+
+> The Carnevale is the grandest celebration of Ragunna, a time with never-ending masquerades, wine flowing like rivers, and music pulsing through the night.\
+> During this time, people cast aside the weight of the world and surrender to the wild, unrestrained joy of the festival.
+
+### Laurel
+
+> At the peak of the Carnevale, the Sentinel is said to manifest and crown the finest performer with the "Laurel."\
+> This honor grants the bearer the privilege to commune with the Sentinel and hear Their wisdom.
+
+### Order of the Deep
+
+> The de facto ruling authority of Ragunna that manages all city matters, from municipal policies and currency to civil disputes.\
+> The head of the Order, known as the Primus, is currently Fenrico, who claims to be the Enlightened One—the Resonator of Rinascita's Sentinel Imperator.\
+> According to city tradition, the Order's clergy serve as the Sentinel's earthly emissaries, guiding the people with Their divine word.
+
+### Acolyte
+
+> Religious people devoted themselves to the Order of the Deep.

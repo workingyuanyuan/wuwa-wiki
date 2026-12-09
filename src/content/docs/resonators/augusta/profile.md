@@ -790,3 +790,25 @@ If the Rover is female:
 ### Supply Chest: IV
 
 > Bounty of the sea.
+
+## Terms
+
+### Congenital Resonator
+
+> A Resonator born with innate Forte.
+
+### Tacet Mark
+
+> A mark found either on a Resonator's skin or the ground of a Tacet Field.\
+> For Resonators, these marks serve as conduits for their Forte, a sign of their rebirth after awakening.\
+> In Tacet Fields, the mark becomes the focal point where chaotic energy coalesces, forming the white Resonance Cord that births endless Tacet Discords into this world.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Rinascita
+
+> A nation of independent city-states scattered across a vast archipelago, with no central administrative center. It is also known as the "Land of Echoes," which boasts unique natural and cultural landscapes.\
+> Legends speak of how Rinascita's founders fled their homelands and sailed to these islands to escape the Lament.

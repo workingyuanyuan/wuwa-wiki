@@ -392,3 +392,33 @@ sources:
 ### Supply Chest: III
 
 > What significance will you grant them?
+
+## Terms
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Tacet Mark
+
+> A mark found either on a Resonator's skin or the ground of a Tacet Field.\
+> For Resonators, these marks serve as conduits for their Forte, a sign of their rebirth after awakening.\
+> In Tacet Fields, the mark becomes the focal point where chaotic energy coalesces, forming the white Resonance Cord that births endless Tacet Discords into this world.
+
+### Rabelle's Curve
+
+> Developed by Dr. Scott Rabelle, this method was originally designed to examine Resonators. It is also known as "Rabelle's Test."\
+> Known for its safety, reliability, and ease of use, the test has since been adopted across multiple regions.
+
+### Mutant Resonator
+
+> A Resonator who awakened their Forte through a life-changing event.
+
+### Tacet Discord
+
+> Tacet Discords, beings created by the Waveworn Phenomena bearing "Tacet Cores", are dangerous entities with ever-changing, amorphous forms, which feed on other frequencies to maintain stability and evolution. These creatures mimic their prey's abilities, shapes, and behaviors, influenced by the types of frequency they consume.
+
+### Beyond
+
+> A world built upon thousands of Reverberations. A domain of decaying frequencies. A place where Phrolova found rebirth, which has now become a part of her existence.

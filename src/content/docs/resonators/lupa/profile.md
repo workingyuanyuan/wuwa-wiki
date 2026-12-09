@@ -498,3 +498,31 @@ If the Rover is female:
 ### Supply Chest: III
 
 > You get first dibs!
+
+## Terms
+
+### Tacet Mark
+
+> A mark found either on a Resonator's skin or the ground of a Tacet Field.\
+> For Resonators, these marks serve as conduits for their Forte, a sign of their rebirth after awakening.\
+> In Tacet Fields, the mark becomes the focal point where chaotic energy coalesces, forming the white Resonance Cord that births endless Tacet Discords into this world.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Echo
+
+> A type of special frequency that can be captured by the Terminal to reproduce Tacet Discords' abilities.\
+> There's a chance for Tacet Discords to leave behind "Reverberations" when they are eliminated, which can then be transformed into "Echoes" through the Terminal's Data Bank, providing a useful advantage in battle.
+
+### Ragunna
+
+> One of the city-states in Rinascita, Ragunna is a thriving port city on the edge of the sea, its districts linked by winding waterways.\
+> The Ragunnesi are devout followers of the Sentinel, who believe Common Echoes to be gifts from the Sentinel that carry Their divine will.
+
+### Troupe of Fools
+
+> A troupe formed by exiles drifted to the Penitent's End on the Pilgrim's Sails for their supposed "transgressions."\
+> To reveal the truth hidden by the Order, they wrote numerous plays and "danced in chains," performing tirelessly across the archipelago.

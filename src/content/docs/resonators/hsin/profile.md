@@ -649,3 +649,71 @@ If the Rover is female:
 ### Supply Chest: III
 
 > Does this please you?
+
+## Terms
+
+### Mengzhou
+
+> One of the six major cities in Huanglong, renowned for its abundant waterways, thriving greenery, and enchanting landscapes. Under the guidance of the local Sentinel, the Mengzhou people have developed unique Automata Mechanics.
+
+### Ministry of Sentinel Affairs
+
+> A special agency responsible for monitoring Sentinels, astronomy, and calendars across Huanglong's various cities. Led by the Minister of Sentinel Affairs in Mingting, it has subordinate bureaus in the other six cities, each headed by an Intendant. While they hold independent authority on Sentinel-related matters, they are limited to advising and supervising the administrative bodies of each city and Mingting.
+
+### Sentinel
+
+> Wherever there is civilization and history, there will be Sentinels. They serve as mankind's guardians and conductors. Their immortal existence has helped humanity through countless troubles, sharing wisdom and prophecies. As humanity embarks on a new journey after enduring the Lament, the Sentinels remain as the record keeper and beacon in times of disaster.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Land of Xuanfang
+
+> A region located between Mengzhou and Jinzhou. It is considered a vital passage way between the two cities, and also once a strategic hold for intercepting Tacet Discords.
+
+### Civilization Capsule
+
+> A precious item kept by the Sentinel, containing vital legacy data concerning the Sentinels and civilization.
+
+### Xuanling Bird
+
+> A Remnant Creature said to carry human feelings and messages once lived in the Land of Xuanfang. It went extinct during the Fortress and Gorges War. To honor it, Artisans later built a mechanical imitation, the Rafter Kite.
+
+### Censure Court
+
+> In the wake of the Tacet Discord Outbreak in Norfall Barrens, hordes of Tacet Discords were diverted and imprisoned in Censure Courts of varying sizes across the Land of Xuanfang. They now serve as sites for the regular purging of Tacet Discords.\
+> Each Tacet Discord is held in its own Censure Cage, and these Cages also serve to transport newly forged Autopuppets from the Skyworks to where they are needed.
+
+### Fortress and Gorges War
+
+> A large-scale war that broke out simultaneously in the Gorges of Spirits and Yuan Fortress, aimed at preventing the spread of the Tacet Discord Outbreak from the Norfall Barrens into Huanglong via the Land of Xuanfang.\
+> Following this war, Jinzhou was formally established.\
+> Yuan Fortress was ultimately destroyed during the war, and Xuanfang Hold was later constructed upon its ruins.
+
+### Yuan Fortress
+
+> Prior to the founding of Xuanfang Hold, Yuan Fortress, a mechanized fortress, was built through collaboration between Zhuojun Atelier and the Ministry of Development. It was designed to defend against the Tacet Discord Outbreak originating from the Norfall Barrens.
+
+### Ministry of Development
+
+> The Ministry of Development serves as the engineering and construction arm of the Central Office of State Affairs.\
+> It is comprised of three key divisions: the Ordnance and Defense Divisions, which handle all military applications. And the Infrastructure Division, tasked with public works and construction projects.
+
+### Rafter Kite
+
+> After Xuanling Birds went extinct, the people of Xuanfang crafted mechanical birds in their image and named them Rafter Kites.\
+> In the past, Rafter Kites served as the primary means of communication across the Land of Xuanfang, carrying messages where their living predecessors once did. But with the widespread adoption of Terminals, their role as messengers has faded, becoming more ceremonial than essential.
+
+### Tacet Discord
+
+> Tacet Discords, beings created by the Waveworn Phenomena bearing "Tacet Cores", are dangerous entities with ever-changing, amorphous forms, which feed on other frequencies to maintain stability and evolution. These creatures mimic their prey's abilities, shapes, and behaviors, influenced by the types of frequency they consume.
+
+### Huanglong
+
+> Located at the edge of the continent, this country borders the sea to the east. It boasts a vast territory with one capital and six major cities.
+
+### Jinzhou
+
+> Jinzhou, a fortified city on the frontier, stands guard against the looming Tacet Discord crisis. As one of Huanglong's six major regions, it bears the weight of this responsibility as the youngest provincial capital. The Midnight Rangers defend its northern border without hesitation.

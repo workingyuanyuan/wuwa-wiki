@@ -640,3 +640,79 @@ If the Rover is female:
 ### Supply Chest: III
 
 > Mm... a true windfall.
+
+## Terms
+
+### Ministry of Sentinel Affairs
+
+> A special agency responsible for monitoring Sentinels, astronomy, and calendars across Huanglong's various cities. Led by the Minister of Sentinel Affairs in Mingting, it has subordinate bureaus in the other six cities, each headed by an Intendant. While they hold independent authority on Sentinel-related matters, they are limited to advising and supervising the administrative bodies of each city and Mingting.
+
+### Land of Xuanfang
+
+> A region located between Mengzhou and Jinzhou. It is considered a vital passage way between the two cities, and also once a strategic hold for intercepting Tacet Discords.
+
+### Ministry of War
+
+> The Ministry of War is Huanglong's supreme military command, headquartered in Mingting with branches in all six cities. Its leader, the Minister of War, holds supreme command over all military affairs. Authority is delegated to a General in each city, who manages local forces. While Mingting usually appoints these Generals, local Sentinels have the authority to do so in certain special cities.
+
+### Huaxu Academy
+
+> The state-run research institute of Huanglong, with branch organizations established in each city.
+
+### Magistrate
+
+> The Magistrate is a governing official who oversees one of the major regions within Huanglong.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Natural Resonator
+
+> A Resonator who naturally awakened their Forte during their growth.
+
+### Censure Court
+
+> In the wake of the Tacet Discord Outbreak in Norfall Barrens, hordes of Tacet Discords were diverted and imprisoned in Censure Courts of varying sizes across the Land of Xuanfang. They now serve as sites for the regular purging of Tacet Discords.\
+> Each Tacet Discord is held in its own Censure Cage, and these Cages also serve to transport newly forged Autopuppets from the Skyworks to where they are needed.
+
+### Xuan Watchers
+
+> The members of Xuan Triad are also known as Xuan Watchers.
+
+### Threnodian
+
+> Threnodians are formidable creatures born from the Laments, with the power to destroy human spirit and feed off of their collapsed will. If civilizations represent mankind's collective will, the Threnodians embody our fears and struggles. They manifest as destructive Tacet Discord disasters spreading across the planet.
+
+### Yuan Fortress
+
+> Prior to the founding of Xuanfang Hold, Yuan Fortress, a mechanized fortress, was built through collaboration between Zhuojun Atelier and the Ministry of Development. It was designed to defend against the Tacet Discord Outbreak originating from the Norfall Barrens.
+
+### Fortress and Gorges War
+
+> A large-scale war that broke out simultaneously in the Gorges of Spirits and Yuan Fortress, aimed at preventing the spread of the Tacet Discord Outbreak from the Norfall Barrens into Huanglong via the Land of Xuanfang.\
+> Following this war, Jinzhou was formally established.\
+> Yuan Fortress was ultimately destroyed during the war, and Xuanfang Hold was later constructed upon its ruins.
+
+### Huanglong
+
+> Located at the edge of the continent, this country borders the sea to the east. It boasts a vast territory with one capital and six major cities.
+
+### Mengzhou
+
+> One of the six major cities in Huanglong, renowned for its abundant waterways, thriving greenery, and enchanting landscapes. Under the guidance of the local Sentinel, the Mengzhou people have developed unique Automata Mechanics.
+
+### Rinascita
+
+> A nation of independent city-states scattered across a vast archipelago, with no central administrative center. It is also known as the "Land of Echoes," which boasts unique natural and cultural landscapes.\
+> Legends speak of how Rinascita's founders fled their homelands and sailed to these islands to escape the Lament.
+
+### Inner Landscape
+
+> An inner world that only a small number of cultivators can enter during deep meditation, where every blade of grass and every tree is a projection of the mind.\
+> This mirage realm is also known by the more common name "Mindscape."
+
+### Sentinel
+
+> Wherever there is civilization and history, there will be Sentinels. They serve as mankind's guardians and conductors. Their immortal existence has helped humanity through countless troubles, sharing wisdom and prophecies. As humanity embarks on a new journey after enduring the Lament, the Sentinels remain as the record keeper and beacon in times of disaster.

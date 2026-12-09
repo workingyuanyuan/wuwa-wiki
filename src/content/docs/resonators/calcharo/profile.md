@@ -510,3 +510,50 @@ sources:
 ### Supply Chest: III
 
 > ...This should come in handy.
+
+## Terms
+
+### Tacet Discord
+
+> Tacet Discords, beings created by the Waveworn Phenomena bearing "Tacet Cores", are dangerous entities with ever-changing, amorphous forms, which feed on other frequencies to maintain stability and evolution. These creatures mimic their prey's abilities, shapes, and behaviors, influenced by the types of frequency they consume.
+
+### Tacet Mark
+
+> A mark found either on a Resonator's skin or the ground of a Tacet Field.\
+> For Resonators, these marks serve as conduits for their Forte, a sign of their rebirth after awakening.\
+> In Tacet Fields, the mark becomes the focal point where chaotic energy coalesces, forming the white Resonance Cord that births endless Tacet Discords into this world.
+
+### Rabelle's Curve
+
+> Developed by Dr. Scott Rabelle, this method was originally designed to examine Resonators. It is also known as "Rabelle's Test."\
+> Known for its safety, reliability, and ease of use, the test has since been adopted across multiple regions.
+
+### Natural Resonator
+
+> A Resonator who naturally awakened their Forte during their growth.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Shell Credit
+
+> The universal currency issued by Huanglong, officially recognized across many regions.\
+> In the ancient past, the ancestors of Huanglong utilized seashells as currency. Though the manufacturing techniques have evolved over time, the shell-like appearance of this currency has endured.
+
+### Tacet Field
+
+> The "Tacet Fields" are thought to be where all Tacet Discords originate. These locations feature a sky of inverted seas and a deep cross-shaped Tacet Mark on the ground. Reverberations fill the air, linking our world to an unknown space through a white Resonance Cord. These areas attract gatherings of Tacet Discords.
+
+### Huanglong
+
+> Located at the edge of the continent, this country borders the sea to the east. It boasts a vast territory with one capital and six major cities.
+
+### Jinzhou
+
+> Jinzhou, a fortified city on the frontier, stands guard against the looming Tacet Discord crisis. As one of Huanglong's six major regions, it bears the weight of this responsibility as the youngest provincial capital. The Midnight Rangers defend its northern border without hesitation.
+
+### Midnight Rangers
+
+> The Midnight Rangers are a military force under the Jinzhou Ministry of War, commanded by General Jiyan. They consist of three divisions: Outriders (reconnaissance), Vanguard (offensive operations), and Rearguard (defensive operations).

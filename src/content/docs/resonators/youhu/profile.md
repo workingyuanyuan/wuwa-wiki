@@ -440,3 +440,62 @@ sources:
 ### Supply Chest: III
 
 > Outta my way! I want a look!
+
+## Terms
+
+### Tacet Mark
+
+> A mark found either on a Resonator's skin or the ground of a Tacet Field.\
+> For Resonators, these marks serve as conduits for their Forte, a sign of their rebirth after awakening.\
+> In Tacet Fields, the mark becomes the focal point where chaotic energy coalesces, forming the white Resonance Cord that births endless Tacet Discords into this world.
+
+### Rabelle's Curve
+
+> Developed by Dr. Scott Rabelle, this method was originally designed to examine Resonators. It is also known as "Rabelle's Test."\
+> Known for its safety, reliability, and ease of use, the test has since been adopted across multiple regions.
+
+### Mutant Resonator
+
+> A Resonator who awakened their Forte through a life-changing event.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Jinzhou
+
+> Jinzhou, a fortified city on the frontier, stands guard against the looming Tacet Discord crisis. As one of Huanglong's six major regions, it bears the weight of this responsibility as the youngest provincial capital. The Midnight Rangers defend its northern border without hesitation.
+
+### Tacet Discord
+
+> Tacet Discords, beings created by the Waveworn Phenomena bearing "Tacet Cores", are dangerous entities with ever-changing, amorphous forms, which feed on other frequencies to maintain stability and evolution. These creatures mimic their prey's abilities, shapes, and behaviors, influenced by the types of frequency they consume.
+
+### Ministry of Development
+
+> The Ministry of Development serves as the engineering and construction arm of the Central Office of State Affairs.\
+> It is comprised of three key divisions: the Ordnance and Defense Divisions, which handle all military applications. And the Infrastructure Division, tasked with public works and construction projects.
+
+### Huanglong
+
+> Located at the edge of the continent, this country borders the sea to the east. It boasts a vast territory with one capital and six major cities.
+
+### Jinzhou Patroller
+
+> Patrollers in Jinzhou.
+
+### Sentinel
+
+> Wherever there is civilization and history, there will be Sentinels. They serve as mankind's guardians and conductors. Their immortal existence has helped humanity through countless troubles, sharing wisdom and prophecies. As humanity embarks on a new journey after enduring the Lament, the Sentinels remain as the record keeper and beacon in times of disaster.
+
+### Liondance
+
+> Liondance is combination of martial arts and choreography that has now become a signature folk art in Jinzhou. It originated from traditional boxing and martial arts in Huanglong, emphasizing swift footwork and powerful postures.
+
+### Liondance Troupe
+
+> A traveling performance group specializing in the traditional Liondance. They take commissions from both the Jinzhou Theater and private clients to support themselves and cover their travel expenses.
+
+### Patroller
+
+> Public Security Bureau staff who are responsible for the security issues of their jurisdictions.

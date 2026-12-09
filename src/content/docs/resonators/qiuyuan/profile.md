@@ -652,3 +652,67 @@ If the Rover is female:
 ### Supply Chest: III
 
 > If you insist.
+
+## Terms
+
+### Mingting
+
+> The capital of Huanglong. The nation's political, economic, and cultural center.
+
+### Internal Security Agency
+
+> An institution that operates independently of the administrative, judicial, and military branches of Huanglong, with the highest official titled "Chief Commander." Reporting directly to the Emperor of Huanglong, it holds the authority to investigate any case, official, or criminal without approval from other agencies, with the power to "act first, report later." Tasked with handling intricate cases year-round, the agency has developed specialized expertise in managing Resonators.
+
+### Ministry of Sentinel Affairs
+
+> A special agency responsible for monitoring Sentinels, astronomy, and calendars across Huanglong's various cities. Led by the Minister of Sentinel Affairs in Mingting, it has subordinate bureaus in the other six cities, each headed by an Intendant. While they hold independent authority on Sentinel-related matters, they are limited to advising and supervising the administrative bodies of each city and Mingting.
+
+### Sentinel
+
+> Wherever there is civilization and history, there will be Sentinels. They serve as mankind's guardians and conductors. Their immortal existence has helped humanity through countless troubles, sharing wisdom and prophecies. As humanity embarks on a new journey after enduring the Lament, the Sentinels remain as the record keeper and beacon in times of disaster.
+
+### Threnodian
+
+> Threnodians are formidable creatures born from the Laments, with the power to destroy human spirit and feed off of their collapsed will. If civilizations represent mankind's collective will, the Threnodians embody our fears and struggles. They manifest as destructive Tacet Discord disasters spreading across the planet.
+
+### Mindsight
+
+> A unique Resonance Ability of Qiuyuan. By perceiving the nature and differences of surrounding frequencies, he can discern an enemy's location and even state of mind. In extreme cases, this perception can be amplified through Sonoro Spheres, bringing to life the mental imagery of his enemies—or even his own.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Huanglong
+
+> Located at the edge of the continent, this country borders the sea to the east. It boasts a vast territory with one capital and six major cities.
+
+### Grand Marshal
+
+> As the highest official in Huanglong's Ministry of War, the Minister oversees all military affairs for the six cities in Huanglong. The honorific title "Grand Marshal" is used to signify the rank and authority of this position.
+
+### Ministry of War
+
+> The Ministry of War is Huanglong's supreme military command, headquartered in Mingting with branches in all six cities. Its leader, the Minister of War, holds supreme command over all military affairs. Authority is delegated to a General in each city, who manages local forces. While Mingting usually appoints these Generals, local Sentinels have the authority to do so in certain special cities.
+
+### Rinascita
+
+> A nation of independent city-states scattered across a vast archipelago, with no central administrative center. It is also known as the "Land of Echoes," which boasts unique natural and cultural landscapes.\
+> Legends speak of how Rinascita's founders fled their homelands and sailed to these islands to escape the Lament.
+
+### Jinzhou
+
+> Jinzhou, a fortified city on the frontier, stands guard against the looming Tacet Discord crisis. As one of Huanglong's six major regions, it bears the weight of this responsibility as the youngest provincial capital. The Midnight Rangers defend its northern border without hesitation.
+
+### Magistrate's Bodyguard
+
+> A dedicated protector of the Magistrate, also serving as their personal secretary.
+
+### Magistrate
+
+> The Magistrate is a governing official who oversees one of the major regions within Huanglong.
+
+### Midnight Rangers
+
+> The Midnight Rangers are a military force under the Jinzhou Ministry of War, commanded by General Jiyan. They consist of three divisions: Outriders (reconnaissance), Vanguard (offensive operations), and Rearguard (defensive operations).

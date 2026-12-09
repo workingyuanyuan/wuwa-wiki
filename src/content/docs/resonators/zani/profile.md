@@ -577,3 +577,105 @@ If the Rover is female:
 ### Supply Chest: III
 
 > I'll take it as my overtime fee.
+
+## Terms
+
+### Tacet Mark
+
+> A mark found either on a Resonator's skin or the ground of a Tacet Field.\
+> For Resonators, these marks serve as conduits for their Forte, a sign of their rebirth after awakening.\
+> In Tacet Fields, the mark becomes the focal point where chaotic energy coalesces, forming the white Resonance Cord that births endless Tacet Discords into this world.
+
+### Rabelle's Curve
+
+> Developed by Dr. Scott Rabelle, this method was originally designed to examine Resonators. It is also known as "Rabelle's Test."\
+> Known for its safety, reliability, and ease of use, the test has since been adopted across multiple regions.
+
+### Mutant Resonator
+
+> A Resonator who awakened their Forte through a life-changing event.
+
+### Lament
+
+> The term "Lament" refers to the ongoing catastrophic events on Solaris-3. Since the onset of the first Lament, the cycle of destruction has persisted relentlessly. The tide of devastation remains ceaseless, with no signs of stopping.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Ragunna
+
+> One of the city-states in Rinascita, Ragunna is a thriving port city on the edge of the sea, its districts linked by winding waterways.\
+> The Ragunnesi are devout followers of the Sentinel, who believe Common Echoes to be gifts from the Sentinel that carry Their divine will.
+
+### Echo
+
+> A type of special frequency that can be captured by the Terminal to reproduce Tacet Discords' abilities.\
+> There's a chance for Tacet Discords to leave behind "Reverberations" when they are eliminated, which can then be transformed into "Echoes" through the Terminal's Data Bank, providing a useful advantage in battle.
+
+### Imperator
+
+> The Sentinel of Rinascita. Though worshipped as the Divinity by the Order of the Deep, Imperator rarely reveals Their presence to the public.
+
+### Carnevale
+
+> The Carnevale is the grandest celebration of Ragunna, a time with never-ending masquerades, wine flowing like rivers, and music pulsing through the night.\
+> During this time, people cast aside the weight of the world and surrender to the wild, unrestrained joy of the festival.
+
+### Bank
+
+> The Averardo Bank run by the Montellis in the Ragunna City.
+
+### Montelli
+
+> One of the most powerful families in Ragunna, renowned for their pioneering spirit.\
+> The Montelli family played an instrumental role in charting trade routes that not only connect Ragunna, but also greater Rinascita to the wider world. As the city opened its doors, the Montellis rose to prominence, amassing great wealth and unmatched influence.
+
+### Shell Credit
+
+> The universal currency issued by Huanglong, officially recognized across many regions.\
+> In the ancient past, the ancestors of Huanglong utilized seashells as currency. Though the manufacturing techniques have evolved over time, the shell-like appearance of this currency has endured.
+
+### Chamber of Discipline
+
+> The Order's executive arm. Unlike Order Penitentiary, which trials the heretics and maintains faith, the Chamber of Discipline deals with secular cases, and enforces law and order, while also overseeing Ragunna's defenses against Tacet Discords. Its enforcers are often referred to as "Inquisitors."
+
+### Sentinel
+
+> Wherever there is civilization and history, there will be Sentinels. They serve as mankind's guardians and conductors. Their immortal existence has helped humanity through countless troubles, sharing wisdom and prophecies. As humanity embarks on a new journey after enduring the Lament, the Sentinels remain as the record keeper and beacon in times of disaster.
+
+### Acolyte
+
+> Religious people devoted themselves to the Order of the Deep.
+
+### Black Alley
+
+> A popular name referring both to the abandoned underground waterway in Ragunna and the street gang that once operated there. Though the criminal organization was crushed by a mysterious vigilante years ago, rumors suggest they are creeping back from oblivion.
+
+### The Second Dark Tide
+
+> A catastrophe happened twenty years ago that not only destroyed the Avinoleum Theological Seminary but also wreaked havoc across Ragunna.\
+> For the people of Ragunna, it was the sacrifice of Fleurdelys, the Blessed Maiden, who single-handedly halted the Second Dark Tide.
+
+### Cetus the Tidebreaker
+
+> A colossal, whale-like Tacet Discord. Depite its gentle nature, its gargantuan size can inadvertently cause significant destruction.
+
+### Rinascita
+
+> A nation of independent city-states scattered across a vast archipelago, with no central administrative center. It is also known as the "Land of Echoes," which boasts unique natural and cultural landscapes.\
+> Legends speak of how Rinascita's founders fled their homelands and sailed to these islands to escape the Lament.
+
+### Averardo Bank
+
+> A Montelli bank situated at the heart of the Ragunna City.
+
+### Fisalia
+
+> The most enduring and enigmatic family in Ragunna, the Fisalias are renowned for their expertise in medicine and poison crafting. Their unwavering devotion to the Sentinel is well-known among the citizens.
+
+### Troupe of Fools
+
+> A troupe formed by exiles drifted to the Penitent's End on the Pilgrim's Sails for their supposed "transgressions."\
+> To reveal the truth hidden by the Order, they wrote numerous plays and "danced in chains," performing tirelessly across the archipelago.

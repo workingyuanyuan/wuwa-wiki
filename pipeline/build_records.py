@@ -58,6 +58,8 @@ UI_TERMS = {
 	'battleVoicelines': 'Text_FavorFightVoice_Text', 'rover': 'OccupationConfig_漂泊者_Name',
 }
 VOICE_TYPES = {1: 'personal', 2: 'battle'}
+# The archive's profile fields in the order the profile page shows them.
+PROFILE_ORDER = ('Birthday', 'Sex', 'Country', 'Influence', 'TalentName', 'Info', 'TalentDoc', 'TalentCertification')
 CV_FIELDS = [('zh', 'CVNameCn'), ('ja', 'CVNameJp'), ('ko', 'CVNameKo'), ('en', 'CVNameEn')]
 
 
@@ -347,6 +349,25 @@ class Builder:
 			words = w.split(' ')
 			if words[:2] == where.split(' ') and (words[-1] in ('text', 'coop') or words[2:3] in (['chain'], ['node'])):
 				rec['terms'] += [i for i in ids if i not in rec['terms']]
+		# The terms that the archive texts link, in the order the profile page shows them: the
+		# first form's profile fields and stories, then each form's voice lines (personal, battle).
+		rec['profileTerms'] = []
+		def add(w):
+			rec['profileTerms'] += [i for i in self.gt.links.get(w, []) if i not in rec['profileTerms']]
+		for k, a in enumerate(rec['archives']):
+			w = f'{where} archive {a["roleId"]}'
+			if k == 0:
+				for key in PROFILE_ORDER:
+					add(f'{w} {key}')
+				for kind, items in (('story', a['stories']), ('goods', a['cherishedItems'])):
+					for e in items:
+						add(f'{w} {kind} {e["id"]}')
+		for a in rec['archives']:
+			w = f'{where} archive {a["roleId"]}'
+			for kind in ('personal', 'battle'):
+				for e in a['voiceLines']:
+					if e['type'] == kind:
+						add(f'{w} voice {e["id"]}')
 		return rec
 
 	# ---- weapons ----
@@ -599,6 +620,7 @@ def main():
 	held = {t['id'] for t in terms_linked}
 	for r in resonators:
 		r['terms'] = [i for i in r['terms'] if i in held]
+		r['profileTerms'] = [i for i in r['profileTerms'] if i in held]
 		write_json(RECORDS / 'resonators' / f'{r["slug"]}.json', r)
 	counts = {'resonators': len(resonators), 'weapons': len(weapons), 'echoes': len(echoes), 'sonatas': len(sonatas),
 		'glossary': len(terms_linked)}

@@ -765,3 +765,34 @@ If the Rover is female:
 ### Supply Chest: IV
 
 > A windfall? Fate can be rather generous sometimes.
+
+## Terms
+
+### Priestess
+
+> Leaders of Septimont's temple who can foretell fate. They listen to the strings of destiny at a personal cost and offer guidance to those who seek answers.
+
+### Congenital Resonator
+
+> A Resonator born with innate Forte.
+
+### Dark Tide
+
+> A Waveworn Phenomenon unique to Rinascita, the Dark Tide is a manifestation of the Threnodian Leviathan's power of Unity. Dark clouds amass overhead and crash down like a waterfall, surging in all directions. Wherever the Dark Tide spreads, it spawns Tacet Discords and scars the land with Tidal Blight. At its epicenter, a new Tacet Field forms.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Lillibet
+
+> The current Head Priestess of Septimont.
+
+### High Tide
+
+> One of the signs that heralds the coming of a Dark Tide. It's when countless Tacet Discords swarm beneath the Blightcloud, descending upon Septimont in waves of destruction.
+
+### Gladiator
+
+> Participants in Gladiator matches. They are renowned for their strength and battle prowess and driven by an unyielding thirst for victory and glory.

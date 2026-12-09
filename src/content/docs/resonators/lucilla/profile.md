@@ -455,3 +455,29 @@ sources:
 ### Supply Chest: III
 
 > Nothing motivates like a little reward.
+
+## Terms
+
+### Spacetrek Collective
+
+> An international scientific organization jointly established by various nations and organizations of Solaris. It oversees the research, development, and construction work in Lahai-Roi. It was the Spacetrek Collective that built the Research Institute and the Startorch Academy in the vast space beneath the frostlands.
+
+### Startorch Academy
+
+> Startorch Academy is a comprehensive research facility that doesn't belong to any country, built with the goal of collaborative scientific research. It is an academic metroplis driven solely by educational and research pursuits. Compared to its official title of "Startorch Academy," the people of Solaris prefer to call it the "Resonator Academy."
+
+### Tacet Mark
+
+> A mark found either on a Resonator's skin or the ground of a Tacet Field.\
+> For Resonators, these marks serve as conduits for their Forte, a sign of their rebirth after awakening.\
+> In Tacet Fields, the mark becomes the focal point where chaotic energy coalesces, forming the white Resonance Cord that births endless Tacet Discords into this world.
+
+### Rabelle's Curve
+
+> Developed by Dr. Scott Rabelle, this method was originally designed to examine Resonators. It is also known as "Rabelle's Test."\
+> Known for its safety, reliability, and ease of use, the test has since been adopted across multiple regions.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.

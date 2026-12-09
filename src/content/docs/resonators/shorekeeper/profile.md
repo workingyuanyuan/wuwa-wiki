@@ -776,3 +776,39 @@ If the Rover is female:
 ### Supply Chest: III
 
 > Echoes of the past.
+
+## Terms
+
+### The Black Shores
+
+> Solaris' foremost authority on observing the Lament cycle.\
+> Through constant observation and analysis of Lament's shifting patterns, this organization predicts and warns of impending manifestations before they occur.
+
+### Remnant Energy
+
+> A form of pure energy with complete frequencies. The information it carries transcends time and space, enduring in a stable, unchanging state.
+
+### Lament
+
+> The term "Lament" refers to the ongoing catastrophic events on Solaris-3. Since the onset of the first Lament, the cycle of destruction has persisted relentlessly. The tide of devastation remains ceaseless, with no signs of stopping.
+
+### Modulator
+
+> Modulation is the process of adjusting frequencies. In Solaris-3, frequencies serve as a crucial tool for uncovering the truth about reality. By altering these frequencies, one can delve into the very core of existence.\
+> At the Black Shores, modulating Stellar Matrices is crucial for tracing and analyzing the Lament. Over the course of the Black Shores' history, only one individual has ever been honored with the title of "The Modulator"—Rover.
+
+### Tethys
+
+> Also known as the Civilization Simulation Sand Table, the Tethys System is a supercomputer unique to the Black Shores. By inputting Lament frequency data—collected both manually and via beacon access—into the system, the Black Shores can issue Lament warnings for locations worldwide within a 24 to 48-hour time range. This capability is the cornerstone of the Black Shores' extensive collaborations with countries across the globe.
+
+### Sonoro Sphere
+
+> Transdimensional spaces where Remnant Energy is abundant are known as the Sonoro Spheres.
+
+### Tacet Discord
+
+> Tacet Discords, beings created by the Waveworn Phenomena bearing "Tacet Cores", are dangerous entities with ever-changing, amorphous forms, which feed on other frequencies to maintain stability and evolution. These creatures mimic their prey's abilities, shapes, and behaviors, influenced by the types of frequency they consume.
+
+### Necrostar
+
+> A type of special Stellar Matrix used to contain the errors and discarded data of Tethys System.

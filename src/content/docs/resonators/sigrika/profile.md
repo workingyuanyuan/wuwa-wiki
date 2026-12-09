@@ -533,3 +533,68 @@ sources:
 ### Supply Chest: III
 
 > I'll keep it safe.
+
+## Terms
+
+### Spacetrek Collective
+
+> An international scientific organization jointly established by various nations and organizations of Solaris. It oversees the research, development, and construction work in Lahai-Roi. It was the Spacetrek Collective that built the Research Institute and the Startorch Academy in the vast space beneath the frostlands.
+
+### Startorch Academy
+
+> Startorch Academy is a comprehensive research facility that doesn't belong to any country, built with the goal of collaborative scientific research. It is an academic metroplis driven solely by educational and research pursuits. Compared to its official title of "Startorch Academy," the people of Solaris prefer to call it the "Resonator Academy."
+
+### Synchronist
+
+> Candidates selected from across Solaris who can link their consciousness to the giant Exostrider mech via an external mechanical interface.\
+> These Synchronists can achieve a degree of control over the Exostrider through Augmented Resonance. To identify and train these rare pilots, Startorch Academy established Rabelle College.
+
+### Rabelle's Curve
+
+> Developed by Dr. Scott Rabelle, this method was originally designed to examine Resonators. It is also known as "Rabelle's Test."\
+> Known for its safety, reliability, and ease of use, the test has since been adopted across multiple regions.
+
+### Congenital Resonator
+
+> A Resonator born with innate Forte.
+
+### Tacet Mark
+
+> A mark found either on a Resonator's skin or the ground of a Tacet Field.\
+> For Resonators, these marks serve as conduits for their Forte, a sign of their rebirth after awakening.\
+> In Tacet Fields, the mark becomes the focal point where chaotic energy coalesces, forming the white Resonance Cord that births endless Tacet Discords into this world.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Reactor Drive
+
+> The Exostrider's power core and Lahai-Roi's underground "sun."\
+> Royan records say this energy entity was removed from the Exostrider and placed underground to sustain the haven. However, monitoring data confirms a gradual but steady decline in its energy output. Both the Roya and the Spacetrek Collective are now formulating emergency contingencies in response.
+
+### Solsworn
+
+> Individuals gifted in calendrical calculation and a degree of resonance with the Exostrider and Soliskin are permitted into the Solisylum. There, they serve the Heliodic Six as aides and the tribe as healers and teachers, all while being groomed as the Six's eventual successors.
+
+### Exoswarm
+
+> Biomechanical creatures formed from the Exostrider's cellular remnants. By mimicking herds and other lifeforms, they helped rebuild Lahai-Roi's ecosystem.
+
+### Soliskin
+
+> A type of Exoswarm originating from the Exostrider's neural structures. They are believed to embody fragments of its consciousness.
+
+### Bjartr Woods
+
+> The forest where the Soliskin dwell. Bathed in the light of the Reactor Drive, the woods remain untouched by the ravages of Void Storms.
+
+### Jinzhou
+
+> Jinzhou, a fortified city on the frontier, stands guard against the looming Tacet Discord crisis. As one of Huanglong's six major regions, it bears the weight of this responsibility as the youngest provincial capital. The Midnight Rangers defend its northern border without hesitation.
+
+### Ragunna
+
+> One of the city-states in Rinascita, Ragunna is a thriving port city on the edge of the sea, its districts linked by winding waterways.\
+> The Ragunnesi are devout followers of the Sentinel, who believe Common Echoes to be gifts from the Sentinel that carry Their divine will.

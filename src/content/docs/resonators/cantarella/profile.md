@@ -493,3 +493,50 @@ If the Rover is female:
 ### Supply Chest: III
 
 > Luck does seem to favor you.
+
+## Terms
+
+### Fisalia
+
+> The most enduring and enigmatic family in Ragunna, the Fisalias are renowned for their expertise in medicine and poison crafting. Their unwavering devotion to the Sentinel is well-known among the citizens.
+
+### Porto-Veno Castle
+
+> Nestled on the edge of a cliff in Thessalleo Fells, Porto Veno Castle is a mysterious and magnificent residence of the Fisalias.\
+> Among all the Fisalia family properties across Rinacista, this imposing cliffside castle stands out as the most special. It is the home of the current head of the Fisalia family.
+
+### Illusory Dream
+
+> Cantarella's Resonance ability of poison manipulation. It induces vivid hallucinations in its targets, whether manifestations of their deepest desires or carefully crafted illusions.\
+> Like all Fisalia family's abilities, it comes at a price. Prolonged use risks trapping the wielder in their own dreams, blurring the line between reality and fantasy permanently.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Velvet Dream
+
+> A potion Cantarella developed in her girlhood through relentless experimentation.\
+> While mildly toxic itself, the brew counteracts most poison reactions and induces deep relaxation. It even offers partial protection against Threnodian whispers.\
+> However, those untrained in toxin tolerance may experience hallucinations.
+
+### Ragunna
+
+> One of the city-states in Rinascita, Ragunna is a thriving port city on the edge of the sea, its districts linked by winding waterways.\
+> The Ragunnesi are devout followers of the Sentinel, who believe Common Echoes to be gifts from the Sentinel that carry Their divine will.
+
+### The Other Side of the Dream
+
+> The reality, as opposed to "this side of the dream."
+
+### Tacet Mark
+
+> A mark found either on a Resonator's skin or the ground of a Tacet Field.\
+> For Resonators, these marks serve as conduits for their Forte, a sign of their rebirth after awakening.\
+> In Tacet Fields, the mark becomes the focal point where chaotic energy coalesces, forming the white Resonance Cord that births endless Tacet Discords into this world.
+
+### Montelli
+
+> One of the most powerful families in Ragunna, renowned for their pioneering spirit.\
+> The Montelli family played an instrumental role in charting trade routes that not only connect Ragunna, but also greater Rinascita to the wider world. As the city opened its doors, the Montellis rose to prominence, amassing great wealth and unmatched influence.

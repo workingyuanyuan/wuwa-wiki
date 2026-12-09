@@ -503,3 +503,36 @@ sources:
 ### Supply Chest: III
 
 > New supplies… This'll last us a few more days.
+
+## Terms
+
+### Ashinohara
+
+> The nation encompassing Honami City. Despite the frequent Waveworn Phenomena, it maintains a prosperous, highly urbanized society, marked by its sprawling railroad network.
+
+### Rabelle's Curve
+
+> Developed by Dr. Scott Rabelle, this method was originally designed to examine Resonators. It is also known as "Rabelle's Test."\
+> Known for its safety, reliability, and ease of use, the test has since been adopted across multiple regions.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Huanglong
+
+> Located at the edge of the continent, this country borders the sea to the east. It boasts a vast territory with one capital and six major cities.
+
+### Sonoro Sphere
+
+> Transdimensional spaces where Remnant Energy is abundant are known as the Sonoro Spheres.
+
+### Mengzhou
+
+> One of the six major cities in Huanglong, renowned for its abundant waterways, thriving greenery, and enchanting landscapes. Under the guidance of the local Sentinel, the Mengzhou people have developed unique Automata Mechanics.
+
+### The Black Shores
+
+> Solaris' foremost authority on observing the Lament cycle.\
+> Through constant observation and analysis of Lament's shifting patterns, this organization predicts and warns of impending manifestations before they occur.

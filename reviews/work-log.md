@@ -32,3 +32,9 @@ Who wrote and checked what, with which model, and how much was checked.
 - Checked: all 272 placeholder values filled from `Term/termconfig` in the Resonators' terms also appear in that Resonator's own skill, node or chain text (a loose check: a small number can match by chance); for 心, 統御眾機 13 s, 應世心 100, 照世心 300 and the 24 s of 了塵願 and 承天則 were compared by hand.
 - `build_pages.py` imported no `SUBJ`, used since the combat page's Korean particles; the committed page text was unaffected and the import is fixed.
 - Prose ledger: 440 new units (mostly term headings) read by Claude Sonnet 5.5, none flagged.
+
+## 2026-12-09: the section 注釋 on the profile pages
+
+- Each Resonator record now also lists `profileTerms`: the terms its archive texts link (profile fields, stories, Cherished Items, voice lines), in page order; 607 in all, 0 to 22 per Resonator, none of them among its skill terms. Each profile page that has any (55 of 61) ends with a section 注釋 quoting the client's explanation of each. `check_records.py` now fails for a term id in a Resonator record that `records/glossary.json` lacks. Written by the main agent (Claude Opus 5.5).
+- Checked: none of these 109 terms has a placeholder, so the texts are the client's lines as given; every term on three pages (Aemeath in English, Galbrena in Japanese, Qiuyuan in Korean, 46 terms) matches the raw client text, ignoring markup and whitespace.
+- Prose ledger: 240 new units (term headings) read by Claude Sonnet 5.5, none flagged.

@@ -724,3 +724,70 @@ If the Rover is female:
 ### Supply Chest: III
 
 > Good. Take them.
+
+## Terms
+
+### Dark Tide
+
+> A Waveworn Phenomenon unique to Rinascita, the Dark Tide is a manifestation of the Threnodian Leviathan's power of Unity. Dark clouds amass overhead and crash down like a waterfall, surging in all directions. Wherever the Dark Tide spreads, it spawns Tacet Discords and scars the land with Tidal Blight. At its epicenter, a new Tacet Field forms.
+
+### Congenital Resonator
+
+> A Resonator born with innate Forte.
+
+### Tethys
+
+> Also known as the Civilization Simulation Sand Table, the Tethys System is a supercomputer unique to the Black Shores. By inputting Lament frequency data—collected both manually and via beacon access—into the system, the Black Shores can issue Lament warnings for locations worldwide within a 24 to 48-hour time range. This capability is the cornerstone of the Black Shores' extensive collaborations with countries across the globe.
+
+### Tacet Discord
+
+> Tacet Discords, beings created by the Waveworn Phenomena bearing "Tacet Cores", are dangerous entities with ever-changing, amorphous forms, which feed on other frequencies to maintain stability and evolution. These creatures mimic their prey's abilities, shapes, and behaviors, influenced by the types of frequency they consume.
+
+### Chimera
+
+> A Tidespawn created by Leviathan. It is a fusion of the frequencies of three powerful Tacet Discords: the great lion "Nemea," the ancestral goat "Pan," and the slippery serpent "Python." Once Leviathan's "first offspring," it now "resides" within Galbrena after merging with her frequency.\
+> Within this fused being, the lion's brutal nature dominates Chimera's will, while the goat tempers its violence by feeding on human compassion. The serpent, sly and independent, appears loyal to Galbrena but secretly undermines her frequency.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Ragunna
+
+> One of the city-states in Rinascita, Ragunna is a thriving port city on the edge of the sea, its districts linked by winding waterways.\
+> The Ragunnesi are devout followers of the Sentinel, who believe Common Echoes to be gifts from the Sentinel that carry Their divine will.
+
+### High Tide
+
+> One of the signs that heralds the coming of a Dark Tide. It's when countless Tacet Discords swarm beneath the Blightcloud, descending upon Septimont in waves of destruction.
+
+### Fabianum
+
+> The past name of "Murmurstown." Devastated sixteen years ago by the outbreak of the Dark Tide, it is now a lost Gladiator town in the Wastelands.
+
+### Gladiator
+
+> Participants in Gladiator matches. They are renowned for their strength and battle prowess and driven by an unyielding thirst for victory and glory.
+
+### Dark Tide Creation
+
+> A type of Tacet Discord born from the Dark Tide.
+
+### Priestess
+
+> Leaders of Septimont's temple who can foretell fate. They listen to the strings of destiny at a personal cost and offer guidance to those who seek answers.
+
+### Threnodian
+
+> Threnodians are formidable creatures born from the Laments, with the power to destroy human spirit and feed off of their collapsed will. If civilizations represent mankind's collective will, the Threnodians embody our fears and struggles. They manifest as destructive Tacet Discord disasters spreading across the planet.
+
+### Rinascita
+
+> A nation of independent city-states scattered across a vast archipelago, with no central administrative center. It is also known as the "Land of Echoes," which boasts unique natural and cultural landscapes.\
+> Legends speak of how Rinascita's founders fled their homelands and sailed to these islands to escape the Lament.
+
+### The Black Shores
+
+> Solaris' foremost authority on observing the Lament cycle.\
+> Through constant observation and analysis of Lament's shifting patterns, this organization predicts and warns of impending manifestations before they occur.

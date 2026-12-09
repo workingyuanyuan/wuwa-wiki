@@ -567,3 +567,74 @@ If the Rover is female:
 ### Supply Chest: III
 
 > Every bit counts.
+
+## Terms
+
+### Rabelle's Curve
+
+> Developed by Dr. Scott Rabelle, this method was originally designed to examine Resonators. It is also known as "Rabelle's Test."\
+> Known for its safety, reliability, and ease of use, the test has since been adopted across multiple regions.
+
+### Huaxu Academy
+
+> The state-run research institute of Huanglong, with branch organizations established in each city.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Land of Xuanfang
+
+> A region located between Mengzhou and Jinzhou. It is considered a vital passage way between the two cities, and also once a strategic hold for intercepting Tacet Discords.
+
+### Mingting
+
+> The capital of Huanglong. The nation's political, economic, and cultural center.
+
+### Jinzhou
+
+> Jinzhou, a fortified city on the frontier, stands guard against the looming Tacet Discord crisis. As one of Huanglong's six major regions, it bears the weight of this responsibility as the youngest provincial capital. The Midnight Rangers defend its northern border without hesitation.
+
+### Ministry of War
+
+> The Ministry of War is Huanglong's supreme military command, headquartered in Mingting with branches in all six cities. Its leader, the Minister of War, holds supreme command over all military affairs. Authority is delegated to a General in each city, who manages local forces. While Mingting usually appoints these Generals, local Sentinels have the authority to do so in certain special cities.
+
+### Tacet Field
+
+> The "Tacet Fields" are thought to be where all Tacet Discords originate. These locations feature a sky of inverted seas and a deep cross-shaped Tacet Mark on the ground. Reverberations fill the air, linking our world to an unknown space through a white Resonance Cord. These areas attract gatherings of Tacet Discords.
+
+### Patrol Station
+
+> The local enforcement unit of the Public Security Bureau that handles routine security operations and maintains public order.
+
+### Outrider
+
+> The Midnight Rangers have three divisions: Outriders (reconnaissance), Vanguard (offensive operations), and Rearguard (defensive operations), all under the command of General Jiyan.
+
+### The Black Shores
+
+> Solaris' foremost authority on observing the Lament cycle.\
+> Through constant observation and analysis of Lament's shifting patterns, this organization predicts and warns of impending manifestations before they occur.
+
+### Ragunna
+
+> One of the city-states in Rinascita, Ragunna is a thriving port city on the edge of the sea, its districts linked by winding waterways.\
+> The Ragunnesi are devout followers of the Sentinel, who believe Common Echoes to be gifts from the Sentinel that carry Their divine will.
+
+### Lahai-Roi
+
+> A civilization located at the polar region of Solaris. Ancient shifts in the planetary axis redefined the world's geography, turning the Lahai-Roi region into what is now the planet's pole. Over time, the vast caverns deep beneath thick layers of ice and snow gradually became habitable for humankind. In this warm and humid underground haven stands an academic metropolis for Resonators, celebrated as the "Research Haven of Solaris" and a "Utopia for Researchers."
+
+### Magistrate of Jinzhou
+
+> The head governor of Jinzhou.\
+> In Huanglong, when a Magistrate takes office, they adopt the region's name as their own. For example, Jinhsi was originally named Hsi but changed her name to Jinhsi after becoming the Magistrate of Jinzhou.
+
+### Huanglong
+
+> Located at the edge of the continent, this country borders the sea to the east. It boasts a vast territory with one capital and six major cities.
+
+### Midnight Rangers
+
+> The Midnight Rangers are a military force under the Jinzhou Ministry of War, commanded by General Jiyan. They consist of three divisions: Outriders (reconnaissance), Vanguard (offensive operations), and Rearguard (defensive operations).

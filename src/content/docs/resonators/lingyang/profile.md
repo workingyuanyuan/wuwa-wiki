@@ -563,3 +563,71 @@ sources:
 ### Supply Chest: III
 
 > There's no stopping good luck once it's on your side!
+
+## Terms
+
+### Liondance Troupe
+
+> A traveling performance group specializing in the traditional Liondance. They take commissions from both the Jinzhou Theater and private clients to support themselves and cover their travel expenses.
+
+### Jinzhou
+
+> Jinzhou, a fortified city on the frontier, stands guard against the looming Tacet Discord crisis. As one of Huanglong's six major regions, it bears the weight of this responsibility as the youngest provincial capital. The Midnight Rangers defend its northern border without hesitation.
+
+### Liondance
+
+> Liondance is combination of martial arts and choreography that has now become a signature folk art in Jinzhou. It originated from traditional boxing and martial arts in Huanglong, emphasizing swift footwork and powerful postures.
+
+### Tacet Mark
+
+> A mark found either on a Resonator's skin or the ground of a Tacet Field.\
+> For Resonators, these marks serve as conduits for their Forte, a sign of their rebirth after awakening.\
+> In Tacet Fields, the mark becomes the focal point where chaotic energy coalesces, forming the white Resonance Cord that births endless Tacet Discords into this world.
+
+### Rabelle's Curve
+
+> Developed by Dr. Scott Rabelle, this method was originally designed to examine Resonators. It is also known as "Rabelle's Test."\
+> Known for its safety, reliability, and ease of use, the test has since been adopted across multiple regions.
+
+### Natural Resonator
+
+> A Resonator who naturally awakened their Forte during their growth.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Lion Head
+
+> This traditional performance takes many forms, from solo shows featuring only the Agile Head to a duo combining both the Agile Head and the Steady Tail.\
+> Agile Head is a jargon for Lion Head.
+
+### Huanglong
+
+> Located at the edge of the continent, this country borders the sea to the east. It boasts a vast territory with one capital and six major cities.
+
+### Lament
+
+> The term "Lament" refers to the ongoing catastrophic events on Solaris-3. Since the onset of the first Lament, the cycle of destruction has persisted relentlessly. The tide of devastation remains ceaseless, with no signs of stopping.
+
+### Tacet Field
+
+> The "Tacet Fields" are thought to be where all Tacet Discords originate. These locations feature a sky of inverted seas and a deep cross-shaped Tacet Mark on the ground. Reverberations fill the air, linking our world to an unknown space through a white Resonance Cord. These areas attract gatherings of Tacet Discords.
+
+### Ministry of Development
+
+> The Ministry of Development serves as the engineering and construction arm of the Central Office of State Affairs.\
+> It is comprised of three key divisions: the Ordnance and Defense Divisions, which handle all military applications. And the Infrastructure Division, tasked with public works and construction projects.
+
+### Leihuangquan
+
+> A unique martial art practiced by Yuanwu, known for its heavy and fierce strikes. However, only those who temper their strength with precise control can wield it without breaking themselves.
+
+### Remnant Energy
+
+> A form of pure energy with complete frequencies. The information it carries transcends time and space, enduring in a stable, unchanging state.
+
+### You'tan
+
+> A Remnant Creature reminiscent of a white udumbara. It can communicate with Baizhi through telepathy.

@@ -581,3 +581,43 @@ sources:
 ### Supply Chest: III
 
 > Our rightful claim.
+
+## Terms
+
+### Spacetrek Collective
+
+> An international scientific organization jointly established by various nations and organizations of Solaris. It oversees the research, development, and construction work in Lahai-Roi. It was the Spacetrek Collective that built the Research Institute and the Startorch Academy in the vast space beneath the frostlands.
+
+### Ashinohara
+
+> The nation encompassing Honami City. Despite the frequent Waveworn Phenomena, it maintains a prosperous, highly urbanized society, marked by its sprawling railroad network.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Threnodian
+
+> Threnodians are formidable creatures born from the Laments, with the power to destroy human spirit and feed off of their collapsed will. If civilizations represent mankind's collective will, the Threnodians embody our fears and struggles. They manifest as destructive Tacet Discord disasters spreading across the planet.
+
+### Solaris
+
+> SOL-3, the third planet from the sun. A world of chaos and change, where old conventions are discarded and disasters run rampant. Human civilization struggles to survive in this new era of destruction and rebirth, facing uncharted challenges with unwavering determination.
+
+### Lahai-Roi
+
+> A civilization located at the polar region of Solaris. Ancient shifts in the planetary axis redefined the world's geography, turning the Lahai-Roi region into what is now the planet's pole. Over time, the vast caverns deep beneath thick layers of ice and snow gradually became habitable for humankind. In this warm and humid underground haven stands an academic metropolis for Resonators, celebrated as the "Research Haven of Solaris" and a "Utopia for Researchers."
+
+### Exoswarm
+
+> Biomechanical creatures formed from the Exostrider's cellular remnants. By mimicking herds and other lifeforms, they helped rebuild Lahai-Roi's ecosystem.
+
+### Exostrider
+
+> A colossal mech of alien origin, now dormant in the Roya Frostlands. Startorch Academy was founded to train Synchronists capable of establishing Augmented Resonance with it.\
+> In the Roya's Trine Myth, it is revered as Baldur, the earthly incarnation of the sun deity Sol. Legend claims it once held up the earth's collapsing crust with its greatsword, saving the Roya from annihilation. Predictions foretell it will awaken from its slumber to confront the ruinous Hvedrungr in a final, apocalyptic battle.
+
+### Solsworn
+
+> Individuals gifted in calendrical calculation and a degree of resonance with the Exostrider and Soliskin are permitted into the Solisylum. There, they serve the Heliodic Six as aides and the tribe as healers and teachers, all while being groomed as the Six's eventual successors.

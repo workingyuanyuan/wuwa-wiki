@@ -473,3 +473,58 @@ sources:
 ### Supply Chest: III
 
 > You found it, and it's yours to keep.
+
+## Terms
+
+### Remnant Energy
+
+> A form of pure energy with complete frequencies. The information it carries transcends time and space, enduring in a stable, unchanging state.
+
+### Tacet Mark
+
+> A mark found either on a Resonator's skin or the ground of a Tacet Field.\
+> For Resonators, these marks serve as conduits for their Forte, a sign of their rebirth after awakening.\
+> In Tacet Fields, the mark becomes the focal point where chaotic energy coalesces, forming the white Resonance Cord that births endless Tacet Discords into this world.
+
+### You'tan
+
+> A Remnant Creature reminiscent of a white udumbara. It can communicate with Baizhi through telepathy.
+
+### Rabelle's Curve
+
+> Developed by Dr. Scott Rabelle, this method was originally designed to examine Resonators. It is also known as "Rabelle's Test."\
+> Known for its safety, reliability, and ease of use, the test has since been adopted across multiple regions.
+
+### Mutant Resonator
+
+> A Resonator who awakened their Forte through a life-changing event.
+
+### Overclocking
+
+> Overuse of power or obsession can overload a Resonator's mind and Forte, leading to Overclocking.\
+> While Overclocking can be controlled, there is currently no known permanent cure.
+
+### Sonoro Sphere
+
+> Transdimensional spaces where Remnant Energy is abundant are known as the Sonoro Spheres.
+
+### Echo
+
+> A type of special frequency that can be captured by the Terminal to reproduce Tacet Discords' abilities.\
+> There's a chance for Tacet Discords to leave behind "Reverberations" when they are eliminated, which can then be transformed into "Echoes" through the Terminal's Data Bank, providing a useful advantage in battle.
+
+### Tacet Discord
+
+> Tacet Discords, beings created by the Waveworn Phenomena bearing "Tacet Cores", are dangerous entities with ever-changing, amorphous forms, which feed on other frequencies to maintain stability and evolution. These creatures mimic their prey's abilities, shapes, and behaviors, influenced by the types of frequency they consume.
+
+### Huanglong
+
+> Located at the edge of the continent, this country borders the sea to the east. It boasts a vast territory with one capital and six major cities.
+
+### Huaxu Academy
+
+> The state-run research institute of Huanglong, with branch organizations established in each city.
+
+### Waveworn Phenomena
+
+> The Lament's power causes destructive waves across the land of Solaris. Manifestations like the "Tacet Fields," "Tacet Discord Outbreaks," and the enigmatic "Tacetite" are part of what is collectively known as the "Waveworn Phenomena."

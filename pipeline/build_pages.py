@@ -952,6 +952,20 @@ def skill_mats(r):
     return [(names[i], total[i]) for i in order]
 
 
+def terms_section(ids, lang):
+    """A section 注釋: a link to systems/combat for each term explained there, then the client's
+    explanation of each other term, in the order given."""
+    block = [f"## {L['terms'][lang]}"]
+    shared = [i for i in ids if ('term', i, lang) in ANCHOR]
+    if shared:
+        block.append(f'{COMBAT_TITLE[lang]}{L["colon"][lang]}' + sep(lang).join(
+            link(lang, cell(term_name(i, lang)), *ANCHOR[('term', i, lang)]) for i in shared))
+    for i in ids:
+        if i not in shared:
+            block.append(f'### {cell(term_name(i, lang))}\n\n' + quote_block(GLOSSARY[i]['text'], lang))
+    return '\n\n'.join(block)
+
+
 def resonator_page(r, lang):
     ob = obtain(r)
     n = rname(r, lang)
@@ -989,15 +1003,7 @@ def resonator_page(r, lang):
         parts.append(f"### {c['index']}. {cell(c['name'][lang])}\n\n" + quote_block(c['text'], lang))
     # the terms these texts link: the client's explanation of each, or a link to the combat page
     if r.get('terms'):
-        block = [f"## {L['terms'][lang]}"]
-        shared = [i for i in r['terms'] if ('term', i, lang) in ANCHOR]
-        if shared:
-            block.append(f'{COMBAT_TITLE[lang]}{L["colon"][lang]}' + sep(lang).join(
-                link(lang, cell(term_name(i, lang)), *ANCHOR[('term', i, lang)]) for i in shared))
-        for i in r['terms']:
-            if i not in shared:
-                block.append(f'### {cell(term_name(i, lang))}\n\n' + quote_block(GLOSSARY[i]['text'], lang))
-        parts.append('\n\n'.join(block))
+        parts.append(terms_section(r['terms'], lang))
     # materials
     rows = [[str(a['rank']), str(a['atLevel']), str(a['maxLevel']), mats(a['materials'], lang)] for a in r['ascension']]
     parts.append(f"## {L['ascMat'][lang]}\n\n" + table([L['rank'][lang], L['atLevel'][lang], L['maxLevel'][lang], L['materials'][lang]], rows))
@@ -1049,6 +1055,8 @@ def profile_page(r, lang):
         if lines:
             parts.append(f"## {L[kind][lang]}{form(x)}")
             parts += [f"### {cell(x['title'][lang])}\n\n" + quote_block(x['text'], lang) for x in lines]
+    if r.get('profileTerms'):
+        parts.append(terms_section(r['profileTerms'], lang))
     body = '\n\n'.join(parts)
     counts = [(k, x) for k, x in (('s', len(a['stories'])), ('c', len(a['cherishedItems'])), ('v', sum(len(x['voiceLines']) for x in r['archives']))) if x]
     word = {'s': {EN: '{} stories', TW: '{} 篇故事', CN: '{} 篇故事', JA: 'ストーリー{}編', KO: '스토리 {}편'},
