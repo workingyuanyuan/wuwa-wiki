@@ -116,7 +116,7 @@ function expected() {
 		statuses: rec(statusRows, 'systems/combat.md (Negative Status rows, from the tags in records/resonators/*.json)'),
 		tierLists: rec(shown.filter((s) => s.subject === 'tier-list').length, 'records/community/sources.json (tier lists shown)'),
 		guided: rec(new Set(shown.filter((s) => s.subject !== 'tier-list').map((s) => s.subject)).size, 'records/community/sources.json (Resonators with a guide)'),
-		videos: rec(shown.length, 'records/community/sources.json (sources shown)'),
+		videos: rec(new Set(shown.map((s) => s.url)).size, 'records/community/sources.json (videos shown: one per URL; a video on two Resonators has two records)'),
 	};
 }
 

@@ -69,7 +69,7 @@ GAME = None
 
 
 def game_text():
-    """Every string of the records, in every language, split into lines: the game client's text."""
+    """Every string of the records but our own (community/, mechanics.json), split into lines: the game client's text."""
     global GAME
     if GAME is None:
         import json
@@ -86,6 +86,9 @@ def game_text():
                 for v in o:
                     walk(v)
         for f in sorted((ROOT / 'records').rglob('*.json')):
+            # our own sentences (guide claims, mechanics from guides) are not the client's text
+            if 'community' in f.relative_to(ROOT / 'records').parts or f.name == 'mechanics.json':
+                continue
             walk(json.loads(f.read_text(encoding='utf8')))
         cjk = re.compile(r'[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]')
         out.discard('')

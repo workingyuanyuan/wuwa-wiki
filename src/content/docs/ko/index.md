@@ -69,4 +69,4 @@ sources:
 | [서버와 시간](/ko/systems/servers-and-time/) | 서버 5개 |
 | [전투 시스템](/ko/systems/combat/) | 이상 효과 6종, 조화도 파괴, 합일 |
 | [조수 임무](/ko/story/) | 4장, 1.0~3.8 버전: [제1장](/ko/story/chapter-1/), [제2장](/ko/story/chapter-2/), [제3장](/ko/story/chapter-3/), [제4장](/ko/story/chapter-4/) |
-| [커뮤니티 공략](/ko/community/) | 티어표 1건, 영상 10편의 공명자 5명 공략 |
+| [커뮤니티 공략](/ko/community/) | 티어표 1건, 영상 30편의 공명자 18명 공략 |

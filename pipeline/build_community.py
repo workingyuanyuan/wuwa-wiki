@@ -175,6 +175,7 @@ TIER_ALIASES = ['WuWa tier list', 'Wuthering Waves tier list', '鳴潮強度榜'
 NICKNAMES = {'hsin': ['心月狐']}
 CREATORS = {  # creators' names as their channels write them; zh-tw converts the characters only
     '梦轩dada': {'zh-tw': '夢軒dada'},
+    '金铃子攻略组': {'zh-tw': '金鈴子攻略組'},
     '绝不是dd': {'zh-tw': '絕不是dd'},
 }
 

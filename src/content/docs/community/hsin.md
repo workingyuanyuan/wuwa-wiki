@@ -94,7 +94,7 @@ sources:
 |  | 梦轩dada |
 | --- | --- |
 | Reason | Heart of Sworn Vigil gives Electro DMG and Crit. Rate, so use it without hesitation. |
-| Tip | Choose Crit. DMG or Crit. Rate for the 4-COST main stat according to your weapon. |
+| Tip | Choose Crit. DMG or Crit. Rate for the 4-COST main stat depending on your weapon. |
 | Reason | Blooming Jadehaven adds many kinds of damage bonus, above all a valuable resistance ignore. |
 | Tip | Players who can afford it can safely pull for more ranks of Blooming Jadehaven. |
 | Reason | Stringmaster has slightly lower base ATK but higher Crit. Rate, and she benefits from its passive. |
