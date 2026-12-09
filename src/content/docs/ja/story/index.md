@@ -1,6 +1,6 @@
 ---
 title: "潮汐任務"
-description: "潮汐任務は『鳴潮』のメインストーリーで、章と幕に分かれ、バージョン1.0～1.0に追加された。"
+description: "潮汐任務は『鳴潮』のメインストーリーで、章と幕に分かれ、バージョン1.0～3.8に追加された。"
 appliesTo: "『鳴潮』グローバル版、バージョン3.8。ストーリーのテキストはゲームクライアント3.8.0（リソース3.8.9）のもので、ゲーム内のストーリー回想の順に並ぶ"
 caveat: "漂泊者の名前はプレイヤーが決め、ストーリーの台詞では「漂泊者」と書く。"
 lastVerified: 2026-12-08
@@ -17,22 +17,173 @@ aliases:
 sources:
   - title: "Pre-download notice with the release time (Version 1.0)"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/748
+  - title: "Version 2.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/1912
+  - title: "Version 2.4 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/2801
+  - title: "Version 2.5 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/2966
+  - title: "Version 2.6 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3194
+  - title: "Version 2.7 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3412
+  - title: "Version 2.8 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3657
+  - title: "Version 3.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/3920
+  - title: "Version 3.1 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/4188
+  - title: "Version 3.2 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/4447
+  - title: "Version 3.3 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/4613
+  - title: "Version 3.4 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/4819
+  - title: "Version 3.5 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
+  - title: "Version 3.6 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5357
+  - title: "Version 3.7 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
+  - title: "Version 3.8 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
   - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
   - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
+  - title: "2.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1927
+  - title: "2.4 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2794
+  - title: "2.5 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2964
+  - title: "2.6 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3141
+  - title: "2.7 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3407
+  - title: "2.8 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3650
+  - title: "3.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3913
+  - title: "3.1 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4187
+  - title: "3.2 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4440
+  - title: "3.3 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4601
+  - title: "3.4 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4788
+  - title: "3.5 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
+  - title: "3.6 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5340
+  - title: "3.7 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
+  - title: "3.8 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
+  - title: "2.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/2003
+  - title: "2.4 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/2806
+  - title: "2.5 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/2979
+  - title: "2.6 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/3211
+  - title: "2.7 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/3414
+  - title: "2.8 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/3663
+  - title: "3.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/3922
+  - title: "3.1 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/4211
+  - title: "3.2 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/4448
+  - title: "3.3 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/4609
+  - title: "3.4 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/4826
+  - title: "3.5 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/5110
+  - title: "3.6 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/5354
+  - title: "3.7 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/5569
+  - title: "3.8 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/5779
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
+  - title: "バージョン2.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1879
+  - title: "バージョン2.4アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/2799
+  - title: "バージョン2.5アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/2977
+  - title: "バージョン2.6アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3200
+  - title: "バージョン2.7アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3408
+  - title: "バージョン2.8アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3656
+  - title: "バージョン3.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3915
+  - title: "バージョン3.1アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4189
+  - title: "バージョン3.2アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4444
+  - title: "バージョン3.3アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4614
+  - title: "バージョン3.4アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4821
+  - title: "バージョン3.5アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
+  - title: "バージョン3.6アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5356
+  - title: "バージョン3.7アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
+  - title: "バージョン3.8アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
+  - title: "2.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1937
+  - title: "2.4 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2813
+  - title: "2.5 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2987
+  - title: "2.6 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3213
+  - title: "2.7 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3413
+  - title: "2.8 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3666
+  - title: "3.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3923
+  - title: "3.1 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4212
+  - title: "3.2 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4449
+  - title: "3.3 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4615
+  - title: "3.4 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
+  - title: "3.5 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
+  - title: "3.6 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5358
+  - title: "3.7 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
+  - title: "3.8 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
 ---
 
-## 今州の来訪者
-
-| 幕 | タイトル | 追加バージョン |
-| --- | --- | --- |
-| 第一章・第一幕 | [惹かれ合う声](/ja/story/chapter-1/first-resonance/) | 1.0 |
+| 章 | 名称 | 幕数 | バージョン |
+| --- | --- | --- | --- |
+| 第一章 | [今州の来訪者](/ja/story/chapter-1/) | 8 | 1.0 |
+| 第二章 | [神が黙したままだとしても](/ja/story/chapter-2/) | 10 | 2.0～2.8 |
+| 第三章 | [まだ灯らぬ星へ](/ja/story/chapter-3/) | 9 | 3.0～3.4 |
+| 第四章 | [新生なる作品は淵より](/ja/story/chapter-4/) | 6 | 3.5～3.8 |

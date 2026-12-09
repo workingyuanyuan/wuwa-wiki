@@ -68,5 +68,5 @@ sources:
 | [唤取](/zh-cn/systems/convene/) | 6 种卡池；80 次内必得 5 星 |
 | [服务器与时间](/zh-cn/systems/servers-and-time/) | 5 个服务器 |
 | [战斗机制](/zh-cn/systems/combat/) | 6 种异常效应；谐度破坏；同奏 |
-| [潮汐任务](/zh-cn/story/) | 4 章，1.0 至 3.8 版本 |
+| [潮汐任务](/zh-cn/story/) | 4 章，1.0 至 3.8 版本：[第一章](/zh-cn/story/chapter-1/)、[第二章](/zh-cn/story/chapter-2/)、[第三章](/zh-cn/story/chapter-3/)、[第四章](/zh-cn/story/chapter-4/) |
 | [社群攻略](/zh-cn/community/) | 1 份强度榜；10 部视频对 5 名共鸣者的攻略 |

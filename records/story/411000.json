@@ -1,0 +1,2136 @@
+{
+ "id": 411000,
+ "order": 37,
+ "chapter": {
+  "id": 4,
+  "names": {
+   "en": "Rebirth From the Depths",
+   "zh-tw": "新生之作，將湧於淵",
+   "zh-cn": "新生之作，将涌于渊",
+   "ja": "新生なる作品は淵より",
+   "ko": "새로운 탄생, 심연에서 깨어나"
+  }
+ },
+ "label": {
+  "en": "Chapter IV Segue",
+  "zh-tw": "第四章·幕間",
+  "zh-cn": "第四章·幕间",
+  "ja": "第四章・幕間",
+  "ko": "제4장 · 에필로그"
+ },
+ "names": {
+  "en": "The Chant of Unseen Ties",
+  "zh-tw": "靈籟之契冥相因",
+  "zh-cn": "灵籁之契冥相因",
+  "ja": "霊響の契り、冥々の定め",
+  "ko": "신비로운 선율의 서약, 아득히 이어진 인연"
+ },
+ "release": {
+  "version": "3.5",
+  "date": "2026-07-10",
+  "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/5091",
+  "evidence": "【潮汐任務】第四章·幕間「靈籟之契冥相因」"
+ },
+ "quests": [
+  {
+   "id": 192000007,
+   "names": {
+    "en": "The Chant of Unseen Ties",
+    "zh-tw": "靈籟之契冥相因",
+    "zh-cn": "灵籁之契冥相因",
+    "ja": "霊響の契り、冥々の定め",
+    "ko": "신비로운 선율의 서약, 아득히 이어진 인연"
+   },
+   "steps": [
+    {
+     "tip": {
+      "en": "Wait for 2 Days",
+      "zh-tw": "等待到兩天後",
+      "zh-cn": "等待到两天后",
+      "ja": "二日後まで待つ",
+      "ko": "이틀 후까지 기다리기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Read Huaxu Academy's WavesLine message",
+      "zh-tw": "閱讀華胥院傳來的飛訊",
+      "zh-cn": "阅读华胥院传来的飞讯",
+      "ja": "華胥院からのメッセージを見る",
+      "ko": "화서원에서 온 메시지 확인하기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Head to Huaxu Academy",
+      "zh-tw": "前往華胥院",
+      "zh-cn": "前往华胥院",
+      "ja": "華胥院に向かう",
+      "ko": "화서원으로 이동하기"
+     }
+    },
+    {
+     "flow": "剧情_3_5_后日谈_3_1",
+     "lines": [
+      {
+       "speaker": null,
+       "text": {
+        "en": "Yangyang takes a series of tests under the guidance of Huaxu Academy researchers.",
+        "zh-tw": "在華胥院工作人員的帶領下，秧秧接受了一系列測試。",
+        "zh-cn": "在华胥院工作人员的带领下，秧秧接受了一系列测试。",
+        "ja": "華胥院の職員の案内のもと、秧秧は一連の検査を受けた。",
+        "ko": "화서원 연구원의 안내에 따라 양양은 일련의 테스트를 받았다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Luoqing",
+        "zh-tw": "洛傾",
+        "zh-cn": "洛倾",
+        "ja": "洛傾（ラクケイ）",
+        "ko": "낙청"
+       },
+       "text": {
+        "en": "The test is finished. It'll take some time before the results come out. Please wait here for a moment.",
+        "zh-tw": "測試結束了，不過結果還需要一段時間才能出來，麻煩你稍等一會吧。",
+        "zh-cn": "测试结束了，不过结果还需要一段时间才能出来，麻烦你稍等一会儿吧。",
+        "ja": "検査は順調だったわ。結果が出るまでもう少しかかりそうだから、ここで待っているように。",
+        "ko": "테스트는 끝났습니다. 결과가 아직 나오지 않았으니 잠시만 기다려주세요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Sister?",
+        "zh-tw": "姐姐？",
+        "zh-cn": "姐姐？",
+        "ja": "姉さん？どうしてここに……",
+        "ko": "언니?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "male": {
+         "en": "I ran into Rover back in the city. He told me I could find you here, so here I am!",
+         "zh-tw": "剛才在城裡遇到了漂泊者，他告訴我你在這裡，我就來啦。",
+         "zh-cn": "刚才在城里遇到了漂泊者，他告诉我你在这里，我就来啦。",
+         "ja": "さっき町で漂泊者に会ったのよ。秧秧がここにいるって聞いて、ちょっと顔を見に来たわ。",
+         "ko": "방금 성 안에서 방랑자을(를) 만났어. 네가 여기 있다고 해서 찾아왔지"
+        },
+        "female": {
+         "en": "I ran into Rover back in the city. She told me I could find you here, so here I am!",
+         "zh-tw": "剛才在城裡遇到了漂泊者，她告訴我你在這裡，我就來啦。",
+         "zh-cn": "刚才在城里遇到了漂泊者，她告诉我你在这里，我就来啦。",
+         "ja": "さっき町で漂泊者に会ったのよ。秧秧がここにいるって聞いて、ちょっと顔を見に来たわ。",
+         "ko": "방금 성 안에서 방랑자을(를) 만났어. 네가 여기 있다고 해서 찾아왔지"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I see. I'm waiting for my Spectrum Test results.",
+        "zh-tw": "嗯，我在等我的頻譜檢驗結果。",
+        "zh-cn": "嗯，我在等我的频谱检验结果。",
+        "ja": "はい、今は検査結果を待っているところです。",
+        "ko": "응, 지금 주파수 테스트 결과를 기다리는 중이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "You know, when you came back with Rover, you looked so different it actually gave me a bit of a fright...",
+        "zh-tw": "你和漂泊者回來的時候突然變了一個樣，可把我嚇得不輕……",
+        "zh-cn": "你和漂泊者回来的时候突然变了一个样，可把我吓得不轻……",
+        "ja": "それにしても、あなたと漂泊者が帰ってきた時は驚いたわよ。雰囲気がガラッと変わっていたんだもの……",
+        "ko": "네가 방랑자과(와) 같이 돌아왔을 때, 모습이 완전히 변해 있어서, 내가 얼마나 놀랐는지 알아..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Haha... I'm not quite sure how it happened either. By the time I came to, the change had already happened.",
+        "zh-tw": "哈哈……我也不知道為什麼……回過神來的時候，就已經變成這副樣子了。",
+        "zh-cn": "哈哈……我也不知道为什么……回过神来的时候，就已经变成这副样子了。",
+        "ja": "ふふっ……自分でも、よく分かりません。気づいたら、こんな姿になっていたので。",
+        "ko": "하하... 나도 왜 그런지 모르겠어... 정신을 차리고 보니 이미 이런 모습이었거든"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "But I'm still me. You don't need to worry.",
+        "zh-tw": "不過，我還是我，姐姐不用太擔心啦。",
+        "zh-cn": "不过，我还是我，姐姐不用太担心啦。",
+        "ja": "ですが、私は私のままです。姉さん、そんなに心配しないでください。",
+        "ko": "그래도 난 여전히 나야. 너무 걱정하지 마"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "Well, you're certainly going to give Mother and Father a shock at the New Year's gathering.",
+        "zh-tw": "等哪年過年回家，父親母親肯定會大吃一驚吧。",
+        "zh-cn": "等哪年过年回家，父亲母亲肯定会大吃一惊吧。",
+        "ja": "次のお正月、実家に帰ったら、お父さんもお母さんも絶対に腰を抜かすわね。",
+        "ko": "명절을 맞아 집에 돌아가면, 부모님도 분명 깜짝 놀라실걸"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "...It really has been a long time since I've been home. How are they doing? I wonder what Mingting is like now.",
+        "zh-tw": "……說起來，確實很久沒回去了，不知道父親母親，還有明庭現在是什麼樣子。",
+        "zh-cn": "……说起来，确实很久没回去了，不知道父亲母亲，还有明庭现在是什么样子。",
+        "ja": "……そういえば、ずいぶん帰ってませんね。お父さんやお母さん、それに明庭は……今頃どうしてるのでしょうか。",
+        "ko": "... 그러고 보니, 집을 떠난 지도 꽤 오래됐네. 어머니, 아버지... 그리고 명정은 지금 어떤 모습일까?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "I visited them recently. They're in wonderful form, as spry as ever. I heard they're even planning a little trip to Chongzhou next month.",
+        "zh-tw": "我前段時間順道回去探望過了，他們精力可好啦，聽說下個月還要去重州旅遊呢。",
+        "zh-cn": "我前段时间顺道回去看望过了，他们精力可好啦，听说下个月还要去重州旅游呢。",
+        "ja": "この前、実家に寄ってきたんだけど、二人とも元気だったわよ。来月は重州に旅行するみたいね。",
+        "ko": "얼마 전에 집에 들렀었는데, 두 분 모두 힘이 넘치셔. 다음 달엔 중주로 여행가신다던데"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "That's right... Mother told me to give you this. I meant to bring it to you in Jinzhou, but things got rather... complicated. It very nearly slipped my mind.",
+        "zh-tw": "對了……母親還託我給你帶一樣東西，本來想去今州交到你手上的，沒想到中途出了那麼多岔子，差點給忘了。",
+        "zh-cn": "对了……母亲还托我给你带一样东西，本来想去今州交到你手上的，没想到中途出了那么多岔子，差点给忘了。",
+        "ja": "そうだ……お母さんから預かってるものがあるの。秧秧に渡してほしいって。本当は今州で渡すつもりだったんだけど、色々あって忘れてたわ。",
+        "ko": "맞아... 어머니께서 이걸 너한테 전해주라고 하셨어. 원래 금주에 갈 때 주려고 했는데 그 사이에 그렇게 많은 일이 생길 줄이야. 하마터면 잊어버릴 뻔했네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "This is for you, Yangyang.",
+        "zh-tw": "收下吧，秧秧。",
+        "zh-cn": "收下吧，秧秧。",
+        "ja": "はい、これ。",
+        "ko": "받아, 양양"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "This is...",
+        "zh-tw": "這是……",
+        "zh-cn": "这是……",
+        "ja": "これって……",
+        "ko": "이건..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "Don't you remember our family tradition, darling? When a child comes of age, the parents gift them a musical instrument.",
+        "zh-tw": "你忘了嗎？我們家裡的傳統，每當子女成年的時候，父母就會送他們一樣樂器。",
+        "zh-cn": "你忘了吗？我们家里的传统，每当子女成年的时候，父母就会送他们一样乐器。",
+        "ja": "忘れちゃった？子どもが大人になる時、両親から楽器を贈るしきたりでしょ。",
+        "ko": "잊었어? 우리 집 전통이잖아. 자녀가 성년이 되면 한 가지 악기를 선물하는 거"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "Ours chose conches for us. Whether that carried some profound meaning or was just a clever way to check the box, who's to say...",
+        "zh-tw": "父親母親給我們選的，就是「海螺」啦。該說是有寓意呢，還是說耍了個小聰明呢……",
+        "zh-cn": "父亲母亲给我们选的，就是「海螺」啦。该说是有寓意呢，还是说耍了个小聪明呢……",
+        "ja": "お父さんたちが選んだのが、この「ホラ貝」よ。深い意味があるのか、ただの気まぐれなのかは分からないけど……",
+        "ko": "부모님이 우리에게 골라주신 건 바로 「소라」야. 나름 의미가 있는 거라 할까, 아니면 그저 기발한 발상이라고 할까..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "Father picked mine out years ago. And this one... Mother spent an entire day walking the shoreline searching for the perfect one for you.",
+        "zh-tw": "我之前已經從父親那裡收到過了，這隻海螺，是母親到海邊走了整整一天，特地為你選的。",
+        "zh-cn": "我之前已经从父亲那里收到过了，这只海螺，是母亲到海边，走了整整一天，特地为你选的。",
+        "ja": "私はお父さんからもらったわ。そっちは、お母さんが丸一日海辺を歩いて、秧秧のために選んでくれたものよ。",
+        "ko": "나도 전에 아버지께 받았거든. 이 소라는 어머니께서 바닷가를 따라 하루 종일 돌아다니며 찾은 거야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "Congratulations on becoming an adult, Yangyang.",
+        "zh-tw": "恭喜你長大成人，秧秧。",
+        "zh-cn": "恭喜你长大成人，秧秧。",
+        "ja": "成人おめでとう、秧秧。",
+        "ko": "성인이 된 걸 축하해, 양양"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I...",
+        "zh-tw": "我……",
+        "zh-cn": "我……",
+        "ja": "私は……",
+        "ko": "난..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "It doesn't quite feel real...",
+        "zh-tw": "總覺得，沒什麼真實感……",
+        "zh-cn": "总觉得，没什么真实感……",
+        "ja": "なんだか、まだ夢を見ているようで……",
+        "ko": "좀처럼, 실감이 안 나..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "How much have I really grown since I left home?",
+        "zh-tw": "我比起離開家的時候，到底成長了多少呢？",
+        "zh-cn": "我比起离开家的时候，到底成长了多少呢？",
+        "ja": "家を出た頃の自分と比べて、私は……少しでも成長できたのでしょうか。",
+        "ko": "막 집을 떠났을 때와 비교하면, 난 얼마나 성장했을까?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "Enough that I don't think our parents would even recognize the woman standing before them.",
+        "zh-tw": "肯定啊，都快成長到爸媽要認不出來的程度了。",
+        "zh-cn": "肯定啊，都快成长到爸妈要认不出来的程度了。",
+        "ja": "決まってるじゃない。お父さんたちが見たら、誰だか分からないくらい立派になってるわ。",
+        "ko": "당연히 많이 컸지, 부모님께서 못 알아볼 정도로"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "But in all seriousness, Yangyang, you might not be able to see it yourself...",
+        "zh-tw": "不過，很認真地說，秧秧，可能你自己感覺不出來。",
+        "zh-cn": "不过，很认真地说，秧秧，可能你自己感觉不出来。",
+        "ja": "でもね、これは冗談じゃなくて……秧秧は自分で気づいてないかもしれないけど。",
+        "ko": "진지하게 말하자면, 양양, 너 스스로는 잘 못 느낄 수도 있겠지만..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "But ever since we reunited, as much as it stings my heart to admit it—",
+        "zh-tw": "但再見到你後，我雖然很——不願意承認——",
+        "zh-cn": "但再见到你后，我虽然很——不愿意承认——",
+        "ja": "あなたと再会して、私は本当に——悔しいけど、認めざるを得なかった。",
+        "ko": "널 다시 만난 후에... 정말—— 난 인정하고 싶진 않지만——"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "My little sister has grown into someone who doesn't need her big sister to protect her anymore.",
+        "zh-tw": "我心愛的妹妹，已經長大到，再也不需要她的姐姐去保護了。",
+        "zh-cn": "我心爱的妹妹，已经长大到，再也不需要她的姐姐去保护了。",
+        "ja": "私の可愛い妹は、もう姉に守ってもらわなくても大丈夫なくらい、立派な大人になったって……そう思ったの。",
+        "ko": "사랑하는 내 동생은 이제 언니의 보호가 필요하지 않을 만큼 성장했구나 라고 생각했어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Suisui...",
+        "zh-tw": "姐姐……",
+        "zh-cn": "姐姐……",
+        "ja": "姉さん……",
+        "ko": "언니..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Suisui, no matter what, I'll always be your little sister. That's the one thing that will never change.",
+        "zh-tw": "不管怎樣，我是姐姐的妹妹。這件事，無論如何也不會改變的。",
+        "zh-cn": "不管怎样，我是姐姐的妹妹。这件事，无论如何也不会改变的。",
+        "ja": "どんなに姿が変わっても、私は姉さんの妹です。それだけは、何があっても変わりません。",
+        "ko": "뭐가 어떻든, 난 언니의 동생이야. 그건 무슨 일이 있어도 변하지 않아"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "Really? Hehe, that's certainly a relief! But I cannot help thinking there are some things you could stand to change, dearest...",
+        "zh-tw": "是嗎？嘿嘿，這樣姐姐就安心啦。不過，姐姐覺得，還是有一些東西是可以改變的。",
+        "zh-cn": "是吗？嘿嘿，这样姐姐就安心啦。不过，姐姐觉得，还是有一些东西是可以改变的。",
+        "ja": "そう？ふふっ、それなら安心ね。けど、変わってもいいものだってあると思うわ。",
+        "ko": "그래? 후후, 그럼 안심이네. 하지만 세상에는 변하는 일도 있어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "Say, those heartfelt things you wrote to me in your letters? Perhaps you might try saying them to the person they were actually meant for?",
+        "zh-tw": "比如，那些你在給我的信裡的話，要不要對真正想說的那個人說出來呢？",
+        "zh-cn": "比如，那些你在给我的信里的话，要不要对真正想说的那个人说出来呢？",
+        "ja": "例えば……手紙に書いてあった、あの言葉。本当に伝えたい相手に、直接伝えてみたらどうかしら？",
+        "ko": "예를 들어, 나한테 보낸 편지 속 그 말, 진정으로 전해주고 싶은 그 사람에게 해보는 건 어때?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Suisui—!",
+        "zh-tw": "姐姐——！",
+        "zh-cn": "姐姐——！",
+        "ja": "姉さん——！",
+        "ko": "언니——!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "Alright, alright! No more teasing. Delegates from the Commerce Guild will soon be visiting the Four Chime Shaftpost. I need to discuss supply arrangements with them.",
+        "zh-tw": "好啦，不逗你了。商會的人就要到四鳴井了，我還得去和他們談一些物資的接洽。",
+        "zh-cn": "好啦，不逗你了。商会的人就要到四鸣井了，我还得去和他们谈一些物资的接洽。",
+        "ja": "はいはい、からかうのはここまでにしておきましょ。そろそろ商会の人たちが四鳴の井戸に着く頃ね。物資の件で打ち合わせに行かなきゃ。",
+        "ko": "알겠어, 그만 놀릴게. 상인회 사람이 곧 사명정(四鳴井)에 도착할 거야. 가서 그들과 물자 거래를 논의해야 돼"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suisui",
+        "zh-tw": "穗穗",
+        "zh-cn": "穗穗",
+        "ja": "穂穂（スイスイ）",
+        "ko": "수수"
+       },
+       "text": {
+        "en": "Just remember to write home when you have a moment, won't you, Yangyang?",
+        "zh-tw": "有空也給老家回個信哦，秧秧。",
+        "zh-cn": "有空也给老家回个信哦，秧秧。",
+        "ja": "時間ができたら、実家にも手紙を書いてあげるのよ、秧秧。",
+        "ko": "시간 나면 부모님께도 연락해, 양양"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "That sister of mine...",
+        "zh-tw": "姐姐真是……",
+        "zh-cn": "姐姐真是……",
+        "ja": "姉さんは、もう……本当に。",
+        "ko": "언니는 진짜..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Mother...",
+        "zh-tw": "母親……",
+        "zh-cn": "母亲……",
+        "ja": "お母さん……",
+        "ko": "어머니..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "They say a conch carries the sound of the sea within it...",
+        "zh-tw": "聽說，海螺會記錄浪潮的聲音……",
+        "zh-cn": "听说，海螺会记录浪潮的声音……",
+        "ja": "ホラ貝には、波の音が刻まれている……前にそんな話を聞いたことがあります。",
+        "ko": "소라에는 파도의 소리가 담겨 있다고 하던데..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "...",
+        "zh-tw": "……",
+        "zh-cn": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Votary of the Voice...",
+        "zh-tw": "祀聲之人……",
+        "zh-cn": "祀声之人……",
+        "ja": "声を祀りし者よ……",
+        "ko": "소리의 수호자여..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "So... you have finally made your choice...",
+        "zh-tw": "你還是……做出了自己的選擇……",
+        "zh-cn": "你还是……做出了自己的选择……",
+        "ja": "やはり……あなたは自らの意志で、この道を選び取ったのですね……",
+        "ko": "결국... 선택을 내리셨군요..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "You... You were in the Censure Court...",
+        "zh-tw": "你是……之前在咎庭裡出現的……",
+        "zh-cn": "你是……之前在咎庭里出现的……",
+        "ja": "あなたは……以前、咎庭の時にも……",
+        "ko": "당신은... 구정에 나타났던..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Come with me. I will take you... to where it all began.",
+        "zh-tw": "走吧，我帶你到……讓一切開始的地方。",
+        "zh-cn": "走吧，我带你到……让一切开始的地方。",
+        "ja": "さあ、行きましょう。すべてが始まった場所へ……あなたを案内します。",
+        "ko": "따라오세요. 제가... 모든 것이 시작된 곳으로 데려다 드릴게요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "...",
+        "zh-tw": "……",
+        "zh-cn": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Explore deeper",
+      "zh-tw": "向深處探索",
+      "zh-cn": "向深处探索",
+      "ja": "奥へ探索を進める",
+      "ko": "깊은 곳으로 탐색하기"
+     }
+    },
+    {
+     "flow": "剧情_3_5_后日谈_4_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Hurry up! Come on! Yangyang, Baizhi! We're almost at the Gorges of Spirits!",
+        "zh-tw": "快快快，秧秧，白芷，我們就要到雲陵谷啦！",
+        "zh-cn": "快快快，秧秧，白芷，我们就要到云陵谷啦！",
+        "ja": "ほら、急いで急いで！秧秧、白芷、 雲陵谷は目の前だよ！",
+        "ko": "빨리빨리! 양양, 설지, 앞이 곧 운릉 협곡이야!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Slow down, Chixia. We're here to survey the terrain, not go sightseeing.",
+        "zh-tw": "不要走那麼急，熾霞，我們是來勘查地況，不是來旅遊的。",
+        "zh-cn": "不要走那么急，炽霞，我们是来勘查地况，不是来旅游的。",
+        "ja": "そんなに慌てないように、熾霞。地形の調査は遊びじゃないわ。",
+        "ko": "천천히 가요, 치샤. 우리는 여행이 아니라 지역 상황 조사를 온 거예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "But Yangyang's Streams said a Tacet Field was forming here! If we don't hurry, what if some poor traveler gets stuck inside?",
+        "zh-tw": "但是秧秧的流息不是預感到這裡會有無音區形成嘛？不快點的話，萬一這裡有人被困在無音區了怎麼辦？",
+        "zh-cn": "但是秧秧的流息不是预感到这里会有无音区形成嘛？不快点的话，万一这儿有人被困在无音区了怎么办？",
+        "ja": "だって、秧秧の「流れ息」が言ってたじゃん！ここに無音区が発生しそうだって。もし取り残されてる人がいたら、見過ごせないでしょ！",
+        "ko": "양양의 바람의 숨결이 이 주변에 무음구역이 형성될 거라고 예측했잖아? 빨리 가보지 않으면 누가 그 안에 갇혀버릴지도 몰라"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "We're in the middle of nowhere. I doubt anyone would be out here—",
+        "zh-tw": "此處人跡罕至，想必不用太擔心——",
+        "zh-cn": "此处人迹罕至，想必不用太担心——",
+        "ja": "こんな人里離れた場所に、人がいるとは思えないけれど……",
+        "ko": "여기까지 찾아올 사람은 거의 없으니까 너무 걱정하지 않아도——"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Chixia, Baizhi, the Streams... They just brought back a new message...",
+        "zh-tw": "……熾霞，白芷，流息裡……好像有新的訊息……",
+        "zh-cn": "……炽霞，白芷，流息里……好像有新的讯息……",
+        "ja": "……熾霞、白芷。風の中に、今までとは違う響きを感じます。",
+        "ko": "... 치샤, 설지, 바람의 숨결이... 새로운 정보를 가져왔어요..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Just ahead of us... Someone is...",
+        "zh-tw": "前面不遠處……似乎有誰……",
+        "zh-cn": "前面不远处……似乎有谁……",
+        "ja": "この先に……誰か、いるみたいです。",
+        "ko": "앞쪽 멀지 않은 곳에... 사람이 있는 것 같아요..."
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_3_5_后日谈_5_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Is this... the Gorges of Spirits?",
+        "zh-tw": "這裡是……雲陵谷……？",
+        "zh-cn": "这里是……云陵谷……？",
+        "ja": "ここは、雲陵谷……？",
+        "ko": "여긴... 운릉 협곡...?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "male": {
+         "en": "He was the first variable. A \"chaos system\" that broke this world from a determined chain of cause and effect.",
+         "zh-tw": "他是最原始的那個變數，是讓世界跳出注定因果的「混沌系統」。",
+         "zh-cn": "他是最原始的那个变量，是让世界跳出注定因果的「混沌系统」。",
+         "ja": "彼は、この世界を根底から覆しうる「変数」。定められた「因果の連鎖」から、世界を解き放つ存在──すなわち、「カオスシステム」そのものなのです。",
+         "ko": "이 사람은 최초의 변수이자, 세계가 정해진 인과를 벗어나도록 할 수 있는 「혼돈의 시스템」이에요"
+        },
+        "female": {
+         "en": "She was the first variable. A \"chaos system\" that broke this world from a determined chain of cause and effect.",
+         "zh-tw": "她是最原始的那個變數，是讓世界跳出注定因果的「混沌系統」。",
+         "zh-cn": "她是最原始的那个变量，是让世界跳出注定因果的「混沌系统」。",
+         "ja": "彼女は、この世界を根底から覆しうる「変数」。定められた「因果の連鎖」から、世界を解き放つ存在──すなわち、「カオスシステム」そのものなのです。",
+         "ko": "이 사람은 최초의 변수이자, 세계가 정해진 인과를 벗어나도록 할 수 있는 「혼돈의 시스템」이에요"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "You could say your encounter with ■■■ was inevitable. Or you could say... it was a miracle unlikely to repeat in a billion iterations.",
+        "zh-tw": "你與■■■的相遇，可以說是必然，也可以說，是重複千百萬次都不一定會發生的「奇蹟」。",
+        "zh-cn": "你与■■■的相遇，可以说是必然，也可以说，是重复千百万次都不一定会发生的「奇迹」。",
+        "ja": "あなたと■■■の出会いは、「必然」とも言えるでしょう。あるいは……幾千万もの時を繰り返しても決して起こり得ない「奇跡」とも。",
+        "ko": "당신과 ■■■의 만남은 필연적이라 할 수도 있고, 백만, 천만번 다시 시도해도 일어나지 않을 「기적」이라 할 수도 있죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "The fixed ending may have already collapsed. From here on, even I cannot see where the raindrops may fall.",
+        "zh-tw": "一成不變的結局或許已然崩潰，在此之後，天上的雨滴將落在哪個方向，便是連我也不知道的事情了。",
+        "zh-cn": "一成不变的结局或许已然崩溃，在此之后，天上的雨滴将落在哪个方向，便是连我也不知道的事情了。",
+        "ja": "変わることのなかった結末は、すでに崩れ去っているかもしれません。雨粒は絶えず空より墜ち続ける——けれども行く先は、すでに私でさえ分からないのです。",
+        "ko": "변함없는 결말은 이미 무너졌을지도 몰라요. 그 이후로, 하늘의 빗방울이 어디로 떨어질지는 저조차 알 수 없어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "But one wish I still hold—",
+        "zh-tw": "但唯有一點，是我由衷的期許——",
+        "zh-cn": "但唯有一点，是我由衷的期许——",
+        "ja": "ただ、ひとつだけ──心からの願いがあります。",
+        "ko": "하지만 단 한가지, 전 진심으로 바라고 있어요——"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "That when this world welcomes its next dawn, hope will be born from that same light.",
+        "zh-tw": "在世界迎來下一個清晨的同時，希望也會隨之誕生。",
+        "zh-cn": "在世界迎来下一个清晨的同时，希望也会随之诞生。",
+        "ja": "この世界が次の夜明けを迎える時、そこに「希望」も共に生まれてほしい……と。",
+        "ko": "이 세계가 다음 새벽을 맞이할 때, 희망도 함께 태어나기를"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Who... Who are you?",
+        "zh-tw": "你……究竟是誰？",
+        "zh-cn": "你……究竟是……谁？",
+        "ja": "あなたは……いったい、誰なのですか？",
+        "ko": "당신은... 대체... 누구죠?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "...The echo of a passing breeze.",
+        "zh-tw": "……只是一陣風聲的殘留。",
+        "zh-cn": "……只是一阵风声的残留。",
+        "ja": "……何者でもない、風の音の名残り。",
+        "ko": "... 그저 남겨진 한 줄기 바람의 소리일 뿐이자..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Though... you have heard this Voice countless times before.",
+        "zh-tw": "只是……你已聽過無數遍的那道聲音。",
+        "zh-cn": "只是……你已听过无数遍的那道声音。",
+        "ja": "──あなたがこれまで何度も耳にしてきた、あの声です。",
+        "ko": "그저... 당신이 수없이 들었던 그 소리일 뿐이죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "I am sorry. \"I\" cannot tell you more. Not yet.",
+        "zh-tw": "抱歉，現在，「我」還無從告訴你更多。",
+        "zh-cn": "抱歉，现在，「我」还无从告诉你更多。",
+        "ja": "申し訳ありません……今の「私」には、これ以上お話しすることが叶わないのです。",
+        "ko": "미안해요. 지금의 「저」는 더 이상 많은 걸 말해줄 수 없어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Votary of the Voice... No, Yangyang. Your journey will start soon. From this day forward, I ask only one thing of you—",
+        "zh-tw": "祀聲之人……不，秧秧，再過不久，你的旅途就即將開始，今後，還請你依舊——",
+        "zh-cn": "祀声之人……不，秧秧，再过不久，你的旅途就即将开始，今后，还请你依旧——",
+        "ja": "声を祀りし者……いいえ、秧秧。もうじき、あなたの「旅」が始まります。これからも、どうか変わらず——",
+        "ko": "소리의 수호자... 아니, 양양, 머지않아 당신의 여정이 곧 시작될 거예요. 앞으로도 부디——"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Listen to the songs of the wind.",
+        "zh-tw": "且聽風吟。",
+        "zh-cn": "且听风吟。",
+        "ja": "……風の音に寄り添って。",
+        "ko": "바람의 소리를 잘 들어주세요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "My... journey?",
+        "zh-tw": "我的……旅途……？",
+        "zh-cn": "我的……旅途……？",
+        "ja": "私の、旅……？",
+        "ko": "나의... 여정...?"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Head to where it all began",
+      "zh-tw": "前往一切開始的地方",
+      "zh-cn": "前往一切开始的地方",
+      "ja": "始まりの地へ向かう",
+      "ko": "모든 것이 시작된 곳으로 이동하기"
+     }
+    },
+    {
+     "flow": "剧情_3_5_后日谈_6_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "...Hey, Yangyang, look! Somebody's over there!",
+        "zh-tw": "……喂，秧秧，那邊！好像有人！",
+        "zh-cn": "……喂，秧秧，那边！好像有人！",
+        "ja": "……あっ、秧秧、見て！あそこに誰か倒れてるよ！",
+        "ko": "... 양양, 저기! 누가 있는 것 같아!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "male": {
+         "en": "His vitals are stable. He should be fine.",
+         "zh-tw": "生命徵象似乎還算平穩……應該暫無大礙……",
+         "zh-cn": "生命体征似乎还算平稳……应该暂无大碍……",
+         "ja": "バイタルは安定……ひとまず、命に別状はなさそうよ。",
+         "ko": "상태는 안정적인 편이에요... 당분간 큰 문제는 없겠네요..."
+        },
+        "female": {
+         "en": "Her vitals are stable. She should be fine.",
+         "zh-tw": "生命徵象似乎還算平穩……應該暫無大礙……",
+         "zh-cn": "生命体征似乎还算平稳……应该暂无大碍……",
+         "ja": "バイタルは安定……ひとまず、命に別状はなさそうよ。",
+         "ko": "상태는 안정적인 편이에요... 당분간 큰 문제는 없겠네요..."
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "male": {
+         "en": "This is no place to linger. I'll go to the survey point to gather the data. Yangyang, Chixia, you two stay here and keep an eye on him.",
+         "zh-tw": "此地不宜久留，我去原定的地方採集數據，秧秧，熾霞，你們留下來照看他吧。",
+         "zh-cn": "此地不宜久留，我去原定的地方采集数据，秧秧，炽霞，你们留下来照看他吧。",
+         "ja": "ここに留まるのは危険ね。私はデータの採取を優先するから、秧秧と熾霞はそばについているように。",
+         "ko": "이곳에 오래 머물면 안 돼요. 전 원래 계획한 곳으로 가서 데이터를 수집할 테니, 양양과 치샤는 이 사람을 돌봐주세요"
+        },
+        "female": {
+         "en": "This is no place to linger. I'll go to the survey point to gather the data. Yangyang, Chixia, you two stay here and keep an eye on her.",
+         "zh-tw": "此地不宜久留，我去原定的地方採集數據，秧秧，熾霞，你們留下來照看她吧。",
+         "zh-cn": "此地不宜久留，我去原定的地方采集数据，秧秧，炽霞，你们留下来照看她吧。",
+         "ja": "ここに留まるのは危険ね。私はデータの採取を優先するから、秧秧と熾霞はそばについているように。",
+         "ko": "이곳에 오래 머물면 안 돼요. 전 원래 계획한 곳으로 가서 데이터를 수집할 테니, 양양과 치샤는 이 사람을 돌봐주세요"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "male": {
+         "en": "Once he wakes up, meet me at ■■■■.",
+         "zh-tw": "等他醒來後，我們就在■■■■會合。",
+         "zh-cn": "等他醒来后，我们就在■■■■汇合。",
+         "ja": "彼が目を覚ましたら、また■■■■で合流しましょう。",
+         "ko": "그리고 이 사람이 깨어나면 ■■■■ 만나요"
+        },
+        "female": {
+         "en": "Once she wakes up, meet me at ■■■■.",
+         "zh-tw": "等她醒來後，我們就在■■■■會合。",
+         "zh-cn": "等她醒来后，我们就在■■■■汇合。",
+         "ja": "彼女が目を覚ましたら、また■■■■で合流しましょう。",
+         "ko": "그리고 이 사람이 깨어나면 ■■■■ 만나요"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Understood. Leave the rest to us.",
+        "zh-tw": "嗯，交給我們吧。",
+        "zh-cn": "嗯，交给我们吧。",
+        "ja": "はい、分かりました。ここは私たちに任せてください。",
+        "ko": "네, 저희에게 맡겨주세요"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_3_5_后日谈_10_1",
+     "lines": [
+      {
+       "speaker": null,
+       "text": {
+        "en": "Are you... awake?",
+        "zh-tw": "你……醒了？",
+        "zh-cn": "你……醒了？",
+        "ja": "あっ……目を覚ましました。",
+        "ko": "아... 깼네요?"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Return to the Gorges of Spirits of your memories",
+      "zh-tw": "回到記憶中的雲陵谷",
+      "zh-cn": "回到记忆中的云陵谷",
+      "ja": "記憶の中の雲陵谷に戻る",
+      "ko": "기억 속 운릉 협곡으로 돌아가기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Talk to Luoqing",
+      "zh-tw": "和洛傾交談",
+      "zh-cn": "和洛倾交谈",
+      "ja": "洛傾と会話する",
+      "ko": "낙청과 대화하기"
+     }
+    },
+    {
+     "flow": "剧情_3_5_后日谈_7_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "(What was that...)",
+        "zh-tw": "（剛才……那是……）",
+        "zh-cn": "（刚才……那是……）",
+        "ja": "（今のは、いったい……？）",
+        "ko": "(방금... 그건...)"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "(Strange... I only have a vague recollection of what I saw...)",
+        "zh-tw": "（奇怪……腦海裡只有模糊的印象……）",
+        "zh-cn": "（奇怪……脑海里只有模糊的印象……）",
+        "ja": "（なんだか不思議ですね……思い出そうとするそばから、記憶が霧のように溶けて……）",
+        "ko": "(이상해... 머릿속에 무언가 흐릿하게 남아있어...)"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "Something wrong, Yangyang?",
+           "zh-tw": "怎麼了，秧秧？",
+           "zh-cn": "怎么了，秧秧？",
+           "ja": "どうしたんだ、秧秧？",
+           "ko": "왜 그래요, 양양?"
+          },
+          "female": {
+           "en": "Something wrong, Yangyang?",
+           "zh-tw": "怎麼了，秧秧？",
+           "zh-cn": "怎么了，秧秧？",
+           "ja": "どうしたの、秧秧？",
+           "ko": "왜 그래요, 양양?"
+          }
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "Why are you just standing here?",
+          "zh-tw": "怎麼站在這一動不動的？",
+          "zh-cn": "怎么站在这一动不动的？",
+          "ja": "そんなところに突っ立って。",
+          "ko": "왜 가만히 서 있어요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Rover?",
+        "zh-tw": "漂泊者……？",
+        "zh-cn": "漂泊者……？",
+        "ja": "漂泊者さん……？",
+        "ko": "방랑자...?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "...It's nothing. I just spaced out for a moment.",
+        "zh-tw": "……沒什麼，只是出了會兒神。",
+        "zh-cn": "……没什么，只是出了会儿神。",
+        "ja": "……いえ、なんでもありません。少し考え事をしていただけですから。",
+        "ko": "... 아무것도 아니에요. 그냥 잠깐 딴생각을 했어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Do you still remember the first time we met, Rover?",
+        "zh-tw": "漂泊者，還記得我們的初遇嗎？",
+        "zh-cn": "漂泊者，还记得我们的初遇吗？",
+        "ja": "漂泊者さん、私たちが出会った時のこと……覚えていますか？",
+        "ko": "방랑자, 혹시 저희의 첫 만남 기억하세요?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "Of course.",
+           "zh-tw": "當然了。",
+           "zh-cn": "当然了。",
+           "ja": "ああ、もちろんだ。",
+           "ko": "물론이죠"
+          },
+          "female": {
+           "en": "Of course.",
+           "zh-tw": "當然了。",
+           "zh-cn": "当然了。",
+           "ja": "ええ、もちろんだよ。",
+           "ko": "물론이죠"
+          }
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "I don't think I could ever forget that day.",
+          "zh-tw": "一輩子也不會忘。",
+          "zh-cn": "一辈子也不会忘。",
+          "ja": "一生、忘れない。",
+          "ko": "평생 잊지 못할 거예요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "You know, before you woke up...",
+        "zh-tw": "其實，在你醒來之前……",
+        "zh-cn": "其实，在你醒来之前……",
+        "ja": "実は、漂泊者さんが目を覚ます前に、私……",
+        "ko": "사실, 당신이 깨어나기 전에..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Luoqing",
+        "zh-tw": "洛傾",
+        "zh-cn": "洛倾",
+        "ja": "洛傾（ラクケイ）",
+        "ko": "낙청"
+       },
+       "text": {
+        "en": "Yangyang! Your examination reports are finally ready. Do you want to go over them now?",
+        "zh-tw": "秧秧，你的檢驗報告已經出來了，需要現在就過目嗎？",
+        "zh-cn": "秧秧，你的检验报告已经出来了，需要现在就过目吗？",
+        "ja": "秧秧、検査結果が出たわ。すぐに確認できるかしら？",
+        "ko": "양양, 테스트 결과가 나왔어요. 지금 확인하시겠어요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "How do they look?",
+         "zh-tw": "結果怎樣？",
+         "zh-cn": "结果怎样？",
+         "ja": "どうだったんだ？",
+         "ko": "검사 결과는 어떻죠?"
+        },
+        "female": {
+         "en": "How do they look?",
+         "zh-tw": "結果怎樣？",
+         "zh-cn": "结果怎样？",
+         "ja": "どうだったの？",
+         "ko": "검사 결과는 어떻죠?"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Luoqing",
+        "zh-tw": "洛傾",
+        "zh-cn": "洛倾",
+        "ja": "洛傾（ラクケイ）",
+        "ko": "낙청"
+       },
+       "text": {
+        "en": "...Normal. But very strange.",
+        "zh-tw": "……很正常，卻也很奇怪。",
+        "zh-cn": "……很正常，却也很奇怪。",
+        "ja": "数値は正常よ、不気味なほどにね……それが逆に、不可解なの。",
+        "ko": "... 정상이지만, 그래서 너무 이상해요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Compared to previous reports, my Spectrum Pattern looks nearly the same. So does my Rabelle's Curve...",
+        "zh-tw": "與以往報告相比，頻譜檢驗圖擬合程度極高，拉貝爾曲線亦無明顯變化……",
+        "zh-cn": "与以往报告相比，频谱检验图拟合程度极高，拉贝尔曲线亦无明显变化……",
+        "ja": "以前と周波数の波形が完全に一致しています。ラベル曲線を見ても、これといった変化はどこにも見当たりません。",
+        "ko": "과거 결과와 비교하면 주파수 그래프가 극도로 유사하고, 라벨 곡선에도 뚜렷한 변화가 없다..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Does that mean... nothing has actually changed?",
+        "zh-tw": "這是指……和之前沒什麼兩樣嗎？",
+        "zh-cn": "这是指……和之前没什么两样吗？",
+        "ja": "つまり……これまでと何ひとつ変わっていないということですか？",
+        "ko": "이건... 예전과 똑같다는 말인가요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "But Yangyang Awakened a new Forte.",
+         "zh-tw": "但是，秧秧獲得了新的共鳴能力……",
+         "zh-cn": "但是，秧秧获得了新的共鸣能力……",
+         "ja": "でも、秧秧は新しい共鳴能力を手に入れたんだろう？",
+         "ko": "하지만, 양양에게 새로운 공명 어빌리티가 생겼잖아요..."
+        },
+        "female": {
+         "en": "But Yangyang Awakened a new Forte.",
+         "zh-tw": "但是，秧秧獲得了新的共鳴能力……",
+         "zh-cn": "但是，秧秧获得了新的共鸣能力……",
+         "ja": "でも、秧秧は新しい共鳴能力を手に入れたんでしょう？",
+         "ko": "하지만, 양양에게 새로운 공명 어빌리티가 생겼잖아요..."
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "Technically, the results should show a resonance with the Xuanling Bird, shouldn't they?",
+         "zh-tw": "按理來說，這應該是與玄翎雀共鳴的結果才對。",
+         "zh-cn": "按理来说，这应该是与玄翎雀共鸣的结果才对。",
+         "ja": "普通に考えれば、玄翎雀と共鳴した結果のはずだ。",
+         "ko": "그럼 현령작과 공명했다는 결과가 나와야 하지 않을까요?"
+        },
+        "female": {
+         "en": "Technically, the results should show a resonance with the Xuanling Bird, shouldn't they?",
+         "zh-tw": "按理來說，這應該是與玄翎雀共鳴的結果才對。",
+         "zh-cn": "按理来说，这应该是与玄翎雀共鸣的结果才对。",
+         "ja": "普通に考えれば、玄翎雀と共鳴した結果のはず。",
+         "ko": "그럼 현령작과 공명했다는 결과가 나와야 하지 않을까요?"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Luoqing",
+        "zh-tw": "洛傾",
+        "zh-cn": "洛倾",
+        "ja": "洛傾（ラクケイ）",
+        "ko": "낙청"
+       },
+       "text": {
+        "en": "That I don't know. But I do know the reports can't be wrong.",
+        "zh-tw": "這就不清楚了，但報告不可能出錯。",
+        "zh-cn": "这就不清楚了，但报告不可能出错。",
+        "ja": "正直、私にもよく分からないの。ただ、検査結果に間違いがあるとは考えにくいわ。",
+        "ko": "그 부분은 저도 잘 모르겠어요. 하지만 테스트 보고서가 틀릴 리는 없어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Luoqing",
+        "zh-tw": "洛傾",
+        "zh-cn": "洛倾",
+        "ja": "洛傾（ラクケイ）",
+        "ko": "낙청"
+       },
+       "text": {
+        "en": "Xuanling Birds are Remnant Creatures that went extinct long ago, so it's simply impossible for us to compare their frequency with yours.",
+        "zh-tw": "玄翎雀是很久以前就已經滅絕的回音生物，如今也不可能去比對秧秧和它的頻率。",
+        "zh-cn": "玄翎雀是很久以前就已经灭绝的回音生物，如今也不可能去比对秧秧和它的频率。",
+        "ja": "玄翎雀はずっと昔に絶滅した反響生物だし、今となっては秧秧の周波数と比較できない。",
+        "ko": "현령작은 오래전 멸종한 울림 생물이기 때문에, 양양의 주파수와 대조하는 것도 불가능해요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Luoqing",
+        "zh-tw": "洛傾",
+        "zh-cn": "洛倾",
+        "ja": "洛傾（ラクケイ）",
+        "ko": "낙청"
+       },
+       "text": {
+        "en": "Perhaps the changes in your body are simply beyond what Huaxu's current testing methods can identify.",
+        "zh-tw": "或許還有一種可能，那就是發生在秧秧身上的變化，以華胥研究院現在的檢驗手段，沒辦法驗明它到底是什麼。",
+        "zh-cn": "或许还有一种可能，那就是发生在秧秧身上的变化，以华胥研究院现在的检验手段，没办法验明它到底是什么。",
+        "ja": "あとは……秧秧に起きた変化は、今の華胥研究院では解明できない「未知の事象」なのかもしれないわ。",
+        "ko": "또다른 가능성은, 현재 화서연구원의 테스트 수단으로는 양양에게 발생한 변화가 무엇인지 파악할 수 없다는 거예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "If even Huaxu Academy can't make sense of it...",
+        "zh-tw": "連華胥研究院都不知道嗎……",
+        "zh-cn": "连华胥研究院都不知道吗……",
+        "ja": "華胥研究院でも、分からないことがあるのですか……",
+        "ko": "화서연구원도 알아낼 수 없는 일이라니..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Luoqing",
+        "zh-tw": "洛傾",
+        "zh-cn": "洛倾",
+        "ja": "洛傾（ラクケイ）",
+        "ko": "낙청"
+       },
+       "text": {
+        "en": "Our tech is standard across the world. Even if you went to Mingting, the results would still be the same.",
+        "zh-tw": "華胥研究院的技術各地互通，即便到明庭去，應該也只能得出一樣的結果。",
+        "zh-cn": "华胥研究院的技术各地互通，即便到明庭去，应该也只能得出一样的结果。",
+        "ja": "研究院の技術は各地で共有されているから、たとえ明庭へ行っても同じ結果が出るだけでしょう。",
+        "ko": "화서연구원의 기술은 모든 지역과 실시간으로 공유되고 있어서, 명정으로 가더라도 같은 결과를 얻을 거예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Luoqing",
+        "zh-tw": "洛傾",
+        "zh-cn": "洛倾",
+        "ja": "洛傾（ラクケイ）",
+        "ko": "낙청"
+       },
+       "text": {
+        "en": "From what I've heard, only the New Federation has deeper research into Resonators than Huanglong. It is possible they would recognize what this is.",
+        "zh-tw": "據我所知，也就只有新聯邦對共鳴者的研究比瑝瓏更深入，他們或許會對這種現象有眉目吧。",
+        "zh-cn": "据我所知，也就只有新联邦对共鸣者的研究比瑝珑更深入，他们或许会对这种现象有眉目吧。",
+        "ja": "私の知る限り、ネオユニオンは瑝瓏より共鳴者の研究が進んでいるわ。あちらなら、何か手がかりが見つかるかもしれない。",
+        "ko": "제가 알기론, 공명자 연구가 황룡보다 더 깊게 진행된 곳은 신 연방밖에 없어요. 어쩌면 그곳에서 답을 찾을 수 있을지도 몰라요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Luoqing",
+        "zh-tw": "洛傾",
+        "zh-cn": "洛倾",
+        "ja": "洛傾（ラクケイ）",
+        "ko": "낙청"
+       },
+       "text": {
+        "en": "But for now, all your indicators are within normal range. The changes won't hinder your daily life or combat effectiveness.",
+        "zh-tw": "不過，總的來說，指標一切正常，對日常的生活和戰鬥應該沒什麼影響。",
+        "zh-cn": "不过，总的来说，指标一切正常，对日常的生活和战斗应该没什么影响。",
+        "ja": "でも安心して。指標はすべて正常だから、日常生活にも戦闘にも支障はないはずよ。",
+        "ko": "그래도 전체적으로 보면 모든 수치가 정상이니, 일상생활이나 전투엔 그리 영향이 없을 거예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Luoqing",
+        "zh-tw": "洛傾",
+        "zh-cn": "洛倾",
+        "ja": "洛傾（ラクケイ）",
+        "ko": "낙청"
+       },
+       "text": {
+        "en": "Take these reports. You may report to the Ministry of War. Good luck out there, Watcher Yangyang.",
+        "zh-tw": "拿著這份報告，就能去軍策府報到了。祝你順利，秧秧騎使。",
+        "zh-cn": "拿着这份报告，就能去军策府报到了。祝你顺利，秧秧骑使。",
+        "ja": "この報告書があれば、軍策府に問題なく報告できるでしょう。健闘を祈っているわ、秧秧騎使。",
+        "ko": "이 보고서를 가지고 군책부에 가서 등록하세요. 잘 되길 바라요, 양양 기사"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Talk to Yangyang",
+      "zh-tw": "和秧秧交談",
+      "zh-cn": "和秧秧交谈",
+      "ja": "秧秧と会話する",
+      "ko": "양양과 대화하기"
+     }
+    },
+    {
+     "flow": "剧情_3_5_后日谈_8_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I suppose we'll have to leave this matter for another day.",
+        "zh-tw": "……看來這個問題只能暫時擱置了。",
+        "zh-cn": "……看来这个问题只能暂时搁置了。",
+        "ja": "……ひとまず、この疑問は胸にしまっておくしかなさそうですね。",
+        "ko": "... 이 문제는 잠시 내버려둬야 할 것 같네요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "Are you really okay with that?",
+         "zh-tw": "不要緊嗎？",
+         "zh-cn": "不要紧吗？",
+         "ja": "無理してないか？",
+         "ko": "괜찮겠어요?"
+        },
+        "female": {
+         "en": "Are you really okay with that?",
+         "zh-tw": "不要緊嗎？",
+         "zh-cn": "不要紧吗？",
+         "ja": "無理してない？",
+         "ko": "괜찮겠어요?"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Yes. After all, we have more urgent problems to solve in Xuanfang Hold first.",
+        "zh-tw": "嗯，畢竟，現在玄方城的事件還沒解決。",
+        "zh-cn": "嗯，毕竟，现在玄方城的事件还没解决。",
+        "ja": "はい。玄方城の件も、まだ解決していませんし……",
+        "ko": "네, 어쨌든 현방성의 일이 아직 해결되지 않았으니까요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Besides... you have your own fair share of mysteries too, don't you, Rover?",
+        "zh-tw": "而且，漂泊者身上，不也有一堆自己也不清楚的謎團嗎？",
+        "zh-cn": "而且，漂泊者身上，不也有一堆自己也不清楚的谜团吗？",
+        "ja": "それに漂泊者さんこそ、答えの見えない謎をたくさん抱えているでしょうから。",
+        "ko": "그리고 방랑자에게도, 본인조차 답을 모르는 수수께끼가 많잖아요?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "That is true...",
+           "zh-tw": "還真是……",
+           "zh-cn": "还真是……",
+           "ja": "確かに、その通りだ……",
+           "ko": "그렇네요..."
+          },
+          "female": {
+           "en": "That is true...",
+           "zh-tw": "還真是……",
+           "zh-cn": "还真是……",
+           "ja": "確かに、その通り……",
+           "ko": "그렇네요..."
+          }
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "male": {
+           "en": "It seems we share the same kind of trouble.",
+           "zh-tw": "看來，我們有共同的煩惱了。",
+           "zh-cn": "看来，我们有共同的烦恼了。",
+           "ja": "どうやら、俺たちは似た者同士だな。",
+           "ko": "그럼 우리는 같은 고민을 가지게 됐네요"
+          },
+          "female": {
+           "en": "It seems we share the same kind of trouble.",
+           "zh-tw": "看來，我們有共同的煩惱了。",
+           "zh-cn": "看来，我们有共同的烦恼了。",
+           "ja": "どうやら、私たちは似た者同士だね。",
+           "ko": "그럼 우리는 같은 고민을 가지게 됐네요"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "This power... Though I still don't fully understand what it is...",
+        "zh-tw": "這份力量……雖然還不清楚它到底是什麼……",
+        "zh-cn": "这份力量……虽然还不清楚它到底是什么……",
+        "ja": "どういった力なのか、まだ分かりませんが……",
+        "ko": "이 힘은... 구체적으로 어떤 것인지 아직 모르겠지만..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Now that I have it, I feel... like I can protect more people than I ever could before.",
+        "zh-tw": "但有了它之後，我感覺……自己能保護的人，似乎比以前要更多一點了。",
+        "zh-cn": "但有了它之后，我感觉……自己能保护的人，似乎比以前要更多一点了。",
+        "ja": "この力を得てから……ほんの少しだけ、立派な守護者になった気がします。",
+        "ko": "이걸 얻은 이후로... 제가 지킬 수 있는 사람이 예전보다 많아진 것 같아요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Perhaps, one day, I'll be able to...",
+        "zh-tw": "或許……終有一天，我可以……",
+        "zh-cn": "或许……终有一天，我可以……",
+        "ja": "もしかしたら……いつの日か、私は……",
+        "ko": "어쩌면... 언젠가는 제가..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "No. I don't want this to be a \"one day\" wish. So I'll say it now.",
+        "zh-tw": "不，我不想這個願望，變成寄託給「終有一天」的幻想，所以，我現在就要說。",
+        "zh-cn": "不，我不想这个愿望，变成寄托给「终有一天」的幻想，所以，我现在就要说。",
+        "ja": "……いえ。やっぱり、「いつか」なんて不確かな言葉で終わらせたくありません。だからこそ、今ここで伝えます。",
+        "ko": "아니, 이 소원은, 「언젠가」라는 상상으로만 남겨두고 싶지 않아요. 그래서 지금 말할게요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Rover, I want to stand beside you. Sorrow or smile, stillness or storm... Whatever comes, I want to face it standing beside you.",
+        "zh-tw": "漂泊者，我想站在你的身旁，無論開心或悲傷，無論順境或逆境，我都希望和你一起面對。",
+        "zh-cn": "漂泊者，我想站在你的身旁，无论开心或悲伤，无论顺境或逆境，我都希望和你一起面对。",
+        "ja": "私は、漂泊者さんの隣にいたいです。嬉しい時も、悲しい時も……どんなに過酷な運命が待ち受けていても、あなたと共に歩んでいきたいのです。",
+        "ko": "방랑자, 저는 당신 곁에 있고 싶어요. 기쁜 일이든 슬픈 일이든, 순탄한 길이든 위험한 길이든, 저는 당신과 그 모든 걸 함께 마주하고 싶어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "If you're the wind that wanders, then let me be the bird that sails upon it.",
+        "zh-tw": "如果你是那陣漂泊無定的風，那麼，我想做一隻隨風飄遊的鳥兒。",
+        "zh-cn": "如果你是那阵漂泊无定的风，那么，我想做一只随风飘游的鸟儿。",
+        "ja": "もしあなたが、どこまでも自由に吹き抜ける漂泊の風なら——その風に乗って空を舞う一羽の鳥に私はなります。",
+        "ko": "당신이 멈추지 않고 방랑하는 바람이라면, 저는 그 바람을 타고 날아다니는 새가 될게요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "My wings might not be strong enough yet. Maybe there's still a long way for me to go before I can truly keep up with you.",
+        "zh-tw": "也許現在我的羽翼還不夠豐滿，也許，我還要走很長一段路，才能追上你的步伐。",
+        "zh-cn": "也许现在我的羽翼还不够丰满，也许，我还要走很长一段路，才能追上你的步伐。",
+        "ja": "まだ翼は小さいですし、あなたの背中に追いつけないかもしれません……",
+        "ko": "아직 제 깃털이 다 자라지 않았을지라도, 당신의 발걸음을 따라잡기까지 머나먼 길을 걸어야 할지도 모르겠지만"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "But this vow will never change. This feeling will be the beacon that guides me—",
+        "zh-tw": "但這份誓言不會改變，這份情感，會成為指引我的信標——",
+        "zh-cn": "但这份誓言不会改变，这份情感，会成为指引我的信标——",
+        "ja": "ですが、この誓いは決して揺らぎません。想いが私を導く道標になってくれますから——",
+        "ko": "이 맹세는 변하지 않아요. 이 마음은 계속 저의 길잡이가 될 거예요——"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "—Until the end of the world.",
+        "zh-tw": "——直到，世界的盡頭。",
+        "zh-cn": "——直到，世界的尽头。",
+        "ja": "——世界の果てまで、ずっとあなたと。",
+        "ko": "—— 세상의 끝에 닿을 때까지"
+       }
+      }
+     ]
+    }
+   ],
+   "other": [
+    {
+     "flow": "剧情_3_5_后日谈_2_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "Yangyang, Huaxu Institute is asking for you.",
+         "zh-tw": "秧秧，華胥研究院那邊說要找你。",
+         "zh-cn": "秧秧，华胥研究院那边说要找你。",
+         "ja": "秧秧、華胥研究院から呼び出しがあったぞ。",
+         "ko": "양양, 화서연구원에서 당신을 찾았어요"
+        },
+        "female": {
+         "en": "Yangyang, Huaxu Institute is asking for you.",
+         "zh-tw": "秧秧，華胥研究院那邊說要找你。",
+         "zh-cn": "秧秧，华胥研究院那边说要找你。",
+         "ja": "秧秧、華胥研究院から呼び出しがあったよ。",
+         "ko": "양양, 화서연구원에서 당신을 찾았어요"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Yes, I know. I received their message as well...",
+        "zh-tw": "嗯，我知道，因為他們同時也在給我發訊息……",
+        "zh-cn": "嗯，我知道，因为他们同时也在给我发信息……",
+        "ja": "はい、そうみたいですね。私のところにも、ちょうど通知が届きました……",
+        "ko": "네, 알아요. 저에게도 연락이 왔어요..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Rover, I should go. It's only a routine Spectrum Test. Shouldn't take long.",
+        "zh-tw": "漂泊者，那我就先去了，一次頻譜檢驗而已，應該很快就能結束的。",
+        "zh-cn": "漂泊者，那我就先去了，一次频谱检验而已，应该很快就能结束的。",
+        "ja": "それでは先に向かいますね。簡単な周波数検査ですから、すぐに終わると思います。",
+        "ko": "방랑자, 그럼 저 먼저 가볼게요. 주파수 테스트일 뿐이니, 금방 끝날 거예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "...How have you been feeling the last few days?",
+         "zh-tw": "……這幾天，你的身體有什麼感覺嗎？",
+         "zh-cn": "……这几天，你的身体有什么感觉吗？",
+         "ja": "……ここ数日、体の調子はどうだ？",
+         "ko": "... 최근에 무언가 특별한 느낌은 없었나요?"
+        },
+        "female": {
+         "en": "...How have you been feeling the last few days?",
+         "zh-tw": "……這幾天，你的身體有什麼感覺嗎？",
+         "zh-cn": "……这几天，你的身体有什么感觉吗？",
+         "ja": "……ここ数日、体の調子はどう？",
+         "ko": "... 최근에 무언가 특별한 느낌은 없었나요?"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Well, nothing out of the ordinary... I'm still trying to get the hang of this new Forte.",
+        "zh-tw": "嗯……倒沒什麼特別的，只是，新的共鳴能力……我掌握得還不太熟練。",
+        "zh-cn": "嗯……倒没什么特别的，只是，新的共鸣能力……我掌握得还不太熟练。",
+        "ja": "ええ……特に変わった様子はありません。ただ、新しく目覚めた共鳴能力を……まだ、上手く制御できなくて。",
+        "ko": "음... 딱히 없긴 하지만... 새로 생긴 공명 어빌리티를... 아직 잘 다루지 못하고 있어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I can undo altered frequencies and restore them... But which frequencies it works on, and how much I can actually undo... that, I still don't know.",
+        "zh-tw": "能將被改變的頻率中和還原……但具體可以對什麼頻率起作用，能中和到什麼程度……現在還都不清楚。",
+        "zh-cn": "能将被改变的频率中和还原……但具体可以对什么频率起作用，能中和到什么程度……现在还都不清楚。",
+        "ja": "乱れた周波数を中和して正常化できるようなのですが……どんな周波数に作用するのか、どの程度まで中和できるのか。まだ、はっきり掴めていません。",
+        "ko": "바뀐 주파수를 중화하고 복원할 수는 있는데... 구체적으로 어떤 주파수에 적용되는지, 어느 정도까지 중화할 수 있는지는... 아직 모르겠어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "(Yangyang's condition... This isn't a normal Second Awakening like Jinhsi's or Cartethyia's.)",
+         "zh-tw": "（秧秧的情況……和今汐、卡提希婭她們的二次共鳴好像還不太一樣……）",
+         "zh-cn": "（秧秧的情况……和今汐、卡提希娅她们的二次共鸣好像还不太一样……）",
+         "ja": "（秧秧の状況は……今汐やカルテジアたちの二次共鳴とは、少し違う気がするな）",
+         "ko": "(양양의 상황은... 금희, 그리고 카르티시아의 2차 공명과는 달라...)"
+        },
+        "female": {
+         "en": "(Yangyang's condition... This isn't a normal Second Awakening like Jinhsi's or Cartethyia's.)",
+         "zh-tw": "（秧秧的情況……和今汐、卡提希婭她們的二次共鳴好像還不太一樣……）",
+         "zh-cn": "（秧秧的情况……和今汐、卡提希娅她们的二次共鸣好像还不太一样……）",
+         "ja": "（秧秧の状況は……今汐やカルテジアたちの二次共鳴とは、少し違う気がする）",
+         "ko": "(양양의 상황은... 금희, 그리고 카르티시아의 2차 공명과는 달라...)"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "(Should I bring her back to the Black Shores for a proper check?)",
+         "zh-tw": "（要不要帶她回黑海岸看看呢……）",
+         "zh-cn": "（要不要带她回黑海岸看看呢……）",
+         "ja": "（一度ブラックショアに連れ帰って、詳しく診てもらうべきか……）",
+         "ko": "(검은 해안으로 데려가서 검사를 받게 해야 하나...)"
+        },
+        "female": {
+         "en": "(Should I bring her back to the Black Shores for a proper check?)",
+         "zh-tw": "（要不要帶她回黑海岸看看呢……）",
+         "zh-cn": "（要不要带她回黑海岸看看呢……）",
+         "ja": "（一度ブラックショアに連れ帰って、しっかり診てもらうべきかな……）",
+         "ko": "(검은 해안으로 데려가서 검사를 받게 해야 하나...)"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "(No... that will have to wait until we settle things here in Xuanfang.)",
+        "zh-tw": "（還是得等玄方城的事情塵埃落定之後再說……）",
+        "zh-cn": "（还是得等玄方城的事情尘埃落定之后再说……）",
+        "ja": "（いや、玄方城の件が一段落してからにしよう……）",
+        "ko": "(아니다, 일단 현방성의 일을 먼저 해결하자...)"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Well then, Rover. I'll see you later.",
+        "zh-tw": "那麼，漂泊者，待會再見。",
+        "zh-cn": "那么，漂泊者，待会儿再见。",
+        "ja": "それでは漂泊者さん、また後ほど。",
+        "ko": "그럼, 방랑자, 이따 만나요"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "slug": "the-chant-of-unseen-ties"
+}

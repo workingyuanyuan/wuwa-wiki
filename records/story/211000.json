@@ -1,0 +1,2830 @@
+{
+ "id": 211000,
+ "order": 19,
+ "chapter": {
+  "id": 2,
+  "names": {
+   "en": "Even When Divinity Remains Silent",
+   "zh-tw": "即使神明緘默不言",
+   "zh-cn": "即使神明缄默不言",
+   "ja": "神が黙したままだとしても",
+   "ko": "신이 침묵할지라도"
+  }
+ },
+ "label": {
+  "en": "Chapter II Segue",
+  "zh-tw": "第二章·幕間",
+  "zh-cn": "第二章·幕间",
+  "ja": "第二章・幕間",
+  "ko": "제2장 · 에필로그"
+ },
+ "names": {
+  "en": "Rust, Sword and the Sun",
+  "zh-tw": "鐵鏽，劍與烈陽",
+  "zh-cn": "铁锈，剑与烈阳",
+  "ja": "鉄錆、剣と烈日",
+  "ko": "녹슨 철, 검 그리고 뜨거운 태양"
+ },
+ "release": {
+  "version": "2.5",
+  "date": "2025-07-24",
+  "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/2966",
+  "evidence": "【潮汐任務・潮汐序曲】「鐵鏽，劍與烈陽」"
+ },
+ "quests": [
+  {
+   "id": 164000000,
+   "names": {
+    "en": "Rust, Sword and the Sun",
+    "zh-tw": "鐵鏽，劍與烈陽",
+    "zh-cn": "铁锈，剑与烈阳",
+    "ja": "鉄錆、剣と烈日",
+    "ko": "녹슨 철, 검 그리고 뜨거운 태양"
+   },
+   "steps": [
+    {
+     "tip": {
+      "en": "Head to Solis Tavern",
+      "zh-tw": "前往烈日酒館",
+      "zh-cn": "前往烈日酒馆",
+      "ja": "酒場「ソリス」に向かう",
+      "ko": "솔리스 주점으로 이동하기"
+     }
+    },
+    {
+     "flow": "剧情_2_5_七丘主线_下半间章_1_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Ugh, muggy day... Sky's gloomy, air's all wet...",
+        "zh-tw": "陰沉沉的天，好重的水氣……",
+        "zh-cn": "阴沉沉的天，好重的水汽……",
+        "ja": "どんよりしてるなぁ、空気がすごく湿っぽいぞ……",
+        "ko": "하늘도 흐리고, 공기도 엄청 습하고..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Oh, man! At least let me finish my sentence!",
+        "zh-tw": "嗚哇，這麼快就下雨了，我話還沒說完呢！",
+        "zh-cn": "呜哇，这么快就下雨了，我话还没说完呢！",
+        "ja": "うわっ、言ったそばから降ってきたじゃないか！",
+        "ko": "우와, 말이 끝나기도 전에 비가 오네! 호랑이도 제 말 하면 온다더니!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Brrr... cold, cold, cold...",
+        "zh-tw": "嘶……好冷好冷……",
+        "zh-cn": "嘶……好冷好冷……",
+        "ja": "うぅ、寒い寒い……",
+        "ko": "으윽... 너무 추워..."
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "A hot meal should warm you right up.",
+          "zh-tw": "吃點熱食吧，身體會暖和一些。",
+          "zh-cn": "吃点热食吧，身体会暖和一些。",
+          "ja": "これを食べて、体を温めよう。",
+          "ko": "일단 따뜻한 음식이라도 좀 먹어. 몸도 따뜻해질 거야"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Oh right, I'm famished! We barely had a bite sprinting all the way here from Ragunna...",
+        "zh-tw": "是喔，肚子都要餓癟了……昨天急急忙忙從拉古那趕過來，路上都沒有好好吃飯……",
+        "zh-cn": "是哦，肚子都要饿瘪了……昨天急急忙忙从拉古那赶过来，路上都没有好好吃饭……",
+        "ja": "そうだな、お腹もペコペコだし……昨日は急いで駆けつけてきたから、ちゃんとご飯を食べてなかったっけ……",
+        "ko": "그러게, 배고파 죽겠어... 어제 라군나에서 급하게 오느라 끼니도 제대로 못 챙겼잖아..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Whoa, pinch me! This is a feast and a half!",
+        "zh-tw": "我、我沒看錯吧，這麼一大桌子好吃的！",
+        "zh-cn": "我、我没看错吧，这么一大桌子好吃的！",
+        "ja": "こ、こんなにもうまい料理がたくさんあるのか！？",
+        "ko": "내, 내가 잘못 본 건 아니지! 상다리가 부러지겠어!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Hey, Rover... so, uh... we did bring enough money, right? I mean, we kinda rushed out without grabbing anything...",
+        "zh-tw": "漂泊者，那個……錢拿夠了沒有哇……從酒店出來的時候，我們好像沒帶太多的東西……",
+        "zh-cn": "漂泊者，那个……钱拿够了没有哇……从酒店出来的时候，我们好像没带太多的东西……",
+        "ja": "漂泊者、ちょっと気になったんだけど、金はどれくらい持ってるんだ……？ホテルから出る時、我はそんなに持ってきてないぞ……",
+        "ko": "방랑자, 우리... 돈은 잘 챙겼지? ... 호텔에서 나올 때, 많이 안 챙겨온 것 같은데..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "Oh, that... don't worry, money's not an issue.",
+         "zh-tw": "說到這個……錢的事倒不用擔心。",
+         "zh-cn": "说到这个……钱的事倒不用担心。",
+         "ja": "それなら心配いらない。",
+         "ko": "돈이라면... 걱정 안 해도 돼"
+        },
+        "female": {
+         "en": "Oh, that... don't worry, money's not an issue.",
+         "zh-tw": "說到這個……錢的事倒不用擔心。",
+         "zh-cn": "说到这个……钱的事倒不用担心。",
+         "ja": "それなら心配はいらないよ。",
+         "ko": "돈이라면... 걱정 안 해도 돼"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "Augusta made sure we're covered. All our food and lodging here in Septimont is billed straight to the Ephor's Palace.",
+        "zh-tw": "奧古斯塔差人交代過了，我們這幾天逗留在七丘的食宿費用會全部記到總督宮的帳上。",
+        "zh-cn": "奥古斯塔差人交代过了，我们这几天逗留在七丘的食宿费用会全部记到总督宫的账上。",
+        "ja": "オーガスタの使者によると、セブン・ヒルズにしばらく滞在してる間の費用は、全部総督府が負担してくれるらしい。",
+        "ko": "아우구스타가 사람을 보내 알려줬어. 우리가 일곱 언덕에 있는 동안 숙식비는 전부 장관부에서 책임지겠대"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "But...",
+        "zh-tw": "只是……",
+        "zh-cn": "只是……",
+        "ja": "ただ……",
+        "ko": "다만..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "I think the owner might've overdone it a little...",
+        "zh-tw": "這家店的老闆確實有些熱情過了頭……",
+        "zh-cn": "这家店的老板确实有些热情过了头……",
+        "ja": "それにしても、ここの店主は親切すぎるような……",
+        "ko": "사장님의 환대가 좀 지나친 것 같달까..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Hah, better get used to it. You're the champ of the Great Agon!",
+        "zh-tw": "哎呀，正常正常，畢竟你是大名鼎鼎的大角鬥賽「冠軍」嘛。",
+        "zh-cn": "哎呀，正常正常，毕竟你是大名鼎鼎的大角斗赛「冠军」嘛。",
+        "ja": "まあ、よくあることだろう。なんたって、お前はあの闘技大会の「チャンピオン」だからな。",
+        "ko": "에이, 넌 최고의 검투 대회의 「우승자」니까 그렇지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "And you know me. If food's on offer, I'll be a scoffer. No leftovers, guaranteed!",
+        "zh-tw": "有我在你就放一百個心好了，區區五六七八個菜，我保證吃得乾乾淨淨！",
+        "zh-cn": "有我在你就放一百个心好了，区区五六七八个菜，我保证吃得干干净净！",
+        "ja": "我がいるから安心しろ、これくらい、全部平らげてやる！",
+        "ko": "그리고 내가 있잖아. 고작 대여섯일곱여덟 가지 요리쯤이야 깨끗하게 먹어 치울 수 있어!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Mmmf, yum yum...",
+        "zh-tw": "呼嚕呼嚕……",
+        "zh-cn": "呼噜呼噜……",
+        "ja": "もぐもぐ……",
+        "ko": "냠냠... 냠냠..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Free stay, free meal... This Ephor really knows how to treat guests. Maybe we should, you know, hang around a bit longer.",
+        "zh-tw": "這個七丘總督還挺夠意思的，酒店免費住，吃飯也不用掏錢。要不我們在七丘多待一陣子吧。",
+        "zh-cn": "这个七丘总督还挺够意思的，酒店免费住，吃饭也不用掏钱。要不我们在七丘多待一阵子吧。",
+        "ja": "セブン・ヒルズの総督、なかなかいい人だな。ホテルもご飯もタダだし……いっそ、セブン・ヒルズでしばらく過ごすのもアリだな。",
+        "ko": "일곱 언덕의 장관도 의리 있는 사람이네. 호텔도 밥값도 다 공짜라니. 우리 그냥 일곱 언덕에 더 있다 가자"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "(Sniffs) This smells amazing!",
+        "zh-tw": "……這個聞起來也好香！",
+        "zh-cn": "嗅嗅……这个闻起来也好香！",
+        "ja": "くんくん……これもいい匂いがするぞ！",
+        "ko": "킁킁... 이것도 맛있겠는데!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "Abby, what do you think Imperator wants me to find? If Cartethyia's right, the last clues should be somewhere on the Sanguis Plateaus.",
+         "zh-tw": "阿布，你說英白拉多留給我的……會是什麼呢？按照卡提希婭的說法，剩餘的資訊應該就遺留在七丘的桑古伊斯狩原。",
+         "zh-cn": "阿布，你说英白拉多留给我的……会是什么呢？按照卡提希娅的说法，剩余的信息应该就遗留在七丘的桑古伊斯狩原。",
+         "ja": "アブ、インペラトルは俺たちに何を残したと思う？カルテジアが言うには、残りの情報はセブン・ヒルズのサングイス狩猟台地にあるらしいが。",
+         "ko": "아브, 임페라토르가 나한테 남겨준 게... 대체 뭘까? 카르티시아가 나머지 메시지는 일곱 언덕의 상귀스 사냥 평원에 남겨져 있을 거라고 했어"
+        },
+        "female": {
+         "en": "Abby, what do you think Imperator wants me to find? If Cartethyia's right, the last clues should be somewhere on the Sanguis Plateaus.",
+         "zh-tw": "阿布，你說英白拉多留給我的……會是什麼呢？按照卡提希婭的說法，剩餘的資訊應該就遺留在七丘的桑古伊斯狩原。",
+         "zh-cn": "阿布，你说英白拉多留给我的……会是什么呢？按照卡提希娅的说法，剩余的信息应该就遗留在七丘的桑古伊斯狩原。",
+         "ja": "アブ、インペラトルは私たちに何を残したと思う？カルテジアが言うには、残りの情報はセブン・ヒルズのサングイス狩猟台地にあるらしいけど。",
+         "ko": "아브, 임페라토르가 나한테 남겨준 게... 대체 뭘까? 카르티시아가 나머지 메시지는 일곱 언덕의 상귀스 사냥 평원에 남겨져 있을 거라고 했어"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "We're so close to the finish line, just one step away. But our pace has slowed...",
+        "zh-tw": "現在我們離終點只有一步之遙了，步調卻反而緩了下來……",
+        "zh-cn": "现在我们离终点只有一步之遥了，步调却反而缓了下来……",
+        "ja": "ゴールまで残り一歩のところで、立ち止まることに……",
+        "ko": "종점까지 얼마 안 남았는데, 속도가 오히려 느려진 것 같아..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "(Hiccups) Relax! We're already back in Septimont, what's the rush?",
+        "zh-tw": "嗝……別著急別著急，我們這不是已經回七丘了嘛。",
+        "zh-cn": "嗝……别着急别着急，我们这不是已经回七丘了嘛。",
+        "ja": "けふっ……焦らなくてもいいと思うぞ。セブン・ヒルズまで戻ってきたじゃないか。",
+        "ko": "끄윽... 조급해하지 마. 우린 이미 일곱 언덕에 다시 돌아왔잖아"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "I remember Lupa said there's this weird Blightcloud hanging over the Sanguis Plateaus.",
+        "zh-tw": "我記得之前露帕說，桑古伊斯狩原的天上有一片怎麼飄都飄不走的「黑潮雲」。",
+        "zh-cn": "我记得之前露帕说，桑古伊斯狩原的天上有一片怎么飘都飘不走的「黑潮云」。",
+        "ja": "前にルパが言ってたな。サングイス狩猟台地の上空には、「黒潮雲」がずっと存在してるんだろ？",
+        "ko": "전에 루파가 상귀스 사냥 평원의 하늘에는 사라지지 않는 「흑조 구름」이 있다고 했어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "And when the \"High Tide\" or whatever rolls around, all the Gladiators go there to hunt Tacet Discords.",
+        "zh-tw": "在那個什麼「漲潮期」來的時候，好多角鬥士都會跑到狩原狩獵殘象。",
+        "zh-cn": "在那个什么「涨潮期」来的时候，好多角斗士都会跑到狩原狩猎残象。",
+        "ja": "それで「高潮」が来る時、グラディエーターはみんなで台地の残像を狩りに行くって。",
+        "ko": "뭐더라... 그, 「만조 시기」가 올 때면 많은 검투사들이 사냥 평원에 가서 잔상을 사냥한다고 그랬는데"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Wait, is the High Tide coming up soon? The Ephor's invite did say something about a big hunt.",
+        "zh-tw": "欸？是不是馬上就要到「漲潮期」了？總督前幾天發來的請柬上有邀請我們一起去參加巡狩來著。",
+        "zh-cn": "诶？是不是马上就要到「涨潮期」了？总督前几天发来的请柬上有邀请我们一起去参加巡狩来着。",
+        "ja": "あれ？確か、もうすぐ「高潮」が来るんじゃなかったか？この前、総督が招待状を送ってきたような。一緒に狩りに参加してほしいって書いてあったはずだぞ。",
+        "ko": "에? 이제 곧 「만조 시기」 아니야? 며칠 전에 장관이 보낸 초대장에서 같이 사냥하자고 했잖아"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Huh... that reminds me, aren't we supposed to meet her today?!",
+        "zh-tw": "……嗯……說起來今天應該是和總督見面的日子吧！",
+        "zh-cn": "……嗯……说起来今天应该是和总督见面的日子吧！",
+        "ja": "……うーむ、そういえば今日は総督と会うんだよな！",
+        "ko": "어... 그러고 보니 오늘이 장관하고 만나기로 한 날이네!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "A messenger came this morning. Augusta is dealing with an emergency, so our meeting's postponed... looks like it'll be a while.",
+         "zh-tw": "……早上信使傳訊過來，告訴我奧古斯塔有緊急的事要出面處理，我和她原先的會面也因此耽擱了……起碼還要再推遲一段時間。",
+         "zh-cn": "……早上信使传讯过来，告诉我奥古斯塔有紧急的事要出面处理，我和她原先的会面也因此耽搁了……起码还要再推迟一段时间。",
+         "ja": "……朝、使者から連絡が来たんだが、オーガスタに急用ができて今度の面会は延期になったんだ。",
+         "ko": "... 아침에 메시지를 받았는데 아우구스타가 직접 나서서 처리해야 할 급한 일이 있어서 오늘로 잡아 놓은 약속은 미루게 됐어... 아마 한동안 기다려야 할 것 같아"
+        },
+        "female": {
+         "en": "A messenger came this morning. Augusta is dealing with an emergency, so our meeting's postponed... looks like it'll be a while.",
+         "zh-tw": "……早上信使傳訊過來，告訴我奧古斯塔有緊急的事要出面處理，我和她原先的會面也因此耽擱了……起碼還要再推遲一段時間。",
+         "zh-cn": "……早上信使传讯过来，告诉我奥古斯塔有紧急的事要出面处理，我和她原先的会面也因此耽搁了……起码还要再推迟一段时间。",
+         "ja": "……朝、使者から連絡が来たんだけど、オーガスタに急用ができて今度の面会は延期になったの。",
+         "ko": "... 아침에 메시지를 받았는데 아우구스타가 직접 나서서 처리해야 할 급한 일이 있어서 오늘로 잡아 놓은 약속은 미루게 됐어... 아마 한동안 기다려야 할 것 같아"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "An unexpected change. It's throwing everything off course... I don't like the feel of it.",
+        "zh-tw": "毫無預兆的變化，似乎是打亂了原有的計劃……我總覺得有些不安。",
+        "zh-cn": "毫无预兆的变化，似乎是打乱了原有的计划……我总觉得有些不安。",
+        "ja": "予想外の変化……少し嫌な予感がする。",
+        "ko": "갑작스러운 소식으로 계획도 전부 엉망이 되고... 뭔가 좀 불안해"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "And why me for this hunt? If it's about the Great Agon... the messenger said none of the other Gladiators were invited.",
+         "zh-tw": "而且……奧古斯塔為什麼想要邀我行獵呢？如果是和大角鬥賽有關的話……我向信使問起過，除了我之外，其他參賽者並沒有受邀出獵。",
+         "zh-cn": "而且……奥古斯塔为什么想要邀我行猎呢？如果是和大角斗赛有关的话……我向信使问起过，除我之外，其他参赛者并没有受邀出猎。",
+         "ja": "そもそも、なぜオーガスタは俺を狩りに誘った？前に使者に聞いたところ、闘技大会と関係しているからと言われたが、俺以外の参加者は誘われなかったらしい。",
+         "ko": "그리고... 아우구스타는 날 왜 사냥에 초대했을까? 최고의 검투 대회하고 관련된 거라면... 사절한테도 물어봤는데 나 말고 다른 참가자들은 초대를 못 받았대"
+        },
+        "female": {
+         "en": "And why me for this hunt? If it's about the Great Agon... the messenger said none of the other Gladiators were invited.",
+         "zh-tw": "而且……奧古斯塔為什麼想要邀我行獵呢？如果是和大角鬥賽有關的話……我向信使問起過，除了我之外，其他參賽者並沒有受邀出獵。",
+         "zh-cn": "而且……奥古斯塔为什么想要邀我行猎呢？如果是和大角斗赛有关的话……我向信使问起过，除我之外，其他参赛者并没有受邀出猎。",
+         "ja": "そもそも、どうしてオーガスタは私を狩りに誘った？前に使者に聞いてみたら、闘技大会と関係しているからと言われたけど、私以外の参加者は誘われなかったらしい。",
+         "ko": "그리고... 아우구스타는 날 왜 사냥에 초대했을까? 최고의 검투 대회하고 관련된 거라면... 사절한테도 물어봤는데 나 말고 다른 참가자들은 초대를 못 받았대"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Who knows? Maybe she just wants to test her strength against you. Typical Septimontian, right?",
+        "zh-tw": "說不定是總督看你厲害，想和你切磋切磋呢。七丘人不都是這個樣子嘛。",
+        "zh-cn": "说不准是总督看你厉害，想和你切磋切磋呢。七丘人不都是这个样子嘛。",
+        "ja": "お前の腕を見込んで、勝負がしたくなったんじゃないのか？セブン・ヒルズ人は、みんなそうだって聞くぞ？",
+        "ko": "어쩌면 그냥 너처럼 실력 좋은 사람이랑 겨뤄보고 싶은 걸지도 모르지. 일곱 언덕 사람들은 워낙 대결을 좋아하잖아"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "You think so?",
+        "zh-tw": "是嗎……",
+        "zh-cn": "是吗……",
+        "ja": "それならそれで、いいとして……",
+        "ko": "그런 건가..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "I've only met her a few times, but I doubt she acts on such simple impulses.",
+         "zh-tw": "雖然只有幾面之緣，但我感覺她不是一個簡單的人。",
+         "zh-cn": "虽然只有几面之缘，但我感觉她不是一个简单的人。",
+         "ja": "数回しか会ってないが、そう単純な人には見えなかった。",
+         "ko": "아우구스타와 많이 만나본 적은 없지만... 그리 단순한 사람은 아닌 것 같아"
+        },
+        "female": {
+         "en": "I've only met her a few times, but I doubt she acts on such simple impulses.",
+         "zh-tw": "雖然只有幾面之緣，但我感覺她不是一個簡單的人。",
+         "zh-cn": "虽然只有几面之缘，但我感觉她不是一个简单的人。",
+         "ja": "数回しか会ってないけど、そう単純な人には見えなかった。",
+         "ko": "아우구스타와 많이 만나본 적은 없지만... 그리 단순한 사람은 아닌 것 같아"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "And as the Ephor, is she really in a position to do whatever she wants?",
+         "zh-tw": "……況且坐在總督這個位置上，她真的可以這樣肆意隨心嗎？",
+         "zh-cn": "……况且坐在总督这个位置上，她真的可以这样肆意随心吗？",
+         "ja": "……いくら総督とはいえ、好き勝手していいのか？",
+         "ko": "... 그리고 장관이라는 사람이 정말 이렇게 마음대로 행동해도 되는 걸까?"
+        },
+        "female": {
+         "en": "And as the Ephor, is she really in a position to do whatever she wants?",
+         "zh-tw": "……況且坐在總督這個位置上，她真的可以這樣肆意隨心嗎？",
+         "zh-cn": "……况且坐在总督这个位置上，她真的可以这样肆意随心吗？",
+         "ja": "……いくら総督とはいえ、好き勝手していいのかな？",
+         "ko": "... 그리고 장관이라는 사람이 정말 이렇게 마음대로 행동해도 되는 걸까?"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Guest from afar, you possess eyes as clear as crystal.",
+        "zh-tw": "來自異鄉的朋友，你有一雙澄澈的眼眸。",
+        "zh-cn": "来自异乡的朋友，你有一双澄澈的眼眸。",
+        "ja": "異郷から訪れし友よ、あなたは澄んだ両目をお持ちのようで。",
+        "ko": "이방에서 온 친구여, 눈동자가 아주 맑으시군요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "But... what troubles you so, that eyes once bright as the highland sky now darken with rolling clouds.",
+        "zh-tw": "不過……究竟是什麼令你如此憂慮，讓這灼亮的雙眼如高地的青空一般，染上了黯淡的陰雲。",
+        "zh-cn": "不过……究竟是什么令你如此忧虑，让这灼亮的双眼如高地的青空一般，染上了黯淡的阴云。",
+        "ja": "しかし……心に抱く憂いが、青空のごとく明るい瞳に暗い影を落としています。",
+        "ko": "하지만... 어떤 고민이 있길래, 저 파랗고 높은 하늘처럼 눈부신 두 눈이 어두운 먹구름으로 가려진 걸까요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "...A warrior who walks the blade's edge does not falter over trifles.",
+        "zh-tw": "……一個行走在刀鋒上的戰士不會為了瑣事而困擾。",
+        "zh-cn": "……一个行走在刀锋上的战士不会为了琐事而困扰。",
+        "ja": "……険しい道を歩む戦士が悩むほどですから、きっと何か問題があったのでしょう。",
+        "ko": "... 칼날 위를 걷는 전사는 사소한 일로 고민하지 않을 텐데요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "The clouds, if I may guess, are cast from the throne...",
+        "zh-tw": "除非你所掛懷的，是那高居於王位上的身影……",
+        "zh-cn": "除非你所挂怀的，是那高居于王位上的身影……",
+        "ja": "もしや、王の座にお見えの、かの人を気にかけて……",
+        "ko": "염려하고 계시는 게 저 높은 왕좌 위에 앉은 그 존재라면..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "At the peak of Capitoline Hill, beneath the pale walls of the Ephor's Palace... secrets lie buried. And the most intricate among them are those born from the pursuit of power.",
+        "zh-tw": "卡庇托山的最高處，總督宮蒼白石牆的陰影下……埋葬著無數幽暗詭譎的隱秘。那其中關於權力角逐的部分，最為錯綜複雜。",
+        "zh-cn": "卡庇托山的最高处，总督宫苍白石墙的阴影下……埋葬着无数幽暗诡谲的隐秘。那其中关于权力角逐的部分，最为错综复杂。",
+        "ja": "カンピドーノの丘の最高峰、総督府の青白い石壁の、影の下には……暗く怪しい、無数の秘密が埋葬されています。権力の奪い合いに関する部分は、特に複雑に絡み合っています。",
+        "ko": "카피톨리누스 언덕의 제일 높은 곳, 장관부의 창백한 돌담이 드리운 그림자 아래에는... 수많은 어둡고 음험한 비밀이 묻혀 있죠. 그중에도 가장 복잡하게 뒤얽혀 있는 건 역시 권력 쟁탈이고요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Even one as honorable as the Ephor must learn when to be ruthless.",
+        "zh-tw": "即便純粹如可敬的總督，也必須懂得一些嚴酷的手段。",
+        "zh-cn": "即便纯粹如可敬的总督，也必须懂得一些严酷的手段。",
+        "ja": "総督のように敬愛すべき純粋な人でさえ、時には厳しい手段を取らなくてはいけなかったでしょう。",
+        "ko": "순수하고 존경받을 만한 장관이라도 분명 가혹한 수단은 알고 있을 테죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "In Septimont, a city forged in iron and blood, anyone who seeks the throne without knowing the cost is no better than a lamb marching to the butcher's knife.",
+        "zh-tw": "至少，在七丘這座由鐵與血澆築的城邦中，一個單純的、想要攀上王座的人，與主動走向屠場的羔羊並無區別。",
+        "zh-cn": "至少，在七丘这座由铁与血浇筑的城邦中，一个单纯的、想要攀上王座的人，与主动走向屠场的羔羊并无区别。",
+        "ja": "少なくとも、鉄と血によってできているセブン・ヒルズ城で王の座に就こうとする者は、自ら死地に赴く羊と変わりありませんから。",
+        "ko": "철과 피를 부어 만든 도시인 일곱 언덕에서 순수하게 왕좌로 올라가려는 사람은, 스스로 도살장에 가는 어린 양과 다를 바 없으니까"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "And you are?",
+          "zh-tw": "請問你是？",
+          "zh-cn": "请问你是？",
+          "ja": "……あなたは？",
+          "ko": "당신은 누구죠?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "I am Nestor, a traveling poet.",
+        "zh-tw": "流浪詩人，涅索。",
+        "zh-cn": "流浪诗人，涅索。",
+        "ja": "私は流浪の詩人、ネストルと申します。",
+        "ko": "방랑 시인, 네스토르라고 합니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "The rains in Septimont never seem eager to leave this season. So then...",
+        "zh-tw": "這個季節，七丘的雨不會結束得太快。既然如此……",
+        "zh-cn": "这个季节，七丘的雨不会结束得太快。既然如此……",
+        "ja": "今の季節、セブン・ヒルズの雨はそうそう止みません。ならば……",
+        "ko": "이 계절에 내리는 비는 쉽게 그치지 않죠. 그렇다면..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "If you are curious about the Ephor... then allow me to say that nothing would honor me more than to offer even a modest service to the Champion of the Great Agon.",
+        "zh-tw": "假如您對總督心懷好奇……恕我冒昧，若能藉此機會為大角鬥賽的「冠軍」盡一份薄力，將會是涅索無上的榮幸。",
+        "zh-cn": "假如您对总督心怀好奇……恕我冒昧，若能借此机会为大角斗赛的「冠军」尽一份薄力，将会是涅索无上的荣幸。",
+        "ja": "総督のことが気になるようでしたら……微力ながら力になりましょう。闘技大会の「チャンピオン」の力になれるのなら、私にとってこの上なく光栄です。",
+        "ko": "장관님에 대해 궁금하시다면... 실례지만 이번 기회를 빌어서 최고의 검투 대회의 「우승자」에게 작은 힘이라도 보탤 수 있다면, 저 네스토르에게는 더없는 영광이 될 겁니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Wait, how do you know Rover is the Champion? And all that stuff about the Ephor, too...",
+        "zh-tw": "欸？你是怎麼知道漂泊者就是「冠軍」的啊？還有總督的事……",
+        "zh-cn": "诶？你是怎么知道漂泊者就是「冠军」的哇？还有总督的事……",
+        "ja": "ん？なんでお前、漂泊者が「チャンピオン」だって分かったんだ？総督のことも……？",
+        "ko": "응? 어떻게 방랑자이(가) 「우승자」라는 걸 아는 거야? 장관 일도 그렇고..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "...Your eyes... hmm... Were we talking too loud?",
+        "zh-tw": "……你的眼睛……唔……難道是我們剛才說話太大聲了？",
+        "zh-cn": "……你的眼睛……唔……难道是我们刚才说话太大声了？",
+        "ja": "その目……うっ、さっきの会話を聞いてたのか？",
+        "ko": "... 네 눈은... 음... 우리 말소리가 너무 컸었나?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "To see and to hear are but two of the many ways to perceive. Trusting the senses is a habit, a natural expedience, but not the only option.",
+        "zh-tw": "看與聽，並非是窺察萬物的唯二方法，依賴五感只不過是人們遵從習慣、自然而然的選擇，卻不是獨一的門徑。",
+        "zh-cn": "看与听，并非是窥察万物的唯二方法，依赖五感只不过是人们遵从习惯、自然而然的选择，却不是独一的门径。",
+        "ja": "見ること、聞くことだけが、観察する方法とは限りません。五感とは、人々が慣習に則った自然な選択ですが、唯一のやり方ではないのです。",
+        "ko": "보고 듣는 것만이 만물을 관찰하는 방법은 아니거든요. 오감에 의존하는 건 단지 사람들이 습관처럼 자연스럽게 선택한 것일 뿐이지, 유일한 길은 아니죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Truth be told, I've been gathering inspiration for my next epic, and its protagonist is none other than Augusta, the Ephor of Septimont.",
+        "zh-tw": "實不相瞞，最近我正為著筆新的英雄詩歌搜羅靈感，而這一作的主角，恰是當今的七丘總督奧古斯塔。",
+        "zh-cn": "实不相瞒，最近我正为着笔新的英雄诗歌搜罗灵感，而这一作的主角，恰是当今的七丘总督奥古斯塔。",
+        "ja": "実は最近、英雄の詩歌を書くためのインスピレーションを集めているところでして。今作の主人公は、セブン・ヒルズの現総督オーガスタです。",
+        "ko": "사실 전 요즘 새로운 영웅의 시를 쓰기 위해 영감을 찾던 중이었거든요. 마침 이 작품의 주인공이 일곱 언덕의 현 장관님, 아우구스타고요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "That's why I speak of her with some familiarity.",
+        "zh-tw": "所以有關總督的諸事，我大多能談上幾句。",
+        "zh-cn": "所以有关总督的诸事，我大多能谈上几句。",
+        "ja": "総督に関することなら、多少の知識はお話できるでしょう。",
+        "ko": "그래서 장관님에 관한 일이라면 아는 게 좀 있죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "I have a feeling your tale with her will soon be written. And knowing more about those who walk alongside you is rarely without its benefits.",
+        "zh-tw": "我的直覺告訴我，你與她的故事會落筆在不遠的將來。我想，能夠事先了解同行之人，對你來說並非毫無益處。",
+        "zh-cn": "我的直觉告诉我，你与她的故事会落笔在不远的将来。我想，能够事先了解同行之人，对你来说并非毫无益处。",
+        "ja": "そして、私の勘が囁いているのです。そう遠くない未来で、あなたは彼女の物語に加わる、と。ですから、先に総督について知っておくのも、悪くない話かと。",
+        "ko": "제 직감이 말하는데, 당신과 그녀의 이야기가 머지않은 미래에 펼쳐질 거예요. 동행자에 대해 미리 알아두는 것도 나쁘지 않을 것 같은데요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Then tell me about Augusta.",
+          "zh-tw": "那和我講講奧古斯塔吧。",
+          "zh-cn": "那和我讲讲奥古斯塔吧。",
+          "ja": "なら、オーガスタの物語を聞かせてほしい。",
+          "ko": "그럼 아우구스타에 관한 얘기를 들려주세요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Augusta—",
+        "zh-tw": "奧古斯塔——",
+        "zh-cn": "奥古斯塔——",
+        "ja": "オーガスタは――",
+        "ko": "아우구스타——"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "A girl of humble birth, a Resonator of modest talent, a commoner without noble patronage. And yet from the den of wolves that is Septimont City, she rose, and eventually claimed her place.",
+        "zh-tw": "一個不起眼的鄉下女孩，一個天賦無奇的平庸共鳴者，一個不受貴族庇護的庶民，竟能在群狼環伺的七丘城踏出一條光明的長路。",
+        "zh-cn": "一个不起眼的乡下女孩，一个天赋无奇的平庸共鸣者，一个不受贵族庇护的庶民，竟能在群狼环伺的七丘城踏出一条光明的长路。",
+        "ja": "田舎出身の、どこにでもいる女の子でした。凡庸な才能しか持たない共鳴者、貴族の庇護を受けていない庶民。そんな彼女は、狼が群れを成すようなセブン・ヒルズ城で、どのように光り輝く道を切り開いたのか――",
+        "ko": "보잘것없는 시골 소녀, 소질 없는 평범한 공명자, 귀족의 보호를 받지 못한 서민... 이리 떼가 득실거리는 이 일곱 언덕 성에서 밝은 길을 이룩한 개척자..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Just like the burning sun was once a cloud of dust.",
+        "zh-tw": "要知道恆星在成為輝煌的烈陽前，不過是宇宙中一片無光的塵埃。",
+        "zh-cn": "要知道恒星在成为辉煌的烈阳前，不过是宇宙中一片无光的尘埃。",
+        "ja": "今は光り輝いている星も、かつては宇宙を漂う埃に過ぎなかったのでしょう。",
+        "ko": "찬란하고 뜨거운 태양이 되기 전의 항성은 단지 우주 속의 어두컴컴한 먼지에 불과한 법이죠"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Talk with Nestor and learn about the Ephor's story",
+      "zh-tw": "與涅索交談，了解關於總督的敘詩",
+      "zh-cn": "与涅索交谈，了解关于总督的叙诗",
+      "ja": "ネストルと会話し、総督の過去を振り返る",
+      "ko": "네스토르와 대화하여 장관의 서사시에 대해 알아보기"
+     }
+    },
+    {
+     "flow": "剧情_2_5_七丘主线_下半间章_2_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Fail enough times, and you might eventually succeed. Should we call it resilience, or mere stubbornness?",
+        "zh-tw": "以無數次失敗換來的勝利，笨拙的做法……究竟是該說她堅忍，還是固執呢？",
+        "zh-cn": "以无数次失败换来的胜利，笨拙的做法……究竟是该说她坚忍，还是固执呢？",
+        "ja": "何度も失敗しては立ち上がり、ようやく勝利を得る……拙いやり方ですね。辛抱強いと言いますか、強情と言いますか……",
+        "ko": "수많은 실패를 딛고 얻은 승리, 서투른 수단... 인내심이 있다고 해야 할까요, 아니면 고집스럽다고 해야 할까요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Or perhaps, for a girl who has lost everything, there was never a second option. She had no one to trust but herself, and naught but a blade to hold.",
+        "zh-tw": "又或者，這是一個失去一切的女孩唯一的選擇，她能倚賴的只有自己，能抓住的也僅有手中的劍。",
+        "zh-cn": "又或者，这是一个失去一切的女孩唯一的选择，她能倚赖的只有自己，能抓住的也仅有手中的剑。",
+        "ja": "ただ、全てを失った少女にとって、唯一の選択肢だったのかもしれません。何せ頼れるのは、自分自身と握りしめた剣だけですから。",
+        "ko": "그것도 아니라면 모든 것을 잃은 소녀에게 남은 유일한 선택이었다고 할 수도 있겠죠. 소녀가 의지할 수 있는 건 자기 자신뿐이고, 잡을 수 있는 건 손안의 검뿐이었으니까"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "And yet...",
+        "zh-tw": "不過說到底……",
+        "zh-cn": "不过说到底……",
+        "ja": "しかし……",
+        "ko": "그나저나..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "As the first stanza of an epic, this is nothing extraordinary.",
+        "zh-tw": "……作為一部英雄史詩的開端，這樣的情節太過尋常。",
+        "zh-cn": "……作为一部英雄史诗的开端，这样的情节太过寻常。",
+        "ja": "……英雄叙事詩の始まりにしては、ありきたりの序章ではありますね。",
+        "ko": "영웅의 서사시가 이렇게 시작되는 건 너무 평범하죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Since the Lament, across the scorched lands of Solaris, I've heard this story repeat itself again and again.",
+        "zh-tw": "在「悲鳴」之後的時代，我在索拉里斯焦灼的土地上聽過太多類似的故事。",
+        "zh-cn": "在「悲鸣」之后的时代，我在索拉里斯焦灼的土地上听过太多类似的故事。",
+        "ja": "「悲鳴」が発生してから、ソラリスの焦土では似たような物語を数多く見てきました。",
+        "ko": "「비명」 이후로, 솔라리스의 폐허에서 이런 얘기는 지겹도록 들었거든요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Greatness, yes, our era has certainly seen it. But true greatness is never found on the first page of a story.",
+        "zh-tw": "不可否認，我們的時代的確成就非凡。但判斷非凡與否，從不取決於故事的開端。",
+        "zh-cn": "不可否认，我们的时代的确成就非凡。但判断非凡与否，从不取决于故事的开端。",
+        "ja": "この時代に生きる人々が、ただならぬ偉業を成し遂げていることは否定しません。尤も、序章が優れているからといって、その物語が素晴らしいとも限らないのですが。",
+        "ko": "우리가 살아가는 시대가 대단하다는 건 부인할 수 없죠. 하지만 대단함의 여부는 이야기의 시작이 좌우하는 게 아니에요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Courage, glory, and honor... such immortal virtues have been etched in tablet and stone. They are never forged overnight.",
+        "zh-tw": "勇氣、榮耀、崇高……這些不朽之物被銘刻於歷史的碑石之上，但它們從不倏忽而至。",
+        "zh-cn": "勇气，荣耀，崇高……这些不朽之物被铭刻于历史的碑石之上，但它们从不倏忽而至。",
+        "ja": "勇気、栄光、崇高……歴史という石碑に刻まれたこれらの朽ちぬものは、いきなり天から降ってくるものではありません。",
+        "ko": "용기, 영광, 숭고함... 이런 불멸의 가치는 역사의 비석에 새겨져 있다고 바로 얻을 수 있는 게 아니니까"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Light as a thread, elusive as the wind, they weave themselves into every twist of fate, tangling with every \"insignificant\" choice we make.",
+        "zh-tw": "它們輕盈如線、縹緲如風，無聲無息地穿梭於命運的路口，無休無止地糾纏著每一個「微不足道」的選擇。",
+        "zh-cn": "它们轻盈如线、缥缈如风，无声无息地穿梭于命运的路口，无休无止地纠缠着每一个“微不足道”的选择。",
+        "ja": "時には糸のように軽く、時には風のように掴みどころなく、ひっそりと運命の十字路を通り抜けるも、「取るに足らない」選択の連続は止まらないでしょう。",
+        "ko": "그것들은 실처럼 가볍고 바람처럼 희미하며, 소리 없이 운명의 길목을 드나들면서 「보잘것없는」 선택 하나하나에 끝없이 매달리죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Hmm...",
+        "zh-tw": "哎呀……",
+        "zh-cn": "哎呀……",
+        "ja": "あれ……",
+        "ko": "호오..."
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "What's wrong, Abby?",
+           "zh-tw": "怎麼了阿布？",
+           "zh-cn": "怎么了阿布？",
+           "ja": "どうしたんだ、アブ？",
+           "ko": "왜 그래, 아브?"
+          },
+          "female": {
+           "en": "What's wrong, Abby?",
+           "zh-tw": "怎麼了阿布？",
+           "zh-cn": "怎么了阿布？",
+           "ja": "どうしたの、アブ？",
+           "ko": "왜 그래, 아브?"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "I don't know, it's just unbelievable. The Augusta he's talking about and the Ephor we saw in the arena... No way they're the same person.",
+        "zh-tw": "就是有種很神奇的感覺，總覺得……這位詩人先生說的奧古斯塔，和我們在大競技場上見到的總督，很難聯繫到一起。",
+        "zh-cn": "就是有种很神奇的感觉，总觉得……这位诗人先生说的奥古斯塔，和我们在大竞技场上见到的总督，很难联系到一起。",
+        "ja": "ちょっと変な感じがするぞ……うーん、この詩人が言ってるオーガスタって、我らがコロッセオで見た総督とは別人のように感じないか……？",
+        "ko": "그냥 왠지 신기한 느낌이 들어서... 우리가 경기장에서 만났던 장관한테서 이 시인이 말하는 아우구스타의 모습을 떠올리기는 어려워서 말이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Heh, a girl far from home, arriving in the city upon Capitoline Hill in pursuit of strength. No title, no status, no wealth...",
+        "zh-tw": "呵呵，背井離鄉的少女，為尋求力量的答案來到卡庇托之巔的永恆之城，沒有身分、地位、財富……",
+        "zh-cn": "呵呵，背井离乡的少女，为寻求力量的答案来到卡庇托之巅的永恒之城，没有身份、地位、财富……",
+        "ja": "ふふ、故郷を離れた少女が力という答えを求めるために、カンピドーノの頂に座す永久の城まで来ました。身分も地位も、富もない状態で……",
+        "ko": "신분도, 지위도, 재산도 없이 고향을 떠나 카피톨리누스 언덕의 영원한 도시에 당도한 소녀. 원하는 것은 오직 힘뿐이라..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "I doubt anyone at the time could've imagined her rising to where she is now.",
+        "zh-tw": "或許在當時，也從未有人能預料她會有如今的建樹。",
+        "zh-cn": "或许在当时，也从未有人能预料她会有如今的建树。",
+        "ja": "あの時は、今日という日が来るなど誰も予想していなかったのでしょう。",
+        "ko": "그 소녀가 지금 같은 성과를 거둘 거라고는 아무도 예상하지 못했겠죠"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "No, there might be one.",
+          "zh-tw": "不，有一個人可能有過幻想。",
+          "zh-cn": "不，有一个人可能有过幻想。",
+          "ja": "いや、一人だけ予想していた人がいる。",
+          "ko": "아니요. 오직 한 사람은 예상했을 거예요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Do you mean... Cato?",
+        "zh-tw": "你是說……卡托？",
+        "zh-cn": "你是说……卡托？",
+        "ja": "カトー、ですか？",
+        "ko": "카토... 말씀이신가요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Do you believe Cato handed her that final victory on purpose, and that his scathing words were a test of her resolve?",
+        "zh-tw": "你認為最後的那場比試，是卡托有意給予的機會，而那些苛刻的言辭也只為激起奧古斯塔的鬥志？",
+        "zh-cn": "你认为最后的那场比试，是卡托有意给予的机会，而那些苛刻的言辞也只为激起奥古斯塔的斗志？",
+        "ja": "カトーは最後、わざと彼女に負けた、と？すると厳しい言葉の数々は、オーガスタの闘志を湧かせるために、あえて言ったのでしょうか？",
+        "ko": "그럼 당신은, 그 마지막 도전이 사실 카토가 준 기회라는 건가요? 그동안 쏟아낸 가혹한 말들도 단지 아우구스타의 투지를 자극하기 위한 것들이었고요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Maybe he had long grown tired of that corrupt system.",
+          "zh-tw": "也許他早就不滿那套腐敗的規則。",
+          "zh-cn": "也许他早就不满那套腐败的规则。",
+          "ja": "あの腐ったルールを、不満に思っていたのかもしれない。",
+          "ko": "어쩌면 그는 진작부터 그 부패한 규칙에 불만을 품었을 수도 있어요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Then Cato must've been an idealist, to place his faith in a girl with nothing to her name.",
+        "zh-tw": "這麼說，卡托也是一位懷抱理想之人啊，竟願意相信一個毫無資質的女孩。",
+        "zh-cn": "这么说，卡托也是一位怀抱理想之人啊，竟愿意相信一个毫无资质的女孩。",
+        "ja": "なるほど、カトーも理想を抱いていたのですね。何の資質も感じない女の子を信じてしまうようですから。",
+        "ko": "그럼 카토도 이상을 품고 있는 사람이었군요. 아무런 자질 없는 소녀를 믿었으니 말이죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Now, why don't we keep this question in mind and see where the story leads us.",
+        "zh-tw": "來吧，讓我們把這個問題放在心裡，繼續看下去吧。",
+        "zh-cn": "来吧，让我们把这个问题放在心里，继续看下去吧。",
+        "ja": "では、疑問を胸に抱きながら続きを見るとしましょう。",
+        "ko": "자, 이 문제는 잠시 묻어 두고... 일단 지켜보실까요"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_5_七丘主线_下半间章_1_2",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Are you ready to listen to the \"Epic of the Blazing Sun\"?",
+        "zh-tw": "準備好聆聽那「烈陽昔敘之詩」了嗎？",
+        "zh-cn": "准备好聆听那「烈阳昔叙之诗」了吗？",
+        "ja": "「烈日の叙事詩」を聴く準備はできましたか？",
+        "ko": "「태양의 서사시」를 들을 준비되셨나요?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Listen to the \"Epic of the Blazing Sun.\"",
+          "zh-tw": "聆聽「烈陽昔敘之詩」。",
+          "zh-cn": "聆听「烈阳昔叙之诗」。",
+          "ja": "「烈日の叙事詩」を聴く。",
+          "ko": "「태양의 서사시」 듣기"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "male": {
+           "en": "Not yet.",
+           "zh-tw": "還沒做好準備。",
+           "zh-cn": "还没做好准备。",
+           "ja": "まだだ。",
+           "ko": "아직 준비가 안 됐어요"
+          },
+          "female": {
+           "en": "Not yet.",
+           "zh-tw": "還沒做好準備。",
+           "zh-cn": "还没做好准备。",
+           "ja": "まだ。",
+           "ko": "아직 준비가 안 됐어요"
+          }
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Continue chatting with Nestor, and learn about the Ephor's story",
+      "zh-tw": "繼續與涅索交談，了解關於總督的敘詩",
+      "zh-cn": "继续与涅索交谈，了解关于总督的叙诗",
+      "ja": "再びネストルと会話し、総督の過去を振り返る",
+      "ko": "계속해서 네스토르와 대화하여 장관의 서사시에 대해 알아보기"
+     }
+    },
+    {
+     "flow": "剧情_2_5_七丘主线_下半间章_3_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Merely the rough shape of a short epic. This is all I can offer about the Ephor.",
+        "zh-tw": "一首不長的詩歌的雛形。關於總督，這是我所知道的全部。",
+        "zh-cn": "一首不长的诗歌的雏形。关于总督，这是我所知道的全部。",
+        "ja": "長いとも言えない詩歌ですが、最初の形ができましたね。総督について私が知っている情報は、これがすべてになります。",
+        "ko": "여기까지가 간략한 시의 초안입니다. 장관님에 대해선, 여기까지가 제가 아는 전부예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Now, as a listener, what do you make of my narration?",
+        "zh-tw": "那麼作為聽眾，我的講述，你認為如何？",
+        "zh-cn": "那么作为听众，我的讲述，你认为如何？",
+        "ja": "聴衆として、この物語はいかがでしたか？",
+        "ko": "그럼, 관객으로서 제가 들려드린 이야기에 대해 어떻게 생각하시나요?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "I enjoyed it.",
+          "zh-tw": "還算不錯。",
+          "zh-cn": "还算不错。",
+          "ja": "悪くない。",
+          "ko": "나쁘지 않네요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Nestor",
+            "zh-tw": "涅索",
+            "zh-cn": "涅索",
+            "ja": "ネストル",
+            "ko": "네스토르"
+           },
+           "text": {
+            "en": "I appreciate your kind words, my generous listener.",
+            "zh-tw": "感謝你的讚美，我寬厚的聽者。",
+            "zh-cn": "感谢你的赞美，我宽厚的听者。",
+            "ja": "お褒めの言葉に感謝します、心の広い聴衆よ。",
+            "ko": "너그러운 관객이시군요. 칭찬 감사합니다"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Nestor",
+            "zh-tw": "涅索",
+            "zh-cn": "涅索",
+            "ja": "ネストル",
+            "ko": "네스토르"
+           },
+           "text": {
+            "en": "I am only a humble wordsmith spinning verses and rhymes. The essence of poetry is granted by those who dare defy their fate.",
+            "zh-tw": "我只是個巧舌如簧、編織韻腳的無名之輩，真正賦予詩句生命的，是那些走在命運之路上的不屈靈魂。",
+            "zh-cn": "我只是个巧舌如簧、编织韵脚的无名之辈，真正赋予诗句生命的，是那些走在命运之路上的不屈灵魂。",
+            "ja": "私は言葉を操り詩歌を作る名無しに過ぎません。詩歌に命を吹き込んだのは、運命の道を辿る不屈な魂自身です。",
+            "ko": "저는 단지 말이나 시 짓기에 재간이 있는 이름 없는 자일뿐, 진정으로 시에 생명을 불어넣는 건... 운명의 길을 걷는 불굴의 영혼들이지만요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Nestor",
+            "zh-tw": "涅索",
+            "zh-cn": "涅索",
+            "ja": "ネストル",
+            "ko": "네스토르"
+           },
+           "text": {
+            "en": "But there is one thing I must confess.",
+            "zh-tw": "但有一點，我想我仍有坦白的必要。",
+            "zh-cn": "但有一点，我想我仍有坦白的必要。",
+            "ja": "一つだけ、あなたに打ち明けなければならないことがあります。",
+            "ko": "하지만 단 한 가지, 제가 꼭 강조하고 싶은 건..."
+           }
+          },
+          {
+           "speaker": {
+            "en": "Nestor",
+            "zh-tw": "涅索",
+            "zh-cn": "涅索",
+            "ja": "ネストル",
+            "ko": "네스토르"
+           },
+           "text": {
+            "en": "Through my words, your knowledge of the Ephor is... partial, at best.",
+            "zh-tw": "借助我的敘述，你對總督的認知大約只能是片面的。",
+            "zh-cn": "借助我的叙述，你对总督的认知大约只能是片面的。",
+            "ja": "この物語を聞いただけでは、総督に対する認識は足りないでしょう。",
+            "ko": "제가 들려드린 이야기로는 장관의 모든 걸 알 수 없다는 겁니다"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "male": {
+           "en": "Nothing special.",
+           "zh-tw": "普普通通。",
+           "zh-cn": "一般般。",
+           "ja": "普通だな。",
+           "ko": "평범하네요"
+          },
+          "female": {
+           "en": "Nothing special.",
+           "zh-tw": "普普通通。",
+           "zh-cn": "一般般。",
+           "ja": "普通だね。",
+           "ko": "평범하네요"
+          }
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Nestor",
+            "zh-tw": "涅索",
+            "zh-cn": "涅索",
+            "ja": "ネストル",
+            "ko": "네스토르"
+           },
+           "text": {
+            "en": "Unembellished opinion. I appreciate your honesty.",
+            "zh-tw": "毫不偽飾的評價。感謝你的坦率，我誠實的聽者。",
+            "zh-cn": "毫不伪饰的评价。感谢你的坦率，我诚实的听者。",
+            "ja": "偽りのない素直な言葉に感謝します、誠実な聴衆よ。",
+            "ko": "정말 직설적인 평가로군요. 정직한 관객이 되어주셔서 감사합니다"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Nestor",
+            "zh-tw": "涅索",
+            "zh-cn": "涅索",
+            "ja": "ネストル",
+            "ko": "네스토르"
+           },
+           "text": {
+            "en": "If the tale is bland... then perhaps my heart hasn't yet aligned with her noble soul.",
+            "zh-tw": "既是平庸的情節……看來我的內心尚未能與那高潔的靈魂合而為一。",
+            "zh-cn": "既是平庸的情节……看来我的内心尚未能与那高洁的灵魂合而为一。",
+            "ja": "ありふれた物語ということは……まだ私の心は高潔な魂と一つになれないのでしょう。",
+            "ko": "평범한 이야기라... 제 마음이 아직 그 고결한 영혼과 하나가 되지 못한 모양이군요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Nestor",
+            "zh-tw": "涅索",
+            "zh-cn": "涅索",
+            "ja": "ネストル",
+            "ko": "네스토르"
+           },
+           "text": {
+            "en": "...May the ever-burning sun cast away my doubts, and wake my dusty mind from its slumber.",
+            "zh-tw": "……願長照不滅的太陽驅散我心中的迷惘，喚醒我落滿塵埃的沉寂思緒。",
+            "zh-cn": "……愿长照不灭的太阳驱散我心中的迷惘，唤醒我落满尘埃的沉寂思绪。",
+            "ja": "不滅の太陽が心の迷いを払い、塵まみれになった思いを呼び起こしてくれるように……",
+            "ko": "영원히 비추는 태양이 제 마음속의 혼란을 몰아내고 먼지에 덮여 침묵하는 영감을 깨워주길..."
+           }
+          },
+          {
+           "speaker": {
+            "en": "Nestor",
+            "zh-tw": "涅索",
+            "zh-cn": "涅索",
+            "ja": "ネストル",
+            "ko": "네스토르"
+           },
+           "text": {
+            "en": "But putting uninspired rhetoric aside, I still have one thing to confess.",
+            "zh-tw": "但拋開我庸俗的辭藻不談，有一點，我想我仍有坦白的必要。",
+            "zh-cn": "但抛开我庸俗的辞藻不谈，有一点，我想我仍有坦白的必要。",
+            "ja": "私の凡庸な物語はさておき、あなたに打ち明けなければならないことがあります。",
+            "ko": "하지만 속된 말은 잠시 제쳐두죠. 단 한 가지, 제가 꼭 강조하고 싶은 건..."
+           }
+          },
+          {
+           "speaker": {
+            "en": "Nestor",
+            "zh-tw": "涅索",
+            "zh-cn": "涅索",
+            "ja": "ネストル",
+            "ko": "네스토르"
+           },
+           "text": {
+            "en": "That is, through my words, your knowledge of the Ephor remains, at best, incomplete.",
+            "zh-tw": "借助我的敘述，你對總督的認知大約只能是片面的。",
+            "zh-cn": "借助我的叙述，你对总督的认知大约只能是片面的。",
+            "ja": "この物語を聞いただけでは、総督に対する認識は足りないでしょう。",
+            "ko": "제가 들려드린 이야기로는 장관의 모든 걸 알 수 없다는 겁니다"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "I still don't know the Ephor enough.",
+          "zh-tw": "我對總督的了解仍然不夠。",
+          "zh-cn": "我对总督的了解仍然不够。",
+          "ja": "まだ総督のことがよく分からない。",
+          "ko": "아직도 장관에 대해 충분히 알지 못했어요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Nestor",
+            "zh-tw": "涅索",
+            "zh-cn": "涅索",
+            "ja": "ネストル",
+            "ko": "네스토르"
+           },
+           "text": {
+            "en": "In this, you are right.",
+            "zh-tw": "這一點，你是對的。",
+            "zh-cn": "这一点，你是对的。",
+            "ja": "ええ、そうでしょう。",
+            "ko": "맞는 말씀입니다"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Poetry can only offer a glimpse of the true story. The reality of people, events, and things slips beyond the grasp of words.",
+        "zh-tw": "詩歌的隻語片言所能展現的極為有限，人、事、物的真實面貌，總是游離在文字之外。",
+        "zh-cn": "诗歌的只语片言所能展现的极为有限，人、事、物的真实面貌，总是游离在文字之外。",
+        "ja": "詩歌で伝えられる内容は一部です。人や物事の真実は、文字だけでは伝えきれません。",
+        "ko": "시로 표현할 수 있는 건 극히 제한적이죠. 사람이나 사건, 사물의 진짜 모습은 항상 문자로 표현할 수 없는 곳에 존재하니까요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "I do not belong in the pages of the epic, so I remain confined to the observer's gaze. I can imagine events and emotions unfold, but I cannot truly recreate them.",
+        "zh-tw": "我並非英雄史詩的主角，所以始終無法掙脫旁觀者的視角。事件本身，還有事中人的心境， 我可以摹仿，卻不能還原。",
+        "zh-cn": "我并非英雄史诗的主角，所以始终无法挣脱旁观者的视角。事件本身，还有事中人的心境， 我可以摹仿，却不能还原。",
+        "ja": "それに英雄叙事詩の主人公ではない私には、傍観者の視点でしか語れないのです。過去の出来事も、当事者の心境も、多少の真似ができたところで再現には至りません。",
+        "ko": "저는 영웅 서사시의 주인공이 아니기에, 끝내 방관자의 시각에서 벗어날 수 없습니다. 어떠한 사건 그 자체나 사건 속 사람들의 속마음을 모방할 수는 있을지언정, 그대로 재현해 내는 건 불가능해요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Here's some advice for you, though I hesitate to call it such...",
+        "zh-tw": "一個不算是建議的建議——",
+        "zh-cn": "一个不算是建议的建议——",
+        "ja": "助言とは呼べないかもしれませんが、アドバイスがあります。",
+        "ko": "조언이라기에는 뭣한 말씀입니다만..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "If you want the truth of a story, step into it. Become part of it. The opportunity stands before you now.",
+        "zh-tw": "若想窺見故事的本真，那就走入其中，成為故事的一部分吧。眼前，恰有個不錯的時機。",
+        "zh-cn": "若想窥见故事的本真，那就走入其中，成为故事的一部分吧。眼前，恰有个不错的时机。",
+        "ja": "真実を知りたくば、物語の一部となるのです。今なら良いタイミングがあるでしょう。",
+        "ko": "이야기의 진실을 엿보고 싶다면, 그 속으로 들어가 이야기의 일부가 되어보세요. 마침, 지금이 좋은 기회겠군요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "As I've said, the tale between you and Augusta, the hero of Septimont, is only now turning its next page.",
+        "zh-tw": "正如我此前所說，你與奧古斯塔、與七丘英雄的詩篇，才剛剛展開新的一頁。",
+        "zh-cn": "正如我此前所说，你与奥古斯塔、与七丘英雄的诗篇，才刚刚展开新的一页。",
+        "ja": "先ほども言ったように、オーガスタやセブン・ヒルズの英雄たちの詩篇は、新たなページが始まったばかりです。",
+        "ko": "제가 앞서 말했듯이... 당신과 아우구스타, 그리고 일곱 언덕 영웅들의 서사시는 이제야 새로운 장을 시작한 셈이거든요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "You seem to know exactly what I'm about to do.",
+           "zh-tw": "你似乎很清楚我要去做的事。",
+           "zh-cn": "你似乎很清楚我要去做的事。",
+           "ja": "俺がこれからやることを知ってるようだな。",
+           "ko": "제가 하려는 일을 잘 알고 있는 것 같군요"
+          },
+          "female": {
+           "en": "You seem to know exactly what I'm about to do.",
+           "zh-tw": "你似乎很清楚我要去做的事。",
+           "zh-cn": "你似乎很清楚我要去做的事。",
+           "ja": "私がこれからやることを知ってるみたいだね。",
+           "ko": "제가 하려는 일을 잘 알고 있는 것 같군요"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "It's not difficult to see. Fate flows like the stars tracing their course. Your destination is written in the steps you take.",
+        "zh-tw": "這並不難猜。命運湧動的漣漪就像日月星辰流轉的軌跡，你會往何處去，本就由你此前邁出的腳步決定。",
+        "zh-cn": "这并不难猜。命运涌动的涟漪就像日月星辰流转的轨迹，你会往何处去，本就由你此前迈出的脚步决定。",
+        "ja": "そう難しくはありません。運命が立てたさざ波は、星々が流れる軌跡と同じです。あなたが向かう先は、これまで辿ってきた道によって、すでに決まっているのですから。",
+        "ko": "그걸 알아채는 건 어렵지 않죠. 운명의 물결은 마치 해와 달, 그리고 별의 궤적과 같아서, 당신이 어디로 갈지는 이미 당신이 걸어온 발걸음에 의해 정해져 있거든요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "The rain is passing... I hear it ceasing its symphony upon the earth. It is time for farewells.",
+        "zh-tw": "雨雲快要散去了……我聽到雨水不再執著於撥弄塵世的琴弦。差不多，是該告別的時候了。",
+        "zh-cn": "雨云快要散去了……我听到雨水不再执着于拨弄尘世的琴弦。差不多，是该告别的时候了。",
+        "ja": "雨雲が間もなく消えます……空は弦を弾く手を止めたようですね。そろそろ別れを告げなくてはなりません。",
+        "ko": "비구름이 걷히고 있네요... 빗물이 더 이상 세상의 현을 튕기려 하지 않는 소리가 들려요. 이제는 작별 인사를 할 때가 됐다는 거겠죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Before I leave, may I ask you one last question? What is it that has lifted Augusta to the seat of power? What is it that makes a ruler?",
+        "zh-tw": "臨行前，我想冒昧地請教各位一個問題——是什麼成就了如今傲立於七丘權力之巔的奧古斯塔，王之所以為王，究竟又倚賴何種根本？",
+        "zh-cn": "临行前，我想冒昧地请教各位一个问题——是什么成就了如今傲立于七丘权力之巅的奥古斯塔，王之所以为王，究竟又倚赖何种根本？",
+        "ja": "失礼ですが、その前に一つ質問を……セブン・ヒルズの権力の頂に立つオーガスタを、王たらしめているものは何だと思いますか？彼女が頼っているものは、果たして何なのでしょう？",
+        "ko": "떠나기 전에, 한 가지 여쭤보고 싶습니다만... 무엇이 일곱 언덕의 권력 꼭대기에 선 지금의 아우구스타를 만들었을까요? 왕이 되기 위한 길에 그녀를 지탱해 준 버팀목은 대체 무엇이었을까요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Well... I'd say strength.",
+        "zh-tw": "這個嘛……我覺得應該是力量吧。",
+        "zh-cn": "这个嘛……我觉得应该是力量吧。",
+        "ja": "うーん……力じゃないのか？",
+        "ko": "음... 힘이라고 생각해"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Let's be real. There's no way Augusta could've passed those trials without strength.",
+        "zh-tw": "沒有力量的話，不管怎麼想奧古斯塔都不可能完成那些試煉吧。",
+        "zh-cn": "没有力量的话，不管怎么想奥古斯塔都不可能完成那些试炼吧。",
+        "ja": "力がなければ、オーガスタは試練を通過できなかったはずだろう。",
+        "ko": "그게 없었으면 제아무리 아우구스타가 버티려고 해도 그 시련들을 이겨내지 못했을 테니까"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Rover, what do you think?",
+        "zh-tw": "漂泊者，你覺得呢？",
+        "zh-cn": "漂泊者，你觉得呢？",
+        "ja": "漂泊者、どう思う？",
+        "ko": "방랑자, 네 생각은 어때?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "It was strength and conquest.",
+          "zh-tw": "是征服與力量造就了王。",
+          "zh-cn": "是征服与力量造就了王。",
+          "ja": "征服と力が王を作ったと思う。",
+          "ko": "정복과 힘이 왕을 만들었어요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "It was her unyielding resolve.",
+          "zh-tw": "是堅韌的品格造就了王。",
+          "zh-cn": "是坚韧的品格造就了王。",
+          "ja": "不屈な精神が王を作ったと思う。",
+          "ko": "강인함이 왕을 만들었어요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "It was born from the hardship of the past.",
+          "zh-tw": "是苦難的過去造就了王。",
+          "zh-cn": "是苦难的过去造就了王。",
+          "ja": "過去の苦難が王を作ったと思う。",
+          "ko": "과거의 고난이 왕을 만들었어요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "I don't know.",
+          "zh-tw": "我不知道。",
+          "zh-cn": "我不知道。",
+          "ja": "分からない。",
+          "ko": "잘 모르겠어요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Hehe, you needn't rush to answer now. Keep it in mind as you continue your journey.",
+        "zh-tw": "呵呵，兩位不必匆忙作答，帶著這份疑問，踏上前路吧。",
+        "zh-cn": "呵呵，两位不必匆忙作答，带着这份疑问，踏上前路吧。",
+        "ja": "ふふ、そう答えを急がずとも構わないでしょう。私の質問を胸に抱いたまま、道を歩めば良いのです。",
+        "ko": "하하, 두 분 다 서둘러 대답하실 필요는 없습니다. 그냥 이 질문을 마음에 품고 나아가시면 돼요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "When the final chapter is written, the answer will reveal itself.",
+        "zh-tw": "待到一切塵埃落定，我相信，答案自會佇立在我們面前。",
+        "zh-cn": "待到一切尘埃落定，我相信，答案自会伫立在我们面前。",
+        "ja": "全てが終われば、答えは自ずと出てきます。",
+        "ko": "모든 것이 마무리되는 그날, 해답이 스스로 여러분을 찾아올 테니까"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Farewell, my friend. Our paths crossed by fate and by chance.",
+        "zh-tw": "再會了，我的朋友。你我的相遇既是注定，也是偶然。",
+        "zh-cn": "再会了，我的朋友。你我的相遇既是注定，也是偶然。",
+        "ja": "さようなら、友よ。ここで会ったのは、運命でもあり、偶然でもあります。",
+        "ko": "그럼 전 이만 가보겠습니다. 우리의 만남은 필연이자 우연이겠죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nestor",
+        "zh-tw": "涅索",
+        "zh-cn": "涅索",
+        "ja": "ネストル",
+        "ko": "네스토르"
+       },
+       "text": {
+        "en": "Soon after this brief encounter, everything about me will be gone with the wind. But you... your epic continues.",
+        "zh-tw": "在這命定的短暫交匯之後，與我有關的痕跡終將遺失在風中，而你……屬於你的壯麗篇章不會落幕。",
+        "zh-cn": "在这命定的短暂交汇之后，与我有关的痕迹终将遗失在风中，而你……属于你的壮丽篇章不会落幕。",
+        "ja": "この短い運命の出会いを終えてしまえば、私が残した痕跡は全て風にかき消されてしまいます……ですが、あなたの詩篇はこれからも続いていくでしょう。",
+        "ko": "운명이 이어준 짧은 만남이 끝나면 저의 모든 흔적은 결국 바람 속에 사라지겠지만, 당신은... 당신만의 웅장한 이야기는 결코 끝나지 않을 겁니다"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_5_七丘主线_下半间章_4_1",
+     "lines": [
+      {
+       "speaker": null,
+       "text": {
+        "en": "The previous day...",
+        "zh-tw": "前一日……",
+        "zh-cn": "前一日……",
+        "ja": "前日……",
+        "ko": "하루 전..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shrewd Senator",
+        "zh-tw": "精明的元老",
+        "zh-cn": "精明的元老",
+        "ja": "ずる賢い元老",
+        "ko": "영리한 원로"
+       },
+       "text": {
+        "en": "Your Excellency, you have indulged her too much.",
+        "zh-tw": "總督閣下，你太縱容她了。",
+        "zh-cn": "总督阁下，你太纵容她了。",
+        "ja": "総督閣下、甘やかしてはいけません。",
+        "ko": "장관님, 유노를 너무 내버려두셨습니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shrewd Senator",
+        "zh-tw": "精明的元老",
+        "zh-cn": "精明的元老",
+        "ja": "ずる賢い元老",
+        "ko": "영리한 원로"
+       },
+       "text": {
+        "en": "As the Priestess, Iuno is far too unruly in both action and word. It's a disgrace to her title.",
+        "zh-tw": "尤諾身為「諭女」卻行事無度、言辭狂妄，實在有失身分。",
+        "zh-cn": "尤诺身为「谕女」却行事无度、言辞狂妄，实在有失身份。",
+        "ja": "「諭しの女」ともあろう者が、礼儀知らずに不遜な口を利くとはけしからん。",
+        "ko": "유노는 항상 무례하게 행동하고 오만하게 말하는데, 이건 「예언자」의 체통에 어긋나는 일입니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Stern Senator",
+        "zh-tw": "古板的元老",
+        "zh-cn": "古板的元老",
+        "ja": "頑なな元老",
+        "ko": "융통성이 없는 원로"
+       },
+       "text": {
+        "en": "Indeed. She entered the Palace unannounced, uninvited, and with no decorum.",
+        "zh-tw": "沒錯，她既無召見，也無通報，竟然敢如此無禮，擅闖總督宮。",
+        "zh-cn": "没错，她既无召见，也无通报，竟然敢如此无礼，擅闯总督宫。",
+        "ja": "そうだ。こちらが呼んだわけでもなければ、許可も得ずに総督府に入ってきおって。",
+        "ko": "그렇습니다. 초대를 받기는커녕 통보도 없이 감히 무례하게 장관부에 난입하다니!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Stern Senator",
+        "zh-tw": "古板的元老",
+        "zh-cn": "古板的元老",
+        "ja": "頑なな元老",
+        "ko": "융통성이 없는 원로"
+       },
+       "text": {
+        "en": "A blatant affront to the authority of the Palace.",
+        "zh-tw": "這是在公然挑釁總督宮的威嚴。",
+        "zh-cn": "这是在公然挑衅总督宫的威严。",
+        "ja": "総督府の威厳を冒涜しているのか？",
+        "ko": "대놓고 장관부의 위엄에 도전하는 행위입니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Heh... same as always.",
+        "zh-tw": "呵……一如既往。",
+        "zh-cn": "呵……一如既往。",
+        "ja": "はぁ……相変わらずだ。",
+        "ko": "하... 변한 게 없군요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Senators, all she crossed was a doorway. One too insignificant to carry the weight of our authority, or defend anyone's fragile pride.",
+        "zh-tw": "諸君，那位「諭女」邁過的不過是一道低矮的門檻，它既無法承載總督宮的威嚴，也不必維護任何人脆弱的自尊。",
+        "zh-cn": "诸君，那位「谕女」迈过的不过是一道低矮的门槛，它既无法承载总督宫的威严，也不必维护任何人脆弱的自尊。",
+        "ja": "諸君よ、「諭しの女」が跨いだのは総督府の中でも低い敷居だ。あれは総督府の威厳を代表しているわけでも、誰かの脆い自尊心を守っているわけでもない。",
+        "ko": "여러분, 그 「예언자」는 낮은 문턱을 넘은 것뿐입니다. 그 문턱은 장관부의 위엄을 대표하는 것도 아니고, 반드시 지켜야 할 누군가의 나약한 자존심도 아닙니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Let us not forget, it is not the walls of Capitoline Hill that command fear.",
+        "zh-tw": "別忘了，世人敬畏的從來不是卡庇托山上的高牆。",
+        "zh-cn": "别忘了，世人敬畏的从来不是卡庇托山上的高墙。",
+        "ja": "民が畏敬しているのは、カンピドーノの丘に立つ高い壁ではないことを、くれぐれも忘れてはならん。",
+        "ko": "잊지 마십시오. 사람들이 경외하는 것은 결코 카피톨리누스 언덕의 높은 성벽이 아닙니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "It is my will, my sword, and our relentless conquest.",
+        "zh-tw": "我的意志、我的劍、我們勢不可擋的征服，才是總督宮的威嚴所在。",
+        "zh-cn": "我的意志，我的剑，我们势不可挡的征服，才是总督宫的威严所在。",
+        "ja": "余の意志、余の剣、そして我々の誰にも阻むことができない征服の力こそ、総督府の威厳だ。",
+        "ko": "저의 의지, 저의 검, 우리의 거침없는 정복심이야말로 장관부의 위엄입니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "I know your fear. You fear a Priestess's voice drowning yours, and a rebel challenging the Senate's rules.",
+        "zh-tw": "我知道你們在恐懼什麼——你們害怕一位「諭女」的聲音凌駕於你們之上，畏懼一個離經叛道的屬民動搖元老院的規矩。",
+        "zh-cn": "我知道你们在恐惧什么——你们害怕一位「谕女」的声音凌驾于你们之上，畏惧一个离经叛道的属民动摇元老院的规矩。",
+        "ja": "なぜ怯えているか、余は知っている――「諭しの女」の声が諸君等を凌駕し、領民に元老院の掟を破られるのが怖いのだろう。",
+        "ko": "여러분이 무엇을 두려워하는지 알고 있습니다. 「예언자」가 자신을 능가하는 것이, 반항적인 사람이 원로원의 규칙을 흔드는 것이 두려운 것이죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "But listen well, power does not bow to sycophants cowering behind their traditions.",
+        "zh-tw": "但聽好了，權柄從來不會垂憐虛與委蛇的可憐蟲。",
+        "zh-cn": "但听好了，权柄从来不会垂怜虚与委蛇的可怜虫。",
+        "ja": "だが、よく聞け。権力で上辺を飾ることしかできぬ者に、情けはかけられない。",
+        "ko": "하지만 잘 들으십시오. 권력이란 결코 겉으로만 고개를 숙이는 비겁한 이들에게 주어지지 않습니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "If you seek power, then step from the shadows. Face me and prove yourself worthy.",
+        "zh-tw": "想要它？那就別藏在陰影裡，拿出膽量，向我證明你們的資格。",
+        "zh-cn": "想要它？那就别藏在阴影里，拿出胆量，向我证明你们的资格。",
+        "ja": "それを欲するのであれば、影に隠れず勇気を出して、資格を余に見せてみよ。",
+        "ko": "권력을 원한다면, 그림자 속에 숨지 말고 용기를 내어 여러분이 권력을 가질 자격이 있다는 것을 증명하십시오"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "Took you long enough, Augusta.",
+        "zh-tw": "你太慢了，奧古斯塔。",
+        "zh-cn": "你太慢了，奥古斯塔。",
+        "ja": "遅いわよ、オーガスタ。",
+        "ko": "너무 늦었는데, 아우구스타"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Handling the senators takes time. You know that.",
+        "zh-tw": "至少也得給我留點應付元老的時間吧。",
+        "zh-cn": "至少也得给我留点应付元老的时间吧。",
+        "ja": "元老たちの相手は、時間が必要なのだ。",
+        "ko": "원로들을 상대할 시간은 좀 줘야지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Well, to keep our esteemed Priestess from waiting, maybe next time I'll just leave them to their own devices.",
+        "zh-tw": "那下次，為了不讓尊貴的「諭女」等得太久，我還是學聰明點，放元老們去折騰就好。",
+        "zh-cn": "那下次，为了不让尊贵的「谕女」等得太久，我还是学聪明点，放元老们去折腾就好。",
+        "ja": "だが、今度からは尊い「諭しの女」様を待たせぬよう、元老を放っておくとしようか。",
+        "ko": "앞으로는 존경하는 「예언자」님께서 너무 오래 기다리지 않도록, 내가 눈치 빠르게 원로들이 소란을 피우게끔 내버려둬야겠네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "I'll make sure they record every detail of your \"feat\" and relay it word-for-word to Grandmother Lillibet.",
+        "zh-tw": "總之，給足元老們發揮的餘地，讓他們把你剛才的「豐功偉績」原原本本地記下來，再一字不漏地告訴莉莉貝婆婆：",
+        "zh-cn": "总之，给足元老们发挥的余地，让他们把你刚才的“丰功伟绩”原原本本地记下来，再一字不漏地告诉莉莉贝婆婆：",
+        "ja": "好き勝手に言わせておけば、そのうちユーノの「偉業」はリリベルのばあさんにそのまま伝わるだろうが、それでも良いのだろう？",
+        "ko": "원로들이 마음껏 난리 치게 두어서 아까 네가 한 「위대한 업적」을 그대로 기록하게 한 다음, 한 글자도 빼놓지 않고 릴리벳 할머니에게 알려줘야지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "\"Priestess Iuno: Unruly behavior, left Tetragon Temple without permission and trespassed into the Ephor's Palace.\"",
+        "zh-tw": "「『諭女』尤諾行為不端，擅離四方殿，私闖總督宮。」",
+        "zh-cn": "“「谕女」尤诺行为不端，擅离四方殿，私闯总督宫。”",
+        "ja": "「『諭しの女』ユーノは掟を無視し、勝手に真殿を離れ、総督府に侵入した」とな。",
+        "ko": "「예언자 유노는 행실이 좋지 못하며, 허락 없이 테트라고노 성전을 떠나 장관부에 난입했다」"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "...I wonder, who will lose it first, Lillibet or you?",
+        "zh-tw": "……有點好奇，到時候你和婆婆誰會先氣紅臉。",
+        "zh-cn": "……有点好奇，到时候你和婆婆谁会先气红脸。",
+        "ja": "……ばあさんとユーノ、どちらが先に怒るのか楽しみだ。",
+        "ko": "... 궁금한걸. 그때쯤이면 먼저 화를 낼 사람은 너일까, 아니면 릴리벳 할머니일까?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "Let those old foxes report me all they want.",
+        "zh-tw": "哼，可以啊，儘管讓那些老狐狸去告狀好了。",
+        "zh-cn": "哼，可以啊，尽管让那些老狐狸去告状好了。",
+        "ja": "ふん、好きにして。あの狐どもが何をしようと関係ないもの。",
+        "ko": "흥, 그래. 그 늙은 여우들이 고자질하게 내버려두지, 뭐"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "If they step into the Tetragon left foot first, I'll shoot the left. Right foot first? I'll shoot the right.",
+        "zh-tw": "他們敢左腳踏進四方殿的大門，我就拿月弓射他們的左腳，右腳先踏，我就直接射右腳。",
+        "zh-cn": "他们敢左脚踏进四方殿的大门，我就拿月弓射他们的左脚，右脚先踏，我就直接射右脚。",
+        "ja": "真殿に左足を踏み入れたら、月の弓で左足を射るわ。もちろん、右足なら右足よ。",
+        "ko": "그 작자들이 테트라고노 성전의 문에 왼발을 들여놓으면 내가 달의 활로 왼발을 쏠 거고, 오른발을 들여놓으면 오른발을 쏠 거야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Heh, I'm with you on that one.",
+        "zh-tw": "呵呵，這個我贊成。",
+        "zh-cn": "呵呵，这个我赞成。",
+        "ja": "ふっ、それには余も賛成だ。",
+        "ko": "하하, 그건 나도 찬성이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "The Senate should be reminded now and then that the Tetragon's kindness is not a reason to take Priestess Iuno lightly.",
+        "zh-tw": "時不時地提醒一下元老院的各位也好，別因為四方殿的仁慈，忘記了我們「諭女」尤諾的厲害。",
+        "zh-cn": "时不时地提醒一下元老院的各位也好，别因为四方殿的仁慈，忘记了我们「谕女」尤诺的厉害。",
+        "ja": "たまには元老を注意する必要もある。真殿が優しいからといって、「諭しの女」ユーノの存在を軽んじてはならん、と。",
+        "ko": "가끔씩 원로원 사람들에게 경고할 필요가 있긴 해. 테트라고노 성전의 자비로움 때문에 우리의 「예언자」 유노의 대단함을 잊어서는 안 되지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Why didn't you wait there? I had everything handled. We depart for the hunting ground tonight.",
+        "zh-tw": "怎麼不在四方殿等我？事情我都安排好了，今晚就能啟程去狩原。",
+        "zh-cn": "怎么不在四方殿等我？事情我都安排好了，今晚就能启程去狩原。",
+        "ja": "……真殿で待っていれば良かっただろう。いずれにせよ、手はずは整った。今夜にでも台地に向かえる。",
+        "ko": "왜 테트라고노 성전에서 나를 기다리지 않았어? 모든 준비는 끝났으니까, 오늘 밤 사냥 평원으로 출발할 수 있어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "If anything changed, you could've reached me by my Terminal. You didn't need to come all the way here... I want you free of duty until that day arrives.",
+        "zh-tw": "有什麼變化的話，隨時用終端聯絡我，倒不用專程跑來七丘城……至少在那件事到來前，我不希望你被所謂的責任束縛。",
+        "zh-cn": "有什么变化的话，随时用终端联系我，倒不用专程跑来七丘城……至少在那件事到来前，我不希望你被所谓的责任束缚。",
+        "ja": "異変があれば、いつでもデバイスで連絡できるだろう。わざわざセブン・ヒルズ城まで来る必要は、どこにも……あの出来事が起こるまで、責任に縛られてほしくはないのだ。",
+        "ko": "무슨 문제가 있으면 단말기로 연락하면 되잖아. 굳이 일곱 언덕 성까지 올 필요는 없었을 텐데... 적어도 그 일이 벌어지기 전에는 네가 책임감에 사로잡히길 바라지 않아"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "You're overthinking it, Augusta. I'm here to see that person.",
+        "zh-tw": "你想多了喔，奧古斯塔。我是來見那個人的。",
+        "zh-cn": "你想多了哦，奥古斯塔。我是来见那个人的。",
+        "ja": "考え過ぎよ、オーガスタ。あの人に会いに来ただけだもの。",
+        "ko": "그건 아니야, 아우구스타. 난 그저 그 사람을 만나러 온 거거든"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "male": {
+         "en": "Grandmother Lillibet said his fate is one of \"unknowable void.\" Sounds intriguing enough to make time for.",
+         "zh-tw": "莉莉貝婆婆說，命運在他身上是「一片不可知的空白」。既然是這麼有趣的事，勉強騰出點空閒也理所應當吧。",
+         "zh-cn": "莉莉贝婆婆说，命运在他身上是“一片不可知的空白”。既然是这么有趣的事，勉强腾出点空闲也理所应当吧。",
+         "ja": "リリベルのおばあちゃんが言ってた。彼の運命は、「人知の及ばぬ空白」だって。そんなに面白いなら、少しでも時間を作って会いにくるものでしょう？",
+         "ko": "릴리벳 할머니가 그러더라고. 그 사람의 운명은 「알 수 없는 공백」이라고. 그렇게 재미있는 일이라면 시간을 좀 내는 것도 당연한 거 아니겠어?"
+        },
+        "female": {
+         "en": "Grandmother Lillibet said her fate is one of \"unknowable void.\" Sounds intriguing enough to make time for.",
+         "zh-tw": "莉莉貝婆婆說，命運在她身上是「一片不可知的空白」。既然是這麼有趣的事，勉強騰出點空閒也理所應當吧。",
+         "zh-cn": "莉莉贝婆婆说，命运在她身上是“一片不可知的空白”。既然是这么有趣的事，勉强腾出点空闲也理所应当吧。",
+         "ja": "リリベルのおばあちゃんが言ってた。彼女の運命は、「人知の及ばぬ空白」だって。そんなに面白いなら、少しでも時間を作って会いにくるものでしょう？",
+         "ko": "릴리벳 할머니가 그러더라고. 그 사람의 운명은 「알 수 없는 공백」이라고. 그렇게 재미있는 일이라면 시간을 좀 내는 것도 당연한 거 아니겠어?"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "So that's it. Too bad. The ship from Ragunna won't dock until tomorrow morning, and we'll be gone by then.",
+        "zh-tw": "……是為了這個啊。可惜，從拉古那來的船要明天早上才能到，那會兒我們大概已經在狩原了。",
+        "zh-cn": "……是为了这个啊。可惜，从拉古那来的船要明天早上才能到，那会儿我们大概已经在狩原了。",
+        "ja": "……そのためか。残念ながら、ラグーナからの船は明日の朝に到着する予定だ。その時は、おそらく余もユーノも台地にいる。",
+        "ko": "... 그래서였구나. 안타깝지만 라군나에서 온 배는 내일 아침에야 도착할 텐데. 그때 우린 이미 사냥 평원에 있을 거고"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "Ugh, what a hassle.",
+        "zh-tw": "……真麻煩。",
+        "zh-cn": "……真麻烦。",
+        "ja": "ちぇっ、面倒くさいわね。",
+        "ko": "... 칫, 짜증 나네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Patience, Iuno. Rover has accepted the invitation, so you'll have plenty of time to meet during the hunt.",
+        "zh-tw": "偶爾也要耐心點嘛，既然漂泊者接受了總督宮的邀請，之後的巡狩，你們有的是相處的機會。",
+        "zh-cn": "偶尔也要耐心点嘛，既然漂泊者接受了总督宫的邀请，之后的巡狩，你们有的是相处的机会。",
+        "ja": "気長に待とうじゃないか。漂泊者が総督府の招待を受けた以上、狩りで交流する機会はあるだろう。",
+        "ko": "가끔은 인내심도 좀 가지라고. 방랑자이(가) 장관부의 초대를 받아들인 이상, 앞으로 있을 사냥에서 함께할 기회는 얼마든지 있어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Is there something else you want to say?",
+        "zh-tw": "就沒有其他想說的？",
+        "zh-cn": "就没有其他想说的？",
+        "ja": "まだ何かあるのか？",
+        "ko": "나한테 더 할 말 없어?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "...",
+        "zh-tw": "……",
+        "zh-cn": "……",
+        "ja": "……",
+        "ko": "..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "I read Grandma Lillibet's Book of Prophecies. The hunt and our plan... neither end well.",
+        "zh-tw": "我看到了莉莉貝婆婆的「預言書」。這次巡狩，還有我們的計劃……無論哪一個結果都不算好。",
+        "zh-cn": "我看到了莉莉贝婆婆的「预言书」。这次巡狩，还有我们的计划……无论哪一个，结果都不算好。",
+        "ja": "リリベルのおばあちゃんの「予言の書」を読んだわ。今回の狩り、そして私たちの計画……どれもいい結末を迎えるとは言えないわね。",
+        "ko": "릴리벳 할머니의 「예언서」를 봤어. 이번 사냥, 심지어 우리의 계획까지... 모두 다 결과가 좋지 않아"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "Are you sure... we should go through with this?",
+        "zh-tw": "我們……還要繼續嗎……",
+        "zh-cn": "我们……还要继续吗……",
+        "ja": "それでも、続ける気……？",
+        "ko": "우리... 계속해야 되는 걸까..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Risk does not trouble me. Peril simply requires greater strength. But really, when did you start caring about the Temple's traditions?",
+        "zh-tw": "風險在我這裡可不是件壞事。足夠危險，也就意味著需要足夠強大的英雄。說起來，你什麼時候也在意起四方殿那套做法了？",
+        "zh-cn": "风险在我这里可不是件坏事。足够危险，也就意味着需要足够强大的英雄。说起来，你什么时候也在意起四方殿那套做法了？",
+        "ja": "リスクがあるからといって、悪いものではない。つまりは、強い英雄の力が必要となるのだろう。いつからユーノは、真殿のやり方を信じるようになったのか？",
+        "ko": "위험이 마냥 나쁜 것만은 아니야. 위험이 클수록 더 강한 영웅이 필요할 테니까. 그런데 너... 언제부터 성전 일에 관심을 갖게 된 거야?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "...",
+        "zh-tw": "……",
+        "zh-cn": "……",
+        "ja": "……",
+        "ko": "..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "\"O ye faithless of Septimont, the Divinity is enraged. Should your ruler defy Their will again, doom shall be your fate.\"",
+        "zh-tw": "「聽吧，七丘的無信者們，高天的神已經怒不可遏。倘使七丘的君主再次藐視神的旨意，毀滅即是七丘命運。」",
+        "zh-cn": "“听吧，七丘的无信者们，高天的神已经怒不可遏。倘使七丘的君主再次藐视神的旨意，毁灭即是七丘命运。”",
+        "ja": "「聞きなさい、セブン・ヒルズの信仰心なき者よ。高天の神は怒り狂っている。セブン・ヒルズの王が再び神の意志に背けば、滅びゆく定めにある」",
+        "ko": "「잘 들어라, 일곱 언덕의 무신자들이여. 높은 하늘의 신은 더 이상 분노를 참지 않을 것이다. 만약 일곱 언덕의 왕이 다시 한번 신의 뜻을 무시한다면, 파멸이 곧 일곱 언덕의 운명이 되리라」"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "Lately I've been hearing murmurs from the nobles again, about the ancient prophecy from Ragunna...",
+        "zh-tw": "最近我聽到貴族們又在竊竊私語，議論著來自拉古那的久遠預言……",
+        "zh-cn": "最近我听到贵族们又在窃窃私语，议论着来自拉古那的久远预言……",
+        "ja": "最近、貴族たちの議論を聞いたわ。ラグーナの昔の予言についてね。",
+        "ko": "얼마 전 귀족들이 그 라군나의 오래된 예언에 대해 속삭이는 걸 들었어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "I will admit, those words once carried weight.",
+        "zh-tw": "我承認拉古那人這套陳詞濫調在當年的確極有威脅性。",
+        "zh-cn": "我承认拉古那人这套陈词滥调在当年的确极有威胁性。",
+        "ja": "当時、ラグーナ人の言葉は確かに脅威的だった。",
+        "ko": "나도 그 진부한 말이 당시에는 확실히 위협적이었다고 생각해"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "But when our ancestors crossed the waters and climbed these hills, Ragunna's \"Divinity\" didn't get a seat on the ship.",
+        "zh-tw": "但是很遺憾，七丘的先祖們乘船渡海、登上高地的時候，拉古那的「神」可沒買上船票。",
+        "zh-cn": "但是很遗憾，七丘的先祖们乘船渡海、登上高地的时候，拉古那的“神”可没买上船票。",
+        "ja": "しかし残念ながら、セブン・ヒルズの先祖は船に乗って海を渡ったが、高地に登った時、ラグーナの「神」は船の切符を買わなかった。",
+        "ko": "하지만 안타깝게도, 일곱 언덕의 선조들이 배를 타고 바다를 건너 이곳에 올랐을 때, 라군나의 「신」은 배를 탈 자격조차 없었거든"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "And the Priestesses all said the prophecy was incomplete.",
+        "zh-tw": "而且「諭女」們說過那則預言並不完整——",
+        "zh-cn": "而且「谕女」们说过那则预言并不完整——",
+        "ja": "それに「諭しの女」たちも言っていた。あの予言は欠けている、と。",
+        "ko": "게다가 「예언자」들은 그 예언이 불완전하다고 했잖아"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "\"Only the Hero of Heroes wielding extraordinary power, risen from the dark tides, shall bring eternity to Septimont. Then shall the waters quiet, the tempest still, and glory return with the blood of the old king.\"",
+        "zh-tw": "「唯有手握非凡力量、自黑色浪潮中崛起的「英雄王」能使七丘永恆。他將平息洶湧的暗流與風波，以舊王的血為無上的榮耀加冕」。",
+        "zh-cn": "“唯有手握非凡力量、自黑色浪潮中崛起的「英雄王」能使七丘永恒。他将平息汹涌的暗流与风波，以旧王的血为无上的荣耀加冕”。",
+        "ja": "「ただならぬ力を持ち、黒き波から誕生した『英雄王』だけがセブン・ヒルズを永久の地にできる。英雄王は荒立つ暗流と波風を落ち着かせ、旧王の血をもって最上の栄光を戴冠する」",
+        "ko": "「비범한 힘을 손에 쥐고, 검은 물결 속에서 일어난 「영웅의 왕」만이 일곱 언덕을 영원하게 만들 수 있다. 그들은 거센 해류와 폭풍을 가라앉히고, 옛 왕의 피로 끝없는 영광을 위한 면류관을 만들 것이다」"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Do not forget, this is the other half of the prophecy.",
+        "zh-tw": "別忘了，這是古老拉古那預言的延續。",
+        "zh-cn": "别忘了，这是古老拉古那预言的延续。",
+        "ja": "忘れるな、これも予言の一部だ。",
+        "ko": "잊지 마, 이건 오래된 라군나의 예언이 계속되는 거야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Fabius, Atilius, Valeria... One after another, these heroes have saved Septimont from the brink of ruin.",
+        "zh-tw": "法比烏、阿提留斯、薇利芮爾……一代又一代「英雄王」，一次次地將七丘從困厄中解放。",
+        "zh-cn": "法比乌、阿提留斯、薇利芮尔……一代又一代「英雄王」，一次次地将七丘从困厄中解放。",
+        "ja": "ファビウス、アティリウス、ヴァレリア……先代の「英雄王」は、何度もセブン・ヒルズを災厄から救ってきた。",
+        "ko": "파비우스, 아틸리우스, 발레리아... 한 세대 또 한 세대의 「영웅의 왕」들이 일곱 언덕을 곤경에서 구해 냈지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "As long as a hero stands, no disaster can break this eternal city.",
+        "zh-tw": "只要英雄依舊在，任何危難都無法撼動這座不朽之城。",
+        "zh-cn": "只要英雄依旧在，任何危难都无法撼动这座不朽之城。",
+        "ja": "英雄たちが今も存在している限り、どんな危機が訪れようと城が覆ることはない。",
+        "ko": "영웅이 존재하는 한, 어떤 위기도 이 불멸의 성을 흔들 수 없단 말이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "What if… this time is different? What if ruin is our fate?",
+        "zh-tw": "假如……這次是個例外呢？毀滅才是命運給我們的答案。",
+        "zh-cn": "假如……这次是个例外呢？毁灭才是命运给我们的答案。",
+        "ja": "……もし、今回だけは例外だとしたら？運命の示す先に、破滅が待ってるかもしれないわ。",
+        "ko": "하지만... 이번만큼은 예외라면? 운명이 우리에게 준 답은 파멸이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "...",
+        "zh-tw": "……",
+        "zh-cn": "……",
+        "ja": "……",
+        "ko": "..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Then I will sever that fate with my blade.",
+        "zh-tw": "那就用我的劍，將災厄的命運就此斬斷。",
+        "zh-cn": "那就用我的剑，将灾厄的命运就此斩断。",
+        "ja": "ならば余の剣で、災厄の運命を断ち切ろう。",
+        "ko": "그러면 내 검으로 재앙의 운명을 끊어버리면 돼"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Haha...",
+        "zh-tw": "呵呵……",
+        "zh-cn": "呵呵……",
+        "ja": "ふっ……",
+        "ko": "하하..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "What's so amusing?",
+        "zh-tw": "你笑什麼？",
+        "zh-cn": "你笑什么？",
+        "ja": "なに笑ってるのよ？",
+        "ko": "왜 웃어?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "So the fearless Priestess Iuno can be frightened after all...",
+        "zh-tw": "原來膽大妄為的「諭女」尤諾也會有被嚇到的一天啊……",
+        "zh-cn": "原来胆大妄为的「谕女」尤诺也会有被吓到的一天啊……",
+        "ja": "いや……あの無鉄砲な「諭しの女」のユーノも、恐れを抱くとはな。",
+        "ko": "천하의 「예언자」 유노도 겁을 먹을 때가 있구나 싶어서..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "But it's fine. If you're afraid, don't push yourself. I can handle this alone.",
+        "zh-tw": "嗯……倒也無所謂，要是怕的話，別勉強自己。接下來的事，我一個人就夠了。",
+        "zh-cn": "嗯……倒也无所谓，要是怕的话，别勉强自己。接下来的事，我一个人就够了。",
+        "ja": "むっ……まあ、そうか。無理して恐怖心を抑える必要もない。これからは、余が一人で往く。",
+        "ko": "뭐... 괜찮아. 무서우면 무리할 필요 없어. 앞으로의 일은 나 혼자면 충분해"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Most Revered Priestess, wait for me in the Temple. I shall return victorious.",
+        "zh-tw": "——尊敬的「諭女」，請在四方殿靜候我凱旋的號角吧。",
+        "zh-cn": "——尊敬的「谕女」，请在四方殿静候我凯旋的号角吧。",
+        "ja": "――尊い「諭しの女」様は、真殿で余の凱旋を待つがいい。",
+        "ko": "존경하는 「예언자」님, 테트라고노 성전에서 제 개선 나팔을 기다려 주십시오"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "Frightened? Me? If anything, it's you, trying to shut me out and face it alone.",
+        "zh-tw": "怕？我有什麼好怕？倒是你，該不會要一個人扛下所有，想把我排除在外吧？",
+        "zh-cn": "怕？我有什么好怕？倒是你，该不会要一个人扛下所有，想把我排除在外吧。",
+        "ja": "誰が怖がってるって！？オーガスタこそ、まさか私を置いて全部一人で背負う気？",
+        "ko": "무섭다고? 누가 무섭대! 너야말로, 설마 날 두고 혼자 모든 걸 짊어지려는 건 아니지?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "Fine. Go ahead. You'll come back to me sooner or later.",
+        "zh-tw": "好啊，反正你遲早要回來找我的。",
+        "zh-cn": "好啊，反正你迟早要回来找我的。",
+        "ja": "いいわ。どうせまた、私に泣きついてくるんでしょう。",
+        "ko": "좋아, 어차피 넌 날 찾아오게 될 테니까"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "That, I can't deny.",
+        "zh-tw": "這確實是，無法否認的事。",
+        "zh-cn": "这确实是，无法否认的事。",
+        "ja": "確かに、否定はせん。",
+        "ko": "나 참, 부정할 수 없는 사실이네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "Ha! I knew it. So you do need me for this hunt.",
+        "zh-tw": "哼，果然這場狩獵沒我是行不通的，對吧？",
+        "zh-cn": "哼，果然这场狩猎没我是行不通的，对吧。",
+        "ja": "ふん。やっぱり狩りをするなら、私がいないと話にならないのよ。",
+        "ko": "흥, 역시 이 사냥은 나 없이는 안 되는 거지?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Thank you, Iuno.",
+        "zh-tw": "謝謝你，尤諾。",
+        "zh-cn": "谢谢你，尤诺。",
+        "ja": "ユーノ、いつも感謝している。",
+        "ko": "고마워, 유노"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Iuno",
+        "zh-tw": "尤諾",
+        "zh-cn": "尤诺",
+        "ja": "ユーノ",
+        "ko": "유노"
+       },
+       "text": {
+        "en": "...Why are you saying this?",
+        "zh-tw": "……幹嘛突然說這個。",
+        "zh-cn": "……干嘛突然说这个。",
+        "ja": "……何よ、いきなり。",
+        "ko": "... 뭐야, 갑자기"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "The storm is coming...",
+        "zh-tw": "高天的風暴就要來了……",
+        "zh-cn": "高天的风暴就要来了……",
+        "ja": "高天の嵐が、間もなく訪れるだろう……",
+        "ko": "높은 하늘의 폭풍이 다가오고 있어..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Augusta",
+        "zh-tw": "奧古斯塔",
+        "zh-cn": "奥古斯塔",
+        "ja": "オーガスタ",
+        "ko": "아우구스타"
+       },
+       "text": {
+        "en": "Come, Iuno, my friend. The best way to greet a storm... is to walk straight into it.",
+        "zh-tw": "走吧，尤諾，我的摯友。迎接風暴的最好方式，就是步入它呼嘯的狂風之中。",
+        "zh-cn": "走吧，尤诺，我的挚友。迎接风暴的最好方式，就是步入它呼啸的狂风之中。",
+        "ja": "しかし、嵐を迎える最も良い方法は、吹き荒れる風に自ら飛び込むことだ。行こう、ユーノ……我が親友よ。",
+        "ko": "가자, 유노, 나의 친구여. 폭풍을 맞이하는 가장 좋은 방법은 그 휘몰아치는 바람 속으로 들어가는 거야"
+       }
+      }
+     ]
+    }
+   ],
+   "other": []
+  }
+ ],
+ "slug": "rust-sword-and-the-sun"
+}

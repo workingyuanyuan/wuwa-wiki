@@ -39,6 +39,8 @@ sources:
 | Quests | [First Resonance](/story/chapter-1/first-resonance/#first-resonance) |
 | Speakers | [Chixia](/resonators/chixia/), [Yangyang](/resonators/yangyang/), Receptionist, ??, [Sanhua](/resonators/sanhua/), Child, [Mortefi](/resonators/mortefi/), [Baizhi](/resonators/baizhi/), Rover, Actor No. 1, Actor No. 2, Actor No. 3 |
 | Version added | [1.0](/versions/1-0/) (2024-05-23) |
+| Previous act | [Utterance of Marvels: II](/story/chapter-1/utterance-of-marvels-ii/) |
+| Next act | [Echoing Marche](/story/chapter-1/echoing-marche/) |
 
 ## First Resonance
 
@@ -228,7 +230,7 @@ Choice:
 > - (Hand over the Terminal.)
 
 > You waited for a moment.
->
+
 > **Sanhua**: The Utility module on your Terminal has been upgraded to the latest iteration. Now all the Utilities, including Sensor, Levitator, and Grapple, should be fully functional.
 >
 > **Sanhua**: You are now granted unlimited access to all regions in Jinzhou. I have sent your Terminal ID to every border pass and Resonance Beacon. You will only need to display your Terminal ID, or activate a Beacon with your Terminal for entry.
@@ -266,9 +268,9 @@ Choice:
 > **Chixia**: Rover!
 >
 > **Chixia**: It took you so long. What gives? Was our Magistrate a chatterbox?
->
+
 > You tell Chixia and Yangyang about your conversation with Sanhua.
->
+
 > **Chixia**: So Madam Magistrate's not in the City Hall...
 >
 > **Yangyang**: ...
@@ -322,9 +324,9 @@ Choice:
 >   - *Choice:* I have no idea.
 
 > **Yangyang**: Rover, do you mind if we have a look at the tokens?
->
+
 > You showed Yangyang and Chixia the tokens.
->
+
 > **Chixia**: So, what's so special about them?
 
 Choice:
@@ -378,7 +380,7 @@ Choice:
 > - Have you seen this candy before?
 
 > After a tense moment of silence, the little girl seems to have finally made up her mind about a great sacrifice. She offers you her hand, revealing a small piece of candy.
->
+
 > **Child**: I-I don't have candy like that.
 >
 > **Child**: But I've got this. It's really good. You, erm, you can have one.
@@ -470,9 +472,9 @@ Choice:
 > **Baizhi**: Here you are. The data we collected in the Gorges of Spirits has been submitted for analysis, and we'll have the results today. I have the equipment for your physical examinations ready, too.
 >
 > **Baizhi**: Any discoveries during your trip to the City Hall?
->
+
 > You show Baizhi the tokens and tell her about what happened.
->
+
 > **Yangyang**: What do you think, Baizhi?
 >
 > **Baizhi**: ...
@@ -497,9 +499,9 @@ Choice:
 >   - **Baizhi**: Indeed.
 
 > **Baizhi**: One moment, please.
->
+
 > Soon after, Baizhi returns with Mortefi.
->
+
 > **Mortefi**: Give me the items to be tested. Anything else you need me to know, you can let me know now. You may retrieve your items in twenty minutes, and the analysis report will be ready five minutes after that. Take a right, and you'll find me in the testing room.
 
 Choice:
@@ -878,11 +880,11 @@ Choice:
 ### Look for clues about the tokens
 
 > **Yangyang**: There are two photos here...
->
+
 > One photo shows a group of researchers led by a woman in her thirties. Everyone looks excited and happy.
->
+
 > The other photo shows an infant in diapers, with a slender hand holding a spoon with a sugar pearl in it, directed towards the infant.
->
+
 > **Yangyang**: ...
 
 ### Look for clues about the tokens

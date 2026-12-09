@@ -1,0 +1,1025 @@
+{
+ "id": 110001,
+ "order": 1,
+ "chapter": {
+  "id": 1,
+  "names": {
+   "en": "Jinzhou Rising",
+   "zh-tw": "但覺今州勝舊州",
+   "zh-cn": "但觉今州胜旧州",
+   "ja": "今州の来訪者",
+   "ko": "과거보다 더욱 빛나는 금주"
+  }
+ },
+ "label": {
+  "en": "Prologue",
+  "zh-tw": "序幕",
+  "zh-cn": "序幕",
+  "ja": "序幕",
+  "ko": "서막"
+ },
+ "names": {
+  "en": "Utterance of Marvels: II",
+  "zh-tw": "萬象新聲·下",
+  "zh-cn": "万象新声·下",
+  "ja": "とある漂泊する音の始まり・下",
+  "ko": "새로운 소리 · 하"
+ },
+ "release": {
+  "version": "1.0",
+  "date": "2024-05-23",
+  "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/748",
+  "evidence": "launch client 2330710a"
+ },
+ "quests": [
+  {
+   "id": 139000026,
+   "names": {
+    "en": "Utterance of Marvels: II",
+    "zh-tw": "萬象新聲·下",
+    "zh-cn": "万象新声·下",
+    "ja": "とある漂泊する音の始まり・下",
+    "ko": "새로운 소리 · 하"
+   },
+   "steps": [
+    {
+     "tip": {
+      "en": "Find a suitable Tacet Discord",
+      "zh-tw": "尋找合適的殘象",
+      "zh-cn": "寻找合适的残象",
+      "ja": "吸収できそうな残像を見つける",
+      "ko": "적합한 잔상 찾기"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_序章_2_2",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "I'm gonna get you one you can absorb. I never go back on my promise! Your hero Chixia's on the hunt!",
+        "zh-tw": "剛好這一路，說過給漂泊者整個能吸收的，熾霞我說到做到，這就開始地毯式搜捕！",
+        "zh-cn": "刚好这一路，说过给漂泊者整个能吸收的，炽霞我说到做到，这就开始地毯式搜捕！",
+        "ja": "ちょうどよかった｡ここら辺で漂泊者が吸収できるヤツを捕まえよう、この熾霞が片っ端から探してあげる！",
+        "ko": "잔향 흡수 테스트를 시켜준다고 했으니까, 지키는 게 인지상정이지? 수색을 시작해 볼까!"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Defeat Stonewall Bracer",
+      "zh-tw": "擊敗堅岩鬥士",
+      "zh-cn": "击败坚岩斗士",
+      "ja": "巨岩の闘士を倒す",
+      "ko": "거암 투사 격파"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_序章_2_4",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Baizhi",
+        "zh-tw": "白芷",
+        "zh-cn": "白芷",
+        "ja": "白芷（ビャクシ）",
+        "ko": "설지"
+       },
+       "text": {
+        "en": "Can you reenact what you did before?",
+        "zh-tw": "無法複現嗎？",
+        "zh-cn": "无法复现吗？",
+        "ja": "さっきの再現できる？",
+        "ko": "흡수가 안 되나요?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "(Shake your head.)",
+          "zh-tw": "（搖頭。）",
+          "zh-cn": "（摇头。）",
+          "ja": "（首を横に振る）",
+          "ko": "(절레절레)"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "I feel nothing.",
+          "zh-tw": "沒有感覺。",
+          "zh-cn": "没有感觉。",
+          "ja": "ピンと来ない。",
+          "ko": "흠, 아무 느낌이 없어요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "I don't have the feeling of being pushed like I did before.",
+          "zh-tw": "沒有之前被牽引的感受。",
+          "zh-cn": "没有之前被牵引的感受。",
+          "ja": "さっきみたいな何かに引っ張られる感覚がない。",
+          "ko": "이전에 끌렸던 느낌이 없어요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "Hmm, maybe you can only absorb the powerful ones with your body?",
+        "zh-tw": "難道只有厲害的殘象漂泊者才能肉身吸收嗎？",
+        "zh-cn": "难道只有厉害的残象漂泊者才能肉身吸收吗？",
+        "ja": "漂泊者が吸収できるのはすごい残像だけなのか？",
+        "ko": "강력한 잔상이어야만 직접 흡수가 되는 건가?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "Or does it have to be a certain type of Tacet Discord?",
+        "zh-tw": "或者需要是特定種類？",
+        "zh-cn": "或者需要是特定种类？",
+        "ja": "もしくは種類が限られているとか？",
+        "ko": "아니면… 종류가 따로 있나?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "Or maybe...",
+        "zh-tw": "還是……",
+        "zh-cn": "还是……",
+        "ja": "それとも……",
+        "ko": "아니면…"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_新主线_CE版_序章_3_3",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "Maybe we should give your Terminal a whirl?",
+        "zh-tw": "要不然用終端試試？",
+        "zh-cn": "要不然用终端试试？",
+        "ja": "デバイスでならできる……とか？",
+        "ko": "단말기로… 해 보는 건 어때?"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Absorb the Reverberation and obtain an Echo",
+      "zh-tw": "吸收殘響，獲得聲骸",
+      "zh-cn": "吸收残响，获得声骸",
+      "ja": "残響を吸収し、音骸を獲得",
+      "ko": "잔향을 흡수하여 에코 획득"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_序章_3_4",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "Yay! It worked!",
+        "zh-tw": "大成功！",
+        "zh-cn": "大成功！",
+        "ja": "大成功！",
+        "ko": "대성공!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "I've never seen a gourd quite like yours before, but it sure is working just fine.",
+        "zh-tw": "雖然看不出漂泊者的終端是哪裡的樣式，但看來一樣好用啊~",
+        "zh-cn": "虽然看不出漂泊者的终端是哪里的样式，但看来一样好用啊~",
+        "ja": "漂泊者のデバイス、どこのなのかわからないけど、ちゃんと使えるんじゃん。",
+        "ko": "어떤 스타일의 단말기인지는 모르겠지만, 효율성은 최고 같은데!"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Equip the Echo",
+      "zh-tw": "裝配聲骸",
+      "zh-cn": "装配声骸",
+      "ja": "音骸を装備",
+      "ko": "에코 장착"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_序章-第一章_功能引导旁白相关内容_3_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "Hmm... Your Terminal's got a different look, but the functions are pretty much the same.",
+        "zh-tw": "唔……看來終端雖然樣式不同，但和我們的終端功能基本上差不多嘛。",
+        "zh-cn": "唔……看来终端虽然样式不同，但和我们的终端功能基本上差不多嘛。",
+        "ja": "うーん……見た目は少し変わってるけど、基本的な機能はあたしたちのデバイスのと同じだね。",
+        "ko": "음… 단말기 모델은 좀 다르게 생겼지만, 기능은 우리 거랑 비슷비슷하네"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Head to Jinzhou",
+      "zh-tw": "前往今州城",
+      "zh-cn": "前往今州城",
+      "ja": "今州に向かう",
+      "ko": "금주성으로 이동"
+     }
+    },
+    {
+     "tip": {
+      "en": "(Optional) Activate Resonance Beacon",
+      "zh-tw": "（可選）啟用小型信標",
+      "zh-cn": "（可选）激活小型信标",
+      "ja": "（選択可）小型信号塔を解放",
+      "ko": "(옵션) 소형 비콘 활성화"
+     }
+    },
+    {
+     "tip": {
+      "en": "Head to Jinzhou",
+      "zh-tw": "前往今州城",
+      "zh-cn": "前往今州城",
+      "ja": "今州に向かう",
+      "ko": "금주성으로 이동"
+     }
+    },
+    {
+     "tip": {
+      "en": "Head to Jinzhou",
+      "zh-tw": "前往今州城",
+      "zh-cn": "前往今州城",
+      "ja": "今州に向かう",
+      "ko": "금주성으로 이동"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_序章_2_5",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "Look! Jinzhou City's just up ahead!",
+        "zh-tw": "啊，今州城，就在前面了！",
+        "zh-cn": "啊，今州城，就在前面了！",
+        "ja": "あ、今州城はこの先だよ！",
+        "ko": "아, 저 앞이, 금주성이야!"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Head to Jinzhou",
+      "zh-tw": "前往今州城",
+      "zh-cn": "前往今州城",
+      "ja": "今州に向かう",
+      "ko": "금주성으로 이동"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_序章_2_6",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "...Rover?",
+        "zh-tw": "……漂泊者？",
+        "zh-cn": "……漂泊者？",
+        "ja": "……漂泊者さん？",
+        "ko": "…방랑자?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Hehe, there you are.",
+        "zh-tw": "啊，找到你了。",
+        "zh-cn": "啊，找到你了。",
+        "ja": "見つけた……。",
+        "ko": "여기 있었네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "My dearest...",
+        "zh-tw": "……我親愛的。",
+        "zh-cn": "……我亲爱的。",
+        "ja": "……私だけの……",
+        "ko": "사랑하는…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "...seed of fate.",
+        "zh-tw": "……命·定·之·種。",
+        "zh-cn": "……命·定·之·种。",
+        "ja": "……運命の種……。",
+        "ko": "운명의… 씨앗…"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第一幕_嘤鸣初相召_5_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "Alrighty. What should we do next?",
+        "zh-tw": "好嘞，接下來怎麼安排？",
+        "zh-cn": "好叻，接下来怎么安排？",
+        "ja": "さてと、これからどうしよっか？",
+        "ko": "다 왔다! 다음은 어떻게 할까?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "Shall we go grab a bite?",
+        "zh-tw": "先帶漂泊者去撮一頓，怎麼樣？",
+        "zh-cn": "先带漂泊者去撮一顿，怎么样？",
+        "ja": "美味しいものでも食べに行く？",
+        "ko": "일단 밥부터 먹을까? 어때?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Sounds good.",
+          "zh-tw": "好主意。",
+          "zh-cn": "好主意。",
+          "ja": "賛成。",
+          "ko": "좋은 생각이에요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "We should visit the City Hall.",
+          "zh-tw": "先去邊庭。",
+          "zh-cn": "先去边庭。",
+          "ja": "辺庭に行く。",
+          "ko": "먼저 변정에 가야 겠어요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "I should go get my body check-up.",
+          "zh-tw": "先去檢查。",
+          "zh-cn": "先去检查。",
+          "ja": "検査に行く。",
+          "ko": "우선 검사부터 해야 겠어요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "Let's focus on the task at hand.",
+          "zh-tw": "正事要緊。",
+          "zh-cn": "正事要紧。",
+          "ja": "まだやるべきことがある。",
+          "ko": "밥보다 할 일이 먼저죠"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Baizhi",
+        "zh-tw": "白芷",
+        "zh-cn": "白芷",
+        "ja": "白芷（ビャクシ）",
+        "ko": "설지"
+       },
+       "text": {
+        "en": "I am to return to the Academy.",
+        "zh-tw": "我需要先返回研究院一趟。",
+        "zh-cn": "我需要先返回研究院一趟。",
+        "ja": "私は一旦研究院に戻るわ。",
+        "ko": "저는 연구원으로 돌아갈게요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Baizhi",
+        "zh-tw": "白芷",
+        "zh-cn": "白芷",
+        "ja": "白芷（ビャクシ）",
+        "ko": "설지"
+       },
+       "text": {
+        "en": "The anomalies at the Gorges of Spirits, the resurgence of that Tacet Field, and the many Waveworn Phenomena occurrences... I should report them in time.",
+        "zh-tw": "雲陵谷異變，無音區復蘇，海蝕現象頻發，這些異常情況信息，也需要有人及時同步上報。",
+        "zh-cn": "云陵谷异变，无音区复苏，海蚀现象频发，这些异常情况信息，也需要有人及时同步上报。",
+        "ja": "雲陵谷の異変、無音区の復活、頻発する海蝕現象……これらの異常な状況について報告しないと。",
+        "ko": "협곡의 변화나, 무음 구역 부활, 비명 이상 현상… 빈번하게 발생하는 상황은 제때 보고하는 게 나아서요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Then I'll go submit our report, and prepare the documentation needed for Rover's audience with the Magistrate while I'm there.",
+        "zh-tw": "那我先前往邊庭上報，也將漂泊者的會面手續一併辦理了。",
+        "zh-cn": "那我先前往边庭上报，也将漂泊者的会面手续一并办理了。",
+        "ja": "辺庭への報告は私に任せてください。ついでに漂泊者さんの謁見の手続きもしておきます。",
+        "ko": "저는 변정에 보고하고 면회 수속 절차도 신청할게요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Documentation?",
+          "zh-tw": "還有手續？",
+          "zh-cn": "还有手续？",
+          "ja": "手続きがあるのか？",
+          "ko": "수속 절차가 따로 있었어요?"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "It's the political hub of Jinzhou, and where the Grand Library is located.",
+            "zh-tw": "作為今州的政治中心和類書的所在地。",
+            "zh-cn": "作为今州的政治中心和类书的所在地。",
+            "ja": "今州は政治の中心地であり、類書の所在地です。",
+            "ko": "중심지이자 아카이브의 본거지니까요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "The City Hall is an important place. Seeking an audience with the Magistrate isn't too difficult, but there are still rules to follow.",
+            "zh-tw": "邊庭畢竟還是官署，也是要地，面見令尹雖不是什麼難事，但總歸還是有必要的規範流程要走。",
+            "zh-cn": "边庭毕竟还是官署，也是要地，面见令尹虽不是什么难事，但总归还是有必要的规范流程要走。",
+            "ja": "辺庭は今州の官署の役割を担う、言わば都市を機能させるための要地です。なので、令尹様に謁見すること自体はそこまで難しくはないのですが、正規の手続きが必要となります。",
+            "ko": "영윤 대인을 만나는 건 어렵지 않지만, 변정은 행정 기관이자 요지니까, 아무래도 필수적인 절차들이 있죠"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "Sounds like a lot of work.",
+          "zh-tw": "這麼麻煩？",
+          "zh-cn": "这么麻烦？",
+          "ja": "手間がかかりそう。",
+          "ko": "그렇게 복잡해요?"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "It may take some time, but there won't be too much paperwork.",
+            "zh-tw": "雖然需要一些時間，但其實手續並不繁瑣。",
+            "zh-cn": "虽然需要一些时间，但其实手续并不繁琐。",
+            "ja": "たしかに少々時間はかかりますが、そう大した手間はかかりませんよ。",
+            "ko": "시간은 좀 걸리지만, 절차는 복잡하지 않아요"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "male": {
+           "en": "What about me?",
+           "zh-tw": "那我？",
+           "zh-cn": "那我？",
+           "ja": "俺はどうすればいい？",
+           "ko": "저는요?"
+          },
+          "female": {
+           "en": "What about me?",
+           "zh-tw": "那我？",
+           "zh-cn": "那我？",
+           "ja": "私はどうすればいい？",
+           "ko": "저는요?"
+          }
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "Okay.",
+          "zh-tw": "好。",
+          "zh-cn": "好。",
+          "ja": "わかった。",
+          "ko": "좋아요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "Then I guess I'll take Rover over to the Nexus Tower for registration first, and we'll just hang out for a while.",
+        "zh-tw": "那我先帶漂泊者去中樞信標登記？然後到處逛逛？",
+        "zh-cn": "那我先带漂泊者去中枢信标登记？然后到处逛逛？",
+        "ja": "中枢信号塔を登録してもらいたいし、あたしが漂泊者を案内するよ。それが終わったらテキトーに近くを見て回ろっか。",
+        "ko": "그럼 내가 방랑자랑 중추 비콘에 갈까? 구경도 하고"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "male": {
+         "en": "Being new to Jinzhou and all, he can't be left standing outside the City Hall with nothing to do.",
+         "zh-tw": "總不能漂泊者剛來到今州，就讓他杵在邊庭那塊幹等著吧。",
+         "zh-cn": "总不能漂泊者刚来到今州，就让他杵在边庭那块干等着吧。",
+         "ja": "今州に初めて来た人を、辺庭に突っ立たせておくわけにはいかないでしょ？",
+         "ko": "이제 막 금주에 온 참인데, 시간 낭비를 시키면 안 되지!"
+        },
+        "female": {
+         "en": "Being new to Jinzhou and all, she can't be left standing outside the City Hall with nothing to do.",
+         "zh-tw": "總不能漂泊者剛來到今州，就讓她杵在邊庭那塊幹等著吧。",
+         "zh-cn": "总不能漂泊者刚来到今州，就让她杵在边庭那块干等着吧。",
+         "ja": "今州に初めて来た人を、辺庭に突っ立たせておくわけにはいかないでしょ？",
+         "ko": "이제 막 금주에 온 참인데, 시간 낭비를 시키면 안 되지!"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "Hospitality is our local speciality, you know!",
+        "zh-tw": "但凡等一刻鐘，都不符合我大今州熱情好客、溫柔體貼的城市人民風貌！",
+        "zh-cn": "但凡等一刻钟，都不符合我大今州热情好客、温柔体贴的城市人民风貌！",
+        "ja": "それに、一秒でも退屈されたら、あたしら今州民のおもてなし精神に反するよ！",
+        "ko": "1분 1초도 허투루 쓰지 않게 해 주겠어. 금주 사람들의 열정을 보여주자고!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Then I'll leave you in Chixia's care, Rover. Is that alright with you? I'll give you a call once the paperwork is done.",
+        "zh-tw": "那待我將會面手續辦妥，就麻煩熾霞領漂泊者到邊庭了。",
+        "zh-cn": "那待我将会面手续办妥，就麻烦炽霞领漂泊者到边庭了。",
+        "ja": "では私は謁見の手続きをしてきます。熾霞は辺庭まで、漂泊者さんの案内をお願いね。",
+        "ko": "절차 처리 후에 연락할게요. 그때 방랑자와 변정으로 오시면 되겠네요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "Leave it to me!",
+        "zh-tw": "放心放心，包在我身上！",
+        "zh-cn": "放心放心，包在我身上！",
+        "ja": "うん、任せて！",
+        "ko": "걱정 마셔! 맡겨달라고!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Baizhi",
+        "zh-tw": "白芷",
+        "zh-cn": "白芷",
+        "ja": "白芷（ビャクシ）",
+        "ko": "설지"
+       },
+       "text": {
+        "en": "I'll send the Branch of Resonmedical Science a notice. We need to conduct a throughout physical examination on you to make sure you are fine.",
+        "zh-tw": "研究院那，我會和共鳴醫療科打好招呼，你身上的異常，最好做一個整體的檢查。",
+        "zh-cn": "研究院那，我会和共鸣医疗科打好招呼，你身上的异常，最好做一个整体的检查。",
+        "ja": "後で共鳴医療課にも話を通しておこうと思うのだけれど、身体状況を考慮するとあなたは全体検査を受けるべきよ。",
+        "ko": "일단 제가 공명 의료과에 말해 둘게요. 전반적으로 검사를 받는 게 좋겠어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Baizhi",
+        "zh-tw": "白芷",
+        "zh-cn": "白芷",
+        "ja": "白芷（ビャクシ）",
+        "ko": "설지"
+       },
+       "text": {
+        "en": "Come visit the Academy after your audience if you have no other plans.",
+        "zh-tw": "會面之後，倘若沒有其他安排，來研究院一趟吧。",
+        "zh-cn": "会面之后，倘若没有其他安排，来研究院一趟吧。",
+        "ja": "謁見が終わったら、研究院に来て？",
+        "ko": "면회 후에 다른 일정이 없으면 연구원으로 오세요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "A thorough examination?",
+          "zh-tw": "身體檢查？",
+          "zh-cn": "身体检查？",
+          "ja": "検査？",
+          "ko": "신체검사?"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Baizhi",
+            "zh-tw": "白芷",
+            "zh-cn": "白芷",
+            "ja": "白芷（ビャクシ）",
+            "ko": "설지"
+           },
+           "text": {
+            "en": "Yes. A physical examination would be required to determine if any disease is present. If no medical issues are found, we'll conduct further monitoring and analysis to understand what happened to your body.",
+            "zh-tw": "以身體檢查為主，會優先排查排除病變可能。倘若並無明顯異常，則會需要監測並記錄你的體徵資料和身體數據，用以分析研究，獲取結論。",
+            "zh-cn": "以身体检查为主，会优先排查排除病变可能。倘若并无明显异常，则会需要监测并记录你的体征信息和身体数据，用以分析研究，获取结论。",
+            "ja": "主に検体、病変によるリスクの排除、そして、バイタル情報と身体データを監視し記録する。得た情報やデータは全て分析、研究に利用させてもらう。",
+            "ko": "신체검사를 중심으로 병리 변화를 조사할 거예요. 뚜렷한 이상이 없다면 징후 정보와 신체 데이터를 모니터링하고 기록한 뒤 분석하고 연구할 거고요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Baizhi",
+            "zh-tw": "白芷",
+            "zh-cn": "白芷",
+            "ja": "白芷（ビャクシ）",
+            "ko": "설지"
+           },
+           "text": {
+            "en": "Of course, we won't do anything without your consent.",
+            "zh-tw": "當然，監測和記錄是在征得你同意的前提下。",
+            "zh-cn": "当然，监测和记录是在征得你同意的前提下。",
+            "ja": "……もちろん、勝手には使わないわ。すべて、あなたが同意してくれたら、という話。",
+            "ko": "물론 모든 과정은 당신의 동의를 거칠 거예요"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "The Academy?",
+          "zh-tw": "研究院？",
+          "zh-cn": "研究院？",
+          "ja": "研究院？",
+          "ko": "연구원?"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Baizhi",
+            "zh-tw": "白芷",
+            "zh-cn": "白芷",
+            "ja": "白芷（ビャクシ）",
+            "ko": "설지"
+           },
+           "text": {
+            "en": "The unique nature of your condition requires specialized treatment only available in the Huaxu Academy.",
+            "zh-tw": "今州平常的醫館藥鋪，應當處理不了你的情況。",
+            "zh-cn": "今州平常的医馆药铺，应当处理不了你的情况。",
+            "ja": "今州にある民間病院では、この状況に対処できないと思うわ。",
+            "ko": "금주의 일반 병원에서는 방랑자의 상황을 처리할 수 없어요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Baizhi",
+            "zh-tw": "白芷",
+            "zh-cn": "白芷",
+            "ja": "白芷（ビャクシ）",
+            "ko": "설지"
+           },
+           "text": {
+            "en": "And your body is bound to arouse the interest of many researchers.",
+            "zh-tw": "而你的身體必然會引起很多人的興趣。",
+            "zh-cn": "而你的身体必然会引起很多人的兴趣。",
+            "ja": "あなたの体……さぞ多くの研究員が興味を持つでしょうね……",
+            "ko": "많은 사람들이 당신에게 관심이 많기도 하고요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Baizhi",
+            "zh-tw": "白芷",
+            "zh-cn": "白芷",
+            "ja": "白芷（ビャクシ）",
+            "ko": "설지"
+           },
+           "text": {
+            "en": "Myself included.",
+            "zh-tw": "也包括我。",
+            "zh-cn": "也包括我。",
+            "ja": "……私も含めて。",
+            "ko": "저도 그렇고"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "Baizhi, I think your last sentence could be worded better...",
+            "zh-tw": "白芷，這話有點令人誤解了……",
+            "zh-cn": "白芷，这话有点令人误解了……",
+            "ja": "白芷……その言い方はちょっと……。",
+            "ko": "설지, 그 말은 조금 오해의 소지가…"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Baizhi",
+            "zh-tw": "白芷",
+            "zh-cn": "白芷",
+            "ja": "白芷（ビャクシ）",
+            "ko": "설지"
+           },
+           "text": {
+            "en": "I see. I agree that my phrasing lacked the attention to detail. Please allow me to reorganize my words.",
+            "zh-tw": "嗯，的確表述還不夠嚴謹準確，我重新斟酌措辭。",
+            "zh-cn": "嗯，的确表述还不够严谨准确，我重新斟酌措辞。",
+            "ja": "……安心して。法に触れることはしないから。",
+            "ko": "아… 정확한 표현은 아니었네요. 앞으로 조심하죠"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "Sure.",
+          "zh-tw": "可以。",
+          "zh-cn": "可以。",
+          "ja": "わかった。",
+          "ko": "네, 알겠어요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "You guys done yet?",
+        "zh-tw": "話不多說！",
+        "zh-cn": "话不多说！",
+        "ja": "それじゃあ、早速！",
+        "ko": "이제 그만!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "What's the hold up. Let's move, then I'll have more time to show Rover around!",
+        "zh-tw": "還耽擱什麼，要是行動夠快，我還能帶漂泊者到處逛逛！",
+        "zh-cn": "还耽搁什么，要是行动够快，我还能带漂泊者到处逛逛！",
+        "ja": "ほら、もたもたしないで！漂泊者を案内したい場所はたっくさんあるから！",
+        "ko": "시간 없어! 빠르게 행동해야 여기저기 가볼 수 있다고!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Chixia",
+        "zh-tw": "熾霞",
+        "zh-cn": "炽霞",
+        "ja": "熾霞（シカ）",
+        "ko": "치샤"
+       },
+       "text": {
+        "en": "We've got loads of fun in Jinzhou! We can go watch Liondances, Hero Plays, Stand-up Shows, and then maybe the Martial Championships... Plus tons of different treats to try out. You think it, we have it.",
+        "zh-tw": "今州城裡有許多有趣的，太平樂、英雄戲、摺子書、拳道賽……還有各式各樣好吃的，只有你想不到，沒有城內找不著的。",
+        "zh-cn": "今州城里有许多有趣的，太平乐、英雄戏、折子书、拳道赛……还有各式各样好吃的，只有你想不到，没有城内找不着的。",
+        "ja": "獅子舞、ヒーローショー、折子書、拳法試合……それに、美味しいものも数えきれないほどあるんだ！今州城にないものはない！",
+        "ko": "금주성엔 재밌는 게 많아! 사자춤, 영웅극, 거기다 무술시합… 맛집도 얼마나 많은데! 금주 안에는 없는 게 없단 말씀!"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Let's go.",
+          "zh-tw": "那走吧。",
+          "zh-cn": "那走吧。",
+          "ja": "行こうか。",
+          "ko": "그럼 가볼까요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "Let's split up.",
+          "zh-tw": "分頭行動。",
+          "zh-cn": "分头行动。",
+          "ja": "一旦別行動で。",
+          "ko": "그럼 우리 일단 따로 행동하죠"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "Yangyang, Baizhi, see you later.",
+          "zh-tw": "晚點見。",
+          "zh-cn": "晚点见。",
+          "ja": "また後で。",
+          "ko": "양양, 설지, 나중에 봐요"
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第一幕_嘤鸣初相召_6_1",
+     "lines": [
+      {
+       "movie": "C3jinzhoutexie",
+       "captions": []
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Head to Jinzhou",
+      "zh-tw": "前往今州城",
+      "zh-cn": "前往今州城",
+      "ja": "今州に向かう",
+      "ko": "금주성으로 이동"
+     }
+    }
+   ],
+   "other": []
+  }
+ ],
+ "slug": "utterance-of-marvels-ii"
+}

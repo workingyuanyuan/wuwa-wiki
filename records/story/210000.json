@@ -1,0 +1,5310 @@
+{
+ "id": 210000,
+ "order": 11,
+ "chapter": {
+  "id": 2,
+  "names": {
+   "en": "Even When Divinity Remains Silent",
+   "zh-tw": "即使神明緘默不言",
+   "zh-cn": "即使神明缄默不言",
+   "ja": "神が黙したままだとしても",
+   "ko": "신이 침묵할지라도"
+  }
+ },
+ "label": {
+  "en": "Chapter II Prologue",
+  "zh-tw": "第二章·序幕",
+  "zh-cn": "第二章·序幕",
+  "ja": "第二章・序幕",
+  "ko": "제2장 · 서막"
+ },
+ "names": {
+  "en": "Through the Sea Thou Break",
+  "zh-tw": "如一葉小舟穿行於茫茫海洋",
+  "zh-cn": "如一叶小舟穿行于茫茫海洋",
+  "ja": "大洋を渡る小舟の如く",
+  "ko": "망망대해를 누비는 작은 배처럼"
+ },
+ "release": {
+  "version": "2.0",
+  "date": "2025-01-02",
+  "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/1912",
+  "evidence": "【潮汐任務】第二章・序幕「如一葉小舟穿行於茫茫海洋」"
+ },
+ "quests": [
+  {
+   "id": 114000026,
+   "names": {
+    "en": "Through the Sea Thou Break",
+    "zh-tw": "如一葉小舟穿行於茫茫海洋",
+    "zh-cn": "如一叶小舟穿行于茫茫海洋",
+    "ja": "大洋を渡る小舟の如く",
+    "ko": "망망대해를 누비는 작은 배처럼"
+   },
+   "steps": [
+    {
+     "tip": {
+      "en": "Go to the Black Shores",
+      "zh-tw": "前往黑海岸",
+      "zh-cn": "前往黑海岸",
+      "ja": "ブラックショアに向かう",
+      "ko": "검은 해안으로 이동"
+     }
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_15_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人（通訊中）",
+        "zh-cn": "守岸人（通讯中）",
+        "ja": "ショアキーパー",
+        "ko": "파수인 (통신 중)"
+       },
+       "text": {
+        "en": "It's been some time... Have you been well?",
+        "zh-tw": "好久不見……你還好嗎？",
+        "zh-cn": "好久不见……你还好吗？",
+        "ja": "久しぶり……元気にしてた？",
+        "ko": "오랜만이에요... 잘 지내시나요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人（通訊中）",
+        "zh-cn": "守岸人（通讯中）",
+        "ja": "ショアキーパー",
+        "ko": "파수인 (통신 중)"
+       },
+       "text": {
+        "en": "I'm calling because I have news about Abby's situation.",
+        "zh-tw": "聯繫你是因為……關於阿布的情況，我有些新的發現。",
+        "zh-cn": "联系你是因为……关于阿布的情况，我有些新的发现。",
+        "ja": "アブについて……新たな情報を見つけた。",
+        "ko": "아브의 상황에 관해... 새로운 사실을 발견해서 연락드렸어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人（通訊中）",
+        "zh-cn": "守岸人（通讯中）",
+        "ja": "ショアキーパー",
+        "ko": "파수인 (통신 중)"
+       },
+       "text": {
+        "en": "When you have a moment, could you return to the Black Shores? I'll be here whenever you're ready to visit.",
+        "zh-tw": "你有空回來一趟嗎？隨時都可以，我會在黑海岸等著你。",
+        "zh-cn": "你有空回来一趟吗？随时都可以，我会在黑海岸等着你。",
+        "ja": "一度戻ってきて。ブラックショアで待ってる。",
+        "ko": "시간이 나시면 잠깐 돌아와 주시겠어요? 언제든지 괜찮아요. 검은 해안에서 기다릴게요"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Meet with Shorekeeper",
+      "zh-tw": "與守岸人見面",
+      "zh-cn": "与守岸人见面",
+      "ja": "ショアキーパーに会う",
+      "ko": "파수인과 만나기"
+     }
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_1_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "You're back.",
+        "zh-tw": "……你回來了。",
+        "zh-cn": "……你回来了。",
+        "ja": "……おかえりなさい。",
+        "ko": "오셨군요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Yes, I am.",
+          "zh-tw": "嗯，我回來了。",
+          "zh-cn": "嗯，我回来了。",
+          "ja": "うん、ただいま。",
+          "ko": "네"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Shorekeeper",
+            "zh-tw": "守岸人",
+            "zh-cn": "守岸人",
+            "ja": "ショアキーパー",
+            "ko": "파수인"
+           },
+           "text": {
+            "en": "The Black Shores welcomes your return.",
+            "zh-tw": "歡迎回到，這片屬於你的海岸。",
+            "zh-cn": "欢迎回到，这片属于你的海岸。",
+            "ja": "この岸はあなたのもの。だから、いつでもあなたを歓迎する。",
+            "ko": "잘 오셨어요. 당신만을 위한 해안에"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "male": {
+           "en": "Why are you playing alone?",
+           "zh-tw": "怎麼一個人在彈鋼琴？",
+           "zh-cn": "怎么一个人在弹钢琴？",
+           "ja": "どうして一人でピアノを弾いてるんだ？",
+           "ko": "왜 혼자서 피아노를 치고 있어요?"
+          },
+          "female": {
+           "en": "Why are you playing alone?",
+           "zh-tw": "怎麼一個人在彈鋼琴？",
+           "zh-cn": "怎么一个人在弹钢琴？",
+           "ja": "どうして一人でピアノを弾くの？",
+           "ko": "왜 혼자서 피아노를 치고 있어요?"
+          }
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Shorekeeper",
+            "zh-tw": "守岸人",
+            "zh-cn": "守岸人",
+            "ja": "ショアキーパー",
+            "ko": "파수인"
+           },
+           "text": {
+            "en": "I am expressing myself through music... just like you taught me.",
+            "zh-tw": "像這樣把自己的所思所想，透過音樂表達出來……是你教會我的事。",
+            "zh-cn": "像这样把自己的所思所想，通过音乐表达出来……是你教会我的事。",
+            "ja": "自分の意思を音に乗せて伝える……これはあなたから教わったこと。",
+            "ko": "제 생각을 음악으로 표현하고 있었어요... 당신이 가르쳐준 것처럼"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "I asked you here to talk about Abby. Have you noticed an increase in its hunger or fatigue lately?",
+        "zh-tw": "這次叫你回來，是關於之前你提過的，和阿布有關的事情……這段時間，它「飢餓」和「嗜睡」的狀態是否有所增加？",
+        "zh-cn": "这次叫你回来，是关于之前你提过的，和阿布有关的事情……这段时间，它“饥饿”和“嗜睡”的状态是否有所增加？",
+        "ja": "今回あなたを呼び出したのは、前に伝えたアブの異変について話すため……以前観測したアブの「飢え」と「眠気」に変化はある？",
+        "ko": "이번에 당신을 부른 건 전에 언급한 아브에 관한 일 때문이에요... 요즘 아브가 「배고프다」거나 「잠이 많은」 상태가 잦아지지 않았나요?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Yes, it's been more noticeable lately.",
+          "zh-tw": "的確比之前要頻繁很多。",
+          "zh-cn": "的确比之前要频繁很多。",
+          "ja": "前より増えている。",
+          "ko": "확실히 전보다는 자주 그러는 것 같아요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Then my suspicion was correct.",
+        "zh-tw": "果然是這樣……",
+        "zh-cn": "果然是这样……",
+        "ja": "やっぱり……",
+        "ko": "역시..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "The unusual frequency I noticed is from Abby. The change is subtle, but it's getting stronger.",
+        "zh-tw": "之前我感知到你身體中頻率的異常，的確是來源於阿布，現在這段頻率的異常波動有所加強，雖然只是微小到近乎不可計的變化……",
+        "zh-cn": "之前我感知到你身体中频率的异常，的确是来源于阿布，现在这段频率的异常波动有所加强，虽然只是微小到近乎不可计的变化……",
+        "ja": "この前、あなたの体に感じた周波数の異常……あれは紛れもなくアブが原因。そして、その周波数の異常波動はより顕著になっている。その程度は想定できないほど微小だけれど……",
+        "ko": "지난번에 당신 몸속에서 감지한 이상 주파수는 확실히 아브 때문이었군요. 지금은 주파수의 이상 파동이 더 강해졌어요. 비록 아주 작은 변화이긴 하지만..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Its frequency... is weakening.",
+        "zh-tw": "……但阿布的頻率，的確正在以一種極其緩慢的速度衰減。",
+        "zh-cn": "……但阿布的频率，的确正在以一种极其缓慢的速度衰减。",
+        "ja": "……アブの周波数は緩やかながらも、確実に衰退している。",
+        "ko": "...아브의 주파수가 아주 천천히 약해지고 있어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Abby was worried about how this might affect you and has been asking for my help.",
+        "zh-tw": "上次見面時，它很關心自己的頻率衰減會不會影響到你，一直在向我尋求解決方法。",
+        "zh-cn": "上次见面时，它很关心自己的频率衰减会不会影响到你，一直在向我寻求解决方法。",
+        "ja": "前回アブと会った時、自分の周波数の衰退があなたに影響していないか心配していた。それで、私に解決策を求めてきた。",
+        "ko": "지난번 만났을 때 자신의 주파수가 약해지는 것이 당신한테까지 영향을 미칠까 봐 굉장히 걱정하더군요. 저한테 계속해서 해결 방법을 물어봤어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "...The one I'm trying to protect might be facing danger because of me. I can sense how anxious Abby is.",
+        "zh-tw": "……想要守護的人，或許正在面臨著因自己而產生的危險，我能夠感受到……阿布急切的心情。",
+        "zh-cn": "……想要守护的人，或许正在面临着因自己而产生的危险，我能够感受到……阿布急切的心情。",
+        "ja": "……守りたい人が自分のせいで、危険に晒される。アブが感じたその気持ち……私は知ってるから。",
+        "ko": "...지켜주고 싶은 사람이 오히려 자신 때문에 위험해져선 안 된다는 아브의 간절한 마음을... 느낄 수 있었죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "I've looked into the most viable solution for Abby's weakening frequency.",
+        "zh-tw": "有關阿布的頻率衰減，我找到了可行性最高的解決方案。",
+        "zh-cn": "有关阿布的频率衰减，我找到了可行性最高的解决方案。",
+        "ja": "私は実現可能な解決策を探り……そして、見つけた。",
+        "ko": "아브의 주파수 약화에 대해서는, 제가 실행 가능한 해결 방안을 찾아냈어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Before I explain, you should see a past record stored in Tethys. It's important for you to see it yourself.",
+        "zh-tw": "但在說明這個方案之前，泰緹斯的底層空間中，有一段過去遺留的紀錄……我想，你有必要親自查看一下。",
+        "zh-cn": "但在说明这个方案之前，泰缇斯的底层空间中，有一段过去遗留的记录……我想，你有必要亲自查看一下。",
+        "ja": "でも、説明に入る前に……テティスの底に、過去の記録が残されている。それをあなたに確かめてほしい。",
+        "ko": "하지만, 설명 드리기 전에 우선 테티스의 아래층 공간 속 기록에 대해 아셔야 할 것 같아요... 당신이 직접 보시는 편이 좋겠네요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "It may answer some questions.",
+        "zh-tw": "它或許也能夠解答一些你的問題。",
+        "zh-cn": "它或许也能够解答一些你的问题。",
+        "ja": "もしかして、いくつかの疑問に対する答えになるかもしれない。",
+        "ko": "어쩌면 당신의 문제에 대한 답이 될지도 모르고요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Please, hold my hand.",
+        "zh-tw": "……請握住我的手吧。",
+        "zh-cn": "……请握住我的手吧。",
+        "ja": "……手を、握って。",
+        "ko": "제 손을 잡으세요"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Meet with Shorekeeper",
+      "zh-tw": "與守岸人見面",
+      "zh-cn": "与守岸人见面",
+      "ja": "ショアキーパーに会う",
+      "ko": "파수인과 만나기"
+     }
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_11_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "I found this when searching for information about Abby.",
+        "zh-tw": "搜尋和阿布有關的資訊時，我發現了這個紀錄。",
+        "zh-cn": "搜寻和阿布有关的信息时，我发现了这个记录。",
+        "ja": "アブに関する情報を探していたら、この記録を見つけた。",
+        "ko": "아브와 관련된 정보를 찾다가 이 기록을 발견했어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "It remained hidden until the core leak in the Tethys System was finally resolved.",
+        "zh-tw": "在泰緹斯的底層漏洞被修復之前，它一直處於被隱藏的狀態。",
+        "zh-cn": "在泰缇斯的底层漏洞被修复之前，它一直处于被隐藏的状态。",
+        "ja": "でも、テティスシステムの基盤にあるエラーが修復されるまで、この記録はずっと検索不可能な状態にあった。",
+        "ko": "테티스의 기본 문제가 복구되기 전에는 숨겨져서 찾을 수가 없었어요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "It's no coincidence you're finding it now.",
+          "zh-tw": "它的出現並不是巧合……",
+          "zh-cn": "它的出现并不是巧合……",
+          "ja": "つまり、これは偶然ではない……",
+          "ko": "기록이 나타난 건 우연이 아닐 거예요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "(That message... I think I should trust it.)",
+        "zh-tw": "（這段留言……是我為自己設立的路標。）",
+        "zh-cn": "（这段留言……是我为自己设立的路标。）",
+        "ja": "（この記録は……自分のための道標。）",
+        "ko": "(이 메시지... 내가 나를 위해 내세운 방향이라)"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Who is \"Imperator\"?",
+          "zh-tw": "「英白拉多」是誰？",
+          "zh-cn": "「英白拉多」是谁？",
+          "ja": "「インペラトル」って誰？",
+          "ko": "「임페라토르」가 누구예요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Imperator is Rinascita's Sentinel.",
+        "zh-tw": "英白拉多，是黎那汐塔歲主的名字。",
+        "zh-cn": "英白拉多，是黎那汐塔岁主的名字。",
+        "ja": "インペラトルは、リナシータの歳主。",
+        "ko": "임페라토르는 리나시타 수호신의 이름이에요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "It is also the solution Tethys proposes. As Rinascita's Sentinel, Imperator should have the knowledge to fix Abby's weakening frequency.",
+        "zh-tw": "這就是泰緹斯的解決方案——作為引導黎那汐塔文明的歲主，英白拉多或許有著能夠解決阿布頻率衰減問題的知識。",
+        "zh-cn": "这就是泰缇斯的解决方案——作为引导黎那汐塔文明的岁主，英白拉多或许有着能够解决阿布频率衰减问题的知识。",
+        "ja": "テティスが提示した解決策——それはリナシータ文明の導き手。インペラトルはアブに起こっている周波数の衰退を止める方法を持っているかもしれない。",
+        "ko": "이게 바로 테티스가 제시한 해결 방안이에요. 리나시타 문명을 이끄는 수호신인 임페라토르가 아브의 주파수 약화에 대한 해결법을 갖고 있는 것 같아요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Rinascita, also called the Land of Echoes, is renowned for its Echo technologies. It's home to many like Abby who have physical forms.",
+        "zh-tw": "黎那汐塔以聲骸技術聞名於世，被稱作「聲骸之國」——那裡有著許多與阿布類似，能夠長期以實體狀態存在的聲骸。",
+        "zh-cn": "黎那汐塔以声骸技术闻名于世，被称作「声骸之国」——那里有着许多与阿布类似，能够长期以实体状态存在的声骸。",
+        "ja": "リナシータは、音骸にまつわる技術で世界に名を轟かせる「音骸の国」。そこにはアブのように実体を維持し続けられる音骸がたくさんいる。",
+        "ko": "리나시타는 에코 기술로 유명해서, 「에코 랜드」라는 이름으로 불리기도 하죠. 아브처럼 오랫동안 실체화해서 존재하는 에코가 많이 있거든요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "(Rinascita? I may finally learn who Abby really is...)",
+        "zh-tw": "（也就是說……到了黎那汐塔，或許能找到和阿布身分有關的資訊……）",
+        "zh-cn": "（也就是说……到了黎那汐塔，或许能找到和阿布身份有关的信息……）",
+        "ja": "（ということは……リナシータでアブに関する情報を手に入れられるかもしれない……）",
+        "ko": "(그러니까... 리나시타에 가면 아브의 신원에 관한 정보를 찾을 수 있단 말인데...)"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "It just so happens that the best time to visit Rinascita is now.",
+        "zh-tw": "而現在……正好也是前往黎那汐塔的最佳時機。",
+        "zh-cn": "而现在……正好也是前往黎那汐塔的最佳时机。",
+        "ja": "今はちょうど……リナシータに行くのに絶好なタイミング。",
+        "ko": "그리고 지금이... 리나시타로 가기에 가장 적절한 시기예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Please take this with you.",
+        "zh-tw": "請帶上這個吧。",
+        "zh-cn": "请带上这个吧。",
+        "ja": "これを持っていって。",
+        "ko": "이걸 가져가세요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Mysterious Invitation with a Fragrance",
+        "zh-tw": "附帶香氣的神秘邀請函",
+        "zh-cn": "附带香气的神秘邀请函",
+        "ja": "香りの付いた招待状",
+        "ko": "향기가 나는 신비로운 초대장"
+       },
+       "text": {
+        "en": "To our esteemed business partner,",
+        "zh-tw": "致尊敬的合作夥伴。",
+        "zh-cn": "致尊敬的合作伙伴。",
+        "ja": "親愛なるビジネスパートナーへ",
+        "ko": "존경하는 협력 파트너에게"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Mysterious Invitation with a Fragrance",
+        "zh-tw": "附帶香氣的神秘邀請函",
+        "zh-cn": "附带香气的神秘邀请函",
+        "ja": "香りの付いた招待状",
+        "ko": "향기가 나는 신비로운 초대장"
+       },
+       "text": {
+        "en": "As the celebrated Carnevale returns to Rinascita, the Montelli family, proud organizers of this grand festival, extend an invitation for you to grace Ragunna with your esteemed presence and partake in the celebrations.",
+        "zh-tw": "值此黎那汐塔狂歡節復興之際，作為本次狂歡節的主要承辦者，莫塔里家族誠摯地邀請您前往拉古那，與我們共同歡度這場盛會。",
+        "zh-cn": "值此黎那汐塔狂欢节复兴之际，作为本次狂欢节的主要承办者，莫塔里家族诚挚地邀请您前往拉古那，与我们共同欢度这场盛会。",
+        "ja": "謹啓。リナシータでは、佳節カルネヴァーレを迎えようとしております。そこで、主催者である我々モンテリファミリーは、あなた様を客人としてラグーナへお招きしたいと存じます。",
+        "ko": "리나시타 카니발의 부흥을 맞이하여, 이번 카니발의 주요 주최자로서 몬텔리 가문은 진심을 담아 당신을 라군나로 초대하고자 합니다. 저희와 함께 이 성대한 행사를 즐겨주셨으면 합니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Mysterious Invitation with a Fragrance",
+        "zh-tw": "附帶香氣的神秘邀請函",
+        "zh-cn": "附带香气的神秘邀请函",
+        "ja": "香りの付いた招待状",
+        "ko": "향기가 나는 신비로운 초대장"
+       },
+       "text": {
+        "en": "In the spirit of goodwill, we have arranged a modest sum for your use during your stay in Rinascita. These funds are available at your convenience at the Averardo Bank.",
+        "zh-tw": "莫塔里家族亦為您準備了一份啟動資金作為薄禮，您隨時可前往埃弗拉德銀行提取。",
+        "zh-cn": "莫塔里家族亦为您准备了一份启动资金作为薄礼，您随时可前往埃弗拉德银行提取。",
+        "ja": "モンテリファミリーからの誠意として、カルネヴァーレの参加資金をご用意いたしました。そちらはアヴェラルド銀行に預けております。",
+        "ko": "그리고 몬텔리 가문은 당신을 위해 기금을 준비했습니다. 아베라르도 은행에서 언제든지 인출하실 수 있습니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Mysterious Invitation with a Fragrance",
+        "zh-tw": "附帶香氣的神秘邀請函",
+        "zh-cn": "附带香气的神秘邀请函",
+        "ja": "香りの付いた招待状",
+        "ko": "향기가 나는 신비로운 초대장"
+       },
+       "text": {
+        "en": "The Montelli family holds in high regard each of its many friendships. Should you choose to place the Blake Bloom upon the Golden Scale, we shall consider you our most honored guest and a lifelong friend of the family.",
+        "zh-tw": "家族永遠銘記並珍惜每一份來之不易的情誼，若您願意將黑花置於金色天平之上，莫塔里家族將視您為最尊貴的客人與永恆的朋友。",
+        "zh-cn": "家族永远铭记并珍惜每一份来之不易的情谊，若您愿意将黑花置于金色天平之上，莫塔里家族将视您为最尊贵的客人与永恒的朋友。",
+        "ja": "あなた様が黒い花を金の天秤に置く意志があるのなら、モンテリファミリーはあなた様を最も大事な客人とし、永遠の友情を誓いましょう。",
+        "ko": "저희 가문은 어렵게 얻은 우정을 영원히 기억하고 소중히 여깁니다. 검은 꽃을 황금빛 저울 위에 올려놓으실 의향이 있다면, 몬텔리 가문은 당신을 존귀한 손님이자 영원한 친구로 여길 것입니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Mysterious Invitation with a Fragrance",
+        "zh-tw": "附帶香氣的神秘邀請函",
+        "zh-cn": "附带香气的神秘邀请函",
+        "ja": "香りの付いた招待状",
+        "ko": "향기가 나는 신비로운 초대장"
+       },
+       "text": {
+        "en": "The Montelli family eagerly awaits your arrival.",
+        "zh-tw": "靜候您的光臨，莫塔里敬上。",
+        "zh-cn": "静候您的光临，莫塔里敬上。",
+        "ja": "心よりお待ちしております。謹白。モンテリ。",
+        "ko": "당신의 방문을 손꼽아 기다리겠습니다. 몬텔리 가문 드림"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "The Montelli family?",
+          "zh-tw": "莫塔里家族？",
+          "zh-cn": "莫塔里家族？",
+          "ja": "モンテリファミリー？",
+          "ko": "몬텔리 가문?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "The Montellis are one of the leading families in Ragunna, a city-state within Rinascita. Their trade connections with the Black Shores prompted this invitation.",
+        "zh-tw": "是黎那汐塔境內的城邦——拉古那城中最為興盛的家族之一，他們的商船隊與黑海岸有過貿易往來，這次向我們發來了「狂歡節」的邀請函。",
+        "zh-cn": "是黎那汐塔境内的城邦——拉古那城中最为兴盛的家族之一，他们的商船队与黑海岸有过贸易往来，这次向我们发来了「狂欢节」的邀请函。",
+        "ja": "リナシータの都市国家——ラグーナで最も勢力が大きいファミリーの一つ。ブラックショアは彼らの船団と商売をしたことがあるから、「カルネヴァーレ」への招待状をもらった。",
+        "ko": "리나시타 경내의 도시인 라군나 성에서 가장 번영한 가문 중 하나예요. 그들의 상선단과 평소 무역상의 왕래가 있어서 이번에 「카니발」 초대장을 보내왔어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "It is Rinascita's grandest festival. During this time, Ragunna's port relaxes its regulations to welcome visitors.",
+        "zh-tw": "「狂歡節」是黎那汐塔最為隆重的節日，在這期間，拉古那的港口會放寬對外限制，迎接慕名而來的旅人。",
+        "zh-cn": "「狂欢节」是黎那汐塔最为隆重的节日，在这期间，拉古那的港口会放宽对外限制，迎接慕名而来的旅人。",
+        "ja": "「カルネヴァーレ」はリナシータの最も重要で盛大な祭り。その開催期間中、ラグーナの港は入港制限を緩くして、多くの観光客を迎え入れる。",
+        "ko": "「카니발」은 리나시타에서 가장 중요하고 성대한 축제예요. 이 기간에는 방문하는 관광객을 위해 라군나 항구도 입항 규제를 완화하거든요"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "\"A majestic tribute to our Sentinel!\"",
+        "zh-tw": "「為歲主獻上最盛大的歡宴！」",
+        "zh-cn": "“为岁主献上最盛大的欢宴！”",
+        "ja": "「歳主に最たる宴を！」",
+        "ko": "「수호신께 가장 성대한 카니발을 올려라!」"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "\"Food, wine, light shows, and a masquerade ball, topped with extraordinary Echo performances!\"",
+        "zh-tw": "「美食，美酒，絢爛的煙火與假面舞會，還有最精彩的聲骸演出！」",
+        "zh-cn": "“美食，美酒，绚烂的烟火与假面舞会，还有最精彩的声骸演出！”",
+        "ja": "「美食、美酒、目をくらませる花火に仮面舞踏会、そして圧巻の音骸劇！」",
+        "ko": "「맛있는 음식과 좋은 술, 현란한 불꽃놀이와 가면무도회, 그리고 최고의 에코 공연까지!」"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "\"All are welcome, no matter your wealth or rank! Celebrate with us and let the joy and merriment never end!\"",
+        "zh-tw": "「不論貧窮富有，拋卻貴賤尊卑，加入這場盛會，讓歡歌笑語在我們心中永不停歇！」",
+        "zh-cn": "“不论贫穷富有，抛却贵贱尊卑，加入这场盛会，让欢歌笑语在我们心中永不停歇！”",
+        "ja": "「身分、立場、地位を問わず、ぜひご参加ください！あなたの笑顔もこの盛会を盛り上げる燃料となる！」",
+        "ko": "「부자든 거지든, 귀하든 천하든, 성대한 축제에 참여하라! 우리의 마음속에서 웃음과 노래가 그치지 않도록 하리라!」"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Seems like a good time.",
+          "zh-tw": "看起來很熱鬧。",
+          "zh-cn": "看上去很热闹。",
+          "ja": "賑やかだ。",
+          "ko": "시끌벅적해 보이네요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Yes. It's also an excellent travel destination.",
+        "zh-tw": "嗯，即使作為純粹的旅行，也是非常不錯的選擇。",
+        "zh-cn": "嗯，即使作为纯粹的旅行，也是非常不错的选择。",
+        "ja": "ええ。純粋に観光地としても悪くない場所。",
+        "ko": "네. 단순한 여행으로도 나쁘지 않은 선택이라고 생각해요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "However... Rinascita is particularly special to the Black Shores.",
+        "zh-tw": "只是……對於黑海岸而言，黎那汐塔是個有些特殊的地方。",
+        "zh-cn": "只是……对于黑海岸而言，黎那汐塔是个有些特殊的地方。",
+        "ja": "ただ、ブラックショアにとって、リナシータは少し特別。",
+        "ko": "다만... 검은 해안에 있어서 리나시타는 조금 눈여겨볼 만한 곳이에요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "The Threnodian's revival in Jinzhou has triggered similar reactions in other countries, with Rinascita as the one exception. We've detected no frequency fluctuations related to Threnodians there.",
+        "zh-tw": "今州的鳴式出現復甦徵兆，其他各國的鳴式都受其影響。唯獨黎那汐塔……黑海岸至今沒有觀測到與鳴式有關的任何頻率波動。",
+        "zh-cn": "今州的鸣式出现复苏征兆，其他各国的鸣式都受其影响。唯独黎那汐塔……黑海岸至今没有观测到与鸣式有关的任何频率波动。",
+        "ja": "今州に現れた鳴式蘇生の兆しに影響され、他の地域の鳴式もそれに反応を示した。でも、リナシータだけは……鳴式に関わる動きを一切観測できなかった。",
+        "ko": "금주의 명식이 부활의 징조를 나타내면, 주변의 모든 나라들이 영향을 받는 것이 보통이에요. 하지만 오직 리나시타만... 지금까지 명식과 관련된 어떠한 주파수 파동도 관측되지 않았죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "While many of our Bloom Bearers have visited Rinascita city-states before, our presence is often met with a hint of skepticism.",
+        "zh-tw": "許多執花曾到訪過黎那汐塔的幾座城邦，但對方表示出的態度，似乎都不希望黑海岸的介入。",
+        "zh-cn": "许多执花曾到访过黎那汐塔的几座城邦，但对方表示出的态度，似乎都不希望黑海岸的介入。",
+        "ja": "その真相を探るため、リナシータのいくつかの都市国家に花持ちを向かわせたけど、向こうはどうやらブラックショアの介入を拒んでいるらしい。",
+        "ko": "많은 흑화 집사가 이미 리나시타의 여러 도시를 방문했지만, 그들은 검은 해안이 개입하길 바라지 않는 눈치였고요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Given the circumstances, the best approach would be to visit as a guest of a prominent family.",
+        "zh-tw": "所以目前……以大家族邀請的客人身分前往，是最合適的。",
+        "zh-cn": "所以目前……以大家族邀请的客人身份前往，是最合适的。",
+        "ja": "でも、今、ブラックショアはモンテリファミリーに客人として招待されている。これは紛れもなく好機。",
+        "ko": "그래서 지금으로선... 대가문이 초대한 손님의 자격으로 가는 게 가장 좋을 것 같아요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Good, let's set out then.",
+          "zh-tw": "事不宜遲，現在就出發吧。",
+          "zh-cn": "事不宜迟，现在就出发吧。",
+          "ja": "善は急げ。今すぐ出発だ。",
+          "ko": "그럼 바로 출발하죠"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Shorekeeper",
+            "zh-tw": "守岸人",
+            "zh-cn": "守岸人",
+            "ja": "ショアキーパー",
+            "ko": "파수인"
+           },
+           "text": {
+            "en": "Are you leaving now?",
+            "zh-tw": "……你要現在出發嗎？",
+            "zh-cn": "……你要现在出发吗？",
+            "ja": "……今すぐに行くの？",
+            "ko": "...지금 출발할 건가요?"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "male": {
+           "en": "How can we get to Rinascita?",
+           "zh-tw": "黎那汐塔要怎麼過去？",
+           "zh-cn": "黎那汐塔要怎么过去？",
+           "ja": "リナシータって、どうやって行ける？",
+           "ko": "리나시타는 어떻게 가야 해요?"
+          },
+          "female": {
+           "en": "How can we get to Rinascita?",
+           "zh-tw": "黎那汐塔要怎麼過去？",
+           "zh-cn": "黎那汐塔要怎么过去？",
+           "ja": "リナシータって、どうやって行くの？",
+           "ko": "리나시타는 어떻게 가야 해요?"
+          }
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Shorekeeper",
+            "zh-tw": "守岸人",
+            "zh-cn": "守岸人",
+            "ja": "ショアキーパー",
+            "ko": "파수인"
+           },
+           "text": {
+            "en": "Please wait... I'll open a portal for you.",
+            "zh-tw": "請稍等……我可以為你開闢一條空間隧道……",
+            "zh-cn": "请稍等……我可以为你开辟一条空间隧道……",
+            "ja": "待って……空間を繋ぐトンネルを開けるから……",
+            "ko": "잠시만요... 제가 공간 터널을 열어드릴게요..."
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Wait!",
+          "zh-tw": "等等！",
+          "zh-cn": "等等！",
+          "ja": "待って！",
+          "ko": "잠깐만요!"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Ah...",
+        "zh-tw": "啊……",
+        "zh-cn": "啊……",
+        "ja": "あっ……",
+        "ko": "아..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "Opening a portal will drain your computing power. I think it's better served for Black Shores operations.",
+        "zh-tw": "開一次空間隧道會耗費你大量算力……黑海岸還需要你維持運轉。",
+        "zh-cn": "开一次空间隧道会耗费你大量算力……黑海岸还需要你维持运转。",
+        "ja": "トンネルを開けたらあなたの負担が大きくなる……こんなことより……",
+        "ko": "한 번 공간 터널을 열려면 한꺼번에 계산 능력을 많이 쓰게 되잖아요... 검은 해안은 아직 당신이 필요해요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "You needn't worry about this small matter.",
+          "zh-tw": "不必為這點小事勞神費心。",
+          "zh-cn": "不必为这点小事劳神费心。",
+          "ja": "ブラックショアの稼働に使ってほしい。",
+          "ko": "이런 일로 계산 능력을 소모할 필요 없어요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "It would be better to keep a low profile.",
+          "zh-tw": "還是低調些好。",
+          "zh-cn": "还是低调些好。",
+          "ja": "それに、できれば目立たないように済ませたい。",
+          "ko": "그냥 제가 직접 갈게요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "...I see.",
+        "zh-tw": "……嗯，我知道了。",
+        "zh-cn": "……嗯，我知道了。",
+        "ja": "……ん、わかった。",
+        "ko": "...네, 알겠어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "I'll have Aalto arrange your transportation to Rinascita then.",
+        "zh-tw": "那麼……我會聯繫秋水，為你準備前往黎那汐塔的船隻。",
+        "zh-cn": "那么……我会联系秋水，为你准备前往黎那汐塔的船只。",
+        "ja": "あなたがそう望むなら……アールトにリナシータ行きの船を用意させる。",
+        "ko": "그럼... 알토에게 연락해서 리나시타로 가는 배를 준비해 드릴게요"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_11_2",
+     "lines": [
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "This will be another long trip.",
+           "zh-tw": "我要再出一趟遠門了。",
+           "zh-cn": "我要再出一趟远门了。",
+           "ja": "ごめん。帰ってきたばかりなのにまた遠くまで出かけるなんて。",
+           "ko": "가볼게요"
+          },
+          "female": {
+           "en": "This will be another long trip.",
+           "zh-tw": "我要再出一趟遠門了。",
+           "zh-cn": "我要再出一趟远门了。",
+           "ja": "ごめん。帰ってきたばかりなのにまた遠くまで出かけるなんて。",
+           "ko": "가볼게요"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Safe journey.",
+        "zh-tw": "嗯，一路順利。",
+        "zh-cn": "嗯，一路顺利。",
+        "ja": "大丈夫。どうかご無事で。",
+        "ko": "네, 조심히 가세요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "I'll be here guarding the Black Shores until you return.",
+        "zh-tw": "我會一直在這裡，為你繼續守護好黑海岸，等你回來。",
+        "zh-cn": "我会一直在这里，为你继续守护好黑海岸，等你回来。",
+        "ja": "私はずっとここで、あなたが築いたこのブラックショアを守りながら、あなたの帰りを待っている。",
+        "ko": "전 늘 여기에서 검은 해안을 지키고 있을게요. 당신이 오는 날을 기다리면서..."
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Find Aalto at the port",
+      "zh-tw": "前往港口尋找秋水",
+      "zh-cn": "前往港口寻找秋水",
+      "ja": "港でアールトを探す",
+      "ko": "항구로 이동하여 알토 찾기"
+     }
+    },
+    {
+     "flow": "剧情_黑海岸_库洛洛商人NPC对话_1_2",
+     "lines": [
+      {
+       "speaker": {
+        "en": "KU-Money",
+        "zh-tw": "庫默尼",
+        "zh-cn": "库默尼",
+        "ja": "クーモニ",
+        "ko": "쿠 · 머니"
+       },
+       "text": {
+        "en": "Ku! The market's down.",
+        "zh-tw": "庫！看起來它們都在跌呢……",
+        "zh-cn": "库！看起来它们都在跌呢……",
+        "ja": "ク！みんな下がってマスナ……",
+        "ko": "쿠! 추락하고 있는 거 같은데..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "KU-Money",
+        "zh-tw": "庫默尼",
+        "zh-cn": "库默尼",
+        "ja": "クーモニ",
+        "ko": "쿠 · 머니"
+       },
+       "text": {
+        "en": "Should I buy in, or sell out?",
+        "zh-tw": "也許是買入的好時機？還是該拋售呢？",
+        "zh-cn": "也许是买入的好时机？还是该抛售呢？",
+        "ja": "買うタイミングカナ？それとも投げ売りカナ？",
+        "ko": "흠, 매입의 좋은 시기일지도? 아니면 그냥 팔아버릴까?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "You seems like an expert.",
+           "zh-tw": "你還懂這個？",
+           "zh-cn": "你还懂这个？",
+           "ja": "そんなことも分かるのか？",
+           "ko": "이런 것도 아네요?"
+          },
+          "female": {
+           "en": "You seems like an expert.",
+           "zh-tw": "你還懂這個？",
+           "zh-cn": "你还懂这个？",
+           "ja": "そんなことも分かるの？",
+           "ko": "이런 것도 아네요?"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "KU-Money",
+        "zh-tw": "庫默尼",
+        "zh-cn": "库默尼",
+        "ja": "クーモニ",
+        "ko": "쿠 · 머니"
+       },
+       "text": {
+        "en": "Of course, I am. Every Shell Credit I use is maximized for the entire Black Shores!",
+        "zh-tw": "從黑海岸流出去的每一個貝幣都要發揮最大價值！我這可是在為黑海岸，為大家賺錢。",
+        "zh-cn": "从黑海岸流出去的每一个贝币都要发挥最大价值！我这可是在为黑海岸，为大家赚钱。",
+        "ja": "黒海岸から流出したシェルコインには最大の価値を発揮させないといけマセン！ワタシは黒海岸のみんなのためにお金を稼いでいるのデスヨ。",
+        "ko": "검은 해안에서 빠져나가는 모든 클램 코인이 최대 가치를 발휘해야 해요! 저는 검은 해안을 위해, 모두를 위해 돈을 벌고 있다는 거예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "KU-Money",
+        "zh-tw": "庫默尼",
+        "zh-cn": "库默尼",
+        "ja": "クーモニ",
+        "ko": "쿠 · 머니"
+       },
+       "text": {
+        "en": "Several Rinascita companies were acquired in after-hours trading by the New Federation.  Now they're begging me to play the white knight.",
+        "zh-tw": "有幾家黎那汐塔的公司因為被新聯邦盤後交易惡意收購，正求著我來做白衣騎士呢。",
+        "zh-cn": "有几家黎那汐塔的公司因为被新联邦盘后交易恶意收购，正求着我来做白衣骑士呢。",
+        "ja": "リナシータの各企業からホワイトナイトになるよう頼まれマシタ。ネオユニオンの時間外取引の時、敵対的買収されたヨウデ。",
+        "ko": "리나시타 몇몇 회사가 신 연방 부당 거래 후 악의적으로 인수되어 저에게 흑기사를 해달라는 부탁까지 받았거든요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "So, you're manipulating the market!",
+           "zh-tw": "你還在暗箱操作！",
+           "zh-cn": "你还在暗箱操作！",
+           "ja": "まだ不正を働いているのか？",
+           "ko": "조작하다니!"
+          },
+          "female": {
+           "en": "So, you're manipulating the market!",
+           "zh-tw": "你還在暗箱操作！",
+           "zh-cn": "你还在暗箱操作！",
+           "ja": "まだ不正を働いているの？",
+           "ko": "조작하다니!"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "KU-Money",
+        "zh-tw": "庫默尼",
+        "zh-cn": "库默尼",
+        "ja": "クーモニ",
+        "ko": "쿠 · 머니"
+       },
+       "text": {
+        "en": "Nonsense! I'm making money for the Black Shores, all within the law. I haven't done anything that goes against our principles!",
+        "zh-tw": "沒，沒有！我只是在為黑海岸，為大家賺錢，也絕對沒有做違背我們的原則！",
+        "zh-cn": "没，没有！我只是在为黑海岸，为大家赚钱，也绝对没有做违背我们的原则！",
+        "ja": "ち、違いマス！ワタシはただ、みんなのためにお金を稼いでいるだけデス。決して黒海岸のルールには違反してマセンヨ！",
+        "ko": "아... 아니거든요! 저는 단지 감은 해안을 위해서, 모두를 위해서 돈을 벌고 있을 뿐이라고요, 저희의 규칙에 어긋나는 행동은 절대 하지 않았아요!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "KU-Money",
+        "zh-tw": "庫默尼",
+        "zh-cn": "库默尼",
+        "ja": "クーモニ",
+        "ko": "쿠 · 머니"
+       },
+       "text": {
+        "en": "Listen, money is power in this world. It's what lets you do anything you want—even save the world.",
+        "zh-tw": "錢……有錢才能做我們想做的事，拯救世界也是一件很現實的事！",
+        "zh-cn": "钱……有钱才能做我们想做的事，拯救世界也是一件很现实的事！",
+        "ja": "お金……お金があればこそ、やりたいことがやれるノデス。世界を救うには、現実も見なくテハ！",
+        "ko": "돈... 돈이 있어야 저희가 하고 싶은 일을 할 수 있고 세상을 구하는 것도 사실 어떻게 보면 현실적인 일이죠!"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Find Aalto at the port",
+      "zh-tw": "前往港口尋找秋水",
+      "zh-cn": "前往港口寻找秋水",
+      "ja": "港でアールトを探す",
+      "ko": "항구로 이동하여 알토 찾기"
+     }
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_2_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Aalto",
+        "zh-tw": "秋水",
+        "zh-cn": "秋水",
+        "ja": "アールト",
+        "ko": "알토"
+       },
+       "text": {
+        "en": "There you are! I've got your ship readied!",
+        "zh-tw": "來啦！你的船已經準備好了！",
+        "zh-cn": "来啦！你的船已经准备好了！",
+        "ja": "どうだい？これが俺が手配した船だ！",
+        "ko": "왔구나? 배는 이미 준비해 뒀어!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Aalto",
+        "zh-tw": "秋水",
+        "zh-cn": "秋水",
+        "ja": "アールト",
+        "ko": "알토"
+       },
+       "text": {
+        "en": "You'll have to sail to Rinascita, but the Threnodian ruckuses everywhere have left you with only the dinghies.",
+        "zh-tw": "前往黎那汐塔需要走海路，不過因為最近各地都有鳴式動向，大型船隻基本被其他成員借走了……",
+        "zh-cn": "前往黎那汐塔需要走海路，不过因为最近各地都有鸣式动向，大型船只基本被其他成员借走了……",
+        "ja": "リナシータに行くってなら、本当は大型船がいいんだけど……今は各地域で鳴式の調査をしてる他のメンバーに貸し出し中なんだってさ……",
+        "ko": "리나시타로 가려면 해로로 이동해야 하거든. 근데 요즘 여기저기서 명식의 동향이 있는 바람에 큰 배는 다른 멤버들이 거의 다 빌려 갔어..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Aalto",
+        "zh-tw": "秋水",
+        "zh-cn": "秋水",
+        "ja": "アールト",
+        "ko": "알토"
+       },
+       "text": {
+        "en": "Don't worry, behold my private stash. Remarkably fit for keeping a low profile, if I may say so myself.",
+        "zh-tw": "這是我的私人珍藏，恰好也能滿足你「低調出行」這個需求。",
+        "zh-cn": "这是我的私人珍藏，恰好也能满足你“低调出行”这个需求。",
+        "ja": "でも、こいつはこのアールトのとっておきなんだ。どう？「目立たないように済ませたい」というご要望にピッタリでしょ？",
+        "ko": "이건 내 개인 소유의 배야. 리나시타까지 조용히 가는 데 이 정도면 충분하지"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "It must have hidden depths.",
+          "zh-tw": "看起來暗藏玄機。",
+          "zh-cn": "看起来暗藏玄机。",
+          "ja": "なんか特別な仕掛けとかありそう。",
+          "ko": "그리 단순해 보이지 않은 배인 것 같아요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Aalto",
+            "zh-tw": "秋水",
+            "zh-cn": "秋水",
+            "ja": "アールト",
+            "ko": "알토"
+           },
+           "text": {
+            "en": "Well, aren't you eagle-eyed!",
+            "zh-tw": "還得是你，你見多識廣，識貨！",
+            "zh-cn": "还得是你，你见多识广，识货！",
+            "ja": "そうそう、なかなか見る目があるね！",
+            "ko": "역시 방랑자(이)야. 보는 눈이 있다니까!"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "It's certainly small and discreet.",
+          "zh-tw": "確實挺小巧隱蔽。",
+          "zh-cn": "确实挺小巧隐蔽。",
+          "ja": "小さいから隠れやすそう。",
+          "ko": "확실히 작으면서도 은밀하네요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Aalto",
+            "zh-tw": "秋水",
+            "zh-cn": "秋水",
+            "ja": "アールト",
+            "ko": "알토"
+           },
+           "text": {
+            "en": "Tiny but mighty. It's got all the essentials.",
+            "zh-tw": "麻雀雖小，五臟俱全嘛。",
+            "zh-cn": "麻雀虽小，五脏俱全嘛。",
+            "ja": "まあ、小さいけど、各種機能はちゃんと備えてるよ！",
+            "ko": "작아 보여도 있을 건 다 있다고"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "male": {
+           "en": "Is that really it?",
+           "zh-tw": "就這？",
+           "zh-cn": "就这？",
+           "ja": "これしか用意できないのか？",
+           "ko": "고작 이배로?"
+          },
+          "female": {
+           "en": "Is that really it?",
+           "zh-tw": "就這？",
+           "zh-cn": "就这？",
+           "ja": "これしか用意できないの？",
+           "ko": "고작 이배로?"
+          }
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Aalto",
+            "zh-tw": "秋水",
+            "zh-cn": "秋水",
+            "ja": "アールト",
+            "ko": "알토"
+           },
+           "text": {
+            "en": "Ah, stuck on \"bigger is better,\" are we? Haven't you heard \"less is more\"?",
+            "zh-tw": "哎，這你就不懂了，俗話說「重劍無鋒，大巧不工」！",
+            "zh-cn": "哎，这你就不懂了，俗话说“重剑无锋，大巧不工”！",
+            "ja": "いやいや、外見こそ悪目立ちしてるけど、中身はばっちり問題なし！",
+            "ko": "어허, 이런 말 못 들어봤어? 「작다고 얕보면 큰코다친다」!"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Aalto",
+        "zh-tw": "秋水",
+        "zh-cn": "秋水",
+        "ja": "アールト",
+        "ko": "알토"
+       },
+       "text": {
+        "en": "This is cutting-edge gear from the New Fed World Expo. Nearly lost my shirt haggling for it. Planning to stock up for the Black Shores.",
+        "zh-tw": "這可是新聯邦萬國博覽會上展出的新品，我當時花了好大一番口舌才把價格殺下來，之後我還想給黑海岸批量引進呢。",
+        "zh-cn": "这可是新联邦万国博览会上展出的新品，我当时花了好大一番口舌才把价格砍下来，之后我还想给黑海岸批量引进呢。",
+        "ja": "これでも、ネオユニオンの万国博覧会にも出展されていた新商品だから、値下げ交渉には結構苦労したんだ。こいつは、まとめ買いしてブラックショアへの導入も検討したほど素晴らしい船だよ。",
+        "ko": "이건 신 연방 만국박람회에 나왔던 신제품인데, 한참 협상해서 겨우 가격을 깎았어. 검은 해안에도 대량으로 도입할 생각이고"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Aalto",
+        "zh-tw": "秋水",
+        "zh-cn": "秋水",
+        "ja": "アールト",
+        "ko": "알토"
+       },
+       "text": {
+        "en": "Word is, Ragunnesi treat the Sentinel like a god—churches and all. Real holy rollers. When in Ragunna, do as the Ragunnesi do, ok?",
+        "zh-tw": "聽說拉古那人視歲主為不容褻瀆的神明，還為祂修建聖堂，十分虔誠……到了那裡，可要注意入鄉隨俗喔。",
+        "zh-cn": "听说拉古那人视岁主为不容亵渎的神明，还为祂修建圣堂，十分虔诚……到了那里，可要注意入乡随俗哦。",
+        "ja": "ラグーナ人は歳主を神として崇める。だから、歳主への冒涜なんて許さないし、歳主を拝むための聖堂なんてのもある。郷に入ったら、ちゃんと郷に従うように。",
+        "ko": "듣기로 라군나 사람들은 수호신을 엄청 신성하게 여겨서 성당까지 짓는다고 들었는데... 거기선 그쪽 문화를 잘 따를 필요가 있을 거야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Aalto",
+        "zh-tw": "秋水",
+        "zh-cn": "秋水",
+        "ja": "アールト",
+        "ko": "알토"
+       },
+       "text": {
+        "en": "Now, let me work my magic on the autopilot. Before you know it, you'll be cruising into Ragunna.",
+        "zh-tw": "我會幫你調整好自動導航的各項參數，按照這條既定航路行駛，很快就會抵達拉古那。",
+        "zh-cn": "我会帮你调整好自动导航的各项参数，按照这条既定航路行驶，很快就会抵达拉古那。",
+        "ja": "俺は行かないけど、ナビゲーターの調整はこっちで済ませておくから、後は決められた航路に沿って進んでくれ。そうすればすぐラグーナに着くんじゃないかな。",
+        "ko": "자동 내비게이션 경로는 내가 조정해 줄게. 정해진 항로를 따라가면 곧 라군나에 도착할 거야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Aalto",
+        "zh-tw": "秋水",
+        "zh-cn": "秋水",
+        "ja": "アールト",
+        "ko": "알토"
+       },
+       "text": {
+        "en": "Just give me a holler when you're ready to go.",
+        "zh-tw": "準備好了的話，就和我說一聲吧。",
+        "zh-cn": "准备好了的话，就和我说一声吧。",
+        "ja": "それじゃ、準備できたら、声かけてくれよ。",
+        "ko": "준비됐으면 얘기해"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "I'm ready.",
+          "zh-tw": "我準備好了。",
+          "zh-cn": "我准备好了。",
+          "ja": "準備できた。",
+          "ko": "준비됐어요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Aalto",
+            "zh-tw": "秋水",
+            "zh-cn": "秋水",
+            "ja": "アールト",
+            "ko": "알토"
+           },
+           "text": {
+            "en": "Then off we go. Our destination is—",
+            "zh-tw": "那我們就準備出發了。目標是——",
+            "zh-cn": "那我们就准备出发了。目标是——",
+            "ja": "それでは、出発しよう。目指すは——",
+            "ko": "그럼 출발 준비를 해 볼까? 목표는——"
+           }
+          },
+          {
+           "options": [
+            {
+             "text": {
+              "en": "Ragunna!",
+              "zh-tw": "拉古那！",
+              "zh-cn": "拉古那！",
+              "ja": "ラグーナ！",
+              "ko": "라군나!"
+             },
+             "lines": []
+            },
+            {
+             "text": {
+              "en": "The sea of stars!",
+              "zh-tw": "星辰大海！",
+              "zh-cn": "星辰大海！",
+              "ja": "星の海！",
+              "ko": "별 바다!"
+             },
+             "lines": []
+            },
+            {
+             "text": {
+              "en": "This better be a safe journey...",
+              "zh-tw": "能平安抵達就好……",
+              "zh-cn": "能平安抵达就好……",
+              "ja": "何事もなければいいんだけど……",
+              "ko": "안전하게 도착만 했으면 돼요"
+             },
+             "lines": []
+            }
+           ]
+          },
+          {
+           "speaker": {
+            "en": "Aalto",
+            "zh-tw": "秋水",
+            "zh-cn": "秋水",
+            "ja": "アールト",
+            "ko": "알토"
+           },
+           "text": {
+            "en": "Hold onto your britches! We're about to go from zero to light speed!",
+            "zh-tw": "準備好——三檔加速，彈射起步！坐穩囉！",
+            "zh-cn": "准备好——三档加速，弹射起步！坐稳咯！",
+            "ja": "さあ行くぞ——ギアチェンジ、3速、ローンチコントロール！あ、シートベルトの着用は忘れずに！",
+            "ko": "준비하시고—— 3단 가속, 꽉 잡아! 출발!"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "I still need to pack up.",
+          "zh-tw": "讓我再準備一下。",
+          "zh-cn": "让我再准备一下。",
+          "ja": "もう少し準備する。",
+          "ko": "잠시만요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Aalto",
+            "zh-tw": "秋水",
+            "zh-cn": "秋水",
+            "ja": "アールト",
+            "ko": "알토"
+           },
+           "text": {
+            "en": "You got it, chief. I'll hold the fort.",
+            "zh-tw": "好，我就在這裡等你！",
+            "zh-cn": "好，我就在这里等你！",
+            "ja": "そうか。じゃ、ここで待ってるよ！",
+            "ko": "그래. 여기서 기다릴게"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_12_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Yeesh, this fog is giving me the creeps. I've got a bad feeling about this...",
+        "zh-tw": "這片海霧陰森森的，有種不好的預感……",
+        "zh-cn": "这片海雾阴森森的，有种不好的预感……",
+        "ja": "この霧、気味が悪いな……なんか嫌な予感がする……",
+        "ko": "바다 안개도 음침하고 으스스한 게, 예감이 안 좋은데..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Huh… Wait, what's that huge shadow under the water?",
+        "zh-tw": "……而且，我好像看到……海面下有個好大的影子……？",
+        "zh-cn": "……而且，我好像看到……海面下有个好大的影子……？",
+        "ja": "……しかも、海の中に大きな影が……？",
+        "ko": "...그리고 바다 아래에 뭔가... 엄청 큰 그림자도 있는 것 같고...?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "It's getting closer.",
+         "zh-tw": "嗯，似乎……越靠越近了。",
+         "zh-cn": "嗯，似乎……越靠越近了。",
+         "ja": "俺にも見えた。こっちに近づいてる。",
+         "ko": "응. 점점... 다가오고 있어"
+        },
+        "female": {
+         "en": "It's getting closer.",
+         "zh-tw": "嗯，似乎……越靠越近了。",
+         "zh-cn": "嗯，似乎……越靠越近了。",
+         "ja": "私にも見えた。こっちに近づいてる。",
+         "ko": "응. 점점... 다가오고 있어"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Watch out!",
+        "zh-tw": "小心！",
+        "zh-cn": "小心！",
+        "ja": "危ない！",
+        "ko": "조심해!"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_18_1",
+     "lines": [
+      {
+       "movie": "M0250",
+       "captions": [
+        {
+         "en": "\"Though divine guidance be lost, I, the swordsman crossing the sea, shall yet conquer these mighty waters!\"",
+         "zh-tw": "「即使失去神賜的韁索，渡海的劍士仍將馴服這驚濤駭浪！」",
+         "zh-cn": "「即使失去神赐的缰索，渡海的剑士仍将驯服这惊涛骇浪！」",
+         "ja": "「神より授かった手綱をなくしたとしても、海を渡る剣士は暴れる海を鎮める！」",
+         "ko": "「신이 내린 고삐를 잃어도, 바다의 검객은 이 사나운 파도를 길들일 것이다!」"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_14_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Ah, new allies born from the perils of the high seas! What better way to begin an epic story?",
+        "zh-tw": "——浪潮中的危機與相遇，正適合冒險故事的開幕，不是嗎？",
+        "zh-cn": "——浪潮中的危机与相遇，正适合冒险故事的开幕，不是吗？",
+        "ja": "——高波と危機の出会い……これぞまさに冒険譚の幕開けに相応しい展開。そうだろう？",
+        "ko": "——파도 속의 위기와 만남이라... 모험 이야기의 서두로는 딱 어울리는군. 안 그래?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Thanks for helping.",
+          "zh-tw": "感謝你出手相助。",
+          "zh-cn": "感谢你出手相助。",
+          "ja": "助けてくれてありがとう。",
+          "ko": "도와주셔서 감사해요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Merely my duty, dear friend. The mists thicken once more, shrouding this ever-tumultuous path. A maiden voyage for you, I presume?",
+        "zh-tw": "無需言謝，海霧漸濃，這條航路可沒有多少風平浪靜的時候，看樣子……你是第一次出海遠航，對吧？",
+        "zh-cn": "无需言谢，海雾渐浓，这条航路可没有多少风平浪静的时候，看样子……你是第一次出海远航，对吧？",
+        "ja": "礼には及ばんさ。霧の濃いこの航路は、静かな時の方が稀なんだ。その様子じゃ、航海は初めてかい？",
+        "ko": "고맙긴. 이 항로에서 바다안개가 깊다는 건 반드시 무슨 일이 생긴다는 징조거든. 보아하니... 멀리까지 항해하는 건 처음 같은데. 맞지?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "These waters teem with colossal, mystical Tacet Discords. That behemoth you saw is called \"Cetus the Tidebreaker.\"",
+        "zh-tw": "這片海域潛藏著不少神秘龐大的水生殘象，剛才那頭「海獸」，大家都管它叫「溯海之鯨」。",
+        "zh-cn": "这片海域潜藏着不少神秘庞大的水生残象，刚才那头“海兽”，大家都管它叫「溯海之鲸」。",
+        "ja": "この海には謎まみれのデカい水生残像がいっぱいいる。さっきのあの「海獣」なんかは、みんなから「回遊の鯨」と呼ばれているんだ。",
+        "ko": "이 바다엔 수많은 수생 잔상들이 숨어있거든. 방금 그 「해수」는 다들 「회유의 고래」라고 불러"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "It is a gentle giant that usually keeps to deep waters and exhibits no aggressive behavior...",
+        "zh-tw": "不過，它本該是個性情溫和的傢伙，從不會來到近海，更不會主動攻擊人類……",
+        "zh-cn": "不过，它本该是个性情温和的家伙，从不会来到近海，更不会主动攻击人类……",
+        "ja": "でも、あいつは本来温厚な性格で、さっきみたいに陸地に近い海域には来ないし、人を攻撃するなんてことはしない……",
+        "ko": "근데... 원래는 온순한 녀석이라 근해에 오지도, 사람을 공격하지도 않는 편인데..."
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "It did look unusual.",
+          "zh-tw": "它的樣子的確有些奇怪。",
+          "zh-cn": "它的样子的确有些奇怪。",
+          "ja": "確かに何かおかしかった。",
+          "ko": "그럼 확실히 이상하네요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "I saw something odd on its hide. Could that be the cause of its madness?",
+        "zh-tw": "它的身上似乎多了一個奇怪的東西，難道那個就是它發狂的原因？",
+        "zh-cn": "它的身上似乎多了一个奇怪的东西，难道那个就是它发狂的原因？",
+        "ja": "それに、なにやら妙なデバイスを付けられていた。もしかして、それが原因か？",
+        "ko": "녀석의 몸에 이상한 게 하나 생긴 것 같은데, 그게 이유일까?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "That big fella smells of sadness and anger all over...",
+        "zh-tw": "在那個大傢伙的頻率裡……我聞到了悲傷和憤怒的味道……",
+        "zh-cn": "在那个大家伙的频率里……我闻到了悲伤和愤怒的味道……",
+        "ja": "あのデカいやつの周波数から……悲しみと怒りの匂いがする……",
+        "ko": "그 녀석의 주파수에서... 슬픔과 분노의 냄새가 나..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Well, well, who's this little beach ball? A talking Echo! Clever little thing! Got a name?",
+        "zh-tw": "喔！這個圓滾滾的小傢伙是……聲骸？還會說話，真聰明！它叫什麼名字？",
+        "zh-cn": "喔！这个圆滚滚的小家伙是……声骸？还会说话，真聪明！它叫什么名字？",
+        "ja": "おお！この丸いちびっ子は音骸か？しかも喋れるのか！賢いんだな！名前はなんて言うんだい？",
+        "ko": "오! 이 동글동글한 쪼꼬미는... 에코? 말도 할 줄 알고, 똑똑한걸! 이름이 뭐야?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "What? First off, I'm not little! And beach ball? Really? Also, spill your name before you go askin' mine!",
+        "zh-tw": "第一，我不是小傢伙！第二，我怎麼就圓滾滾了？第三，在詢問別人身分之前，應該先自己報上名來吧！",
+        "zh-cn": "第一，我不是小家伙！第二，我怎么就圆滚滚了？第三，在询问别人身份之前，应该先自己报上名来吧！",
+        "ja": "まず、我を「ちびっ子」呼ばわりするな！次に、我のどこが丸いんだ！そして、人に名前を聞く時は、自分から名乗るのが礼儀だろ？",
+        "ko": "첫째, 난 쪼꼬미가 아니야! 둘째, 내가 왜 동글동글한데? 셋째, 다른 사람 이름 물어보기 전에 일단 자기 이름부터 알려주는 게 예의 아니야?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Oh my, where are my manners? I do apologize.",
+        "zh-tw": "啊呀……抱歉抱歉。",
+        "zh-cn": "啊呀……抱歉抱歉。",
+        "ja": "おっと……これは失礼。",
+        "ko": "아아... 미안, 미안"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Brant's the name, captain of this fine vessel. As you can tell, we are a troupe, a merry band of fools chasing freedom across the seas!",
+        "zh-tw": "我叫布蘭特，是這艘船的船長，如你所見，我們是一個「遊行劇團」，亦是一群——追求自由的「愚人」。",
+        "zh-cn": "我叫布兰特，是这艘船的船长，如你所见，我们是一个「游行剧团」，亦是一群——追求自由的「愚人」。",
+        "ja": "ブラント、この船のキャプテンだ。そして、我々は自由を求め「巡回劇団」をやっている「愚者」。",
+        "ko": "내 이름은 브렌트라고 해. 이 배의 선장이야. 보다시피, 우리는 「퍼레이드 극단」이자 자유를 추구하는 「우인」들이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Please forgive the lack of propriety. Now, travelers from afar, may I know your names?",
+        "zh-tw": "請原諒我剛才的無禮，來自異鄉的旅人，現在我是否有幸知道二位的名字？",
+        "zh-cn": "请原谅我刚才的无礼，来自异乡的旅人，现在我是否有幸知道二位的名字？",
+        "ja": "どうか非礼を詫びさせてくれ。遥々やって来たお二人さん、名前を伺ってもよろしいかな？",
+        "ko": "방금의 무례는 부디 용서해 주길 바라. 낯선 곳에서 온 방문객이여, 이제 두 분의 이름을 알 수 있을까?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "I'm Rover. This is Abby.",
+           "zh-tw": "我是漂泊者，它是阿布。",
+           "zh-cn": "我是漂泊者，它是阿布。",
+           "ja": "俺は漂泊者で、この子はアブ。",
+           "ko": "전 방랑자, 얘는 아브예요"
+          },
+          "female": {
+           "en": "I'm Rover. This is Abby.",
+           "zh-tw": "我是漂泊者，它是阿布。",
+           "zh-cn": "我是漂泊者，它是阿布。",
+           "ja": "私は漂泊者で、この子はアブ。",
+           "ko": "전 방랑자, 얘는 아브예요"
+          }
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Abby",
+            "zh-tw": "阿布",
+            "zh-cn": "阿布",
+            "ja": "アブ",
+            "ko": "아브"
+           },
+           "text": {
+            "en": "Humph, hear that?",
+            "zh-tw": "哼，聽見了吧！",
+            "zh-cn": "哼，听见了吧！",
+            "ja": "ふふーん、その通り！",
+            "ko": "흥, 들었지!"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "male": {
+           "en": "I'm Roller, this is Hover.",
+           "zh-tw": "我叫阿漂，它叫阿飄。",
+           "zh-cn": "我叫阿漂，它叫阿飘。",
+           "ja": "俺は「漂くん」で、この子は「漂ちゃん」。",
+           "ko": "전 방랑자고, 얜 귀신이에요"
+          },
+          "female": {
+           "en": "I'm Roller, this is Hover.",
+           "zh-tw": "我叫阿漂，它叫阿飄。",
+           "zh-cn": "我叫阿漂，它叫阿飘。",
+           "ja": "私は「漂子」で、この子は「漂ちゃん」。",
+           "ko": "전 방랑자고, 얜 귀신이에요"
+          }
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Abby",
+            "zh-tw": "阿布",
+            "zh-cn": "阿布",
+            "ja": "アブ",
+            "ko": "아브"
+           },
+           "text": {
+            "male": {
+             "en": "Whoa, hold up! My name's Abby! This is Rover!",
+             "zh-tw": "什麼跟什麼呀……！我叫阿布！他是漂泊者！",
+             "zh-cn": "什么跟什么呀……！我叫阿布！他是漂泊者！",
+             "ja": "何だよ、無茶苦茶じゃねえか……！我はアブで、こいつは漂泊者だ！",
+             "ko": "그게 뭐야...! 난 아브! 얜 방랑자(이)야!"
+            },
+            "female": {
+             "en": "Whoa, hold up! My name's Abby! This is Rover!",
+             "zh-tw": "什麼跟什麼呀……！我叫阿布！她是漂泊者！",
+             "zh-cn": "什么跟什么呀……！我叫阿布！她是漂泊者！",
+             "ja": "何だよ、無茶苦茶じゃねえか……！我はアブで、こいつは漂泊者だ！",
+             "ko": "그게 뭐야...! 난 아브! 얜 방랑자(이)야!"
+            }
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "I'm the watcher of the realm, master of both light and darkness.",
+          "zh-tw": "我乃世間萬物的聆聽者，掌握光暗權能之人……",
+          "zh-cn": "我乃世间万物的聆听者，掌握光暗权能之人……",
+          "ja": "我は万物の声を聞き届けるもの、光と闇の権能を統べるものなり……",
+          "ko": "전 세상 만물의 경청자이자 빛과 어둠을 지배하는 자입니다만..."
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Abby",
+            "zh-tw": "阿布",
+            "zh-cn": "阿布",
+            "ja": "アブ",
+            "ko": "아브"
+           },
+           "text": {
+            "male": {
+             "en": "Aw, c'mon, enough with the fancy talk!... My name's Abby, and this is Rover.",
+             "zh-tw": "你別聽他瞎說了……我叫阿布，他是漂泊者。",
+             "zh-cn": "你别听他瞎说了……我叫阿布，他是漂泊者。",
+             "ja": "無茶苦茶なこと言うんじゃない！我はアブで、こいつは漂泊者だ。",
+             "ko": "무슨 말을 하고 있는 거야... 난 아브, 얜 방랑자(이)라고 해"
+            },
+            "female": {
+             "en": "Aw, c'mon, enough with the fancy talk!... My name's Abby, and this is Rover.",
+             "zh-tw": "你別聽她瞎說了……我叫阿布，她是漂泊者。",
+             "zh-cn": "你别听她瞎说了……我叫阿布，她是漂泊者。",
+             "ja": "無茶苦茶なこと言うんじゃない！我はアブで、こいつは漂泊者だ。",
+             "ko": "무슨 말을 하고 있는 거야... 난 아브, 얜 방랑자(이)라고 해"
+            }
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Hehe, Rover and Abby! Splendid! \"All who step aboard, guests of honor be! With names exchanged, friendship's born at sea!\"",
+        "zh-tw": "漂泊者，還有阿布……我記住了！「受邀登船的即是客人，交換名諱便可稱為朋友！」",
+        "zh-cn": "漂泊者，还有阿布……我记住了！「受邀登船的即是客人，交换名讳便可称为朋友！」",
+        "ja": "漂泊者とアブ……承知した！「船に招かれる者は皆客であり、名前を交わした者は皆友となる！」",
+        "ko": "방랑자하고 아브라... 알겠어! 「초대를 받아 배에 오르면 손님이요, 이름을 공유하면 벗이라!」"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Ahoy, crew! Let's give our new mates a proper welcome!",
+        "zh-tw": "夥伴們，來和我們的新朋友打個招呼吧！",
+        "zh-cn": "伙计们，来和我们的新朋友打个招呼吧！",
+        "ja": "皆の衆、新たな友達に挨拶しようじゃないか！",
+        "ko": "모두들, 새 벗들하고 인사를 나눠 볼까!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Welcome to the one and only Troupe of Fools!",
+        "zh-tw": "——歡迎你們來到「愚人劇團」！",
+        "zh-cn": "——欢迎你们来到「愚人剧团」！",
+        "ja": "——「愚者の劇団」へようこそ！",
+        "ko": "——「우인 극단」에 온 것을 환영해!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Giant Mysterious Echo",
+        "zh-tw": "神秘龐大的聲骸",
+        "zh-cn": "神秘庞大的声骸",
+        "ja": "巨躯をする謎の音骸",
+        "ko": "신비하고 커다란 에코"
+       },
+       "text": {
+        "en": "*Cheerful sounds*",
+        "zh-tw": "*一聲表示愉快的鳴叫*",
+        "zh-cn": "*一声表示愉快的鸣叫*",
+        "ja": "*喜びの鳴き声*",
+        "ko": "*유쾌한 울음소리*"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Are those… Echoes? Incredible! Never seen 'em like this before. Hmph, they're almost as special as me… like, 60, no, 70% as special! *Hiccup*",
+        "zh-tw": "這些，都是聲骸？好熱鬧……我還是第一次見到這樣的聲骸……咳咳，差不多趕上我的六分……不，七分特別吧！嗝！",
+        "zh-cn": "这些，都是声骸？好热闹……我还是第一次见到这样的声骸……咳哼，差不多赶上我的六分……不，七分特别吧！嗝！",
+        "ja": "これ……みんな音骸なのか？賑やかだな……こんなの初めて……コホン、特別さなら、我の6割、いや、7割ってところだな！ヒック！",
+        "ko": "이게 다 에코라고? 우와... 이런 에코는 처음 봐... 으흠, 뭐, 나랑 비슷하지만... 아니, 나보다는 덜해도 특별하긴 하네! 딸꾹!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Er...",
+        "zh-tw": "唔……",
+        "zh-cn": "唔……",
+        "ja": "ん……",
+        "ko": "음..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Ha ha ha, your little companion is quite amusing. I presume you must be headed to Rinascita for the Carnevale?",
+        "zh-tw": "哈哈哈哈，真是個有趣的小夥伴……二位在這個時間前往黎那汐塔，想必是為了參加狂歡節吧？",
+        "zh-cn": "哈哈哈哈，真是个有趣的小伙伴……二位在这个时间前往黎那汐塔，想必是为了参加狂欢节吧？",
+        "ja": "はっはっはっは、なかなか面白いお友達じゃないか……この時期にリナシータに行くのは、もちろんカルネヴァーレに参加するのが目的だろう？",
+        "ko": "하하하하, 아주 재밌는 친구잖아... 이 시기에 리나시타에 간다는 건, 카니발에 참여하려는 건가?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Yes. We heard it's a big festival.",
+          "zh-tw": "聽說是個很熱鬧的節日。",
+          "zh-cn": "听说是个很热闹的节日。",
+          "ja": "賑やかなお祭りだと聞いてる。",
+          "ko": "시끌벅적한 축제라고 들었어요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Indeed it is! The crown jewel of Rinascita's calendar. Ah, the endless masquerades, the sumptuous feasts, the wine flowing like rivers, and the music that never sleeps! For a few glorious nights, all your cares disappear!",
+        "zh-tw": "當然！這是黎那汐塔一年之中最棒的慶典，有徹夜不息的假面舞會、美酒與佳餚、永不停歇的音樂……在不知疲倦的狂歡裡，所有拘束和煩惱都會煙消雲散！",
+        "zh-cn": "当然！这是黎那汐塔一年之中最棒的庆典，有彻夜不息的假面舞会、美酒与佳肴、永不停歇的音乐……在不知疲倦的狂欢里，所有拘束和烦恼都会烟消云散！",
+        "ja": "そうだとも！リナシータ最大の行事には連日にわたる仮面舞踏会や美酒美食に溢れる宴、それらを包む音楽が響き渡る……疲れも忘れる歓喜の中で、すべての苦悩と束縛は霧散するだろう！",
+        "ko": "그럼! 리나시타 최고의 축제라고 할 수 있지. 밤새 즐기는 가면무도회, 맛있는 음식과 좋은 술, 그리고 끊이지 않는 음악... 카니발에서는 어떤 구속도, 걱정도 전부 사라지게 된다고!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "And at the Carnevale's peak, our Sentinel Imperator will crown the festival's finest performer with the \"Laurel.\"",
+        "zh-tw": "然後……在狂歡節最為盛大的那一刻，歲主「英白拉多」會降下神蹟，為最出色的表演者戴上「桂冠」。",
+        "zh-cn": "然后……在狂欢节最为盛大的那一刻，岁主「英白拉多」会降下神迹，为最出色的表演者戴上「桂冠」。",
+        "ja": "そして……カルネヴァーレのクライマックスでは、歳主「インペラトル」が奇跡を起こす。最も優れた役者に、「月桂冠」が与えられるんだ。",
+        "ko": "그리고... 카니발이 절정에 오르는 순간, 수호신 「임페라토르」가 기적을 행하고 최고의 공연자에게 「월계관」을 씌워줄 거야"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Does the Laurel get you an audience with the Sentinel?",
+          "zh-tw": "獲得「桂冠」能見到歲主？",
+          "zh-cn": "获得「桂冠」能见到岁主？",
+          "ja": "その「月桂冠」を手に入れたら、歳主に会える？",
+          "ko": "「월계관」을 획득하면 수호신을 볼 수 있는 거예요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Ha! Of course not. No mortal's ever laid eyes on the divine Sentinel up in the heaven of heavens. But the Laureate may hear the Sentinel's voice.",
+        "zh-tw": "哈哈哈，當然不能，那存在於至高天的神明，這麼多年來從未有人見過……不過榮獲桂冠的人，會擁有聆聽歲主聲音的機會。",
+        "zh-cn": "哈哈哈，当然不能，那存在于至高天的神明，这么多年来从未有人见过……不过荣获桂冠的人，会拥有聆听岁主声音的机会。",
+        "ja": "はっはっは、そう簡単にはいかないさ。何と言っても尊い神様だからな。人間に会ってくれるなんて話は聞いたことないが……月桂冠を授かった者には、歳主の声を聞くチャンスが与えられるそうだ。",
+        "ko": "하하하, 그건 아니지. 하이헤븐에 존재하는 신은 여태껏 아무도 본 적이 없거든... 하지만 월계관을 받은 사람은 수호신의 목소리를 들을 기회를 얻게 돼"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "We've got a real Laureate in our troupe. Shame he didn't sail with us today. Oh, the tales he would tell! You'd love to hear about his glory days.",
+        "zh-tw": "劇團成員裡有位貨真價實的桂冠獲得者喔，可惜他今天沒有和我們出海，不然可以讓他給你們講講當時的輝煌事跡。",
+        "zh-cn": "剧团成员里有位货真价实的桂冠获得者哦，可惜他今天没有和我们出海，不然可以让他给你们讲讲当时的辉煌事迹。",
+        "ja": "実は、うちの劇団にも冠を授かった者がいるんだが……あいにく、今日は来てなくてな。あの輝かしい栄誉について語ってあげたかったのだが……",
+        "ko": "우리 극단에 진짜로 월계관을 받은 사람이 있는데, 아쉽게도 오늘 우리랑 같이 나오지는 않았어. 여기 있었다면 그때 일을 들려줄 수도 있었을 텐데"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Chatting with the Sentinel if you get the Laurel? That's somethin'!",
+        "zh-tw": "唔，獲得「桂冠」就能和歲主對話，這樣也挺好的嘛。",
+        "zh-cn": "唔，获得「桂冠」就能和岁主对话，这样也挺好的嘛。",
+        "ja": "なるほど……「月桂冠」を手に入れれば、歳主と話せるってことか。",
+        "ko": "흠, 「월계관」을 받으면 수호신과 얘기를 나눌 수 있다... 그 정도면 꽤 괜찮은데?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "Are you also attending the Carnevale?",
+           "zh-tw": "你們也要參加狂歡節嗎？",
+           "zh-cn": "你们也要参加狂欢节吗？",
+           "ja": "ブラントたちも、カルネヴァーレに参加するのか？",
+           "ko": "당신들도 카니발에 참가할 건가요?"
+          },
+          "female": {
+           "en": "Are you also attending the Carnevale?",
+           "zh-tw": "你們也要參加狂歡節嗎？",
+           "zh-cn": "你们也要参加狂欢节吗？",
+           "ja": "ブラントたちも、カルネヴァーレに参加するの？",
+           "ko": "당신들도 카니발에 참가할 건가요?"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Absolutely! It's been a decade since the last Carnevale. We're not about to miss this one.",
+        "zh-tw": "當然！狂歡節時隔十年再次舉辦，劇團自然不會放過這個好機會。",
+        "zh-cn": "当然！狂欢节时隔十年再次举办，剧团自然不会放过这个好机会。",
+        "ja": "ああ、もちろんさ！十年ぶりの盛会。劇団が見逃すわけないだろう？",
+        "ko": "물론! 10년 만에 다시 열리는 카니발인데, 우리 극단이 빠질 순 없지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Sentinel or Laurel, it matters not...",
+        "zh-tw": "不論神明是否存在，不論那桂冠是否落下。",
+        "zh-cn": "不论神明是否存在，不论那桂冠是否落下。",
+        "ja": "例え神がいなくとも、例え冠を得られなくとも……",
+        "ko": "신이 존재하든, 존재하지 않든. 월계관을 받든, 받지 못하든..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "The Troupe of Fools shall forever breathe freedom and unbridled joy into that city.",
+        "zh-tw": "「愚人劇團」的目標始終是——將純粹歡樂的自由之風再次送進那座城邦。",
+        "zh-cn": "「愚人剧团」的目标始终是——将纯粹欢乐的自由之风再次送进那座城邦。",
+        "ja": "「愚者の劇団」は——あの街に歓喜に溢れた自由の風を吹き込む。",
+        "ko": "「우인 극단」의 목표는 오직 하나. 가장 순수하고 즐거운 자유의 바람을 다시 리나시타로 보내는 거야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "...Huh?",
+        "zh-tw": "……嗯？",
+        "zh-cn": "……嗯？",
+        "ja": "……ん？",
+        "ko": "...응?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "It's the fog.",
+        "zh-tw": "……是海霧。",
+        "zh-cn": "……是海雾。",
+        "ja": "……霧が来る。",
+        "ko": "...바다안개야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Fog? Ew, I don't like the smell coming from the sea now.",
+        "zh-tw": "海霧？唔……從海上飄來的氣味……我不喜歡。",
+        "zh-cn": "海雾？唔……从海上飘来的气味……我不喜欢。",
+        "ja": "霧？ん……海から匂うな……なんか嫌な感じだ。",
+        "ko": "바다안개? 음... 바다에서 올라오는 냄새가... 진짜 별로인데"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Beware, my friends. The fog can affect Echoes.",
+        "zh-tw": "要小心了，我的朋友，海霧會對聲骸產生影響。",
+        "zh-cn": "要小心了，我的朋友，海雾会对声骸产生影响。",
+        "ja": "友よ、気をつけたまえ。これは音骸に害をなす霧。",
+        "ko": "조심해야겠어, 나의 벗이여. 바다안개는 에코에 영향을 주거든"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "This isn't just bad weather. It's a Waveworn Phenomenon. Many Tacet Discords lurk in the fog, ready to obliterate any passing ship.",
+        "zh-tw": "它不是普通的海上天氣，而是盤踞在這片海域的海蝕現象……會有大量殘象在霧中盤踞，等待引誘並摧毀過路的船隻。",
+        "zh-cn": "它不是普通的海上天气，而是盘踞在这片海域的海蚀现象……会有大量残象在雾中盘踞，等待引诱并摧毁过路的船只。",
+        "ja": "自然発生する天気ではなく、この海を徘徊する海蝕現象なんだ。たくさんの残像が霧によって出現し、通りかかる船を誘い呑み込むだろう。",
+        "ko": "이건 평범한 바다 날씨가 아니라, 이 바다에 도사리고 있는 비명 이상 현상이야... 대량의 잔상이 안갯속에서 지나가는 배를 유인하고 파괴하는 거지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "But fear not! Our vessel shall not perish here! Before you stands a seasoned captain!",
+        "zh-tw": "但不必擔憂！「愚人劇團」的花船可不會在這裡沉沒！你面前正是一位經驗豐富的老船長。",
+        "zh-cn": "但不必担忧！「愚人剧团」的花船可不会在这里沉没！你面前正是一位经验丰富的老船长。",
+        "ja": "でも、心配はいらない！こんな所で「愚者の劇団」の花船は沈まない！経験豊富なキャプテンがいる限り！",
+        "ko": "하지만 걱정 마! 「우인 극단」의 화선은 절대로 여기서 침몰하지 않으니까! 네 앞에 있는 건 산전수전 다 겪은 선장이거든"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Hark, brave crew! Secure the lines and unfurl the sails! The helm is mine to command!",
+        "zh-tw": "來吧！夥計們，打起精神！加固船纜，拉起風暴帆！掌舵的任務就交給我吧！",
+        "zh-cn": "来吧！伙计们，打起精神！加固船缆，拉起风暴帆！掌舵的任务就交给我吧！",
+        "ja": "さあ！皆の衆、気合の見せ所だ！ロープを締め、ストームセイルを広げろ！舵は俺が取る！",
+        "ko": "자! 제군들, 정신 차리자! 밧줄을 동여매고, 돛을 접어라! 조타는 내게 맡겨!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "The final curtain shall not fall here! Our saga must endure!",
+        "zh-tw": "在這裡落下帷幕，還為時尚早呢！",
+        "zh-cn": "在这里落下帷幕，还为时尚早呢！",
+        "ja": "舞台の幕が下りるにはまだ早い！",
+        "ko": "여기서 무대의 막을 내릴 순 없으니까!"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_6_2",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Giant Mysterious Echo",
+        "zh-tw": "神秘龐大的聲骸",
+        "zh-cn": "神秘庞大的声骸",
+        "ja": "巨躯をする謎の音骸",
+        "ko": "신비하고 커다란 에코"
+       },
+       "text": {
+        "en": "*Pained whimpering*",
+        "zh-tw": "*一聲表示痛苦的鳴叫*",
+        "zh-cn": "*一声表示痛苦的鸣叫*",
+        "ja": "*苦痛の鳴き声*",
+        "ko": "*고통의 울음소리*"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Bear with me, Lario... We are nearly through this fog.",
+        "zh-tw": "拉里奧，再忍耐一下……我們馬上就能離開這片海霧了。",
+        "zh-cn": "拉里奥，再忍耐一下……我们马上就能离开这片海雾了。",
+        "ja": "ラリオ、あと少しの辛抱だ……もうすぐこの霧から抜け出せる。",
+        "ko": "라리오, 조금만 참아... 이제 곧 바다안개를 떠날 테니까"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Rage on, tempest! Your fury is but a breeze against our righteous course!",
+        "zh-tw": "風暴啊，你這虛張聲勢的東西！任你吹著多麼大的風，我們仍行進在正確的方向上！",
+        "zh-cn": "风暴啊，你这虚张声势的东西！任你吹着多么大的风，我们仍行进在正确的方向上！",
+        "ja": "暴れるがいい、虚勢を張る嵐よ！我々はこの航路から1ミリたりとも引かん！",
+        "ko": "허세를 부리는 폭풍이여! 아무리 거친 바람이 몰아닥쳐도, 우리는 늘 바른길로 나아갈 것이다!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Time to fight, my friends! I will hold the ship steady! Let the deluge descend, our vessel stands firm! Our clarion call shall pierce the tempest's roar!",
+        "zh-tw": "盡情戰鬥吧！夥伴們！我會為你們穩住船身！暴雨才不能撼動我們的航船！狂風也無法蓋過我們的號角！",
+        "zh-cn": "尽情战斗吧！伙伴们！我会为你们稳住船身！暴雨才不能撼动我们的航船！狂风也无法盖过我们的号角！",
+        "ja": "存分に戦え、仲間たちよ！足場は俺が確保する！我々の船は雨に揺られることはなく、我々の角笛は耳を劈く風をも凌駕する！",
+        "ko": "제군들, 마음껏 맞서라! 이 배는 내가 맡겠다! 폭우도 우리의 배를 움직이지 못할 것이며, 광풍도 우리의 호각 소리를 덮지 못할 것이다!"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Talk to Brant",
+      "zh-tw": "和布蘭特對話",
+      "zh-cn": "和布兰特对话",
+      "ja": "ブラントと会話する",
+      "ko": "브렌트와 대화하기"
+     }
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_6_4",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Thank you for your aid, my friends!",
+        "zh-tw": "謝謝你的幫助！朋友！",
+        "zh-cn": "谢谢你的帮助！朋友！",
+        "ja": "ありがとう！我が友よ！",
+        "ko": "도와줘서 고마워, 친구!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Onward to Ragunna we sail. Rest well as we journey forth.",
+        "zh-tw": "我們會繼續向拉古那航行，這段時間，就請在船上好好休息一下吧。",
+        "zh-cn": "我们会继续向拉古那航行，这段时间，就请在船上好好休息一下吧。",
+        "ja": "これで安心してラグーナへの航行を続けられる。どうか船でゆっくり休んでくれたまえ。",
+        "ko": "우리는 계속 라군나를 향해 항해할 거야. 그동안 배에서 푹 쉬고 있어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Settle in and take a good look around! No need to be shy, you hear?",
+        "zh-tw": "請隨意觀覽！不必客氣，更不需要拘謹！",
+        "zh-cn": "请随意观览！不必客气，更不需要拘谨！",
+        "ja": "もちろん船内は好きに見てくれて構わない！遠慮は無用だぞ！",
+        "ko": "마음껏 구경해! 어려워하지 말고!"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_5_2",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Strange Box",
+        "zh-tw": "奇怪的箱子",
+        "zh-cn": "奇怪的箱子",
+        "ja": "変わったスーツケース",
+        "ko": "이상한 상자"
+       },
+       "text": {
+        "en": "Zzz... Zzz...",
+        "zh-tw": "呼……呼……",
+        "zh-cn": "呼……呼……",
+        "ja": "（睡眠時の呼吸音）くぅ……くぅ……",
+        "ko": "후... 후..."
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Hello?",
+          "zh-tw": "……你好呀？",
+          "zh-cn": "……你好呀？",
+          "ja": "……もしもし？",
+          "ko": "... 안녕하세요?"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Abby",
+            "zh-tw": "阿布",
+            "zh-cn": "阿布",
+            "ja": "アブ",
+            "ko": "아브"
+           },
+           "text": {
+            "en": "Shh, it's probably napping! But its frequency is way off from the other Echoes...",
+            "zh-tw": "噓——說不定是在睡覺呢！不過，這個箱子的頻率好像和聲骸不太一樣欸。",
+            "zh-cn": "嘘——说不定是在睡觉呢！不过，这个箱子的频率好像和声骸不太一样哎。",
+            "ja": "しーっ、寝てるかもしれないぞ！でも、なんだか音骸っぽくない周波数だ……",
+            "ko": "쉿—— 자고 있는 걸 수도 있어! 근데 이 상자의 주파수... 에코랑은 좀 다른 것 같은데"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "Is this an Echo too?",
+          "zh-tw": "這個箱子也是聲骸嗎？",
+          "zh-cn": "这个箱子也是声骸吗？",
+          "ja": "このスーツケースも音骸？",
+          "ko": "이 상자도 에코인가?"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Abby",
+            "zh-tw": "阿布",
+            "zh-cn": "阿布",
+            "ja": "アブ",
+            "ko": "아브"
+           },
+           "text": {
+            "en": "*Sniff* Nah, doesn't smell like an Echo to me.",
+            "zh-tw": "嗅嗅……不對，這個箱子的頻率好像和聲骸不太一樣欸。",
+            "zh-cn": "嗅嗅……不对，这个箱子的频率好像和声骸不太一样哎。",
+            "ja": "クンクン……いや違う。これ、なんだか音骸っぽくない周波数だ……",
+            "ko": "킁킁... 아니. 이 상자의 주파수... 에코랑은 좀 다른 것 같은데"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "Look, a supply chest!",
+          "zh-tw": "這裡竟然有奇藏！",
+          "zh-cn": "这里竟然有奇藏！",
+          "ja": "こんなところにも秘蔵が！",
+          "ko": "여기에 보물 상자가 있다니!"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Abby",
+            "zh-tw": "阿布",
+            "zh-cn": "阿布",
+            "ja": "アブ",
+            "ko": "아브"
+           },
+           "text": {
+            "en": "No way that's a supply chest! Its frequency is weird...",
+            "zh-tw": "這怎麼看都不像是個奇藏吧？不過這個箱子的頻率，好像有些奇特欸……",
+            "zh-cn": "这怎么看都不像是个奇藏吧？不过这个箱子的频率，好像有些奇特诶……",
+            "ja": "どっからどう見たら秘蔵に見えるんだよ。でも、なんか変わった周波数の匂いがするな……",
+            "ko": "아무리 봐도 보물 상자는 아닌 것 같은데? 근데 이 상자의 주파수... 에코랑은 좀 다른 것 같아"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "This chest? It's our first mate's personal haven.",
+        "zh-tw": "這個手提箱是我們大副的休息室。",
+        "zh-cn": "这个手提箱是我们大副的休息室。",
+        "ja": "このスーツケースは副キャプテンの休憩室だ。",
+        "ko": "이 캐리어는 우리 일등항해사의 휴게실이거든"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "All good, Roccia? Some new friends have joined us.",
+        "zh-tw": "洛可可，還好嗎？有新朋友來啦。",
+        "zh-cn": "洛可可，还好吗？有新朋友来啦。",
+        "ja": "ロココ、チャオ？新しい友達が来たよ。",
+        "ko": "로코코, 괜찮아? 새 친구가 왔어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Strange Box",
+        "zh-tw": "奇怪的箱子",
+        "zh-cn": "奇怪的箱子",
+        "ja": "変わったスーツケース",
+        "ko": "이상한 상자"
+       },
+       "text": {
+        "en": "Hello.",
+        "zh-tw": "……你們好。",
+        "zh-cn": "……你们好。",
+        "ja": "……こんにちは。",
+        "ko": "... 안녕하세요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Well, you see, she's rather reserved. Her way of being friendly… is an acquired taste.",
+        "zh-tw": "我們的大副性格有些怕生，表達友善的方式也比較特別。",
+        "zh-cn": "我们的大副性格有些怕生，表达友善的方式也比较特别。",
+        "ja": "うちの副キャプテンは人見知りで、やや変わっているけど、これは友好を示すサインだ。",
+        "ko": "우리 일등항해사가 낯가림이 심해서, 좀 특별한 방식으로 반가움을 표현하거든"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "This coin is one of her prized possessions. I'd wager it's her way of saying \"Nice to meet you.\"",
+        "zh-tw": "這個古幣……是她很喜歡的收藏品之一。我想，她是在表達——她很高興認識你們。",
+        "zh-cn": "这个古币……是她很喜欢的收藏品之一。我想，她是在表达——她很高兴认识你们。",
+        "ja": "このコイン……これは彼女のお気に入りのコレクションの一つでね。会えて嬉しいって伝えているんじゃないかな。",
+        "ko": "이... 옛날 화폐는 로코코가 좋아하는 수집품 중 하나야. 아마 만나서 반갑다는 뜻일 거야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Strange Box",
+        "zh-tw": "奇怪的箱子",
+        "zh-cn": "奇怪的箱子",
+        "ja": "変わったスーツケース",
+        "ko": "이상한 상자"
+       },
+       "text": {
+        "en": "Uh huh...",
+        "zh-tw": "唔嗯……",
+        "zh-cn": "唔嗯……",
+        "ja": "ふむ……",
+        "ko": "우음..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Haha... Maybe she's taken by your rapport with Abby.",
+        "zh-tw": "哈哈……或許是因為，你和阿布的相處模式，令她感到親切了吧？",
+        "zh-cn": "哈哈……或许是因为，你和阿布的相处模式，令她感到亲切了吧？",
+        "ja": "はっはっは、もしかして、君とアブの関係性に親しみを感じているのかい？",
+        "ko": "하하... 너랑 아브가 사이좋게 말하는 모습이 로코코의 마음을 연 걸지도 모르겠네"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_5_3",
+     "lines": [
+      {
+       "speaker": null,
+       "text": {
+        "en": "The mysterious and giant Echo bellows a deep, resonating greeting.",
+        "zh-tw": "那個神秘龐大的聲骸向你發出了一聲悠長的鳴叫。",
+        "zh-cn": "那个神秘庞大的声骸向你发出了一声悠长的鸣叫。",
+        "ja": "ミステリアスな雰囲気を纏う巨大な音骸があなたに向けてのびやかに唸った。",
+        "ko": "신비하고 커다란 에코가 당신을 향해 긴 울음소리를 낸다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Hello there!",
+        "zh-tw": "你好呀。",
+        "zh-cn": "你好呀。",
+        "ja": "こんにちは。",
+        "ko": "안녕"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "It's saying \"hi\" to us.",
+        "zh-tw": "它在向我們打招呼呢。",
+        "zh-cn": "它在向我们打招呼呢。",
+        "ja": "こいつ、挨拶してるぞ。",
+        "ko": "우리한테 인사하고 있어"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "(Let out a presumably friendly sound)",
+          "zh-tw": "*發出一聲自認為友好的鳴叫*",
+          "zh-cn": "*发出一声自认为友好的鸣叫*",
+          "ja": "*友好を示す鳴き声*",
+          "ko": "*스스로 우호적이라고 여기는 울음소리를 낸다*"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Lario",
+            "zh-tw": "拉里奧",
+            "zh-cn": "拉里奥",
+            "ja": "ラリオ",
+            "ko": "라리오"
+           },
+           "text": {
+            "en": "*Confused sounds*",
+            "zh-tw": "*一聲表示疑惑的鳴叫*",
+            "zh-cn": "*一声表示疑惑的鸣叫*",
+            "ja": "*困惑の鳴き声*",
+            "ko": "*의문의 울음소리*"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Abby",
+            "zh-tw": "阿布",
+            "zh-cn": "阿布",
+            "ja": "アブ",
+            "ko": "아브"
+           },
+           "text": {
+            "en": "…It's stumped about why fries don't get some seagulls…",
+            "zh-tw": "……它說它也不知道為什麼薯條不喜歡吃海鷗。",
+            "zh-cn": "……它说它也不知道为什么薯条不喜欢吃海鸥。",
+            "ja": "……なぜフライドポテトはカモメが苦手なのかはわからないって……",
+            "ko": "... 얘도 왜 감자튀김이 갈매기를 싫어하는지 모르겠대"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Abby",
+            "zh-tw": "阿布",
+            "zh-cn": "阿布",
+            "ja": "アブ",
+            "ko": "아브"
+           },
+           "text": {
+            "en": "Quit with the wacky noises already!",
+            "zh-tw": "別亂叫喚啦！",
+            "zh-cn": "别乱叫唤啦！",
+            "ja": "なに言ってんだ、お前。",
+            "ko": "그만 울어!"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "Hello.",
+          "zh-tw": "你好。",
+          "zh-cn": "你好。",
+          "ja": "どうも。",
+          "ko": "안녕하세요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Lario",
+            "zh-tw": "拉里奧",
+            "zh-cn": "拉里奥",
+            "ja": "ラリオ",
+            "ko": "라리오"
+           },
+           "text": {
+            "en": "*Cheerful sounds*",
+            "zh-tw": "*一聲表示愉快的鳴叫*",
+            "zh-cn": "*一声表示愉快的鸣叫*",
+            "ja": "*喜びの鳴き声*",
+            "ko": "*유쾌한 울음소리*"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "It happily bobs its head, careful not to affect the ship's hull.",
+        "zh-tw": "它以不會影響到船體的幅度高興地晃了晃腦袋。",
+        "zh-cn": "它以不会影响到船体的幅度高兴地晃了晃脑袋。",
+        "ja": "ラリオが人懐っこそうに頭を振った。",
+        "ko": "라리오는 배의 중심에 영향 주지 않을 만큼만 머리를 흔들거린다"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_5_4",
+     "lines": [
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Ho ho!",
+        "zh-tw": "呼呼！",
+        "zh-cn": "呼呼！",
+        "ja": "ほほん！",
+        "ko": "후후!"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "The enigmatic giant wraps you in a bear hug. A peculiar yet friendly energy washes over you.",
+        "zh-tw": "神秘的大傢伙給了你一個熱情柔軟的擁抱，一瞬間，你似乎感受到了一股奇異而友善的力量。",
+        "zh-cn": "神秘的大家伙给了你一个热情柔软的拥抱，一瞬间，你似乎感受到了一股奇异而友善的力量。",
+        "ja": "奇妙な大きい音骸に抱きつかれた。とても情熱溢れる、ふわふわとした感触。どこか友好的な意思が伝わってくる。",
+        "ko": "신비로운 큰 녀석이 당신에게 열정적이면서 부드러운 포옹을 해준다. 한순간, 당신은 기이하면서도 다정한 힘을 감지한다"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_7_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Behold, my friends! There she stands… Ragunna's Lighthouse of Dawn!",
+        "zh-tw": "朋友，快看！那邊……就是拉古那的「啟明燈塔」了！",
+        "zh-cn": "朋友，快看！那边……就是拉古那的「启明灯塔」了！",
+        "ja": "我が友よ！あれこそ……ラグーナへの到着を告げる「明けの灯台」だ！",
+        "ko": "친구여, 저길 봐봐! 저기가... 바로 라군나의 「샛별 등대」야!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Here we are! Ragunna's dock.",
+        "zh-tw": "好了！這裡就是拉古那的接駁碼頭了。",
+        "zh-cn": "好了！这里就是拉古那的接驳码头了。",
+        "ja": "さあ着いたぞ！ここがラグーナ城の船着き場だ。",
+        "ko": "자! 여기가 바로 라군나의 환승 부두야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "You'll find Echo boats ahead to ferry you straight into the heart of Ragunna.",
+        "zh-tw": "向前走，會有專門的聲骸船載你們進入拉古那城的。",
+        "zh-cn": "向前走，会有专门的声骸船载你们进入拉古那城的。",
+        "ja": "ラグーナ城内へ行くのなら、この先へ行って音骸のシャトル船に乗り換えるといい。",
+        "ko": "앞으로 가면 에코선이 너희를 태우고 라군나 성으로 들어갈 거야"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "Are you not going into town?",
+           "zh-tw": "你們不一起進城嗎？",
+           "zh-cn": "你们不一起进城吗？",
+           "ja": "ブラントたちは一緒に来ないのか？",
+           "ko": "같이 안 들어가요?"
+          },
+          "female": {
+           "en": "Are you not going into town?",
+           "zh-tw": "你們不一起進城嗎？",
+           "zh-cn": "你们不一起进城吗？",
+           "ja": "ブラントたちは一緒に来ないの？",
+           "ko": "같이 안 들어가요?"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Well, the Carnevale hasn't started yet. We're just passing through, lending our friends a hand.",
+        "zh-tw": "狂歡節尚未開幕，我們只是恰好路過這裡，順便幫朋友一個小忙罷了。",
+        "zh-cn": "狂欢节尚未开幕，我们只是恰好路过这里，顺便帮朋友一个小忙罢了。",
+        "ja": "ああ。まだカルネヴァーレが始まる時期じゃないからな。俺たちはただ、道すがら友達をここまで送っただけさ。",
+        "ko": "아직 카니발이 열리지 않았잖아. 우린 마침 여길 지나가던 중이라 그냥 가는 길에 친구를 태워준 것뿐이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "And a quiet arrival? That's not our style. We'll sail into Ragunna with flair—complete with a dazzling show and the loudest of ovations.",
+        "zh-tw": "況且這麼寂靜的入場方式可不符合「愚人劇團」的風格，駛入拉古那城的花船，得要伴隨著最為聲勢浩大的演出和歡呼才行。",
+        "zh-cn": "况且这么寂静的入场方式可不符合「愚人剧团」的风格，驶入拉古那城的花船，得要伴随着最为声势浩大的演出和欢呼才行。",
+        "ja": "それに、こんな目立たない登場では、我々「愚者の劇団」に相応しくないからな。花船が入城する際には、最高の演出と最大の歓声が伴う必要がある。",
+        "ko": "그리고 이렇게 조용하게 입장하는 것도 「우인 극단」 스타일에 맞지 않거든. 라군나 성으로 들어갈 때는 제일 멋진 공연과 제일 큰 환호 소리가 있어야 하니까"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Don't forget to stash some confetti in your pockets for the occasion!",
+        "zh-tw": "到時候，記得事先在口袋裡準備一些五彩紙屑喔。",
+        "zh-cn": "到时候，记得事先在口袋里准备一些五彩纸屑哦。",
+        "ja": "その時に備え、紙吹雪を多めに用意しとけよ。",
+        "ko": "그때가 되면, 주머니에 색종이 조각이라도 미리 준비해 둬"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Thanks for the trip.",
+          "zh-tw": "謝謝你送我過來。",
+          "zh-cn": "谢谢你送我过来。",
+          "ja": "送ってくれてありがとう。",
+          "ko": "데려다줘서 고마워요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Brant",
+            "zh-tw": "布蘭特",
+            "zh-cn": "布兰特",
+            "ja": "ブラント",
+            "ko": "브렌트"
+           },
+           "text": {
+            "en": "My pleasure! Speaking of which, where's that charming little companion of yours?",
+            "zh-tw": "不必言謝！說起來，一直跟著你的那個小傢伙呢？",
+            "zh-cn": "不必言谢！说起来，一直跟着你的那个小家伙呢？",
+            "ja": "礼には及ばんさ！そう言えば、君と一緒にいたあのちびっ子は？",
+            "ko": "고맙긴 뭘! 그나저나 널 계속 따라다니는 쪼꼬미는 어디 갔어?"
+           }
+          },
+          {
+           "options": [
+            {
+             "text": {
+              "en": "Abby? Wakey-wakey.",
+              "zh-tw": "阿布？醒醒。",
+              "zh-cn": "阿布？醒醒。",
+              "ja": "アブ？聞こえる？",
+              "ko": "아브? 일어나 봐"
+             },
+             "lines": []
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "Abby, you should say goodbye.",
+          "zh-tw": "阿布，出來道別了。",
+          "zh-cn": "阿布，出来道别了。",
+          "ja": "アブ、さよならして。",
+          "ko": "아브, 나와서 인사해야지"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Is it asleep? The fog likely caused this. Don't worry. Echoes will recover when they're out of it.",
+        "zh-tw": "在睡覺嗎？難道是受到了海霧的影響？離開了海霧的聲骸會慢慢恢復，不必太過擔心。",
+        "zh-cn": "在睡觉吗？难道是受到了海雾的影响？离开了海雾的声骸会慢慢恢复，不必太过担心。",
+        "ja": "寝ているのかな？もしかしたら、さっきの霧の影響を受けているのかもしれない。なに、心配はいらない。しばらくしたら自然と良くなるだろう。",
+        "ko": "자고 있나? 아니면, 바다 안개의 영향을 받아서? 점점 회복할 거니까 너무 걱정하지 마"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Oh, and do yourself a favor, try our Nectarwine. They say one drop of the \"Gocce di Divino\" will let you rendezvous with the Sentinel in your dreams...",
+        "zh-tw": "相信我們很快會再見面的……對了，有機會的話，一定要品嚐一下「蜜露果酒」！那可是被譽為「神之水滴」的好東西，只要一滴，便能與歲主在夢中相會……",
+        "zh-cn": "相信我们很快会再见面的……对了，有机会的话，一定要品尝一下「蜜露果酒」！那可是被誉为「神之水滴」的好东西，只要一滴，便能与岁主在梦中相会……",
+        "ja": "では、我々の再会を信じて……あ、そうだ。機会があれば、ぜひ「ネクターワイン」を飲んでみてくれ！あれは「ゴッチェ・ディ・ディヴィーノ」とも呼ばれる極上の代物。1滴飲めば、歳主と夢の世界で出会えるとも言われているんだ……",
+        "ko": "곧 다시 만날 수 있을 거야... 맞다, 기회가 있으면 꼭 「넥타르 와인」을 마셔봐! 「성스러운 이슬」이라고 불릴 만큼 좋은 거니까. 한 방울이면 꿈에서 수호신과 만날 수도 있거든..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "Ha! That might just be your shortcut to seeing the Sentinel.",
+        "zh-tw": "哈哈，你如果想見到歲主，說不定這是更快捷的方法呢。",
+        "zh-cn": "哈哈，你如果想见到岁主，说不定这是更快捷的方法呢。",
+        "ja": "歳主に会いたいのであれば、こっちの方が手っ取り早いかもしれないな。",
+        "ko": "하하, 진짜 수호신을 만나고 싶다면 이게 제일 빠른 방법일지도 몰라"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Brant",
+        "zh-tw": "布蘭特",
+        "zh-cn": "布兰特",
+        "ja": "ブラント",
+        "ko": "브렌트"
+       },
+       "text": {
+        "en": "May the winds be in your favor!",
+        "zh-tw": "——旅途愉快！",
+        "zh-cn": "——旅途愉快！",
+        "ja": "——ボンヴィアッジオ！",
+        "ko": "——그럼 즐거운 여행이 되길!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Hmm... Wha... Huh? We docked already? Where is Brant and the crew?",
+        "zh-tw": "唔……呼哈……嗯……？已經上岸了嗎？布蘭特他們呢？",
+        "zh-cn": "唔……呼哈……嗯……？已经上岸了吗？布兰特他们呢？",
+        "ja": "んにゃ……ふぁ……ん？もう上陸した？ブラントたちは？",
+        "ko": "음... 후아...응...? 벌써 상륙한 거야? 브렌트는?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "They are gone now.",
+           "zh-tw": "已經離開了。",
+           "zh-cn": "已经离开了。",
+           "ja": "もう行っちゃった。",
+           "ko": "벌써 떠났어"
+          },
+          "female": {
+           "en": "They are gone now.",
+           "zh-tw": "已經離開了。",
+           "zh-cn": "已经离开了。",
+           "ja": "もう行っちゃったよ。",
+           "ko": "벌써 떠났어"
+          }
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "I tried waking you up just now.",
+          "zh-tw": "剛才叫你你不醒。",
+          "zh-cn": "刚才叫你你不醒。",
+          "ja": "さっき、呼んでも返事がなかった。",
+          "ko": "아까는 불러도 안 깨더니"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "You did? I didn't hear a thing.",
+        "zh-tw": "是嗎？可我完全沒聽到……",
+        "zh-cn": "是吗？可我完全没听到……",
+        "ja": "そうか。全然気づかなかった……",
+        "ko": "그래? 아예 못 들었는데..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Whoa, this is Ragunna, huh? How do we get into town?",
+        "zh-tw": "哇，這裡就是拉古那的地盤？我們要怎麼進城啊？",
+        "zh-cn": "哇，这里就是拉古那的地盘？我们要怎么进城啊？",
+        "ja": "うわぁ～ここがラグーナ？どうやって城内に入るんだ？",
+        "ko": "와, 여기가 바로 라군나야? 그런데 성으로는 어떻게 들어가지?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Let's take a look around first.",
+          "zh-tw": "先去附近看看吧。",
+          "zh-cn": "先去附近看看吧。",
+          "ja": "まずこのあたりを回ってみよう。",
+          "ko": "일단 근처부터 가보자"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Order Deacon",
+        "zh-tw": "修會執行者",
+        "zh-cn": "修会执行者",
+        "ja": "教団助祭",
+        "ko": "수도회 집행자"
+       },
+       "text": {
+        "en": "Go forth, dear pilgrims, on your sacred journey. May the Sentinel guide you as it has guided the returning ships.",
+        "zh-tw": "該踏上旅途了，朝聖者們。願歲主在前方指引你們的路途，如同祂為返港的船隻指引航路。",
+        "zh-cn": "该踏上旅途了，朝圣者们。愿岁主在前方指引你们的路途，如同祂为返港的船只指引航路。",
+        "ja": "巡礼者たちよ、旅立つ時が来た。歳主よ、帰港する船を導くように方向を示すよう、かの者を導きたまえ。",
+        "ko": "이제 여정에 오를 시간입니다. 순례자들이여, 수호신께서 돌아오는 배를 인도하듯 여러분의 앞길도 인도해 주시길"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Order Deacon",
+        "zh-tw": "修會執行者",
+        "zh-cn": "修会执行者",
+        "ja": "教団助祭",
+        "ko": "수도회 집행자"
+       },
+       "text": {
+        "en": "Go forth, Andreas... \"The Fool.\" The benevolent Primus has blessed you with this sacred pilgrimage. May you find the righteous path on your voyage.",
+        "zh-tw": "前進吧，安德烈，不……「愚人」，仁慈的主座已賜予你朝聖者的榮光，願你在遠航的磨礪中尋到自己應行的路途。",
+        "zh-cn": "前进吧，安德烈，不……「愚人」，仁慈的主座已赐予你朝圣者的荣光，愿你在远航的磨砺中寻到自己应行的路途。",
+        "ja": "進むがよい、アンドレア、いや……「愚者」よ。慈悲深き主座は、あなたに巡礼者の栄光を授けた。あなたは遠航の試練で己の進むべき道を見つけるのだ。",
+        "ko": "전진하십시오, 안드레아. 아니... 「우인」이여. 인자하신 수좌께서 당신에게 순례자의 영광을 수여하셨습니다. 항해의 시련 속에서 자신이 걸어야 할 길을 찾기를 바랍니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Andreas",
+        "zh-tw": "安德烈",
+        "zh-cn": "安德烈",
+        "ja": "アンドレア",
+        "ko": "안드레아"
+       },
+       "text": {
+        "en": "If you're all so righteous, why don't you join the pilgrimage yourselves!",
+        "zh-tw": "那你們這些自詡虔誠的傢伙，你們怎麼不去？",
+        "zh-cn": "那你们这些自诩虔诚的家伙，你们怎么不去？",
+        "ja": "ふん、敬虔なあなたがたの方が、旅立つべきなんじゃないのか？",
+        "ko": "그렇게 경건한 순례라면, 왜 너희는 안 가는 건데?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Order Deacon",
+        "zh-tw": "修會執行者",
+        "zh-cn": "修会执行者",
+        "ja": "教団助祭",
+        "ko": "수도회 집행자"
+       },
+       "text": {
+        "en": "Our duty remains here, to shepherd the lost. I grieve for you, my brother... for you have strayed from the truth.",
+        "zh-tw": "我們之所以還留在這裡，當然是為了引導迷途之人——我為你感到悲傷，我的手足兄弟，因為……你只是沒能看到真相。",
+        "zh-cn": "我们之所以还留在这里，当然是为了引导迷途之人——我为你感到悲伤，我的手足兄弟，因为……你只是没能看到真相。",
+        "ja": "我々が旅立てば、誰が迷いし者を導く。私はとても悲しい。なぜならば、我が兄弟、あなたが目の前にある真実を見ていないからだ。",
+        "ko": "저희가 여기에 남아있는 건 당연히 방황하는 사람을 인도하기 위해서입니다. 슬프군요, 형제여. 당신은... 진실을 보지 못하고 있습니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Andreas",
+        "zh-tw": "安德烈",
+        "zh-cn": "安德烈",
+        "ja": "アンドレア",
+        "ko": "안드레아"
+       },
+       "text": {
+        "en": "Ha... Haha... Truth... Don't make me laugh...",
+        "zh-tw": "呵……呵呵……真相……真可笑啊……",
+        "zh-cn": "呵……呵呵……真相……真可笑啊……",
+        "ja": "はは……真実か……笑わせるな……",
+        "ko": "하... 하하... 진실... 웃기고 있네..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Order Deacon",
+        "zh-tw": "修會執行者",
+        "zh-cn": "修会执行者",
+        "ja": "教団助祭",
+        "ko": "수도회 집행자"
+       },
+       "text": {
+        "en": "Your transgression is absolved before the sacred Pilgrim's Sail. Go now, and board with humility.",
+        "zh-tw": "……在神聖的「朝聖船」前，我會原諒你的無禮，請登船吧。",
+        "zh-cn": "……在神圣的「朝圣船」前，我会原谅你的无礼，请登船吧。",
+        "ja": "……神聖なる「巡礼船」の前だ。あなたの無礼を許そう。さあ、船に乗りなさい。",
+        "ko": "...신성한 「순례선」 앞이니, 당신의 무례를 용서하겠습니다. 어서 배에 오르시죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Wait a moment, traveler... While you may harbor doubts, I implore you not to disrupt their pilgrimage.",
+        "zh-tw": "來自遠方的客人……也許您心懷疑問，但請不要干涉他們的朝聖之旅。",
+        "zh-cn": "来自远方的客人……也许您心怀疑问，但请不要干涉他们的朝圣之旅。",
+        "ja": "遠方からのお客様……疑問に思うかもしれませんが、彼らの巡礼への手出しはやめてください。",
+        "ko": "먼 곳에서 온 손님... 의문이 있을 수도 있겠지만, 순례의 여정에 간섭하지 않는 것을 추천드립니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Perhaps staying silent now would better serve your interests.",
+        "zh-tw": "保持「沉默」，對於現在的您來說，或許更有好處。",
+        "zh-cn": "保持「沉默」，对于现在的您来说，或许更有好处。",
+        "ja": "「沈黙」、それが今のあなたが取るべき最善の選択です。",
+        "ko": "지금의 당신에게는 「침묵」이 더 나은 선택일 수도 있으니까"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Sorry, and you are?",
+          "zh-tw": "你是？",
+          "zh-cn": "你是？",
+          "ja": "あなたは……？",
+          "ko": "당신은?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "Pardon my intrusion. Allow me to introduce myself. I am Cristoforo, a modest playwright visiting Ragunna in search of inspiration for my latest work.",
+        "zh-tw": "抱歉，請允許我自我介紹——我叫克里斯托弗，只是一個不入流的劇作者，此番來到拉古那，是為給新作取材。",
+        "zh-cn": "抱歉，请允许我自我介绍——我叫克里斯托弗，只是一个不入流的剧作者，此番来到拉古那，是为给新作取材。",
+        "ja": "失礼、自己紹介が遅れました。私はクリストフォロ。ただの取るに足りない劇作家で、この度は新作の取材のためにここへ参りました。",
+        "ko": "죄송합니다, 제 소개부터 하죠. 제 이름은 크리스토포로. 유행에 뒤떨어진 극작가입니다. 새 작품 소재를 찾기 위해 라군나에 왔습니다"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "I'm Rover.",
+           "zh-tw": "我是漂泊者。",
+           "zh-cn": "我是漂泊者。",
+           "ja": "俺は漂泊者。",
+           "ko": "전 방랑자(이)라고 해요"
+          },
+          "female": {
+           "en": "I'm Rover.",
+           "zh-tw": "我是漂泊者。",
+           "zh-cn": "我是漂泊者。",
+           "ja": "私は漂泊者。",
+           "ko": "전 방랑자(이)라고 해요"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "A pleasure to make your acquaintance. I'm working on a play—tales of pilgrims striving to reach the Sentinel's promised land...",
+        "zh-tw": "我正在構思一個劇本，講述朝聖者們乘船歷經苦難，最終抵達歲主應許之地的經歷……",
+        "zh-cn": "我正在构思一个剧本，讲述朝圣者们乘船历经苦难，最终抵达岁主应许之地的经历……",
+        "ja": "現在、「多くの困難に満ちた船路を乗り越え、ついに歳主との約束の地に向かう巡礼者」を題材に脚本を執筆中なのですが……",
+        "ko": "순례자들이 배를 타고 온갖 고난을 겪은 후 끝내 수호신의 약속의 땅에 도착하는 이야기가 담긴 시나리오를 구상하던 참에..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "Word of a new Pilgrim's Sail about to depart brought me here. I came hoping to glean fresh ideas.",
+        "zh-tw": "正巧聽聞有新的朝聖船即將啟航，我就想過來看看，說不定會發現什麼新的靈感。",
+        "zh-cn": "正巧听闻有新的朝圣船即将启航，我就想过来看看，说不定会发现什么新的灵感。",
+        "ja": "ちょうど巡礼船が出航するという話を聞けました。もしかしたら、何かインスピレーションを得られるやもしれません。",
+        "ko": "새로운 순례선이 곧 출항한다고 해서, 어쩌면 새로운 영감을 받을지도 모른다는 생각에 와 봤습니다"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "That ship over there?",
+          "zh-tw": "就是剛才的「朝聖船」？",
+          "zh-cn": "就是刚才的「朝圣船」？",
+          "ja": "「巡礼船」って、さっきの船？",
+          "ko": "방금 그 「순례선」이요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "Yes. When Ragunnesi first settled here, they revered the Sentinel. The Carnevale was their tribute—a sacred rite to commune with it.",
+        "zh-tw": "在很久以前，久到拉古那的先祖第一次踏上這片土地開始，他們就對歲主抱有發自內心的敬意，他們舉辦狂歡節，作為向歲主表達崇敬，以及與歲主溝通的儀式。",
+        "zh-cn": "在很久以前，久到拉古那的先祖第一次踏上这片土地开始，他们就对岁主抱有发自内心的敬意，他们举办狂欢节，作为向岁主表达崇敬，以及与岁主沟通的仪式。",
+        "ja": "はい。遠い昔、ラグーナ人の先祖はこの土地に初めて足を踏み入れた時から、歳主を敬っていました。そして、かの者たちは歳主への敬意を示し、歳主との交流の儀式として、カルネヴァーレを始めたのです。",
+        "ko": "아주 먼 옛날, 라군나의 사람들은 선조들이 처음 이 땅을 밟았을 때부터 수호신에게 경의를 가졌고, 카니발을 열어 자신들의 숭배와 존경을 표했죠. 그리고 그것은 곧 수호신과 소통하는 의식이 됐습니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "It seemed the Sentinel Imperator preferred not to flaunt its power overtly to command the people's awe and respect.",
+        "zh-tw": "歲主「英白拉多」似乎不喜歡出現在眾人面前，以祂的威能與權柄令民眾俯首。",
+        "zh-cn": "岁主「英白拉多」似乎不喜欢出现在众人面前，以祂的威能与权柄令民众俯首。",
+        "ja": "ですが、歳主「インペラトル」が民衆の前に姿を現すことはありません。きっと人知を超えた権威で民を屈服させることを好まないのでしょう。",
+        "ko": "수호신 「임페라토르」는 대중들 앞에 나타나서 자신의 위력과 권력으로 민중들을 굴복시키는 것을 원치 않았습니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "Yet, amidst the Carnevale's revelry, it performed miracles, keeping the people aligned with its guidance.",
+        "zh-tw": "但祂會在狂歡節的歡歌笑語中降下神蹟，與人們溝通，讓民眾不至於脫離祂的引導。",
+        "zh-cn": "但祂会在狂欢节的欢歌笑语中降下神迹，与人们沟通，让民众不至于脱离祂的引导。",
+        "ja": "それでも、歳主は奇跡を起こし、カルネヴァーレを包む歓声と音楽によって人々の心を繋いでくれるのです。",
+        "ko": "대신 카니발의 음악과 웃음소리 속에서 기적을 베풀고, 사람들과 소통을 하며 민중들이 그의 가르침에서 벗어나지 않게끔 했죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "Legend has it that, moved by its grace, the most devout believer braved storms and mists to find the Sentinel—thus was born the tradition of the Pilgrim's Sail.",
+        "zh-tw": "而一位感念歲主恩惠、最為虔誠的信徒搭乘船隻，穿越濃霧與驚濤駭浪，只為親身覲見歲主……這便是傳說中一開始朝聖船的由來。",
+        "zh-cn": "而一位感念岁主恩惠、最为虔诚的信徒搭乘船只，穿越浓雾与惊涛骇浪，只为亲身觐见岁主……这便是传说中一开始朝圣船的由来。",
+        "ja": "それと「巡礼船」の由来ですが、歳主の恩恵に感謝すべく深い霧と荒波を越え、歳主に謁見して行った1人の信徒が関わっています。",
+        "ko": "수호신의 은혜에 감사드리는 의미에서 가장 경건한 신도가 배를 타고 자욱한 안개와 거센 파도를 넘어 수호신을 알현한다... 이것이 바로 순례선의 유래입니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "Should you wish, I have more stories to tell.",
+        "zh-tw": "若是您感興趣，我還可以同您再講講其他的故事。",
+        "zh-cn": "若是您感兴趣，我还可以同您再讲讲其他的故事。",
+        "ja": "もし興味がありましたら、紹介させていただきますよ。",
+        "ko": "관심 있으시면, 다른 이야기도 해 드리죠"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_6_1",
+     "lines": [
+      {
+       "speaker": null,
+       "text": {
+        "en": "The liner continues to glide through the waves. Before long, distant coastlines emerge from the horizon.",
+        "zh-tw": "花船繼續在海中航行，不久之後，你看到天邊出現了海岸的影子。",
+        "zh-cn": "花船继续在海中航行，不久之后，你看到天边出现了海岸的影子。",
+        "ja": "花船が航行を続け、やがて陸地の輪郭が見えてきた。",
+        "ko": "화선은 계속 바다를 항해했고, 얼마 지나지 않아 하늘가에 해안의 그림자가 비치는 것을 보았다"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Arrive at the port",
+      "zh-tw": "抵達港口",
+      "zh-cn": "抵达港口",
+      "ja": "港に向かう",
+      "ko": "항구 도착"
+     }
+    },
+    {
+     "tip": {
+      "en": "Ride the Gondola to Ragunna",
+      "zh-tw": "乘坐「貢多拉」前往拉古那",
+      "zh-cn": "乘坐「贡多拉」前往拉古那",
+      "ja": "「ゴンドラ」でラグーナに向かう",
+      "ko": "「곤돌라」를 타고 라군나로 이동"
+     }
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_第一幕_8_3",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Gondolier",
+        "zh-tw": "船夫",
+        "zh-cn": "船夫",
+        "ja": "船夫",
+        "ko": "뱃사공"
+       },
+       "text": {
+        "en": "Hello there! Need a lift to the city? Hop on this Gondola right here.",
+        "zh-tw": "二位想要進城嗎？需要的話可以在此處換乘「貢多拉」。",
+        "zh-cn": "二位想要进城吗？需要的话可以在此处换乘「贡多拉」。",
+        "ja": "ここは城内へ向かう「ゴンドラ」乗り場です。城内へ向かわれますか？",
+        "ko": "너희 둘, 라군나 성으로 가지? 필요하면 여기서 「곤돌라」로 갈아타면 돼"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "This boat is... an Echo?",
+          "zh-tw": "這個船……也是聲骸？",
+          "zh-cn": "这个船……也是声骸？",
+          "ja": "この船も……音骸？",
+          "ko": "이 배도... 에코인가요?"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Gondolier",
+            "zh-tw": "船夫",
+            "zh-cn": "船夫",
+            "ja": "船夫",
+            "ko": "뱃사공"
+           },
+           "text": {
+            "en": "Correct! In Ragunna, we sail in Echoes. They are trusted and reliable helpers, gifts from divinity.",
+            "zh-tw": "是啊！拉古那的船都是聲骸船。客人請放心，這些小傢伙絕對安全可靠，這可是神賜予黎那汐塔的禮物。",
+            "zh-cn": "是啊！拉古那的船都是声骸船。客人请放心，这些小家伙绝对安全可靠，这可是神赐予黎那汐塔的礼物。",
+            "ja": "ええ！ラグーナの船はすべて音骸船です。でも、ご安心ください。彼らは神から授かった贈り物、とても頼りになるこの子たちなんですよ！",
+            "ko": "맞아! 라군나의 배는 모두 에코선이야. 하지만 걱정 안 해도 돼. 이 녀석들은 다 신께서 리나시타에 내리신 선물이니까, 백 퍼센트 믿을 수 있다고"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Gondolier",
+            "zh-tw": "船夫",
+            "zh-cn": "船夫",
+            "ja": "船夫",
+            "ko": "뱃사공"
+           },
+           "text": {
+            "en": "A third of a Ragunnesi's life is spent on a Gondola. Pretty amazing, right?",
+            "zh-tw": "要知道，在拉古那人的一生中，有三分之一的時間是在「貢多拉」上度過的，哈哈！",
+            "zh-cn": "要知道，在拉古那人的一生中，有三分之一时间是在「贡多拉」上度过的，哈哈！",
+            "ja": "我々ラグーナ人は人生の三分の一を「ゴンドラ」で過ごします。もう彼らなしでは生きていけませんよ。あははっ！",
+            "ko": "라군나 사람들은 인생의 3분의 1을 「곤돌라」에서 보냈다고 해도 과장이 아니지. 하하하!"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "Yes, please. Thank you.",
+          "zh-tw": "麻煩了。",
+          "zh-cn": "麻烦了。",
+          "ja": "はい。",
+          "ko": "네, 잘 부탁드려요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Gondolier",
+        "zh-tw": "船夫",
+        "zh-cn": "船夫",
+        "ja": "船夫",
+        "ko": "뱃사공"
+       },
+       "text": {
+        "en": "This little one will get you there safe and sound.",
+        "zh-tw": "好了，二位請登船吧。這些小傢伙會把你們平安送達的。",
+        "zh-cn": "好了，二位请登船吧。这些小家伙会把你们平安送达的。",
+        "ja": "それでは船へどうぞ！この子たちが安全に送り届けてくれますよ！",
+        "ko": "자, 얼른 올라타. 이 녀석들이 목적지까지 안전하게 데려다줄 거야"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "(Optional) Talk to Cristoforo",
+      "zh-tw": "與克里斯托弗對話(可選)",
+      "zh-cn": "与克里斯托弗对话(可选)",
+      "ja": "クリストフォロと会話する（任意）",
+      "ko": "(옵션) 크리스토포로와 대화하기"
+     }
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_第一幕_8_4",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "A righteous soul with humble curiosity... Just as I expected.",
+        "zh-tw": "果然，如我所想，您是一個有著好奇心的……正直的人。",
+        "zh-cn": "果然，如我所想，您是一个有着好奇心的……正直的人。",
+        "ja": "やはりあなたは好奇心と素直な心の持ち主ですね。",
+        "ko": "역시 제 생각대로 호기심이 많고… 정직하신 분이군요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "(Ask about the Pilgrim's Sail)",
+          "zh-tw": "（詢問關於朝聖船的事情。）",
+          "zh-cn": "（询问关于朝圣船的事情。）",
+          "ja": "（巡礼船について聞く。）",
+          "ko": "(순례선에 대해 물어보기）"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "Fenrico, the Enlightened One, present Primus of Ragunna, uncovered the path that leads to the high heaven, where the Sentinel imparts Their teachings to mortals.",
+        "zh-tw": "就如您所見。偉大的神啟者芬萊克，也就是如今的「主座」，他找到了通往至高天的通路，找到了凡人與歲主溝通的橋梁。",
+        "zh-cn": "就如您所见。伟大的神启者芬莱克，也就是如今的「主座」，他找到了通往至高天的通路，找到了凡人与岁主沟通的桥梁。",
+        "ja": "ご覧いただいた通りですよ。偉大なる神の代弁者フェンリコこと現「主座」が見つけた天へと至る道であり、民と歳主の間を繋ぐ架け橋。",
+        "ko": "보시다시피 「수좌」의 자리에 오른 위대한 선지자 펜리코는 하이헤븐으로 통하는 길을 찾았고, 인간과 수호신 사이에 소통의 다리를 놓을 수 있게 됐습니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "Under his permission, pilgrims set sail for the Promised Land, their voices a symphony of hymns, hearts aflame with unwavering piety and hope.",
+        "zh-tw": "在他的許可下，這些船隻載著虔誠而滿懷希望的朝聖者，唱著神聖無比的讚歌駛向應許之地。",
+        "zh-cn": "在他的许可下，这些船只载着虔诚而满怀希望的朝圣者，唱着神圣无比的赞歌驶向应许之地。",
+        "ja": "彼の許可を得た巡礼船のみが、敬虔な巡礼者と溢れ出る希望を乗せて、アンセムを奏でながら約束の地へと出航できるのです。",
+        "ko": "펜리코의 허락을 받아 경건하고 희망으로 가득 찬 순례자들을 태운 순례선들은, 그들의 신성한 찬가와 함께 약속의 땅으로 향하죠"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Piety... and hope?",
+          "zh-tw": "……滿懷希望？",
+          "zh-cn": "……满怀希望？",
+          "ja": "……溢れ出る希望？",
+          "ko": "희망으로 가득 찼다고요...?"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "That... doesn't seem like what I just saw.",
+          "zh-tw": "這好像……和我所見的不同。",
+          "zh-cn": "这好像……和我所见的不同。",
+          "ja": "そんな風には見えなかったような……",
+          "ko": "제가 본 것과는 좀 다른 설명 같은데요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "I sense your doubt, and it's not unfounded. These pilgrims have little choice. After all, they are not counted among the Righteous but instead deemed the Fools by Ragunna's laws.",
+        "zh-tw": "我能看出您眼中的疑慮。的確，這些朝聖者看起來並非自願——對拉古那而言，他們是「愚人」，而非「義人」。",
+        "zh-cn": "我能看出您眼中的疑虑。的确，这些朝圣者看起来并非自愿——对拉古那而言，他们是「愚人」，而非「义人」。",
+        "ja": "疑問に感じているようですね。確かに、あの者たちはいささか抵抗的にも見えましたが……ラグーナにとって彼らは「義人」ではなく「愚者」……",
+        "ko": "제 설명이 의심스러운 줄은 잘 알고 있습니다. 보셨다시피 아까 순례자들은 스스로 원해서 움직이는 것이 아니었으니까요. 그건, 라군나에 있어서 그들은 「의인」이 아니라「우인」이기 때문이에요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "Whether a righteous soul clinging to hope amid hardship, or a lost fool floundering in waves of confusion, the audience always favors the former.",
+        "zh-tw": "在困境中心懷希望，至少好過溺斃在迷茫中。",
+        "zh-cn": "在困境中心怀希望，至少好过溺毙在迷茫中。",
+        "ja": "愚かなまま迷い死に果てるより、義を貫き希望と共に困難を迎える方が良いでしょう？",
+        "ko": "아무래도 곤경 속에서 희망을 품는 것이 혼란에 빠져 죽는 것보다 나으니까요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "I'm working on a play. Tells of pilgrims striving to reach the Sentinel's promised land.",
+        "zh-tw": "我正在構思一個劇本，講述朝聖者們乘船歷經苦難，最終抵達歲主應許之地的經歷。",
+        "zh-cn": "我正在构思一个剧本，讲述朝圣者们乘船历经苦难，最终抵达岁主应许之地的经历。",
+        "ja": "船に乗った巡礼者たちが、たくさんの困難を乗り越え、ようやく歳主が待つ約束の地に辿り着く……今、そんな脚本を考えています。",
+        "ko": "전 시나리오를 구상하고 있습니다. 배를 타고 고난 끝에 수호신의 약속의 땅에 도착한 순례자들의 이야기를 담은 시나리오..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "But to captivate, there must be twists. Perhaps, what awaits them is not the sweet salvation promised by their Sentinel, but...",
+        "zh-tw": "而若想讓故事引人入勝，就要再添加一些跌宕的情節，譬如最終等待著他們的，並非是能夠拯救他們的歲主……",
+        "zh-cn": "而若想让故事引人入胜，就要再添加一些跌宕的情节，譬如最终等待着他们的，并非是能够拯救他们的岁主……",
+        "ja": "しかし、魅力的な物語を作るためには予想外の展開が必要です。例えば、最後に彼らを迎えたのは歳主ではなく……",
+        "ko": "이야기를 더 흥미롭게 만들려면, 강렬한 감정을 불러일으킬 만한 극적인 전개가 필요하죠. 이를테면, 우여곡절 끝에 그들을 기다리고 있는 건 그들을 구할 수 있는 수호신이 아닌..."
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "But what?",
+          "zh-tw": "那是什麼？",
+          "zh-cn": "那是什么？",
+          "ja": "ではなく？",
+          "ko": "그럼 뭘까요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "Hehe, who knows? Maybe treasures beyond count, or an unnamed beast lurking in the mist.",
+        "zh-tw": "是數不盡的金銀財寶？或是潛藏在海霧中的、不可名狀的巨獸？",
+        "zh-cn": "是数不尽的金银财宝？或是潜藏在海雾中的，不可名状的巨兽？",
+        "ja": "ありったけの金銀財宝か、あるいは霧に潜む名状し難い獣か……",
+        "ko": "글쎄요. 수많은 금은보화? 아니면 바다안개 속에 숨어 있던 기상천외한 거대 괴물?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "Or perhaps nothing but a forsaken shore. These are just initial musings. I need time to refine them.",
+        "zh-tw": "又或許他們最終一無所獲，只找到了一片被遺忘的荒灘？這只是一個初步的構思，我還需要些時間打磨。",
+        "zh-cn": "又或许他们最终一无所获，只找到了一片被遗忘的荒滩？这只是一个初步的构思，我还需要些时间打磨。",
+        "ja": "はたまた、何もない忘れ去られた砂浜か。まあ、これらはまだアイディアの域を出ません。仕上げるには、まだまだ時間が必要ですね。",
+        "ko": "아니면 결국 아무것도 얻지 못한 채 잊힌 황무지만 발견할지도 모르죠. 어디까지나 기초적인 구상일 뿐, 다듬을 시간이 좀 더 필요합니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "Would you care to share your thoughts on the ending?",
+        "zh-tw": "在知曉這個故事之後，您可否給我一個建議？",
+        "zh-cn": "在知晓这个故事之后，您可否给我一个建议？",
+        "ja": "そうだ。物語の展開について、一つアドバイスをいただけませんか？",
+        "ko": "이제 순례선에 대해 알았으니, 저에게 조언을 좀 해주시겠습니까?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "Should the story depict them as lost Fools facing their end in despair, or as wronged Righteous finally finding justice and redemption?",
+        "zh-tw": "您覺得，描述身負罪孽的「愚人」在絕望中掙扎著走向末路，和蒙受苦難的「義人」最終沉冤得雪，獲得救贖……",
+        "zh-cn": "您觉得，描述身负罪孽的「愚人」在绝望中挣扎着走向末路，和蒙受苦难的「义人」最终沉冤得雪，获得救赎……",
+        "ja": "罪を背負う「愚者」が絶望の中で最期を迎える話と、苦難に見舞われながらも「義人」が救いを得る話……",
+        "ko": "죄를 짓고 절망에 빠져 종말을 향해 나아가는 「우인」의 이야기, 그리고 고난을 겪다가 마침내 누명이 벗겨지고 구원받는 「의인」의 이야기..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "male": {
+         "en": "What is more compelling to you, sir?",
+         "zh-tw": "……這兩部戲劇，哪一部更扣人心弦呢？",
+         "zh-cn": "……这两部戏剧，哪一部更扣人心弦呢？",
+         "ja": "……歌劇として、より観客の心を掴むことができるのは、どちらだと思いますか？",
+         "ko": "...이 두 연극 중 어느 것이 더 심금을 울리는 것 같습니까?"
+        },
+        "female": {
+         "en": "What is more compelling to you, miss?",
+         "zh-tw": "……這兩部戲劇，哪一部更扣人心弦呢？",
+         "zh-cn": "……这两部戏剧，哪一部更扣人心弦呢？",
+         "ja": "……歌劇として、より観客の心を掴むことができるのは、どちらだと思いますか？",
+         "ko": "...이 두 연극 중 어느 것이 더 심금을 울리는 것 같습니까?"
+        }
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "The Fools.",
+          "zh-tw": "愚人。",
+          "zh-cn": "愚人。",
+          "ja": "愚者。",
+          "ko": "우인"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "The Righteous.",
+          "zh-tw": "義人。",
+          "zh-cn": "义人。",
+          "ja": "義人。",
+          "ko": "의인"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "To be honest... neither.",
+          "zh-tw": "我……都不是很喜歡。",
+          "zh-cn": "我……都不是很喜欢。",
+          "ja": "どちらも好みではない。",
+          "ko": "전… 둘 다 별로네요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "Ah, I see... Your comment is noted.",
+        "zh-tw": "嗯，原來如此……謝謝您的建議。",
+        "zh-cn": "嗯，原来如此……谢谢您的建议。",
+        "ja": "なるほど……わかりました、アドバイスありがとうございます。",
+        "ko": "그렇군요... 감사히 참고하도록 하겠습니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Cristoforo",
+        "zh-tw": "克里斯托弗",
+        "zh-cn": "克里斯托弗",
+        "ja": "クリストフォロ",
+        "ko": "크리스토포로"
+       },
+       "text": {
+        "en": "Until the Carnevale, guest from afar. I hope you enjoy the show.",
+        "zh-tw": "狂歡節再會，來自遠方的客人，希望您能滿意拉古那即將為您帶來的劇目。",
+        "zh-cn": "狂欢节再会，来自远方的客人，希望您能满意拉古那即将为您带来的剧目。",
+        "ja": "では遠方からのお客様、またカルネヴァーレでお会いしましょう。ラグーナの歌劇もぜひお楽しみください。",
+        "ko": "그럼 카니발 때 다시 만나죠, 먼 곳에서 온 손님. 라군나에서 열릴 연극이 마음에 드시길 바랍니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Cristoforo gives a courteous nod and takes his leave.",
+        "zh-tw": "克里斯托弗向你頷首致意，隨後離開。",
+        "zh-cn": "克里斯托弗向你颔首致意，随后离开。",
+        "ja": "クリストフォロが軽く会釈すると、踵を返して去って行った。",
+        "ko": "크리스토포로는 당신에게 고개를 끄덕이고 떠났다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "I'm honestly baffled... Was all that real or just a story?",
+        "zh-tw": "……我有點迷糊了，剛才他說的那些是真嗎？還是說只是個故事？",
+        "zh-cn": "……我有点迷糊了，刚才他说的那些是真吗？还是说只是个故事？",
+        "ja": "……わかんなくなってきた。あいつが言ってたのは本当のことなのか？それとも物語の話？",
+        "ko": "... 좀 혼란스러운데. 방금 그 녀석이 말한 건 사실일까, 아니면 그냥 지어낸 얘기일까?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Hmm, that one gives off a mysterious vibe...",
+        "zh-tw": "總覺得，那個劇作家散發著一股很神秘的氣息……",
+        "zh-cn": "总觉得，那个剧作家散发着一股很神秘的气息……",
+        "ja": "あいつ、なんか謎めいた雰囲気を持ってるな……",
+        "ko": "왠지는 모르겠지만... 그 극작가, 뭔가 범상치 않은 기운을 풍기고 있던 것 같아..."
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "Seconded.",
+           "zh-tw": "我也這麼覺得。",
+           "zh-cn": "我也这么觉得。",
+           "ja": "俺もそう思う。",
+           "ko": "나도 같은 생각이야"
+          },
+          "female": {
+           "en": "Seconded.",
+           "zh-tw": "我也這麼覺得。",
+           "zh-cn": "我也这么觉得。",
+           "ja": "私もそう思う。",
+           "ko": "나도 같은 생각이야"
+          }
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "Ah, the \"air of an artist.\"",
+          "zh-tw": "也許這就是「藝術氣質」？",
+          "zh-cn": "也许这就是“艺术气质”？",
+          "ja": "いわゆる「芸術家気質」ってやつかな？",
+          "ko": "설마 그게 바로 「예술적 기질」일까?"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "Playwrights and their metaphors.",
+          "zh-tw": "謎語人是這樣的。",
+          "zh-cn": "谜语人是这样的。",
+          "ja": "話し方が回りくどかった。",
+          "ko": "수수께끼 내는 사람이 다 그렇지 뭐"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Ah, who cares? The Carnevale sounds like a blast! Everyone's raving about it. You might even catch a chat with the Sentinel!",
+        "zh-tw": "不過，好像所有人都說狂歡節很有意思！我有點期待了！又能享受節日，又有可能和歲主對話，這不是雙贏嘛！",
+        "zh-cn": "不过，好像所有人都说狂欢节很有意思！我有点期待了！又能享受节日，又有可能和岁主对话，这不是双赢嘛！",
+        "ja": "でも、カルネヴァーレが楽しいってことはわかった！なんかワクワクしてきたな！お祭りを楽しみながら歳主に会えるなんて、まさに……「ウィン・ウィン」？だな！",
+        "ko": "그래도 다들 카니발이 재미있다고 하니까, 조금 기대는 되네! 축제도 즐기고, 수호신과 대화도 하고. 꿩 먹고 알 먹고잖아!"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_第一幕_8_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Cheerful Resident",
+        "zh-tw": "遠眺的居民",
+        "zh-cn": "远眺的居民",
+        "ja": "遠く眺める住人",
+        "ko": "멀리 바라보는 주민"
+       },
+       "text": {
+        "en": "Seems like there's been a lot of mist lately, hm?",
+        "zh-tw": "最近這海霧，出現得有些頻繁啊……",
+        "zh-cn": "最近这海雾，出现得有些频繁啊……",
+        "ja": "なんか最近、やたら霧が多いような……",
+        "ko": "요즘 바다안개가 자주 끼네..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nervous Resident",
+        "zh-tw": "不安的居民",
+        "zh-cn": "不安的居民",
+        "ja": "不安そうな住人",
+        "ko": "불안한 주민"
+       },
+       "text": {
+        "en": "It's not a good sign. The Carnevale is fast approaching...",
+        "zh-tw": "是啊，還偏偏是狂歡節即將舉辦的時候，總覺得有點不安......",
+        "zh-cn": "是啊，还偏偏是狂欢节即将举办的时候，总觉得有点不安......",
+        "ja": "そうね。よりにもよって、カルネヴァーレを控えたこの時期に……ちょっと不安ね……",
+        "ko": "그러게. 카니발이 코앞인데 왜 하필 지금... 좀 불안해..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Cheerful Resident",
+        "zh-tw": "遠眺的居民",
+        "zh-cn": "远眺的居民",
+        "ja": "遠く眺める住人",
+        "ko": "멀리 바라보는 주민"
+       },
+       "text": {
+        "en": "Eh, don't worry! We Ragunnesi do not worry over tomorrow. Why not get some flowers for the children? Prices may rise with the Carnevale approaching.",
+        "zh-tw": "……別多想！擔憂明天可不是拉古那人的作風！不如和我去買點小禮花吧？孩子們可都期待著呢，狂歡節當天說不定要漲價的。",
+        "zh-cn": "……别多想！担忧明天可不是拉古那人的作风！不如和我去买点小礼花吧？孩子们可都期待着呢，狂欢节当天说不定要涨价的。",
+        "ja": "……やめたやめた。明日のことを心配するなんてラグーナ人らしくない。そうだ、子供たちのための花火はどうする？カルネヴァーレ当日だと高くつくかもしれないし……",
+        "ko": "…쓸데없는 생각 하지 마! 걱정을 사서 하는 건 라군나 스타일이 아니잖아! 참, 나랑 불꽃놀이 좀 사러 갈래? 우리 애들이 엄청 기대하고 있거든. 카니발이 열리면 더 비싸질지도 몰라"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_第一幕_8_2",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Matteo",
+        "zh-tw": "馬修",
+        "zh-cn": "马修",
+        "ja": "マッテオ",
+        "ko": "마테오"
+       },
+       "text": {
+        "en": "Andreas... That ship... No, no, I must stop that ship!",
+        "zh-tw": "安德烈他……我要把船停下來……我要想辦法把船停下來。",
+        "zh-cn": "安德烈他……我要把船停下来……我要想办法把船停下来。",
+        "ja": "ああ、アンドレア……船を……船を止めるんだ！",
+        "ko": "안드레아... 배를 멈춰야 돼... 무슨 일이 있어도... 꼭 멈춰야 된다고..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Simone",
+        "zh-tw": "西蒙",
+        "zh-cn": "西蒙",
+        "ja": "シモーネ",
+        "ko": "시몬"
+       },
+       "text": {
+        "en": "...Have you gone mad? You can't stop the Pilgrim's Sail. The Order will arrest you!",
+        "zh-tw": "……噓，你瘋了！不會還想阻止朝聖船吧，真這麼做，你就要被修會抓起來了！",
+        "zh-cn": "……嘘，你疯了！不会还想阻止朝圣船吧，真这么做，你就要被修会抓起来了！",
+        "ja": "……しーっ！正気かお前！巡礼船を止めでもしたら、あっという間に教団に捕まるぞ！",
+        "ko": "...쉿, 정말 왜 그러세요! 순례선을 어떻게 멈춘다고... 계속 그러다간 수도회에 잡혀간다고요!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Matteo",
+        "zh-tw": "馬修",
+        "zh-cn": "马修",
+        "ja": "マッテオ",
+        "ko": "마테오"
+       },
+       "text": {
+        "en": "Ah, you just don't understand...",
+        "zh-tw": "你、你根本就不明白……",
+        "zh-cn": "你、你根本就不明白……",
+        "ja": "あ、あんたは何もわかっちゃいない！",
+        "ko": "시몬... 넌 아무것도 몰라..."
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Travel to Ragunna on the liner",
+      "zh-tw": "乘船入城",
+      "zh-cn": "乘船入城",
+      "ja": "船で城内に入る",
+      "ko": "배를 타고 성으로 진입"
+     }
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_第一幕_1_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "I didn't know all the ships in Ragunna are Echoes. That troupe isn't as special as I thought...",
+        "zh-tw": "之前還覺得「愚人劇團」的聲骸花船很特別，但沒想到拉古那所有的船都是聲骸……",
+        "zh-cn": "之前还觉得「愚人剧团」的声骸花船很特别，但没想到拉古那所有的船都是声骸……",
+        "ja": "「愚者の劇団」の花船を見てすごいって思ったけど、まさかラグーナの船がすべて音骸だなんて……",
+        "ko": "「우인 극단」의 에코 화선도 엄청 특이하다고 생각했는데, 설마 라군나의 배들이 전부 다 에코였을 줄이야..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Now I can't even imagine what kind of Echoes we might see in the city.",
+        "zh-tw": "不知道進了城之後還會遇到什麼樣的聲骸呢。",
+        "zh-cn": "不知道进了城之后还会遇到什么样的声骸呢。",
+        "ja": "城内には一体どんな音骸がいるのかな？",
+        "ko": "도시에 들어가면 또 어떤 에코를 만나게 될지 기대되네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "Maybe we'll come across some that look like you, a whole pack of them.",
+        "zh-tw": "說不定……能看到成群結隊的阿布？",
+        "zh-cn": "说不定……能看到成群结队的阿布？",
+        "ja": "もしかしたら……群れを成すアブとか？",
+        "ko": "어쩌면... 엄청나게 많은 아브랑 만날 수 있을지도?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "You're kidding me... Even in the Land of Echoes, I, Abby, will always be the most special one!",
+        "zh-tw": "不要吧……就算來到聲骸之國，本布肯定也是聲骸裡最特別的那一個！",
+        "zh-cn": "不要吧……就算来到声骸之国，本布肯定也是声骸里最特别的那一个！",
+        "ja": "それは嫌だ……我は音骸の国でも一番特別な音骸でいたい！",
+        "ko": "싫어 싫어...에코 랜드에서도, 이 아브 님은 가장 특별한 에코일 거야!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Hic!",
+        "zh-tw": "嗝。",
+        "zh-cn": "嗝。",
+        "ja": "ヒック。",
+        "ko": "윽"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Serious Acolyte",
+        "zh-tw": "嚴肅的教士",
+        "zh-cn": "严肃的教士",
+        "ja": "厳しい顔の侍祭",
+        "ko": "엄숙한 성직자"
+       },
+       "text": {
+        "en": "...Approved. Welcome to Rinascita.",
+        "zh-tw": "……審查通過，歡迎來到黎那汐塔。",
+        "zh-cn": "……审查通过，欢迎来到黎那汐塔。",
+        "ja": "……はい、大丈夫です。リナシータへようこそ。",
+        "ko": "...심사 통과. 리나시타에 오신 것을 환영합니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Serious Acolyte",
+        "zh-tw": "嚴肅的教士",
+        "zh-cn": "严肃的教士",
+        "ja": "厳しい顔の侍祭",
+        "ko": "엄숙한 성직자"
+       },
+       "text": {
+        "en": "Excuse me. First-time visitors must cooperate for inspection.",
+        "zh-tw": "初次進入黎那汐塔的旅客，請配合進行入境檢查。",
+        "zh-cn": "初次进入黎那汐塔的旅客，请配合进行入境检查。",
+        "ja": "リナシータに訪れたお客様には、検査にご協力いただいております。",
+        "ko": "리나시타를 처음 방문하시는 분은 입국 심사에 협조해야 합니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Serious Acolyte",
+        "zh-tw": "嚴肅的教士",
+        "zh-cn": "严肃的教士",
+        "ja": "厳しい顔の侍祭",
+        "ko": "엄숙한 성직자"
+       },
+       "text": {
+        "en": "Is this... a Reserved Terminal?",
+        "zh-tw": "這是……私人終端？",
+        "zh-cn": "这是……私人终端？",
+        "ja": "これは……個人用デバイス？",
+        "ko": "이건... 개인 단말기입니까?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Serious Acolyte",
+        "zh-tw": "嚴肅的教士",
+        "zh-cn": "严肃的教士",
+        "ja": "厳しい顔の侍祭",
+        "ko": "엄숙한 성직자"
+       },
+       "text": {
+        "en": "Reserved Terminals should be declared upon entry. May I see your declaration form, please?",
+        "zh-tw": "攜帶私人終端等物品進入黎那汐塔需要提前申報，請出示您的提交憑證。",
+        "zh-cn": "携带私人终端等物品进入黎那汐塔需要提前申报，请出示您的提交凭证。",
+        "ja": "リナシータへ個人用デバイスを持ち込むには事前申告が必要です。申告書類の提出をお願いいたします。",
+        "ko": "개인 단말기를 소지하고 리나시타에 들어가려면 미리 신고가 필요합니다. 제출 증빙서류를 보여주시기 바랍니다"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "...I didn't know about that.",
+          "zh-tw": "……沒聽說有這回事。",
+          "zh-cn": "……没听说有这回事。",
+          "ja": "……そんなの聞いてない。",
+          "ko": "... 이런 절차도 있다는 건 몰랐어요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "I didn't declare it.",
+          "zh-tw": "我沒申報過。",
+          "zh-cn": "我没申报过。",
+          "ja": "申告はしてない。",
+          "ko": "신고는 아직 안 했는데요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Serious Acolyte",
+        "zh-tw": "嚴肅的教士",
+        "zh-cn": "严肃的教士",
+        "ja": "厳しい顔の侍祭",
+        "ko": "엄숙한 성직자"
+       },
+       "text": {
+        "en": "These are the rules. I'll need you to cooperate.",
+        "zh-tw": "這是規定，還請您理解。",
+        "zh-cn": "这是规定，还请您理解。",
+        "ja": "規定ですので、ご理解ください。",
+        "ko": "이건 규정이니 이해 부탁드립니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Senior Acolyte",
+        "zh-tw": "年長的教士",
+        "zh-cn": "年长的教士",
+        "ja": "年寄りの侍祭",
+        "ko": "나이가 많은 성직자"
+       },
+       "text": {
+        "en": "Forgive the inconvenience. By the Order's decree, all visitors must undergo customs clearance to ensure safety...",
+        "zh-tw": "很抱歉……修會規定，到訪的客人需要通過申報才能入內，這也是為了旅客們的安全考慮……",
+        "zh-cn": "很抱歉……修会规定，到访的客人需要通过申报才能入内，这也是为了旅客们的安全考虑……",
+        "ja": "申し訳ございません……ですが、これも他のお客様の安全のため。どうか教団の規則に従ってください……",
+        "ko": "죄송합니다만... 수도회 규정상 방문객은 신고를 해야만 들어가실 수 있습니다. 방문객들의 안전을 위한 절차라서요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Senior Acolyte",
+        "zh-tw": "年長的教士",
+        "zh-cn": "年长的教士",
+        "ja": "年寄りの侍祭",
+        "ko": "나이가 많은 성직자"
+       },
+       "text": {
+        "en": "...Or, do you have a guarantor?",
+        "zh-tw": "……或者您是否有邀請人能為您做擔保？",
+        "zh-cn": "……或者您是否有邀请人能为您做担保？",
+        "ja": "……もしくは、どなたかの招待はございますか？",
+        "ko": "...아니면 혹시 신원을 보증할 수 있는 초청자가 있습니까?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "(Show the invitation letter)",
+          "zh-tw": "（出示邀請函）",
+          "zh-cn": "（出示邀请函）",
+          "ja": "（招待状を見せる。）",
+          "ko": "(초대장 보여주기)"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "Someone invited me here.",
+          "zh-tw": "我的確是受邀前來。",
+          "zh-cn": "我的确是受邀前来。",
+          "ja": "確かに招待は受けている。",
+          "ko": "확실히 초대를 받아서 여기까지 온 건데요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Serious Acolyte",
+        "zh-tw": "嚴肅的教士",
+        "zh-cn": "严肃的教士",
+        "ja": "厳しい顔の侍祭",
+        "ko": "엄숙한 성직자"
+       },
+       "text": {
+        "en": "Ah, I see you are a guest of the Montelli family. You are granted permission to bring your Reserved Terminal into Rinascita.",
+        "zh-tw": "……原來如此，莫塔里家族已提前為應邀而來的客人做了擔保，您可以攜帶私人終端自由出入。",
+        "zh-cn": "……原来如此，莫塔里家族已提前为应邀而来的客人做了担保，您可以携带私人终端自由出入。",
+        "ja": "……なるほど、モンテリファミリーが招待したお客様でしたか。それでは、城の出入りおよび個人用デバイスの持ち込みを許可します。",
+        "ko": "...그렇군요. 몬텔리 가문은 초대 손님에 대해 미리 보증을 섰으니 개인 단말기를 소지하고도 자유롭게 출입 가능하십니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Serious Acolyte",
+        "zh-tw": "嚴肅的教士",
+        "zh-cn": "严肃的教士",
+        "ja": "厳しい顔の侍祭",
+        "ko": "엄숙한 성직자"
+       },
+       "text": {
+        "en": "We apologize for any trouble caused. All Echoes, even those in Reserved Terminals, are seen as Divine Envoys. Once they are baptized, they too will receive Imperator's blessings.",
+        "zh-tw": "請原諒我們方才的冒犯……聲骸皆為神賜的使者，只要獲得「修會」施洗，私人終端中的聲骸亦可獲得「英白拉多」的蔭庇。",
+        "zh-cn": "请原谅我们方才的冒犯……声骸皆为神赐的使者，只要获得「修会」施洗，私人终端中的声骸亦可获得「英白拉多」的荫庇。",
+        "ja": "無礼をお許しください……音骸とは即ち神の使者。「教団」の洗礼を浴びた個体であれば、個人用デバイスに収まる音骸も等しく「インペラトル」のご加護を得られるでしょう。",
+        "ko": "방금 전의 일은 이해해 주시기 바랍니다... 에코는 모두 신이 내린 사도이며, 「수도회」에 의해 세례를 받는 한, 개인 단말기에 있는 에코도 「임페라토르」의 가호를 얻을 수 있습니다"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Does that mean I can see the Sentinel in person?",
+          "zh-tw": "這樣能讓我見到歲主嗎？",
+          "zh-cn": "这样能让我见到岁主吗？",
+          "ja": "これで歳主に会える？",
+          "ko": "그러면 저도 수호신을 만날 수 있나요?"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Senior Acolyte",
+            "zh-tw": "年長的教士",
+            "zh-cn": "年长的教士",
+            "ja": "年寄りの侍祭",
+            "ko": "나이가 많은 성직자"
+           },
+           "text": {
+            "en": "Naturally! We are all \"united\" under the Sentinel's influence, free from \"division.\"",
+            "zh-tw": "自然——！神將我們「聯結」在一起，永不「分離」。",
+            "zh-cn": "自然——！神将我们「联结」在一起，永不「分离」。",
+            "ja": "もちろんです——！神の手によって我々は「結ばれ」、「離れる」ことはありません。",
+            "ko": "물론입니다! 신께서는 저희를 「연결」시키시고, 결코 「분리」하지 않으시니까요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Senior Acolyte",
+            "zh-tw": "年長的教士",
+            "zh-cn": "年长的教士",
+            "ja": "年寄りの侍祭",
+            "ko": "나이가 많은 성직자"
+           },
+           "text": {
+            "en": "The Sentinel is with you, me—all of us.",
+            "zh-tw": "從自我，從他人身上，我們都能感受到「歲主」的存在。",
+            "zh-cn": "从自我，从他人身上，我们都能感受到「岁主」的存在。",
+            "ja": "己の内からも、他人からも、「歳主」の存在を感じられるでしょう。",
+            "ko": "저희는 저희 자신뿐만 아니라 다른 이들에게서도 「수호신」의 존재를 느낄 수 있습니다"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Senior Acolyte",
+            "zh-tw": "年長的教士",
+            "zh-cn": "年长的教士",
+            "ja": "年寄りの侍祭",
+            "ko": "나이가 많은 성직자"
+           },
+           "text": {
+            "en": "Their presence is eternal in our hearts, guiding us always...",
+            "zh-tw": "神就在那裡，在我們的心中，不離不棄……",
+            "zh-cn": "神就在那里，在我们的心中，不离不弃……",
+            "ja": "神は何時だって皆を見捨てず、心の内にいます……",
+            "ko": "그분께선 저희 마음속에 계시고, 언제나 변함없이 저희와 함께하십니다"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "I don't have any plans to do that.",
+          "zh-tw": "我們還沒有皈依的打算……",
+          "zh-cn": "我们还没有皈依的打算……",
+          "ja": "今のところ宗教を信じるつもりはないけど……",
+          "ko": "아직 귀의할 생각이 없는데..."
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Senior Acolyte",
+            "zh-tw": "年長的教士",
+            "zh-cn": "年长的教士",
+            "ja": "年寄りの侍祭",
+            "ko": "나이가 많은 성직자"
+           },
+           "text": {
+            "en": "Rest assured, for our Sentinel embodies peace, justice, modesty, and mercy. Laud Their name, and you will find solace!",
+            "zh-tw": "請不必如此篤定，只因「歲主」是和平公正與謙卑仁慈的神，凡讚頌者必將得到拯救！",
+            "zh-cn": "请不必如此笃定，只因「岁主」是和平公正与谦卑仁慈的神，凡赞颂者必将得到拯救！",
+            "ja": "それは早計なご判断かと。なぜなら、「歳主」は平和、公正、謙遜、慈悲の象徴。信じ讃えるものは皆救われます！",
+            "ko": "당장은 확신하지 마시지요. 「수호신」은 평화와 공평, 겸손과 자비의 신이십니다. 「수호신」을 예찬하는 이는 반드시 구원을 얻을 것입니다!"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Senior Acolyte",
+            "zh-tw": "年長的教士",
+            "zh-cn": "年长的教士",
+            "ja": "年寄りの侍祭",
+            "ko": "나이가 많은 성직자"
+           },
+           "text": {
+            "en": "Their presence is eternal in our hearts, guiding us always...",
+            "zh-tw": "神就在那裡，在我們的心中，不離不棄……",
+            "zh-cn": "神就在那里，在我们的心中，不离不弃……",
+            "ja": "神は何時だって皆を見捨てず、心の内におります……",
+            "ko": "그분께선 저희 마음속에 계시고, 언제나 변함없이 저희와 함께하십니다"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Preach with respect and patience, lest you induce doubt and confusion.",
+        "zh-tw": "福音的傳遞需要尊重與恆久的耐心，唐突冒失的宣言只會令人心生疑竇。",
+        "zh-cn": "福音的传递需要尊重与恒久的耐心，唐突冒失的宣言只会令人心生疑窦。",
+        "ja": "福音を伝える者には、他者を思いやる気持ちと強い忍耐力が求められます。一方的な宣言など、ただ相手の心に疑念を生み出すだけですよ。",
+        "ko": "복음을 전하려면 존중과 인내심이 필요한 법. 갑작스러운 설교는 의심만 낳을 뿐이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Serious Acolyte",
+        "zh-tw": "嚴肅的教士",
+        "zh-cn": "严肃的教士",
+        "ja": "厳しい顔の侍祭",
+        "ko": "엄숙한 성직자"
+       },
+       "text": {
+        "en": "Acolyte Phoebe.",
+        "zh-tw": "菲比大人。",
+        "zh-cn": "菲比大人。",
+        "ja": "フィービー様。",
+        "ko": "페비 님"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Phoebe",
+        "zh-tw": "菲比",
+        "zh-cn": "菲比",
+        "ja": "フィービー",
+        "ko": "페비"
+       },
+       "text": {
+        "en": "I'll take it from here. Greetings, esteemed guest. I am Phoebe, an Acolyte of the Order.",
+        "zh-tw": "交給我吧。尊敬的客人，您好。我是菲比，「修會」的教士。",
+        "zh-cn": "交给我吧。尊敬的客人，您好。我是菲比，「修会」的教士。",
+        "ja": "後は任せてください。高貴なるお客様、ご機嫌よう。私はフィービー、「教団」の侍祭です。",
+        "ko": "나에게 맡겨줘. 만나서 반가워, 귀한 손님. 난 「수도회」 성직자인 페비라고 해"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Phoebe",
+        "zh-tw": "菲比",
+        "zh-cn": "菲比",
+        "ja": "フィービー",
+        "ko": "페비"
+       },
+       "text": {
+        "en": "The city of Ragunna welcomes your arrival. Many visitors are here for the upcoming Carnevale. To ensure everyone enjoys the festival safely, the Order has tightened the customs procedures and added new regulations...",
+        "zh-tw": "歡迎您來到拉古那……恰臨狂歡節舉辦，這裡每天都會接待無數異國他鄉的旅客，出於安全考慮，也為了大家能夠安心歡度節日，「修會」加強了入境管理，臨時增添了審查條例……",
+        "zh-cn": "欢迎您来到拉古那……恰临狂欢节举办，这里每天都会接待无数异国他乡的旅客，出于安全考虑，也为了大家能够安心欢度节日，「修会」加强了入境管理，临时增添了审查条例……",
+        "ja": "ラグーナへようこそ。今はカルネヴァーレの開催が近いため、「教団」が入城管理を厳しくしています。ですが、これは皆さんに安全にお祭りを楽しんでいただくためのもの。どうかご理解ください。",
+        "ko": "라군나에 온 걸 환영해. 카니발이 열리기 직전이라 매일 수많은 방문객들이 이곳을 찾아오고 있어. 안전상의 이유로, 또한 모두가 안심하고 축제를 즐길 수 있도록 「수도회」는 출입국 관리를 강화하고, 임시로 심사 조례를 추가했어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Phoebe",
+        "zh-tw": "菲比",
+        "zh-cn": "菲比",
+        "ja": "フィービー",
+        "ko": "페비"
+       },
+       "text": {
+        "en": "Some information might be overlooked on your declaration form. Please accept our apologies.",
+        "zh-tw": "剛才或許是申報資料出現了疏漏，如有冒犯，還請您見諒……很抱歉，讓您產生了不愉快的經歷。",
+        "zh-cn": "刚才或许是申报资料出现了疏漏，如有冒犯，还请您见谅……很抱歉，让您产生了不愉快的经历。",
+        "ja": "先ほどは我々の対応に非があったかと思います。ご不快な思いをさせてしまい大変申し訳ございません。",
+        "ko": "신고 서류 때문에 잠시 마찰을 빚게 돼서 유감이야. 기분이 상했다면, 넓은 마음으로 양해해 주길 바랄게"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "It's okay. Rules are rules.",
+          "zh-tw": "好吧，可以理解。",
+          "zh-cn": "好吧，可以理解。",
+          "ja": "大丈夫。気持ちは理解できる。",
+          "ko": "알겠어요. 이해할 수 있어요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Phoebe",
+            "zh-tw": "菲比",
+            "zh-cn": "菲比",
+            "ja": "フィービー",
+            "ko": "페비"
+           },
+           "text": {
+            "en": "Thank you for your understanding. Please follow me.",
+            "zh-tw": "感謝您的體諒，請允許我帶領您入城吧。",
+            "zh-cn": "感谢您的体谅，请允许我带领您入城吧。",
+            "ja": "お気遣いありがとうございます。では早速、城内へ案内させていただきます。",
+            "ko": "이해해 줘서 정말 고마워. 괜찮다면, 내가 도시로 안내해 줄게"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "male": {
+           "en": "Can we enter the city now?",
+           "zh-tw": "現在能放行了吧？",
+           "zh-cn": "现在能放行了吧？",
+           "ja": "もう城内に行っていいか？",
+           "ko": "이제 들어가도 되죠?"
+          },
+          "female": {
+           "en": "Can we enter the city now?",
+           "zh-tw": "現在能放行了吧？",
+           "zh-cn": "现在能放行了吧？",
+           "ja": "もう城内に行っていい？",
+           "ko": "이제 들어가도 되죠?"
+          }
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Phoebe",
+            "zh-tw": "菲比",
+            "zh-cn": "菲比",
+            "ja": "フィービー",
+            "ko": "페비"
+           },
+           "text": {
+            "en": "Certainly. Please follow me.",
+            "zh-tw": "當然，請隨我來。",
+            "zh-cn": "当然，请随我来。",
+            "ja": "もちろんです。では早速、城内へ案内させていただきます。",
+            "ko": "물론이지. 나를 따라와"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "other": [
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_17_4",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Actor No. 1",
+        "zh-tw": "1號演員",
+        "zh-cn": "1号演员",
+        "ja": "1番演者",
+        "ko": "1호 연기자"
+       },
+       "text": {
+        "en": "Pero, pero...",
+        "zh-tw": "*佩洛佩洛……*",
+        "zh-cn": "*佩洛佩洛……*",
+        "ja": "*ペロペ……*",
+        "ko": "*펠로 펠로...*"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_10_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "That should do it. It's good to meet you, my future...",
+        "zh-tw": "……可以看到嗎。很高興見到你——未來的……",
+        "zh-cn": "……可以看到吗。很高兴见到你——未来的……",
+        "ja": "……見えるかい？会えて嬉しいよ——未来の……",
+        "ko": "...보이나요? 만나서 반가워요——미래의..."
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "...\"Me.\"",
+           "zh-tw": "……「我」",
+           "zh-cn": "……“我”",
+           "ja": "……「俺」。",
+           "ko": "... 「나」"
+          },
+          "female": {
+           "en": "...\"Me.\"",
+           "zh-tw": "……「我」",
+           "zh-cn": "……“我”",
+           "ja": "……「私」。",
+           "ko": "... 「나」"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "\"Rover\" of the Past",
+        "zh-tw": "過去的「我」",
+        "zh-cn": "过去的“我”",
+        "ja": "昔の「自分」",
+        "ko": "과거의 「나」"
+       },
+       "text": {
+        "male": {
+         "en": "\"Me.\"",
+         "zh-tw": "「我」。",
+         "zh-cn": "“我”。",
+         "ja": "「俺」。",
+         "ko": "「나」"
+        },
+        "female": {
+         "en": "\"Me.\"",
+         "zh-tw": "「我」。",
+         "zh-cn": "“我”。",
+         "ja": "「私」。",
+         "ko": "「나」"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "\"Rover\" of the Past",
+        "zh-tw": "過去的「我」",
+        "zh-cn": "过去的“我”",
+        "ja": "昔の「自分」",
+        "ko": "과거의 「나」"
+       },
+       "text": {
+        "en": "Now that you have this record, I trust that you've resolved the core issue with the Tethys System. And the Shorekeeper must be connected to it too.",
+        "zh-tw": "能檢索到這段記錄，說明你定位到並解決了黑海岸的底層數據問題，守岸人也已經與泰緹斯相連。",
+        "zh-cn": "能检索到这段记录，说明你定位到并解决了黑海岸的底层数据问题，守岸人也已经与泰缇斯相连。",
+        "ja": "この記録に辿り着いたということは、あなたはすでにブラックショアの基盤にあるデータ異常を解決し、ショアキーパーもテティスとの繋がりを得たということ。",
+        "ko": "이 기록을 검색할 수 있다는 건 이미 검은 해안의 기본 데이터 문제를 찾아내서 해결했고, 파수인도 이미 테티스와 연결됐다는 거겠죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "\"Rover\" of the Past",
+        "zh-tw": "過去的「我」",
+        "zh-cn": "过去的“我”",
+        "ja": "昔の「自分」",
+        "ko": "과거의 「나」"
+       },
+       "text": {
+        "en": "As Chief Steward, you now have full access to the Black Shores data banks, which hold thousands of years' worth of records. However, you may have noticed that all information about you is missing.",
+        "zh-tw": "現在的你擁有調用黑海岸所有數據資料的權限。上萬年的積累，最高的管理者，此時的你應該已經發現，關於你的資料，並不存在於泰緹斯數據庫之中。",
+        "zh-cn": "现在的你拥有调用黑海岸所有数据资料的权限。上万年的积累，最高的管理者，此时的你应该已经发现，关于你的资料，并不存在于泰缇斯数据库之中。",
+        "ja": "今のあなたは、ブラックショアのあらゆるデータにアクセスする権限を持っている最高管理者。つまりあなたは、あなたに関する情報がテティスのデータベースに存在しないと気づいているはず。",
+        "ko": "지금의 당신은 검은 해안에 있는 모든 데이터 자료의 권한을 갖고 있지만... 테티스 데이터베이스에 수만 년 동안 쌓인 데이터 속에서도, 최고 관리자, 당신에 관한 자료는 없다는 것도 깨달았을 테고요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "\"Rover\" of the Past",
+        "zh-tw": "過去的「我」",
+        "zh-cn": "过去的“我”",
+        "ja": "昔の「自分」",
+        "ko": "과거의 「나」"
+       },
+       "text": {
+        "en": "That's because I erased most entries about myself, the \"you\" of the past.",
+        "zh-tw": "我刪除了大部分關於自己的數據，關於「你」的過去。",
+        "zh-cn": "我删除了大部分关于自己的数据，关于“你”的过去。",
+        "ja": "その情報を消したのは「あなた」だ。",
+        "ko": "제가 저에 관한 데이터, 즉 「당신」의 과거를 대부분 삭제했어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "\"Rover\" of the Past",
+        "zh-tw": "過去的「我」",
+        "zh-cn": "过去的“我”",
+        "ja": "昔の「自分」",
+        "ko": "과거의 「나」"
+       },
+       "text": {
+        "male": {
+         "en": "Long after my memory is wiped, \"I\" will awaken for the first time and become \"you.\"",
+         "zh-tw": "因為在我面前的你，是「我」主動抹去自己記憶後的第一次甦醒。",
+         "zh-cn": "因为在我面前的你，是“我”主动抹去自己记忆后的第一次苏醒。",
+         "ja": "今そこに立っているあなたは、俺が自ら記憶を消した後、目覚めた「あなた」。",
+         "ko": "왜냐하면 제 앞에 있는 당신은 제가 스스로 기억을 지운 뒤 처음으로 깨어난 「저」니까요"
+        },
+        "female": {
+         "en": "Long after my memory is wiped, \"I\" will awaken for the first time and become \"you.\"",
+         "zh-tw": "因為在我面前的你，是「我」主動抹去自己記憶後的第一次甦醒。",
+         "zh-cn": "因为在我面前的你，是“我”主动抹去自己记忆后的第一次苏醒。",
+         "ja": "今そこに立っているあなたは、私が自ら記憶を消した後、目覚めた「あなた」。",
+         "ko": "왜냐하면 제 앞에 있는 당신은 제가 스스로 기억을 지운 뒤 처음으로 깨어난 「저」니까요"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "\"Rover\" of the Past",
+        "zh-tw": "過去的「我」",
+        "zh-cn": "过去的“我”",
+        "ja": "昔の「自分」",
+        "ko": "과거의 「나」"
+       },
+       "text": {
+        "en": "Once again, \"we\" will rove Solaris-3 and walk among the people.",
+        "zh-tw": "索拉里斯，進入了這個世界，身處在這個世界。",
+        "zh-cn": "索拉里斯，进入了这个世界，身处在这个世界。",
+        "ja": "あなたはソラリスというこの世界に入り、こうして身を置いている……",
+        "ko": "솔라리스. 당신이 들어간 세계이자, 당신이 경험하는 세계"
+       }
+      },
+      {
+       "speaker": {
+        "en": "\"Rover\" of the Past",
+        "zh-tw": "過去的「我」",
+        "zh-cn": "过去的“我”",
+        "ja": "昔の「自分」",
+        "ko": "과거의 「나」"
+       },
+       "text": {
+        "en": "You've witnessed a taste of civilization's struggles, and you may have questions. But I'm afraid I can't answer them yet.",
+        "zh-tw": "走過文明求存的地界，回到這片海岸之上，這一切你應該已有了猜想，但我現在無法做出回應。",
+        "zh-cn": "走过文明求存的地界，回到这片海岸之上，这一切你应该已有了猜想，但我现在无法做出回应。",
+        "ja": "そして、存続を求める文明に触れ、この岸に戻って来た。きっと、ある程度は察しがついているかもしれないけれど、今は何も教えられない。",
+        "ko": "문명의 존속을 갈망하는 땅을 지나, 다시 검은 해안으로 돌아오기까지. 이 모든 것에 대해 당신도 짐작 가는 것이 있겠지만... 지금의 제가 대답해 드릴 수 있는 건 아무것도 없어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "\"Rover\" of the Past",
+        "zh-tw": "過去的「我」",
+        "zh-cn": "过去的“我”",
+        "ja": "昔の「自分」",
+        "ko": "과거의 「나」"
+       },
+       "text": {
+        "en": "What you see before you is a memo, or rather, a beacon I've set for myself.",
+        "zh-tw": "這段記錄是一段備忘，或者說，是我為自己設立的路標。",
+        "zh-cn": "这段记录是一段备忘，或者说，是我为自己设立的路标。",
+        "ja": "この記録は備忘録、もしくは自分のための道標。",
+        "ko": "이 기록은 비망록이라고 생각해 주세요. 아니, 제가 저 자신을 위해 내세운 방향이라고 할 수도 있겠네요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "\"Rover\" of the Past",
+        "zh-tw": "過去的「我」",
+        "zh-cn": "过去的“我”",
+        "ja": "昔の「自分」",
+        "ko": "과거의 「나」"
+       },
+       "text": {
+        "en": "If that one has also awakened...",
+        "zh-tw": "如果「祂」也已經甦醒……",
+        "zh-cn": "如果“祂”也已经苏醒……",
+        "ja": "「あの存在」が目を覚ましたのなら……",
+        "ko": "「그」가 이미 깨어났다면..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "\"Rover\" of the Past",
+        "zh-tw": "過去的「我」",
+        "zh-cn": "过去的“我”",
+        "ja": "昔の「自分」",
+        "ko": "과거의 「나」"
+       },
+       "text": {
+        "en": "Seek out \"Imperator.\" We made a pact long ago.",
+        "zh-tw": "去尋找「英白拉多」吧，我曾與祂有過一個約定。",
+        "zh-cn": "去寻找“英白拉多”吧，我曾与祂有过一个约定。",
+        "ja": "「約束」通り、「インペラトル」を探すと良い。",
+        "ko": "「임페라토르」를 찾아가세요. 저희가 한 약속이 있거든요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "\"Rover\" of the Past",
+        "zh-tw": "過去的「我」",
+        "zh-cn": "过去的“我”",
+        "ja": "昔の「自分」",
+        "ko": "과거의 「나」"
+       },
+       "text": {
+        "en": "I'm curious to see how you will handle the clash between civilization's greater good and humanity's spirit.",
+        "zh-tw": "……文明存在悖論，之後得知一切的你，會做出怎樣的選擇呢。",
+        "zh-cn": "……文明存在悖论，之后得知一切的你，会做出怎样的选择呢。",
+        "ja": "……文明に潜むパラドックス。やがてすべてを知るあなたは、どのような選択をするのか……",
+        "ko": "...문명에는 역설이 존재하죠. 모든 것을 알아낸 후, 당신은 어떤 선택을 하게 될지 궁금하네요"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2.0剧情直通车活动剧情梗概_1_1",
+     "lines": [
+      {
+       "speaker": null,
+       "text": {
+        "en": "As the tides receded, a new world and an unexplored adventure awaited you.",
+        "zh-tw": "浪潮退去，如今在你眼前的是一個全新的世界，一段未知的旅途。",
+        "zh-cn": "浪潮退去，如今在你眼前的是一个全新的世界，一段未知的旅途。",
+        "ja": "引き潮の後、新たな世界が開ける。先に待つのは、さらなる未知の冒険だ。",
+        "ko": "조수는 물러갔고, 이제 당신의 눈앞에 펼쳐진 것은 완전히 새로운 세상과 미지의 여정입니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Yangyang and Chixia found you unconscious at the Gorges of Spirits. Together, you decided to head to Huanglong's Jinzhou City, marking the beginning of your journey.",
+        "zh-tw": "秧秧和熾霞在雲陵谷遇到了你，你們決定一同前往瑝瓏今州——這正是你如今旅途的起點。",
+        "zh-cn": "秧秧和炽霞在云陵谷遇到了你，你们决定一同前往瑝珑今州——这正是你如今旅途的起点。",
+        "ja": "あなたは雲陵谷で秧秧と熾霞に出会い、共に瑝瓏にある都市、今州に向かうこととなった。あなたの旅は、ここから始まった。",
+        "ko": "양양과 치샤는 운릉 협곡에서 당신을 만났고, 함께 이번 여정의 출발점인 황룡의 금주에 가기로 했다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Jinzhou, a border city in Huanglong, had long been a battleground against the Threnodian Ovathrax. The Midnight Rangers, led by General Jiyan, fought tirelessly against the waves of Tacet Discords—nightmarish entities created by the Threnodian—near the Norfall Barrens...",
+        "zh-tw": "今州作為瑝瓏的邊陲關隘，常年與盤踞此地的鳴式作戰。恰在此時，由忌炎領導的夜歸軍正在北落野附近對抗由鳴式無相燹主催生的殘象……",
+        "zh-cn": "今州作为瑝珑的边陲关隘，常年与盘踞此地的鸣式作战。恰在此时，由忌炎领导的夜归军正在北落野附近对抗由鸣式无相燹主催生的残象……",
+        "ja": "今州は瑝瓏辺境の関所で、鳴式との戦闘が長年続いていた。現在、忌炎が率いる夜帰軍は、北落野原にて鳴式「無相燹主」が生み出した残像と戦っている。",
+        "ko": "금주는 황룡의 변경에 위치하며, 이곳에 오랜 시간 동안 도사리고 있는 명식과 싸우고 있다. 기염이 이끌고 있는 야귀군이 북락 광야 근처에서 명식 「더 엑시온」이 생성한 잔상과 대항하고 있다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Meanwhile, a mysterious organization known as the Fractsidus operated covertly within Jinzhou. They were aiming to resurrect the Threnodian. Somehow, they seemed especially interested in you, going so far as to extend an invitation...",
+        "zh-tw": "另一邊，名為殘星會的神秘組織則為了讓鳴式復甦，在今州各地暗中行動。他們似乎也對你和你的身分很感興趣，甚至向你發出了「邀請」……",
+        "zh-cn": "另一边，名为残星会的神秘组织则为了让鸣式复苏，在今州各地暗中行动。他们似乎对你和你的身份也很感兴趣，甚至向你发出了“邀请”……",
+        "ja": "一方、残星組織と呼ばれる謎の組織は鳴式の復活を目論み、今州各地でひそかに活動を続けている。彼らはあなたとあなたの出自に強い興味を示しており、組織への参加を求めてきた。",
+        "ko": "한편, 「잔성회」라는 의심스러운 조직은 명식을 부활시키기 위해 금주 각지에서 암암리에 활동 중이다. 그들은 당신과 당신의 정체에 대해 흥미를 가지며, 심지어 당신을 「초대」하기에 이르렀다…"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "You met Jinhsi, the Magistrate of Jinzhou. She explained the double threats Jinzhou was facing: external attacks from the resurgent Threnodian, and internal turmoil caused by the mysterious disappearance of Jinzhou's Sentinel.",
+        "zh-tw": "你遇見了被稱為「令尹」的今州地方長官——今汐。她向你陳明，如今今州既有鳴式復甦的外患，也有歲主失聯的內憂。",
+        "zh-cn": "你遇见了被称为“令尹”的今州地方长官——今汐。她向你陈明，如今今州既有鸣式复苏的外患，也有岁主失联的内忧。",
+        "ja": "あなたは「令尹」と呼ばれる今州の地方長官、今汐と面会した。彼女の話によれば、鳴式の復活が迫る中、歳主との連絡も途絶えた今州は、二重の危機に直面している。",
+        "ko": "당신은 「영윤」으로 불리는 금주의 지도자, 금희를 만났다. 현재의 금주에는 밖으로는 명식 부활의 위험, 안으로는 수호신 실종의 걱정을 안고 있다고 그녀가 설명해 주었다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "As the Magistrate and the Sentinel's Resonator, Jinhsi resolved to travel to Mt. Firmament and uncover the truth about Jinzhou's missing Sentinel, Jué. A confrontation seemed unavoidable...",
+        "zh-tw": "作為今州的令尹，也作為歲主的共鳴者，她必須親自前往乘霄山探查歲主「角」的情況，或許，他們之間必有一戰……",
+        "zh-cn": "作为今州的令尹，也作为岁主的共鸣者，她必须亲自前往乘霄山探查岁主「角」的情况，或许，他们之间必有一战……",
+        "ja": "今州の令尹であり、また歳主の共鳴者でもある今汐は、乗霄山で歳主「角」を探す任務に向かわなければならない。彼女と歳主は、いずれ戦う運命にあったと言われている。",
+        "ko": "금주의 영윤이자 수호신의 공명자로서, 금희는 직접 승소산에 가서 수호신 「용의 별자리」의 상황을 알아봐야만 했다. 어쩌면 그들은 필연적인 일전을 치르게 될 수도 있다…"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "The rise of the TD Outbreak unleashed Ovathrax's latest creation: the Dreamless, an incomplete entity. With Jinzhou City under siege, you joined the battle, eventually defeating the Dreamless and absorbing it with your bare hands.",
+        "zh-tw": "隨著殘象潮的出現，鳴式「無相燹主」誕下了不完全的產物「無妄者」。一時間殘象壓境，你也參與了這場戰鬥，最終成功擊敗並「吸收」了「無妄者」。",
+        "zh-cn": "随着残象潮的出现，鸣式「无相燹主」诞下了不完全的产物「无妄者」。一时间残象压境，你也参与了这场战斗，最终成功击败并“吸收”了「无妄者」。",
+        "ja": "残像潮の発生に伴い、鳴式「無相燹主」は「無妄者」と呼ばれる不完全な存在を生み出した。残像の波に押し流される中、あなたは戦いに身を投じ、「無妄者」を打ち倒して吸収した。",
+        "ko": "잔상류가 나타남에 따라 명식 「더 엑시온」은 불완전한 산물인 「무망자」를 탄생시켰다. 잔상이 변경을 넘게 되고, 결국 당신도 이 전투에 참여해 「무망자」를 격파하고 「흡수」하는데 성공했다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Jinzhou's immediate crisis was averted, but Magistrate Jinhsi was nowhere to be found...",
+        "zh-tw": "今州的危情由此告一段落，但令尹今汐卻毫無音訊……",
+        "zh-cn": "今州的危情由此告一段落，但令尹今汐却毫无音信……",
+        "ja": "今州に迫っていた危機は収まったが、令尹である今汐の行方が分からなくなった。",
+        "ko": "금주의 위기는 지나갔지만 영윤 금희의 소식은 들려오지 않았다..."
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "You sought guidance from Sanhua, who directed you to a ferry near Mt. Firmament. There, you encountered Changli, your \"Wayfinder\" into the mountain.",
+        "zh-tw": "經由散華的指引，你在乘霄山渡口找到了長離，她正是要將你引入乘霄山的「擺渡人」。",
+        "zh-cn": "经由散华的指引，你在乘霄山渡口找到了长离，她正是要将你引入乘霄山的“摆渡人”。",
+        "ja": "あなたは散華に言われた通り、渡し場で長離を見つけた。彼女はあなたを乗霄山へと導く「案内人」だ。",
+        "ko": "산화의 안내에 따라 당신은 승소산의 나루터에서 장리를 찾았다. 장리가 바로 당신을 승소산으로 데려다주는 「안내인」이다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "This secret realm, where the flow of time warped and twisted, required a price for entry. However, you seemed curiously unaffected by the temporal distortion, while Changli seemed unbothered by its effects...",
+        "zh-tw": "要想進入這時間流動紊亂的秘境，往往要付出相應的代價，你似乎能夠不受這紊亂時間的影響，而長離則對這影響並不在意……",
+        "zh-cn": "要想进入这时间流动紊乱的秘境，往往要付出相应的代价，你似乎能够不受这紊乱时间的影响，而长离则对这影响并不在意……",
+        "ja": "時間の乱れに巻き込まれた秘境に踏み込む者は、相応の対価を支払わなければならない。ただ、時間の混乱に全く影響されないあなた、そして長離は影響を受けながらも気に留めていないようだった……",
+        "ko": "뒤틀린 시간의 비경에 들어가려면 그에 따른 대가를 치르기 마련이다. 하지만 당신은 뒤틀린 시간의 영향을 받지 않은 듯하고, 장리는 이 영향에 대해 별로 신경 쓰지 않는 듯하다..."
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Within Mt. Firmament's Hongzhen settlement, you discovered that many animals and residents had been frozen in time, trapped by the erratic temporal flows. The Fractsidus had also infiltrated the area.",
+        "zh-tw": "乘霄山虹鎮內，仍然有許多生靈和居民被凍結在紊亂的時間之中，也有殘星會的成員侵入到這裡。",
+        "zh-cn": "乘霄山虹镇中，仍然有许多生灵和居民被冻结在紊乱的时间之中，也有残星会的成员侵入到这里。",
+        "ja": "虹鎮には、時間の混乱に巻き込まれ、時が止まったままでいる住民と生き物が沢山いた。その中で、あなたは虹鎮に潜入していた残星組織のメンバーの姿を目にした。",
+        "ko": "승소산의 홍진 마을에는 여전히 많은 생명과 마을 사람들이 뒤틀린 시간 속에 갇혀있으며, 잔성회의 멤버도 여기에 침임했다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Xinyi, the mayor of Hongzhen, informed you that Jinhsi had only recently departed for Mt. Firmament's peak, in search of the Sentinel. Due to the temporal distortions, what had been days to you was merely moments inside the mountain.",
+        "zh-tw": "虹鎮的管理者辛夷告訴你，因為山內外時間流速的差異，今汐才剛剛從虹鎮出發前往乘霄山頂尋找歲主……",
+        "zh-cn": "虹镇的管理者辛夷告诉你，因为山内外时间流速的差异，今汐才刚刚从虹镇出发前往乘霄山顶寻找岁主……",
+        "ja": "虹鎮の管理者である辛夷から、乗霄山では時間の流れの速度が外界とは異なっていること、また今汐は先ほど、山頂にいる歳主を探しにここを出たばかりだということを知る。",
+        "ko": "홍진 마을의 관리자 신이가 말하길, 산 속과 산 밖의 시간 흐름 차이 때문에 금희가 방금 수호신을 찾기 위해 홍진 마을에서 승소산으로 출발했다고 한다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Deep within the Mianloong Chamber, you finally found Jinhsi. Together, you faced the Sentinel, Jué. Jué explained its dilemma: to keep its power from spiraling out of control, it had chosen to remain confined within Mt. Firmament.",
+        "zh-tw": "在眠龍庭，你和今汐終於見到了歲主「角」。「角」告訴你們，祂是為了控制自己的力量不失控而選擇困守於乘霄山。",
+        "zh-cn": "在眠龙庭，你和今汐终于见到了岁主「角」。「角」告诉你们，祂为了控制自己的力量不失控，因此选择困守于乘霄山。",
+        "ja": "あなたと今汐は龍眠庭で歳主の「角」に会った。「角」は力の暴走を抑えるために、自らを乗霄山に閉じ込めたと言う。",
+        "ko": "용의 안식처에서 당신과 금희는 드디어 수호신 「용의 별자리」를 만났다. 「용의 별자리」는 자신의 힘을 통제하기 위해 승소산에 갇혀있게 되었다고 알려주었다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "If the situation continued, its only recourse would have been to freeze time across all of Jinzhou, hoping future generations could find a solution to undo the damage...",
+        "zh-tw": "如此下去，祂只能選擇凍結今州的時間，將希望寄託於未來……",
+        "zh-cn": "如此下去，祂只能选择冻结今州的时间，将希望寄托于未来……",
+        "ja": "目下の状況が続けば、「角」が今州の時間を止め、今州はただ未来からの救いを待ち続けるだけになる。",
+        "ko": "이대로라면 수호신은 금주의 시간을 멈추고, 희망을 미래에 걸 수밖에 없었다…"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "At the mountain's peak, you stood by Jinhsi as she endured Jué's trial, proving the strength of human will. With your help, she stabilized and inherited the Sentinel's power, finally bringing an end to the temporal chaos on Mt. Firmament...",
+        "zh-tw": "在乘霄山頂，今汐在你的幫助下承受住了「角」的考驗，向祂證明了人的意志。歲主的力量因此得到平衡和繼承，乘霄山的時間紊亂也終於結束……",
+        "zh-cn": "在乘霄山顶，今汐在你的帮助下承受住了「角」的考验，向祂证明了人的意志。岁主的力量因此得到平衡和继承，乘霄山的时间紊乱也终于结束……",
+        "ja": "あなたの協力を得て、今汐は乗霄山の山頂で「角」が与えた試練を乗り越え、覚悟を持つ人間の強さを示した。その結果、歳主の力は均衡と継承を得て、乗霄山はついに時間の乱れから解放された。",
+        "ko": "승소산 정상에서 금희는 당신의 도움으로 「용의 별자리」의 시련을 통과해 수호신에게 인간의 의지를 증명해냈다. 수호신의 힘은 이로 인해 안정을 찾았고, 승소산의 뒤틀린 시간도 드디어 끝났다…"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Jué revealed the truth: You were none other than its Arbiter, the founder of Jinzhou.",
+        "zh-tw": "從「角」處你得知自己曾與祂一同站在今州建立的最前沿，而祂則將你稱為「御者」。",
+        "zh-cn": "从「角」处，你得知自己曾与祂一同站在今州建立的最前沿，而祂则将你称为“御者”。",
+        "ja": "「角」に「御者」と呼ばれたあなたは、かつて「角」と共に今州を創り上げた一人だったという。",
+        "ko": "「용의 별자리」를 통해 과거의 당신은 수호신과 함께 금주 건립의 시작점에 있었다는 것을 알게 되었다. 수호신은 당신을 「어자」라고 부른다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Jinhsi's unyielding resolve, coupled with the Temporal Mandate granted by Jué with your approval, allowed her to make it through the impossible trial.",
+        "zh-tw": "今汐能挺過這場考驗，除了她意志堅韌外，也是因為有了你對歲主「角」的許可。",
+        "zh-cn": "今汐能挺过这场考验，除了她意志坚韧外，也是因为有了你对岁主「角」的许可。",
+        "ja": "今汐がこの試練を乗り越えられたのも、彼女の強い意志と、あなたが歳主である「角」に許可を与えたからだった。",
+        "ko": "금희가 이번 시련을 통과할 수 있었던 건, 그녀 자신의 강인한 의지뿐 아니라 수호신 「용의 별자리」에 대한 당신의 허가도 있기 때문이다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Following Jué’s guidance, you set out on a new path, seeking answers to the mysteries of your origins. Your next destination is the base of an enigmatic organization known as the Black Shores.",
+        "zh-tw": "為了追溯你自己的身世，在祂的指引下，你準備前往被稱為「黑海岸」的神秘組織尋求解答……",
+        "zh-cn": "为了追溯你自己的身世，在祂的指引下，你着手前往被称为“黑海岸”的神秘组织寻求解答……",
+        "ja": "あなたは自分の過去を解明するため、歳主の導きに従い、「黒海岸」と呼ばれる謎の組織を探すことになった。",
+        "ko": "자신의 정체성을 찾기 위해, 「용의 별자리」의 안내에 따라 당신은 「검은 해안」이라는 신비한 조직으로 이동해 답을 찾기로 했다..."
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "You confronted a crisis in the Port City of Guixu alongside Yangyang. Shortly after, the Shorekeeper guided you to the Black Shores, a place shrouded in mystery. The Tethys System of the Black Shores had suffered a catastrophic failure, unleashing data-based pollution that corroded everything it touched.",
+        "zh-tw": "與秧秧一同經歷了歸墟港市的危情，守岸人將你引導至黑海岸。黑海岸的泰緹斯系統面臨著一場災難，它釋放出由數據構成的汙染，侵蝕著一切。",
+        "zh-cn": "与秧秧一同经历了归墟港市的危情，守岸人将你引导至黑海岸。黑海岸的泰缇斯系统面临着一场灾难，它释放出由数据构成的污染，侵蚀着一切。",
+        "ja": "あなたと秧秧は、帰来の港の危機に巻き込まれた。その後、あなたはショアキーパーによって黒海岸へと導かれ、黒海岸のテティスシステムが、すべてを侵食し尽くすデータ汚染を放出し続けるという困難な状況に陥っていることを知る。",
+        "ko": "양양과 함께 귀허항시의 위기를 겪던 중 파수인이 나타나 당신을 검은 해안으로 데려갔다. 검은 해안의 테티스 시스템은 한차례의 재앙을 마주하고 있다. 시스템에서 방출된 데이터로 이루어진 오염이 모든 것을 침식하고 있다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Once again guided by the Shorekeeper, you delved deeper into the Black Shores, determined not only to save this ravaged place but also to recover memories of your past...",
+        "zh-tw": "也正是在守岸人的指引下，為了拯救這裡，也為了尋找過去的記憶，你前往黑海岸地下……",
+        "zh-cn": "也正是在守岸人的指引下，为了拯救这里，也为了寻找过去的记忆，你前往黑海岸地下……",
+        "ja": "黒海岸を危険から救い出し、失われた過去の記憶を取り戻すため、あなたはショアキーパーの助言を受けて黒海岸の地下へ向かうことに決めた。",
+        "ko": "때마침 파수인의 안내에 따라 검은 해안을 구하기 위해, 그리고 과거의 기억을 되찾기 위해 당신은 검은 해안 지하로 이동한다…"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "The Shorekeeper revealed that you were once the leader and founder of the Black Shores, an ancient organization spanning ages, with her serving as your loyal assistant.",
+        "zh-tw": "從守岸人口中，你得知自己乃是黑海岸的領導者，一手建立起這個橫跨漫長時間的組織，守岸人在過去則作為你的助手而存在。",
+        "zh-cn": "从守岸人口中，你得知自己乃是黑海岸的领导者，一手建立起这个横跨漫长时间的组织，守岸人在过去则作为你的助手而存在。",
+        "ja": "ショアキーパーは、あなたがかつて黒海岸の指導者であり、長い年月を超えて存在し続けていたこの組織を立ち上げた人物だと教えてくれた。彼女は、そんなあなたをずっと支えていた存在だった。",
+        "ko": "파수인을 통해 당신은 자신이 검은 해안의 리더로서, 기나긴 역사를 가진 이 조직을 세운 사람이라는 것을 알게 됐다. 과거에 파수인은 당신을 위해 일했던 인물이다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "The current crisis, it seemed, was intricately tied to your forgotten past, and the Lament recorded by the Tethys System during the disaster in Port City of Guixu held crucial secrets...",
+        "zh-tw": "現如今危機的一切都與你的過去有關，由泰緹斯系統記錄的歸墟港市悲鳴，也潛藏著諸多謎團……",
+        "zh-cn": "现如今危机的一切都与你的过去有关，由泰缇斯系统记录的归墟港市悲鸣，也潜藏着诸多谜团……",
+        "ja": "目の前に迫った危機はすべて、あなたの過去と関わりがあった。テティスシステムに記録された帰来の港で起こった悲鳴もまた、複数の謎に包まれている。",
+        "ko": "현시점의 위기는 모두 당신의 과거와 관련이 있다. 테티스 시스템이 기록한 귀허항시의 비명에도 많은 수수께끼가 숨겨져 있다…"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "To resolve the chaos caused by the Tethys System, you and the Shorekeeper entered a simulation it had created, reliving the final hour before the Lament struck Port City of Guixu.",
+        "zh-tw": "為了徹底解決泰緹斯系統的混亂，你和守岸人共同進入了由泰緹斯系統模擬出來的悲鳴前一小時的歸墟港市。",
+        "zh-cn": "为了彻底解决泰缇斯系统的混乱，你和守岸人共同进入了由泰缇斯系统模拟出来的悲鸣前一小时的归墟港市。",
+        "ja": "混乱に陥ったテティスシステムを正常に戻すため、あなたはショアキーパーと共に、データで再現された悲鳴が発生する一時間前の帰来の港に足を踏み入れた。",
+        "ko": "테티스 시스템의 혼란을 철저히 해결하기 위해 당신은 파수인과 함께 테티스 시스템이 시뮬레이션한, 비명 1시간 전의 귀허항시에 들어간다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "As the disaster drew near, the Tethys System tried to absorb you as its new core. In a desperate bid to protect you, the Shorekeeper was sucked into a black hole...",
+        "zh-tw": "當你們走到末日面前時，泰緹斯系統卻想要將你完全吸收作為新的系統核心，而為了將你救下，守岸人落入了那顆黑洞……",
+        "zh-cn": "当你们走到末日面前时，泰缇斯系统却想要将你完全吸收作为新的系统核心，而为了将你救下，守岸人落入了那颗黑洞……",
+        "ja": "あなたたちは滅亡の発生地点に辿り着いたが、テティスシステムはあなたをコアとして吸収しようとした。あなたを救うために、ショアキーパーはブラックホールに落ちてしまう。",
+        "ko": "종말 직전에 이르자, 테티스 시스템은 당신을 시스템의 핵심으로 흡수하려 한다. 파수인은 당신을 구하기 위해 그 블랙홀에 떨어지게 되었다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "You reclaimed the mantle of leadership, steering the Black Shores toward redemption. You broke free from the mistakes of the past, liberated the innocent trapped in endless suffering, and rescued the Shorekeeper from the Tethys System's grasp.",
+        "zh-tw": "你終於重拾起身為領導者的責任，領導起整個黑海岸斬斷過去的錯誤，將無辜的罹難者從無盡輪迴中解脫，也將守岸人從泰緹斯系統中救了回來。",
+        "zh-cn": "你终于重拾起身为领导者的责任，领导起整个黑海岸斩断过去的错误，将无辜的罹难者从无尽轮回中解脱，也将守岸人从泰缇斯系统中救了回来。",
+        "ja": "あなたは指導者として再び立ち上がり、黒海岸を率いて過去の過ちを断ち切った上、無限に続く苦しみの輪廻から犠牲者たちを解放した。そして、ショアキーパーをテティスシステムから救い出すことにも成功する。",
+        "ko": "당신은 마침내 리더로서의 권한을 다시 되찾는다. 당신은 검은 해안을 통솔해 과거의 잘못을 바로잡고, 무고한 조난자를 끝없는 윤회에서 벗어나도록 하고, 파수인을 테티스 시스템에서 구해내려 한다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Now free from the burden of her mission, the Shorekeeper revealed another clue. She suggested that the key to understanding your connection with Abby—and Abby's recent strange symptoms—might lie within Rinascita.",
+        "zh-tw": "守岸人也從被賦予了的使命中解脫。有關於你和阿布之間的聯繫，以及阿布最近的異樣，守岸人告訴你，也許你可以去黎那汐塔尋找答案。",
+        "zh-cn": "守岸人也从被赋予了的使命中解脱。有关于你和阿布之间的联系，以及阿布最近的异样，守岸人告诉你，也许你可以去黎那汐塔寻找答案。",
+        "ja": "ショアキーパーは与えられた使命から解放された。彼女は、あなたとアブとの関係と、アブの異常についての答えが、リナシータにあるかもしれないとあなたに告げた。",
+        "ko": "파수인도 부여받은 사명에서 벗어났다. 당신과 아브 사이의 관계, 그리고 최근 아브의 이상한 점에 대하여 파수인은 리나시타에 가서 해답을 찾기를 권유했다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Rinascita is a nation to the southeast of the Black Shores, making the Black Shores archipelago the perfect starting point for your journey...",
+        "zh-tw": "而黎那汐塔，就在黑海岸的另一邊，如果要動身前往黎那汐塔，黑海岸就是最好的起點……",
+        "zh-cn": "而黎那汐塔，就在黑海岸的另一边，如果要动身前往黎那汐塔，黑海岸就是最好的起点……",
+        "ja": "リナシータは黒海岸の向こう側にある。黒海岸から出発するのが最も早いようだ。",
+        "ko": "리나시타는 검은 해안의 다른 쪽에 있다. 리나시타로 가기 위해서 검은 해안은 가장 좋은 출발점이 될 것이다…"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_2_0_黎那汐塔主线_序幕_17_3",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Actor No. 1",
+        "zh-tw": "1號演員",
+        "zh-cn": "1号演员",
+        "ja": "1番演者",
+        "ko": "1호 연기자"
+       },
+       "text": {
+        "en": "Ho ho!",
+        "zh-tw": "呼呼！",
+        "zh-cn": "呼呼！",
+        "ja": "フフン！",
+        "ko": "후후!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "slug": "through-the-sea-thou-break"
+}

@@ -1,0 +1,6171 @@
+{
+ "id": 110030,
+ "order": 4,
+ "chapter": {
+  "id": 1,
+  "names": {
+   "en": "Jinzhou Rising",
+   "zh-tw": "但覺今州勝舊州",
+   "zh-cn": "但觉今州胜旧州",
+   "ja": "今州の来訪者",
+   "ko": "과거보다 더욱 빛나는 금주"
+  }
+ },
+ "label": {
+  "en": "Chapter I Act III",
+  "zh-tw": "第一章·第三幕",
+  "zh-cn": "第一章·第三幕",
+  "ja": "第一章・第三幕",
+  "ko": "제1장 · 제3막"
+ },
+ "names": {
+  "en": "Ominous Star",
+  "zh-tw": "奔策候殘星",
+  "zh-cn": "奔策候残星",
+  "ja": "策を奔らせて残星を候ふ",
+  "ko": "첫 마주치는 잔성"
+ },
+ "release": {
+  "version": "1.0",
+  "date": "2024-05-23",
+  "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/748",
+  "evidence": "launch client 2330710a"
+ },
+ "quests": [
+  {
+   "id": 139000030,
+   "names": {
+    "en": "Ominous Star",
+    "zh-tw": "奔策候殘星",
+    "zh-cn": "奔策候残星",
+    "ja": "策を奔らせて残星を候ふ",
+    "ko": "첫 마주치는 잔성"
+   },
+   "steps": [
+    {
+     "tip": {
+      "en": "Go to Qichi Village",
+      "zh-tw": "前往祈池村",
+      "zh-cn": "前往祈池村",
+      "ja": "祈池村に向かう",
+      "ko": "소원 연못 마을로 이동"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_21",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "This must be the place...",
+        "zh-tw": "是這裡……",
+        "zh-cn": "是这里……",
+        "ja": "この辺りです……。",
+        "ko": "여기예요…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I sensed something ominous from the leaf back there, but I couldn't pinpoint its source...",
+        "zh-tw": "之前我在樹葉上感知到一些若有似無的不祥氣息，因為太過微弱，所以我也不能完全確定。",
+        "zh-cn": "之前我在树叶上感知到一些若有似无的不祥气息，因为太过微弱，所以我也不能完全确定。",
+        "ja": "以前も葉っぱから嫌な気配を感じたのですが、あまりにも微かなものだったので、その時は断言できませんでした。",
+        "ko": "전에도 나뭇잎에서 불길한 기운을 느꼈었지만, 그때는 기운이 약해서 확신할 수가 없었어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "And now, the hatred and pain is so strong in this place. I don't even need to concentrate to feel it...",
+        "zh-tw": "但現在，這種充斥空中，痛苦、憎恨的情緒，甚至不需要我去特意感知……",
+        "zh-cn": "但现在，这种充斥空中，痛苦、憎恨的情绪，甚至不需要我去特意感知……",
+        "ja": "ですが、今は意識せずとも伝わってきます。この場所に溢れる惨苦や憎悪の感情はとても強い……。",
+        "ko": "그런데 여기에서는 굳이 감지하지 않아도 고통과 증오의 감정이 가득 차 있는 게 느껴져요…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Rover, something terrible must have happened here.",
+        "zh-tw": "漂泊者，這裡一定曾發生過一些很糟糕的事情。",
+        "zh-cn": "漂泊者，这里一定发生过一些很糟糕的事情。",
+        "ja": "漂泊者さん、ここには何か悍ましい過去があるはずです。",
+        "ko": "분명히, 여기서 끔찍한 일이 있었을 거예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "We have to be cautious. This is a Tacet Field. Let's take out those Tacet Discords first.",
+        "zh-tw": "小心，這裡是無音區，我們先把殘象清理乾淨吧。",
+        "zh-cn": "小心，这里是无音区，我们先把残象清理干净吧。",
+        "ja": "……まずは、無音区の中の残像を片付けましょう。気をつけてください。",
+        "ko": "조심하세요, 무음구역이에요. 먼저 잔상부터 처리하죠"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Clear the Tacet Field",
+      "zh-tw": "清理無音區",
+      "zh-cn": "清理无音区",
+      "ja": "無音区をクリア",
+      "ko": "무음구역 클리어"
+     }
+    },
+    {
+     "tip": {
+      "en": "Purge the Tacet Field",
+      "zh-tw": "淨化無音區",
+      "zh-cn": "净化无音区",
+      "ja": "無音区を浄化する",
+      "ko": "무음구역 정화"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_36",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I think I've found something, Rover.",
+        "zh-tw": "這裡好像有些什麼東西？",
+        "zh-cn": "这里好像有什么东西？",
+        "ja": "ここには何かありそうですか？",
+        "ko": "여기 뭔가 있어요"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Tattered Wooden Plaque",
+      "zh-tw": "殘破的木牌",
+      "zh-cn": "残破的木牌",
+      "ja": "壊れた木札",
+      "ko": "파손된 나무패"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_2",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Ritualistic wooden plaques...",
+        "zh-tw": "看起來似乎是一些特殊儀式才會使用的木牌……",
+        "zh-cn": "看起来似乎是一些特殊仪式才会使用的木牌……",
+        "ja": "……儀式で使われていそうな変わった木札ですね……。",
+        "ko": "무언가, 특별한 의식에 쓰이는 나무패 같네요…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "But why are they here? These plaques are usually placed in ancestral shrines...",
+        "zh-tw": "為什麼會出現在這裡？這種物件一般擺在自家宗祠才是……",
+        "zh-cn": "为什么会出现在这里？这种物件一般摆在自家宗祠才是……",
+        "ja": "……どうしてここにこんなものが……？普通は祠堂とかにあるはず……",
+        "ko": "왜 여기에 이런 게… 보통은 사당에 놓여 있어야 하는데…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "And they seem to belong to a different time...",
+        "zh-tw": "況且這看起來……有點不太符合這個時代呢……",
+        "zh-cn": "况且这看起来……有点不太符合这个时代呢……",
+        "ja": "それに、かなり古いもののようですね……。",
+        "ko": "게다가 뭔가… 요즘 물건 같지도 않고요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I remember reading about something like this. People held large-scale ancient rituals periodically in their villages, driven by certain beliefs.",
+        "zh-tw": "……在過去的歷史記載中也有過類似的事件，人們出於某種信仰，為了祈願，會在村落中定期舉辦大型的古老儀式。",
+        "zh-cn": "……在过去的历史记载中也有过类似的事件，人们出于某种信仰，为了祈愿，会在村落中定期举办大型的古老仪式。",
+        "ja": "……過去の記録によると、この村の人々にはある信仰があり、定期的に大規模な古い祈りの儀式を行っていたようです。その儀式で使われていたのでしょうか。",
+        "ko": "과거의 기록을 보면, 전에는 마을마다, 어떠한 신앙을 위해 정기적으로 의식을 진행했었다고 적혀 있었어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "I see... Let's check somewhere else.",
+        "zh-tw": "嗯……再看看其他地方吧。",
+        "zh-cn": "嗯……再看看其他地方吧。",
+        "ja": "……他のところも回ってみよう。",
+        "ko": "흠… 다른 곳도 둘러보죠"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Strange Tacet Discord",
+      "zh-tw": "奇怪的殘象",
+      "zh-cn": "奇怪的残象",
+      "ja": "謎の残像",
+      "ko": "이상한 잔상"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_28",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Watch out!",
+        "zh-tw": "啊，小心！",
+        "zh-cn": "啊，小心！",
+        "ja": "あ、気をつけてください！",
+        "ko": "아, 조심해요!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Strange Tacet Discord",
+        "zh-tw": "奇怪的殘象",
+        "zh-cn": "奇怪的残象",
+        "ja": "謎の残像",
+        "ko": "이상한 잔상"
+       },
+       "text": {
+        "en": "Ugh... Uh? Uhh...",
+        "zh-tw": "嘰……嘰嘰……",
+        "zh-cn": "叽……叽叽……",
+        "ja": "キー……キーキー……。",
+        "ko": "삑… 삑삑"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Something's not right. Why wouldn't it attack us?",
+        "zh-tw": "奇怪，不攻擊嗎……？",
+        "zh-cn": "奇怪，不攻击吗……？",
+        "ja": "攻撃……してこないですね……。",
+        "ko": "공격을… 안 하네요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Strange Tacet Discord",
+        "zh-tw": "奇怪的殘象",
+        "zh-cn": "奇怪的残象",
+        "ja": "謎の残像",
+        "ko": "이상한 잔상"
+       },
+       "text": {
+        "en": "Nngh... brother...",
+        "zh-tw": "嘰……哥哥……",
+        "zh-cn": "叽……哥哥……",
+        "ja": "キー……お兄ちゃん……",
+        "ko": "삑… 오빠…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Strange Tacet Discord",
+        "zh-tw": "奇怪的殘象",
+        "zh-cn": "奇怪的残象",
+        "ja": "謎の残像",
+        "ko": "이상한 잔상"
+       },
+       "text": {
+        "en": "Help... Help...",
+        "zh-tw": "……救……救救……",
+        "zh-cn": "……救……救救……",
+        "ja": "……た……たすけて……。",
+        "ko": "…살… 살려줘…"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "(Talk to it.)",
+          "zh-tw": "（和它對話。）",
+          "zh-cn": "（和它对话。）",
+          "ja": "（話しかける）",
+          "ko": "(그와 대화한다)"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Strange Tacet Discord",
+            "zh-tw": "奇怪的殘象",
+            "zh-cn": "奇怪的残象",
+            "ja": "謎の残像",
+            "ko": "이상한 잔상"
+           },
+           "text": {
+            "en": "Brother... help...",
+            "zh-tw": "哥哥……救救……",
+            "zh-cn": "哥哥……救救……",
+            "ja": "お兄ちゃん……たすけて……。",
+            "ko": "오빠… 살려줘…"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Strange Tacet Discord",
+            "zh-tw": "奇怪的殘象",
+            "zh-cn": "奇怪的残象",
+            "ja": "謎の残像",
+            "ko": "이상한 잔상"
+           },
+           "text": {
+            "en": "Ugh...",
+            "zh-tw": "嘰……",
+            "zh-cn": "叽……",
+            "ja": "キー……。",
+            "ko": "삑…"
+           }
+          },
+          {
+           "options": [
+            {
+             "text": {
+              "en": "Who is your brother?",
+              "zh-tw": "哥哥是誰？",
+              "zh-cn": "哥哥是谁？",
+              "ja": "「お兄ちゃん」？",
+              "ko": "오빠가 누굴까요?"
+             },
+             "lines": []
+            }
+           ]
+          },
+          {
+           "speaker": {
+            "en": "Strange Tacet Discord",
+            "zh-tw": "奇怪的殘象",
+            "zh-cn": "奇怪的残象",
+            "ja": "謎の残像",
+            "ko": "이상한 잔상"
+           },
+           "text": {
+            "en": "Help...",
+            "zh-tw": "救……",
+            "zh-cn": "救……",
+            "ja": "たす……",
+            "ko": "살려…"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "It seems to only repeat these lines... This is not a common Tacet Discord.",
+            "zh-tw": "似乎只會重複這幾句話……這不是普通的殘象。",
+            "zh-cn": "似乎只会重复这几句话……这不是普通的残象。",
+            "ja": "同じ言葉を繰り返しているようですね。……しかし、これは普通の残像ではありません。",
+            "ko": "저 말만 반복하고 있어요… 조금 특이하네요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "Tacet Discords attack other living beings, because they need to feed on those frequencies to make themselves whole again. When frequencies are scattered and recombined, a new Tacet Discord is born.",
+            "zh-tw": "殘象會進行攻擊的本質是它們需要吞噬他人的頻率，殘象的誕生也是頻率被打散又組合的結果。",
+            "zh-cn": "残象会进行攻击的本质是它们需要吞噬他人的频率，残象的诞生也是频率被打散又组合的结果。",
+            "ja": "残像とは本来、他の周波数を吸収することによって生まれた存在……",
+            "ko": "잔상이 공격을 하는 것은 주파수를 흡수하기 위해서예요. 잔상은 주파수로 이루어진 존재니까요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "This one probably devoured the frequencies of... humans.",
+            "zh-tw": "這隻殘象應該是吞噬了某些……人類的頻率。",
+            "zh-cn": "这只残象应该是吞噬了某些……人类的频率。",
+            "ja": "恐らく……この残像は人間の周波数を飲み込んだのでしょう。",
+            "ko": "이 잔상은… 인간의 주파수를 흡수한 것 같네요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "Turning the last bits of a human's consciousness into such monotonous mumbles... Are these words the last cries of someone innocent? Who is behind this twisted plot?",
+            "zh-tw": "將他人殘存的意識化為重複不斷的囈語……這是來自誰的將死之音，又或是出自誰血腥的創造呢……",
+            "zh-cn": "将他人残存的意识化为重复不断的呓语……这是来自谁的将死之音，又或是出自谁血腥的创造呢……",
+            "ja": "繰り返される言葉は、襲われた人が残した意識の再生……つまりこれはその人の断末魔であり、ここで起きた血塗られた事件の一端……。",
+            "ko": "그 사람이 남긴 기억을 반복하고 있는 거예요… 죽어가며 남긴 말일까요? 아니면 누군가가, 이 잔상을 만들어낸 걸까요?"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "(Attack it.)",
+          "zh-tw": "（攻擊它。）",
+          "zh-cn": "（攻击它。）",
+          "ja": "（攻撃する）",
+          "ko": "(공격한다)"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "W-wait! It doesn't look like it's trying to attack us...",
+            "zh-tw": "等等，漂泊者，它似乎沒有攻擊我們的意思……",
+            "zh-cn": "等等，漂泊者，它似乎没有攻击我们的意思……",
+            "ja": "ま、待ってください。この残像、私たちを攻撃する気はないみたいです……。",
+            "ko": "아, 잠깐만요. 저희를 공격할 것 같진 않아요…"
+           }
+          },
+          {
+           "options": [
+            {
+             "text": {
+              "en": "Do Tacet Discords have consciousness too?",
+              "zh-tw": "殘象也會有意識？",
+              "zh-cn": "残象也会有意识？",
+              "ja": "残像にも意識があるの？",
+              "ko": "잔상도 의식이 있나요?"
+             },
+             "lines": []
+            }
+           ]
+          },
+          {
+           "speaker": {
+            "en": "Strange Tacet Discord",
+            "zh-tw": "奇怪的殘象",
+            "zh-cn": "奇怪的残象",
+            "ja": "謎の残像",
+            "ko": "이상한 잔상"
+           },
+           "text": {
+            "en": "Help...",
+            "zh-tw": "救救……",
+            "zh-cn": "救救……",
+            "ja": "助け……",
+            "ko": "살려줘…"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Strange Tacet Discord",
+            "zh-tw": "奇怪的殘象",
+            "zh-cn": "奇怪的残象",
+            "ja": "謎の残像",
+            "ko": "이상한 잔상"
+           },
+           "text": {
+            "en": "...Brother...",
+            "zh-tw": "……哥哥……",
+            "zh-cn": "……哥哥……",
+            "ja": "……お兄ちゃん……",
+            "ko": "…오빠"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Strange Tacet Discord",
+            "zh-tw": "奇怪的殘象",
+            "zh-cn": "奇怪的残象",
+            "ja": "謎の残像",
+            "ko": "이상한 잔상"
+           },
+           "text": {
+            "en": "...",
+            "zh-tw": "……",
+            "zh-cn": "……",
+            "ja": "……。",
+            "ko": "……"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "It seems to only repeat these lines... This is not a common Tacet Discord.",
+            "zh-tw": "似乎只會重複這幾句話……這不是普通的殘象。",
+            "zh-cn": "似乎只会重复这几句话……这不是普通的残象。",
+            "ja": "同じ言葉を繰り返しているようですね。……しかし、これは普通の残像ではありません。",
+            "ko": "저 몇 마디밖에 반복하지 못하는 것 같아요... 그냥 일반적인 잔상은 아닌 거 같아요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "Tacet Discords attack other living beings, because they need to feed on those frequencies to make themselves whole again. When frequencies are scattered and recombined, a new Tacet Discord is born.",
+            "zh-tw": "殘象會進行攻擊的本質是它們需要吞噬他人的頻率，殘象的誕生也是頻率被打散又組合的結果。",
+            "zh-cn": "残象会进行攻击的本质是它们需要吞噬他人的频率，残象的诞生也是频率被打散又组合的结果。",
+            "ja": "残像とは本来、他の周波数を吸収することによって生まれた存在……",
+            "ko": "잔상이 공격을 하는 것은 다른 사람의 주파수를 흡수하기 위해서예요. 잔상은 주파수로 이루어진 존재니까요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "This one probably devoured the frequencies of... humans.",
+            "zh-tw": "這隻殘象應該是吞噬了某些……人類的頻率。",
+            "zh-cn": "这只残象应该是吞噬了某些……人类的频率。",
+            "ja": "恐らく……この残像は人間の周波数を飲み込んだのでしょう。",
+            "ko": "이 잔상은 아마도 인간의 주파수를 흡수했을 거예요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "Turning the last bits of a human's consciousness into such monotonous mumbles... Are these words the last cries of someone innocent? Who is behind this twisted plot?",
+            "zh-tw": "將他人殘存的意識化為重複不斷的囈語……這是來自誰的將死之音，又或是出自誰血腥的創造呢……",
+            "zh-cn": "将他人残存的意识化为重复不断的呓语……这是来自谁的将死之音，又或是出自谁血腥的创造呢……",
+            "ja": "繰り返される言葉は、襲われた人が残した意識の再生……つまりこれはその人の断末魔であり、ここで起きた血塗られた事件の一端……。",
+            "ko": "누군가가 남긴 의식을 반복적으로 말하고 있어요... 저건 누군가의 죽어가는 목소리일까요? 아니면 이 잔상이 누군가의 피비린내 나는 창조물이었을까요…"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Yangyang crouches down, hand on the Tacet Discord's head. As she focuses on the Streams, sorrow fills her expression.",
+        "zh-tw": "秧秧蹲下來將手放在殘象頭上，隨著流息的感知，她露出悲傷的神情。",
+        "zh-cn": "秧秧蹲下来将手放在残象头上，随着流息的感知，她露出悲伤的神情。",
+        "ja": "秧秧はその残像の頭に手を置いて流れ息を感知し——そして悲しみの表情を浮かべた。",
+        "ko": "양양은 쪼그려 앉아 잔상의 머리에 손을 얹고, 바람의 숨결로 감지하더니 슬픈 표정을 짓기 시작한다"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_40",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I'm sorry...",
+        "zh-tw": "對不起……",
+        "zh-cn": "对不起……",
+        "ja": "ごめんなさい……。",
+        "ko": "미안해요…"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Are you talking to it?",
+          "zh-tw": "你在和它溝通嗎？",
+          "zh-cn": "你在和它沟通吗？",
+          "ja": "意思疎通できるの？",
+          "ko": "그와 소통을 한 건가요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "No, that's beyond my ability. I just sensed some complex feelings from it... A mixture of deep sadness and eager anticipation.",
+        "zh-tw": "沒有，我無法做到那樣的事。我只是在它身上感知到一些複雜的情緒……濃烈的悲傷，與一種異樣的期許。",
+        "zh-cn": "没有，我无法做到那样的事。我只是在它身上感知到一些复杂的情绪……浓烈的悲伤，与一种异样的期许。",
+        "ja": "いえ、そういうわけではないのですが……とても、複雑な感情を感じ取りました。……深い悲しみと、ほんの少しの「期待」……。",
+        "ko": "아니요. 단지 약간, 복잡한 감정을 감지했을 뿐이에요. 깊은 슬픔과… 알 수 없는 기대감을요…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Rover... I think I know what's going on here.",
+        "zh-tw": "……我有一個猜想。",
+        "zh-cn": "……我有一个猜想。",
+        "ja": "漂泊者さん……私に考えがあります。",
+        "ko": "방랑자… 이건 제 추측인데요…"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Go ahead.",
+          "zh-tw": "你說。",
+          "zh-cn": "你说。",
+          "ja": "考え？",
+          "ko": "어떤 추측이죠?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "It seems to be begging for help, but it's not asking us to help it. I can sense the pained cries of this Tacet Discord... No, the cries of this whole village.",
+        "zh-tw": "它似乎在等待著解脫與救贖，但這種期許並不是指向它自身，我聽見了它的悲鳴……不，是來自這座村莊的悲鳴。",
+        "zh-cn": "它似乎在等待着解脱与救赎，但这种期许并不是指向它自身，我听见了它的悲鸣……不，是来自这座村庄的悲鸣。",
+        "ja": "私には、救済を切望する声に、あの残像の悲鳴、そしてこの村の悲鳴が聞こえました。",
+        "ko": "이 잔상은 구원을 바랐던 것 같아요. 하지만 자기를 구해달라는 건 아니에요… 비명을 지르고 있어요. 아니, 온 마을이 소리치고 있어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "The village is crying, waiting for rescue.",
+        "zh-tw": "這座村莊在悲鳴著，期望能夠從深淵中被解救出來。",
+        "zh-cn": "这座村庄在悲鸣着，期望能够从深渊中被解救出来。",
+        "ja": "この村は助けを求めています。この奈落の苦しみから解放されることを「期待」しています。",
+        "ko": "이 마을의 모두가, 나락에서 구출되기를 바라고 있었어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Something truly awful must have happened here... And the victims' Reverberations still linger.",
+        "zh-tw": "這裡發生了非常糟糕的事……甚至還殘留著受害者的迴響。",
+        "zh-cn": "这里发生了非常糟糕的事……甚至还残留着受害者的回响。",
+        "ja": "ここで起きた悍ましい事件……そして残された被害者の「反響」……",
+        "ko": "무언가 끔찍한 일이 있었고… 그 고통이 아직도 남아있어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Based on the evidence we've found and the condition of these ruins, that didn't happen all too long ago. I can still feel it in the Streams.",
+        "zh-tw": "從此處的痕跡以及這裡的廢墟來看，發生的時間也許並不久遠，風中的訊息也還未能消散。",
+        "zh-cn": "从此处的痕迹以及这里的废墟来看，发生的时间也许并不久远，风中的讯息也还未能消散。",
+        "ja": "これらの痕跡を見る限り、それほど時間が経っていないようです。風に残されたメッセージもまだ消えていません。",
+        "ko": "이곳의 흔적과 폐허의 상태로 봤을 때, 최근에 발생한 일 같아요. 바람의 숨결로… 알 수 있어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Perhaps the Tacet Field has kept this village from being discovered, or maybe someone has been intentionally concealing it. Anyway...",
+        "zh-tw": "也許是因為無音區的影響，也許是有人從中作祟，這裡的事並未暴露在陽光之下。但我認為……",
+        "zh-cn": "也许是因为无音区的影响，也许是有人从中作祟，这里的事并未暴露在阳光之下。但我认为……",
+        "ja": "無音区の影響か、ある人為的な介入なのかはわかりませんが、この出来事はまだ表沙汰にされていないようです。でも、私は……",
+        "ko": "무음구역의 영향 때문인지, 아니면 누가 방해해서인지는 몰라도, 이 일은 아직 알려지지 않았어요. 그래도…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "There must be something we can do. We may find the victims nearby. I can feel someone connected to what happened here is still close... This place is dangerous.",
+        "zh-tw": "此時此刻，這裡一定還有我們能做的事，也許受害者還留在此處，我能感知到，與之相關的人就在這裡不遠處……這裡，很危險。",
+        "zh-cn": "此时此刻，这里一定还有我们能做的事，也许受害者还留在此处，我能感知到，与之相关的人就在这里不远处……这里，很危险。",
+        "ja": "私は、今私たちにしかできないことをすべきだと思います。被害者がまだこの場所にいるかもしれません。……それに、危険な何者かの気配も感じました。",
+        "ko": "저희가 도울 수 있는 일이 있지 않을까요? 살아남은 피해자가 있다거나… 그리고, 이 일을 벌인 자가 가까이 있는 것 같아요… 여긴, 굉장히 위험해요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I'll inform Chixia about what happened here. Can we continue our search before the official investigators arrive?",
+        "zh-tw": "我會將這裡的事態同步告知熾霞，但在正式調查人員來到之前，我們能先留在此處調查嗎？",
+        "zh-cn": "我会将这里的事态同步告知炽霞，但在正式调查人员来到之前，我们能先留在此处调查吗？",
+        "ja": "この状況は熾霞にも伝えます。ですが、正式な調査隊が到着するまで、私たちで調査を進めてみませんか？",
+        "ko": "우선 치샤에게도 알릴게요. 정식 수사관이 도착하기 전까지, 우선 저희가 조사를 하는 게 어때요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Sorry, I know it doesn't sound very convincing... It's just a hunch of mine, and I don't have any evidence to back it up.",
+        "zh-tw": "抱歉，我這麼說似乎太主觀了……這只是一種沒有依據的預感而已……",
+        "zh-cn": "抱歉，我这么说似乎太主观了……这只是一种没有依据的预感而已……",
+        "ja": "すみません……根拠のない主観的な意見で……。",
+        "ko": "아, 미안해요. 근거 없는 예감일 수도 있는데… 제가 너무 제멋대로였죠?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "No, not at all. I believe you.",
+          "zh-tw": "不，我相信你。",
+          "zh-cn": "不，我相信你。",
+          "ja": "大丈夫、信じているから。",
+          "ko": "전 항상 양양을 믿어요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "This is where Jinhsi's token has pointed to.",
+          "zh-tw": "今汐給我的信物也指向這裡，不是嗎？",
+          "zh-cn": "今汐给我的信物也指向这里，不是吗？",
+          "ja": "わかった、印が指している場所もここだし。",
+          "ko": "아니에요. 영윤 대인이 준 신물도 이곳을 가리키고 있지 않았나요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Thank you, Rover. Please stay vigilant.",
+        "zh-tw": "呼……謝謝你，漂泊者。請一定要提高警惕。",
+        "zh-cn": "呼……谢谢你，漂泊者。请一定要提高警惕。",
+        "ja": "……ありがとうございます、漂泊者さん。では注意して進みましょうか。",
+        "ko": "후… 고마워요, 방랑자. 조심하면서 살펴봐요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "As for the little one here... Let's leave it be.",
+        "zh-tw": "這個小東西……讓它留在這裡吧。",
+        "zh-cn": "这个小东西……让它留在这里吧。",
+        "ja": "この子は……ここにいさせてあげましょう。",
+        "ko": "이 잔상은… 이대로 놔두죠"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Suspicious Embers",
+      "zh-tw": "可疑的餘燼",
+      "zh-cn": "可疑的余烬",
+      "ja": "怪しい痕跡",
+      "ko": "의문의 잔해"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_23",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "The area's a mess, but it doesn't look like a warzone. Someone was hurt and dragged away.",
+        "zh-tw": "痕跡面積不大卻凌亂，看起來不像是戰爭留下的，更像是，傷者被拖拽而留下的……",
+        "zh-cn": "痕迹面积不大却凌乱，看起来不像是战争留下的，更像是，伤者被拖拽而留下的……",
+        "ja": "この跡……小さいですが、何か変ですね……。敵との戦闘でできたものではないような……。負傷者が引きずられた跡にも見えますね。",
+        "ko": "흔적이 넓지 않은 걸 보니, 전투는 아니었던 것 같고… 다친 사람을 끌고 간 흔적 같아 보이네요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Look, there are many footprints here. These are... traces left by a fight.",
+        "zh-tw": "快看，這裡有許多腳印，這些是打鬥的痕跡……",
+        "zh-cn": "快看，这里有许多脚印，这些是打斗的痕迹……",
+        "ja": "——見てくださいここ。大量の足跡があります。争いの痕跡ですね……。",
+        "ko": "여기, 여기 좀 보세요. 발자국이 있어요…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Someone was injured...",
+        "zh-tw": "這裡曾發生過傷人事件……",
+        "zh-cn": "这里曾发生过伤人事件……",
+        "ja": "ここで何かしらの争いが起き、そして負傷者が出たということでしょうか……。",
+        "ko": "여기서 다친 것 같네요…"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_24",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "These cards... I see...",
+        "zh-tw": "這是……原來如此……",
+        "zh-cn": "这是……原来如此……",
+        "ja": "これは……もしかしたら……",
+        "ko": "이건… 아, 역시…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "The Fractsidus is likely behind it all.",
+        "zh-tw": "這很可能是殘星會的手筆。",
+        "zh-cn": "这很可能是残星会的手笔。",
+        "ja": "残星組織の仕業かもしれません。",
+        "ko": "이건 「잔성회」가 벌인 일 같아요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "The Fractsidus?",
+        "zh-tw": "殘星會？",
+        "zh-cn": "残星会？",
+        "ja": "残星組織？",
+        "ko": "잔성회?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Yes. I don't know much about the Fractsidus, but as an Outrider, I've worked on related cases.",
+        "zh-tw": "嗯，我對他們的了解不算太深入，只是由於身為踏白，曾接觸過與殘星會有關的案件。",
+        "zh-cn": "嗯，我对他们的了解不算太深入，只是由于身为踏白，曾接触过与残星会有关的案件。",
+        "ja": "はい、私も詳しくはないのですが、過去に踏白として、残星組織絡みの事件に関わったことがあります。",
+        "ko": "네, 저도 자세히는 잘 모르지만, 야귀군 행정부대원으로서 잔성회가 엮인 사건들에 대해 들어봤어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "It's a group of extremists obsessed with fusing humans with Tacet Discords. They've caused terror attacks of various scales around the world.",
+        "zh-tw": "他們是一群熱衷於將人類與殘象融合的極端瘋子，組織龐大，曾在各國界內都引發過多起大小不一的恐怖襲擊事件。",
+        "zh-cn": "他们是一群热衷于将人类与残象融合的极端疯子，组织庞大，曾在各国界内都引发过多起大小不一的恐怖袭击事件。",
+        "ja": "残星組織は人間と残像を融合させようとする狂的な組織です。規模も大きく、過去には各国で何度かテロを起こしています。",
+        "ko": "인간과 잔상을 융합하려고 하는 극단적인 미치광이들이에요. 방대한 조직을 이뤄 여러 나라에서 많은 테러를 저지르고 있죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "Fusing humans and Tacet Discords...",
+        "zh-tw": "將人類與殘象融合……",
+        "zh-cn": "将人类与残象融合……",
+        "ja": "人間と残像を……。",
+        "ko": "인간과 잔상을 융합한다…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "We've seen signs of their presence in Jinzhou, left by lower-ranked members called \"Artificers\".",
+        "zh-tw": "在今州境內也有殘星會活動的痕跡，但都是些比較邊緣的成員，在他們組織內部被稱作造匠。",
+        "zh-cn": "在今州境内也有残星会活动的痕迹，但都是些比较边缘的成员，在他们组织内部被称作造匠。",
+        "ja": "残星組織は今州でも活動の爪痕を残していて、確認された組織の末端人員は「アーティファイサー」と呼ばれています。",
+        "ko": "금주에서도 잔성회가 활동하고 있어요. 다만 금주에 있는 건 「사이보그」라고 불리는 말단 부하들이에요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Above the Artificers are the Overseers, leaders with eerie abilities and unknown intentions. They pose a far bigger threat...",
+        "zh-tw": "而在造匠之上，則是作為領導者存在的會監。會監往往都擁有各自不同的手段與影響力，造成的危害也是造匠無法比擬的……",
+        "zh-cn": "而在造匠之上，则是作为领导者存在的会监。会监往往都拥有各自不同的手段与影响力，造成的危害也是造匠无法比拟的……",
+        "ja": "さらにその上には、指導者である監察がいます。それぞれ異なる能力を持ち、格別に危険とされる存在です……。",
+        "ko": "「사이보그」 위에는 그들을 지휘하는 간부들이 있어요. 간부마다 각기 다른 기술과 힘을 가지고 있죠. 그들의 파괴력은 사이보그와는 비교도 안 돼요…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "No one knows their true intentions. Some members speak of world destruction, while others claim they seek eternal power.",
+        "zh-tw": "我不知道他們實際上的目的是什麼，有其成員自稱是要滅世，也有自稱是為了追求永恒的力量。",
+        "zh-cn": "我不知道他们实际上的目的是什么，有其成员自称是要灭世，也有自称是为了追求永恒的力量。",
+        "ja": "彼らの本当の目的……それは世界の滅亡、永遠の力を手に入れるなど……その主張は様々で、正確には誰にもわかりません。",
+        "ko": "그들의 진짜 목적은 알 수 없어요. 누구는 세상을 파괴하고 싶어 하고, 다른 누구는 영원한 힘을 추구하기도 해요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "And there is one particularly insane Overseer. He's crazy even by Fractsidus standards...",
+        "zh-tw": "而其中有一名格外瘋狂的會監，即便是在一群瘋子中也瘋得足夠醒目。",
+        "zh-cn": "而其中有一名格外疯狂的会监，即便是在一群疯子中也疯得足够醒目。",
+        "ja": "ですが、その恐ろしい組織の中でも特に目立つ監察がいます。",
+        "ko": "그리고 그 미치광이 무리 안에서도, 눈에 띌 정도로 유난히 광적인 간부가 있어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "A man who sees no order and revels in destruction... I've seen similar cards in the physical evidence file of the Fractsidus-related cases.",
+        "zh-tw": "視一切秩序為無物，破壞行惡並以此為樂，是混亂狂歡的代言人……這幾張卡牌，我在殘星會相關的檔案中見過。",
+        "zh-cn": "视一切秩序为无物，破坏行恶并以此为乐，是混乱狂欢的代言人……这几张卡牌，我在残星会相关的档案中见过。",
+        "ja": "全ての秩序を破壊し悪行に興じる、混沌と狂乱の代弁者……残星組織に関連する証拠ファイルでこのカードを見たことがあります。",
+        "ko": "질서를 파괴하고 악을 행하는 것만을 즐기는, 혼돈과 광란의 사도죠… 증거품 중에서 이 카드를 본 적이 있어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "They belonged to this one Overseer I'm talking about. They call him... Scar.",
+        "zh-tw": "正是出自殘星會會監之一，傷痕。",
+        "zh-cn": "正是出自残星会会监之一，伤痕。",
+        "ja": "残星組織監察の一人、スカー……これは彼のものです。",
+        "ko": "바로 잔성회의 간부, 스카예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "If he's responsible for what happened to these villagers... Who knows what kind of cruel and twisted atrocities he's capable of...",
+        "zh-tw": "如果是他，那麼他對村莊中的人做出了怎樣殘忍變態的事……",
+        "zh-cn": "如果是他，那么他对村庄中的人做出了怎样残忍变态的事……",
+        "ja": "もし彼が関与しているのであれば……この村の人々は、残忍で非道な仕打ちを受けたに違いありません……。",
+        "ko": "정말 그자라면, 마을 사람들에게 끔찍하고 잔인한 일을 저질렀을 게 뻔해요…"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Investigate where the weird noises are coming from",
+      "zh-tw": "調查異響發出的位置",
+      "zh-cn": "调查异响发出的位置",
+      "ja": "音がする場所を調べる",
+      "ko": "이상한 소리가 나는 위치 조사하기"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_27",
+     "lines": [
+      {
+       "speaker": {
+        "en": "??",
+        "zh-tw": "？？",
+        "zh-cn": "？？",
+        "ja": "？？",
+        "ko": "??"
+       },
+       "text": {
+        "en": "Guess you won't need my self-introduction. Aww, I spent so much time on it.",
+        "zh-tw": "看來……精心準備的自我介紹派不上用場了。",
+        "zh-cn": "看来……精心准备的自我介绍派不上用场了。",
+        "ja": "ああ……せっかく用意した自己紹介が台無しになったな。",
+        "ko": "보아하니… 정성껏 준비한 자기소개는 안 해도 되겠네"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_6_1",
+     "lines": [
+      {
+       "options": [
+        {
+         "text": {
+          "en": "You are... Scar?",
+          "zh-tw": "你是……傷痕？",
+          "zh-cn": "你是……伤痕？",
+          "ja": "……スカーなのか？",
+          "ko": "당신이... 스카인가요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "If you need to hear it from me, then... Yes, I am Scar.",
+        "zh-tw": "如果你需要我再自我介紹一遍……是的，我是傷痕。",
+        "zh-cn": "如果你需要我再自我介绍一遍……是的，我是伤痕。",
+        "ja": "改めて自己紹介しよう、そうだ……俺がスカーだ。",
+        "ko": "굳이 내 입으로 듣고 싶다면야... 맞아! 내가 스카야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "\"Cruel and twisted maniac.\"",
+        "zh-tw": "那個「殘忍、變態的瘋子」。",
+        "zh-cn": "那个“残忍、变态的疯子”。",
+        "ja": "その「残忍で、非道な狂人」さ。",
+        "ko": "그 「끔찍하고 잔인한 미치광이」 말이야"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Where is Yangyang?",
+          "zh-tw": "秧秧呢？",
+          "zh-cn": "秧秧呢？",
+          "ja": "秧秧をどこへ？",
+          "ko": "양양을 어떻게 한 거죠?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "We deserve a meeting free of such disturbances, don't you agree?",
+        "zh-tw": "難得的會面，不應該有強干擾項，不是嗎？",
+        "zh-cn": "难得的会面，不应该有强干扰项，不是吗？",
+        "ja": "せっかくのご対面だ。邪魔されたくはないだろう？",
+        "ko": "어렵게 만났는데, 방해받으면 안 되잖아, 안 그래?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "That girl... She's gonna sway your judgment.",
+        "zh-tw": "那個女孩會影響你的判斷。",
+        "zh-cn": "那个女孩会影响你的判断。",
+        "ja": "あの子はお前の判断を鈍らせる。",
+        "ko": "그 애가 너의 판단에 영향을 줄 수 있으니까"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "What do you want?",
+          "zh-tw": "你到底想做什麼？",
+          "zh-cn": "你到底想做什么？",
+          "ja": "何がしたい？",
+          "ko": "도대체 무엇을 하고 싶은 거죠?"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "Give her back to me!",
+          "zh-tw": "把秧秧還給我！",
+          "zh-cn": "把秧秧还给我！",
+          "ja": "秧秧を返せ！",
+          "ko": "양양을 돌려줘요!"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Aw, so you really care about her.",
+            "zh-tw": "看來你很在意那個女孩。",
+            "zh-cn": "看来你很在意那个女孩。",
+            "ja": "そんなにあの子のことが気になるのか？",
+            "ko": "그 아이가 많이 걱정되나 보네"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Don't worry, I don't plan to make you hate me just yet... She is safe now.",
+        "zh-tw": "放心吧，我暫時還沒有讓你仇視我的打算……所以，她現在很安全。",
+        "zh-cn": "放心吧，我暂时还没有让你仇视我的打算……所以，她现在很安全。",
+        "ja": "……そうだな、お前には嫌われたくないからな。ああ……あの子は無事だ。",
+        "ko": "걱정 마. 나도 벌써부터 미움받고 싶진 않으니까. 그 애는 안전할 거야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Well, let's just enjoy our time together for the moment. Forget about that irrelevant person, will you? I have a lot to share with you.",
+        "zh-tw": "讓我們先好好享受當下的獨處時光，把無關緊要的人拋之腦後吧，畢竟，我們還有許多話要說。",
+        "zh-cn": "让我们先好好享受当下的独处时光，把无关紧要的人抛之脑后吧，毕竟，我们还有许多话要说。",
+        "ja": "でも、今は二人だけの時間を楽しもうぜ。関係ねえヤツのことは忘れてな。話したいことがたくさんあるんだ。",
+        "ko": "지금은 우리 둘만의 시간을 즐기자고. 다른 사람들은 제쳐두고 말이야. 우리 서로 할 말이 많을 거 같은데"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "To begin with... I heard you've lost your memories?",
+        "zh-tw": "聽說，你失去了自己的記憶？",
+        "zh-cn": "听说，你失去了自己的记忆？",
+        "ja": "……記憶を失くしたんだって？",
+        "ko": "듣자 하니, 너 기억을 잃었다지?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "How did you know?",
+          "zh-tw": "你怎麼知道？",
+          "zh-cn": "你怎么知道？",
+          "ja": "どうしてそれを？",
+          "ko": "그걸 어떻게 안거죠?"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "So it's true.",
+            "zh-tw": "看來是真的囉？",
+            "zh-cn": "看来是真的喽？",
+            "ja": "どうやら本当だったか。",
+            "ko": "진짜인가 보네?"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "That makes sense, given how fragile you were when you woke up. Or I would've questioned the authenticity of those rumors.",
+            "zh-tw": "想來也是，否則你蘇醒時那副弱不禁風的樣子，真的會讓我懷疑傳聞的真實性。",
+            "zh-cn": "想来也是，否则你苏醒时那副弱不禁风的样子，真的会让我怀疑传闻的真实性。",
+            "ja": "それもそうか。お前が目覚めた時のあの弱々しい顔……あれじゃ疑いようもないよなぁ。",
+            "ko": "그렇지 않아도, 네가 깨어난 후에 보여준 나약한 모습 때문에, 그 소문이 거짓말인가 싶었거든"
+           }
+          },
+          {
+           "options": [
+            {
+             "text": {
+              "en": "You followed me.",
+              "zh-tw": "你跟蹤我。",
+              "zh-cn": "你跟踪我。",
+              "ja": "ストーカー？",
+              "ko": "내 뒤를 미행한 건가요?"
+             },
+             "lines": []
+            }
+           ]
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "So you noticed? Aww, I'm flattered.",
+            "zh-tw": "你察覺到了？這才像樣嘛。",
+            "zh-cn": "你察觉到了？这才像样嘛。",
+            "ja": "気がついた？これは嬉しい。",
+            "ko": "눈치챘어? 꽤 제법이네"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "No need to be so on edge. By now you should've realized I'm just one of the onlookers.",
+            "zh-tw": "別對我抱有這麼大的敵意，既然有所感知，你就應該知道，我只是看客中的一位而已。",
+            "zh-cn": "别对我抱有这么大的敌意，既然有所感知，你就应该知道，我只是看客中的一位而已。",
+            "ja": "っと、そう睨まないでくれよ。……お前ならわかるだろ、俺も大勢いる観客の1人だってことぐらい。",
+            "ko": "그렇게 경계할 필요 없어. 너도 곧 알게 되겠지만, 난 그저 구경꾼 중 한 명일 뿐이니까"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "But out of all the onlookers, I'm the only one who came forward to meet you, with absolute honesty.",
+            "zh-tw": "但是，開誠佈公走到你面前的，卻只有我一個人。",
+            "zh-cn": "但是，开诚布公走到你面前的，却只有我一个人。",
+            "ja": "だが、堂々とお前に会おうとしたのは俺だけだった。",
+            "ko": "다만, 당당하게 너를 만나러 온 게 그중에서 나 혼자였을 뿐이야"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "male": {
+           "en": "Answer my question first.",
+           "zh-tw": "你還沒有回答我的問題。",
+           "zh-cn": "你还没有回答我的问题。",
+           "ja": "俺の質問に答えろ。",
+           "ko": "아직 내 질문에 대답하지 않았어요"
+          },
+          "female": {
+           "en": "Answer my question first.",
+           "zh-tw": "你還沒有回答我的問題。",
+           "zh-cn": "你还没有回答我的问题。",
+           "ja": "私の質問に答えて。",
+           "ko": "아직 내 질문에 대답하지 않았어요"
+          }
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Hehe... Indeed. I'll tell you then.",
+            "zh-tw": "呵呵，你說得對，既然如此，那我來告訴你。",
+            "zh-cn": "呵呵，你说得对，既然如此，那我来告诉你。",
+            "ja": "……ああそうだ、教えてやるよ。",
+            "ko": "하하, 그래 뭐. 이렇게 된 거, 알려주도록 하지"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Before you knew anything about this world, you were already the center of conflict.",
+        "zh-tw": "在你還對這個世界一無所知的時候，你就已經是角逐戰中的一個籌碼了。",
+        "zh-cn": "在你还对这个世界一无所知的时候，你就已经是角逐战中的一个筹码了。",
+        "ja": "すでにお前は争いの中心にその身を置いている。",
+        "ko": "네가 아무것도 모른 채 나타났을 때부터, 이미 넌 이 쟁탈전의 「흥정거리」가 된 거야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "You are the unknown variable we've been waiting for. Forces have been fighting for possession over you.",
+        "zh-tw": "一個混沌不明的因素，剛一出現就引來了瘋狂的搶奪。",
+        "zh-cn": "一个混沌不明的因素，刚一出现就引来了疯狂的抢夺。",
+        "ja": "未知の存在の登場が、熾烈な争奪戦の幕を切って落としたんだ。",
+        "ko": "알 수 없는 존재가 나타났고, 그걸 가지려는 사람들이 여럿 몰려들었거든"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "From the moment you opened your eyes, everyone you've met, including that girl you care so much about... They all knew how valuable you are.",
+        "zh-tw": "從睜開眼的那一瞬間開始，你所見到的每一個人，都明白你的作用，包括你在意的那個女孩。",
+        "zh-cn": "从睁开眼的那一瞬间开始，你所见到的每一个人，都明白你的作用，包括你在意的那个女孩。",
+        "ja": "これまでお前が会った全ての人——あの子も含め、みんなお前の「役割」を理解している。",
+        "ko": "네가 눈을 뜬 후에 만났던, 그 모든 사람들도, 다 아는 사실이지. 그 여자아이도 포함해서"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "The world is a cruel place. You are a living, breathing person, but you're just a pawn to many.",
+        "zh-tw": "這個世界就是這樣貪婪，殘忍地將一個活生生的人變成了功能性的棋子。",
+        "zh-cn": "这个世界就是这样贪婪，残忍地将一个活生生的人变成了功能性的棋子。",
+        "ja": "あぁ……この世界は貪欲で残酷だよ。生きている人間をただの駒として扱うなんて……。",
+        "ko": "세상은 탐욕스럽고, 잔인하게도 살아있는 사람을, 바둑돌처럼 취급하지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "That's why I'm here... Because I see you as a dear friend, and I want to tell you the truth. I am so, so sorry for everything you are about to face.",
+        "zh-tw": "所以，我要站出來告訴你真相，因為，我真誠地將你視作朋友，對你即將面對的一切感到抱歉。",
+        "zh-cn": "所以，我要站出来告诉你真相，因为，我真诚地将你视作朋友，对你即将面对的一切感到抱歉。",
+        "ja": "だから、俺が真実を教えてやろう。酷な運命に向き合おうとしている俺の大切な友達のためにな。",
+        "ko": "그래서, 널 친구로 생각하는 내가, 너에게 진실을 말해주는 거야. 네가 마주할 일에 대한 미안함도 있고"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "But truth hurts sometimes.",
+        "zh-tw": "這是我對你的誠意。",
+        "zh-cn": "这是我对你的诚意。",
+        "ja": "そう……これは俺の誠意なんだよ。",
+        "ko": "내 성의의 표시로 말이지"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "As if you were any different.",
+           "zh-tw": "這就把自己摘出來了？",
+           "zh-cn": "这就把自己摘出来了？",
+           "ja": "まるで自分は例外だという口ぶりだな。",
+           "ko": "당신의 말을 믿을 거 같아요?"
+          },
+          "female": {
+           "en": "As if you were any different.",
+           "zh-tw": "這就把自己摘出來了？",
+           "zh-cn": "这就把自己摘出来了？",
+           "ja": "まるで自分は例外だという口ぶりだね。",
+           "ko": "당신의 말을 믿을 거 같아요?"
+          }
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Hehe, I know you are not one I can sway with simple words.",
+            "zh-tw": "呵呵，看來簡單的語言無法撼動你呢。",
+            "zh-cn": "呵呵，看来简单的语言无法撼动你呢。",
+            "ja": "……言葉だけでは通じないか。",
+            "ko": "하하하, 역시 말만 가지고는 쉽지 않네"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "male": {
+           "en": "You're just trying to make me join your side.",
+           "zh-tw": "你這樣說不也是想讓我加入你們？",
+           "zh-cn": "你这样说不也是想让我加入你们？",
+           "ja": "俺を勧誘してるのか？",
+           "ko": "당신들에게 합류하길 바라는 말 같네요?"
+          },
+          "female": {
+           "en": "You're just trying to make me join your side.",
+           "zh-tw": "你這樣說不也是想讓我加入你們？",
+           "zh-cn": "你这样说不也是想让我加入你们？",
+           "ja": "私を勧誘してるのか？",
+           "ko": "당신들에게 합류하길 바라는 말 같네요?"
+          }
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "You could say I'm looking forward to your choice.",
+            "zh-tw": "不如說，我是在期待你的選擇。",
+            "zh-cn": "不如说，我是在期待你的选择。",
+            "ja": "では、お前の選択を楽しみにするとしよう。",
+            "ko": "정확히는, 너의 선택을 기대하고 있지"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "My goal is simple. I just want to deepen our mutual understanding, nothing more.",
+        "zh-tw": "我的目的很簡單，只是想要讓我們互相了解更深一些而已。",
+        "zh-cn": "我的目的很简单，只是想要让我们互相了解更深一些而已。",
+        "ja": "俺の目的は至って単純。互いをより深く知りたい、ただそれだけだ。",
+        "ko": "내 목적은 간단해. 우리가 서로에 대해 더 깊이 알았으면 좋겠어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Come on. Observe the surroundings a little more, and tell me what you see.",
+        "zh-tw": "看看這個村子吧，然後告訴我你所看到的真相。",
+        "zh-cn": "看看这个村子吧，然后告诉我你所看到的真相。",
+        "ja": "さあ、もう少しこの村をよーく見てみようか。答え合わせはその後だ。",
+        "ko": "이 마을을 보라고. 그리고 네가 본 진실을 나에게 알려줘"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "As you learn more about this world, your true desires will surface, and our little game will become... even more entertaining.",
+        "zh-tw": "對這個世界多了解一分，人的傾向就會更加明顯，我們的遊戲才會變得……更加有趣。",
+        "zh-cn": "对这个世界多了解一分，人的倾向就会更加明显，我们的游戏才会变得……更加有趣。",
+        "ja": "世界を知れば知るほど、お前が何を選ぶべきか自ずと明白になる。俺たちのゲームがもっと……面白くなるぜ。",
+        "ko": "세상에 대해 알아갈수록, 너의 선택은 더 뚜렷해지지. 그리고 우리의 게임은... 더욱 흥미로워질 테고"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "And before that, I don't want anyone to disturb my precious alone time with you... That's all.",
+        "zh-tw": "在這期間，我不希望我們之間難得的獨處時間被打擾……僅此而已。",
+        "zh-cn": "在这期间，我不希望我们之间难得的独处时间被打扰……仅此而已。",
+        "ja": "それまでは、貴重な二人きりの時間に邪魔が入ってくるのは嫌だからな。",
+        "ko": "그걸 위한 시간을, 다른 사람에게 방해받고 싶지 않았다... 그뿐이야"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "What did the Fractsidus do to this village?",
+          "zh-tw": "殘星會對這個村子做了什麼？",
+          "zh-cn": "残星会对这个村子做了什么？",
+          "ja": "残星組織はこの村に何をした？",
+          "ko": "잔성회는 이 마을에 무슨 짓을 한 거죠?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Aww. Why do you have to assume we are the culprits?",
+        "zh-tw": "不要理所當然的把我們想像成施暴者啊……",
+        "zh-cn": "不要理所当然的把我们想象成施暴者啊……",
+        "ja": "おいおい、勝手に犯人扱いするなって……。",
+        "ko": "왜 우리가 가해자라고 확신하는 거지?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Maybe you should be asking me what actually happened here.",
+        "zh-tw": "你想問的應該是，這個村子曾經發生了什麼？",
+        "zh-cn": "你想问的应该是，这个村子曾经发生了什么？",
+        "ja": "「この村に何があった」って聞きたいのか？",
+        "ko": "지금 가장 궁금한 게, 이 마을에서 대체 무슨 일이 있었는지야?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "I won't tell you everything just yet. That's too boring. As I said, why don't you take a look around and see for yourself?",
+        "zh-tw": "但是，直接告訴你太沒意思了。我不是說了嗎，由你來向我講述你所看見的故事。",
+        "zh-cn": "但是，直接告诉你太没意思了。我不是说了吗，由你来向我讲述你所看见的故事。",
+        "ja": "直接は教えられない。そんなことをしたら興醒めだ。それに言っただろ、よく見てから答え合わせしてやるって。",
+        "ko": "직접 말해주면 재미없지. 방금 말했잖아? 네가 본 이야기를 내게 들려줬으면 한다고"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "So. Go ahead, what do you see?",
+        "zh-tw": "那麼來說說吧，你看見了什麼？",
+        "zh-cn": "那么来说说吧，你看见了什么？",
+        "ja": "ほら言ってみろ、何を「見た」？",
+        "ko": "자 말해봐. 네가 본 건 뭐지?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "A large-scale ritual.",
+          "zh-tw": "大型儀式。",
+          "zh-cn": "大型仪式。",
+          "ja": "ある儀式。",
+          "ko": "대형 의식"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "People were injured.",
+          "zh-tw": "傷人事件。",
+          "zh-cn": "伤人事件。",
+          "ja": "傷害事件。",
+          "ko": "인명 피해 사건"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "A strange Tacet Discord.",
+          "zh-tw": "奇怪的殘象。",
+          "zh-cn": "奇怪的残象。",
+          "ja": "おかしな残像。",
+          "ko": "이상한 잔상"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Bravo! Didn't think you'd catch on to that!",
+        "zh-tw": "呵呵，已經注意到這麼多了嗎？",
+        "zh-cn": "呵呵，已经注意到这么多了吗？",
+        "ja": "へー、もうそこまで気づいたのか。",
+        "ko": "하하, 벌써 거기까지 알아낸 거야?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Now, what is the conclusion you've drawn?",
+        "zh-tw": "那這些線索會讓你覺得這裡發生過什麼？",
+        "zh-cn": "那这些线索会让你觉得这里发生过什么？",
+        "ja": "じゃあ、ここで何が起きた？",
+        "ko": "자 그렇다면, 여기선 무슨 일이 있었을까?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "The Fractsidus manipulated the villagers.",
+          "zh-tw": "殘星會蠱惑、傷害了村民。",
+          "zh-cn": "残星会蛊惑、伤害了村民。",
+          "ja": "残星組織が村人たちに危害を加えた。",
+          "ko": "잔성회가 사람을 미혹하고, 마을 사람을 해쳤다"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Ah, how typical. The age-old tale of savage wolves and helpless lambs. Good and evil as clear as day. It's a tired story that people cling to in their mundane lives. Oh, how it keeps them in check.",
+            "zh-tw": "很經典的故事。無辜的羔羊，兇惡的狼群，界限分明的善與惡，滿足著人們一成不變的想像，暗中規束著整個世界。",
+            "zh-cn": "很经典的故事。无辜的羔羊，凶恶的狼群，界限分明的善与恶，满足着人们一成不变的想象，暗中规束着整个世界。",
+            "ja": "よくある話だな。無垢な子ヤギ、邪悪な狼の群れ——はっきりと分かれる善と悪。それに、人々の変わらぬ想像力と世界を支配するお粗末なルール……。",
+            "ko": "뻔한 이야기네. 죄 없는 어린 양, 흉악한 늑대들, 뚜렷한 선과 악… 뻔한 상상력의 산물이자, 은밀하게 세상을 조종하고 있지"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "But let me ask you this: do you truly believe the real world can be that simple?",
+            "zh-tw": "但是，你真的相信，真實世界裡的故事也是這樣的嗎？",
+            "zh-cn": "但是，你真的相信，真实世界里的故事也是这样的吗？",
+            "ja": "だが、現実はそんなおとぎ話みたいなとこじゃないんだ。",
+            "ko": "하지만, 생각해 봐. 과연 실제 세상의 이야기도 그럴까?"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "The villagers killed each other.",
+          "zh-tw": "村民互相傷害。",
+          "zh-cn": "村民互相伤害。",
+          "ja": "村人たちが争い、傷つき合った。",
+          "ko": "마을 사람들이 서로 싸웠다"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "I see you don't really trust those villagers.",
+            "zh-tw": "看來，你在內心深處也並不信任這裡的人們。",
+            "zh-cn": "看来，你在内心深处也并不信任这里的人们。",
+            "ja": "お前もここにいた人たちを信頼していないようだな。",
+            "ko": "역시 너도 속으론, 이곳 사람들을 믿지 못하고 있었구나?"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Ah... So they were right about you. You are indeed quite exceptional.",
+            "zh-tw": "啊……果然他們說的沒錯，你是個不可多得的傢伙。",
+            "zh-cn": "啊……果然他们说的没错，你是个不可多得的家伙。",
+            "ja": "あははっ……アイツらの言う通りだ。……お前は「特別」だ。",
+            "ko": "아... 그들의 말이 맞았어. 넌 역시 특별한 사람이야"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "I like it. Your keen observation, precise judgment, and accurate understanding of human nature...",
+            "zh-tw": "我很高興，你有著高度的敏銳和準確的判斷，以及，對人類的絕對認知。",
+            "zh-cn": "我很高兴，你有着高度的敏锐和准确的判断，以及，对人类的绝对认知。",
+            "ja": "高い洞察力と正確な判断力、そして人間に対する的確な認識を持っていること、とても喜ばしく思うよ。",
+            "ko": "정말 기쁜걸. 고도의 예리함과 정확한 판단력, 거기에 인간에 대한 통찰력 있는 인식까지..."
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Let me give you a couple more tips.",
+        "zh-tw": "讓我為你提供一些不可或缺的關鍵資訊吧。",
+        "zh-cn": "让我为你提供一些不可或缺的关键信息吧。",
+        "ja": "では、重要な手がかりを教えてあげよう。",
+        "ko": "그런 너한테 특별히, 중요한 정보를 하나 알려 줄게"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "The truth is far more complicated than you think.",
+        "zh-tw": "這個村子的故事遠沒有那麼簡單。",
+        "zh-cn": "这个村子的故事远没有那么简单。",
+        "ja": "この村の事件はそう単純なものじゃない。",
+        "ko": "이 마을의 이야기는 간단하지 않아"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "First, who are the players in our tale?",
+        "zh-tw": "首先，故事圍繞著誰來展開？",
+        "zh-cn": "首先，故事围绕着谁来展开？",
+        "ja": "この物語の登場人物は……",
+        "ko": "먼저, 이야기의 주인공은 누구일까?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "An innocent girl, a revered leader, and a flock of simple villagers.",
+        "zh-tw": "一名無辜的少女，一位德高望重的村長，一群淳樸的村民。",
+        "zh-cn": "一名无辜的少女，一位德高望重的村长，一群淳朴的村民。",
+        "ja": "無垢な少女、人望高い村長、そして純朴で善良な村人たち。",
+        "ko": "무고한 소녀와, 덕망 있는 촌장, 그리고 순박한 마을 사람들이지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Next, what makes up our main plot?",
+        "zh-tw": "那麼，最重要的情節是什麼？",
+        "zh-cn": "那么，最重要的情节是什么？",
+        "ja": "筋書は……",
+        "ko": "그러면 가장 중요한 줄거리는 뭘까?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "False devotion, fleeting kindness, collective deceit, senseless killings, and... The one vulnerable soul, pushed onto a path of destruction by the masses.",
+        "zh-tw": "愚昧的崇拜，搖擺的善意，眾人皆知的謊言，肆意予奪的生命，還有，那渺小而特殊的存在……被眾人推上死路。",
+        "zh-cn": "愚昧的崇拜，摇摆的善意，众人皆知的谎言，肆意予夺的生命，还有，那渺小而特殊的存在……被众人推上死路。",
+        "ja": "愚かな崇拝、揺れ動く善意、知れ渡る嘘、奪われる命、そして、あの小さくて特別な存在……やがて迫る死。",
+        "ko": "우매한 숭배와, 흔들리는 선의, 모두가 아는 거짓말과, 제멋대로 빼앗은 목숨. 그리고, 그 작고 특별한 존재를... 죽음으로 내몬 많은 사람들..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Now, Rover, the story is yours to spin.",
+        "zh-tw": "漂泊者，接下來，書寫的筆就要交給你了。",
+        "zh-cn": "漂泊者，接下来，书写的笔就要交给你了。",
+        "ja": "——っと、これ以上はネタバレだ。",
+        "ko": "자, 어때 방랑자? 소재는 모두 주어진 것 같은데"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "I'm eager to hear your version after you've learned more.",
+        "zh-tw": "我很期待在你深入了解這個村莊之後，你口中的故事將會變成什麼樣子。",
+        "zh-cn": "我很期待在你深入了解这个村庄之后，你口中的故事将会变成什么样子。",
+        "ja": "さあ、この村を見てくるといい。お前が紡ぐこの村のストーリー、楽しみにしてるぜ？",
+        "ko": "난 말이야. 이 마을을 알고 난 후 너의 이야기가 어떻게 변하게 될지 기대돼서 미칠 것 같아"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "(Optional) Question Scar",
+      "zh-tw": "（可選）質問傷痕",
+      "zh-cn": "（可选）质问伤痕",
+      "ja": "（選択可）スカーを問い質す",
+      "ko": "(옵션) 스카에게 질문하기"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_4",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Huh? What is it? Are you back for some chit-chat?",
+        "zh-tw": "怎麼，還想和我聊點什麼嗎？",
+        "zh-cn": "怎么，还想和我聊点什么吗？",
+        "ja": "なんだ？まだ俺と話したいのか？",
+        "ko": "왜, 더 궁금한 게 남았어?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "I need another hint.",
+          "zh-tw": "再給我一點提示。",
+          "zh-cn": "再给我一点提示。",
+          "ja": "ヒントが欲しい。",
+          "ko": "힌트를 좀 더 줄 수 있나요?"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "I see. So you want to cheat, huh?",
+            "zh-tw": "你想從我這裡舍遠求近？",
+            "zh-cn": "你想从我这里舍远求近？",
+            "ja": "なるほど、ルールなんかに縛られたくない、か……。",
+            "ko": "이만큼이나 얘기해줬는데도 더 알려달라고?"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "A clever move, unbound by convention. I like it.",
+            "zh-tw": "很聰明，不拘於已有規則，我喜歡。",
+            "zh-cn": "很聪明，不拘于已有规则，我喜欢。",
+            "ja": "さすがは俺の友達、いい心がけだ。",
+            "ko": "똑똑하면서도, 규칙에 얽매이지도 않다니. 점점 마음에 드는 걸"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "But I'm not telling you more. Not yet. Wouldn't want our first conversation to become a boring exchange of words, just parroting each other's lines.",
+            "zh-tw": "但我還不希望你的想法現在就被我影響，讓我們的第一次相見變成一場無趣的學舌。",
+            "zh-cn": "但我还不希望你的想法现在就被我影响，让我们的第一次相见变成一场无趣的学舌。",
+            "ja": "でも、まだヒントを与える時ではない。俺たちの初対面がつまらない「討論」になるのは御免だからな。",
+            "ko": "그래도 네가 스스로 생각해 보는 게 좋겠어. 우리의 첫 만남을 재미없게 만들 수는 없잖아"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "Just tell me the truth. All of it.",
+          "zh-tw": "直接告訴我村子的真相。",
+          "zh-cn": "直接告诉我村子的真相。",
+          "ja": "回りくどい。村の真相を教えろ。",
+          "ko": "마을의 진실에 대해 직접 알려줘요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Ahahaha... No. I refuse.",
+            "zh-tw": "哈哈哈哈……我不想。",
+            "zh-cn": "哈哈哈哈……我不想。",
+            "ja": "ははははっ……断る。",
+            "ko": "하하하... 싫은데!"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Oh, and don't try to threaten me. You're not in a place to bargain, remember?",
+            "zh-tw": "不要企圖威脅我喔，認清現實，現在我才是擁有籌碼的人。",
+            "zh-cn": "不要企图威胁我哦，认清现实，现在我才是拥有筹码的人。",
+            "ja": "おっと、俺を脅そうなんて考えるなよ。今は、「手札」があるからな。",
+            "ko": "나한테 모두 얻을 생각 말고, 현실을 직시하는 게 어때? 지금 「카드」를 쥔 사람은 나라고"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "You don't want to disappoint me so soon, Rover.",
+        "zh-tw": "不要讓我這麼快就對你感到失望。",
+        "zh-cn": "不要让我这么快就对你感到失望。",
+        "ja": "ガッカリさせないでくれよ、漂泊者。",
+        "ko": "방랑자, 자꾸 날 실망시키지 않는 게 좋을 거야"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "...Fine. I'll go look for clues.",
+          "zh-tw": "……行。我去找線索。",
+          "zh-cn": "……行。我去找线索。",
+          "ja": "……わかった、手がかりを探してくる。",
+          "ko": "...그래요, 그럼 제가 직접 찾아보죠"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "(Attack him.)",
+          "zh-tw": "（攻擊他。）",
+          "zh-cn": "（攻击他。）",
+          "ja": "（スカーと戦う）",
+          "ko": "(공격한다)"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "C'mon. No need to get so worked up.",
+            "zh-tw": "冷靜點，別這麼激動。",
+            "zh-cn": "冷静点，别这么激动。",
+            "ja": "落ち着け、そう焦るな。",
+            "ko": "진정해. 흥분하지 말라고"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "I see you're itching for a fight, but our game isn't over yet.",
+            "zh-tw": "雖然我也很想和你較量一番，但還不是現在。",
+            "zh-cn": "虽然我也很想和你较量一番，但还不是现在。",
+            "ja": "俺もお前と戦ってみたいが、今じゃない。",
+            "ko": "나도 너랑 싸워보고 싶지만, 지금은 때가 아니야"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Strike now and risk being crippled. And what a shame it would be to miss out on these crucial clues right in front of you.",
+            "zh-tw": "現在出手的話，我可不會保證之後你還能從地上爬起來，那樣你會錯過這裡的線索喔。",
+            "zh-cn": "现在出手的话，我可不会保证之后你还能从地上爬起来，那样你会错过这里的线索哦。",
+            "ja": "ここで手を出したら、お前は舞台から退場することになってしまう。ほら、ここで何が起きたか知りたいんだろう？",
+            "ko": "지금 손을 쓰면, 네가 언제 다시 일어날 수 있을지는 나도 장담 못 해. 그러면 넌 이곳의 단서를 놓치겠지"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "After all this effort, do you truly want to throw it all away?",
+            "zh-tw": "千辛萬苦來到這裡，你想要的就是和真相失之交臂嗎？",
+            "zh-cn": "千辛万苦来到这里，你想要的就是和真相失之交臂吗？",
+            "ja": "それとも、結末を想像して怖気づいたか？",
+            "ko": "힘들게 여기까지 왔는데, 이제 와서 진실을 놓치고 싶진 않겠지?"
+           }
+          },
+          {
+           "options": [
+            {
+             "text": {
+              "en": "...Fine. I'll go look for clues.",
+              "zh-tw": "……行。我去找線索。",
+              "zh-cn": "……行。我去找线索。",
+              "ja": "……わかった、行ってくる。",
+              "ko": "...그래요, 그럼 제가 직접 찾아보죠"
+             },
+             "lines": []
+            },
+            {
+             "text": {
+              "en": "(Attack him.)",
+              "zh-tw": "（攻擊他。）",
+              "zh-cn": "（攻击他。）",
+              "ja": "（スカーと戦う）",
+              "ko": "(공격한다)"
+             },
+             "lines": [
+              {
+               "speaker": {
+                "en": "Scar",
+                "zh-tw": "傷痕",
+                "zh-cn": "伤痕",
+                "ja": "スカー",
+                "ko": "스카"
+               },
+               "text": {
+                "en": "Aww, are you seriously going to judge me off of those rumors alone?",
+                "zh-tw": "不查真相、不明事實，僅憑傳聞就對我妄下判斷嗎？",
+                "zh-cn": "不查真相、不明事实，仅凭传闻就对我妄下判断吗？",
+                "ja": "真相も調べず、事実も明らかにせず、根拠のない噂だけで俺を判断するのか？",
+                "ko": "진실을 알아보지도 않고 소문만으로 날 판단하려는 거야?"
+               }
+              },
+              {
+               "speaker": {
+                "en": "Scar",
+                "zh-tw": "傷痕",
+                "zh-cn": "伤痕",
+                "ja": "スカー",
+                "ko": "스카"
+               },
+               "text": {
+                "en": "I knew it... Gentle lambs like me are bound to suffer. Never given a chance to speak for ourselves...",
+                "zh-tw": "果然……溫順的羔羊總是會被冷酷對待，甚至連辯解的機會都沒有。",
+                "zh-cn": "果然……温顺的羔羊总是会被冷酷对待，甚至连辩解的机会都没有。",
+                "ja": "はあ……いつもないがしろにされる大人しい子ヤギには、弁明する機会さえ与えられない……",
+                "ko": "역시... 온순한 어린 양은 늘 차별받고, 심지어 변명할 기회도 없다니까..."
+               }
+              },
+              {
+               "speaker": {
+                "en": "Scar",
+                "zh-tw": "傷痕",
+                "zh-cn": "伤痕",
+                "ja": "スカー",
+                "ko": "스카"
+               },
+               "text": {
+                "en": "Well then, I suppose I'll have to be a little more ruthless with you.",
+                "zh-tw": "那麼，我只能對你無情一些了。",
+                "zh-cn": "那么，我只能对你无情一些了。",
+                "ja": "なら、俺も遠慮する必要ないよな。",
+                "ko": "어쩔 수 없이, 좀 거칠어져야겠네"
+               }
+              },
+              {
+               "speaker": {
+                "en": "Scar",
+                "zh-tw": "傷痕",
+                "zh-cn": "伤痕",
+                "ja": "スカー",
+                "ko": "스카"
+               },
+               "text": {
+                "en": "Play nice and go investigate the clues in this village, then I might show your girl some \"gratitude\" for leaving us be.",
+                "zh-tw": "如果你能乖乖聽話，理清村子裡的一切，我會考慮「更加禮貌」地回報那個女孩。",
+                "zh-cn": "如果你能乖乖听话，理清村子里的一切，我会考虑“更加礼貌”地回报那个女孩。",
+                "ja": "大人しく俺の言う通りにしてくれれば、あの子にも「やさしく」してあげる……",
+                "ko": "내 말 대로 순순히 마을의 이야기를 정리하면, 그 여자아이에게 좀 더 「예의 바르게」 보답해 주지"
+               }
+              },
+              {
+               "speaker": {
+                "en": "Scar",
+                "zh-tw": "傷痕",
+                "zh-cn": "伤痕",
+                "ja": "スカー",
+                "ko": "스카"
+               },
+               "text": {
+                "en": "Otherwise... You may have to bid her farewell. Forever.",
+                "zh-tw": "否則，我手指一動，就會讓她腦袋搬家。",
+                "zh-cn": "否则，我手指一动，就会让她脑袋搬家。",
+                "ja": "だが、言うことが聞けないのなら……どうなっても知らないぜ。",
+                "ko": "하지만, 계속 거절하면, 좋지 않은 꼴을 보게 될 거야"
+               }
+              },
+              {
+               "speaker": {
+                "en": "Scar",
+                "zh-tw": "傷痕",
+                "zh-cn": "伤痕",
+                "ja": "スカー",
+                "ko": "스카"
+               },
+               "text": {
+                "en": "What do you say?",
+                "zh-tw": "要再試試看嗎？",
+                "zh-cn": "要再试试看吗？",
+                "ja": "試してみる？",
+                "ko": "어떻게 할래?"
+               }
+              },
+              {
+               "options": [
+                {
+                 "text": {
+                  "en": "...Fine. I'll go look for clues.",
+                  "zh-tw": "……行。我去找線索。",
+                  "zh-cn": "……行。我去找线索。",
+                  "ja": "……わかった、行ってくる。",
+                  "ko": "...그래요, 그럼 제가 직접 찾아보죠"
+                 },
+                 "lines": []
+                },
+                {
+                 "text": {
+                  "en": "Shut up and fight me properly!",
+                  "zh-tw": "來好好單挑一局吧！",
+                  "zh-cn": "来好好单挑一局吧！",
+                  "ja": "望むところだ。（スカーと戦う）",
+                  "ko": "한 판 붙어요!"
+                 },
+                 "lines": [
+                  {
+                   "speaker": {
+                    "en": "Scar",
+                    "zh-tw": "傷痕",
+                    "zh-cn": "伤痕",
+                    "ja": "スカー",
+                    "ko": "스카"
+                   },
+                   "text": {
+                    "en": "HAHAHAHA! You never cease to amaze me!",
+                    "zh-tw": "哈哈哈哈哈哈！真是出人意料的選擇……",
+                    "zh-cn": "哈哈哈哈哈哈！真是出人意料的选择……",
+                    "ja": "ははははは！これは意外だな……。",
+                    "ko": "하하! 정말 뜻밖의 선택이네..."
+                   }
+                  },
+                  {
+                   "speaker": {
+                    "en": "Scar",
+                    "zh-tw": "傷痕",
+                    "zh-cn": "伤痕",
+                    "ja": "スカー",
+                    "ko": "스카"
+                   },
+                   "text": {
+                    "en": "Such a burning desire for battle... How could I have the heart to decline?",
+                    "zh-tw": "如此執著的戰意，我怎麼好忍心再次拒絕。",
+                    "zh-cn": "如此执着的战意，我怎么好忍心再次拒绝。",
+                    "ja": "こんな執着心見せつけられちゃ断れない……。",
+                    "ko": "이렇게나 싸우고 싶다는데, 나도 계속 거절할 수는 없지"
+                   }
+                  },
+                  {
+                   "speaker": {
+                    "en": "Scar",
+                    "zh-tw": "傷痕",
+                    "zh-cn": "伤痕",
+                    "ja": "スカー",
+                    "ko": "스카"
+                   },
+                   "text": {
+                    "en": "As you wish, then...",
+                    "zh-tw": "就讓我，如你所願。",
+                    "zh-cn": "就让我，如你所愿。",
+                    "ja": "……ならば、お望みのままに……。",
+                    "ko": "원하는 대로, 어디 한 번 싸워 보자고"
+                   }
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_5",
+     "lines": [
+      {
+       "speaker": null,
+       "text": {
+        "en": "A crumpled page from a children's book rests on a torn piece of diary paper with childish handwriting.",
+        "zh-tw": "破碎的繪本殘頁，夾在一張撕下來的日記紙中，紙張上字迹稚嫩。",
+        "zh-cn": "破碎的绘本残页，夹在一张撕下来的日记纸中，纸张上字迹稚嫩。",
+        "ja": "稚拙な筆跡で書かれた日記。絵本から破られた1枚のページが挟まっている。",
+        "ko": "앳된 글씨의 일기장에 그림책에서 찢어낸 종이 한 장이 끼워져 있었다"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "(Read the diary.)",
+          "zh-tw": "（閱讀日記內容。）",
+          "zh-cn": "（阅读日记内容。）",
+          "ja": "（日記を読む。）",
+          "ko": "(일기 내용을 읽는다)"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Our story begins here...",
+        "zh-tw": "瞧，故事就是從這裡開始的……",
+        "zh-cn": "瞧，故事就是从这里开始的……",
+        "ja": "これが、「物語」の始まり……",
+        "ko": "자, 이야기는 이렇게 시작돼..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Once upon a time, in a peaceful village lived a flock of carefree lambs.",
+        "zh-tw": "村莊裡有一群自由而快樂的小羊，它們每日靠著自己的辛勤勞動尋找食物……",
+        "zh-cn": "村庄里有一群自由而快乐的小羊，它们每日靠着自己的辛勤劳动寻找食物……",
+        "ja": "村には、自由で幸せな子ヤギの群れがいました。子ヤギたちは食べ物を見つけるために毎日頑張って働いています……",
+        "ko": "어느 마을에, 매일매일 열심히 일하며 먹이를 찾는, 자유롭고 행복한 어린 양들이 있었어..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "In the day they toiled for food, and when evening fell, they sought refuge from the looming threat of wolves.",
+        "zh-tw": "每到傍晚，它們便回到聚集地躲起來，互相保護，躲避野狼的獵捕。",
+        "zh-cn": "每到傍晚，它们便回到聚集地躲起来，互相保护，躲避野狼的猎捕。",
+        "ja": "夕方になると、子ヤギたちは集まり、狼に見つからないように身を隠していました。",
+        "ko": "저녁이 되면, 양들은 늑대의 위협을 피하기 위해 같이 모여서 서로를 보호했지"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Quite the storyteller, aren't you?",
+          "zh-tw": "你好像很喜歡講故事。",
+          "zh-cn": "你好像很喜欢讲故事。",
+          "ja": "「物語」が好きなんだな。",
+          "ko": "이야기하는 걸 좋아하는 것 같군요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Fables, stories told and retold through the ages. The ancient art of conveying hidden truths through fiction.",
+        "zh-tw": "人們從古至今都喜歡從寓言中吸取教訓、領悟真理。",
+        "zh-cn": "人们从古至今都喜欢从寓言中吸取教训、领悟真理。",
+        "ja": "人はおとぎ話から教訓を学び、そして伝えようとする。",
+        "ko": "사람들은 다들 우화에서 교훈과 깨달음을 얻는 걸 좋아하거든"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "But they always draw from real life, don't they?",
+        "zh-tw": "而這些故事的靈感卻往往或多或少汲取自他人的人生。",
+        "zh-cn": "而这些故事的灵感却往往或多或少汲取自他人的人生。",
+        "ja": "だが、こういった話は大抵、事実を改編してできたもの……。",
+        "ko": "그리고 이런 이야기들은, 가끔 실제로 있었던 일이기도 하고"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "The same story gets told by many, and each person brings their own spin, their own focus.",
+        "zh-tw": "同樣的故事，在不同人的口中傳遞出全然不同的樣貌。",
+        "zh-cn": "同样的故事，在不同人的口中传递出全然不同的样貌。",
+        "ja": "それに、同じ話でも語り手が違えば、全く異なる話に変わることもある……。",
+        "ko": "게다가 같은 이야기가, 이야기꾼에 따라 전혀 다른 내용이 되기도 하잖아?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Whatever you learn from it is just one of countless different interpretations.",
+        "zh-tw": "身處其中的人最終所理解的也不過是其中一個版本而已。",
+        "zh-cn": "身处其中的人最终所理解的也不过是其中一个版本而已。",
+        "ja": "聞き手が理解する物語は、数多ある「バージョン」の一つにすぎないんだよ。",
+        "ko": "결국 사람들이 듣는 건 수많은 「버전」 중 하나일 뿐이라는 거지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Like us now, caught in a carefully crafted plot line... A scheme I had no hand in.",
+        "zh-tw": "就像我們現在，正處於一個巧妙的情節之中，而造成這一切的卻不是我。",
+        "zh-cn": "就像我们现在，正处于一个巧妙的情节之中，而造成这一切的却不是我。",
+        "ja": "まるで今の俺たちにそっくりだろう？……残念だが、全ての「きっかけ」は俺じゃない。",
+        "ko": "지금 우리가 이 교묘한 이야기 속에 있는 것처럼 말이야. 다만 이 모든 것을 만든 건 내가 아니야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "This village marks the beginning of my story with Jinzhou... Hehe...",
+        "zh-tw": "這個村莊是我與今州淵源的開始……呵呵……",
+        "zh-cn": "这个村庄是我与今州渊源的开始……呵呵……",
+        "ja": "この村は俺と今州の因縁の始まりなんだ……フフ……。",
+        "ko": "나와 금주 사이의 악연은 이 마을에서 시작됐지만. 하하..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "So that Magistrate led you here to meet me. Heh, such a clever move on her part.",
+        "zh-tw": "今令尹引你來到這裡與我相遇，才是真正的好算計。",
+        "zh-cn": "今令尹引你来到这里与我相遇，才是真正的好算计。",
+        "ja": "お前を導いてくれた令尹に感謝しないといけないな。",
+        "ko": "금주 영윤이 널 여기까지 오게 만든 건 정말 탁월한 선택이었어"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Investigate the clues Scar provided",
+      "zh-tw": "調查傷痕指向的線索",
+      "zh-cn": "调查伤痕指向的线索",
+      "ja": "スカーの話について調べる",
+      "ko": "스카의 안내에 따라 단서 찾기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Follow the TD to find more clues",
+      "zh-tw": "跟隨殘象尋找更多線索",
+      "zh-cn": "跟随残象寻找更多线索",
+      "ja": "残像に付いていき、手掛かりを探す",
+      "ko": "잔상을 따라다니며 더 많은 단서 찾기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Investigate places where the TD stayed",
+      "zh-tw": "調查殘象停留的區域",
+      "zh-cn": "调查残象停留的区域",
+      "ja": "残像が止まった場所を調べる",
+      "ko": "잔상이 발걸음을 멈춘 구역 조사"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_6",
+     "lines": [
+      {
+       "speaker": null,
+       "text": {
+        "en": "The tree branches are loaded with paper slips, each containing someone's wish. The words on most of the notes are soaked and no longer legible.",
+        "zh-tw": "樹枝上掛滿了紙條，上面似乎記錄著由不同人寫下的願望。大部分紙條上的字被浸濕過，已經無法閱讀。",
+        "zh-cn": "树枝上挂满了纸条，上面似乎记录着由不同人写下的愿望。大部分纸条上的字被浸湿过，已经无法阅读。",
+        "ja": "枝には人々の願い事が書かれた紙がたくさん飾られている。水に濡れたせいか、内容はほとんど読み取れない。",
+        "ko": "나뭇가지에는 여러 사람이 적은 소망의 쪽지가 가득 걸려 있다. 대부분의 쪽지가 젖어서 위의 글씨는 더 이상 읽을 수 없게 되었다"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "(Read the paper slips.)",
+          "zh-tw": "（閱讀紙條上的願望。）",
+          "zh-cn": "（阅读纸条上的愿望。）",
+          "ja": "（願い事を読む。）",
+          "ko": "(쪽지에 적힌 소원을 읽는다)"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Another crumpled page from a children's book, half-buried in the mud.",
+        "zh-tw": "另一張破碎的繪本殘頁，靜靜地躺在泥土中。",
+        "zh-cn": "另一张破碎的绘本残页，静静地躺在泥土中。",
+        "ja": "絵本から破られた1枚のページが土に埋もれている。",
+        "ko": "그림책에서 찢어낸 다른 한 장의 종이가 흙 위에 놓여 있다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "One day, a shepherd visited the village.",
+        "zh-tw": "一天，一名牧羊人來到了村莊裡。",
+        "zh-cn": "一天，一名牧羊人来到了村庄里。",
+        "ja": "……ある日、ヤギ飼いがこの村にやってきました。",
+        "ko": "어느 날, 양치기 한 명이 마을에 찾아왔어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "The shepherd brought them promises of abundance and protection. The lambs, drawn in by his words, soon lived in comfort and security...",
+        "zh-tw": "牧羊人為它們帶來食物與庇護，滿足小羊們的願望，羊群從此過上了幸福而安穩的生活……",
+        "zh-cn": "牧羊人为它们带来食物与庇护，满足小羊们的愿望，羊群从此过上了幸福而安稳的生活……",
+        "ja": "ヤギ飼いは子ヤギたちに食べ物と隠れ家を与え、子ヤギたちの願いを叶えてくれました。それから子ヤギたちは、幸せな暮らしを送ることができるようになりました……。",
+        "ko": "양치기는 양들에게 음식을 제공해 주고 보호해 주었고, 양들은 소원을 이루며 행복하고 평화로운 삶을 살았지..."
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Is that... the end of your story?",
+          "zh-tw": "這個故事……就這樣結束了？",
+          "zh-cn": "这个故事……就这样结束了？",
+          "ja": "……どういうことだ？",
+          "ko": "이 이야기는... 이렇게 끝인가요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "No, quite the opposite! The shepherd's arrival is only the beginning.",
+        "zh-tw": "恰恰相反，牧羊人到來，讓這個故事才剛剛開始呢。",
+        "zh-cn": "恰恰相反，牧羊人到来，让这个故事才刚刚开始呢。",
+        "ja": "そうか、そんなに続きが気になるか。……安心しろ、まだ物語は始まったばかりだ。",
+        "ko": "성격이 너무 급한 거 아니야? 양치기가 온 이후가 본격적인 이야기의 시작이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "With a wave of his hand, the shepherd could grant their every wish.",
+        "zh-tw": "他給這些小羊帶來了能夠實現願望的力量。",
+        "zh-cn": "他给这些小羊带来了能够实现愿望的力量。",
+        "ja": "……ヤギ飼いは子ヤギたちが欲しいものを全て与えてくれました。",
+        "ko": "양치기는 양들에게 소원을 이룰 수 있는 힘을 줬어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "His flock obeyed, bowing their heads, pleading for better food and shelter.",
+        "zh-tw": "小羊只要低頭向牧羊人搖尾乞憐，就能獲得更多的青草、更安全的庇護。",
+        "zh-cn": "小羊只要低头向牧羊人摇尾乞怜，就能获得更多的青草、更安全的庇护。",
+        "ja": "子ヤギたちは、ヤギ飼いに尻尾を振ることによって、たくさんの青草と安全な住処を——",
+        "ko": "양치기에게 고개를 숙이고 꼬리를 흔들기만 하면, 양들은 더 많은 풀과 안전한 보호를 받았던 거야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "They no longer had to struggle for survival, as their once meager lives were replaced with endless luxury.",
+        "zh-tw": "不用付出勞動就可以擁有無盡的資源、完美的生活。",
+        "zh-cn": "不用付出劳动就可以拥有无尽的资源、完美的生活。",
+        "ja": "対価を必要としない、無限の資源と完璧な生活を手に入れたのです。",
+        "ko": "일을 하지 않아도 풍족하게 살아갈 수 있는 완벽한 삶을 살 수 있었지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "The flock worshipped their shepherd-turned-god, praising him and holding him in the highest regard...",
+        "zh-tw": "就這樣，牧羊人成為了羊群的「神」。它們向那高大的身姿祈拜，感恩他、崇敬他……",
+        "zh-cn": "就这样，牧羊人成为了羊群的“神”。它们向那高大的身姿祈拜，感恩他、崇敬他……",
+        "ja": "こうして、ヤギ飼いは子ヤギたちの「神」となりました。子ヤギたちは高くそびえるその姿に向かって祈り、感謝し、敬い——",
+        "ko": "그렇게 양치기는 양 무리의 「신」이 되었고, 양들은 매일 양치기를 향해 기도하고 감사하며 존경을 표했어..."
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "...",
+          "zh-tw": "……",
+          "zh-cn": "……",
+          "ja": "……",
+          "ko": "……"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "What's wrong? Does my story make you uncomfortable?",
+        "zh-tw": "怎麼？看你的臉色，似乎對這些感到不適。",
+        "zh-cn": "怎么？看你的脸色，似乎对这些感到不适。",
+        "ja": "……どうした？顔色が悪いぞ。",
+        "ko": "왜 그러지? 안색을 보니까, 어딘가 불편함을 느끼는 것 같은데"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Imagine you were one of those lambs, facing irresistible temptation and pressure from your peers. Wouldn't you bow down and beg for food from your master?",
+        "zh-tw": "如果你也是那群羊羔中的一員，面對這樣的誘惑和他者的裹挾，你不會甘願低頭、向上位者乞討嗎？",
+        "zh-cn": "如果你也是那群羊羔中的一员，面对这样的诱惑和他者的裹挟，你不会甘愿低头、向上位者乞讨吗？",
+        "ja": "でもお前なら、こんな誘惑に負けず上位者に頭を下げ懇願するなんてしないよな？",
+        "ko": "만약 네가 그 어린 양 무리 중에 하나라면, 이런 유혹과 협박을 마주한 상황에서 고개 숙여 구걸하지 않을 수 있었을까?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "We are all created equal. There should be no hierarchy.",
+          "zh-tw": "人與人是平等的，沒有等級之分。",
+          "zh-cn": "人与人是平等的，没有等级之分。",
+          "ja": "人間は皆平等だ、そんな上下は存在しない。",
+          "ko": "사람과 사람은 평등하고 등급의 구분이 없어요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Haha... So we agree already.",
+        "zh-tw": "哈哈……沒想到這麼快我們就已經有所共識了。",
+        "zh-cn": "哈哈……没想到这么快我们就已经有所共识了。",
+        "ja": "はははっ……こんなにも早く意気投合できるとは。",
+        "ko": "하하... 그래, 나도 같은 생각이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "You are right, but the world we live in falls short of our ideals. The shepherd still reigns, and the lambs have grown complacent.",
+        "zh-tw": "你說得對，但現在的世界還遠遠不是你所說的樣子，牧羊人依舊存在，羔羊們卻習以為常。",
+        "zh-cn": "你说得对，但现在的世界还远远不是你所说的样子，牧羊人依旧存在，羔羊们却习以为常。",
+        "ja": "そうだその通り……だが今の世界は違う。ヤギ飼いはまだいる。子ヤギたちはそれを何食わぬ顔で受け入れているんだ。",
+        "ko": "그렇지만, 지금 세상은 그렇지가 않아. 양치기는 여전히 존재하고, 어린 양들은 이미 이런 생활에 익숙해졌지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "It's up to the two of us to make that ideal world a reality.",
+        "zh-tw": "那個理想世界，需要我們去將它實現。",
+        "zh-cn": "那个理想世界，需要我们去将它实现。",
+        "ja": "だから……お前の理想とするその世界を、俺と一緒に作らないか？",
+        "ko": "그래서 그 이상적인 세계를, 우리가 실현시켜야 돼"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Follow the TD to find more clues",
+      "zh-tw": "跟隨殘象尋找更多線索",
+      "zh-cn": "跟随残象寻找更多线索",
+      "ja": "残像に付いていき、手掛かりを探す",
+      "ko": "잔상을 따라다니며 더 많은 단서 찾기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Investigate places where the TD stayed",
+      "zh-tw": "調查殘象停留的區域",
+      "zh-cn": "调查残象停留的区域",
+      "ja": "残像が止まった場所を調べる",
+      "ko": "잔상이 발걸음을 멈춘 구역 조사"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_7",
+     "lines": [
+      {
+       "speaker": null,
+       "text": {
+        "en": "A crumpled page from a children's book, silently resting on the ground.",
+        "zh-tw": "破碎的繪本殘頁靜靜地躺在泥土中。",
+        "zh-cn": "破碎的绘本残页静静地躺在泥土中。",
+        "ja": "ここにも絵本のページが……。",
+        "ko": "그림책에서 찢어낸 한 장의 종이가 흙 위에 놓여 있다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "The lambs reveled in endless bonfire parties, celebrating their new god every night, except... the one little black lamb.",
+        "zh-tw": "羊群日日夜夜舉辦篝火派對，狂歡著牧羊人的到來，除了……羊群之中的那隻黑羊。",
+        "zh-cn": "羊群日日夜夜举办篝火派对，狂欢着牧羊人的到来，除了……羊群之中的那只黑羊。",
+        "ja": "子ヤギたちは日夜火を囲んでパーティーを開き、ヤギ飼いを歓迎しました。……ただ1匹黒ヤギを除いて。",
+        "ko": "양들은 밤낮으로 모닥불 파티를 열고, 양치기가 오는 걸 반겼어. 검은 양 한 마리를 제외하곤 말이지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "As each night passed, it was the only one to notice how its flock was dwindling away.",
+        "zh-tw": "夜幕之下，只有黑羊發現小羊的數量正在逐漸減少。",
+        "zh-cn": "夜幕之下，只有黑羊发现小羊的数量正在逐渐减少。",
+        "ja": "……そしてある夜、その黒ヤギは気づきました。子ヤギの数が日に日に減っていると。",
+        "ko": "검은 양만이 밤마다 어린 양의 수가 줄어들고 있단 걸 깨달았어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Rover, do you think someone would give you what you want without taking anything from you?",
+        "zh-tw": "漂泊者，你相信這世上有不付出任何代價就能夠實現的願望嗎？",
+        "zh-cn": "漂泊者，你相信这世上有不付出任何代价就能够实现的愿望吗？",
+        "ja": "漂泊者、この世に対価なしに叶う願いがあると思うか？",
+        "ko": "방랑자, 세상에 과연 어떤 대가도 치르지 않고 성취할 수 있는 소망이 있을까?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "I believe in quid pro quo.",
+          "zh-tw": "我更相信等價交換。",
+          "zh-cn": "我更相信等价交换。",
+          "ja": "対価は必要だ。",
+          "ko": "전 등가 교환을 더 믿어요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Hehe...",
+        "zh-tw": "呵呵……",
+        "zh-cn": "呵呵……",
+        "ja": "フフ……。",
+        "ko": "하하..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "I once believed that too. Thought as long as I paid a high enough price, I could get my desired outcome.",
+        "zh-tw": "曾經我也認為只要付出足夠的代價，就能換取平等的報酬。",
+        "zh-cn": "曾经我也认为只要付出足够的代价，就能换取平等的报酬。",
+        "ja": "昔の俺もそう思っていた……十分な対価があれば、必ず報われるってな……",
+        "ko": "나도 전에는 충분한 대가를 치르면 그에 맞는 결과를 얻을 수 있을 줄 알았어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "But true equality is scarce. Always has been.",
+        "zh-tw": "然而，真正的等價交換是這世間難以企求的。",
+        "zh-cn": "然而，真正的等价交换是这世间难以企求的。",
+        "ja": "——だが違った……。真の等価交換など存在しない。",
+        "ko": "하지만 진정한 등가 교환은 이 세상에선 찾기 어렵더라고"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "The world was never a fair place. Wouldn't you agree?",
+        "zh-tw": "世界本就不公平，不是嗎？",
+        "zh-cn": "世界本就不公平，不是吗？",
+        "ja": "世界は最初から不公平だ、そうだろう？",
+        "ko": "세상이라는 게 원래, 불공평하잖아?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "To receive equal retribution, one must give more, and more... and more.",
+        "zh-tw": "想要獲取相等的回報，你必須付出更多、更多……更多。",
+        "zh-cn": "想要获取相等的回报，你必须付出更多、更多……更多。",
+        "ja": "報われたいのなら、もっと……もっと対価が必要だ……。",
+        "ko": "동등한 보상을 받으려면, 더 많은, 아주 더 많은 대가를 치러야 돼"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "When every wish comes with a hefty price, people weigh their options carefully.",
+        "zh-tw": "如果實現願望意味著沉重的代價，那麼許下願望的人就會再三考量，權衡利弊。",
+        "zh-cn": "如果实现愿望意味着沉重的代价，那么许下愿望的人就会再三考量，权衡利弊。",
+        "ja": "——願いを叶えるために重い対価が必要なのであれば、願う人も躊躇し、利害を天秤にかける。",
+        "ko": "그러니까, 큰 대가가 따르는 소원이 있는 사람은 소원을 빌기 전에 여러 번 고민을 해보겠지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "But when they can make someone else bear the price...",
+        "zh-tw": "但如果這樣的代價，能夠讓他人替自己背負……",
+        "zh-cn": "但如果这样的代价，能够让他人替自己背负……",
+        "ja": "だが、もし他人がその「対価」を払うのなら……",
+        "ko": "하지만, 대가를 다른 사람이 짊어지게 할 수 있다면?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "They all rush to make more wishes. They don't consider they too may one day pay for another's selfish desire.",
+        "zh-tw": "想必大家只會爭先恐後許下更多的願望，從而忽視掉，自己也可能成為他人實現願望的代價。",
+        "zh-cn": "想必大家只会争先恐后许下更多的愿望，从而忽视掉，自己也可能成为他人实现愿望的代价。",
+        "ja": "誰もがこぞって願いを叶えようとするだろう。自分自身が他人の願いの犠牲になる可能性に気づかずに。",
+        "ko": "다들 편하게 소원을 빌게 될 거고, 그러면서 점점 자기도 다른 사람이 바라는 소원의 대가가 될 수 있다는 걸 잊게 될 거야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Funny, isn't it...",
+        "zh-tw": "多有趣啊……",
+        "zh-cn": "多有趣啊……",
+        "ja": "……面白いだろ……？",
+        "ko": "하하하... 재밌지 않아?"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Follow the TD to find more clues",
+      "zh-tw": "跟隨殘象尋找更多線索",
+      "zh-cn": "跟随残象寻找更多线索",
+      "ja": "残像に付いていき、手掛かりを探す",
+      "ko": "잔상을 따라다니며 더 많은 단서 찾기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Investigate places where the TD stayed",
+      "zh-tw": "調查殘象停留的區域",
+      "zh-cn": "调查残象停留的区域",
+      "ja": "残像が止まった場所を調べる",
+      "ko": "잔상이 발걸음을 멈춘 구역 조사"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_9",
+     "lines": [
+      {
+       "speaker": null,
+       "text": {
+        "en": "You find some markings on the walls.",
+        "zh-tw": "牆上有一些污漬。",
+        "zh-cn": "墙上有一些污渍。",
+        "ja": "壁に汚れがあるようだ。",
+        "ko": "벽에 얼룩이 묻어있다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "As you lean in closer to look, you notice some faint markings on the wall.",
+        "zh-tw": "仔細觀察，隱約可見模糊的字跡。",
+        "zh-cn": "仔细观察，隐约可见模糊的字迹。",
+        "ja": "よく見ると、それは文字だった。",
+        "ko": "자세히 살펴보니 희미한 글씨가 어렴풋이 보인다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Words like \"MONSTER\", \"WITCH\", \"BANISH HER\" and \"ALL HER FAULT\" are written thickly on the wall.",
+        "zh-tw": "再湊近一些，牆上密密麻麻寫著「異類」、「驅逐她」、「怪物」、「都是因為她」之類的詞語。",
+        "zh-cn": "再凑近一些，墙上密密麻麻写着”异类“、”驱逐她“、”怪物“、“都是因为她”之类的词语。",
+        "ja": "「異端者」、「あいつを追放せよ」、「化け物」、「あの女のせいだ」などと書かれている。",
+        "ko": "좀 더 가까이 다가가자 벽에 촘촘하게 「이종」, 「그녀를 쫓아내라」, 「괴물」, 「모두 그녀 때문」이라는 내용이 빼곡히 적혀 있다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "A crumpled page from a children's book, silently resting on the ground.",
+        "zh-tw": "破碎的繪本殘頁靜靜地躺在泥土中。",
+        "zh-cn": "破碎的绘本残页静静地躺在泥土中。",
+        "ja": "ここにも絵本のページが……。",
+        "ko": "그림책에서 찢어낸 한 장의 종이가 흙 위에 놓여 있다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Later, the shepherd openly blamed the black lamb for the flock's decline.",
+        "zh-tw": "後來，牧羊人告訴小羊們，造成羊群數量減少的罪魁禍首是它們之中那唯一的黑羊。",
+        "zh-cn": "后来，牧羊人告诉小羊们，造成羊群数量减少的罪魁祸首是它们之中那唯一的黑羊。",
+        "ja": "その後、ヤギ飼いはヤギたちにこう言いました。ヤギの数が減った理由は、ただ一匹の黒ヤギにあると。",
+        "ko": "양치기는 어린 양들에게, 남들과 달리 검은 털을 가진 저 양이, 무리를 줄어들게 한 범인이라고 말했어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "On the next day, the white lambs welcomed the rising sun as usual, but the black lamb was nowhere to be found.",
+        "zh-tw": "最終，可愛的小羊們迎來了照常升起的太陽，黑羊卻再也不見蹤影。",
+        "zh-cn": "最终，可爱的小羊们迎来了照常升起的太阳，黑羊却再也不见踪影。",
+        "ja": "最終的に可愛い子ヤギたちはいつも通りの朝を迎えました……ただ1匹黒ヤギを除いて。",
+        "ko": "그리고 평소처럼 떠오르는 태양을 맞이하는 귀여운 어린 양들 사이에, 검은 양은 더 이상 보이지 않았지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "The shepherd introduced an unspoken rule to this village, one that our black lamb violated by telling the truth.",
+        "zh-tw": "牧羊人為村莊帶來了新的規則，可那隻黑羊卻打破了規則。",
+        "zh-cn": "牧羊人为村庄带来了新的规则，可那只黑羊却打破了规则。",
+        "ja": "そう、ヤギ飼いが作った新しいルールを黒ヤギは破ってしまったのです。",
+        "ko": "양치기는 마을에 새로운 규칙을 가져왔지만, 검은 양은 그 규칙을 깨버렸어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Suddenly, the once doting \"god\" stopped fulfilling wishes, because no more sacrifices were being made.",
+        "zh-tw": "隱秘的真相被揭露，牧羊人不再為小羊們實現願望，犧牲也不再發生。",
+        "zh-cn": "隐秘的真相被揭露，牧羊人不再为小羊们实现愿望，牺牲也不再发生。",
+        "ja": "こうして隠された真相が明らかになり、ヤギ飼いが子ヤギたちの願いを叶えることも、それに伴う犠牲もなくなりました。",
+        "ko": "은밀한 진실이 밝혀지자 양치기는 더 이상 어린 양들의 소원을 들어주지 않았고 희생도 일어나지 않았지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "After witnessing the black lamb's actions, and hearing from their almighty shepherd... What do you suppose the white lambs did?",
+        "zh-tw": "看到黑羊的所作所為，聽到牧羊人權威性的話語……你覺得羊羔們會對那隻黑羊做出什麼樣的行為呢？",
+        "zh-cn": "看到黑羊的所作所为，听到牧羊人权威性的话语……你觉得羊羔们会对那只黑羊做出什么样的行为呢？",
+        "ja": "黒ヤギがしたことを見て、ヤギ飼いの「権威的」な言葉を聞いて……それで子ヤギたちは黒ヤギに何をしたと思う？",
+        "ko": "규칙을 깬 검은 양을 보고 양치기의 권위 있는 말을 들은 양들이, 과연 검은 양을 어떻게 했을까?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Ah, those oblivious lambs. Little did they know, the most fearsome demon was right under their noses.",
+        "zh-tw": "這些可憐又愚蠢的羔羊，不知道最可怕的惡魔其實一直都在它們身邊。",
+        "zh-cn": "这些可怜又愚蠢的羔羊，不知道最可怕的恶魔其实一直都在它们身边。",
+        "ja": "……これが自分たちのそばに何よりも恐ろしい悪魔がいることを知らずにいた、哀れで愚かな子ヤギたちのお話……。",
+        "ko": "이 불쌍하고 어리석은 어린 양들은 가장 무서운 악마가 계속 그들 곁에 있었다는 걸 알지 못했어"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Tell Scar your theory of what had happened",
+      "zh-tw": "向傷痕說明推測出的真相",
+      "zh-cn": "向伤痕说明推测出的真相",
+      "ja": "自分の推理をスカーに話す",
+      "ko": "스카에게 짐작 가는 진실에 대해 설명한다"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_11",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Well done. You didn't let any detail slip.",
+        "zh-tw": "很好，再小的細節也沒能逃過你的眼睛。",
+        "zh-cn": "很好，再小的细节也没能逃过你的眼睛。",
+        "ja": "こんなことまで気付いてくれて嬉しいよ。",
+        "ko": "좋아. 작은 것 하나도 놓치질 않는데?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Now, I wonder. What is your takeaway from this story?",
+        "zh-tw": "我很好奇現在你認為村子裡的故事是什麼。",
+        "zh-cn": "我很好奇现在你认为村子里的故事是什么。",
+        "ja": "では、お前が紡ぐこの村の「物語」がどうなったか——",
+        "ko": "네가 생각하는 마을의 이야기가 점점 궁금해지는 걸"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Answer me, and I'll reveal the truth of what happened.",
+        "zh-tw": "在此之後，我將告訴你這個村莊的真相。",
+        "zh-cn": "在此之后，我将告诉你这个村庄的真相。",
+        "ja": "答え合わせの時間だ。",
+        "ko": "너의 대답을 들은 후에, 이 마을의 진상을 알려주도록 하지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Who was the real culprit behind the diminishing number of lambs?",
+        "zh-tw": "在你看來，羊群日漸消失的罪魁禍首是誰？",
+        "zh-cn": "在你看来，羊群日渐消失的罪魁祸首是谁？",
+        "ja": "子ヤギたちは次々と消える元凶は？",
+        "ko": "네가 생각했을 때, 밤마다 어린 양을 하나둘씩 사라지게 한 건, 누굴까?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "The shepherd.",
+          "zh-tw": "牧羊人。",
+          "zh-cn": "牧羊人。",
+          "ja": "ヤギ飼い。",
+          "ko": "양치기"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Indeed, the direct culprit was the shepherd.",
+            "zh-tw": "的確，造成小羊消失的直接兇手是牧羊人。",
+            "zh-cn": "的确，造成小羊消失的直接凶手是牧羊人。",
+            "ja": "ああ、確かに元凶はヤギ飼いだ。",
+            "ko": "맞아, 양을 사라지게 한 직접적인 범인은 양치기야"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "He held all the power, fulfilling wishes at a price. The lambs knew the risks, yet succumbed to temptation.",
+            "zh-tw": "牧羊人可以幫助它們實現願望，但是要付出的代價小羊們並非全然不知。",
+            "zh-cn": "牧羊人可以帮助它们实现愿望，但是要付出的代价小羊们并非全然不知。",
+            "ja": "ヤギ飼いに願いを叶えてもらった子ヤギ——彼らはその「対価」について何も知らなかったわけじゃない。",
+            "ko": "양치기가 소원을 들어주는 조건에는 대가가 있다는 걸 양들은 전혀 모르는 게 아니었지"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Unfortunately, in the face of such temptation, they disregarded all the hidden risks, as disaster had yet to befall them.",
+            "zh-tw": "只可惜，在這樣的誘惑面前，一切潛在的危機它們都閉口不談，而這僅僅是因為，災難沒有降臨到自己的頭上。",
+            "zh-cn": "只可惜，在这样的诱惑面前，一切潜在的危机它们都闭口不谈，而这仅仅是因为，灾难没有降临到自己的头上。",
+            "ja": "だが残念なことに、子ヤギたちは「誘惑」を目の前にして盲目になった……いや、他人事だからといって盲目のふりをしたんだ。",
+            "ko": "하지만, 유혹 앞에서 점점 무너져 내려가면서, 자신에게 피해가 오지 않았다는 이유로 그저 모른 척하고 있었던 거야"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "If they were given another chance... I believe they would still choose the same path.",
+            "zh-tw": "如果給它們重來的機會……我相信，它們仍然不會改變自己的決定。",
+            "zh-cn": "如果给它们重来的机会……我相信，它们仍然不会改变自己的决定。",
+            "ja": "彼らはもしやり直せる機会を得たとしても……きっと同じ選択をするだろう。",
+            "ko": "만약 다시 기회를 준다 해도... 난 그들의 결정이 바뀌지 않을 거라고 생각해"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Inevitably, they accepted their fate and paid the price when their time came.",
+            "zh-tw": "既然如此，當屠刀落下，它們也只能接受自己的命運。",
+            "zh-cn": "既然如此，当屠刀落下，它们也只能接受自己的命运。",
+            "ja": "子ヤギたちはただ受け入れることしかできない……「死神の鎌」が振り下ろされるその時を。",
+            "ko": "끝내 「죽음의 칼날」 앞에 서게 될 자신의 운명을 받아들일 수밖에 없겠지"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "The white lambs.",
+          "zh-tw": "其他白羊。",
+          "zh-cn": "其他白羊。",
+          "ja": "白ヤギたち。",
+          "ko": "다른 흰 양"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Brilliant answer. You saw past the obvious.",
+            "zh-tw": "你不僅明白了故事的指涉，還透過表象看到了本質。",
+            "zh-cn": "你不仅明白了故事的指涉，还透过表象看到了本质。",
+            "ja": "「物語」の真相と本質を見抜いたな。",
+            "ko": "넌 지금 이야기를 이해했을 뿐만 아니라, 내면의 본질까지 본 거야"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "The true culprit was not the shepherd, but the white lambs who chose to follow his rules.",
+            "zh-tw": "從更深的角度來看，造成羊群消減的真正兇手，是縱容牧羊人的其他白羊。",
+            "zh-cn": "从更深的角度来看，造成羊群消减的真正凶手，是纵容牧羊人的其他白羊。",
+            "ja": "真の元凶はヤギ飼いの行いを見て見ぬふりをした白い子ヤギたち——",
+            "ko": "근본적으로 봤을 때, 양 무리가 줄어들게 만든 진짜 범인은 양치기를 묵인한 다른 흰 양들이지"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "The shepherd never forced them into anything. He merely presented a choice, a possibility.",
+            "zh-tw": "牧羊人從來沒有強制它們做任何事情，他只拋出了一個條件，引導了小羊們。",
+            "zh-cn": "牧羊人从来没有强制它们做任何事情，他只抛出了一个条件，引导了小羊们。",
+            "ja": "だが、ヤギ飼いは決して何かを強制したわけじゃない。ただ条件を提示し、子ヤギたちに「チャンス」を与えただけ。",
+            "ko": "양치기는 어떤 것도 강요하지 않았어. 단지 한 가지 조건을 던지며 어린 양들에게 기회를 줬을 뿐"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "No one would have been killed if they simply refrained from making those wishes. Their greed and indifference were the cause of it all.",
+            "zh-tw": "對於羊群來說，只要沒有願望，就沒有小羊消失。是它們內心的貪婪和對他者的冷漠造成了之後的一切。",
+            "zh-cn": "对于羊群来说，只要没有愿望，就没有小羊消失。是它们内心的贪婪和对他者的冷漠造成了之后的一切。",
+            "ja": "つまり、子ヤギたちが願いさえしなければ仲間が消えることはなかった。全ては内なる欲望と他者に対する暗黙によって引き起こされたんだ……。",
+            "ko": "양들에게 소원이 없었다면 어린 양들은 사라지지 않았겠지. 그들 내면의 탐욕과, 타인에 대한 무관심이 모든 걸 초래한 거야"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "The black lamb.",
+          "zh-tw": "黑羊。",
+          "zh-cn": "黑羊。",
+          "ja": "黒ヤギ。",
+          "ko": "검은 양"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Oh? So you're siding with the white lambs, blaming it all on the one who challenged the status quo?",
+            "zh-tw": "哦？原來你也和那些白羊一樣，認為有罪者是那個破壞規則的傢伙嗎？",
+            "zh-cn": "哦？原来你也和那些白羊一样，认为有罪者是那个破坏规则的家伙吗？",
+            "ja": "……まさかお前も白い子ヤギたちと同じで、ルールを破るやつにはもれなく罪があると思っているのか？",
+            "ko": "흠, 너도 흰 양들과 똑같은걸. 규칙을 깬 검은 양이 죄인이라고 생각하는 거야?"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Haha... But in another version of this story, the black lamb got to unleash its vengeful wrath upon the flock and the shepherd, eventually becoming the new rule-maker.",
+            "zh-tw": "哈哈，在其中一個版本的故事中，「黑羊」不負你所望，向羊群及牧羊人宣洩了「復仇的怒火」，成為了新規則的制定者。",
+            "zh-cn": "哈哈，在其中一个版本的故事中，“黑羊”不负你所望，向羊群及牧羊人宣泄了“复仇的怒火”，成为了新规则的制定者。",
+            "ja": "ははっ……だが別の「バージョン」じゃ、黒ヤギは白ヤギたちとヤギ飼いに「復讐の怒り」を解き放ち……そして新たな支配者となった——",
+            "ko": "하하, 좀 색다른 버전을 말해줄까? 「검은 양」은 무리와 양치기를 향해 「복수의 불길」을 일으키며 새로운 규칙의 제정자가 되었어. 기대한 대로지?"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Is that the kind of ending you were hoping to hear?",
+            "zh-tw": "不知道，這個故事的結局，會不會讓你滿意？",
+            "zh-cn": "不知道，这个故事的结局，会不会让你满意？",
+            "ja": "なんて結末はいかがかな？",
+            "ko": "이 이야기의 결말이 널 만족시켰으면 좋겠네"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Now, my second question: What price did the lambs pay for their wishes?",
+        "zh-tw": "那麼，第二個問題，實現願望的代價是什麼？",
+        "zh-cn": "那么，第二个问题，实现愿望的代价是什么？",
+        "ja": "それじゃあ、二つ目の質問だ。願いを叶えるための「対価」とは？",
+        "ko": "자, 두 번째 질문, 소원 성취의 대가는 과연 무엇이었을까?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Their lives.",
+          "zh-tw": "生命。",
+          "zh-cn": "生命。",
+          "ja": "命。",
+          "ko": "목숨"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Of course, as always. Life was the most valuable thing they had to offer.",
+            "zh-tw": "一向如此，還有什麼比生命更珍貴呢？",
+            "zh-cn": "一向如此，还有什么比生命更珍贵呢？",
+            "ja": "果たして命より大事なものなどあるだろうか？",
+            "ko": "역시 그렇지. 목숨보다 소중한 게 뭐가 있겠어?"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "Everything they owned.",
+          "zh-tw": "錢財。",
+          "zh-cn": "钱财。",
+          "ja": "財産。",
+          "ko": "금전"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "But that's what they wanted in the first place.",
+            "zh-tw": "相反，許多人願意為了錢財而付出自己的生命。",
+            "zh-cn": "相反，许多人愿意为了钱财而付出自己的生命。",
+            "ja": "財産のためなら命を惜しまないという人も少なくはない。",
+            "ko": "그래, 많은 사람들이 돈을 위해 자기 목숨까지 바치더라고"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Why would they trade their wealth for a wish, when they were risking lives for it anyway?",
+            "zh-tw": "畢竟對他們來說，沒有金錢，生命毫無意義。",
+            "zh-cn": "毕竟对他们来说，没有金钱，生命毫无意义。",
+            "ja": "奴らにとって、金のない生活など無意味だからな。",
+            "ko": "결국 그들에게 있어 돈이 없는 삶은 무의미하다는 것이겠지"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "Their sincerity.",
+          "zh-tw": "心誠則靈。",
+          "zh-cn": "心诚则灵。",
+          "ja": "誠意。",
+          "ko": "간절히 원하면 이루어진다"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "They must have poured their sincerity into it, no doubt.",
+            "zh-tw": "我相信，小羊們在許下願望時一定非常誠摯。",
+            "zh-cn": "我相信，小羊们在许下愿望时一定非常诚挚。",
+            "ja": "たしかに子ヤギたちはヤギ飼いに対したっぷりと誠意を見せただろう。",
+            "ko": "내 생각에도, 소원을 빌던 어린 양들은 매우 진지했을 거야"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "But that's not much of a price, is it?",
+            "zh-tw": "但是，這幾乎算不上什麼真正的代價，不是嗎？",
+            "zh-cn": "但是，这几乎算不上什么真正的代价，不是吗？",
+            "ja": "だが、これは本当に「対価」と言えるのか？",
+            "ko": "하지만, 그것만으로는 진정한 대가라고 할 수 없겠지?"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Here's my final question... What happened to the black lamb?",
+        "zh-tw": "我的最後一個問題，黑羊去哪了？",
+        "zh-cn": "我的最后一个问题，黑羊去哪了？",
+        "ja": "最後の質問だ、黒ヤギはどうなった？",
+        "ko": "자, 마지막 질문! 검은 양은 어디로 갔을까?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Nuh uh... Don't rush, Rover. Take your time.",
+        "zh-tw": "別著急回答這個問題，漂泊者。這一次，告訴我你所看到的故事吧。",
+        "zh-cn": "别着急回答这个问题，漂泊者。这一次，告诉我你所看到的故事吧。",
+        "ja": "いや、今は答えなくていい、漂泊者。これからお前が「見る」ものを教えてくれ。",
+        "ko": "이번 문제에 대해서는 특히 천천히 고민해 봐, 방랑자, 이번에는 네가 본 진실을 말해주면 좋겠어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "What is the truth you've uncovered?",
+        "zh-tw": "你所拼湊起來的真相，究竟是什麼？",
+        "zh-cn": "你所拼凑起来的真相，究竟是什么？",
+        "ja": "……真実とは？",
+        "ko": "네가 결론 내린 진실은, 과연 무엇일까?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "It was murdered by its flock and the shepherd.",
+          "zh-tw": "白羊和牧羊人聯手解決了黑羊。",
+          "zh-cn": "白羊和牧羊人联手解决了黑羊。",
+          "ja": "白ヤギとヤギ飼いが手を組んで黒ヤギを始末した。",
+          "ko": "흰 양과 양치기가 손을 잡고 검은 양을 처리했어요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Rover",
+            "zh-tw": "漂泊者",
+            "zh-cn": "漂泊者",
+            "ja": "漂泊者",
+            "ko": "방랑자"
+           },
+           "text": {
+            "en": "The shepherd was granting wishes by sacrificing the lives of lambs. The flock found out the truth but chose to be his accomplices, and they willingly offered the black lamb as another sacrifice.",
+            "zh-tw": "牧羊人以其他羊為代價實現願望，羊群知道真相並成為幫兇，獻祭了打破規則的黑羊。",
+            "zh-cn": "牧羊人以其他羊为代价实现愿望，羊群知道真相并成为帮凶，献祭了打破规则的黑羊。",
+            "ja": "ヤギ飼いは他のヤギを犠牲にして願いを叶えてあげたが、子ヤギたちは真相を知って共犯者となり、ルールを破った黒ヤギを犠牲にした。",
+            "ko": "양치기가 대가를 받고 소원을 들어주니까, 양들은 진실을 알고 있었음에도 검은 양을 제물로 바쳤겠죠"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Hahaha, that's right!",
+            "zh-tw": "哈哈哈哈哈，你的猜測很準確。",
+            "zh-cn": "哈哈哈哈哈，你的猜测很准确。",
+            "ja": "ははははは、お見事。",
+            "ko": "하하하, 정확한 추측이야"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "It was executed because its flock was deceived.",
+          "zh-tw": "白羊被牧羊人欺騙，誤會了黑羊。",
+          "zh-cn": "白羊被牧羊人欺骗，误会了黑羊。",
+          "ja": "白ヤギはヤギ飼いに騙され、黒ヤギを誤解した。",
+          "ko": "양치기에게 속아 양 무리는 검은 양을 오해했어요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Rover",
+            "zh-tw": "漂泊者",
+            "zh-cn": "漂泊者",
+            "ja": "漂泊者",
+            "ko": "방랑자"
+           },
+           "text": {
+            "en": "The shepherd was granting wishes by sacrificing the lives of lambs. The flock never found out about it. They were deceived into believing the black lamb was the culprit.",
+            "zh-tw": "牧羊人以其他羊為代價實現願望，羊群並不知情，被哄騙著獻祭了被牧羊人推出來的黑羊。",
+            "zh-cn": "牧羊人以其他羊为代价实现愿望，羊群并不知情，被哄骗着献祭了被牧羊人推出来的黑羊。",
+            "ja": "ヤギ飼いは他のヤギを犠牲にして願いを叶えてあげたが、子ヤギたちはヤギ飼いに騙され、ルールを破った黒ヤギを犠牲にした。",
+            "ko": "양치기는 대가를 받고 소원을 들어줬지만, 진실을 모르던 양들은 양치기에게 속아 검은 양을 제물로 바쳤겠죠"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Almost there, Rover.",
+            "zh-tw": "你猜對了一半。",
+            "zh-cn": "你猜对了一半。",
+            "ja": "半分は合ってるかな。",
+            "ko": "반은 맞았어"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "It survived along with all the other lambs.",
+          "zh-tw": "羊群不知真相，最終全部獲救。",
+          "zh-cn": "羊群不知真相，最终全部获救。",
+          "ja": "子ヤギたちは真相を知ることはなかったが、最終的に全員助かった。",
+          "ko": "양 무리는 끝끝내 진실을 모른 채 결국 모두 구조됐어요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Rover",
+            "zh-tw": "漂泊者",
+            "zh-cn": "漂泊者",
+            "ja": "漂泊者",
+            "ko": "방랑자"
+           },
+           "text": {
+            "en": "The shepherd was granting wishes by sacrificing the lives of lambs. The flock never found out about it. Someone came to their rescue, and they all made it out alive.",
+            "zh-tw": "牧羊人以其他羊為代價實現願望，羊群並不知情，最終得到了拯救。",
+            "zh-cn": "牧羊人以其他羊为代价实现愿望，羊群并不知情，最终得到了拯救。",
+            "ja": "ヤギ飼いは他のヤギを犠牲にして願いを叶えてあげたが、子ヤギたちは真相を知ることなく、最終的に全員助かった。",
+            "ko": "양치기는 대가를 받고 소원을 들어줬지만, 양들은 끝내 진실을 모른 채 구원을 받았겠죠"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Pfft... Really? You're such a good little lamb. So innocent, so sweet.",
+            "zh-tw": "呵呵……你真的這樣想嗎？那你還真是隻天真的小羊羔。",
+            "zh-cn": "呵呵……你真的这样想吗？那你还真是只天真的小羊羔。",
+            "ja": "フフ……本当にそう思っているのか？意外と甘い子ヤギなんだなお前は。",
+            "ko": "하하... 정말 그렇게 생각해? 너 정말 순진한 어린 양이구나"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Scar",
+            "zh-tw": "傷痕",
+            "zh-cn": "伤痕",
+            "ja": "スカー",
+            "ko": "스카"
+           },
+           "text": {
+            "en": "Do you really believe a hero would show up and save the day?",
+            "zh-tw": "竟然相信世界上會有突然降臨的英雄能夠帶來救贖的戲碼。",
+            "zh-cn": "竟然相信世界上会有突然降临的英雄能够带来救赎的戏码。",
+            "ja": "スーパーヒーローが登場するハッピーエンドなんて存在しない。",
+            "ko": "갑자기 나타난 영웅이 구원을 가져다줄 수 있다고 믿다니"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_37",
+     "lines": [
+      {
+       "movie": "C0002",
+       "captions": [
+        {
+         "en": "Little lambs cowered and huddled in their village, terrified of the relentless wolf packs.",
+         "zh-tw": "小羊們依偎在村莊中，互相保護，躲避野狼的覬覦。",
+         "zh-cn": "小羊们依偎在村庄中，互相保护，躲避野狼的觊觎。",
+         "ja": "子ヤギたちは村の中で互いに助け合いながら、狼から隠れて暮らしていました。",
+         "ko": "어린 양들은 마을에서 서로를 보호하며 야생 늑대의 위협을 피했지"
+        },
+        {
+         "en": "Until a shepherd arrived, bearing the gift of wishes and providing shelter and sustenance.",
+         "zh-tw": "直到牧羊人來到村莊，帶來了實現心願的力量，為它們提供庇護和食物。",
+         "zh-cn": "直到牧羊人来到村庄，带来了实现心愿的力量，为它们提供庇护和食物。",
+         "ja": "ところが、村にやってきたヤギ飼いは子ヤギたちの願いを叶え、食べ物と安全な住処を与えてくれました。",
+         "ko": "그러다 양치기가 마을에 오면서 그들에게 소원을 이룰 수 있는 힘을 가져다주며, 피난처와 먹이까지 제공해 주었어"
+        },
+        {
+         "en": "Slowly, the shepherd gained control over the flock, and the lambs lived contented lives... but this is not the end of our story.",
+         "zh-tw": "牧羊人逐步掌管了羊群，小羊們過上了幸福而安穩的生活……但故事才剛剛開始。",
+         "zh-cn": "牧羊人逐步掌管了羊群，小羊们过上了幸福而安稳的生活……但故事才刚刚开始。",
+         "ja": "そうして子ヤギたちは幸福で安定した生活を手に入れ、ヤギ飼いは子ヤギたちを支配するようになりました。……そう、これが物語の始まり。",
+         "ko": "양치기는 점점 양 무리를 다스려 갔고, 어린 양들은 행복하고 안정된 삶을 살았지... 하지만 이야기는 이제부터가 시작이야"
+        },
+        {
+         "en": "The shepherd found the solitary black lamb in his flock, and offered to grant any wish it desired. In exchange, he wanted one of its companions as a sacrifice.",
+         "zh-tw": "牧羊人找到唯一的那隻黑羊，他告訴黑羊……「我可以達成你的心願。但是，你需要用羊群中的另一隻羊作為交換的代價。」",
+         "zh-cn": "牧羊人找到唯一的那只黑羊，他告诉黑羊……“我可以达成你的心愿。但是，你需要用羊群中的另一只羊作为交换的代价。”",
+         "ja": "ヤギ飼いは唯一の黒ヤギを見つけ言いました……「あなたの願いを叶える。しかし、その対価として他の子が必要だ」と。",
+         "ko": "양 무리에 있는 유일한 검은 양을 발견한 양치기는 검은 양에게 \"너의 소원을 들어줄 테니 대신 양 무리에 있는 다른 양을 대가로 넘겨라\"라고 말했지"
+        },
+        {
+         "en": "The black lamb refused, and it was shunned by its flock, left without shelter or sustenance.",
+         "zh-tw": "黑羊拒絕了牧羊人的提議，它遭到羊群的排擠，失去庇護與食物。",
+         "zh-cn": "黑羊拒绝了牧羊人的提议，它遭到羊群的排挤，失去庇护与食物。",
+         "ja": "しかし、黒ヤギはヤギ飼いの提案を断ったのです。それがきっかけで黒ヤギは仲間外れとなり、食べ物と住処を失ってしまいました。",
+         "ko": "검은 양은 양치기의 제안을 거절했고, 그로 인해 양 무리에게 따돌림을 당하며 피난처와 먹이를 잃었어"
+        },
+        {
+         "en": "After the black lamb's exile, more lambs continued to vanish...",
+         "zh-tw": "不僅如此，羊群中的羊仍然在消失……",
+         "zh-cn": "不仅如此，羊群中的羊仍然在消失……",
+         "ja": "それだけでなく、仲間の子ヤギが次々と消えていくのです……。",
+         "ko": "게다가, 양 무리 속의 양은 계속해서 사라지고 있었지..."
+        },
+        {
+         "en": "The shepherd then blamed that black lamb for breaking the rules, and withheld his wish-granting power as punishment.",
+         "zh-tw": "牧羊人向羊群聲稱，黑羊破壞了規則，它是羊群消失的罪魁禍首，牧羊人也將不再實現小羊的願望。",
+         "zh-cn": "牧羊人向羊群声称，黑羊破坏了规则，它是羊群消失的罪魁祸首，牧羊人也将不再实现小羊的愿望。",
+         "ja": "……ヤギ飼いはこう言いました。黒ヤギがルールを破った。彼こそが子ヤギの消えていく元凶だと。そして……もう子ヤギたちの願いは叶えないと。",
+         "ko": "양치기는 양 무리에게 규칙을 깨고 양들의 실종을 일으킨 범인이 검은 양이라고 말하며, 더 이상 어린 양의 소원을 들어주지 않을 것이라고 말했어"
+        },
+        {
+         "en": "From the very beginning, the lambs knew the risk of making wishes—they too could become sacrifices for those of others.",
+         "zh-tw": "所有小羊早就知道自己許下願望的同時，也可能成為其他羊用來交換的犧牲品。",
+         "zh-cn": "所有小羊早就知道自己许下愿望的同时，也可能成为其他羊用来交换的牺牲品。",
+         "ja": "全ての子ヤギは何食わぬ顔で自分の願いを叶えてもらいながらも、自分自身が「対価」になる可能性があるととっくに知っていました。",
+         "ko": "어린 양들은 자신의 소원을 빌기 위해선, 다른 양을 제물로 바쳐야 한다는 것을 이미 알고 있었지"
+        },
+        {
+         "en": "But they always believed it wouldn't be them.",
+         "zh-tw": "但它們總認為自己不會是這一次被犧牲的「那隻羊」。",
+         "zh-cn": "但它们总认为自己不会是这一次被牺牲的“那只羊”。",
+         "ja": "しかし、子ヤギたちはみんな自分だけは「対価」に選ばれないとずっと思っています。",
+         "ko": "하지만 그들은 항상 이번에 희생될 「그 양」이 자신이 아닐 거라고 생각했어"
+        },
+        {
+         "en": "Meanwhile, some lambs reasoned that since they had already risked being sacrificed for someone else's wish...",
+         "zh-tw": "同時，有的小羊認為自己已經承擔了「被犧牲」的風險。",
+         "zh-cn": "同时，有的小羊认为自己已经承担了“被牺牲”的风险。",
+         "ja": "それと同時に、自分がすでに「対価」になるリスクを背負っているのなら……",
+         "ko": "동시에 일부 어린 양은 자신이 「희생」의 대상이 될 수 있다는 걸 알았고..."
+        },
+        {
+         "en": "It was then only fair to pass on that risk for a chance at fulfilling their own desires. And so, they continued to play the game.",
+         "zh-tw": "那麼，它必須要將這種風險施加給另一隻羊，以換得一個實現願望的機會。",
+         "zh-cn": "那么，它必须要将这种风险施加给另一只羊，以换得一个实现愿望的机会。",
+         "ja": "いっそのこと自分の願いを叶えるために、他のヤギたちも同じ「リスク」を背負うべきだと考える子ヤギもいました。",
+         "ko": "그들은 또 똑같은 방식으로 다른 양에게 그 희생의 화살을 돌려 소원을 이룰 수 있는 기회를 얻었지"
+        },
+        {
+         "en": "They all knew the consequences, but chose to remain silent.",
+         "zh-tw": "大家心知肚明，默契地對此緘口不談。",
+         "zh-cn": "大家心知肚明，默契地对此缄口不谈。",
+         "ja": "心ではわかっているのに、誰も口にしなかったのです。",
+         "ko": "모두가 진실을 알고 있으면서도 아무도 입을 열지 않은 거야"
+        },
+        {
+         "en": "Fearful yet greedy, they followed the shepherd's orders and made wishes again and again...",
+         "zh-tw": "一次次心驚膽顫、又貪心不足地許下新的願望，一次次順應牧羊人的規則……",
+         "zh-cn": "一次次心惊胆颤、又贪心不足地许下新的愿望，一次次顺应牧羊人的规则……",
+         "ja": "恐れながらも、飽くことのない欲と新たな願いを叶えるために、何度も何度もヤギ飼いのルールに従いました……。",
+         "ko": "매번 겁을 먹으면서도 욕심에 눈이 멀어 새로운 소원을 빌고, 그렇게 양치기의 규칙에 순응하며 살게 된 거지..."
+        },
+        {
+         "en": "Until one day a brave black lamb spoke up, shattering their façade of a peaceful and happy life.",
+         "zh-tw": "一次次在「被害者」與「加害者」之間轉換著身份，直到這份「美好的平靜」被黑羊打破。",
+         "zh-cn": "一次次在“被害者”与“加害者”之间转换着身份，直到这份“美好的平静”被黑羊打破。",
+         "ja": "「被害者」「加害者」 を延々と生み出し作られた「素晴らしい平和」 ……それが黒ヤギによって壊されるまで。",
+         "ko": "어린 양들은 계속 「피해자」와 「가해자」 사이를 오가며 이 「아름다운 평화」를 지속했지. 검은 양에 의해 규칙이 깨질 때까지 말이야"
+        },
+        {
+         "en": "The black lamb got in their way and the shepherd's greedy pursuit, sparking hatred in their hearts.",
+         "zh-tw": "當羊群和牧羊人貪婪的追求都被黑羊截斷，仇恨的怒火燃燒了起來。",
+         "zh-cn": "当羊群和牧羊人贪婪的追求都被黑羊截断，仇恨的怒火燃烧了起来。",
+         "ja": "子ヤギたちとヤギ飼いの貪欲さは黒ヤギによって断ち切られた……しかし、それはやがて「怒りの炎」を燃え上がらせました。",
+         "ko": "이 평화는 검은 양으로 인해 양 무리와 양치기의 거래가 차단되면서 끝나버렸고, 양들은 증오의 불길에 휩싸였어"
+        },
+        {
+         "en": "Suddenly, they could no longer ignore the blood and ashes of past sacrifices littering the ground.",
+         "zh-tw": "草地上剩下的燃燒殆盡的火焰與血跡從此無所遁形。",
+         "zh-cn": "草地上剩下的燃烧殆尽的火焰与血迹从此无所遁形。",
+         "ja": "それから、炎の跡も血の痕も「暗黙のルール」と共に、誰の目にも映ることはなくなったのです。",
+         "ko": "그렇게 풀밭에 남은 잿더미와 핏자국은 더 이상 숨길 수 없게 되었지"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_38",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "How do you like my story, Rover?",
+        "zh-tw": "怎麼樣，是不是很不錯的故事？",
+        "zh-cn": "怎么样，是不是很不错的故事？",
+        "ja": "どうだ？なかなかいい「物語」だろう？",
+        "ko": "어때? 괜찮은 이야기지?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "What really happened here? I suppose you already have it figured out.",
+        "zh-tw": "故事結束了，村莊的真相想必你已經明白了。",
+        "zh-cn": "故事结束了，村庄的真相想必你已经明白了。",
+        "ja": "お前もこれで村の真相がわかったんじゃないか？",
+        "ko": "자 이야기는 끝났어. 이제 마을의 진상에 대해 충분히 이해했겠지?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "The black lamb who rebelled against the rules, and the white lambs who succumbed to their greed.",
+        "zh-tw": "反叛規則的黑羊，屈服於權力與貪欲、自私自利的白羊。",
+        "zh-cn": "反叛规则的黑羊，屈服于权力与贪欲、自私自利的白羊。",
+        "ja": "ルールを破った黒ヤギ……権力と欲望に屈した利己的、そして自己中心的な白ヤギ。",
+        "ko": "법칙을 부수려는 검은 양, 권력과 탐욕에 굴복한 이기적인 흰 양"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "The innocent maiden sacrificed, and the villagers who turned on each other in a ruthless frenzy.",
+        "zh-tw": "被獻祭的少女，貪婪冷漠、互相迫害、將同胞打成異端的村民……",
+        "zh-cn": "被献祭的少女，贪婪冷漠、互相迫害、将同胞打成异端的村民……",
+        "ja": "生け贄にされた少女……欲望に溺れ奪い合い、そして殺し合った村人たち……",
+        "ko": "제물로 바치게 된 소녀, 탐욕스럽고 냉담하며 서로 박해하는 마을 사람들..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "...They had it coming.",
+        "zh-tw": "……這一切都是他們咎由自取。",
+        "zh-cn": "……这一切都是他们咎由自取。",
+        "ja": "……まあ全てヤツらの自業自得だ。",
+        "ko": "...이 모든 건 그들의 자업자득이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "All the shepherd had to do was execute the rebel. That's how he kept the flock in check and maintained the status quo.",
+        "zh-tw": "只需將反叛者推上刑架，便能震懾羊群，籠絡人心，維持那無法被撼動的既有規則……",
+        "zh-cn": "只需将反叛者推上刑架，便能震慑羊群，笼络人心，维持那无法被撼动的既有规则……",
+        "ja": "反逆者を処刑すれば、子ヤギたちを震え上がらせ、懐柔させ、揺るぎないルールを維持することができる。",
+        "ko": "반역자를 형틀에 올려놓기만 하면, 양 무리는 겁이 나서 또 순순히 말을 들을 테고, 그걸로 원래 규칙도 계속 유지될 수 있으니까..."
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Is that why you became a \"shepherd\" yourself?",
+          "zh-tw": "這就是你成為「牧羊人」的理由？",
+          "zh-cn": "这就是你成为“牧羊人”的理由？",
+          "ja": "だから「羊飼い」になったのか？",
+          "ko": "그게 당신이 「양치기」가 된 이유인가요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Fun answer, but no. Not even close.",
+        "zh-tw": "錯，大錯特錯。",
+        "zh-cn": "错，大错特错。",
+        "ja": "俺か？残念だが、それは大間違いだ。",
+        "ko": "뭐? 그건 틀린 말이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "I was never the \"shepherd\". Never will be. You and I... We are the \"black lamb\", the one who breaks the rules.",
+        "zh-tw": "我從來都不是「牧羊人」，我，我們，是「黑羊」，那隻打破已有規則的黑羊。",
+        "zh-cn": "我从来都不是“牧羊人”，我，我们，是“黑羊”，那只打破已有规则的黑羊。",
+        "ja": "俺は最初からヤギ飼いなんかじゃない。俺、いや、俺たちは既存のルールを破る「黒ヤギ」なんだ。",
+        "ko": "나는 결코 「양치기」가 아니야. 나 그리고 우리는 기존의 규칙을 깬 「검은 양」이지"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "\"He who fights too long against dragons becomes a dragon himself.\"",
+          "zh-tw": "屠龍者終成惡龍。",
+          "zh-cn": "屠龙者终成恶龙。",
+          "ja": "ミイラ取りがミイラになる。",
+          "ko": "아니요. 우리는 달라요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Hahaha... Interesting, Rover! I'm liking you more and more!",
+        "zh-tw": "哈哈哈哈……有意思，漂泊者，我真是越來越喜歡你了。",
+        "zh-cn": "哈哈哈哈……有意思，漂泊者，我真是越来越喜欢你了。",
+        "ja": "ははははっ……面白い、ますますお前のことが気に入ったよ。",
+        "ko": "하하... 참 재미있는 사람이야, 방랑자. 점점 더 마음에 드네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Well then. Let's see if this black lamb is going to end up like you say!",
+        "zh-tw": "既然如此，不如看看，這隻黑羊是否會如你所說，那麼簡單就被覆滅！",
+        "zh-cn": "既然如此，不如看看，这只黑羊是否会如你所说，那么简单就被覆灭！",
+        "ja": "ならば、一緒に見届けようじゃないか……あの「黒ヤギ」の結末を！",
+        "ko": "그렇다면, 이 검은 양이 네가 말한 것처럼 쉽게 무너져 내릴 사람인지 확인해 보라고!"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Break Scar's Elysium",
+      "zh-tw": "打破傷痕的幻境",
+      "zh-cn": "打破伤痕的幻境",
+      "ja": "スカーの幻境を破る",
+      "ko": "스카의 환상 파괴"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_2_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Welcome to the realm of endless chaos...",
+        "zh-tw": "無窮無盡，身處混沌……",
+        "zh-cn": "无穷无尽，身处混沌……",
+        "ja": "果てしない混沌……",
+        "ko": "무궁무진한 혼돈에 빠져..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Now is your time to think, Rover. What is the right path to take?",
+        "zh-tw": "趁現在想想清楚吧，到底什麼才是正確的方向。",
+        "zh-cn": "趁现在想想清楚吧，到底什么才是正确的方向。",
+        "ja": "今のうちによーく考えてくれよ、どっちが「正しい」道なのか。",
+        "ko": "자! 생각해 봐. 도대체 뭐가 올바른 방향인지"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Venture deeper into the Elysium",
+      "zh-tw": "深入幻境",
+      "zh-cn": "深入幻境",
+      "ja": "幻境の深部へ向う",
+      "ko": "환상에 깊게 진입"
+     }
+    },
+    {
+     "tip": {
+      "en": "Defeat enemies inside the Elysium",
+      "zh-tw": "擊敗幻境中的敵人",
+      "zh-cn": "击败幻境中的敌人",
+      "ja": "幻境に現れた敵を倒す",
+      "ko": "환상 속 적군 격파"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_2_3",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Shake and shiver, blink an eye, a flock of lambs come passing by.",
+        "zh-tw": "頭搖搖眼眨眨，變出一群羊娃娃。",
+        "zh-cn": "头摇摇眼眨眨，变出一群羊娃娃。",
+        "ja": "頭ゆらゆらお目目ぐるぐる、ヤギさんたちのお出ましだ。",
+        "ko": "머리를 흔들고 눈을 깜박거리면서, 아기 양 떼가 나타났다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Fleece of white, black and red, who's the sweetest one ahead?",
+        "zh-tw": "羊娃娃真可愛，有黑有紅又有花。",
+        "zh-cn": "羊娃娃真可爱，有黑有红又有花。",
+        "ja": "ヤギさんふわふわ、黒いの白いの花柄がお揃い。",
+        "ko": "아기양 인형, 귀엽지 않아? 검은색, 빨간색 그리고 꽃무늬도 있어"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_2_4",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Watch out, my dear. Your pioneers are lying at your feet.",
+        "zh-tw": "倒在你脚下的，是勇於走向清醒的先行者啊。",
+        "zh-cn": "倒在你脚下的，是勇于走向清醒的先行者啊。",
+        "ja": "気を付けろよ、足元に倒れた先人を踏まないようにな。",
+        "ko": "네 발밑에 쓰러진 사람들은 진리를 향해 나아가던 용감한 선구자들이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Don't look back. Join them on this right path, and I've got a scorchingly delightful welcome for you up ahead!",
+        "zh-tw": "和他們一樣在這條正確的道路上篤定地前進吧，我將為你在前方準備更熱烈的歡迎！",
+        "zh-cn": "和他们一样在这条正确的道路上笃定地前进吧，我将为你在前方准备更热烈的欢迎！",
+        "ja": "せいぜいヤツらと「正しい」道を進めばいい……その先でお前を歓迎しよう。",
+        "ko": "그들처럼 올바른 길에서 굳건히 전진해 봐. 난 앞에서 너를 위한 열렬한 환영식을 준비해 줄 테니!"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Venture deeper into the Elysium",
+      "zh-tw": "繼續前往幻境深處",
+      "zh-cn": "继续前往幻境深处",
+      "ja": "幻境の探索を続ける",
+      "ko": "계속 환경 깊은 곳으로 이동"
+     }
+    },
+    {
+     "tip": {
+      "en": "Defeat enemies inside the Elysium",
+      "zh-tw": "擊敗幻境中的敵人",
+      "zh-cn": "击败幻境中的敌人",
+      "ja": "幻境に現れた敵を倒す",
+      "ko": "환상 속 적군 격파"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_2_6",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Such speed, such brutality... Aah, can't you see? We are kindred spirits, after all...",
+        "zh-tw": "乾脆俐落、毫不留情，你瞧……我們有這麼多的共同點……",
+        "zh-cn": "干脆利落、毫不留情，你瞧……我们有这么多的共同点……",
+        "ja": "ためらいもなくバッサリ……ほら、俺たち似た者同士だと思わないか……？",
+        "ko": "냉철하고, 무자비하고… 알다시피 우리는 공통점이 너무 많아…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Shh... Don't be so quick to deny it. Now that I have you here, standing before me, I'd love to hear your answers...",
+        "zh-tw": "別急著否認，既然來到了我的面前，我倒是很想知道你的答案……",
+        "zh-cn": "别急着否认，既然来到了我的面前，我倒是很想知道你的答案……",
+        "ja": "今は反論を認めないぞ。せっかく俺のもとに来たんだ……ゆっくり話をしよう。",
+        "ko": "성급히 부정하지 마. 내 앞까지 온 너의 답을 말해줘. 너무 궁금하거든"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Find Scar",
+      "zh-tw": "找到傷痕",
+      "zh-cn": "找到伤痕",
+      "ja": "スカーを見つける",
+      "ko": "스카 찾기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Defeat Scar",
+      "zh-tw": "擊敗傷痕",
+      "zh-cn": "击败伤痕",
+      "ja": "スカーを倒す",
+      "ko": "스카 격파"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_2_7",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Tell me. Do you want to be the rule-setting shepherd, or the rule-breaking black lamb?",
+        "zh-tw": "你想成為創造規則的牧羊人，還是成為打破規則的黑羊？",
+        "zh-cn": "你想成为创造规则的牧羊人，还是成为打破规则的黑羊？",
+        "ja": "ルールを作る側の「ヤギ飼い」とルールを破る「黒ヤギ」、どっちになりたい？",
+        "ko": "넌 규칙을 만드는 양치기와 규칙을 깨는 검은 양 중에 어느 쪽이 되고 싶어?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "If a sane person manages to survive in a realm of lunatics, would you call them the last one of reason... or the sole apostle?",
+        "zh-tw": "如果一個清醒的人在瘋子之中獨活，你又該稱其為清醒者，還是唯一的異端瘋子？",
+        "zh-cn": "如果一个清醒的人在疯子之中独活，你又该称其为清醒者，还是唯一的异端疯子？",
+        "ja": "狂人の集団の中にいるただ1人の正常者……お前にとって彼は「正常」か？それともただの「異端者」か？",
+        "ko": "만약 한 정상인이 미치광이 사이에 산다면, 그는 정상인일까, 아니면 미치광이일까?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Think about it. The shepherd is not the preordained embodiment of truth. Once he is gone for good, the black lamb can reclaim the trust of its herd...",
+        "zh-tw": "想想看吧，牧羊人並不是既定真理的化身，只要他徹底消失，黑羊獲得信任……",
+        "zh-cn": "想想看吧，牧羊人并不是既定真理的化身，只要他彻底消失，黑羊获得信任……",
+        "ja": "考えてみろ、ヤギ飼いは世界の理じゃない。ヤツがいなくなれば、世界は黒ヤギを受け入れてくれる……",
+        "ko": "잘 생각해 봐, 양치기는 진리의 화신이 아니야. 그가 완전히 사라지고 검은 양이 신뢰를 얻게 된다면…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Then... eventually, there will be none left to be \"victims\" or \"oppressors\"!",
+        "zh-tw": "世上就不會再有加害者與受害者這樣的分類！",
+        "zh-cn": "世上就不会再有加害者与受害者这样的分类！",
+        "ja": "「加害者」と「被害者」のカテゴリーをなくすことができる！",
+        "ko": "이 세상은 더 이상 가해자와 피해자를 구분할 필요가 없어질 거야!"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_2_8",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "...Rover!",
+        "zh-tw": "……漂泊者……！",
+        "zh-cn": "……漂泊者……！",
+        "ja": "……漂泊者さん……！",
+        "ko": "방랑자…!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Ugh, such a pesky girl.",
+        "zh-tw": "嘖，她還真是難纏呢。",
+        "zh-cn": "啧，她还真是难缠呢。",
+        "ja": "ちっ、しつこいな。",
+        "ko": "쳇, 성가시게 굴기는"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Defeat Scar and break out of his Elysium",
+      "zh-tw": "擊敗傷痕，突破幻境",
+      "zh-cn": "击败伤痕，突破幻境",
+      "ja": "スカーを倒し、幻境から出る",
+      "ko": "스카를 물리치고 환상 돌파"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_4_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Rover... Rover!",
+        "zh-tw": "漂泊者……漂泊者！",
+        "zh-cn": "漂泊者……漂泊者！",
+        "ja": "漂泊者さん！",
+        "ko": "방랑자… 방랑자!"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "...Yangyang.",
+          "zh-tw": "……秧秧。",
+          "zh-cn": "……秧秧。",
+          "ja": "……秧秧。",
+          "ko": "...양양"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I shattered Scar's illusion. That should've injured him.",
+        "zh-tw": "我打破了他的幻境，他應該也受傷了。",
+        "zh-cn": "我打破了他的幻境，他应该也受伤了。",
+        "ja": "スカーの幻境を破りました。これで少しは……",
+        "ko": "제가 환상을 깼어요. 충격을 받았을 거예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Hehe, should I thank you for showing me mercy?",
+        "zh-tw": "呵呵……我該謝謝你的手下留情嗎？",
+        "zh-cn": "呵呵……我该谢谢你的手下留情吗？",
+        "ja": "手加減してくれて、どうもありがとう",
+        "ko": "하하하... 배려에 감사해야 하는 건가?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "male": {
+         "en": "Stay away from him!",
+         "zh-tw": "離漂泊者遠一點！",
+         "zh-cn": "离漂泊者远一点！",
+         "ja": "漂泊者さんに近づかないで！",
+         "ko": "가까이 오지 마세요!"
+        },
+        "female": {
+         "en": "Stay away from her!",
+         "zh-tw": "離漂泊者遠一點！",
+         "zh-cn": "离漂泊者远一点！",
+         "ja": "漂泊者さんに近づかないで！",
+         "ko": "가까이 오지 마세요!"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Ugh. Didn't you promise to leave me some alone time with Rover?",
+        "zh-tw": "唉，來之前不是說好的，把時間留給我和漂泊者嗎？",
+        "zh-cn": "唉，来之前不是说好的，把时间留给我和漂泊者吗？",
+        "ja": "俺と漂泊者2人にしてくれるって約束したはずだよな？",
+        "ko": "흐음, 방랑자와 둘만의 시간을 주기로 약속했던 거 아니었나?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Mysterious Woman in Red",
+        "zh-tw": "神秘紅衣女子",
+        "zh-cn": "神秘红衣女子",
+        "ja": "謎の赤衣の女",
+        "ko": "신비한 빨간 옷 여자"
+       },
+       "text": {
+        "en": "With one condition. I do hope you haven't let that slip from your mind.",
+        "zh-tw": "希望你沒有忘記這個條件的前提。",
+        "zh-cn": "希望你没有忘记这个条件的前提。",
+        "ja": "条件付きでね。",
+        "ko": "그러면 너도 약속을 지켜줬으면 하는데"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Mysterious Woman in Red",
+        "zh-tw": "神秘紅衣女子",
+        "zh-cn": "神秘红衣女子",
+        "ja": "謎の赤衣の女",
+        "ko": "신비한 빨간 옷 여자"
+       },
+       "text": {
+        "en": "Don't let your improvisation trouble others.",
+        "zh-tw": "不要即興發揮，給別人帶來困擾。",
+        "zh-cn": "不要即兴发挥，给别人带来困扰。",
+        "ja": "変なアドリブ入れないで、困る。",
+        "ko": "네 즉흥적인 생각만으로 남에게 폐 끼치지 말고"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Ugh... Look at you, rushing in to protect your precious \"Perfect Movement\".",
+        "zh-tw": "呵呵，別這麼急著出來維護你那脆弱的「完美樂章」。",
+        "zh-cn": "呵呵，别这么急着出来维护你那脆弱的“完美乐章”。",
+        "ja": "フフ、そんな急いでお前の脆い「完璧な楽章」を守らなくてもいいじゃないか。",
+        "ko": "하, 그렇다고 이렇게 갑자기 끼어들 필요는 없잖아"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "No worries. I know all the dos and don'ts. I don't need you to tell me what to do.",
+        "zh-tw": "我有分寸。什麼該做，什麼不該做，不需要你來提醒我。",
+        "zh-cn": "我有分寸。什么该做，什么不该做，不需要你来提醒我。",
+        "ja": "……加減はわかっている、わざわざ言わなくていい。",
+        "ko": "내가 뭘 해야 하는지, 하지 말아야 하는지 정도는 알아서 구분할 수 있다고"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Rover, it seems our happy little date... must come to an end.",
+        "zh-tw": "看來這次的約會……只能到此為止了。",
+        "zh-cn": "看来这次的约会……只能到此为止了。",
+        "ja": "漂泊者、どうやら今回の「デート」は……これで終わり……",
+        "ko": "방랑자, 아무래도 이번 만남은... 여기까지인 것 같네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "But don't forget my sincere reminders.",
+        "zh-tw": "不過，希望你記得我提醒你的。",
+        "zh-cn": "不过，希望你记得我提醒你的。",
+        "ja": "ただし俺が言ったことを忘れるな。",
+        "ko": "내가 말한 걸 잘 기억하길 바라"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "Let me know what you'll choose: an unexpected gift, an honest and open exchange, or a highly risky gamble...",
+        "zh-tw": "我想知道，你最終會選擇從天而降的饋贈，還是開誠佈公的交易，或是一擲千金的豪賭……",
+        "zh-cn": "我想知道，你最终会选择从天而降的馈赠，还是开诚布公的交易，或是一掷千金的豪赌……",
+        "ja": "天からの賜り物、公正公平な取引、それとも一攫千金の博打……さあ、お前は最後に何を選ぶのか、今から楽しみで仕方ない。",
+        "ko": "난 그저 네가 하늘의 선물과 솔직한 거래, 천금을 건 도박 중에서 뭘 선택할지 궁금할 뿐이지만..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "The choice is yours. I know how smart you are. You won't make a hasty decision.",
+        "zh-tw": "你是個聰明人，我相信你不會輕易做出決斷。",
+        "zh-cn": "你是个聪明人，我相信你不会轻易做出决断。",
+        "ja": "お前は賢いから、そう簡単には決められないだろうな。",
+        "ko": "넌 똑똑하니까, 쉽게 결정하지는 않을 거라고 믿어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Scar",
+        "zh-tw": "傷痕",
+        "zh-cn": "伤痕",
+        "ja": "スカー",
+        "ko": "스카"
+       },
+       "text": {
+        "en": "We'll meet again... in the not-too-distant future.",
+        "zh-tw": "很快，我們會再見面的。",
+        "zh-cn": "很快，我们会再见面的。",
+        "ja": "……では、また近いうちに会おう……。",
+        "ko": "그러면, 곧 다시 만나자고"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "They are gone. Should we go after them?",
+        "zh-tw": "他們要跑了……要追嗎？",
+        "zh-cn": "他们要跑了……要追吗？",
+        "ja": "……追いますか？",
+        "ko": "도망가고 있어요… 쫓아갈까요?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "...Let's skip it for now.",
+          "zh-tw": "……算了，實力不明。",
+          "zh-cn": "……算了，实力不明。",
+          "ja": "……いい、勝てるどうかまだわからない。",
+          "ko": "...아니요, 실력을 알 수 없으니 모험하지 않는 게 좋겠어요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "...",
+            "zh-tw": "……",
+            "zh-cn": "……",
+            "ja": "……",
+            "ko": "……"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "Nevermind. Are you alright?",
+          "zh-tw": "別管他們了，你怎麼樣？",
+          "zh-cn": "别管他们了，你怎么样？",
+          "ja": "そんなことより怪我は？",
+          "ko": "내버려 두세요. 그보다 양양 괜찮은 거예요?"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Yangyang",
+            "zh-tw": "秧秧",
+            "zh-cn": "秧秧",
+            "ja": "秧秧（ヤンヤン）",
+            "ko": "양양"
+           },
+           "text": {
+            "en": "Oh... Don't worry. I'm okay.",
+            "zh-tw": "啊……不用擔心我，我沒事的。",
+            "zh-cn": "啊……不用担心我，我没事的。",
+            "ja": "私は大丈夫です。どうかお気遣いなく。",
+            "ko": "아… 전 괜찮아요. 고마워요"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Scar's Resonance Abilities appear to involve teleportation and the manipulation of space. He trapped me in confinement, and I could only sense that it wasn't far from here.",
+        "zh-tw": "傷痕的共鳴能力似乎是空間傳送和製造異空間，我被他關在一個封閉的空間中，只能感知到距離這裡並不遠……",
+        "zh-cn": "伤痕的共鸣能力似乎是空间传送和制造异空间，我被他关在一个封闭的空间里，只能感知到距离这里并不远……",
+        "ja": "スカーは空間テレポートと異空間を生成する能力を持っているようですね。さっき閉鎖空間に閉じ込められた時、ほとんど何も感知できなくなってしまいました……。",
+        "ko": "스카의 공명 어빌리티는 이공간 생성과 공간이동인 것 같아요. 방금까지 폐쇄된 공간에 갇혀 있었지만, 멀리 떨어진 곳은 아니었어요…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "It took me some time to break that barrier. Sorry, Rover, if only I could've reached you sooner...",
+        "zh-tw": "我花了一些時間才打破幻境，抱歉，我來晚了……",
+        "zh-cn": "我花了一些时间才打破幻境，抱歉，我来晚了……",
+        "ja": "それで、幻境を破るのにも手間取ってしまって……遅くなってごめんなさい……。",
+        "ko": "그래도, 늦어서 미안해요. 환상을 깨는 데 시간이 좀 걸려서…"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "You are safe now, and that's all I care.",
+          "zh-tw": "你沒事就好。",
+          "zh-cn": "你没事就好。",
+          "ja": "無事で何より。",
+          "ko": "괜찮으면 됐어요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "I broke free from it all thanks to you.",
+          "zh-tw": "正因為你來了，才能打破幻境。",
+          "zh-cn": "正因为你来了，才能打破幻境。",
+          "ja": "おかげで、幻境を破ることができた。",
+          "ko": "양양이 와줘서 환상을 깨뜨릴 수 있었어요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Strange Tacet Discord",
+        "zh-tw": "奇怪的殘象",
+        "zh-cn": "奇怪的残象",
+        "ja": "謎の残像",
+        "ko": "이상한 잔상"
+       },
+       "text": {
+        "en": "B-brother... Brother...",
+        "zh-tw": "唧唧，唧唧……哥……哥……",
+        "zh-cn": "唧唧，唧唧……哥……哥……",
+        "ja": "キキ、キキ……おに……お兄ちゃん……。",
+        "ko": "삑삑… 삑삑… 오… 빠…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Eh? Why are you here, little one?",
+        "zh-tw": "咦，這個小傢伙怎麼跑到這裡來了？",
+        "zh-cn": "咦，这个小家伙怎么跑到这里来了？",
+        "ja": "え、どうしてここに？",
+        "ko": "어, 얘는 왜 여기까지 온 거죠?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "It probably hid out of fear.",
+          "zh-tw": "可能是剛才因為害怕躲起來了吧。",
+          "zh-cn": "可能是刚才因为害怕躲起来了吧。",
+          "ja": "さっきは怖がって隠れてたのかも。",
+          "ko": "아까 무서워서 숨었나 봐요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I've never seen any Tacet Discord display such vivid emotions...",
+        "zh-tw": "我還從來沒見過有殘象會表現出這麼生動的情緒……",
+        "zh-cn": "我还从来没见过有残象会表现出这么生动的情绪……",
+        "ja": "これほどの知能を持つ残像は初めて見ました……。",
+        "ko": "이렇게 생생한 감정을 표현하는 잔상은 처음 봐요…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "The 'brother' it mentioned... Could it be...",
+        "zh-tw": "不過，它叫的哥哥……不會是……？",
+        "zh-cn": "不过，它叫的哥哥……不会是……？",
+        "ja": "でも、「お兄ちゃん」って……まさか……？",
+        "ko": "그런데 얘가 오빠라고 부르는 게… 설마…?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Scar...?",
+          "zh-tw": "傷痕……哥哥？",
+          "zh-cn": "伤痕……哥哥？",
+          "ja": "スカー……お兄ちゃん？",
+          "ko": "스카...?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Yes, that is a possibility, since Scar had been here before...",
+        "zh-tw": "有可能，畢竟傷痕曾經也來過這裡……",
+        "zh-cn": "有可能，毕竟伤痕曾经也来过这里……",
+        "ja": "可能性はあります、スカーも昔ここに来てたのですから……。",
+        "ko": "그럴 수 있죠, 스카도 여기 왔었으니까요…."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Let's talk about it later. Rover, can you fill me in on what happened?",
+        "zh-tw": "比起這些……漂泊者，剛才我不在的時候都發生了什麼？",
+        "zh-cn": "比起这些……漂泊者，刚才我不在的时候都发生了什么？",
+        "ja": "それより……漂泊者さん、私が来るまでに何があったのですか？",
+        "ko": "그보다는… 방랑자, 아까 제가 없을 때 무슨 일이 있었던 거예요?"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "You tell Yangyang about what just happened and the leads you gathered.",
+        "zh-tw": "將此前發生的事與調查到的線索告訴秧秧。",
+        "zh-cn": "将此前发生的事与调查到的线索告诉秧秧。",
+        "ja": "これまでの出来事や手がかりを秧秧に話した。",
+        "ko": "전에 발생한 사건과 조사한 단서를 양양에게 알려준다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "It seems all the tragedies in Qichi Village were linked to that \"ritual“...",
+        "zh-tw": "看來祈池村的真相，與那場「儀式」密切相關。",
+        "zh-cn": "看来祈池村的真相，与那场“仪式”密切相关。",
+        "ja": "祈池村で起きた惨劇の真相……どうやらあの儀式と深く関連しているようですね。",
+        "ko": "역시, 그 「의식」을 확인해야, 진실을 알 수 있겠네요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "...And Scar was feeding me bits of info.",
+          "zh-tw": "也藏在傷痕的「寓言」中。",
+          "zh-cn": "也藏在伤痕的“寓言”中。",
+          "ja": "スカーが話す「物語」にも、何か意味があるみたい。",
+          "ko": "스카의 「우화」에도 숨겨져 있어요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Making up stories based on real life to support his twisted beliefs... That does sound like something he might do...",
+        "zh-tw": "用「寓言故事」粉飾自己的理念與立場，這的確也很符合他那隨心所欲、難以捉摸的個性……",
+        "zh-cn": "用“寓言故事”粉饰自己的理念与立场，这的确也很符合他那随心所欲、难以捉摸的个性……",
+        "ja": "スカーはよく「物語」を使って、自分の理念と立場に大義名分を与え正当化させます。",
+        "ko": "「우화」 형식으로 자신의 이념과 입장을 미화하는 걸 보니 확실히 정신 나간 사람답네요…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "We cannot take his words for granted. Now we must locate where the \"ritual\" took place and see for ourselves.",
+        "zh-tw": "只有找到「儀式」真正發生的地點，才能佐證這是否是傷痕的一面之詞。",
+        "zh-cn": "只有找到”仪式“真正发生的地点，才能佐证这是否是伤痕的一面之词。",
+        "ja": "彼の言葉の真意を確かめるには、実際に「儀式」が行われた場所を調べるしかありません。",
+        "ko": "스카의 말이 맞는지 확인하려면 「의식」이 있었던 장소를 먼저 찾아야 해요…"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "Yes, we should give it a check.",
+           "zh-tw": "嗯，去看看吧。",
+           "zh-cn": "嗯，去看看吧。",
+           "ja": "ああ、行ってみよう。",
+           "ko": "네, 같이 가봐요"
+          },
+          "female": {
+           "en": "Yes, we should give it a check.",
+           "zh-tw": "嗯，去看看吧。",
+           "zh-cn": "嗯，去看看吧。",
+           "ja": "うん、行ってみよう。",
+           "ko": "네, 같이 가봐요"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Hmm? What's the matter?",
+        "zh-tw": "咦，怎麼了？",
+        "zh-cn": "咦，怎么了？",
+        "ja": "あれ、どうかしましたか？",
+        "ko": "어? 왜 그래요?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "...Nothing.",
+          "zh-tw": "……沒什麼。",
+          "zh-cn": "……没什么。",
+          "ja": "……何でもない。",
+          "ko": "...아무것도 아니에요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Two distinct frequencies of Tacet Discords... I see.",
+        "zh-tw": "雙重的殘象頻率波動痕跡……原來如此。",
+        "zh-cn": "双重的残象频率波动痕迹……原来如此。",
+        "ja": "残像周波数の痕跡が二つ……そういうことですか。",
+        "ko": "이중 잔상 주파수의 파동 흔적… 그렇군요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I can feel it in the Streams... Over there. Follow me.",
+        "zh-tw": "風中傳來的訊息在那邊，跟我來。",
+        "zh-cn": "风中传来的讯息在那边，跟我来。",
+        "ja": "風が導く方向は……あちらです。行きましょう。",
+        "ko": "바람의 숨결로 확인했어요… 가죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "(In the south...)",
+        "zh-tw": "（……南邊。）",
+        "zh-cn": "（……南边。）",
+        "ja": "（……南か。）",
+        "ko": "(… 남쪽)"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Sanhua",
+        "zh-tw": "散華",
+        "zh-cn": "散华",
+        "ja": "散華（サンカ）",
+        "ko": "산화"
+       },
+       "text": {
+        "en": "They are unharmed. Please rest assured.",
+        "zh-tw": "他們沒有大礙，無須擔心。",
+        "zh-cn": "他们没有大碍，无须担心。",
+        "ja": "はい、二人とも無事です。",
+        "ko": "...문제 없습니다. 걱정마세요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Sanhua",
+        "zh-tw": "散華",
+        "zh-cn": "散华",
+        "ja": "散華（サンカ）",
+        "ko": "산화"
+       },
+       "text": {
+        "en": "As you anticipated, Scar did not try to kill them... Yes, I stayed out of it like you asked.",
+        "zh-tw": "和您推斷的一樣，傷痕並沒有傷害到他們……嗯，依照您的意思，我沒有出手。",
+        "zh-cn": "和您推断的一样，伤痕并没有伤害到他们……嗯，依照您的意思，我没有出手。",
+        "ja": "ご推察の通り、スカーは彼らに実害を加えませんでした……はい、ご指示の通り、私は一切手出ししていません。",
+        "ko": "대인이 예상하신 대로, 스카는 그들을 해치지 않았어요... 네, 저도 말씀하신 대로 나서지 않고 지켜봤어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Sanhua",
+        "zh-tw": "散華",
+        "zh-cn": "散华",
+        "ja": "散華（サンカ）",
+        "ko": "산화"
+       },
+       "text": {
+        "en": "Is everything alright on your end?",
+        "zh-tw": "您那邊還好嗎？",
+        "zh-cn": "您那边还好吗？",
+        "ja": "そちらの状況はいかがでしょうか？",
+        "ko": "그쪽은 어떠세요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Sanhua",
+        "zh-tw": "散華",
+        "zh-cn": "散华",
+        "ja": "散華（サンカ）",
+        "ko": "산화"
+       },
+       "text": {
+        "en": "...Please be sure to stay safe, My Lady.",
+        "zh-tw": "……請您一定要保護好自己，令尹大人。",
+        "zh-cn": "……请您一定要保护好自己，令尹大人。",
+        "ja": "……どうか身の安全を第一にお願いします、令尹様。",
+        "ko": "늘 조심하셔야 합니다, 영윤 대인"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_5_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Rover, do you still have the plaque we found earlier? The one broken in half.",
+        "zh-tw": "對了……漂泊者，能把我們先前找到的那半塊木牌拿出來嗎？",
+        "zh-cn": "对了……漂泊者，能把我们先前找到的那半块木牌拿出来吗？",
+        "ja": "そういえば……漂泊者さん、前に見つけた木札を出してくれませんか？",
+        "ko": "참… 방랑자, 전에 찾은 반쪽짜리 나무패를 꺼내주실래요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Yes, as I thought... I just felt a similar vibration from that direction. Please follow me.",
+        "zh-tw": "果然沒錯……我在這邊感知到了相同的氣息，跟我來。",
+        "zh-cn": "果然没错……我在这边感知到了相同的气息，跟我来。",
+        "ja": "やはり間違っていませんね……ここと同じ「流れ息」を感じます。",
+        "ko": "역시 맞네요… 이쪽에서 같은 기운이 감지돼요. 절 따라오세요"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Head to the direction Yangyang pointed to",
+      "zh-tw": "前往秧秧感知的方向",
+      "zh-cn": "前往秧秧感知的方向",
+      "ja": "秧秧が感知した場所に向かう",
+      "ko": "양양이 감지한 방향으로 이동"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_5_7",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "It's the missing half... We can piece them together now.",
+        "zh-tw": "是木牌的另一半……應該能組合起來。",
+        "zh-cn": "是木牌的另一半……应该能组合起来。",
+        "ja": "木札の残り半分……ここに置けるのだろうか……。",
+        "ko": "나무패의 반쪽… 여기에 맞을 것 같아요"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Activate the mechanism with the complete Wooden Plaque",
+      "zh-tw": "放置完整的木牌以啟動機關",
+      "zh-cn": "放置完整的木牌以启动机关",
+      "ja": "木札を入れて機巧を起動させる",
+      "ko": "수리된 나무패를 놓아 장치 작동하기"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_5_4",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Look, the water is going down!",
+        "zh-tw": "快看，洞口的水位正在下降！",
+        "zh-cn": "快看，洞口的水位正在下降！",
+        "ja": "見てください、水位が下がっています。",
+        "ko": "봐요. 물이 빠지고 있어요"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Enter the cavern",
+      "zh-tw": "進入洞窟",
+      "zh-cn": "进入洞窟",
+      "ja": "洞窟に入る",
+      "ko": "동굴로 진입"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_31",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I can't believe it... There's such a big opening down here...",
+        "zh-tw": "這底下……竟然還有這樣的空間……",
+        "zh-cn": "这底下……竟然还有这样的空间……",
+        "ja": "下にこんな空間があるなんて……。",
+        "ko": "이 밑에… 이런 공간이 있다니…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "How odd... This place should have been soaked in water, but everything is dry here. Even the vegetation is thriving.",
+        "zh-tw": "奇怪，明明是在水下，走進來卻十分乾燥，一點水漬也沒有，甚至植被都生長得很好……",
+        "zh-cn": "奇怪，明明是在水下，走进来却十分干燥，一点水渍也没有，甚至植被都生长得很好……",
+        "ja": "変ですね、水の下にあったというのに乾燥していて、水溜り一つありません。植物もよく育っています……。",
+        "ko": "이상해요. 분명 물 아래인데 이렇게 건조하고 물 자국도 없을 수가… 심지어 식물도 잘 자라고 있어요…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Did Scar do this? Given his powers, it doesn't seem too hard for him.",
+        "zh-tw": "難道這是傷痕的手筆？聯繫到他的共鳴能力，做到此事倒也不稀奇。",
+        "zh-cn": "难道这是伤痕的手笔？联系到他的共鸣能力，做到此事倒也不稀奇。",
+        "ja": "これもスカーの仕業でしょうか……たしかに彼の能力であれば、そう難しいことではないはずです。",
+        "ko": "설마 이것도 스카가 벌인 짓일까요? 그의 어빌리티라면 충분히 가능할 것 같은데…"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Go deep into the cavern",
+      "zh-tw": "前往洞窟深處",
+      "zh-cn": "前往洞窟深处",
+      "ja": "洞窟の深部に向かう",
+      "ko": "동굴 안으로 진입"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_序章-第一章_功能引导旁白相关内容_10_2",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "That tree... It's stunning. It's almost eerily enchanting.",
+        "zh-tw": "那棵樹……好美麗。甚至美麗到有些……說不出的妖異。",
+        "zh-cn": "那棵树……好美丽。甚至美丽到有些……说不出的妖异。",
+        "ja": "あの木……綺麗……ですが……綺麗だからこそ……恐ろしくも見えます。",
+        "ko": "이 나무… 정말 아름다워요. 너무 아름다워서… 오히려 좀 기이한 느낌이 들어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Strange Tacet Discord",
+        "zh-tw": "奇怪的殘象",
+        "zh-cn": "奇怪的残象",
+        "ja": "謎の残像",
+        "ko": "이상한 잔상"
+       },
+       "text": {
+        "en": "Please... Save us...",
+        "zh-tw": "……救救……大家。",
+        "zh-cn": "……救救……大家。",
+        "ja": "......た......たすけて....。",
+        "ko": "살려줘… 살려줘요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Are you trying to tell us about... something hidden here?",
+        "zh-tw": "你是想告訴我們……這裡有什麼特別的東西嗎？",
+        "zh-cn": "你是想告诉我们……这里有什么特别的东西吗？",
+        "ja": "私たちに何か伝えようとしている……？ここには……特別な何かがある……？",
+        "ko": "저희에게… 여기 뭔가 특별한 게 있다고 알려주는 걸까요?"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Follow the mysterious TD",
+      "zh-tw": "接觸神秘的殘象",
+      "zh-cn": "接触神秘的残象",
+      "ja": "謎の残像についていく",
+      "ko": "신비한 잔상과 접촉"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_29",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Where did it go...?!",
+        "zh-tw": "它怎麼消失了……！？",
+        "zh-cn": "它怎么消失了……！？",
+        "ja": "消えた……！？",
+        "ko": "어디 간 거지…!?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Is that a... diary?",
+        "zh-tw": "這裡有一本日記。",
+        "zh-cn": "这里有一本日记。",
+        "ja": "これは……日記のようですね。",
+        "ko": "여기 일기가 있어요"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Investigate the diary pages under the tree",
+      "zh-tw": "調查樹下的日記",
+      "zh-cn": "调查树下的日记",
+      "ja": "木の下にある日記を調べる",
+      "ko": "나무 밑의 일기 조사"
+     }
+    },
+    {
+     "tip": {
+      "en": "Talk to Yangyang",
+      "zh-tw": "與秧秧交談",
+      "zh-cn": "与秧秧交谈",
+      "ja": "秧秧と会話",
+      "ko": "양양과 대화하기"
+     }
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_5_6",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "That girl just wanted to save her village...",
+        "zh-tw": "直到最後……那個女孩所祈願的都是，村莊中的人能夠得到救贖。",
+        "zh-cn": "直到最后……那个女孩所祈愿的都是，村庄中的人能够得到救赎。",
+        "ja": "最後まで……あの女の子は、村の人たちの無事を願っていました。",
+        "ko": "마지막까지… 그 소녀는 마을 사람들이 구원받기만을 바라며 기도했어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "But those sacrifices didn't lead to redemption.",
+        "zh-tw": "但犧牲是不會換來救贖的……",
+        "zh-cn": "但牺牲是不会换来救赎的……",
+        "ja": "でも、誰かの犠牲によって、人が救われることなどありません……。",
+        "ko": "그 희생이 구원을 가져오진 못했지만요…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I guess the Tacet Discord we saw stayed here to convey her last wishes...",
+        "zh-tw": "那隻殘象，就是為了傳達女孩的願望而留在這裡的吧……",
+        "zh-cn": "那只残象，就是为了传达女孩的愿望而留在这里的吧……",
+        "ja": "言葉を繰り返す残像も、あの女の子の願いを伝えるためにここに残っているのでしょう……。",
+        "ko": "그 잔상은, 소녀의 소원을 전하기 위해 이곳에 남겨진 거겠죠…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "...Please excuse me.",
+        "zh-tw": "……對不起。",
+        "zh-cn": "……对不起。",
+        "ja": "……あの、漂泊者さん。",
+        "ko": "…미안해요. 방랑자"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "It's getting a bit too cold here... Can we head back now?",
+        "zh-tw": "我感覺這裡有些太冷了……我們可以先回去嗎？",
+        "zh-cn": "我感觉这里有些太冷了……我们可以先回去吗？",
+        "ja": "少し、寒くなってきましたね……帰りましょうか？",
+        "ko": "여긴 너무 추운 것 같아요… 먼저 돌아가도 될까요?"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_新主线_CE版_第一章_第四幕_奔策候残星_1_15",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Sorry, Rover. I didn't feel comfortable down there.",
+        "zh-tw": "抱歉，在那下面讓我覺得不是很舒服……",
+        "zh-cn": "抱歉，在那下面让我觉得不是很舒服……",
+        "ja": "すみません、漂泊者さん、あそこ少し不気味な感じがして……",
+        "ko": "미안해요, 방랑자. 저 아래 있는 게 너무 불편해서요…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "The air was heavy in that place, without any wind to speak of, but I could still feel so many emotions and desperate cries for help... I... I couldn't handle it.",
+        "zh-tw": "那下面的風幾乎是靜止的，但我仍然感知到了很多情感和訊息，來自多年前的悲鳴圍繞著我。",
+        "zh-cn": "那下面的风几乎是静止的，但我仍然感知到了很多情感和讯息，来自多年前的悲鸣围绕着我。",
+        "ja": "風はほとんどなかったのですが、それでもたくさんの時間を超えた感情や思いが、あそこには渦巻いていました。",
+        "ko": "저곳의 바람은 멈춰 있지만, 여전히 많은 감정과 메시지를 저한테 전해주고 있어요. 몇 년 전의 비명이 계속 들려와요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "The villagers were a complex mix of emotions... hope, resentment, and despair. And as I read the diary, I could feel the intense sorrow and longing of its owner.",
+        "zh-tw": "大家許下願望時的期冀，憤恨，絕望……和那本日記上所帶著的，深深的悲傷和思念。",
+        "zh-cn": "大家许下愿望时的期冀，愤恨，绝望……和那本日记上所带着的，深深的悲伤和思念。",
+        "ja": "期待、憎悪、絶望……そしてあの日記が綴っている悲しみと思い。",
+        "ko": "소원을 빌 때의 희망, 분노, 절망… 그리고 그 일기에 담긴 깊은 슬픔과 그리움까지도요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "What was the diary's owner longing for? Was it the peaceful life she once had, or did she miss her only family—the person who pushed her towards such tragic end?",
+        "zh-tw": "日記的主人在思念什麼呢？ 是之前平和的生活，還是思念一手促成這一切的骨肉至親……",
+        "zh-cn": "日记的主人在思念什么呢？是之前平和的生活，还是思念一手促成这一切的骨肉至亲……",
+        "ja": "日記の主は何を思っていたのでしょうか……？過去の平穏な暮らし、それとも自分の家族……？",
+        "ko": "일기의 주인은 무엇을 그리워하고 있었을까요? 평화로웠던 지난날의 삶일까요? 아니면 가족일까요…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "...My apologies. I got lost in thoughts again.",
+        "zh-tw": "……抱歉，我又沉浸在自己的世界中了。",
+        "zh-cn": "……抱歉，我又沉浸在自己的世界里了。",
+        "ja": "……すみません、考え込んでしまいました。",
+        "ko": "…미안해요. 또 저만의 세계에 빠졌네요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "It's okay.",
+          "zh-tw": "沒關係。",
+          "zh-cn": "没关系。",
+          "ja": "ゆっくりでいい。",
+          "ko": "괜찮아요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "I understand.",
+          "zh-tw": "我理解你的心情。",
+          "zh-cn": "我理解你的心情。",
+          "ja": "気持ちはわかる。",
+          "ko": "양양의 마음 충분히 이해해요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I wish I could say such tragedies won't happen again...",
+        "zh-tw": "我真的希望，從此今州不會再發生這樣的事。",
+        "zh-cn": "我真的希望，从此今州不会再发生这样的事。",
+        "ja": "今後、こんな惨劇はもう起きない、と胸を張りたいところですが…",
+        "ko": "다시는 금주에서 이런 일이 없게 만들고 싶지만…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "...But I still lack the confidence to make that claim.",
+        "zh-tw": "但我還沒有這樣的勇氣和信心……",
+        "zh-cn": "但我还没有这样的勇气和信心……",
+        "ja": "私にはそう断言する自信も、勇気もありません……。",
+        "ko": "전 아직 그럴 용기가 없어요…"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "It was tragedies like this that made me want to become an Outrider... to become someone with the strength to stop them from ever happening again.",
+        "zh-tw": "這也是我成為踏白的原因，我希望自己能有勇氣和信心，去阻止這種悲劇發生。",
+        "zh-cn": "这也是我成为踏白的原因，我希望自己能有勇气和信心，去阻止这种悲剧发生。",
+        "ja": "これも私が踏白に加入した理由の一つ……このような惨劇を阻止できるよう、自信と勇気を身につけたいという理由です。",
+        "ko": "그래서 야귀군에 들어간 거예요. 저는 이런 비극을 막을 수 있는 용기와 자신감을 갖고 싶어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "I cannot stop the Lament, but at least I should do everything in my power to help those affected by it.",
+        "zh-tw": "我無法阻止這個世界的悲鳴，但至少，我要盡可能阻止身邊的悲鳴。",
+        "zh-cn": "我无法阻止这个世界的悲鸣，但至少，我要尽可能阻止身边的悲鸣。",
+        "ja": "この世界の悲鳴を阻止することはできません。でも、せめて身近な悲鳴を止めたいのです。",
+        "ko": "세상의 모든 비극을 막을 수는 없겠지만, 적어도 제 주변의 비명은 막고 싶어요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "I trust you.",
+          "zh-tw": "我相信你。",
+          "zh-cn": "我相信你。",
+          "ja": "きっとできる。",
+          "ko": "양양을 믿어요"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "male": {
+           "en": "I'm with you.",
+           "zh-tw": "我會和你一起。",
+           "zh-cn": "我会和你一起。",
+           "ja": "俺も一緒にいる",
+           "ko": "제가 함께해 줄게요"
+          },
+          "female": {
+           "en": "I'm with you.",
+           "zh-tw": "我會和你一起。",
+           "zh-cn": "我会和你一起。",
+           "ja": "私も一緒にいるよ。",
+           "ko": "제가 함께해 줄게요"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Really? Thank you... Rover.",
+        "zh-tw": "你是這樣想的嗎？謝謝你……",
+        "zh-cn": "你也是这样想的吗？谢谢你……",
+        "ja": "ありがとうございます、漂泊者さん。……そう言ってくれて嬉しいです。",
+        "ko": "정말요? 고마워요… 방랑자"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Dwelling on it won't do us any good... Let's go. I'll compile a report on what had happened here, and send it in along with the clues we've gathered.",
+        "zh-tw": "事情已經發生，怨天尤人或是沉浸於此都是無用的。回去後，我會將發生在這裡的事件和得到的線索整理好上報。",
+        "zh-cn": "事情已经发生，怨天尤人或是沉浸于此都是无用的。回去后，我会将发生在这里的事件和得到的线索整理好上报。",
+        "ja": "もう起きてしまったことを、引きずったり嘆いたりするのは良くありません。帰ったら、ここで起きた事件と得られた情報を整理して報告しましょう。",
+        "ko": "이미 일어난 일에 대해 원망하고 후회한다고 해도 소용없겠죠. 돌아가면 여기서 발생한 사건과 얻은 단서를 정리해서 보고할게요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yangyang",
+        "zh-tw": "秧秧",
+        "zh-cn": "秧秧",
+        "ja": "秧秧（ヤンヤン）",
+        "ko": "양양"
+       },
+       "text": {
+        "en": "Yes. Let's go back... together.",
+        "zh-tw": "嗯，我們回去吧，一起。",
+        "zh-cn": "嗯，我们回去吧，一起。",
+        "ja": "では、帰りましょうか、一緒に。",
+        "ko": "네, 우리 함께 돌아가요"
+       }
+      }
+     ]
+    }
+   ],
+   "other": []
+  }
+ ],
+ "slug": "ominous-star"
+}

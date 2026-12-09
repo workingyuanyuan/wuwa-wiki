@@ -1,0 +1,2018 @@
+{
+ "id": 310000,
+ "order": 26,
+ "chapter": {
+  "id": 3,
+  "names": {
+   "en": "To the Stars Yet to Shine",
+   "zh-tw": "駛向尚未點亮之星",
+   "zh-cn": "驶向尚未点亮之星",
+   "ja": "まだ灯らぬ星へ",
+   "ko": "곧 반짝일 별에게"
+  }
+ },
+ "label": {
+  "en": "Chapter III Prologue",
+  "zh-tw": "第三章·序幕",
+  "zh-cn": "第三章·序幕",
+  "ja": "第三幕・序幕",
+  "ko": "제3장 · 서막"
+ },
+ "names": {
+  "en": "When the Unknown Thrums",
+  "zh-tw": "未知的既感",
+  "zh-cn": "未知的既感",
+  "ja": "未知の予感",
+  "ko": "알 수 없는 예감"
+ },
+ "release": {
+  "version": "3.0",
+  "date": "2025-12-25",
+  "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/3920",
+  "evidence": "【潮汐任務】第三章・序幕「未知的既感」"
+ },
+ "quests": [
+  {
+   "id": 915700000,
+   "names": {
+    "en": "When the Unknown Thrums",
+    "zh-tw": "未知的既感",
+    "zh-cn": "未知的既感",
+    "ja": "未知の予感",
+    "ko": "알 수 없는 예감"
+   },
+   "steps": [
+    {
+     "tip": {
+      "en": "Leave Honami City and wait for the Shorekeeper's reply",
+      "zh-tw": "離開穗波市，等待守岸人的回覆",
+      "zh-cn": "离开穗波市，等待守岸人的回复",
+      "ja": "穂波市から離れ、ショアキーパーの返事を待つ",
+      "ko": "호나미 시를 떠나 파수인의 답장 기다리기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Head to the rift in the Black Shores and enter Honami City",
+      "zh-tw": "前往黑海岸的裂隙，進入穗波市",
+      "zh-cn": "前往黑海岸的裂隙，进入穗波市",
+      "ja": "ブラックショアの裂け目から穂波市に向かう",
+      "ko": "검은 해안의 균열로 이동하여 호나미 시로 진입하기"
+     }
+    },
+    {
+     "flow": "剧情_3_0_主线_拉海洛主线_上半_1_2_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人（通訊中）",
+        "zh-cn": "守岸人（通讯中）",
+        "ja": "ショアキーパー",
+        "ko": "파수인 (통신 중)"
+       },
+       "text": {
+        "en": "Rover, how are you feeling?",
+        "zh-tw": "漂泊者……你還好嗎？",
+        "zh-cn": "漂泊者……你还好吗？",
+        "ja": "漂泊者……元気にしていた？",
+        "ko": "방랑자, 그동안 잘 지내셨나요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人（通訊中）",
+        "zh-cn": "守岸人（通讯中）",
+        "ja": "ショアキーパー",
+        "ko": "파수인 (통신 중)"
+       },
+       "text": {
+        "en": "The spatial tunnel to Lahai-Roi has stabilized. You may depart whenever you're ready.",
+        "zh-tw": "通往拉海洛的空間隧道趨於穩定，現在已經是隨時能夠啟程的狀態。",
+        "zh-cn": "通往拉海洛的空间隧道趋于稳定，现在已经是随时能够启程的状态。",
+        "ja": "ラハイロイに続く空間トンネルは安定しつつある。出発の準備は整った。",
+        "ko": "라하이 로이로 통하는 공간 터널이 안정화돼서, 이제 출발해도 될 것 같아요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人（通訊中）",
+        "zh-cn": "守岸人（通讯中）",
+        "ja": "ショアキーパー",
+        "ko": "파수인 (통신 중)"
+       },
+       "text": {
+        "en": "Meet me at the Shashou Cafe once you've made all necessary preparations.",
+        "zh-tw": "如果你準備好了，我在列車長咖啡廳這裡等你。",
+        "zh-cn": "如果你准备好了，我在列车长咖啡厅这里等你。",
+        "ja": "準備ができたら、車掌カフェに来て。",
+        "ko": "샤쇼우 카페에서 기다리고 있을테니..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人（通訊中）",
+        "zh-cn": "守岸人（通讯中）",
+        "ja": "ショアキーパー",
+        "ko": "파수인 (통신 중)"
+       },
+       "text": {
+        "en": "I will be here, waiting.",
+        "zh-tw": "……隨時都可以。",
+        "zh-cn": "……随时都可以。",
+        "ja": "……いつでも大丈夫だから。",
+        "ko": "... 편할 때 방문해 주세요"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Head to the rift in the Black Shores and enter Honami City",
+      "zh-tw": "前往黑海岸的裂隙，進入穗波市",
+      "zh-cn": "前往黑海岸的裂隙，进入穗波市",
+      "ja": "ブラックショアの裂け目から穂波市に向かう",
+      "ko": "검은 해안의 균열로 이동하여 호나미 시로 진입하기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Talk to Shorekeeper",
+      "zh-tw": "與守岸人對話",
+      "zh-cn": "与守岸人对话",
+      "ja": "ショアキーパーと会話する",
+      "ko": "파수인과 대화하기"
+     }
+    },
+    {
+     "tip": {
+      "en": "Talk to Shorekeeper",
+      "zh-tw": "與守岸人對話",
+      "zh-cn": "与守岸人对话",
+      "ja": "ショアキーパーと会話する",
+      "ko": "파수인과 대화하기"
+     }
+    },
+    {
+     "flow": "剧情_3_0_主线_拉海洛主线_上半_1_1_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Rover, you have come.",
+        "zh-tw": "漂泊者，你來了。",
+        "zh-cn": "漂泊者，你来了。",
+        "ja": "漂泊者、待っていた。",
+        "ko": "방랑자, 오셨군요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "I can go to Lahai-Roi now?",
+           "zh-tw": "已經可以前往拉海洛了？",
+           "zh-cn": "已经可以前往拉海洛了？",
+           "ja": "もうラハイロイに行けるんだよな？",
+           "ko": "라하이 로이로 갈 수 있게 됐다고요?"
+          },
+          "female": {
+           "en": "I can go to Lahai-Roi now?",
+           "zh-tw": "已經可以前往拉海洛了？",
+           "zh-cn": "已经可以前往拉海洛了？",
+           "ja": "もうラハイロイに行けるんだよね？",
+           "ko": "라하이 로이로 갈 수 있게 됐다고요?"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Yes. Thanks to Namipon's efforts, the Black Shores has confirmed Lahai-Roi's relative coordinates to Honami City and stabilized a one-way tunnel.",
+        "zh-tw": "嗯，在波仔的努力下，黑海岸已經成功確定了拉海洛與穗波市的相對坐標，搭建起了一條足夠穩定的單向隧道。",
+        "zh-cn": "嗯，在波仔的努力下，黑海岸已经成功确定了拉海洛与穗波市的相对坐标，搭建起了一条足够稳定的单向隧道。",
+        "ja": "ええ。ナミポンのおかげで、ラハイロイと穂波の相対座標を特定できた。現状、一方通行にはなるけどトンネルは安定している。",
+        "ko": "네. 나미폰 덕분에 검은 해안에서 라하이 로이와 호나미 시의 상대 좌표를 확인할 수 있었어요. 그 후에 안정적인 일방통행 터널을 완성했고요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "You may set out whenever you wish.",
+        "zh-tw": "……如果你準備好了的話，隨時都可以出發。",
+        "zh-cn": "……如果你准备好了的话，随时都可以出发。",
+        "ja": "あなたが望むのなら、いつでも出発できる。",
+        "ko": "... 준비가 끝나시면 언제든 출발할 수 있어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "What is it?",
+         "zh-tw": "……怎麼了？",
+         "zh-cn": "……怎么了？",
+         "ja": "どうした？",
+         "ko": "... 왜 그러시죠?"
+        },
+        "female": {
+         "en": "What is it?",
+         "zh-tw": "……怎麼了？",
+         "zh-cn": "……怎么了？",
+         "ja": "どうしたの？",
+         "ko": "... 왜 그러시죠?"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "This? Chisa taught me how to make this beverage. I find it tastes better with more milk and sugar...",
+        "zh-tw": "這個嗎？千咲教給我製作這種飲品的方法，在嘗試過程中，我發現將牛奶和糖的比例增加，味道也會更好……",
+        "zh-cn": "这个吗？千咲教给我制作这种饮品的方法，在尝试过程中，我发现将牛奶和糖的比例增加，味道也会更好……",
+        "ja": "これ？千咲が作り方を教えてくれたの。レシピよりも牛乳と砂糖の割合を増やしたら、もっと美味しくなることに気づいて……",
+        "ko": "아... 이거 말씀이신가요? 치사가 가르쳐 준 대로 만들어 본 거예요. 직접 만들어보니까, 우유랑 설탕의 비율을 늘리면 더 맛있더라고요..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "I just made a cup. Would you... like to try it?",
+        "zh-tw": "我剛剛做了一杯，你想……嘗試一下嗎？",
+        "zh-cn": "我刚刚做了一杯，你想……尝试一下吗？",
+        "ja": "作ったばかりだから……試してみる？",
+        "ko": "방금 한 잔 만들었는데, 마셔... 보실래요?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "...Why not?",
+           "zh-tw": "……當然。",
+           "zh-cn": "……当然。",
+           "ja": "……ああ。",
+           "ko": "... 좋아요"
+          },
+          "female": {
+           "en": "...Why not?",
+           "zh-tw": "……當然。",
+           "zh-cn": "……当然。",
+           "ja": "……ええ。",
+           "ko": "... 좋아요"
+          }
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Shorekeeper",
+            "zh-tw": "守岸人",
+            "zh-cn": "守岸人",
+            "ja": "ショアキーパー",
+            "ko": "파수인"
+           },
+           "text": {
+            "en": "Hm, very well.",
+            "zh-tw": "嗯，好。",
+            "zh-cn": "嗯……好。",
+            "ja": "はい……どうぞ。",
+            "ko": "자... 여기요"
+           }
+          },
+          {
+           "speaker": null,
+           "text": {
+            "en": "(The aroma is rich, but it doesn't taste like coffee at all.)",
+            "zh-tw": "（醇香在口中蔓延，只是……基本沒有咖啡的味道了。）",
+            "zh-cn": "（醇香在口中蔓延，只是……基本没有咖啡的味道了。）",
+            "ja": "（芳醇な香りが口の中に広がる……しかし、ほとんどコーヒーの味はしない）",
+            "ko": "(고소한 향이 입안에 퍼지긴 했지만... 커피 맛은 거의 느껴지지 않았다)"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Rover",
+            "zh-tw": "漂泊者",
+            "zh-cn": "漂泊者",
+            "ja": "漂泊者",
+            "ko": "방랑자"
+           },
+           "text": {
+            "male": {
+             "en": "Were you worried about something just now?",
+             "zh-tw": "你剛才是在擔心些什麼嗎？",
+             "zh-cn": "你刚才是在担心些什么吗？",
+             "ja": "それで、心配事でもあるのか？",
+             "ko": "방금 뭔가 고민하고 있지 않았어요?"
+            },
+            "female": {
+             "en": "Were you worried about something just now?",
+             "zh-tw": "你剛才是在擔心些什麼嗎？",
+             "zh-cn": "你刚才是在担心些什么吗？",
+             "ja": "それで、心配事でもあるの？",
+             "ko": "방금 뭔가 고민하고 있지 않았어요?"
+            }
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "en": "I meant that you look troubled.",
+          "zh-tw": "我是說……你看起來有心事。",
+          "zh-cn": "我是说……你看上去有心事。",
+          "ja": "いや……何か悩んでるんじゃないかと思って。",
+          "ko": "그게 아니라... 뭔가 걱정이 있는 것 같아서요"
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Shorekeeper",
+            "zh-tw": "守岸人",
+            "zh-cn": "守岸人",
+            "ja": "ショアキーパー",
+            "ko": "파수인"
+           },
+           "text": {
+            "en": "Yes.",
+            "zh-tw": "……嗯。",
+            "zh-cn": "……嗯。",
+            "ja": "……ええ。",
+            "ko": "... 맞아요"
+           }
+          },
+          {
+           "speaker": {
+            "en": "Shorekeeper",
+            "zh-tw": "守岸人",
+            "zh-cn": "守岸人",
+            "ja": "ショアキーパー",
+            "ko": "파수인"
+           },
+           "text": {
+            "en": "Your frequency still fluctuates. It's barely detectable, but... enough to concern me.",
+            "zh-tw": "你的頻率在我看來，仍然有著極其細微的波動。雖然並不明顯，但我還是……很擔心。",
+            "zh-cn": "你的频率在我看来，仍然有着极其细微的波动。虽然并不明显，但我还是……很担心。",
+            "ja": "私の見る限り、あなたの周波数には今も微細な揺らぎがある。そこまで大きな問題ではないけど心配。",
+            "ko": "아직도 당신의 주파수에서 아주 미세한 파동이 느껴지고 있어요. 강하진 않지만... 그래도 걱정이 돼서요"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "About Lahai-Roi, the current Void Storm is lasting longer than usual.",
+        "zh-tw": "關於你即將前往的拉海洛……這次「虛質磁暴」的持續時間，與以往的週期相比更長。",
+        "zh-cn": "关于你即将前往的拉海洛……这次「虚质磁暴」的持续时间，与以往的周期相比更长。",
+        "ja": "ラハイロイについて、覚えておいてほしい……今回の「ヴォイドストーム」の継続時間は、過去の周期よりも長くなっている。",
+        "ko": "곧 가시게 될 라하이 로이 지역에서 일어나는 「보이드 스톰」의 지속 시간이 이전 주기보다 더 길어졌어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "This is an uncommon state, and for now, the Black Shores can glean little else from what lies beyond the rift.",
+        "zh-tw": "這是一個相對反常的狀態，但目前黑海岸無法透過裂隙探測到更多那邊的情況。",
+        "zh-cn": "这是一个相对反常的状态，但目前黑海岸无法通过裂隙探测到更多那边的情况。",
+        "ja": "これは異常事態……でも、裂け目を通して向こうの状況を探知できそうにない。",
+        "ko": "정상적인 상태는 아니지만 현재 검은 해안에서 균열만으로 그쪽에 대한 더 많은 정보를 수집하기는 어려운 상황이에요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "Do you think something's happened there?",
+           "zh-tw": "你認為拉海洛可能出現了意外狀況？",
+           "zh-cn": "你认为拉海洛可能出现了意外状况？",
+           "ja": "不測の事態が起きているかもしれないのか？",
+           "ko": "라하이 로이에 예상치 못한 상황이 발생했을 수도 있다는 거죠?"
+          },
+          "female": {
+           "en": "Do you think something's happened there?",
+           "zh-tw": "你認為拉海洛可能出現了意外狀況？",
+           "zh-cn": "你认为拉海洛可能出现了意外状况？",
+           "ja": "不測の事態が起きているかもしれないの？",
+           "ko": "라하이 로이에 예상치 못한 상황이 발생했을 수도 있다는 거죠?"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Unlike other regions on Solaris, Lahai-Roi has no Sentinel to guide its civilization. Once considered naught but a forsaken frostland, it remained hidden until the Spacetrek Collective, an international research organization, discovered it.",
+        "zh-tw": "與索拉里斯的其他地區不同，拉海洛並不存在引導文明的歲主，在國際性科研組織「深空聯合」抵達前，它一直被認為只是一片人跡罕至的冰原。",
+        "zh-cn": "与索拉里斯的其他地区不同，拉海洛并不存在引导文明的岁主，在国际性科研组织「深空联合」抵达前，它一直被认为只是一片人迹罕至的冰原。",
+        "ja": "他の地域とは異なって、ラハイロイには文明を導く歳主が存在しない。国際科学研究組織「スペーストレック・コレクティブ」が到着するまで、無人の氷原だと思われていた場所……",
+        "ko": "솔라리스의 다른 지역들과는 달리, 라하이 로이에는 문명을 이끄는 수호신이 존재하지 않아요. 국제 연구 기구인 「스페이스트렉 콜렉티브」가 도착하기 전까지만 해도 그냥 인적이 드문 빙원으로만 추정됐었죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Yet the Threnodian has always lurked in the shadows of this frostland, causing Waveworn Phenomena such as the Void Storm.",
+        "zh-tw": "但鳴式始終盤踞於這片冰原之下，「虛質磁暴」就是因鳴式而產生的海蝕現象之一。",
+        "zh-cn": "但鸣式始终盘踞于这片冰原之下，「虚质磁暴」就是因鸣式而产生的海蚀现象之一。",
+        "ja": "あの氷原の下では、鳴式が常に「ヴォイドストーム」という海蝕現象を生み出している。",
+        "ko": "하지만 명식은 항상 그 빙원 밑에 도사리고 있었어요. 「보이드 스톰」도 명식에 의해 발생한 비명 이상 현상 중 하나고요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Exposure to a Void Storm drains human frequencies until they vanish. I suspect that your own frequency loss is linked to this abnormal Storm cycle.",
+        "zh-tw": "人類一旦接觸到「虛質磁暴」，自身頻率會開始衰減，直至消逝……這只是我的推測，但你的頻率流失，或許也與異常的虛質磁暴週期有關。",
+        "zh-cn": "人类一旦接触到「虚质磁暴」，自身频率会开始衰减，直至消逝……这只是我的推测，但你的频率流失，或许也与异常的虚质磁暴周期有关。",
+        "ja": "一度でもヴォイドストームに触れると、人の周波数は減衰していき、やがて消滅してしまう……私の推測に過ぎないけど、あなたの身に起きている周波数の流出は、ヴォイドストームの周期異常と関係があるかもしれない。",
+        "ko": "인간은 「보이드 스톰」에 닿기만 해도 주파수가 유실되고, 나중에는 완전히 사라져 버려요... 제 추측에 불과하지만 당신의 주파수 유실도 아마 「보이드 스톰」의 이상 주기와 관련이 있을 것 같아요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "The Spacetrek Collective is at the forefront of frequency-stabilization research. Once there, you will undergo a full examination and receive treatment.",
+        "zh-tw": "不過……「深空聯合」對穩定頻率的研究也處於世界前列，到了那裡，你應該能夠得到更細緻的檢查和處理。",
+        "zh-cn": "不过……「深空联合」对稳定频率的研究也处于世界前列，到了那里，你应该能够得到更细致的检查和处理。",
+        "ja": "……「スペーストレック・コレクティブ」の周波数安定化に関する研究は世界トップレベル。そこへ行けば、精密な検査と処置を受けられるはず。",
+        "ko": "하지만... 「스페이스트렉 콜렉티브」는 주파수 안정에 있어선 세계 최고 수준의 연구 기구이니, 그곳에 가면 더 정밀한 검사와 치료를 받을 수 있을 거예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "So the source of the problem and its solution can only be found there.",
+         "zh-tw": "看來，不論是問題的源頭還是解決的方法……都只有在那裡才能找到了。",
+         "zh-cn": "看来，不论是问题的源头还是解决的方法……都只有在那里才能找到了。",
+         "ja": "問題の源も、解決策も……ラハイロイにあるのか。",
+         "ko": "문제의 근원이든 해결 방법이든... 그곳에서만 답을 찾을 수 있을 것 같네요"
+        },
+        "female": {
+         "en": "So the source of the problem and its solution can only be found there.",
+         "zh-tw": "看來，不論是問題的源頭還是解決的方法……都只有在那裡才能找到了。",
+         "zh-cn": "看来，不论是问题的源头还是解决的方法……都只有在那里才能找到了。",
+         "ja": "問題の源も、解決策も……ラハイロイにあるんだね。",
+         "ko": "문제의 근원이든 해결 방법이든... 그곳에서만 답을 찾을 수 있을 것 같네요"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Yes. The way to Lahai-Roi is open. It's time for you to return.",
+        "zh-tw": "嗯，現在前往拉海洛的道路已經敞開，也到了該回去的時候了。",
+        "zh-cn": "嗯，现在前往拉海洛的道路已经敞开，也到了该回去的时候了。",
+        "ja": "そう。そして今、ラハイロイに通ずる道は開かれた。",
+        "ko": "네, 이제 라하이 로이로 가는 길도 열렸으니 돌아가야 할 때가 된 것 같네요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "This is...",
+          "zh-tw": "這些是……",
+          "zh-cn": "这些是……",
+          "ja": "これは……",
+          "ko": "이것들은..."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "The paperwork for entry into Startorch Academy. Access to Lahai-Roi requires strict clearance, so the Black Shores arranged for you to enter as a \"student.\"",
+        "zh-tw": "前往星炬學院所必須的一些文書資料。進入拉海洛需要通過嚴格的審批程序，黑海岸為你準備的方式……是作為「學生」直接入學。",
+        "zh-cn": "前往星炬学院所必须的一些文书资料。进入拉海洛需要通过严格的审批程序，黑海岸为你准备的方式……是作为“学生”直接入学。",
+        "ja": "スタートーチ学園に入学するための書類。通常、厳格な審査を通過しなければラハイロイには入れない。そこでブラックショアは、あなたを「学生」として送り込むことにした。",
+        "ko": "스타토치 아카데미 입학에 필요한 서류들이에요. 라하이 로이에 진입하려면 엄격한 승인 절차가 필요하기 때문에, 검은 해안은 당신이...「학생」으로 바로 입학할 수 있게 준비했어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "This acceptance letter belonged to your past self. It's still valid and will grant you access. Please keep it safe.",
+        "zh-tw": "這封錄取通知書，是你曾經留下的，如今仍然有效，它是你這次通行拉海洛的證明，請務必保管好。",
+        "zh-cn": "这封录取通知书，是你曾经留下的，如今仍然有效，它是你这次通行拉海洛的证明，请务必保管好。",
+        "ja": "この入学許可書は、かつてのあなたが遺した物。これは今なお、ラハイロイの扉を開ける鍵として有効。だから、大切に保管して。",
+        "ko": "이 입학 허가서는 당신이 전에 남겨둔 거예요. 아직도 효력이 있는 문서죠. 라하이 로이로 갈 수 있는 증빙 자료니까, 잘 갖고 계셔야 돼요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Thank you for preparing all this.",
+          "zh-tw": "謝謝你為我準備這些。",
+          "zh-cn": "谢谢你为我准备这些。",
+          "ja": "色々と準備してくれて、ありがとう。",
+          "ko": "준비해 주셔서 고마워요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "So this trip's theme is \"Back to School,\" huh?",
+         "zh-tw": "看來這次出遠門，是要「重返校園」了。",
+         "zh-cn": "看来这次出远门，是要“重返校园”了。",
+         "ja": "どうやら今回の旅は、キャンパスライフの復帰になりそうだな。",
+         "ko": "이번엔 「학교로 돌아가는」 여정이 되겠네요"
+        },
+        "female": {
+         "en": "So this trip's theme is \"Back to School,\" huh?",
+         "zh-tw": "看來這次出遠門，是要「重返校園」了。",
+         "zh-cn": "看来这次出远门，是要“重返校园”了。",
+         "ja": "どうやら今回の旅は、キャンパスライフの復帰になりそうね。",
+         "ko": "이번엔 「학교로 돌아가는」 여정이 되겠네요"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Once you enter Lahai-Roi, I won't be able to contact you, but I will be here as always, awaiting your return with new stories to share.",
+        "zh-tw": "進入拉海洛之後，我會暫時無法透過通訊聯繫到你，但我仍然會在這裡守望你，等你把新的故事帶回來，講給我聽。",
+        "zh-cn": "进入拉海洛之后，我会暂时无法通过通讯联系到你，但我仍然会在这里守望你，等你把新的故事带回来，讲给我听。",
+        "ja": "ラハイロイに着いたら、しばらく通信できなくなるはず。でも、私はあなたを見守っている。いつか新しい物語を持ち帰って話してくれる日を、ずっと待っているから。",
+        "ko": "라하이 로이에 도착하게 되면 당분간 통신 장치로는 연락할 수 없을 거예요. 하지만 여기서 지켜보고 있을 테니, 새로운 이야기를 가득 담고 돌아와서 저에게 들려주시길 기다릴게요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "Don't worry. Everything will go fine.",
+           "zh-tw": "別擔心，會順利的。",
+           "zh-cn": "别担心，会顺利的。",
+           "ja": "大丈夫だ、きっとうまくいくさ。",
+           "ko": "걱정 마세요, 아무 일 없을 거예요"
+          },
+          "female": {
+           "en": "Don't worry. Everything will go fine.",
+           "zh-tw": "別擔心，會順利的。",
+           "zh-cn": "别担心，会顺利的。",
+           "ja": "大丈夫、きっとうまくいくよ。",
+           "ko": "걱정 마세요, 아무 일 없을 거예요"
+          }
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Shorekeeper",
+            "zh-tw": "守岸人",
+            "zh-cn": "守岸人",
+            "ja": "ショアキーパー",
+            "ko": "파수인"
+           },
+           "text": {
+            "en": "Yes... Take care of yourself.",
+            "zh-tw": "嗯……請務必小心。",
+            "zh-cn": "嗯……请务必小心。",
+            "ja": "ええ……どうか、気をつけて。",
+            "ko": "네... 꼭 조심하셔야 해요"
+           }
+          }
+         ]
+        },
+        {
+         "text": {
+          "male": {
+           "en": "Maybe I'll find a way to teleport back to you.",
+           "zh-tw": "說不定我會想辦法瞬移回來看你。",
+           "zh-cn": "说不定我会想办法瞬移回来看你。",
+           "ja": "もしかしたら、瞬間移動で戻ってくるかもな。",
+           "ko": "제가 순간 이동으로 당신을 보러 돌아올지도 모르죠"
+          },
+          "female": {
+           "en": "Maybe I'll find a way to teleport back to you.",
+           "zh-tw": "說不定我會想辦法瞬移回來看你。",
+           "zh-cn": "说不定我会想办法瞬移回来看你。",
+           "ja": "もしかしたら、瞬間移動で戻ってくるかもしれないよ。",
+           "ko": "제가 순간 이동으로 당신을 보러 돌아올지도 모르죠"
+          }
+         },
+         "lines": [
+          {
+           "speaker": {
+            "en": "Shorekeeper",
+            "zh-tw": "守岸人",
+            "zh-cn": "守岸人",
+            "ja": "ショアキーパー",
+            "ko": "파수인"
+           },
+           "text": {
+            "en": "Hmm...? If only that were true.",
+            "zh-tw": "嗯……？如果是這樣就好了。",
+            "zh-cn": "嗯……？如果是这样就好了。",
+            "ja": "え……？帰ってきてくれるなら嬉しい。",
+            "ko": "네...? 그러셨으면 좋겠네요..."
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Chisa",
+        "zh-tw": "千咲",
+        "zh-cn": "千咲",
+        "ja": "千咲（ちさ）",
+        "ko": "치사"
+       },
+       "text": {
+        "en": "My apologies. I'm late.",
+        "zh-tw": "抱歉，我來晚了……",
+        "zh-cn": "抱歉，我来晚了……",
+        "ja": "すみません、遅くなりました……",
+        "ko": "죄송해요, 제가 많이 늦었죠..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "It's time to set out.",
+        "zh-tw": "……嗯，是時候出發了。",
+        "zh-cn": "……嗯，是时候出发了。",
+        "ja": "……そろそろ出発しましょう。",
+        "ko": "... 그럼, 출발해 볼까요?"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Follow Shorekeeper to the spatial tunnel",
+      "zh-tw": "跟隨守岸人前往空間隧道",
+      "zh-cn": "跟随守岸人前往空间隧道",
+      "ja": "ショアキーパーと空間トンネルに向かう",
+      "ko": "파수인을 따라 공간 터널로 이동하기"
+     }
+    },
+    {
+     "flow": "剧情_3_0_主线_拉海洛主线_上半_1_4_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Namipon",
+        "zh-tw": "波仔",
+        "zh-cn": "波仔",
+        "ja": "ナミポン",
+        "ko": "나미폰"
+       },
+       "text": {
+        "en": "Oh my, oh my, the day's finally here.",
+        "zh-tw": "哎呀呀……還是來到這一天了啊。",
+        "zh-cn": "哎呀呀……还是来到这一天了啊。",
+        "ja": "いやぁ……とうとうこの日が来たねぇ。",
+        "ko": "에구구... 결국 이날이 왔구나"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Namipon",
+        "zh-tw": "波仔",
+        "zh-cn": "波仔",
+        "ja": "ナミポン",
+        "ko": "나미폰"
+       },
+       "text": {
+        "en": "The coordinates have all been calibrated. A smooth landing, guaranteed!",
+        "zh-tw": "坐標已經校準完畢了喔，保證讓你們安安全全地落地。",
+        "zh-cn": "坐标已经校准完毕了哦，保证让你们安安全全地落地。",
+        "ja": "座標の調整は終わってるよ。ぜ～ったい、安全に着地させるからね。",
+        "ko": "좌표 확인은 끝났어. 이제 안전하게 착륙할 수 있을 거야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "The tunnel is stable, but only wide enough for one person at a time.",
+        "zh-tw": "空間隧道已經準備完畢，只是……現在寬度是一次能夠容納一個人通過的狀態。",
+        "zh-cn": "空间隧道已经准备完毕，只是……现在宽度是一次能够容纳一个人通过的状态。",
+        "ja": "トンネルの準備も完了したけれど、この幅だと一度に一人しか通れない。",
+        "ko": "공간 터널도 준비가 끝났어요. 다만... 한 번에 한 사람만 지나갈 수 있을 정도로 좁아서..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Chisa",
+        "zh-tw": "千咲",
+        "zh-cn": "千咲",
+        "ja": "千咲（ちさ）",
+        "ko": "치사"
+       },
+       "text": {
+        "en": "I see. Then please let me go first.",
+        "zh-tw": "那……請讓我先過去吧。",
+        "zh-cn": "那……请让我先过去吧。",
+        "ja": "では……私が先に。",
+        "ko": "그렇다면... 제가 먼저 넘어갈게요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Chisa",
+        "zh-tw": "千咲",
+        "zh-cn": "千咲",
+        "ja": "千咲（ちさ）",
+        "ko": "치사"
+       },
+       "text": {
+        "en": "Namipon, Shorekeeper... thank you. For looking after me during this time.",
+        "zh-tw": "波仔，守岸人……謝謝你們這段時間的照顧。",
+        "zh-cn": "波仔，守岸人……谢谢你们这段时间的照顾。",
+        "ja": "ナミポン、それにショアキーパーさん……お世話になりました。",
+        "ko": "나미폰, 파수인... 그동안 진심으로 고마웠습니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Namipon",
+        "zh-tw": "波仔",
+        "zh-cn": "波仔",
+        "ja": "ナミポン",
+        "ko": "나미폰"
+       },
+       "text": {
+        "en": "Oh, don't get all serious! You can visit during your holidays.",
+        "zh-tw": "哎呀……不要這麼嚴肅，放假的時候還是可以回來看看我的。",
+        "zh-cn": "哎呀……不要这么严肃，放假的时候还是可以回来看看我的。",
+        "ja": "もう、堅苦しいねぇ。時間ができたら、いつでも会いに来ていいんだよ。",
+        "ko": "아이참... 왜 이렇게 진지해. 방학 때 보러 오면 되잖아"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Chisa",
+        "zh-tw": "千咲",
+        "zh-cn": "千咲",
+        "ja": "千咲（ちさ）",
+        "ko": "치사"
+       },
+       "text": {
+        "en": "...Alright. I promise I'll visit often.",
+        "zh-tw": "……嗯，我會常回來看看的。",
+        "zh-cn": "……嗯，我会常回来看看的。",
+        "ja": "……はい、約束します。",
+        "ko": "... 네, 자주 보러 올게요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Chisa",
+        "zh-tw": "千咲",
+        "zh-cn": "千咲",
+        "ja": "千咲（ちさ）",
+        "ko": "치사"
+       },
+       "text": {
+        "en": "Well then, Rover, I'll see you at the Academy.",
+        "zh-tw": "那麼……漂泊者，我們學院見。",
+        "zh-cn": "那么……漂泊者，我们学院见。",
+        "ja": "……漂泊者さん、学園で会いましょう。",
+        "ko": "그리고... 방랑자, 아카데미에서 만나요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "See you there.",
+           "zh-tw": "學院見。",
+           "zh-cn": "学院见。",
+           "ja": "ああ。",
+           "ko": "네, 아카데미에서 만나요"
+          },
+          "female": {
+           "en": "See you there.",
+           "zh-tw": "學院見。",
+           "zh-cn": "学院见。",
+           "ja": "ええ。",
+           "ko": "네, 아카데미에서 만나요"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "The tunnel is stable. She'll arrive safely.",
+        "zh-tw": "空間隧道狀態穩定……她會平安抵達的。",
+        "zh-cn": "空间隧道状态稳定……她会平安抵达的。",
+        "ja": "トンネルの状態に問題はない……無事に到着するはず。",
+        "ko": "공간 터널이 안정적인 걸 보니... 무사히 도착할 것 같네요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "I'm ready too.",
+           "zh-tw": "我也準備好了。",
+           "zh-cn": "我也准备好了。",
+           "ja": "俺も準備はできた。",
+           "ko": "저도 준비됐어요"
+          },
+          "female": {
+           "en": "I'm ready too.",
+           "zh-tw": "我也準備好了。",
+           "zh-cn": "我也准备好了。",
+           "ja": "私も準備はできた。",
+           "ko": "저도 준비됐어요"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "You are fully prepared. I see.",
+        "zh-tw": "……準備好了嗎？我明白了。",
+        "zh-cn": "……准备好了吗？我明白了。",
+        "ja": "分かった、それじゃあ……",
+        "ko": "... 준비되셨다면... 알겠어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Shorekeeper",
+        "zh-tw": "守岸人",
+        "zh-cn": "守岸人",
+        "ja": "ショアキーパー",
+        "ko": "파수인"
+       },
+       "text": {
+        "en": "Rover, safe journey.",
+        "zh-tw": "漂泊者……一路平安。",
+        "zh-cn": "漂泊者……一路平安。",
+        "ja": "いってらっしゃい、漂泊者。",
+        "ko": "방랑자... 평안한 여정 되시길"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "Alright. Time to go.",
+         "zh-tw": "嗯，我出發了。",
+         "zh-cn": "嗯，我出发了。",
+         "ja": "ああ、行ってくる。",
+         "ko": "네, 그럼 이만 가볼게요"
+        },
+        "female": {
+         "en": "Alright. Time to go.",
+         "zh-tw": "嗯，我出發了。",
+         "zh-cn": "嗯，我出发了。",
+         "ja": "ええ、行ってくる。",
+         "ko": "네, 그럼 이만 가볼게요"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Next Stop: Lahai-Roi",
+      "zh-tw": "前往拉海洛",
+      "zh-cn": "前往拉海洛",
+      "ja": "ラハイロイに向かう",
+      "ko": "라하이 로이로 이동하기"
+     }
+    },
+    {
+     "flow": "剧情_3_0_主线_拉海洛主线_上半_1_6_2",
+     "lines": [
+      {
+       "movie": "M0319",
+       "captions": [
+        {
+         "en": "...!",
+         "zh-tw": "………！",
+         "zh-cn": "………！",
+         "ja": "………！",
+         "ko": "...!"
+        },
+        {
+         "en": "Oh my gosh! I'm so, so sorry!",
+         "zh-tw": "實……實在對不起！！",
+         "zh-cn": "实……实在对不起！！",
+         "ja": "ゴ ゴメン！",
+         "ko": "으... 정말 미안해!!"
+        },
+        {
+         "en": "You okay?",
+         "zh-tw": "你怎麼樣？",
+         "zh-cn": "你怎么样？",
+         "ja": "大丈夫！？",
+         "ko": "괜찮아?"
+        },
+        {
+         "en": "Hurt anywhere?!",
+         "zh-tw": "有沒有哪裡受傷？！",
+         "zh-cn": "有没有哪里受伤？！",
+         "ja": "ケガしてない！？",
+         "ko": "다친 덴 없어?"
+        },
+        {
+         "en": "You're a Startorch Academy student too, right? Come on, I'll get you to the infirmary—",
+         "zh-tw": "你也是星炬學院的學生吧？我先帶你去醫務……",
+         "zh-cn": "你也是星炬学院的学生吧？我先带你去医务……",
+         "ja": "スタートーチ学園の学生だよね？ すぐ保健室に……",
+         "ko": "너도 아카데미 학생이구나? 일단 보건실로..."
+        },
+        {
+         "en": "It's a Voidworm. We gotta get out of here!",
+         "zh-tw": "是虛誕蟲……先離開這裡！",
+         "zh-cn": "是虚诞虫……先离开这里！",
+         "ja": "ヴォイドワームだ…… 急いで離れるよ！",
+         "ko": "보이드웜이야... 일단 피하자!"
+        },
+        {
+         "en": "Hold tight!",
+         "zh-tw": "抓穩了！",
+         "zh-cn": "抓稳了！",
+         "ja": "しっかり掴まって！",
+         "ko": "꽉 잡아!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Shake off the pursuing Voidworm",
+      "zh-tw": "擺脫虛誕蟲的追擊",
+      "zh-cn": "摆脱虚诞虫的追击",
+      "ja": "ヴォイドワームの追撃を振り払う",
+      "ko": "보이드웜의 추격에서 벗어나기"
+     }
+    },
+    {
+     "flow": "剧情_3_0_主线_拉海洛主线_上半_1_8_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Need a place to use the terrain against it.",
+        "zh-tw": "需要一個能利用地形把它擋住的地方……",
+        "zh-cn": "需要一个能利用地形把它挡住的地方……",
+        "ja": "どうにかして足止めしないと……",
+        "ko": "지형을 이용해서 놈을 막을 수 있다면..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "What about over there?",
+         "zh-tw": "那邊如何？",
+         "zh-cn": "那边如何？",
+         "ja": "あそこはどうだ？",
+         "ko": "저긴 어때요?"
+        },
+        "female": {
+         "en": "What about over there?",
+         "zh-tw": "那邊如何？",
+         "zh-cn": "那边如何？",
+         "ja": "あそこはどう？",
+         "ko": "저긴 어때요?"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Hah, easy! Leave it to me.",
+        "zh-tw": "哈……沒問題！交給我。",
+        "zh-cn": "哈……没问题！交给我。",
+        "ja": "おっ！いーじゃん、ナイス！",
+        "ko": "하... 괜찮은데? 나한테 맡겨"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Perfect! Let's go!",
+        "zh-tw": "好機會，就是現在！",
+        "zh-cn": "好机会，就是现在！",
+        "ja": "……チャンス、ここっ！！",
+        "ko": "좋았어, 지금이야!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Phew... Safe and sound!",
+        "zh-tw": "哈，安全搞定！",
+        "zh-cn": "哈，安全搞定！",
+        "ja": "ふふっ、楽勝じゃん！",
+        "ko": "하, 무사히 해결했네!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "Is that building over there...",
+        "zh-tw": "那邊的建築是……",
+        "zh-cn": "那边的建筑是……",
+        "ja": "あの建物は……",
+        "ko": "저 건물은..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Hm? Oh, that's Startorch Academy, where we're heading. Pretty amazing, huh?",
+        "zh-tw": "嗯？那個啊……就是我們的目的地，星炬學院。怎麼樣，很壯觀吧？",
+        "zh-cn": "嗯？那个啊……就是我们的目的地，星炬学院，怎么样，很壮观吧？",
+        "ja": "ん？あれがあたしたちの目的地、スタートーチ学園だよ。どう、すごいでしょ？",
+        "ko": "음? 저긴... 우리 목적지인 스타토치 아카데미야. 어때, 웅장하지?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "It's... far beyond what I had imagined.",
+         "zh-tw": "的確……有些超乎想像。",
+         "zh-cn": "的确……有些超乎想象。",
+         "ja": "確かに……想像を超えてたな。",
+         "ko": "네... 상상 이상이네요"
+        },
+        "female": {
+         "en": "It's... far beyond what I had imagined.",
+         "zh-tw": "的確……有些超乎想像。",
+         "zh-cn": "的确……有些超乎想象。",
+         "ja": "確かに……想像を超えてたよ。",
+         "ko": "네... 상상 이상이네요"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lynae",
+        "zh-tw": "琳奈",
+        "zh-cn": "琳奈",
+        "ja": "リンネー",
+        "ko": "린네"
+       },
+       "text": {
+        "en": "Didn't get to introduce myself. I'm Lynae, by the way.",
+        "zh-tw": "剛才太匆忙，沒來得及自我介紹，我叫琳奈！",
+        "zh-cn": "刚才太匆忙，没来得及自我介绍，我叫琳奈！",
+        "ja": "そうだ、自己紹介できてなかったっけ。あたしはリンネー！",
+        "ko": "아깐 정신없어서 내 소개를 못했네, 난 린네라고 해!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lynae",
+        "zh-tw": "琳奈",
+        "zh-cn": "琳奈",
+        "ja": "リンネー",
+        "ko": "린네"
+       },
+       "text": {
+        "en": "I saw your acceptance letter, so... freshman? What's your name?",
+        "zh-tw": "我剛才看到了你的錄取通知書……你是新入學的學生？可以告訴我你的名字嗎？",
+        "zh-cn": "我刚才看到了你的录取通知书……你是新入学的学生？可以告诉我你的名字吗？",
+        "ja": "さっき、入学許可書が見えたし……新入生だよね？名前、教えてくれる？",
+        "ko": "입학 허가서를 갖고 있는 걸 보니... 신입생이야? 이름이 뭐야?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "Rover.",
+           "zh-tw": "漂泊者。",
+           "zh-cn": "漂泊者。",
+           "ja": "漂泊者だ。",
+           "ko": "방랑자(이)라고 해요"
+          },
+          "female": {
+           "en": "Rover.",
+           "zh-tw": "漂泊者。",
+           "zh-cn": "漂泊者。",
+           "ja": "漂泊者。",
+           "ko": "방랑자(이)라고 해요"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Lynae",
+        "zh-tw": "琳奈",
+        "zh-cn": "琳奈",
+        "ja": "リンネー",
+        "ko": "린네"
+       },
+       "text": {
+        "male": {
+         "en": "Oh okay, Rover... I got it.",
+         "zh-tw": "嗯，我記住了，漂泊者。",
+         "zh-cn": "嗯，我记住了，漂泊者。",
+         "ja": "漂泊者君ね。うん、覚えたよ。",
+         "ko": "좋아. 기억해 둘게, 방랑자"
+        },
+        "female": {
+         "en": "Oh okay, Rover... I got it.",
+         "zh-tw": "嗯，我記住了，漂泊者。",
+         "zh-cn": "嗯，我记住了，漂泊者。",
+         "ja": "漂泊者ちゃんね。うん、覚えたよ。",
+         "ko": "좋아. 기억해 둘게, 방랑자"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lynae",
+        "zh-tw": "琳奈",
+        "zh-cn": "琳奈",
+        "ja": "リンネー",
+        "ko": "린네"
+       },
+       "text": {
+        "en": "It's not totally safe yet. Let's keep moving while we talk.",
+        "zh-tw": "這裡還不是完全安全，我們邊走邊說。",
+        "zh-cn": "这里还不是完全安全，我们边走边说。",
+        "ja": "まだ安全とは言い切れないし、移動しながら話そっか。",
+        "ko": "여긴 아직 안전하지 않으니까 가면서 얘기하자"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_3_0_主线_拉海洛主线_上半_1_50_1",
+     "lines": [
+      {
+       "movie": "M3_0_28",
+       "captions": []
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Next Stop: Lahai-Roi",
+      "zh-tw": "前往拉海洛",
+      "zh-cn": "前往拉海洛",
+      "ja": "ラハイロイに向かう",
+      "ko": "라하이 로이로 이동하기"
+     }
+    }
+   ],
+   "other": [
+    {
+     "flow": "剧情_3.0剧情直通车活动_2_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "KU-Ske",
+        "zh-tw": "庫斯基",
+        "zh-cn": "库斯基",
+        "ja": "クスキ",
+        "ko": "쿠 · 스키"
+       },
+       "text": {
+        "en": "Hehe, I have lots of adventure stories!",
+        "zh-tw": "嗚呼呼，我有很多冒險故事喔。",
+        "zh-cn": "呜呼呼，我有很多冒险故事哦。",
+        "ja": "ふふ、冒険談なら山ほどあるよ。",
+        "ko": "후후, 들려드리고 싶은 모험 이야기가 아주 많아요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "KU-Ske",
+        "zh-tw": "庫斯基",
+        "zh-cn": "库斯基",
+        "ja": "クスキ",
+        "ko": "쿠 · 스키"
+       },
+       "text": {
+        "en": "What story would you like to hear?",
+        "zh-tw": "你想要聆聽什麼故事呢？",
+        "zh-cn": "你想要聆听什么故事呢？",
+        "ja": "どの話を聞きたい？",
+        "ko": "어떤 이야기를 듣고 싶으세요?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Tell me Rinascita's story.",
+          "zh-tw": "聆聽黎那汐塔的故事。",
+          "zh-cn": "聆听黎那汐塔的故事。",
+          "ja": "リナシータの話を聞く。",
+          "ko": "리나시타의 이야기를 들을래요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Hearing this story will trigger Main Quest Chapter III – Prologue and send you to Lahai-Roi. Are you sure?",
+        "zh-tw": "如選擇聆聽黎那汐塔的故事，則可提前接取潮汐任務第三章序幕並前往拉海洛，確定嗎？",
+        "zh-cn": "如选择聆听黎那汐塔的故事，则可提前接取潮汐任务第三章序幕并前往拉海洛，确定吗？",
+        "ja": "この物語を聞くと、潮汐任務第3章序幕を事前に受け取り、ラハイロイへ向かうことになります。よろしいですか？",
+        "ko": "리나시타의 이야기를 듣기로 선택하면, 조수 임무 제3장 서막을 미리 수락하고 라하이 로이로 이동할 수 있습니다. 진행하시겠습니까?"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Yes, I'm sure.",
+          "zh-tw": "確定。",
+          "zh-cn": "确定。",
+          "ja": "問題ない。",
+          "ko": "네"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "I'll think about it.",
+          "zh-tw": "我再想想。",
+          "zh-cn": "我再想想。",
+          "ja": "少し考えさせて。",
+          "ko": "다시 생각해 볼게요"
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "flow": "剧情_3.0剧情直通车活动_1_1",
+     "lines": [
+      {
+       "speaker": null,
+       "text": {
+        "en": "As the tides receded, a new world and an unexplored adventure awaited you.",
+        "zh-tw": "浪潮退去，如今在你眼前的是一個全新的世界，一段未知的旅途。",
+        "zh-cn": "浪潮退去，如今在你眼前的是一个全新的世界，一段未知的旅途。",
+        "ja": "引き潮の後、新たな世界が開ける。先に待つのは、さらなる未知の冒険だ。",
+        "ko": "조수는 물러갔고, 이제 당신의 눈앞에 펼쳐진 것은 완전히 새로운 세상과 미지의 여정입니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "In Jinzhou, you joined hands with Jiyan and the other Resonators to quell the Tacet Discord outbreak in Norfall Barrens. You also met \"little Abby.\" You ultimately triumphed over and absorbed the Dreamless.",
+        "zh-tw": "你在今州協力忌炎和今州的大家，平息了北落野的殘象潮，收穫了一個「小阿布」。也最終成功擊敗並「吸收」了「無妄者」。",
+        "zh-cn": "你在今州协力忌炎和今州的大家，平息了北落野的残象潮，收获了一个“小阿布”。也最终成功击败并“吸收”了「无妄者」。",
+        "ja": "忌炎、そして今州の仲間たちと力を合わせ、北落野原に残る残像潮を鎮め、「アブ」を迎え入れた。さらに「無妄者」を打ち倒し、その力を取り込んだ。",
+        "ko": "당신은 금주에서 기염을 비롯한 여러 동료들과 협력하여 북락 광야의 잔상류를 평정했고, 그 과정에서 「아브」와 친구가 되었습니다. 그리고 마침내 「무망자」를 쓰러뜨리고 그를 「흡수」하는 데 성공했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Under the guidance of the Wayfinder Changli, you resolved the Temporal Disruption at Mt. Firmament. And Sentinel Jué passed the Temporal Mandate on to Magistrate Jinhsi.",
+        "zh-tw": "又在一位「擺渡人」——長離的指引下，終結了乘霄山的時間紊亂，今州的歲主「角」和令尹今汐之間，也完成了傳承。",
+        "zh-cn": "又在一位“摆渡人”——长离的指引下，终结了乘霄山的时间紊乱，今州的岁主「角」和令尹今汐之间，也完成了传承。",
+        "ja": "「舵取り」——長離の導きのもと、乗霄山で起きた時間の乱れを終わらせ、そして、今州の歳主「角」と令尹今汐の間で、伝承も果たされた。",
+        "ko": "또한 「인도자」 장리의 도움으로 승소산의 시간 혼란을 종식했으며, 금주의 수호신 「용의 별자리」와 영윤 금희 사이의 계승도 무사히 마쳤습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "When you sought the truth of your own past, you met Shorekeeper in the Black Shores and reclaimed your duty as the organization's leader.",
+        "zh-tw": "當你想要尋找自己的過往時，你在黑海岸見到了守岸人，重拾了你身為黑海岸領導者的職責。",
+        "zh-cn": "当你想要寻找自己的过往时，你在黑海岸见到了守岸人，重拾了你身为黑海岸领导者的职责。",
+        "ja": "過去を探す旅の果て、あなたはブラックショアでショアキーパーと出会い、ブラックショア指導者としての責務を取り戻す。",
+        "ko": "자신의 과거를 찾으려던 당신은 검은 해안에서 파수인을 만났고, 검은 해안 리더로서의 책임을 다시 짊어지게 되었습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "In search of a solution to Abby's deteriorating condition, you crossed the Stormy Sea and arrived in Ragunna, a port city in Rinascita.",
+        "zh-tw": "為了解決阿布的異樣，你從黑海岸穿越了那片風暴之海，抵達了黎那汐塔的拉古那。",
+        "zh-cn": "为了解决阿布的异样，你从黑海岸穿越了那片风暴之海，抵达了黎那汐塔的拉古那。",
+        "ja": "アブの異変を解決するため、あなたはブラックショアから嵐の海を越え、リナシータのラグーナへと辿り着いた。",
+        "ko": "당신은 아브의 이상 증세를 해결하기 위해, 검은 해안에서 폭풍의 바다를 건너 리나시타의 라군나에 도착했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "You met Carlotta of the Montelli family, who vouched for your entry into the city. Yet beneath Ragunna's splendor, the Order of the Deep was guarding a grave secret, one tied to the Sentinel of Rinascita, Imperator.",
+        "zh-tw": "你結識了為你擔保入城的莫塔里家族的珂萊塔，然而你卻發現，統治著拉古那的隱海修會，隱瞞了一個有關黎那汐塔歲主「英白拉多」的巨大秘密。",
+        "zh-cn": "你结识了为你担保入城的莫塔里家族的珂莱塔，然而你却发现，统治着拉古那的隐海修会，隐瞒了一个有关黎那汐塔岁主「英白拉多」的巨大秘密。",
+        "ja": "入城の保証人となってくれたモンテリ家のカルロッタと出会った。だが、ラグーナを支配する隠海教団が、リナシータの歳主「インペラトル」に関する重大な真実を秘めていることを知った。",
+        "ko": "당신의 라군나 입성을 보증해 준 몬텔리 가문의 카를로타와 인연을 맺었지만, 라군나를 지배하는 깊은 바다 수도회가 리나시타의 수호신 「임페라토르」에 관한 거대한 비밀을 숨기고 있다는 사실을 알게 되었습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "When the Order conspired to sabotage the Carnevale, you and your companions calmed Lorelei's rage, defeated the Dragon of Dirge, and joined forces with the Troupe of Fools to bring the Carnevale to life.",
+        "zh-tw": "隱海修會意圖破壞這一次的狂歡節，你和夥伴們平復了羅蕾萊的怒火，擊敗了嘆息古龍，與愚人劇團合作令狂歡節拉開大幕。",
+        "zh-cn": "隐海修会意图破坏这一次的狂欢节，你和伙伴们平复了罗蕾莱的怒火，击败了叹息古龙，与愚人剧团合作令狂欢节拉开大幕。",
+        "ja": "隠海教団は今回のカルネヴァーレを破壊しようとしていた。あなたと仲間たちはローレライの怒りを鎮め、嘆きのドレイクを打ち倒し、愚者の劇団と手を取り合って、カルネヴァーレの幕を開けた。",
+        "ko": "깊은 바다 수도회는 이번 카니발을 망치려 했지만, 당신과 동료들은 로렐라이의 분노를 잠재우고 탄식의 고룡을 물리쳤습니다. 그리고 우인 극단과 협력하여 성공적으로 카니발의 막을 올렸습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "But amid the cheers of the celebration, the Fractsidus's Overseer, Phrolova, appeared. Together with your companions, you defeated her and claimed the Laurel of the Carnevale.",
+        "zh-tw": "然而伴隨著盛大的歡呼與喝彩，殘星會的會監弗洛洛突然出現。你和夥伴們合力擊敗了弗洛洛，也奪得了這一次狂歡節的「桂冠」。",
+        "zh-cn": "然而伴随着盛大的欢呼与喝彩，残星会的会监弗洛洛突然出现。你和伙伴们合力击败了弗洛洛，也夺得了这一次狂欢节的「桂冠」。",
+        "ja": "盛大な歓声と喝采の中、残星組織の監察フローヴァが姿を現した。あなたたちは力を合わせ彼女を打ち倒し、カルネヴァーレの「月桂冠」を勝ち取った。",
+        "ko": "그러나 성대한 환호와 갈채 속에서 잔성회 간부 플로로가 갑작스레 등장했습니다. 당신과 동료들은 힘을 합쳐 플로로를 격퇴했고, 이번 카니발의 「월계관」을 차지했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "After the Carnevale, the Primus of the Order spoke to you of the Sentinel, the Threnodian, and a Blessed Maiden of legend. All clues pointed toward the Fisalia family, which has long been entwined with both the Sentinel and the Threnodian.",
+        "zh-tw": "狂歡落幕之後，隱海修會的主座向你提起了有關歲主，鳴式和一位傳說中的聖女的故事，如今線索便指向了和歲主與鳴式都牽涉頗深的翡薩烈家族……",
+        "zh-cn": "狂欢落幕之后，隐海修会的主座向你提起了有关岁主，鸣式和一位传说中的圣女的故事，如今线索便指向了和岁主与鸣式都牵涉颇深的翡萨烈家族……",
+        "ja": "カルネヴァーレが終わった後、隠海教団の主座はあなたに語り始めた。歳主、鳴式、そしてかつて伝説と呼ばれた聖女。すべての糸が、今や歳主と鳴式に深く関わるフィサリアファミリーへと繋がっていた……",
+        "ko": "카니발이 막을 내린 후, 깊은 바다 수도회의 수좌는 당신에게 수호신, 명식, 그리고 전설 속 성녀에 관한 이야기를 들려주었습니다. 이제 단서들은 수호신, 명식과 깊은 관련이 있는 피살리아 가문을 가리키게 되었습니다..."
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "At the invitation of the Fisalia head, Cantarella, you traveled to Porto-Veno Castle. From her, you learned that the Threnodian \"Leviathan\" commands the power to merge and assimilate.",
+        "zh-tw": "藉由翡薩烈家主坎特蕾拉的邀請，你前往波蒂維諾堡，從坎特蕾拉處知曉了鳴式「利維亞坦」掌握著同化融合的力量。",
+        "zh-cn": "藉由翡萨烈家主坎特蕾拉的邀请，你前往波蒂维诺堡，从坎特蕾拉处知晓了鸣式「利维亚坦」掌握着同化融合的力量。",
+        "ja": "フィサリアファミリーの当主カンタレラの招待を受け、あなたはポルトヴィーノ城へ向かった。そこで彼女の口から、鳴式「レビヤタン」が「同化と融合」の力を持つことを知った。",
+        "ko": "피살리아의 가주 칸타렐라의 초대를 받아 포르티비노 성으로 향한 당신은 칸타렐라에게서 명식 「레비아탄」이 동화와 융합의 힘을 지니고 있다는 사실을 알게 되었습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Leviathan has even corrupted and merged with the Sentinel Imperator, and through the long course of history, twisted the faith of both Ragunna and the Order of the Deep.",
+        "zh-tw": "甚至「利維亞坦」已經侵蝕了原本的歲主「英白拉多」，通過漫長的歷史，扭曲了拉古那和隱海修會原本的信仰。",
+        "zh-cn": "甚至「利维亚坦」已经侵蚀了原本的岁主「英白拉多」，通过漫长的历史，扭曲了拉古那和隐海修会原本的信仰。",
+        "ja": "「レビヤタン」はすでに本来の歳主「インペラトル」を侵蝕し、長い歴史の中で、ラグーナと隠海教団の信仰そのものを捻じ曲げていた。",
+        "ko": "심지어 「레비아탄」은 수호신이었던 「임페라토르」를 침식시키고, 긴 세월에 걸쳐 라군나와 깊은 바다 수도회가 지켜왔던 신앙을 왜곡시켰습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "For generations, the Fisalia family's mission had been to resonate with the Sentinel's true remaining power and find Their Resonator, the Blessed Maiden.",
+        "zh-tw": "而翡薩烈家百年以來的使命，則是不斷地嘗試和「英白拉多」殘存的力量共鳴，以選出真正的歲主共鳴者——「聖女」。",
+        "zh-cn": "而翡萨烈家百年以来的使命，则是不断地尝试和「英白拉多」残存的力量共鸣，以选出真正的岁主共鸣者——「圣女」。",
+        "ja": "フィサリアファミリーが百年ものあいだ果たしてきた使命は、「インペラトル」に残された力と共鳴を試み続け、真の歳主の共鳴者——「聖女」を見い出すことだった。",
+        "ko": "피살리아 가문의 백 년간 지켜온 사명은 「임페라토르」의 남은 힘과 끊임없이 공명을 시도하여, 진정한 수호신의 공명자인 「성녀」를 선별하는 것이었습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "The current Blessed Maiden, Cartethyia, awaited you in the inverted Avinoleum Theological Seminary. With your help, she finally uncovered the truth behind the Sentinel and the Threnodian—that she herself was a creation of the Threnodian Leviathan.",
+        "zh-tw": "如今的聖女卡提希婭，則在倒懸於天空中阿維紐林神學院等候著，在你的協助下，她終於找到了有關歲主和鳴式的真相——卡提希婭乃是被鳴式創造的生命。",
+        "zh-cn": "如今的圣女卡提希娅，则在倒悬于天空中阿维纽林神学院等候着，在你的协助下，她终于找到了有关岁主和鸣式的真相——卡提希娅乃是被鸣式创造的生命。",
+        "ja": "今の聖女カルテジアは、天空に逆さに浮かぶアヴィノレーム神学校で静かに待っていた。あなたの助けを得た彼女は、ついに歳主と鳴式にまつわる真実を知ることになる——カルテジアは鳴式によって創られた命だった。",
+        "ko": "지금의 성녀 카르티시아는 하늘에 거꾸로 매달린 아비놀륨 아카데미에서 당신을 기다리고 있었습니다. 그리고 그녀는 당신의 도움으로 마침내 수호신과 명식에 관한 진실, 카르티시아가 명식에 의해 창조된 생명체라는 사실을 알게 되었습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "The Sentinel's corrupted body had long been destroyed, and what remained sealed away was a vessel bearing Leviathan's will, \"Fleurdelys.\" Cartethyia wished to end both the corrupted \"Divinity\" and its vessel.",
+        "zh-tw": "歲主異化的身軀早已被消滅，封印背後的是寄宿著鳴式意志，名為「芙露德莉斯」的容器。而卡提希婭所希冀的，正是要葬送這扭曲的神明與祂異化的容器。",
+        "zh-cn": "岁主异化的身躯早已被消灭，封印背后的是寄宿着鸣式意志，名为「芙露德莉斯」的容器。而卡提希娅所希冀的，正是要葬送这扭曲的神明与祂异化的容器。",
+        "ja": "すでに異形化した歳主の体は滅び、封印の奥にあるのは鳴式の意志を宿す器「フルールドリス」。そしてカルテジアの願いは、その歪んだ神と器を自らの手で葬り去ることだった。",
+        "ko": "수호신의 분리된 육체는 이미 소멸했고, 봉인의 뒤에는 명식의 의지가 깃든 「플뢰르 드 리스」라는 그릇이 있었습니다. 카르티시아는 이 왜곡된 신과 그 분리된 육체를 봉인하기를 원했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Eventually, you and Cartethyia defeated the Threnodian's vessel, Fleurdelys. There, you saw the final consciousness of Imperator, who, with the last of Their will, awakened Cartethyia.",
+        "zh-tw": "直至最後，你和卡提希婭一同擊敗了寄宿鳴式意志的容器「芙露德莉斯」。也見到了「英白拉多」最後的意識，祂用最後的意識，喚醒了卡提希婭。",
+        "zh-cn": "直至最后，你和卡提希娅一同击败了寄宿鸣式意志的容器「芙露德莉斯」。也见到了「英白拉多」最后的意识，祂用最后的意识，唤醒了卡提希娅。",
+        "ja": "やがて、あなたとカルテジアは鳴式の意志を宿す「フルールドリス」を討ち果たし、ついに「インペラトル」の残された意識と相まみえる。インペラトルは最後の意識をもって、カルテジアを目覚めさせた。",
+        "ko": "마지막 순간, 당신과 카르티시아는 명식의 의지가 깃든 「플뢰르 드 리스」를 함께 쓰러뜨렸습니다. 그리고 「임페라토르」의 마지막 의식을 마주했고, 그 의식은 카르티시아를 깨웠습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "With the fall of the Sentinel, Cartethyia, now a wandering knight of Rinascita, chose to live by her own will.",
+        "zh-tw": "如今歲主已逝，卡提希婭也將成為一名流浪在黎那汐塔的騎士，貫徹屬於她自己的意志。",
+        "zh-cn": "如今岁主已逝，卡提希娅也将成为一名流浪在黎那汐塔的骑士，贯彻属于她自己的意志。",
+        "ja": "歳主が去り、カルテジアは己の意志を貫くため、リナシータの地を旅する騎士となった。",
+        "ko": "수호신은 이미 세상을 떠났고, 카르티시아는 리나시타를 떠도는 기사가 되어 자신의 의지를 관철해 나갈 것입니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Not long after, you sensed Cartethyia's abrupt departure from Avinoleum and followed her trail to the city of Gladiators, Septimont.",
+        "zh-tw": "不久之後，你覺察到卡提希婭毫無徵兆地離開了阿維紐林，便也追尋著她的足跡前往拉古那另一側的尚武之都：七丘。",
+        "zh-cn": "不久之后，你觉察到卡提希娅毫无征兆地离开了阿维纽林，便也追寻着她的足迹前往拉古那另一侧的尚武之都：七丘。",
+        "ja": "ほどなくして、彼女が誰にも告げずアヴィノレームを離れたことを知ったあなたは、その足跡を追ってラグーナのもう一つの都市——武を重んじるセブン・ヒルズへと向かった。",
+        "ko": "얼마 후, 당신은 카르티시아가 아무런 예고 없이 아비놀륨을 떠났다는 것을 알게 되었고, 그녀의 발자취를 쫓아 라군나 반대편에 있는 무를 숭상하는 도시로 향했습니다. 바로 일곱 언덕말이죠"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "In Septimont, you met the young Gladiator Lupa and teamed up with her in the arena.",
+        "zh-tw": "在七丘，你結識了那位新生代的角鬥士露帕，也和她一同組隊，參與到七丘的角鬥中。",
+        "zh-cn": "在七丘，你结识了那位新生代的角斗士露帕，也和她一同组队，参与到七丘的角斗中。",
+        "ja": "セブン・ヒルズで、あなたは若きグラディエータールパと出会い、共に力を合わせてセブン・ヒルズの闘技試合に挑む。",
+        "ko": "당신은 일곱 언덕에서 신세대 검투사 루파를 만났고, 그녀와 팀을 이뤄 일곱 언덕의 검투에 참여했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Soon, you sensed that something was amiss in Septimont. At times, Lupa's figure blurred into that of another Gladiator girl.",
+        "zh-tw": "你逐漸發現七丘似乎籠罩在無人知曉的異常中，露帕的身影三不五時會閃現變為一個陌生的角鬥士少女。",
+        "zh-cn": "你逐渐发现七丘似乎笼罩在无人知晓的异常中，露帕的身影时不时会闪现变为一个陌生的角斗士少女。",
+        "ja": "セブン・ヒルズは、誰にも知られぬ異変が静かに広がっていた。ルパは時折、見知らぬグラディエーターの少女へと揺らめいた。",
+        "ko": "당신은 점차 일곱 언덕이 아무도 모르는 이상 현상에 휩싸여 있음을 깨닫게 되었습니다. 루파의 모습이 때때로 낯선 검투사 소녀로 변했기 때문입니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "As the truth came to light later, you discovered that Lupa's fate had merged with the Threnodian's failed creation, Mya.",
+        "zh-tw": "隨著真相的進一步揭示，你發現露帕的命運和那鳴式創造的失敗品「蜜芽」相互交融。",
+        "zh-cn": "随着真相的进一步揭示，你发现露帕的命运和那鸣式创造的失败品「蜜芽」相互交融。",
+        "ja": "真相が明らかになるにつれ、ルパの運命が、鳴式が創り出した失敗作「ミア」と深く結びついていることを知った。",
+        "ko": "진실이 밝혀지면서, 당신은 루파의 운명이 명식이 창조한 실패작 「미아」와 서로 얽혀 있다는 것을 알게 되었습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "In the end, Cartethyia and Lupa joined forces to bring down Cristoforo's scheme. Peace finally returned to Septimont, and Mya was finally able to rest in peace.",
+        "zh-tw": "最終在卡提希婭和露帕的共同努力下，粉碎了克里斯托弗的陰謀，終於令七丘重歸平靜，也讓蜜芽得以安息。",
+        "zh-cn": "最终在卡提希娅和露帕的共同努力下，粉碎了克里斯托弗的阴谋，终于令七丘重归平静，也让蜜芽得以安息。",
+        "ja": "最終的に、カルテジアとルパの力を合わせることで、クリストフォロの陰謀は打ち砕かれ、セブン・ヒルズは再び平穏を取り戻した。そしてミアもようやく安らぎを得た。",
+        "ko": "카르티시아와 루파가 힘을 합쳐 크리스토포로의 음모를 파헤쳤습니다. 그러자 마침내 일곱 언덕에 평온이 찾아왔으며, 미아도 안식을 얻게 되었습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "But the Threnodian's Gem on Mya's helmet was taken by the Fractsidus Overseer, Phrolova.",
+        "zh-tw": "然而在蜜芽頭盔上寄宿的鳴式寶石，卻在最後被殘星會會監弗洛洛帶走。",
+        "zh-cn": "然而在蜜芽头盔上寄宿的鸣式宝石，却在最后被残星会会监弗洛洛带走。",
+        "ja": "だが、ミアのヘルムに宿っていた鳴式の宝石は、残星組織の監察フローヴァに奪われてしまった。",
+        "ko": "하지만 미아의 투구에 있던 명식의 보석은 잔성회 간부 플로로가 가져가 버렸습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "To retrieve the Gem, you set sail from Septimont, only to encounter the Order's Primus, Fenrico. He summoned colossal waves that dragged you under. As you sank into the deep, it was Phrolova who came to your rescue.",
+        "zh-tw": "為了尋找鳴式寶石，你乘船從七丘海上出發想要一探究竟，卻途中意外遇到隱海修會的主座芬萊克。芬萊克興起巨浪，將你跌入大海之中，你卻被弗洛洛救走。",
+        "zh-cn": "为了寻找鸣式宝石，你乘船从七丘海上出发想要一探究竟，却途中意外遇到隐海修会的主座芬莱克。芬莱克兴起巨浪，将你跌入大海之中，你却被弗洛洛救走。",
+        "ja": "鳴式の宝石を追い、あなたはセブン・ヒルズの海から船を出し、その行方を追った。しかし航海の途中、思いがけず隠海教団の主座フェンリコと遭遇する。彼は巨浪を巻き起こし、あなたを海へと落とすが、フローヴァが現れ、あなたを救い出した。",
+        "ko": "당신은 명식의 보석을 찾기 위해 배를 타고 일곱 언덕 바다로 나아가 진상을 파헤치려 했지만, 도중에 깊은 바다 수도회의 수좌 펜리코와 우연히 마주치게 됩니다. 펜리코는 거대한 파도를 일으켜 당신을 바다에 빠뜨렸지만, 바로 그때 플로로가 당신을 구해냈습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "She revealed that Primus Fenrico had already taken the Gem and that she had been hunted down and gravely wounded by the Order. You agreed to a temporary alliance to reclaim the Gem.",
+        "zh-tw": "你從她口中得知，如今鳴式寶石已被主座芬萊克奪走，弗洛洛自己也被隱海修會追殺至重傷。你們決定暫時合作，奪回鳴式寶石。",
+        "zh-cn": "你从她口中得知，如今鸣式宝石已被主座芬莱克夺走，弗洛洛自己也被隐海修会追杀至重伤。你们决定暂时合作，夺回鸣式宝石。",
+        "ja": "彼女の口から、鳴式の宝石はすでに主座フェンリコに奪われ、フローヴァ自身も隠海教団に追われ重傷を負ったことを知る。そして、あなたたちは一時的に手を組み、鳴式の宝石を取り戻すことを決意した。",
+        "ko": "그녀를 통해 명식의 보석은 이미 수좌 펜리코에게 넘어갔고, 플로로 자신도 깊은 바다 수도회에 쫓기다 중상을 입었다는 사실을 알게 됩니다. 당신과 그녀는 명식의 보석을 되찾기 위해 잠시 힘을 합치기로 했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "As you pursued Fenrico, you came to understand Phrolova's true target: the power of assimilation hidden within the Threnodian's Gem.",
+        "zh-tw": "在追蹤芬萊克的路上，你逐漸知曉弗洛洛的目的——她想要利用的正是鳴式寶石裡存在的融合之力。",
+        "zh-cn": "在追踪芬莱克的路上，你逐渐知晓弗洛洛的目的——她想要利用的正是鸣式宝石里存在的融合之力。",
+        "ja": "フェンリコを追う最中、あなたは次第にフローヴァの目的を知ることになる。彼女が求めていたのは、鳴式の宝石に宿る「融合の力」だった。",
+        "ko": "펜리코를 추적하는 과정에서, 당신은 플로로의 목적을 알게 되었습니다. 바로 그녀가 이용하려던 것은 명식의 보석에 깃든 융합의 힘이라는 사실이었습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "With this power, she hoped to merge the souls of those she'd once known—the townsfolk who perished in a great calamity—into the bodies of Tacet Discords, granting them new life in her Sonoro Sphere, the Lost Beyond.",
+        "zh-tw": "將自己眼中所見的那些死於天災中的小鎮上的故人們融合到殘象的軀體中，讓他們在索諾拉空間——「失亡彼岸」中重生為獨立的個體。",
+        "zh-cn": "将自己眼中所见的那些死于天灾中的小镇上的故人们融合到残象的躯体中，让他们在索诺拉空间——“失亡彼岸”中重生为独立的个体。",
+        "ja": "彼女は、天災で失われた故郷の人々を残像の器に宿らせ、ソノラ空間——「喪失の冥府」で独立した存在として命を与えようとしていたのだ。",
+        "ko": "자신이 목격했던, 재앙으로 죽은 마을 사람들을 잔상의 육체에 융합시켜, 소노라 공간인 「죽음의 피안」에서 다시 태어나게 하려던 것이었습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "And in her endless waiting, she finally set down her violin.",
+        "zh-tw": "而她自己，則在日復一日的等待中，放下了自己的小提琴。",
+        "zh-cn": "而她自己，则在日复一日的等待中，放下了自己的小提琴。",
+        "ja": "長い年月の果てに、フローヴァは静かに、自らのヴァイオリンを手放した。",
+        "ko": "그리고 그녀 자신은 반복되는 기다림 속에서 자신의 바이올린을 내려놓았습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "When you and Phrolova left the Lost Beyond, you confronted Fenrico, only to find that he intended to use the Gem for his own design: to draw the collective subconscious of the Rinascitans out from the Dark Tide, liberating Rinascita once and for all from the Threnodian's control.",
+        "zh-tw": "從失亡彼岸離開後，你們二人趕到芬萊克面前，卻發現芬萊克正要利用寶石實現自己的計劃：把黎那汐塔人的潛意識從黑潮中帶出來，讓黎那汐塔徹底擺脫鳴式的控制。",
+        "zh-cn": "从失亡彼岸离开后，你们二人赶到芬莱克面前，却发现芬莱克正要利用宝石实现自己的计划：把黎那汐塔人的潜意识从黑潮中带出来，让黎那汐塔彻底摆脱鸣式的控制。",
+        "ja": "喪失の冥府から離れたあなたとフローヴァは、フェンリコの前へと着いた。フェンリコは、鳴式の宝石を使い、自らの計画を実現しようとした。彼の目的は、リナシータの人々の潜在意識を黒潮から解き放ち、リナシータを鳴式の支配から完全に解放することだった。",
+        "ko": "두 사람은 죽음의 피안을 떠나 펜리코가 있는 곳에 도착했지만, 펜리코가 보석을 이용해 자신의 계획을 실현하려던 것을 발견했습니다. 리나시타 사람들의 잠재의식을 흑조(黑潮)에서 꺼내어, 리나시타가 명식의 지배에서 완전히 벗어나게 하려는 것이었죠"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "But Fenrico himself had long since fallen to the Threnodian's corrupting influence. In his final moment of clarity, he gave his life to stop the Dark Tide's spread, entrusting you with Rinascita's future and with the task of preventing the descent of the Journeying Paradise.",
+        "zh-tw": "但芬萊克自己也早已被鳴式侵染影響，在最後關頭，芬萊克幡然醒悟，犧牲了自己阻止黑潮的蔓延，將黎那汐塔的未來和必須阻止巡遊天國降臨一事託付給了你。",
+        "zh-cn": "但芬莱克自己也早已被鸣式侵染影响，在最后关头，芬莱克幡然醒悟，牺牲了自己阻止黑潮的蔓延，将黎那汐塔的未来和必须阻止巡游天国降临一事托付给了你。",
+        "ja": "だが、その身はすでに鳴式に侵蝕され、理性は崩れかけていた。最期の瞬間、フェンリコは自らを取り戻し、黒潮の広がりを止めるためにその命を捧げる。彼はリナシータの未来と、パレード・パラダイスの降臨を阻止する使命を、あなたに託した。",
+        "ko": "하지만 펜리코 자신도 이미 명식에 침식되어 영향을 받고 있었습니다. 마지막 순간 펜리코는 정신을 차리고 자신을 희생하여 흑조(黑潮)의 확산을 막고, 리나시타의 미래와 순회의 천국 강림을 저지해야 한다는 과제를 당신에게 맡겼습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "As Fenrico turned to stone, the Gem slipped from his hand. You and Phrolova fought once more, but the Gem was eventually seized by the Fractsidus Overseers. Phrolova, wounded by your blade during the battle, fell into the sea and vanished.",
+        "zh-tw": "芬萊克化為石像，寶石應聲落地，你和弗洛洛之間再次展開爭奪和戰鬥，鳴式寶石卻在三位殘星會會監的通力合作下被奪走，弗洛洛被你重傷，落入深海，不見蹤影。",
+        "zh-cn": "芬莱克化为石像，宝石应声落地，你和弗洛洛之间再次展开争夺和战斗，鸣式宝石却在三位残星会会监的通力合作下被夺走，弗洛洛被你重伤，落入深海，不见踪影。",
+        "ja": "フェンリコは石像となり、宝石は地面に落ちる。あなたとフローヴァは再び宝石を巡って激しい戦いを繰り広げるが、鳴式の宝石は残星組織の三人の監察の協力で奪われてしまう。フローヴァは重傷を負い、深海へと沈んで姿を消した。",
+        "ko": "펜리코는 석상으로 변했고 보석은 바닥에 떨어졌습니다. 당신과 플로로는 다시 쟁탈전을 벌였지만, 잔성회 간부 세 명의 협공으로 그들에게 명식의 보석을 빼앗기고 말았습니다. 플로로는 당신에게 중상을 입고 깊은 바다로 떨어져 종적을 감췄습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Following the clues Fenrico left behind, you traveled to Septimont. There, the Ephor, Augusta, extended an invitation to you.",
+        "zh-tw": "依照芬萊克留下的線索，你再次前往七丘探查情況，恰巧此時你也受到七丘總督奧古斯塔的邀請。",
+        "zh-cn": "依照芬莱克留下的线索，你再次前往七丘探查情况，恰巧此时你也受到七丘总督奥古斯塔的邀请。",
+        "ja": "フェンリコが残した手がかりに従い、あなたは再びセブン・ヒルズを訪れ調査を進めた。ちょうどその時、セブン・ヒルズの総督オーガスタからの招待が届く。",
+        "ko": "당신은 펜리코가 남긴 단서를 따라 다시 일곱 언덕으로 향해 상황을 조사하기로 했는데, 마침 일곱 언덕 장관 아우구스타의 초대를 받게 되었습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Hoping both to find the relic left behind by Imperator and to suppress the spreading Dark Tide, you accepted the invitation and joined the great hunt.",
+        "zh-tw": "簡單了解了七丘狩獵傳統之後，一則是因為能夠找到英白拉多存放遺物之處，二則是也能制壓黑潮，你便應允了奧古斯塔的狩獵邀請。",
+        "zh-cn": "简单了解了七丘狩猎传统之后，一则是因为能够找到英白拉多存放遗物之处，二则是也能制压黑潮，你便应允了奥古斯塔的狩猎邀请。",
+        "ja": "セブン・ヒルズの狩猟文化を簡単に学びつつ、インペラトルの遺物を探し出すため、そして黒潮を制するため、あなたはオーガスタの狩猟への誘いを受け入れる。",
+        "ko": "당신은 일곱 언덕의 사냥 전통을 간단히 배웠습니다. 그리고 임페라토르의 유물이 보관된 곳을 찾을 가능성이 있으며, 흑조(黑潮)를 제압할 수도 있다는 이유로, 당신은 아우구스타의 사냥 초대에 응했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "In the Sanguis Plateaus, you met Avidius, a rising Hero of Heroes recognized by the Senate. During the final pursuit of the Dark Tide creation known as the Corrosaurus, Augusta prepared to execute her original plan—",
+        "zh-tw": "你們在桑古伊斯狩原結識了元老院認定的準英雄王阿維狄亞，在追獵黑潮造物「蝕脊龍」的最後關頭，奧古斯塔準備施行她原本的計劃——",
+        "zh-cn": "你们在桑古伊斯狩原结识了元老院认定的准英雄王阿维狄亚，在追猎黑潮造物「蚀脊龙」的最后关头，奥古斯塔准备施行她原本的计划——",
+        "ja": "サングイス狩猟台地で、元老院に次期英雄王候補と認定されたアウィディウスと出会い、黒潮の造物「コロサウルス」を追い詰める最後の局面で、オーガスタは自身の計画を実行しようとした。",
+        "ko": "당신과 일행은 상귀스 사냥 평원에서 원로원이 인정한 차기 영웅의 왕 아비디우스를 알게 되었습니다. 흑조(黑潮)의 창조물 「코로사우루스」 사냥의 마지막 순간, 아우구스타는 자신의 원래 계획을 실행하려 했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "With the Priestess Iuno's aid, she intended to lure out and destroy the False Sovereign, a humanoid embodiment of the Dark Tide. However, the Fractsidus intervened, and the plan failed.",
+        "zh-tw": "奧古斯塔和諭女尤諾打算利用「蝕脊龍」將黑潮的化身「偽作的神王」引誘出來並將其扼殺於誕生之初，但這一計劃受到殘星會的介入而最終失敗。",
+        "zh-cn": "奥古斯塔和谕女尤诺打算利用「蚀脊龙」将黑潮的化身「伪作的神王」引诱出来并将其扼杀于诞生之初，但这一计划受到残星会的介入而最终失败。",
+        "ja": "オーガスタと諭しの女ユーノは、「コロサウルス」を利用して黒潮の化身である「偽りの神王」を誘い出し、誕生の瞬間に討ち取ろうと計画した。しかしこの計画は残星組織の介入により最終的に失敗に終わる。",
+        "ko": "아우구스타와 예언자 유노는 「코로사우루스」를 이용하여 흑조(黑潮)의 화신 「거짓의 신왕」을 유인해, 탄생 초기 단계에서 그를 제거하려 한 것입니다. 그러나 이 계획은 잔성회의 개입으로 실패로 돌아갔습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "To turn the tide, Iuno sacrificed her very existence to forcibly manifest the Dark Tide, giving you and Augusta one last chance to strike down the False Sovereign. Against all odds, you prevailed.",
+        "zh-tw": "為了應對突如其來的變故，尤諾以自身的「存在」為代價強行令黑潮顯形，為你和奧古斯塔對「偽作的神王」展開最後對決爭取了機會，你們取得最終勝利。",
+        "zh-cn": "为了应对突如其来的变故，尤诺以自身的“存在”为代价强行令黑潮显形，为你和奥古斯塔对「伪作的神王」展开最后对决争取了机会，你们取得最终胜利。",
+        "ja": "突如の事態に対応するため、ユーノは自身の「存在」を代価に黒潮を強制的に顕現させ、あなたとオーガスタが「偽りの神王」との最後の決戦に挑むためのチャンスを作り、最終的に勝利を収めた。",
+        "ko": "유노는 뜻밖의 일이 발생하자 자신의 「존재」를 대가로 흑조(黑潮)를 강제로 실체화시켰고, 당신과 아우구스타가 「거짓의 신왕」과 최후의 대결을 펼칠 기회를 만들어 주었습니다. 그리고 당신과 일행은 결국 승리하게 되었습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "During the post-hunt celebration, you realized that everyone had forgotten Iuno's existence. Even Augusta believed she was merely a hallucination caused by your exposure to the Dark Tide.",
+        "zh-tw": "狩獵「偽作的神王」的慶典上，你發現所有人都忘記了尤諾的存在，就連奧古斯塔也懷疑她是你過度接觸黑潮後的臆想。",
+        "zh-cn": "狩猎「伪作的神王」的庆典上，你发现所有人都忘记了尤诺的存在，就连奥古斯塔也怀疑她是你过度接触黑潮后的臆想。",
+        "ja": "「偽りの神王」討伐の祝典の場で、あなたは皆がユーノの存在を忘れていることに気づいた。オーガスタですら、ユーノはあなたが黒潮に触れすぎたことによる幻覚ではないかと疑う。",
+        "ko": "「거짓의 신왕」을 사로잡은 것을 기념하는 자리에서, 당신은 모든 사람이 유노의 존재를 잊어버렸다는 사실을 깨달았습니다. 심지어 아우구스타조차 당신이 흑조(黑潮)와 지나치게 접촉하여 만들어낸 망상이 아닌지 의심했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Guided by the bracelet Iuno left behind, you finally found the girl only you remembered, just before she faded away in a sliver of moonlight.",
+        "zh-tw": "憑藉尤諾留給你的鐲子，你終是找到了那個只剩自己記得的少女，只是很快……她消失在一縷月光之中。",
+        "zh-cn": "凭借尤诺留给你的镯子，你终是找到了那个只剩自己记得的少女，只是很快……她消失在一缕月光之中。",
+        "ja": "ユーノの遺したブレスレットを手がかりに、あなたはついに、唯一自分だけが記憶する少女の姿を捉える。しかし、彼女はすぐに……月光の中へと消え去ってしまった。",
+        "ko": "유노가 당신에게 남긴 팔찌 덕분에 당신은 결국 자신의 기억 속에만 남은 소녀를 찾아냈지만... 그녀는 곧 한 줄기 달빛 속으로 사라졌습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Determined to bring Iuno back, you traveled to Tetragon Temple in search of clues. Through Avidius's story, you came to understand that existence itself was the sum of memories, feelings, and connections. You decided to Anchor Iuno back into existence through those bonds.",
+        "zh-tw": "你決定前往四方殿尋找尤諾的線索，卻因阿維狄亞的遭遇領悟到存在其實是記憶、情感和聯繫的總和，你決定用相同的方法將尤諾從混沌之中「錨定」，將她帶回這個世界。",
+        "zh-cn": "你决定前往四方殿寻找尤诺的线索，却因阿维狄亚的遭遇领悟到存在其实是记忆、情感和联系的总和，你决定用相同的方法将尤诺从混沌之中「锚定」，将她带回这个世界。",
+        "ja": "あなたはテトラゴン真殿へ赴き、ユーノの手がかりを探すことにした。だが、アウィディウスの運命を目の当たりにし、存在とは記憶と感情、そして繋がりの総和であると理解した。あなたは同じ方法で、混沌の中からユーノを「アンカー」し、この世界へと引き戻すことを決意した。",
+        "ko": "당신은 테트라고노 성전으로 가서 유노의 단서를 찾으려 했으나, 아비디우스의 일을 통해 존재란 기억, 감정, 관계의 총합이라는 것을 깨달았습니다. 당신은 같은 방법으로 유노를 혼돈 속에서 「연결」하여 이 세상으로 데려오기로 결심했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "You made yourself the Anchor and held Iuno's spectral hand as you traversed her memories. Piece by piece, you reconnected her memories and emotions, until she was brought back into existence.",
+        "zh-tw": "你將自己作為錨點，牽住尤諾虛影的手，在她的過往中穿行，一點點地連繫起她的記憶和情感，將她錨定。",
+        "zh-cn": "你将自己作为锚点，牵住尤诺虚影的手，在她的过往中穿行，一点点地联系起她的记忆和情感，将她锚定。",
+        "ja": "自身を錨としてユーノの虚影の手を取り、過去の断片を巡りながら、少しずつ彼女の記憶や感情と結びつけ、彼女をアンカーした。",
+        "ko": "당신은 스스로를 닻으로 삼아 유노 허영의 손을 잡고 그녀의 과거를 여행했습니다. 그리고 그녀의 기억과 감정을 하나하나 이어가며 그녀를 연결했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Defying fate's ordained ending, you both returned to the day of the celebration. Iuno once again stood as the blue-haired girl the Priestesses talked about. She had broken the arrow of destiny itself, and you delivered an unwritten future to both her and Septimont.",
+        "zh-tw": "顛覆命運既定的結局後，你們又回到慶典那天，而尤諾也重新成為了諭女口中的那個藍髮女孩——她已斬斷了指向命運本身的箭矢，而你也將亟待書寫的空白帶給了七丘和她。",
+        "zh-cn": "颠覆命运既定的结局后，你们又回到庆典那天，而尤诺也重新成为了谕女口中的那个蓝发女孩——她已斩断了指向命运本身的箭矢，而你也将亟待书写的空白带给了七丘和她。",
+        "ja": "運命の結末を覆した後、再び祝典の日へと戻る。ユーノも再び、諭しの女が語る青髪の少女としてそこに立っていた——彼女は運命そのものに向かう矢を断ち切り、あなたはセブン・ヒルズと彼女に、これから紡がれるべき空白をもたらした。",
+        "ko": "운명 정한 결말을 뒤집은 후, 당신과 일행은 다시 축제 날로 돌아왔습니다. 유노는 다시금 예언자가 말했던 그 파란 머리 소녀가 되었습니다. 그녀는 운명 그 자체를 겨누던 화살을 꺾었고, 당신은 일곱 언덕과 그녀에게 써내려 가야 할 공백을 주었습니다."
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "After retrieving Imperator's relic from the Earthrend Wedge beneath Septimont, you returned to Ragunna and set off for the Avinoleum Theological Seminary to seek Cartethyia's guidance on unlocking its secrets.",
+        "zh-tw": "在七丘的徹地之楔取得了英白拉多的遺物之後，為了將其打開，你回到拉古那準備前往阿維紐林神學院尋找卡提希婭，向她詢問辦法。",
+        "zh-cn": "在七丘的彻地之楔取得了英白拉多的遗物之后，为了将其打开，你回到拉古那准备前往阿维纽林神学院寻找卡提希娅，向她询问办法。",
+        "ja": "セブン・ヒルズの地穿ちの楔で、インペラトルの遺物を手に入れたあなたは、それを開くため、ラグーナへ戻りアヴィノレーム神学校で、カルテジアに方法を尋ねることにした。",
+        "ko": "일곱 언덕의 관통의 쐐기에서 임페라토르의 유물을 얻은 후, 당신은 그것을 열기 위해 라군나로 돌아가서 아비놀륨 아카데미의 카르티시아를 찾아가 방법을 묻기로 했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "But at the Seminary, you witnessed a mysterious woman—someone you had seen before in a vision—suddenly break in and shoot Cartethyia before your eyes. Across Rinascita, strange phenomena began to spread.",
+        "zh-tw": "然而在阿維紐林神學院，你卻目睹了一個曾在幻境中見過的神秘女子突然闖入，「射殺」了卡提希婭。黎那汐塔境內的異象，也更趨頻發……",
+        "zh-cn": "然而在阿维纽林神学院，你却目睹了一个曾在幻境中见过的神秘女子突然闯入，“射杀”了卡提希娅。黎那汐塔境内的异象，也更趋频发……",
+        "ja": "しかし、アヴィノレーム神学校に、あなたが幻境で一度見たことのある謎の女性が突如現れ、カルテジアを「射殺」するのを目撃する。リナシータでの異象も、ますます頻発するようになった……",
+        "ko": "하지만 아비놀륨 아카데미에 도착한 당신은 환영 속에서 보았던 신비한 여인이 갑자기 난입해 카르티시아를 「사살」하는 장면을 목격했습니다. 리나시타 지역의 이상 현상도 점점 빈번해졌습니다..."
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "To track down the killer, you joined forces with Avidius, who was pursuing the \"Quillbearer.\" Together, you found the mysterious woman called Galbrena.",
+        "zh-tw": "為了追蹤凶手，你和追尋著「執筆者」的阿維狄亞一同行動，找到了那位自稱嘉貝莉娜的神秘女子。",
+        "zh-cn": "为了追踪凶手，你和追寻着“执笔者”的阿维狄亚一同行动，找到了那位自称嘉贝莉娜的神秘女子。",
+        "ja": "犯人を追うため、「作者」を追うアウィディウスと共に行動していたあなたは、ガルブレーナと名乗る謎の女性を見つけた。",
+        "ko": "당신은 범인을 추적하기 위해 「집필자」를 쫓는 아비디우스와 함께 움직였고, 자신을 갈브레나라고 칭하는 신비한 여인을 찾아냈습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "She claimed she'd been searching for the \"Harbinger of the Dark Tide.\" Yet, in your mind, the Harbinger, Fenrico, had long since perished beneath the sea.",
+        "zh-tw": "她聲稱自己一直在尋找「黑潮的代行者」，而在你的認知中，那位「代行者」——芬萊克已經長眠於海底。",
+        "zh-cn": "她声称自己一直在寻找“黑潮的代行者”，而在你的认知中，那位“代行者”——芬莱克已经长眠于海底。",
+        "ja": "ガルブレーナはずっと「黒潮の代行者」を探しているというが、あなたの知るところでは、その代行者——フェンリコはすでに海底で眠っていた。",
+        "ko": "그녀는 자신이 「흑조(黑潮)의 대행자」를 찾고 있다고 주장했습니다. 하지만 당신의 기억 속에서 그 「대행자」, 즉 펜리코는 이미 바닷속에 잠들어 있었습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "After witnessing Avidius's tragic fate, the truth finally emerged: you were the new Harbinger of the Dark Tide chosen by Leviathan. To confront both the Dark Tide and the looming Journeying Paradise, you and Galbrena set out once more for Septimont.",
+        "zh-tw": "在見識了阿維狄亞的結局之後，你和嘉貝莉娜終於發覺，原來你才是被利維亞坦纏上的新一任的黑潮的代行者。為了解決黑潮和即將降臨的巡遊天國，你們決定再次前往七丘。",
+        "zh-cn": "在见识了阿维狄亚的结局之后，你和嘉贝莉娜终于发觉，原来你才是被利维亚坦缠上的新一任的黑潮的代行者。为了解决黑潮和即将降临的巡游天国，你们决定再次前往七丘。",
+        "ja": "アウィディウスの運命を目の当たりにしたことで、あなたとガルブレーナはついに気づいた——実はあなたこそ、レビヤタンに絡め取られた新たな黒潮の代行者であったのだと。黒潮と迫り来るパレード・パラダイスを阻止するため、あなたたちは再びセブン・ヒルズへと向かうことを決意した。",
+        "ko": "아비디우스의 결말을 목격한 당신과 갈브레나는 마침내 깨닫게 되었습니다. 레비아탄에게 붙잡힌 새로운 흑조(黑潮)의 대행자가 바로 당신이었다는 사실을요. 흑조(黑潮), 그리고 곧 닥쳐올 순회의 천국 문제를 해결하기 위해, 두 사람은 다시 일곱 언덕으로 향하기로 했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Near the Three Heroes' Crest, you and your companions battled the Dark Tide head-on. To end its corruption and prevent the descent of the Journeying Paradise, you ventured directly into the heart of the Dark Tide.",
+        "zh-tw": "在七丘的三王峰附近，你和夥伴們再次和黑潮展開激戰，為了徹底解決黑潮和巡遊天國的問題，你們決定主動前往黑潮內部，面對利維亞坦。",
+        "zh-cn": "在七丘的三王峰附近，你和伙伴们再次和黑潮展开激战，为了彻底解决黑潮和巡游天国的问题，你们决定主动前往黑潮内部，直面利维亚坦。",
+        "ja": "セブン・ヒルズのモンテ・トライヒーロー付近で、あなたと仲間たちは再び黒潮と激しい戦いを繰り広げた。黒潮とパレード・パラダイスの問題を完全に解決するため、あなたたちは自ら黒潮の内部へ飛び込み、レビヤタンに立ち向かうことを決意する。",
+        "ko": "일곱 언덕의 세 영웅의 봉우리 근처에서, 당신과 동료들은 다시 흑조(黑潮)와 격전을 벌였습니다. 당신과 일행은 흑조와 순회의 천국 문제를 완전히 해결하기 위해, 직접 흑조 내부로 들어가 레비아탄과 마주하기로 결정했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "Within the Dark Tide, you saw Galbrena's past struggles against the Tide and came upon a mysterious member of the Fractsidus who stood in your way.",
+        "zh-tw": "你在黑潮之中見識了嘉貝莉娜與黑潮彼此糾纏的過去，也遭遇了一位神秘殘星會成員的阻攔。",
+        "zh-cn": "你在黑潮之中见识了嘉贝莉娜与黑潮彼此纠缠的过去，也遭遇了一位神秘残星会成员的阻拦。",
+        "ja": "黒潮の内部で、ガルブレーナと黒潮が絡み合った過去を目の当たりにし、さらに謎めいた残星組織の一員に阻まれた。",
+        "ko": "당신은 흑조(黑潮) 속에서 갈브레나와 흑조가 서로 얽혀있던 과거를 보았고, 정체를 알 수 없는 잔성회 멤버의 방해를 받기도 했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "After crossing the Styx Lake and a fabricated Mindscape, you and your companions manage to shatter the gates of Leviathan's Paradise. Together, you defeated the divine husk Leviathan had reshaped in the image of the Blessed Maiden, Fleurdelys.",
+        "zh-tw": "穿越無邊的冥河，渡過偽造的心靈海，你和夥伴們共同砸開了利維亞坦設下的虛偽天國的大門，與夥伴們一同戰勝了利維亞坦以昔日聖女「芙露德莉斯」為原型重塑的神軀——",
+        "zh-cn": "穿越无边的冥河，渡过伪造的心灵海，你和伙伴们共同砸开了利维亚坦设下的虚伪天国的大门，与伙伴们一同战胜了利维亚坦以昔日圣女“芙露德莉斯”为原型重塑的神躯——",
+        "ja": "果てなき冥河を越え、偽りの心の海を渡りながら、仲間たちと共にレビヤタンが作り出した虚偽のパラダイスの扉を打ち破る。そして、レビヤタンがかつての聖女「フルールドリス」の姿を模し、自らのために作り上げた殻を打ち破る——",
+        "ko": "끝없는 죽음의 강을 건너고, 위조된 마음의 바다를 지나, 당신과 동료들은 레비아탄이 설치해 둔 거짓된 천국의 문을 부수었습니다. 그리고 당신은 동료들과 함께 과거의 성녀 「플뢰르 드 리스」를 원형으로 재구성한 레비아탄의 육체를 물리쳤습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "At last, Rinascita welcomed a dawn that belonged solely to its people, an era no longer defined by Divinity.",
+        "zh-tw": "黎那汐塔迎來了再無神明的，獨屬於人的黎明。",
+        "zh-cn": "黎那汐塔迎来了再无神明的，独属于人的黎明。",
+        "ja": "リナシータには、神のいない、人類のための新たな夜明けが訪れた。",
+        "ko": "리나시타는 더 이상 신이 존재하지 않는, 인간만의 새벽을 맞이했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "With your journey in Rinascita concluded, you returned to the Black Shores. There, a rift near the coast pulled you into a Sonoro Sphere containing the ruins of the once-prosperous Honami City.",
+        "zh-tw": "黎那汐塔的旅程告一段落，你再一次回到了黑海岸。你通過黑海岸近海的裂隙來到了一座索諾拉中的廢墟都市——穗波市。",
+        "zh-cn": "黎那汐塔的旅程告一段落，你再一次回到了黑海岸。你通过黑海岸近海的裂隙来到了一座索诺拉中的废墟都市——穗波市。",
+        "ja": "ひとまずリナシータの旅を終え、あなたは再びブラックショアへ戻った。ブラックショア近海の裂け目を通り抜け、ソノラの廃墟都市——穂波市へと足を踏み入れた。",
+        "ko": "리나시타에서의 여정을 마무리한 당신은 다시 검은 해안으로 돌아왔습니다. 당신은 검은 해안 근해의 균열을 통해 소노라 속 폐허 도시인 호나미 시에 도착했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "As you explored the city, you met a girl named Chisa, who had been fighting ceaselessly within the Lament's time loops. You also encountered a talking capybara named Namipon...",
+        "zh-tw": "探查途中，你遇到了一位自稱千咲的少女，她在此間循環往復的悲鳴裡不斷地戰鬥著。此外，你還見到了一隻會說話的水豚，它叫波仔……",
+        "zh-cn": "探查途中，你遇到了一位自称千咲的少女，她在此间循环往复的悲鸣里不断地战斗着。此外，你还见到了一只会说话的水豚，它叫波仔……",
+        "ja": "探索の途中、千咲と名乗る少女に出会う。彼女はこの地で繰り返される悲鳴の中、絶えず戦い続けていた。さらに、話すことのできるカピバラ——ナミポンにも出会った……",
+        "ko": "당신은 조사를 하던 중 자신을 치사라고 소개하는 소녀를 만났습니다. 그녀는 끊임없이 반복되는 비명 속에서 계속 싸우고 있었습니다. 또, 당신은 말을 할 줄 아는 카피바라, 나미폰도 만났습니다..."
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "To end the Lament's destructive loop, you and Chisa made your way to Neon Tower, the heart of the disturbance. After clearing the last of the Lament, you helped the city residents' Longings find their way home. You and Chisa returned to the Black Shores and Honami City finally saw the light of a new day.",
+        "zh-tw": "為了斬斷周而復始的悲哀循環，你和千咲一同前往了問題關鍵所在的虹音塔，最終擊潰了悲鳴的殘餘力量，將人們的「餘念」帶回了家。你們一同回到了黑海岸，穗波市也迎來了嶄新的明天。",
+        "zh-cn": "为了斩断周而复始的悲哀循环，你和千咲一同前往了问题关键所在的虹音塔，最终击溃了悲鸣的残余力量，将人们的“余念”带回了家。你们一同回到了黑海岸，穗波市也迎来了崭新的明天。",
+        "ja": "悲鳴の循環を断つため、あなたは千咲と共にネオンタワーへ向かい、残存する力を打ち砕き、人々の「未練」をあるべき場所へと返した。二人はブラックショアに戻り、穂波市には新たな明日が訪れた。",
+        "ko": "당신과 치사는 반복되는 비극의 굴레에서 벗어나기 위해 문제의 핵심인 네온 타워로 향했습니다. 마침내 두 사람은 비명의 잔여물을 격파하며 사람들의 「잔념」을 가지고 돌아왔습니다. 두 사람은 함께 검은 해안으로 돌아왔고, 호나미 시도 새로운 내일을 맞이했습니다"
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "You guided Chisa through her doubts about the future, and together you reopened Shashou Cafe. For a while, you and your friends shared a rare time of peace.",
+        "zh-tw": "你開導了千咲對未來的迷茫，和她一起讓列車長咖啡廳重新開業，與朋友們度過了一段少有的溫馨時光。",
+        "zh-cn": "你开导了千咲对未来的迷茫，和她一起让列车长咖啡厅重新开业，与朋友们度过了一段少有的温馨时光。",
+        "ja": "千咲の未来への迷いを導き、車掌カフェを再開させ、友人たちと久しぶりの温かい時間を過ごした。",
+        "ko": "당신은 미래에 대해 막막해 하는 치사를 이끌어 주었습니다. 그녀와 샤쇼우 카페를 다시 열었고, 친구와 함께하는 흔치 않은 시간을 보냈습니다."
+       }
+      },
+      {
+       "speaker": null,
+       "text": {
+        "en": "But soon, you began to experience a loss in your frequency. According to Shorekeeper, your frequency was being drawn toward the region of Lahai-Roi. To resolve this mystery, you must now set out once again…",
+        "zh-tw": "之後，你卻突然出現了頻率流失的症狀，根據守岸人推測，你的頻率流失到了拉海洛地區，看來接下來只有進一步前去調查，才能解決這一難題……",
+        "zh-cn": "之后，你却突然出现了频率流失的症状，根据守岸人推测，你的频率流失到了拉海洛地区，看来接下来只有进一步前去调查，才能解决这一难题……",
+        "ja": "その後、あなたは突如として周波数の流失を感じた。ショアキーパーの推測によると、その周波数はラハイロイに流れ去っており、どうやらこの難題を解決するには、さらに調査を進める必要があるようだ……",
+        "ko": "그 후, 당신에게 갑자기 주파수 유실 증상이 나타났습니다. 파수인의 추측에 따르면, 당신의 주파수는 라하이 로이 지역으로 흘러들었습니다. 이 문제를 해결하려면 그곳으로 가서 조사를 더 진행해야 할 것 같습니다..."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "slug": "when-the-unknown-thrums"
+}

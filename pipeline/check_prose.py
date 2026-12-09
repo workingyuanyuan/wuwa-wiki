@@ -15,7 +15,8 @@ Each hit is one of:
            it covers, how many pages a section has. The header's "unofficial" label and
            llms.txt say it is unofficial; the description says what the page is about.
 With no argument (as in `pnpm verify`), checks every page. The site shows the game's own text
-as given, which may say anything; it is left out before matching: a blockquote line, a name in
+as given, which may say anything; it is left out before matching: a blockquote line, a heading
+that is a client string, a link's text read without its address, a name in
 「」 or 『』, a table cell that is a string of the game client (records/), and any longer client
 string (5 CJK or 15 Latin characters and up) inside a line. Footnote lines are not checked.
 A line that must keep a hit carries the marker <!-- keep --> nowhere: rewrite it instead, or
@@ -96,6 +97,9 @@ def own_text(line):
     if line.lstrip().startswith('>'):
         return ''
     exact, long_ = game_text()
+    line = re.sub(r'\[([^\]]*)\]\([^)\s]*\)', r'\1', line)  # a link: its text
+    if re.sub(r'^#{1,6} ', '', line).strip() in exact:  # a heading that is a client string
+        return ''
     line = re.sub(r'「[^」]*」|『[^』]*』', '「」', line)
     if line.lstrip().startswith('|'):
         line = '|'.join('' if c.strip() in exact else c for c in line.split('|'))

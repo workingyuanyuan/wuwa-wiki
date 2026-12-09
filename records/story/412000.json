@@ -1,0 +1,1770 @@
+{
+ "id": 412000,
+ "order": 39,
+ "chapter": {
+  "id": 4,
+  "names": {
+   "en": "Rebirth From the Depths",
+   "zh-tw": "新生之作，將湧於淵",
+   "zh-cn": "新生之作，将涌于渊",
+   "ja": "新生なる作品は淵より",
+   "ko": "새로운 탄생, 심연에서 깨어나"
+  }
+ },
+ "label": {
+  "en": "Chapter IV Segue",
+  "zh-tw": "第四章·幕間",
+  "zh-cn": "第四章·幕间",
+  "ja": "第四章・幕間",
+  "ko": "제4장 · 에필로그"
+ },
+ "names": {
+  "en": "The Nethermancer's Requiem",
+  "zh-tw": "幽客銷殘聲",
+  "zh-cn": "幽客销残声",
+  "ja": "幽客の残り声",
+  "ko": "떠도는 유람객, 사라지는 잔향"
+ },
+ "release": {
+  "version": "3.6",
+  "date": "2026-08-20",
+  "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/5357",
+  "evidence": "【潮汐任務】第四章・幕間「幽客銷殘聲」"
+ },
+ "quests": [
+  {
+   "id": 936800000,
+   "names": {
+    "en": "The Nethermancer's Requiem",
+    "zh-tw": "幽客銷殘聲",
+    "zh-cn": "幽客销残声",
+    "ja": "幽客の残り声",
+    "ko": "떠도는 유람객, 사라지는 잔향"
+   },
+   "steps": [
+    {
+     "tip": {
+      "en": "Talk to Liangyu",
+      "zh-tw": "和椋羽聊聊",
+      "zh-cn": "和椋羽聊聊",
+      "ja": "椋羽と会話する",
+      "ko": "양우와 대화하기"
+     }
+    },
+    {
+     "flow": "剧情_3_6_后日谈2_2_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Liangyu",
+        "zh-tw": "椋羽",
+        "zh-cn": "椋羽",
+        "ja": "椋羽（リョウウ）",
+        "ko": "양우"
+       },
+       "text": {
+        "en": "It's been some time, Rover. I trust you've been well?",
+        "zh-tw": "漂泊者，最近還好嗎？我們有一陣子沒見了。",
+        "zh-cn": "漂泊者，最近还好吗？我们有一阵子没见了。",
+        "ja": "漂泊者、最近はどうだ？しばらく会ってないが。",
+        "ko": "방랑자, 잘 지내고 계신가요? 한동안 뵙질 못했네요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "How's your recovery going?",
+          "zh-tw": "你的身體情況怎麼樣？",
+          "zh-cn": "你的身体情况怎么样？",
+          "ja": "椋羽、体の調子は？",
+          "ko": "몸 상태는 어때요?"
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "male": {
+           "en": "Yangyang mentioned you've already returned to duty.",
+           "zh-tw": "我聽秧秧說，不久前你也參戰了。",
+           "zh-cn": "我听秧秧说，不久前你也参战了。",
+           "ja": "秧秧から聞いた。この前、椋羽も前線に出たらしいな。",
+           "ko": "양양에게 들었어요. 얼마 전 전투에 당신도 나섰다면서요"
+          },
+          "female": {
+           "en": "Yangyang mentioned you've already returned to duty.",
+           "zh-tw": "我聽秧秧說，不久前你也參戰了。",
+           "zh-cn": "我听秧秧说，不久前你也参战了。",
+           "ja": "秧秧から聞いた。この前、椋羽も前線に出たらしいね。",
+           "ko": "양양에게 들었어요. 얼마 전 전투에 당신도 나섰다면서요"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Liangyu",
+        "zh-tw": "椋羽",
+        "zh-cn": "椋羽",
+        "ja": "椋羽（リョウウ）",
+        "ko": "양우"
+       },
+       "text": {
+        "en": "I have recovered. Yangyang was with me in the last battle, and we made a good team. A few close calls, but we came through unharmed.",
+        "zh-tw": "已經養好了。上回的戰鬥有秧秧在，我們配合得很好，最後也是有驚無險。",
+        "zh-cn": "已经养好了。上回的战斗有秧秧在，我们配合得很好，最后也是有惊无险。",
+        "ja": "もう治っている。前回の戦いは秧秧のおかげで、いい連携が取れたんだ。幸い、無事に終わって良かった。",
+        "ko": "이미 다 나았어요. 지난 전투는 양양 덕분에 호흡이 아주 척척 맞았거든요. 상황이 좀 위험하긴 했지만, 다행히 별 탈 없이 잘 끝났죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Liangyu",
+        "zh-tw": "椋羽",
+        "zh-cn": "椋羽",
+        "ja": "椋羽（リョウウ）",
+        "ko": "양우"
+       },
+       "text": {
+        "en": "But on to pressing matters. Granny Yanshu asked me to pass you a message. She said, \"Jing is back. Do you want to see him?\"",
+        "zh-tw": "說正事，我是煙舒婆婆託來給你帶話的。她說，「阿景回來了，你要不要去見見？」",
+        "zh-cn": "说正事，我是烟舒婆婆托来给你带话的。她说，“阿景回来了，你要不要去见见？”",
+        "ja": "それより、煙舒のばあさんから言付けを預かっている。「景ちゃんが帰ってきましたよ。顔を出したらどうでしょう」とな。",
+        "ko": "사실 오늘은 연서 할머니 부탁으로 왔어요. 할머니께서 「경연이 이미 돌아왔으니, 와서 한번 만나보지 않겠나?」라고 전해 달라고 하셨어요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "I see. I think I'll pay them a visit.",
+          "zh-tw": "好，我等一下就過去。",
+          "zh-cn": "好，等下我就过去。",
+          "ja": "分かった、すぐに行く。",
+          "ko": "알겠어요. 잠시 후 가볼게요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Liangyu",
+        "zh-tw": "椋羽",
+        "zh-cn": "椋羽",
+        "ja": "椋羽（リョウウ）",
+        "ko": "양우"
+       },
+       "text": {
+        "en": "The Paragon's report to the Ministry of War mentioned a Nethermancer who has been a great help... That must've been him, right?",
+        "zh-tw": "清宵司騎在給軍策府的報告中提到有一位尋幽客幫了很大的忙……我猜，那就是景燃吧？",
+        "zh-cn": "清宵司骑在给军策府的报告中提到有一位寻幽客帮了很大的忙……我猜，那就是景燃吧？",
+        "ja": "清宵司騎が軍策府に提出したレポートに、大きな手助けをしてくれた尋幽客がいると書いてあるんだが……景燃のことだな？",
+        "ko": "청초 사기님이 군책부에 제출한 보고서에는 어떤 유람객이 큰 도움을 주었다고 적혀있던데... 그 유람객이 경연이죠?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "Do you know him?",
+         "zh-tw": "你認識他？",
+         "zh-cn": "你认识他？",
+         "ja": "彼を知ってるのか？",
+         "ko": "그와 아는 사이예요?"
+        },
+        "female": {
+         "en": "Do you know him?",
+         "zh-tw": "你認識他？",
+         "zh-cn": "你认识他？",
+         "ja": "彼を知ってるの？",
+         "ko": "그와 아는 사이예요?"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Liangyu",
+        "zh-tw": "椋羽",
+        "zh-cn": "椋羽",
+        "ja": "椋羽（リョウウ）",
+        "ko": "양우"
+       },
+       "text": {
+        "en": "Xianling is a small village. The young ones grow up together. You cannot help but know each other.",
+        "zh-tw": "銜翎村不大，同一個村子長大的孩子，總歸是會認識的。",
+        "zh-cn": "衔翎村不大，同一个村子长大的孩子，总归是会认识的。",
+        "ja": "銜翎村は小さい。同じ村で育った子どもは、多少なりとも知っている。",
+        "ko": "함령 마을은 작은 마을이라, 마을에서 함께 자란 아이들은 서로 모를 수가 없죠"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Head to Yanshu's home and ask after Jingran",
+      "zh-tw": "前往煙舒家，問問景燃的情況",
+      "zh-cn": "前往烟舒家，问问景燃的情况",
+      "ja": "煙舒の所に向かい、景燃について尋ねる",
+      "ko": "연서의 집으로 이동해 경연의 상황 묻기"
+     }
+    },
+    {
+     "flow": "剧情_3_6_后日谈2_4_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Yanshu",
+        "zh-tw": "煙舒",
+        "zh-cn": "烟舒",
+        "ja": "煙舒（エンジョ）",
+        "ko": "연서"
+       },
+       "text": {
+        "en": "Ah, you came. Jing just stopped by to see me.",
+        "zh-tw": "你來了啊，阿景剛回來看望過我。",
+        "zh-cn": "你来了啊，阿景刚回来看望过我。",
+        "ja": "来てくれましたか。景ちゃんは、さっき私に会いにきてくれましたよ。",
+        "ko": "자네 왔나. 경연이 방금 다녀갔네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yanshu",
+        "zh-tw": "煙舒",
+        "zh-cn": "烟舒",
+        "ja": "煙舒（エンジョ）",
+        "ko": "연서"
+       },
+       "text": {
+        "en": "Hard to say what that boy's been doing all these years. But the Ministry of War sent him an official commendation.",
+        "zh-tw": "這孩子也不知道這幾年在外面忙活什麼，軍策府都送來了嘉獎狀。",
+        "zh-cn": "这孩子也不知道这几年在外面忙活什么，军策府都送来了嘉奖状。",
+        "ja": "あの子は、ここ数年どんな仕事をしてるのか……軍策府から表彰状が届いたくらいでして。",
+        "ko": "그 녀석이 요 몇 년간 밖에서 대체 뭘 하고 다닌 건지, 군책부에서 표창장을 보냈더라고"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "How did he look?",
+          "zh-tw": "他氣色怎麼樣？",
+          "zh-cn": "他气色怎么样？",
+          "ja": "具合はどうだった？",
+          "ko": "그의 안색이 어땠어요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yanshu",
+        "zh-tw": "煙舒",
+        "zh-cn": "烟舒",
+        "ja": "煙舒（エンジョ）",
+        "ko": "연서"
+       },
+       "text": {
+        "en": "Oh... Not the best. But he flashed that sly grin of his when he saw me.",
+        "zh-tw": "哎，算不上好，但一見面就笑得賊兮兮的。",
+        "zh-cn": "哎，算不上好，但一见面就笑得贼兮兮的。",
+        "ja": "はぁ、いいとは言えませんね。でも、私の顔を見たら、すぐに意地悪そうな笑顔を見せてくれましたよ。",
+        "ko": "에휴, 좋지는 않지. 근데 날 보자마자 히죽거리며 웃었다네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yanshu",
+        "zh-tw": "煙舒",
+        "zh-cn": "烟舒",
+        "ja": "煙舒（エンジョ）",
+        "ko": "연서"
+       },
+       "text": {
+        "en": "Back when Sandao and I took him in, he was like a stray cat. Just fire in his belly and wild to the bone.",
+        "zh-tw": "當年我和三刀收留他時，他就像隻憋著滿肚子火的野貓，除了性子野，什麼都沒有。",
+        "zh-cn": "当年我和三刀收留他时，他就像只憋着满肚子火的野猫，除了性子野，什么都没有。",
+        "ja": "当時、私と三刀があの子を引き取った時、彼は腹いっぱいの怒りで満ちている野良猫のようだったんです。乱暴な気性以外、何も持っていなかった。",
+        "ko": "그때 삼도와 내가 그 아이를 데려왔을 땐, 마치 울분에 가득 찬 들고양이 같았어. 거친 성질머리에 가진 것 하나 없었지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yanshu",
+        "zh-tw": "煙舒",
+        "zh-cn": "烟舒",
+        "ja": "煙舒（エンジョ）",
+        "ko": "연서"
+       },
+       "text": {
+        "en": "Didn't happen overnight, but he simmered down eventually. No more talk about Mengzhou. No more talk about throwing his life away for his parents.",
+        "zh-tw": "在這裡住了些時日，脾氣才算是收斂了些，也沒鬧著要去夢州城為了父母的事尋死覓活了。",
+        "zh-cn": "在这里住了些时日，脾气才算是收敛了些，也没闹着要去梦州城为了父母的事寻死觅活了。",
+        "ja": "ここにしばらく住んでいると、徐々に荒い性格が収まっていきましたね。両親のことで、夢州城に行きたいなんて騒がなくなりましたし。",
+        "ko": "이곳에서 생활한 지 얼마 지난 후에야 성질이 좀 누그러졌지. 더는 부모님 일로 몽주성에 가야겠다며, 죽고 못 살 듯 고집부리지도 않았다네"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "...His parents?",
+          "zh-tw": "他的父母？",
+          "zh-cn": "……他的父母？",
+          "ja": "……両親のこと？",
+          "ko": "... 경연의 부모님이요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Yanshu",
+        "zh-tw": "煙舒",
+        "zh-cn": "烟舒",
+        "ja": "煙舒（エンジョ）",
+        "ko": "연서"
+       },
+       "text": {
+        "en": "Ah, I've said too much. Happens with age. You'd best ask him yourself. He's out in the field by the woods nearby.",
+        "zh-tw": "唉，年紀一大就話多起來了，這事還是問本人比較好。他就在附近林子裡的那片荒地。",
+        "zh-cn": "唉，年纪一大就话多起来了。这事还是问本人比较好。他就在附近林子里的那片荒地。",
+        "ja": "はぁ、年を取ると、つい口が滑ってしまいますね。それについては、本人に聞いてください。あの子なら、近くの林の中の荒地にいるはずですから。",
+        "ko": "에휴, 나이를 먹으니 말이 많아졌구먼. 그건 본인한테 직접 물어보는 게 좋겠네. 그 아이는 지금 근처 숲속의 황무지에 있어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "Perfect. I have something to return to him anyway.",
+         "zh-tw": "正好，我也有東西要還給他。",
+         "zh-cn": "正好，我也有东西要还给他。",
+         "ja": "分かった、ちょうど俺も返したいものがある。",
+         "ko": "잘됐네요. 마침 저도 돌려줘야 할 것이 있어서요"
+        },
+        "female": {
+         "en": "Perfect. I have something to return to him anyway.",
+         "zh-tw": "正好，我也有東西要還給他。",
+         "zh-cn": "正好，我也有东西要还给他。",
+         "ja": "分かった、ちょうど私も返したいものがある。",
+         "ko": "잘됐네요. 마침 저도 돌려줘야 할 것이 있어서요"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yanshu",
+        "zh-tw": "煙舒",
+        "zh-cn": "烟舒",
+        "ja": "煙舒（エンジョ）",
+        "ko": "연서"
+       },
+       "text": {
+        "en": "Here, take this to him, please. Before he vanishes again. He's always had a sweet tooth for these.",
+        "zh-tw": "請把這個替我捎給他吧，免得等一下又沒人影了。他愛吃這口。",
+        "zh-cn": "请把这个替我捎给他吧，免得等下又没人影了。他爱吃这口。",
+        "ja": "これを渡してもらえませんか？またすぐ、どこかへ消えてしまうかもしれませんし……これ、あの子の大好物なんですよ。",
+        "ko": "이것도 대신 전해주게. 잠깐 안 본 사이 또 어디로 튈지 모르니. 그 아이는 이걸 좋아하거든"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_3_6_后日谈2_3_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "(I still have Jingran's Qingfu pendant. It's time to return it.)",
+         "zh-tw": "（我身上還帶著景燃的青蚨掛飾，是時候去還給他了。）",
+         "zh-cn": "（我身上还带着景燃的青蚨挂饰，是时候去还给他了。）",
+         "ja": "（景燃の青蚨の飾りが、まだ俺のところにある。そろそろ彼に返そう）",
+         "ko": "(경연의 청부(靑蚨) 장신구를 아직 내가 가지고 있으니, 이제 돌려줘야겠다)"
+        },
+        "female": {
+         "en": "(I still have Jingran's Qingfu pendant. It's time to return it.)",
+         "zh-tw": "（我身上還帶著景燃的青蚨掛飾，是時候去還給他了。）",
+         "zh-cn": "（我身上还带着景燃的青蚨挂饰，是时候去还给他了。）",
+         "ja": "（景燃の青蚨の飾りが、まだ私のところにある。そろそろ彼に返そう）",
+         "ko": "(경연의 청부(靑蚨) 장신구를 아직 내가 가지고 있으니, 이제 돌려줘야겠다)"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_3_6_后日谈2_5_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "Hey, what's that ya got? Smells kinda scrumptious.",
+        "zh-tw": "（*嗅嗅*……你身上帶的是什麼？聞起來好香呀。）",
+        "zh-cn": "（嗅嗅……你身上带的是什么？闻上去好香呀。）",
+        "ja": "（……何をもらったんだ？すごくいい匂いがするぞ）",
+        "ko": "(킁킁... 뭘 들고 다니는 거야? 맛있는 냄새가 나네)"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "This is for someone else. Don't you be getting any ideas.",
+         "zh-tw": "先說好，這份是要拿給別人的，你就不要惦記了。",
+         "zh-cn": "先说好，这份是要拿给别人的，你就不要惦记了。",
+         "ja": "言っておくが、人の物を預かってるだけだ。これは諦めるんだな。",
+         "ko": "미리 말해두는데, 이건 다른 사람에게 줄 거니까 먹으면 안 돼"
+        },
+        "female": {
+         "en": "This is for someone else. Don't you be getting any ideas.",
+         "zh-tw": "先說好，這份是要拿給別人的，你就不要惦記了。",
+         "zh-cn": "先说好，这份是要拿给别人的，你就不要惦记了。",
+         "ja": "言っておくけど、人の物を預かってるだけだよ。これは諦めて。",
+         "ko": "미리 말해두는데, 이건 다른 사람에게 줄 거니까 먹으면 안 돼"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Abby",
+        "zh-tw": "阿布",
+        "zh-cn": "阿布",
+        "ja": "アブ",
+        "ko": "아브"
+       },
+       "text": {
+        "en": "(Aww—what crummy luck!)",
+        "zh-tw": "（啊——怎麼這樣！）",
+        "zh-cn": "（啊——怎么这样！）",
+        "ja": "（えっ、そんなぁ！）",
+        "ko": "(아—— 치사해!)"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Go meet Jingran",
+      "zh-tw": "去和景燃見面",
+      "zh-cn": "去和景燃见面",
+      "ja": "景燃と合流する",
+      "ko": "경연과 만나러 가기"
+     }
+    },
+    {
+     "flow": "剧情_3_6_后日谈2_7_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "...",
+        "zh-tw": "……",
+        "zh-cn": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Hmph. Well, look who's here. Was gonna find you once I wrap things up.",
+        "zh-tw": "哎，又見面了。本打算這的事結束了，再來找你。",
+        "zh-cn": "哎，又见面了。本打算这的事结束了，再来找你。",
+        "ja": "おう、また会ったな。ここの用事が済んだら、こっちから会いに行くつもりだったのに。",
+        "ko": "또 만났네. 이쪽 일이 다 끝나면 널 찾아가려고 했는데"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "Jingran, your eye...",
+        "zh-tw": "景燃，你的眼睛……",
+        "zh-cn": "景燃，你的眼睛……",
+        "ja": "景燃、その目は……",
+        "ko": "경연, 당신 눈이..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Huh? Oh, been stayin' up late. Readin' too much. Nothing Huaxu's miracle eyedrops won't fix, though.",
+        "zh-tw": "噢，前陣子熬夜看書用眼過度了，多滴點華胥研究院的眼藥水就好了。",
+        "zh-cn": "噢，前阵子熬夜看书用眼过度了，多滴点华胥研究院的眼药水就好了。",
+        "ja": "ああ、夜更かしをして本を読んでたら、ちょっと目を使い過ぎてな。でも、華胥研究院からもらった目薬を使えば治るぜ。",
+        "ko": "아, 얼마 전에 밤새 책을 읽었더니, 눈이 피곤해서 그래. 화서연구원의 안약을 넣으면 괜찮아져"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "Come on, be serious.",
+           "zh-tw": "說實話。",
+           "zh-cn": "说实话。",
+           "ja": "正直に話してくれ。",
+           "ko": "솔직하게 말씀해 주세요"
+          },
+          "female": {
+           "en": "Come on, be serious.",
+           "zh-tw": "說實話。",
+           "zh-cn": "说实话。",
+           "ja": "正直に話して。",
+           "ko": "솔직하게 말씀해 주세요"
+          }
+         },
+         "lines": []
+        },
+        {
+         "text": {
+          "en": "You're not fooling anyone.",
+          "zh-tw": "這樣可沒辦法蒙混過去。",
+          "zh-cn": "这样是蒙混不过去的。",
+          "ja": "そんな言葉で誤魔化せるとでも？",
+          "ko": "이대로 넘어가지 않을 거예요"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "It's nothing, just told \"Mimi\" to collect a little extra this time. Not the first time, won't be last. It'll pass.",
+        "zh-tw": "我都習慣了，只是讓「大咪」多收了一點債，過段時間就會好的。",
+        "zh-cn": "我都习惯了，只是让“大咪”多收了一点债，过段时间就会好的。",
+        "ja": "もう慣れてるぜ。「にゃーちゃん」に、ちっと借りを作りすぎたけどな。しばらくしたら治るってよ。",
+        "ko": "나한테는 익숙한 일이야. 그저 「큰냥이」가 빚을 좀 더 받아냈을 뿐. 곧 괜찮아질 거야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Mimi?",
+        "zh-tw": "大咪？",
+        "zh-cn": "大咪？",
+        "ja": "にゃーちゃん？",
+        "ko": "큰냥이?"
+       },
+       "text": {
+        "en": "The boy runs his mouth. If I hadn't jumped in, you'd be down there playing cards with your Shifu already.",
+        "zh-tw": "小子，都這樣了還貧嘴。之前要不是我出手，你早就下去和你師父打牌了。",
+        "zh-cn": "小子，都这样了还贫嘴。之前要不是我出手，你早就下去和你师父打牌了。",
+        "ja": "小僧、こんな姿になっても口数が減らんとは。わしが手を貸してなければ、とっくに下で師匠と仲良く遊んでいたぞ。",
+        "ko": "야 인마, 이 지경을 하고서도 입만 살아가지고. 그때 내가 안 나섰으면, 넌 진작에 저세상에서 사부님이랑 패나 돌리고 있었을걸"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Heh, the old lady must've roped you into this. Thanks.",
+        "zh-tw": "一看就知道是我那師娘讓你捎來的，謝啦。",
+        "zh-cn": "嚯，一看就知道是我那师娘让你捎来的，谢啦。",
+        "ja": "ほう、一目で分かるぜ。師匠の奥方が持たせたんだろう？ありがとよ。",
+        "ko": "오호, 이거 딱 사모님이 보내주신 거네, 고마워"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "You probably guessed already. This is that old score I told ya 'bout. The one I got with Muyu.",
+        "zh-tw": "大概你也猜到了，這就是我之前說的，要向木禺討要的舊帳。",
+        "zh-cn": "估计你也猜到了，这就是我之前说的，要向木禺讨要的旧账。",
+        "ja": "アンタも気付いてるだろうけど、木禺に借りがあるって言ったのは、このことなんだ。",
+        "ko": "이미 짐작했겠지만, 이게 전에 내가 말한, 목우한테 받아내야 할 옛 빚이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "This is where your...",
+        "zh-tw": "這裡，是你父母的……",
+        "zh-cn": "这里，是你父母的……",
+        "ja": "ここは、あなたの両親の……",
+        "ko": "여긴, 당신 부모님의..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Relax, they're empty.",
+        "zh-tw": "不用小心翼翼，這裡頭是空的。",
+        "zh-cn": "不用小心翼翼，这里头是空的。",
+        "ja": "そんなに気を使うことはねぇ、空っぽだからな。",
+        "ko": "너무 엄숙해질 필요 없어. 이 속은 텅 비어 있거든"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Couple decades back, Mengzhou had a real bad day. Some of the Atelier's Bladepuppets went haywire. Killed a bunch of folks. Two of 'em were Artisans. My parents.",
+        "zh-tw": "當年夢州城出過一次琢鈞堂刃偶的失控事故，死者裡有一對工匠夫婦，也就是我父母。",
+        "zh-cn": "当年梦州城出过一次琢钧堂刃偶的失控事故，死者里有一对工匠夫妇，也就是我父母。",
+        "ja": "昔、夢州城で琢鈞堂の刃偶が暴走してな。死者の中には、職人の夫婦がいた……オレの両親だ。",
+        "ko": "전에 몽주성 안에서 탁균당의 칼날 인형이 통제 불능 상태가 되어 사고를 일으킨 적이 있어. 그때 희생자 중 장인 부부가 바로 내 부모님이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "After that? No family. Nothin'. Ended up on the street. Then Shifu found me, dragged me back here to Xuanfang.",
+        "zh-tw": "後來我無親無故，流落街頭。師父把我撿了，將我帶回了玄方地界。",
+        "zh-cn": "后来我无亲无故，流落街头。师父把我捡了，将我带回了玄方地界。",
+        "ja": "その後、オレは身内をなくし、町を彷徨うことになってな。そしたら師匠に拾われて、玄方地界に連れてかれた。",
+        "ko": "그 후 부모를 잃은 난 거리에 나앉았고, 사부님께서 날 현방 지계로 데려와 주셨지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Back then, all I wanted was to sneak into Mengzhou and cut the guts out of whoever did it. But he knocked me around, set me straight. Then he brought me here. Had me build these two graves. Empty ones.",
+        "zh-tw": "那時候，我天天想著回夢州城找人報仇，是師父教訓了我一頓，帶我在這立了兩座空墳。",
+        "zh-cn": "那时候，我天天想着回梦州城找人报仇，是师父教训了我一顿，带我在这立了两座空坟。",
+        "ja": "あの時、頭ん中にあったのはひとつ……夢州城に戻って、両親の仇を討つことだけだった。でもよ、師匠に説教されて、ここに空っぽの墓を立てたんだ。",
+        "ko": "그때 난 매일 온통 몽주성에 가서 원수를 갚아야겠다는 생각뿐이었어. 사부님은 그런 나를 꾸짖으시고는, 이곳에 빈 무덤 두 개를 세워주셨지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Said, \"Kid, worry about moving forward first. You can settle scores when you're older.\" Ever since, whenever I start to lose my cool, I come here. Just... sit.",
+        "zh-tw": "他說，臭小子先向前看，長大點再報仇也不遲。後來我每次想不明白事了，就會來這靜靜。",
+        "zh-cn": "他说，臭小子先向前看，长大点再报仇也不迟。后来我每次想不明白事了，就会来这静静。",
+        "ja": "このバカ者、まずは自分のことを考えろ。復讐は大人になってからでいい、なんて言われちまってさ。そんで、オレは理解できねぇことがあるたび、ここに来て心を落ち着かせてる。",
+        "ko": "사부님이 그러시더라고. 「이 멍청한 녀석, 일단 네 앞날이나 신경 쓰거라. 복수는 다 커서 해도 안 늦으니」. 그 후에는 일이 잘 안 풀릴 때, 이곳에 와서 마음을 가라앉히곤 해"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "A few years later, I went back to Mengzhou to dig into what happened. The patrol records proved it—those Bladepuppets had Reverberation marks on 'em.",
+        "zh-tw": "等年紀再大點，我才重回夢州城查當年的事故。巡尉的卷宗裡明寫了那幾隻刃偶上有殘響的痕跡。",
+        "zh-cn": "等年纪再大点，我才重回梦州城查当年的事故。巡尉的卷宗里明写了那几只刃偶上有残响的痕迹。",
+        "ja": "もうちょっと年を取ってから、オレは一度夢州城に帰って、当時の事故について調べた。巡尉の記録には、あの刃偶に残響の痕跡があったと記されていた。",
+        "ko": "나이가 들고 나서야, 몽주성으로 돌아가 당시의 사고를 조사하기 시작했어. 순찰관의 문서에는 그 칼날 인형들에 잔향의 흔적이 남았다고 명확하게 기록되어 있었고"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "So I followed that thread... and it led me right to Muyu.",
+        "zh-tw": "循著這一條線查著查著……我就查到了木禺。",
+        "zh-cn": "循着这一条线查着查着……我就查到了木禺。",
+        "ja": "その手掛かりを調べていったら……木禺に辿り着いた。",
+        "ko": "그 실마리를 따라 계속 조사하다 보니... 목우가 나왔지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Guess I can finally tell my folks it's settled. Shame I can't give Shifu a proper thank-you. Face-to-face, I mean.",
+        "zh-tw": "現在我算是能來告慰父母了，只可惜，沒辦法給師父一個「當面」的交代。",
+        "zh-cn": "现在我算是能来告慰父母了，只可惜，没法给师父一个“当面”的交代。",
+        "ja": "これで、やっと両親を安心させられる。けど残念だな、師匠に「向き合って」伝えることはできねぇ。",
+        "ko": "이제야 부모님의 넋을 달래드릴 수 있게 됐네. 아쉽게도 사부님께는 「직접」 말씀드릴 수 없지만"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "male": {
+           "en": "...Why not?",
+           "zh-tw": "為什麼？",
+           "zh-cn": "……为什么？",
+           "ja": "……なぜだ？",
+           "ko": "... 왜요?"
+          },
+          "female": {
+           "en": "...Why not?",
+           "zh-tw": "為什麼？",
+           "zh-cn": "……为什么？",
+           "ja": "……どうして？",
+           "ko": "... 왜요?"
+          }
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "The old coot made me promise that when he kicks it, no grave, no marker, no nothing. Tch, live clean, die clean. He locked himself away in some Mirage Realm, lamp and all.",
+        "zh-tw": "那糟老頭子讓我發誓，他哪天死了千萬別給他立墳。嘖，他倒是活得通透，最後連人帶燈封在了蜃境裡。",
+        "zh-cn": "那糟老头子让我发誓，他哪天死了千万别给他立坟。啧，他倒是活得通透，最后连人带灯封在了蜃境里。",
+        "ja": "あのクソじじいに、誓いを立てさせられたんだ。自分が死んだら、墓なんか立てるなってよ。チッ……諦観しながら、よく生きてたもんだ。おかげで最後は、提灯もろともソノラに残っちまってな。",
+        "ko": "그 영감탱이가 나한테 맹세까지 시켰거든. 자기가 죽으면 절대로 무덤 같은 건 세우지 말라고. 세상일에 달관하듯 살더니, 결국엔 등불과 함께 신기루 속에 갇히고 말았어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "Jingran, I think it's time... to give you this back.",
+         "zh-tw": "景燃，這個掛飾……也該物歸原主了。",
+         "zh-cn": "景燃，这个挂饰……也该物归原主了。",
+         "ja": "景燃……この飾りは、持ち主に返すべきだと思って持ってきたんだ。",
+         "ko": "경연, 이 장신구도... 주인에게 돌아갈 때가 됐어요"
+        },
+        "female": {
+         "en": "Jingran, I think it's time... to give you this back.",
+         "zh-tw": "景燃，這個掛飾……也該物歸原主了。",
+         "zh-cn": "景燃，这个挂饰……也该物归原主了。",
+         "ja": "景燃……この飾りは、持ち主に返すべきだと思って持ってきたの。",
+         "ko": "경연, 이 장신구도... 주인에게 돌아갈 때가 됐어요"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Nah, keep it. Call it a souvenir. Thing ain't worth much, and the Resonance Energy stuck to it just burnt out anyway.",
+        "zh-tw": "你留著吧，就當作紀念。這東西本身不值錢，上頭附的共鳴力也是用完就沒了。",
+        "zh-cn": "你留着吧，就当作纪念。这东西本身不值钱，上头附的共鸣力也是用完就没了。",
+        "ja": "アンタが持っといてくれ、記念にな。そいつは大した金にもならねぇし、共鳴力も一度使い果たしたら消えちまう。",
+        "ko": "그냥 기념 삼아 가지고 있어. 원래 싸구려인 데다, 깃들어있는 공명의 힘도 다 쓰고 나면 끝이니까"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "I mean, I could charge it up for ya. Maybe... three months. Tops.",
+        "zh-tw": "不過，你要是想要續一點的話，最多……再續三個月的。",
+        "zh-cn": "不过，你要是想要续一点的话，最多……再续三个月的。",
+        "ja": "けど、もう少し共鳴力が欲しいなら、そうだ……3ヶ月ってのはどうだ？",
+        "ko": "힘을 더 채워 넣어 줄 수는 있는데... 그래도 3개월 정도가 최대야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "Knock off throwing your life away, would you?",
+         "zh-tw": "以後可別再隨便花自己的命了。",
+         "zh-cn": "以后可别再随便花自己的命了。",
+         "ja": "そうやって軽々と自分の命を使うな。",
+         "ko": "앞으론 본인 목숨을 함부로 쓰지 마세요"
+        },
+        "female": {
+         "en": "Knock off throwing your life away, would you?",
+         "zh-tw": "以後可別再隨便花自己的命了。",
+         "zh-cn": "以后可别再随便花自己的命了。",
+         "ja": "そうやって軽々と自分の命を使わないで。",
+         "ko": "앞으론 본인 목숨을 함부로 쓰지 마세요"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Ain't many things in this world I give a crap about. But I gotta say, lately... I've finally met someone interesting.",
+        "zh-tw": "我啊，在這世上留戀的東西很少，但最近總算還是遇到了一位有趣的人。",
+        "zh-cn": "我啊，在这世上留恋的东西很少，但最近总算还是遇到了一位有趣的人。",
+        "ja": "オレは未練が少ねぇ。でも最近、やっと面白れぇヤツに会ってな。",
+        "ko": "있잖아, 난 원래 세상에 미련 따윈 거의 없는데, 최근 들어 꽤 재밌는 사람을 만났거든"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "Looks like the great Nethermancer, the \"Cat of the Nether Lamp\" himself didn't find any treasure this time. Just ended up losing a trinket.",
+         "zh-tw": "看起來，這次大名鼎鼎的尋幽客「鬼貓挈燈」沒撈到什麼寶貝，反而搭上了一件飾品。",
+         "zh-cn": "看起来，这次大名鼎鼎的寻幽客「鬼猫挈灯」没捞到什么宝贝，反而搭上了一件饰品。",
+         "ja": "なら、あの有名な尋幽客の「提灯下げの化け猫」は今回、お宝を見つけられなかったうえに、飾りを失ったのか。",
+         "ko": "보아하니, 이 명성이 자자한 유람객 「산고양이 등불」이 보물도 얻지 못하고, 오히려 장신구 하나만 잃게 된 모양이네요"
+        },
+        "female": {
+         "en": "Looks like the great Nethermancer, the \"Cat of the Nether Lamp\" himself didn't find any treasure this time. Just ended up losing a trinket.",
+         "zh-tw": "看起來，這次大名鼎鼎的尋幽客「鬼貓挈燈」沒撈到什麼寶貝，反而搭上了一件飾品。",
+         "zh-cn": "看起来，这次大名鼎鼎的寻幽客「鬼猫挈灯」没捞到什么宝贝，反而搭上了一件饰品。",
+         "ja": "なら、あの有名な尋幽客の「提灯下げの化け猫」は今回、お宝を見つけられなかったうえに、飾りを失ったのね。",
+         "ko": "보아하니, 이 명성이 자자한 유람객 「산고양이 등불」이 보물도 얻지 못하고, 오히려 장신구 하나만 잃게 된 모양이네요"
+        }
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Don't count my losses yet. I never do a bad deal.",
+        "zh-tw": "這可難說，我從不做賠本買賣。",
+        "zh-cn": "这可难说，我从不做赔本买卖。",
+        "ja": "それはどうだろうな？オレは損する商売はしねぇ主義だぜ。",
+        "ko": "글쎄, 난 손해 보는 장사는 안 해서"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Mimi?",
+        "zh-tw": "大咪？",
+        "zh-cn": "大咪？",
+        "ja": "にゃーちゃん？",
+        "ko": "큰냥이?"
+       },
+       "text": {
+        "en": "Hmph.",
+        "zh-tw": "哼。",
+        "zh-cn": "哼。",
+        "ja": "ふん。",
+        "ko": "흥"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "...Already down to my last.",
+        "zh-tw": "……已經是最後一罐了。",
+        "zh-cn": "……已经是最后一罐了。",
+        "ja": "……これで最後だな。",
+        "ko": "... 벌써 마지막이네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "en": "Are those... Reverberations?",
+        "zh-tw": "這是……殘響？",
+        "zh-cn": "这是……残响？",
+        "ja": "これは……残響？",
+        "ko": "이건... 잔향?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "They used to be people.",
+        "zh-tw": "它們曾活過。",
+        "zh-cn": "它们曾活过。",
+        "ja": "かつては生きていた命なんだ。",
+        "ko": "한때 살아있던 것들이야"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_3_6_后日谈2_8_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "...Must survive... The truth is within reach...",
+        "zh-tw": "……要活下去……真理近在眼前了……",
+        "zh-cn": "……要活下去……真理近在眼前了……",
+        "ja": "生きなければ……真理は、すぐそこにある……",
+        "ko": "... 살아남아야 해... 진리가 코앞에 놓였는데..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "There is still a chance... My path does not end here...",
+        "zh-tw": "一切仍有轉機……我的道還沒有斷絕……",
+        "zh-cn": "一切仍有转机……我的道还没有断绝……",
+        "ja": "まだチャンスは残っている……俺の道は、潰えていない……",
+        "ko": "기회는 있어... 내 길은 아직 끊어지지 않았어..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Whoa there. And where d'you think you're slitherin' off to—",
+        "zh-tw": "唷，這是準備去哪呢——",
+        "zh-cn": "唷，这是准备去哪呢——",
+        "ja": "よう、どこに行くつもりだ――",
+        "ko": "어이, 어디 가려고——"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Former Helmsmaster of the Jianshui Branch, Muyu?",
+        "zh-tw": "前漸水舵舵主，木禺？",
+        "zh-cn": "前渐水舵舵主，木禺？",
+        "ja": "元漸水舵の舵主、木禺さんよ。",
+        "ko": "전임 점수타(漸水舵) 타주, 목우?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Muyu",
+        "zh-tw": "木禺",
+        "zh-cn": "木禺",
+        "ja": "木禺（モクユウ）",
+        "ko": "목우"
+       },
+       "text": {
+        "en": "Traitor... How did you find me?",
+        "zh-tw": "叛徒……你是怎麼找到我的？",
+        "zh-cn": "叛徒……你是怎么找到我的？",
+        "ja": "裏切り者め……どうやって俺を見つけたんだ？",
+        "ko": "배신자... 어떻게 날 찾아낸 거지?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Think I read about this in some old storybook. The old \"sacrifice the body, save the spirit\" trick?",
+        "zh-tw": "這好像是哪本連環畫裡講過的「兵解」之法？",
+        "zh-cn": "这好像是哪本小人书里讲过的“兵解”之法？",
+        "ja": "どっかの連環画にあった、「兵解」の術を使ったな？",
+        "ko": "어떤 그림책에서 「병해(兵解)」라는 술법을 봤거든?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "You let someone cut you loose from your old shell, then slipped away in the chaos. Clever. Real clever.",
+        "zh-tw": "你借助外力破掉了舊軀殼，趁亂逃到了這裡，真是一招妙計。",
+        "zh-cn": "你借助外力破掉了旧躯壳，趁乱逃到了这里，真是一招妙计。",
+        "ja": "外力を借りて古い肉体を捨て、混乱に乗じてここまで逃げてきたとはな。なかなかいい算段じゃねぇか。",
+        "ko": "외력으로 옛 육신을 벗어나, 혼란을 틈타 여기까지 도망치다니, 절묘한 수였어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "But you went and bent your psyche into a Reverberation. You really think I couldn't track that? 'S kinda what I do.",
+        "zh-tw": "不過你都墮落到把意識變成殘響了，我還能找不到你？別忘了尋幽客是幹什麼的。",
+        "zh-cn": "不过你都堕落到把意识变成残响了，我还能找不到你？别忘了寻幽客是干什么的。",
+        "ja": "けど、自分の意識を残響にしておいて、オレに見つからねぇとでも思ったのか？尋幽客の仕事を忘れちまったか。",
+        "ko": "하지만 의식조차 잔향으로 타락해 버린 주제에, 내가 널 못 찾을 것 같아? 유람객이 뭘 하는 사람인지 잊지 말라고"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Muyu",
+        "zh-tw": "木禺",
+        "zh-cn": "木禺",
+        "ja": "木禺（モクユウ）",
+        "ko": "목우"
+       },
+       "text": {
+        "en": "I admit defeat... That core contains data on the Sentinel. Its worth is incalculable...",
+        "zh-tw": "我認輸了……那顆核心裡存著歲主的數據，價值不可估量……",
+        "zh-cn": "我认输了……那颗核心里存着岁主的数据，价值不可估量……",
+        "ja": "俺の負けだ……そのコアには、歳主のデータが保存されている。計り知れない価値があるぞ。",
+        "ko": "내가 졌어... 저 핵심 안에는 수호신의 데이터가 보존되어 있다. 그 가치는 헤아릴 수 없을 정도지..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Muyu",
+        "zh-tw": "木禺",
+        "zh-cn": "木禺",
+        "ja": "木禺（モクユウ）",
+        "ko": "목우"
+       },
+       "text": {
+        "en": "It could be yours... For Nethermancers... No, for Xuanfang, it would mean everything...",
+        "zh-tw": "它大可以交給你……這對尋幽客……不，對玄方城有莫大意義……",
+        "zh-cn": "它大可以交给你……这对寻幽客……不，对玄方城有莫大意义……",
+        "ja": "お前に渡してやっても構わない……尋幽客にとって、いや、玄方城にとって、大きな意味を持っているはずだ……",
+        "ko": "이건 너에게 맡기마... 이건 유람객들... 아니, 현방성에 있어 큰 의미를 가지니까"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Muyu",
+        "zh-tw": "木禺",
+        "zh-cn": "木禺",
+        "ja": "木禺（モクユウ）",
+        "ko": "목우"
+       },
+       "text": {
+        "en": "All I need is time... Just give me a little more time... and the Sentinel's secret will be laid bare...",
+        "zh-tw": "我需要的只有時間……只要再給我一點時間，歲主的秘密就能展露無遺……",
+        "zh-cn": "我需要的只有时间……只要再给我一点时间……岁主的秘密就能展露无遗……",
+        "ja": "俺には時間がいる……少しでも時間があれば、歳主の秘密をすべて暴いてみせよう……",
+        "ko": "나한테 필요한 건 시간뿐이야... 아주 조금만 더 시간이 있으면... 수호신의 비밀을 낱낱이 드러낼 수 있어..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Two things you got wrong. First? You got nothing to bargain with. Second? Yeah, this thing's nice, but it ain't that nice... not to me.",
+        "zh-tw": "你好像搞錯了兩件事。第一，你沒有和我談判的條件。第二，這玩意確實不錯，但沒你想的那麼……吸引我。",
+        "zh-cn": "你好像搞错了两件事。第一，你没有和我谈判的条件。第二，这玩意确实不错，但没你想的那么……吸引我。",
+        "ja": "二つ、勘違いをしてるみてぇだな。一つ目、アンタにオレと交渉する権利はねぇ。二つ目、こいつは確かにいいもんだ……けどな、アンタが思ってるほど、魅力を感じねぇ。",
+        "ko": "네가 착각하는 게 두 가지 있거든? 첫째, 너는 나와 협상할 자격이 없다. 둘째, 그 물건은 나쁘지 않지만, 네 생각만큼... 나한테 매력적이진 않다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Hey, remember that Bladepuppet incident in Mengzhou... what, ten, fifteen years back?",
+        "zh-tw": "說起來，你還記得十多年前，在夢州城的那次刃偶事故嗎？",
+        "zh-cn": "说起来，你还记得十多年前，在梦州城的那次刃偶事故嘛？",
+        "ja": "それより、十数年前に夢州城で起きた刃偶の件は、まだ覚えてるか？",
+        "ko": "그나저나, 십여 년 전 몽주성에서 일어난 그 칼날 인형 사고는 기억해?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Muyu",
+        "zh-tw": "木禺",
+        "zh-cn": "木禺",
+        "ja": "木禺（モクユウ）",
+        "ko": "목우"
+       },
+       "text": {
+        "en": "Bladepuppet incident... what was that? I... do not recall...",
+        "zh-tw": "刃偶事故……那是什麼？我……不記得了……",
+        "zh-cn": "刃偶事故……那是什么？我……不记得了……",
+        "ja": "刃偶……？何だ、それは……何も覚えてないな……",
+        "ko": "칼날 인형 사고... 그게 뭐지? 난... 기억이 안 나는데..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Tch. Amazing the things you big shots forget. Or did your \"escape by execution\" stunt scramble your brains?",
+        "zh-tw": "嘖，真是貴人多忘事啊，還是說，你兵解的時候把腦袋都解壞了？",
+        "zh-cn": "啧，真是贵人多忘事啊，还是说，你兵解的时候把脑袋都解坏了？",
+        "ja": "チッ、それもそうか。お偉いさんは、一々覚えてらんねぇもんな。それともなんだ、兵解の時に、脳もおかしくなったのか？",
+        "ko": "쯧, 귀하신 몸이라 옛일은 다 잊어버렸나 보네. 아니면 병해(兵解)를 할 때, 머리까지 망가진 건가?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Muyu",
+        "zh-tw": "木禺",
+        "zh-cn": "木禺",
+        "ja": "木禺（モクユウ）",
+        "ko": "목우"
+       },
+       "text": {
+        "en": "...Just who are you?",
+        "zh-tw": "……你到底是什麼人？",
+        "zh-cn": "……你到底是什么人？",
+        "ja": "……お前は何者だ。",
+        "ko": "... 넌 정체가 뭐야?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Forget it, then. Don't matter.",
+        "zh-tw": "算了，想不起來就想不起來吧。",
+        "zh-cn": "算了，想不起来就想不起来吧。",
+        "ja": "まぁ……思い出せねぇなら、それでいい。",
+        "ko": "됐어. 기억 못 한다면 어쩔 수 없지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "But you'll remember this. The one who ends you... was just an ordinary peasant from Xuanfang.",
+        "zh-tw": "但你現在要記住，了結你的，只是一名普通的玄方地界百姓。",
+        "zh-cn": "但你现在要记住，了结你的，只是一名普通的玄方地界百姓。",
+        "ja": "今この瞬間だけは覚えとくんだな。アンタを殺すのは、ごく普通の玄方地界の民だってことを。",
+        "ko": "하지만 이건 꼭 명심해. 널 끝장낸 것은, 그저 평범한 현방 지계 사람이라는 걸"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Muyu",
+        "zh-tw": "木禺",
+        "zh-cn": "木禺",
+        "ja": "木禺（モクユウ）",
+        "ko": "목우"
+       },
+       "text": {
+        "en": "...Humanity... could have been... perfect...",
+        "zh-tw": "……人類……本可以……完美……",
+        "zh-cn": "……人类……本可以……完美……",
+        "ja": "人間は……完璧に、なれたはずだ……",
+        "ko": "... 인간은... 완벽해질 수... 있었어..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "You stopped being human a long time ago. Where's the perfect in that?",
+        "zh-tw": "都不做人了，算個哪門子完美。",
+        "zh-cn": "都不做人了，算个哪门子完美。",
+        "ja": "人間をやめてるくせに、何が完璧だ。",
+        "ko": "인간도 못 되는 게, 완벽은 무슨"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "...Why didn't you stop me? Coulda squeezed him for more info, if you'd wanted.",
+        "zh-tw": "剛才怎麼不阻止我？如果留著它，你說不定還能從它嘴裡撬出什麼來。",
+        "zh-cn": "……刚才怎么不阻止我？如果留着它，你说不定还能从它嘴里撬出什么来。",
+        "ja": "……止めなくていいのか？コイツを生かしておけば、何か分かるかもしれねぇぜ。",
+        "ko": "... 방금 왜 날 말리지 않았어? 녀석을 남겨뒀으면 뭐라도 더 알아낼 수 있었을 텐데"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Qiuyuan",
+        "zh-tw": "仇遠",
+        "zh-cn": "仇远",
+        "ja": "仇遠（キュウエン）",
+        "ko": "구원"
+       },
+       "text": {
+        "en": "Matters of revenge, only the wronged can decide.",
+        "zh-tw": "恩仇之事，唯有當事人能定奪。",
+        "zh-cn": "恩仇之事，唯有当事人能定夺。",
+        "ja": "恨みとは、当人にしか定められぬ。",
+        "ko": "원한이 얽힌 일은, 오직 당사자만이 결정을 내릴 수 있지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Qiuyuan",
+        "zh-tw": "仇遠",
+        "zh-cn": "仇远",
+        "ja": "仇遠（キュウエン）",
+        "ko": "구원"
+       },
+       "text": {
+        "en": "Besides... his corpse is not without use.",
+        "zh-tw": "況且，它的屍身也並非全無用處。",
+        "zh-cn": "况且，它的尸身也并非全无用处。",
+        "ja": "それに、屍であれ充分に役立とう。",
+        "ko": "게다가, 그자의 시신 또한 쓸모없는 건 아니니"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Jingran",
+        "zh-tw": "景燃",
+        "zh-cn": "景燃",
+        "ja": "景燃（ジンラン）",
+        "ko": "경연"
+       },
+       "text": {
+        "en": "Here. You lot'll put it to better use than me.",
+        "zh-tw": "這東西，還是交給你們更合適。",
+        "zh-cn": "这东西，还是交给你们更合适。",
+        "ja": "そいつは、やっぱアンタらに任せるぜ。",
+        "ko": "이 물건은, 역시 너희에게 넘기는 게 더 낫겠어"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_3_6_后日谈2_9_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Suspicious Artisan",
+        "zh-tw": "多疑的工匠",
+        "zh-cn": "多疑的工匠",
+        "ja": "疑い深い職人",
+        "ko": "의심 많은 장인"
+       },
+       "text": {
+        "en": "What's taking so long... Why isn't the contact here yet? Could the former Helmsmaster's arrangements have gone wrong...?",
+        "zh-tw": "已經過去這麼久了……接引人怎麼還沒到？難道前舵主的安排有誤……",
+        "zh-cn": "已经过去这么久了……接引人怎么还没到？难道前舵主的安排有误……",
+        "ja": "もう随分と経ったぞ。まだ来ないのか？まさか、前舵主の手配に誤りがあったのか……",
+        "ko": "이미 한참을 기다렸는데... 접선자는 왜 아직이지? 설마 전임 타주의 계획에 문제가 있는 건가..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Calm Artisan",
+        "zh-tw": "冷靜的工匠",
+        "zh-cn": "冷静的工匠",
+        "ja": "落ち着いた職人",
+        "ko": "냉철한 장인"
+       },
+       "text": {
+        "en": "Don't lose your head. If something has changed, we will simply report to headquarters ourselves.",
+        "zh-tw": "不要自亂陣腳。若是出了變故，我們大不了親自去總舵覆命。",
+        "zh-cn": "不要自乱阵脚。若是出了变故，我们大不了亲自去总舵复命。",
+        "ja": "そう慌てないで。何かあったら、私たちで本舵に報告すればいいでしょう。",
+        "ko": "침착해. 무슨 변수라도 생기면 우리가 직접 총타에 가서 보고하면 되지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "???",
+        "zh-tw": "？？？",
+        "zh-cn": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Aw, didn't see me here?",
+        "zh-tw": "我這不是來了嗎？",
+        "zh-cn": "……我这不是来了吗？",
+        "ja": "……この通り、来たじゃない。",
+        "ko": "... 여기 왔잖아?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Calm Artisan",
+        "zh-tw": "冷靜的工匠",
+        "zh-cn": "冷静的工匠",
+        "ja": "落ち着いた職人",
+        "ko": "냉철한 장인"
+       },
+       "text": {
+        "en": "You're the contact for the Zhijiang Branch?",
+        "zh-tw": "你就是之江舵的那位接引人？",
+        "zh-cn": "你就是之江舵的那位接引人？",
+        "ja": "あなたが例の之江舵の案内人なの……？",
+        "ko": "당신이 바로 지강타(之江舵)의 접선자인가요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yinlin",
+        "zh-tw": "吟霖",
+        "zh-cn": "吟霖",
+        "ja": "吟霖（インリン）",
+        "ko": "음림"
+       },
+       "text": {
+        "en": "Spare me the little tricks. You were waiting for the Jianshui Branch. What, do I not look the part?",
+        "zh-tw": "這點小伎倆就免了吧，你們等的分明是漸水舵。怎麼，我看起來不像？",
+        "zh-cn": "这点小伎俩就免了吧，你们等的分明是渐水舵。怎么，我看上去不像？",
+        "ja": "鎌はかけなくていいわ。二人は漸水舵を待ってるはずでしょう？それとも、私を疑ってるのかしら？",
+        "ko": "수작 부릴 생각 마. 너희들이 기다리는 건 분명 점수타(漸水舵)일 텐데. 왜? 난 아닌 것 같아?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suspicious Artisan",
+        "zh-tw": "多疑的工匠",
+        "zh-cn": "多疑的工匠",
+        "ja": "疑い深い職人",
+        "ko": "의심 많은 장인"
+       },
+       "text": {
+        "en": "Uh... \"Windingflow Vessel\"?",
+        "zh-tw": "呃……「曲水流觴」？",
+        "zh-cn": "呃……“曲水流觞”？",
+        "ja": "じゃあ……「曲水の宴」？",
+        "ko": "으... 「흐르는 물 위에 술잔이 떠 있고」"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yinlin",
+        "zh-tw": "吟霖",
+        "zh-cn": "吟霖",
+        "ja": "吟霖（インリン）",
+        "ko": "음림"
+       },
+       "text": {
+        "en": "\"Hundredfold Assemblage.\"",
+        "zh-tw": "「百戲雜陳」。",
+        "zh-cn": "“百戏杂陈”。",
+        "ja": "「絡み合う百戯」。",
+        "ko": "「무대 위엔 온갖 인형극이 펼쳐지네」"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Calm Artisan",
+        "zh-tw": "冷靜的工匠",
+        "zh-cn": "冷静的工匠",
+        "ja": "落ち着いた職人",
+        "ko": "냉철한 장인"
+       },
+       "text": {
+        "en": "Pardon our disrespect. You came at the right time. We have the former Helmsmaster's manuscripts from his time in Xuanfang, and a recent secret letter.",
+        "zh-tw": "冒犯了，您來得正好。我們手上有前舵主在玄方城天工期間留下的手稿，以及不久前的一封密信。",
+        "zh-cn": "冒犯了，您来得正好。我们手上有前舵主在玄方城天工期间留下的手稿，以及不久前的一封密信。",
+        "ja": "失礼しました、ちょうど良いところに来てくれましたね。我々は前舵主が玄方城の天工にいた頃に残した原稿と、少し前に残した密書を持っています。",
+        "ko": "무례를 범했군요, 마침 잘 오셨습니다. 여기 전임 타주께서 현방성 천공에 계시던 동안에 적어둔 원고, 그리고 얼마 전에 보내주신 밀서입니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yinlin",
+        "zh-tw": "吟霖",
+        "zh-cn": "吟霖",
+        "ja": "吟霖（インリン）",
+        "ko": "음림"
+       },
+       "text": {
+        "en": "Top-notch work, fellas. The Grand Helm will definitely know your names after this. No time to waste, you'll be coming with me. Except...",
+        "zh-tw": "好啊，堂主想必會對你們賞識有加的。事不宜遲，你們隨我啟程吧。只是……",
+        "zh-cn": "好啊，堂主想必会对你们赏识有加的。事不宜迟，你们随我启程吧。只是……",
+        "ja": "分かった。二人は堂主から、ご褒美をもらうことになるわ。さっそく、私と共に出発しましょうか。ただ……",
+        "ko": "좋아, 당주님도 너희를 좀 더 눈여겨보실 거야. 더 늦어지기 전에, 나를 따라 출발해. 다만..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yinlin",
+        "zh-tw": "吟霖",
+        "zh-cn": "吟霖",
+        "ja": "吟霖（インリン）",
+        "ko": "음림"
+       },
+       "text": {
+        "en": "I'm afraid I'll have to restrain you. Just a little.",
+        "zh-tw": "要稍微限制一下你們的自由了。",
+        "zh-cn": "要稍微限制一下你们的自由了。",
+        "ja": "少し、自由を制限することになるけど。",
+        "ko": "너희 둘의 자유에 좀 제한을 둬야겠네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Calm Artisan",
+        "zh-tw": "冷靜的工匠",
+        "zh-cn": "冷静的工匠",
+        "ja": "落ち着いた職人",
+        "ko": "냉철한 장인"
+       },
+       "text": {
+        "en": "Why you—?!",
+        "zh-tw": "你是……？！",
+        "zh-cn": "你是……？！",
+        "ja": "あなたは……！？",
+        "ko": "당신은...?!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yinlin",
+        "zh-tw": "吟霖",
+        "zh-cn": "吟霖",
+        "ja": "吟霖（インリン）",
+        "ko": "음림"
+       },
+       "text": {
+        "en": "Shh. For your own sake, I recommend you save your breath.",
+        "zh-tw": "噓，為了健康著想，建議你們不要多話。",
+        "zh-cn": "嘘，为了健康着想，建议你们不要多话。",
+        "ja": "しっ。命が惜しいなら、知らない方がいいわ。",
+        "ko": "쉿, 몸을 생각한다면, 말을 아끼는 게 좋을 거야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yinlin",
+        "zh-tw": "吟霖",
+        "zh-cn": "吟霖",
+        "ja": "吟霖（インリン）",
+        "ko": "음림"
+       },
+       "text": {
+        "en": "Ah... Lady Suoming. What brings you to Xuanfang?",
+        "zh-tw": "原來……是鎖暝女士。你怎麼來了玄方地界？",
+        "zh-cn": "原来……是锁暝女士。你怎么来了玄方地界？",
+        "ja": "これはこれは……鎖暝さんが、どうして玄方地界に？",
+        "ko": "... 쇄명이었네. 어떻게 현방 지계로 오게 된 거지?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suoming",
+        "zh-tw": "鎖暝",
+        "zh-cn": "锁暝",
+        "ja": "鎖暝（サメイ）",
+        "ko": "쇄명"
+       },
+       "text": {
+        "en": "So, you are the Jinzhou Patroller seconded to Mengzhou?",
+        "zh-tw": "你就是那名借調夢州的今巡尉？",
+        "zh-cn": "你就是那名借调梦州的今巡尉？",
+        "ja": "其方が夢州に出向してきた、彼の今巡尉か？",
+        "ko": "당신이 바로 몽주로 파견된 금주 순찰관인가요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suoming",
+        "zh-tw": "鎖暝",
+        "zh-cn": "锁暝",
+        "ja": "鎖暝（サメイ）",
+        "ko": "쇄명"
+       },
+       "text": {
+        "en": "Don't misunderstand. I'm not here for the Atelier's affairs.",
+        "zh-tw": "別誤會，我不是為了琢鈞堂的事來的。",
+        "zh-cn": "别误会，我不是为了琢钧堂的事来的。",
+        "ja": "勘違いしてはならぬ。妾は琢鈞堂の件で来たわけではないぞ。",
+        "ko": "오해하지 마세요. 저는 탁균당의 일로 온 게 아니니까"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yinlin",
+        "zh-tw": "吟霖",
+        "zh-cn": "吟霖",
+        "ja": "吟霖（インリン）",
+        "ko": "음림"
+       },
+       "text": {
+        "en": "The Ministry of Sentinel Affairs governs the Sentinel's business. You being here... Could it be—",
+        "zh-tw": "聽說諦天鑒司掌的是歲主事務，你來這裡，莫非……",
+        "zh-cn": "听说谛天鉴司掌的是岁主事务，你来这里，莫非……",
+        "ja": "諦天鑑は歳主の事務を専門としてるらしいけど、あなたがここにいるということは……",
+        "ko": "제천감이 수호신 관련 업무를 맡고 있다고 하던데, 여길 온 이유가 설마..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Suoming",
+        "zh-tw": "鎖暝",
+        "zh-cn": "锁暝",
+        "ja": "鎖暝（サメイ）",
+        "ko": "쇄명"
+       },
+       "text": {
+        "en": "You already know all you need to know. Take care.",
+        "zh-tw": "你已知道該知道的了。珍重。",
+        "zh-cn": "你已知道该知道的了。珍重。",
+        "ja": "其方でも知ってよいことは、そこまでじゃ。では……",
+        "ko": "이미 아셔야 할 것은 다 알고 계신 것 같으니, 그럼 이만"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Yinlin",
+        "zh-tw": "吟霖",
+        "zh-cn": "吟霖",
+        "ja": "吟霖（インリン）",
+        "ko": "음림"
+       },
+       "text": {
+        "en": "See you around, Rover... If we're lucky.",
+        "zh-tw": "漂泊者，有機會……我們再見吧。",
+        "zh-cn": "漂泊者，有机会……我们再见吧。",
+        "ja": "漂泊者……機会があれば、またどこかで会いましょ。",
+        "ko": "방랑자, 기회가 된다면... 우리 다시 만나"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Read Qingxiao's WavesLine message",
+      "zh-tw": "閱讀清宵傳來的飛訊",
+      "zh-cn": "阅读清宵发来的飞讯",
+      "ja": "清宵からのメッセージを見る",
+      "ko": "청초의 메시지 확인하기"
+     }
+    }
+   ],
+   "other": [
+    {
+     "flow": "剧情_3_6_后日谈2_6_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Rover",
+        "zh-tw": "漂泊者",
+        "zh-cn": "漂泊者",
+        "ja": "漂泊者",
+        "ko": "방랑자"
+       },
+       "text": {
+        "male": {
+         "en": "(The pendant is vibrating. He must be close by...)",
+         "zh-tw": "（掛飾在震動，離他很近了……）",
+         "zh-cn": "（挂饰在震动，离他很近了……）",
+         "ja": "（飾りが震え出した。すぐ近くみたいだな……）",
+         "ko": "(장신구가 떨리고 있어. 바로 근처야...)"
+        },
+        "female": {
+         "en": "(The pendant is vibrating. He must be close by...)",
+         "zh-tw": "（掛飾在震動，離他很近了……）",
+         "zh-cn": "（挂饰在震动，离他很近了……）",
+         "ja": "（飾りが震え出した。すぐ近くみたいだね……）",
+         "ko": "(장신구가 떨리고 있어. 바로 근처야...)"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "slug": "the-nethermancer-s-requiem"
+}

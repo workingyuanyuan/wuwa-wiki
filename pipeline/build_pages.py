@@ -166,6 +166,8 @@ L = {
     'mainQuest': {EN: 'Main Quest', TW: '潮汐任務', CN: '潮汐任务', JA: '潮汐任務', KO: '조수 임무'},
     'chapterName': {EN: 'Chapter', TW: '章節', CN: '章节', JA: '章', KO: '장'},
     'act': {EN: 'Act', TW: '幕', CN: '幕', JA: '幕', KO: '막'},
+    'acts': {EN: 'Acts', TW: '幕數', CN: '幕数', JA: '幕数', KO: '막 수'},
+    'versionsAdded': {EN: 'Versions', TW: '推出版本', CN: '推出版本', JA: 'バージョン', KO: '버전'},
     'quests': {EN: 'Quests', TW: '任務', CN: '任务', JA: '任務', KO: '임무'},
     'speakers': {EN: 'Speakers', TW: '說話角色', CN: '说话角色', JA: '話者', KO: '화자'},
     'prevAct': {EN: 'Previous act', TW: '上一幕', CN: '上一幕', JA: '前の幕', KO: '이전 막'},
@@ -1437,7 +1439,8 @@ def branch(lines, lang, depth):
 
 
 def dialogue(lines, lang):
-    """A flow's lines as Markdown blocks: runs of speech as block quotes; a choice as its label and
+    """A flow's lines as Markdown blocks: runs of speech as block quotes, a line nobody speaks as a
+    block quote of its own; a choice as its label and
     a quoted list of the options, each with its branch nested; a cutscene as its label and its
     captions."""
     blocks, run = [], []
@@ -1458,6 +1461,12 @@ def dialogue(lines, lang):
             close()
             caps = '\n>\n'.join(quoted(x) for c in ln['captions'] for _, x in text_of(c, lang))
             blocks.append(L['cutscene'][lang] + ('\n\n' + caps if caps else ''))
+        elif not ln.get('speaker'):
+            # a line nobody speaks (narration, a recap) stands alone: a long run of it in one
+            # quote outweighs the page for a readability-style extractor, which then drops the
+            # answer line
+            close()
+            blocks += ['\n'.join('> ' + x for x in form) for form in said(ln, lang)]
         else:
             run += ['\n'.join('> ' + x for x in form) for form in said(ln, lang)]
     close()
@@ -1477,12 +1486,14 @@ def act_lines(r):
             yield from walk_lines(st.get('lines', []))
 
 
+def speaker_res(sp):
+    """The Resonator a speaker is: the one whose English and zh-tw names both match."""
+    return next((res for res in RES if res['names'][EN] == plain(sp, EN) and res['names'][TW] == plain(sp, TW)), None)
+
+
 def speaker_cell(sp, lang):
-    name = cell(plain(sp, lang))
-    for res in RES:
-        if res['names'][EN] == plain(sp, EN) and res['names'][TW] == plain(sp, TW):
-            return link(lang, name, f"resonators/{res['slug']}")
-    return name
+    name, res = cell(plain(sp, lang)), speaker_res(sp)
+    return link(lang, name, f"resonators/{res['slug']}") if res else name
 
 
 def act_page(r, k, lang):
@@ -1502,13 +1513,16 @@ def act_page(r, k, lang):
               CN: f"漂泊者的名字由玩家自定，台词中写作「{player}」" + ("；部分台词随漂泊者的性别而不同。" if gendered else "。"),
               JA: f"漂泊者の名前はプレイヤーが決め、台詞では「{player}」と書く" + ("。一部の台詞は漂泊者の性別によって異なる。" if gendered else "。"),
               KO: f"방랑자의 이름은 플레이어가 정하며, 대사에서는 「{player}」로 쓴다" + (". 일부 대사는 방랑자의 성별에 따라 다르다." if gendered else ".")}[lang]
-    # the speakers in the order of their first line
-    seen, speakers = set(), []
+    # the speakers in the order of their first line, one per name in this language; of speakers
+    # that share a name here, the one with a Resonator page, so every language links the same pages
+    first = {}
     for ln in act_lines(r):
         sp = ln.get('speaker')
-        if sp and plain(sp, lang) not in seen:
-            seen.add(plain(sp, lang))
-            speakers.append(sp)
+        if sp:
+            name = plain(sp, lang)
+            if name not in first or (not speaker_res(first[name]) and speaker_res(sp)):
+                first[name] = sp
+    speakers = list(first.values())
     parts = []
     qhead = [f"## {cell(plain(q['names'], lang))}" for q in r['quests']]
     ids = [h[2] for h in headings('\n\n'.join(qhead))]
@@ -1529,9 +1543,9 @@ def act_page(r, k, lang):
         last_tip = None
         for st in q['steps']:
             if 'tip' in st:
-                t = plain(st['tip'], lang)
+                t = tuple(plain(st['tip'], x) for x in LANGS)  # repeated in all languages: once
                 if t != last_tip:
-                    parts.append(f'### {cell(t)}')
+                    parts.append(f"### {cell(plain(st['tip'], lang))}")
                 last_tip = t
             else:
                 parts += dialogue(st['lines'], lang)
@@ -1548,30 +1562,76 @@ def act_page(r, k, lang):
     write(lang, f'{story_path(r)}.md', fm, body)
 
 
+CHAPTER_LABEL = {EN: r'^Chapter [IVXLC]+', TW: r'^第.+?章', CN: r'^第.+?章', JA: r'^第.+?章', KO: r'^제\d+장'}
+
+
+def chapters():
+    """The chapters in order, each with its acts."""
+    return [(cid, [r for r in STORY if r['chapter']['id'] == cid]) for cid in sorted({r['chapter']['id'] for r in STORY})]
+
+
+def chapter_label(acts, lang):
+    """第一章, Chapter I: the chapter part of the first act label that has one."""
+    for r in acts:
+        m = re.match(CHAPTER_LABEL[lang], plain(r['label'], lang))
+        if m:
+            return m.group(0)
+    raise SystemExit(f'no chapter label in the acts of chapter {acts[0]["chapter"]["id"]} ({lang})')
+
+
+def vrange(vs, lang):
+    a, b = vs[0], vs[-1]
+    if a == b:
+        return a
+    return {EN: f'{a} to {b}', TW: f'{a} 至 {b}', CN: f'{a} 至 {b}', JA: f'{a}～{b}', KO: f'{a}~{b}'}[lang]
+
+
+def story_caveat(lang):
+    player = {EN: 'Rover', TW: '漂泊者', CN: '漂泊者', JA: '漂泊者', KO: '방랑자'}[lang]
+    return {EN: f"The player names the Rover; the story's lines write the name as {player}.",
+            TW: f"漂泊者的名字由玩家自訂，劇情台詞中寫作「{player}」。", CN: f"漂泊者的名字由玩家自定，剧情台词中写作「{player}」。",
+            JA: f"漂泊者の名前はプレイヤーが決め、ストーリーの台詞では「{player}」と書く。",
+            KO: f"방랑자의 이름은 플레이어가 정하며, 스토리 대사에서는 「{player}」로 쓴다."}[lang]
+
+
+def chapter_path(cid):
+    return f'story/chapter-{cid}'
+
+
+def chapter_index(cid, acts, lang):
+    name = plain(acts[0]['chapter']['names'], lang)
+    label = chapter_label(acts, lang)
+    vs = sorted({r['release']['version'] for r in acts}, key=vkey)
+    n, vr = len(acts), vrange(vs, lang)
+    desc = {EN: f"{name} is {L['mainQuest'][EN]} {label}, with {n} act{'s' if n > 1 else ''} added in Version{'s' if len(vs) > 1 else ''} {vr}.",
+            TW: f"{name}是{L['mainQuest'][TW]}{label}，共 {n} 幕，{vr} 版推出。",
+            CN: f"{name}是{L['mainQuest'][CN]}{label}，共 {n} 幕，{vr} 版本推出。",
+            JA: f"{name}は{L['mainQuest'][JA]}{label}で、全{n}幕、バージョン{vr}で追加された。",
+            KO: f"{josa(name, TOPIC)} {L['mainQuest'][KO]} {label}이며, {n}개의 막으로 이루어져 있고 {vr} 버전에 추가되었다."}[lang]
+    rows = [[cell(plain(r['label'], lang)), link(lang, cell(plain(r['names'], lang)), story_path(r)), r['release']['version']] for r in acts]
+    body = table([L['act'][lang], L['title'][lang], L['version'][lang]], rows)
+    fm = {'title': name, 'description': desc, 'appliesTo': applies(lang, 'story'), 'caveat': story_caveat(lang),
+          'aliases': aliases_of([plain(acts[0]['chapter']['names'], x) for x in LANGS] + [f"{chapter_label(acts, x)} {plain(acts[0]['chapter']['names'], x)}" for x in LANGS], name),
+          'sources': dedupe(version_sources([r['release']['version'] for r in acts], lang) + client_sources(lang))}
+    write(lang, f'{chapter_path(cid)}/index.md', fm, body)
+
+
 def story_index(lang):
     vs = sorted({r['release']['version'] for r in STORY}, key=vkey)
-    n = len(STORY)
-    nch = len({r['chapter']['id'] for r in STORY})
     desc = {EN: f"The Main Quests are the main story of Wuthering Waves, told in chapters and acts from Version {vs[0]} to {vs[-1]}.",
             TW: f"潮汐任務是{GAME[TW]}的主線劇情，分章與幕，於 {vs[0]} 至 {vs[-1]} 版推出。",
             CN: f"潮汐任务是{GAME[CN]}的主线剧情，分章与幕，于 {vs[0]} 至 {vs[-1]} 版本推出。",
             JA: f"潮汐任務は{GAME[JA]}のメインストーリーで、章と幕に分かれ、バージョン{vs[0]}～{vs[-1]}に追加された。",
             KO: f"조수 임무는 {GAME[KO]}의 메인 스토리로, 장과 막으로 나뉘며 {vs[0]}~{vs[-1]} 버전에 추가되었다."}[lang]
-    player = {EN: 'Rover', TW: '漂泊者', CN: '漂泊者', JA: '漂泊者', KO: '방랑자'}[lang]
-    caveat = {EN: f"The player names the Rover; the story's lines write the name as {player}.",
-              TW: f"漂泊者的名字由玩家自訂，劇情台詞中寫作「{player}」。", CN: f"漂泊者的名字由玩家自定，剧情台词中写作「{player}」。",
-              JA: f"漂泊者の名前はプレイヤーが決め、ストーリーの台詞では「{player}」と書く。",
-              KO: f"방랑자의 이름은 플레이어가 정하며, 스토리 대사에서는 「{player}」로 쓴다."}[lang]
-    parts = []
-    for cid in sorted({r['chapter']['id'] for r in STORY}):
-        acts = [r for r in STORY if r['chapter']['id'] == cid]
-        parts.append(f"## {cell(plain(acts[0]['chapter']['names'], lang))}")
-        rows = [[cell(plain(r['label'], lang)), link(lang, cell(plain(r['names'], lang)), story_path(r)), r['release']['version']] for r in acts]
-        parts.append(table([L['act'][lang], L['title'][lang], L['version'][lang]], rows))
-    fm = {'title': STORY_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'story'), 'caveat': caveat,
+    rows = []
+    for cid, acts in chapters():
+        cvs = sorted({r['release']['version'] for r in acts}, key=vkey)
+        rows.append([chapter_label(acts, lang), link(lang, cell(plain(acts[0]['chapter']['names'], lang)), chapter_path(cid)), str(len(acts)), vrange(cvs, lang)])
+    body = table([L['chapterName'][lang], L['name'][lang], L['acts'][lang], L['versionsAdded'][lang]], rows)
+    fm = {'title': STORY_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'story'), 'caveat': story_caveat(lang),
           'aliases': aliases_of([STORY_TITLE[x] for x in LANGS] + ['Main Story', 'Story', '主線劇情', '主线剧情', 'メインストーリー', '메인 스토리'], STORY_TITLE[lang]),
-          'sources': dedupe(version_sources([vs[0], vs[-1]], lang) + client_sources(lang))}
-    write(lang, 'story/index.md', fm, '\n\n'.join(parts))
+          'sources': dedupe(version_sources(vs, lang) + client_sources(lang))}
+    write(lang, 'story/index.md', fm, body)
 
 
 def main():
@@ -1599,13 +1659,15 @@ def main():
             act_page(r, k, lang)
         if STORY:
             story_index(lang)
+            for cid, acts in chapters():
+                chapter_index(cid, acts, lang)
     flush()
     remove_stale()
     write_json('resonator-order.json', [r['slug'] for r in RES])
     write_json('sidebar.json', {'versions': [vslug(v) for v in sorted(VBY, key=vkey, reverse=True)],
                                 'weaponTypes': [WEAPON_SLUG[t] for t in types],
                                 'echoPages': [f'cost-{c}' for c in COSTS],
-                                'story': [story_path(r) for r in STORY]})
+                                'story': [x for cid, acts in chapters() for x in [chapter_path(cid)] + [story_path(r) for r in acts]]})
     for p in sorted(WRITTEN):
         rel = os.path.relpath(p, DOCS).split(os.sep)
         lang = rel[0] if rel[0] in FOLDER.values() and rel[0] else 'en'

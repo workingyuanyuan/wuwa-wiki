@@ -455,8 +455,10 @@ if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal li
 		const releasedNames = new Set(['resonators', 'weapons', 'echoes'].flatMap((k) => names(k, (x) => has(k, x.id))));
 		const unreleased = [...new Set(['resonators', 'weapons', 'echoes'].flatMap((k) => names(k, (x) => !has(k, x.id))))].filter((n) => !releasedNames.has(n));
 		// A name that the game text of a released entry itself uses (a summon named in a skill, an NPC
-		// form of a resonator in a story title) is released text, not a leak.
-		const releasedText = [JSON.stringify(resonators), ...['weapons.json', 'echoes.json', 'sonatas.json'].map((f) => JSON.stringify(rec(f)))].join('\n');
+		// form of a resonator in a story title, a speaker in a released act) is released text, not a leak.
+		const storyDir = new URL('../records/story/', import.meta.url);
+		const story = existsSync(storyDir) ? readdirSync(storyDir).filter((f) => f.endsWith('.json')).map((f) => readFileSync(new URL(f, storyDir), 'utf8')) : [];
+		const releasedText = [JSON.stringify(resonators), ...['weapons.json', 'echoes.json', 'sonatas.json'].map((f) => JSON.stringify(rec(f))), ...story].join('\n');
 		for (let i = unreleased.length - 1; i >= 0; i--) if (releasedText.includes(unreleased[i])) unreleased.splice(i, 1);
 		const outs = [...llmsTxt.values(), JSON.stringify(indexJson)];
 		for (const { id } of pages) outs.push(read(mdPath(id).slice(1)));

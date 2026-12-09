@@ -1,0 +1,2871 @@
+{
+ "id": 313000,
+ "order": 31,
+ "chapter": {
+  "id": 3,
+  "names": {
+   "en": "To the Stars Yet to Shine",
+   "zh-tw": "駛向尚未點亮之星",
+   "zh-cn": "驶向尚未点亮之星",
+   "ja": "まだ灯らぬ星へ",
+   "ko": "곧 반짝일 별에게"
+  }
+ },
+ "label": {
+  "en": "Chapter III Segue",
+  "zh-tw": "第三章·幕間",
+  "zh-cn": "第三章·幕间",
+  "ja": "第三章・幕間",
+  "ko": "제3장 · 에필로그"
+ },
+ "names": {
+  "en": "Wishes in the Bell",
+  "zh-tw": "願繫鈴中",
+  "zh-cn": "愿系铃中",
+  "ja": "鈴の音に祈って",
+  "ko": "방울에 맺힌 소원"
+ },
+ "release": {
+  "version": "3.3",
+  "date": "2026-04-30",
+  "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/4613",
+  "evidence": "【潮汐任務】第三章・幕間「願繫鈴中」"
+ },
+ "quests": [
+  {
+   "id": 155000004,
+   "names": {
+    "en": "Wishes in the Bell",
+    "zh-tw": "願繫鈴中",
+    "zh-cn": "愿系铃中",
+    "ja": "鈴の音に祈って",
+    "ko": "방울에 맺힌 소원"
+   },
+   "steps": [
+    {
+     "tip": {
+      "en": "Hiyuki has been invited to the Frostlands",
+      "zh-tw": "緋雪受邀前往冰原",
+      "zh-cn": "绯雪受邀前往冰原",
+      "ja": "ルシラーの誘いを受け、氷原に向かう",
+      "ko": "히유키가 요청을 받고 빙원으로 향한다"
+     }
+    },
+    {
+     "tip": {
+      "en": "Go see Lucilla",
+      "zh-tw": "去見洛瑟菈",
+      "zh-cn": "去见洛瑟菈",
+      "ja": "ルシラーに会いに行く",
+      "ko": "루실라 만나러 가기"
+     }
+    },
+    {
+     "flow": "剧情_3_3_拉海洛主线_上半序章_1_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "What are you looking at?",
+        "zh-tw": "你在看什麼？",
+        "zh-cn": "你在看什么？",
+        "ja": "何を見ておる？",
+        "ko": "뭘 보고 있어?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "Ah, there you are. Nothing really. I've just been wondering... if I wanted to land another astronomical investment to study all the Exoswarm coming off this giant mech...",
+        "zh-tw": "啊，你來了。我只是在想像，要是我想要再拉一筆天文數字的投資，用於研究面前這個巨大機兵衍生出的各色隧群產物……",
+        "zh-cn": "喔，你来了。我只是在想象，要是我想要再拉一笔天文数字的投资，用于研究面前这个巨大机兵衍生出的各色隧群产物……",
+        "ja": "あら、来たのね。想像に耽っていただけよ。目の前の巨大なメカ……ここから派生する様々なエクソスウォームの研究費として、もう一度、天文学的な投資を引き出すにはどうすればいいか……",
+        "ko": "아, 왔어? 그냥 이 거대한 메카스카우트에서 파생된 여러 엑소스웜들을 연구하기 위해, 천문학적 규모의 투자를 한 번 더 유치하려면..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "What kind of pitch would it take to make every major player in Solaris nod along and funnel Credits into my pocket, year after year?",
+        "zh-tw": "我得編出份什麼樣的企劃案，才能讓整個索拉里斯有名有姓的勢力都點頭，每年老老實實地把錢塞進我口袋裡。",
+        "zh-cn": "我得编出份什么样的企划案，才能让整个索拉里斯有名有姓的势力都点头，每年老老实实地把钱塞进我口袋里。",
+        "ja": "ソラリス中の名だたる勢力をすべて頷かせて、私のポケットにお金を集めるには、どんな企画書をでっち上げればいいか考えていたの。",
+        "ko": "어떤 기획서를 써야 솔라리스의 거대 세력들이 고개를 끄덕이고, 매년 꼬박꼬박 내 주머니에 돈을 넣어줄지 생각하고 있었어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Have you figured it out?",
+        "zh-tw": "想到了嗎？",
+        "zh-cn": "想到了吗？",
+        "ja": "して、思いついたか？",
+        "ko": "그래서, 생각해 냈어?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "Not yet. My conscience won't let me think that far. Luckily, the man who can figure it out is back.",
+        "zh-tw": "沒有，我的道德不允許我細想，不過能想到辦法的人已經回來了。",
+        "zh-cn": "没有，我的道德不允许我细想，不过能想到办法的人已经回来了。",
+        "ja": "いえ、私の良心が許さなかったわ。でも、その方法を思いつく人が戻ってきている。",
+        "ko": "아니, 도덕적으로 좀 찔리는 구석이 있어서... 근데 그 방법을 생각해낼 법한 사람이 돌아왔거든"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "...The old man who promised me the blade? The head of the Spacetrek Collective?",
+        "zh-tw": "……那個答應為我提供刀的老爺子？深空聯合的總負責人？",
+        "zh-cn": "……那个答应为我提供刀的老爷子？深空联合的总负责人？",
+        "ja": "……妾に刀をくれると約束した、コレクティブの総責任者を務めておる年老いた男か？",
+        "ko": "... 나한테 칼을 주겠다고 약속한 그 분? 스페이스트렉 콜렉티브 총책임자 말이야?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "The very same, but don't let the quick agreement fool you. He's already thinking ten steps ahead. If Ashinohara wasn't in such dire straits, he wouldn't have agreed to forge that blade for you so easily.",
+        "zh-tw": "是，別看他當時答應得挺痛快，腦子裡估計繞過一百個彎了，要不是葦原現在是那副樣子，他不會輕易同意給你做那把刀。",
+        "zh-cn": "是，别看他当时答应得挺痛快，脑子里估计绕过一百个弯了，要不是苇原现在是那副样子，他不会轻易同意给你做那把刀。",
+        "ja": "ええ。あの時は快諾したように見えたけれど、頭の中で100回は損得勘定をしていたはずよ。葦ノ原があんな状態でなければ、あなたのために刀を作るだなんて、簡単には同意しなかったでしょうね。",
+        "ko": "맞아. 그때는 시원시원하게 약속했지만, 속으로는 백 번쯤 계산했을 거야. 아시노하라가 지금 같은 상황이 아니었다면, 그렇게 쉽게 칼을 만들어주겠다고 답하진 않았겠지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "Or at the very least, he'd have made sure he got his pound of flesh in return.",
+        "zh-tw": "至少，也得從你身上撬出足夠的價碼才肯做。",
+        "zh-cn": "多少，也得从你身上撬出足够的价码才肯做。",
+        "ja": "少なくとも、あなたから充分な対価を引き出さなければ気が済まない……あの人は。",
+        "ko": "너한테 충분한 대가를 뜯어내지 않는 한 말이야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "...I couldn't find the child. Time and space in that dimension are too fractured. My familiar lost its way.",
+        "zh-tw": "……我沒有找到那孩子，那片區域中的時空過於混亂，紙役最終都迷失了。",
+        "zh-cn": "……我没有找到那孩子，那片区域中的时空过于混乱，纸役最终都迷失了。",
+        "ja": "あの子は見つかっておらぬ。あそこは時空の乱れがあまりにも激しいのだ。送り込んだ「折り紙」も、すべて迷子になった始末。",
+        "ko": "... 그 아이를 찾지 못했어. 그 구역의 시공간이 너무 혼란스러워서 「오리가미」도 모두 길을 잃었거든"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "Hm... then we need something that can hold out longer. A better way to search?",
+        "zh-tw": "嗯……需要能堅持更久的探測手段才行嗎？",
+        "zh-cn": "嗯……需要能坚持更久的探测手段才行吗？",
+        "ja": "うーん、もっと長期的に動ける探索手段が必要ね。",
+        "ko": "음... 알았어. 더 긴 시간을 버틸 수 있는 탐사 수단이 필요한 거지?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Voidmatter reactivity has been high lately. A clear sign to follow would be best.",
+        "zh-tw": "但是最近的虛質異常活躍，最好還是要有明確的指引。",
+        "zh-cn": "但是最近的虚质异常活跃，最好还是要有明确的指引。",
+        "ja": "ここしばらく、ヴォイドマターの動きが活発になっておる。ゆえに、はっきりとした道標が必要であろう。",
+        "ko": "게다가 최근 보이드매터의 이상 활동이 더 빈번해졌어. 더 명확한 이정표가 필요해"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "That child is the Exostrider's Resonator. There's no clearer sign than that.",
+        "zh-tw": "那孩子是隧者的共鳴者，沒有比這更強烈的指引了。",
+        "zh-cn": "那孩子是隧者的共鸣者，没有比这更强烈的指引了。",
+        "ja": "あの子はエクソストライダーの共鳴者よ。これほど分かりやすい道標はないでしょう。",
+        "ko": "그 아이는 엑소스트라이더의 공명자야. 이것보다 더 명확하고 강렬한 이정표는 없어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "Looks like it's time the Exostrider was reactivated. When that happens, whether you're an annoying adult or the one meant to pilot it, I'm sure everyone will be on board, don't you think?",
+        "zh-tw": "看來讓隧者啟動的時機已經到了，在這種情況下不管是麻煩的大人還是適合駕駛的人應該都會欣然同意吧？",
+        "zh-cn": "看来让隧者启动的时机已经到了，在这种情况下不管是麻烦的大人还是适合驾驶的人应该都会欣然同意吧？",
+        "ja": "どうやら、エクソストライダーを起動させる時が来たようね。この非常事態なら、口うるさいお偉いさん方も、操縦に適したパイロットも、喜んで首を縦に振るはずよ。",
+        "ko": "엑소스트라이더를 가동할 때가 된 것 같아. 이런 상황이라면 귀찮은 어른이든 조종에 적합한 사람이든 모두 흔쾌히 동의하겠지?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "Ooh, what if we used footage of the Exostrider activating to pitch for funding?",
+        "zh-tw": "欸，你說就用隧者啟動時的影像去拉投資如何？",
+        "zh-cn": "诶，你说就用隧者启动时的影像去拉投资如何？",
+        "ja": "ねえ、エクソストライダーの起動映像を使って、出資を募るのはどうかしら？",
+        "ko": "음, 엑소스트라이더가 가동될 때의 영상을 이용해 투자를 유치하는 건 어떨까?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "And the confidentiality agreements?",
+        "zh-tw": "保密協議怎麼辦？",
+        "zh-cn": "保密协议怎么办？",
+        "ja": "……秘密保持契約は良いのか？",
+        "ko": "비밀 유지 계약은 어쩌려고?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "No sympathy for my chronic funding anxiety?",
+        "zh-tw": "那我在資金這塊的心病怎麼辦？",
+        "zh-cn": "那我在资金这块的心病怎么办？",
+        "ja": "それ以外で、この慢性的な資金難をどうするのよ？",
+        "ko": "그럼 자금 걱정에 대한 내 마음의 병은 어쩌라고?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "Fine. Go to Honami. I already approved your leave of absence.",
+        "zh-tw": "去趟穗波吧。我已經幫你處理好外出申請了。",
+        "zh-cn": "去趟穗波吧。我已经帮你处理好外出申请了。",
+        "ja": "穂波へ行きなさい。外出許可なら取っておいたわ。",
+        "ko": "호나미에 다녀 와. 네 외출 신청은 이미 내가 다 처리해 놨어"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Why?",
+        "zh-tw": "為什麼？",
+        "zh-cn": "为什么？",
+        "ja": "何故？",
+        "ko": "왜?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "To... test the blade?",
+        "zh-tw": "為了……試試刀？",
+        "zh-cn": "为了……试试刀？",
+        "ja": "そうね……刀の試し斬りとでも思ってちょうだい。",
+        "ko": "칼을... 써보기 위해서?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "Even once the Exostrider awakens, there's still a chance it fails. If it does, what you sealed in the Dimmr Plains becomes a liability...",
+        "zh-tw": "就算隧者啟動了，也有失敗的可能。那樣的話，你所封印的那片黯原會成為一個風險點……",
+        "zh-cn": "就算隧者启动了，也有失败的可能。那样的话，你所封印的那片黯原会成为一个风险点……",
+        "ja": "エクソストライダーを起動できたとしても、失敗する可能性はある。そうなれば、あなたが封印を施したディマー・プレーンズが、危険な火種になってしまう……",
+        "ko": "엑소스트라이더를 가동하더라도 실패할 가능성은 있어. 그럼 네가 봉인한 그 어둠의 평원은 위험한 곳이 될 거야..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "But it could also be our ace in the hole.",
+        "zh-tw": "但也可能成為我們翻盤的希望。",
+        "zh-cn": "但也可能成为我们翻盘的希望。",
+        "ja": "でも逆に、この局面をひっくり返す可能性になるかもしれないわ。",
+        "ko": "하지만 우리가 판을 뒤집게 해줄 희망이 될 수도 있지..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "So before I give you the thankless task of guarding those plains, go deal with matters of the heart first.",
+        "zh-tw": "所以，在我給你派發鎮守黯原這不近人情的任務前，先去解決下你自己的心病吧。",
+        "zh-cn": "所以，在我给你派发镇守黯原这不近人情的任务前，先去解决下你自己的心病吧。",
+        "ja": "だからこそ、あなたに「ディマー・プレーンズの見張り」なんていう非情な任務を命じる前に……まずは、心残りを片付けておいてもらいたいのよ。",
+        "ko": "그러니까 내가 어둠의 평원을 지키라는 야속한 임무를 너에게 내리기 전에, 먼저 네 마음의 병이나 해결해"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "...Understood. I will return in one day.",
+        "zh-tw": "……嗯，我一天後回來。",
+        "zh-cn": "……嗯，我一天后回来。",
+        "ja": "……承知した。1日あれば、充分であろう。",
+        "ko": "... 그래, 그럼 하루 뒤에 돌아올게"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "Take two. Give yourself a day to look around.",
+        "zh-tw": "兩天，多停一天吧，四處逛逛也好。",
+        "zh-cn": "两天，多停一天吧，四处转转也好。",
+        "ja": "2日よ。もう1日滞在して、辺りを見て回るのも悪くないでしょう。",
+        "ko": "이틀로 하자. 하루 더 머물면서 여기저기 둘러보는 것도 좋잖아?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "Go on. A Black Shores member will meet you there. Hmph... I still have all of Dr. Luuk's mess to clean up.",
+        "zh-tw": "去吧，黑海岸的人會負責接應你。唉……我還得回去處理陸醫生給我留下的麻煩事。",
+        "zh-cn": "去吧，黑海岸的人会负责接应你。唉……我还得回去处理陆医生给我留下的麻烦事。",
+        "ja": "行きなさい。ブラックショアの人間が手引きしてくれる手はずよ。 はぁ……私は戻って、リューク先生が残した面倒事を片付けてくるわ。",
+        "ko": "이제 가 봐, 검은 해안에서 널 맞이할 사람을 보내 줄 거야. 하아... 나는 돌아가서 루크 선생이 남긴 골치 아픈 문제나 처리해야지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Understood. I am at your call should you require it.",
+        "zh-tw": "好。需要時聯繫我。",
+        "zh-cn": "好。需要时联系我。",
+        "ja": "承った、必要なら連絡せよ。",
+        "ko": "그래, 필요하면 연락해"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "Yes, I'm listening...",
+        "zh-tw": "嗯，我在聽……",
+        "zh-cn": "嗯，我在听……",
+        "ja": "ええ、聞いているわ……",
+        "ko": "응, 듣고 있어..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lucilla",
+        "zh-tw": "洛瑟菈",
+        "zh-cn": "洛瑟菈",
+        "ja": "ルシラー",
+        "ko": "루실라"
+       },
+       "text": {
+        "en": "So it's about Denia... I see. Let's discuss it in person.",
+        "zh-tw": "和達妮婭有關嗎……晚些時候當面說吧。",
+        "zh-cn": "和达妮娅有关吗……晚些时候当面说吧。",
+        "ja": "ダーニャのことね……後で直接話しましょう。",
+        "ko": "데니아 일이라고?... 이따 만나서 얘기하자"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Head to Honami",
+      "zh-tw": "前往穗波",
+      "zh-cn": "前往穗波",
+      "ja": "穂波に向かう",
+      "ko": "호나미로 이동하기"
+     }
+    },
+    {
+     "flow": "剧情_3_3_拉海洛主线_上半序章_2_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Black Shores Contact",
+        "zh-tw": "黑海岸聯絡員（通訊中）",
+        "zh-cn": "黑海岸联络员（通讯中）",
+        "ja": "ブラックショアのメッセンジャー（通信中）",
+        "ko": "검은 해안 연락원 (통신 중)"
+       },
+       "text": {
+        "en": "Lady Miko, can you hear me?",
+        "zh-tw": "巫女大人，您聽得到嗎？",
+        "zh-cn": "巫女大人，您听得到吗？",
+        "ja": "巫女様、聞こえますか？",
+        "ko": "무녀님, 잘 들리십니까?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Yes. You may call me Hiyuki.",
+        "zh-tw": "嗯，叫我緋雪就好。",
+        "zh-cn": "嗯，叫我绯雪就好。",
+        "ja": "うむ、緋雪で良い。",
+        "ko": "네, 히유키라고 부르시죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Black Shores Contact",
+        "zh-tw": "黑海岸聯絡員（通訊中）",
+        "zh-cn": "黑海岸联络员（通讯中）",
+        "ja": "ブラックショアのメッセンジャー（通信中）",
+        "ko": "검은 해안 연락원 (통신 중)"
+       },
+       "text": {
+        "en": "Understood, Lady Hiyuki.",
+        "zh-tw": "好的，緋雪大人。",
+        "zh-cn": "好的，绯雪大人。",
+        "ja": "分かりました、緋雪様。",
+        "ko": "네, 히유키 님"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "...Mmm.",
+        "zh-tw": "……嗯。",
+        "zh-cn": "……嗯。",
+        "ja": "……ああ。",
+        "ko": "... 네"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Black Shores Contact",
+        "zh-tw": "黑海岸聯絡員（通訊中）",
+        "zh-cn": "黑海岸联络员（通讯中）",
+        "ja": "ブラックショアのメッセンジャー（通信中）",
+        "ko": "검은 해안 연락원 (통신 중)"
+       },
+       "text": {
+        "en": "Most of the Left Behind in Honami City have been relocated. But a few, the ones whose regrets run deepest, still roam the danger zones.",
+        "zh-tw": "穗波市內大部分往人都已得到妥善安置，但有部分執念過深的往人，仍在危險區域內徘徊。",
+        "zh-cn": "穗波市内大部分往人都已得到妥善安置，但有部分执念过深的往人，仍在危险区域内徘徊。",
+        "ja": "穂波市内の「過ぎし人」のほとんどは安置されましたが、一部の執念深い「過ぎし人」たちは、まだ危険区域を徘徊しています。",
+        "ko": "호나미 시의 떠나간 사람들 대부분은 이미 무사히 보내드렸습니다. 하지만 집착이 강한 일부 떠나간 사람이 아직 위험 구역을 떠돌고 있죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Black Shores Contact",
+        "zh-tw": "黑海岸聯絡員（通訊中）",
+        "zh-cn": "黑海岸联络员（通讯中）",
+        "ja": "ブラックショアのメッセンジャー（通信中）",
+        "ko": "검은 해안 연락원 (통신 중)"
+       },
+       "text": {
+        "en": "Their unfulfilled desires concentrate the Lament's power. An incident just waiting to happen.",
+        "zh-tw": "他們未被實現的強烈願望會吸引悲鳴力量聚集，誘發不可控的事件。",
+        "zh-cn": "他们未被实现的强烈愿望会吸引悲鸣力量聚集，诱发不可控的事件。",
+        "ja": "彼らの強い未練は悲鳴を引き寄せ、制御不能な事態を引き起こす可能性があります。",
+        "ko": "그들의 이루지 못한 강렬한 바람이 비명의 힘을 끌어모아, 통제하기 어려운 사건을 유발할 겁니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Black Shores Contact",
+        "zh-tw": "黑海岸聯絡員（通訊中）",
+        "zh-cn": "黑海岸联络员（通讯中）",
+        "ja": "ブラックショアのメッセンジャー（通信中）",
+        "ko": "검은 해안 연락원 (통신 중)"
+       },
+       "text": {
+        "en": "With you here, I feel better about the situation. We didn't expect you to take this on yourself...",
+        "zh-tw": "有您在，問題就簡單多了，沒想到您會來主動協助……",
+        "zh-cn": "有您在，问题就简单多了，没想到您会来主动协助……",
+        "ja": "緋雪様がいれば百人力ですが、まさか進んで協力していただけるとは……",
+        "ko": "하지만 히유키 님이 계시면 훨씬 수월해지겠네요. 직접 협조해 주실 줄은 몰랐어요..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Protecting Honami is the duty of the Miko of Flaming Sakura. I thank you for your support.",
+        "zh-tw": "守護穗波，本就是灼櫻巫女的分內事，多謝各位協助。",
+        "zh-cn": "守护穗波，本就是灼樱巫女的分内事，多谢各位协助。",
+        "ja": "穂波を守るのは、元より桜灼の巫女の務め。そなたらの協力に感謝する。",
+        "ko": "타오르는 벚꽃의 무녀로서 호나미 시를 수호하는 건 마땅히 해야 할 일입니다. 협조에 감사드립니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Actually, I have a favor to ask.",
+        "zh-tw": "而且，我也有事要拜託你們。",
+        "zh-cn": "而且，我也有事要拜托你们。",
+        "ja": "それに、妾からも頼みがあるのだ。",
+        "ko": "그리고 저도 부탁이 하나 있어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Black Shores Contact",
+        "zh-tw": "黑海岸聯絡員（通訊中）",
+        "zh-cn": "黑海岸联络员（通讯中）",
+        "ja": "ブラックショアのメッセンジャー（通信中）",
+        "ko": "검은 해안 연락원 (통신 중)"
+       },
+       "text": {
+        "en": "Oh, is it about Gyokuro, the former miko? We've already found traces that may belong to her, but nothing we can confirm yet.",
+        "zh-tw": "啊，您是指上任巫女玉露的事吧？我們已經找到了類似的頻率痕跡，但還不能確定具體的情況。",
+        "zh-cn": "啊，您是指上任巫女玉露的事吧？我们已经找到了类似的频率痕迹，但还不能确定具体的情况。",
+        "ja": "ああ、先代巫女の玉露様のことですね？似たような周波数の痕跡は見つけましたが、具体的な状況は特定できていません。",
+        "ko": "아, 선대 무녀 교쿠로 님에 관한 일 말씀이시죠? 비슷한 주파수 흔적을 찾긴 했지만, 아직 상황을 확실히 파악하진 못했습니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Black Shores Contact",
+        "zh-tw": "黑海岸聯絡員（通訊中）",
+        "zh-cn": "黑海岸联络员（通讯中）",
+        "ja": "ブラックショアのメッセンジャー（通信中）",
+        "ko": "검은 해안 연락원 (통신 중)"
+       },
+       "text": {
+        "en": "We're in the process of narrowing down her location. As soon as we learn anything, you'll be the first to know.",
+        "zh-tw": "我們在嘗試確認更具體的位置，有進展我會及時聯繫您。",
+        "zh-cn": "我们在尝试确认更具体的位置，有进展我会及时联系您。",
+        "ja": "詳細な位置を調べてみます。進展があり次第、すぐにご連絡します。",
+        "ko": "더 정확한 위치를 확인 중이니, 새 정보가 들어오는 대로 바로 연락드리겠습니다"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "I am in your debt.",
+        "zh-tw": "麻煩你們了。",
+        "zh-cn": "麻烦你们了。",
+        "ja": "手間をかけるな。",
+        "ko": "부탁드릴게요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Black Shores Contact",
+        "zh-tw": "黑海岸聯絡員（通訊中）",
+        "zh-cn": "黑海岸联络员（通讯中）",
+        "ja": "ブラックショアのメッセンジャー（通信中）",
+        "ko": "검은 해안 연락원 (통신 중)"
+       },
+       "text": {
+        "en": "Oh, it's nothing. If it weren't for you back then, I would have... Anyway, I'll leave this area to you!",
+        "zh-tw": "沒有沒有，如果當年沒有您在，我早就……總之，這裡就拜託您了！",
+        "zh-cn": "没有没有，如果当年没有您在，我早就……总之，这里就拜托您了！",
+        "ja": "いえ！あの時、緋雪様がいなければ私はとっくに……とにかく、ここはお願いします！",
+        "ko": "아닙니다. 그때 히유키 님이 없었다면 저는 이미... 아무튼, 이곳은 부탁드리겠습니다!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "You can rely on me.",
+        "zh-tw": "交給我就好。",
+        "zh-cn": "交给我就好。",
+        "ja": "妾に任せよ。",
+        "ko": "네, 저한테 맡기세요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "…Was there something else you wanted to say?",
+        "zh-tw": "你，有話想和我說？",
+        "zh-cn": "你，有话想和我说？",
+        "ja": "もしや、妾に言いたいことがあるのか？",
+        "ko": "혹시, 하고 싶으신 말이라도?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Black Shores Contact",
+        "zh-tw": "黑海岸聯絡員（通訊中）",
+        "zh-cn": "黑海岸联络员（通讯中）",
+        "ja": "ブラックショアのメッセンジャー（通信中）",
+        "ko": "검은 해안 연락원 (통신 중)"
+       },
+       "text": {
+        "en": "...N-Nothing! Lady Hiyuki, it's just... Ugh, thank you for everything you do! Goodbye!",
+        "zh-tw": "……沒什麼的！緋雪大人，嗯……就是……您辛苦了！再見！",
+        "zh-cn": "……没什么的！绯雪大人，嗯……就是……您辛苦了！再见！",
+        "ja": "……いえ、何でもありません！緋雪様、えっと……その、お疲れ様です！失礼します！",
+        "ko": "... 아닙니다, 히유키 님! 그게... 그러니까... 잘 부탁드리겠습니다! 그럼 전 이만!"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Purge the Left Behind",
+      "zh-tw": "「祓淨」往人",
+      "zh-cn": "「祓净」往人",
+      "ja": "過ぎし人を「祓う」",
+      "ko": "떠나간 사람 「정화하기」"
+     }
+    },
+    {
+     "flow": "剧情_3_3_拉海洛主线_上半序章_3_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Impassioned Youth",
+        "zh-tw": "情緒激昂的青年",
+        "zh-cn": "情绪激昂的青年",
+        "ja": "高ぶっている青年",
+        "ko": "흥분한 청년"
+       },
+       "text": {
+        "en": "You... You are...!",
+        "zh-tw": "您……您是……！",
+        "zh-cn": "您……您是……！",
+        "ja": "あ、あなたは……！",
+        "ko": "당... 당신은...!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Yes.",
+        "zh-tw": "嗯。",
+        "zh-cn": "嗯。",
+        "ja": "うむ。",
+        "ko": "맞아요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Impassioned Youth",
+        "zh-tw": "情緒激昂的青年",
+        "zh-cn": "情绪激昂的青年",
+        "ja": "高ぶっている青年",
+        "ko": "흥분한 청년"
+       },
+       "text": {
+        "en": "Miko of Flaming Sakura, you're back! I knew those monsters wouldn't stand a chance!",
+        "zh-tw": "灼櫻巫女大人，您回來了！我就知道那些怪物傷不了您！",
+        "zh-cn": "灼樱巫女大人，您回来了！我就知道那些怪物伤不了您！",
+        "ja": "桜灼の巫女様、戻ってこられたのですね！あの化け物ども相手に、あなたが負けるわけないと思っておりました！",
+        "ko": "타오르는 벚꽃의 무녀님! 돌아오셨군요! 그 괴물들이 무녀님은 해치지 못할 줄 알고 있었어요!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Impassioned Youth",
+        "zh-tw": "情緒激昂的青年",
+        "zh-cn": "情绪激昂的青年",
+        "ja": "高ぶっている青年",
+        "ko": "흥분한 청년"
+       },
+       "text": {
+        "en": "Everyone else thought we were done for, but I told them, \"Don't worry. Lady Miko will come and save us!\"",
+        "zh-tw": "他們都覺得自己會死在這，我說不會！巫女大人一定會來救我們！",
+        "zh-cn": "他们都觉得自己会死在这儿，我说不会！巫女大人一定会来救我们！",
+        "ja": "みんな、ここで死ぬと言っていましたが、私は違うと言い張ったんです！ 巫女様が必ず助けに来てくださると！",
+        "ko": "다들 여기서 죽을 거라고 생각했지만, 저는 아니라고 했어요! 무녀님은 꼭 저희를 구하러 오실 거라고요!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "...I'm sorry. I was too late.",
+        "zh-tw": "……抱歉，我來遲了。",
+        "zh-cn": "……抱歉，我来迟了。",
+        "ja": "……遅くなってすまない。",
+        "ko": "... 미안해요, 제가 늦었군요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Impassioned Youth",
+        "zh-tw": "情緒激昂的青年",
+        "zh-cn": "情绪激昂的青年",
+        "ja": "高ぶっている青年",
+        "ko": "흥분한 청년"
+       },
+       "text": {
+        "en": "It doesn't matter! You're here now, aren't you?",
+        "zh-tw": "沒關係！我這不是等到您來了嗎？",
+        "zh-cn": "没关系！我这不是等到您来了吗？",
+        "ja": "とんでもありません！こうしてお会いできたのですから！",
+        "ko": "늦긴요! 지금 와주셨잖아요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Impassioned Youth",
+        "zh-tw": "情緒激昂的青年",
+        "zh-cn": "情绪激昂的青年",
+        "ja": "高ぶっている青年",
+        "ko": "흥분한 청년"
+       },
+       "text": {
+        "en": "Please, just say it. Say the Miko of Flaming Sakura has returned, and that those monsters are finished…!",
+        "zh-tw": "請您親口告訴我吧，灼櫻巫女已親臨戰場，擊退那些怪物……！",
+        "zh-cn": "请您亲口告诉我吧，灼樱巫女已亲临战场，击退那些怪物……！",
+        "ja": "巫女様から直接聞きたかったんです。桜灼の巫女は戦場で、化け物どもを撃退したと……！",
+        "ko": "직접 말씀해 주세요. 타오르는 벚꽃의 무녀가 전장에 나타나, 괴물들을 전부 물리쳤다고...!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "The Threnodian has retreated, but I couldn't... I couldn't save you...",
+        "zh-tw": "鳴式已退去了，但我沒能……沒能救下你們……",
+        "zh-cn": "鸣式已退去了，但我没能……没能救下你们……",
+        "ja": "鳴式は退けた。だが……そなたらを救えなかった……",
+        "ko": "명식은 이미 물러났어요. 하지만 전... 여러분을 구하지 못했어요..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Impassioned Youth",
+        "zh-tw": "情緒激昂的青年",
+        "zh-cn": "情绪激昂的青年",
+        "ja": "高ぶっている青年",
+        "ko": "흥분한 청년"
+       },
+       "text": {
+        "en": "But you defeated it. Again. And one day, you'll drive it away from Ashinohara for good!",
+        "zh-tw": "但您又一次擊退了鳴式，早晚有一天，您會將鳴式徹底從葦原驅逐出去！",
+        "zh-cn": "但您又一次击退了鸣式，早晚有一天，您会将鸣式彻底从苇原驱逐出去！",
+        "ja": "ですが、鳴式を撃退したことは事実です。いつの日か必ず、巫女様なら鳴式を葦ノ原から完全に駆逐してくださいますよね！",
+        "ko": "그래도 한 번 더 명식을 물리치셨잖아요. 언젠가는 분명 아시노하라에서 명식을 완전히 쫓아내실 거예요!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Yes, I hear your wish. And I promise, one day...",
+        "zh-tw": "嗯，我已收下你的願望，總有一天……",
+        "zh-cn": "嗯，我已收下你的愿望，总有一天……",
+        "ja": "ああ。そなたの願い、しかと受け取った。いつか必ず……",
+        "ko": "네. 당신의 소원을 받아 둘게요, 언젠가는..."
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Purge the Left Behind.",
+          "zh-tw": "「祓淨」往人",
+          "zh-cn": "「祓净」往人",
+          "ja": "「過ぎし人」を「祓う」",
+          "ko": "떠나간 사람 「정화하기」"
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "flow": "剧情_3_3_拉海洛主线_上半序章_3_2",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "(I... failed their hopes.)",
+        "zh-tw": "（我……愧對了他們的期待。）",
+        "zh-cn": "（我……愧对了他们的期待。）",
+        "ja": "（妾は……皆の期待を裏切ってしまった）",
+        "ko": "(난... 그들을 실망시켰어)"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "(No matter how many times we drive it back, the Threnodian always returns.)",
+        "zh-tw": "（無論擊退多少次，鳴式總會捲土重來。）",
+        "zh-cn": "（无论击退多少次，鸣式总会卷土重来。）",
+        "ja": "（何度撃退しようとも、鳴式は必ず舞い戻ってくる）",
+        "ko": "(몇 번을 물리쳐도 명식은 다시 돌아올 거야)"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "(When will we be freed from this nightmare, Ashinohara…?)",
+        "zh-tw": "（葦原，何時才會得到解脫……）",
+        "zh-cn": "（苇原，何时才会得到解脱……）",
+        "ja": "（葦ノ原は、いつになれば解放されるのであろうか……）",
+        "ko": "(아시노하라는, 언제쯤 해방될 수 있을까...)"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Purge the Left Behind",
+      "zh-tw": "「祓淨」往人",
+      "zh-cn": "「祓净」往人",
+      "ja": "過ぎし人を「祓う」",
+      "ko": "떠나간 사람 「정화하기」"
+     }
+    },
+    {
+     "flow": "剧情_3_3_拉海洛主线_上半序章_4_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Sorrowful Man",
+        "zh-tw": "悲傷的男人",
+        "zh-cn": "悲伤的男人",
+        "ja": "悲しむ男",
+        "ko": "슬퍼하는 남자"
+       },
+       "text": {
+        "en": "This is all your fault! \"Eternal Miko,\" huh? …You're all useless! Every last one of you!",
+        "zh-tw": "都怪你們……什麼「永世巫女」……一群廢物……都是一群廢物！",
+        "zh-cn": "都怪你们……什么「永世巫女」……一群废物……都是一群废物！",
+        "ja": "全部お前らのせいだ……何が「永世巫女」だ……能無しどもめ……どいつもこいつも役立たずじゃないか！",
+        "ko": "다 당신들 때문이야... 「영세의 무녀」는 무슨... 다 쓸모없어... 쓸모없다고!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "...",
+        "zh-tw": "……",
+        "zh-cn": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Sorrowful Man",
+        "zh-tw": "悲傷的男人",
+        "zh-cn": "悲伤的男人",
+        "ja": "悲しむ男",
+        "ko": "슬퍼하는 남자"
+       },
+       "text": {
+        "en": "How do you even dare show your face in Honami…!",
+        "zh-tw": "你怎麼還敢出現在穗波……！",
+        "zh-cn": "你怎么还敢出现在穗波……！",
+        "ja": "よくもぬけぬけと、穂波に顔を出せたな……！",
+        "ko": "어떻게 감히 다시 호나미에 나타날 생각을 했지!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Sorrowful Man",
+        "zh-tw": "悲傷的男人",
+        "zh-cn": "悲伤的男人",
+        "ja": "悲しむ男",
+        "ko": "슬퍼하는 남자"
+       },
+       "text": {
+        "en": "They're dead! Everyone's dead! Hahaha… I knew it. I knew the Threnodian couldn't be defeated… I should've run away as far as I could…",
+        "zh-tw": "都死了！大家全都死了！哈哈……我早該知道的，鳴式是打不贏的……我就該逃遠點，再遠點……",
+        "zh-cn": "都死了！大家全都死了！哈哈……我早该知道的，鸣式是打不赢的……我就该逃远点，再远点……",
+        "ja": "死んだよ……！みんな死んじまったんだ！ははっ……分かってたはずだ。鳴式に勝てるわけないって……もっと遠くへ、もっと遠くへ逃げるべきだったんだ……",
+        "ko": "다 죽었어! 모두 다 죽었다고! 하하... 진작에 알았지, 명식은 이길 수 없어... 더 멀리 도망갔어야 했는데, 더 멀리..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Sorrowful Man",
+        "zh-tw": "悲傷的男人",
+        "zh-cn": "悲伤的男人",
+        "ja": "悲しむ男",
+        "ko": "슬퍼하는 남자"
+       },
+       "text": {
+        "en": "Lady Miko... Lady Miko! Please! Do something! Anything?",
+        "zh-tw": "巫女大人……巫女大人！想想辦法吧，想想辦法吧？",
+        "zh-cn": "巫女大人……巫女大人！想想办法吧，想想办法吧？",
+        "ja": "なぁ……巫女様！何とかしてくれよ？",
+        "ko": "무녀님... 무녀님! 제발 방법을 생각해 주세요, 제발요!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "I...",
+        "zh-tw": "我……",
+        "zh-cn": "我……",
+        "ja": "妾は……",
+        "ko": "전..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Sorrowful Man",
+        "zh-tw": "悲傷的男人",
+        "zh-cn": "悲伤的男人",
+        "ja": "悲しむ男",
+        "ko": "슬퍼하는 남자"
+       },
+       "text": {
+        "en": "Powerful people like you won't die even if you lose. What about us? What about ordinary people? Just wait to be torn apart?",
+        "zh-tw": "你們這些強大的人不會死的，就算輸了也不會死，我們這些普通人呢……只能等著鳴式殺死我們嗎？",
+        "zh-cn": "你们这些强大的人不会死的，就算输了也不会死，我们这些普通人呢……只能等着鸣式杀死我们吗？",
+        "ja": "お前らみたいな強い人間は死なないだろ。たとえ負けたってな。けどよ、俺たち普通の人間はどうなる……ただ鳴式に殺されるのを待つしかないのか？",
+        "ko": "당신들 같은 강한 사람은 죽지 않겠지. 진다고 해서 죽진 않을 거라고. 그치만 우리 같은 평범한 사람들은...? 명식이 우릴 죽일 날만 기다려야 되는 건가?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Sorrowful Man",
+        "zh-tw": "悲傷的男人",
+        "zh-cn": "悲伤的男人",
+        "ja": "悲しむ男",
+        "ko": "슬퍼하는 남자"
+       },
+       "text": {
+        "en": "...I knew you couldn't hold the line. I knew it couldn't be killed, but... how do we go on from here?",
+        "zh-tw": "……我知道你們守不住，我知道鳴式怎麼都殺不死，但……但怎麼辦？",
+        "zh-cn": "……我知道你们守不住，我知道鸣式怎么都杀不死，但……但怎么办？",
+        "ja": "どうせ守りきれないことは分かってるよ。鳴式を殺すなんて無理だ。なら……どうすればいいんだ？",
+        "ko": "... 당신들이 지킬 수 없다는 것도, 아무리 해도 명식을 죽일 수 없다는 것도 알아. 하지만... 그럼 어떡해야 되지?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Sorrowful Man",
+        "zh-tw": "悲傷的男人",
+        "zh-cn": "悲伤的男人",
+        "ja": "悲しむ男",
+        "ko": "슬퍼하는 남자"
+       },
+       "text": {
+        "en": "Lady Miko... Heroes...! Tell me, what should we do?!",
+        "zh-tw": "巫女大人……英雄們……！我們怎麼辦？！",
+        "zh-cn": "巫女大人……英雄们……！我们怎么办？！",
+        "ja": "なあ、教えてくれよ……巫女様、英雄様！俺たちはどうすれば良かったんだ？！",
+        "ko": "무녀님... 영웅들이여...! 우리는 어떻게 해야 하죠?!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "If you need someone to hate, let it be me.",
+        "zh-tw": "如果實在要恨的話，就來恨我吧。",
+        "zh-cn": "如果实在要恨的话，就来恨我吧。",
+        "ja": "どうしても憎まずにおれぬなら、妾を憎めばよい。",
+        "ko": "누군가를 원망하고 싶다면, 저를 원망하세요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "It's alright. Place all your pain, all your resentment upon me. May your soul be granted a moment of peace.",
+        "zh-tw": "無妨，就將所有痛苦與不甘都歸結於我一人，來讓自己的靈魂求得片刻安寧吧。",
+        "zh-cn": "无妨，就将所有痛苦与不甘都归结于我一人，来让自己的灵魂求得片刻安宁吧。",
+        "ja": "構わぬ。すべての苦痛と無念を妾にぶつけ、その魂に束の間の安らぎを抱くのだ。",
+        "ko": "괜찮아요. 모든 고통도, 억울함도 전부 저에게 돌리세요. 그렇게 당신의 영혼이 잠깐이나마 평온을 얻을 수 있다면"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Purge the Left Behind.",
+          "zh-tw": "「祓淨」往人",
+          "zh-cn": "「祓净」往人",
+          "ja": "「過ぎし人」を「祓う」",
+          "ko": "떠나간 사람 「정화하기」"
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "flow": "剧情_3_3_拉海洛主线_上半序章_4_2",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "(If I had been stronger… could I have saved them?)",
+        "zh-tw": "（如果當時我能再強一些……是否就能成功拯救他們？）",
+        "zh-cn": "（如果当时，我能再强一些……是否就能成功拯救他们？）",
+        "ja": "（妾がより強ければ……皆を救えたのだろうか？）",
+        "ko": "(그때 내가 더 강했더라면... 그들을 구할 수 있었을까?)"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "(If only I had more power...)",
+        "zh-tw": "（若我能得到更多力量……）",
+        "zh-cn": "（若我能得到更多力量……）",
+        "ja": "（さらに、大きな力があれば……）",
+        "ko": "(더 많은 힘을 얻을 수 있었다면...)"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Purge the Left Behind",
+      "zh-tw": "「祓淨」往人",
+      "zh-cn": "「祓净」往人",
+      "ja": "過ぎし人を「祓う」",
+      "ko": "떠나간 사람 「정화하기」"
+     }
+    },
+    {
+     "tip": {
+      "en": "Purge the Left Behind",
+      "zh-tw": "「祓淨」往人",
+      "zh-cn": "「祓净」往人",
+      "ja": "過ぎし人を「祓う」",
+      "ko": "떠나간 사람 「정화하기」"
+     }
+    },
+    {
+     "flow": "剧情_3_3_拉海洛主线_上半序章_5_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Nervous Girl",
+        "zh-tw": "緊張的小姑娘",
+        "zh-cn": "紧张的小姑娘",
+        "ja": "緊張している女の子",
+        "ko": "긴장한 여자아이"
+       },
+       "text": {
+        "en": "Lady Miko... Are you the Lady Miko?",
+        "zh-tw": "巫女大人……是巫女大人嗎？",
+        "zh-cn": "巫女大人……是巫女大人吗？",
+        "ja": "巫女様……あなたが巫女様だよね？",
+        "ko": "무녀님... 무녀님이신가요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nervous Girl",
+        "zh-tw": "緊張的小姑娘",
+        "zh-cn": "紧张的小姑娘",
+        "ja": "緊張している女の子",
+        "ko": "긴장한 여자아이"
+       },
+       "text": {
+        "en": "Oh! You are! You're the miko who once talked to Lady Gyokuro!",
+        "zh-tw": "啊！真的是呢！是和玉露大人在一起說過話的巫女大人！",
+        "zh-cn": "啊！真的是呢！是和玉露大人在一起说过话的巫女大人！",
+        "ja": "あ、やっぱり！玉露様と一緒にお話をしてた巫女様だ！",
+        "ko": "아! 정말이잖아! 교쿠로 님이랑 얘기한 적 있는 무녀님이네요!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nervous Girl",
+        "zh-tw": "緊張的小姑娘",
+        "zh-cn": "紧张的小姑娘",
+        "ja": "緊張している女の子",
+        "ko": "긴장한 여자아이"
+       },
+       "text": {
+        "en": "She told me about you. She said you're her most treasured family, just like my big sister and I! Your name is... um, it's...",
+        "zh-tw": "玉露大人和我說過喔，巫女大人是她最重要的家人，就像我和姐姐一樣！我記得名字是、是……",
+        "zh-cn": "玉露大人和我说过噢，巫女大人是她最重要的家人，就像我和姐姐一样！我记得名字是、是……",
+        "ja": "玉露様が言ってたの。巫女様は一番大事な家族だって。私とお姉ちゃんみたいに！ 名前は確か、えっと……",
+        "ko": "교쿠로 님이 그랬어요. 저랑 언니처럼 무녀님은 교쿠로 님한테 제일 중요한 가족이라고요! 이름도 기억하는데, 어... 뭐였더라..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Hiyuki.",
+        "zh-tw": "緋雪。",
+        "zh-cn": "绯雪。",
+        "ja": "緋雪だ。",
+        "ko": "히유키요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nervous Girl",
+        "zh-tw": "緊張的小姑娘",
+        "zh-cn": "紧张的小姑娘",
+        "ja": "緊張している女の子",
+        "ko": "긴장한 여자아이"
+       },
+       "text": {
+        "en": "Yes! Hiyuki, that's it! Such a pretty name, just like Lady Gyokuro's!",
+        "zh-tw": "對，就是這個名字！和玉露大人的名字一樣好聽！",
+        "zh-cn": "对，就是这个名字！和玉露大人的名字一样好听！",
+        "ja": "そう、それ！玉露様の名前と同じくらい素敵な名前！",
+        "ko": "맞다! 히유키! 교쿠로 님처럼 정말 예쁜 이름이에요!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nervous Girl",
+        "zh-tw": "緊張的小姑娘",
+        "zh-cn": "紧张的小姑娘",
+        "ja": "緊張している女の子",
+        "ko": "긴장한 여자아이"
+       },
+       "text": {
+        "en": "My sister said if I hid here and prayed with all my heart, Lady Miko would come and save us. So… I've been waiting.",
+        "zh-tw": "姐姐說，只要躲起來誠心祈禱，巫女大人就會來救我們。所以，我一直一直在這裡等著。",
+        "zh-cn": "姐姐说，只要躲起来诚心祈祷，巫女大人就会来救我们。所以，我一直一直在这里等着。",
+        "ja": "お姉ちゃんが言ってたの。ひっそり一生懸命お祈りすれば、巫女様が助けに来てくれるって。 だから、ずっとここで待ってたの。",
+        "ko": "언니가 그랬는데, 숨어서 경건하게 기도하면 무녀님이 우릴 구하러 올 거랬어요. 그래서 전 계속 계속 여기서 기다렸고요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Little one, what's your name? Your hands are cold. Have you been waiting long?",
+        "zh-tw": "小朋友，你叫什麼名字？你的手很冷，等很久了嗎？",
+        "zh-cn": "小朋友，你叫什么名字？你的手很冷，等很久了吗？",
+        "ja": "そなた、名はなんと言う？手が冷えておる。ずっと待っておったのか？",
+        "ko": "우리 친구는, 이름이 뭐죠? 손이 많이 찬데, 많이 기다렸나요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Nervous Girl",
+        "zh-tw": "緊張的小姑娘",
+        "zh-cn": "紧张的小姑娘",
+        "ja": "緊張している女の子",
+        "ko": "긴장한 여자아이"
+       },
+       "text": {
+        "en": "Kanna. My sister calls me Kanna.",
+        "zh-tw": "甘奈……姐姐說我的名字是甘奈。",
+        "zh-cn": "甘奈……姐姐说我的名字是甘奈。",
+        "ja": "甘奈……お姉ちゃんが、私の名前は甘奈だって。",
+        "ko": "칸나요... 언니가 제 이름은 칸나랬어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Kanna",
+        "zh-tw": "甘奈",
+        "zh-cn": "甘奈",
+        "ja": "甘奈（かんな）",
+        "ko": "칸나"
+       },
+       "text": {
+        "en": "Lady Miko... you're finally here, but my sister... She...",
+        "zh-tw": "巫女大人……你終於來了……但是，但是姐姐她……",
+        "zh-cn": "巫女大人……你终于来了……但是，但是姐姐她……",
+        "ja": "巫女様がやっと来てくれた……でも、でもお姉ちゃんが……",
+        "ko": "무녀님... 무녀님은... 드디어 왔는데... 그, 근데... 언니는..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "It's alright. I'm listening.",
+        "zh-tw": "嗯，我在聽。",
+        "zh-cn": "嗯，我在听。",
+        "ja": "うむ、聞いておる。",
+        "ko": "네. 듣고 있어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "She asked you to wait here, didn't she? She must have trusted you very much to give you such an important task.",
+        "zh-tw": "姐姐拜託你自己等在這裡對嗎？她一定是非常信任你，才把這樣的任務交給你。",
+        "zh-cn": "姐姐拜托你自己等在这里对吗？她一定是非常信任你，才把这样的任务交给你。",
+        "ja": "ここで待つよう頼まれたのだな？きっと、そなたを深く信頼していたからこそ、そのような務めを託したのであろう。",
+        "ko": "언니가 여기서 기다리라고 했죠? 언니는 분명 칸나를 믿고 이 임무를 맡겼을 거예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Kanna",
+        "zh-tw": "甘奈",
+        "zh-cn": "甘奈",
+        "ja": "甘奈（かんな）",
+        "ko": "칸나"
+       },
+       "text": {
+        "en": "A... task?",
+        "zh-tw": "……任務？",
+        "zh-cn": "……任务？",
+        "ja": "……務め？",
+        "ko": "... 임무요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Yes, a task. If not for you, I would never have found this place.",
+        "zh-tw": "嗯，如果沒有你，我根本找不到這裡。",
+        "zh-cn": "嗯，如果没有你，我根本找不到这里。",
+        "ja": "ああ。そなたがいなければ、妾はこの場所を見つけられなかった。",
+        "ko": "네. 칸나가 없었다면 전 여길 찾지 못했을 거예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "You did well, Kanna. You completed your task perfectly.",
+        "zh-tw": "所以，你出色地完成了「任務」。",
+        "zh-cn": "所以，你出色地完成了“任务”。",
+        "ja": "つまり、そなたは見事に「任務」を果たしたのだ。",
+        "ko": "그러니까 칸나는 아주 훌륭하게 「임무」를 완수한 거죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Kanna",
+        "zh-tw": "甘奈",
+        "zh-cn": "甘奈",
+        "ja": "甘奈（かんな）",
+        "ko": "칸나"
+       },
+       "text": {
+        "en": "Lady Miko, are you here to save Honami? Then… is Honami safe now?",
+        "zh-tw": "巫女大人是來救穗波的嗎？穗波得救了嗎？",
+        "zh-cn": "巫女大人是来救穗波的吗？穗波得救了吗？",
+        "ja": "巫女様は穂波を助けに来たの？穂波は助かったの？",
+        "ko": "무녀님은 호나미 시를 구하러 온 거죠? 호나미는 구원받을 수 있겠죠?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "…Mm, Honami will be fine.",
+        "zh-tw": "……嗯，穗波會好起來的。",
+        "zh-cn": "……嗯，穗波会好起来的。",
+        "ja": "……ああ、穂波は良くなる。",
+        "ko": "... 네, 호나미는 좋아질 수 있어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Kanna",
+        "zh-tw": "甘奈",
+        "zh-cn": "甘奈",
+        "ja": "甘奈（かんな）",
+        "ko": "칸나"
+       },
+       "text": {
+        "en": "Sister said you carry everyone's wishes. That you're the strongest! I knew you'd come and fix everything!",
+        "zh-tw": "姐姐說，巫女大人身上承載著大家的願望，是最強的！所以巫女大人一定會來，一定會想到辦法的。",
+        "zh-cn": "姐姐说，巫女大人身上承载着大家的愿望，是最强的！所以巫女大人一定会来，一定会想到办法的。",
+        "ja": "お姉ちゃんが言ってたよ。巫女様はみんなの願いを背負ってるから、最強なんだって！だから巫女様が助けに来て、何か方法を考えてくれるって。",
+        "ko": "언니가 그랬어요. 무녀님은 모두의 소원을 짊어진, 가장 강한 사람이라고! 그러니까 무녀님은 꼭 오실 거라고, 꼭 방법을 찾아낼 거라고 그랬어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Kanna",
+        "zh-tw": "甘奈",
+        "zh-cn": "甘奈",
+        "ja": "甘奈（かんな）",
+        "ko": "칸나"
+       },
+       "text": {
+        "en": "Um… Lady Miko, can you help me find my sister?",
+        "zh-tw": "那，巫女大人也能幫我再見到姐姐嗎？",
+        "zh-cn": "那，巫女大人也能帮我再见到姐姐吗？",
+        "ja": "じゃあ巫女様、お姉ちゃんにまた会わせてくれる？",
+        "ko": "그럼 무녀님, 제가 언니를 다시 만나게 해 주실 수 있나요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Of course. We'll both get to see our sisters again soon.",
+        "zh-tw": "當然，我們都會見到姐姐的。",
+        "zh-cn": "当然，我们都会见到姐姐的。",
+        "ja": "無論。妾もそなたも、それぞれの姉に会える日が来よう。",
+        "ko": "물론이죠, 우리 모두 언니를 만날 수 있을 거예요"
+       }
+      },
+      {
+       "options": [
+        {
+         "text": {
+          "en": "Purge the Left Behind.",
+          "zh-tw": "「祓淨」往人",
+          "zh-cn": "「祓净」往人",
+          "ja": "「過ぎし人」を「祓う」",
+          "ko": "떠나간 사람 「정화하기」"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "speaker": {
+        "en": "Kanna",
+        "zh-tw": "甘奈",
+        "zh-cn": "甘奈",
+        "ja": "甘奈（かんな）",
+        "ko": "칸나"
+       },
+       "text": {
+        "en": "When we find her, let's eat red bean pudding! We make the best red bean pudding in the whole world! If you come try it, everyone will want some!",
+        "zh-tw": "等我們找到了姐姐，就一起吃紅豆布丁好不好？我們家的紅豆布丁做得最好吃了！巫女姐姐來吃的話，就會有更多人來吃！",
+        "zh-cn": "等我们找到了姐姐，就一起吃红豆布丁好不好？我们家的红豆布丁做得最好吃了！巫女姐姐来吃的话，就会更多人来吃！",
+        "ja": "お姉ちゃんを見つけたら、一緒にあずきプリンを食べようね？うちのあずきプリン、すごく美味しいんだよ！巫女様のお姉ちゃんが食べに来たら、もっとたくさんの人が来てくれるね！",
+        "ko": "언니를 찾고 나면, 무녀님도 같이 단팥 푸딩 먹어요. 우리 집 단팥 푸딩은 세상에서 제일 맛있거든요! 무녀님이 오시면 사람들도 더 많이 올 거예요!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Then you'll need to make a lot of it. Can you manage that?",
+        "zh-tw": "那你們要做很多很多紅豆布丁了。",
+        "zh-cn": "那你们要做很多很多红豆布丁了。",
+        "ja": "ならば、たくさん作らねば。",
+        "ko": "그럼 단팥 푸딩을 많이 많이 만들어야겠네요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Kanna",
+        "zh-tw": "甘奈",
+        "zh-cn": "甘奈",
+        "ja": "甘奈（かんな）",
+        "ko": "칸나"
+       },
+       "text": {
+        "en": "Pinky promise! We'll make lots and lots of pudding!",
+        "zh-tw": "約好了！我們來做很多很多紅豆布丁！",
+        "zh-cn": "约好了！我们来做很多很多红豆布丁！",
+        "ja": "約束だよ！あずきプリン、一緒にたくさん作ろうね！",
+        "ko": "약속이에요! 우리 같이 단팥 푸딩을 많이 많이 만들기로!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Kanna",
+        "zh-tw": "甘奈",
+        "zh-cn": "甘奈",
+        "ja": "甘奈（かんな）",
+        "ko": "칸나"
+       },
+       "text": {
+        "en": "Then even if the Threnodian comes back, we'll have something to eat, and we won't be scared anymore!",
+        "zh-tw": "鳴式來了我們也有東西吃，也不會害怕了！",
+        "zh-cn": "鸣式来了我们也有东西吃，也不会害怕了！",
+        "ja": "作っておけば、鳴式に襲われても食べられるものがあるし、もう怖くないよ！",
+        "ko": "명식이 와도 먹을 게 있으면 하나도 안 무서울 거예요!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "It's a promise then. We'll make a lot of pudding.",
+        "zh-tw": "好，我們來做很多很多紅豆布丁。",
+        "zh-cn": "好，我们来做很多很多红豆布丁。",
+        "ja": "ああ……気が済むまで、あずきプリンを作ろう。",
+        "ko": "좋아요. 우리 같이 단팥 푸딩을 많이 많이 만들어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "...",
+        "zh-tw": "……",
+        "zh-cn": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_3_3_拉海洛主线_上半序章_5_2",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "(Red bean pudding... Gyokuro always did have a weakness for sweets like that.)",
+        "zh-tw": "（紅豆布丁……我記得，玉露姐很喜歡吃這類甜食。）",
+        "zh-cn": "（红豆布丁……我记得，玉露姐很喜欢吃这类甜食。）",
+        "ja": "（あずきプリン……確か、姉上もああいった甘味が好きだったな）",
+        "ko": "(단팥 푸딩... 교쿠로 언니가 이런 디저트를 아주 좋아했던 것 같은데)"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "(This time... will I find her traces and truly set her free?)",
+        "zh-tw": "（……這次，能尋到她的影蹤，將之祓淨嗎？）",
+        "zh-cn": "（……这次，能寻到她的影踪，将之祓净吗？）",
+        "ja": "（……今度こそ、姉上を見つけ出し、祓うことができるのだろうか？）",
+        "ko": "(... 이번에는 교쿠로 언니의 흔적을 찾아, 정화할 수 있을까?)"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Purge the Left Behind",
+      "zh-tw": "「祓淨」往人",
+      "zh-cn": "「祓净」往人",
+      "ja": "過ぎし人を「祓う」",
+      "ko": "떠나간 사람 「정화하기」"
+     }
+    },
+    {
+     "flow": "剧情_3_3_拉海洛主线_上半序章_6_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Lively Woman",
+        "zh-tw": "活潑的女性",
+        "zh-cn": "活泼的女性",
+        "ja": "活発な女性",
+        "ko": "활발한 여자"
+       },
+       "text": {
+        "en": "Hello, Lady Miko. I've been waiting for you for a very long time.",
+        "zh-tw": "你好呀，巫女大人，等你很久啦。",
+        "zh-cn": "你好呀，巫女大人，等你很久啦。",
+        "ja": "こんにちは、巫女様。ずっと待ってたわよ。",
+        "ko": "안녕하세요, 무녀님. 정말 오랫동안 기다렸어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lively Woman",
+        "zh-tw": "活潑的女性",
+        "zh-cn": "活泼的女性",
+        "ja": "活発な女性",
+        "ko": "활발한 여자"
+       },
+       "text": {
+        "en": "My final wish… was simply to see you one last time.",
+        "zh-tw": "我的遺願，就是想見你一面呢。",
+        "zh-cn": "我的遗愿，就是想见你一面呢。",
+        "ja": "私の未練は、あなたに会うことだったの。",
+        "ko": "무녀님을 만나보는 게 제 죽기 전 소원이었거든요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "...Your final wish?",
+        "zh-tw": "……遺願？",
+        "zh-cn": "……遗愿？",
+        "ja": "……未練、だと？",
+        "ko": "... 죽기 전 소원이요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lively Woman",
+        "zh-tw": "活潑的女性",
+        "zh-cn": "活泼的女性",
+        "ja": "活発な女性",
+        "ko": "활발한 여자"
+       },
+       "text": {
+        "en": "Yes. It's alright. I know I'm dead. I know I'm what they call a \"Left Behind\" now.",
+        "zh-tw": "沒關係，我知道自己已經死掉了，也知道大家把我這樣的存在稱為「往人」。",
+        "zh-cn": "没关系，我知道自己已经死掉了，也知道大家把我这样的存在称为“往人”。",
+        "ja": "平気よ、自分が死んでることは分かってるから。 みんなが私みたいな存在を、「過ぎし人」って呼んでることもね。",
+        "ko": "괜찮아요. 제가 이미 죽었다는 걸 알아요. 그리고 저 같은 존재를 다들 「떠나간 사람」이라고 부른다는 것도요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lively Woman",
+        "zh-tw": "活潑的女性",
+        "zh-cn": "活泼的女性",
+        "ja": "活発な女性",
+        "ko": "활발한 여자"
+       },
+       "text": {
+        "en": "But I thought if I'm going to remain like this anyway, I may as well get what I wanted before I disappear, right?",
+        "zh-tw": "但我覺得，反正都已經變成往人了，怎麼也要完成了遺願再消散吧？",
+        "zh-cn": "但我觉得，反正都已经变成往人了，怎么也要完成了遗愿再消散吧？",
+        "ja": "でもね、過ぎし人になっちゃったなら、未練を解消したいじゃない？",
+        "ko": "그래도 이왕 떠나간 사람이 된 거, 적어도 소원은 이룬 후에 사라져야 될 것 같아서요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "I've heard of cases where the Left Behind remain aware of their state, sustained by powerful desires… But for such a simple wish…",
+        "zh-tw": "嗯……的確聽說會有因願望強烈，在自知是往人的前提下仍保持理智的情況，但竟然只是為了這樣的願望……",
+        "zh-cn": "嗯……的确听说会有因愿望强烈，在自知是往人的前提下仍保持理智的情况，但竟然只是为了这样的愿望……",
+        "ja": "ふむ……強すぎる願いが、過ぎし人の理性を保たせることはあると聞くが……まさか、そのような願いのためだけとは……",
+        "ko": "음... 소원을 이루려는 의지가 강하면, 자신이 떠나간 사람인 걸 알아도 이성을 유지할 수 있다는 말을 들어본 적 있지만... 고작 이런 소원 때문에..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "You truly only wished to see me again?",
+        "zh-tw": "你的遺願，就只是想見我一面嗎？",
+        "zh-cn": "你的遗愿，就只是想见我一面吗？",
+        "ja": "そなたの未練とは、こうして妾に会うことだけなのか？",
+        "ko": "절 만나보는 게... 정말 죽기 전 소원이었다고요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lively Woman",
+        "zh-tw": "活潑的女性",
+        "zh-cn": "活泼的女性",
+        "ja": "活発な女性",
+        "ko": "활발한 여자"
+       },
+       "text": {
+        "en": "Hehe. I mean, you are a legend. You've been the Miko of Flaming Sakura since my great-grandmother's time.",
+        "zh-tw": "嘿嘿，畢竟你可是從我曾祖母那個時代起，就當上了灼櫻巫女的傳奇人物。",
+        "zh-cn": "嘿嘿，毕竟你可是从我曾祖母那个时代起，就当上了灼樱巫女的传奇人物。",
+        "ja": "ふふっ。だって、あなたは私のひいおばあちゃんの代から続く、伝説の「桜灼の巫女」だもの。",
+        "ko": "헤헤. 제 증조할머니 때부터 타오르는 벚꽃의 무녀였던 전설의 인물이시잖아요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lively Woman",
+        "zh-tw": "活潑的女性",
+        "zh-cn": "活泼的女性",
+        "ja": "活発な女性",
+        "ko": "활발한 여자"
+       },
+       "text": {
+        "en": "When I heard Honami was in danger and that the Miko of Flaming Sakura would meet the vanguard, I rushed here just to see you.",
+        "zh-tw": "我聽說穗波遇難，灼櫻巫女會趕來與先遣隊伍會合，就特意趕到這裡來見你了。",
+        "zh-cn": "我听说穗波遭难，灼樱巫女会赶来与先遣队伍会合，就特意赶到这里来见你了。",
+        "ja": "穂波が災いに遭ったら、巫女様が先遣隊と合流してくるって聞いて、ここまで会いに来たのよ。",
+        "ko": "호나미 시가 위험에 빠졌고 타오르는 벚꽃의 무녀가 선발대와 합류하러 여기 올 거라는 얘기를 들었거든요. 그 길로 바로 무녀님을 만나러 왔던 거예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "You shouldn't have taken such a risk. If you wished to see me, you could have gone to the Flaming Sakura.",
+        "zh-tw": "你不該為了這種事冒險。如果只是想見我，大可以到灼櫻去。",
+        "zh-cn": "你不该为了这种事冒险。如果只是想见我，大可以到灼樱去。",
+        "ja": "そのようなことで危険を冒すべきではない。ただ会いたいだけなら、桜灼へ参れば良かったのだ。",
+        "ko": "이런 일로 모험하지 말았어야죠. 절 만나고 싶다면 타오르는 벚꽃으로 오면 될 텐데"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lively Woman",
+        "zh-tw": "活潑的女性",
+        "zh-cn": "活泼的女性",
+        "ja": "活発な女性",
+        "ko": "활발한 여자"
+       },
+       "text": {
+        "en": "I know, I know. Everyone says you can just write your wish on the plaque and Lady Miko will see it… but I worried. What if it never reached you?",
+        "zh-tw": "我知道我知道，不過光是把願望寫在牌子上，就算說巫女大人都會看，也總會擔心疑惑「願望沒有傳達到呢」。",
+        "zh-cn": "我知道我知道，不过光是把愿望写在牌子上，就算说巫女大人都会看，也总会担心疑惑“愿望没有传达到呢”。",
+        "ja": "それはそうだけど……絵馬に願い事を書けば巫女様が見てくれるって言われても、「本当に届いてるのかな」って心配になるでしょ？",
+        "ko": "저도 알아요. 하지만 무녀님이 패에 적힌 모든 소원을 보신다고 해도, 전 「소원이 제대로 전달되지 않을까 봐」 걱정됐어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lively Woman",
+        "zh-tw": "活潑的女性",
+        "zh-cn": "活泼的女性",
+        "ja": "活発な女性",
+        "ko": "활발한 여자"
+       },
+       "text": {
+        "en": "So I came all this way to make the wish in person. I wanted to see whether it would come true.",
+        "zh-tw": "我冒險跑過來，就是為了當面向巫女大人許個願望，看看到底能不能靈驗。",
+        "zh-cn": "我冒险跑过来，就是为了当面向巫女大人许个愿望，看看到底能不能灵验。",
+        "ja": "だから危険を冒してでも、直接お願いして確かめたかったの。願いが本当に叶うのかどうかを。",
+        "ko": "제가 위험을 무릅쓰고 온 이유는 무녀님 앞에서 직접 소원을 빌고, 소원이 이뤄질 수 있는지 확인하고 싶기 때문이었죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Very well. Then tell me, what is your true wish?",
+        "zh-tw": "好吧，那你真正的願望是什麼？",
+        "zh-cn": "好吧，那你真正的愿望是什么？",
+        "ja": "分かった。して、真の願いは何だ？",
+        "ko": "하아... 그래요. 그럼 당신의 진짜 소원은 뭐죠?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lively Woman",
+        "zh-tw": "活潑的女性",
+        "zh-cn": "活泼的女性",
+        "ja": "活発な女性",
+        "ko": "활발한 여자"
+       },
+       "text": {
+        "en": "I wish for world peace. For people to stop living in fear of the Lament. I want everyone to survive it—",
+        "zh-tw": "我希望世界和平，人們不再承受悲鳴的恐懼，每個人都能在悲鳴下存活——",
+        "zh-cn": "我希望世界和平，人们不再承受悲鸣的恐惧，每个人都能在悲鸣下存活——",
+        "ja": "世界が平和になって、人々が悲鳴の恐怖に怯えなくて済むように、誰もが悲鳴の下で生きられるように――",
+        "ko": "제가 바라는 건 평화로운 세상이에요. 사람들이 비명을 두려워하지 않고, 비명으로부터 살아남을 수 있는 세상..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lively Woman",
+        "zh-tw": "活潑的女性",
+        "zh-cn": "活泼的女性",
+        "ja": "活発な女性",
+        "ko": "활발한 여자"
+       },
+       "text": {
+        "en": "Lady Miko, my wish is... \"That there will never be another Miko of Flaming Sakura.\"",
+        "zh-tw": "巫女大人，我的願望是……「不再有下一個灼櫻巫女」。",
+        "zh-cn": "巫女大人，我的愿望是……「不再有下一个灼樱巫女」。",
+        "ja": "巫女様、私の願いは……「次の桜灼の巫女が現れないこと」。",
+        "ko": "무녀님, 제 소원은... 「다음 대 타오르는 벚꽃의 무녀가 없는」 거예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "...",
+        "zh-tw": "……",
+        "zh-cn": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "I see. Then I promise you. This wish will be fulfilled.",
+        "zh-tw": "那麼，我向你保證，你的願望會實現。",
+        "zh-cn": "那么，我向你保证，你的愿望会实现。",
+        "ja": "……ならば、保証しよう。そなたの願いは必ず叶う。",
+        "ko": "그럼, 약속할게요. 당신의 소원은 이뤄질 거예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Lively Woman",
+        "zh-tw": "活潑的女性",
+        "zh-cn": "活泼的女性",
+        "ja": "活発な女性",
+        "ko": "활발한 여자"
+       },
+       "text": {
+        "en": "I know it will.",
+        "zh-tw": "我知道，我的願望一定會實現。",
+        "zh-cn": "我知道，我的愿望一定会实现。",
+        "ja": "ええ。知ってるわ。必ず叶うって。",
+        "ko": "알고 있어요. 반드시 이뤄질 거라고요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Grand Architect",
+        "zh-tw": "殘星會會長",
+        "zh-cn": "残星会会长",
+        "ja": "残星組織の組織長",
+        "ko": "잔성회 회장"
+       },
+       "text": {
+        "en": "After all, you are the Eternal Miko—",
+        "zh-tw": "畢竟，你可是「永世巫女」——",
+        "zh-cn": "毕竟，你可是「永世巫女」——",
+        "ja": "何しろ、お前は「永世巫女」なのだから――",
+        "ko": "당신은 「영세의 무녀」니까——"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Grand Architect",
+        "zh-tw": "殘星會會長",
+        "zh-cn": "残星会会长",
+        "ja": "残星組織の組織長",
+        "ko": "잔성회 회장"
+       },
+       "text": {
+        "en": "Now, now. No need for that, Lady Miko.",
+        "zh-tw": "別急著動手，巫女大人。",
+        "zh-cn": "别急着动手，巫女大人。",
+        "ja": "そう焦るな、巫女「様」。",
+        "ko": "서두르지 마세요, 무녀님"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Grand Architect",
+        "zh-tw": "殘星會會長",
+        "zh-cn": "残星会会长",
+        "ja": "残星組織の組織長",
+        "ko": "잔성회 회장"
+       },
+       "text": {
+        "en": "If you wished, you could cut down this avatar at any moment. But… I think you'll find this far more interesting.",
+        "zh-tw": "你大可以隨時把這裡連我這具分身一起砍了，但我想，你肯定會對這個感興趣。",
+        "zh-cn": "你大可以随时把这里连我这具分身一起砍了，但我想，你肯定会对这个感兴趣。",
+        "ja": "この分身ごと空間を切り捨てても構わないが、これには興味があるはずだ。",
+        "ko": "이곳도, 지금 말하고 있는 제 분신도... 당신은 언제든지 베어버릴 수 있잖아요. 그치만... 분명 이 물건에 관심 있으시겠죠?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Gyokuro's Shiratori.",
+        "zh-tw": "玉露姐的白鳥……",
+        "zh-cn": "玉露姐的白鸟……",
+        "ja": "シラトリ……これは、姉上の……",
+        "ko": "교쿠로 언니의 시라토리..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Grand Architect",
+        "zh-tw": "殘星會會長",
+        "zh-cn": "残星会会长",
+        "ja": "残星組織の組織長",
+        "ko": "잔성회 회장"
+       },
+       "text": {
+        "en": "I know the Fractsidus has caused Ashinohara its fair share of grief. But personally? I hold no ill will toward you.",
+        "zh-tw": "我知道，殘星會給葦原添了不少麻煩，但我本人對你並無敵意。",
+        "zh-cn": "我知道，残星会给苇原添了不少麻烦，但我本人对你并无敌意。",
+        "ja": "残星組織は葦ノ原に多大な迷惑をかけたが、私個人はお前に敵意などない。",
+        "ko": "잔성회가 아시노하라에 이런저런 문제를 일으킨 건 알지만, 저는 당신에게 적의가 없어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Grand Architect",
+        "zh-tw": "殘星會會長",
+        "zh-cn": "残星会会长",
+        "ja": "残星組織の組織長",
+        "ko": "잔성회 회장"
+       },
+       "text": {
+        "en": "I had dealings with the previous miko. It wasn't exactly a pleasant chat, but I promise you, her death was not by my hand.",
+        "zh-tw": "我和上任巫女有過一些接觸，雖然談得不算愉快，不過我可以向你保證，她的死和我無關。",
+        "zh-cn": "我和上任巫女有过一些接触，虽然谈得不算愉快，不过我可以向你保证，她的死和我无关。",
+        "ja": "先代の巫女とは多少の関わりがあったのだ。愉快な間柄とは言えなかったが、彼女の死が私と無関係であることは保証しよう。",
+        "ko": "전 선대 무녀와 접촉한 적 있어요. 협상이 원활하진 않았지만, 장담컨대 그 사람의 죽음은 저와 관계없는 일이에요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Grand Architect",
+        "zh-tw": "殘星會會長",
+        "zh-cn": "残星会会长",
+        "ja": "残星組織の組織長",
+        "ko": "잔성회 회장"
+       },
+       "text": {
+        "en": "Just as you once witnessed, she met the fate all Mikos of Flaming Sakura share. She died burning her future to ash to pay for the present.",
+        "zh-tw": "如你所見過的那樣，她是在灼櫻巫女宿命所指的道路上，預取盡了自己的未來而死。",
+        "zh-cn": "如你所见过的那样，她是在灼樱巫女宿命所指的道路上，预取尽了自己的未来而死。",
+        "ja": "お前が見た通り、彼女は桜灼の巫女の宿命に従い、自身の未来をすべて借り受けたことで死んだのだ。",
+        "ko": "당신이 봤듯이 타오르는 벚꽃의 무녀가 걷는 숙명이라는 길 위에서... 자신에게 남은 미래를 미리 전부 써버렸기 때문에 죽은 거죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Grand Architect",
+        "zh-tw": "殘星會會長",
+        "zh-cn": "残星会会长",
+        "ja": "残星組織の組織長",
+        "ko": "잔성회 회장"
+       },
+       "text": {
+        "en": "Aren't you even a little curious? About what I showed her?",
+        "zh-tw": "你難道不好奇，我給上任巫女看過什麼嗎？",
+        "zh-cn": "你难道不好奇，我给上任巫女看过什么吗？",
+        "ja": "私が先代に何を見せたのか、気にならないか？",
+        "ko": "궁금하지 않나요? 제가 선대 무녀에게 뭘 보여줬는지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Grand Architect",
+        "zh-tw": "殘星會會長",
+        "zh-cn": "残星会会长",
+        "ja": "残星組織の組織長",
+        "ko": "잔성회 회장"
+       },
+       "text": {
+        "en": "If this makes you uncomfortable, feel free to cut through space and leave. This face of mine, of course, is entirely at your mercy.",
+        "zh-tw": "如果我讓你有任何不快，你大可以直接斬破空間離開，這具分身當然也可以隨你處置。",
+        "zh-cn": "如果我让你有任何不快，你大可以直接斩破空间离开，这具分身当然也可以随你处置。",
+        "ja": "もし不快なら、そのまま空間を斬り裂いて去ればいい。もちろん、この分身も好きにしてくれて構わないとも。",
+        "ko": "저 때문에 불쾌하셨다면 언제든지 이곳을 베어내고 떠나셔도 좋아요. 이 분신도 당신 마음대로 처리하시고요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "No need to dull my blade.",
+        "zh-tw": "不必浪費我的刀。",
+        "zh-cn": "不必浪费我的刀。",
+        "ja": "……刀を無駄に振る気などない。",
+        "ko": "제 칼이 아깝죠"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Grand Architect",
+        "zh-tw": "殘星會會長",
+        "zh-cn": "残星会会长",
+        "ja": "残星組織の組織長",
+        "ko": "잔성회 회장"
+       },
+       "text": {
+        "en": "Hmph... She wears the exact same expression as the previous miko. I suppose one day, she too will be reduced to ashes by her own wish.",
+        "zh-tw": "唉……這副樣子和上任巫女一模一樣。看來終有一日，她也會和她姐姐一樣，被自己的誓願燒成灰燼。",
+        "zh-cn": "唉……这副样子和上任巫女一模一样。看来终有一日，她也会和她姐姐一样，被自己的誓愿烧成灰烬。",
+        "ja": "ふぅ……あの表情、先代の巫女と瓜二つだ。 どうやら遠からず、彼女も姉と同じように、自らの誓いに焼かれて灰になるだろう。",
+        "ko": "하아... 선대 무녀랑 똑같네. 언젠가 자기 언니처럼 소원 때문에 타버려서 잿더미가 될 거야"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Grand Architect",
+        "zh-tw": "殘星會會長",
+        "zh-cn": "残星会会长",
+        "ja": "残星組織の組織長",
+        "ko": "잔성회 회장"
+       },
+       "text": {
+        "en": "Oh, Eternal Miko... is she simply arrogant? Or just a coward?",
+        "zh-tw": "「永世巫女」嗎……該說她是自負，還是卑怯呢？",
+        "zh-cn": "「永世巫女」吗……该说她是自负，还是卑怯呢？",
+        "ja": "「永世巫女」か……自惚れと言うべきか、それとも卑怯と言うべきだろうか？",
+        "ko": "「영세의 무녀」라... 자만이라 해야 할까, 비겁하다고 해야 할까?"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Continue onward",
+      "zh-tw": "繼續向前",
+      "zh-cn": "继续向前",
+      "ja": "前に進む",
+      "ko": "계속 전진하기"
+     }
+    },
+    {
+     "flow": "剧情_3_3_拉海洛主线_上半序章_7_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "(A peaceful Honami... Why bother with such an illusion?)",
+        "zh-tw": "（這樣平和的穗波市……為什麼要造出這種幻境。）",
+        "zh-cn": "（这样平和的穗波市……为什么要造出这种幻境。）",
+        "ja": "（なんと穏やかな……何故、このような幻を作り出した？）",
+        "ko": "(이렇게 평화로운 호나미 시라니... 왜 이런 환상을 만든 거지?)"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_3_3_拉海洛主线_上半序章_9_2",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Gyokuro...?",
+        "zh-tw": "玉露姐……？",
+        "zh-cn": "玉露姐……？",
+        "ja": "姉上……？",
+        "ko": "교쿠로 언니...?"
+       }
+      }
+     ]
+    },
+    {
+     "flow": "剧情_3_3_拉海洛主线_上半序章_9_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "(If Ashinohara could truly be this peaceful, if their dreams could really come true… then I wouldn't have to raise my blade ever again…)",
+        "zh-tw": "（如果葦原真能有這樣平和的日子，實現他們的願望，也無需再用刀了吧……）",
+        "zh-cn": "（如果苇原真能有这样平和的日子，实现他们的愿望，也无需再用刀了吧……）",
+        "ja": "（もし葦ノ原にこれほどの平和が訪れたのなら、刀を振るわずとも人々の願いを叶えられるであろう……）",
+        "ko": "(아시노하라가 정말 이렇게 평화롭다면, 그들의 소원을 이뤄주는 데 칼을 쓰지 않아도 될 텐데...)"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Continue onward",
+      "zh-tw": "繼續向前",
+      "zh-cn": "继续向前",
+      "ja": "前に進む",
+      "ko": "계속 전진하기"
+     }
+    },
+    {
+     "tip": {
+      "en": "See who that familiar silhouette belongs to...",
+      "zh-tw": "上前看看熟悉的身影……",
+      "zh-cn": "上前看看熟悉的身影……",
+      "ja": "前に進み、懐かしいその姿を確かめる……",
+      "ko": "익숙한 사람에게 다가가기"
+     }
+    },
+    {
+     "flow": "剧情_3_3_拉海洛主线_上半序章_10_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Kanna",
+        "zh-tw": "甘奈",
+        "zh-cn": "甘奈",
+        "ja": "甘奈（かんな）",
+        "ko": "칸나"
+       },
+       "text": {
+        "en": "Lady Gyokuro, guess what? No math homework today!",
+        "zh-tw": "玉露大人，你聽我說喔！今天我不用學數學啦！",
+        "zh-cn": "玉露大人，你听我说哦！今天我不用学数学啦！",
+        "ja": "玉露様、聞いて！今日は算数をやらなくていいんだって！",
+        "ko": "교쿠로 님! 저 오늘은 수학 공부 안 해도 돼요!"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Kanna",
+        "zh-tw": "甘奈",
+        "zh-cn": "甘奈",
+        "ja": "甘奈（かんな）",
+        "ko": "칸나"
+       },
+       "text": {
+        "en": "My parents and my big sister finally taught me how to make red bean pudding. Want to try mine?",
+        "zh-tw": "爸爸媽媽和姐姐最近也教了我做紅豆布丁，今天你想不想吃我做的呀？",
+        "zh-cn": "爸爸妈妈和姐姐最近也教了我做红豆布丁，今天你想不想吃我做的呀？",
+        "ja": "お父さんとお母さんとお姉ちゃんが、最近あずきプリンの作り方を教えてくれたの。 これから作りたいんだけど、味見してくれない？",
+        "ko": "엄마 아빠랑 언니가 얼마 전에 단팥 푸딩 만드는 법 가르쳐 줬는데... 제가 만든 단팥 푸딩 한번 드셔보실래요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Gyokuro",
+        "zh-tw": "玉露",
+        "zh-cn": "玉露",
+        "ja": "玉露（ぎょくろ）",
+        "ko": "교쿠로"
+       },
+       "text": {
+        "en": "I'd love to! You know I can't resist red bean pudding. Wouldn't miss your special batch for the world, little Kanna.",
+        "zh-tw": "好啊，我可喜歡吃紅豆布丁了。小甘奈的手藝，我當然要嚐嚐看囉。",
+        "zh-cn": "好啊，我可喜欢吃红豆布丁了。小甘奈的手艺，我当然要尝尝看咯。",
+        "ja": "いいわよ。私、あずきプリンが大好きなの。甘奈ちゃんの手作りなら、もちろん食べたいわ。",
+        "ko": "좋아. 난 단팥 푸딩을 엄청 좋아하거든. 우리 칸나가 만든 건데, 당연히 먹어봐야지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Kanna",
+        "zh-tw": "甘奈",
+        "zh-cn": "甘奈",
+        "ja": "甘奈（かんな）",
+        "ko": "칸나"
+       },
+       "text": {
+        "en": "Yay! I'll go make it right now—",
+        "zh-tw": "好！那我現在就去做——",
+        "zh-cn": "好！那我现在就去做——",
+        "ja": "うん！じゃあ、作ってくるね――",
+        "ko": "네! 그럼 금방 만들어 올게요——"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Aneue, I'm here. What is it?",
+        "zh-tw": "玉露姐，我來了，什麼事？",
+        "zh-cn": "玉露姐，我来了，什么事？",
+        "ja": "姉上、参りました。何かご用でしょうか？",
+        "ko": "저 왔어요, 교쿠로 언니. 무슨 일이에요?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Gyokuro",
+        "zh-tw": "玉露",
+        "zh-cn": "玉露",
+        "ja": "玉露（ぎょくろ）",
+        "ko": "교쿠로"
+       },
+       "text": {
+        "en": "My, my. Can't a sister just want to see her favorite girl without a reason?",
+        "zh-tw": "哎~沒有事就不願意來見姐姐了？",
+        "zh-cn": "哎~没有事就不愿意来见姐姐了？",
+        "ja": "あら～用事がなきゃ、お姉ちゃんに会いに来てくれないの？",
+        "ko": "일~? 무슨 일 없으면, 언니랑 안 만나겠다는 거야?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "...That's not what I meant.",
+        "zh-tw": "……不是。",
+        "zh-cn": "……不是。",
+        "ja": "……そういうわけではありませぬ。",
+        "ko": "... 그런 거 아니에요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Gyokuro",
+        "zh-tw": "玉露",
+        "zh-cn": "玉露",
+        "ja": "玉露（ぎょくろ）",
+        "ko": "교쿠로"
+       },
+       "text": {
+        "en": "Hehe. There's that serious little face. I just wanted to chat. Always relaxes me.",
+        "zh-tw": "呵呵，總是一副嚴肅的木頭臉。我就是來找小緋雪聊聊天，和你說話比較輕鬆嘛。",
+        "zh-cn": "呵呵，总是一副严肃的木头脸。我就是来找小绯雪聊聊天，和你说话比较轻松嘛。",
+        "ja": "ふふっ、いつもそんな顔して……私はただ、可愛い緋雪ちゃんとお喋りしたいだけよ。あなたと話してると、気が楽になるの。",
+        "ko": "하, 변함없이 목석같은 얼굴이네. 그냥, 우리 히유키랑 수다나 좀 떨고 싶어서 그랬지. 너랑 얘기하면 편해지니까"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Gyokuro",
+        "zh-tw": "玉露",
+        "zh-cn": "玉露",
+        "ja": "玉露（ぎょくろ）",
+        "ko": "교쿠로"
+       },
+       "text": {
+        "en": "So? How are things at the Flaming Sakura?",
+        "zh-tw": "灼櫻那邊的情況怎麼樣？",
+        "zh-cn": "灼樱那边的情况怎么样？",
+        "ja": "桜灼のほうはどう？",
+        "ko": "타오르는 벚꽃의 상황은 어때?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "The usual. Many came to make wishes.",
+        "zh-tw": "今天來許願的人也很多。",
+        "zh-cn": "今天来许愿的人也很多。",
+        "ja": "今日も願い事をする者が多く訪れました。",
+        "ko": "오늘도 많은 사람들이 소원을 빌러 왔어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Gyokuro",
+        "zh-tw": "玉露",
+        "zh-cn": "玉露",
+        "ja": "玉露（ぎょくろ）",
+        "ko": "교쿠로"
+       },
+       "text": {
+        "en": "The Threnodian's active cycle is almost here. Death will be a frequent visitor to Ashinohara once more.",
+        "zh-tw": "鳴式的活躍期快到了，死亡將再次頻繁地造訪葦原。",
+        "zh-cn": "鸣式的活跃期快到了，死亡将再次频繁地造访苇原。",
+        "ja": "鳴式の活動期が近づいてるからね。また多くの死が訪れるでしょう。",
+        "ko": "명식의 활동 주기가 다가올 거야. 죽음은 다시 빈번하게 아시노하라를 찾아오겠지"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Gyokuro",
+        "zh-tw": "玉露",
+        "zh-cn": "玉露",
+        "ja": "玉露（ぎょくろ）",
+        "ko": "교쿠로"
+       },
+       "text": {
+        "en": "Prayers for safety, peace, victory… they pile up thickest at times like this.",
+        "zh-tw": "祈願平安，祈願解脫，祈願勝利……在這種時候總是來得很頻繁。",
+        "zh-cn": "祈愿平安，祈愿解脱，祈愿胜利……在这种时候总是来得很频繁。",
+        "ja": "無事を、解放を、勝利を願って……この時期は、願い事が増えるわ。",
+        "ko": "평안하길, 벗어나길, 승리하길... 이럴 때마다 사람들은 자주 이런 것들을 기원하곤 하고"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Gyokuro",
+        "zh-tw": "玉露",
+        "zh-cn": "玉露",
+        "ja": "玉露（ぎょくろ）",
+        "ko": "교쿠로"
+       },
+       "text": {
+        "en": "The Miko of Flaming Sakura is the bridge between people and the divine. A \"wish jar\" for all their hopes. We must listen to every single one.",
+        "zh-tw": "灼櫻巫女是人與神的橋梁，是連接民眾祈願的「許願箱」，自然都要聽著啦。",
+        "zh-cn": "灼樱巫女是人与神的桥梁，是连接民众祈愿的“许愿箱”，自然都要听着啦。",
+        "ja": "桜灼の巫女は人と神様の架け橋でもあり、民の願いを繋ぐ「賽銭箱」みたいなもの。当然、全部聞いてあげなきゃね。",
+        "ko": "타오르는 벚꽃의 무녀는 사람과 신을 연결하는 다리이자, 평범한 사람들의 소원을 전달하는 「소원상자」이니... 모두 들어주는 게 당연해"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "...Lately, I've been hearing you ring the Suzu.",
+        "zh-tw": "……我最近，總是聽到玉露姐使用「鈴」的聲音。",
+        "zh-cn": "……我最近，总是听到玉露姐使用「铃」的声音。",
+        "ja": "……近頃、姉上が「鈴」を使う音を、よく耳にします。",
+        "ko": "... 요즘 들어, 언니가 자주 「방울」을 사용하는 소리가 들려요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "To grant those wishes, you burn your future using the Suzu's power. Continue... and one day there'll be nothing left to burn.",
+        "zh-tw": "為了實現祈願，藉由鈴鐺的力量去預取自身未來的可能性……遲早會被消耗殆盡的。",
+        "zh-cn": "为了实现祈愿，借由铃铛的力量去预取自身未来的可能性……迟早会被消耗殆尽的。",
+        "ja": "願いを叶えるために、鈴の力で自らの未来の可能性を借り受ける……そのようなことを続けていれば、遅かれ早かれ、使い果たしてしまうでしょう。",
+        "ko": "소원을 이뤄주기 위해 방울의 힘으로 자신에게 주어진 미래의 가능성을 미리 써버리면... 언젠가 하나도 남지 않게 될 거예요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "You should have stepped down already, Aneue. Let me become the Miko of Flaming Sakura. Let me inherit the Suzu.",
+        "zh-tw": "玉露姐早該從灼櫻巫女的位置上退下來，讓我繼承「鈴」了。",
+        "zh-cn": "玉露姐早该从灼樱巫女的位置上退下来，让我继承「铃」了。",
+        "ja": "姉上、どうか巫女の座から退き、「鈴」を妾に引き継ぐのです。",
+        "ko": "진작에 타오르는 벚꽃의 무녀의 자리에서 물러나 저한테 「방울」을 물려주셨어야 했는데..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Gyokuro",
+        "zh-tw": "玉露",
+        "zh-cn": "玉露",
+        "ja": "玉露（ぎょくろ）",
+        "ko": "교쿠로"
+       },
+       "text": {
+        "en": "Oh, I'm perfectly fine! I've got futures to spare, you know?",
+        "zh-tw": "還好還好~姐姐的未來還多得很呢~",
+        "zh-cn": "还好还好~姐姐的未来还多得很呢~",
+        "ja": "全然大丈夫だって。お姉ちゃんの未来は、まだたーっくさんあるんだから。",
+        "ko": "괜찮아, 괜찮아~ 언니는 아직 미래가 엄청 많이 남았거든"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Gyokuro",
+        "zh-tw": "玉露",
+        "zh-cn": "玉露",
+        "ja": "玉露（ぎょくろ）",
+        "ko": "교쿠로"
+       },
+       "text": {
+        "en": "You tell me, little Hiyuki. What's got you so fixated on this? Don't tell me you're secretly in awe watching my heroics on the battlefield, and—",
+        "zh-tw": "倒是小緋雪，為什麼總是想著這個？該不會是在暗地裡仰慕姐姐在戰場上大殺四方的英姿吧——",
+        "zh-cn": "倒是小绯雪，为什么总是想着这个？该不会是在暗地里仰慕姐姐在战场上大杀四方的英姿吧——",
+        "ja": "それより緋雪ちゃん、どうしていつもそんなことばかり考えてるの？まさか、お姉ちゃんが戦場で無双する姿に、実は憧れてるとか――",
+        "ko": "근데 우리 히유키는 왜 자꾸 이런 걸 생각하는 거지? 설마 전쟁에서 적을 쓸어버리는 언니의 위엄을 내심 우러러보고 있던 거야?"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Yes. I want to be just like you.",
+        "zh-tw": "嗯。我也想和玉露姐一樣。",
+        "zh-cn": "嗯。我也想和玉露姐一样。",
+        "ja": "はい、妾は姉上のようになりたいのです。",
+        "ko": "네, 저도 언니처럼 되고 싶어요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Gyokuro",
+        "zh-tw": "玉露",
+        "zh-cn": "玉露",
+        "ja": "玉露（ぎょくろ）",
+        "ko": "교쿠로"
+       },
+       "text": {
+        "en": "Heh... you wish! You're a hundred years too early for that, you little blockhead.",
+        "zh-tw": "呵……想得美，你還早著呢，小木頭。",
+        "zh-cn": "呵……想得美，你还早着呢，小木头。",
+        "ja": "ふふっ。夢を見るのはいいけど、あなたには早いわよ。真面目ちゃんなんだから。",
+        "ko": "하아... 아직 한참 멀었네요, 우리 목석같은 아가씨..."
+       }
+      },
+      {
+       "speaker": {
+        "en": "Gyokuro",
+        "zh-tw": "玉露",
+        "zh-cn": "玉露",
+        "ja": "玉露（ぎょくろ）",
+        "ko": "교쿠로"
+       },
+       "text": {
+        "en": "Enough about the Suzu! Stay and have some pudding with me instead. I know a wonderful little shop.",
+        "zh-tw": "比起談論鈴鐺這種讓人煩心的東西，不如陪姐姐吃紅豆布丁吧？這家味道很好喔。",
+        "zh-cn": "比起谈论铃铛这种让人烦心的东西，不如陪姐姐吃红豆布丁吧？这家味道很好喔。",
+        "ja": "鈴なんかについて話すよりも、お姉ちゃんと一緒にあずきプリンでも食べない？ここのお店、美味しいのよ。",
+        "ko": "짜증 나는 방울 얘기는 넣어 두고, 이 언니랑 같이 단팥 푸딩이나 먹지 않을래? 이 집 단팥 푸딩이 진짜 맛있거든"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Gyokuro",
+        "zh-tw": "玉露",
+        "zh-cn": "玉露",
+        "ja": "玉露（ぎょくろ）",
+        "ko": "교쿠로"
+       },
+       "text": {
+        "en": "Always practicing archery under that sakura tree. What a bore! A girl your age should be out living a little!",
+        "zh-tw": "總是待在那棵灼櫻下練習射箭，多無聊，你這個年紀的女孩就該享受人生才對啊~",
+        "zh-cn": "总是待在那棵灼樱下练习射箭，多无聊，你这个年纪的女孩就该享受人生才对啊~",
+        "ja": "いつも桜の下で弓の稽古ばかりしてちゃ、つまんないでしょ。あなたくらいの年頃の子は、遊ばなきゃダメよ～",
+        "ko": "매일 타오르는 벚꽃나무 아래서 활쏘기 연습만 하는 건 너무 지루하잖아. 너 같은 소녀는 인생을 즐겨야지~"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "...Here we go again. You know I don't care about any of that.",
+        "zh-tw": "……玉露姐每次都這樣，明明知道我根本不喜歡那些東西。",
+        "zh-cn": "……玉露姐每次都这样，明明知道我根本不喜欢那些东西。",
+        "ja": "……姉上は、いつもそうです。そのようなものを妾が好まぬことなど、知っておるでしょう。",
+        "ko": "... 언니는 늘 이렇죠. 제가 그런 것들을 싫어하는 걸 알면서"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "I'm going back.",
+        "zh-tw": "我先回去了。",
+        "zh-cn": "我先回去了。",
+        "ja": "お先に失礼します。",
+        "ko": "저 먼저 돌아갈게요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Gyokuro",
+        "zh-tw": "玉露",
+        "zh-cn": "玉露",
+        "ja": "玉露（ぎょくろ）",
+        "ko": "교쿠로"
+       },
+       "text": {
+        "en": "You sure? Come on, consider granting your big sister's wish.",
+        "zh-tw": "真的不一起吃？就當實現姐姐的願望嘛~",
+        "zh-cn": "真的不一起吃？就当实现姐姐的愿望嘛~",
+        "ja": "本当に食べなくていいの～？お姉ちゃんのお願いだと思って聞いてよ。",
+        "ko": "진짜 같이 안 먹을 거야? 이 언니의 소원인데~"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "I only came because you called. I put my work on hold. I can't stay too long.",
+        "zh-tw": "是玉露姐叫我，我才擱置了事情過來的，不能耽擱太久。",
+        "zh-cn": "是玉露姐喊我，我才搁置了事情过来的，不能耽搁太久。",
+        "ja": "姉上に呼ばれたため、用事を置いて参ったのです。あまり長くは空けられませぬ。",
+        "ko": "언니가 불러서 일도 미뤄두고 온 거예요. 너무 오래 있으면 안 돼요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Besides... I don't like red bean pudding.",
+        "zh-tw": "我也……不喜歡吃紅豆布丁。",
+        "zh-cn": "我也……不喜欢吃红豆布丁。",
+        "ja": "それに、妾は……あずきプリンなど好きではありませぬ。",
+        "ko": "그리고... 전 단팥 푸딩 안 좋아해요"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Gyokuro",
+        "zh-tw": "玉露",
+        "zh-cn": "玉露",
+        "ja": "玉露（ぎょくろ）",
+        "ko": "교쿠로"
+       },
+       "text": {
+        "en": "Huh?! I keep forgetting you have the world's most boring palate. What a shame.",
+        "zh-tw": "喔！差點忘了，你不愛吃這些甜食。嘖嘖，可惜。",
+        "zh-cn": "喔！差点忘了，你不爱吃这些甜食。啧啧，可惜。",
+        "ja": "あら！そうだ、緋雪ちゃんは甘いものが苦手だったわね。ちぇっ、残念。",
+        "ko": "맞다! 넌 이런 디저트 같은 거 안 좋아하는 거 깜빡했네. 에휴, 아쉬워라"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Gyokuro",
+        "zh-tw": "玉露",
+        "zh-cn": "玉露",
+        "ja": "玉露（ぎょくろ）",
+        "ko": "교쿠로"
+       },
+       "text": {
+        "en": "I'll just have to enjoy it all by my lonesome, then!",
+        "zh-tw": "那姐姐我就自己去啦~",
+        "zh-cn": "那姐姐我就自己去啦~",
+        "ja": "じゃあ、お姉ちゃん一人で行ってくるわ～",
+        "ko": "그럼 언니 혼자 다 먹어야겠다~"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "Gyokuro never once spoke of her own wishes. She lived only to grant the wishes of others.",
+        "zh-tw": "玉露姐從來沒有提及自己的願望，只是為別人實現祈願。",
+        "zh-cn": "玉露姐从来没有提及自己的愿望，只是为别人实现祈愿。",
+        "ja": "姉上は、決して自分の願いを口にせず、ただ他人の願いを叶え続けた。",
+        "ko": "언니는 한 번도 자신의 소원을 언급한 적 없어. 그저 다른 사람의 소원만 이뤄줄 뿐"
+       }
+      },
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "If only... I had chosen to go with her.",
+        "zh-tw": "那時候……如果我選擇陪她，就好了。",
+        "zh-cn": "那时候……如果我选择陪她，就好了。",
+        "ja": "あの時……共に過ごす道を選んでいれば良かったのだろうか。",
+        "ko": "그때... 내가 같이 있었으면 좋았을 텐데"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Enter the snack shop",
+      "zh-tw": "進入甜品店",
+      "zh-cn": "进入甜品店",
+      "ja": "スイーツ店に入る",
+      "ko": "디저트 가게 진입하기"
+     }
+    },
+    {
+     "flow": "剧情_3_3_拉海洛主线_上半序章_11_1",
+     "lines": [
+      {
+       "speaker": {
+        "en": "Hiyuki",
+        "zh-tw": "緋雪",
+        "zh-cn": "绯雪",
+        "ja": "緋雪（ひゆき）",
+        "ko": "히유키"
+       },
+       "text": {
+        "en": "(...I should go there. One more look will be enough…)",
+        "zh-tw": "（……去看看吧，再看一眼也好。）",
+        "zh-cn": "（……去看看吧，再看一眼也好。）",
+        "ja": "（……行くとしよう。かつての名残を、もう一度惜しむだけだとしても）",
+        "ko": "(... 가서 보자. 한 번이라도 좋으니)"
+       }
+      }
+     ]
+    },
+    {
+     "tip": {
+      "en": "Accept the Grand Architect's invitation",
+      "zh-tw": "接受會長的邀請",
+      "zh-cn": "接受会长的邀请",
+      "ja": "組織長の招待に応じる",
+      "ko": "회장의 초대에 응하기"
+     }
+    }
+   ],
+   "other": []
+  }
+ ],
+ "slug": "wishes-in-the-bell"
+}

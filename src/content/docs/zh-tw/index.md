@@ -68,5 +68,5 @@ sources:
 | [喚取](/zh-tw/systems/convene/) | 6 種卡池；80 次內必得 5 星 |
 | [伺服器與時間](/zh-tw/systems/servers-and-time/) | 5 個伺服器 |
 | [戰鬥機制](/zh-tw/systems/combat/) | 6 種異常效應；諧度破壞；同奏 |
-| [潮汐任務](/zh-tw/story/) | 4 章，1.0 至 3.8 版 |
+| [潮汐任務](/zh-tw/story/) | 4 章，1.0 至 3.8 版：[第一章](/zh-tw/story/chapter-1/)、[第二章](/zh-tw/story/chapter-2/)、[第三章](/zh-tw/story/chapter-3/)、[第四章](/zh-tw/story/chapter-4/) |
 | [社群攻略](/zh-tw/community/) | 1 份強度榜；10 部影片對 5 名共鳴者的攻略 |

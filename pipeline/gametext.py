@@ -17,7 +17,7 @@ What a text value becomes (decided per markup; README.md repeats it):
   <color=X>..</color> presentation: tag dropped, text kept.
   <size=N>..</size>   presentation (a heading drawn larger, or a spacer line): tag
                       dropped, text kept; a spacer leaves an empty line.
-  <i> <b> <u>         presentation: tag dropped, text kept.
+  <i> <b> <u> <word>  presentation (<word>: keep the words on one line): tag dropped, text kept.
   <te href=N>..</te>  a link to a term's explanation: tag dropped, the term kept; the
                       term id is noted in self.links under the text's `where`.
   <ano=A>B</ano>      an annotation A drawn above B (furigana in Japanese, a second
@@ -57,9 +57,9 @@ IPT = re.compile(r'\{Cus:Ipt,Touch=(.*?) PC=(.*?) Gamepad=(.*?)\}')
 ANO = re.compile(r'<ano=[^>]*>(.*?)</ano>', re.S)
 STRIKE = re.compile(r'<s>(.*?)</s>', re.S)
 TERM = re.compile(r'<te href=(\d+)>')
-DROP = re.compile(r'</?(?:color|size|te|i|b|u)(?:[= ][^<>]*)?>')
+DROP = re.compile(r'</?(?:color|size|te|i|b|u|word)(?:[= ][^<>]*)?>')
 # What may not remain in a record: any of the game's tags, any brace placeholder.
-LEFT = re.compile(r'</?(?:color|size|te|i|b|u|s|ano|SapTag|br|p)\b[^<>]*>|[{}]')
+LEFT = re.compile(r'</?[A-Za-z][A-Za-z0-9]*(?:[= ][^<>]*)?>|[{}]')  # any tag, not only those read above
 
 
 class TextError(Exception):

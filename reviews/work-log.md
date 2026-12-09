@@ -46,3 +46,15 @@ Who wrote and checked what, with which model, and how much was checked.
 - `build_story.py` writes 33 acts and holds back 9 (two quests without a story review entry, three missing flow states, a team-name variable, three texts missing in a global language); only Chapter I Act I (`110010`) is written for now, to be shown first. Written by the main agent (Claude Opus 5.5).
 - Checked: the record's lines against `lint_page.py` in five languages (every quote line is a record line, speaker names included); `check_records.py` on all 33 acts.
 - Prose ledger: 236 new units read by Claude Sonnet 5.5; 2 flags (the Japanese and Korean caveats described what the page gives for lines that differ by the Rover's gender), rewritten in all five languages as a fact about the lines.
+
+## 2026-12-09: the main story, the other acts
+
+- The other 32 writable acts written in the first act's layout: 33 acts, 170 pages in five languages; the 9 held acts stay out until their gaps are read from the quest data.
+- `gametext.py` drops `<word>` (Japanese: keep the words on one line), found in two Chapter IV titles; the check for leftover markup now fails for any tag, not only those the reader knows.
+- The story index cites the notice of every version in its table, not only the first and last.
+- Checked: `lint_page.py` on all 170 story pages; `check_records.py` on all 33 acts.
+- One index page per chapter (`story/chapter-N/`), linked from the home pages; `story/` lists the chapters. The single index outgrew the first 5,000 extracted characters in English.
+- A line nobody speaks (narration, the recap at the start of Chapter III) is a quote of its own: one quote of 18 recap lines outweighed the page for Readability, which then dropped the answer line in Chinese.
+- Speakers and repeated quest objectives are deduplicated so that every language lists the same speakers' pages and the same headings; a speaker of a released act counts as released text in the unreleased-name check; a heading or a link text that is a client string is game text for `check_prose.py`.
+- Prose ledger: 5,760 new units read by Claude Sonnet 5.5; 3 flags, all quest objectives that the reader took for headings restating the one before (distinct steps in the client's story review), accepted.
+- `pnpm verify` passes: 1,065 pages.
