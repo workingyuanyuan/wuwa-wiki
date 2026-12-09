@@ -29,6 +29,8 @@
 //     output names an unreleased resonator, weapon or echo (when cache/candidates.json is present).
 // 14. Prose ledger: every unit of the site's own prose has been read against
 //     scripts/prose-rubric.md and is recorded in reviews/prose-ledger.json (scripts/prose-review.mjs).
+// 15. Home counts: the counts in each language's home-page table match records/
+//     (scripts/check-home-counts.mjs).
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
@@ -43,6 +45,7 @@ import { readPages, readPending } from '../src/lib/content-index.mjs';
 import { checkFound } from './check-found.mjs';
 import { checkHeaderAndOutputs, checkSelfReference, checkOpening, checkFootnotes, checkCommunity } from './check-page-text.mjs';
 import { checkProse } from './prose-review.mjs';
+import { checkHomeCounts } from './check-home-counts.mjs';
 
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const LIMIT = 5000;
@@ -464,6 +467,9 @@ if (!/^Content-Signal: /m.test(robots)) fail('robots.txt', 'no Content-Signal li
 		console.log('note: cache/candidates.json is absent; the unreleased-name check did not run');
 	}
 }
+
+// 15. Home counts: the hand-written home pages give the numbers the records give.
+checkHomeCounts(fail);
 
 // 14. Prose ledger: text the site writes itself, read once by a reader.
 await checkProse(fail, DIST);
