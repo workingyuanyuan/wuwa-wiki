@@ -62,9 +62,10 @@ sources:
 | [共鸣者](/zh-cn/resonators/) | 61 名共鸣者（五星 49、四星 12） |
 | 各属性共鸣者 | [冷凝](/zh-cn/resonators/glacio/)、[热熔](/zh-cn/resonators/fusion/)、[导电](/zh-cn/resonators/electro/)、[气动](/zh-cn/resonators/aero/)、[衍射](/zh-cn/resonators/spectro/)、[湮灭](/zh-cn/resonators/havoc/) |
 | [武器](/zh-cn/weapons/) | 5 种武器共 124 把 |
-| [声骸](/zh-cn/echoes/) | 183 个声骸（COST 4、3、1） |
+| [声骸](/zh-cn/echoes/) | 186 个声骸（COST 4、3、1） |
 | [合鸣效果](/zh-cn/sonatas/) | 37 组合鸣 |
 | [版本](/zh-cn/versions/) | 23 个版本，1.0 至 3.8 |
 | [唤取](/zh-cn/systems/convene/) | 6 种卡池；80 次内必得 5 星 |
 | [服务器与时间](/zh-cn/systems/servers-and-time/) | 5 个服务器 |
+| [战斗机制](/zh-cn/systems/combat/) | 6 种异常效应；谐度破坏；同奏 |
 | [社群攻略](/zh-cn/community/) | 1 份强度榜；10 部视频对 5 名共鸣者的攻略 |

@@ -17,3 +17,11 @@ Who wrote and checked what, with which model, and how much was checked.
 - Mechanics (`records/mechanics.json`, 29 facts: 心 8, 莉莉 2, 景燃 9, 锁暝 8, 清宵 2): from the "leads for fact pages" of the ten readers' reports. Writer: Claude Opus 5.5, one agent per Resonator, which dropped every lead the client's text already states, the creators' own sums and estimates, judgments and advice, and confirmed the rest at the cited second from frames and burned-in subtitles. The main agent removed one clause a writer had worked out (裁春 in a Unison team) and one English detail the other languages lacked.
 - Checked: Gemini 4 Neon (medium, through agy) watched a clip around each cited second: 29 facts, 28 supported, 1 partly (景燃's extra falling motion, which the creator gives for the dodge cancel); that one was rewritten with its condition and supported on a second check.
 - Prose ledger: 182 new units read by Claude Sonnet 5.5, none flagged.
+
+## 2026-12-09: the combat mechanics page `systems/combat`
+
+- Source: the client's term explanations (`Term<N>_Title`, `Term<N>_Desc` in Textmaps; placeholders from `BinData/Term/termconfig.json`), the terms a player can tap in a skill text. `build_records.py` now records in `records/glossary.json` every term that the texts of the records link (349), with the records that link it. The page shows 20 of them in three sections (Negative Status, Tune Break, Unison), as the client gives them, and the Resonators of each matching combat role from `role/roletag`. Written by the main agent (Claude Opus 5.5); no delegate.
+- Checked: the only placeholders on the page (Unison Response 1 stack, 30 s; Unison Boon 3%, 2 stacks; Hack - Interfered 8 s) agree with the values in 心's and 锁暝's own skill text; the quoted lines of three terms in English and Japanese match the raw client text line for line.
+- The guide leads that pointed here (Electro Flare halving its stacks and turning into Electro Rage at 10, Unison casting the Intro on a switch) are in these texts, so no secondary source was added.
+- Home pages: the Echo count was corrected from 183 to 186 (left behind by the three Echoes dated earlier that day).
+- Prose ledger: the new aliases changed the name masking, so 413 units were read again by Claude Sonnet 5.5; 15 flags, all community table cells whose header names the creator, accepted with that reason.

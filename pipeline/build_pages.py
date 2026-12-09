@@ -65,6 +65,7 @@ BANNERS = load('banners.json')
 WEAPONS = load('weapons.json')
 ECHOES = load('echoes.json')
 SONATAS = load('sonatas.json')
+GLOSSARY = {t['id']: t for t in load('glossary.json')}
 RES = [json.load(open(p, encoding='utf8')) for p in sorted(glob.glob(os.path.join(ROOT, 'records', 'resonators', '*.json')))]
 VBY = {v['version']: v for v in VERSIONS}
 GAME = {EN: 'Wuthering Waves', TW: '《鳴潮》', CN: '《鸣潮》', JA: '『鳴潮』', KO: '『명조: 워더링 웨이브』'}
@@ -388,6 +389,11 @@ def applies(lang, what):
                  CN: f'《鸣潮》国际服，{v} 版本；数值与效果文本来自游戏客户端 {gv}（资源 {rv}）',
                  JA: f'『鳴潮』グローバル版、バージョン{v}。数値と効果のテキストはゲームクライアント{gv}（リソース{rv}）のものである',
                  KO: f'명조: 워더링 웨이브 글로벌 서비스 {v} 버전. 수치와 효과 텍스트는 게임 클라이언트 {gv}(리소스 {rv}) 기준이다'},
+        'terms': {EN: f'Wuthering Waves global service, version {v}; term explanations and combat roles from the game client {gv} (resources {rv})',
+                  TW: f'《鳴潮》國際服，{v} 版；名詞說明與戰鬥定位出自遊戲客戶端 {gv}（資源 {rv}）',
+                  CN: f'《鸣潮》国际服，{v} 版本；名词说明与战斗定位来自游戏客户端 {gv}（资源 {rv}）',
+                  JA: f'『鳴潮』グローバル版、バージョン{v}。用語の説明と戦闘での役割はゲームクライアント{gv}（リソース{rv}）のものである',
+                  KO: f'명조: 워더링 웨이브 글로벌 서비스 {v} 버전. 용어 설명과 전투 역할은 게임 클라이언트 {gv}(리소스 {rv}) 기준이다'},
         'versions': {EN: f'Wuthering Waves global service, Versions 1.0 to {v}; dates and new content from the official notices',
                      TW: f'《鳴潮》國際服，1.0 至 {v} 版；日期與新內容出自官方公告',
                      CN: f'《鸣潮》国际服，1.0 至 {v} 版本；日期与新内容来自官方公告',
@@ -761,6 +767,65 @@ def sonatas_page(lang):
           'aliases': aliases_of([SONATA_TITLE[x] for x in LANGS] + ['Sonata sets', 'Echo sets'], SONATA_TITLE[lang]),
           'sources': client_sources(lang)}
     write(lang, 'sonatas.md', fm, body)
+
+
+# ---------------------------------------------------------------- combat mechanics
+
+# The page's sections: the term whose explanation opens the section, the role tags (role/roletag)
+# that name it, then the terms explained under it. Ids are the client's term ids (Term/termconfig).
+COMBAT = [
+    (850180, (28, 29, 27, 26, 25, 24), (150811, 850008, 850012, 850011, 850010, 850013, 850009, 150806, 110809)),
+    (100001, (33, 36, 38, 34, 35), (100002, 100004, 100003, 100005, 151101, 151104)),
+    (131110, (39,), (131112, 131111)),
+]
+COMBAT_TITLE = {EN: 'Combat mechanics', TW: '戰鬥機制', CN: '战斗机制', JA: '戦闘システム', KO: '전투 시스템'}
+
+
+def term_name(i, lang):
+    """A term's name as a label: the client's title without the brackets some languages put round it."""
+    n = GLOSSARY[i]['names'][lang].strip()
+    return n[1:-1] if n[:1] + n[-1:] in ('【】', '「」') else n
+
+
+def combat_page(lang):
+    missing = [i for sec in COMBAT for i in (sec[0],) + sec[2] if i not in GLOSSARY]
+    if missing:
+        raise SystemExit(f'combat page: terms not in records/glossary.json: {missing}')
+    tags = {}
+    for r in RES:
+        for t in r['tags']:
+            tags.setdefault(t['id'], (t, []))[1].append(r)
+    nb, tb, un = (term_name(i, lang) for i in (850180, 100001, 131110))
+    count = len(COMBAT[0][1])
+    desc = {EN: f'Combat has {count} Negative Statuses, Tune Break when the Off-Tune Level is full, and Unison.',
+            TW: f'戰鬥有 {count} 種{nb}、【偏諧值】滿時的{tb}，以及{un}。',
+            CN: f'战斗有 {count} 种{nb}、【偏谐值】满时的{tb}，以及{un}。',
+            JA: f'戦闘には{count}種の{nb}、【不協和値】が最大のときの{tb}、そして{un}がある。',
+            KO: f'전투에는 {count}가지 {nb}, 「부조화 수치」가 가득 찼을 때의 {tb}, 그리고 {josa(un, SUBJ)} 있다.'}[lang]
+    resp, boon = term_name(131112, lang), term_name(131111, lang)
+    caveat = {EN: f'{resp} does not take effect in Co-op Mode, and only Resonators who can trigger {resp} gain {boon}.',
+              TW: f'{resp}在多人遊戲中不會生效，而且只有能{resp}的角色才能獲得{boon}。',
+              CN: f'{resp}在联机状态下不会生效，而且只有能{resp}的角色才能获得{boon}。',
+              JA: f'{resp}はマルチプレイ中は無効で、{boon}を得られるのは{resp}できるキャラだけである。',
+              KO: f'{josa(resp, TOPIC)} 멀티플레이 상태에서는 적용되지 않으며, {josa(boon, TOPIC)} {resp}할 수 있는 캐릭터만 획득한다.'}[lang]
+    parts = []
+    for head, tag_ids, terms in COMBAT:
+        parts.append(f'## {cell(term_name(head, lang))}')
+        parts.append(quote_block(GLOSSARY[head]['text'], lang))
+        rows = []
+        for t in tag_ids:
+            tag, rs = tags[t]
+            rows.append([cell(tag['names'][lang]), sep(lang).join(link(lang, cell(rname(r, lang)), f"resonators/{r['slug']}") for r in rs)])
+        parts.append(table([L['roles'][lang], L['resonators'][lang]], rows))
+        for i in terms:
+            parts.append(f'### {cell(term_name(i, lang))}')
+            parts.append(quote_block(GLOSSARY[i]['text'], lang))
+    names = [term_name(sec[0], x) for x in LANGS for sec in COMBAT]
+    extra = ['Negative Status', 'Tune Break', 'Off-Tune Level', 'Unison', 'Electro Flare', 'Electro Rage']
+    fm = {'title': COMBAT_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'terms'), 'caveat': caveat,
+          'aliases': aliases_of([COMBAT_TITLE[x] for x in LANGS] + names + extra, COMBAT_TITLE[lang]),
+          'sources': client_sources(lang)}
+    write(lang, 'systems/combat.md', fm, '\n\n'.join(parts))
 
 
 # ---------------------------------------------------------------- resonators
@@ -1288,6 +1353,7 @@ def main():
             echo_page(c, lang)
         echoes_index(lang)
         sonatas_page(lang)
+        combat_page(lang)
         for r in RES:
             resonator_page(r, lang)
             profile_page(r, lang)

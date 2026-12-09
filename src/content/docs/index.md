@@ -62,9 +62,10 @@ sources:
 | [Resonators](/resonators/) | 61 resonators (49 five-star, 12 four-star) |
 | Resonators by attribute | [Glacio](/resonators/glacio/), [Fusion](/resonators/fusion/), [Electro](/resonators/electro/), [Aero](/resonators/aero/), [Spectro](/resonators/spectro/), [Havoc](/resonators/havoc/) |
 | [Weapons](/weapons/) | 124 weapons of 5 types |
-| [Echoes](/echoes/) | 183 echoes (COST 4, 3 and 1) |
+| [Echoes](/echoes/) | 186 echoes (COST 4, 3 and 1) |
 | [Sonata effects](/sonatas/) | 37 Sonata sets |
 | [Versions](/versions/) | 23 versions, 1.0 to 3.8 |
 | [Convene](/systems/convene/) | 6 banner types; a 5-star within 80 Convenes |
 | [Servers and time](/systems/servers-and-time/) | 5 servers |
+| [Combat mechanics](/systems/combat/) | 6 Negative Statuses; Tune Break; Unison |
 | [Community guides](/community/) | 1 tier list; guides to 5 resonators from 10 videos |

@@ -6,7 +6,7 @@ Reads cache/arikatsu/<commit>/ (fetch_data.py; commit in records/pins.json) and
 records/released.json. Writes, for released ids only (fail closed: a missing or empty
 released.json writes no entity record and removes the ones there):
   records/resonators/<slug>.json, records/weapons.json, records/echoes.json,
-  records/sonatas.json
+  records/sonatas.json, records/glossary.json
 and always records/terms.json (the game's labels) and cache/candidates.json (every
 entry the client holds, playable or not, for whoever fills released.json).
 
@@ -502,9 +502,42 @@ def read_released():
 	return {k: {str(i): v for i, v in (data.get(k) or {}).items()} for k in KINDS}
 
 
+def glossary(b, resonators, weapons, echoes, sonatas):
+	"""The term explanations that the recorded texts link (<te href=N>), each with its name, its
+	text (placeholders filled from Term/termconfig) and the records whose texts link it. Read
+	after every entity record is built, so only texts that a record holds count."""
+	owners = {f'resonator {r["ids"][0]}': ('resonators', r['slug']) for r in resonators}
+	owners.update({f'weapon {w["id"]}': ('weapons', w['id']) for w in weapons})
+	owners.update({f'echo {e["id"]}': ('echoes', e['id']) for e in echoes})
+	owners.update({f'sonata {x["id"]}': ('sonatas', x['id']) for x in sonatas})
+	used = defaultdict(lambda: defaultdict(list))
+	for where, ids in list(b.gt.links.items()):
+		if where in owners:
+			kind, key = owners[where]
+			for i in ids:
+				if key not in used[i][kind]:
+					used[i][kind].append(key)
+	params = {t['Id']: t['Placeholder'] for t in table('Term/termconfig')}
+	out = []
+	for i in sorted(used):
+		w = f'term {i}'
+		try:
+			name = b.gt.text(f'Term{i}_Title', None, w, required=False)
+			text = b.gt.text(f'Term{i}_Desc', params.get(i), w, required=False)
+		except TextError as e:
+			b.errors.append(f'{e}; term left out')
+			continue
+		if name is None or text is None:
+			b.errors.append(f'{w}: no name or text in every language; left out')
+			continue
+		out.append({'id': i, 'names': name, 'text': text, 'usedBy': {k: v for k, v in used[i].items()}})
+	return out
+
+
 def remove_entities():
 	for p in (RECORDS / 'resonators').glob('*.json'):
 		p.unlink()
+	(RECORDS / 'glossary.json').unlink(missing_ok=True)
 	for k in ('weapons', 'echoes', 'sonatas'):
 		(RECORDS / f'{k}.json').unlink(missing_ok=True)
 
@@ -552,7 +585,10 @@ def main():
 	for name, data in (('weapons', weapons), ('echoes', echoes), ('sonatas', sonatas)):
 		if data:
 			write_json(RECORDS / f'{name}.json', data)
-	counts = {'resonators': len(resonators), 'weapons': len(weapons), 'echoes': len(echoes), 'sonatas': len(sonatas)}
+	terms_linked = glossary(b, resonators, weapons, echoes, sonatas)
+	write_json(RECORDS / 'glossary.json', terms_linked)
+	counts = {'resonators': len(resonators), 'weapons': len(weapons), 'echoes': len(echoes), 'sonatas': len(sonatas),
+		'glossary': len(terms_linked)}
 	print('written:', counts, '| text notes:', b.gt.notes)
 	for e in b.errors + b.gt.partial:
 		print('warning:', e)

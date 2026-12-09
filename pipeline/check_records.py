@@ -131,7 +131,22 @@ def main():
 		walk_texts(terms, 'terms.json')
 		check_markup({k: v for k, v in terms.items() if k != '_about'}, 'terms.json')
 
-	counts = {'resonators': len(resonators), **{k: len(v) for k, v in lists.items()},
+	glossary_path = RECORDS / 'glossary.json'
+	glossary = load(glossary_path) if glossary_path.exists() else []
+	keys = {'resonators': {rec['slug'] for _, rec in resonators}, **{k: {x['id'] for x in v} for k, v in lists.items()}}
+	for t in glossary:
+		where = f'glossary.json term {t.get("id")}'
+		check_names(t, where)
+		walk_texts(t.get('text'), where + ' text')
+		check_markup([t.get('names'), t.get('text')], where)
+		if not t.get('usedBy'):
+			fail(f'{where}: no record links it')
+		for kind, ids in (t.get('usedBy') or {}).items():
+			unknown = [i for i in ids if i not in keys.get(kind, ())]
+			if unknown:
+				fail(f'{where}: usedBy {kind} {unknown} not in records')
+
+	counts = {'resonators': len(resonators), **{k: len(v) for k, v in lists.items()}, 'glossary': len(glossary),
 		'released ids': {k: len(v) for k, v in rel.items()}}
 	print('records:', json.dumps(counts))
 	for e in errors[:200]:

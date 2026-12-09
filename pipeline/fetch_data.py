@@ -38,6 +38,8 @@ TABLES = [
 	'phantom/phantomfetter', 'phantom/phantomfettergroup',
 	# item names (materials)
 	'item/iteminfo',
+	# the parameters of the term explanations that game texts link (<te href=N>)
+	'Term/termconfig',
 ]
 # multi_text_1sthalf holds the text of entries that multi_text marks RedirectDbIndex 1.
 TEXTMAPS = ['multi_text/MultiText', 'multi_text_1sthalf/MultiText']
