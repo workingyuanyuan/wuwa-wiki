@@ -71,3 +71,9 @@ Who wrote and checked what, with which model, and how much was checked.
 - `check_prose.py` reads a table cell that lists client strings (the speakers of an act) as game text: 不明殘象 is a speaker's name.
 - Checked: `check_records.py`; `lint_page.py` on all 235 story pages. Prose ledger: 2,562 new units read by Claude Sonnet 5.5; 4 flags, all quest objectives that the reader took for headings restating the one before, accepted.
 - `pnpm verify` passes: 1,110 pages. `llms-full.txt` is 6.4 MB in English, 8.4 MB in Japanese.
+
+## 2026-12-09: llms-full.txt without the game text
+
+- `llms-full.txt` leaves out the story acts and the resonator profiles (`inFullBundle` in `src/lib/site.mjs`), as `reverse1999-wiki` leaves out its stages and profiles; `llms.txt` and `llms-small.txt` still list them, and each language's `llms.txt` says so beside the bundle.
+- Sizes: English 6.4 → 1.75 MB, Japanese 8.4 → 2.0 MB, Korean 7.6 → 2.05 MB, Chinese 6.1 → 1.65 MB.
+- `pnpm verify` passes: 1,110 pages.

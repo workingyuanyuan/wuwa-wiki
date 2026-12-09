@@ -49,6 +49,14 @@ export function bareId(id) {
 	return id === dir ? 'index' : id.slice(dir.length + 1);
 }
 
+/**
+ * Whether a page goes into llms-full.txt. Story acts and resonator profiles are the game's own
+ * text and make up most of the site's bytes; llms.txt and llms-small.txt still list them.
+ */
+export function inFullBundle(id) {
+	return !/^story\/[^/]+\/[^/]+$/.test(bareId(id)) && !/^resonators\/[^/]+\/profile$/.test(bareId(id));
+}
+
 /** Entry id of the same page in another locale. */
 export function idInLocale(id, locale) {
 	const bare = bareId(id);
@@ -96,7 +104,7 @@ export const LLMS_NOTES = {
 		],
 		pages: 'Pages',
 		home: 'Home page: the index pages, which list every page',
-		full: 'All pages in one file',
+		full: 'All pages in one file, except the story acts and the resonator profiles (game text, linked in the page list below)',
 		digest: 'Answer, caveat, dates and sources of every page, without the body',
 		json: 'All pages in every language, with alternative names, as JSON',
 		otherLanguage: 'This index in',
@@ -116,7 +124,7 @@ export const LLMS_NOTES = {
 		],
 		pages: '頁面',
 		home: '首頁：各索引頁，索引頁列出所有頁面',
-		full: '所有頁面合併成一個檔案',
+		full: '所有頁面合併成一個檔案，不含劇情各幕與共鳴者檔案（遊戲文字，見下方頁面清單）',
 		digest: '每一頁的答案、注意事項、日期與出處，不含內文',
 		json: '所有語言的所有頁面與別名，JSON 格式',
 		otherLanguage: '本索引的其他語言',
@@ -136,7 +144,7 @@ export const LLMS_NOTES = {
 		],
 		pages: '页面',
 		home: '首页：各索引页，索引页列出所有页面',
-		full: '所有页面合并成一个文件',
+		full: '所有页面合并成一个文件，不含剧情各幕与共鸣者档案（游戏文字，见下方页面清单）',
 		digest: '每一页的答案、注意事项、日期与出处，不含正文',
 		json: '所有语言的所有页面与别名，JSON 格式',
 		otherLanguage: '本索引的其他语言',
@@ -156,7 +164,7 @@ export const LLMS_NOTES = {
 		],
 		pages: 'ページ',
 		home: 'ホームページ：各索引ページ。索引ページがすべてのページを載せています',
-		full: 'すべてのページを1つのファイルにまとめたもの',
+		full: 'すべてのページを1つのファイルにまとめたもの。ストーリーの各幕と共鳴者のプロフィール（ゲームのテキスト）は含まず、下のページ一覧にある',
 		digest: '各ページの答え、注意点、日付、出典（本文なし）',
 		json: 'すべての言語のすべてのページと別名（JSON）',
 		otherLanguage: 'この索引の他の言語',
@@ -176,7 +184,7 @@ export const LLMS_NOTES = {
 		],
 		pages: '페이지',
 		home: '홈페이지: 각 색인 페이지. 색인 페이지가 모든 페이지를 나열합니다',
-		full: '모든 페이지를 한 파일로 합친 것',
+		full: '모든 페이지를 한 파일로 합친 것. 스토리의 각 막과 공명자 프로필(게임 텍스트)은 빠져 있으며 아래 페이지 목록에 있다',
 		digest: '각 페이지의 답, 주의 사항, 날짜, 출처(본문 제외)',
 		json: '모든 언어의 모든 페이지와 다른 이름(JSON)',
 		otherLanguage: '이 색인의 다른 언어',

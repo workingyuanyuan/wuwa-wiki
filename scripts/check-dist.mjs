@@ -15,8 +15,8 @@
 //     listed in records/pending.json, a listed page must not exist, links to listed pages
 //     are absent from that language, and Starlight's English fallback at such an address
 //     is noindex and listed nowhere.
-//  7. Bundles: each language's llms-full.txt and llms-small.txt carry every page's
-//     answer and caveat; a hidden pointer to the Markdown twin survives extraction.
+//  7. Bundles: each language's llms-small.txt carries every page's answer and caveat, and
+//     llms-full.txt those of every page but the story acts and profiles (inFullBundle); a hidden pointer to the Markdown twin survives extraction.
 //  8. llms.txt: notes, bundles and other languages within the first 5,000 characters.
 //  9. The 404 page links each language's home page and page list.
 // 10. robots.txt names the sitemap and carries a Content-Signal line.
@@ -39,7 +39,7 @@ import { fileURLToPath } from 'node:url';
 import { JSDOM } from 'jsdom';
 import { Readability } from '@mozilla/readability';
 import TurndownService from 'turndown';
-import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPath, llmsPath, withBase } from '../src/lib/site.mjs';
+import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPath, llmsPath, withBase, inFullBundle } from '../src/lib/site.mjs';
 import { bundlePath } from '../src/lib/llms.mjs';
 import { readPages, readPending } from '../src/lib/content-index.mjs';
 import { checkFound } from './check-found.mjs';
@@ -208,7 +208,7 @@ for (const { id, data } of pages) {
 	if (!doc.querySelector('script[type="application/ld+json"]')) fail(id, 'missing JSON-LD');
 
 	// 7. Bundles and the pointer for agents
-	for (const set of ['full', 'small']) {
+	for (const set of inFullBundle(id) ? ['full', 'small'] : ['small']) {
 		const bundle = normalize(read(bundlePath(localeOf(id), set).slice(1)));
 		for (const text of [data.description, data.caveat]) {
 			if (!bundle.includes(normalize(String(text)))) fail(id, `answer or caveat missing from ${bundlePath(localeOf(id), set)}`);
