@@ -18,12 +18,14 @@ By the owner (2026-12-08) unless marked `agent`; the owner may change an agent's
 - Clock (agent): a time keeps the kind its notice gives. Version maintenance is one interval for every server, in UTC+8; "server time" in a notice is each server's own clock, whose offset no notice gives. Pages give dates and never a state.
 - Echo skill levels (agent): the client gives skill values for levels 1 to 5 without saying which echo quality reaches which level; pages show levels 1 and 5 under the label skill level, with no quality.
 - Look (owner, 2026-12-08): taken from the game's menus in play (versions 2.x to 3.8), not from its website: a misty steel-blue ground with a starry sky (dark) or the pale mist of the Team screen (light); steel-grey bars for table rows; the selected item as a pale card with a gold glow line; pale cards for the page notes; white pill tabs; Bodoni numerals before section headings, as the Team screen numbers teams; hairlines ending in small rings. Nunito Sans and Bodoni Moda (SIL OFL 1.1). Continuous motion: stars drift up and shimmer behind both sidebars. Details in `src/styles/wuwa.css`.
+- Community section 社群攻略 (agent, 2026-12-08): `pipeline/build_community.py` writes `community/` (index, `tier-list`, one guide page per Resonator) from `records/community/`; first sources are the Resonator guides of 叫我棉被 (Bilibili mid 6014992) and 梦轩dada (27500557) and the version tier list of 绝不是dd (27934260), all on the mainland server; `pnpm scout` watches the creators and Bilibili keywords (`records/community/watch.json`). No guide on an unreleased Resonator; a guide recorded on the creator test server (创作体验服) before its version's launch is taken with server `cn_creator`, as the page shows. `checkCommunity` fails a judgment without its source link; fact pages never link the section.
 - The owner confirms every change before it goes live, except what `../AGENTS.md` (Publish) lets the daily watch merge.
 
 ## Commands
 
 ```
 pnpm verify      # prose check, build, acceptance checks. Run it before you call a change done.
+pnpm scout watch # new guides for the community section (../COMMUNITY.md, Unattended runs)
 pnpm upstream    # compare the sources with what the pages were written from (upstream/README.md)
 pnpm build; pnpm check     # build; acceptance checks on an existing dist/
 pnpm preview     # serve dist/ at http://127.0.0.1:4402/wuwa-wiki/ with GitHub Pages style headers
@@ -37,7 +39,7 @@ After a change to a record or a new pin, run the scripts in the order `pipeline/
 ## Content rules
 
 - Pages live in `src/content/docs/` and its language folders. Addresses use the English name in lower case with hyphens: `resonators/jinhsi`, `versions/3-8`. A section's index page is `<section>/index.md`.
-- Written by script (`pipeline/build_pages.py`), never by hand: resonator and profile pages, `resonators/index`, `weapons/`, `echoes/`, `sonatas`, `versions/`. Hand-written: the home pages and `systems/`.
+- Written by script, never by hand: resonator and profile pages, `resonators/index`, `weapons/`, `echoes/`, `sonatas`, `versions/` (`pipeline/build_pages.py`) and `community/` (`pipeline/build_community.py`). Hand-written: the home pages and `systems/`.
 - Every page has `aliases`; title and aliases are the same set in every language.
 - Links and images are root-relative without the site's sub-path: `/resonators/jinhsi/`, `/art/resonators/jinhsi.webp`. Links in other languages start with `/zh-tw/`, `/zh-cn/`, `/ja/`, `/ko/`; image paths do not.
 - Description limits: English 110, Chinese 70, Japanese 70, Korean 90 characters.

@@ -1,32 +1,36 @@
 """Write the community section (社群攻略, /community/) from records/community/: one guide page per
-agent a guide is about, the tier list page, and the index, in en, zh-tw, ja and ko.
+Resonator a guide is about, the tier list page, and the index, in en, zh-tw, zh-cn, ja and ko.
 
   python3 -I pipeline/build_community.py
-  python3 -I pipeline/build_community.py --check <claims.json>   # validate one claims file, write nothing
+  python3 -I pipeline/build_community.py --check <claims.json> [<sources.json>]   # validate one claims file (with sources not yet recorded), write nothing
 
-Run it after pipeline/build_pages.py and before scripts/to-zh-cn.py, which writes the zh-cn pages
-from the zh-tw ones as for every other page. The claims carry no zh-cn text.
+Run it after pipeline/build_pages.py. Every sentence of a claim is written in each of the five
+languages; names inside it come from the site's records in that language (zh-cn from the client's
+zh-Hans text), never by conversion.
 
 records/community/sources.json holds one record per guide (a Bilibili video): creator, platform,
-title and address as published, publication and reading dates, the game version and server the
-creator played, and the subject: the agent the guide is about, or `tier-list`. A tier list also
-carries its scale (the creator's tiers, best first) and its conditions in each language.
-records/community/claims.json holds one record per rating or piece of advice, with the second of the
-video it rests on (`at`) or the id of the creator's comment (`reply`, the pinned comment included);
-a page links each source once per section, the anchors stay in the records. Kinds and fields:
-`_about` of claims.json.
+title and address as published, publication and reading dates, the video's length in seconds
+(`seconds`: a claim's `at` must fall inside it, or the build stops), the game version and server
+the creator played, and the subject: the Resonator the guide is about (its slug), or `tier-list`. A
+tier list also carries its scale (the creator's tiers, best first), its conditions and its caveat in
+each language. records/community/claims.json holds one record per rating or piece of advice, with
+the second of the video it rests on (`at`) or the id of the creator's comment (`reply`, the pinned
+comment included); a page links each source once per section, the anchors stay in the records.
+Kinds and fields: `_about` of claims.json.
 
-Every name inside a claim is the Simplified Chinese name of a thing the site's records hold and
-resolves here, or the build stops: agents against records/agents.json, W-Engines against
-records/w-engines.json, Drive Disc sets against records/drive-discs.json. In Korean, a particle right
-after a placeholder (은/는, 이/가, 을/를, 과/와, 으로/로) is set to fit the name it becomes.
+Every name inside a claim is the Simplified Chinese name (zh-cn) of a thing the site's records hold
+and resolves here, or the build stops: Resonators against records/resonators/, weapons against
+records/weapons.json, Sonata sets against records/sonatas.json, Echoes against records/echoes.json.
+In Korean, a particle right after a placeholder (은/는, 이/가, 을/를, 과/와, 으로/로) is set to fit the
+name it becomes.
 
 The site never merges or ranks: every claim is shown under its creator's name, tiers keep the
-creator's scale, and rows follow the order of the agent list (agents/index.md). Each subject shows
-only the guides of the newest game version that covers it; older claims stay in the records
-(../COMMUNITY.md).
+creator's scale, and rows follow the order of the Resonator list (src/resonator-order.json). Each
+subject shows only the guides of the newest game version that covers it; older claims stay in the
+records (../COMMUNITY.md).
 """
 
+import glob
 import json
 import os
 import re
@@ -35,125 +39,143 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, 'src', 'content', 'docs')
 REC = os.path.join(ROOT, 'records')
-LANGS = ('en', 'zh-tw', 'ja', 'ko')
+LANGS = ('en', 'zh-tw', 'zh-cn', 'ja', 'ko')
 TEXT_LANGS = set(LANGS)
-PREFIX = {'en': '', 'zh-tw': 'zh-tw/', 'ja': 'ja/', 'ko': 'ko/'}
-CJK = ('zh-tw', 'ja')  # written without spaces around joiners and brackets
+PREFIX = {'en': '', 'zh-tw': 'zh-tw/', 'zh-cn': 'zh-cn/', 'ja': 'ja/', 'ko': 'ko/'}
 GUIDE_KINDS = ('pull', 'gain', 'rotation', 'reason', 'tip')
 KINDS = GUIDE_KINDS + ('team', 'build', 'tier')
 TOPICS = ('gear', 'teams', 'play')  # and 'team:<key>'; pull claims have none
-VIDEO = ('Bilibili', 'YouTube')
-TOPIC_PAGES = ('tier-list',)  # subjects of a source that are not an agent
+TOPIC_PAGES = ('tier-list',)  # subjects of a source that are not a Resonator
 
-# The columns of a tier chart (the creator's grouping of agents, not the game's specialties).
+# The columns of a tier chart (the creator's grouping of Resonators, not a tag of the game).
 ROLES = {
-    'damage': {'en': 'Damage', 'zh-tw': '輸出類', 'ja': 'アタッカー', 'ko': '딜러'},
-    'stun': {'en': 'Stun', 'zh-tw': '擊破', 'ja': '撃破', 'ko': '격파'},
-    'support': {'en': 'Support', 'zh-tw': '輔助', 'ja': 'サポート', 'ko': '서포터'},
-    'defense': {'en': 'Defense', 'zh-tw': '防護', 'ja': '防護', 'ko': '방어'},
+    'main': {'en': 'Main DPS', 'zh-tw': '主C', 'zh-cn': '主C', 'ja': 'メインアタッカー', 'ko': '메인 딜러'},
+    'sub': {'en': 'Sub-DPS', 'zh-tw': '副C', 'zh-cn': '副C', 'ja': 'サブアタッカー', 'ko': '서브 딜러'},
+    'support': {'en': 'Support', 'zh-tw': '輔助', 'zh-cn': '辅助', 'ja': 'サポーター', 'ko': '서포터'},
+    'healer': {'en': 'Healer', 'zh-tw': '治療', 'zh-cn': '治疗', 'ja': 'ヒーラー', 'ko': '힐러'},
 }
-# The game's term for an agent's Mindscape Cinema (official notices in each edition).
-MINDSCAPE = {'en': 'Mindscape Cinema {n}', 'zh-tw': '意象影畫 {n}', 'ja': '心象映画{n}', 'ko': '형상 시네마 {n}'}
+# The game's terms (records/terms.json: resonanceChain) with a node's number.
+CHAIN = {'en': 'Resonance Chain {n}', 'zh-tw': '共鳴鏈 {n}', 'zh-cn': '共鸣链 {n}', 'ja': '共鳴チェーン{n}', 'ko': '공명 체인 {n}'}
 
 T = {
     'en': dict(
-        section='Community guides', agents='Agents', topics='Topics', sources='Sources',
+        section='Community guides', resonators='Resonators', topics='Topics', sources='Sources',
         creator='Creator', video='Guide', published='Published', server='Server', version='Version', subject='Subject',
-        cn='CN server', sep=', ', or_=' or ', paren='{a} ({b})',
-        idx_desc='Zenless Zone Zero player guides: a tier list and advice on {n} agent{s} from {v} guide{vs} on {platforms}.',
+        cn='CN server', cn_creator='CN creator test server', sep=', ', or_=' or ', paren='{a} ({b})',
+        idx_desc='Wuthering Waves player guides: {tier}advice on {n} Resonator{s} from {v} guide{vs} on {platforms}.',
+        idx_tier='a tier list and ',
         idx_caveat='Every rating and recommendation is a named creator\'s, for the game version and server the creator played, not game data.',
         applies='{versions}, {server}; {n} guide{s} by {creators} ({platforms}, published {dates}; read {read})',
         src_title='{title} ({platform}, {creator}, {date})',
         title='{name} guide', desc='{platforms} creators\' advice on {name}: {topics}.',
         caveat='Every figure is the creator\'s own estimate under the conditions in its row, for the game version and server the creator played.',
-        pull='Pulls and Mindscape Cinema', gear='W-Engines and Drive Discs', teams='Teams and rotations', play='Skills and play',
+        pull='Pulls and Resonance Chain', gear='Weapons and Echoes', teams='Teams and rotations', play='Skills and play',
         advice='Advice ({who})', item='Item', gain='Gain ({who})', cond='Conditions',
         members='Members', rotation='Rotation', reason='Reason', tip='Tip', note='Note',
-        wengine='W-Engines ({who})', disc4='4-piece set', disc2='2-piece set',
-        tier_title='Tier list', tier_desc='Zenless Zone Zero tier list{s} for version {v}: {creators} rated {n} agents.',
+        weapon='Weapons ({who})', sonata='Sonata Effect', echo='Main Echo', stats='Main stats', subs='Sub-stats',
+        tier_title='Tier list', tier_desc='Wuthering Waves tier list{s} for version {v}: {creators} rated {n} Resonators.',
         tier_caveat='A tier means something only within its own list: {scales}. Each creator states other conditions.',
         tier_scale='{who} uses {k} tiers ({a} to {b})',
-        tiers='Tiers by agent', agent='Agent', column='Column ({who})', tier='Tier ({who})',
-        conditions='Conditions of each list', scale='Tiers (best first)',
-        tier_topic='Tier list', tier_about='{who}\'s tier list of version {v}, {n} agents'),
+        tiers='Tiers by Resonator', resonator='Resonator', column='Column ({who})', tier='Tier ({who})',
+        conditions='Conditions of each list', scale='Tiers (best first)'),
     'zh-tw': dict(
-        section='社群攻略', agents='代理人', topics='主題', sources='來源',
+        section='社群攻略', resonators='共鳴者', topics='主題', sources='來源',
         creator='創作者', video='攻略', published='發布日期', server='伺服器', version='遊戲版本', subject='對象',
-        cn='國服', sep='、', or_='或', paren='{a}（{b}）',
-        idx_desc='《絕區零》玩家攻略：{platforms} 上 {v} 份攻略的強度榜與對 {n} 名代理人的建議。',
+        cn='國服', cn_creator='國服創作體驗服', sep='、', or_='或', paren='{a}（{b}）',
+        idx_desc='《鳴潮》玩家攻略：{platforms} 上 {v} 份攻略的{tier}對 {n} 名共鳴者的建議。',
+        idx_tier='強度榜與',
         idx_caveat='每項評價與建議都是具名創作者對其所玩版本與伺服器的看法，不是遊戲資料。',
         applies='{versions}，{server}；{creators}的 {n} 份攻略（{platforms}，{dates} 發布，{read} 讀取）',
         src_title='{title}（{platform}，{creator}，{date}）',
         title='{name}攻略', desc='{platforms} 攻略創作者對{name}的建議：{topics}。',
         caveat='每項數字都是創作者在該列條件下、於其所玩版本與伺服器的估算。',
-        pull='抽取與意象影畫', gear='音擎與驅動光碟', teams='配隊與出招順序', play='技能與操作',
+        pull='抽取與共鳴鏈', gear='武器與聲骸', teams='配隊與出招順序', play='技能與操作',
         advice='建議（{who}）', item='項目', gain='提升（{who}）', cond='條件',
         members='成員', rotation='出招順序', reason='理由', tip='技巧', note='備註',
-        wengine='音擎（{who}）', disc4='4 件套', disc2='2 件套',
-        tier_title='強度榜', tier_desc='《絕區零》{v} 版強度榜：{creators}為 {n} 名代理人排的梯度。',
+        weapon='武器（{who}）', sonata='合鳴效果', echo='首位聲骸', stats='主詞條', subs='副詞條',
+        tier_title='強度榜', tier_desc='《鳴潮》{v} 版強度榜：{creators}為 {n} 名共鳴者排的梯度。',
         tier_caveat='梯度只在各自的榜內有意義：{scales}。各榜的評估條件也不同。',
         tier_scale='{who}分 {k} 級（{a} 到 {b}）',
-        tiers='各代理人的梯度', agent='代理人', column='分欄（{who}）', tier='梯度（{who}）',
-        conditions='各榜的評估條件', scale='梯度（高到低）',
-        tier_topic='強度榜', tier_about='{who}的 {v} 版強度榜，{n} 名代理人'),
+        tiers='各共鳴者的梯度', resonator='共鳴者', column='分欄（{who}）', tier='梯度（{who}）',
+        conditions='各榜的評估條件', scale='梯度（高到低）'),
+    'zh-cn': dict(
+        section='社群攻略', resonators='共鸣者', topics='主题', sources='来源',
+        creator='创作者', video='攻略', published='发布日期', server='服务器', version='游戏版本', subject='对象',
+        cn='国服', cn_creator='国服创作体验服', sep='、', or_='或', paren='{a}（{b}）',
+        idx_desc='《鸣潮》玩家攻略：{platforms} 上 {v} 份攻略的{tier}对 {n} 名共鸣者的建议。',
+        idx_tier='强度榜与',
+        idx_caveat='每项评价与建议都是具名创作者对其所玩版本与服务器的看法，不是游戏资料。',
+        applies='{versions}，{server}；{creators}的 {n} 份攻略（{platforms}，{dates} 发布，{read} 读取）',
+        src_title='{title}（{platform}，{creator}，{date}）',
+        title='{name}攻略', desc='{platforms} 攻略创作者对{name}的建议：{topics}。',
+        caveat='每项数字都是创作者在该行条件下、于其所玩版本与服务器的估算。',
+        pull='抽取与共鸣链', gear='武器与声骸', teams='配队与出招顺序', play='技能与操作',
+        advice='建议（{who}）', item='项目', gain='提升（{who}）', cond='条件',
+        members='成员', rotation='出招顺序', reason='理由', tip='技巧', note='备注',
+        weapon='武器（{who}）', sonata='合鸣效果', echo='首位声骸', stats='主词条', subs='副词条',
+        tier_title='强度榜', tier_desc='《鸣潮》{v} 版强度榜：{creators}为 {n} 名共鸣者排的梯度。',
+        tier_caveat='梯度只在各自的榜内有意义：{scales}。各榜的评估条件也不同。',
+        tier_scale='{who}分 {k} 级（{a} 到 {b}）',
+        tiers='各共鸣者的梯度', resonator='共鸣者', column='分栏（{who}）', tier='梯度（{who}）',
+        conditions='各榜的评估条件', scale='梯度（高到低）'),
     'ja': dict(
-        section='コミュニティ攻略', agents='エージェント', topics='トピック', sources='出典',
+        section='コミュニティ攻略', resonators='共鳴者', topics='トピック', sources='出典',
         creator='投稿者', video='攻略（中国語）', published='投稿日', server='サーバー', version='ゲームバージョン', subject='対象',
-        cn='中国サーバー', sep='、', or_='または', paren='{a}（{b}）',
-        idx_desc='『ゼンレスゾーンゼロ』の攻略：{platforms}の攻略 {v} 件のティア表とエージェント {n} 人への助言。',
+        cn='中国サーバー', cn_creator='中国版クリエイター体験サーバー', sep='、', or_='または', paren='{a}（{b}）',
+        idx_desc='『鳴潮』の攻略：{platforms}の攻略 {v} 件の{tier}共鳴者 {n} 人への助言。',
+        idx_tier='ティア表と',
         idx_caveat='どの評価と推奨も、名前のある投稿者がプレイしたバージョンとサーバーでの見解であり、ゲームデータではない。',
         applies='{versions}、{server}；{creators}の攻略 {n} 件（{platforms}、{dates} 投稿、{read} 確認）',
         src_title='{title}（{platform}、{creator}、{date}）',
         title='{name}攻略', desc='{platforms}の攻略投稿者による{name}への助言：{topics}。',
         caveat='どの数値も、投稿者がその行の条件で、プレイしたバージョンとサーバーについて見積もった値である。',
-        pull='入手と心象映画', gear='音動機とドライバディスク', teams='編成とスキル回し', play='スキルと操作',
+        pull='入手と共鳴チェーン', gear='武器と音骸', teams='編成とスキル回し', play='スキルと操作',
         advice='推奨（{who}）', item='項目', gain='効果（{who}）', cond='条件',
         members='メンバー', rotation='スキル回し', reason='理由', tip='コツ', note='注記',
-        wengine='音動機（{who}）', disc4='4セット', disc2='2セット',
-        tier_title='ティア表', tier_desc='『ゼンレスゾーンゼロ』Ver.{v}のティア表：{creators}がエージェント {n} 人に付けた段階。',
+        weapon='武器（{who}）', sonata='ハーモニー効果', echo='メイン音骸', stats='メインステータス', subs='サブステータス',
+        tier_title='ティア表', tier_desc='『鳴潮』Ver.{v}のティア表：{creators}が共鳴者 {n} 人に付けた段階。',
         tier_caveat='段階はそれぞれの表の中でのみ意味を持つ：{scales}。表ごとに評価の条件も異なる。',
         tier_scale='{who}は {k} 段階（{a}〜{b}）',
-        tiers='エージェントごとの段階', agent='エージェント', column='区分（{who}）', tier='段階（{who}）',
-        conditions='各表の評価条件', scale='段階（高い順）',
-        tier_topic='ティア表', tier_about='{who}のVer.{v}のティア表、エージェント {n} 人'),
+        tiers='共鳴者ごとの段階', resonator='共鳴者', column='区分（{who}）', tier='段階（{who}）',
+        conditions='各表の評価条件', scale='段階（高い順）'),
     'ko': dict(
-        section='커뮤니티 공략', agents='에이전트', topics='주제', sources='출처',
+        section='커뮤니티 공략', resonators='공명자', topics='주제', sources='출처',
         creator='제작자', video='공략(중국어)', published='게시일', server='서버', version='게임 버전', subject='대상',
-        cn='중국 서버', sep=', ', or_=' 또는 ', paren='{a}({b})',
-        idx_desc='젠레스 존 제로 플레이어 공략: {platforms} 공략 {v}건의 티어표와 에이전트 {n}명에 대한 조언.',
+        cn='중국 서버', cn_creator='중국 서버 크리에이터 체험 서버', sep=', ', or_=' 또는 ', paren='{a}({b})',
+        idx_desc='명조 플레이어 공략: {platforms} 공략 {v}건의 {tier}공명자 {n}명에 대한 조언.',
+        idx_tier='티어표와 ',
         idx_caveat='모든 평가와 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 내린 판단이며 게임 데이터가 아니다.',
         applies='{versions}, {server}; {creators}의 공략 {n}건({platforms}, {dates} 게시, {read} 확인)',
         src_title='{title} ({platform}, {creator}, {date})',
         title='{name} 공략', desc='{platforms} 공략 제작자의 {name} 조언: {topics}.',
         caveat='모든 수치는 제작자가 해당 행의 조건에서, 자신이 플레이한 버전과 서버를 기준으로 추정한 값이다.',
-        pull='획득과 형상 시네마', gear='W-엔진과 디스크', teams='파티와 스킬 순서', play='스킬과 조작',
+        pull='획득과 공명 체인', gear='무기와 에코', teams='파티와 스킬 순서', play='스킬과 조작',
         advice='추천({who})', item='항목', gain='효과({who})', cond='조건',
         members='멤버', rotation='스킬 순서', reason='이유', tip='팁', note='비고',
-        wengine='W-엔진({who})', disc4='4세트', disc2='2세트',
-        tier_title='티어표', tier_desc='젠레스 존 제로 {v} 버전 티어표: {creators}의 에이전트 {n}명 등급.',
+        weapon='무기({who})', sonata='화음 이펙트', echo='메인 에코', stats='주 옵션', subs='부 옵션',
+        tier_title='티어표', tier_desc='명조 {v} 버전 티어표: {creators}의 공명자 {n}명 등급.',
         tier_caveat='등급은 각 표 안에서만 의미가 있다: {scales}. 표마다 평가 조건도 다르다.',
         tier_scale='{who}의 {k}단계({a}~{b})',
-        tiers='에이전트별 등급', agent='에이전트', column='구분({who})', tier='등급({who})',
-        conditions='각 표의 평가 조건', scale='등급(높은 순)',
-        tier_topic='티어표', tier_about='{who}의 {v} 버전 티어표, 에이전트 {n}명'),
+        tiers='공명자별 등급', resonator='공명자', column='구분({who})', tier='등급({who})',
+        conditions='각 표의 평가 조건', scale='등급(높은 순)'),
 }
 # Words of a guide page's description, for the sections the page has.
 DESC_TOPIC = {
-    'pull': {'en': 'pulls and Mindscape Cinema', 'zh-tw': '抽取與意象影畫', 'ja': '入手と心象映画', 'ko': '획득과 형상 시네마'},
-    'gear': {'en': 'W-Engines and Drive Discs', 'zh-tw': '音擎與驅動光碟', 'ja': '音動機とドライバディスク', 'ko': 'W-엔진과 디스크'},
-    'teams': {'en': 'teams', 'zh-tw': '配隊與出招順序', 'ja': '編成とスキル回し', 'ko': '파티와 스킬 순서'},
-    'play': {'en': 'play', 'zh-tw': '技能與操作', 'ja': 'スキルと操作', 'ko': '스킬과 조작'},
+    'pull': {'en': 'pulls and Resonance Chains', 'zh-tw': '抽取與共鳴鏈', 'zh-cn': '抽取与共鸣链', 'ja': '入手と共鳴チェーン', 'ko': '획득과 공명 체인'},
+    'gear': {'en': 'weapons and Echoes', 'zh-tw': '武器與聲骸', 'zh-cn': '武器与声骸', 'ja': '武器と音骸', 'ko': '무기와 에코'},
+    'teams': {'en': 'teams', 'zh-tw': '配隊與出招順序', 'zh-cn': '配队与出招顺序', 'ja': '編成とスキル回し', 'ko': '파티와 스킬 순서'},
+    'play': {'en': 'play', 'zh-tw': '技能與操作', 'zh-cn': '技能与操作', 'ja': 'スキルと操作', 'ko': '스킬과 조작'},
 }
-VERSION_WORD = {'en': 'Version {v}', 'zh-tw': '{v} 版', 'ja': 'Ver.{v}', 'ko': '{v} 버전'}
-DATES = {'en': ('{a}', '{a} to {b}'), 'zh-tw': ('{a}', '{a} 至 {b}'), 'ja': ('{a}', '{a}〜{b}'), 'ko': ('{a}', '{a}~{b}')}
-# Title and aliases name the same set of strings in every language: every language's title, the
-# Simplified Chinese title, and these.
-INDEX_ALIASES = ['社群攻略', 'ZZZ guides', '絕區零攻略', '绝区零攻略']
-TIER_ALIASES = ['强度榜', '节奏榜', '角色強度榜', 'ZZZ tier list', '絕區零強度榜', '绝区零强度榜']
-TITLE_CN = {'section': '社群攻略', 'tier_title': '强度榜'}
+VERSION_WORD = {'en': 'Version {v}', 'zh-tw': '{v} 版', 'zh-cn': '{v} 版', 'ja': 'Ver.{v}', 'ko': '{v} 버전'}
+DATES = {'en': ('{a}', '{a} to {b}'), 'zh-tw': ('{a}', '{a} 至 {b}'), 'zh-cn': ('{a}', '{a} 至 {b}'), 'ja': ('{a}', '{a}〜{b}'), 'ko': ('{a}', '{a}~{b}')}
+# Title and aliases name the same set of strings in every language: every language's title and these.
+INDEX_ALIASES = ['WuWa guides', 'Wuthering Waves guides', '鳴潮攻略', '鸣潮攻略', '社区攻略']
+TIER_ALIASES = ['WuWa tier list', 'Wuthering Waves tier list', '鳴潮強度榜', '鸣潮强度榜', '节奏榜', '角色强度榜']
+# Names players search a Resonator by besides the client's names (the guide page carries them).
+NICKNAMES = {'hsin': ['心月狐']}
 CREATORS = {  # creators' names as their channels write them; zh-tw converts the characters only
     '梦轩dada': {'zh-tw': '夢軒dada'},
-    '老袜不是老袜': {'zh-tw': '老襪不是老襪'},
+    '绝不是dd': {'zh-tw': '絕不是dd'},
 }
 
 # Korean particles that depend on whether the word before ends in a consonant: (after one, after a vowel).
@@ -173,64 +195,64 @@ def load(rel):
 
 
 def norm(s):
-    return re.sub(r'[\s·・.「」『』]', '', s)
-
-
-def agent_order():
-    """The order of the agent list (agents/index.md)."""
-    order = []
-    for line in open(os.path.join(DOCS, 'agents', 'index.md'), encoding='utf-8'):
-        m = re.match(r'\| \[[^\]]+\]\(/agents/([a-z0-9-]+)/\)', line)
-        if m and m.group(1) not in order:
-            order.append(m.group(1))
-    return order
+    return re.sub(r'[\s·・.:：「」『』]', '', s).lower()
 
 
 class Names:
-    """The site's names of agents, W-Engines and Drive Disc sets, by any of their names."""
+    """The site's names of Resonators, weapons, Sonata sets and Echoes, by any of their names."""
 
     def __init__(self):
-        self.agents = {a['slug']: a for a in load('agents.json')}
-        self.agent_by = {}
-        for a in self.agents.values():
-            for key in (a['slug'], *a['name'].values(), *(a.get('full_name') or {}).values()):
-                self.agent_by[norm(key)] = a['slug']
-        self.wengines = self._table(load('w-engines.json'))
-        self.discs = self._table(load('drive-discs.json'))
+        self.res = {}
+        self.res_by = {}
+        for f in sorted(glob.glob(os.path.join(REC, 'resonators', '*.json'))):
+            r = json.load(open(f, encoding='utf-8'))
+            self.res[r['slug']] = r
+            for key in (r['slug'], *r['names'].values(), *NICKNAMES.get(r['slug'], [])):
+                self.res_by[norm(key)] = r['slug']
+        self.weapons = self._table(load('weapons.json'))
+        self.sonatas = self._table(load('sonatas.json'))
+        self.echoes = self._table(load('echoes.json'))
 
     @staticmethod
     def _table(rows):
         by = {}
         for r in rows:
-            for key in r['name'].values():
-                by[norm(key)] = r['name']
+            for key in r['names'].values():
+                by.setdefault(norm(key), r['names'])
         return by
 
-    def agent(self, name):
-        slug = self.agent_by.get(norm(name))
+    def resonator(self, name):
+        slug = self.res_by.get(norm(name))
         if not slug:
-            die(f'unknown agent {name!r}')
+            die(f'unknown Resonator {name!r}')
         return slug
 
-    def agent_name(self, name, lang):
-        return self.agents[self.agent(name)]['name'][lang]
+    def res_name(self, name, lang):
+        return self.res[self.resonator(name)]['names'][lang]
 
-    def wengine(self, name):
-        n = self.wengines.get(norm(name))
+    def _get(self, table, what, name):
+        n = table.get(norm(name))
         if not n:
-            die(f'unknown W-Engine {name!r}')
+            die(f'unknown {what} {name!r}')
         return n
 
-    def disc(self, name):
-        n = self.discs.get(norm(re.sub(r'套$', '', name)))
-        if not n:
-            die(f'unknown Drive Disc set {name!r}')
-        return n
+    def weapon(self, name):
+        return self._get(self.weapons, 'weapon', name)
+
+    def sonata(self, name):
+        return self._get(self.sonatas, 'Sonata set', name)
+
+    def echo(self, name):
+        return self._get(self.echoes, 'Echo', name)
+
+
+def order_of_resonators():
+    return json.load(open(os.path.join(ROOT, 'src', 'resonator-order.json'), encoding='utf-8'))
 
 
 def check_langs(c, key):
     if key in c and set(c[key]) != TEXT_LANGS:
-        die(f"{key} needs exactly {sorted(TEXT_LANGS)} (zh-cn comes from scripts/to-zh-cn.py): {json.dumps(c, ensure_ascii=False)[:120]}")
+        die(f"{key} needs exactly {sorted(TEXT_LANGS)}: {json.dumps(c, ensure_ascii=False)[:120]}")
 
 
 def validate(claims, sources, names, fill):
@@ -242,36 +264,43 @@ def validate(claims, sources, names, fill):
             die(f'a claim needs one of at, reply: {json.dumps(c, ensure_ascii=False)[:120]}')
         if 'at' in c and not isinstance(c['at'], int):
             die(f"at is a whole number of seconds: {c['at']!r}")
+        if 'at' in c:  # a time in the video needs the video's length, and falls inside it
+            if not isinstance(s.get('seconds'), int) or s['seconds'] <= 0:
+                die(f"source {s['id']} has claims with at but no seconds (the video's duration)")
+            if not 0 <= c['at'] < s['seconds']:
+                die(f"at {c['at']} is outside {s['id']}, which lasts {s['seconds']} s: {json.dumps(c, ensure_ascii=False)[:120]}")
         kind = c.get('kind')
         if kind not in KINDS:
             die(f'unknown kind {kind!r}')
         if (kind == 'tier') != (s['subject'] == 'tier-list'):
             die(f"tier claims belong to a tier-list source and only there: {json.dumps(c, ensure_ascii=False)[:120]}")
-        for key in ('text', 'value', 'cond', 'note', 'label'):
+        for key in ('text', 'value', 'cond', 'note', 'label', 'stats', 'subs'):
             if c.get(key) is not None and not (kind == 'tier' and key == 'value'):
                 check_langs(c, key)
         keys = {t['key'] for t in claims if t['kind'] == 'team' and t['source'] == c['source']}
         if kind == 'tier':
-            names.agent(c['agent'])
-            if c.get('role') not in ROLES:
-                die(f"tier of {c['agent']}: role is one of {sorted(ROLES)}")
+            names.resonator(c['resonator'])
+            if c.get('role') is not None and c['role'] not in ROLES:
+                die(f"tier of {c['resonator']}: role is one of {sorted(ROLES)} or absent")
             if c.get('value') not in s.get('scale', []):
-                die(f"tier of {c['agent']}: {c.get('value')!r} is not on the scale of {s['id']}")
+                die(f"tier of {c['resonator']}: {c.get('value')!r} is not on the scale of {s['id']}")
         elif kind == 'team':
             if not c.get('key'):
                 die('a team needs a key (the creator\'s name for it)')
-            c['slugs'] = [[names.agent(n) for n in slot] for slot in c['members']]
+            c['slugs'] = [[names.resonator(n) for n in slot] for slot in c['members']]
         elif kind == 'build':
-            for w in c.get('wengines', []):
-                names.wengine(w)
-            for g in c.get('disc4', []) + c.get('disc2', []):
-                names.disc(g)
+            for w in c.get('weapons', []):
+                names.weapon(w)
+            for g in c.get('sonatas', []):
+                names.sonata(g)
+            for e in c.get('echoes', []):
+                names.echo(e)
         elif kind == 'gain':
             item = c.get('item', {})
-            if 'weng' in item:
-                names.wengine(item['weng'])
-            elif not isinstance(item.get('mindscape'), int):
-                die(f'a gain needs an item (mindscape n or weng X): {c}')
+            if 'weapon' in item:
+                names.weapon(item['weapon'])
+            elif not isinstance(item.get('chain'), int):
+                die(f'a gain needs an item (chain n or weapon X): {c}')
             if 'value' not in c:
                 die(f'a gain needs a value: {c}')
         elif kind == 'rotation':
@@ -286,7 +315,7 @@ def validate(claims, sources, names, fill):
         if kind in ('pull', 'reason', 'tip') and 'text' not in c:
             die(f'{kind} needs text')
         for lang in LANGS:  # every placeholder resolves in every language
-            for key in ('text', 'value', 'cond', 'note', 'label'):
+            for key in ('text', 'value', 'cond', 'note', 'label', 'stats', 'subs'):
                 if c.get(key) and kind != 'tier':
                     fill(c[key][lang], lang)
 
@@ -302,32 +331,38 @@ def table(head, rows):
 
 
 def main():
-    sources = {s['id']: s for s in load('community/sources.json')['sources']}
+    path = os.path.join(REC, 'community', 'sources.json')
+    sources = {s['id']: s for s in json.load(open(path, encoding='utf-8'))['sources']} if os.path.exists(path) else {}
     path = os.path.join(REC, 'community', 'claims.json')
     claims = json.load(open(path, encoding='utf-8'))['claims'] if os.path.exists(path) else []
     check = sys.argv[1:2] == ['--check']
     if check:
-        if len(sys.argv) != 3:
-            raise SystemExit('usage: build_community.py --check <claims.json>')
+        if len(sys.argv) not in (3, 4):
+            raise SystemExit('usage: build_community.py --check <claims.json> [<sources.json>]')
         data = json.load(open(sys.argv[2], encoding='utf-8'))
         claims = data['claims'] if isinstance(data, dict) else data
+        if len(sys.argv) == 4:  # sources not yet in records/community/sources.json (a batch in staging)
+            extra = json.load(open(sys.argv[3], encoding='utf-8'))
+            sources.update({s['id']: s for s in (extra['sources'] if isinstance(extra, dict) else extra)})
     names = Names()
-    order = agent_order()
+    order = [s for s in order_of_resonators() if s in names.res]
 
     def fill(text, lang):
-        """{agent:X}, {weng:X}, {disc:X} and {ms:n} in a claim's sentence -> that name in the page's language."""
+        """{res:X}, {weapon:X}, {sonata:X}, {echo:X} and {chain:n} in a claim's sentence -> that name in the page's language."""
         def one(m):
             kind, arg = m.group(1), m.group(2)
-            if kind == 'agent':
-                return names.agent_name(arg, lang)
-            if kind == 'weng':
-                return names.wengine(arg)[lang]
-            if kind == 'disc':
-                return names.disc(arg)[lang]
+            if kind == 'res':
+                return names.res_name(arg, lang)
+            if kind == 'weapon':
+                return names.weapon(arg)[lang]
+            if kind == 'sonata':
+                return names.sonata(arg)[lang]
+            if kind == 'echo':
+                return names.echo(arg)[lang]
             if not arg.isdigit():
-                die(f'{{ms:…}} needs a number: {arg!r}')
-            return MINDSCAPE[lang].format(n=arg)
-        pat = r'\{(agent|weng|disc|ms):([^}]+)\}'
+                die(f'{{chain:…}} needs a number: {arg!r}')
+            return CHAIN[lang].format(n=arg)
+        pat = r'\{(res|weapon|sonata|echo|chain):([^}]+)\}'
         if lang == 'ko':  # a particle right after a name follows the Korean name's last syllable
             def josa(m):
                 name = one(m)
@@ -345,10 +380,15 @@ def main():
                 return name + (pair[0] if jong else pair[1])
             text = re.sub(pat + r'(은|는|이|가|을|를|과|와|으로|로)(?![가-힣])', josa, text)
         out = re.sub(pat, one, text)
+        if lang in ('zh-tw', 'zh-cn'):  # a space between a node's number and the Chinese word after it
+            out = re.sub(r'((?:共鳴鏈|共鸣链) \d)(?=[\u4e00-\u9fff])', r'\1 ', out)
         if re.search(r'[{}]', out):
             die(f'a brace left in {text!r}')
         return out
 
+    for x in sources.values():
+        if x.get('server') not in ('cn', 'cn_creator'):
+            die(f"{x['id']}: server is cn or cn_creator, not {x.get('server')!r}")
     validate(claims, sources, names, fill)
     if check:
         print(f'claims valid: {len(claims)} in {sys.argv[2]}')
@@ -359,7 +399,7 @@ def main():
 
     for x in sources.values():
         if x['subject'] not in order and x['subject'] not in TOPIC_PAGES:
-            die(f"{x['id']}: subject {x['subject']!r} is neither an agent nor one of {TOPIC_PAGES}")
+            die(f"{x['id']}: subject {x['subject']!r} is neither a Resonator nor one of {TOPIC_PAGES}")
     rank = order + list(TOPIC_PAGES)
     subjects = [s for s in rank if any(sources[c['source']]['subject'] == s for c in claims)]
 
@@ -376,8 +416,8 @@ def main():
         def who(s):
             return creator(s['creator'], lang)
 
-        def agent_link(slug):
-            return f"[{names.agents[slug]['name'][lang]}](/{p}agents/{slug}/)"
+        def res_link(slug):
+            return f"[{names.res[slug]['names'][lang]}](/{p}resonators/{slug}/)"
 
         def paren(a, b):
             return t['paren'].format(a=a, b=b)
@@ -417,7 +457,7 @@ def main():
                 return f"{s['url']}#reply{c['reply']}"
             return f"{s['url']}?t={c['at']}"
 
-        # ---- the guide pages of the agents
+        # ---- the guide pages of the Resonators
         for subj in [x for x in subjects if x not in TOPIC_PAGES]:
             srcs = newest(subj)
             ids = {s['id'] for s in srcs}
@@ -430,9 +470,9 @@ def main():
                 return {'reason': t['reason'], 'tip': t['tip'], 'pull': t['tip'], 'rotation': t['rotation']}[c['kind']]
 
             def item_label(item):
-                if 'mindscape' in item:
-                    return MINDSCAPE[lang].format(n=item['mindscape'])
-                return names.wengine(item['weng'])[lang]
+                if 'chain' in item:
+                    return CHAIN[lang].format(n=item['chain'])
+                return names.weapon(item['weapon'])[lang]
 
             def at(c):
                 # A claim from a comment (`reply`) comes after those from the video.
@@ -443,7 +483,7 @@ def main():
             def part_pull(s, mine, head):
                 out = []
                 pulls = sorted([c for c in mine if c['kind'] == 'pull'], key=at)
-                gains = sorted([c for c in mine if c['kind'] == 'gain' and 'mindscape' in c['item']], key=lambda c: c['item']['mindscape'])
+                gains = sorted([c for c in mine if c['kind'] == 'gain' and 'chain' in c['item']], key=lambda c: c['item']['chain'])
                 if pulls:
                     out += [table([t['advice'].format(who=head())], [[text(c)] for c in pulls])]
                 if gains:
@@ -460,13 +500,16 @@ def main():
             def part_gear(s, mine, head):
                 out = []
                 for b in sorted([c for c in mine if c['kind'] == 'build'], key=at):
-                    rows = [[t['wengine'].format(who=head()), t['sep'].join(names.wengine(w)[lang] for w in b.get('wengines', [])) or '—']]
-                    rows += [[t['disc4'], t['or_'].join(names.disc(g)[lang] for g in b.get('disc4', [])) or '—'],
-                             [t['disc2'], t['or_'].join(names.disc(g)[lang] for g in b.get('disc2', [])) or '—']]
-                    if b.get('note'):
-                        rows.append([t['note'], fill(b['note'][lang], lang)])
+                    rows = [[t['weapon'].format(who=head()), t['sep'].join(names.weapon(w)[lang] for w in b.get('weapons', [])) or '—']]
+                    if b.get('sonatas'):
+                        rows.append([t['sonata'], t['or_'].join(names.sonata(g)[lang] for g in b['sonatas'])])
+                    if b.get('echoes'):
+                        rows.append([t['echo'], t['or_'].join(names.echo(e)[lang] for e in b['echoes'])])
+                    for key in ('stats', 'subs', 'note'):
+                        if b.get(key):
+                            rows.append([t[key], fill(b[key][lang], lang)])
                     out += [table(rows[0], rows[1:])]
-                gains = sorted([c for c in mine if c['kind'] == 'gain' and 'weng' in c['item']], key=at)
+                gains = sorted([c for c in mine if c['kind'] == 'gain' and 'weapon' in c['item']], key=at)
                 if gains:
                     out += [table([t['item'], t['gain'].format(who=head()), t['cond']],
                                   [[item_label(c['item']), fill(c['value'][lang], lang), fill(c['cond'][lang], lang) if c.get('cond') else '—'] for c in gains])]
@@ -477,13 +520,13 @@ def main():
                 out = part_tips('teams')(s, mine, head)
                 for tm in sorted([c for c in mine if c['kind'] == 'team'], key=at):
                     key = tm['key']
-                    rows = [[t['members'], ' + '.join(t['or_'].join(agent_link(x) for x in slot) for slot in tm['slugs'])]]
+                    rows = [[t['members'], ' + '.join(t['or_'].join(res_link(x) for x in slot) for slot in tm['slugs'])]]
                     if tm.get('note'):
                         rows.append([t['note'], fill(tm['note'][lang], lang)])
                     rest = sorted([c for c in mine if c.get('team') == key and c['kind'] == 'rotation'], key=at)
                     rest += sorted([c for c in mine if c.get('topic') == 'team:' + key], key=at)
                     rows += [[label(c), text(c)] for c in rest]
-                    heading = fill(tm['label'][lang], lang) if tm.get('label') else t['sep'].join(names.agents[x[0]]['name'][lang] for x in tm['slugs'])
+                    heading = fill(tm['label'][lang], lang) if tm.get('label') else t['sep'].join(names.res[x[0]]['names'][lang] for x in tm['slugs'])
                     out += [f'### {heading}', '', table(['', head()], rows)]
                 return out
 
@@ -504,9 +547,10 @@ def main():
                 if got:
                     body += [f"## {t[key]}", ''] + got
             shown = [k for k, _ in parts if f"## {t[k]}" in body]
-            agent = names.agents[subj]
-            name = agent['name'][lang]
-            titles = [T[x]['title'].format(name=agent['name'][x]) for x in LANGS] + [T['zh-tw']['title'].format(name=agent['name']['zh-cn'])]
+            res = names.res[subj]
+            name = res['names'][lang]
+            titles = [T[x]['title'].format(name=res['names'][x]) for x in LANGS]
+            titles += [T['zh-cn']['title'].format(name=n) for n in NICKNAMES.get(subj, [])]
             desc = t['desc'].format(name=name, platforms=platforms(srcs), topics=t['sep'].join(DESC_TOPIC[k][lang] for k in shown))
             fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)))
             write(f'{subj}.md', fm, '\n'.join(body))
@@ -515,35 +559,39 @@ def main():
             if subj not in guide_pages:
                 guide_pages.append(subj)
 
-        # ---- the tier list: one column per list, rows in the agent list's order
+        # ---- the tier list: one column per list, rows in the Resonator list's order
         tier_srcs = newest('tier-list') if 'tier-list' in subjects else []
         if tier_srcs:
             tiers = [c for c in claims if c['kind'] == 'tier' and c['source'] in {s['id'] for s in tier_srcs}]
-            rated = [x for x in order if any(names.agent(c['agent']) == x for c in tiers)]
+            rated = [x for x in order if any(names.resonator(c['resonator']) == x for c in tiers)]
             by = {}
             for c in tiers:
-                by.setdefault((c['source'], names.agent(c['agent'])), []).append(c)
+                by.setdefault((c['source'], names.resonator(c['resonator'])), []).append(c)
             heads = []
+            with_roles = {s['id'] for s in tier_srcs if any(c.get('role') for c in tiers if c['source'] == s['id'])}
             for s in tier_srcs:
                 first = next(c for c in tiers if c['source'] == s['id'])
-                heads += [t['tier'].format(who=f"[{who(s)}]({anchor(s, first)})"), t['column'].format(who=who(s))]
+                heads += [t['tier'].format(who=f"[{who(s)}]({anchor(s, first)})")]
+                if s['id'] in with_roles:
+                    heads += [t['column'].format(who=who(s))]
             rows = []
             for slug in rated:
-                row = [agent_link(slug)]
+                row = [res_link(slug)]
                 for s in tier_srcs:
                     mine = by.get((s['id'], slug), [])
-                    row += [t['sep'].join(dict.fromkeys(c['value'] for c in mine)) or '—',
-                            t['sep'].join(paren(ROLES[c['role']][lang], c['value']) if len({x['value'] for x in mine}) > 1 else ROLES[c['role']][lang] for c in mine) or '—']
+                    row += [t['sep'].join(dict.fromkeys(c['value'] for c in mine)) or '—']
+                    if s['id'] in with_roles:
+                        row += [t['sep'].join(paren(ROLES[c['role']][lang], c['value']) if len({x['value'] for x in mine}) > 1 else ROLES[c['role']][lang] for c in mine if c.get('role')) or '—']
                 rows.append(row)
             cond_rows = [[f"[{who(s)}]({anchor(s, next(c for c in tiers if c['source'] == s['id']))})", s['conditions'][lang], t['sep'].join(s['scale'])] for s in tier_srcs]
-            body = [f"## {t['tiers']}", '', table([t['agent'], *heads], rows),
+            body = [f"## {t['tiers']}", '', table([t['resonator'], *heads], rows),
                     f"## {t['conditions']}", '', table([t['creator'], t['cond'], t['scale']], cond_rows)]
             v = max(s['version'] for s in tier_srcs)
             desc = t['tier_desc'].format(s='' if len(tier_srcs) == 1 else 's', v=v, creators=t['sep'].join(dict.fromkeys(who(s) for s in tier_srcs)), n=len(rated))
             scales = t['sep'].join(t['tier_scale'].format(who=who(s), k=len(s['scale']), a=s['scale'][0], b=s['scale'][-1]) for s in tier_srcs)
             # One list: its own caveat (what its tiers weigh); several: each keeps its scale.
             caveat = tier_srcs[0]['caveat'][lang] if len(tier_srcs) == 1 else t['tier_caveat'].format(scales=scales)
-            titles = [T[x]['tier_title'] for x in LANGS] + [TITLE_CN['tier_title']] + TIER_ALIASES
+            titles = [T[x]['tier_title'] for x in LANGS] + TIER_ALIASES
             fm = front(t['tier_title'], desc, applies(tier_srcs), caveat, tier_srcs, list(dict.fromkeys(titles)))
             write('tier-list.md', fm, '\n'.join(body))
             for s in tier_srcs:
@@ -551,26 +599,27 @@ def main():
             if 'tier-list' not in guide_pages:
                 guide_pages.append('tier-list')
 
-        # ---- index: the tier list, the guide pages in the agent list's order, then the sources shown
+        # ---- index: the tier list, the guide pages in the Resonator list's order, then the sources shown
         srcs = sorted(shown_srcs.values(), key=lambda s: (rank.index(s['subject']), s['published']))
 
         def subj_link(subj):
             if subj in TOPIC_PAGES:
                 return f"[{t['tier_title']}](/{p}community/{subj}/)"
-            return agent_link(subj)
+            return res_link(subj)
         rows = [[who(s), f"[{s['title']}]({s['url']})", s['published'], t[s['server']], VERSION_WORD[lang].format(v=s['version']), subj_link(s['subject'])] for s in srcs]
-        agents = [x for x in guide_pages if x not in TOPIC_PAGES]
+        res_pages = [x for x in guide_pages if x not in TOPIC_PAGES]
         body = []
         if tier_srcs:
             body += [f"## {t['topics']}", '', f"- [{t['tier_title']}](/{p}community/tier-list/)", '']
-        body += [f"## {t['agents']}", '', *[f"- [{t['title'].format(name=names.agents[x]['name'][lang])}](/{p}community/{x}/)" for x in agents], '',
+        body += [f"## {t['resonators']}", '', *[f"- [{t['title'].format(name=names.res[x]['names'][lang])}](/{p}community/{x}/)" for x in res_pages], '',
                  f"## {t['sources']}", '', table([t['creator'], t['video'], t['published'], t['server'], t['version'], t['subject']], rows)]
-        n = len(agents)
-        desc = t['idx_desc'].format(n=n, s='' if n == 1 else 's', v=len(srcs), vs='' if len(srcs) == 1 else 's', platforms=platforms(srcs))
+        n = len(res_pages)
+        desc = t['idx_desc'].format(n=n, s='' if n == 1 else 's', v=len(srcs), vs='' if len(srcs) == 1 else 's', platforms=platforms(srcs),
+                                    tier=t['idx_tier'] if tier_srcs else '')
         titles = [T[x]['section'] for x in LANGS] + INDEX_ALIASES
         fm = front(t['section'], desc, applies(srcs), t['idx_caveat'], srcs, list(dict.fromkeys(titles)))
         write('index.md', fm, '\n'.join(body))
-    # The sidebar lists the pages after the index (astro.config.mjs reads this file): the tier list, then the agents.
+    # The sidebar lists the pages after the index (astro.config.mjs reads this file): the tier list, then the Resonators.
     sidebar = [x for x in guide_pages if x in TOPIC_PAGES] + [x for x in guide_pages if x not in TOPIC_PAGES]
     open(os.path.join(ROOT, 'src', 'community-guides.json'), 'w', encoding='utf-8').write(json.dumps(sidebar) + '\n')
     print('community pages written:', len(LANGS), 'languages,', len(sidebar), 'pages besides the index,', len(claims), 'claims')

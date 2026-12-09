@@ -67,3 +67,4 @@ sources:
 | [バージョン](/ja/versions/) | 23 バージョン、1.0 から 3.8 |
 | [集音](/ja/systems/convene/) | 6 種類、80 回以内に★5 確定 |
 | [サーバーと時間](/ja/systems/servers-and-time/) | 5 サーバー |
+| [コミュニティ攻略](/ja/community/) | ティア表1件、動画10本による共鳴者5人の攻略 |

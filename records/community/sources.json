@@ -1,0 +1,157 @@
+{
+ "_about": "One record per guide of the community section (社群攻略): a Bilibili video. Fields: `id`; creator (the Bilibili channel), platform, title and address as published, publication date (UTC+8), reading date, the video's length in seconds (`seconds`, from the Bilibili view API; pipeline/build_community.py stops when a claim's `at` falls outside it), the game version the creator played (the version the guide is about, live or about to go live on the publication date, records/versions.json; the global and mainland China services update together), the server (`cn`: the mainland China server, where the creators play; `cn_creator`: the creator test server 创作体验服, for a guide published before its version's launch time or whose watermark names that server), and the subject: the slug of the Resonator the guide is about, or `tier-list`. A tier list also has `scale`, the creator's tiers best first, `conditions`, what the creator says the list weighs, and `caveat`, the qualifier the tier page carries while it shows one list, each in en, zh-tw, zh-cn, ja and ko. No transcript, frame or picture is kept.",
+ "sources": [
+  {
+   "id": "jbsdd-tier-3.8",
+   "creator": "绝不是dd",
+   "platform": "Bilibili",
+   "title": "鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！",
+   "url": "https://www.bilibili.com/video/BV1QjWQ6dEG2/",
+   "published": "2026-11-12",
+   "read": "2026-12-08",
+   "seconds": 430,
+   "version": "3.8",
+   "server": "cn",
+   "subject": "tier-list",
+   "scale": [
+    "T0",
+    "T0.5",
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+   ],
+   "conditions": {
+    "en": "The creator's personal view of version 3.8. Tiers weigh current strength, lasting value and how many teams a Resonator fits, in endgame modes and the open world: T0 very strong and keeps its value, T1 enough for farming, T3 only for fans of the character. Scores quoted are mostly at Resonance Chain 0 with the signature weapon (0+1).",
+    "zh-tw": "創作者對 3.8 版本的個人看法。梯度綜合當前強度、保值程度與能進多少隊伍，兼看高難玩法與大世界：T0 強度極高且保值，T1 刷本夠用，T3 只建議喜愛該角色的玩家培養。引用的分數多為共鳴鏈 0 加專武（0+1）。",
+    "zh-cn": "创作者对 3.8 版本的个人理解。梯度综合当前强度、保值程度与能进多少队伍，兼看高难玩法与大世界：T0 强度极高且保值，T1 刷本够用，T3 只建议喜爱该角色的玩家培养。引用的分数多为共鸣链 0 加专武（0+1）。",
+    "ja": "投稿者による Ver.3.8 の個人的な見解。段階は現在の強さ、価値の持続性、編成できるチームの多さを、高難度コンテンツとフィールド探索の両面から評価している：T0 は非常に強く価値が落ちにくい、T1 は周回には十分、T3 はそのキャラが好きな人向け。挙げられたスコアは主に共鳴チェーン0とモチーフ武器（0+1）での値。",
+    "ko": "제작자의 3.8 버전 개인 견해. 등급은 현재 성능, 가치 유지, 들어갈 수 있는 파티의 수를 고난도 콘텐츠와 필드 탐색 모두에서 따진다: T0은 매우 강하고 가치가 오래 가며, T1은 파밍에 충분하고, T3는 그 캐릭터를 좋아하는 사람에게만 권한다. 언급된 점수는 주로 공명 체인 0에 전용 무기(0+1) 기준이다."
+   },
+   "caveat": {
+    "en": "绝不是dd's tiers for version 3.8 on the CN server are a personal view that counts team fit and lasting value, not damage alone.",
+    "zh-tw": "絕不是dd 的 3.8 版（國服）梯度是個人看法，綜合了配隊適用度與保值，不只看傷害。",
+    "zh-cn": "绝不是dd 的 3.8 版（国服）梯度是个人理解，综合了配队就业与保值，不只看伤害。",
+    "ja": "绝不是dd による Ver.3.8（中国サーバー）の段階は個人の見解で、ダメージだけでなく編成の幅と価値の持続性も含めている。",
+    "ko": "绝不是dd의 3.8 버전(중국 서버) 등급은 개인 견해이며, 대미지만이 아니라 파티 활용도와 가치 유지까지 따진다."
+   }
+  },
+  {
+   "id": "mengxuan-lily",
+   "creator": "梦轩dada",
+   "platform": "Bilibili",
+   "title": "【鸣潮】莉莉攻略！双体系增益奶！同奏完全体最后拼图！机制详解+配队心月狐锁瞑莉莉！抽取建议+技能解析+专武+声骸配装材料+共鸣链分析！鸣潮3.8攻略",
+   "url": "https://www.bilibili.com/video/BV1HbWm6wEaP/",
+   "published": "2026-11-12",
+   "read": "2026-12-08",
+   "seconds": 729,
+   "version": "3.8",
+   "server": "cn_creator",
+   "subject": "lily"
+  },
+  {
+   "id": "mengxuan-jingran",
+   "creator": "梦轩dada",
+   "platform": "Bilibili",
+   "title": "【鸣潮】景燃攻略！全环境通解+最易上手！生命热熔直伤大C！全部养成配队作业！景燃抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.6攻略",
+   "url": "https://www.bilibili.com/video/BV1HKY46fEgT/",
+   "published": "2026-09-10",
+   "read": "2026-12-08",
+   "seconds": 728,
+   "version": "3.6",
+   "server": "cn",
+   "subject": "jingran"
+  },
+  {
+   "id": "mengxuan-qingxiao",
+   "creator": "梦轩dada",
+   "platform": "Bilibili",
+   "title": "【鸣潮】偏谐大C！清霄全面攻略！空中战斗+御剑飞行！三端T0！DPS10W+！清宵抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.6攻略",
+   "url": "https://www.bilibili.com/video/BV14qbo6LE4n/",
+   "published": "2026-08-20",
+   "read": "2026-12-08",
+   "seconds": 868,
+   "version": "3.6",
+   "server": "cn_creator",
+   "subject": "qingxiao"
+  },
+  {
+   "id": "beizi-hsin",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【鸣潮】心月狐攻略！双体系大C  完全体独断万古？！同奏体系讲解 细节养成作业+进阶技巧",
+   "url": "https://www.bilibili.com/video/BV1sHa966Eu6/",
+   "published": "2026-09-30",
+   "read": "2026-12-08",
+   "seconds": 1283,
+   "version": "3.7",
+   "server": "cn_creator",
+   "subject": "hsin"
+  },
+  {
+   "id": "mengxuan-hsin",
+   "creator": "梦轩dada",
+   "platform": "Bilibili",
+   "title": "【鸣潮】心月狐攻略！同奏电磁双模态！新岁主已至！全部养成配队作业！心月狐抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.7攻略",
+   "url": "https://www.bilibili.com/video/BV1XuaW6KEep/",
+   "published": "2026-09-30",
+   "read": "2026-12-08",
+   "seconds": 810,
+   "version": "3.7",
+   "server": "cn_creator",
+   "subject": "hsin"
+  },
+  {
+   "id": "mengxuan-suoming",
+   "creator": "梦轩dada",
+   "platform": "Bilibili",
+   "title": "【鸣潮】最强数值&机制？锁暝攻略！主副C全能+全环境通解！全部养成配队作业！锁暝抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.7攻略",
+   "url": "https://www.bilibili.com/video/BV1Ksnk6UEaa/",
+   "published": "2026-10-22",
+   "read": "2026-12-08",
+   "seconds": 768,
+   "version": "3.7",
+   "server": "cn",
+   "subject": "suoming"
+  },
+  {
+   "id": "beizi-lily",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【鸣潮】莉莉攻略！同奏&声骸双体系生存位 心锁莉鸣潮最高的山？！ 细节养成作业+进阶技巧",
+   "url": "https://www.bilibili.com/video/BV1nBWQ6rEvo/",
+   "published": "2026-11-12",
+   "read": "2026-12-08",
+   "seconds": 739,
+   "version": "3.8",
+   "server": "cn_creator",
+   "subject": "lily"
+  },
+  {
+   "id": "beizi-jingran",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【鸣潮】景燃攻略 T0护盾大C 按住普攻就完事？ 细节养成作业+进阶技巧",
+   "url": "https://www.bilibili.com/video/BV1B6Y86AEGU/",
+   "published": "2026-09-10",
+   "read": "2026-12-08",
+   "seconds": 1029,
+   "version": "3.6",
+   "server": "cn",
+   "subject": "jingran"
+  },
+  {
+   "id": "beizi-suoming",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【鸣潮】锁暝攻略！心月狐最佳队友 版本最强队 还能单C爽转陀螺！细节养成作业+进阶技巧",
+   "url": "https://www.bilibili.com/video/BV1UFnC69EZv/",
+   "published": "2026-10-22",
+   "read": "2026-12-08",
+   "seconds": 884,
+   "version": "3.7",
+   "server": "cn",
+   "subject": "suoming"
+  }
+ ]
+}

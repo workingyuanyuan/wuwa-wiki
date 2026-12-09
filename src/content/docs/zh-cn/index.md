@@ -67,3 +67,4 @@ sources:
 | [版本](/zh-cn/versions/) | 23 个版本，1.0 至 3.8 |
 | [唤取](/zh-cn/systems/convene/) | 6 种卡池；80 次内必得 5 星 |
 | [服务器与时间](/zh-cn/systems/servers-and-time/) | 5 个服务器 |
+| [社群攻略](/zh-cn/community/) | 1 份强度榜；10 部视频对 5 名共鸣者的攻略 |

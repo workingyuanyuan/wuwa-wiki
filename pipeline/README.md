@@ -70,6 +70,16 @@ Stats are computed from base values and growth curves with exact fractions. `sho
 4. `check_records.py`; read the `warning:` lines for texts newly left out.
 5. Checked at this pin and worth checking again: the weapon type labels are the keys `Mapping_10_Comment` … `Mapping_14_Comment` (types 1–5); `PropertyIndex_*` names; voice line types 1 (personal) and 2 (battle); the stat percent units (hundredths of a percent).
 
+## The community section
+
+```
+python3 -I pipeline/build_community.py                                  # community/ in every language from records/community/, and src/community-guides.json
+python3 -I pipeline/build_community.py --check <claims.json> [<sources.json>]   # validate claims (with sources not yet recorded); writes nothing
+pnpm scout watch | search <words> | read <BV> | seen | hold | release   # find and read guides (pipeline/scout_guides.py; ../COMMUNITY.md)
+```
+
+Run `build_community.py` after `build_pages.py`. `records/community/sources.json` has one record per guide, `claims.json` one per rating or piece of advice (`_about` of each gives the fields). A claim's sentence is written in all five languages, `zh-cn` included; names inside it are placeholders (`{res:X}`, `{weapon:X}`, `{sonata:X}`, `{echo:X}` with the zh-cn name of a record, `{chain:n}`) that the script fills from the records in each language, and the build stops on a name the records lack. Each Resonator shows only the guides of the newest version that covers it; the tier list page shows the newest version's lists. Players' nicknames that a page should carry as aliases go in `NICKNAMES` of the script. `BILIBILI_COOKIES=~/.config/secrets/bilibili-cookies.txt` gives `scout` the creators' upload lists.
+
 ## Pages from the records
 
 ```

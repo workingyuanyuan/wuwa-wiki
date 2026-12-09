@@ -67,3 +67,4 @@ sources:
 | [버전](/ko/versions/) | 23개 버전, 1.0~3.8 |
 | [튜닝](/ko/systems/convene/) | 6종, 80회 이내 5성 확정 |
 | [서버와 시간](/ko/systems/servers-and-time/) | 서버 5개 |
+| [커뮤니티 공략](/ko/community/) | 티어표 1건, 영상 10편의 공명자 5명 공략 |

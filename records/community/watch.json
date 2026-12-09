@@ -1,0 +1,46 @@
+{
+ "_about": "The places `pnpm scout watch` reads for new guides of the community section (../COMMUNITY.md): `match`, words of which a creator's upload, a feed entry or a thread must hold one in its title (creators post other games too); `days`, how far back it looks, and `min_age_days`, how old a candidate must be before it is listed; Bilibili creators (mid), search keywords in the players' own words, and `search_floor`, the views and length a searched video by a creator not watched needs before it is listed; YouTube channels (id); NGA boards (fid, the words a guide's subject holds, and the replies a thread needs before it is listed) and named threads that their author updates. A creator whose guide becomes a source is added here.",
+ "days": 45,
+ "min_age_days": 2,
+ "match": [
+  "鸣潮",
+  "鳴潮",
+  "Wuthering Waves",
+  "WuWa",
+  "명조"
+ ],
+ "search_floor": {
+  "views": 20000,
+  "seconds": 240
+ },
+ "bilibili": {
+  "creators": [
+   {
+    "mid": 6014992,
+    "name": "叫我棉被"
+   },
+   {
+    "mid": 27500557,
+    "name": "梦轩dada"
+   },
+   {
+    "mid": 27934260,
+    "name": "绝不是dd"
+   }
+  ],
+  "keywords": [
+   "鸣潮 强度榜",
+   "鸣潮 配队",
+   "鸣潮 一图流",
+   "鸣潮 抽取建议",
+   "鸣潮 声骸"
+  ]
+ },
+ "youtube": {
+  "channels": []
+ },
+ "nga": {
+  "boards": [],
+  "threads": []
+ }
+}

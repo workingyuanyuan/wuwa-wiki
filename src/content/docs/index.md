@@ -67,3 +67,4 @@ sources:
 | [Versions](/versions/) | 23 versions, 1.0 to 3.8 |
 | [Convene](/systems/convene/) | 6 banner types; a 5-star within 80 Convenes |
 | [Servers and time](/systems/servers-and-time/) | 5 servers |
+| [Community guides](/community/) | 1 tier list; guides to 5 resonators from 10 videos |
