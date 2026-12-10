@@ -252,7 +252,7 @@ sources:
 
 > 角色造成聲骸技能傷害時，重擊傷害的暴擊提升20%，持續6秒；造成重擊傷害時，聲骸技能傷害的暴擊提升20%，持續6秒。同時擁有兩種效果時，自身熱熔傷害提升16%。
 
-可帶有此合鳴的聲骸： [角鱷](/zh-tw/echoes/cost-3/#角鱷)、[蝕脊龍](/zh-tw/echoes/cost-3/#蝕脊龍)、[夢魘·綠熔蜥](/zh-tw/echoes/cost-3/#夢魘綠熔蜥)、[雲海妖精](/zh-tw/echoes/cost-1/#雲海妖精)、[夢魘·綠熔蜥（稚形）](/zh-tw/echoes/cost-1/#夢魘綠熔蜥稚形)、[夢魘·刺玫菇（稚形）](/zh-tw/echoes/cost-1/#夢魘刺玫菇稚形)
+可帶有此合鳴的聲骸： [共鳴迴響·鳴式·利維亞坦](/zh-tw/echoes/cost-4/#共鳴迴響鳴式利維亞坦)、[角鱷](/zh-tw/echoes/cost-3/#角鱷)、[蝕脊龍](/zh-tw/echoes/cost-3/#蝕脊龍)、[夢魘·綠熔蜥](/zh-tw/echoes/cost-3/#夢魘綠熔蜥)、[雲海妖精](/zh-tw/echoes/cost-1/#雲海妖精)、[夢魘·綠熔蜥（稚形）](/zh-tw/echoes/cost-1/#夢魘綠熔蜥稚形)、[夢魘·刺玫菇（稚形）](/zh-tw/echoes/cost-1/#夢魘刺玫菇稚形)
 
 ## 命理崩毀之弦
 
@@ -260,7 +260,7 @@ sources:
 
 > 角色為敵人添加【虛湮效應】時，自身攻擊提升20%，共鳴解放傷害加成提升30%，持續5秒。
 
-可帶有此合鳴的聲骸： [持刃貴族](/zh-tw/echoes/cost-3/#持刃貴族)、[夢魘·刺玫菇](/zh-tw/echoes/cost-3/#夢魘刺玫菇)、[小翼龍·湮滅](/zh-tw/echoes/cost-1/#小翼龍湮滅)、[夢魘·嗚咔咔](/zh-tw/echoes/cost-1/#夢魘嗚咔咔)、[夢魘·侏侏鴕](/zh-tw/echoes/cost-1/#夢魘侏侏鴕)
+可帶有此合鳴的聲骸： [共鳴迴響·鳴式·利維亞坦](/zh-tw/echoes/cost-4/#共鳴迴響鳴式利維亞坦)、[持刃貴族](/zh-tw/echoes/cost-3/#持刃貴族)、[夢魘·刺玫菇](/zh-tw/echoes/cost-3/#夢魘刺玫菇)、[小翼龍·湮滅](/zh-tw/echoes/cost-1/#小翼龍湮滅)、[夢魘·嗚咔咔](/zh-tw/echoes/cost-1/#夢魘嗚咔咔)、[夢魘·侏侏鴕](/zh-tw/echoes/cost-1/#夢魘侏侏鴕)
 
 ## 逆光躍彩之約
 

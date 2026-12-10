@@ -1,6 +1,6 @@
 ---
 title: "COST 4 Echoes"
-description: "COST 4 Echoes are the 43 Echoes of the Overlord Class and Calamity Class."
+description: "COST 4 Echoes are the 44 Echoes of the Overlord Class and Calamity Class."
 appliesTo: "Wuthering Waves global service, version 3.8; stats and effect text from the game client 3.8.0 (resources 3.8.9)"
 caveat: "An Echo Skill has five levels, whose texts differ only in their numbers."
 lastVerified: 2026-12-08
@@ -56,6 +56,7 @@ sources:
 | Hecate | Calamity Class | Empyrean Anthem | 20 s |
 | Reminiscence: Fleurdelys | Calamity Class | Gusts of Welkin, Windward Pilgrimage | 20 s |
 | Nightmare: Hecate | Calamity Class | Dream of the Lost | 25 s |
+| Reminiscence: Threnodian - Leviathan | Calamity Class | Flamewing's Shadow, Thread of Severed Fate | 25 s |
 | Sigillum | Calamity Class | Trailblazing Star | 20 s |
 | Reminiscence: Threnodian - Voidborne Construct | Calamity Class | Wishes of Quiet Snowfall | 20 s |
 | Reminiscence: Denia | Calamity Class | Chromatic Foam | 20 s |
@@ -688,6 +689,28 @@ Echo Skill, level 5:
 
 > Transform into Nightmare: Hecate. Leap up and smash down, dealing 3 stages of damage, each dealing Havoc DMG equal to 152.39% of her ATK.\
 > The Resonator with the Echo equipped in the main slot gains 12.00% Havoc DMG Bonus and 20.00% Echo Skill DMG Bonus.\
+> CD: 25s
+
+### Reminiscence: Threnodian - Leviathan
+
+Echo Skill, level 1:
+
+> Summon a Collapsing Horizon, dealing two instances of 72.80% Havoc DMG to the nearby enemies and obtaining the Core of Collapse for 15s.
+>
+> While it lasts, Core of Collapse deals 24.57% Havoc DMG when the active Resonator in the team deals damage. This effect can be triggered once every 0.5s, up to 8 times. Enemies with Havoc Bane take 100% more DMG from this effect.
+>
+> The Resonator with this Echo equipped in the main slot gains 12.00% Havoc DMG Bonus and 12.00% Resonance Liberation DMG Bonus.
+>
+> CD: 25s
+
+Echo Skill, level 5:
+
+> Summon a Collapsing Horizon, dealing two instances of 131.04% Havoc DMG to the nearby enemies and obtaining the Core of Collapse for 15s.
+>
+> While it lasts, Core of Collapse deals 24.57% Havoc DMG when the active Resonator in the team deals damage. This effect can be triggered once every 0.5s, up to 8 times. Enemies with Havoc Bane take 100% more DMG from this effect.
+>
+> The Resonator with this Echo equipped in the main slot gains 12.00% Havoc DMG Bonus and 12.00% Resonance Liberation DMG Bonus.
+>
 > CD: 25s
 
 ### Sigillum

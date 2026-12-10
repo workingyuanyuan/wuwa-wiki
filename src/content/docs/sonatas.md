@@ -253,7 +253,7 @@ Echoes that carry it: [Reminiscence: Fenrico](/echoes/cost-4/#reminiscence-fenri
 
 > Dealing Echo Skill DMG increases Heavy Attack Crit. Rate by 20% for 6s. Dealing Heavy Attack DMG increases Echo Skill Crit. Rate by 20% for 6s. While both effects are active, gain 16% Fusion DMG Bonus.
 
-Echoes that carry it: [Kerasaur](/echoes/cost-3/#kerasaur), [Corrosaurus](/echoes/cost-3/#corrosaurus), [Nightmare: Viridblaze Saurian](/echoes/cost-3/#nightmare-viridblaze-saurian), [Nimbus Wraith](/echoes/cost-1/#nimbus-wraith), [Nightmare: Baby Viridblaze Saurian](/echoes/cost-1/#nightmare-baby-viridblaze-saurian), [Nightmare: Baby Roseshroom](/echoes/cost-1/#nightmare-baby-roseshroom)
+Echoes that carry it: [Reminiscence: Threnodian - Leviathan](/echoes/cost-4/#reminiscence-threnodian---leviathan), [Kerasaur](/echoes/cost-3/#kerasaur), [Corrosaurus](/echoes/cost-3/#corrosaurus), [Nightmare: Viridblaze Saurian](/echoes/cost-3/#nightmare-viridblaze-saurian), [Nimbus Wraith](/echoes/cost-1/#nimbus-wraith), [Nightmare: Baby Viridblaze Saurian](/echoes/cost-1/#nightmare-baby-viridblaze-saurian), [Nightmare: Baby Roseshroom](/echoes/cost-1/#nightmare-baby-roseshroom)
 
 ## Thread of Severed Fate
 
@@ -261,7 +261,7 @@ Echoes that carry it: [Kerasaur](/echoes/cost-3/#kerasaur), [Corrosaurus](/echoe
 
 > Inflicting Havoc Bane increases the Resonator's ATK by 20% and grants 30% Resonance Liberation DMG Bonus for 5s.
 
-Echoes that carry it: [Abyssal Gladius](/echoes/cost-3/#abyssal-gladius), [Nightmare: Roseshroom](/echoes/cost-3/#nightmare-roseshroom), [Havoc Drake](/echoes/cost-1/#havoc-drake), [Nightmare: Tick Tack](/echoes/cost-1/#nightmare-tick-tack), [Nightmare: Dwarf Cassowary](/echoes/cost-1/#nightmare-dwarf-cassowary)
+Echoes that carry it: [Reminiscence: Threnodian - Leviathan](/echoes/cost-4/#reminiscence-threnodian---leviathan), [Abyssal Gladius](/echoes/cost-3/#abyssal-gladius), [Nightmare: Roseshroom](/echoes/cost-3/#nightmare-roseshroom), [Havoc Drake](/echoes/cost-1/#havoc-drake), [Nightmare: Tick Tack](/echoes/cost-1/#nightmare-tick-tack), [Nightmare: Dwarf Cassowary](/echoes/cost-1/#nightmare-dwarf-cassowary)
 
 ## Pact of Neonlight Leap
 

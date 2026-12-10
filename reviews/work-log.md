@@ -13,10 +13,15 @@ Who wrote and checked what, with which model, and how much was checked.
 
 ## 2026-12-09: three Echoes dated, and mechanics from the guides on the Resonator pages
 
-- Echoes 共鳴迴響·達妮婭, 共鳴迴響·鳴式·虛造神型 (3.3) and 共鳴迴響·天演溯心 (3.7): the version notes count them without names ("以及2個全新COST 4聲骸", "以及1個全新COST 4聲骸"); the enemy notices 《寰宇人類注疏：威脅集錄》——達妮婭 and ——天演溯心 name them as the boss's 掉落聲骸 in a picture, read by the main agent (Claude Opus 5.5). They are the only undated Echoes of the client for those counts. 共鳴迴響·鳴式·利維亞坦 stays out: its enemy notice shows the Echo without its name.
+- Echoes 共鳴迴響·達妮婭, 共鳴迴響·鳴式·虛造神型 (3.3) and 共鳴迴響·天演溯心 (3.7): the version notes count them without names ("以及2個全新COST 4聲骸", "以及1個全新COST 4聲骸"); the enemy notices 《寰宇人類注疏：威脅集錄》——達妮婭 and ——天演溯心 name them as the boss's 掉落聲骸 in a picture, read by the main agent (Claude Opus 5.5). They are the only undated Echoes of the client for those counts.
 - Mechanics (`records/mechanics.json`, 29 facts: 心 8, 莉莉 2, 景燃 9, 锁暝 8, 清宵 2): from the "leads for fact pages" of the ten readers' reports. Writer: Claude Opus 5.5, one agent per Resonator, which dropped every lead the client's text already states, the creators' own sums and estimates, judgments and advice, and confirmed the rest at the cited second from frames and burned-in subtitles. The main agent removed one clause a writer had worked out (裁春 in a Unison team) and one English detail the other languages lacked.
 - Checked: Gemini 4 Neon (medium, through agy) watched a clip around each cited second: 29 facts, 28 supported, 1 partly (景燃's extra falling motion, which the creator gives for the dodge cancel); that one was rewritten with its condition and supported on a second check.
 - Prose ledger: 182 new units read by Claude Sonnet 5.5, none flagged.
+
+## 2026-12-10: Echo 共鳴迴響·鳴式·利維亞坦 dated
+
+- 6000167 (2.7): the 2.7 notes neither name nor count it, and the enemy notice 《寰宇人類注疏：威脅集錄》——鳴式·利維亞坦 (zh-tw 3440, en 3442) shows the Echo without its name. Its picture 5 (聲骸介紹) gives the Echo skill's short text, which matches word for word the client's `SimplyDescription` of skill 280033 in zh-tw and en, a skill no other Echo carries, and the Sonata set 焚羽獵魔之影 (FetterGroup 22); picture 2 places the boss at 三王峰, an area the 2.7 notes open with the update. Pictures of both editions read by the main agent (Claude Opus 5.5); no delegate.
+- Every other playable entry of `cache/candidates.json` is dated except weapon 21010063 鈞天正音 (Beguiling Melody, 3-star sword): neither the cached version notes nor any notice title in the five editions' menus names it, and its client model is a rock prop (`SM_Pro_Roc_04ES`).
 
 ## 2026-12-09: the combat mechanics page `systems/combat`
 

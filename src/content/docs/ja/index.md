@@ -62,7 +62,7 @@ sources:
 | [共鳴者](/ja/resonators/) | 共鳴者 61 人（★5 が 49、★4 が 12） |
 | 属性別の共鳴者 | [凝縮](/ja/resonators/glacio/)、[焦熱](/ja/resonators/fusion/)、[電導](/ja/resonators/electro/)、[気動](/ja/resonators/aero/)、[回折](/ja/resonators/spectro/)、[消滅](/ja/resonators/havoc/) |
 | [武器](/ja/weapons/) | 5 種類の武器 124 本 |
-| [音骸](/ja/echoes/) | 音骸 186 体（COST 4、3、1） |
+| [音骸](/ja/echoes/) | 音骸 187 体（COST 4、3、1） |
 | [ハーモニー効果](/ja/sonatas/) | ハーモニー 37 種 |
 | [バージョン](/ja/versions/) | 23 バージョン、1.0 から 3.8 |
 | [集音](/ja/systems/convene/) | 6 種類、80 回以内に★5 確定 |

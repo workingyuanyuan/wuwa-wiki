@@ -62,7 +62,7 @@ sources:
 | [공명자](/ko/resonators/) | 공명자 61명(5성 49, 4성 12) |
 | 속성별 공명자 | [응결](/ko/resonators/glacio/), [용융](/ko/resonators/fusion/), [전도](/ko/resonators/electro/), [기류](/ko/resonators/aero/), [회절](/ko/resonators/spectro/), [인멸](/ko/resonators/havoc/) |
 | [무기](/ko/weapons/) | 5종 무기 124개 |
-| [에코](/ko/echoes/) | 에코 186개(COST 4, 3, 1) |
+| [에코](/ko/echoes/) | 에코 187개(COST 4, 3, 1) |
 | [화음 이펙트](/ko/sonatas/) | 화음 37종 |
 | [버전](/ko/versions/) | 23개 버전, 1.0~3.8 |
 | [튜닝](/ko/systems/convene/) | 6종, 80회 이내 5성 확정 |

@@ -1,6 +1,6 @@
 ---
 title: "音骸"
-description: "『鳴潮』の音骸は186種で、COST4が43種、COST3が56種、COST1が87種である。"
+description: "『鳴潮』の音骸は187種で、COST4が44種、COST3が56種、COST1が87種である。"
 appliesTo: "『鳴潮』グローバル版、バージョン3.8。数値と効果のテキストはゲームクライアント3.8.0（リソース3.8.9）のものである"
 caveat: "音骸スキルにはレベルが5つあり、テキストは数値だけが異なる。"
 lastVerified: 2026-12-08
@@ -19,7 +19,7 @@ sources:
 
 | COST | 級別 | 数 |
 | --- | --- | --- |
-| [COST4の音骸](/ja/echoes/cost-4/) | 怒涛級、津波級 | 43 |
+| [COST4の音骸](/ja/echoes/cost-4/) | 怒涛級、津波級 | 44 |
 | [COST3の音骸](/ja/echoes/cost-3/) | 巨浪級 | 56 |
 | [COST1の音骸](/ja/echoes/cost-1/) | 水風級 | 87 |
 
