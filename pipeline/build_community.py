@@ -508,7 +508,8 @@ def main():
             def part_gear(s, mine, head):
                 out = []
                 for b in sorted([c for c in mine if c['kind'] == 'build'], key=at):
-                    rows = [[t['weapon'].format(who=head()), t['sep'].join(names.weapon(w)[lang] for w in b.get('weapons', [])) or '—']]
+                    # A build without weapons (its weapons cited at another second) heads its table with the creator alone.
+                    rows = [[t['weapon'].format(who=head()), t['sep'].join(names.weapon(w)[lang] for w in b['weapons'])]] if b.get('weapons') else [['', head()]]
                     if b.get('sonatas'):
                         rows.append([t['sonata'], t['or_'].join(names.sonata(g)[lang] for g in b['sonatas'])])
                     if b.get('echoes'):

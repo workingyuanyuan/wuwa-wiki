@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《鸣潮》玩家攻略：Bilibili 上 32 份攻略的强度榜与对 18 名共鸣者的建议。"
+description: "《鸣潮》玩家攻略：Bilibili 上 63 份攻略的强度榜与对 35 名共鸣者的建议。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -10,10 +10,72 @@ aliases:
   - "鳴潮攻略"
   - "鸣潮攻略"
   - "社区攻略"
-appliesTo: "3.0 版、3.1 版、3.2 版、3.3 版、3.4 版、3.5 版、3.6 版、3.7 版、3.8 版，国服、国服创作体验服；叫我棉被、梦轩dada、金铃子攻略组、绝不是dd的 32 份攻略（Bilibili，2025-12-25 至 2026-11-12 发布，2026-12-08、2026-12-09 读取）"
-lastVerified: 2026-12-09
+appliesTo: "2.0 版、2.1 版、2.2 版、2.3 版、2.4 版、2.5 版、2.6 版、2.7 版、2.8 版、3.0 版、3.1 版、3.2 版、3.3 版、3.4 版、3.5 版、3.6 版、3.7 版、3.8 版，国服、国服创作体验服；叫我棉被、梦轩dada、金铃子攻略组、绝不是dd的 63 份攻略（Bilibili，2025-01-02 至 2026-11-12 发布，2026-12-08、2026-12-09、2026-12-10 读取）"
+lastVerified: 2026-12-10
 caveat: "每项评价与建议都是具名创作者对其所玩版本与服务器的看法，不是游戏资料。"
 sources:
+  - title: "【鸣潮】珂莱塔攻略 2.0最强轮椅！从声骸作业到进阶技巧 由简入深讲解T0级冰C（Bilibili，叫我棉被，2025-01-02）"
+    url: https://www.bilibili.com/video/BV1QvrcYAESJ/
+  - title: "【鸣潮】强度爆炸？最容易听懂的珂莱塔攻略！鸣潮2.0声骸/武器/配队/手法/共鸣链/材料全解析！（Bilibili，梦轩dada，2025-01-02）"
+    url: https://www.bilibili.com/video/BV1ra6ZYBENU/
+  - title: "【鸣潮】洛可可攻略 暗主的强度还在提升？从声骸作业到进阶技巧 拒绝中译中！（Bilibili，叫我棉被，2025-01-23）"
+    url: https://www.bilibili.com/video/BV1X9faYAEcp/
+  - title: "【鸣潮】带聚怪的散华？洛可可值不值得抽？强度如何？鸣潮2.0声骸/武器/配队/手法/共鸣链/材料全解析（Bilibili，梦轩dada，2025-01-23）"
+    url: https://www.bilibili.com/video/BV1wdfYYDEgb/
+  - title: "【鸣潮】菲比攻略！含全新光噪体系讲解 声骸作业 进阶技巧 武器共鸣链分析（Bilibili，叫我棉被，2025-02-13）"
+    url: https://www.bilibili.com/video/BV1gmKjeqEhh/
+  - title: "【鸣潮】能C又能辅！性价比最高的角色！菲比保姆级攻略！声骸/武器/配队/手法/共鸣链/材料全解析！鸣潮2.1（Bilibili，梦轩dada，2025-02-13）"
+    url: https://www.bilibili.com/video/BV1LsKHeZEjf/
+  - title: "【鸣潮】布兰特攻略！手把手操作教学 轻松看懂技能+声骸养成作业（Bilibili，叫我棉被，2025-03-06）"
+    url: https://www.bilibili.com/video/BV1UP9fYXEzC/
+  - title: "【鸣潮】能奶能C！零门槛角色？布兰特保姆级攻略！声骸/武器/配队/手法/共鸣链/材料全解析！鸣潮2.1（Bilibili，梦轩dada，2025-03-06）"
+    url: https://www.bilibili.com/video/BV1c89JYYEZz/
+  - title: "【鸣潮】风主手把手教学，培养配队详解（Bilibili，金铃子攻略组，2025-04-03）"
+    url: https://www.bilibili.com/video/BV1RsfgYkEy5/
+  - title: "【鸣潮】坎特蕾拉攻略！声骸作业 进阶技巧 武器共鸣链分析（Bilibili，叫我棉被，2025-03-27）"
+    url: https://www.bilibili.com/video/BV1fbZMYME8A/
+  - title: "【鸣潮】控场&奶量&输出于一体！坎特蕾拉值不值得抽？最容易看懂的鸣潮攻略！声骸/武器/配队/手法/共鸣链/材料全解析！（Bilibili，梦轩dada，2025-03-27）"
+    url: https://www.bilibili.com/video/BV1aPoiYKEaK/
+  - title: "【鸣潮】赞妮攻略！光噪大C快速上手！细节养成作业+进阶技巧（Bilibili，叫我棉被，2025-04-29）"
+    url: https://www.bilibili.com/video/BV16AGkzeEda/
+  - title: "【鸣潮】光噪真神？T0级输出！赞妮保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/抽取建议&手法全解析！（Bilibili，梦轩dada，2025-04-29）"
+    url: https://www.bilibili.com/video/BV1BMGkzcEU8/
+  - title: "【鸣潮】夏空攻略！风蚀大辅轻松上手 细节养成作业+单C进阶技巧（Bilibili，叫我棉被，2025-05-22）"
+    url: https://www.bilibili.com/video/BV19UJLzeEas/
+  - title: "【鸣潮】夏空必抽吗？泛用辅or专属拐？夏空保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/抽取建议&手法全解析！（Bilibili，梦轩dada，2025-05-22）"
+    url: https://www.bilibili.com/video/BV1D6JEziEDP/
+  - title: "【鸣潮】卡提希娅攻略！风蚀大C轻松上手 细节养成作业+进阶技巧（Bilibili，叫我棉被，2025-06-12）"
+    url: https://www.bilibili.com/video/BV1ypTZzME7T/
+  - title: "【鸣潮】卡提希娅王朝了？0-6 链全方位最强角色！卡提希娅保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/抽取建议&手法全解析！（Bilibili，梦轩dada，2025-06-12）"
+    url: https://www.bilibili.com/video/BV14CMWzSE9b/
+  - title: "【鸣潮】露帕攻略！火系通用拐轻松上手 细节养成作业+进阶技巧（Bilibili，叫我棉被，2025-07-03）"
+    url: https://www.bilibili.com/video/BV1V93azdEwQ/
+  - title: "【鸣潮】最爽空战体系！手残党救星！露帕保姆级攻略！光环型三拐全覆盖！自动闪避＋无脑轮切？配队/声骇/武器/养成/共鸣链/材料/专武/实战循环/抽取建议/手法解析（Bilibili，梦轩dada，2025-07-03）"
+    url: https://www.bilibili.com/video/BV17i3tzQE4B/
+  - title: "【鸣潮】弗洛洛攻略！暗队新高峰 细节养成作业+进阶技巧（Bilibili，叫我棉被，2025-07-24）"
+    url: https://www.bilibili.com/video/BV1fK8MzLEmi/
+  - title: "【鸣潮】暗系大C！赫卡忒协战！弗洛洛保姆级攻略！配队/声骸/武器/养成/共鸣链/材料/专武/实战循环/抽取建议/手法解析（Bilibili，梦轩dada，2025-07-24）"
+    url: https://www.bilibili.com/video/BV1dK8PzfEXM/
+  - title: "【鸣潮】奥古斯塔攻略！雷系最强大C＋全新日月队＋尤诺解析！ 细节养成作业+进阶技巧（Bilibili，叫我棉被，2025-08-28）"
+    url: https://www.bilibili.com/video/BV17weQzkECS/
+  - title: "【鸣潮】T0级战神？1金深塔海虚双通！唯一时停机制，重铸雷队荣光！奥古斯塔保姆级配队/声骸/武器/养成/共鸣链/材料/专武/实战循环/抽取建议/手法解析（Bilibili，梦轩dada，2025-08-28）"
+    url: https://www.bilibili.com/video/BV12oemzEEdX/
+  - title: "【鸣潮】尤诺攻略 强力辅C T0日月队 细节养成作业+进阶技巧（Bilibili，叫我棉被，2025-09-17）"
+    url: https://www.bilibili.com/video/BV1RMpszYEAH/
+  - title: "【鸣潮】顶级手感+短轴高伤！专辅or泛用？尤诺保姆级攻略！声骸/武器/配队/手法/共鸣链/材料全解析！（Bilibili，梦轩dada，2025-09-17）"
+    url: https://www.bilibili.com/video/BV1TTpUzpEgh/
+  - title: "【鸣潮】嘉贝莉娜攻略!  热熔+声骸+重击队主C 细节养成作业+进阶技巧（Bilibili，叫我棉被，2025-10-09）"
+    url: https://www.bilibili.com/video/BV1oox6zdE8w/
+  - title: "【鸣潮】万字解析！嘉贝莉娜！ 又一位强力大C？脸滚键盘即可出伤？保姆级攻略！声骸/配队/手法/毕业面板/武器分析（Bilibili，梦轩dada，2025-10-09）"
+    url: https://www.bilibili.com/video/BV1tDxqzPEwb/
+  - title: "【鸣潮】仇远攻略！声骸体系通用辅助 细节养成作业+实用技巧（Bilibili，叫我棉被，2025-10-30）"
+    url: https://www.bilibili.com/video/BV11py4BtEMW/
+  - title: "【鸣潮】万字解析！仇远！声骸队通辅！独一档武侠角色！嘉贝/弗洛洛完美适配！保姆级攻略！声骸/配队/手法/毕业面板/武器全解析（Bilibili，梦轩dada，2025-10-30）"
+    url: https://www.bilibili.com/video/BV1Twy8BzE2R/
+  - title: "【鸣潮】卜灵手把手教学，培养配队详解（Bilibili，金铃子攻略组，2025-12-11）"
+    url: https://www.bilibili.com/video/BV1MJmKBDEZn/
+  - title: "【鸣潮】千咲攻略！效应体系生存位 2.X最强配队！？ 细节养成作业+进阶技巧（Bilibili，叫我棉被，2025-11-20）"
+    url: https://www.bilibili.com/video/BV1rfCZBgEA2/
   - title: "【鸣潮】琳奈攻略！泛用增伤副C  新体系引路人 细节养成作业+进阶技巧（Bilibili，叫我棉被，2025-12-25）"
     url: https://www.bilibili.com/video/BV1dQBUBxEVz/
   - title: "【鸣潮】莫宁攻略！偏谐体系最佳生存位 细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-01-15）"
@@ -86,6 +148,23 @@ sources:
 
 ## 共鸣者
 
+- [珂莱塔攻略](/zh-cn/community/carlotta/)
+- [洛可可攻略](/zh-cn/community/roccia/)
+- [菲比攻略](/zh-cn/community/phoebe/)
+- [布兰特攻略](/zh-cn/community/brant/)
+- [漂泊者·气动攻略](/zh-cn/community/rover-aero/)
+- [坎特蕾拉攻略](/zh-cn/community/cantarella/)
+- [赞妮攻略](/zh-cn/community/zani/)
+- [夏空攻略](/zh-cn/community/ciaccona/)
+- [卡提希娅攻略](/zh-cn/community/cartethyia/)
+- [露帕攻略](/zh-cn/community/lupa/)
+- [弗洛洛攻略](/zh-cn/community/phrolova/)
+- [奥古斯塔攻略](/zh-cn/community/augusta/)
+- [尤诺攻略](/zh-cn/community/iuno/)
+- [嘉贝莉娜攻略](/zh-cn/community/galbrena/)
+- [仇远攻略](/zh-cn/community/qiuyuan/)
+- [卜灵攻略](/zh-cn/community/buling/)
+- [千咲攻略](/zh-cn/community/chisa/)
 - [琳奈攻略](/zh-cn/community/lynae/)
 - [莫宁攻略](/zh-cn/community/mornye/)
 - [爱弥斯攻略](/zh-cn/community/aemeath/)
@@ -109,6 +188,37 @@ sources:
 
 | 创作者 | 攻略 | 发布日期 | 服务器 | 游戏版本 | 对象 |
 | --- | --- | --- | --- | --- | --- |
+| 叫我棉被 | [【鸣潮】珂莱塔攻略 2.0最强轮椅！从声骸作业到进阶技巧 由简入深讲解T0级冰C](https://www.bilibili.com/video/BV1QvrcYAESJ/) | 2025-01-02 | 国服 | 2.0 版 | [珂莱塔](/zh-cn/resonators/carlotta/) |
+| 梦轩dada | [【鸣潮】强度爆炸？最容易听懂的珂莱塔攻略！鸣潮2.0声骸/武器/配队/手法/共鸣链/材料全解析！](https://www.bilibili.com/video/BV1ra6ZYBENU/) | 2025-01-02 | 国服 | 2.0 版 | [珂莱塔](/zh-cn/resonators/carlotta/) |
+| 叫我棉被 | [【鸣潮】洛可可攻略 暗主的强度还在提升？从声骸作业到进阶技巧 拒绝中译中！](https://www.bilibili.com/video/BV1X9faYAEcp/) | 2025-01-23 | 国服 | 2.0 版 | [洛可可](/zh-cn/resonators/roccia/) |
+| 梦轩dada | [【鸣潮】带聚怪的散华？洛可可值不值得抽？强度如何？鸣潮2.0声骸/武器/配队/手法/共鸣链/材料全解析](https://www.bilibili.com/video/BV1wdfYYDEgb/) | 2025-01-23 | 国服 | 2.0 版 | [洛可可](/zh-cn/resonators/roccia/) |
+| 叫我棉被 | [【鸣潮】菲比攻略！含全新光噪体系讲解 声骸作业 进阶技巧 武器共鸣链分析](https://www.bilibili.com/video/BV1gmKjeqEhh/) | 2025-02-13 | 国服创作体验服 | 2.1 版 | [菲比](/zh-cn/resonators/phoebe/) |
+| 梦轩dada | [【鸣潮】能C又能辅！性价比最高的角色！菲比保姆级攻略！声骸/武器/配队/手法/共鸣链/材料全解析！鸣潮2.1](https://www.bilibili.com/video/BV1LsKHeZEjf/) | 2025-02-13 | 国服创作体验服 | 2.1 版 | [菲比](/zh-cn/resonators/phoebe/) |
+| 叫我棉被 | [【鸣潮】布兰特攻略！手把手操作教学 轻松看懂技能+声骸养成作业](https://www.bilibili.com/video/BV1UP9fYXEzC/) | 2025-03-06 | 国服 | 2.1 版 | [布兰特](/zh-cn/resonators/brant/) |
+| 梦轩dada | [【鸣潮】能奶能C！零门槛角色？布兰特保姆级攻略！声骸/武器/配队/手法/共鸣链/材料全解析！鸣潮2.1](https://www.bilibili.com/video/BV1c89JYYEZz/) | 2025-03-06 | 国服 | 2.1 版 | [布兰特](/zh-cn/resonators/brant/) |
+| 金铃子攻略组 | [【鸣潮】风主手把手教学，培养配队详解](https://www.bilibili.com/video/BV1RsfgYkEy5/) | 2025-04-03 | 国服 | 2.2 版 | [漂泊者·气动](/zh-cn/resonators/rover-aero/) |
+| 叫我棉被 | [【鸣潮】坎特蕾拉攻略！声骸作业 进阶技巧 武器共鸣链分析](https://www.bilibili.com/video/BV1fbZMYME8A/) | 2025-03-27 | 国服创作体验服 | 2.2 版 | [坎特蕾拉](/zh-cn/resonators/cantarella/) |
+| 梦轩dada | [【鸣潮】控场&奶量&输出于一体！坎特蕾拉值不值得抽？最容易看懂的鸣潮攻略！声骸/武器/配队/手法/共鸣链/材料全解析！](https://www.bilibili.com/video/BV1aPoiYKEaK/) | 2025-03-27 | 国服创作体验服 | 2.2 版 | [坎特蕾拉](/zh-cn/resonators/cantarella/) |
+| 叫我棉被 | [【鸣潮】赞妮攻略！光噪大C快速上手！细节养成作业+进阶技巧](https://www.bilibili.com/video/BV16AGkzeEda/) | 2025-04-29 | 国服创作体验服 | 2.3 版 | [赞妮](/zh-cn/resonators/zani/) |
+| 梦轩dada | [【鸣潮】光噪真神？T0级输出！赞妮保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/抽取建议&手法全解析！](https://www.bilibili.com/video/BV1BMGkzcEU8/) | 2025-04-29 | 国服创作体验服 | 2.3 版 | [赞妮](/zh-cn/resonators/zani/) |
+| 叫我棉被 | [【鸣潮】夏空攻略！风蚀大辅轻松上手 细节养成作业+单C进阶技巧](https://www.bilibili.com/video/BV19UJLzeEas/) | 2025-05-22 | 国服 | 2.3 版 | [夏空](/zh-cn/resonators/ciaccona/) |
+| 梦轩dada | [【鸣潮】夏空必抽吗？泛用辅or专属拐？夏空保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/抽取建议&手法全解析！](https://www.bilibili.com/video/BV1D6JEziEDP/) | 2025-05-22 | 国服 | 2.3 版 | [夏空](/zh-cn/resonators/ciaccona/) |
+| 叫我棉被 | [【鸣潮】卡提希娅攻略！风蚀大C轻松上手 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1ypTZzME7T/) | 2025-06-12 | 国服创作体验服 | 2.4 版 | [卡提希娅](/zh-cn/resonators/cartethyia/) |
+| 梦轩dada | [【鸣潮】卡提希娅王朝了？0-6 链全方位最强角色！卡提希娅保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/抽取建议&手法全解析！](https://www.bilibili.com/video/BV14CMWzSE9b/) | 2025-06-12 | 国服创作体验服 | 2.4 版 | [卡提希娅](/zh-cn/resonators/cartethyia/) |
+| 叫我棉被 | [【鸣潮】露帕攻略！火系通用拐轻松上手 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1V93azdEwQ/) | 2025-07-03 | 国服 | 2.4 版 | [露帕](/zh-cn/resonators/lupa/) |
+| 梦轩dada | [【鸣潮】最爽空战体系！手残党救星！露帕保姆级攻略！光环型三拐全覆盖！自动闪避＋无脑轮切？配队/声骇/武器/养成/共鸣链/材料/专武/实战循环/抽取建议/手法解析](https://www.bilibili.com/video/BV17i3tzQE4B/) | 2025-07-03 | 国服 | 2.4 版 | [露帕](/zh-cn/resonators/lupa/) |
+| 叫我棉被 | [【鸣潮】弗洛洛攻略！暗队新高峰 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1fK8MzLEmi/) | 2025-07-24 | 国服创作体验服 | 2.5 版 | [弗洛洛](/zh-cn/resonators/phrolova/) |
+| 梦轩dada | [【鸣潮】暗系大C！赫卡忒协战！弗洛洛保姆级攻略！配队/声骸/武器/养成/共鸣链/材料/专武/实战循环/抽取建议/手法解析](https://www.bilibili.com/video/BV1dK8PzfEXM/) | 2025-07-24 | 国服创作体验服 | 2.5 版 | [弗洛洛](/zh-cn/resonators/phrolova/) |
+| 叫我棉被 | [【鸣潮】奥古斯塔攻略！雷系最强大C＋全新日月队＋尤诺解析！ 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV17weQzkECS/) | 2025-08-28 | 国服创作体验服 | 2.6 版 | [奥古斯塔](/zh-cn/resonators/augusta/) |
+| 梦轩dada | [【鸣潮】T0级战神？1金深塔海虚双通！唯一时停机制，重铸雷队荣光！奥古斯塔保姆级配队/声骸/武器/养成/共鸣链/材料/专武/实战循环/抽取建议/手法解析](https://www.bilibili.com/video/BV12oemzEEdX/) | 2025-08-28 | 国服创作体验服 | 2.6 版 | [奥古斯塔](/zh-cn/resonators/augusta/) |
+| 叫我棉被 | [【鸣潮】尤诺攻略 强力辅C T0日月队 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1RMpszYEAH/) | 2025-09-17 | 国服 | 2.6 版 | [尤诺](/zh-cn/resonators/iuno/) |
+| 梦轩dada | [【鸣潮】顶级手感+短轴高伤！专辅or泛用？尤诺保姆级攻略！声骸/武器/配队/手法/共鸣链/材料全解析！](https://www.bilibili.com/video/BV1TTpUzpEgh/) | 2025-09-17 | 国服 | 2.6 版 | [尤诺](/zh-cn/resonators/iuno/) |
+| 叫我棉被 | [【鸣潮】嘉贝莉娜攻略!  热熔+声骸+重击队主C 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1oox6zdE8w/) | 2025-10-09 | 国服创作体验服 | 2.7 版 | [嘉贝莉娜](/zh-cn/resonators/galbrena/) |
+| 梦轩dada | [【鸣潮】万字解析！嘉贝莉娜！ 又一位强力大C？脸滚键盘即可出伤？保姆级攻略！声骸/配队/手法/毕业面板/武器分析](https://www.bilibili.com/video/BV1tDxqzPEwb/) | 2025-10-09 | 国服创作体验服 | 2.7 版 | [嘉贝莉娜](/zh-cn/resonators/galbrena/) |
+| 叫我棉被 | [【鸣潮】仇远攻略！声骸体系通用辅助 细节养成作业+实用技巧](https://www.bilibili.com/video/BV11py4BtEMW/) | 2025-10-30 | 国服 | 2.7 版 | [仇远](/zh-cn/resonators/qiuyuan/) |
+| 梦轩dada | [【鸣潮】万字解析！仇远！声骸队通辅！独一档武侠角色！嘉贝/弗洛洛完美适配！保姆级攻略！声骸/配队/手法/毕业面板/武器全解析](https://www.bilibili.com/video/BV1Twy8BzE2R/) | 2025-10-30 | 国服 | 2.7 版 | [仇远](/zh-cn/resonators/qiuyuan/) |
+| 金铃子攻略组 | [【鸣潮】卜灵手把手教学，培养配队详解](https://www.bilibili.com/video/BV1MJmKBDEZn/) | 2025-12-11 | 国服 | 2.8 版 | [卜灵](/zh-cn/resonators/buling/) |
+| 叫我棉被 | [【鸣潮】千咲攻略！效应体系生存位 2.X最强配队！？ 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1rfCZBgEA2/) | 2025-11-20 | 国服创作体验服 | 2.8 版 | [千咲](/zh-cn/resonators/chisa/) |
 | 叫我棉被 | [【鸣潮】琳奈攻略！泛用增伤副C  新体系引路人 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1dQBUBxEVz/) | 2025-12-25 | 国服创作体验服 | 3.0 版 | [琳奈](/zh-cn/resonators/lynae/) |
 | 叫我棉被 | [【鸣潮】莫宁攻略！偏谐体系最佳生存位 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1NGrsB2EmC/) | 2026-01-15 | 国服 | 3.0 版 | [莫宁](/zh-cn/resonators/mornye/) |
 | 叫我棉被 | [【鸣潮】爱弥斯攻略 3.0最强大C！震谐&聚爆双体系？  细节养成作业+进阶技巧](https://www.bilibili.com/video/BV18YFwzBENG/) | 2026-02-05 | 国服创作体验服 | 3.1 版 | [爱弥斯](/zh-cn/resonators/aemeath/) |

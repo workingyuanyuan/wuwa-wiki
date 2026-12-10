@@ -96,24 +96,24 @@ sources:
 | Reason | Forged Dwarf Star is the first choice: besides her own damage it gives the main DPS 24% ATK, and it is worth more to players with a high-chain Aemeath. |
 | Tip | The creators' summary picture lists the same weapons for both modes: Forged Dwarf Star first, then Lethean Elegy, then any other 5-star Rectifier. |
 
-| Weapons ([梦轩dada](https://www.bilibili.com/video/BV18NLx6fEMy/)) | — |
+|  | [梦轩dada](https://www.bilibili.com/video/BV18NLx6fEMy/) |
 | --- | --- |
 | Sonata Effect | Chromatic Foam or Flaming Clawprint or Moonlit Clouds |
 | Main Echo | Reminiscence: Denia or Lioness of Glory or Impermanence Heron |
 | Note | Aemeath's team; each set with its Echo: Chromatic Foam with Reminiscence: Denia (4-COST), Flaming Clawprint with Lioness of Glory, Moonlit Clouds with Impermanence Heron |
 
-| Weapons (梦轩dada) | — |
+|  | 梦轩dada |
 | --- | --- |
 | Sonata Effect | Reel of Spliced Memories or Moonlit Clouds |
 | Main Echo | Voidwing Moth or Impermanence Heron |
 | Note | Luuk Herssen's team; Reel of Spliced Memories with Voidwing Moth, Moonlit Clouds with Impermanence Heron |
 
-| Weapons (梦轩dada) | — |
+|  | 梦轩dada |
 | --- | --- |
 | Main stats | 4-COST Crit. Rate or Crit. DMG, chosen by the weapon; 3-COST Fusion DMG Bonus ×2; 1-COST ATK% ×2 (4-3-3-1-1) |
 | Note | Both teams |
 
-| Weapons (梦轩dada) | — |
+|  | 梦轩dada |
 | --- | --- |
 | Sub-stats | Crit. Rate, Crit. DMG, Energy Regen, ATK; Energy Regen ideally 120% or more, and going for 130% is also fine |
 | Note | Both teams |

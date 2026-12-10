@@ -69,4 +69,4 @@ sources:
 | [Servers and time](/systems/servers-and-time/) | 5 servers |
 | [Combat mechanics](/systems/combat/) | 6 Negative Statuses; Tune Break; Unison |
 | [Main Quests](/story/) | 4 chapters, Versions 1.0 to 3.8: [I](/story/chapter-1/), [II](/story/chapter-2/), [III](/story/chapter-3/), [IV](/story/chapter-4/) |
-| [Community guides](/community/) | 1 tier list; guides to 18 resonators from 30 videos |
+| [Community guides](/community/) | 1 tier list; guides to 35 resonators from 61 videos |

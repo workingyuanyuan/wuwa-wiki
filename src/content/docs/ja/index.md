@@ -69,4 +69,4 @@ sources:
 | [サーバーと時間](/ja/systems/servers-and-time/) | 5 サーバー |
 | [戦闘システム](/ja/systems/combat/) | 異常効果 6 種、協和破壊、同奏 |
 | [潮汐任務](/ja/story/) | 4 章、バージョン 1.0～3.8：[第一章](/ja/story/chapter-1/)、[第二章](/ja/story/chapter-2/)、[第三章](/ja/story/chapter-3/)、[第四章](/ja/story/chapter-4/) |
-| [コミュニティ攻略](/ja/community/) | ティア表1件、動画30本による共鳴者18人の攻略 |
+| [コミュニティ攻略](/ja/community/) | ティア表1件、動画61本による共鳴者35人の攻略 |
