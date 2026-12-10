@@ -38,6 +38,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4212
   - title: "튜닝 공지: 봄바람을 타고 온 별의 여정"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4198
+  - title: "【鸣潮】爱弥斯攻略 3.0最强大C！震谐&聚爆双体系？  细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-02-05)"
+    url: https://www.bilibili.com/video/BV18YFwzBENG/
 ---
 
 ![Aemeath](/art/resonators/aemeath.webp)
@@ -501,3 +503,10 @@ Combat mechanics: [Tune Rupture - Shifting](/systems/combat/#tune-rupture---shif
 | Layered Wing Polarizer | 67 |
 | FF Exoswarm Core | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.1 on the creator test server, once Starflux falls below a third of its gauge during Starflux Thrust, Aemeath can only drift slowly forward in the air.[^1]
+- In version 3.1 on the creator test server, Aemeath can also fly with Starflux Thrust while in combat.[^1]
+
+[^1]: [【鸣潮】爱弥斯攻略 3.0最强大C！震谐&聚爆双体系？  细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-02-05)](https://www.bilibili.com/video/BV18YFwzBENG/)

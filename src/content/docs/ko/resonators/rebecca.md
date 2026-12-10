@@ -38,6 +38,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
   - title: "튜닝 공지: 잿불 속 다시 깨어난 분노"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4854
+  - title: "【鸣潮】露西&丽贝卡双角色攻略！一抽一送 性价比骇破队详解 养成推荐+彩蛋汇总 (Bilibili, 叫我棉被, 2026-06-08)"
+    url: https://www.bilibili.com/video/BV1N4ET6CE1D/
 ---
 
 ![레베카](/art/resonators/rebecca.webp)
@@ -420,3 +422,10 @@ sources:
 | 울림 응집 연소체 | 67 |
 | 전주파수 메카 성핵 | 57 |
 | 클램 코인 | 2,030,000 |
+
+## 세부 메커니즘
+
+- 3.4 버전 크리에이터 체험 서버에서 레베카의 공명 체인 6은 일반 공격 피해 보너스라고 표기된 수치만 올리며, 전체 속성 피해 보너스는 오르지 않는다.[^1]
+- 3.4 버전 크리에이터 체험 서버에서 공명 해방 · 파티 타임!의 조준은 좌우로는 자유롭게 움직이지만 상하 이동 범위는 매우 좁으며, 발동 시 적이 공중에 있으면 탄이 모두 빗나간다.[^1]
+
+[^1]: [【鸣潮】露西&丽贝卡双角色攻略！一抽一送 性价比骇破队详解 养成推荐+彩蛋汇总 (Bilibili, 叫我棉被, 2026-06-08)](https://www.bilibili.com/video/BV1N4ET6CE1D/)

@@ -37,6 +37,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
   - title: "튜닝 공지: 내일에 인화될 기억"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4888
+  - title: "【鸣潮】洛瑟菈攻略！霜渐&声骸双T0体系补强核心 细节养成作业+进阶技巧（Bilibili、叫我棉被、2026-06-13）"
+    url: https://www.bilibili.com/video/BV11KJ56PEaP/
+  - title: "【鸣潮】“一人双护两个体系”？绯雪最强售后！霜渐+声骸体系最强辅！洛瑟菈抽取建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.4攻略（Bilibili、梦轩dada、2026-06-13）"
+    url: https://www.bilibili.com/video/BV1yxJV6hECc/
 ---
 
 ![ルシラー](/art/resonators/lucilla.webp)
@@ -378,3 +382,14 @@ sources:
 | 歌うような弦 | 67 |
 | 広域・鋭稜音核 | 57 |
 | シェルコイン | 2,030,000 |
+
+## 仕様の詳細
+
+- Ver.3.4 では、共鳴スキルを長押ししたまま離さないと、スキルが自動で発動し、必ずフォロースポットになる。[^1]
+- Ver.3.4 では、オープンワールドでルシラーは追憶状態を維持し続けられる。[^1]
+- Ver.3.4 では、通常攻撃・フラッシュバック3段目で通常攻撃を1回押すごとに【写真】を1枚消費し、3回押す必要がある。長押しすると【写真】をすべて消費する。[^1]
+- Ver.3.4 では、断捨離の終了時に残った【写真】は、追憶状態を抜けた後も保持される。[^1]
+- Ver.3.4 では、鮮やかな追憶の発動後にキャラを切り替えてもルシラーの追憶状態は終わらず、控えにいる間も共鳴チェーン2の効果が続く。[^2]
+
+[^1]: [【鸣潮】洛瑟菈攻略！霜渐&声骸双T0体系补强核心 细节养成作业+进阶技巧（Bilibili、叫我棉被、2026-06-13）](https://www.bilibili.com/video/BV11KJ56PEaP/)
+[^2]: [【鸣潮】“一人双护两个体系”？绯雪最强售后！霜渐+声骸体系最强辅！洛瑟菈抽取建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.4攻略（Bilibili、梦轩dada、2026-06-13）](https://www.bilibili.com/video/BV1yxJV6hECc/)

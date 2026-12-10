@@ -31,6 +31,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4444
   - title: "3.2 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4449
+  - title: "【鸣潮】西格莉卡攻略！T0大C 能力全面 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-03-19)"
+    url: https://www.bilibili.com/video/BV1cFwkz3Emp/
+  - title: "【鸣潮】西格莉卡攻略！低金战神！气动声骸大C！符文机制详解+配队仇远守岸人！抽取建议+技能解析+配队+声骸配装材料+共鸣链分析 (Bilibili, 梦轩dada, 2026-03-19)"
+    url: https://www.bilibili.com/video/BV169wqzZE5N/
 ---
 
 ![Sigrika](/art/resonators/sigrika.webp)
@@ -378,3 +382,16 @@ Combat mechanics: [Tune Break](/systems/combat/#tune-break)
 | FF Waveworn Shard | 67 |
 | Intact Exoswarm Pendant | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.2 on the creator test server, Resonance Skill - Soliskin to the Aid immobilises enemies within its range.[^1]
+- In version 3.2 on the creator test server, Heavy Attack - Schemata of Runes can be cancelled with a dodge or Resonance Liberation as soon as it comes out, without losing its damage.[^1]
+- In version 3.2 on the creator test server, Sigrika briefly stays on the field after Resonance Skill - BOOMY BOOM!; switching out right after it and back, she can still follow with Basic Attack Stage 3.[^1]
+- In version 3.2 on the creator test server, Encapsulated stagnates enemies also when Qiuyuan casts his Forte Circuit Heavy Attacks that count as Echo Skills.[^2]
+- In version 3.2 on the creator test server, the bonus from Blessing of Runes stays in effect for the rest of a battle.[^2]
+- In version 3.2 on the creator test server, these Resonators trigger extra Echo Skill counts for Blessing of Runes: Qiuyuan 3, Cantarella 3, Phrolova 1, Roccia 1.[^2]
+- In version 3.2 on the creator test server, Qiuyuan alone gives Sigrika 4 stacks of Blessing of Runes and also builds her Soliskin Vitality.[^2]
+
+[^1]: [【鸣潮】西格莉卡攻略！T0大C 能力全面 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-03-19)](https://www.bilibili.com/video/BV1cFwkz3Emp/)
+[^2]: [【鸣潮】西格莉卡攻略！低金战神！气动声骸大C！符文机制详解+配队仇远守岸人！抽取建议+技能解析+配队+声骸配装材料+共鸣链分析 (Bilibili, 梦轩dada, 2026-03-19)](https://www.bilibili.com/video/BV169wqzZE5N/)

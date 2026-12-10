@@ -38,6 +38,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4212
   - title: "튜닝 공지: 봄바람을 타고 온 별의 여정"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4198
+  - title: "【鸣潮】爱弥斯攻略 3.0最强大C！震谐&聚爆双体系？  细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-02-05）"
+    url: https://www.bilibili.com/video/BV18YFwzBENG/
 ---
 
 ![愛彌斯](/art/resonators/aemeath.webp)
@@ -501,3 +503,10 @@ sources:
 | 疊翼偏振體 | 67 |
 | 全頻隧花聲核 | 57 |
 | 貝幣 | 2,030,000 |
+
+## 機制細節
+
+- 3.1 版創作體驗服中，流光突進期間【流溢輝光】低於三分之一時，愛彌斯只能在空中緩慢前行。[^1]
+- 3.1 版創作體驗服中，愛彌斯在戰鬥狀態下也能以流光突進飛行。[^1]
+
+[^1]: [【鸣潮】爱弥斯攻略 3.0最强大C！震谐&聚爆双体系？  细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-02-05）](https://www.bilibili.com/video/BV18YFwzBENG/)

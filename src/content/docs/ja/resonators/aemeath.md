@@ -38,6 +38,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4212
   - title: "튜닝 공지: 봄바람을 타고 온 별의 여정"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4198
+  - title: "【鸣潮】爱弥斯攻略 3.0最强大C！震谐&聚爆双体系？  细节养成作业+进阶技巧（Bilibili、叫我棉被、2026-02-05）"
+    url: https://www.bilibili.com/video/BV18YFwzBENG/
 ---
 
 ![エイメス](/art/resonators/aemeath.webp)
@@ -501,3 +503,10 @@ sources:
 | 重翼の偏光体 | 67 |
 | 広域・機花音核 | 57 |
 | シェルコイン | 2,030,000 |
+
+## 仕様の詳細
+
+- Ver.3.1 のクリエイター体験サーバーでは、ルミナス・アサルト中に【あふれる星明かり】が3分の1を下回ると、エイメスは空中をゆっくり前進することしかできない。[^1]
+- Ver.3.1 のクリエイター体験サーバーでは、エイメスは戦闘状態中もルミナス・アサルトで飛行できる。[^1]
+
+[^1]: [【鸣潮】爱弥斯攻略 3.0最强大C！震谐&聚爆双体系？  细节养成作业+进阶技巧（Bilibili、叫我棉被、2026-02-05）](https://www.bilibili.com/video/BV18YFwzBENG/)

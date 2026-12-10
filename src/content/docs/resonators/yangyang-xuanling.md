@@ -37,6 +37,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "튜닝 공지: 깃털에 실은 만물의 소리"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5049
+  - title: "【鸣潮】秧秧·玄翎攻略 T0湮灭大C 全环境适配！细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-07-10)"
+    url: https://www.bilibili.com/video/BV11dNj6qEgF/
 ---
 
 ![Yangyang: Xuanling](/art/resonators/yangyang-xuanling.webp)
@@ -391,3 +393,20 @@ Combat mechanics: [Havoc Bane](/systems/combat/#havoc-bane), [Tune Break](/syste
 | Layered Wing Polarizer | 67 |
 | FF Autopuppet Kernel | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.5 on the creator test server, Yangyang: Xuanling's Melody is full by default.[^1]
+- In version 3.5 on the creator test server, the Wraith of Sound that finishes an interrupted Basic Attack deals a fixed 523 damage.[^1]
+- In version 3.5 on the creator test server, in either Azure Sword Stance or Feather Sword Stance, finishing all four Basic Attack stages uses up all Melody.[^1]
+- In version 3.5 on the creator test server, of the mid-air attacks that follow Heavy Attack - Feather Sword Stance, the first and third pull in enemies over a wide area.[^1]
+- In version 3.5 on the creator test server, Resonance Liberation - Hush of a Thousand Voices pulls enemies together.[^1]
+- In version 3.5 on the creator test server, the Shadow of Xuanling summoned through Voice upon Voice hits multiple enemies.[^1]
+- In version 3.5 on the creator test server, the Shadow of Xuanling's damage is not lost when the Resonance Skill that summons it is interrupted.[^1]
+- In version 3.5 on the creator test server, casting Resonance Liberation - Hush of a Thousand Voices turns the weather to a thunderstorm.[^1]
+- In version 3.5 on the creator test server, the 175% Resonance Liberation DMG Amplification of Resonance Chain 3 does not apply to the Shadow of Xuanling that the Liberation adds to the next Sword Stance Flow.[^1]
+- In version 3.5 on the creator test server, the mid-air attacks after Heavy Attack - Feather Sword Stance are not interrupted when she is switched out.[^1]
+- In version 3.5 on the creator test server, if she is switched out after one Basic Attack in the mid-air combo that follows Heavy Attack - Feather Sword Stance, the combo resumes from Stage 2 when she returns later.[^1]
+- In version 3.5 on the creator test server, each new application of Havoc Bane refreshes the 4 s duration of Feathered Oath.[^1]
+
+[^1]: [【鸣潮】秧秧·玄翎攻略 T0湮灭大C 全环境适配！细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-07-10)](https://www.bilibili.com/video/BV11dNj6qEgF/)

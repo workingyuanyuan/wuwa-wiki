@@ -37,6 +37,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "튜닝 공지: 단비에서 전하는 연꽃 바람의 축복"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5229
+  - title: "【鸣潮】穗穗攻略！效应队全新生存位 矩阵配队压力缓解 霜渐&虚湮队大补强   细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-07-30)"
+    url: https://www.bilibili.com/video/BV1c13p6cEy9/
+  - title: "【鸣潮】效应队泛用辅！秧秧队&绯雪队还能进一步增强！？穗穗抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.5攻略 (Bilibili, 梦轩dada, 2026-07-30)"
+    url: https://www.bilibili.com/video/BV1jg3n6jEgr/
 ---
 
 ![수수](/art/resonators/suisui.webp)
@@ -450,3 +454,13 @@ sources:
 | 노래하는 현 | 67 |
 | 전주파수 기관 인형 중추 핵심 | 57 |
 | 클램 코인 | 2,030,000 |
+
+## 세부 메커니즘
+
+- 3.5 버전에서 일반 공격 · 먼지를 씻어낼 무렵을 3회 적중시키면 「비구름의 숨결」이 가득 찬다.[^1]
+- 3.5 버전에서 수수의 공명 스킬은 치료 효과가 없어, 뭇별의 교향곡을 장착해도 공격력 증가 효과가 발동하지 않는다.[^2]
+- 3.5 버전에서 공명 체인 1이 있으면 에이메스와 젠니도 산안개의 공격력 증가를 받을 수 있다.[^2]
+- 3.5 버전에서 히유키와 양양 · 현령은 공명 체인 1 없이도 산안개의 공격력 증가를 받을 수 있다.[^2]
+
+[^1]: [【鸣潮】穗穗攻略！效应队全新生存位 矩阵配队压力缓解 霜渐&虚湮队大补强   细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-07-30)](https://www.bilibili.com/video/BV1c13p6cEy9/)
+[^2]: [【鸣潮】效应队泛用辅！秧秧队&绯雪队还能进一步增强！？穗穗抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.5攻略 (Bilibili, 梦轩dada, 2026-07-30)](https://www.bilibili.com/video/BV1jg3n6jEgr/)

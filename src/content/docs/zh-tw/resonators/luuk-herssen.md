@@ -38,6 +38,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4212
   - title: "튜닝 공지: 기나긴 겨울을 넘어"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4323
+  - title: "【鸣潮】陆赫斯攻略！集谐体系主C  细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-02-26）"
+    url: https://www.bilibili.com/video/BV11ufeBnE28/
 ---
 
 ![陸·赫斯](/art/resonators/luuk-herssen.webp)
@@ -372,3 +374,13 @@ sources:
 | 全頻海蝕碎晶 | 67 |
 | 完整隧體繩鏈 | 57 |
 | 貝幣 | 2,030,000 |
+
+## 機制細節
+
+- 3.1 版中，陸·赫斯自身帶有10點諧度破壞增幅。[^1]
+- 3.1 版中，流金溯真之式5件套的40%普攻傷害加成，陸·赫斯只有共鳴解放於永凍中釋義能享受到。[^1]
+- 3.1 版中，陸·赫斯、琳奈與莫寧同隊時，目標身上的【集諧·干涉】最高可達4層。[^1]
+- 3.1 版中，空中攻擊第3段擲出鐮刀後有一小段蓄力；在鐮刀開始往前飛之前閃避打斷，鐮刀便會消失。[^1]
+- 3.1 版中，斬殺日冕·破在衝鋒撞上敵人時就已造成傷害，之後的動作不再有傷害。[^1]
+
+[^1]: [【鸣潮】陆赫斯攻略！集谐体系主C  细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-02-26）](https://www.bilibili.com/video/BV11ufeBnE28/)

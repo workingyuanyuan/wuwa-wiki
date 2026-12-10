@@ -37,6 +37,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
   - title: "튜닝 공지: 내일에 인화될 기억"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4888
+  - title: "【鸣潮】洛瑟菈攻略！霜渐&声骸双T0体系补强核心 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-06-13)"
+    url: https://www.bilibili.com/video/BV11KJ56PEaP/
+  - title: "【鸣潮】“一人双护两个体系”？绯雪最强售后！霜渐+声骸体系最强辅！洛瑟菈抽取建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.4攻略 (Bilibili, 梦轩dada, 2026-06-13)"
+    url: https://www.bilibili.com/video/BV1yxJV6hECc/
 ---
 
 ![루실라](/art/resonators/lucilla.webp)
@@ -378,3 +382,14 @@ sources:
 | 노래하는 현 | 67 |
 | 전주파수 메카 성핵 | 57 |
 | 클램 코인 | 2,030,000 |
+
+## 세부 메커니즘
+
+- 3.4 버전에서 공명 스킬을 길게 누른 채 떼지 않으면 스킬이 자동으로 발동되며, 반드시 팔로우 스폿이 된다.[^1]
+- 3.4 버전에서 오픈 월드에서는 루실라가 추억 상태를 계속 유지할 수 있다.[^1]
+- 3.4 버전에서 일반 공격 · 플래시 백 3단에서 일반 공격을 한 번 짧게 누를 때마다 「사진」 1장을 소모해 세 번 눌러야 하며, 길게 누르면 「사진」을 모두 소모한다.[^1]
+- 3.4 버전에서 내려놓기가 끝날 때 남은 「사진」은 추억 상태에서 벗어난 뒤에도 유지된다.[^1]
+- 3.4 버전에서 생생한 기억 발동 후 캐릭터를 교체해도 루실라의 추억 상태는 끝나지 않으며, 대기 중에도 공명 체인 2의 효과가 유지된다.[^2]
+
+[^1]: [【鸣潮】洛瑟菈攻略！霜渐&声骸双T0体系补强核心 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-06-13)](https://www.bilibili.com/video/BV11KJ56PEaP/)
+[^2]: [【鸣潮】“一人双护两个体系”？绯雪最强售后！霜渐+声骸体系最强辅！洛瑟菈抽取建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.4攻略 (Bilibili, 梦轩dada, 2026-06-13)](https://www.bilibili.com/video/BV1yxJV6hECc/)

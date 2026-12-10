@@ -38,6 +38,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4615
   - title: "튜닝 공지: 내일에 바치는 거짓말"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4714
+  - title: "【鸣潮】达妮娅攻略！超绝美少女队、T0级爱弥斯聚爆队最后拼图 + 集谐体系核心 双路线养成详解+进阶技巧 (Bilibili, 叫我棉被, 2026-05-21)"
+    url: https://www.bilibili.com/video/BV1KiLS6dEYM/
+  - title: "【鸣潮】达妮娅攻略！聚爆集谐双赛道人权辅！爱弥斯的最强售后？抽取建议+技能解析+配队+声骸养成材料+共鸣链分析+武器分析 (Bilibili, 梦轩dada, 2026-05-21)"
+    url: https://www.bilibili.com/video/BV18NLx6fEMy/
 ---
 
 ![Denia](/art/resonators/denia.webp)
@@ -432,3 +436,17 @@ Combat mechanics: [Fusion Burst](/systems/combat/#fusion-burst), [Tune Strain - 
 | Melodic String | 67 |
 | FF Mech Core | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.3, Denia's Resonance Skill resets her Basic Attack sequence: if she casts it after her Intro Skill before attacking, her next Basic Attack starts from Stage 1.[^1]
+- In version 3.3, Phantom Bubble - Stagecraft Form keeps acting on its own once cast, and casting Final Act - Stagecraft Form cancels the skill's recovery.[^1]
+- In version 3.3, casting Final Act - Stagecraft Form very soon after Phantom Bubble - Stagecraft Form loses Concerto Energy.[^1]
+- In version 3.3, Banish - Breakdown Form Stage 1 cannot be cancelled by a dodge: dodging sends the skill straight into Cooldown.[^1]
+- In version 3.3, after Banish - Breakdown Form Stage 1, switching to another Resonator and back within a short time still lets Denia follow with Stage 2.[^1]
+- In version 3.3, in Breakdown Form the recovery of every Basic Attack can be cancelled by switching Resonators, and on switching back Denia continues the Basic Attack sequence.[^1]
+- In version 3.3, switching Resonators while Denia attacks in mid-air makes her vanish at once, and her Basic Attack sequence does not continue.[^1]
+- In version 3.3, with Resonance Chain 1 Denia provides the buffs of her Inherent Skill Etched Colors even when she stays off-field and is never switched in.[^2]
+
+[^1]: [【鸣潮】达妮娅攻略！超绝美少女队、T0级爱弥斯聚爆队最后拼图 + 集谐体系核心 双路线养成详解+进阶技巧 (Bilibili, 叫我棉被, 2026-05-21)](https://www.bilibili.com/video/BV1KiLS6dEYM/)
+[^2]: [【鸣潮】达妮娅攻略！聚爆集谐双赛道人权辅！爱弥斯的最强售后？抽取建议+技能解析+配队+声骸养成材料+共鸣链分析+武器分析 (Bilibili, 梦轩dada, 2026-05-21)](https://www.bilibili.com/video/BV18NLx6fEMy/)

@@ -38,6 +38,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4212
   - title: "튜닝 공지: 봄바람을 타고 온 별의 여정"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4198
+  - title: "【鸣潮】爱弥斯攻略 3.0最强大C！震谐&聚爆双体系？  细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-02-05)"
+    url: https://www.bilibili.com/video/BV18YFwzBENG/
 ---
 
 ![에이메스](/art/resonators/aemeath.webp)
@@ -501,3 +503,10 @@ sources:
 | 중첩 날개 편광체 | 67 |
 | 전주파수 엑소스웜 성핵 | 57 |
 | 클램 코인 | 2,030,000 |
+
+## 세부 메커니즘
+
+- 3.1 버전 크리에이터 체험 서버에서 찬란한 빛의 돌진 중 「넘쳐 흐르는 찬란한 빛」이 3분의 1 아래로 떨어지면, 에이메스는 공중에서 천천히 앞으로 나아갈 수만 있다.[^1]
+- 3.1 버전 크리에이터 체험 서버에서 에이메스는 전투 상태에서도 찬란한 빛의 돌진으로 비행할 수 있다.[^1]
+
+[^1]: [【鸣潮】爱弥斯攻略 3.0最强大C！震谐&聚爆双体系？  细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-02-05)](https://www.bilibili.com/video/BV18YFwzBENG/)

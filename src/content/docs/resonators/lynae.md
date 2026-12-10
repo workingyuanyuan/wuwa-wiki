@@ -37,6 +37,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3923
   - title: "튜닝 공지: 언디파인드 스펙트럼"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3866
+  - title: "【鸣潮】琳奈攻略！泛用增伤副C  新体系引路人 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2025-12-25)"
+    url: https://www.bilibili.com/video/BV1dQBUBxEVz/
 ---
 
 ![Lynae](/art/resonators/lynae.webp)
@@ -419,3 +421,17 @@ Combat mechanics: [Tune Rupture - Shifting](/systems/combat/#tune-rupture---shif
 | Reverb Combustor | 67 |
 | FF Exoswarm Core | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.0 on the creator test server, with Lynae in the team, a second Tune Break while Tune Strain - Interfered lasts adds its second stack and resets its duration to 30s.[^1]
+- In version 3.0 on the creator test server, Lynae has 10 points of Tune Break Boost of her own.[^1]
+- In version 3.0 on the creator test server, the team DMG bonuses of Resonance Liberation - Prismatic Overblast and of Spectrum Blaster's passive stay when Resonators are switched.[^1]
+- In version 3.0 on the creator test server, the launch at the end of the Basic Attack - Spark Collision charge is also immune to interruption.[^1]
+- In version 3.0 on the creator test server, with Resonance Chain 1, the Spray Paint pulls enemies within 15 m, also while Lynae is off the field.[^1]
+- In version 3.0 on the creator test server, Free Skating in Kaleidoscopic Parade consumes no STA.[^1]
+- In version 3.0 on the creator test server, the third stage of Basic Attack - Polychrome Leap leaves a rainbow that Lynae can stand on, and it stays on the field after switching Resonators.[^1]
+- In version 3.0 on the creator test server, the third stage of Basic Attack - Polychrome Leap keeps going when Lynae is switched out right after casting it.[^1]
+- In version 3.0 on the creator test server, Basic Attack - To a Vivid Tomorrow! also keeps going when Lynae is switched out right after casting it, and deals an extra hit of Basic Attack DMG.[^1]
+
+[^1]: [【鸣潮】琳奈攻略！泛用增伤副C  新体系引路人 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2025-12-25)](https://www.bilibili.com/video/BV1dQBUBxEVz/)

@@ -37,6 +37,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
   - title: "튜닝 공지: 내일에 인화될 기억"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4888
+  - title: "【鸣潮】洛瑟菈攻略！霜渐&声骸双T0体系补强核心 细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-06-13）"
+    url: https://www.bilibili.com/video/BV11KJ56PEaP/
+  - title: "【鸣潮】“一人双护两个体系”？绯雪最强售后！霜渐+声骸体系最强辅！洛瑟菈抽取建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.4攻略（Bilibili，夢軒dada，2026-06-13）"
+    url: https://www.bilibili.com/video/BV1yxJV6hECc/
 ---
 
 ![洛瑟菈](/art/resonators/lucilla.webp)
@@ -378,3 +382,14 @@ sources:
 | 如歌的弦線 | 67 |
 | 全頻銳稜聲核 | 57 |
 | 貝幣 | 2,030,000 |
+
+## 機制細節
+
+- 3.4 版中，長按共鳴技能一直不放開時，技能會自動施放，且必定是追光。[^1]
+- 3.4 版中，洛瑟菈在大世界可以一直維持追憶狀態。[^1]
+- 3.4 版中，普攻·溯念留形第3段時每短按一次普攻消耗1張【照片】，需連按三次；長按則消耗全部【照片】。[^1]
+- 3.4 版中，斷捨離結束時剩下的【照片】會保留到退出追憶狀態之後。[^1]
+- 3.4 版中，施放歷歷在目後切換角色不會結束洛瑟菈的追憶狀態，她在後台時共鳴鏈 2 的效果持續存在。[^2]
+
+[^1]: [【鸣潮】洛瑟菈攻略！霜渐&声骸双T0体系补强核心 细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-06-13）](https://www.bilibili.com/video/BV11KJ56PEaP/)
+[^2]: [【鸣潮】“一人双护两个体系”？绯雪最强售后！霜渐+声骸体系最强辅！洛瑟菈抽取建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.4攻略（Bilibili，夢軒dada，2026-06-13）](https://www.bilibili.com/video/BV1yxJV6hECc/)

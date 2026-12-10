@@ -31,6 +31,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4614
   - title: "3.3 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4615
+  - title: "【鸣潮】绯雪攻略 周年庆大C 6链单挑王！ 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-04-30)"
+    url: https://www.bilibili.com/video/BV16u9bB7Et5/
+  - title: "【鸣潮】绯雪攻略！周年庆角色+最强冰C！双形态+时停！抽取建议+技能解析+配队+声骸配装材料+共鸣链分析 (Bilibili, 梦轩dada, 2026-04-30)"
+    url: https://www.bilibili.com/video/BV1GF9xBoEao/
 ---
 
 ![Hiyuki](/art/resonators/hiyuki.webp)
@@ -436,3 +440,19 @@ Combat mechanics: [Glacio Chafe](/systems/combat/#glacio-chafe), [Havoc Bane](/s
 | Layered Wing Polarizer | 67 |
 | FF Exoswarm Core | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.3 on the creator test server, Resonators cannot be switched while Heavy Attack - Frost Splinter: Present Self is being cast.[^1]
+- In version 3.3 on the creator test server, Heavy Attack - Frost Splinter: Present Self is an area attack that holds every enemy in its range in place.[^1]
+- In version 3.3 on the creator test server, Foreclaiming: Inward Vision freezes an enemy at once if it carries 6 or more stacks of Glacio Bite when the skill is cast.[^1]
+- In version 3.3 on the creator test server, Basic Attack - Iai hits only enemies in a straight line.[^1]
+- In version 3.3 on the creator test server, the pull that Resonance Chain 1 gives Basic Attack - Foreclaimed Self Stage 3 draws in small enemies only, not large ones.[^1]
+- In version 3.3 on the creator test server, casting Foreclaiming: Blade Liberation with a tap or with a hold takes the same time; the two differ only in damage.[^1]
+- In version 3.3 on the creator test server, time stops completely while Resonance Liberation is held for Foreclaiming: Blade Liberation: neither the timer nor buff durations change.[^1]
+- In version 3.3 on the creator test server, Basic Attack - Foreclaimed Self Stages 3 and 5 can be cancelled early, and their second ice burst still deals damage.[^1]
+- In version 3.3 on the creator test server, the recovery of Basic Attack - Iai can be cancelled with actions such as a dodge or Tune Break.[^1]
+- In version 3.3 on the creator test server, casting Heavy Attack - Bitterfrost: Foreclaimed Self stops time.[^2]
+
+[^1]: [【鸣潮】绯雪攻略 周年庆大C 6链单挑王！ 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-04-30)](https://www.bilibili.com/video/BV16u9bB7Et5/)
+[^2]: [【鸣潮】绯雪攻略！周年庆角色+最强冰C！双形态+时停！抽取建议+技能解析+配队+声骸配装材料+共鸣链分析 (Bilibili, 梦轩dada, 2026-04-30)](https://www.bilibili.com/video/BV1GF9xBoEao/)

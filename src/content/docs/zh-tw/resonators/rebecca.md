@@ -38,6 +38,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
   - title: "튜닝 공지: 잿불 속 다시 깨어난 분노"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4854
+  - title: "【鸣潮】露西&丽贝卡双角色攻略！一抽一送 性价比骇破队详解 养成推荐+彩蛋汇总（Bilibili，叫我棉被，2026-06-08）"
+    url: https://www.bilibili.com/video/BV1N4ET6CE1D/
 ---
 
 ![蕾貝卡](/art/resonators/rebecca.webp)
@@ -420,3 +422,10 @@ sources:
 | 回音聚燃體 | 67 |
 | 全頻銳稜聲核 | 57 |
 | 貝幣 | 2,030,000 |
+
+## 機制細節
+
+- 3.4 版創作體驗服中，蕾貝卡的共鳴鏈 6 只提升標明為普攻傷害加成的數值，全屬性傷害加成不會被提升。[^1]
+- 3.4 版創作體驗服中，共鳴解放·狂歡時間！的準星左右轉動靈活，上下可移動的範圍很小；施放時敵人若在空中，子彈會全部落空。[^1]
+
+[^1]: [【鸣潮】露西&丽贝卡双角色攻略！一抽一送 性价比骇破队详解 养成推荐+彩蛋汇总（Bilibili，叫我棉被，2026-06-08）](https://www.bilibili.com/video/BV1N4ET6CE1D/)

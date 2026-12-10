@@ -348,6 +348,942 @@
     "ja": "Ver.3.7 では、鎖暝が{weapon:沉冥}の【悵念】の条件（100Pt未満の協奏エネルギー消費）を満たすのは、共鳴解放の直後に共鳴スキルを発動した時だけである。",
     "ko": "3.7 버전에서 쇄명은 공명 해방 직후 공명 스킬을 발동해야만 {weapon:沉冥}의 「애틋한 그리움」 조건(협주 에너지 100pt 미만 소모)을 충족한다."
    }
+  },
+  {
+   "page": "resonators/lynae",
+   "source": "beizi-lynae",
+   "at": 242,
+   "text": {
+    "en": "In version 3.0 on the creator test server, with Lynae in the team, a second Tune Break while Tune Strain - Interfered lasts adds its second stack and resets its duration to 30s.",
+    "zh-tw": "3.0 版創作體驗服中，琳奈在隊伍中時，於【集諧·干涉】持續期間再次施放【諧度破壞】，會疊上第2層，並把持續時間重置為30秒。",
+    "zh-cn": "3.0 版创作体验服中，琳奈在队伍中时，在【集谐·干涉】持续期间再次施放【谐度破坏】，会叠上第2层，并把持续时间重置为30秒。",
+    "ja": "Ver.3.0 のクリエイター体験サーバーでは、リンネーがチームにいる場合、【密集協和・インターフェア】の持続中に再び【協和破壊】を発動すると2スタック目が付与され、持続時間が30秒にリセットされる。",
+    "ko": "3.0 버전 크리에이터 체험 서버에서 린네가 파티에 있을 때 「조화 밀집 · 간섭」이 지속되는 동안 다시 「조화도 파괴」를 발동하면 2스택째가 추가되고 지속 시간이 30초로 초기화된다."
+   }
+  },
+  {
+   "page": "resonators/lynae",
+   "source": "beizi-lynae",
+   "at": 267,
+   "text": {
+    "en": "In version 3.0 on the creator test server, Lynae has 10 points of Tune Break Boost of her own.",
+    "zh-tw": "3.0 版創作體驗服中，琳奈自身帶有10點諧度破壞增幅。",
+    "zh-cn": "3.0 版创作体验服中，琳奈自身带有10点谐度破坏增幅。",
+    "ja": "Ver.3.0 のクリエイター体験サーバーでは、リンネーは自身で協和破壊増強を10Pt持つ。",
+    "ko": "3.0 버전 크리에이터 체험 서버에서 린네는 자체적으로 조화도 파괴 증폭 10pt를 지닌다."
+   }
+  },
+  {
+   "page": "resonators/lynae",
+   "source": "beizi-lynae",
+   "at": 320,
+   "text": {
+    "en": "In version 3.0 on the creator test server, the team DMG bonuses of Resonance Liberation - Prismatic Overblast and of {weapon:溢彩荧辉}'s passive stay when Resonators are switched.",
+    "zh-tw": "3.0 版創作體驗服中，共鳴解放·爆炸噴塗和{weapon:溢彩荧辉}被動給全隊的傷害提升，切換角色後不會消失。",
+    "zh-cn": "3.0 版创作体验服中，共鸣解放·爆炸喷涂和{weapon:溢彩荧辉}被动给全队的伤害提升，切换角色后不会消失。",
+    "ja": "Ver.3.0 のクリエイター体験サーバーでは、共鳴解放・ダイナマイト・スプレーと{weapon:溢彩荧辉}のパッシブによるチームの与ダメージアップは、キャラを切り替えても消えない。",
+    "ko": "3.0 버전 크리에이터 체험 서버에서 공명 해방 · 컬러 스프레이 폭발과 {weapon:溢彩荧辉} 패시브가 파티에 주는 피해 증가는 캐릭터를 전환해도 사라지지 않는다."
+   }
+  },
+  {
+   "page": "resonators/lynae",
+   "source": "beizi-lynae",
+   "at": 375,
+   "text": {
+    "en": "In version 3.0 on the creator test server, the launch at the end of the Basic Attack - Spark Collision charge is also immune to interruption.",
+    "zh-tw": "3.0 版創作體驗服中，普攻·靈感碰撞蓄力結束後的彈射同樣免疫打斷。",
+    "zh-cn": "3.0 版创作体验服中，普攻·灵感碰撞蓄力结束后的弹射同样免疫打断。",
+    "ja": "Ver.3.0 のクリエイター体験サーバーでは、通常攻撃・ひらめきスパークのチャージ後に飛び出す動作も中断されない。",
+    "ko": "3.0 버전 크리에이터 체험 서버에서 일반 공격 · 영감의 폭발 차지가 끝난 뒤 튀어 나가는 동작도 중단되지 않는다."
+   }
+  },
+  {
+   "page": "resonators/lynae",
+   "source": "beizi-lynae",
+   "at": 742,
+   "text": {
+    "en": "In version 3.0 on the creator test server, with {chain:1}, the Spray Paint pulls enemies within 15 m, also while Lynae is off the field.",
+    "zh-tw": "3.0 版創作體驗服中，{chain:1}的顏料可牽引15米範圍內的敵人，琳奈不在場時也會牽引。",
+    "zh-cn": "3.0 版创作体验服中，{chain:1}的颜料可牵引15米范围内的敌人，琳奈不在场时也会牵引。",
+    "ja": "Ver.3.0 のクリエイター体験サーバーでは、{chain:1}のペイントは15m範囲内の敵を牽引し、リンネーが控えにいる間も牽引する。",
+    "ko": "3.0 버전 크리에이터 체험 서버에서 {chain:1}의 페인트는 15m 범위 내의 적을 끌어당기며, 린네가 필드에 없을 때도 끌어당긴다."
+   }
+  },
+  {
+   "page": "resonators/lynae",
+   "source": "beizi-lynae",
+   "at": 936,
+   "text": {
+    "en": "In version 3.0 on the creator test server, Free Skating in Kaleidoscopic Parade consumes no STA.",
+    "zh-tw": "3.0 版創作體驗服中，綺彩巡遊狀態下的自由滑輪不消耗體力。",
+    "zh-cn": "3.0 版创作体验服中，绮彩巡游状态下的自由轮滑不消耗体力。",
+    "ja": "Ver.3.0 のクリエイター体験サーバーでは、色めくクルージング状態中のフリー・ローラースケートはスタミナを消費しない。",
+    "ko": "3.0 버전 크리에이터 체험 서버에서 빛의 화려한 순례 상태의 자유 스케이트는 스태미나를 소모하지 않는다."
+   }
+  },
+  {
+   "page": "resonators/lynae",
+   "source": "beizi-lynae",
+   "at": 951,
+   "text": {
+    "en": "In version 3.0 on the creator test server, the third stage of Basic Attack - Polychrome Leap leaves a rainbow that Lynae can stand on, and it stays on the field after switching Resonators.",
+    "zh-tw": "3.0 版創作體驗服中，普攻·幻光折躍第3段會留下一道可站立的彩虹，切換角色後仍留在場上。",
+    "zh-cn": "3.0 版创作体验服中，普攻·幻光折跃第3段会留下一道可站立的彩虹，切换角色后仍留在场上。",
+    "ja": "Ver.3.0 のクリエイター体験サーバーでは、通常攻撃・ミラージュ・リープ3段目は上に立てる虹を残し、キャラを切り替えてもフィールドに残る。",
+    "ko": "3.0 버전 크리에이터 체험 서버에서 일반 공격 · 환각빛 3단은 올라설 수 있는 무지개를 남기며, 캐릭터를 전환해도 필드에 남는다."
+   }
+  },
+  {
+   "page": "resonators/lynae",
+   "source": "beizi-lynae",
+   "at": 953,
+   "text": {
+    "en": "In version 3.0 on the creator test server, the third stage of Basic Attack - Polychrome Leap keeps going when Lynae is switched out right after casting it.",
+    "zh-tw": "3.0 版創作體驗服中，施放普攻·幻光折躍第3段後立即切換角色，該段攻擊仍會繼續。",
+    "zh-cn": "3.0 版创作体验服中，施放普攻·幻光折跃第3段后立即切换角色，该段攻击仍会继续。",
+    "ja": "Ver.3.0 のクリエイター体験サーバーでは、通常攻撃・ミラージュ・リープ3段目は発動直後にキャラを切り替えても継続する。",
+    "ko": "3.0 버전 크리에이터 체험 서버에서 일반 공격 · 환각빛 3단은 발동 직후 캐릭터를 전환해도 계속된다."
+   }
+  },
+  {
+   "page": "resonators/lynae",
+   "source": "beizi-lynae",
+   "at": 958,
+   "text": {
+    "en": "In version 3.0 on the creator test server, Basic Attack - To a Vivid Tomorrow! also keeps going when Lynae is switched out right after casting it, and deals an extra hit of Basic Attack DMG.",
+    "zh-tw": "3.0 版創作體驗服中，普攻·向著多彩的明天！施放後立即切換角色同樣會繼續，並額外造成一段普攻傷害。",
+    "zh-cn": "3.0 版创作体验服中，普攻·向着多彩的明天！施放后立即切换角色同样会继续，并额外造成一段普攻伤害。",
+    "ja": "Ver.3.0 のクリエイター体験サーバーでは、通常攻撃・カラフルな明日へ！も発動直後にキャラを切り替えても継続し、通常攻撃ダメージを追加で1回与える。",
+    "ko": "3.0 버전 크리에이터 체험 서버에서 일반 공격 · 무지갯빛의 내일을 향해!도 발동 직후 캐릭터를 전환해도 계속되며, 일반 공격 피해를 1회 추가로 입힌다."
+   }
+  },
+  {
+   "page": "resonators/mornye",
+   "source": "beizi-mornye",
+   "at": 253,
+   "text": {
+    "en": "In version 3.0, three Basic Attacks on the ground fill Mornye's Rest Mass Energy.",
+    "zh-tw": "3.0 版中，莫寧在地面打出3下普攻即可攢滿【靜質量能】。",
+    "zh-cn": "3.0 版中，莫宁在地面打出3下普攻即可攒满【静质量能】。",
+    "ja": "Ver.3.0 では、モーニエは地上で通常攻撃を3回行うと【静止エネルギー】が満タンになる。",
+    "ko": "3.0 버전에서 모니에는 지상에서 일반 공격 3번으로 「정지 질량 에너지」가 가득 찬다."
+   }
+  },
+  {
+   "page": "resonators/mornye",
+   "source": "beizi-mornye",
+   "at": 257,
+   "text": {
+    "en": "In version 3.0, the Parry state of Resonance Skill - Expectation Error lasts 2 seconds.",
+    "zh-tw": "3.0 版中，共鳴技能·期望誤差的格擋狀態持續2秒。",
+    "zh-cn": "3.0 版中，共鸣技能·期望误差的格挡状态持续2秒。",
+    "ja": "Ver.3.0 では、共鳴スキル・期待誤差のガード状態は2秒間続く。",
+    "ko": "3.0 버전에서 공명 스킬 · 기대 오차의 가드 상태는 2초간 지속된다."
+   }
+  },
+  {
+   "page": "resonators/mornye",
+   "source": "beizi-mornye",
+   "at": 264,
+   "text": {
+    "en": "In version 3.0, Resonance Skill - Optimal Solution, cast when Mornye is hit in the Parry state, fills her Rest Mass Energy.",
+    "zh-tw": "3.0 版中，格擋期間受擊而施放的共鳴技能·最優求解會使莫寧的【靜質量能】攢滿。",
+    "zh-cn": "3.0 版中，格挡期间受击而施放的共鸣技能·最优求解会使莫宁的【静质量能】攒满。",
+    "ja": "Ver.3.0 では、ガード状態中に攻撃を受けて発動する共鳴スキル・最適解により、モーニエの【静止エネルギー】が満タンになる。",
+    "ko": "3.0 버전에서 가드 상태 중 공격을 받아 발동되는 공명 스킬 · 최적해는 모니에의 「정지 질량 에너지」를 가득 채운다."
+   }
+  },
+  {
+   "page": "resonators/mornye",
+   "source": "beizi-mornye",
+   "at": 281,
+   "text": {
+    "en": "In version 3.0, Mornye enters Wide Field Observation Mode after Heavy Attack - Geopotential Shift only once the UI changes. Interrupting it earlier with a dodge or Resonance Liberation keeps her out of the mode.",
+    "zh-tw": "3.0 版中，重擊·位勢轉換要等到UI變化後才進入廣域觀測模式；在此之前以閃避或共鳴解放打斷，則不會進入該模式。",
+    "zh-cn": "3.0 版中，重击·位势转换要等到UI变化后才进入广域观测模式；在此之前以闪避或共鸣解放打断，则不会进入该模式。",
+    "ja": "Ver.3.0 では、重撃・位置変換の後、UIが切り替わってから広域観測モードに入る。それより前に回避や共鳴解放で中断すると、このモードには入らない。",
+    "ko": "3.0 버전에서 강공격 · 위치 전환 후 UI가 바뀐 뒤에야 광역 관측 모드에 진입한다. 그 전에 회피나 공명 해방으로 끊으면 해당 모드에 진입하지 않는다."
+   }
+  },
+  {
+   "page": "resonators/mornye",
+   "source": "beizi-mornye",
+   "at": 323,
+   "text": {
+    "en": "In version 3.0, Heavy Attack - Inversion has an animation of over one second, during which time stops for enemies, Mornye is invincible, and Resonators cannot be switched.",
+    "zh-tw": "3.0 版中，重擊·反演有一秒多的動作，期間敵人時間暫停，莫寧無敵且無法切換角色。",
+    "zh-cn": "3.0 版中，重击·反演有一秒多的动作，期间敌人时间暂停，莫宁无敌且无法切换角色。",
+    "ja": "Ver.3.0 では、重撃・反転には1秒あまりのモーションがあり、その間は敵の時間が止まり、モーニエは無敵で、キャラを切り替えられない。",
+    "ko": "3.0 버전에서 강공격 · 반전은 1초 남짓한 동작이 있으며, 그동안 적의 시간이 멈추고 모니에는 무적이 되며 캐릭터를 교체할 수 없다."
+   }
+  },
+  {
+   "page": "resonators/mornye",
+   "source": "beizi-mornye",
+   "at": 328,
+   "text": {
+    "en": "In version 3.0, Resonance Liberation can interrupt Heavy Attack - Inversion, but interrupting it too early loses its damage and Concerto Energy.",
+    "zh-tw": "3.0 版中，共鳴解放可打斷重擊·反演，但過早打斷會損失其傷害與協奏能量。",
+    "zh-cn": "3.0 版中，共鸣解放可打断重击·反演，但过早打断会损失其伤害与协奏能量。",
+    "ja": "Ver.3.0 では、共鳴解放で重撃・反転を中断できるが、早すぎるとそのダメージと協奏エネルギーを失う。",
+    "ko": "3.0 버전에서 공명 해방으로 강공격 · 반전을 끊을 수 있지만, 너무 일찍 끊으면 그 피해와 협주 에너지를 잃는다."
+   }
+  },
+  {
+   "page": "resonators/mornye",
+   "source": "beizi-mornye",
+   "at": 799,
+   "text": {
+    "en": "In version 3.0, once the UI changes after Heavy Attack - Geopotential Shift, Resonance Liberation cancels its recovery.",
+    "zh-tw": "3.0 版中，重擊·位勢轉換後UI一變化，即可施放共鳴解放取消其後搖。",
+    "zh-cn": "3.0 版中，重击·位势转换后UI一变化，即可施放共鸣解放取消其后摇。",
+    "ja": "Ver.3.0 では、重撃・位置変換の後UIが切り替われば、共鳴解放でその後隙をキャンセルできる。",
+    "ko": "3.0 버전에서 강공격 · 위치 전환 후 UI가 바뀌면 공명 해방으로 후딜레이를 캔슬할 수 있다."
+   }
+  },
+  {
+   "page": "resonators/mornye",
+   "source": "beizi-mornye",
+   "at": 806,
+   "text": {
+    "en": "In version 3.0, Stage 3 of Basic Attack - Wide Field Observation Mode carries on by itself once released, so Resonance Skill - Distributed Array can be cast as soon as the Concerto Energy bar rises.",
+    "zh-tw": "3.0 版中，普攻·廣域觀測模式第3段出手後會自行完成，看到協奏能量條增加即可施放共鳴技能·分布式陣列。",
+    "zh-cn": "3.0 版中，普攻·广域观测模式第3段出手后会自行完成，看到协奏能量条增加即可施放共鸣技能·分布式阵列。",
+    "ja": "Ver.3.0 では、通常攻撃・広域観測モード3段目は発動後に自動で続くため、協奏エネルギーのゲージが増えたらすぐに共鳴スキル・分散型行列を発動できる。",
+    "ko": "3.0 버전에서 일반 공격 · 광역 관측 모드 3단은 발동 후 저절로 이어지므로, 협주 에너지 게이지가 오르는 즉시 공명 스킬 · 분산 배열을 발동할 수 있다."
+   }
+  },
+  {
+   "page": "resonators/aemeath",
+   "source": "beizi-aemeath",
+   "at": 384,
+   "text": {
+    "en": "In version 3.1 on the creator test server, once Starflux falls below a third of its gauge during Starflux Thrust, Aemeath can only drift slowly forward in the air.",
+    "zh-tw": "3.1 版創作體驗服中，流光突進期間【流溢輝光】低於三分之一時，愛彌斯只能在空中緩慢前行。",
+    "zh-cn": "3.1 版创作体验服中，流光突进期间【流溢辉光】低于三分之一时，爱弥斯只能在空中缓慢前行。",
+    "ja": "Ver.3.1 のクリエイター体験サーバーでは、ルミナス・アサルト中に【あふれる星明かり】が3分の1を下回ると、エイメスは空中をゆっくり前進することしかできない。",
+    "ko": "3.1 버전 크리에이터 체험 서버에서 찬란한 빛의 돌진 중 「넘쳐 흐르는 찬란한 빛」이 3분의 1 아래로 떨어지면, 에이메스는 공중에서 천천히 앞으로 나아갈 수만 있다."
+   }
+  },
+  {
+   "page": "resonators/aemeath",
+   "source": "beizi-aemeath",
+   "at": 394,
+   "text": {
+    "en": "In version 3.1 on the creator test server, Aemeath can also fly with Starflux Thrust while in combat.",
+    "zh-tw": "3.1 版創作體驗服中，愛彌斯在戰鬥狀態下也能以流光突進飛行。",
+    "zh-cn": "3.1 版创作体验服中，爱弥斯在战斗状态下也能以流光突进飞行。",
+    "ja": "Ver.3.1 のクリエイター体験サーバーでは、エイメスは戦闘状態中もルミナス・アサルトで飛行できる。",
+    "ko": "3.1 버전 크리에이터 체험 서버에서 에이메스는 전투 상태에서도 찬란한 빛의 돌진으로 비행할 수 있다."
+   }
+  },
+  {
+   "page": "resonators/luuk-herssen",
+   "source": "beizi-luuk-herssen",
+   "at": 168,
+   "text": {
+    "en": "In version 3.1, Luuk Herssen has 10 points of Tune Break Boost of his own.",
+    "zh-tw": "3.1 版中，陸·赫斯自身帶有10點諧度破壞增幅。",
+    "zh-cn": "3.1 版中，陆·赫斯自身带有10点谐度破坏增幅。",
+    "ja": "Ver.3.1 では、リューク・ヘルセンは自身で協和破壊増強を10Pt持っている。",
+    "ko": "3.1 버전에서 루크 · 헤르센은 자체적으로 조화도 파괴 증폭 10pt를 보유한다."
+   }
+  },
+  {
+   "page": "resonators/luuk-herssen",
+   "source": "beizi-luuk-herssen",
+   "at": 322,
+   "text": {
+    "en": "In version 3.1, of the 5-piece {sonata:流金溯真之式} effect, the 40% Basic Attack DMG Bonus reaches only Luuk Herssen's Resonance Liberation Rewritten in Winter's Margins.",
+    "zh-tw": "3.1 版中，{sonata:流金溯真之式}5件套的40%普攻傷害加成，陸·赫斯只有共鳴解放於永凍中釋義能享受到。",
+    "zh-cn": "3.1 版中，{sonata:流金溯真之式}5件套提供的40%普攻伤害加成，在陆·赫斯身上只作用于共鸣解放于永冻中释义。",
+    "ja": "Ver.3.1 では、{sonata:流金溯真之式}5セット効果の通常攻撃ダメージ40%アップは、リューク・ヘルセンの技のうち共鳴解放凍土よりの審判にしか乗らない。",
+    "ko": "3.1 버전에서 {sonata:流金溯真之式} 5세트의 일반 공격 피해 보너스 40%는 루크 · 헤르센의 공명 해방 얼음 속의 의미에만 적용된다."
+   }
+  },
+  {
+   "page": "resonators/luuk-herssen",
+   "source": "beizi-luuk-herssen",
+   "at": 823,
+   "text": {
+    "en": "In version 3.1, a team of Luuk Herssen, {res:琳奈} and {res:莫宁} can raise Tune Strain - Interfered on a target to at most 4 stacks.",
+    "zh-tw": "3.1 版中，陸·赫斯、{res:琳奈}與{res:莫宁}同隊時，目標身上的【集諧·干涉】最高可達4層。",
+    "zh-cn": "3.1 版中，陆·赫斯、{res:琳奈}和{res:莫宁}组队时，目标的【集谐·干涉】最多能叠到4层。",
+    "ja": "Ver.3.1 では、リューク・ヘルセン、{res:琳奈}、{res:莫宁}の編成で、目標の【密集協和・インターフェア】は最大4スタックに達する。",
+    "ko": "3.1 버전에서 루크 · 헤르센, {res:琳奈}, {res:莫宁}으로 파티를 구성하면 목표의 「조화 밀집 · 간섭」은 최대 4스택까지 쌓인다."
+   }
+  },
+  {
+   "page": "resonators/luuk-herssen",
+   "source": "beizi-luuk-herssen",
+   "at": 920,
+   "text": {
+    "en": "In version 3.1, the scythe thrown by Mid-air Attack Stage 3 winds up briefly before flying forward; a dodge before it starts flying cancels the scythe.",
+    "zh-tw": "3.1 版中，空中攻擊第3段擲出鐮刀後有一小段蓄力；在鐮刀開始往前飛之前閃避打斷，鐮刀便會消失。",
+    "zh-cn": "3.1 版中，空中攻击第3段掷出的镰刀要先蓄力片刻才向前飞；在它起飞前闪避打断，这把镰刀就会被取消。",
+    "ja": "Ver.3.1 では、空中攻撃3段目で投げた鎌は前へ飛ぶ前に少し溜めがあり、飛び始める前に回避で中断すると鎌は消える。",
+    "ko": "3.1 버전에서 공중 공격 3단으로 던진 낫은 앞으로 날아가기 전에 잠시 힘을 모으며, 날아가기 시작하기 전에 회피로 끊으면 낫이 사라진다."
+   }
+  },
+  {
+   "page": "resonators/luuk-herssen",
+   "source": "beizi-luuk-herssen",
+   "at": 946,
+   "text": {
+    "en": "In version 3.1, Aureole of Execution: Breach deals its damage when the charge collides with the enemy; the rest of its animation deals no damage.",
+    "zh-tw": "3.1 版中，斬殺日冕·破在衝鋒撞上敵人時就已造成傷害，之後的動作不再有傷害。",
+    "zh-cn": "3.1 版中，斩杀日冕·破的伤害在冲锋与敌人碰撞时打出，后续动作不造成伤害。",
+    "ja": "Ver.3.1 では、光輪の斬撃・破壊は突進が敵にぶつかった瞬間にダメージを与え、その後の動作にはダメージがない。",
+    "ko": "3.1 버전에서 햇무리 참살 · 균열은 돌진이 적과 부딪힐 때 피해를 입히며, 이후 동작에는 피해가 없다."
+   }
+  },
+  {
+   "page": "resonators/sigrika",
+   "source": "beizi-sigrika",
+   "at": 779,
+   "text": {
+    "en": "In version 3.2 on the creator test server, Resonance Skill - Soliskin to the Aid immobilises enemies within its range.",
+    "zh-tw": "3.2 版創作體驗服中，共鳴技能·日靈幫幫忙對範圍內的敵人有定身效果。",
+    "zh-cn": "3.2 版创作体验服中，共鸣技能·日灵帮帮忙对范围内的敌人有定身效果。",
+    "ja": "Ver.3.2 のクリエイター体験サーバーでは、共鳴スキル・太陽の精霊助けては範囲内の敵の動きを止める効果を持つ。",
+    "ko": "3.2 버전 크리에이터 체험 서버에서 공명 스킬 · 태양의 정령 도와줘는 범위 내 적을 움직이지 못하게 하는 효과가 있다."
+   }
+  },
+  {
+   "page": "resonators/sigrika",
+   "source": "beizi-sigrika",
+   "at": 879,
+   "text": {
+    "en": "In version 3.2 on the creator test server, Heavy Attack - Schemata of Runes can be cancelled with a dodge or Resonance Liberation as soon as it comes out, without losing its damage.",
+    "zh-tw": "3.2 版創作體驗服中，重擊·符語本源出手後即可用閃避或共鳴解放取消動作，不影響傷害。",
+    "zh-cn": "3.2 版创作体验服中，重击·符语本源出手后即可用闪避或共鸣解放取消动作，不影响伤害。",
+    "ja": "Ver.3.2 のクリエイター体験サーバーでは、重撃・ルーンの意味の根源は発動した直後から回避や共鳴解放でキャンセルでき、ダメージは失われない。",
+    "ko": "3.2 버전 크리에이터 체험 서버에서 강공격 · 룬 · 근원은 발동 직후 회피나 공명 해방으로 캔슬할 수 있으며, 피해는 사라지지 않는다."
+   }
+  },
+  {
+   "page": "resonators/sigrika",
+   "source": "beizi-sigrika",
+   "at": 885,
+   "text": {
+    "en": "In version 3.2 on the creator test server, Sigrika briefly stays on the field after Resonance Skill - BOOMY BOOM!; switching out right after it and back, she can still follow with Basic Attack Stage 3.",
+    "zh-tw": "3.2 版創作體驗服中，西格莉卡施放共鳴技能·砰砰！後會短暫留場；按下後切走再切回，仍可接普攻第3段。",
+    "zh-cn": "3.2 版创作体验服中，西格莉卡施放共鸣技能·嘭嘭！后会短暂留场；按下后切走再切回，仍可接普攻第3段。",
+    "ja": "Ver.3.2 のクリエイター体験サーバーでは、シグリカは共鳴スキル・ドーン！の後しばらくフィールドに残る。発動直後に交代して戻っても、通常攻撃3段目につなげられる。",
+    "ko": "3.2 버전 크리에이터 체험 서버에서 시그리카는 공명 스킬 · 펑펑! 후 잠시 필드에 남는다. 발동 직후 교체했다가 돌아와도 일반 공격 3단으로 이어갈 수 있다."
+   }
+  },
+  {
+   "page": "resonators/sigrika",
+   "source": "mengxuan-sigrika",
+   "at": 314,
+   "text": {
+    "en": "In version 3.2 on the creator test server, Encapsulated stagnates enemies also when {res:仇远} casts his Forte Circuit Heavy Attacks that count as Echo Skills.",
+    "zh-tw": "3.2 版創作體驗服中，{res:仇远}施放視為聲骸技能的回路重擊時，同樣會觸發凝語的停滯。",
+    "zh-cn": "3.2 版创作体验服中，{res:仇远}施放视为声骸技能的回路重击时，同样会触发凝语的停滞。",
+    "ja": "Ver.3.2 のクリエイター体験サーバーでは、{res:仇远}が音骸スキルと見なされる共鳴回路の重撃を発動した時も、意味の停滞による停滞が発生する。",
+    "ko": "3.2 버전 크리에이터 체험 서버에서 {res:仇远}가 에코 어빌리티로 간주되는 공명 회로 강공격을 발동할 때도 함의 응축의 정체가 발생한다."
+   }
+  },
+  {
+   "page": "resonators/sigrika",
+   "source": "mengxuan-sigrika",
+   "at": 339,
+   "text": {
+    "en": "In version 3.2 on the creator test server, the bonus from Blessing of Runes stays in effect for the rest of a battle.",
+    "zh-tw": "3.2 版創作體驗服中，語義的祝福的加成在一場戰鬥內永久生效。",
+    "zh-cn": "3.2 版创作体验服中，语义的祝福的加成在一场战斗内永久生效。",
+    "ja": "Ver.3.2 のクリエイター体験サーバーでは、意味の祝福のバフは1回の戦闘中ずっと持続する。",
+    "ko": "3.2 버전 크리에이터 체험 서버에서 함의의 축복의 버프는 한 전투 동안 계속 유지된다."
+   }
+  },
+  {
+   "page": "resonators/sigrika",
+   "source": "mengxuan-sigrika",
+   "at": 357,
+   "text": {
+    "en": "In version 3.2 on the creator test server, these Resonators trigger extra Echo Skill counts for Blessing of Runes: {res:仇远} 3, {res:坎特蕾拉} 3, {res:弗洛洛} 1, {res:洛可可} 1.",
+    "zh-tw": "3.2 版創作體驗服中，能為語義的祝福觸發額外聲骸技能計數的角色：{res:仇远} 3 次、{res:坎特蕾拉} 3 次、{res:弗洛洛} 1 次、{res:洛可可} 1 次。",
+    "zh-cn": "3.2 版创作体验服中，能为语义的祝福触发额外声骸技能计数的角色：{res:仇远} 3 次、{res:坎特蕾拉} 3 次、{res:弗洛洛} 1 次、{res:洛可可} 1 次。",
+    "ja": "Ver.3.2 のクリエイター体験サーバーでは、意味の祝福に追加の音骸スキル回数を加えるキャラは、{res:仇远} 3回、{res:坎特蕾拉} 3回、{res:弗洛洛} 1回、{res:洛可可} 1回。",
+    "ko": "3.2 버전 크리에이터 체험 서버에서 함의의 축복에 에코 어빌리티 횟수를 추가로 더하는 캐릭터는 {res:仇远} 3회, {res:坎特蕾拉} 3회, {res:弗洛洛} 1회, {res:洛可可} 1회이다."
+   }
+  },
+  {
+   "page": "resonators/sigrika",
+   "source": "mengxuan-sigrika",
+   "at": 443,
+   "text": {
+    "en": "In version 3.2 on the creator test server, {res:仇远} alone gives Sigrika 4 stacks of Blessing of Runes and also builds her Soliskin Vitality.",
+    "zh-tw": "3.2 版創作體驗服中，{res:仇远}一人就能讓西格莉卡疊 4 層語義的祝福，並累積【日靈能量】。",
+    "zh-cn": "3.2 版创作体验服中，{res:仇远}一人就能让西格莉卡叠 4 层语义的祝福，并积攒【日灵能量】。",
+    "ja": "Ver.3.2 のクリエイター体験サーバーでは、{res:仇远}1人でシグリカに意味の祝福を4スタック付与し、【精霊のエナジー】も溜める。",
+    "ko": "3.2 버전 크리에이터 체험 서버에서 {res:仇远} 혼자서 시그리카에게 함의의 축복 4스택을 쌓아 주고 「태양의 정령 에너지」도 모아 준다."
+   }
+  },
+  {
+   "page": "resonators/hiyuki",
+   "source": "beizi-hiyuki",
+   "at": 295,
+   "text": {
+    "en": "In version 3.3 on the creator test server, Resonators cannot be switched while Heavy Attack - Frost Splinter: Present Self is being cast.",
+    "zh-tw": "3.3 版創作體驗服中，施放重擊·寒簇·常世身期間無法切換角色。",
+    "zh-cn": "3.3 版创作体验服中，施放重击·寒簇·常世身期间无法切换角色。",
+    "ja": "Ver.3.3 のクリエイター体験サーバーでは、重撃・氷雨射・現世の御身の発動中はキャラを切り替えられない。",
+    "ko": "3.3 버전 크리에이터 체험 서버에서 강공격 · 서리 결정 · 현세의 나를 발동하는 동안에는 캐릭터를 교체할 수 없다."
+   }
+  },
+  {
+   "page": "resonators/hiyuki",
+   "source": "beizi-hiyuki",
+   "at": 304,
+   "text": {
+    "en": "In version 3.3 on the creator test server, Heavy Attack - Frost Splinter: Present Self is an area attack that holds every enemy in its range in place.",
+    "zh-tw": "3.3 版創作體驗服中，重擊·寒簇·常世身是範圍攻擊，會定住範圍內的所有敵人。",
+    "zh-cn": "3.3 版创作体验服中，重击·寒簇·常世身是范围攻击，会定住范围内的所有敌人。",
+    "ja": "Ver.3.3 のクリエイター体験サーバーでは、重撃・氷雨射・現世の御身は範囲攻撃で、範囲内の敵をすべてその場に拘束する。",
+    "ko": "3.3 버전 크리에이터 체험 서버에서 강공격 · 서리 결정 · 현세의 나는 범위 공격이며, 범위 안의 모든 적을 그 자리에 묶어 둔다."
+   }
+  },
+  {
+   "page": "resonators/hiyuki",
+   "source": "beizi-hiyuki",
+   "at": 321,
+   "text": {
+    "en": "In version 3.3 on the creator test server, Foreclaiming: Inward Vision freezes an enemy at once if it carries 6 or more stacks of Glacio Bite when the skill is cast.",
+    "zh-tw": "3.3 版創作體驗服中，施放預求我身·見心時，若敵人身上的【霜凍效應】不低於6層，會直接將其凍住。",
+    "zh-cn": "3.3 版创作体验服中，施放预求我身·见心时，若敌人身上的【霜冻效应】不低于6层，会直接将其冻住。",
+    "ja": "Ver.3.3 のクリエイター体験サーバーでは、我が身に集え・観見二眼の発動時、敵の【厳霜効果】が6スタック以上なら、その敵は即座に凍結する。",
+    "ko": "3.3 버전 크리에이터 체험 서버에서 끌어온 내 가능성 · 독심 발동 시 적의 「냉해 효과」가 6중첩 이상이면 그 적은 즉시 빙결된다."
+   }
+  },
+  {
+   "page": "resonators/hiyuki",
+   "source": "beizi-hiyuki",
+   "at": 353,
+   "text": {
+    "en": "In version 3.3 on the creator test server, Basic Attack - Iai hits only enemies in a straight line.",
+    "zh-tw": "3.3 版創作體驗服中，普攻·居合只能命中一條直線上的敵人。",
+    "zh-cn": "3.3 版创作体验服中，普攻·居合只能命中一条直线上的敌人。",
+    "ja": "Ver.3.3 のクリエイター体験サーバーでは、通常攻撃・居合は一直線上の敵にしか命中しない。",
+    "ko": "3.3 버전 크리에이터 체험 서버에서 일반 공격 · 거합은 일직선 위의 적에게만 명중한다."
+   }
+  },
+  {
+   "page": "resonators/hiyuki",
+   "source": "beizi-hiyuki",
+   "at": 846,
+   "text": {
+    "en": "In version 3.3 on the creator test server, the pull that {chain:1} gives Basic Attack - Foreclaimed Self Stage 3 draws in small enemies only, not large ones.",
+    "zh-tw": "3.3 版創作體驗服中，{chain:1}使普攻·預求身第3段附帶的牽引只能聚集小體型敵人，無法牽引大體型敵人。",
+    "zh-cn": "3.3 版创作体验服中，{chain:1}使普攻·预求身第3段附带的牵引只能聚集小体型敌人，无法牵引大体型敌人。",
+    "ja": "Ver.3.3 のクリエイター体験サーバーでは、{chain:1}で通常攻撃・予求の御身3段目に付く牽引は小型の敵だけを引き寄せ、大型の敵は引き寄せない。",
+    "ko": "3.3 버전 크리에이터 체험 서버에서 {chain:1}로 일반 공격 · 선견력 3단에 추가되는 끌어당기기는 소형 적만 모으며 대형 적은 끌어당기지 못한다."
+   }
+  },
+  {
+   "page": "resonators/hiyuki",
+   "source": "beizi-hiyuki",
+   "at": 1020,
+   "text": {
+    "en": "In version 3.3 on the creator test server, casting Foreclaiming: Blade Liberation with a tap or with a hold takes the same time; the two differ only in damage.",
+    "zh-tw": "3.3 版創作體驗服中，短按與長按施放預求我身·歸刃的耗時相同，兩者只在傷害上有差別。",
+    "zh-cn": "3.3 版创作体验服中，短按与长按施放预求我身·归刃的耗时相同，两者只在伤害上有差别。",
+    "ja": "Ver.3.3 のクリエイター体験サーバーでは、我が身に集え・回帰は一回押しでも長押しでも所要時間が同じで、違いはダメージだけである。",
+    "ko": "3.3 버전 크리에이터 체험 서버에서 끌어온 내 가능성 · 납도는 짧게 누르든 길게 누르든 소요 시간이 같으며, 차이는 피해량뿐이다."
+   }
+  },
+  {
+   "page": "resonators/hiyuki",
+   "source": "beizi-hiyuki",
+   "at": 1038,
+   "text": {
+    "en": "In version 3.3 on the creator test server, time stops completely while Resonance Liberation is held for Foreclaiming: Blade Liberation: neither the timer nor buff durations change.",
+    "zh-tw": "3.3 版創作體驗服中，長按共鳴解放施放預求我身·歸刃期間完全時停，計時器與增益持續時間都不會變化。",
+    "zh-cn": "3.3 版创作体验服中，长按共鸣解放施放预求我身·归刃期间完全时停，计时器与增益持续时间都不会变化。",
+    "ja": "Ver.3.3 のクリエイター体験サーバーでは、共鳴解放を長押しして我が身に集え・回帰を溜めている間は時間が完全に止まり、タイマーもバフの持続時間も変化しない。",
+    "ko": "3.3 버전 크리에이터 체험 서버에서 공명 해방을 길게 눌러 끌어온 내 가능성 · 납도를 충전하는 동안 시간이 완전히 멈추며, 타이머와 버프 지속 시간 모두 변하지 않는다."
+   }
+  },
+  {
+   "page": "resonators/hiyuki",
+   "source": "beizi-hiyuki",
+   "at": 1064,
+   "text": {
+    "en": "In version 3.3 on the creator test server, Basic Attack - Foreclaimed Self Stages 3 and 5 can be cancelled early, and their second ice burst still deals damage.",
+    "zh-tw": "3.3 版創作體驗服中，普攻·預求身第3段與第5段可以提前中斷，第二段冰爆依然會造成傷害。",
+    "zh-cn": "3.3 版创作体验服中，普攻·预求身第3段与第5段可以提前打断，第二段冰爆依然会造成伤害。",
+    "ja": "Ver.3.3 のクリエイター体験サーバーでは、通常攻撃・予求の御身3段目と5段目は途中でキャンセルでき、2回目の氷の爆発はそれでもダメージを与える。",
+    "ko": "3.3 버전 크리에이터 체험 서버에서 일반 공격 · 선견력 3단과 5단은 도중에 캔슬할 수 있으며, 두 번째 얼음 폭발은 그래도 피해를 입힌다."
+   }
+  },
+  {
+   "page": "resonators/hiyuki",
+   "source": "beizi-hiyuki",
+   "at": 1071,
+   "text": {
+    "en": "In version 3.3 on the creator test server, the recovery of Basic Attack - Iai can be cancelled with actions such as a dodge or Tune Break.",
+    "zh-tw": "3.3 版創作體驗服中，普攻·居合的後搖可以用閃避、諧度破壞等操作取消。",
+    "zh-cn": "3.3 版创作体验服中，普攻·居合的后摇可以用闪避、谐度破坏等操作取消。",
+    "ja": "Ver.3.3 のクリエイター体験サーバーでは、通常攻撃・居合の硬直は回避や協和破壊などでキャンセルできる。",
+    "ko": "3.3 버전 크리에이터 체험 서버에서 일반 공격 · 거합의 후딜레이는 회피나 조화도 파괴 등으로 캔슬할 수 있다."
+   }
+  },
+  {
+   "page": "resonators/hiyuki",
+   "source": "mengxuan-hiyuki",
+   "at": 278,
+   "text": {
+    "en": "In version 3.3 on the creator test server, casting Heavy Attack - Bitterfrost: Foreclaimed Self stops time.",
+    "zh-tw": "3.3 版創作體驗服中，施放重擊·枯霜·預求身時帶有時停效果。",
+    "zh-cn": "3.3 版创作体验服中，施放重击·枯霜·预求身时带有时停效果。",
+    "ja": "Ver.3.3 のクリエイター体験サーバーでは、重撃・枯れ霜・予求の御身の発動時には時間停止効果がある。",
+    "ko": "3.3 버전 크리에이터 체험 서버에서 강공격 · 서리 나무 · 선견력 발동 시 시간 정지 효과가 있다."
+   }
+  },
+  {
+   "page": "resonators/denia",
+   "source": "beizi-denia",
+   "at": 294,
+   "text": {
+    "en": "In version 3.3, Denia's Resonance Skill resets her Basic Attack sequence: if she casts it after her Intro Skill before attacking, her next Basic Attack starts from Stage 1.",
+    "zh-tw": "3.3 版中，達妮婭的共鳴技能會重置普攻段數：變奏技能後先施放共鳴技能，下一次普攻會從第1段開始。",
+    "zh-cn": "3.3 版中，达妮娅的共鸣技能会重置普攻段数：变奏技能后先施放共鸣技能，下一次普攻会从第1段开始。",
+    "ja": "Ver.3.3 では、ダーニャの共鳴スキルは通常攻撃の段数をリセットする。変奏スキルの後に先に共鳴スキルを発動すると、次の通常攻撃は1段目から始まる。",
+    "ko": "3.3 버전에서 데니아의 공명 스킬은 일반 공격 단수를 초기화한다. 변주 스킬 후 공명 스킬을 먼저 발동하면 다음 일반 공격은 1단부터 시작된다."
+   }
+  },
+  {
+   "page": "resonators/denia",
+   "source": "beizi-denia",
+   "at": 999,
+   "text": {
+    "en": "In version 3.3, Phantom Bubble - Stagecraft Form keeps acting on its own once cast, and casting Final Act - Stagecraft Form cancels the skill's recovery.",
+    "zh-tw": "3.3 版中，擬態泡泡·布景之形施放後會自行持續作用，施放帷幕終景·布景之形可取消其後搖。",
+    "zh-cn": "3.3 版中，拟态泡泡·布景之形施放后会自行持续作用，施放帷幕终景·布景之形可取消其后摇。",
+    "ja": "Ver.3.3 では、擬態の泡沫・芝居の形は発動後も単独で作用し続け、幕引きの光景・芝居の形を発動するとその後隙をキャンセルできる。",
+    "ko": "3.3 버전에서 흉내낸 거품 · 연극의 모습은 발동 후 스스로 계속 작동하며, 막이 내리는 순간 · 연극의 모습을 발동하면 그 후딜레이를 취소할 수 있다."
+   }
+  },
+  {
+   "page": "resonators/denia",
+   "source": "beizi-denia",
+   "at": 1005,
+   "text": {
+    "en": "In version 3.3, casting Final Act - Stagecraft Form very soon after Phantom Bubble - Stagecraft Form loses Concerto Energy.",
+    "zh-tw": "3.3 版中，擬態泡泡·布景之形後過快接上帷幕終景·布景之形，會損失協奏能量。",
+    "zh-cn": "3.3 版中，拟态泡泡·布景之形后过快接上帷幕终景·布景之形，会损失协奏能量。",
+    "ja": "Ver.3.3 では、擬態の泡沫・芝居の形の直後に幕引きの光景・芝居の形を素早くつなぐと、協奏エネルギーが失われる。",
+    "ko": "3.3 버전에서 흉내낸 거품 · 연극의 모습 직후 막이 내리는 순간 · 연극의 모습을 너무 빨리 이어 발동하면 협주 에너지를 잃는다."
+   }
+  },
+  {
+   "page": "resonators/denia",
+   "source": "beizi-denia",
+   "at": 1011,
+   "text": {
+    "en": "In version 3.3, Banish - Breakdown Form Stage 1 cannot be cancelled by a dodge: dodging sends the skill straight into Cooldown.",
+    "zh-tw": "3.3 版中，放逐·幻滅之形第1段無法以閃避取消：閃避會使該技能直接進入冷卻時間。",
+    "zh-cn": "3.3 版中，放逐·幻灭之形第1段无法以闪避取消：闪避会使该技能直接进入冷却时间。",
+    "ja": "Ver.3.3 では、駆逐・幻滅の形1段目は回避でキャンセルできず、回避するとスキルはそのままクールタイムに入る。",
+    "ko": "3.3 버전에서 추방 · 환멸의 모습 1단은 회피로 취소할 수 없으며, 회피하면 스킬이 바로 쿨타임에 들어간다."
+   }
+  },
+  {
+   "page": "resonators/denia",
+   "source": "beizi-denia",
+   "at": 1015,
+   "text": {
+    "en": "In version 3.3, after Banish - Breakdown Form Stage 1, switching to another Resonator and back within a short time still lets Denia follow with Stage 2.",
+    "zh-tw": "3.3 版中，放逐·幻滅之形第1段後切換至其他角色，短時間內切回，達妮婭仍可接上第2段。",
+    "zh-cn": "3.3 版中，放逐·幻灭之形第1段后切换至其他角色，短时间内切回，达妮娅仍可接上第2段。",
+    "ja": "Ver.3.3 では、駆逐・幻滅の形1段目の後に他のキャラに切り替え、短時間で戻ると、ダーニャは2段目につなげられる。",
+    "ko": "3.3 버전에서 추방 · 환멸의 모습 1단 후 다른 캐릭터로 전환했다가 짧은 시간 안에 돌아오면 데니아는 2단을 이어 발동할 수 있다."
+   }
+  },
+  {
+   "page": "resonators/denia",
+   "source": "beizi-denia",
+   "at": 1050,
+   "text": {
+    "en": "In version 3.3, in Breakdown Form the recovery of every Basic Attack can be cancelled by switching Resonators, and on switching back Denia continues the Basic Attack sequence.",
+    "zh-tw": "3.3 版中，幻滅之形下每一段普攻的後搖都能以切換角色取消，切回後達妮婭可接續後面的普攻段數。",
+    "zh-cn": "3.3 版中，幻灭之形下每一段普攻的后摇都能以切换角色取消，切回后达妮娅可接续后面的普攻段数。",
+    "ja": "Ver.3.3 では、幻滅の形では通常攻撃の各段の後隙をキャラ切り替えでキャンセルでき、戻るとダーニャは続きの段から通常攻撃をつなげられる。",
+    "ko": "3.3 버전에서 환멸의 모습일 때 모든 일반 공격의 후딜레이를 캐릭터 전환으로 취소할 수 있으며, 돌아오면 데니아는 이어지는 일반 공격 단을 계속할 수 있다."
+   }
+  },
+  {
+   "page": "resonators/denia",
+   "source": "beizi-denia",
+   "at": 1066,
+   "text": {
+    "en": "In version 3.3, switching Resonators while Denia attacks in mid-air makes her vanish at once, and her Basic Attack sequence does not continue.",
+    "zh-tw": "3.3 版中，達妮婭在空中攻擊時切換角色，她會直接消失，普攻段數無法接續。",
+    "zh-cn": "3.3 版中，达妮娅在空中攻击时切换角色，她会直接消失，普攻段数无法接续。",
+    "ja": "Ver.3.3 では、ダーニャが空中で攻撃中にキャラを切り替えると、彼女はその場で消え、通常攻撃の段数は続かない。",
+    "ko": "3.3 버전에서 데니아가 공중에서 공격하는 중에 캐릭터를 전환하면 그녀는 즉시 사라지고, 일반 공격 단수가 이어지지 않는다."
+   }
+  },
+  {
+   "page": "resonators/denia",
+   "source": "mengxuan-denia",
+   "at": 764,
+   "text": {
+    "en": "In version 3.3, with {chain:1} Denia provides the buffs of her Inherent Skill Etched Colors even when she stays off-field and is never switched in.",
+    "zh-tw": "3.3 版中，擁有{chain:1}時，達妮婭即使全程在後台、從不登場，也能提供固有技能蝕刻繁彩的增益。",
+    "zh-cn": "3.3 版中，拥有{chain:1}时，达妮娅即使全程在后台、从不登场，也能提供固有技能蚀刻繁彩的增益。",
+    "ja": "Ver.3.3 では、{chain:1}があれば、ダーニャは一度も登場せず控えにいるままでも、固有スキル刻まれし彩りの効果を付与する。",
+    "ko": "3.3 버전에서 {chain:1}을 보유하면 데니아는 한 번도 등장하지 않고 대기 상태로 있어도 고유 스킬 새겨진 찬란한 빛깔의 버프를 제공한다."
+   }
+  },
+  {
+   "page": "resonators/lucy",
+   "source": "beizi-lucy",
+   "at": 218,
+   "text": {
+    "en": "In version 3.4 on the creator test server, enemies turned neutral by Spoofing Program: Cyberpsychosis still attack the player's Resonator, and they also deal damage to each other.",
+    "zh-tw": "3.4 版創作體驗服中，被欺騙程式·神機錯亂轉為中立陣營的敵人仍會攻擊玩家角色，敵人之間也會互相造成傷害。",
+    "zh-cn": "3.4 版创作体验服中，被欺骗程式·赛博精神病转为中立阵营的敌人仍会攻击玩家角色，敌人之间也会互相造成伤害。",
+    "ja": "Ver.3.4 のクリエイター体験サーバーでは、スプーフィングプログラム・サイバーサイコシスで中立陣営になった敵もプレイヤーのキャラを攻撃するが、敵同士でもダメージを与え合う。",
+    "ko": "3.4 버전 크리에이터 체험 서버에서 스푸핑 프로그램 · 사이버 사이코시스로 중립 진영이 된 적도 플레이어 캐릭터를 공격하지만, 적끼리도 서로 피해를 입힌다."
+   }
+  },
+  {
+   "page": "resonators/lucy",
+   "source": "beizi-lucy",
+   "at": 1085,
+   "text": {
+    "en": "In version 3.4 on the creator test server, after Lucy's Intro Skill - Outdated Hallucination and Resonance Skill - Pulse Interference, three Basic Attacks fill TCP.",
+    "zh-tw": "3.4 版創作體驗服中，露西施放變奏技能·過時幻覺與共鳴技能·脈衝干擾後，再打三下普攻即可攢滿【傳輸協議】。",
+    "zh-cn": "3.4 版创作体验服中，露西施放变奏技能·过时幻觉与共鸣技能·脉冲干扰后，再打三下普攻即可攒满【传输协议】。",
+    "ja": "Ver.3.4 のクリエイター体験サーバーでは、ルーシーが変奏スキル・幻との共演と共鳴スキル・パルス干渉を発動した後、通常攻撃3回で【TCP】が満タンになる。",
+    "ko": "3.4 버전 크리에이터 체험 서버에서 루시가 변주 스킬 · 과거의 환각과 공명 스킬 · 펄스 교란을 발동한 뒤 일반 공격 3회로 「TCP」가 가득 찬다."
+   }
+  },
+  {
+   "page": "resonators/lucy",
+   "source": "beizi-lucy",
+   "at": 1105,
+   "text": {
+    "en": "In version 3.4 on the creator test server, after Resonance Skill - Deadlock, three uses of Basic Attack - Thread Shredding fill Root Access.",
+    "zh-tw": "3.4 版創作體驗服中，施放共鳴技能·死鎖後，打三下普攻·執行緒撕裂即可攢滿【根權限】。",
+    "zh-cn": "3.4 版创作体验服中，施放共鸣技能·死锁后，打三下普攻·线程撕裂即可攒满【根权限】。",
+    "ja": "Ver.3.4 のクリエイター体験サーバーでは、共鳴スキル・デッドロックの発動後、通常攻撃・スレッドリッパー3回で【ルート権限】が満タンになる。",
+    "ko": "3.4 버전 크리에이터 체험 서버에서 공명 스킬 · 데드락 발동 후 일반 공격 · 스레드 리퍼 3회로 「루트 권한」이 가득 찬다."
+   }
+  },
+  {
+   "page": "resonators/lucy",
+   "source": "beizi-lucy",
+   "at": 1122,
+   "text": {
+    "en": "In version 3.4 on the creator test server, while Lucy's next Heavy Attack - Multi-threading would cost HP, the icon on the Normal Attack button turns red.",
+    "zh-tw": "3.4 版創作體驗服中，露西下一次重擊·多執行緒會消耗生命值時，普攻按鈕的圖示會變成紅色。",
+    "zh-cn": "3.4 版创作体验服中，露西下一次重击·多线程会消耗生命值时，普攻按钮的图标会变成红色。",
+    "ja": "Ver.3.4 のクリエイター体験サーバーでは、ルーシーの次の重撃・マルチスレッドがHPを消費する状態のとき、通常攻撃ボタンのアイコンが赤くなる。",
+    "ko": "3.4 버전 크리에이터 체험 서버에서 루시의 다음 강공격 · 멀티 스레드가 HP를 소모하는 상태일 때 일반 공격 버튼 아이콘이 빨간색으로 바뀐다."
+   }
+  },
+  {
+   "page": "resonators/lucy",
+   "source": "beizi-lucy",
+   "at": 1211,
+   "text": {
+    "en": "In version 3.4 on the creator test server, enemies in combat instances are frozen in time during Lucy's Resonance Liberation.",
+    "zh-tw": "3.4 版創作體驗服中，戰鬥副本裡露西施放共鳴解放期間，敵人會被時停。",
+    "zh-cn": "3.4 版创作体验服中，战斗副本里露西施放共鸣解放期间，敌人会被时停。",
+    "ja": "Ver.3.4 のクリエイター体験サーバーでは、戦闘コンテンツではルーシーの共鳴解放中、敵の時間が止まる。",
+    "ko": "3.4 버전 크리에이터 체험 서버의 전투 던전에서는 루시가 공명 해방을 발동하는 동안 적의 시간이 멈춘다."
+   }
+  },
+  {
+   "page": "resonators/rebecca",
+   "source": "beizi-rebecca",
+   "at": 944,
+   "text": {
+    "en": "In version 3.4 on the creator test server, Rebecca's {chain:6} raises only bonuses labelled Basic Attack DMG Bonus; All-Attribute DMG Bonus is not raised.",
+    "zh-tw": "3.4 版創作體驗服中，蕾貝卡的{chain:6}只提升標明為普攻傷害加成的數值，全屬性傷害加成不會被提升。",
+    "zh-cn": "3.4 版创作体验服中，丽贝卡的{chain:6}只提升标明为普攻伤害加成的数值，全属性伤害加成不会被提升。",
+    "ja": "Ver.3.4 のクリエイター体験サーバーでは、レベッカの{chain:6}で上がるのは通常攻撃ダメージアップと明記された効果だけで、全属性ダメージアップは上がらない。",
+    "ko": "3.4 버전 크리에이터 체험 서버에서 레베카의 {chain:6}은 일반 공격 피해 보너스라고 표기된 수치만 올리며, 전체 속성 피해 보너스는 오르지 않는다."
+   }
+  },
+  {
+   "page": "resonators/rebecca",
+   "source": "beizi-rebecca",
+   "at": 1194,
+   "text": {
+    "en": "In version 3.4 on the creator test server, the aim of Resonance Liberation - Party 'til Dawn! turns freely left and right but moves only a little up and down; if enemies are airborne when it is cast, every shot misses.",
+    "zh-tw": "3.4 版創作體驗服中，共鳴解放·狂歡時間！的準星左右轉動靈活，上下可移動的範圍很小；施放時敵人若在空中，子彈會全部落空。",
+    "zh-cn": "3.4 版创作体验服中，共鸣解放·狂欢时间！的准星左右转动灵活，上下可移动的范围很小；施放时敌人若在空中，子弹会全部落空。",
+    "ja": "Ver.3.4 のクリエイター体験サーバーでは、共鳴解放・パーティーの時間だ！の照準は左右には自在に動くが、上下の可動範囲はごく狭く、発動時に敵が空中にいると弾がすべて外れる。",
+    "ko": "3.4 버전 크리에이터 체험 서버에서 공명 해방 · 파티 타임!의 조준은 좌우로는 자유롭게 움직이지만 상하 이동 범위는 매우 좁으며, 발동 시 적이 공중에 있으면 탄이 모두 빗나간다."
+   }
+  },
+  {
+   "page": "resonators/lucilla",
+   "source": "beizi-lucilla",
+   "at": 119,
+   "text": {
+    "en": "In version 3.4, if the Resonance Skill button is held and never released, the skill fires by itself and is always Spotlight.",
+    "zh-tw": "3.4 版中，長按共鳴技能一直不放開時，技能會自動施放，且必定是追光。",
+    "zh-cn": "3.4 版中，按住共鸣技能一直不松开时，技能会自动打出，且必定是追光。",
+    "ja": "Ver.3.4 では、共鳴スキルを長押ししたまま離さないと、スキルが自動で発動し、必ずフォロースポットになる。",
+    "ko": "3.4 버전에서 공명 스킬을 길게 누른 채 떼지 않으면 스킬이 자동으로 발동되며, 반드시 팔로우 스폿이 된다."
+   }
+  },
+  {
+   "page": "resonators/lucilla",
+   "source": "beizi-lucilla",
+   "at": 331,
+   "text": {
+    "en": "In version 3.4, Lucilla can stay in Reminiscence indefinitely in the open world.",
+    "zh-tw": "3.4 版中，洛瑟菈在大世界可以一直維持追憶狀態。",
+    "zh-cn": "3.4 版中，洛瑟菈在大世界可以一直保持追忆状态。",
+    "ja": "Ver.3.4 では、オープンワールドでルシラーは追憶状態を維持し続けられる。",
+    "ko": "3.4 버전에서 오픈 월드에서는 루실라가 추억 상태를 계속 유지할 수 있다."
+   }
+  },
+  {
+   "page": "resonators/lucilla",
+   "source": "beizi-lucilla",
+   "at": 357,
+   "text": {
+    "en": "In version 3.4, during Basic Attack - Tracing Forms Stage 3, each press of Normal Attack consumes one Photo, so three presses are needed, while holding it consumes all Photos.",
+    "zh-tw": "3.4 版中，普攻·溯念留形第3段時每短按一次普攻消耗1張【照片】，需連按三次；長按則消耗全部【照片】。",
+    "zh-cn": "3.4 版中，普攻·溯念留形第3段时每短按一次普攻消耗1张【照片】，需连按三次；长按则消耗全部【照片】。",
+    "ja": "Ver.3.4 では、通常攻撃・フラッシュバック3段目で通常攻撃を1回押すごとに【写真】を1枚消費し、3回押す必要がある。長押しすると【写真】をすべて消費する。",
+    "ko": "3.4 버전에서 일반 공격 · 플래시 백 3단에서 일반 공격을 한 번 짧게 누를 때마다 「사진」 1장을 소모해 세 번 눌러야 하며, 길게 누르면 「사진」을 모두 소모한다."
+   }
+  },
+  {
+   "page": "resonators/lucilla",
+   "source": "beizi-lucilla",
+   "at": 368,
+   "text": {
+    "en": "In version 3.4, Photos left unspent when Letting It Go ends are kept after Lucilla leaves Reminiscence.",
+    "zh-tw": "3.4 版中，斷捨離結束時剩下的【照片】會保留到退出追憶狀態之後。",
+    "zh-cn": "3.4 版中，断舍离结束时剩下的【照片】会保留到退出追忆状态之后。",
+    "ja": "Ver.3.4 では、断捨離の終了時に残った【写真】は、追憶状態を抜けた後も保持される。",
+    "ko": "3.4 버전에서 내려놓기가 끝날 때 남은 「사진」은 추억 상태에서 벗어난 뒤에도 유지된다."
+   }
+  },
+  {
+   "page": "resonators/lucilla",
+   "source": "mengxuan-lucilla",
+   "at": 848,
+   "text": {
+    "en": "In version 3.4, switching to another Resonator after Clear As Day does not end Lucilla's Reminiscence, so the {chain:2} effects keep applying while she is off-field.",
+    "zh-tw": "3.4 版中，施放歷歷在目後切換角色不會結束洛瑟菈的追憶狀態，她在後台時{chain:2}的效果持續存在。",
+    "zh-cn": "3.4 版中，施放历历在目后切换角色不会结束洛瑟菈的追忆状态，她在后台时{chain:2}的效果持续存在。",
+    "ja": "Ver.3.4 では、鮮やかな追憶の発動後にキャラを切り替えてもルシラーの追憶状態は終わらず、控えにいる間も{chain:2}の効果が続く。",
+    "ko": "3.4 버전에서 생생한 기억 발동 후 캐릭터를 교체해도 루실라의 추억 상태는 끝나지 않으며, 대기 중에도 {chain:2}의 효과가 유지된다."
+   }
+  },
+  {
+   "page": "resonators/yangyang-xuanling",
+   "source": "beizi-yangyang-xuanling",
+   "at": 67,
+   "text": {
+    "en": "In version 3.5 on the creator test server, Yangyang: Xuanling's Melody is full by default.",
+    "zh-tw": "3.5 版創作體驗服中，秧秧·玄翎的【流響】預設為滿。",
+    "zh-cn": "3.5 版创作体验服中，秧秧·玄翎的【流响】默认为满。",
+    "ja": "Ver.3.5 のクリエイター体験サーバーでは、秧秧・玄翎の【流れる響き】は初期状態で満タンである。",
+    "ko": "3.5 버전 크리에이터 체험 서버에서 양양 · 현령의 「흐르는 소리」는 기본적으로 가득 차 있다."
+   }
+  },
+  {
+   "page": "resonators/yangyang-xuanling",
+   "source": "beizi-yangyang-xuanling",
+   "at": 246,
+   "text": {
+    "en": "In version 3.5 on the creator test server, the Wraith of Sound that finishes an interrupted Basic Attack deals a fixed 523 damage.",
+    "zh-tw": "3.5 版創作體驗服中，完成被打斷普攻的聲之幻身造成固定523點傷害。",
+    "zh-cn": "3.5 版创作体验服中，完成被打断普攻的声之幻身造成固定523点伤害。",
+    "ja": "Ver.3.5 のクリエイター体験サーバーでは、中断された通常攻撃を最後まで行う声が象る幻影は、固定で523のダメージを与える。",
+    "ko": "3.5 버전 크리에이터 체험 서버에서 중단된 일반 공격을 완료하는 소리의 환영은 고정 523의 피해를 입힌다."
+   }
+  },
+  {
+   "page": "resonators/yangyang-xuanling",
+   "source": "beizi-yangyang-xuanling",
+   "at": 256,
+   "text": {
+    "en": "In version 3.5 on the creator test server, in either Azure Sword Stance or Feather Sword Stance, finishing all four Basic Attack stages uses up all Melody.",
+    "zh-tw": "3.5 版創作體驗服中，無論蒼劍式或羽劍式，打完4段普攻都會耗盡【流響】。",
+    "zh-cn": "3.5 版创作体验服中，无论苍剑式或羽剑式，打完4段普攻都会耗尽【流响】。",
+    "ja": "Ver.3.5 のクリエイター体験サーバーでは、蒼剣の型と羽剣の型のどちらでも、通常攻撃4段を出し切ると【流れる響き】が尽きる。",
+    "ko": "3.5 버전 크리에이터 체험 서버에서 검술 · 푸름과 검술 · 깃털 모두 일반 공격 4단을 끝까지 하면 「흐르는 소리」가 모두 소모된다."
+   }
+  },
+  {
+   "page": "resonators/yangyang-xuanling",
+   "source": "beizi-yangyang-xuanling",
+   "at": 297,
+   "text": {
+    "en": "In version 3.5 on the creator test server, of the mid-air attacks that follow Heavy Attack - Feather Sword Stance, the first and third pull in enemies over a wide area.",
+    "zh-tw": "3.5 版創作體驗服中，重擊·羽劍式之後的空中攻擊中，第1段和第3段會大範圍聚集敵人。",
+    "zh-cn": "3.5 版创作体验服中，重击·羽剑式之后的空中攻击中，第1段和第3段会大范围聚集敌人。",
+    "ja": "Ver.3.5 のクリエイター体験サーバーでは、重撃・羽剣の型に続く空中攻撃のうち、1段目と3段目は広範囲の敵を引き寄せる。",
+    "ko": "3.5 버전 크리에이터 체험 서버에서 강공격 · 검술 · 깃털 뒤에 이어지는 공중 공격 중 1단과 3단은 넓은 범위의 적을 끌어모은다."
+   }
+  },
+  {
+   "page": "resonators/yangyang-xuanling",
+   "source": "beizi-yangyang-xuanling",
+   "at": 318,
+   "text": {
+    "en": "In version 3.5 on the creator test server, Resonance Liberation - Hush of a Thousand Voices pulls enemies together.",
+    "zh-tw": "3.5 版創作體驗服中，共鳴解放·裁羽寂萬音會聚集敵人。",
+    "zh-cn": "3.5 版创作体验服中，共鸣解放·裁羽寂万音会聚集敌人。",
+    "ja": "Ver.3.5 のクリエイター体験サーバーでは、共鳴解放・万音を絶つ羽根は敵を引き寄せる。",
+    "ko": "3.5 버전 크리에이터 체험 서버에서 공명 해방 · 만음을 잠재운 깃털은 적을 끌어모은다."
+   }
+  },
+  {
+   "page": "resonators/yangyang-xuanling",
+   "source": "beizi-yangyang-xuanling",
+   "at": 328,
+   "text": {
+    "en": "In version 3.5 on the creator test server, the Shadow of Xuanling summoned through Voice upon Voice hits multiple enemies.",
+    "zh-tw": "3.5 版創作體驗服中，聲聲流轉召喚的玄翎之影可對多個敵人造成傷害。",
+    "zh-cn": "3.5 版创作体验服中，声声流转召唤的玄翎之影可对多个敌人造成伤害。",
+    "ja": "Ver.3.5 のクリエイター体験サーバーでは、声声流転で召喚される玄翎の影は複数の敵にダメージを与える。",
+    "ko": "3.5 버전 크리에이터 체험 서버에서 맴도는 소리로 소환되는 현령의 그림자는 여러 적에게 피해를 입힌다."
+   }
+  },
+  {
+   "page": "resonators/yangyang-xuanling",
+   "source": "beizi-yangyang-xuanling",
+   "at": 333,
+   "text": {
+    "en": "In version 3.5 on the creator test server, the Shadow of Xuanling's damage is not lost when the Resonance Skill that summons it is interrupted.",
+    "zh-tw": "3.5 版創作體驗服中，召喚玄翎之影的共鳴技能即使被打斷，玄翎之影的傷害也不會丟失。",
+    "zh-cn": "3.5 版创作体验服中，召唤玄翎之影的共鸣技能即使被打断，玄翎之影的伤害也不会丢失。",
+    "ja": "Ver.3.5 のクリエイター体験サーバーでは、玄翎の影を召喚する共鳴スキルが中断されても、玄翎の影のダメージは失われない。",
+    "ko": "3.5 버전 크리에이터 체험 서버에서 현령의 그림자를 소환하는 공명 스킬이 중단되어도 현령의 그림자의 피해는 사라지지 않는다."
+   }
+  },
+  {
+   "page": "resonators/yangyang-xuanling",
+   "source": "beizi-yangyang-xuanling",
+   "at": 335,
+   "text": {
+    "en": "In version 3.5 on the creator test server, casting Resonance Liberation - Hush of a Thousand Voices turns the weather to a thunderstorm.",
+    "zh-tw": "3.5 版創作體驗服中，施放共鳴解放·裁羽寂萬音時，場景天氣會轉為雷雨。",
+    "zh-cn": "3.5 版创作体验服中，施放共鸣解放·裁羽寂万音时，场景天气会转为雷雨。",
+    "ja": "Ver.3.5 のクリエイター体験サーバーでは、共鳴解放・万音を絶つ羽根を発動すると、天気が雷雨に変わる。",
+    "ko": "3.5 버전 크리에이터 체험 서버에서 공명 해방 · 만음을 잠재운 깃털을 발동하면 날씨가 뇌우로 바뀐다."
+   }
+  },
+  {
+   "page": "resonators/yangyang-xuanling",
+   "source": "beizi-yangyang-xuanling",
+   "at": 682,
+   "text": {
+    "en": "In version 3.5 on the creator test server, the 175% Resonance Liberation DMG Amplification of {chain:3} does not apply to the Shadow of Xuanling that the Liberation adds to the next Sword Stance Flow.",
+    "zh-tw": "3.5 版創作體驗服中，{chain:3}的共鳴解放傷害加深175%，不作用於共鳴解放為下一次劍式流轉附加的玄翎之影。",
+    "zh-cn": "3.5 版创作体验服中，{chain:3}的共鸣解放伤害加深175%，不作用于共鸣解放为下一次剑式流转附加的玄翎之影。",
+    "ja": "Ver.3.5 のクリエイター体験サーバーでは、{chain:3}の共鳴解放ダメージブースト175%は、共鳴解放が次の剣技流転に追加する玄翎の影には適用されない。",
+    "ko": "3.5 버전 크리에이터 체험 서버에서 {chain:3}의 공명 해방 피해 부스트 175%는 공명 해방이 다음 검술의 흐름에 추가하는 현령의 그림자에는 적용되지 않는다."
+   }
+  },
+  {
+   "page": "resonators/yangyang-xuanling",
+   "source": "beizi-yangyang-xuanling",
+   "at": 795,
+   "text": {
+    "en": "In version 3.5 on the creator test server, the mid-air attacks after Heavy Attack - Feather Sword Stance are not interrupted when she is switched out.",
+    "zh-tw": "3.5 版創作體驗服中，重擊·羽劍式之後的空中攻擊，即使切換角色退場也不會中斷連擊。",
+    "zh-cn": "3.5 版创作体验服中，重击·羽剑式之后的空中攻击，即使切换角色退场也不会中断连击。",
+    "ja": "Ver.3.5 のクリエイター体験サーバーでは、重撃・羽剣の型に続く空中攻撃は、キャラを切り替えて退場してもコンボが中断されない。",
+    "ko": "3.5 버전 크리에이터 체험 서버에서 강공격 · 검술 · 깃털 뒤의 공중 공격은 캐릭터를 교체해 퇴장해도 연속 공격이 끊기지 않는다."
+   }
+  },
+  {
+   "page": "resonators/yangyang-xuanling",
+   "source": "beizi-yangyang-xuanling",
+   "at": 802,
+   "text": {
+    "en": "In version 3.5 on the creator test server, if she is switched out after one Basic Attack in the mid-air combo that follows Heavy Attack - Feather Sword Stance, the combo resumes from Stage 2 when she returns later.",
+    "zh-tw": "3.5 版創作體驗服中，重擊·羽劍式之後的空中連擊打出一段普攻後切換角色，一段時間後切回仍從第2段接著打。",
+    "zh-cn": "3.5 版创作体验服中，重击·羽剑式之后的空中连击打出一段普攻后切换角色，一段时间后切回仍从第2段接着打。",
+    "ja": "Ver.3.5 のクリエイター体験サーバーでは、重撃・羽剣の型に続く空中コンボで通常攻撃を1回出してからキャラを切り替え、しばらくして戻すと2段目から続く。",
+    "ko": "3.5 버전 크리에이터 체험 서버에서 강공격 · 검술 · 깃털 뒤의 공중 연속 공격에서 일반 공격을 한 번 한 뒤 캐릭터를 교체하고 잠시 후 다시 교체해 오면 2단부터 이어진다."
+   }
+  },
+  {
+   "page": "resonators/yangyang-xuanling",
+   "source": "beizi-yangyang-xuanling",
+   "at": 828,
+   "text": {
+    "en": "In version 3.5 on the creator test server, each new application of Havoc Bane refreshes the 4 s duration of Feathered Oath.",
+    "zh-tw": "3.5 版創作體驗服中，每次再附加【虛湮效應】都會刷新羽誓的4秒持續時間。",
+    "zh-cn": "3.5 版创作体验服中，每次再附加【虚湮效应】都会刷新羽誓的4秒持续时间。",
+    "ja": "Ver.3.5 のクリエイター体験サーバーでは、【虚滅効果】を再び付与するたびに、羽の誓いの4秒の持続時間が更新される。",
+    "ko": "3.5 버전 크리에이터 체험 서버에서 「암흑 효과」를 다시 추가할 때마다 깃털의 맹세의 4초 지속 시간이 갱신된다."
+   }
+  },
+  {
+   "page": "resonators/rover-electro",
+   "source": "jinlingzi-rover-electro",
+   "at": 149,
+   "text": {
+    "en": "In version 3.5, the Spectro, Havoc and Aero hits of Thrum of All Sounds all count as Resonance Skill DMG, and each benefits only from the DMG Bonus of its own attribute.",
+    "zh-tw": "3.5 版中，千聲翻湧的衍射、湮滅、氣動傷害皆判定為共鳴技能傷害，且各自僅受對應屬性的傷害加成影響。",
+    "zh-cn": "3.5 版中，千声翻涌的衍射、湮灭、气动伤害均判定为共鸣技能伤害，且各自仅受对应属性的伤害加成影响。",
+    "ja": "Ver.3.5 では、千声奔流の回折・消滅・気動ダメージはすべて共鳴スキルダメージとして扱われ、それぞれ対応する属性のダメージアップのみが適用される。",
+    "ko": "3.5 버전에서 밀려온 천개의 소리의 회절·인멸·기류 피해는 모두 공명 스킬 피해로 판정되며, 각각 해당 속성의 피해 보너스만 적용된다."
+   }
+  },
+  {
+   "page": "resonators/suisui",
+   "source": "beizi-suisui",
+   "at": 284,
+   "text": {
+    "en": "In version 3.5, three hits of Basic Attack - Zephyr Stance fill Suisui's Cloud Breath.",
+    "zh-tw": "3.5 版中，普攻·浣塵時命中敵人3下即可攢滿【水雲息】。",
+    "zh-cn": "3.5 版中，普攻·浣尘时命中敌人3下即可攒满【水云息】。",
+    "ja": "Ver.3.5 では、通常攻撃・洗塵を3回命中させると【雲水の息吹】が満タンになる。",
+    "ko": "3.5 버전에서 일반 공격 · 먼지를 씻어낼 무렵을 3회 적중시키면 「비구름의 숨결」이 가득 찬다."
+   }
+  },
+  {
+   "page": "resonators/suisui",
+   "source": "mengxuan-suisui",
+   "at": 365,
+   "text": {
+    "en": "In version 3.5, Suisui's Resonance Skill does not heal, so {weapon:星序协响} cannot trigger its ATK increase when she wields it.",
+    "zh-tw": "3.5 版中，穗穗的共鳴技能不造成治療，因此她裝備{weapon:星序协响}時無法觸發其攻擊提升效果。",
+    "zh-cn": "3.5 版中，穗穗的共鸣技能不造成治疗，因此她装备{weapon:星序协响}时无法触发其攻击提升效果。",
+    "ja": "Ver.3.5 では、穂穂の共鳴スキルはHPを回復しないため、{weapon:星序协响}を装備しても攻撃力アップ効果は発動しない。",
+    "ko": "3.5 버전에서 수수의 공명 스킬은 치료 효과가 없어, {weapon:星序协响}을 장착해도 공격력 증가 효과가 발동하지 않는다."
+   }
+  },
+  {
+   "page": "resonators/suisui",
+   "source": "mengxuan-suisui",
+   "at": 538,
+   "text": {
+    "en": "In version 3.5, with {chain:1}, {res:爱弥斯} and {res:赞妮} can also gain the ATK increase of Undulating Mist.",
+    "zh-tw": "3.5 版中，擁有{chain:1}時，{res:爱弥斯}與{res:赞妮}也能獲得煙嵐的攻擊提升。",
+    "zh-cn": "3.5 版中，拥有{chain:1}时，{res:爱弥斯}和{res:赞妮}也能获得烟岚的攻击提升。",
+    "ja": "Ver.3.5 では、{chain:1}があれば、{res:爱弥斯}と{res:赞妮}も山霧の攻撃力アップを獲得できる。",
+    "ko": "3.5 버전에서 {chain:1}이 있으면 {res:爱弥斯}와 {res:赞妮}도 산안개의 공격력 증가를 받을 수 있다."
+   }
+  },
+  {
+   "page": "resonators/suisui",
+   "source": "mengxuan-suisui",
+   "at": 580,
+   "text": {
+    "en": "In version 3.5, {res:绯雪} and {res:秧秧·玄翎} gain the ATK increase of Undulating Mist even without {chain:1}.",
+    "zh-tw": "3.5 版中，{res:绯雪}與{res:秧秧·玄翎}不需{chain:1}也能獲得煙嵐的攻擊提升。",
+    "zh-cn": "3.5 版中，{res:绯雪}和{res:秧秧·玄翎}不需要{chain:1}也能获得烟岚的攻击提升。",
+    "ja": "Ver.3.5 では、{res:绯雪}と{res:秧秧·玄翎}は{chain:1}がなくても山霧の攻撃力アップを獲得できる。",
+    "ko": "3.5 버전에서 {res:绯雪}와 {res:秧秧·玄翎}는 {chain:1} 없이도 산안개의 공격력 증가를 받을 수 있다."
+   }
   }
  ]
 }

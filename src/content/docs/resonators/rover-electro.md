@@ -32,6 +32,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "3.5 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
+  - title: "【鸣潮】漂泊者·导电攻略！开荒主C&效应队副C  雷主细节养成作业+进阶技巧 (Bilibili, 金铃子攻略组, 2026-07-11)"
+    url: https://www.bilibili.com/video/BV1ASNW6RE6a/
 ---
 
 ![Rover: Electro (female)](/art/resonators/rover-female.webp) ![Rover: Electro (male)](/art/resonators/rover-male.webp)
@@ -319,3 +321,9 @@ Combat mechanics: [Electro Flare](/systems/combat/#electro-flare), [Tune Break](
 | Layered Wing Polarizer | 67 |
 | FF Whisperin Core | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.5, the Spectro, Havoc and Aero hits of Thrum of All Sounds all count as Resonance Skill DMG, and each benefits only from the DMG Bonus of its own attribute.[^1]
+
+[^1]: [【鸣潮】漂泊者·导电攻略！开荒主C&效应队副C  雷主细节养成作业+进阶技巧 (Bilibili, 金铃子攻略组, 2026-07-11)](https://www.bilibili.com/video/BV1ASNW6RE6a/)

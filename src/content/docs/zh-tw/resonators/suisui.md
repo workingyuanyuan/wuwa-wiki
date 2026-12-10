@@ -37,6 +37,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "튜닝 공지: 단비에서 전하는 연꽃 바람의 축복"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5229
+  - title: "【鸣潮】穗穗攻略！效应队全新生存位 矩阵配队压力缓解 霜渐&虚湮队大补强   细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-07-30）"
+    url: https://www.bilibili.com/video/BV1c13p6cEy9/
+  - title: "【鸣潮】效应队泛用辅！秧秧队&绯雪队还能进一步增强！？穗穗抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.5攻略（Bilibili，夢軒dada，2026-07-30）"
+    url: https://www.bilibili.com/video/BV1jg3n6jEgr/
 ---
 
 ![穗穗](/art/resonators/suisui.webp)
@@ -450,3 +454,13 @@ sources:
 | 如歌的弦線 | 67 |
 | 全頻機傀樞芯 | 57 |
 | 貝幣 | 2,030,000 |
+
+## 機制細節
+
+- 3.5 版中，普攻·浣塵時命中敵人3下即可攢滿【水雲息】。[^1]
+- 3.5 版中，穗穗的共鳴技能不造成治療，因此她裝備星序協響時無法觸發其攻擊提升效果。[^2]
+- 3.5 版中，擁有共鳴鏈 1 時，愛彌斯與贊妮也能獲得煙嵐的攻擊提升。[^2]
+- 3.5 版中，緋雪與秧秧·玄翎不需共鳴鏈 1 也能獲得煙嵐的攻擊提升。[^2]
+
+[^1]: [【鸣潮】穗穗攻略！效应队全新生存位 矩阵配队压力缓解 霜渐&虚湮队大补强   细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-07-30）](https://www.bilibili.com/video/BV1c13p6cEy9/)
+[^2]: [【鸣潮】效应队泛用辅！秧秧队&绯雪队还能进一步增强！？穗穗抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.5攻略（Bilibili，夢軒dada，2026-07-30）](https://www.bilibili.com/video/BV1jg3n6jEgr/)

@@ -37,6 +37,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
   - title: "튜닝 공지: 내일에 인화될 기억"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4888
+  - title: "【鸣潮】洛瑟菈攻略！霜渐&声骸双T0体系补强核心 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-06-13)"
+    url: https://www.bilibili.com/video/BV11KJ56PEaP/
+  - title: "【鸣潮】“一人双护两个体系”？绯雪最强售后！霜渐+声骸体系最强辅！洛瑟菈抽取建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.4攻略 (Bilibili, 梦轩dada, 2026-06-13)"
+    url: https://www.bilibili.com/video/BV1yxJV6hECc/
 ---
 
 ![Lucilla](/art/resonators/lucilla.webp)
@@ -376,3 +380,14 @@ Combat mechanics: [Glacio Chafe](/systems/combat/#glacio-chafe), [Tune Break](/s
 | Melodic String | 67 |
 | FF Mech Core | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.4, if the Resonance Skill button is held and never released, the skill fires by itself and is always Spotlight.[^1]
+- In version 3.4, Lucilla can stay in Reminiscence indefinitely in the open world.[^1]
+- In version 3.4, during Basic Attack - Tracing Forms Stage 3, each press of Normal Attack consumes one Photo, so three presses are needed, while holding it consumes all Photos.[^1]
+- In version 3.4, Photos left unspent when Letting It Go ends are kept after Lucilla leaves Reminiscence.[^1]
+- In version 3.4, switching to another Resonator after Clear As Day does not end Lucilla's Reminiscence, so the Resonance Chain 2 effects keep applying while she is off-field.[^2]
+
+[^1]: [【鸣潮】洛瑟菈攻略！霜渐&声骸双T0体系补强核心 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-06-13)](https://www.bilibili.com/video/BV11KJ56PEaP/)
+[^2]: [【鸣潮】“一人双护两个体系”？绯雪最强售后！霜渐+声骸体系最强辅！洛瑟菈抽取建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.4攻略 (Bilibili, 梦轩dada, 2026-06-13)](https://www.bilibili.com/video/BV1yxJV6hECc/)

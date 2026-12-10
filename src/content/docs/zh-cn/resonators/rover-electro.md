@@ -32,6 +32,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "3.5 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
+  - title: "【鸣潮】漂泊者·导电攻略！开荒主C&效应队副C  雷主细节养成作业+进阶技巧（Bilibili，金铃子攻略组，2026-07-11）"
+    url: https://www.bilibili.com/video/BV1ASNW6RE6a/
 ---
 
 ![漂泊者·导电 (女性)](/art/resonators/rover-female.webp) ![漂泊者·导电 (男性)](/art/resonators/rover-male.webp)
@@ -312,3 +314,9 @@ sources:
 | 叠翼偏振体 | 67 |
 | 全频呓语声核 | 57 |
 | 贝币 | 2,030,000 |
+
+## 机制细节
+
+- 3.5 版中，千声翻涌的衍射、湮灭、气动伤害均判定为共鸣技能伤害，且各自仅受对应属性的伤害加成影响。[^1]
+
+[^1]: [【鸣潮】漂泊者·导电攻略！开荒主C&效应队副C  雷主细节养成作业+进阶技巧（Bilibili，金铃子攻略组，2026-07-11）](https://www.bilibili.com/video/BV1ASNW6RE6a/)

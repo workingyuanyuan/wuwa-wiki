@@ -32,6 +32,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "3.5 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
+  - title: "【鸣潮】漂泊者·导电攻略！开荒主C&效应队副C  雷主细节养成作业+进阶技巧（Bilibili、金铃子攻略组、2026-07-11）"
+    url: https://www.bilibili.com/video/BV1ASNW6RE6a/
 ---
 
 ![漂泊者・電導 (女性)](/art/resonators/rover-female.webp) ![漂泊者・電導 (男性)](/art/resonators/rover-male.webp)
@@ -312,3 +314,9 @@ sources:
 | 重翼の偏光体 | 67 |
 | 広域・唸り音核 | 57 |
 | シェルコイン | 2,030,000 |
+
+## 仕様の詳細
+
+- Ver.3.5 では、千声奔流の回折・消滅・気動ダメージはすべて共鳴スキルダメージとして扱われ、それぞれ対応する属性のダメージアップのみが適用される。[^1]
+
+[^1]: [【鸣潮】漂泊者·导电攻略！开荒主C&效应队副C  雷主细节养成作业+进阶技巧（Bilibili、金铃子攻略组、2026-07-11）](https://www.bilibili.com/video/BV1ASNW6RE6a/)

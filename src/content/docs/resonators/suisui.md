@@ -37,6 +37,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "튜닝 공지: 단비에서 전하는 연꽃 바람의 축복"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5229
+  - title: "【鸣潮】穗穗攻略！效应队全新生存位 矩阵配队压力缓解 霜渐&虚湮队大补强   细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-07-30)"
+    url: https://www.bilibili.com/video/BV1c13p6cEy9/
+  - title: "【鸣潮】效应队泛用辅！秧秧队&绯雪队还能进一步增强！？穗穗抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.5攻略 (Bilibili, 梦轩dada, 2026-07-30)"
+    url: https://www.bilibili.com/video/BV1jg3n6jEgr/
 ---
 
 ![Suisui](/art/resonators/suisui.webp)
@@ -453,3 +457,13 @@ Combat mechanics: [Glacio Chafe](/systems/combat/#glacio-chafe), [Spectro Frazzl
 | Melodic String | 67 |
 | FF Autopuppet Kernel | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.5, three hits of Basic Attack - Zephyr Stance fill Suisui's Cloud Breath.[^1]
+- In version 3.5, Suisui's Resonance Skill does not heal, so Stellar Symphony cannot trigger its ATK increase when she wields it.[^2]
+- In version 3.5, with Resonance Chain 1, Aemeath and Zani can also gain the ATK increase of Undulating Mist.[^2]
+- In version 3.5, Hiyuki and Yangyang: Xuanling gain the ATK increase of Undulating Mist even without Resonance Chain 1.[^2]
+
+[^1]: [【鸣潮】穗穗攻略！效应队全新生存位 矩阵配队压力缓解 霜渐&虚湮队大补强   细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-07-30)](https://www.bilibili.com/video/BV1c13p6cEy9/)
+[^2]: [【鸣潮】效应队泛用辅！秧秧队&绯雪队还能进一步增强！？穗穗抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.5攻略 (Bilibili, 梦轩dada, 2026-07-30)](https://www.bilibili.com/video/BV1jg3n6jEgr/)

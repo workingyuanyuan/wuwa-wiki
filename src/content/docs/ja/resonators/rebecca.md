@@ -38,6 +38,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
   - title: "튜닝 공지: 잿불 속 다시 깨어난 분노"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4854
+  - title: "【鸣潮】露西&丽贝卡双角色攻略！一抽一送 性价比骇破队详解 养成推荐+彩蛋汇总（Bilibili、叫我棉被、2026-06-08）"
+    url: https://www.bilibili.com/video/BV1N4ET6CE1D/
 ---
 
 ![レベッカ](/art/resonators/rebecca.webp)
@@ -420,3 +422,10 @@ sources:
 | 反響の集燃体 | 67 |
 | 広域・鋭稜音核 | 57 |
 | シェルコイン | 2,030,000 |
+
+## 仕様の詳細
+
+- Ver.3.4 のクリエイター体験サーバーでは、レベッカの共鳴チェーン6で上がるのは通常攻撃ダメージアップと明記された効果だけで、全属性ダメージアップは上がらない。[^1]
+- Ver.3.4 のクリエイター体験サーバーでは、共鳴解放・パーティーの時間だ！の照準は左右には自在に動くが、上下の可動範囲はごく狭く、発動時に敵が空中にいると弾がすべて外れる。[^1]
+
+[^1]: [【鸣潮】露西&丽贝卡双角色攻略！一抽一送 性价比骇破队详解 养成推荐+彩蛋汇总（Bilibili、叫我棉被、2026-06-08）](https://www.bilibili.com/video/BV1N4ET6CE1D/)

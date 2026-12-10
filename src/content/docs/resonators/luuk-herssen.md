@@ -38,6 +38,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4212
   - title: "튜닝 공지: 기나긴 겨울을 넘어"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4323
+  - title: "【鸣潮】陆赫斯攻略！集谐体系主C  细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-02-26)"
+    url: https://www.bilibili.com/video/BV11ufeBnE28/
 ---
 
 ![Luuk Herssen](/art/resonators/luuk-herssen.webp)
@@ -373,3 +375,13 @@ Combat mechanics: [Tune Strain - Shifting](/systems/combat/#tune-strain---shifti
 | FF Waveworn Shard | 67 |
 | Intact Exoswarm Pendant | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.1, Luuk Herssen has 10 points of Tune Break Boost of his own.[^1]
+- In version 3.1, of the 5-piece Rite of Gilded Revelation effect, the 40% Basic Attack DMG Bonus reaches only Luuk Herssen's Resonance Liberation Rewritten in Winter's Margins.[^1]
+- In version 3.1, a team of Luuk Herssen, Lynae and Mornye can raise Tune Strain - Interfered on a target to at most 4 stacks.[^1]
+- In version 3.1, the scythe thrown by Mid-air Attack Stage 3 winds up briefly before flying forward; a dodge before it starts flying cancels the scythe.[^1]
+- In version 3.1, Aureole of Execution: Breach deals its damage when the charge collides with the enemy; the rest of its animation deals no damage.[^1]
+
+[^1]: [【鸣潮】陆赫斯攻略！集谐体系主C  细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-02-26)](https://www.bilibili.com/video/BV11ufeBnE28/)

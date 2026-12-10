@@ -38,6 +38,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3923
   - title: "튜닝 공지: 별빛이 닿을 수 없는 곳에 있다 해도"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4011
+  - title: "【鸣潮】莫宁攻略！偏谐体系最佳生存位 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-01-15)"
+    url: https://www.bilibili.com/video/BV1NGrsB2EmC/
 ---
 
 ![Mornye](/art/resonators/mornye.webp)
@@ -399,3 +401,16 @@ Combat mechanics: [Tune Break](/systems/combat/#tune-break), [Tune Rupture - Int
 | FF Carved Crystal | 67 |
 | FF Mech Core | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.0, three Basic Attacks on the ground fill Mornye's Rest Mass Energy.[^1]
+- In version 3.0, the Parry state of Resonance Skill - Expectation Error lasts 2 seconds.[^1]
+- In version 3.0, Resonance Skill - Optimal Solution, cast when Mornye is hit in the Parry state, fills her Rest Mass Energy.[^1]
+- In version 3.0, Mornye enters Wide Field Observation Mode after Heavy Attack - Geopotential Shift only once the UI changes. Interrupting it earlier with a dodge or Resonance Liberation keeps her out of the mode.[^1]
+- In version 3.0, Heavy Attack - Inversion has an animation of over one second, during which time stops for enemies, Mornye is invincible, and Resonators cannot be switched.[^1]
+- In version 3.0, Resonance Liberation can interrupt Heavy Attack - Inversion, but interrupting it too early loses its damage and Concerto Energy.[^1]
+- In version 3.0, once the UI changes after Heavy Attack - Geopotential Shift, Resonance Liberation cancels its recovery.[^1]
+- In version 3.0, Stage 3 of Basic Attack - Wide Field Observation Mode carries on by itself once released, so Resonance Skill - Distributed Array can be cast as soon as the Concerto Energy bar rises.[^1]
+
+[^1]: [【鸣潮】莫宁攻略！偏谐体系最佳生存位 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-01-15)](https://www.bilibili.com/video/BV1NGrsB2EmC/)

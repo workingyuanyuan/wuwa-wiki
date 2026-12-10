@@ -37,6 +37,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
   - title: "튜닝 공지: 달 위를 거니는 꿈"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4838
+  - title: "【鸣潮】露西&丽贝卡双角色攻略！一抽一送 性价比骇破队详解 养成推荐+彩蛋汇总 (Bilibili, 叫我棉被, 2026-06-08)"
+    url: https://www.bilibili.com/video/BV1N4ET6CE1D/
 ---
 
 ![Lucy](/art/resonators/lucy.webp)
@@ -431,3 +433,13 @@ Combat mechanics: [Hack - Shifting](/systems/combat/#hack---shifting), [Hack - I
 | Reverb Combustor | 67 |
 | FF Exoswarm Core | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.4 on the creator test server, enemies turned neutral by Spoofing Program: Cyberpsychosis still attack the player's Resonator, and they also deal damage to each other.[^1]
+- In version 3.4 on the creator test server, after Lucy's Intro Skill - Outdated Hallucination and Resonance Skill - Pulse Interference, three Basic Attacks fill TCP.[^1]
+- In version 3.4 on the creator test server, after Resonance Skill - Deadlock, three uses of Basic Attack - Thread Shredding fill Root Access.[^1]
+- In version 3.4 on the creator test server, while Lucy's next Heavy Attack - Multi-threading would cost HP, the icon on the Normal Attack button turns red.[^1]
+- In version 3.4 on the creator test server, enemies in combat instances are frozen in time during Lucy's Resonance Liberation.[^1]
+
+[^1]: [【鸣潮】露西&丽贝卡双角色攻略！一抽一送 性价比骇破队详解 养成推荐+彩蛋汇总 (Bilibili, 叫我棉被, 2026-06-08)](https://www.bilibili.com/video/BV1N4ET6CE1D/)

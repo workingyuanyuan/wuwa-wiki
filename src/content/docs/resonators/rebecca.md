@@ -38,6 +38,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
   - title: "튜닝 공지: 잿불 속 다시 깨어난 분노"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4854
+  - title: "【鸣潮】露西&丽贝卡双角色攻略！一抽一送 性价比骇破队详解 养成推荐+彩蛋汇总 (Bilibili, 叫我棉被, 2026-06-08)"
+    url: https://www.bilibili.com/video/BV1N4ET6CE1D/
 ---
 
 ![Rebecca](/art/resonators/rebecca.webp)
@@ -420,3 +422,10 @@ Combat mechanics: [Hack - Shifting](/systems/combat/#hack---shifting), [Hack - I
 | Reverb Combustor | 67 |
 | FF Mech Core | 57 |
 | Shell Credit | 2,030,000 |
+
+## Mechanics in detail
+
+- In version 3.4 on the creator test server, Rebecca's Resonance Chain 6 raises only bonuses labelled Basic Attack DMG Bonus; All-Attribute DMG Bonus is not raised.[^1]
+- In version 3.4 on the creator test server, the aim of Resonance Liberation - Party 'til Dawn! turns freely left and right but moves only a little up and down; if enemies are airborne when it is cast, every shot misses.[^1]
+
+[^1]: [【鸣潮】露西&丽贝卡双角色攻略！一抽一送 性价比骇破队详解 养成推荐+彩蛋汇总 (Bilibili, 叫我棉被, 2026-06-08)](https://www.bilibili.com/video/BV1N4ET6CE1D/)

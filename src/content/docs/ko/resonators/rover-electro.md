@@ -32,6 +32,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "3.5 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
+  - title: "【鸣潮】漂泊者·导电攻略！开荒主C&效应队副C  雷主细节养成作业+进阶技巧 (Bilibili, 金铃子攻略组, 2026-07-11)"
+    url: https://www.bilibili.com/video/BV1ASNW6RE6a/
 ---
 
 ![방랑자 · 전도 (여성)](/art/resonators/rover-female.webp) ![방랑자 · 전도 (남성)](/art/resonators/rover-male.webp)
@@ -312,3 +314,9 @@ sources:
 | 중첩 날개 편광체 | 67 |
 | 전주파수 의음 성핵 | 57 |
 | 클램 코인 | 2,030,000 |
+
+## 세부 메커니즘
+
+- 3.5 버전에서 밀려온 천개의 소리의 회절·인멸·기류 피해는 모두 공명 스킬 피해로 판정되며, 각각 해당 속성의 피해 보너스만 적용된다.[^1]
+
+[^1]: [【鸣潮】漂泊者·导电攻略！开荒主C&效应队副C  雷主细节养成作业+进阶技巧 (Bilibili, 金铃子攻略组, 2026-07-11)](https://www.bilibili.com/video/BV1ASNW6RE6a/)
