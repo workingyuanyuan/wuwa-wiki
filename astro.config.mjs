@@ -8,6 +8,7 @@ import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { hastBase, hastFootnotes } from './src/lib/hast-base.mjs';
 import { existsSync, readFileSync } from 'node:fs';
+import { anchorLabel } from './src/lib/anchor-label.mjs';
 
 const has = (slug) =>
 	[`${slug}.md`, `${slug}/index.md`].some((f) => existsSync(new URL(`./src/content/docs/${f}`, import.meta.url)));
@@ -116,5 +117,7 @@ export default defineConfig({
 				}),
 			],
 		}),
+		// After Starlight: moves the heading anchor's hidden label to aria-label.
+		anchorLabel(),
 	],
 });
