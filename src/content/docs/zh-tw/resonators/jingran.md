@@ -389,27 +389,27 @@ sources:
 
 | 階段 | 突破等級 | 新等級上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低頻囈語聲核 ×4、貝幣 ×5,000 |
-| 2 | 40 | 50 | 贗仙的嗟嘆 ×3、棲雲翼 ×4、中頻囈語聲核 ×4、貝幣 ×10,000 |
-| 3 | 50 | 60 | 贗仙的嗟嘆 ×6、棲雲翼 ×8、中頻囈語聲核 ×8、貝幣 ×15,000 |
-| 4 | 60 | 70 | 贗仙的嗟嘆 ×9、棲雲翼 ×12、高頻囈語聲核 ×4、貝幣 ×20,000 |
-| 5 | 70 | 80 | 贗仙的嗟嘆 ×12、棲雲翼 ×16、高頻囈語聲核 ×8、貝幣 ×40,000 |
-| 6 | 80 | 90 | 贗仙的嗟嘆 ×16、棲雲翼 ×20、全頻囈語聲核 ×4、貝幣 ×80,000 |
+| 1 | 20 | 40 | [低頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×5,000 |
+| 2 | 40 | 50 | [贗仙的嗟嘆](/zh-tw/materials/resonator-ascension-materials/) ×3、[棲雲翼](/zh-tw/materials/ascension-materials/) ×4、[中頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×10,000 |
+| 3 | 50 | 60 | [贗仙的嗟嘆](/zh-tw/materials/resonator-ascension-materials/) ×6、[棲雲翼](/zh-tw/materials/ascension-materials/) ×8、[中頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×15,000 |
+| 4 | 60 | 70 | [贗仙的嗟嘆](/zh-tw/materials/resonator-ascension-materials/) ×9、[棲雲翼](/zh-tw/materials/ascension-materials/) ×12、[高頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×20,000 |
+| 5 | 70 | 80 | [贗仙的嗟嘆](/zh-tw/materials/resonator-ascension-materials/) ×12、[棲雲翼](/zh-tw/materials/ascension-materials/) ×16、[高頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×40,000 |
+| 6 | 80 | 90 | [贗仙的嗟嘆](/zh-tw/materials/resonator-ascension-materials/) ×16、[棲雲翼](/zh-tw/materials/ascension-materials/) ×20、[全頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×80,000 |
 
 ## 技能升級材料總計
 
 | 材料 | 數量（技能 2–10 級、固有技能、屬性加成） |
 | --- | --- |
-| 低頻切削晶塊 | 25 |
-| 低頻囈語聲核 | 25 |
-| 中頻切削晶塊 | 28 |
-| 中頻囈語聲核 | 28 |
-| 高頻切削晶塊 | 55 |
-| 高頻囈語聲核 | 40 |
-| 天衢琉璃之心 | 26 |
-| 全頻切削晶塊 | 67 |
-| 全頻囈語聲核 | 57 |
-| 貝幣 | 2,030,000 |
+| [低頻切削晶塊](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [低頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [中頻切削晶塊](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [中頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [高頻切削晶塊](/zh-tw/materials/weapon-and-skill-materials/) | 55 |
+| [高頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) | 40 |
+| [天衢琉璃之心](/zh-tw/materials/skill-upgrade-materials/) | 26 |
+| [全頻切削晶塊](/zh-tw/materials/weapon-and-skill-materials/) | 67 |
+| [全頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) | 57 |
+| [貝幣](/zh-tw/materials/) | 2,030,000 |
 
 ## 機制細節
 

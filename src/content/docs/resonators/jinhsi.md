@@ -282,24 +282,24 @@ Combat mechanics: [Tune Break](/systems/combat/#tune-break)
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Howler Core ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Elegy Tacet Core ×3, Loong's Pearl ×4, MF Howler Core ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Elegy Tacet Core ×6, Loong's Pearl ×8, MF Howler Core ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Elegy Tacet Core ×9, Loong's Pearl ×12, HF Howler Core ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Elegy Tacet Core ×12, Loong's Pearl ×16, HF Howler Core ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Elegy Tacet Core ×16, Loong's Pearl ×20, FF Howler Core ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Howler Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Elegy Tacet Core](/materials/resonator-ascension-materials/) ×3, [Loong's Pearl](/materials/ascension-materials/) ×4, [MF Howler Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Elegy Tacet Core](/materials/resonator-ascension-materials/) ×6, [Loong's Pearl](/materials/ascension-materials/) ×8, [MF Howler Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Elegy Tacet Core](/materials/resonator-ascension-materials/) ×9, [Loong's Pearl](/materials/ascension-materials/) ×12, [HF Howler Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Elegy Tacet Core](/materials/resonator-ascension-materials/) ×12, [Loong's Pearl](/materials/ascension-materials/) ×16, [HF Howler Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Elegy Tacet Core](/materials/resonator-ascension-materials/) ×16, [Loong's Pearl](/materials/ascension-materials/) ×20, [FF Howler Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Waveworn Residue 210 | 25 |
-| LF Howler Core | 25 |
-| Waveworn Residue 226 | 28 |
-| MF Howler Core | 28 |
-| Waveworn Residue 235 | 55 |
-| HF Howler Core | 40 |
-| Sentinel's Dagger | 26 |
-| Waveworn Residue 239 | 67 |
-| FF Howler Core | 57 |
-| Shell Credit | 2,030,000 |
+| [Waveworn Residue 210](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Howler Core](/materials/weapon-and-skill-materials/) | 25 |
+| [Waveworn Residue 226](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Howler Core](/materials/weapon-and-skill-materials/) | 28 |
+| [Waveworn Residue 235](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Howler Core](/materials/weapon-and-skill-materials/) | 40 |
+| [Sentinel's Dagger](/materials/skill-upgrade-materials/) | 26 |
+| [Waveworn Residue 239](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Howler Core](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |

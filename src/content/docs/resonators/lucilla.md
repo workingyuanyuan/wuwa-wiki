@@ -359,27 +359,27 @@ Combat mechanics: [Glacio Chafe](/systems/combat/#glacio-chafe), [Tune Break](/s
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Mech Core ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Suncoveter's Reach ×3, Forget-Me-Not ×4, MF Mech Core ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Suncoveter's Reach ×6, Forget-Me-Not ×8, MF Mech Core ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Suncoveter's Reach ×9, Forget-Me-Not ×12, HF Mech Core ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Suncoveter's Reach ×12, Forget-Me-Not ×16, HF Mech Core ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Suncoveter's Reach ×16, Forget-Me-Not ×20, FF Mech Core ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Mech Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Suncoveter's Reach](/materials/resonator-ascension-materials/) ×3, [Forget-Me-Not](/materials/ascension-materials/) ×4, [MF Mech Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Suncoveter's Reach](/materials/resonator-ascension-materials/) ×6, [Forget-Me-Not](/materials/ascension-materials/) ×8, [MF Mech Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Suncoveter's Reach](/materials/resonator-ascension-materials/) ×9, [Forget-Me-Not](/materials/ascension-materials/) ×12, [HF Mech Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Suncoveter's Reach](/materials/resonator-ascension-materials/) ×12, [Forget-Me-Not](/materials/ascension-materials/) ×16, [HF Mech Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Suncoveter's Reach](/materials/resonator-ascension-materials/) ×16, [Forget-Me-Not](/materials/ascension-materials/) ×20, [FF Mech Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Spliced String | 25 |
-| LF Mech Core | 25 |
-| Broken String | 28 |
-| MF Mech Core | 28 |
-| Solidified String | 55 |
-| HF Mech Core | 40 |
-| We Who Question | 26 |
-| Melodic String | 67 |
-| FF Mech Core | 57 |
-| Shell Credit | 2,030,000 |
+| [Spliced String](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Mech Core](/materials/weapon-and-skill-materials/) | 25 |
+| [Broken String](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Mech Core](/materials/weapon-and-skill-materials/) | 28 |
+| [Solidified String](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Mech Core](/materials/weapon-and-skill-materials/) | 40 |
+| [We Who Question](/materials/skill-upgrade-materials/) | 26 |
+| [Melodic String](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Mech Core](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |
 
 ## Mechanics in detail
 

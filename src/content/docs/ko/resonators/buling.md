@@ -283,24 +283,24 @@ sources:
 
 | 단계 | 돌파 레벨 | 새 레벨 상한 | 재료 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 저주파수 의음 성핵 ×4, 클램 코인 ×5,000 |
-| 2 | 40 | 50 | 오염된 꼭두각시 왕관 ×3, 공작화 ×4, 중주파수 의음 성핵 ×4, 클램 코인 ×10,000 |
-| 3 | 50 | 60 | 오염된 꼭두각시 왕관 ×6, 공작화 ×8, 중주파수 의음 성핵 ×8, 클램 코인 ×15,000 |
-| 4 | 60 | 70 | 오염된 꼭두각시 왕관 ×9, 공작화 ×12, 고주파수 의음 성핵 ×4, 클램 코인 ×20,000 |
-| 5 | 70 | 80 | 오염된 꼭두각시 왕관 ×12, 공작화 ×16, 고주파수 의음 성핵 ×8, 클램 코인 ×40,000 |
-| 6 | 80 | 90 | 오염된 꼭두각시 왕관 ×16, 공작화 ×20, 전주파수 의음 성핵 ×4, 클램 코인 ×80,000 |
+| 1 | 20 | 40 | [저주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×5,000 |
+| 2 | 40 | 50 | [오염된 꼭두각시 왕관](/ko/materials/resonator-ascension-materials/) ×3, [공작화](/ko/materials/ascension-materials/) ×4, [중주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×10,000 |
+| 3 | 50 | 60 | [오염된 꼭두각시 왕관](/ko/materials/resonator-ascension-materials/) ×6, [공작화](/ko/materials/ascension-materials/) ×8, [중주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×15,000 |
+| 4 | 60 | 70 | [오염된 꼭두각시 왕관](/ko/materials/resonator-ascension-materials/) ×9, [공작화](/ko/materials/ascension-materials/) ×12, [고주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×20,000 |
+| 5 | 70 | 80 | [오염된 꼭두각시 왕관](/ko/materials/resonator-ascension-materials/) ×12, [공작화](/ko/materials/ascension-materials/) ×16, [고주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×40,000 |
+| 6 | 80 | 90 | [오염된 꼭두각시 왕관](/ko/materials/resonator-ascension-materials/) ×16, [공작화](/ko/materials/ascension-materials/) ×20, [전주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×80,000 |
 
 ## 스킬 레벨 UP 재료 합계
 
 | 재료 | 수량(스킬 Lv.2~10, 고유 스킬, 능력치 보너스) |
 | --- | --- |
-| 렌토 와전류 | 25 |
-| 저주파수 의음 성핵 | 25 |
-| 아다지오 와전류 | 28 |
-| 중주파수 의음 성핵 | 28 |
-| 안단테 와전류 | 55 |
-| 고주파수 의음 성핵 | 40 |
-| 심해의 저주 | 26 |
-| 프레스토 와전류 | 67 |
-| 전주파수 의음 성핵 | 57 |
-| 클램 코인 | 2,030,000 |
+| [렌토 와전류](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [저주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [아다지오 와전류](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [중주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [안단테 와전류](/ko/materials/weapon-and-skill-materials/) | 55 |
+| [고주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) | 40 |
+| [심해의 저주](/ko/materials/skill-upgrade-materials/) | 26 |
+| [프레스토 와전류](/ko/materials/weapon-and-skill-materials/) | 67 |
+| [전주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) | 57 |
+| [클램 코인](/ko/materials/) | 2,030,000 |

@@ -508,27 +508,27 @@ sources:
 
 | 단계 | 돌파 레벨 | 새 레벨 상한 | 재료 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 저주파수 기관 인형 중추 핵심 ×4, 클램 코인 ×5,000 |
-| 2 | 40 | 50 | 화염에 새겨진 정의 ×3, 염원을 기울인 꽃 ×4, 중주파수 기관 인형 중추 핵심 ×4, 클램 코인 ×10,000 |
-| 3 | 50 | 60 | 화염에 새겨진 정의 ×6, 염원을 기울인 꽃 ×8, 중주파수 기관 인형 중추 핵심 ×8, 클램 코인 ×15,000 |
-| 4 | 60 | 70 | 화염에 새겨진 정의 ×9, 염원을 기울인 꽃 ×12, 고주파수 기관 인형 중추 핵심 ×4, 클램 코인 ×20,000 |
-| 5 | 70 | 80 | 화염에 새겨진 정의 ×12, 염원을 기울인 꽃 ×16, 고주파수 기관 인형 중추 핵심 ×8, 클램 코인 ×40,000 |
-| 6 | 80 | 90 | 화염에 새겨진 정의 ×16, 염원을 기울인 꽃 ×20, 전주파수 기관 인형 중추 핵심 ×4, 클램 코인 ×80,000 |
+| 1 | 20 | 40 | [저주파수 기관 인형 중추 핵심](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×5,000 |
+| 2 | 40 | 50 | [화염에 새겨진 정의](/ko/materials/resonator-ascension-materials/) ×3, [염원을 기울인 꽃](/ko/materials/ascension-materials/) ×4, [중주파수 기관 인형 중추 핵심](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×10,000 |
+| 3 | 50 | 60 | [화염에 새겨진 정의](/ko/materials/resonator-ascension-materials/) ×6, [염원을 기울인 꽃](/ko/materials/ascension-materials/) ×8, [중주파수 기관 인형 중추 핵심](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×15,000 |
+| 4 | 60 | 70 | [화염에 새겨진 정의](/ko/materials/resonator-ascension-materials/) ×9, [염원을 기울인 꽃](/ko/materials/ascension-materials/) ×12, [고주파수 기관 인형 중추 핵심](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×20,000 |
+| 5 | 70 | 80 | [화염에 새겨진 정의](/ko/materials/resonator-ascension-materials/) ×12, [염원을 기울인 꽃](/ko/materials/ascension-materials/) ×16, [고주파수 기관 인형 중추 핵심](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×40,000 |
+| 6 | 80 | 90 | [화염에 새겨진 정의](/ko/materials/resonator-ascension-materials/) ×16, [염원을 기울인 꽃](/ko/materials/ascension-materials/) ×20, [전주파수 기관 인형 중추 핵심](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×80,000 |
 
 ## 스킬 레벨 UP 재료 합계
 
 | 재료 | 수량(스킬 Lv.2~10, 고유 스킬, 능력치 보너스) |
 | --- | --- |
-| 긁어모은 현 | 25 |
-| 저주파수 기관 인형 중추 핵심 | 25 |
-| 끊어진 현 | 28 |
-| 중주파수 기관 인형 중추 핵심 | 28 |
-| 응고된 현 | 55 |
-| 고주파수 기관 인형 중추 핵심 | 40 |
-| 천연륜 잔해 | 26 |
-| 노래하는 현 | 67 |
-| 전주파수 기관 인형 중추 핵심 | 57 |
-| 클램 코인 | 2,030,000 |
+| [긁어모은 현](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [저주파수 기관 인형 중추 핵심](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [끊어진 현](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [중주파수 기관 인형 중추 핵심](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [응고된 현](/ko/materials/weapon-and-skill-materials/) | 55 |
+| [고주파수 기관 인형 중추 핵심](/ko/materials/weapon-and-skill-materials/) | 40 |
+| [천연륜 잔해](/ko/materials/skill-upgrade-materials/) | 26 |
+| [노래하는 현](/ko/materials/weapon-and-skill-materials/) | 67 |
+| [전주파수 기관 인형 중추 핵심](/ko/materials/weapon-and-skill-materials/) | 57 |
+| [클램 코인](/ko/materials/) | 2,030,000 |
 
 ## 세부 메커니즘
 

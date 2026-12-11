@@ -16,52 +16,52 @@ sources:
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
 ---
 
-| Name | Class | Sonata | Cooldown |
-| --- | --- | --- | --- |
-| Tempest Mephis | Overlord Class | Void Thunder | 20 s |
-| Crownless | Overlord Class | Havoc Eclipse | 20 s |
-| Feilian Beringal | Overlord Class | Sierra Gale | 20 s |
-| Lampylumen Myriad | Overlord Class | Freezing Frost | 20 s |
-| Mourning Aix | Overlord Class | Celestial Light | 20 s |
-| Mech Abomination | Overlord Class | Lingering Tunes | 20 s |
-| Impermanence Heron | Overlord Class | Moonlit Clouds | 20 s |
-| Thundering Mephis | Overlord Class | Void Thunder | 20 s |
-| Inferno Rider | Overlord Class | Molten Rift | 20 s |
-| Fallacy of No Return | Overlord Class | Rejuvenating Glow | 20 s |
-| Lorelei | Overlord Class | Midnight Veil | 25 s |
-| Sentry Construct | Overlord Class | Frosty Resolve | 25 s |
-| Dragon of Dirge | Overlord Class | Tidebreaking Courage | 25 s |
-| Nightmare: Feilian Beringal | Overlord Class | Sierra Gale | 20 s |
-| Nightmare: Impermanence Heron | Overlord Class | Midnight Veil | 25 s |
-| Nightmare: Thundering Mephis | Overlord Class | Void Thunder | 25 s |
-| Nightmare: Tempest Mephis | Overlord Class | Void Thunder, Empyrean Anthem | 25 s |
-| Nightmare: Crownless | Overlord Class | Havoc Eclipse | 12 s |
-| Nightmare: Inferno Rider | Overlord Class | Molten Rift | 25 s |
-| Nightmare: Mourning Aix | Overlord Class | Eternal Radiance | 20 s |
-| Nightmare: Lampylumen Myriad | Overlord Class | Frosty Resolve, Empyrean Anthem | 20 s |
-| Nightmare: Kelpie | Overlord Class | Gusts of Welkin, Windward Pilgrimage | 25 s |
-| Lioness of Glory | Overlord Class | Flaming Clawprint | 20 s |
-| Reminiscence: Fenrico | Overlord Class | Dream of the Lost, Law of Harmony | 20 s |
-| The False Sovereign | Overlord Class | Crown of Valor | 8 s |
-| Lady of the Sea | Overlord Class | Crown of Valor | 20 s |
-| Hyvatia | Overlord Class | Pact of Neonlight Leap, Rite of Gilded Revelation | 20 s |
-| Reactor Husk | Overlord Class | Halo of Starry Radiance, Chromatic Foam | 20 s |
-| Nameless Explorer | Overlord Class | Sound of True Name, Reel of Spliced Memories | 20 s |
-| Reminiscence - Nightmare: Adam Smasher | Overlord Class | Shadow of Shattered Dreams | 20 s |
-| Myriad Snare: Rustfire Chassis | Overlord Class | Heart of Evil's Purge, Lamp of Nether Road | 20 s |
-| Calamity Effigy | Overlord Class | Heart of Evil's Purge, Lamp of Nether Road | 25 s |
-| Dreamless | Calamity Class | Havoc Eclipse | 20 s |
-| Bell-Borne Geochelone | Calamity Class | Moonlit Clouds, Rejuvenating Glow | 20 s |
-| Jué | Calamity Class | Celestial Light | 20 s |
-| Hecate | Calamity Class | Empyrean Anthem | 20 s |
-| Reminiscence: Fleurdelys | Calamity Class | Gusts of Welkin, Windward Pilgrimage | 20 s |
-| Nightmare: Hecate | Calamity Class | Dream of the Lost | 25 s |
-| Reminiscence: Threnodian - Leviathan | Calamity Class | Flamewing's Shadow, Thread of Severed Fate | 25 s |
-| Sigillum | Calamity Class | Trailblazing Star | 20 s |
-| Reminiscence: Threnodian - Voidborne Construct | Calamity Class | Wishes of Quiet Snowfall | 20 s |
-| Reminiscence: Denia | Calamity Class | Chromatic Foam | 20 s |
-| Thousand-Puppet Pavilion | Calamity Class | Song of Feathered Trace, Flower of Tinged Yearning | 20 s |
-| Reminiscence: Suhsin the Inevitable | Calamity Class | Heart of Sworn Vigil, Flash of Electric Reflection | 20 s |
+| Name | Class | Sonata | Cooldown | Dropped by |
+| --- | --- | --- | --- | --- |
+| Tempest Mephis | Overlord Class | Void Thunder | 20 s | [Tempest Mephis](/enemies/overlord-class/) |
+| Crownless | Overlord Class | Havoc Eclipse | 20 s | [Crownless](/enemies/overlord-class/) |
+| Feilian Beringal | Overlord Class | Sierra Gale | 20 s | [Feilian Beringal](/enemies/overlord-class/) |
+| Lampylumen Myriad | Overlord Class | Freezing Frost | 20 s | [Lampylumen Myriad](/enemies/overlord-class/) |
+| Mourning Aix | Overlord Class | Celestial Light | 20 s | [Mourning Aix](/enemies/overlord-class/) |
+| Mech Abomination | Overlord Class | Lingering Tunes | 20 s | [Mech Abomination](/enemies/overlord-class/) |
+| Impermanence Heron | Overlord Class | Moonlit Clouds | 20 s | [Impermanence Heron](/enemies/overlord-class/) |
+| Thundering Mephis | Overlord Class | Void Thunder | 20 s | [Thundering Mephis](/enemies/overlord-class/) |
+| Inferno Rider | Overlord Class | Molten Rift | 20 s | [Inferno Rider](/enemies/overlord-class/) |
+| Fallacy of No Return | Overlord Class | Rejuvenating Glow | 20 s | [Fallacy of No Return](/enemies/overlord-class/) |
+| Lorelei | Overlord Class | Midnight Veil | 25 s | [Lorelei](/enemies/overlord-class/) |
+| Sentry Construct | Overlord Class | Frosty Resolve | 25 s | [Sentry Construct](/enemies/overlord-class/) |
+| Dragon of Dirge | Overlord Class | Tidebreaking Courage | 25 s | [Dragon of Dirge](/enemies/overlord-class/) |
+| Nightmare: Feilian Beringal | Overlord Class | Sierra Gale | 20 s | [Nightmare: Feilian Beringal](/enemies/overlord-class/) |
+| Nightmare: Impermanence Heron | Overlord Class | Midnight Veil | 25 s | [Nightmare: Impermanence Heron](/enemies/overlord-class/) |
+| Nightmare: Thundering Mephis | Overlord Class | Void Thunder | 25 s | [Nightmare: Thundering Mephis](/enemies/overlord-class/) |
+| Nightmare: Tempest Mephis | Overlord Class | Void Thunder, Empyrean Anthem | 25 s | [Nightmare: Tempest Mephis](/enemies/overlord-class/) |
+| Nightmare: Crownless | Overlord Class | Havoc Eclipse | 12 s | [Nightmare: Crownless](/enemies/overlord-class/) |
+| Nightmare: Inferno Rider | Overlord Class | Molten Rift | 25 s | [Nightmare: Inferno Rider](/enemies/overlord-class/) |
+| Nightmare: Mourning Aix | Overlord Class | Eternal Radiance | 20 s | [Nightmare: Mourning Aix](/enemies/overlord-class/) |
+| Nightmare: Lampylumen Myriad | Overlord Class | Frosty Resolve, Empyrean Anthem | 20 s | [Nightmare: Lampylumen Myriad](/enemies/overlord-class/) |
+| Nightmare: Kelpie | Overlord Class | Gusts of Welkin, Windward Pilgrimage | 25 s | [Nightmare: Kelpie](/enemies/overlord-class/) |
+| Lioness of Glory | Overlord Class | Flaming Clawprint | 20 s | [Lioness of Glory](/enemies/overlord-class/) |
+| Reminiscence: Fenrico | Overlord Class | Dream of the Lost, Law of Harmony | 20 s | [Fenrico](/enemies/overlord-class/) |
+| The False Sovereign | Overlord Class | Crown of Valor | 8 s | [The False Sovereign](/enemies/overlord-class/) |
+| Lady of the Sea | Overlord Class | Crown of Valor | 20 s | [Lady of the Sea](/enemies/overlord-class/) |
+| Hyvatia | Overlord Class | Pact of Neonlight Leap, Rite of Gilded Revelation | 20 s | [Hyvatia](/enemies/overlord-class/) |
+| Reactor Husk | Overlord Class | Halo of Starry Radiance, Chromatic Foam | 20 s | [Reactor Husk](/enemies/overlord-class/) |
+| Nameless Explorer | Overlord Class | Sound of True Name, Reel of Spliced Memories | 20 s | [Nameless Explorer](/enemies/overlord-class/) |
+| Reminiscence - Nightmare: Adam Smasher | Overlord Class | Shadow of Shattered Dreams | 20 s | [Nightmare: Adam Smasher](/enemies/overlord-class/) |
+| Myriad Snare: Rustfire Chassis | Overlord Class | Heart of Evil's Purge, Lamp of Nether Road | 20 s | [Myriad Snare: Rustfire Chassis](/enemies/overlord-class/) |
+| Calamity Effigy | Overlord Class | Heart of Evil's Purge, Lamp of Nether Road | 25 s | [Calamity Effigy](/enemies/overlord-class/) |
+| Dreamless | Calamity Class | Havoc Eclipse | 20 s | [Dreamless](/enemies/calamity-class/) |
+| Bell-Borne Geochelone | Calamity Class | Moonlit Clouds, Rejuvenating Glow | 20 s | [Bell-Borne Geochelone](/enemies/calamity-class/) |
+| Jué | Calamity Class | Celestial Light | 20 s | [Jué](/enemies/calamity-class/) |
+| Hecate | Calamity Class | Empyrean Anthem | 20 s | [Hecate](/enemies/calamity-class/) |
+| Reminiscence: Fleurdelys | Calamity Class | Gusts of Welkin, Windward Pilgrimage | 20 s | [Fleurdelys](/enemies/calamity-class/) |
+| Nightmare: Hecate | Calamity Class | Dream of the Lost | 25 s | [Nightmare: Hecate](/enemies/calamity-class/) |
+| Reminiscence: Threnodian - Leviathan | Calamity Class | Flamewing's Shadow, Thread of Severed Fate | 25 s | [Threnodian: Leviathan](/enemies/calamity-class/) |
+| Sigillum | Calamity Class | Trailblazing Star | 20 s | [Sigillum](/enemies/calamity-class/) |
+| Reminiscence: Threnodian - Voidborne Construct | Calamity Class | Wishes of Quiet Snowfall | 20 s | [Aleph-1's Creation](/enemies/calamity-class/) |
+| Reminiscence: Denia | Calamity Class | Chromatic Foam | 20 s | [Denia](/enemies/calamity-class/) |
+| Thousand-Puppet Pavilion | Calamity Class | Song of Feathered Trace, Flower of Tinged Yearning | 20 s | [Thousand-Puppet Pavilion](/enemies/calamity-class/) |
+| Reminiscence: Suhsin the Inevitable | Calamity Class | Heart of Sworn Vigil, Flash of Electric Reflection | 20 s | [Suhsin the Inevitable](/enemies/calamity-class/) |
 
 ## Overlord Class
 

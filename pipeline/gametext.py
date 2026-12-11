@@ -36,6 +36,10 @@ What a text value becomes (decided per markup; README.md repeats it):
                       from a choice): with the values the caller registered in self.vars[K]
                       (five-language texts), the text is recorded once per value,
                       {"forms": [{"when": value, "text": {...}}]}; without them, an error.
+  {q_count}           in a quest objective, the count of parts done so far, which the
+                      game fills in as the player goes ("Cover up signs of struggle
+                      ({q_count}/2)"): written as 0, as the objective reads when it is
+                      given. Its partner {q_countMax} is not read (an error).
 A key whose text in a language is the client's error stub ("... contact Customer
 Service", 存在異常..., エラーが発生しました..., 오류 발생...) or empty counts as absent.
 """
@@ -59,6 +63,7 @@ SAPTAG = re.compile(r'<SapTag=(\w+)>(.*?)</SapTag>', re.S)
 SAP = re.compile(r'\{Cus:Sap,S=(.*?) P=(.*?) SapTag=(\w+)\}')
 IPT = re.compile(r'\{Cus:Ipt,Touch=(.*?) PC=(.*?) Gamepad=(.*?)\}')
 VAR = re.compile(r'\{Cus:Var,VarType=Global Key=(\w+)\}')
+QCOUNT = '{q_count}'
 ANO = re.compile(r'<ano=[^>]*>(.*?)</ano>', re.S)
 STRIKE = re.compile(r'<s>(.*?)</s>', re.S)
 TERM = re.compile(r'<te href=(\d+)>')
@@ -84,7 +89,7 @@ class GameText:
 				m[e['Id']] = first.get(e['Id'], e['Content']) if e.get('RedirectDbIndex') == 1 else e['Content']
 			self.maps[lang] = m
 		self.player = {lang: self.maps[lang][PLAYER_NAME_KEY] for lang in LANGS}
-		self.notes = {'ano': 0, 'strike': 0, 'playerName': 0, 'gender': 0, 'var': 0}
+		self.notes = {'ano': 0, 'strike': 0, 'playerName': 0, 'gender': 0, 'var': 0, 'qCount': 0}
 		self.partial = []  # optional texts some language lacks, left out
 		self.vars = {}  # K of {Cus:Var,...Key=K} -> the five-language values the player can set
 		self.links = {}  # `where` of a text -> ids of the terms it links, in the order they appear
@@ -130,6 +135,9 @@ class GameText:
 		s = SAP.sub(sap, s)
 		s = SAPTAG.sub(r'\2', s)
 		s = IPT.sub(r'\2', s)
+		if QCOUNT in s:
+			self.notes['qCount'] += 1
+			s = s.replace(QCOUNT, '0')
 		if ANO.search(s):
 			self.notes['ano'] += 1
 		s = ANO.sub(r'\1', s)

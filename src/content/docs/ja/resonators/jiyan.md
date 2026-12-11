@@ -271,24 +271,24 @@ sources:
 
 | 段階 | 突破時のレベル | 新しいレベル上限 | 素材 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低音・叫び音核 ×4、シェルコイン ×5,000 |
-| 2 | 40 | 50 | 轟く岩拳 ×3、金陽鳳（オオゴチョウ） ×4、中音・叫び音核 ×4、シェルコイン ×10,000 |
-| 3 | 50 | 60 | 轟く岩拳 ×6、金陽鳳（オオゴチョウ） ×8、中音・叫び音核 ×8、シェルコイン ×15,000 |
-| 4 | 60 | 70 | 轟く岩拳 ×9、金陽鳳（オオゴチョウ） ×12、高音・叫び音核 ×4、シェルコイン ×20,000 |
-| 5 | 70 | 80 | 轟く岩拳 ×12、金陽鳳（オオゴチョウ） ×16、高音・叫び音核 ×8、シェルコイン ×40,000 |
-| 6 | 80 | 90 | 轟く岩拳 ×16、金陽鳳（オオゴチョウ） ×20、広域・叫び音核 ×4、シェルコイン ×80,000 |
+| 1 | 20 | 40 | [低音・叫び音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×5,000 |
+| 2 | 40 | 50 | [轟く岩拳](/ja/materials/resonator-ascension-materials/) ×3、[金陽鳳（オオゴチョウ）](/ja/materials/ascension-materials/) ×4、[中音・叫び音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×10,000 |
+| 3 | 50 | 60 | [轟く岩拳](/ja/materials/resonator-ascension-materials/) ×6、[金陽鳳（オオゴチョウ）](/ja/materials/ascension-materials/) ×8、[中音・叫び音核](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×15,000 |
+| 4 | 60 | 70 | [轟く岩拳](/ja/materials/resonator-ascension-materials/) ×9、[金陽鳳（オオゴチョウ）](/ja/materials/ascension-materials/) ×12、[高音・叫び音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×20,000 |
+| 5 | 70 | 80 | [轟く岩拳](/ja/materials/resonator-ascension-materials/) ×12、[金陽鳳（オオゴチョウ）](/ja/materials/ascension-materials/) ×16、[高音・叫び音核](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×40,000 |
+| 6 | 80 | 90 | [轟く岩拳](/ja/materials/resonator-ascension-materials/) ×16、[金陽鳳（オオゴチョウ）](/ja/materials/ascension-materials/) ×20、[広域・叫び音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×80,000 |
 
 ## スキルレベルアップ素材の合計
 
 | 素材 | 数（スキルLv.2～10、固有スキル、ステータス強化） |
 | --- | --- |
-| 海蝕キメラ210 | 25 |
-| 低音・叫び音核 | 25 |
-| 海蝕キメラ226 | 28 |
-| 中音・叫び音核 | 28 |
-| 海蝕キメラ235 | 55 |
-| 高音・叫び音核 | 40 |
-| 石碑古鐘 | 26 |
-| 海蝕キメラ239 | 67 |
-| 広域・叫び音核 | 57 |
-| シェルコイン | 2,030,000 |
+| [海蝕キメラ210](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [低音・叫び音核](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [海蝕キメラ226](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [中音・叫び音核](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [海蝕キメラ235](/ja/materials/weapon-and-skill-materials/) | 55 |
+| [高音・叫び音核](/ja/materials/weapon-and-skill-materials/) | 40 |
+| [石碑古鐘](/ja/materials/skill-upgrade-materials/) | 26 |
+| [海蝕キメラ239](/ja/materials/weapon-and-skill-materials/) | 67 |
+| [広域・叫び音核](/ja/materials/weapon-and-skill-materials/) | 57 |
+| [シェルコイン](/ja/materials/) | 2,030,000 |

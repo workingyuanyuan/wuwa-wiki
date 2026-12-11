@@ -339,24 +339,24 @@ sources:
 
 | 단계 | 돌파 레벨 | 새 레벨 상한 | 재료 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 저주파수 취합 성핵 ×4, 클램 코인 ×5,000 |
-| 2 | 40 | 50 | 심해에 남은 침식물 ×3, 달맞이꽃 ×4, 중주파수 취합 성핵 ×4, 클램 코인 ×10,000 |
-| 3 | 50 | 60 | 심해에 남은 침식물 ×6, 달맞이꽃 ×8, 중주파수 취합 성핵 ×8, 클램 코인 ×15,000 |
-| 4 | 60 | 70 | 심해에 남은 침식물 ×9, 달맞이꽃 ×12, 고주파수 취합 성핵 ×4, 클램 코인 ×20,000 |
-| 5 | 70 | 80 | 심해에 남은 침식물 ×12, 달맞이꽃 ×16, 고주파수 취합 성핵 ×8, 클램 코인 ×40,000 |
-| 6 | 80 | 90 | 심해에 남은 침식물 ×16, 달맞이꽃 ×20, 전주파수 취합 성핵 ×4, 클램 코인 ×80,000 |
+| 1 | 20 | 40 | [저주파수 취합 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×5,000 |
+| 2 | 40 | 50 | [심해에 남은 침식물](/ko/materials/resonator-ascension-materials/) ×3, [달맞이꽃](/ko/materials/ascension-materials/) ×4, [중주파수 취합 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×10,000 |
+| 3 | 50 | 60 | [심해에 남은 침식물](/ko/materials/resonator-ascension-materials/) ×6, [달맞이꽃](/ko/materials/ascension-materials/) ×8, [중주파수 취합 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×15,000 |
+| 4 | 60 | 70 | [심해에 남은 침식물](/ko/materials/resonator-ascension-materials/) ×9, [달맞이꽃](/ko/materials/ascension-materials/) ×12, [고주파수 취합 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×20,000 |
+| 5 | 70 | 80 | [심해에 남은 침식물](/ko/materials/resonator-ascension-materials/) ×12, [달맞이꽃](/ko/materials/ascension-materials/) ×16, [고주파수 취합 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×40,000 |
+| 6 | 80 | 90 | [심해에 남은 침식물](/ko/materials/resonator-ascension-materials/) ×16, [달맞이꽃](/ko/materials/ascension-materials/) ×20, [전주파수 취합 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×80,000 |
 
 ## 스킬 레벨 UP 재료 합계
 
 | 재료 | 수량(스킬 Lv.2~10, 고유 스킬, 능력치 보너스) |
 | --- | --- |
-| 음률의 배주 | 25 |
-| 저주파수 취합 성핵 | 25 |
-| 음률의 새싹 | 28 |
-| 중주파수 취합 성핵 | 28 |
-| 음률의 새잎 | 55 |
-| 고주파수 취합 성핵 | 40 |
-| 저편 세계의 눈빛 | 26 |
-| 음률의 꽃망울 | 67 |
-| 전주파수 취합 성핵 | 57 |
-| 클램 코인 | 2,030,000 |
+| [음률의 배주](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [저주파수 취합 성핵](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [음률의 새싹](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [중주파수 취합 성핵](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [음률의 새잎](/ko/materials/weapon-and-skill-materials/) | 55 |
+| [고주파수 취합 성핵](/ko/materials/weapon-and-skill-materials/) | 40 |
+| [저편 세계의 눈빛](/ko/materials/skill-upgrade-materials/) | 26 |
+| [음률의 꽃망울](/ko/materials/weapon-and-skill-materials/) | 67 |
+| [전주파수 취합 성핵](/ko/materials/weapon-and-skill-materials/) | 57 |
+| [클램 코인](/ko/materials/) | 2,030,000 |

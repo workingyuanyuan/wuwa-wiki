@@ -401,27 +401,27 @@ sources:
 
 | 段階 | 突破時のレベル | 新しいレベル上限 | 素材 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低音・鋭稜音核 ×4、シェルコイン ×5,000 |
-| 2 | 40 | 50 | ナイトメアエンバー ×3、過ぎ去りし夢 ×4、中音・鋭稜音核 ×4、シェルコイン ×10,000 |
-| 3 | 50 | 60 | ナイトメアエンバー ×6、過ぎ去りし夢 ×8、中音・鋭稜音核 ×8、シェルコイン ×15,000 |
-| 4 | 60 | 70 | ナイトメアエンバー ×9、過ぎ去りし夢 ×12、高音・鋭稜音核 ×4、シェルコイン ×20,000 |
-| 5 | 70 | 80 | ナイトメアエンバー ×12、過ぎ去りし夢 ×16、高音・鋭稜音核 ×8、シェルコイン ×40,000 |
-| 6 | 80 | 90 | ナイトメアエンバー ×16、過ぎ去りし夢 ×20、広域・鋭稜音核 ×4、シェルコイン ×80,000 |
+| 1 | 20 | 40 | [低音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×5,000 |
+| 2 | 40 | 50 | [ナイトメアエンバー](/ja/materials/resonator-ascension-materials/) ×3、[過ぎ去りし夢](/ja/materials/ascension-materials/) ×4、[中音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×10,000 |
+| 3 | 50 | 60 | [ナイトメアエンバー](/ja/materials/resonator-ascension-materials/) ×6、[過ぎ去りし夢](/ja/materials/ascension-materials/) ×8、[中音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×15,000 |
+| 4 | 60 | 70 | [ナイトメアエンバー](/ja/materials/resonator-ascension-materials/) ×9、[過ぎ去りし夢](/ja/materials/ascension-materials/) ×12、[高音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×20,000 |
+| 5 | 70 | 80 | [ナイトメアエンバー](/ja/materials/resonator-ascension-materials/) ×12、[過ぎ去りし夢](/ja/materials/ascension-materials/) ×16、[高音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×40,000 |
+| 6 | 80 | 90 | [ナイトメアエンバー](/ja/materials/resonator-ascension-materials/) ×16、[過ぎ去りし夢](/ja/materials/ascension-materials/) ×20、[広域・鋭稜音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×80,000 |
 
 ## スキルレベルアップ素材の合計
 
 | 素材 | 数（スキルLv.2～10、固有スキル、ステータス強化） |
 | --- | --- |
-| 欠損した集燃体 | 25 |
-| 低音・鋭稜音核 | 25 |
-| 余韻の集燃体 | 28 |
-| 中音・鋭稜音核 | 28 |
-| 残響の集燃体 | 55 |
-| 高音・鋭稜音核 | 40 |
-| 問いかける私たち | 26 |
-| 反響の集燃体 | 67 |
-| 広域・鋭稜音核 | 57 |
-| シェルコイン | 2,030,000 |
+| [欠損した集燃体](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [低音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [余韻の集燃体](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [中音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [残響の集燃体](/ja/materials/weapon-and-skill-materials/) | 55 |
+| [高音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) | 40 |
+| [問いかける私たち](/ja/materials/skill-upgrade-materials/) | 26 |
+| [反響の集燃体](/ja/materials/weapon-and-skill-materials/) | 67 |
+| [広域・鋭稜音核](/ja/materials/weapon-and-skill-materials/) | 57 |
+| [シェルコイン](/ja/materials/) | 2,030,000 |
 
 ## 仕様の詳細
 

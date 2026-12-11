@@ -401,27 +401,27 @@ sources:
 
 | 阶段 | 突破等级 | 新等级上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低频锐棱声核 ×4、贝币 ×5,000 |
-| 2 | 40 | 50 | 梦魇烬枢 ×3、往昔幻梦 ×4、中频锐棱声核 ×4、贝币 ×10,000 |
-| 3 | 50 | 60 | 梦魇烬枢 ×6、往昔幻梦 ×8、中频锐棱声核 ×8、贝币 ×15,000 |
-| 4 | 60 | 70 | 梦魇烬枢 ×9、往昔幻梦 ×12、高频锐棱声核 ×4、贝币 ×20,000 |
-| 5 | 70 | 80 | 梦魇烬枢 ×12、往昔幻梦 ×16、高频锐棱声核 ×8、贝币 ×40,000 |
-| 6 | 80 | 90 | 梦魇烬枢 ×16、往昔幻梦 ×20、全频锐棱声核 ×4、贝币 ×80,000 |
+| 1 | 20 | 40 | [低频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×5,000 |
+| 2 | 40 | 50 | [梦魇烬枢](/zh-cn/materials/resonator-ascension-materials/) ×3、[往昔幻梦](/zh-cn/materials/ascension-materials/) ×4、[中频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×10,000 |
+| 3 | 50 | 60 | [梦魇烬枢](/zh-cn/materials/resonator-ascension-materials/) ×6、[往昔幻梦](/zh-cn/materials/ascension-materials/) ×8、[中频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) ×8、[贝币](/zh-cn/materials/) ×15,000 |
+| 4 | 60 | 70 | [梦魇烬枢](/zh-cn/materials/resonator-ascension-materials/) ×9、[往昔幻梦](/zh-cn/materials/ascension-materials/) ×12、[高频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×20,000 |
+| 5 | 70 | 80 | [梦魇烬枢](/zh-cn/materials/resonator-ascension-materials/) ×12、[往昔幻梦](/zh-cn/materials/ascension-materials/) ×16、[高频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) ×8、[贝币](/zh-cn/materials/) ×40,000 |
+| 6 | 80 | 90 | [梦魇烬枢](/zh-cn/materials/resonator-ascension-materials/) ×16、[往昔幻梦](/zh-cn/materials/ascension-materials/) ×20、[全频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×80,000 |
 
 ## 技能升级材料总计
 
 | 材料 | 数量（技能 2–10 级、固有技能、属性加成） |
 | --- | --- |
-| 缺损聚燃体 | 25 |
-| 低频锐棱声核 | 25 |
-| 余音聚燃体 | 28 |
-| 中频锐棱声核 | 28 |
-| 残响聚燃体 | 55 |
-| 高频锐棱声核 | 40 |
-| 质问的我们 | 26 |
-| 回音聚燃体 | 67 |
-| 全频锐棱声核 | 57 |
-| 贝币 | 2,030,000 |
+| [缺损聚燃体](/zh-cn/materials/weapon-and-skill-materials/) | 25 |
+| [低频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) | 25 |
+| [余音聚燃体](/zh-cn/materials/weapon-and-skill-materials/) | 28 |
+| [中频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) | 28 |
+| [残响聚燃体](/zh-cn/materials/weapon-and-skill-materials/) | 55 |
+| [高频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) | 40 |
+| [质问的我们](/zh-cn/materials/skill-upgrade-materials/) | 26 |
+| [回音聚燃体](/zh-cn/materials/weapon-and-skill-materials/) | 67 |
+| [全频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) | 57 |
+| [贝币](/zh-cn/materials/) | 2,030,000 |
 
 ## 机制细节
 

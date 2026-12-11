@@ -384,24 +384,24 @@ Combat mechanics: [Aero Erosion](/systems/combat/#aero-erosion), [Negative Statu
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Tidal Residuum ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Unfading Glory ×3, Bamboo Iris ×4, MF Tidal Residuum ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Unfading Glory ×6, Bamboo Iris ×8, MF Tidal Residuum ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Unfading Glory ×9, Bamboo Iris ×12, HF Tidal Residuum ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Unfading Glory ×12, Bamboo Iris ×16, HF Tidal Residuum ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Unfading Glory ×16, Bamboo Iris ×20, FF Tidal Residuum ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Tidal Residuum](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Unfading Glory](/materials/resonator-ascension-materials/) ×3, [Bamboo Iris](/materials/ascension-materials/) ×4, [MF Tidal Residuum](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Unfading Glory](/materials/resonator-ascension-materials/) ×6, [Bamboo Iris](/materials/ascension-materials/) ×8, [MF Tidal Residuum](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Unfading Glory](/materials/resonator-ascension-materials/) ×9, [Bamboo Iris](/materials/ascension-materials/) ×12, [HF Tidal Residuum](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Unfading Glory](/materials/resonator-ascension-materials/) ×12, [Bamboo Iris](/materials/ascension-materials/) ×16, [HF Tidal Residuum](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Unfading Glory](/materials/resonator-ascension-materials/) ×16, [Bamboo Iris](/materials/ascension-materials/) ×20, [FF Tidal Residuum](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Inert Metallic Drip | 25 |
-| LF Tidal Residuum | 25 |
-| Reactive Metallic Drip | 28 |
-| MF Tidal Residuum | 28 |
-| Polarized Metallic Drip | 55 |
-| HF Tidal Residuum | 40 |
-| When Irises Bloom | 26 |
-| Heterized Metallic Drip | 67 |
-| FF Tidal Residuum | 57 |
-| Shell Credit | 2,030,000 |
+| [Inert Metallic Drip](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Tidal Residuum](/materials/weapon-and-skill-materials/) | 25 |
+| [Reactive Metallic Drip](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Tidal Residuum](/materials/weapon-and-skill-materials/) | 28 |
+| [Polarized Metallic Drip](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Tidal Residuum](/materials/weapon-and-skill-materials/) | 40 |
+| [When Irises Bloom](/materials/skill-upgrade-materials/) | 26 |
+| [Heterized Metallic Drip](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Tidal Residuum](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |

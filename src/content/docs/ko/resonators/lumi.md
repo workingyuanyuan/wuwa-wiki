@@ -291,24 +291,24 @@ sources:
 
 | 단계 | 돌파 레벨 | 새 레벨 상한 | 재료 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 저주파수 포효 성핵 ×4, 클램 코인 ×5,000 |
-| 2 | 40 | 50 | 번개의 성핵 ×3, 검은 연꽃 ×4, 중주파수 포효 성핵 ×4, 클램 코인 ×10,000 |
-| 3 | 50 | 60 | 번개의 성핵 ×6, 검은 연꽃 ×8, 중주파수 포효 성핵 ×8, 클램 코인 ×15,000 |
-| 4 | 60 | 70 | 번개의 성핵 ×9, 검은 연꽃 ×12, 고주파수 포효 성핵 ×4, 클램 코인 ×20,000 |
-| 5 | 70 | 80 | 번개의 성핵 ×12, 검은 연꽃 ×16, 고주파수 포효 성핵 ×8, 클램 코인 ×40,000 |
-| 6 | 80 | 90 | 번개의 성핵 ×16, 검은 연꽃 ×20, 전주파수 포효 성핵 ×4, 클램 코인 ×80,000 |
+| 1 | 20 | 40 | [저주파수 포효 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×5,000 |
+| 2 | 40 | 50 | [번개의 성핵](/ko/materials/resonator-ascension-materials/) ×3, [검은 연꽃](/ko/materials/ascension-materials/) ×4, [중주파수 포효 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×10,000 |
+| 3 | 50 | 60 | [번개의 성핵](/ko/materials/resonator-ascension-materials/) ×6, [검은 연꽃](/ko/materials/ascension-materials/) ×8, [중주파수 포효 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×15,000 |
+| 4 | 60 | 70 | [번개의 성핵](/ko/materials/resonator-ascension-materials/) ×9, [검은 연꽃](/ko/materials/ascension-materials/) ×12, [고주파수 포효 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×20,000 |
+| 5 | 70 | 80 | [번개의 성핵](/ko/materials/resonator-ascension-materials/) ×12, [검은 연꽃](/ko/materials/ascension-materials/) ×16, [고주파수 포효 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×40,000 |
+| 6 | 80 | 90 | [번개의 성핵](/ko/materials/resonator-ascension-materials/) ×16, [검은 연꽃](/ko/materials/ascension-materials/) ×20, [전주파수 포효 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×80,000 |
 
 ## 스킬 레벨 UP 재료 합계
 
 | 재료 | 수량(스킬 Lv.2~10, 고유 스킬, 능력치 보너스) |
 | --- | --- |
-| 비명 이상 키메라 210 | 25 |
-| 저주파수 포효 성핵 | 25 |
-| 비명 이상 키메라 226 | 28 |
-| 중주파수 포효 성핵 | 28 |
-| 비명 이상 키메라 235 | 55 |
-| 고주파수 포효 성핵 | 40 |
-| 사계의 단검 | 26 |
-| 비명 이상 키메라 239 | 67 |
-| 전주파수 포효 성핵 | 57 |
-| 클램 코인 | 2,030,000 |
+| [비명 이상 키메라 210](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [저주파수 포효 성핵](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [비명 이상 키메라 226](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [중주파수 포효 성핵](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [비명 이상 키메라 235](/ko/materials/weapon-and-skill-materials/) | 55 |
+| [고주파수 포효 성핵](/ko/materials/weapon-and-skill-materials/) | 40 |
+| [사계의 단검](/ko/materials/skill-upgrade-materials/) | 26 |
+| [비명 이상 키메라 239](/ko/materials/weapon-and-skill-materials/) | 67 |
+| [전주파수 포효 성핵](/ko/materials/weapon-and-skill-materials/) | 57 |
+| [클램 코인](/ko/materials/) | 2,030,000 |

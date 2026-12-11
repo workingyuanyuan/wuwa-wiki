@@ -10,7 +10,13 @@ An id is released only on evidence (fail closed):
   1.0.0 ResVer 1.0.14, commit LAUNCH below, published on launch day): released at launch,
   2024-05-23 (UTC+8), notice en 748. Entries of the launch client that a later version's notes
   list as new are that version's, not the launch's.
-- Main story acts: see story_acts().
+- Main story acts: see story_acts(); companion stories, exploration and tales quests: see
+  side_quests(). Both are keyed by quest tree node under "story".
+- Enemies (the Data Bank's rows, handbook/monsterhandbook, without the IsSkin variants): released
+  no later than the echo they drop (the row's MonsterId, or records/enemy-echoes.json for a row
+  whose MonsterId is 0) when released.json lists that echo, with that echo's version, date and
+  notice; else at launch when the launch client's Data Bank holds the row; else by an entry of
+  released-extra.json "enemies". See enemies().
 - Everything else in the pinned client is left out and listed on stderr: entries the notices do
   not name (e.g. echoes that a version's notes count without naming) and entries ahead of release.
 
@@ -27,7 +33,8 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LAUNCH = "2330710a54711f6391b18d58166728a50605bf95"
-LAUNCH_FILES = ["BinData/role/roleinfo.json", "BinData/weapon/weaponconf.json", "BinData/phantom/phantomitem.json"]
+LAUNCH_FILES = ["BinData/role/roleinfo.json", "BinData/weapon/weaponconf.json", "BinData/phantom/phantomitem.json",
+                "BinData/handbook/monsterhandbook.json", "BinData/accesspath/accesspath.json"]
 LAUNCH_DATE = "2024-05-23"
 NOTICE = {
     "en": "https://wutheringwaves.kurogames.com/en/main/news/detail/{}",
@@ -108,6 +115,120 @@ def story_acts(versions):
             left.append(f'{x["Id"]} {title}')
     out["_left_out"] = left
     return out
+
+
+# Variant characters that a notice and the client write differently for the same title, folded one
+# pair at a time (never by a general rule): the key is the client's form, the value the notice's.
+VARIANTS = {
+    "恒": "恆",  # node 130708: the zh-Hant client writes 守望永恒, the 1.2 notes (zh-tw) 「守望永恆」
+}
+
+
+def side_quests(versions):
+    """Quest tree nodes beyond the main story, keyed by node id: companion stories (QuestType 2),
+    exploration quests (3) and tales quests (5). A node is released in the version whose notes name
+    it: an item of kind companion (type 2) or other (3, 5) whose 【】 label starts with the client's
+    name of the node's quest type (zh-tw) and whose title inside 「」 is the node's zh-tw name, both
+    through norm() and VARIANTS. An item that names a 系列任務 (series) dates only a node of that
+    name that the client makes a series (IncludeNodes) and the nodes it includes; a node merely named
+    like the series is not dated by it. Else the node is released at launch when the launch client
+    holds every quest of the node; a node with the quests of an earlier node is left out."""
+    sys.path.insert(0, os.path.join(ROOT, "pipeline"))
+    from gametext import GameText
+    gt = GameText()
+    pin = load("records/pins.json")["arikatsu"]["commit"]
+    base = f"cache/arikatsu/{pin}/BinData"
+    nodes = [x for x in load(f"{base}/QuestTree/questtreenode.json") if x["QuestType"] in (2, 3, 5)]
+    qtype = {q["QuestId"]: q["Data"]["Type"] for q in load(f"{base}/QuestData/questdata.json")}
+    type_name = {t["Id"]: gt.raw(t["QuestTypeName"], "zh-tw") for t in load(f"{base}/questtype/questtype.json")}
+
+    def key(s):
+        return norm(s).translate(str.maketrans(VARIANTS))
+
+    named, series = {}, {}
+    for v in versions:
+        for item in (v.get("new") or {}).get("stories", []):
+            zh = item["names"].get("zh-tw") or ""
+            m = re.match(r"【([^】]+)】「(.+?)」(.*)$", zh)
+            if item["kind"] not in ("companion", "other") or not m:
+                continue
+            label, title, rest = m.groups()
+            (series if "系列任務" in rest else named).setdefault((item["kind"], label, key(title)), (v, item))
+    launch_quests = {q["QuestId"] for q in launch_table("BinData/QuestData/questdata.json")}
+
+    def hit(x, title, table):
+        kinds = {qtype.get(q) for q in x["QuestArray"]}
+        name = type_name.get(kinds.pop()) if len(kinds) == 1 else None
+        kind = "companion" if x["QuestType"] == 2 else "other"
+        return next((r for (k, label, t), r in table.items() if k == kind and name and label.startswith(name) and t == key(title)), None)
+
+    by_id = {x["Id"]: x for x in nodes}
+    in_series = {}
+    for x in nodes:
+        r = hit(x, gt.raw(x["Name"], "zh-tw") or "", series)
+        if r and x["IncludeNodes"]:
+            for i in [x["Id"]] + x["IncludeNodes"]:
+                in_series[i] = r
+    out, left, seen = {}, [], {}
+    for x in nodes:
+        title = gt.raw(x["Name"], "zh-tw") or ""
+        quests = tuple(sorted(x["QuestArray"]))
+        if quests in seen:
+            left.append(f'{x["Id"]} {title}: the quests of node {seen[quests]}')
+            continue
+        seen[quests] = x["Id"]
+        r = hit(x, title, named) or in_series.get(x["Id"])
+        if r:
+            v, item = r
+            notes = v.get("notes") or {}
+            out[str(x["Id"])] = {"version": v["version"], "date": v["start"][:10],
+                                 "notice": NOTICE["en"].format(notes["en"]) if notes.get("en") else NOTICE["zh-tw"].format(notes["zh-tw"]),
+                                 "evidence": item["names"].get("zh-tw")}
+        elif all(q in launch_quests for q in quests):
+            out[str(x["Id"])] = {"version": "1.0", "date": LAUNCH_DATE, "notice": NOTICE["en"].format(748), "evidence": f"launch client {LAUNCH[:8]}"}
+        else:
+            left.append(f'{x["Id"]} {title} (quest tree type {x["QuestType"]})')
+    used = {e["evidence"] for e in out.values()}
+    for table in (named, series):
+        for (kind, label, t), (v, item) in table.items():
+            if item["names"].get("zh-tw") not in used:
+                left.append(f'not matched to a node: {v["version"]} {item["names"].get("zh-tw")}')
+    out["_left_out"] = left
+    return out
+
+
+def enemies(released_echoes, extra):
+    """Data Bank enemies, keyed by handbook Id. An Overlord or Calamity row (Type 2 or 3) with
+    MonsterId 0 that records/enemy-echoes.json does not list stops the run, unless another row of the
+    same class and name links an echo: a new boss must be read by hand before its echo is joined."""
+    sys.path.insert(0, os.path.join(ROOT, "pipeline"))
+    from gametext import GameText
+    gt = GameText()
+    pin = load("records/pins.json")["arikatsu"]["commit"]
+    rows = [h for h in load(f"cache/arikatsu/{pin}/BinData/handbook/monsterhandbook.json") if not h["IsSkin"]]
+    info = {m["Id"]: m for m in load(f"cache/arikatsu/{pin}/BinData/monster_Info/monsterinfo.json")}
+    hand = {int(k): v for k, v in load("records/enemy-echoes.json").items() if not k.startswith("_")}
+    launch = {h["Id"] for h in launch_table(LAUNCH_FILES[3]) if not h.get("IsSkin")}
+    launch_table(LAUNCH_FILES[4])  # the launch client's access paths, which build_lookup.py reads
+    name = lambda h: (gt.raw(info[h["Id"]]["Name"], "en"), gt.raw(info[h["Id"]]["Name"], "zh-tw"), h["Type"])
+    linked = {name(h) for h in rows if h["MonsterId"]}
+    out, left = {}, []
+    for h in rows:
+        i = h["Id"]
+        if h["MonsterId"] == 0 and h["Type"] >= 2 and i not in hand and name(h) not in linked:
+            raise SystemExit(f"enemy {i} {name(h)}: an Overlord or Calamity row with MonsterId 0 that records/enemy-echoes.json lacks")
+        echo = h["MonsterId"] or (hand.get(i) or {}).get("echo")
+        if str(i) in extra:
+            out[str(i)] = extra[str(i)]
+        elif echo and str(echo) in released_echoes:
+            e = released_echoes[str(echo)]
+            out[str(i)] = {"version": e["version"], "date": e["date"], "notice": e["notice"], "by": "echo",
+                           "evidence": f"drops echo {echo}, released {e['version']}; the enemy was released no later"}
+        elif i in launch:
+            out[str(i)] = {"version": "1.0", "date": LAUNCH_DATE, "notice": NOTICE["en"].format(748), "evidence": f"launch client {LAUNCH[:8]} Data Bank"}
+        else:
+            left.append(f"{i} {name(h)[0]} / {name(h)[1]}")
+    return out, left
 
 
 def main():
@@ -192,9 +313,13 @@ def main():
                 if not cur or (e["date"], e["version"]) < (cur["date"], cur["version"]):
                     out["sonatas"][str(sid)] = {"version": e["version"], "date": e["date"], "notice": e["notice"], "evidence": f"carried by echo {eid}"}
 
+    out["enemies"], left_out["enemies"] = enemies(out["echoes"], extra.get("enemies", {}))
     out["story"], left_out["story"], new["story"] = story_acts(versions), [], {}
-    unmatched = {k: sorted({json.dumps(r["names"], ensure_ascii=False) for kk, r in new[k].items() if kk not in matched_keys[k] and not any(norm(n) in matched_keys[k] for n in r["names"].values())}) for k in new if k != "story"}
-    left_out["story"] = out["story"].pop("_left_out")
+    side = side_quests(versions)
+    side_left = side.pop("_left_out")
+    unmatched = {k: sorted({json.dumps(r["names"], ensure_ascii=False) for kk, r in new[k].items() if kk not in matched_keys[k] and not any(norm(n) in matched_keys[k] for n in r["names"].values())}) for k in new if k not in ("story", "enemies")}
+    left_out["story"] = out["story"].pop("_left_out") + side_left
+    out["story"].update(side)
     with open(os.path.join(ROOT, "records", "released.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1, sort_keys=False)
         f.write("\n")

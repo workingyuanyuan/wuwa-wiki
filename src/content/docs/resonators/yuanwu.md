@@ -261,24 +261,24 @@ Combat mechanics: [Tune Break](/systems/combat/#tune-break)
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | Crude Ring ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Hidden Thunder Tacet Core ×3, Terraspawn Fungus ×4, Basic Ring ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Hidden Thunder Tacet Core ×6, Terraspawn Fungus ×8, Basic Ring ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Hidden Thunder Tacet Core ×9, Terraspawn Fungus ×12, Improved Ring ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Hidden Thunder Tacet Core ×12, Terraspawn Fungus ×16, Improved Ring ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Hidden Thunder Tacet Core ×16, Terraspawn Fungus ×20, Tailored Ring ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [Crude Ring](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Hidden Thunder Tacet Core](/materials/resonator-ascension-materials/) ×3, [Terraspawn Fungus](/materials/ascension-materials/) ×4, [Basic Ring](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Hidden Thunder Tacet Core](/materials/resonator-ascension-materials/) ×6, [Terraspawn Fungus](/materials/ascension-materials/) ×8, [Basic Ring](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Hidden Thunder Tacet Core](/materials/resonator-ascension-materials/) ×9, [Terraspawn Fungus](/materials/ascension-materials/) ×12, [Improved Ring](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Hidden Thunder Tacet Core](/materials/resonator-ascension-materials/) ×12, [Terraspawn Fungus](/materials/ascension-materials/) ×16, [Improved Ring](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Hidden Thunder Tacet Core](/materials/resonator-ascension-materials/) ×16, [Terraspawn Fungus](/materials/ascension-materials/) ×20, [Tailored Ring](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Cadence Seed | 25 |
-| Crude Ring | 25 |
-| Cadence Bud | 28 |
-| Basic Ring | 28 |
-| Cadence Leaf | 55 |
-| Improved Ring | 40 |
-| Unending Destruction | 26 |
-| Cadence Blossom | 67 |
-| Tailored Ring | 57 |
-| Shell Credit | 2,030,000 |
+| [Cadence Seed](/materials/weapon-and-skill-materials/) | 25 |
+| [Crude Ring](/materials/weapon-and-skill-materials/) | 25 |
+| [Cadence Bud](/materials/weapon-and-skill-materials/) | 28 |
+| [Basic Ring](/materials/weapon-and-skill-materials/) | 28 |
+| [Cadence Leaf](/materials/weapon-and-skill-materials/) | 55 |
+| [Improved Ring](/materials/weapon-and-skill-materials/) | 40 |
+| [Unending Destruction](/materials/skill-upgrade-materials/) | 26 |
+| [Cadence Blossom](/materials/weapon-and-skill-materials/) | 67 |
+| [Tailored Ring](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |

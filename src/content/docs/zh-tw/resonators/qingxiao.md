@@ -418,27 +418,27 @@ sources:
 
 | 階段 | 突破等級 | 新等級上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低頻機傀樞芯 ×4、貝幣 ×5,000 |
-| 2 | 40 | 50 | 贗仙的嗟嘆 ×3、白刃繁 ×4、中頻機傀樞芯 ×4、貝幣 ×10,000 |
-| 3 | 50 | 60 | 贗仙的嗟嘆 ×6、白刃繁 ×8、中頻機傀樞芯 ×8、貝幣 ×15,000 |
-| 4 | 60 | 70 | 贗仙的嗟嘆 ×9、白刃繁 ×12、高頻機傀樞芯 ×4、貝幣 ×20,000 |
-| 5 | 70 | 80 | 贗仙的嗟嘆 ×12、白刃繁 ×16、高頻機傀樞芯 ×8、貝幣 ×40,000 |
-| 6 | 80 | 90 | 贗仙的嗟嘆 ×16、白刃繁 ×20、全頻機傀樞芯 ×4、貝幣 ×80,000 |
+| 1 | 20 | 40 | [低頻機傀樞芯](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×5,000 |
+| 2 | 40 | 50 | [贗仙的嗟嘆](/zh-tw/materials/resonator-ascension-materials/) ×3、[白刃繁](/zh-tw/materials/ascension-materials/) ×4、[中頻機傀樞芯](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×10,000 |
+| 3 | 50 | 60 | [贗仙的嗟嘆](/zh-tw/materials/resonator-ascension-materials/) ×6、[白刃繁](/zh-tw/materials/ascension-materials/) ×8、[中頻機傀樞芯](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×15,000 |
+| 4 | 60 | 70 | [贗仙的嗟嘆](/zh-tw/materials/resonator-ascension-materials/) ×9、[白刃繁](/zh-tw/materials/ascension-materials/) ×12、[高頻機傀樞芯](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×20,000 |
+| 5 | 70 | 80 | [贗仙的嗟嘆](/zh-tw/materials/resonator-ascension-materials/) ×12、[白刃繁](/zh-tw/materials/ascension-materials/) ×16、[高頻機傀樞芯](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×40,000 |
+| 6 | 80 | 90 | [贗仙的嗟嘆](/zh-tw/materials/resonator-ascension-materials/) ×16、[白刃繁](/zh-tw/materials/ascension-materials/) ×20、[全頻機傀樞芯](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×80,000 |
 
 ## 技能升級材料總計
 
 | 材料 | 數量（技能 2–10 級、固有技能、屬性加成） |
 | --- | --- |
-| 殘翼偏振體 | 25 |
-| 低頻機傀樞芯 | 25 |
-| 單翼偏振體 | 28 |
-| 中頻機傀樞芯 | 28 |
-| 多翼偏振體 | 55 |
-| 高頻機傀樞芯 | 40 |
-| 質問的我們 | 26 |
-| 疊翼偏振體 | 67 |
-| 全頻機傀樞芯 | 57 |
-| 貝幣 | 2,030,000 |
+| [殘翼偏振體](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [低頻機傀樞芯](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [單翼偏振體](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [中頻機傀樞芯](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [多翼偏振體](/zh-tw/materials/weapon-and-skill-materials/) | 55 |
+| [高頻機傀樞芯](/zh-tw/materials/weapon-and-skill-materials/) | 40 |
+| [質問的我們](/zh-tw/materials/skill-upgrade-materials/) | 26 |
+| [疊翼偏振體](/zh-tw/materials/weapon-and-skill-materials/) | 67 |
+| [全頻機傀樞芯](/zh-tw/materials/weapon-and-skill-materials/) | 57 |
+| [貝幣](/zh-tw/materials/) | 2,030,000 |
 
 ## 機制細節
 

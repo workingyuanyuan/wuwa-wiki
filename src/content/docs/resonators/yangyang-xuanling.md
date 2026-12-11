@@ -372,27 +372,27 @@ Combat mechanics: [Havoc Bane](/systems/combat/#havoc-bane), [Tune Break](/syste
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Autopuppet Kernel ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Solidarity's Loneflame ×3, Cloudperch Seed ×4, MF Autopuppet Kernel ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Solidarity's Loneflame ×6, Cloudperch Seed ×8, MF Autopuppet Kernel ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Solidarity's Loneflame ×9, Cloudperch Seed ×12, HF Autopuppet Kernel ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Solidarity's Loneflame ×12, Cloudperch Seed ×16, HF Autopuppet Kernel ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Solidarity's Loneflame ×16, Cloudperch Seed ×20, FF Autopuppet Kernel ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Autopuppet Kernel](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Solidarity's Loneflame](/materials/resonator-ascension-materials/) ×3, [Cloudperch Seed](/materials/ascension-materials/) ×4, [MF Autopuppet Kernel](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Solidarity's Loneflame](/materials/resonator-ascension-materials/) ×6, [Cloudperch Seed](/materials/ascension-materials/) ×8, [MF Autopuppet Kernel](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Solidarity's Loneflame](/materials/resonator-ascension-materials/) ×9, [Cloudperch Seed](/materials/ascension-materials/) ×12, [HF Autopuppet Kernel](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Solidarity's Loneflame](/materials/resonator-ascension-materials/) ×12, [Cloudperch Seed](/materials/ascension-materials/) ×16, [HF Autopuppet Kernel](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Solidarity's Loneflame](/materials/resonator-ascension-materials/) ×16, [Cloudperch Seed](/materials/ascension-materials/) ×20, [FF Autopuppet Kernel](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Broken Wing Polarizer | 25 |
-| LF Autopuppet Kernel | 25 |
-| Monowing Polarizer | 28 |
-| MF Autopuppet Kernel | 28 |
-| Polywing Polarizer | 55 |
-| HF Autopuppet Kernel | 40 |
-| Skyward Glazed Heart | 26 |
-| Layered Wing Polarizer | 67 |
-| FF Autopuppet Kernel | 57 |
-| Shell Credit | 2,030,000 |
+| [Broken Wing Polarizer](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Autopuppet Kernel](/materials/weapon-and-skill-materials/) | 25 |
+| [Monowing Polarizer](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Autopuppet Kernel](/materials/weapon-and-skill-materials/) | 28 |
+| [Polywing Polarizer](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Autopuppet Kernel](/materials/weapon-and-skill-materials/) | 40 |
+| [Skyward Glazed Heart](/materials/skill-upgrade-materials/) | 26 |
+| [Layered Wing Polarizer](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Autopuppet Kernel](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |
 
 ## Mechanics in detail
 

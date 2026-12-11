@@ -361,27 +361,27 @@ Combat mechanics: [Tune Break](/systems/combat/#tune-break)
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | Fractured Exoswarm Pendant ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Our Choice ×3, Arithmetic Shell ×4, Worn Exoswarm Pendant ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Our Choice ×6, Arithmetic Shell ×8, Worn Exoswarm Pendant ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Our Choice ×9, Arithmetic Shell ×12, Chipped Exoswarm Pendant ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Our Choice ×12, Arithmetic Shell ×16, Chipped Exoswarm Pendant ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Our Choice ×16, Arithmetic Shell ×20, Intact Exoswarm Pendant ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [Fractured Exoswarm Pendant](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Our Choice](/materials/resonator-ascension-materials/) ×3, [Arithmetic Shell](/materials/ascension-materials/) ×4, [Worn Exoswarm Pendant](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Our Choice](/materials/resonator-ascension-materials/) ×6, [Arithmetic Shell](/materials/ascension-materials/) ×8, [Worn Exoswarm Pendant](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Our Choice](/materials/resonator-ascension-materials/) ×9, [Arithmetic Shell](/materials/ascension-materials/) ×12, [Chipped Exoswarm Pendant](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Our Choice](/materials/resonator-ascension-materials/) ×12, [Arithmetic Shell](/materials/ascension-materials/) ×16, [Chipped Exoswarm Pendant](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Our Choice](/materials/resonator-ascension-materials/) ×16, [Arithmetic Shell](/materials/ascension-materials/) ×20, [Intact Exoswarm Pendant](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| LF Waveworn Shard | 25 |
-| Fractured Exoswarm Pendant | 25 |
-| MF Waveworn Shard | 28 |
-| Worn Exoswarm Pendant | 28 |
-| HF Waveworn Shard | 55 |
-| Chipped Exoswarm Pendant | 40 |
-| Gold in Memory | 26 |
-| FF Waveworn Shard | 67 |
-| Intact Exoswarm Pendant | 57 |
-| Shell Credit | 2,030,000 |
+| [LF Waveworn Shard](/materials/weapon-and-skill-materials/) | 25 |
+| [Fractured Exoswarm Pendant](/materials/weapon-and-skill-materials/) | 25 |
+| [MF Waveworn Shard](/materials/weapon-and-skill-materials/) | 28 |
+| [Worn Exoswarm Pendant](/materials/weapon-and-skill-materials/) | 28 |
+| [HF Waveworn Shard](/materials/weapon-and-skill-materials/) | 55 |
+| [Chipped Exoswarm Pendant](/materials/weapon-and-skill-materials/) | 40 |
+| [Gold in Memory](/materials/skill-upgrade-materials/) | 26 |
+| [FF Waveworn Shard](/materials/weapon-and-skill-materials/) | 67 |
+| [Intact Exoswarm Pendant](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |
 
 ## Mechanics in detail
 

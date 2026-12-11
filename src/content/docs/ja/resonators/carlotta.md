@@ -325,24 +325,24 @@ sources:
 
 | 段階 | 突破時のレベル | 新しいレベル上限 | 素材 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低音・螺旋音核 ×4、シェルコイン ×5,000 |
-| 2 | 40 | 50 | プラチナのマキナ ×3、ソードアコーラス ×4、中音・螺旋音核 ×4、シェルコイン ×10,000 |
-| 3 | 50 | 60 | プラチナのマキナ ×6、ソードアコーラス ×8、中音・螺旋音核 ×8、シェルコイン ×15,000 |
-| 4 | 60 | 70 | プラチナのマキナ ×9、ソードアコーラス ×12、高音・螺旋音核 ×4、シェルコイン ×20,000 |
-| 5 | 70 | 80 | プラチナのマキナ ×12、ソードアコーラス ×16、高音・螺旋音核 ×8、シェルコイン ×40,000 |
-| 6 | 80 | 90 | プラチナのマキナ ×16、ソードアコーラス ×20、広域・螺旋音核 ×4、シェルコイン ×80,000 |
+| 1 | 20 | 40 | [低音・螺旋音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×5,000 |
+| 2 | 40 | 50 | [プラチナのマキナ](/ja/materials/resonator-ascension-materials/) ×3、[ソードアコーラス](/ja/materials/ascension-materials/) ×4、[中音・螺旋音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×10,000 |
+| 3 | 50 | 60 | [プラチナのマキナ](/ja/materials/resonator-ascension-materials/) ×6、[ソードアコーラス](/ja/materials/ascension-materials/) ×8、[中音・螺旋音核](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×15,000 |
+| 4 | 60 | 70 | [プラチナのマキナ](/ja/materials/resonator-ascension-materials/) ×9、[ソードアコーラス](/ja/materials/ascension-materials/) ×12、[高音・螺旋音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×20,000 |
+| 5 | 70 | 80 | [プラチナのマキナ](/ja/materials/resonator-ascension-materials/) ×12、[ソードアコーラス](/ja/materials/ascension-materials/) ×16、[高音・螺旋音核](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×40,000 |
+| 6 | 80 | 90 | [プラチナのマキナ](/ja/materials/resonator-ascension-materials/) ×16、[ソードアコーラス](/ja/materials/ascension-materials/) ×20、[広域・螺旋音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×80,000 |
 
 ## スキルレベルアップ素材の合計
 
 | 素材 | 数（スキルLv.2～10、固有スキル、ステータス強化） |
 | --- | --- |
-| 不純結晶燃素 | 25 |
-| 低音・螺旋音核 | 25 |
-| 粗品結晶燃素 | 28 |
-| 中音・螺旋音核 | 28 |
-| 精錬結晶燃素 | 55 |
-| 高音・螺旋音核 | 40 |
-| 冥府へのグリンプス | 26 |
-| 純粋結晶燃素 | 67 |
-| 広域・螺旋音核 | 57 |
-| シェルコイン | 2,030,000 |
+| [不純結晶燃素](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [低音・螺旋音核](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [粗品結晶燃素](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [中音・螺旋音核](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [精錬結晶燃素](/ja/materials/weapon-and-skill-materials/) | 55 |
+| [高音・螺旋音核](/ja/materials/weapon-and-skill-materials/) | 40 |
+| [冥府へのグリンプス](/ja/materials/skill-upgrade-materials/) | 26 |
+| [純粋結晶燃素](/ja/materials/weapon-and-skill-materials/) | 67 |
+| [広域・螺旋音核](/ja/materials/weapon-and-skill-materials/) | 57 |
+| [シェルコイン](/ja/materials/) | 2,030,000 |

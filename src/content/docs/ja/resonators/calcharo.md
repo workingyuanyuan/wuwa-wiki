@@ -258,24 +258,24 @@ sources:
 
 | 段階 | 突破時のレベル | 新しいレベル上限 | 素材 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 簡単な手かせ ×4、シェルコイン ×5,000 |
-| 2 | 40 | 50 | 雲閃音核 ×3、鳶尾花（アヤメ） ×4、普通の手かせ ×4、シェルコイン ×10,000 |
-| 3 | 50 | 60 | 雲閃音核 ×6、鳶尾花（アヤメ） ×8、普通の手かせ ×8、シェルコイン ×15,000 |
-| 4 | 60 | 70 | 雲閃音核 ×9、鳶尾花（アヤメ） ×12、改造された手かせ ×4、シェルコイン ×20,000 |
-| 5 | 70 | 80 | 雲閃音核 ×12、鳶尾花（アヤメ） ×16、改造された手かせ ×8、シェルコイン ×40,000 |
-| 6 | 80 | 90 | 雲閃音核 ×16、鳶尾花（アヤメ） ×20、特注品の手かせ ×4、シェルコイン ×80,000 |
+| 1 | 20 | 40 | [簡単な手かせ](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×5,000 |
+| 2 | 40 | 50 | [雲閃音核](/ja/materials/resonator-ascension-materials/) ×3、[鳶尾花（アヤメ）](/ja/materials/ascension-materials/) ×4、[普通の手かせ](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×10,000 |
+| 3 | 50 | 60 | [雲閃音核](/ja/materials/resonator-ascension-materials/) ×6、[鳶尾花（アヤメ）](/ja/materials/ascension-materials/) ×8、[普通の手かせ](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×15,000 |
+| 4 | 60 | 70 | [雲閃音核](/ja/materials/resonator-ascension-materials/) ×9、[鳶尾花（アヤメ）](/ja/materials/ascension-materials/) ×12、[改造された手かせ](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×20,000 |
+| 5 | 70 | 80 | [雲閃音核](/ja/materials/resonator-ascension-materials/) ×12、[鳶尾花（アヤメ）](/ja/materials/ascension-materials/) ×16、[改造された手かせ](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×40,000 |
+| 6 | 80 | 90 | [雲閃音核](/ja/materials/resonator-ascension-materials/) ×16、[鳶尾花（アヤメ）](/ja/materials/ascension-materials/) ×20、[特注品の手かせ](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×80,000 |
 
 ## スキルレベルアップ素材の合計
 
 | 素材 | 数（スキルLv.2～10、固有スキル、ステータス強化） |
 | --- | --- |
-| 海蝕キメラ210 | 25 |
-| 簡単な手かせ | 25 |
-| 海蝕キメラ226 | 28 |
-| 普通の手かせ | 28 |
-| 海蝕キメラ235 | 55 |
-| 改造された手かせ | 40 |
-| 石碑古鐘 | 26 |
-| 海蝕キメラ239 | 67 |
-| 特注品の手かせ | 57 |
-| シェルコイン | 2,030,000 |
+| [海蝕キメラ210](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [簡単な手かせ](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [海蝕キメラ226](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [普通の手かせ](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [海蝕キメラ235](/ja/materials/weapon-and-skill-materials/) | 55 |
+| [改造された手かせ](/ja/materials/weapon-and-skill-materials/) | 40 |
+| [石碑古鐘](/ja/materials/skill-upgrade-materials/) | 26 |
+| [海蝕キメラ239](/ja/materials/weapon-and-skill-materials/) | 67 |
+| [特注品の手かせ](/ja/materials/weapon-and-skill-materials/) | 57 |
+| [シェルコイン](/ja/materials/) | 2,030,000 |

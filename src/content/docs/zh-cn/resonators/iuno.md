@@ -337,24 +337,24 @@ sources:
 
 | 阶段 | 突破等级 | 新等级上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低频聚方声核 ×4、贝币 ×5,000 |
-| 2 | 40 | 50 | 深海余蚀 ×3、见月花 ×4、中频聚方声核 ×4、贝币 ×10,000 |
-| 3 | 50 | 60 | 深海余蚀 ×6、见月花 ×8、中频聚方声核 ×8、贝币 ×15,000 |
-| 4 | 60 | 70 | 深海余蚀 ×9、见月花 ×12、高频聚方声核 ×4、贝币 ×20,000 |
-| 5 | 70 | 80 | 深海余蚀 ×12、见月花 ×16、高频聚方声核 ×8、贝币 ×40,000 |
-| 6 | 80 | 90 | 深海余蚀 ×16、见月花 ×20、全频聚方声核 ×4、贝币 ×80,000 |
+| 1 | 20 | 40 | [低频聚方声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×5,000 |
+| 2 | 40 | 50 | [深海余蚀](/zh-cn/materials/resonator-ascension-materials/) ×3、[见月花](/zh-cn/materials/ascension-materials/) ×4、[中频聚方声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×10,000 |
+| 3 | 50 | 60 | [深海余蚀](/zh-cn/materials/resonator-ascension-materials/) ×6、[见月花](/zh-cn/materials/ascension-materials/) ×8、[中频聚方声核](/zh-cn/materials/weapon-and-skill-materials/) ×8、[贝币](/zh-cn/materials/) ×15,000 |
+| 4 | 60 | 70 | [深海余蚀](/zh-cn/materials/resonator-ascension-materials/) ×9、[见月花](/zh-cn/materials/ascension-materials/) ×12、[高频聚方声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×20,000 |
+| 5 | 70 | 80 | [深海余蚀](/zh-cn/materials/resonator-ascension-materials/) ×12、[见月花](/zh-cn/materials/ascension-materials/) ×16、[高频聚方声核](/zh-cn/materials/weapon-and-skill-materials/) ×8、[贝币](/zh-cn/materials/) ×40,000 |
+| 6 | 80 | 90 | [深海余蚀](/zh-cn/materials/resonator-ascension-materials/) ×16、[见月花](/zh-cn/materials/ascension-materials/) ×20、[全频聚方声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×80,000 |
 
 ## 技能升级材料总计
 
 | 材料 | 数量（技能 2–10 级、固有技能、属性加成） |
 | --- | --- |
-| 声律种核 | 25 |
-| 低频聚方声核 | 25 |
-| 声律萌芽 | 28 |
-| 中频聚方声核 | 28 |
-| 声律新叶 | 55 |
-| 高频聚方声核 | 40 |
-| 冥扉的欢觑 | 26 |
-| 声律花蕾 | 67 |
-| 全频聚方声核 | 57 |
-| 贝币 | 2,030,000 |
+| [声律种核](/zh-cn/materials/weapon-and-skill-materials/) | 25 |
+| [低频聚方声核](/zh-cn/materials/weapon-and-skill-materials/) | 25 |
+| [声律萌芽](/zh-cn/materials/weapon-and-skill-materials/) | 28 |
+| [中频聚方声核](/zh-cn/materials/weapon-and-skill-materials/) | 28 |
+| [声律新叶](/zh-cn/materials/weapon-and-skill-materials/) | 55 |
+| [高频聚方声核](/zh-cn/materials/weapon-and-skill-materials/) | 40 |
+| [冥扉的欢觑](/zh-cn/materials/skill-upgrade-materials/) | 26 |
+| [声律花蕾](/zh-cn/materials/weapon-and-skill-materials/) | 67 |
+| [全频聚方声核](/zh-cn/materials/weapon-and-skill-materials/) | 57 |
+| [贝币](/zh-cn/materials/) | 2,030,000 |

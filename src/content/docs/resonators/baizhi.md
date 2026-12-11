@@ -259,24 +259,24 @@ Combat mechanics: [Tune Break](/systems/combat/#tune-break)
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Howler Core ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Sound-Keeping Tacet Core ×3, Lanternberry ×4, MF Howler Core ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Sound-Keeping Tacet Core ×6, Lanternberry ×8, MF Howler Core ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Sound-Keeping Tacet Core ×9, Lanternberry ×12, HF Howler Core ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Sound-Keeping Tacet Core ×12, Lanternberry ×16, HF Howler Core ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Sound-Keeping Tacet Core ×16, Lanternberry ×20, FF Howler Core ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Howler Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Sound-Keeping Tacet Core](/materials/resonator-ascension-materials/) ×3, [Lanternberry](/materials/ascension-materials/) ×4, [MF Howler Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Sound-Keeping Tacet Core](/materials/resonator-ascension-materials/) ×6, [Lanternberry](/materials/ascension-materials/) ×8, [MF Howler Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Sound-Keeping Tacet Core](/materials/resonator-ascension-materials/) ×9, [Lanternberry](/materials/ascension-materials/) ×12, [HF Howler Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Sound-Keeping Tacet Core](/materials/resonator-ascension-materials/) ×12, [Lanternberry](/materials/ascension-materials/) ×16, [HF Howler Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Sound-Keeping Tacet Core](/materials/resonator-ascension-materials/) ×16, [Lanternberry](/materials/ascension-materials/) ×20, [FF Howler Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Lento Helix | 25 |
-| LF Howler Core | 25 |
-| Adagio Helix | 28 |
-| MF Howler Core | 28 |
-| Andante Helix | 55 |
-| HF Howler Core | 40 |
-| Monument Bell | 26 |
-| Presto Helix | 67 |
-| FF Howler Core | 57 |
-| Shell Credit | 2,030,000 |
+| [Lento Helix](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Howler Core](/materials/weapon-and-skill-materials/) | 25 |
+| [Adagio Helix](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Howler Core](/materials/weapon-and-skill-materials/) | 28 |
+| [Andante Helix](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Howler Core](/materials/weapon-and-skill-materials/) | 40 |
+| [Monument Bell](/materials/skill-upgrade-materials/) | 26 |
+| [Presto Helix](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Howler Core](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |

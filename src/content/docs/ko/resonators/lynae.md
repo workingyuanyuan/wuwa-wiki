@@ -400,27 +400,27 @@ sources:
 
 | 단계 | 돌파 레벨 | 새 레벨 상한 | 재료 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 저주파수 엑소스웜 성핵 ×4, 클램 코인 ×5,000 |
-| 2 | 40 | 50 | 태양을 노리는 손끝 ×3, 서리꽃 ×4, 중주파수 엑소스웜 성핵 ×4, 클램 코인 ×10,000 |
-| 3 | 50 | 60 | 태양을 노리는 손끝 ×6, 서리꽃 ×8, 중주파수 엑소스웜 성핵 ×8, 클램 코인 ×15,000 |
-| 4 | 60 | 70 | 태양을 노리는 손끝 ×9, 서리꽃 ×12, 고주파수 엑소스웜 성핵 ×4, 클램 코인 ×20,000 |
-| 5 | 70 | 80 | 태양을 노리는 손끝 ×12, 서리꽃 ×16, 고주파수 엑소스웜 성핵 ×8, 클램 코인 ×40,000 |
-| 6 | 80 | 90 | 태양을 노리는 손끝 ×16, 서리꽃 ×20, 전주파수 엑소스웜 성핵 ×4, 클램 코인 ×80,000 |
+| 1 | 20 | 40 | [저주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×5,000 |
+| 2 | 40 | 50 | [태양을 노리는 손끝](/ko/materials/resonator-ascension-materials/) ×3, [서리꽃](/ko/materials/ascension-materials/) ×4, [중주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×10,000 |
+| 3 | 50 | 60 | [태양을 노리는 손끝](/ko/materials/resonator-ascension-materials/) ×6, [서리꽃](/ko/materials/ascension-materials/) ×8, [중주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×15,000 |
+| 4 | 60 | 70 | [태양을 노리는 손끝](/ko/materials/resonator-ascension-materials/) ×9, [서리꽃](/ko/materials/ascension-materials/) ×12, [고주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×20,000 |
+| 5 | 70 | 80 | [태양을 노리는 손끝](/ko/materials/resonator-ascension-materials/) ×12, [서리꽃](/ko/materials/ascension-materials/) ×16, [고주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×40,000 |
+| 6 | 80 | 90 | [태양을 노리는 손끝](/ko/materials/resonator-ascension-materials/) ×16, [서리꽃](/ko/materials/ascension-materials/) ×20, [전주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×80,000 |
 
 ## 스킬 레벨 UP 재료 합계
 
 | 재료 | 수량(스킬 Lv.2~10, 고유 스킬, 능력치 보너스) |
 | --- | --- |
-| 결손 응집 연소체 | 25 |
-| 저주파수 엑소스웜 성핵 | 25 |
-| 잔음 응집 연소체 | 28 |
-| 중주파수 엑소스웜 성핵 | 28 |
-| 잔향 응집 연소체 | 55 |
-| 고주파수 엑소스웜 성핵 | 40 |
-| 무망의 깃털 | 26 |
-| 울림 응집 연소체 | 67 |
-| 전주파수 엑소스웜 성핵 | 57 |
-| 클램 코인 | 2,030,000 |
+| [결손 응집 연소체](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [저주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [잔음 응집 연소체](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [중주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [잔향 응집 연소체](/ko/materials/weapon-and-skill-materials/) | 55 |
+| [고주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) | 40 |
+| [무망의 깃털](/ko/materials/skill-upgrade-materials/) | 26 |
+| [울림 응집 연소체](/ko/materials/weapon-and-skill-materials/) | 67 |
+| [전주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) | 57 |
+| [클램 코인](/ko/materials/) | 2,030,000 |
 
 ## 세부 메커니즘
 

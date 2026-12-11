@@ -64,9 +64,12 @@ sources:
 | [武器](/zh-tw/weapons/) | 5 種武器共 124 把 |
 | [聲骸](/zh-tw/echoes/) | 187 個聲骸（COST 4、3、1） |
 | [合鳴效果](/zh-tw/sonatas/) | 37 組合鳴 |
+| [敵人](/zh-tw/enemies/) | 197 種敵人，分 4 級 |
+| [材料](/zh-tw/materials/) | 148 種材料，分 4 類 |
 | [版本](/zh-tw/versions/) | 23 個版本，1.0 至 3.8 |
 | [喚取](/zh-tw/systems/convene/) | 6 種卡池；80 次內必得 5 星 |
 | [伺服器與時間](/zh-tw/systems/servers-and-time/) | 5 個伺服器 |
 | [戰鬥機制](/zh-tw/systems/combat/) | 6 種異常效應；諧度破壞；同奏 |
 | [潮汐任務](/zh-tw/story/) | 4 章，1.0 至 3.8 版：[第一章](/zh-tw/story/chapter-1/)、[第二章](/zh-tw/story/chapter-2/)、[第三章](/zh-tw/story/chapter-3/)、[第四章](/zh-tw/story/chapter-4/) |
+| [伴星任務](/zh-tw/story/companion-stories/) | 11 個伴星任務，1.0 至 2.2 版 |
 | [社群攻略](/zh-tw/community/) | 1 份強度榜；87 部影片對 52 名共鳴者的攻略 |

@@ -258,24 +258,24 @@ sources:
 
 | 단계 | 돌파 레벨 | 새 레벨 상한 | 재료 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 저주파수 의음 성핵 ×4, 클램 코인 ×5,000 |
-| 2 | 40 | 50 | 신비한 암호 ×1, 공작화 ×4, 중주파수 의음 성핵 ×4, 클램 코인 ×10,000 |
-| 3 | 50 | 60 | 신비한 암호 ×1, 공작화 ×8, 중주파수 의음 성핵 ×8, 클램 코인 ×15,000 |
-| 4 | 60 | 70 | 신비한 암호 ×1, 공작화 ×12, 고주파수 의음 성핵 ×4, 클램 코인 ×20,000 |
-| 5 | 70 | 80 | 신비한 암호 ×1, 공작화 ×16, 고주파수 의음 성핵 ×8, 클램 코인 ×40,000 |
-| 6 | 80 | 90 | 신비한 암호 ×1, 공작화 ×20, 전주파수 의음 성핵 ×4, 클램 코인 ×80,000 |
+| 1 | 20 | 40 | [저주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×5,000 |
+| 2 | 40 | 50 | [신비한 암호](/ko/materials/resonator-ascension-materials/) ×1, [공작화](/ko/materials/ascension-materials/) ×4, [중주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×10,000 |
+| 3 | 50 | 60 | [신비한 암호](/ko/materials/resonator-ascension-materials/) ×1, [공작화](/ko/materials/ascension-materials/) ×8, [중주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×15,000 |
+| 4 | 60 | 70 | [신비한 암호](/ko/materials/resonator-ascension-materials/) ×1, [공작화](/ko/materials/ascension-materials/) ×12, [고주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×20,000 |
+| 5 | 70 | 80 | [신비한 암호](/ko/materials/resonator-ascension-materials/) ×1, [공작화](/ko/materials/ascension-materials/) ×16, [고주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×40,000 |
+| 6 | 80 | 90 | [신비한 암호](/ko/materials/resonator-ascension-materials/) ×1, [공작화](/ko/materials/ascension-materials/) ×20, [전주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×80,000 |
 
 ## 스킬 레벨 UP 재료 합계
 
 | 재료 | 수량(스킬 Lv.2~10, 고유 스킬, 능력치 보너스) |
 | --- | --- |
-| 비활성 금속 액적 | 25 |
-| 저주파수 침식 선형 구조물 | 25 |
-| 활성 금속 액적 | 28 |
-| 중주파수 침식 선형 구조물 | 28 |
-| 분극 금속 액적 | 55 |
-| 고주파수 침식 선형 구조물 | 40 |
-| 붓꽃이 만발하던 날 | 26 |
-| 이성질화 금속 액적 | 67 |
-| 전주파수 침식 선형 구조물 | 57 |
-| 클램 코인 | 2,030,000 |
+| [비활성 금속 액적](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [저주파수 침식 선형 구조물](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [활성 금속 액적](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [중주파수 침식 선형 구조물](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [분극 금속 액적](/ko/materials/weapon-and-skill-materials/) | 55 |
+| [고주파수 침식 선형 구조물](/ko/materials/weapon-and-skill-materials/) | 40 |
+| [붓꽃이 만발하던 날](/ko/materials/skill-upgrade-materials/) | 26 |
+| [이성질화 금속 액적](/ko/materials/weapon-and-skill-materials/) | 67 |
+| [전주파수 침식 선형 구조물](/ko/materials/weapon-and-skill-materials/) | 57 |
+| [클램 코인](/ko/materials/) | 2,030,000 |

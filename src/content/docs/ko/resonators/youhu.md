@@ -274,24 +274,24 @@ sources:
 
 | 단계 | 돌파 레벨 | 새 레벨 상한 | 재료 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 낡은 구속팔찌 ×4, 클램 코인 ×5,000 |
-| 2 | 40 | 50 | 고요한 위상 ×3, 보라색 산호 ×4, 보통 구속팔찌 ×4, 클램 코인 ×10,000 |
-| 3 | 50 | 60 | 고요한 위상 ×6, 보라색 산호 ×8, 보통 구속팔찌 ×8, 클램 코인 ×15,000 |
-| 4 | 60 | 70 | 고요한 위상 ×9, 보라색 산호 ×12, 개량 구속팔찌 ×4, 클램 코인 ×20,000 |
-| 5 | 70 | 80 | 고요한 위상 ×12, 보라색 산호 ×16, 개량 구속팔찌 ×8, 클램 코인 ×40,000 |
-| 6 | 80 | 90 | 고요한 위상 ×16, 보라색 산호 ×20, 특제 구속팔찌 ×4, 클램 코인 ×80,000 |
+| 1 | 20 | 40 | [낡은 구속팔찌](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×5,000 |
+| 2 | 40 | 50 | [고요한 위상](/ko/materials/resonator-ascension-materials/) ×3, [보라색 산호](/ko/materials/ascension-materials/) ×4, [보통 구속팔찌](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×10,000 |
+| 3 | 50 | 60 | [고요한 위상](/ko/materials/resonator-ascension-materials/) ×6, [보라색 산호](/ko/materials/ascension-materials/) ×8, [보통 구속팔찌](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×15,000 |
+| 4 | 60 | 70 | [고요한 위상](/ko/materials/resonator-ascension-materials/) ×9, [보라색 산호](/ko/materials/ascension-materials/) ×12, [개량 구속팔찌](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×20,000 |
+| 5 | 70 | 80 | [고요한 위상](/ko/materials/resonator-ascension-materials/) ×12, [보라색 산호](/ko/materials/ascension-materials/) ×16, [개량 구속팔찌](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×40,000 |
+| 6 | 80 | 90 | [고요한 위상](/ko/materials/resonator-ascension-materials/) ×16, [보라색 산호](/ko/materials/ascension-materials/) ×20, [특제 구속팔찌](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×80,000 |
 
 ## 스킬 레벨 UP 재료 합계
 
 | 재료 | 수량(스킬 Lv.2~10, 고유 스킬, 능력치 보너스) |
 | --- | --- |
-| 음률의 배주 | 25 |
-| 낡은 구속팔찌 | 25 |
-| 음률의 새싹 | 28 |
-| 보통 구속팔찌 | 28 |
-| 음률의 새잎 | 55 |
-| 개량 구속팔찌 | 40 |
-| 비문 고종 | 26 |
-| 음률의 꽃망울 | 67 |
-| 특제 구속팔찌 | 57 |
-| 클램 코인 | 2,030,000 |
+| [음률의 배주](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [낡은 구속팔찌](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [음률의 새싹](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [보통 구속팔찌](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [음률의 새잎](/ko/materials/weapon-and-skill-materials/) | 55 |
+| [개량 구속팔찌](/ko/materials/weapon-and-skill-materials/) | 40 |
+| [비문 고종](/ko/materials/skill-upgrade-materials/) | 26 |
+| [음률의 꽃망울](/ko/materials/weapon-and-skill-materials/) | 67 |
+| [특제 구속팔찌](/ko/materials/weapon-and-skill-materials/) | 57 |
+| [클램 코인](/ko/materials/) | 2,030,000 |

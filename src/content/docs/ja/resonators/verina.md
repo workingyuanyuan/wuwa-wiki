@@ -255,24 +255,24 @@ sources:
 
 | 段階 | 突破時のレベル | 新しいレベル上限 | 素材 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低音・叫び音核 ×4、シェルコイン ×5,000 |
-| 2 | 40 | 50 | 哀歌音核 ×3、妙姿花（グビジン） ×4、中音・叫び音核 ×4、シェルコイン ×10,000 |
-| 3 | 50 | 60 | 哀歌音核 ×6、妙姿花（グビジン） ×8、中音・叫び音核 ×8、シェルコイン ×15,000 |
-| 4 | 60 | 70 | 哀歌音核 ×9、妙姿花（グビジン） ×12、高音・叫び音核 ×4、シェルコイン ×20,000 |
-| 5 | 70 | 80 | 哀歌音核 ×12、妙姿花（グビジン） ×16、高音・叫び音核 ×8、シェルコイン ×40,000 |
-| 6 | 80 | 90 | 哀歌音核 ×16、妙姿花（グビジン） ×20、広域・叫び音核 ×4、シェルコイン ×80,000 |
+| 1 | 20 | 40 | [低音・叫び音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×5,000 |
+| 2 | 40 | 50 | [哀歌音核](/ja/materials/resonator-ascension-materials/) ×3、[妙姿花（グビジン）](/ja/materials/ascension-materials/) ×4、[中音・叫び音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×10,000 |
+| 3 | 50 | 60 | [哀歌音核](/ja/materials/resonator-ascension-materials/) ×6、[妙姿花（グビジン）](/ja/materials/ascension-materials/) ×8、[中音・叫び音核](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×15,000 |
+| 4 | 60 | 70 | [哀歌音核](/ja/materials/resonator-ascension-materials/) ×9、[妙姿花（グビジン）](/ja/materials/ascension-materials/) ×12、[高音・叫び音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×20,000 |
+| 5 | 70 | 80 | [哀歌音核](/ja/materials/resonator-ascension-materials/) ×12、[妙姿花（グビジン）](/ja/materials/ascension-materials/) ×16、[高音・叫び音核](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×40,000 |
+| 6 | 80 | 90 | [哀歌音核](/ja/materials/resonator-ascension-materials/) ×16、[妙姿花（グビジン）](/ja/materials/ascension-materials/) ×20、[広域・叫び音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×80,000 |
 
 ## スキルレベルアップ素材の合計
 
 | 素材 | 数（スキルLv.2～10、固有スキル、ステータス強化） |
 | --- | --- |
-| レント螺旋 | 25 |
-| 低音・叫び音核 | 25 |
-| アダージョ螺旋 | 28 |
-| 中音・叫び音核 | 28 |
-| アンダンテ螺旋 | 55 |
-| 高音・叫び音核 | 40 |
-| 石碑古鐘 | 26 |
-| プレスト螺旋 | 67 |
-| 広域・叫び音核 | 57 |
-| シェルコイン | 2,030,000 |
+| [レント螺旋](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [低音・叫び音核](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [アダージョ螺旋](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [中音・叫び音核](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [アンダンテ螺旋](/ja/materials/weapon-and-skill-materials/) | 55 |
+| [高音・叫び音核](/ja/materials/weapon-and-skill-materials/) | 40 |
+| [石碑古鐘](/ja/materials/skill-upgrade-materials/) | 26 |
+| [プレスト螺旋](/ja/materials/weapon-and-skill-materials/) | 67 |
+| [広域・叫び音核](/ja/materials/weapon-and-skill-materials/) | 57 |
+| [シェルコイン](/ja/materials/) | 2,030,000 |

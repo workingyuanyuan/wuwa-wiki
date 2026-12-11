@@ -19,10 +19,16 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/748
   - title: "Version 1.1 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/996
+  - title: "Version 1.2 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/1190
   - title: "Version 1.3 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/1454
+  - title: "Version 1.4 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/1647
   - title: "Version 2.0 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/1912
+  - title: "Version 2.1 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/2154
   - title: "Version 2.2 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/2381
   - title: "Version 2.4 patch notes"
@@ -61,10 +67,16 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/995
+  - title: "1.2 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1188
   - title: "1.3 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1453
+  - title: "1.4 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1669
   - title: "2.0 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1927
+  - title: "2.1 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2152
   - title: "2.2 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2365
   - title: "2.4 版本更新說明"
@@ -99,8 +111,14 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/999
+  - title: "1.2 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/1193
+  - title: "1.4 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/1670
   - title: "2.0 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/2003
+  - title: "2.1 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/2160
   - title: "2.2 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/2384
   - title: "2.4 版本更新说明"
@@ -135,10 +153,16 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/997
+  - title: "バージョン1.2アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1191
   - title: "バージョン1.3アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1455
+  - title: "バージョン1.4アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1655
   - title: "バージョン2.0アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1879
+  - title: "バージョン2.1アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/2155
   - title: "バージョン2.2アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/2370
   - title: "バージョン2.4アップデート内容"
@@ -173,10 +197,16 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/998
+  - title: "1.2 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1192
   - title: "1.3 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1456
+  - title: "1.4 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1668
   - title: "2.0 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1937
+  - title: "2.1 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2156
   - title: "2.2 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/2386
   - title: "2.4 버전 업데이트 내용"
@@ -215,3 +245,9 @@ sources:
 | Chapter II | [Even When Divinity Remains Silent](/story/chapter-2/) | 15 | 2.0 to 2.8 | Through the Sea Thou Break, The Sacred Breeze So Often Breathes, Veils Off in Sun or Shadow, What Yesterday Wept, Today Doth Sing, The Maiden, The Defier, The Death Crier, Shadow of Glory, Flames of Heart, Dreamcatchers in the Secret Gardens, Rust, Sword and the Sun, By Sun's Burning Hand, By Moon's Fated Light, The Bygone Shall Always Return, Dawn Breaks on Dark Tides, Stagnant Dawn on Wastelands, Flowing Starlight in the Iris |
 | Chapter III | [To the Stars Yet to Shine](/story/chapter-3/) | 9 | 3.0 to 3.4 | When the Unknown Thrums, What Burns Beneath Frostlands, Ode to the Second Sunrise, The Star That Voyages Far, Gold Suspended in Shadows, Wishes in the Bell, Starlights from Yesterdays, Beneath a Melting Night Sky, We Choose the Sky |
 | Chapter IV | [Rebirth From the Depths](/story/chapter-4/) | 7 | 3.5 to 3.8 | The Wind Before the Storm, Xuanling Sings, Storm Quelled, The Chant of Unseen Ties, Song of the Heart Sword, The Nethermancer's Requiem, Simulacrum of the Heart, A Bouquet for Tomorrow |
+
+## Companion Stories
+
+| Name | Versions | Titles |
+| --- | --- | --- |
+| [Companion Stories](/story/companion-stories/) | 1.0 to 2.2 | [Wild Heart's Return](/story/companion-stories/wild-heart-s-return/), [Riverside Games](/story/companion-stories/riverside-games/), [Solitary Path](/story/companion-stories/solitary-path/), [Immortal Blaze](/story/companion-stories/immortal-blaze/), [True Colors](/story/companion-stories/true-colors/), [Small Wooly, Big Adventures](/story/companion-stories/small-wooly-big-adventures/), [Forking Paths Among the Stars](/story/companion-stories/forking-paths-among-the-stars/), [If On a Rainy Night a Family](/story/companion-stories/if-on-a-rainy-night-a-family/), [Starry is the Night](/story/companion-stories/starry-is-the-night/), [Sail Day, Captain!](/story/companion-stories/sail-day-captain/), [A Fleeting Night's Dream](/story/companion-stories/a-fleeting-night-s-dream/) |

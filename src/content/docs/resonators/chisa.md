@@ -416,24 +416,24 @@ Combat mechanics: [Havoc Bane](/systems/combat/#havoc-bane), [Negative Status](/
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Polygon Core ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Abyssal Husk ×3, Summer Flower ×4, MF Polygon Core ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Abyssal Husk ×6, Summer Flower ×8, MF Polygon Core ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Abyssal Husk ×9, Summer Flower ×12, HF Polygon Core ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Abyssal Husk ×12, Summer Flower ×16, HF Polygon Core ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Abyssal Husk ×16, Summer Flower ×20, FF Polygon Core ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Polygon Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Abyssal Husk](/materials/resonator-ascension-materials/) ×3, [Summer Flower](/materials/ascension-materials/) ×4, [MF Polygon Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Abyssal Husk](/materials/resonator-ascension-materials/) ×6, [Summer Flower](/materials/ascension-materials/) ×8, [MF Polygon Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Abyssal Husk](/materials/resonator-ascension-materials/) ×9, [Summer Flower](/materials/ascension-materials/) ×12, [HF Polygon Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Abyssal Husk](/materials/resonator-ascension-materials/) ×12, [Summer Flower](/materials/ascension-materials/) ×16, [HF Polygon Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Abyssal Husk](/materials/resonator-ascension-materials/) ×16, [Summer Flower](/materials/ascension-materials/) ×20, [FF Polygon Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Waveworn Residue 210 | 25 |
-| LF Polygon Core | 25 |
-| Waveworn Residue 226 | 28 |
-| MF Polygon Core | 28 |
-| Waveworn Residue 235 | 55 |
-| HF Polygon Core | 40 |
-| When Irises Bloom | 26 |
-| Waveworn Residue 239 | 67 |
-| FF Polygon Core | 57 |
-| Shell Credit | 2,030,000 |
+| [Waveworn Residue 210](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Polygon Core](/materials/weapon-and-skill-materials/) | 25 |
+| [Waveworn Residue 226](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Polygon Core](/materials/weapon-and-skill-materials/) | 28 |
+| [Waveworn Residue 235](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Polygon Core](/materials/weapon-and-skill-materials/) | 40 |
+| [When Irises Bloom](/materials/skill-upgrade-materials/) | 26 |
+| [Waveworn Residue 239](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Polygon Core](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |

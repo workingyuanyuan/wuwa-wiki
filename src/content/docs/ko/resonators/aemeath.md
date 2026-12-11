@@ -482,27 +482,27 @@ sources:
 
 | 단계 | 돌파 레벨 | 새 레벨 상한 | 재료 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 저주파수 엑소스웜 성핵 ×4, 클램 코인 ×5,000 |
-| 2 | 40 | 50 | 우리의 선택 ×3, 모스 엠버 ×4, 중주파수 엑소스웜 성핵 ×4, 클램 코인 ×10,000 |
-| 3 | 50 | 60 | 우리의 선택 ×6, 모스 엠버 ×8, 중주파수 엑소스웜 성핵 ×8, 클램 코인 ×15,000 |
-| 4 | 60 | 70 | 우리의 선택 ×9, 모스 엠버 ×12, 고주파수 엑소스웜 성핵 ×4, 클램 코인 ×20,000 |
-| 5 | 70 | 80 | 우리의 선택 ×12, 모스 엠버 ×16, 고주파수 엑소스웜 성핵 ×8, 클램 코인 ×40,000 |
-| 6 | 80 | 90 | 우리의 선택 ×16, 모스 엠버 ×20, 전주파수 엑소스웜 성핵 ×4, 클램 코인 ×80,000 |
+| 1 | 20 | 40 | [저주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×5,000 |
+| 2 | 40 | 50 | [우리의 선택](/ko/materials/resonator-ascension-materials/) ×3, [모스 엠버](/ko/materials/ascension-materials/) ×4, [중주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×10,000 |
+| 3 | 50 | 60 | [우리의 선택](/ko/materials/resonator-ascension-materials/) ×6, [모스 엠버](/ko/materials/ascension-materials/) ×8, [중주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×15,000 |
+| 4 | 60 | 70 | [우리의 선택](/ko/materials/resonator-ascension-materials/) ×9, [모스 엠버](/ko/materials/ascension-materials/) ×12, [고주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×20,000 |
+| 5 | 70 | 80 | [우리의 선택](/ko/materials/resonator-ascension-materials/) ×12, [모스 엠버](/ko/materials/ascension-materials/) ×16, [고주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×40,000 |
+| 6 | 80 | 90 | [우리의 선택](/ko/materials/resonator-ascension-materials/) ×16, [모스 엠버](/ko/materials/ascension-materials/) ×20, [전주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×80,000 |
 
 ## 스킬 레벨 UP 재료 합계
 
 | 재료 | 수량(스킬 Lv.2~10, 고유 스킬, 능력치 보너스) |
 | --- | --- |
-| 손상 날개 편광체 | 25 |
-| 저주파수 엑소스웜 성핵 | 25 |
-| 한쪽 날개 편광체 | 28 |
-| 중주파수 엑소스웜 성핵 | 28 |
-| 여러 날개 편광체 | 55 |
-| 고주파수 엑소스웜 성핵 | 40 |
-| 기억 속 금빛 | 26 |
-| 중첩 날개 편광체 | 67 |
-| 전주파수 엑소스웜 성핵 | 57 |
-| 클램 코인 | 2,030,000 |
+| [손상 날개 편광체](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [저주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [한쪽 날개 편광체](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [중주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [여러 날개 편광체](/ko/materials/weapon-and-skill-materials/) | 55 |
+| [고주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) | 40 |
+| [기억 속 금빛](/ko/materials/skill-upgrade-materials/) | 26 |
+| [중첩 날개 편광체](/ko/materials/weapon-and-skill-materials/) | 67 |
+| [전주파수 엑소스웜 성핵](/ko/materials/weapon-and-skill-materials/) | 57 |
+| [클램 코인](/ko/materials/) | 2,030,000 |
 
 ## 세부 메커니즘
 

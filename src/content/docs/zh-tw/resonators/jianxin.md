@@ -274,24 +274,24 @@ sources:
 
 | 階段 | 突破等級 | 新等級上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低頻囈語聲核 ×4、貝幣 ×5,000 |
-| 2 | 40 | 50 | 呼嘯岩拳 ×3、燈籠果 ×4、中頻囈語聲核 ×4、貝幣 ×10,000 |
-| 3 | 50 | 60 | 呼嘯岩拳 ×6、燈籠果 ×8、中頻囈語聲核 ×8、貝幣 ×15,000 |
-| 4 | 60 | 70 | 呼嘯岩拳 ×9、燈籠果 ×12、高頻囈語聲核 ×4、貝幣 ×20,000 |
-| 5 | 70 | 80 | 呼嘯岩拳 ×12、燈籠果 ×16、高頻囈語聲核 ×8、貝幣 ×40,000 |
-| 6 | 80 | 90 | 呼嘯岩拳 ×16、燈籠果 ×20、全頻囈語聲核 ×4、貝幣 ×80,000 |
+| 1 | 20 | 40 | [低頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×5,000 |
+| 2 | 40 | 50 | [呼嘯岩拳](/zh-tw/materials/resonator-ascension-materials/) ×3、[燈籠果](/zh-tw/materials/ascension-materials/) ×4、[中頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×10,000 |
+| 3 | 50 | 60 | [呼嘯岩拳](/zh-tw/materials/resonator-ascension-materials/) ×6、[燈籠果](/zh-tw/materials/ascension-materials/) ×8、[中頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×15,000 |
+| 4 | 60 | 70 | [呼嘯岩拳](/zh-tw/materials/resonator-ascension-materials/) ×9、[燈籠果](/zh-tw/materials/ascension-materials/) ×12、[高頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×20,000 |
+| 5 | 70 | 80 | [呼嘯岩拳](/zh-tw/materials/resonator-ascension-materials/) ×12、[燈籠果](/zh-tw/materials/ascension-materials/) ×16、[高頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×40,000 |
+| 6 | 80 | 90 | [呼嘯岩拳](/zh-tw/materials/resonator-ascension-materials/) ×16、[燈籠果](/zh-tw/materials/ascension-materials/) ×20、[全頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×80,000 |
 
 ## 技能升級材料總計
 
 | 材料 | 數量（技能 2–10 級、固有技能、屬性加成） |
 | --- | --- |
-| 聲律種核 | 25 |
-| 低頻囈語聲核 | 25 |
-| 聲律萌芽 | 28 |
-| 中頻囈語聲核 | 28 |
-| 聲律新葉 | 55 |
-| 高頻囈語聲核 | 40 |
-| 不息壞滅 | 26 |
-| 聲律花蕾 | 67 |
-| 全頻囈語聲核 | 57 |
-| 貝幣 | 2,030,000 |
+| [聲律種核](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [低頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [聲律萌芽](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [中頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [聲律新葉](/zh-tw/materials/weapon-and-skill-materials/) | 55 |
+| [高頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) | 40 |
+| [不息壞滅](/zh-tw/materials/skill-upgrade-materials/) | 26 |
+| [聲律花蕾](/zh-tw/materials/weapon-and-skill-materials/) | 67 |
+| [全頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) | 57 |
+| [貝幣](/zh-tw/materials/) | 2,030,000 |

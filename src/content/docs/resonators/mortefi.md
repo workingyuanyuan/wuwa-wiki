@@ -251,24 +251,24 @@ Combat mechanics: [Tune Break](/systems/combat/#tune-break)
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Whisperin Core ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Rage Tacet Core ×3, Coriolus ×4, MF Whisperin Core ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Rage Tacet Core ×6, Coriolus ×8, MF Whisperin Core ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Rage Tacet Core ×9, Coriolus ×12, HF Whisperin Core ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Rage Tacet Core ×12, Coriolus ×16, HF Whisperin Core ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Rage Tacet Core ×16, Coriolus ×20, FF Whisperin Core ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Rage Tacet Core](/materials/resonator-ascension-materials/) ×3, [Coriolus](/materials/ascension-materials/) ×4, [MF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Rage Tacet Core](/materials/resonator-ascension-materials/) ×6, [Coriolus](/materials/ascension-materials/) ×8, [MF Whisperin Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Rage Tacet Core](/materials/resonator-ascension-materials/) ×9, [Coriolus](/materials/ascension-materials/) ×12, [HF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Rage Tacet Core](/materials/resonator-ascension-materials/) ×12, [Coriolus](/materials/ascension-materials/) ×16, [HF Whisperin Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Rage Tacet Core](/materials/resonator-ascension-materials/) ×16, [Coriolus](/materials/ascension-materials/) ×20, [FF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Impure Phlogiston | 25 |
-| LF Whisperin Core | 25 |
-| Extracted Phlogiston | 28 |
-| MF Whisperin Core | 28 |
-| Refined Phlogiston | 55 |
-| HF Whisperin Core | 40 |
-| Monument Bell | 26 |
-| Flawless Phlogiston | 67 |
-| FF Whisperin Core | 57 |
-| Shell Credit | 2,030,000 |
+| [Impure Phlogiston](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Whisperin Core](/materials/weapon-and-skill-materials/) | 25 |
+| [Extracted Phlogiston](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Whisperin Core](/materials/weapon-and-skill-materials/) | 28 |
+| [Refined Phlogiston](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Whisperin Core](/materials/weapon-and-skill-materials/) | 40 |
+| [Monument Bell](/materials/skill-upgrade-materials/) | 26 |
+| [Flawless Phlogiston](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Whisperin Core](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |

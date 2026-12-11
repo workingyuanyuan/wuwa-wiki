@@ -361,27 +361,27 @@ sources:
 
 | 단계 | 돌파 레벨 | 새 레벨 상한 | 재료 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 파손된 엑소스웜 펜던트 ×4, 클램 코인 ×5,000 |
-| 2 | 40 | 50 | 우리의 선택 ×3, 아르티메틱 셸 ×4, 허름한 엑소스웜 펜던트 ×4, 클램 코인 ×10,000 |
-| 3 | 50 | 60 | 우리의 선택 ×6, 아르티메틱 셸 ×8, 허름한 엑소스웜 펜던트 ×8, 클램 코인 ×15,000 |
-| 4 | 60 | 70 | 우리의 선택 ×9, 아르티메틱 셸 ×12, 흠집이 있는 엑소스웜 펜던트 ×4, 클램 코인 ×20,000 |
-| 5 | 70 | 80 | 우리의 선택 ×12, 아르티메틱 셸 ×16, 흠집이 있는 엑소스웜 펜던트 ×8, 클램 코인 ×40,000 |
-| 6 | 80 | 90 | 우리의 선택 ×16, 아르티메틱 셸 ×20, 완전한 엑소스웜 펜던트 ×4, 클램 코인 ×80,000 |
+| 1 | 20 | 40 | [파손된 엑소스웜 펜던트](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×5,000 |
+| 2 | 40 | 50 | [우리의 선택](/ko/materials/resonator-ascension-materials/) ×3, [아르티메틱 셸](/ko/materials/ascension-materials/) ×4, [허름한 엑소스웜 펜던트](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×10,000 |
+| 3 | 50 | 60 | [우리의 선택](/ko/materials/resonator-ascension-materials/) ×6, [아르티메틱 셸](/ko/materials/ascension-materials/) ×8, [허름한 엑소스웜 펜던트](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×15,000 |
+| 4 | 60 | 70 | [우리의 선택](/ko/materials/resonator-ascension-materials/) ×9, [아르티메틱 셸](/ko/materials/ascension-materials/) ×12, [흠집이 있는 엑소스웜 펜던트](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×20,000 |
+| 5 | 70 | 80 | [우리의 선택](/ko/materials/resonator-ascension-materials/) ×12, [아르티메틱 셸](/ko/materials/ascension-materials/) ×16, [흠집이 있는 엑소스웜 펜던트](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×40,000 |
+| 6 | 80 | 90 | [우리의 선택](/ko/materials/resonator-ascension-materials/) ×16, [아르티메틱 셸](/ko/materials/ascension-materials/) ×20, [완전한 엑소스웜 펜던트](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×80,000 |
 
 ## 스킬 레벨 UP 재료 합계
 
 | 재료 | 수량(스킬 Lv.2~10, 고유 스킬, 능력치 보너스) |
 | --- | --- |
-| 저주파수 비명 이상 결정 조각 | 25 |
-| 파손된 엑소스웜 펜던트 | 25 |
-| 중주파수 비명 이상 결정 조각 | 28 |
-| 허름한 엑소스웜 펜던트 | 28 |
-| 고주파수 비명 이상 결정 조각 | 55 |
-| 흠집이 있는 엑소스웜 펜던트 | 40 |
-| 기억 속 금빛 | 26 |
-| 전주파수 비명 이상 결정 조각 | 67 |
-| 완전한 엑소스웜 펜던트 | 57 |
-| 클램 코인 | 2,030,000 |
+| [저주파수 비명 이상 결정 조각](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [파손된 엑소스웜 펜던트](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [중주파수 비명 이상 결정 조각](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [허름한 엑소스웜 펜던트](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [고주파수 비명 이상 결정 조각](/ko/materials/weapon-and-skill-materials/) | 55 |
+| [흠집이 있는 엑소스웜 펜던트](/ko/materials/weapon-and-skill-materials/) | 40 |
+| [기억 속 금빛](/ko/materials/skill-upgrade-materials/) | 26 |
+| [전주파수 비명 이상 결정 조각](/ko/materials/weapon-and-skill-materials/) | 67 |
+| [완전한 엑소스웜 펜던트](/ko/materials/weapon-and-skill-materials/) | 57 |
+| [클램 코인](/ko/materials/) | 2,030,000 |
 
 ## 세부 메커니즘
 

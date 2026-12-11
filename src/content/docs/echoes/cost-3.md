@@ -16,64 +16,64 @@ sources:
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
 ---
 
-| Name | Class | Sonata | Cooldown |
-| --- | --- | --- | --- |
-| Hoochief | Elite Class | Rejuvenating Glow, Sierra Gale | 15 s |
-| Carapace | Elite Class | Moonlit Clouds, Sierra Gale | 15 s |
-| Autopuppet Scout | Elite Class | Celestial Light, Freezing Frost | 15 s |
-| Violet-Feathered Heron | Elite Class | Molten Rift, Void Thunder | 15 s |
-| Cyan-Feathered Heron | Elite Class | Sierra Gale, Celestial Light | 15 s |
-| Stonewall Bracer | Elite Class | Rejuvenating Glow, Moonlit Clouds | 15 s |
-| Flautist | Elite Class | Lingering Tunes, Void Thunder | 15 s |
-| Tambourinist | Elite Class | Freezing Frost, Havoc Eclipse | 15 s |
-| Rocksteady Guardian | Elite Class | Rejuvenating Glow, Celestial Light | 15 s |
-| Chasm Guardian | Elite Class | Lingering Tunes, Rejuvenating Glow | 15 s |
-| Viridblaze Saurian | Elite Class | Moonlit Clouds, Molten Rift | 15 s |
-| Roseshroom | Elite Class | Freezing Frost, Havoc Eclipse | 15 s |
-| Havoc Dreadmane | Elite Class | Molten Rift, Havoc Eclipse | 15 s |
-| Spearback | Elite Class | Lingering Tunes, Moonlit Clouds | 15 s |
-| Glacio Dreadmane | Elite Class | Moonlit Clouds, Freezing Frost | 20 s |
-| Lumiscale Construct | Elite Class | Void Thunder, Freezing Frost | 15 s |
-| Lightcrusher | Elite Class | Celestial Light | 15 s |
-| Questless Knight | Elite Class | Frosty Resolve, Midnight Veil | 20 s |
-| Diurnus Knight | Elite Class | Eternal Radiance, Tidebreaking Courage | 15 s |
-| Nocturnus Knight | Elite Class | Midnight Veil, Empyrean Anthem | 15 s |
-| Abyssal Patricius | Elite Class | Empyrean Anthem, Frosty Resolve | 15 s |
-| Abyssal Gladius | Elite Class | Tidebreaking Courage, Midnight Veil, Thread of Severed Fate | 15 s |
-| Abyssal Mercator | Elite Class | Frosty Resolve, Eternal Radiance | 15 s |
-| Chop Chop | Elite Class | Tidebreaking Courage, Empyrean Anthem, Dream of the Lost | 15 s |
-| Vitreum Dancer | Elite Class | Empyrean Anthem, Eternal Radiance | 20 s |
-| Cuddle Wuddle | Elite Class | Midnight Veil, Frosty Resolve | 20 s |
-| Rage Against the Statue | Elite Class | Eternal Radiance, Gusts of Welkin, Law of Harmony | 20 s |
-| Hurriclaw | Elite Class | Tidebreaking Courage, Gusts of Welkin, Crown of Valor | 20 s |
-| Capitaneus | Elite Class | Gusts of Welkin, Eternal Radiance, Windward Pilgrimage | 20 s |
-| Pilgrim's Shell | Elite Class | Windward Pilgrimage, Flaming Clawprint | 15 s |
-| Kerasaur | Elite Class | Windward Pilgrimage, Flaming Clawprint, Flamewing's Shadow | 15 s |
-| Nightmare: Tambourinist | Elite Class | Dream of the Lost | 15 s |
-| Corrosaurus | Elite Class | Flaming Clawprint, Flamewing's Shadow | 20 s |
-| Nightmare: Violet-Feathered Heron | Elite Class | Crown of Valor | 15 s |
-| Nightmare: Cyan-Feathered Heron | Elite Class | Law of Harmony | 15 s |
-| Nightmare: Viridblaze Saurian | Elite Class | Flamewing's Shadow | 15 s |
-| Nightmare: Roseshroom | Elite Class | Thread of Severed Fate | 15 s |
-| Twin Nova: Nebulous Cannon | Elite Class | Rite of Gilded Revelation, Chromatic Foam | 8 s |
-| Twin Nova: Collapsar Blade | Elite Class | Rite of Gilded Revelation, Trailblazing Star, Sound of True Name | 8 s |
-| Flora Reindeer | Elite Class | Rite of Gilded Revelation, Reel of Spliced Memories | 15 s |
-| Mining Reindeer | Elite Class | Pact of Neonlight Leap, Reel of Spliced Memories | 20 s |
-| Ironhoof | Elite Class | Pact of Neonlight Leap, Wishes of Quiet Snowfall, Reel of Spliced Memories | 15 s |
-| Spacetrek Explorer | Elite Class | Halo of Starry Radiance, Chromatic Foam, Sound of True Name | 20 s |
-| Sabercat Reaver | Elite Class | Pact of Neonlight Leap, Halo of Starry Radiance, Sound of True Name | 15 s |
-| Sabercat Prowler | Elite Class | Pact of Neonlight Leap, Halo of Starry Radiance, Sound of True Name | 15 s |
-| Frostbite Coleoid | Elite Class | Halo of Starry Radiance, Wishes of Quiet Snowfall | 15 s |
-| Windlash Coleoid | Elite Class | Rite of Gilded Revelation, Wishes of Quiet Snowfall | 15 s |
-| Kronablight | Elite Class | Trailblazing Star, Chromatic Foam | 15 s |
-| Reminiscence: Kronaclaw | Elite Class | Trailblazing Star, Chromatic Foam | 15 s |
-| Glommoth | Elite Class | Trailblazing Star, Wishes of Quiet Snowfall | 20 s |
-| Voidwing Moth | Elite Class | Reel of Spliced Memories | 25 s |
-| Fog Lionarch | Elite Class | Song of Feathered Trace, Heart of Evil's Purge, Lamp of Nether Road | 20 s |
-| Forbidden Bastion | Elite Class | Song of Feathered Trace, Heart of Evil's Purge, Lamp of Nether Road | 20 s |
-| Skywatch Lancer | Elite Class | Flash of Electric Reflection, Flower of Tinged Yearning | 15 s |
-| Formrender | Elite Class | Heart of Sworn Vigil, Flower of Tinged Yearning | 20 s |
-| Soulfrayer | Elite Class | Heart of Sworn Vigil, Flash of Electric Reflection | 20 s |
+| Name | Class | Sonata | Cooldown | Dropped by |
+| --- | --- | --- | --- | --- |
+| Hoochief | Elite Class | Rejuvenating Glow, Sierra Gale | 15 s | [Hoochief Cyclone](/enemies/elite-class/), [Hoochief Menace](/enemies/elite-class/) |
+| Carapace | Elite Class | Moonlit Clouds, Sierra Gale | 15 s | [Carapace](/enemies/elite-class/) |
+| Autopuppet Scout | Elite Class | Celestial Light, Freezing Frost | 15 s | [Autopuppet Scout](/enemies/elite-class/) |
+| Violet-Feathered Heron | Elite Class | Molten Rift, Void Thunder | 15 s | [Violet-Feathered Heron](/enemies/elite-class/) |
+| Cyan-Feathered Heron | Elite Class | Sierra Gale, Celestial Light | 15 s | [Cyan-Feathered Heron](/enemies/elite-class/) |
+| Stonewall Bracer | Elite Class | Rejuvenating Glow, Moonlit Clouds | 15 s | [Stonewall Bracer](/enemies/elite-class/) |
+| Flautist | Elite Class | Lingering Tunes, Void Thunder | 15 s | [Flautist](/enemies/elite-class/) |
+| Tambourinist | Elite Class | Freezing Frost, Havoc Eclipse | 15 s | [Tambourinist](/enemies/elite-class/) |
+| Rocksteady Guardian | Elite Class | Rejuvenating Glow, Celestial Light | 15 s | [Rocksteady Guardian](/enemies/elite-class/) |
+| Chasm Guardian | Elite Class | Lingering Tunes, Rejuvenating Glow | 15 s | [Chasm Guardian](/enemies/elite-class/) |
+| Viridblaze Saurian | Elite Class | Moonlit Clouds, Molten Rift | 15 s | [Viridblaze Saurian](/enemies/elite-class/) |
+| Roseshroom | Elite Class | Freezing Frost, Havoc Eclipse | 15 s | [Roseshroom](/enemies/elite-class/) |
+| Havoc Dreadmane | Elite Class | Molten Rift, Havoc Eclipse | 15 s | [Havoc Dreadmane](/enemies/elite-class/) |
+| Spearback | Elite Class | Lingering Tunes, Moonlit Clouds | 15 s | [Spearback](/enemies/elite-class/) |
+| Glacio Dreadmane | Elite Class | Moonlit Clouds, Freezing Frost | 20 s | [Glacio Dreadmane](/enemies/elite-class/) |
+| Lumiscale Construct | Elite Class | Void Thunder, Freezing Frost | 15 s | [Lumiscale Construct](/enemies/elite-class/) |
+| Lightcrusher | Elite Class | Celestial Light | 15 s | [Lightcrusher](/enemies/elite-class/) |
+| Questless Knight | Elite Class | Frosty Resolve, Midnight Veil | 20 s | [Questless Knight](/enemies/elite-class/) |
+| Diurnus Knight | Elite Class | Eternal Radiance, Tidebreaking Courage | 15 s | [Diurnus Knight](/enemies/elite-class/) |
+| Nocturnus Knight | Elite Class | Midnight Veil, Empyrean Anthem | 15 s | [Nocturnus Knight](/enemies/elite-class/) |
+| Abyssal Patricius | Elite Class | Empyrean Anthem, Frosty Resolve | 15 s | [Abyssal Patricius](/enemies/elite-class/) |
+| Abyssal Gladius | Elite Class | Tidebreaking Courage, Midnight Veil, Thread of Severed Fate | 15 s | [Abyssal Gladius](/enemies/elite-class/) |
+| Abyssal Mercator | Elite Class | Frosty Resolve, Eternal Radiance | 15 s | [Abyssal Mercator](/enemies/elite-class/) |
+| Chop Chop | Elite Class | Tidebreaking Courage, Empyrean Anthem, Dream of the Lost | 15 s | [Chop Chop](/enemies/elite-class/) |
+| Vitreum Dancer | Elite Class | Empyrean Anthem, Eternal Radiance | 20 s | [Vitreum Dancer](/enemies/elite-class/) |
+| Cuddle Wuddle | Elite Class | Midnight Veil, Frosty Resolve | 20 s | [Cuddle Wuddle](/enemies/elite-class/) |
+| Rage Against the Statue | Elite Class | Eternal Radiance, Gusts of Welkin, Law of Harmony | 20 s | [Rage Against the Statue](/enemies/elite-class/) |
+| Hurriclaw | Elite Class | Tidebreaking Courage, Gusts of Welkin, Crown of Valor | 20 s | [Hurriclaw](/enemies/elite-class/) |
+| Capitaneus | Elite Class | Gusts of Welkin, Eternal Radiance, Windward Pilgrimage | 20 s | [Capitaneus](/enemies/elite-class/) |
+| Pilgrim's Shell | Elite Class | Windward Pilgrimage, Flaming Clawprint | 15 s | [Pilgrim's Shell](/enemies/elite-class/) |
+| Kerasaur | Elite Class | Windward Pilgrimage, Flaming Clawprint, Flamewing's Shadow | 15 s | [Kerasaur](/enemies/elite-class/) |
+| Nightmare: Tambourinist | Elite Class | Dream of the Lost | 15 s | [Nightmare: Tambourinist](/enemies/elite-class/) |
+| Corrosaurus | Elite Class | Flaming Clawprint, Flamewing's Shadow | 20 s | [Corrosaurus](/enemies/elite-class/) |
+| Nightmare: Violet-Feathered Heron | Elite Class | Crown of Valor | 15 s | [Nightmare: Violet-Feathered Heron](/enemies/elite-class/) |
+| Nightmare: Cyan-Feathered Heron | Elite Class | Law of Harmony | 15 s | [Nightmare: Cyan-Feathered Heron](/enemies/elite-class/) |
+| Nightmare: Viridblaze Saurian | Elite Class | Flamewing's Shadow | 15 s | [Nightmare: Viridblaze Saurian](/enemies/elite-class/) |
+| Nightmare: Roseshroom | Elite Class | Thread of Severed Fate | 15 s | [Nightmare: Roseshroom](/enemies/elite-class/) |
+| Twin Nova: Nebulous Cannon | Elite Class | Rite of Gilded Revelation, Chromatic Foam | 8 s | [Twin Nova: Nebulous Cannon](/enemies/elite-class/) |
+| Twin Nova: Collapsar Blade | Elite Class | Rite of Gilded Revelation, Trailblazing Star, Sound of True Name | 8 s | [Twin Nova: Collapsar Blade](/enemies/elite-class/) |
+| Flora Reindeer | Elite Class | Rite of Gilded Revelation, Reel of Spliced Memories | 15 s | [Flora Reindeer](/enemies/elite-class/) |
+| Mining Reindeer | Elite Class | Pact of Neonlight Leap, Reel of Spliced Memories | 20 s | [Mining Reindeer](/enemies/elite-class/) |
+| Ironhoof | Elite Class | Pact of Neonlight Leap, Wishes of Quiet Snowfall, Reel of Spliced Memories | 15 s | [Ironhoof](/enemies/elite-class/) |
+| Spacetrek Explorer | Elite Class | Halo of Starry Radiance, Chromatic Foam, Sound of True Name | 20 s | [Spacetrek Explorer](/enemies/elite-class/) |
+| Sabercat Reaver | Elite Class | Pact of Neonlight Leap, Halo of Starry Radiance, Sound of True Name | 15 s | [Sabercat Reaver](/enemies/elite-class/) |
+| Sabercat Prowler | Elite Class | Pact of Neonlight Leap, Halo of Starry Radiance, Sound of True Name | 15 s | [Sabercat Prowler](/enemies/elite-class/) |
+| Frostbite Coleoid | Elite Class | Halo of Starry Radiance, Wishes of Quiet Snowfall | 15 s | [Frostbite Coleoid](/enemies/elite-class/) |
+| Windlash Coleoid | Elite Class | Rite of Gilded Revelation, Wishes of Quiet Snowfall | 15 s | [Windlash Coleoid](/enemies/elite-class/) |
+| Kronablight | Elite Class | Trailblazing Star, Chromatic Foam | 15 s | [Kronablight](/enemies/elite-class/) |
+| Reminiscence: Kronaclaw | Elite Class | Trailblazing Star, Chromatic Foam | 15 s | [Kronaclaw](/enemies/elite-class/) |
+| Glommoth | Elite Class | Trailblazing Star, Wishes of Quiet Snowfall | 20 s | [Glommoth](/enemies/elite-class/) |
+| Voidwing Moth | Elite Class | Reel of Spliced Memories | 25 s | [Voidwing Moth](/enemies/elite-class/) |
+| Fog Lionarch | Elite Class | Song of Feathered Trace, Heart of Evil's Purge, Lamp of Nether Road | 20 s | [Fog Lionarch](/enemies/elite-class/) |
+| Forbidden Bastion | Elite Class | Song of Feathered Trace, Heart of Evil's Purge, Lamp of Nether Road | 20 s | [Forbidden Bastion](/enemies/elite-class/) |
+| Skywatch Lancer | Elite Class | Flash of Electric Reflection, Flower of Tinged Yearning | 15 s | [Skywatch Lancer](/enemies/elite-class/) |
+| Formrender | Elite Class | Heart of Sworn Vigil, Flower of Tinged Yearning | 20 s | [Formrender](/enemies/elite-class/) |
+| Soulfrayer | Elite Class | Heart of Sworn Vigil, Flash of Electric Reflection | 20 s | [Soulfrayer](/enemies/elite-class/) |
 
 ## Elite Class
 

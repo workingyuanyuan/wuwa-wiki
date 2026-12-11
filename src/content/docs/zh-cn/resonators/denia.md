@@ -415,27 +415,27 @@ sources:
 
 | 阶段 | 突破等级 | 新等级上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低频锐棱声核 ×4、贝币 ×5,000 |
-| 2 | 40 | 50 | 不熄的裁决 ×3、星之梦 ×4、中频锐棱声核 ×4、贝币 ×10,000 |
-| 3 | 50 | 60 | 不熄的裁决 ×6、星之梦 ×8、中频锐棱声核 ×8、贝币 ×15,000 |
-| 4 | 60 | 70 | 不熄的裁决 ×9、星之梦 ×12、高频锐棱声核 ×4、贝币 ×20,000 |
-| 5 | 70 | 80 | 不熄的裁决 ×12、星之梦 ×16、高频锐棱声核 ×8、贝币 ×40,000 |
-| 6 | 80 | 90 | 不熄的裁决 ×16、星之梦 ×20、全频锐棱声核 ×4、贝币 ×80,000 |
+| 1 | 20 | 40 | [低频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×5,000 |
+| 2 | 40 | 50 | [不熄的裁决](/zh-cn/materials/resonator-ascension-materials/) ×3、[星之梦](/zh-cn/materials/ascension-materials/) ×4、[中频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×10,000 |
+| 3 | 50 | 60 | [不熄的裁决](/zh-cn/materials/resonator-ascension-materials/) ×6、[星之梦](/zh-cn/materials/ascension-materials/) ×8、[中频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) ×8、[贝币](/zh-cn/materials/) ×15,000 |
+| 4 | 60 | 70 | [不熄的裁决](/zh-cn/materials/resonator-ascension-materials/) ×9、[星之梦](/zh-cn/materials/ascension-materials/) ×12、[高频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×20,000 |
+| 5 | 70 | 80 | [不熄的裁决](/zh-cn/materials/resonator-ascension-materials/) ×12、[星之梦](/zh-cn/materials/ascension-materials/) ×16、[高频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) ×8、[贝币](/zh-cn/materials/) ×40,000 |
+| 6 | 80 | 90 | [不熄的裁决](/zh-cn/materials/resonator-ascension-materials/) ×16、[星之梦](/zh-cn/materials/ascension-materials/) ×20、[全频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×80,000 |
 
 ## 技能升级材料总计
 
 | 材料 | 数量（技能 2–10 级、固有技能、属性加成） |
 | --- | --- |
-| 拼凑的弦线 | 25 |
-| 低频锐棱声核 | 25 |
-| 断续的弦线 | 28 |
-| 中频锐棱声核 | 28 |
-| 凝固的弦线 | 55 |
-| 高频锐棱声核 | 40 |
-| 质问的我们 | 26 |
-| 如歌的弦线 | 67 |
-| 全频锐棱声核 | 57 |
-| 贝币 | 2,030,000 |
+| [拼凑的弦线](/zh-cn/materials/weapon-and-skill-materials/) | 25 |
+| [低频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) | 25 |
+| [断续的弦线](/zh-cn/materials/weapon-and-skill-materials/) | 28 |
+| [中频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) | 28 |
+| [凝固的弦线](/zh-cn/materials/weapon-and-skill-materials/) | 55 |
+| [高频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) | 40 |
+| [质问的我们](/zh-cn/materials/skill-upgrade-materials/) | 26 |
+| [如歌的弦线](/zh-cn/materials/weapon-and-skill-materials/) | 67 |
+| [全频锐棱声核](/zh-cn/materials/weapon-and-skill-materials/) | 57 |
+| [贝币](/zh-cn/materials/) | 2,030,000 |
 
 ## 机制细节
 

@@ -298,24 +298,24 @@ Combat mechanics: [Tune Break](/systems/combat/#tune-break)
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Whisperin Core ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Topological Confinement ×3, Nova ×4, MF Whisperin Core ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Topological Confinement ×6, Nova ×8, MF Whisperin Core ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Topological Confinement ×9, Nova ×12, HF Whisperin Core ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Topological Confinement ×12, Nova ×16, HF Whisperin Core ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Topological Confinement ×16, Nova ×20, FF Whisperin Core ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Topological Confinement](/materials/resonator-ascension-materials/) ×3, [Nova](/materials/ascension-materials/) ×4, [MF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Topological Confinement](/materials/resonator-ascension-materials/) ×6, [Nova](/materials/ascension-materials/) ×8, [MF Whisperin Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Topological Confinement](/materials/resonator-ascension-materials/) ×9, [Nova](/materials/ascension-materials/) ×12, [HF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Topological Confinement](/materials/resonator-ascension-materials/) ×12, [Nova](/materials/ascension-materials/) ×16, [HF Whisperin Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Topological Confinement](/materials/resonator-ascension-materials/) ×16, [Nova](/materials/ascension-materials/) ×20, [FF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Inert Metallic Drip | 25 |
-| LF Whisperin Core | 25 |
-| Reactive Metallic Drip | 28 |
-| MF Whisperin Core | 28 |
-| Polarized Metallic Drip | 55 |
-| HF Whisperin Core | 40 |
-| Dreamless Feather | 26 |
-| Heterized Metallic Drip | 67 |
-| FF Whisperin Core | 57 |
-| Shell Credit | 2,030,000 |
+| [Inert Metallic Drip](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Whisperin Core](/materials/weapon-and-skill-materials/) | 25 |
+| [Reactive Metallic Drip](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Whisperin Core](/materials/weapon-and-skill-materials/) | 28 |
+| [Polarized Metallic Drip](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Whisperin Core](/materials/weapon-and-skill-materials/) | 40 |
+| [Dreamless Feather](/materials/skill-upgrade-materials/) | 26 |
+| [Heterized Metallic Drip](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Whisperin Core](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |

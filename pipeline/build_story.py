@@ -1,8 +1,11 @@
-"""Write records/story/<node>.json: the main story, one record per act, as the client gives it.
+"""Write records/story/<node>.json: the story, one record per node of the in-game quest tree, as
+the client gives it: the main story (one record per act) and the companion stories.
 
-An act is a node of the in-game quest tree (BinData/QuestTree/questtreenode.json) with QuestType 1
-that records/released.json lists under "story" (fail closed). Its quests are the node's
-QuestArray, in that order. For each quest:
+A node of the quest tree (BinData/QuestTree/questtreenode.json) is written when its QuestType is
+in WRITTEN (1 main story, 2 companion stories) and records/released.json lists it under "story"
+(fail closed). `type` names its quests' type (QuestData Type; its QuestTypeName in
+BinData/questtype/questtype.json: Main Quests, Companion Stories); a main-story act also has its
+`label` (Chapter I Act I). Its quests are the node's QuestArray, in that order. For each quest:
 
 - steps: the story review's order of the quest (BinData/PlotHandBook/plothandbookconfig.json):
   each step is either a quest objective (TidTip) or a flow state, whose ShowTalk actions give the
@@ -13,7 +16,9 @@ QuestArray, in that order. For each quest:
   Where the act's quests have no story review entry of their own, an entry whose quest is in no
   act gives them: each of its steps belongs to the quest of the act whose objective (the quest id
   in the TidTip key) or quest nodes (the flow state) it names, in the act's order; a step that
-  names none stays with the quest before it.
+  names none stays with the quest before it. Where they have none either, the entry of another
+  quest of the node gives them in the same way (a companion story's whole review can stand in the
+  entry of its last quest).
 - other: the flow states that the quest's own nodes (BinData/QuestNodeData) play and the story
   review does not list, in the order of the quest's nodes.
 
@@ -23,13 +28,16 @@ value the player set ({Cus:Var...Key=K}) is recorded once per value that the flo
 actions give K from a text (a team name picked from a choice). A
 choice is {options: [{text, lines}]}: each option with the lines of its branch up to the first
 line that every option reaches, where the dialogue goes on. Branches follow JumpTalk and
-FinishTalk; an option without either goes on to the next talk item.
+FinishTalk; an option without either goes on to the next talk item. A talk item of type QTE is a
+quick-time event, not a choice: its options are the event's outcomes, whose labels the client does
+not show (zh-Hans marks them dnt/, do not translate); the dialogue goes on where every outcome
+leads, and a node whose outcomes lead to different lines is held back.
 
 A quest with no story review entry, none from such an entry, no flow state with lines in its nodes
 and no objective text holds no story and is left out of its act. An act is held back (no record,
 a line on stdout) when another quest has no story review entry, when a flow state the story
-review names is in its flow but not in flowstate.json, or when a line of the act is missing in a
-language. A text that only the mainland (zh-Hans) text map holds is left out: the global
+review names is not in flowstate.json while flow.json lists the state or lacks its flow
+altogether, or when a line of the node is missing in a language. A text that only the mainland (zh-Hans) text map holds is left out: the global
 client, whose four languages lack it, does not show it. Texts go through gametext.py like every
 other record.
 
@@ -46,6 +54,11 @@ from build_records import RECORDS, slugify, table, write_json  # noqa: E402
 from gametext import GameText, TextError  # noqa: E402
 
 STORY = RECORDS / 'story'
+# The quest tree types written (questtreenode QuestType): 1 the main story, one record per act; 2 the
+# companion stories. Types 3 (exploration quests) and 5 (tales quests) have no story review entry,
+# and the order the quests' own nodes give did not reproduce the story review's order of the main
+# quests (pipeline/README.md), so they are not written; type 4 (side quests) is not written either.
+WRITTEN = (1, 2)
 GLOBAL = ('en', 'zh-tw', 'ja', 'ko')
 NO_TEXT = ('NoTextItem', 'VisualNovelNoTextItem')
 SETVAR = re.compile(r'"Name":"SetVar","Params":\{"VarLeft":\{"Type":"String","Source":"Global","Keyword":"(\w+)"\},'
@@ -160,6 +173,19 @@ class Story:
 					else:
 						self.notes['line without text'] += 1
 				opts = t.get('Options')
+				if opts and t.get('Type') == 'QTE':
+					# a quick-time event: its options are the event's outcomes (success, failure), whose
+					# labels the client does not show (zh-Hans marks them dnt/, do not translate; en
+					# leaves them empty); the dialogue goes on where every outcome leads
+					targets = [jump(o.get('Actions'), k) for o in opts]
+					reached = [reach(x, {k}) for x in targets]
+					common = [x for x in reached[0] if all(x in r for r in reached[1:])] if all(reached) else []
+					join = common[0] if common else None
+					if any(seq(x, stop | {k, join} - {None}) for x in targets if x != join):
+						raise Held(f'{w}: the outcomes of a quick-time event lead to different lines')
+					self.notes['quick-time event, outcomes not shown'] += 1
+					k = join
+					continue
 				if not opts:
 					k = jump(t.get('Actions'), k)
 					continue
@@ -214,28 +240,51 @@ class Story:
 			raise Held(f'{where}: a story review step names quests {sorted(who)}')
 		return next(iter(who), None)
 
+	def named(self, rid, qids, where):
+		"""The quests of the act that the steps of story review entry `rid` name."""
+		return {self.claim(st, qids, f'{where} review {rid}') for st in self.review[rid]} - {None}
+
+	def split(self, rid, qids, where):
+		"""The steps of story review entry `rid` per quest of the act: each step goes to the quest it
+		names (claim), a step that names none to the quest before it."""
+		parts, cur = {}, None
+		for st in self.review[rid]:
+			o = self.claim(st, qids, f'{where} review {rid}')
+			if o is not None:
+				if cur is not None and qids.index(o) < qids.index(cur):
+					raise Held(f'{where}: story review {rid} goes back from quest {cur} to {o}')
+				cur = o
+			if cur is None:
+				raise Held(f'{where}: story review {rid} opens with a step that names no quest of the act')
+			parts.setdefault(cur, []).append(st)
+		return parts
+
 	def reviews(self, qids, where):
-		"""Each quest's story review steps: its own entry, else its part of an entry no act lists."""
+		"""Each quest's story review steps: its own entry, else its part of an entry no act lists,
+		else its part of the entry of another quest of the same node."""
 		out = {q: self.review[q] for q in qids if q in self.review}
 		lacking = {q for q in qids if q not in out}
 		for rid in self.orphans if lacking else []:
-			steps = self.review[rid]
-			owners = [self.claim(st, qids, f'{where} review {rid}') for st in steps]
-			if not lacking & set(owners):
+			if not lacking & self.named(rid, qids, where):
 				continue
-			parts, cur = {}, None
-			for st, o in zip(steps, owners):
-				if o is not None:
-					if cur is not None and qids.index(o) < qids.index(cur):
-						raise Held(f'{where}: story review {rid} goes back from quest {cur} to {o}')
-					cur = o
-				if cur is None:
-					raise Held(f'{where}: story review {rid} opens with a step that names no quest of the act')
-				parts.setdefault(cur, []).append(st)
+			parts = self.split(rid, qids, where)
 			if set(parts) & set(out):
 				raise Held(f'{where}: story review {rid} gives steps to quests {sorted(set(parts) & set(out))}, which have their own')
 			out.update(parts)
 			self.notes['quests from a story review entry of no act'] += len(parts)
+		# a node's story can stand in the entry of one of its quests (the last quest of a companion
+		# story), whose steps name the node's other quests, which have no entry of their own
+		still = {q for q in qids if q not in out}
+		for rid in [q for q in qids if q in self.review] if still else []:
+			if not still & self.named(rid, qids, where):
+				continue
+			parts = self.split(rid, qids, where)
+			if set(parts) - still - {rid}:
+				raise Held(f'{where}: story review {rid} gives steps to quests {sorted(set(parts) - still - {rid})}, which have their own')
+			del out[rid]
+			out.update(parts)
+			still -= set(parts)
+			self.notes['quests from the story review entry of another quest of the node'] += len(set(parts) - {rid})
 		return out
 
 	def quest(self, qid, where, review):
@@ -305,50 +354,60 @@ def main():
 	s = Story()
 	nodes = table('QuestTree/questtreenode')
 	chapters = {c['Id']: c for c in table('QuestTree/questtreechapter')}
+	qtypes = {t['Id']: t for t in table('questtype/questtype')}
 	order = tree_order(nodes)
 	by_id = {x['Id']: x for x in nodes}
-	acts = [by_id[i] for i in order if by_id[i]['QuestType'] == 1 and str(i) in released]
+	todo = [by_id[i] for i in order if by_id[i]['QuestType'] in WRITTEN and str(i) in released]
 	if '--acts' in sys.argv:
 		only = {int(x) for x in sys.argv[sys.argv.index('--acts') + 1].split(',')}
-		acts = [x for x in acts if x['Id'] in only]
+		todo = [x for x in todo if x['Id'] in only]
 	for p in STORY.glob('*.json'):
 		p.unlink()
-	written, held = [], []
-	for n, x in enumerate(acts):
+	written, held, n = [], [], Counter()
+	for x in todo:
 		where = f'story {x["Id"]}'
+		k, n[x['QuestType']] = n[x['QuestType']], n[x['QuestType']] + 1
 		try:
-			rec = {'id': x['Id'], 'order': n,
-				'chapter': {'id': x['ChapterId'], 'names': s.text(chapters[x['ChapterId']]['Name'], f'{where} chapter')},
-				'label': s.text(x['QuestChapterName'], f'{where} label'),
-				'names': s.text(x['Name'], f'{where} name'),
-				'release': released[str(x['Id'])],
-				'quests': []}
+			kinds = {s.quests[q]['Type'] for q in x['QuestArray']}
+			if len(kinds) != 1:
+				raise Held(f'{where}: quests of the types {sorted(kinds)}')
+			kind = kinds.pop()
+			rec = {'id': x['Id'], 'order': k,
+				'type': {'tree': x['QuestType'], 'quest': kind, 'names': s.text(qtypes[kind]['QuestTypeName'], f'{where} type')},
+				'chapter': {'id': x['ChapterId'], 'names': s.text(chapters[x['ChapterId']]['Name'], f'{where} chapter')}}
+			if x['QuestType'] == 1:
+				rec['label'] = s.text(x['QuestChapterName'], f'{where} label')
+			rec.update({'names': s.text(x['Name'], f'{where} name'), 'release': released[str(x['Id'])], 'quests': []})
 			reviews = s.reviews(x['QuestArray'], where)
 			rec['quests'] = [q for q in (s.quest(q, where, reviews.get(q)) for q in x['QuestArray']) if q]
 			if not rec['quests']:
 				raise Held(f'{where}: no quest with story text')
-			if not all(rec[k] for k in ('names', 'label')) or not rec['chapter']['names']:
-				raise Held(f'{where}: no name, label or chapter name in some language')
+			if not all(rec[k] for k in ('names', 'type') + (('label',) if 'label' in rec else ())) or not rec['chapter']['names']:
+				raise Held(f'{where}: no name, type name, label or chapter name in some language')
 			if isinstance(rec['names'], dict) and 'male' in rec['names']:
-				raise Held(f'{where}: the act title depends on the Rover\'s gender')
+				raise Held(f'{where}: the title depends on the Rover\'s gender')
 			rec['slug'] = slugify(rec['names']['en'])
 		except (Held, TextError) as e:
 			held.append(str(e))
 			continue
 		written.append(rec)
-	slugs = Counter((r['chapter']['id'], r['slug']) for r in written)
+	slugs = Counter((r['type']['tree'], r['chapter']['id'] if r['type']['tree'] == 1 else 0, r['slug']) for r in written)
 	dup = [k for k, c in slugs.items() if c > 1]
 	if dup:
-		print('FAILED: act slugs not unique:', dup)
+		print('FAILED: slugs not unique:', dup)
 		return 1
 	for r in written:
 		write_json(STORY / f'{r["id"]}.json', r)
 	lines = sum(len(json.dumps(r, ensure_ascii=False)) for r in written)
-	print(f'story: {len(written)} acts written, {len(held)} held back; {lines:,} characters of JSON')
+	by_type = Counter(r['type']['tree'] for r in written)
+	print(f'story: {len(written)} nodes written ({", ".join(f"type {t}: {c}" for t, c in sorted(by_type.items()))}), '
+		f'{len(held)} held back; {lines:,} characters of JSON')
 	for h in held:
 		print('held back:', h)
 	if '--report' in sys.argv:
 		print(dict(s.notes))
+		left = Counter(by_id[int(i)]['QuestType'] for i in released if i.isdigit() and int(i) in by_id and by_id[int(i)]['QuestType'] not in WRITTEN)
+		print('dated in released.json but of a type not written here:', dict(sorted(left.items())))
 	return 0
 
 

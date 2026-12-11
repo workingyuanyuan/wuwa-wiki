@@ -361,27 +361,27 @@ sources:
 
 | 階段 | 突破等級 | 新等級上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低頻銳稜聲核 ×4、貝幣 ×5,000 |
-| 2 | 40 | 50 | 覬日者的指尖 ×3、勿忘我 ×4、中頻銳稜聲核 ×4、貝幣 ×10,000 |
-| 3 | 50 | 60 | 覬日者的指尖 ×6、勿忘我 ×8、中頻銳稜聲核 ×8、貝幣 ×15,000 |
-| 4 | 60 | 70 | 覬日者的指尖 ×9、勿忘我 ×12、高頻銳稜聲核 ×4、貝幣 ×20,000 |
-| 5 | 70 | 80 | 覬日者的指尖 ×12、勿忘我 ×16、高頻銳稜聲核 ×8、貝幣 ×40,000 |
-| 6 | 80 | 90 | 覬日者的指尖 ×16、勿忘我 ×20、全頻銳稜聲核 ×4、貝幣 ×80,000 |
+| 1 | 20 | 40 | [低頻銳稜聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×5,000 |
+| 2 | 40 | 50 | [覬日者的指尖](/zh-tw/materials/resonator-ascension-materials/) ×3、[勿忘我](/zh-tw/materials/ascension-materials/) ×4、[中頻銳稜聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×10,000 |
+| 3 | 50 | 60 | [覬日者的指尖](/zh-tw/materials/resonator-ascension-materials/) ×6、[勿忘我](/zh-tw/materials/ascension-materials/) ×8、[中頻銳稜聲核](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×15,000 |
+| 4 | 60 | 70 | [覬日者的指尖](/zh-tw/materials/resonator-ascension-materials/) ×9、[勿忘我](/zh-tw/materials/ascension-materials/) ×12、[高頻銳稜聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×20,000 |
+| 5 | 70 | 80 | [覬日者的指尖](/zh-tw/materials/resonator-ascension-materials/) ×12、[勿忘我](/zh-tw/materials/ascension-materials/) ×16、[高頻銳稜聲核](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×40,000 |
+| 6 | 80 | 90 | [覬日者的指尖](/zh-tw/materials/resonator-ascension-materials/) ×16、[勿忘我](/zh-tw/materials/ascension-materials/) ×20、[全頻銳稜聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×80,000 |
 
 ## 技能升級材料總計
 
 | 材料 | 數量（技能 2–10 級、固有技能、屬性加成） |
 | --- | --- |
-| 拼湊的弦線 | 25 |
-| 低頻銳稜聲核 | 25 |
-| 斷續的弦線 | 28 |
-| 中頻銳稜聲核 | 28 |
-| 凝固的弦線 | 55 |
-| 高頻銳稜聲核 | 40 |
-| 質問的我們 | 26 |
-| 如歌的弦線 | 67 |
-| 全頻銳稜聲核 | 57 |
-| 貝幣 | 2,030,000 |
+| [拼湊的弦線](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [低頻銳稜聲核](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [斷續的弦線](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [中頻銳稜聲核](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [凝固的弦線](/zh-tw/materials/weapon-and-skill-materials/) | 55 |
+| [高頻銳稜聲核](/zh-tw/materials/weapon-and-skill-materials/) | 40 |
+| [質問的我們](/zh-tw/materials/skill-upgrade-materials/) | 26 |
+| [如歌的弦線](/zh-tw/materials/weapon-and-skill-materials/) | 67 |
+| [全頻銳稜聲核](/zh-tw/materials/weapon-and-skill-materials/) | 57 |
+| [貝幣](/zh-tw/materials/) | 2,030,000 |
 
 ## 機制細節
 

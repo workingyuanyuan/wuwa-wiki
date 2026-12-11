@@ -261,24 +261,24 @@ sources:
 
 | 段階 | 突破時のレベル | 新しいレベル上限 | 素材 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低音・唸り音核 ×4、シェルコイン ×5,000 |
-| 2 | 40 | 50 | 留声音核 ×3、傲寒鐘（ヤグルマギク） ×4、中音・唸り音核 ×4、シェルコイン ×10,000 |
-| 3 | 50 | 60 | 留声音核 ×6、傲寒鐘（ヤグルマギク） ×8、中音・唸り音核 ×8、シェルコイン ×15,000 |
-| 4 | 60 | 70 | 留声音核 ×9、傲寒鐘（ヤグルマギク） ×12、高音・唸り音核 ×4、シェルコイン ×20,000 |
-| 5 | 70 | 80 | 留声音核 ×12、傲寒鐘（ヤグルマギク） ×16、高音・唸り音核 ×8、シェルコイン ×40,000 |
-| 6 | 80 | 90 | 留声音核 ×16、傲寒鐘（ヤグルマギク） ×20、広域・唸り音核 ×4、シェルコイン ×80,000 |
+| 1 | 20 | 40 | [低音・唸り音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×5,000 |
+| 2 | 40 | 50 | [留声音核](/ja/materials/resonator-ascension-materials/) ×3、[傲寒鐘（ヤグルマギク）](/ja/materials/ascension-materials/) ×4、[中音・唸り音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×10,000 |
+| 3 | 50 | 60 | [留声音核](/ja/materials/resonator-ascension-materials/) ×6、[傲寒鐘（ヤグルマギク）](/ja/materials/ascension-materials/) ×8、[中音・唸り音核](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×15,000 |
+| 4 | 60 | 70 | [留声音核](/ja/materials/resonator-ascension-materials/) ×9、[傲寒鐘（ヤグルマギク）](/ja/materials/ascension-materials/) ×12、[高音・唸り音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×20,000 |
+| 5 | 70 | 80 | [留声音核](/ja/materials/resonator-ascension-materials/) ×12、[傲寒鐘（ヤグルマギク）](/ja/materials/ascension-materials/) ×16、[高音・唸り音核](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×40,000 |
+| 6 | 80 | 90 | [留声音核](/ja/materials/resonator-ascension-materials/) ×16、[傲寒鐘（ヤグルマギク）](/ja/materials/ascension-materials/) ×20、[広域・唸り音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×80,000 |
 
 ## スキルレベルアップ素材の合計
 
 | 素材 | 数（スキルLv.2～10、固有スキル、ステータス強化） |
 | --- | --- |
-| 沈滞金属ドロップ | 25 |
-| 低音・唸り音核 | 25 |
-| 活性金属ドロップ | 28 |
-| 中音・唸り音核 | 28 |
-| 極化金属ドロップ | 55 |
-| 高音・唸り音核 | 40 |
-| 永劫壊滅 | 26 |
-| 異体金属ドロップ | 67 |
-| 広域・唸り音核 | 57 |
-| シェルコイン | 2,030,000 |
+| [沈滞金属ドロップ](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [低音・唸り音核](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [活性金属ドロップ](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [中音・唸り音核](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [極化金属ドロップ](/ja/materials/weapon-and-skill-materials/) | 55 |
+| [高音・唸り音核](/ja/materials/weapon-and-skill-materials/) | 40 |
+| [永劫壊滅](/ja/materials/skill-upgrade-materials/) | 26 |
+| [異体金属ドロップ](/ja/materials/weapon-and-skill-materials/) | 67 |
+| [広域・唸り音核](/ja/materials/weapon-and-skill-materials/) | 57 |
+| [シェルコイン](/ja/materials/) | 2,030,000 |

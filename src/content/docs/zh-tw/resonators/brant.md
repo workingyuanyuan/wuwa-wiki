@@ -304,24 +304,24 @@ sources:
 
 | 階段 | 突破等級 | 新等級上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低頻潮蝕帆核 ×4、貝幣 ×5,000 |
-| 2 | 40 | 50 | 焚磷厄骨 ×3、「金羊毛」 ×4、中頻潮蝕帆核 ×4、貝幣 ×10,000 |
-| 3 | 50 | 60 | 焚磷厄骨 ×6、「金羊毛」 ×8、中頻潮蝕帆核 ×8、貝幣 ×15,000 |
-| 4 | 60 | 70 | 焚磷厄骨 ×9、「金羊毛」 ×12、高頻潮蝕帆核 ×4、貝幣 ×20,000 |
-| 5 | 70 | 80 | 焚磷厄骨 ×12、「金羊毛」 ×16、高頻潮蝕帆核 ×8、貝幣 ×40,000 |
-| 6 | 80 | 90 | 焚磷厄骨 ×16、「金羊毛」 ×20、全頻潮蝕帆核 ×4、貝幣 ×80,000 |
+| 1 | 20 | 40 | [低頻潮蝕帆核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×5,000 |
+| 2 | 40 | 50 | [焚磷厄骨](/zh-tw/materials/resonator-ascension-materials/) ×3、[「金羊毛」](/zh-tw/materials/ascension-materials/) ×4、[中頻潮蝕帆核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×10,000 |
+| 3 | 50 | 60 | [焚磷厄骨](/zh-tw/materials/resonator-ascension-materials/) ×6、[「金羊毛」](/zh-tw/materials/ascension-materials/) ×8、[中頻潮蝕帆核](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×15,000 |
+| 4 | 60 | 70 | [焚磷厄骨](/zh-tw/materials/resonator-ascension-materials/) ×9、[「金羊毛」](/zh-tw/materials/ascension-materials/) ×12、[高頻潮蝕帆核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×20,000 |
+| 5 | 70 | 80 | [焚磷厄骨](/zh-tw/materials/resonator-ascension-materials/) ×12、[「金羊毛」](/zh-tw/materials/ascension-materials/) ×16、[高頻潮蝕帆核](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×40,000 |
+| 6 | 80 | 90 | [焚磷厄骨](/zh-tw/materials/resonator-ascension-materials/) ×16、[「金羊毛」](/zh-tw/materials/ascension-materials/) ×20、[全頻潮蝕帆核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×80,000 |
 
 ## 技能升級材料總計
 
 | 材料 | 數量（技能 2–10 級、固有技能、屬性加成） |
 | --- | --- |
-| 惰性金屬液滴 | 25 |
-| 低頻潮蝕帆核 | 25 |
-| 活性金屬液滴 | 28 |
-| 中頻潮蝕帆核 | 28 |
-| 極化金屬液滴 | 55 |
-| 高頻潮蝕帆核 | 40 |
-| 冥扉的歡覷 | 26 |
-| 異構金屬液滴 | 67 |
-| 全頻潮蝕帆核 | 57 |
-| 貝幣 | 2,030,000 |
+| [惰性金屬液滴](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [低頻潮蝕帆核](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [活性金屬液滴](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [中頻潮蝕帆核](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [極化金屬液滴](/zh-tw/materials/weapon-and-skill-materials/) | 55 |
+| [高頻潮蝕帆核](/zh-tw/materials/weapon-and-skill-materials/) | 40 |
+| [冥扉的歡覷](/zh-tw/materials/skill-upgrade-materials/) | 26 |
+| [異構金屬液滴](/zh-tw/materials/weapon-and-skill-materials/) | 67 |
+| [全頻潮蝕帆核](/zh-tw/materials/weapon-and-skill-materials/) | 57 |
+| [貝幣](/zh-tw/materials/) | 2,030,000 |

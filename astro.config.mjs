@@ -71,6 +71,16 @@ export default defineConfig({
 					['echoes', ...lists.echoPages.map((s) => `echoes/${s}`), 'sonatas'],
 				),
 				...group(
+					'Enemies',
+					{ 'zh-TW': '敵人', 'zh-CN': '敌人', ja: '敵', ko: '적' },
+					['enemies', ...(lists.enemyPages || []).map((s) => `enemies/${s}`)],
+				),
+				...group(
+					'Materials',
+					{ 'zh-TW': '材料', 'zh-CN': '材料', ja: '素材', ko: '재료' },
+					['materials', ...(lists.materialPages || []).map((s) => `materials/${s}`)],
+				),
+				...group(
 					'Versions',
 					{ 'zh-TW': '版本', 'zh-CN': '版本', ja: 'バージョン', ko: '버전' },
 					['versions', ...lists.versions.map((s) => `versions/${s}`)],

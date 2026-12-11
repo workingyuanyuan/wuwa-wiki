@@ -482,27 +482,27 @@ Combat mechanics: [Tune Rupture - Shifting](/systems/combat/#tune-rupture---shif
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Exoswarm Core ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Our Choice ×3, Moss Amber ×4, MF Exoswarm Core ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Our Choice ×6, Moss Amber ×8, MF Exoswarm Core ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Our Choice ×9, Moss Amber ×12, HF Exoswarm Core ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Our Choice ×12, Moss Amber ×16, HF Exoswarm Core ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Our Choice ×16, Moss Amber ×20, FF Exoswarm Core ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Exoswarm Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Our Choice](/materials/resonator-ascension-materials/) ×3, [Moss Amber](/materials/ascension-materials/) ×4, [MF Exoswarm Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Our Choice](/materials/resonator-ascension-materials/) ×6, [Moss Amber](/materials/ascension-materials/) ×8, [MF Exoswarm Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Our Choice](/materials/resonator-ascension-materials/) ×9, [Moss Amber](/materials/ascension-materials/) ×12, [HF Exoswarm Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Our Choice](/materials/resonator-ascension-materials/) ×12, [Moss Amber](/materials/ascension-materials/) ×16, [HF Exoswarm Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Our Choice](/materials/resonator-ascension-materials/) ×16, [Moss Amber](/materials/ascension-materials/) ×20, [FF Exoswarm Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Broken Wing Polarizer | 25 |
-| LF Exoswarm Core | 25 |
-| Monowing Polarizer | 28 |
-| MF Exoswarm Core | 28 |
-| Polywing Polarizer | 55 |
-| HF Exoswarm Core | 40 |
-| Gold in Memory | 26 |
-| Layered Wing Polarizer | 67 |
-| FF Exoswarm Core | 57 |
-| Shell Credit | 2,030,000 |
+| [Broken Wing Polarizer](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Exoswarm Core](/materials/weapon-and-skill-materials/) | 25 |
+| [Monowing Polarizer](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Exoswarm Core](/materials/weapon-and-skill-materials/) | 28 |
+| [Polywing Polarizer](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Exoswarm Core](/materials/weapon-and-skill-materials/) | 40 |
+| [Gold in Memory](/materials/skill-upgrade-materials/) | 26 |
+| [Layered Wing Polarizer](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Exoswarm Core](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |
 
 ## Mechanics in detail
 

@@ -272,24 +272,24 @@ sources:
 
 | 段階 | 突破時のレベル | 新しいレベル上限 | 素材 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 簡単な手かせ ×4、シェルコイン ×5,000 |
-| 2 | 40 | 50 | 怒声音核 ×3、燕雀菓（えんじゃくか） ×4、普通の手かせ ×4、シェルコイン ×10,000 |
-| 3 | 50 | 60 | 怒声音核 ×6、燕雀菓（えんじゃくか） ×8、普通の手かせ ×8、シェルコイン ×15,000 |
-| 4 | 60 | 70 | 怒声音核 ×9、燕雀菓（えんじゃくか） ×12、改造された手かせ ×4、シェルコイン ×20,000 |
-| 5 | 70 | 80 | 怒声音核 ×12、燕雀菓（えんじゃくか） ×16、改造された手かせ ×8、シェルコイン ×40,000 |
-| 6 | 80 | 90 | 怒声音核 ×16、燕雀菓（えんじゃくか） ×20、特注品の手かせ ×4、シェルコイン ×80,000 |
+| 1 | 20 | 40 | [簡単な手かせ](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×5,000 |
+| 2 | 40 | 50 | [怒声音核](/ja/materials/resonator-ascension-materials/) ×3、[燕雀菓（えんじゃくか）](/ja/materials/ascension-materials/) ×4、[普通の手かせ](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×10,000 |
+| 3 | 50 | 60 | [怒声音核](/ja/materials/resonator-ascension-materials/) ×6、[燕雀菓（えんじゃくか）](/ja/materials/ascension-materials/) ×8、[普通の手かせ](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×15,000 |
+| 4 | 60 | 70 | [怒声音核](/ja/materials/resonator-ascension-materials/) ×9、[燕雀菓（えんじゃくか）](/ja/materials/ascension-materials/) ×12、[改造された手かせ](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×20,000 |
+| 5 | 70 | 80 | [怒声音核](/ja/materials/resonator-ascension-materials/) ×12、[燕雀菓（えんじゃくか）](/ja/materials/ascension-materials/) ×16、[改造された手かせ](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×40,000 |
+| 6 | 80 | 90 | [怒声音核](/ja/materials/resonator-ascension-materials/) ×16、[燕雀菓（えんじゃくか）](/ja/materials/ascension-materials/) ×20、[特注品の手かせ](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×80,000 |
 
 ## スキルレベルアップ素材の合計
 
 | 素材 | 数（スキルLv.2～10、固有スキル、ステータス強化） |
 | --- | --- |
-| 沈滞金属ドロップ | 25 |
-| 簡単な手かせ | 25 |
-| 活性金属ドロップ | 28 |
-| 普通の手かせ | 28 |
-| 極化金属ドロップ | 55 |
-| 改造された手かせ | 40 |
-| 時を司る匕首 | 26 |
-| 異体金属ドロップ | 67 |
-| 特注品の手かせ | 57 |
-| シェルコイン | 2,030,000 |
+| [沈滞金属ドロップ](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [簡単な手かせ](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [活性金属ドロップ](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [普通の手かせ](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [極化金属ドロップ](/ja/materials/weapon-and-skill-materials/) | 55 |
+| [改造された手かせ](/ja/materials/weapon-and-skill-materials/) | 40 |
+| [時を司る匕首](/ja/materials/skill-upgrade-materials/) | 26 |
+| [異体金属ドロップ](/ja/materials/weapon-and-skill-materials/) | 67 |
+| [特注品の手かせ](/ja/materials/weapon-and-skill-materials/) | 57 |
+| [シェルコイン](/ja/materials/) | 2,030,000 |

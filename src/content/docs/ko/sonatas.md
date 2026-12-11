@@ -11,6 +11,7 @@ aliases:
   - "ハーモニー効果"
   - "Sonata sets"
   - "Echo sets"
+tableOfContents: false
 sources:
   - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData

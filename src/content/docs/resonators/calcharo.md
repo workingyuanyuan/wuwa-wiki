@@ -257,24 +257,24 @@ Combat mechanics: [Tune Break](/systems/combat/#tune-break)
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | Crude Ring ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Thundering Tacet Core ×3, Iris ×4, Basic Ring ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Thundering Tacet Core ×6, Iris ×8, Basic Ring ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Thundering Tacet Core ×9, Iris ×12, Improved Ring ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Thundering Tacet Core ×12, Iris ×16, Improved Ring ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Thundering Tacet Core ×16, Iris ×20, Tailored Ring ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [Crude Ring](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Thundering Tacet Core](/materials/resonator-ascension-materials/) ×3, [Iris](/materials/ascension-materials/) ×4, [Basic Ring](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Thundering Tacet Core](/materials/resonator-ascension-materials/) ×6, [Iris](/materials/ascension-materials/) ×8, [Basic Ring](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Thundering Tacet Core](/materials/resonator-ascension-materials/) ×9, [Iris](/materials/ascension-materials/) ×12, [Improved Ring](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Thundering Tacet Core](/materials/resonator-ascension-materials/) ×12, [Iris](/materials/ascension-materials/) ×16, [Improved Ring](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Thundering Tacet Core](/materials/resonator-ascension-materials/) ×16, [Iris](/materials/ascension-materials/) ×20, [Tailored Ring](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Waveworn Residue 210 | 25 |
-| Crude Ring | 25 |
-| Waveworn Residue 226 | 28 |
-| Basic Ring | 28 |
-| Waveworn Residue 235 | 55 |
-| Improved Ring | 40 |
-| Monument Bell | 26 |
-| Waveworn Residue 239 | 67 |
-| Tailored Ring | 57 |
-| Shell Credit | 2,030,000 |
+| [Waveworn Residue 210](/materials/weapon-and-skill-materials/) | 25 |
+| [Crude Ring](/materials/weapon-and-skill-materials/) | 25 |
+| [Waveworn Residue 226](/materials/weapon-and-skill-materials/) | 28 |
+| [Basic Ring](/materials/weapon-and-skill-materials/) | 28 |
+| [Waveworn Residue 235](/materials/weapon-and-skill-materials/) | 55 |
+| [Improved Ring](/materials/weapon-and-skill-materials/) | 40 |
+| [Monument Bell](/materials/skill-upgrade-materials/) | 26 |
+| [Waveworn Residue 239](/materials/weapon-and-skill-materials/) | 67 |
+| [Tailored Ring](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |

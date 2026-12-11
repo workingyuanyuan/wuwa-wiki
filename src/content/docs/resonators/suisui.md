@@ -436,27 +436,27 @@ Combat mechanics: [Glacio Chafe](/systems/combat/#glacio-chafe), [Spectro Frazzl
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Autopuppet Kernel ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Solidarity's Loneflame ×3, Flowborne Dream ×4, MF Autopuppet Kernel ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Solidarity's Loneflame ×6, Flowborne Dream ×8, MF Autopuppet Kernel ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Solidarity's Loneflame ×9, Flowborne Dream ×12, HF Autopuppet Kernel ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Solidarity's Loneflame ×12, Flowborne Dream ×16, HF Autopuppet Kernel ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Solidarity's Loneflame ×16, Flowborne Dream ×20, FF Autopuppet Kernel ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Autopuppet Kernel](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Solidarity's Loneflame](/materials/resonator-ascension-materials/) ×3, [Flowborne Dream](/materials/ascension-materials/) ×4, [MF Autopuppet Kernel](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Solidarity's Loneflame](/materials/resonator-ascension-materials/) ×6, [Flowborne Dream](/materials/ascension-materials/) ×8, [MF Autopuppet Kernel](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Solidarity's Loneflame](/materials/resonator-ascension-materials/) ×9, [Flowborne Dream](/materials/ascension-materials/) ×12, [HF Autopuppet Kernel](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Solidarity's Loneflame](/materials/resonator-ascension-materials/) ×12, [Flowborne Dream](/materials/ascension-materials/) ×16, [HF Autopuppet Kernel](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Solidarity's Loneflame](/materials/resonator-ascension-materials/) ×16, [Flowborne Dream](/materials/ascension-materials/) ×20, [FF Autopuppet Kernel](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Spliced String | 25 |
-| LF Autopuppet Kernel | 25 |
-| Broken String | 28 |
-| MF Autopuppet Kernel | 28 |
-| Solidified String | 55 |
-| HF Autopuppet Kernel | 40 |
-| Skyward Glazed Heart | 26 |
-| Melodic String | 67 |
-| FF Autopuppet Kernel | 57 |
-| Shell Credit | 2,030,000 |
+| [Spliced String](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Autopuppet Kernel](/materials/weapon-and-skill-materials/) | 25 |
+| [Broken String](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Autopuppet Kernel](/materials/weapon-and-skill-materials/) | 28 |
+| [Solidified String](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Autopuppet Kernel](/materials/weapon-and-skill-materials/) | 40 |
+| [Skyward Glazed Heart](/materials/skill-upgrade-materials/) | 26 |
+| [Melodic String](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Autopuppet Kernel](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |
 
 ## Mechanics in detail
 

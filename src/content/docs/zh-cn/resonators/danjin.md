@@ -266,24 +266,24 @@ sources:
 
 | 阶段 | 突破等级 | 新等级上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 简陋镣环 ×4、贝币 ×5,000 |
-| 2 | 40 | 50 | 纷争声核 ×3、妙弋花 ×4、基准镣环 ×4、贝币 ×10,000 |
-| 3 | 50 | 60 | 纷争声核 ×6、妙弋花 ×8、基准镣环 ×8、贝币 ×15,000 |
-| 4 | 60 | 70 | 纷争声核 ×9、妙弋花 ×12、改造镣环 ×4、贝币 ×20,000 |
-| 5 | 70 | 80 | 纷争声核 ×12、妙弋花 ×16、改造镣环 ×8、贝币 ×40,000 |
-| 6 | 80 | 90 | 纷争声核 ×16、妙弋花 ×20、特制镣环 ×4、贝币 ×80,000 |
+| 1 | 20 | 40 | [简陋镣环](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×5,000 |
+| 2 | 40 | 50 | [纷争声核](/zh-cn/materials/resonator-ascension-materials/) ×3、[妙弋花](/zh-cn/materials/ascension-materials/) ×4、[基准镣环](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×10,000 |
+| 3 | 50 | 60 | [纷争声核](/zh-cn/materials/resonator-ascension-materials/) ×6、[妙弋花](/zh-cn/materials/ascension-materials/) ×8、[基准镣环](/zh-cn/materials/weapon-and-skill-materials/) ×8、[贝币](/zh-cn/materials/) ×15,000 |
+| 4 | 60 | 70 | [纷争声核](/zh-cn/materials/resonator-ascension-materials/) ×9、[妙弋花](/zh-cn/materials/ascension-materials/) ×12、[改造镣环](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×20,000 |
+| 5 | 70 | 80 | [纷争声核](/zh-cn/materials/resonator-ascension-materials/) ×12、[妙弋花](/zh-cn/materials/ascension-materials/) ×16、[改造镣环](/zh-cn/materials/weapon-and-skill-materials/) ×8、[贝币](/zh-cn/materials/) ×40,000 |
+| 6 | 80 | 90 | [纷争声核](/zh-cn/materials/resonator-ascension-materials/) ×16、[妙弋花](/zh-cn/materials/ascension-materials/) ×20、[特制镣环](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×80,000 |
 
 ## 技能升级材料总计
 
 | 材料 | 数量（技能 2–10 级、固有技能、属性加成） |
 | --- | --- |
-| 惰性金属液滴 | 25 |
-| 简陋镣环 | 25 |
-| 活性金属液滴 | 28 |
-| 基准镣环 | 28 |
-| 极化金属液滴 | 55 |
-| 改造镣环 | 40 |
-| 无妄之羽 | 26 |
-| 异构金属液滴 | 67 |
-| 特制镣环 | 57 |
-| 贝币 | 2,030,000 |
+| [惰性金属液滴](/zh-cn/materials/weapon-and-skill-materials/) | 25 |
+| [简陋镣环](/zh-cn/materials/weapon-and-skill-materials/) | 25 |
+| [活性金属液滴](/zh-cn/materials/weapon-and-skill-materials/) | 28 |
+| [基准镣环](/zh-cn/materials/weapon-and-skill-materials/) | 28 |
+| [极化金属液滴](/zh-cn/materials/weapon-and-skill-materials/) | 55 |
+| [改造镣环](/zh-cn/materials/weapon-and-skill-materials/) | 40 |
+| [无妄之羽](/zh-cn/materials/skill-upgrade-materials/) | 26 |
+| [异构金属液滴](/zh-cn/materials/weapon-and-skill-materials/) | 67 |
+| [特制镣环](/zh-cn/materials/weapon-and-skill-materials/) | 57 |
+| [贝币](/zh-cn/materials/) | 2,030,000 |

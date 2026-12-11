@@ -1,0 +1,57 @@
+{
+ "_about": "Raised resistances that the official enemy notices 《寰宇人類注疏：威脅集錄》 (zh-tw, pictures only) state, read by eye, picture numbers 1-based in article order; build_lookup.py attaches them to the enemy of that zh-tw name and stops on a name records/enemies.json lacks. Read 2026-12-11 from all 27 zh-tw notices; only these four state a resistance.",
+ "enemies": [
+  {
+   "name": "天演溯心",
+   "notice": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5606",
+   "title": "《寰宇人類註疏：威脅集錄》——天演溯心",
+   "date": "2026-10-13",
+   "resistance": [
+    {
+     "text": "該敵人導電傷害抗性提高",
+     "picture": 1
+    }
+   ]
+  },
+  {
+   "name": "天傀劫煞",
+   "notice": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5376",
+   "title": "《寰宇人類注疏：威脅集錄》——天傀劫煞",
+   "date": "2026-08-29",
+   "resistance": [
+    {
+     "text": "該敵人氣動傷害抗性提高",
+     "picture": 2
+    }
+   ]
+  },
+  {
+   "name": "萬囮牢·朽軀",
+   "notice": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5166",
+   "title": "《寰宇人類注疏：威脅集錄》——萬囮牢·朽軀",
+   "date": "2026-07-19",
+   "resistance": [
+    {
+     "text": "該敵人熱熔傷害抗性提高",
+     "picture": 2
+    }
+   ]
+  },
+  {
+   "name": "千傀重樓",
+   "notice": "https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5165",
+   "title": "《寰宇人類注疏：威脅集錄》——千傀重樓",
+   "date": "2026-07-18",
+   "resistance": [
+    {
+     "text": "該敵人導電傷害抗性提高",
+     "picture": 2
+    },
+    {
+     "text": "該敵人湮滅傷害抗性提高",
+     "picture": 2
+    }
+   ]
+  }
+ ]
+}

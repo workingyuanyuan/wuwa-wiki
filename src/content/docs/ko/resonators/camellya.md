@@ -299,24 +299,24 @@ sources:
 
 | 단계 | 돌파 레벨 | 새 레벨 상한 | 재료 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 저주파수 의음 성핵 ×4, 클램 코인 ×5,000 |
-| 2 | 40 | 50 | 고요한 위상 ×3, 신성 ×4, 중주파수 의음 성핵 ×4, 클램 코인 ×10,000 |
-| 3 | 50 | 60 | 고요한 위상 ×6, 신성 ×8, 중주파수 의음 성핵 ×8, 클램 코인 ×15,000 |
-| 4 | 60 | 70 | 고요한 위상 ×9, 신성 ×12, 고주파수 의음 성핵 ×4, 클램 코인 ×20,000 |
-| 5 | 70 | 80 | 고요한 위상 ×12, 신성 ×16, 고주파수 의음 성핵 ×8, 클램 코인 ×40,000 |
-| 6 | 80 | 90 | 고요한 위상 ×16, 신성 ×20, 전주파수 의음 성핵 ×4, 클램 코인 ×80,000 |
+| 1 | 20 | 40 | [저주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×5,000 |
+| 2 | 40 | 50 | [고요한 위상](/ko/materials/resonator-ascension-materials/) ×3, [신성](/ko/materials/ascension-materials/) ×4, [중주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×10,000 |
+| 3 | 50 | 60 | [고요한 위상](/ko/materials/resonator-ascension-materials/) ×6, [신성](/ko/materials/ascension-materials/) ×8, [중주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×15,000 |
+| 4 | 60 | 70 | [고요한 위상](/ko/materials/resonator-ascension-materials/) ×9, [신성](/ko/materials/ascension-materials/) ×12, [고주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×20,000 |
+| 5 | 70 | 80 | [고요한 위상](/ko/materials/resonator-ascension-materials/) ×12, [신성](/ko/materials/ascension-materials/) ×16, [고주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×40,000 |
+| 6 | 80 | 90 | [고요한 위상](/ko/materials/resonator-ascension-materials/) ×16, [신성](/ko/materials/ascension-materials/) ×20, [전주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×80,000 |
 
 ## 스킬 레벨 UP 재료 합계
 
 | 재료 | 수량(스킬 Lv.2~10, 고유 스킬, 능력치 보너스) |
 | --- | --- |
-| 비활성 금속 액적 | 25 |
-| 저주파수 의음 성핵 | 25 |
-| 활성 금속 액적 | 28 |
-| 중주파수 의음 성핵 | 28 |
-| 분극 금속 액적 | 55 |
-| 고주파수 의음 성핵 | 40 |
-| 무망의 깃털 | 26 |
-| 이성질화 금속 액적 | 67 |
-| 전주파수 의음 성핵 | 57 |
-| 클램 코인 | 2,030,000 |
+| [비활성 금속 액적](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [저주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [활성 금속 액적](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [중주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [분극 금속 액적](/ko/materials/weapon-and-skill-materials/) | 55 |
+| [고주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) | 40 |
+| [무망의 깃털](/ko/materials/skill-upgrade-materials/) | 26 |
+| [이성질화 금속 액적](/ko/materials/weapon-and-skill-materials/) | 67 |
+| [전주파수 의음 성핵](/ko/materials/weapon-and-skill-materials/) | 57 |
+| [클램 코인](/ko/materials/) | 2,030,000 |

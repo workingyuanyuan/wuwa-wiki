@@ -347,27 +347,27 @@ sources:
 
 | 阶段 | 突破等级 | 新等级上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低频啸叫声核 ×4、贝币 ×5,000 |
-| 2 | 40 | 50 | 赝仙的嗟叹 ×3、瘴痕残株 ×4、中频啸叫声核 ×4、贝币 ×10,000 |
-| 3 | 50 | 60 | 赝仙的嗟叹 ×6、瘴痕残株 ×8、中频啸叫声核 ×8、贝币 ×15,000 |
-| 4 | 60 | 70 | 赝仙的嗟叹 ×9、瘴痕残株 ×12、高频啸叫声核 ×4、贝币 ×20,000 |
-| 5 | 70 | 80 | 赝仙的嗟叹 ×12、瘴痕残株 ×16、高频啸叫声核 ×8、贝币 ×40,000 |
-| 6 | 80 | 90 | 赝仙的嗟叹 ×16、瘴痕残株 ×20、全频啸叫声核 ×4、贝币 ×80,000 |
+| 1 | 20 | 40 | [低频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×5,000 |
+| 2 | 40 | 50 | [赝仙的嗟叹](/zh-cn/materials/resonator-ascension-materials/) ×3、[瘴痕残株](/zh-cn/materials/ascension-materials/) ×4、[中频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×10,000 |
+| 3 | 50 | 60 | [赝仙的嗟叹](/zh-cn/materials/resonator-ascension-materials/) ×6、[瘴痕残株](/zh-cn/materials/ascension-materials/) ×8、[中频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) ×8、[贝币](/zh-cn/materials/) ×15,000 |
+| 4 | 60 | 70 | [赝仙的嗟叹](/zh-cn/materials/resonator-ascension-materials/) ×9、[瘴痕残株](/zh-cn/materials/ascension-materials/) ×12、[高频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×20,000 |
+| 5 | 70 | 80 | [赝仙的嗟叹](/zh-cn/materials/resonator-ascension-materials/) ×12、[瘴痕残株](/zh-cn/materials/ascension-materials/) ×16、[高频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) ×8、[贝币](/zh-cn/materials/) ×40,000 |
+| 6 | 80 | 90 | [赝仙的嗟叹](/zh-cn/materials/resonator-ascension-materials/) ×16、[瘴痕残株](/zh-cn/materials/ascension-materials/) ×20、[全频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×80,000 |
 
 ## 技能升级材料总计
 
 | 材料 | 数量（技能 2–10 级、固有技能、属性加成） |
 | --- | --- |
-| 残翼偏振体 | 25 |
-| 低频啸叫声核 | 25 |
-| 单翼偏振体 | 28 |
-| 中频啸叫声核 | 28 |
-| 多翼偏振体 | 55 |
-| 高频啸叫声核 | 40 |
-| 演轮残蜕 | 26 |
-| 叠翼偏振体 | 67 |
-| 全频啸叫声核 | 57 |
-| 贝币 | 2,030,000 |
+| [残翼偏振体](/zh-cn/materials/weapon-and-skill-materials/) | 25 |
+| [低频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) | 25 |
+| [单翼偏振体](/zh-cn/materials/weapon-and-skill-materials/) | 28 |
+| [中频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) | 28 |
+| [多翼偏振体](/zh-cn/materials/weapon-and-skill-materials/) | 55 |
+| [高频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) | 40 |
+| [演轮残蜕](/zh-cn/materials/skill-upgrade-materials/) | 26 |
+| [叠翼偏振体](/zh-cn/materials/weapon-and-skill-materials/) | 67 |
+| [全频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) | 57 |
+| [贝币](/zh-cn/materials/) | 2,030,000 |
 
 ## 机制细节
 

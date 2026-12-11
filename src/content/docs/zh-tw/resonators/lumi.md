@@ -291,24 +291,24 @@ sources:
 
 | 階段 | 突破等級 | 新等級上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低頻嘯叫聲核 ×4、貝幣 ×5,000 |
-| 2 | 40 | 50 | 霍閃聲核 ×3、地湧蓮 ×4、中頻嘯叫聲核 ×4、貝幣 ×10,000 |
-| 3 | 50 | 60 | 霍閃聲核 ×6、地湧蓮 ×8、中頻嘯叫聲核 ×8、貝幣 ×15,000 |
-| 4 | 60 | 70 | 霍閃聲核 ×9、地湧蓮 ×12、高頻嘯叫聲核 ×4、貝幣 ×20,000 |
-| 5 | 70 | 80 | 霍閃聲核 ×12、地湧蓮 ×16、高頻嘯叫聲核 ×8、貝幣 ×40,000 |
-| 6 | 80 | 90 | 霍閃聲核 ×16、地湧蓮 ×20、全頻嘯叫聲核 ×4、貝幣 ×80,000 |
+| 1 | 20 | 40 | [低頻嘯叫聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×5,000 |
+| 2 | 40 | 50 | [霍閃聲核](/zh-tw/materials/resonator-ascension-materials/) ×3、[地湧蓮](/zh-tw/materials/ascension-materials/) ×4、[中頻嘯叫聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×10,000 |
+| 3 | 50 | 60 | [霍閃聲核](/zh-tw/materials/resonator-ascension-materials/) ×6、[地湧蓮](/zh-tw/materials/ascension-materials/) ×8、[中頻嘯叫聲核](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×15,000 |
+| 4 | 60 | 70 | [霍閃聲核](/zh-tw/materials/resonator-ascension-materials/) ×9、[地湧蓮](/zh-tw/materials/ascension-materials/) ×12、[高頻嘯叫聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×20,000 |
+| 5 | 70 | 80 | [霍閃聲核](/zh-tw/materials/resonator-ascension-materials/) ×12、[地湧蓮](/zh-tw/materials/ascension-materials/) ×16、[高頻嘯叫聲核](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×40,000 |
+| 6 | 80 | 90 | [霍閃聲核](/zh-tw/materials/resonator-ascension-materials/) ×16、[地湧蓮](/zh-tw/materials/ascension-materials/) ×20、[全頻嘯叫聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×80,000 |
 
 ## 技能升級材料總計
 
 | 材料 | 數量（技能 2–10 級、固有技能、屬性加成） |
 | --- | --- |
-| 海蝕嵌合體210 | 25 |
-| 低頻嘯叫聲核 | 25 |
-| 海蝕嵌合體226 | 28 |
-| 中頻嘯叫聲核 | 28 |
-| 海蝕嵌合體235 | 55 |
-| 高頻嘯叫聲核 | 40 |
-| 歲時之角刃 | 26 |
-| 海蝕嵌合體239 | 67 |
-| 全頻嘯叫聲核 | 57 |
-| 貝幣 | 2,030,000 |
+| [海蝕嵌合體210](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [低頻嘯叫聲核](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [海蝕嵌合體226](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [中頻嘯叫聲核](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [海蝕嵌合體235](/zh-tw/materials/weapon-and-skill-materials/) | 55 |
+| [高頻嘯叫聲核](/zh-tw/materials/weapon-and-skill-materials/) | 40 |
+| [歲時之角刃](/zh-tw/materials/skill-upgrade-materials/) | 26 |
+| [海蝕嵌合體239](/zh-tw/materials/weapon-and-skill-materials/) | 67 |
+| [全頻嘯叫聲核](/zh-tw/materials/weapon-and-skill-materials/) | 57 |
+| [貝幣](/zh-tw/materials/) | 2,030,000 |

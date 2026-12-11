@@ -381,27 +381,27 @@ sources:
 
 | 단계 | 돌파 레벨 | 새 레벨 상한 | 재료 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 저주파수 메카 성핵 ×4, 클램 코인 ×5,000 |
-| 2 | 40 | 50 | 꺼지지 않는 심판 ×3, 쌍둥이 포자 ×4, 중주파수 메카 성핵 ×4, 클램 코인 ×10,000 |
-| 3 | 50 | 60 | 꺼지지 않는 심판 ×6, 쌍둥이 포자 ×8, 중주파수 메카 성핵 ×8, 클램 코인 ×15,000 |
-| 4 | 60 | 70 | 꺼지지 않는 심판 ×9, 쌍둥이 포자 ×12, 고주파수 메카 성핵 ×4, 클램 코인 ×20,000 |
-| 5 | 70 | 80 | 꺼지지 않는 심판 ×12, 쌍둥이 포자 ×16, 고주파수 메카 성핵 ×8, 클램 코인 ×40,000 |
-| 6 | 80 | 90 | 꺼지지 않는 심판 ×16, 쌍둥이 포자 ×20, 전주파수 메카 성핵 ×4, 클램 코인 ×80,000 |
+| 1 | 20 | 40 | [저주파수 메카 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×5,000 |
+| 2 | 40 | 50 | [꺼지지 않는 심판](/ko/materials/resonator-ascension-materials/) ×3, [쌍둥이 포자](/ko/materials/ascension-materials/) ×4, [중주파수 메카 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×10,000 |
+| 3 | 50 | 60 | [꺼지지 않는 심판](/ko/materials/resonator-ascension-materials/) ×6, [쌍둥이 포자](/ko/materials/ascension-materials/) ×8, [중주파수 메카 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×15,000 |
+| 4 | 60 | 70 | [꺼지지 않는 심판](/ko/materials/resonator-ascension-materials/) ×9, [쌍둥이 포자](/ko/materials/ascension-materials/) ×12, [고주파수 메카 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×20,000 |
+| 5 | 70 | 80 | [꺼지지 않는 심판](/ko/materials/resonator-ascension-materials/) ×12, [쌍둥이 포자](/ko/materials/ascension-materials/) ×16, [고주파수 메카 성핵](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×40,000 |
+| 6 | 80 | 90 | [꺼지지 않는 심판](/ko/materials/resonator-ascension-materials/) ×16, [쌍둥이 포자](/ko/materials/ascension-materials/) ×20, [전주파수 메카 성핵](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×80,000 |
 
 ## 스킬 레벨 UP 재료 합계
 
 | 재료 | 수량(스킬 Lv.2~10, 고유 스킬, 능력치 보너스) |
 | --- | --- |
-| 저주파수 절단된 결정 | 25 |
-| 저주파수 메카 성핵 | 25 |
-| 중주파수 절단된 결정 | 28 |
-| 중주파수 메카 성핵 | 28 |
-| 고주파수 절단된 결정 | 55 |
-| 고주파수 메카 성핵 | 40 |
-| 저편 세계의 눈빛 | 26 |
-| 전주파수 절단된 결정 | 67 |
-| 전주파수 메카 성핵 | 57 |
-| 클램 코인 | 2,030,000 |
+| [저주파수 절단된 결정](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [저주파수 메카 성핵](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [중주파수 절단된 결정](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [중주파수 메카 성핵](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [고주파수 절단된 결정](/ko/materials/weapon-and-skill-materials/) | 55 |
+| [고주파수 메카 성핵](/ko/materials/weapon-and-skill-materials/) | 40 |
+| [저편 세계의 눈빛](/ko/materials/skill-upgrade-materials/) | 26 |
+| [전주파수 절단된 결정](/ko/materials/weapon-and-skill-materials/) | 67 |
+| [전주파수 메카 성핵](/ko/materials/weapon-and-skill-materials/) | 57 |
+| [클램 코인](/ko/materials/) | 2,030,000 |
 
 ## 세부 메커니즘
 

@@ -380,27 +380,27 @@ Combat mechanics: [Tune Break](/systems/combat/#tune-break), [Tune Rupture - Int
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Mech Core ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Burning Judgment ×3, Gemini Spore ×4, MF Mech Core ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Burning Judgment ×6, Gemini Spore ×8, MF Mech Core ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Burning Judgment ×9, Gemini Spore ×12, HF Mech Core ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Burning Judgment ×12, Gemini Spore ×16, HF Mech Core ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Burning Judgment ×16, Gemini Spore ×20, FF Mech Core ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Mech Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Burning Judgment](/materials/resonator-ascension-materials/) ×3, [Gemini Spore](/materials/ascension-materials/) ×4, [MF Mech Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Burning Judgment](/materials/resonator-ascension-materials/) ×6, [Gemini Spore](/materials/ascension-materials/) ×8, [MF Mech Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Burning Judgment](/materials/resonator-ascension-materials/) ×9, [Gemini Spore](/materials/ascension-materials/) ×12, [HF Mech Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Burning Judgment](/materials/resonator-ascension-materials/) ×12, [Gemini Spore](/materials/ascension-materials/) ×16, [HF Mech Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Burning Judgment](/materials/resonator-ascension-materials/) ×16, [Gemini Spore](/materials/ascension-materials/) ×20, [FF Mech Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| LF Carved Crystal | 25 |
-| LF Mech Core | 25 |
-| MF Carved Crystal | 28 |
-| MF Mech Core | 28 |
-| HF Carved Crystal | 55 |
-| HF Mech Core | 40 |
-| The Netherworld's Stare | 26 |
-| FF Carved Crystal | 67 |
-| FF Mech Core | 57 |
-| Shell Credit | 2,030,000 |
+| [LF Carved Crystal](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Mech Core](/materials/weapon-and-skill-materials/) | 25 |
+| [MF Carved Crystal](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Mech Core](/materials/weapon-and-skill-materials/) | 28 |
+| [HF Carved Crystal](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Mech Core](/materials/weapon-and-skill-materials/) | 40 |
+| [The Netherworld's Stare](/materials/skill-upgrade-materials/) | 26 |
+| [FF Carved Crystal](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Mech Core](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |
 
 ## Mechanics in detail
 

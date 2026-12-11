@@ -161,6 +161,8 @@ def frontmatter(fm):
         out.append('art:')
         for a in fm['art']:
             out += [f"  - title: {yaml_str(a['title'])}", f"    url: {a['url']}"]
+    if fm.get('tableOfContents') is False:
+        out.append('tableOfContents: false')
     out.append('sources:')
     for s in fm['sources']:
         out += [f"  - title: {yaml_str(s['title'])}", f"    url: {s['url']}"]

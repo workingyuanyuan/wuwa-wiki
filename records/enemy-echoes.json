@@ -1,0 +1,13 @@
+{
+ "_about": "Data Bank enemies (handbook/monsterhandbook Id, IsSkin false) whose MonsterId is 0 although they are Overlord or Calamity Class, or drop an echo: the echo each drops, read by hand, or null for none. The echo's name in all five languages is the enemy's name, with or without the prefix Reminiscence / 共鳴迴響 (checked 2026-12-11 at a96f6c6e). An enemy whose name matches another Data Bank row of the same class takes that row's echo and needs no entry. released.py and build_lookup.py stop on an Overlord or Calamity enemy with MonsterId 0 that neither this file nor a same-named row covers.",
+ "340000120": {"echo": 6000106, "name": "Fleurdelys / 芙露德莉斯"},
+ "340000150": {"echo": 6000116, "name": "Fenrico / 芬萊克"},
+ "340000200": {"echo": 6000167, "name": "Threnodian: Leviathan / 鳴式·利維亞坦"},
+ "340000290": {"echo": 6000201, "name": "Nightmare: Adam Smasher / 夢魘亞當·碎骨"},
+ "320000690": {"echo": 6000220, "name": "Skywatch Lancer / 巡霄槍衛"},
+ "340000330": {"echo": 6000225, "name": "Suhsin the Inevitable / 天演溯心"},
+ "340000331": {"echo": 6000225, "name": "Suhsin the Inevitable / 天演溯心 (second Data Bank row)"},
+ "340000050": {"echo": null, "name": "Scar: Aberrant Nightmare / 傷痕·異生夢魘"},
+ "330000100": {"echo": null, "name": "Scar: Lightbane Reversal / 傷痕·光暗逆位"},
+ "340000240": {"echo": null, "name": "Voidworm / 虛誕蟲"}
+}

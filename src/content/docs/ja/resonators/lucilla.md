@@ -361,27 +361,27 @@ sources:
 
 | 段階 | 突破時のレベル | 新しいレベル上限 | 素材 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低音・鋭稜音核 ×4、シェルコイン ×5,000 |
-| 2 | 40 | 50 | 太陽を覬う者の指先 ×3、ワスレナグサ ×4、中音・鋭稜音核 ×4、シェルコイン ×10,000 |
-| 3 | 50 | 60 | 太陽を覬う者の指先 ×6、ワスレナグサ ×8、中音・鋭稜音核 ×8、シェルコイン ×15,000 |
-| 4 | 60 | 70 | 太陽を覬う者の指先 ×9、ワスレナグサ ×12、高音・鋭稜音核 ×4、シェルコイン ×20,000 |
-| 5 | 70 | 80 | 太陽を覬う者の指先 ×12、ワスレナグサ ×16、高音・鋭稜音核 ×8、シェルコイン ×40,000 |
-| 6 | 80 | 90 | 太陽を覬う者の指先 ×16、ワスレナグサ ×20、広域・鋭稜音核 ×4、シェルコイン ×80,000 |
+| 1 | 20 | 40 | [低音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×5,000 |
+| 2 | 40 | 50 | [太陽を覬う者の指先](/ja/materials/resonator-ascension-materials/) ×3、[ワスレナグサ](/ja/materials/ascension-materials/) ×4、[中音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×10,000 |
+| 3 | 50 | 60 | [太陽を覬う者の指先](/ja/materials/resonator-ascension-materials/) ×6、[ワスレナグサ](/ja/materials/ascension-materials/) ×8、[中音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×15,000 |
+| 4 | 60 | 70 | [太陽を覬う者の指先](/ja/materials/resonator-ascension-materials/) ×9、[ワスレナグサ](/ja/materials/ascension-materials/) ×12、[高音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×20,000 |
+| 5 | 70 | 80 | [太陽を覬う者の指先](/ja/materials/resonator-ascension-materials/) ×12、[ワスレナグサ](/ja/materials/ascension-materials/) ×16、[高音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×40,000 |
+| 6 | 80 | 90 | [太陽を覬う者の指先](/ja/materials/resonator-ascension-materials/) ×16、[ワスレナグサ](/ja/materials/ascension-materials/) ×20、[広域・鋭稜音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×80,000 |
 
 ## スキルレベルアップ素材の合計
 
 | 素材 | 数（スキルLv.2～10、固有スキル、ステータス強化） |
 | --- | --- |
-| 継ぎ接ぎの弦 | 25 |
-| 低音・鋭稜音核 | 25 |
-| 途切れた弦 | 28 |
-| 中音・鋭稜音核 | 28 |
-| 凝固した弦 | 55 |
-| 高音・鋭稜音核 | 40 |
-| 問いかける私たち | 26 |
-| 歌うような弦 | 67 |
-| 広域・鋭稜音核 | 57 |
-| シェルコイン | 2,030,000 |
+| [継ぎ接ぎの弦](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [低音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [途切れた弦](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [中音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [凝固した弦](/ja/materials/weapon-and-skill-materials/) | 55 |
+| [高音・鋭稜音核](/ja/materials/weapon-and-skill-materials/) | 40 |
+| [問いかける私たち](/ja/materials/skill-upgrade-materials/) | 26 |
+| [歌うような弦](/ja/materials/weapon-and-skill-materials/) | 67 |
+| [広域・鋭稜音核](/ja/materials/weapon-and-skill-materials/) | 57 |
+| [シェルコイン](/ja/materials/) | 2,030,000 |
 
 ## 仕様の詳細
 

@@ -361,27 +361,27 @@ sources:
 
 | 段階 | 突破時のレベル | 新しいレベル上限 | 素材 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 破損したメカパーツチェーン ×4、シェルコイン ×5,000 |
-| 2 | 40 | 50 | 二人が選んだ道 ×3、スパイラルコイル ×4、古びたメカパーツチェーン ×4、シェルコイン ×10,000 |
-| 3 | 50 | 60 | 二人が選んだ道 ×6、スパイラルコイル ×8、古びたメカパーツチェーン ×8、シェルコイン ×15,000 |
-| 4 | 60 | 70 | 二人が選んだ道 ×9、スパイラルコイル ×12、微損したメカパーツチェーン ×4、シェルコイン ×20,000 |
-| 5 | 70 | 80 | 二人が選んだ道 ×12、スパイラルコイル ×16、微損したメカパーツチェーン ×8、シェルコイン ×40,000 |
-| 6 | 80 | 90 | 二人が選んだ道 ×16、スパイラルコイル ×20、完全なメカパーツチェーン ×4、シェルコイン ×80,000 |
+| 1 | 20 | 40 | [破損したメカパーツチェーン](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×5,000 |
+| 2 | 40 | 50 | [二人が選んだ道](/ja/materials/resonator-ascension-materials/) ×3、[スパイラルコイル](/ja/materials/ascension-materials/) ×4、[古びたメカパーツチェーン](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×10,000 |
+| 3 | 50 | 60 | [二人が選んだ道](/ja/materials/resonator-ascension-materials/) ×6、[スパイラルコイル](/ja/materials/ascension-materials/) ×8、[古びたメカパーツチェーン](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×15,000 |
+| 4 | 60 | 70 | [二人が選んだ道](/ja/materials/resonator-ascension-materials/) ×9、[スパイラルコイル](/ja/materials/ascension-materials/) ×12、[微損したメカパーツチェーン](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×20,000 |
+| 5 | 70 | 80 | [二人が選んだ道](/ja/materials/resonator-ascension-materials/) ×12、[スパイラルコイル](/ja/materials/ascension-materials/) ×16、[微損したメカパーツチェーン](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×40,000 |
+| 6 | 80 | 90 | [二人が選んだ道](/ja/materials/resonator-ascension-materials/) ×16、[スパイラルコイル](/ja/materials/ascension-materials/) ×20、[完全なメカパーツチェーン](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×80,000 |
 
 ## スキルレベルアップ素材の合計
 
 | 素材 | 数（スキルLv.2～10、固有スキル、ステータス強化） |
 | --- | --- |
-| 低音・海蝕砕晶 | 25 |
-| 破損したメカパーツチェーン | 25 |
-| 中音・海蝕砕晶 | 28 |
-| 古びたメカパーツチェーン | 28 |
-| 高音・海蝕砕晶 | 55 |
-| 微損したメカパーツチェーン | 40 |
-| 記憶に沈む金色 | 26 |
-| 広域・海蝕砕晶 | 67 |
-| 完全なメカパーツチェーン | 57 |
-| シェルコイン | 2,030,000 |
+| [低音・海蝕砕晶](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [破損したメカパーツチェーン](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [中音・海蝕砕晶](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [古びたメカパーツチェーン](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [高音・海蝕砕晶](/ja/materials/weapon-and-skill-materials/) | 55 |
+| [微損したメカパーツチェーン](/ja/materials/weapon-and-skill-materials/) | 40 |
+| [記憶に沈む金色](/ja/materials/skill-upgrade-materials/) | 26 |
+| [広域・海蝕砕晶](/ja/materials/weapon-and-skill-materials/) | 67 |
+| [完全なメカパーツチェーン](/ja/materials/weapon-and-skill-materials/) | 57 |
+| [シェルコイン](/ja/materials/) | 2,030,000 |
 
 ## 仕様の詳細
 

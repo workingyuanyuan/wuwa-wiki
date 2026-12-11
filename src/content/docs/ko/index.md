@@ -64,9 +64,12 @@ sources:
 | [무기](/ko/weapons/) | 5종 무기 124개 |
 | [에코](/ko/echoes/) | 에코 187개(COST 4, 3, 1) |
 | [화음 이펙트](/ko/sonatas/) | 화음 37종 |
+| [적](/ko/enemies/) | 적 197종(4등급) |
+| [재료](/ko/materials/) | 재료 148종(4분류) |
 | [버전](/ko/versions/) | 23개 버전, 1.0~3.8 |
 | [튜닝](/ko/systems/convene/) | 6종, 80회 이내 5성 확정 |
 | [서버와 시간](/ko/systems/servers-and-time/) | 서버 5개 |
 | [전투 시스템](/ko/systems/combat/) | 이상 효과 6종, 조화도 파괴, 합일 |
 | [조수 임무](/ko/story/) | 4장, 1.0~3.8 버전: [제1장](/ko/story/chapter-1/), [제2장](/ko/story/chapter-2/), [제3장](/ko/story/chapter-3/), [제4장](/ko/story/chapter-4/) |
+| [얽힌 별 임무](/ko/story/companion-stories/) | 얽힌 별 임무 11개, 1.0~2.2 버전 |
 | [커뮤니티 공략](/ko/community/) | 티어표 1건, 영상 87편의 공명자 52명 공략 |

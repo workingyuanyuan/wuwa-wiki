@@ -260,24 +260,24 @@ sources:
 
 | 階段 | 突破等級 | 新等級上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 簡陋鐐環 ×4、貝幣 ×5,000 |
-| 2 | 40 | 50 | 隱雷聲核 ×3、地湧蓮 ×4、基準鐐環 ×4、貝幣 ×10,000 |
-| 3 | 50 | 60 | 隱雷聲核 ×6、地湧蓮 ×8、基準鐐環 ×8、貝幣 ×15,000 |
-| 4 | 60 | 70 | 隱雷聲核 ×9、地湧蓮 ×12、改造鐐環 ×4、貝幣 ×20,000 |
-| 5 | 70 | 80 | 隱雷聲核 ×12、地湧蓮 ×16、改造鐐環 ×8、貝幣 ×40,000 |
-| 6 | 80 | 90 | 隱雷聲核 ×16、地湧蓮 ×20、特製鐐環 ×4、貝幣 ×80,000 |
+| 1 | 20 | 40 | [簡陋鐐環](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×5,000 |
+| 2 | 40 | 50 | [隱雷聲核](/zh-tw/materials/resonator-ascension-materials/) ×3、[地湧蓮](/zh-tw/materials/ascension-materials/) ×4、[基準鐐環](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×10,000 |
+| 3 | 50 | 60 | [隱雷聲核](/zh-tw/materials/resonator-ascension-materials/) ×6、[地湧蓮](/zh-tw/materials/ascension-materials/) ×8、[基準鐐環](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×15,000 |
+| 4 | 60 | 70 | [隱雷聲核](/zh-tw/materials/resonator-ascension-materials/) ×9、[地湧蓮](/zh-tw/materials/ascension-materials/) ×12、[改造鐐環](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×20,000 |
+| 5 | 70 | 80 | [隱雷聲核](/zh-tw/materials/resonator-ascension-materials/) ×12、[地湧蓮](/zh-tw/materials/ascension-materials/) ×16、[改造鐐環](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×40,000 |
+| 6 | 80 | 90 | [隱雷聲核](/zh-tw/materials/resonator-ascension-materials/) ×16、[地湧蓮](/zh-tw/materials/ascension-materials/) ×20、[特製鐐環](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×80,000 |
 
 ## 技能升級材料總計
 
 | 材料 | 數量（技能 2–10 級、固有技能、屬性加成） |
 | --- | --- |
-| 聲律種核 | 25 |
-| 簡陋鐐環 | 25 |
-| 聲律萌芽 | 28 |
-| 基準鐐環 | 28 |
-| 聲律新葉 | 55 |
-| 改造鐐環 | 40 |
-| 不息壞滅 | 26 |
-| 聲律花蕾 | 67 |
-| 特製鐐環 | 57 |
-| 貝幣 | 2,030,000 |
+| [聲律種核](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [簡陋鐐環](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [聲律萌芽](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [基準鐐環](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [聲律新葉](/zh-tw/materials/weapon-and-skill-materials/) | 55 |
+| [改造鐐環](/zh-tw/materials/weapon-and-skill-materials/) | 40 |
+| [不息壞滅](/zh-tw/materials/skill-upgrade-materials/) | 26 |
+| [聲律花蕾](/zh-tw/materials/weapon-and-skill-materials/) | 67 |
+| [特製鐐環](/zh-tw/materials/weapon-and-skill-materials/) | 57 |
+| [貝幣](/zh-tw/materials/) | 2,030,000 |

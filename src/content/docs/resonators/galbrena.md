@@ -353,24 +353,24 @@ Combat mechanics: [Tune Break](/systems/combat/#tune-break)
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Tidal Residuum ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Blighted Crown of Puppet King ×3, Stone Rose ×4, MF Tidal Residuum ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Blighted Crown of Puppet King ×6, Stone Rose ×8, MF Tidal Residuum ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Blighted Crown of Puppet King ×9, Stone Rose ×12, HF Tidal Residuum ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Blighted Crown of Puppet King ×12, Stone Rose ×16, HF Tidal Residuum ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Blighted Crown of Puppet King ×16, Stone Rose ×20, FF Tidal Residuum ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Tidal Residuum](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Blighted Crown of Puppet King](/materials/resonator-ascension-materials/) ×3, [Stone Rose](/materials/ascension-materials/) ×4, [MF Tidal Residuum](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Blighted Crown of Puppet King](/materials/resonator-ascension-materials/) ×6, [Stone Rose](/materials/ascension-materials/) ×8, [MF Tidal Residuum](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Blighted Crown of Puppet King](/materials/resonator-ascension-materials/) ×9, [Stone Rose](/materials/ascension-materials/) ×12, [HF Tidal Residuum](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Blighted Crown of Puppet King](/materials/resonator-ascension-materials/) ×12, [Stone Rose](/materials/ascension-materials/) ×16, [HF Tidal Residuum](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Blighted Crown of Puppet King](/materials/resonator-ascension-materials/) ×16, [Stone Rose](/materials/ascension-materials/) ×20, [FF Tidal Residuum](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Impure Phlogiston | 25 |
-| LF Tidal Residuum | 25 |
-| Extracted Phlogiston | 28 |
-| MF Tidal Residuum | 28 |
-| Refined Phlogiston | 55 |
-| HF Tidal Residuum | 40 |
-| Curse of the Abyss | 26 |
-| Flawless Phlogiston | 67 |
-| FF Tidal Residuum | 57 |
-| Shell Credit | 2,030,000 |
+| [Impure Phlogiston](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Tidal Residuum](/materials/weapon-and-skill-materials/) | 25 |
+| [Extracted Phlogiston](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Tidal Residuum](/materials/weapon-and-skill-materials/) | 28 |
+| [Refined Phlogiston](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Tidal Residuum](/materials/weapon-and-skill-materials/) | 40 |
+| [Curse of the Abyss](/materials/skill-upgrade-materials/) | 26 |
+| [Flawless Phlogiston](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Tidal Residuum](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |

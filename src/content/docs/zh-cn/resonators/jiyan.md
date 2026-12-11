@@ -274,24 +274,24 @@ sources:
 
 | 阶段 | 突破等级 | 新等级上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低频啸叫声核 ×4、贝币 ×5,000 |
-| 2 | 40 | 50 | 呼啸岩拳 ×3、金阳凤 ×4、中频啸叫声核 ×4、贝币 ×10,000 |
-| 3 | 50 | 60 | 呼啸岩拳 ×6、金阳凤 ×8、中频啸叫声核 ×8、贝币 ×15,000 |
-| 4 | 60 | 70 | 呼啸岩拳 ×9、金阳凤 ×12、高频啸叫声核 ×4、贝币 ×20,000 |
-| 5 | 70 | 80 | 呼啸岩拳 ×12、金阳凤 ×16、高频啸叫声核 ×8、贝币 ×40,000 |
-| 6 | 80 | 90 | 呼啸岩拳 ×16、金阳凤 ×20、全频啸叫声核 ×4、贝币 ×80,000 |
+| 1 | 20 | 40 | [低频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×5,000 |
+| 2 | 40 | 50 | [呼啸岩拳](/zh-cn/materials/resonator-ascension-materials/) ×3、[金阳凤](/zh-cn/materials/ascension-materials/) ×4、[中频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×10,000 |
+| 3 | 50 | 60 | [呼啸岩拳](/zh-cn/materials/resonator-ascension-materials/) ×6、[金阳凤](/zh-cn/materials/ascension-materials/) ×8、[中频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) ×8、[贝币](/zh-cn/materials/) ×15,000 |
+| 4 | 60 | 70 | [呼啸岩拳](/zh-cn/materials/resonator-ascension-materials/) ×9、[金阳凤](/zh-cn/materials/ascension-materials/) ×12、[高频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×20,000 |
+| 5 | 70 | 80 | [呼啸岩拳](/zh-cn/materials/resonator-ascension-materials/) ×12、[金阳凤](/zh-cn/materials/ascension-materials/) ×16、[高频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) ×8、[贝币](/zh-cn/materials/) ×40,000 |
+| 6 | 80 | 90 | [呼啸岩拳](/zh-cn/materials/resonator-ascension-materials/) ×16、[金阳凤](/zh-cn/materials/ascension-materials/) ×20、[全频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×80,000 |
 
 ## 技能升级材料总计
 
 | 材料 | 数量（技能 2–10 级、固有技能、属性加成） |
 | --- | --- |
-| 海蚀嵌合体210 | 25 |
-| 低频啸叫声核 | 25 |
-| 海蚀嵌合体226 | 28 |
-| 中频啸叫声核 | 28 |
-| 海蚀嵌合体235 | 55 |
-| 高频啸叫声核 | 40 |
-| 碑趺古钟 | 26 |
-| 海蚀嵌合体239 | 67 |
-| 全频啸叫声核 | 57 |
-| 贝币 | 2,030,000 |
+| [海蚀嵌合体210](/zh-cn/materials/weapon-and-skill-materials/) | 25 |
+| [低频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) | 25 |
+| [海蚀嵌合体226](/zh-cn/materials/weapon-and-skill-materials/) | 28 |
+| [中频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) | 28 |
+| [海蚀嵌合体235](/zh-cn/materials/weapon-and-skill-materials/) | 55 |
+| [高频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) | 40 |
+| [碑趺古钟](/zh-cn/materials/skill-upgrade-materials/) | 26 |
+| [海蚀嵌合体239](/zh-cn/materials/weapon-and-skill-materials/) | 67 |
+| [全频啸叫声核](/zh-cn/materials/weapon-and-skill-materials/) | 57 |
+| [贝币](/zh-cn/materials/) | 2,030,000 |

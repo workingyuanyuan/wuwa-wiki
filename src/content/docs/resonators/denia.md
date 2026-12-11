@@ -415,27 +415,27 @@ Combat mechanics: [Fusion Burst](/systems/combat/#fusion-burst), [Tune Strain - 
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Mech Core ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Burning Judgment ×3, Dream of Stars ×4, MF Mech Core ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Burning Judgment ×6, Dream of Stars ×8, MF Mech Core ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Burning Judgment ×9, Dream of Stars ×12, HF Mech Core ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Burning Judgment ×12, Dream of Stars ×16, HF Mech Core ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Burning Judgment ×16, Dream of Stars ×20, FF Mech Core ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Mech Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Burning Judgment](/materials/resonator-ascension-materials/) ×3, [Dream of Stars](/materials/ascension-materials/) ×4, [MF Mech Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Burning Judgment](/materials/resonator-ascension-materials/) ×6, [Dream of Stars](/materials/ascension-materials/) ×8, [MF Mech Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Burning Judgment](/materials/resonator-ascension-materials/) ×9, [Dream of Stars](/materials/ascension-materials/) ×12, [HF Mech Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Burning Judgment](/materials/resonator-ascension-materials/) ×12, [Dream of Stars](/materials/ascension-materials/) ×16, [HF Mech Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Burning Judgment](/materials/resonator-ascension-materials/) ×16, [Dream of Stars](/materials/ascension-materials/) ×20, [FF Mech Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Spliced String | 25 |
-| LF Mech Core | 25 |
-| Broken String | 28 |
-| MF Mech Core | 28 |
-| Solidified String | 55 |
-| HF Mech Core | 40 |
-| We Who Question | 26 |
-| Melodic String | 67 |
-| FF Mech Core | 57 |
-| Shell Credit | 2,030,000 |
+| [Spliced String](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Mech Core](/materials/weapon-and-skill-materials/) | 25 |
+| [Broken String](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Mech Core](/materials/weapon-and-skill-materials/) | 28 |
+| [Solidified String](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Mech Core](/materials/weapon-and-skill-materials/) | 40 |
+| [We Who Question](/materials/skill-upgrade-materials/) | 26 |
+| [Melodic String](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Mech Core](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |
 
 ## Mechanics in detail
 

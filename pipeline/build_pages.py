@@ -8,7 +8,13 @@ under zh-tw/, zh-cn/, ja/ and ko/:
   weapons/index.md, weapons/<type>.md
   echoes/index.md, echoes/cost-4.md, echoes/cost-3.md, echoes/cost-1.md
   sonatas.md
+  enemies/index.md, enemies/<class>.md (records/enemies.json)
+  materials/index.md, materials/<group>.md (records/materials.json)
   versions/index.md, versions/<x-y>.md
+  story/index.md, story/chapter-<n>/index.md, story/chapter-<n>/<act>.md (the main story, from
+  records/story/), and for each other story section in records/story/ (the companion stories)
+  story/<section>/index.md and story/<section>/<slug>.md, <section> from the client's English name
+  of the quest type (companion-stories); story/index.md links each section and its pages
 and src/resonator-order.json (slugs in release order) and src/sidebar.json (the lists the sidebar
 needs). Pages it wrote earlier that no record backs any more are removed. Do not edit the pages
 it writes: change the record or this script.
@@ -33,7 +39,7 @@ DOCS = os.path.join(ROOT, 'src', 'content', 'docs')
 TODAY = '2026-12-08'
 EN, TW, CN, JA, KO = LANGS
 FOLDER = {EN: '', TW: 'zh-tw', CN: 'zh-cn', JA: 'ja', KO: 'ko'}
-GENERATED = ('resonators', 'weapons', 'echoes', 'versions', 'sonatas.md')
+GENERATED = ('resonators', 'weapons', 'echoes', 'enemies', 'materials', 'versions', 'sonatas.md')
 NOTICE = {
     EN: 'https://wutheringwaves.kurogames.com/en/main/news/detail/{}',
     TW: 'https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/{}',
@@ -65,6 +71,8 @@ BANNERS = load('banners.json')
 WEAPONS = load('weapons.json')
 ECHOES = load('echoes.json')
 SONATAS = load('sonatas.json')
+ENEMIES = load('enemies.json')
+MATERIALS = load('materials.json')
 GLOSSARY = {t['id']: t for t in load('glossary.json')}
 RES = [json.load(open(p, encoding='utf8')) for p in sorted(glob.glob(os.path.join(ROOT, 'records', 'resonators', '*.json')))]
 VBY = {v['version']: v for v in VERSIONS}
@@ -212,6 +220,16 @@ L = {
     'serverTime': {EN: 'server time', TW: '伺服器時間', CN: '服务器时间', JA: 'サーバー時間', KO: '서버 시간'},
     'afterUpdate': {EN: 'Version {} update', TW: '{} 版更新後', CN: '{} 版本更新后', JA: 'バージョン{}アップデート後', KO: '{} 버전 업데이트 이후'},
     'versionCell': {EN: 'Version {}', TW: '{} 版', CN: '{} 版本', JA: 'バージョン{}', KO: '{} 버전'},
+    'droppedBy': {EN: 'Dropped by', TW: '掉落自', CN: '掉落自', JA: 'ドロップする敵', KO: '드롭하는 적'},
+    'echoDropped': {EN: 'Echo dropped', TW: '掉落聲骸', CN: '掉落声骸', JA: 'ドロップする音骸', KO: '드롭 에코'},
+    'raisedRes': {EN: 'Raised resistance (enemy notice)', TW: '抗性提高（敵人公告）', CN: '抗性提高（敌人公告）', JA: '耐性上昇（敵の告知）', KO: '저항 증가(적 공지)'},
+    'bossMats': {EN: 'Challenge materials', TW: '挑戰獲得材料', CN: '挑战获得材料', JA: '挑戦で得られる素材', KO: '도전 획득 재료'},
+    'enemies': {EN: 'Enemies', TW: '敵人', CN: '敌人', JA: '敵', KO: '적'},
+    'usedBy': {EN: 'Used by', TW: '使用者', CN: '使用者', JA: '使用する共鳴者・武器', KO: '사용처'},
+    'howObtained': {EN: 'Ways to obtain', TW: '取得途徑', CN: '获取途径', JA: '入手経路', KO: '획득 경로'},
+    'group': {EN: 'Group', TW: '分類', CN: '分类', JA: '分類', KO: '분류'},
+    'enemyDrop': {EN: 'Dropped by enemies', TW: '敵人掉落', CN: '敌人掉落', JA: '敵がドロップする素材', KO: '적이 드롭하는 재료'},
+    'notEnemyDrop': {EN: 'Not dropped by enemies', TW: '非敵人掉落', CN: '非敌人掉落', JA: '敵がドロップしない素材', KO: '적이 드롭하지 않는 재료'},
 }
 PHASE = {EN: 'Phase {}', TW: '第 {} 期', CN: '第 {} 期', JA: 'フェーズ{}', KO: '{}페이즈'}
 WEAPON_EN = {1: 'a Broadblade', 2: 'a Sword', 3: 'Pistols', 4: 'Gauntlets', 5: 'a Rectifier'}
@@ -416,6 +434,16 @@ def applies(lang, what):
                   CN: f'《鸣潮》国际服，{v} 版本；剧情文本来自游戏客户端 {gv}（资源 {rv}），按游戏内剧情回顾的顺序',
                   JA: f'『鳴潮』グローバル版、バージョン{v}。ストーリーのテキストはゲームクライアント{gv}（リソース{rv}）のもので、ゲーム内のストーリー回想の順に並ぶ',
                   KO: f'명조: 워더링 웨이브 글로벌 서비스 {v} 버전. 스토리 텍스트는 게임 클라이언트 {gv}(리소스 {rv}) 기준이며 게임 내 스토리 회상 순서를 따른다'},
+        'enemies': {EN: f'Wuthering Waves global service, version {v}; enemies, their attributes and drops from the game client {gv} (resources {rv})',
+                    TW: f'《鳴潮》國際服，{v} 版；敵人、屬性與掉落出自遊戲客戶端 {gv}（資源 {rv}）',
+                    CN: f'《鸣潮》国际服，{v} 版本；敌人、属性与掉落来自游戏客户端 {gv}（资源 {rv}）',
+                    JA: f'『鳴潮』グローバル版、バージョン{v}。敵とその属性、ドロップはゲームクライアント{gv}（リソース{rv}）のものである',
+                    KO: f'명조: 워더링 웨이브 글로벌 서비스 {v} 버전. 적과 그 속성, 드롭은 게임 클라이언트 {gv}(리소스 {rv}) 기준이다'},
+        'materials': {EN: f'Wuthering Waves global service, version {v}; materials, their users and ways to obtain them from the game client {gv} (resources {rv})',
+                      TW: f'《鳴潮》國際服，{v} 版；材料、使用者與取得途徑出自遊戲客戶端 {gv}（資源 {rv}）',
+                      CN: f'《鸣潮》国际服，{v} 版本；材料、使用者与获取途径来自游戏客户端 {gv}（资源 {rv}）',
+                      JA: f'『鳴潮』グローバル版、バージョン{v}。素材とその使い道、入手経路はゲームクライアント{gv}（リソース{rv}）のものである',
+                      KO: f'명조: 워더링 웨이브 글로벌 서비스 {v} 버전. 재료와 사용처, 획득 경로는 게임 클라이언트 {gv}(리소스 {rv}) 기준이다'},
         'versions': {EN: f'Wuthering Waves global service, Versions 1.0 to {v}; dates and new content from the official notices',
                      TW: f'《鳴潮》國際服，1.0 至 {v} 版；日期與新內容出自官方公告',
                      CN: f'《鸣潮》国际服，1.0 至 {v} 版本；日期与新内容来自官方公告',
@@ -450,7 +478,7 @@ def table(header, rows):
 
 
 def mats(materials, lang):
-    return sep(lang).join(f"{cell(m['names'][lang])} ×{m['count']:,}" for m in materials)
+    return sep(lang).join(f"{material_cell(m, lang)} ×{m['count']:,}" for m in materials)
 
 
 def text_of(t, lang):
@@ -708,8 +736,9 @@ def echo_page(c, lang):
             TW: f'COST {c} 聲骸共 {n} 種，屬於{joined}。', CN: f'COST {c} 声骸共 {n} 种，属于{joined}。',
             JA: f'COST{c}の音骸は{joined}の{n}種である。', KO: f'COST {c} 에코는 {joined}의 {n}종이다.'}[lang]
     rows = [[cell(e['names'][lang]), cell(e['class']['names'][lang]), sep(lang).join(cell(s['names'][lang]) for s in e['sonatas']),
-             L['seconds'][lang].format(f"{e['skill']['cooldown']:g}")] for e in es]
-    parts = [table([L['name'][lang], L['class'][lang], L['sonata'][lang], L['cooldown'][lang]], rows)]
+             L['seconds'][lang].format(f"{e['skill']['cooldown']:g}"),
+             sep(lang).join(enemy_link(en, lang) for en in ENEMIES if e['id'] in en['echoes'])] for e in es]
+    parts = [table([L['name'][lang], L['class'][lang], L['sonata'][lang], L['cooldown'][lang], L['droppedBy'][lang]], rows)]
     for cl in classes:
         parts.append(f'## {class_name(cl, lang)}')
         for e in es:
@@ -791,8 +820,204 @@ def sonatas_page(lang):
         ANCHOR[('sonata', s['id'], lang)] = ('sonatas', h[2])
     fm = {'title': SONATA_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'gear'), 'caveat': caveat,
           'aliases': aliases_of([SONATA_TITLE[x] for x in LANGS] + ['Sonata sets', 'Echo sets'], SONATA_TITLE[lang]),
-          'sources': client_sources(lang)}
+          'sources': client_sources(lang),
+          # The table of contents would repeat all set names twice (desktop and mobile) before the
+          # answer line, past the first 5,000 characters of the full HTML text.
+          'tableOfContents': False}
     write(lang, 'sonatas.md', fm, body)
+
+
+# ---------------------------------------------------------------- enemies
+
+ENEMY_SLUG = {c: TERMS['echoClasses'][str(c)]['names'][EN].lower().replace(' ', '-') for c in range(4)}
+ENEMY_CAVEAT = {
+    EN: "The attribute column gives each enemy's own attribute, not its resistances.",
+    TW: '屬性欄是敵人自身的屬性，不是它的抗性。',
+    CN: '属性栏是敌人自身的属性，不是它的抗性。',
+    JA: '属性の欄は敵自身の属性で、耐性ではない。',
+    KO: '속성 열은 적 자신의 속성이며, 저항이 아니다.',
+}
+ECHO_BY_ID = {e['id']: e for e in ECHOES}
+RES_ORDER = {r['slug']: k for k, r in enumerate(RES)}
+WEAPON_BY_ID = {w['id']: w for w in WEAPONS}
+ENEMY_BY_ID = {e['id']: e for e in ENEMIES}
+
+
+def enemy_title(c, lang):
+    n = class_name(c, lang)
+    return {EN: f'{n} enemies', TW: f'{n}敵人', CN: f'{n}敌人', JA: f'{n}の敵', KO: f'{n} 적'}[lang]
+
+
+def enemy_link(en, lang):
+    return link(lang, cell(en['names'][lang]), f"enemies/{ENEMY_SLUG[en['class']['id']]}")
+
+
+def enemy_page(c, lang):
+    es = [e for e in ENEMIES if e['class']['id'] == c]
+    n, k = len(es), sum(1 for e in es if e['echoes'])
+    cls = class_name(c, lang)
+    desc = {EN: f'{cls} enemies are {n} enemies of Wuthering Waves; {k} of them drop an Echo.',
+            TW: f'{cls}敵人共 {n} 種，其中 {k} 種會掉落聲骸。', CN: f'{cls}敌人共 {n} 种，其中 {k} 种会掉落声骸。',
+            JA: f'{cls}の敵は{n}種で、そのうち{k}種が音骸をドロップする。', KO: f'{cls} 적은 {n}종이며, 그중 {k}종이 에코를 드롭한다.'}[lang]
+    if k == n:
+        desc = {EN: f'{cls} enemies are {n} enemies of Wuthering Waves, each of which drops an Echo.',
+                TW: f'{cls}敵人共 {n} 種，每種都會掉落聲骸。', CN: f'{cls}敌人共 {n} 种，每种都会掉落声骸。',
+                JA: f'{cls}の敵は{n}種で、どれも音骸をドロップする。', KO: f'{cls} 적은 {n}종이며, 모두 에코를 드롭한다.'}[lang]
+    mats_col = any(e['materials'] for e in es)
+    res_col = any(e.get('raisedResistance') for e in es)
+    rows = []
+    for e in es:
+        echoes = [ECHO_BY_ID[i] for i in e['echoes']]
+        sonatas = []
+        for x in echoes:
+            for so in x['sonatas']:
+                if so['id'] not in [y['id'] for y in sonatas]:
+                    sonatas.append(so)
+        row = [cell(e['names'][lang]), sep(lang).join(cell(a['names'][lang]) for a in e['attributes']),
+               sep(lang).join(link(lang, cell(x['names'][lang]), *ANCHOR[('echo', x['id'], lang)]) for x in echoes) or '—',
+               sep(lang).join(link(lang, cell(so['names'][lang]), *ANCHOR[('sonata', so['id'], lang)]) for so in sonatas) or '—']
+        if res_col:
+            rr = e.get('raisedResistance')
+            row.append(sep(lang).join(cell(a['names'][lang]) for a in rr['attributes']) if rr else '—')
+        if mats_col:
+            ms = [MAT_BY_ID[i] for i in e['materials']]
+            row.append(sep(lang).join(link(lang, cell(m['names'][lang]), MAT_PAGE[m['id']]) for m in ms) or '—')
+        rows.append(row)
+    header = [L['name'][lang], L['attribute'][lang], L['echoDropped'][lang], L['sonata'][lang]] + \
+        ([L['raisedRes'][lang]] if res_col else []) + ([L['bossMats'][lang]] if mats_col else [])
+    body = table(header, rows)
+    echo_versions = [ECHO_BY_ID[i]['release']['version'] for e in es for i in e['echoes']]
+    fm = {'title': enemy_title(c, lang), 'description': desc, 'appliesTo': applies(lang, 'enemies'), 'caveat': ENEMY_CAVEAT[lang],
+          'aliases': aliases_of([enemy_title(c, x) for x in LANGS] + [class_name(c, x) for x in LANGS], enemy_title(c, lang)),
+          'sources': dedupe(version_sources(echo_versions, lang) + client_sources(lang) +
+                            [{'title': e['raisedResistance']['title'], 'url': e['raisedResistance']['notice']} for e in es if e.get('raisedResistance')])}
+    write(lang, f'enemies/{ENEMY_SLUG[c]}.md', fm, body)
+
+
+def enemies_index(lang):
+    classes = sorted({e['class']['id'] for e in ENEMIES})
+    n = len(ENEMIES)
+    names = [class_name(c, lang) for c in classes]
+    listed = {EN: ', '.join(names[:-1]) + ' and ' + names[-1], TW: '、'.join(names), CN: '、'.join(names),
+              JA: '・'.join(names), KO: ', '.join(names)}[lang]
+    desc = {EN: f'Wuthering Waves has {n} enemies in four classes: {listed}.',
+            TW: f'{GAME[TW]}共有 {n} 種敵人，分為{listed}四級。', CN: f'{GAME[CN]}共有 {n} 种敌人，分为{listed}四级。',
+            JA: f'{GAME[JA]}の敵は{n}種で、{listed}の4級に分かれる。', KO: f'{GAME[KO]}의 적은 {n}종이며, {listed} 4등급으로 나뉜다.'}[lang]
+    rows = [[link(lang, enemy_title(c, lang), f'enemies/{ENEMY_SLUG[c]}'), str(sum(1 for e in ENEMIES if e['class']['id'] == c)),
+             str(sum(1 for e in ENEMIES if e['class']['id'] == c and e['echoes']))] for c in classes]
+    body = table([L['class'][lang], L['count'][lang], L['echoDropped'][lang]], rows)
+    fm = {'title': L['enemies'][lang], 'description': desc, 'appliesTo': applies(lang, 'enemies'), 'caveat': ENEMY_CAVEAT[lang],
+          'aliases': aliases_of([L['enemies'][x] for x in LANGS] + ['Enemy list', 'Bosses', 'Boss', '首領', 'ボス', '보스'], L['enemies'][lang]),
+          'sources': client_sources(lang)}
+    write(lang, 'enemies/index.md', fm, body)
+
+
+# ---------------------------------------------------------------- materials
+
+def _group_key(m):
+    return m['group']['names'][EN]
+
+
+CURRENCY = [m for m in MATERIALS if m['group']['id'] == 2]
+MAT_GROUPS = []  # (slug, names, [materials]) in the client's group order
+for _m in sorted((m for m in MATERIALS if m['group']['id'] != 2), key=lambda m: m['group']['id']):
+    _slug = _group_key(_m).lower().replace(' ', '-') + 's'
+    if not MAT_GROUPS or all(g[0] != _slug for g in MAT_GROUPS):
+        MAT_GROUPS.append((_slug, _m['group']['names'], []))
+    next(g for g in MAT_GROUPS if g[0] == _slug)[2].append(_m)
+for _g in MAT_GROUPS:
+    _g[2].sort(key=lambda m: (m['sort'], m['id']))
+MAT_BY_ID = {m['id']: m for m in MATERIALS}
+MAT_PAGE = {m['id']: f'materials/{g[0]}' for g in MAT_GROUPS for m in g[2]}
+for _m in CURRENCY:
+    MAT_PAGE[_m['id']] = 'materials'
+MAT_CAVEAT = {
+    EN: 'The game client lists some ways to obtain a material before they open in the game.',
+    TW: '遊戲客戶端會在部分取得途徑開放之前就列出它們。',
+    CN: '游戏客户端会在部分获取途径开放之前就列出它们。',
+    JA: 'ゲームクライアントは、一部の入手経路をゲーム内で開放される前から載せている。',
+    KO: '게임 클라이언트는 일부 획득 경로를 게임에서 개방되기 전부터 싣고 있다.',
+}
+
+
+def material_cell(m, lang):
+    return link(lang, cell(m['names'][lang]), MAT_PAGE[m['id']])
+
+
+def used_by(m, lang):
+    """The Resonators (each linked) and the weapons (by type, the type page linked once) that use a material."""
+    res = sorted((RES_BY[x] for x in m['usedBy']['resonators']), key=lambda r: RES_ORDER[r['slug']])
+    rcell = sep(lang).join(link(lang, cell(rname(r, lang)), f"resonators/{r['slug']}") for r in res) or '—'
+    groups = []
+    for t in sorted({WEAPON_BY_ID[i]['type']['id'] for i in m['usedBy']['weapons']}):
+        ws = sorted((WEAPON_BY_ID[i] for i in m['usedBy']['weapons'] if WEAPON_BY_ID[i]['type']['id'] == t), key=lambda w: (-w['rarity'], w['id']))
+        groups.append(link(lang, cell(weapon_type_name(t, lang)), f'weapons/{WEAPON_SLUG[t]}') + L['colon'][lang] + sep(lang).join(cell(w['names'][lang]) for w in ws))
+    wcell = ('; ' if lang in (EN, KO) else '；').join(groups) or '—'
+    return rcell, wcell
+
+
+def obtain_ways(m, lang):
+    out = []
+    for o in m['obtain']:
+        t = cell(o['text'][lang])
+        out.append(enemy_link_text(o['enemy'], t, lang) if o.get('enemy') else t)
+    return sep(lang).join(out) or '—'
+
+
+def enemy_link_text(eid, text, lang):
+    return link(lang, text, f"enemies/{ENEMY_SLUG[ENEMY_BY_ID[eid]['class']['id']]}")
+
+
+def material_page(g, lang):
+    slug, names, ms = g
+    title = names[lang]
+    nr = len({r for m in ms for r in m['usedBy']['resonators']})
+    nw = len({w for m in ms for w in m['usedBy']['weapons']})
+    desc = {EN: f'{title}s are {len(ms)} materials of Wuthering Waves, used by {nr} Resonators and {nw} weapons.',
+            TW: f'{title}共 {len(ms)} 種，{nr} 位共鳴者與 {nw} 把武器會用到。', CN: f'{title}共 {len(ms)} 种，{nr} 位共鸣者与 {nw} 把武器会用到。',
+            JA: f'{title}は{len(ms)}種で、共鳴者{nr}人と武器{nw}種が使う。', KO: f'{title}는 {len(ms)}종이며, 공명자 {nr}명과 무기 {nw}종이 사용한다.'}[lang]
+    header = [L['name'][lang], L['resonators'][lang], L['weapon'][lang], L['howObtained'][lang]]
+    rows = lambda sub: table(header, [[cell(m['names'][lang]), *used_by(m, lang), obtain_ways(m, lang)] for m in sub])
+    drop = [m for m in ms if any(o['kind'] == 'drop' for o in m['obtain'])]
+    rest = [m for m in ms if m not in drop]
+    # One long table is read by Readability-style extractors as the whole article, without the
+    # answer line; a group that mixes enemy drops with other materials gets a section for each.
+    if drop and rest:
+        body = f"## {L['enemyDrop'][lang]}\n\n{rows(drop)}\n\n## {L['notEnemyDrop'][lang]}\n\n{rows(rest)}"
+    else:
+        body = rows(ms)
+    versions = [RES_BY[r]['release']['version'] for m in ms for r in m['usedBy']['resonators']] + \
+               [WEAPON_BY_ID[w]['release']['version'] for m in ms for w in m['usedBy']['weapons']]
+    fm = {'title': title, 'description': desc, 'appliesTo': applies(lang, 'materials'), 'caveat': MAT_CAVEAT[lang],
+          'aliases': aliases_of([names[x] for x in LANGS], title),
+          'sources': dedupe(version_sources(versions, lang) + client_sources(lang))}
+    write(lang, f'{MAT_PAGE[ms[0]["id"]]}.md', fm, body)
+
+
+def materials_index(lang):
+    n = sum(len(g[2]) for g in MAT_GROUPS)
+    desc = {EN: f'Wuthering Waves Resonators and weapons use {n} materials in {len(MAT_GROUPS)} groups, besides Shell Credit.',
+            TW: f'{GAME[TW]}的共鳴者與武器共用到 {n} 種材料，分 {len(MAT_GROUPS)} 類，另有貝幣。',
+            CN: f'{GAME[CN]}的共鸣者与武器共用到 {n} 种材料，分 {len(MAT_GROUPS)} 类，另有贝币。',
+            JA: f'{GAME[JA]}の共鳴者と武器が使う素材は{n}種で、{len(MAT_GROUPS)}分類に分かれ、ほかにシェルコインがある。',
+            KO: f'{GAME[KO]}의 공명자와 무기가 쓰는 재료는 {n}종으로 {len(MAT_GROUPS)}분류이며, 이 밖에 클램 코인이 있다.'}[lang]
+    if lang == TW or lang == CN:
+        desc = desc.replace('貝幣', CURRENCY[0]['names'][TW]).replace('贝币', CURRENCY[0]['names'][CN])
+    rows = [[link(lang, cell(names[lang]), f'materials/{slug}'), str(len(ms))] for slug, names, ms in MAT_GROUPS]
+    body = table([L['group'][lang], L['count'][lang]], rows)
+    nr, nw = len(RES), len(WEAPONS)
+    for m in CURRENCY:
+        users = {EN: f'{len(m["usedBy"]["resonators"])} of {nr} Resonators, {len(m["usedBy"]["weapons"])} of {nw} weapons',
+                 TW: f'{nr} 位共鳴者中 {len(m["usedBy"]["resonators"])} 位，{nw} 把武器中 {len(m["usedBy"]["weapons"])} 把',
+                 CN: f'{nr} 位共鸣者中 {len(m["usedBy"]["resonators"])} 位，{nw} 把武器中 {len(m["usedBy"]["weapons"])} 把',
+                 JA: f'共鳴者{nr}人中{len(m["usedBy"]["resonators"])}人、武器{nw}種中{len(m["usedBy"]["weapons"])}種',
+                 KO: f'공명자 {nr}명 중 {len(m["usedBy"]["resonators"])}명, 무기 {nw}종 중 {len(m["usedBy"]["weapons"])}종'}[lang]
+        body += f"\n\n## {cell(m['group']['names'][lang])}\n\n" + table(
+            [L['name'][lang], L['usedBy'][lang], L['howObtained'][lang]], [[cell(m['names'][lang]), users, obtain_ways(m, lang)]])
+    fm = {'title': L['materials'][lang], 'description': desc, 'appliesTo': applies(lang, 'materials'), 'caveat': MAT_CAVEAT[lang],
+          'aliases': aliases_of([L['materials'][x] for x in LANGS] + ['Material list', 'Ascension materials', '養成材料', '养成材料', '育成素材', '육성 재료'], L['materials'][lang]),
+          'sources': client_sources(lang)}
+    write(lang, 'materials/index.md', fm, body)
 
 
 # ---------------------------------------------------------------- combat mechanics
@@ -973,7 +1198,7 @@ def skill_mats(r):
             total[m['id']] = total.get(m['id'], 0) + m['count']
             names[m['id']] = m['names']
     order = [i for i in total if i != 2] + ([2] if 2 in total else [])
-    return [(names[i], total[i]) for i in order]
+    return [(i, names[i], total[i]) for i in order]
 
 
 def terms_section(ids, lang):
@@ -1094,7 +1319,7 @@ def resonator_page(r, lang):
     # materials
     rows = [[str(a['rank']), str(a['atLevel']), str(a['maxLevel']), mats(a['materials'], lang)] for a in r['ascension']]
     parts.append(f"## {L['ascMat'][lang]}\n\n" + table([L['rank'][lang], L['atLevel'][lang], L['maxLevel'][lang], L['materials'][lang]], rows))
-    rows = [[cell(names[lang]), f'{count:,}'] for names, count in skill_mats(r)]
+    rows = [[material_cell({'id': i, 'names': names}, lang), f'{count:,}'] for i, names, count in skill_mats(r)]
     parts.append(f"## {L['skillMat'][lang]}\n\n" + table([L['material'][lang], L['skillMatCount'][lang]], rows))
     body = '\n\n'.join(parts)
 
@@ -1456,13 +1681,42 @@ def versions_index(lang):
 
 # ---------------------------------------------------------------- story
 
-STORY = sorted((json.load(open(p, encoding='utf8')) for p in glob.glob(os.path.join(ROOT, 'records', 'story', '*.json'))),
-               key=lambda r: r['order'])
+STORY_ALL = sorted((json.load(open(p, encoding='utf8')) for p in glob.glob(os.path.join(ROOT, 'records', 'story', '*.json'))),
+                   key=lambda r: (r['type']['tree'], r['order']))
+# the main story (quest tree type 1), one page per act
+STORY = [r for r in STORY_ALL if r['type']['tree'] == 1]
+# the other story sections (companion stories, type 2): quest tree type -> its records in order
+SIDE = {}
+for _r in STORY_ALL:
+    if _r['type']['tree'] != 1:
+        SIDE.setdefault(_r['type']['tree'], []).append(_r)
 STORY_TITLE = {EN: 'Main Quests', TW: '潮汐任務', CN: '潮汐任务', JA: '潮汐任務', KO: '조수 임무'}
+SIDE_L = {
+    'prev': {EN: 'Previous', TW: '上一個', CN: '上一个', JA: '前へ', KO: '이전'},
+    'next': {EN: 'Next', TW: '下一個', CN: '下一个', JA: '次へ', KO: '다음'},
+    'type': {EN: 'Quest type', TW: '任務類型', CN: '任务类型', JA: '任務の種類', KO: '임무 유형'},
+    'titles': {EN: 'Titles', TW: '各任務名稱', CN: '各任务名称', JA: '各任務のタイトル', KO: '임무 제목'},
+}
+
+
+def section_path(t):
+    """A story section beyond the main story: story/<its type's English name>, companion-stories."""
+    return 'story/' + re.sub(r'[^a-z0-9]+', '-', SIDE[t][0]['type']['names'][EN].lower()).strip('-')
 
 
 def story_path(r):
+    if r['type']['tree'] != 1:
+        return f"{section_path(r['type']['tree'])}/{r['slug']}"
     return f"story/chapter-{r['chapter']['id']}/{r['slug']}"
+
+
+def notes_names(r):
+    """The names the version notes give a node (the item that dates it), in every language."""
+    for v in VERSIONS:
+        for item in (v.get('new') or {}).get('stories', []):
+            if item['names'].get(TW) == r['release'].get('evidence'):
+                return [item['names'][x] for x in LANGS if item['names'].get(x)]
+    return []
 
 
 def plain(t, lang):
@@ -1484,8 +1738,18 @@ def said(line, lang):
 
 
 def option_lines(o, lang, pad, mark=''):
-    """An option as list items: one per form of its text, a gendered form after its label."""
-    return [f"> {pad}- {mark}" + (f"*{cell(label)}* " if label else '') + cell(x) for label, x in text_of(o['text'], lang)]
+    """An option as list items: one per form of its text, a gendered form after its label; an
+    option of more than one line keeps its line breaks, as a line of dialogue does."""
+    out = []
+    for label, x in text_of(o['text'], lang):
+        head = f"> {pad}- {mark}" + (f"*{cell(label)}* " if label else '')
+        if '\n' not in x.strip('\n'):
+            out.append(head + cell(x))
+            continue
+        q = [y[2:] for y in quoted(x).split('\n') if y != '>']
+        out.append(head + q[0])
+        out += [f'> {pad}  {y}' for y in q[1:]]
+    return out
 
 
 def branch(lines, lang, depth):
@@ -1566,15 +1830,27 @@ def speaker_cell(sp, lang):
 
 
 def act_page(r, k, lang):
+    """A page of the story: an act of the main story, or a node of another story section (a
+    companion story), with the same parts."""
+    main = r['type']['tree'] == 1
+    seq = STORY if main else SIDE[r['type']['tree']]
     title = plain(r['names'], lang)
-    label = plain(r['label'], lang)
     v = r['release']['version']
     nq = len(r['quests'])
-    desc = {EN: f"{title} is {L['mainQuest'][EN]} {label}, with {nq} quest{'s' if nq > 1 else ''}, added in Version {v}.",
-            TW: f"{title}是{L['mainQuest'][TW]}{label}，共 {nq} 個任務，{v} 版加入。",
-            CN: f"{title}是{L['mainQuest'][CN]}{label}，共 {nq} 个任务，{v} 版本加入。",
-            JA: f"{title}は{L['mainQuest'][JA]}{label}で、任務は{nq}個、バージョン{v}で追加された。",
-            KO: f"{josa(title, TOPIC)} {L['mainQuest'][KO]} {label}에 해당하며, 임무 {nq}개로 이루어져 있고 {v} 버전에 추가되었다."}[lang]
+    if main:
+        label = plain(r['label'], lang)
+        desc = {EN: f"{title} is {L['mainQuest'][EN]} {label}, with {nq} quest{'s' if nq > 1 else ''}, added in Version {v}.",
+                TW: f"{title}是{L['mainQuest'][TW]}{label}，共 {nq} 個任務，{v} 版加入。",
+                CN: f"{title}是{L['mainQuest'][CN]}{label}，共 {nq} 个任务，{v} 版本加入。",
+                JA: f"{title}は{L['mainQuest'][JA]}{label}で、任務は{nq}個、バージョン{v}で追加された。",
+                KO: f"{josa(title, TOPIC)} {L['mainQuest'][KO]} {label}에 해당하며, 임무 {nq}개로 이루어져 있고 {v} 버전에 추가되었다."}[lang]
+    else:
+        tn = plain(r['type']['names'], lang)
+        desc = {EN: f"{title} is one of the {tn}, with {nq} quest{'s' if nq > 1 else ''}, added in Version {v}.",
+                TW: f"{title}是{tn}之一，共 {nq} 個任務，{v} 版加入。",
+                CN: f"{title}是{tn}之一，共 {nq} 个任务，{v} 版本加入。",
+                JA: f"{title}は{tn}の一つで、任務は{nq}個、バージョン{v}で追加された。",
+                KO: f"{josa(title, TOPIC)} {tn} 중 하나로, 임무 {nq}개로 이루어져 있고 {v} 버전에 추가되었다."}[lang]
     gendered = any('male' in ln.get('text', {}) for ln in act_lines(r))
     player = {EN: 'Rover', TW: '漂泊者', CN: '漂泊者', JA: '漂泊者', KO: '방랑자'}[lang]
     caveat = {EN: f"The player names the Rover; the lines write the name as {player}" + ("; some lines differ for a female and a male Rover." if gendered else "."),
@@ -1595,17 +1871,22 @@ def act_page(r, k, lang):
     parts = []
     qhead = [f"## {cell(plain(q['names'], lang))}" for q in r['quests']]
     ids = [h[2] for h in headings('\n\n'.join(qhead))]
-    rows = [[L['chapterName'][lang], cell(plain(r['chapter']['names'], lang))],
-            [L['act'][lang], cell(label)],
-            [L['quests'][lang], sep(lang).join(link(lang, cell(plain(q['names'], lang)), story_path(r), i) for q, i in zip(r['quests'], ids))],
-            [L['speakers'][lang], sep(lang).join(speaker_cell(sp, lang) for sp in speakers)],
-            [L['version'][lang], f"{link(lang, v, f'versions/{vslug(v)}')}{paren(r['release']['date'], lang)}"]]
+    if main:
+        rows = [[L['chapterName'][lang], cell(plain(r['chapter']['names'], lang))],
+                [L['act'][lang], cell(label)]]
+    else:
+        chapter = cell(plain(r['chapter']['names'], lang))
+        rows = [[SIDE_L['type'][lang], link(lang, cell(plain(r['type']['names'], lang)), section_path(r['type']['tree']))],
+                [L['chapterName'][lang], link(lang, chapter, chapter_path(r['chapter']['id'])) if any(a['chapter']['id'] == r['chapter']['id'] for a in STORY) else chapter]]
+    rows += [[L['quests'][lang], sep(lang).join(link(lang, cell(plain(q['names'], lang)), story_path(r), i) for q, i in zip(r['quests'], ids))],
+             [L['speakers'][lang], sep(lang).join(speaker_cell(sp, lang) for sp in speakers)],
+             [L['version'][lang], f"{link(lang, v, f'versions/{vslug(v)}')}{paren(r['release']['date'], lang)}"]]
     if k > 0:
-        p = STORY[k - 1]
-        rows.append([L['prevAct'][lang], link(lang, cell(plain(p['names'], lang)), story_path(p))])
-    if k + 1 < len(STORY):
-        n = STORY[k + 1]
-        rows.append([L['nextAct'][lang], link(lang, cell(plain(n['names'], lang)), story_path(n))])
+        p = seq[k - 1]
+        rows.append([(L['prevAct'] if main else SIDE_L['prev'])[lang], link(lang, cell(plain(p['names'], lang)), story_path(p))])
+    if k + 1 < len(seq):
+        n = seq[k + 1]
+        rows.append([(L['nextAct'] if main else SIDE_L['next'])[lang], link(lang, cell(plain(n['names'], lang)), story_path(n))])
     parts.append(table([L['item'][lang], L['value'][lang]], rows))
     for q, h in zip(r['quests'], qhead):
         parts.append(h)
@@ -1624,7 +1905,10 @@ def act_page(r, k, lang):
             for st in q['other']:
                 parts += dialogue(st['lines'], lang)
     body = '\n\n'.join(parts)
-    all_titles = [plain(r['names'], x) for x in LANGS] + [f"{plain(r['label'], x)} {plain(r['names'], x)}" for x in LANGS]
+    if main:
+        all_titles = [plain(r['names'], x) for x in LANGS] + [f"{plain(r['label'], x)} {plain(r['names'], x)}" for x in LANGS]
+    else:
+        all_titles = [plain(r['names'], x) for x in LANGS] + notes_names(r)
     fm = {'title': title, 'description': desc, 'appliesTo': applies(lang, 'story'), 'caveat': caveat,
           'effectiveDate': r['release']['date'], 'aliases': aliases_of(all_titles, title),
           'sources': dedupe([version_source(v, lang)] + client_sources(lang))}
@@ -1685,6 +1969,29 @@ def chapter_index(cid, acts, lang):
     write(lang, f'{chapter_path(cid)}/index.md', fm, body)
 
 
+def section_index(t, lang):
+    """The index of a story section beyond the main story (companion stories): its pages in order."""
+    recs = SIDE[t]
+    name = plain(recs[0]['type']['names'], lang)
+    first = min((r['release']['version'] for r in recs), key=vkey)
+    desc = {EN: f"{name} are story quests of Wuthering Waves, first added in Version {first}.",
+            TW: f"{name}是{GAME[TW]}的劇情任務，{first} 版起推出。",
+            CN: f"{name}是{GAME[CN]}的剧情任务，{first} 版本起推出。",
+            JA: f"{name}は{GAME[JA]}のストーリー任務で、バージョン{first}から追加されている。",
+            KO: f"{josa(name, TOPIC)} {GAME[KO]}의 스토리 임무로, {first} 버전부터 추가되었다."}[lang]
+    rows = []
+    for r in recs:
+        chapter = cell(plain(r['chapter']['names'], lang))
+        rows.append([link(lang, cell(plain(r['names'], lang)), story_path(r)),
+                     link(lang, chapter, chapter_path(r['chapter']['id'])) if any(a['chapter']['id'] == r['chapter']['id'] for a in STORY) else chapter,
+                     str(len(r['quests'])), link(lang, r['release']['version'], f"versions/{vslug(r['release']['version'])}")])
+    body = table([L['title'][lang], L['chapterName'][lang], L['quests'][lang], L['version'][lang]], rows)
+    fm = {'title': name, 'description': desc, 'appliesTo': applies(lang, 'story'), 'caveat': story_caveat(lang),
+          'aliases': aliases_of([plain(recs[0]['type']['names'], x) for x in LANGS], name),
+          'sources': dedupe(version_sources([r['release']['version'] for r in recs], lang) + client_sources(lang))}
+    write(lang, f'{section_path(t)}/index.md', fm, body)
+
+
 def story_index(lang):
     vs = sorted({r['release']['version'] for r in STORY}, key=vkey)
     desc = {EN: f"The Main Quests are the main story of Wuthering Waves, told in chapters and acts from Version {vs[0]} to {vs[-1]}.",
@@ -1698,6 +2005,14 @@ def story_index(lang):
         rows.append([chapter_label(acts, lang), link(lang, cell(plain(acts[0]['chapter']['names'], lang)), chapter_path(cid)), str(len(acts)), vrange(cvs, lang),
                      sep(lang).join(cell(plain(r['names'], lang)) for r in acts)])
     body = table([L['chapterName'][lang], L['name'][lang], L['acts'][lang], L['versionsAdded'][lang], L['actTitles'][lang]], rows)
+    # the other story sections, each with its pages, so that every page is one step from this one
+    for t, recs in sorted(SIDE.items()):
+        name = cell(plain(recs[0]['type']['names'], lang))
+        svs = sorted({r['release']['version'] for r in recs}, key=vkey)
+        body += f"\n\n## {name}\n\n" + table(
+            [L['name'][lang], L['versionsAdded'][lang], SIDE_L['titles'][lang]],
+            [[link(lang, name, section_path(t)), vrange(svs, lang), sep(lang).join(link(lang, cell(plain(r['names'], lang)), story_path(r)) for r in recs)]])
+        vs = sorted(set(vs) | set(svs), key=vkey)
     fm = {'title': STORY_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'story'), 'caveat': story_caveat(lang),
           'aliases': aliases_of([STORY_TITLE[x] for x in LANGS] + ['Main Story', 'Story', '主線劇情', '主线剧情', 'メインストーリー', '메인 스토리'], STORY_TITLE[lang]),
           'sources': dedupe(version_sources(vs, lang) + client_sources(lang))}
@@ -1715,6 +2030,12 @@ def main():
             echo_page(c, lang)
         echoes_index(lang)
         sonatas_page(lang)
+        for c in ENEMY_SLUG:
+            enemy_page(c, lang)
+        enemies_index(lang)
+        for g in MAT_GROUPS:
+            material_page(g, lang)
+        materials_index(lang)
         combat_page(lang)
         for r in RES:
             resonator_page(r, lang)
@@ -1727,6 +2048,10 @@ def main():
             attribute_index(a, lang)
         for k, r in enumerate(STORY):
             act_page(r, k, lang)
+        for t, recs in SIDE.items():
+            for k, r in enumerate(recs):
+                act_page(r, k, lang)
+            section_index(t, lang)
         if STORY:
             story_index(lang)
             for cid, acts in chapters():
@@ -1737,7 +2062,10 @@ def main():
     write_json('sidebar.json', {'versions': [vslug(v) for v in sorted(VBY, key=vkey, reverse=True)],
                                 'weaponTypes': [WEAPON_SLUG[t] for t in types],
                                 'echoPages': [f'cost-{c}' for c in COSTS],
-                                'story': [x for cid, acts in chapters() for x in [chapter_path(cid)] + [story_path(r) for r in acts]]})
+                                'enemyPages': [ENEMY_SLUG[c] for c in ENEMY_SLUG],
+                                'materialPages': [g[0] for g in MAT_GROUPS],
+                                'story': [x for cid, acts in chapters() for x in [chapter_path(cid)] + [story_path(r) for r in acts]]
+                                + [section_path(t) for t in sorted(SIDE)]})
     for p in sorted(WRITTEN):
         rel = os.path.relpath(p, DOCS).split(os.sep)
         lang = rel[0] if rel[0] in FOLDER.values() and rel[0] else 'en'

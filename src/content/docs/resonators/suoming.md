@@ -347,27 +347,27 @@ Combat mechanics: [Unison](/systems/combat/#unison), [Unison Boon](/systems/comb
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Howler Core ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Forged Empyrean's Sigh ×3, Miasmic Branch ×4, MF Howler Core ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Forged Empyrean's Sigh ×6, Miasmic Branch ×8, MF Howler Core ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Forged Empyrean's Sigh ×9, Miasmic Branch ×12, HF Howler Core ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Forged Empyrean's Sigh ×12, Miasmic Branch ×16, HF Howler Core ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Forged Empyrean's Sigh ×16, Miasmic Branch ×20, FF Howler Core ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Howler Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Forged Empyrean's Sigh](/materials/resonator-ascension-materials/) ×3, [Miasmic Branch](/materials/ascension-materials/) ×4, [MF Howler Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Forged Empyrean's Sigh](/materials/resonator-ascension-materials/) ×6, [Miasmic Branch](/materials/ascension-materials/) ×8, [MF Howler Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Forged Empyrean's Sigh](/materials/resonator-ascension-materials/) ×9, [Miasmic Branch](/materials/ascension-materials/) ×12, [HF Howler Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Forged Empyrean's Sigh](/materials/resonator-ascension-materials/) ×12, [Miasmic Branch](/materials/ascension-materials/) ×16, [HF Howler Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Forged Empyrean's Sigh](/materials/resonator-ascension-materials/) ×16, [Miasmic Branch](/materials/ascension-materials/) ×20, [FF Howler Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Broken Wing Polarizer | 25 |
-| LF Howler Core | 25 |
-| Monowing Polarizer | 28 |
-| MF Howler Core | 28 |
-| Polywing Polarizer | 55 |
-| HF Howler Core | 40 |
-| Remnant of the Wheel | 26 |
-| Layered Wing Polarizer | 67 |
-| FF Howler Core | 57 |
-| Shell Credit | 2,030,000 |
+| [Broken Wing Polarizer](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Howler Core](/materials/weapon-and-skill-materials/) | 25 |
+| [Monowing Polarizer](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Howler Core](/materials/weapon-and-skill-materials/) | 28 |
+| [Polywing Polarizer](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Howler Core](/materials/weapon-and-skill-materials/) | 40 |
+| [Remnant of the Wheel](/materials/skill-upgrade-materials/) | 26 |
+| [Layered Wing Polarizer](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Howler Core](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |
 
 ## Mechanics in detail
 

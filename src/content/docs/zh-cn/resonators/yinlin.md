@@ -269,24 +269,24 @@ sources:
 
 | 阶段 | 突破等级 | 新等级上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低频呓语声核 ×4、贝币 ×5,000 |
-| 2 | 40 | 50 | 群孽异核 ×3、云芝 ×4、中频呓语声核 ×4、贝币 ×10,000 |
-| 3 | 50 | 60 | 群孽异核 ×6、云芝 ×8、中频呓语声核 ×8、贝币 ×15,000 |
-| 4 | 60 | 70 | 群孽异核 ×9、云芝 ×12、高频呓语声核 ×4、贝币 ×20,000 |
-| 5 | 70 | 80 | 群孽异核 ×12、云芝 ×16、高频呓语声核 ×8、贝币 ×40,000 |
-| 6 | 80 | 90 | 群孽异核 ×16、云芝 ×20、全频呓语声核 ×4、贝币 ×80,000 |
+| 1 | 20 | 40 | [低频呓语声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×5,000 |
+| 2 | 40 | 50 | [群孽异核](/zh-cn/materials/resonator-ascension-materials/) ×3、[云芝](/zh-cn/materials/ascension-materials/) ×4、[中频呓语声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×10,000 |
+| 3 | 50 | 60 | [群孽异核](/zh-cn/materials/resonator-ascension-materials/) ×6、[云芝](/zh-cn/materials/ascension-materials/) ×8、[中频呓语声核](/zh-cn/materials/weapon-and-skill-materials/) ×8、[贝币](/zh-cn/materials/) ×15,000 |
+| 4 | 60 | 70 | [群孽异核](/zh-cn/materials/resonator-ascension-materials/) ×9、[云芝](/zh-cn/materials/ascension-materials/) ×12、[高频呓语声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×20,000 |
+| 5 | 70 | 80 | [群孽异核](/zh-cn/materials/resonator-ascension-materials/) ×12、[云芝](/zh-cn/materials/ascension-materials/) ×16、[高频呓语声核](/zh-cn/materials/weapon-and-skill-materials/) ×8、[贝币](/zh-cn/materials/) ×40,000 |
+| 6 | 80 | 90 | [群孽异核](/zh-cn/materials/resonator-ascension-materials/) ×16、[云芝](/zh-cn/materials/ascension-materials/) ×20、[全频呓语声核](/zh-cn/materials/weapon-and-skill-materials/) ×4、[贝币](/zh-cn/materials/) ×80,000 |
 
 ## 技能升级材料总计
 
 | 材料 | 数量（技能 2–10 级、固有技能、属性加成） |
 | --- | --- |
-| 慢板涡流 | 25 |
-| 低频呓语声核 | 25 |
-| 柔板涡流 | 28 |
-| 中频呓语声核 | 28 |
-| 行板涡流 | 55 |
-| 高频呓语声核 | 40 |
-| 无妄之羽 | 26 |
-| 急板涡流 | 67 |
-| 全频呓语声核 | 57 |
-| 贝币 | 2,030,000 |
+| [慢板涡流](/zh-cn/materials/weapon-and-skill-materials/) | 25 |
+| [低频呓语声核](/zh-cn/materials/weapon-and-skill-materials/) | 25 |
+| [柔板涡流](/zh-cn/materials/weapon-and-skill-materials/) | 28 |
+| [中频呓语声核](/zh-cn/materials/weapon-and-skill-materials/) | 28 |
+| [行板涡流](/zh-cn/materials/weapon-and-skill-materials/) | 55 |
+| [高频呓语声核](/zh-cn/materials/weapon-and-skill-materials/) | 40 |
+| [无妄之羽](/zh-cn/materials/skill-upgrade-materials/) | 26 |
+| [急板涡流](/zh-cn/materials/weapon-and-skill-materials/) | 67 |
+| [全频呓语声核](/zh-cn/materials/weapon-and-skill-materials/) | 57 |
+| [贝币](/zh-cn/materials/) | 2,030,000 |

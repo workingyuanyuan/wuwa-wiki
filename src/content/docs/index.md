@@ -64,9 +64,12 @@ sources:
 | [Weapons](/weapons/) | 124 weapons of 5 types |
 | [Echoes](/echoes/) | 187 echoes (COST 4, 3 and 1) |
 | [Sonata effects](/sonatas/) | 37 Sonata sets |
+| [Enemies](/enemies/) | 197 enemies in 4 classes |
+| [Materials](/materials/) | 148 materials in 4 groups |
 | [Versions](/versions/) | 23 versions, 1.0 to 3.8 |
 | [Convene](/systems/convene/) | 6 banner types; a 5-star within 80 Convenes |
 | [Servers and time](/systems/servers-and-time/) | 5 servers |
 | [Combat mechanics](/systems/combat/) | 6 Negative Statuses; Tune Break; Unison |
 | [Main Quests](/story/) | 4 chapters, Versions 1.0 to 3.8: [I](/story/chapter-1/), [II](/story/chapter-2/), [III](/story/chapter-3/), [IV](/story/chapter-4/) |
+| [Companion Stories](/story/companion-stories/) | 11 Companion Stories, Versions 1.0 to 2.2 |
 | [Community guides](/community/) | 1 tier list; guides to 52 resonators from 87 videos |

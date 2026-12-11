@@ -43,6 +43,20 @@ const FORMS = {
 		ja: 'ハーモニー {sonatas} 種',
 		ko: '화음 {sonatas}종',
 	},
+	enemies: {
+		en: '{enemies} enemies in {classes} classes',
+		'zh-tw': '{enemies} 種敵人，分 {classes} 級',
+		'zh-cn': '{enemies} 种敌人，分 {classes} 级',
+		ja: '敵 {enemies} 種（{classes} 級）',
+		ko: '적 {enemies}종({classes}등급)',
+	},
+	materials: {
+		en: '{materials} materials in {groups} groups',
+		'zh-tw': '{materials} 種材料，分 {groups} 類',
+		'zh-cn': '{materials} 种材料，分 {groups} 类',
+		ja: '素材 {materials} 種（{groups} 分類）',
+		ko: '재료 {materials}종({groups}분류)',
+	},
 	versions: {
 		en: '{versions} versions, {first} to {last}',
 		'zh-tw': '{versions} 個版本，{first} 至 {last}',
@@ -56,6 +70,13 @@ const FORMS = {
 		'zh-cn': '{statuses} 种异常效应；谐度破坏；同奏',
 		ja: '異常効果 {statuses} 種、協和破壊、同奏',
 		ko: '이상 효과 {statuses}종, 조화도 파괴, 합일',
+	},
+	'story/companion-stories': {
+		en: '{companion} Companion Stories, Versions {cfirst} to {clast}',
+		'zh-tw': '{companion} 個伴星任務，{cfirst} 至 {clast} 版',
+		'zh-cn': '{companion} 个伴星任务，{cfirst} 至 {clast} 版本',
+		ja: '連星任務 {companion} 件、バージョン{cfirst}から{clast}',
+		ko: '얽힌 별 임무 {companion}개, {cfirst}~{clast} 버전',
 	},
 	community: {
 		en: '{tierLists} tier list{s}; guides to {guided} resonators from {videos} videos',
@@ -100,6 +121,16 @@ function expected() {
 		return list.filter((s) => s.version === top);
 	});
 
+	const enemies = json('records/enemies.json');
+	// Materials without the currency (Shell Credit), which the materials index shows apart; groups by
+	// name, as build_pages.py joins two client groups named alike.
+	const materials = json('records/materials.json').filter((m) => m.group.id !== 2);
+
+	// Companion stories: the story records of quest tree type 2 (build_story.py).
+	const companion = readdirSync(ROOT + 'records/story').filter((f) => f.endsWith('.json'))
+		.map((f) => json(`records/story/${f}`)).filter((r) => r.type?.tree === 2);
+	const cversions = companion.map((r) => r.release.version).sort(byVersion);
+
 	const rec = (value, from) => ({ value, from });
 	return {
 		total: rec(resonators.length, 'records/resonators/*.json'),
@@ -110,6 +141,13 @@ function expected() {
 		echoes: rec(echoes.length, 'records/echoes.json'),
 		costs: rec([...new Set(echoes.map((e) => e.cost))].sort((a, b) => b - a), 'records/echoes.json (costs)'),
 		sonatas: rec(json('records/sonatas.json').length, 'records/sonatas.json'),
+		enemies: rec(enemies.length, 'records/enemies.json'),
+		companion: rec(companion.length, 'records/story/*.json of quest tree type 2'),
+		cfirst: rec(cversions[0], 'records/story/*.json of type 2 (first version)'),
+		clast: rec(cversions.at(-1), 'records/story/*.json of type 2 (last version)'),
+		classes: rec(new Set(enemies.map((e) => e.class.id)).size, 'records/enemies.json (classes)'),
+		materials: rec(materials.length, 'records/materials.json without the currency'),
+		groups: rec(new Set(materials.map((m) => m.group.names.en)).size, 'records/materials.json (groups by name, without the currency)'),
 		versions: rec(versions.length, 'records/versions.json'),
 		first: rec(versions[0], 'records/versions.json (first version)'),
 		last: rec(versions.at(-1), 'records/versions.json (last version)'),

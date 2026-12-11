@@ -416,24 +416,24 @@ sources:
 
 | 段階 | 突破時のレベル | 新しいレベル上限 | 素材 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低音・螺旋音核 ×4、シェルコイン ×5,000 |
-| 2 | 40 | 50 | 深海の残蝕 ×3、夏長き花 ×4、中音・螺旋音核 ×4、シェルコイン ×10,000 |
-| 3 | 50 | 60 | 深海の残蝕 ×6、夏長き花 ×8、中音・螺旋音核 ×8、シェルコイン ×15,000 |
-| 4 | 60 | 70 | 深海の残蝕 ×9、夏長き花 ×12、高音・螺旋音核 ×4、シェルコイン ×20,000 |
-| 5 | 70 | 80 | 深海の残蝕 ×12、夏長き花 ×16、高音・螺旋音核 ×8、シェルコイン ×40,000 |
-| 6 | 80 | 90 | 深海の残蝕 ×16、夏長き花 ×20、広域・螺旋音核 ×4、シェルコイン ×80,000 |
+| 1 | 20 | 40 | [低音・螺旋音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×5,000 |
+| 2 | 40 | 50 | [深海の残蝕](/ja/materials/resonator-ascension-materials/) ×3、[夏長き花](/ja/materials/ascension-materials/) ×4、[中音・螺旋音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×10,000 |
+| 3 | 50 | 60 | [深海の残蝕](/ja/materials/resonator-ascension-materials/) ×6、[夏長き花](/ja/materials/ascension-materials/) ×8、[中音・螺旋音核](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×15,000 |
+| 4 | 60 | 70 | [深海の残蝕](/ja/materials/resonator-ascension-materials/) ×9、[夏長き花](/ja/materials/ascension-materials/) ×12、[高音・螺旋音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×20,000 |
+| 5 | 70 | 80 | [深海の残蝕](/ja/materials/resonator-ascension-materials/) ×12、[夏長き花](/ja/materials/ascension-materials/) ×16、[高音・螺旋音核](/ja/materials/weapon-and-skill-materials/) ×8、[シェルコイン](/ja/materials/) ×40,000 |
+| 6 | 80 | 90 | [深海の残蝕](/ja/materials/resonator-ascension-materials/) ×16、[夏長き花](/ja/materials/ascension-materials/) ×20、[広域・螺旋音核](/ja/materials/weapon-and-skill-materials/) ×4、[シェルコイン](/ja/materials/) ×80,000 |
 
 ## スキルレベルアップ素材の合計
 
 | 素材 | 数（スキルLv.2～10、固有スキル、ステータス強化） |
 | --- | --- |
-| 海蝕キメラ210 | 25 |
-| 低音・螺旋音核 | 25 |
-| 海蝕キメラ226 | 28 |
-| 中音・螺旋音核 | 28 |
-| 海蝕キメラ235 | 55 |
-| 高音・螺旋音核 | 40 |
-| アイリスが咲き誇る日 | 26 |
-| 海蝕キメラ239 | 67 |
-| 広域・螺旋音核 | 57 |
-| シェルコイン | 2,030,000 |
+| [海蝕キメラ210](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [低音・螺旋音核](/ja/materials/weapon-and-skill-materials/) | 25 |
+| [海蝕キメラ226](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [中音・螺旋音核](/ja/materials/weapon-and-skill-materials/) | 28 |
+| [海蝕キメラ235](/ja/materials/weapon-and-skill-materials/) | 55 |
+| [高音・螺旋音核](/ja/materials/weapon-and-skill-materials/) | 40 |
+| [アイリスが咲き誇る日](/ja/materials/skill-upgrade-materials/) | 26 |
+| [海蝕キメラ239](/ja/materials/weapon-and-skill-materials/) | 67 |
+| [広域・螺旋音核](/ja/materials/weapon-and-skill-materials/) | 57 |
+| [シェルコイン](/ja/materials/) | 2,030,000 |

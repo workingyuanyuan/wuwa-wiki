@@ -353,27 +353,27 @@ sources:
 
 | 階段 | 突破等級 | 新等級上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 破損隧體繩鏈 ×4、貝幣 ×5,000 |
-| 2 | 40 | 50 | 覬日者的指尖 ×3、雪撫絨 ×4、殘舊隧體繩鏈 ×4、貝幣 ×10,000 |
-| 3 | 50 | 60 | 覬日者的指尖 ×6、雪撫絨 ×8、殘舊隧體繩鏈 ×8、貝幣 ×15,000 |
-| 4 | 60 | 70 | 覬日者的指尖 ×9、雪撫絨 ×12、微損隧體繩鏈 ×4、貝幣 ×20,000 |
-| 5 | 70 | 80 | 覬日者的指尖 ×12、雪撫絨 ×16、微損隧體繩鏈 ×8、貝幣 ×40,000 |
-| 6 | 80 | 90 | 覬日者的指尖 ×16、雪撫絨 ×20、完整隧體繩鏈 ×4、貝幣 ×80,000 |
+| 1 | 20 | 40 | [破損隧體繩鏈](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×5,000 |
+| 2 | 40 | 50 | [覬日者的指尖](/zh-tw/materials/resonator-ascension-materials/) ×3、[雪撫絨](/zh-tw/materials/ascension-materials/) ×4、[殘舊隧體繩鏈](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×10,000 |
+| 3 | 50 | 60 | [覬日者的指尖](/zh-tw/materials/resonator-ascension-materials/) ×6、[雪撫絨](/zh-tw/materials/ascension-materials/) ×8、[殘舊隧體繩鏈](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×15,000 |
+| 4 | 60 | 70 | [覬日者的指尖](/zh-tw/materials/resonator-ascension-materials/) ×9、[雪撫絨](/zh-tw/materials/ascension-materials/) ×12、[微損隧體繩鏈](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×20,000 |
+| 5 | 70 | 80 | [覬日者的指尖](/zh-tw/materials/resonator-ascension-materials/) ×12、[雪撫絨](/zh-tw/materials/ascension-materials/) ×16、[微損隧體繩鏈](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×40,000 |
+| 6 | 80 | 90 | [覬日者的指尖](/zh-tw/materials/resonator-ascension-materials/) ×16、[雪撫絨](/zh-tw/materials/ascension-materials/) ×20、[完整隧體繩鏈](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×80,000 |
 
 ## 技能升級材料總計
 
 | 材料 | 數量（技能 2–10 級、固有技能、屬性加成） |
 | --- | --- |
-| 低頻海蝕碎晶 | 25 |
-| 破損隧體繩鏈 | 25 |
-| 中頻海蝕碎晶 | 28 |
-| 殘舊隧體繩鏈 | 28 |
-| 高頻海蝕碎晶 | 55 |
-| 微損隧體繩鏈 | 40 |
-| 憶中沉金 | 26 |
-| 全頻海蝕碎晶 | 67 |
-| 完整隧體繩鏈 | 57 |
-| 貝幣 | 2,030,000 |
+| [低頻海蝕碎晶](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [破損隧體繩鏈](/zh-tw/materials/weapon-and-skill-materials/) | 25 |
+| [中頻海蝕碎晶](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [殘舊隧體繩鏈](/zh-tw/materials/weapon-and-skill-materials/) | 28 |
+| [高頻海蝕碎晶](/zh-tw/materials/weapon-and-skill-materials/) | 55 |
+| [微損隧體繩鏈](/zh-tw/materials/weapon-and-skill-materials/) | 40 |
+| [憶中沉金](/zh-tw/materials/skill-upgrade-materials/) | 26 |
+| [全頻海蝕碎晶](/zh-tw/materials/weapon-and-skill-materials/) | 67 |
+| [完整隧體繩鏈](/zh-tw/materials/weapon-and-skill-materials/) | 57 |
+| [貝幣](/zh-tw/materials/) | 2,030,000 |
 
 ## 機制細節
 

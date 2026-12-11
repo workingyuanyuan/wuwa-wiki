@@ -274,24 +274,24 @@ Combat mechanics: [Tune Break](/systems/combat/#tune-break)
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Whisperin Core ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Roaring Rock Fist ×3, Lanternberry ×4, MF Whisperin Core ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Roaring Rock Fist ×6, Lanternberry ×8, MF Whisperin Core ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Roaring Rock Fist ×9, Lanternberry ×12, HF Whisperin Core ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Roaring Rock Fist ×12, Lanternberry ×16, HF Whisperin Core ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Roaring Rock Fist ×16, Lanternberry ×20, FF Whisperin Core ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Roaring Rock Fist](/materials/resonator-ascension-materials/) ×3, [Lanternberry](/materials/ascension-materials/) ×4, [MF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Roaring Rock Fist](/materials/resonator-ascension-materials/) ×6, [Lanternberry](/materials/ascension-materials/) ×8, [MF Whisperin Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Roaring Rock Fist](/materials/resonator-ascension-materials/) ×9, [Lanternberry](/materials/ascension-materials/) ×12, [HF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Roaring Rock Fist](/materials/resonator-ascension-materials/) ×12, [Lanternberry](/materials/ascension-materials/) ×16, [HF Whisperin Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Roaring Rock Fist](/materials/resonator-ascension-materials/) ×16, [Lanternberry](/materials/ascension-materials/) ×20, [FF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Cadence Seed | 25 |
-| LF Whisperin Core | 25 |
-| Cadence Bud | 28 |
-| MF Whisperin Core | 28 |
-| Cadence Leaf | 55 |
-| HF Whisperin Core | 40 |
-| Unending Destruction | 26 |
-| Cadence Blossom | 67 |
-| FF Whisperin Core | 57 |
-| Shell Credit | 2,030,000 |
+| [Cadence Seed](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Whisperin Core](/materials/weapon-and-skill-materials/) | 25 |
+| [Cadence Bud](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Whisperin Core](/materials/weapon-and-skill-materials/) | 28 |
+| [Cadence Leaf](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Whisperin Core](/materials/weapon-and-skill-materials/) | 40 |
+| [Unending Destruction](/materials/skill-upgrade-materials/) | 26 |
+| [Cadence Blossom](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Whisperin Core](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |

@@ -64,9 +64,12 @@ sources:
 | [武器](/ja/weapons/) | 5 種類の武器 124 本 |
 | [音骸](/ja/echoes/) | 音骸 187 体（COST 4、3、1） |
 | [ハーモニー効果](/ja/sonatas/) | ハーモニー 37 種 |
+| [敵](/ja/enemies/) | 敵 197 種（4 級） |
+| [素材](/ja/materials/) | 素材 148 種（4 分類） |
 | [バージョン](/ja/versions/) | 23 バージョン、1.0 から 3.8 |
 | [集音](/ja/systems/convene/) | 6 種類、80 回以内に★5 確定 |
 | [サーバーと時間](/ja/systems/servers-and-time/) | 5 サーバー |
 | [戦闘システム](/ja/systems/combat/) | 異常効果 6 種、協和破壊、同奏 |
 | [潮汐任務](/ja/story/) | 4 章、バージョン 1.0～3.8：[第一章](/ja/story/chapter-1/)、[第二章](/ja/story/chapter-2/)、[第三章](/ja/story/chapter-3/)、[第四章](/ja/story/chapter-4/) |
+| [連星任務](/ja/story/companion-stories/) | 連星任務 11 件、バージョン1.0から2.2 |
 | [コミュニティ攻略](/ja/community/) | ティア表1件、動画87本による共鳴者52人の攻略 |

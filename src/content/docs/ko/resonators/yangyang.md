@@ -240,24 +240,24 @@ sources:
 
 | 단계 | 돌파 레벨 | 새 레벨 상한 | 재료 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 낡은 구속팔찌 ×4, 클램 코인 ×5,000 |
-| 2 | 40 | 50 | 울부짖는 바위주먹 ×3, 인동국화 ×4, 보통 구속팔찌 ×4, 클램 코인 ×10,000 |
-| 3 | 50 | 60 | 울부짖는 바위주먹 ×6, 인동국화 ×8, 보통 구속팔찌 ×8, 클램 코인 ×15,000 |
-| 4 | 60 | 70 | 울부짖는 바위주먹 ×9, 인동국화 ×12, 개량 구속팔찌 ×4, 클램 코인 ×20,000 |
-| 5 | 70 | 80 | 울부짖는 바위주먹 ×12, 인동국화 ×16, 개량 구속팔찌 ×8, 클램 코인 ×40,000 |
-| 6 | 80 | 90 | 울부짖는 바위주먹 ×16, 인동국화 ×20, 특제 구속팔찌 ×4, 클램 코인 ×80,000 |
+| 1 | 20 | 40 | [낡은 구속팔찌](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×5,000 |
+| 2 | 40 | 50 | [울부짖는 바위주먹](/ko/materials/resonator-ascension-materials/) ×3, [인동국화](/ko/materials/ascension-materials/) ×4, [보통 구속팔찌](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×10,000 |
+| 3 | 50 | 60 | [울부짖는 바위주먹](/ko/materials/resonator-ascension-materials/) ×6, [인동국화](/ko/materials/ascension-materials/) ×8, [보통 구속팔찌](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×15,000 |
+| 4 | 60 | 70 | [울부짖는 바위주먹](/ko/materials/resonator-ascension-materials/) ×9, [인동국화](/ko/materials/ascension-materials/) ×12, [개량 구속팔찌](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×20,000 |
+| 5 | 70 | 80 | [울부짖는 바위주먹](/ko/materials/resonator-ascension-materials/) ×12, [인동국화](/ko/materials/ascension-materials/) ×16, [개량 구속팔찌](/ko/materials/weapon-and-skill-materials/) ×8, [클램 코인](/ko/materials/) ×40,000 |
+| 6 | 80 | 90 | [울부짖는 바위주먹](/ko/materials/resonator-ascension-materials/) ×16, [인동국화](/ko/materials/ascension-materials/) ×20, [특제 구속팔찌](/ko/materials/weapon-and-skill-materials/) ×4, [클램 코인](/ko/materials/) ×80,000 |
 
 ## 스킬 레벨 UP 재료 합계
 
 | 재료 | 수량(스킬 Lv.2~10, 고유 스킬, 능력치 보너스) |
 | --- | --- |
-| 비활성 금속 액적 | 25 |
-| 낡은 구속팔찌 | 25 |
-| 활성 금속 액적 | 28 |
-| 보통 구속팔찌 | 28 |
-| 분극 금속 액적 | 55 |
-| 개량 구속팔찌 | 40 |
-| 끊임없는 파괴 | 26 |
-| 이성질화 금속 액적 | 67 |
-| 특제 구속팔찌 | 57 |
-| 클램 코인 | 2,030,000 |
+| [비활성 금속 액적](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [낡은 구속팔찌](/ko/materials/weapon-and-skill-materials/) | 25 |
+| [활성 금속 액적](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [보통 구속팔찌](/ko/materials/weapon-and-skill-materials/) | 28 |
+| [분극 금속 액적](/ko/materials/weapon-and-skill-materials/) | 55 |
+| [개량 구속팔찌](/ko/materials/weapon-and-skill-materials/) | 40 |
+| [끊임없는 파괴](/ko/materials/skill-upgrade-materials/) | 26 |
+| [이성질화 금속 액적](/ko/materials/weapon-and-skill-materials/) | 67 |
+| [특제 구속팔찌](/ko/materials/weapon-and-skill-materials/) | 57 |
+| [클램 코인](/ko/materials/) | 2,030,000 |

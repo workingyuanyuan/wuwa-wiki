@@ -300,27 +300,27 @@ Combat mechanics: [Electro Flare](/systems/combat/#electro-flare), [Tune Break](
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Whisperin Core ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Mysterious Code ×1, Pecok Flower ×4, MF Whisperin Core ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Mysterious Code ×1, Pecok Flower ×8, MF Whisperin Core ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Mysterious Code ×1, Pecok Flower ×12, HF Whisperin Core ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Mysterious Code ×1, Pecok Flower ×16, HF Whisperin Core ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Mysterious Code ×1, Pecok Flower ×20, FF Whisperin Core ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Mysterious Code](/materials/resonator-ascension-materials/) ×1, [Pecok Flower](/materials/ascension-materials/) ×4, [MF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Mysterious Code](/materials/resonator-ascension-materials/) ×1, [Pecok Flower](/materials/ascension-materials/) ×8, [MF Whisperin Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Mysterious Code](/materials/resonator-ascension-materials/) ×1, [Pecok Flower](/materials/ascension-materials/) ×12, [HF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Mysterious Code](/materials/resonator-ascension-materials/) ×1, [Pecok Flower](/materials/ascension-materials/) ×16, [HF Whisperin Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Mysterious Code](/materials/resonator-ascension-materials/) ×1, [Pecok Flower](/materials/ascension-materials/) ×20, [FF Whisperin Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Broken Wing Polarizer | 25 |
-| LF Whisperin Core | 25 |
-| Monowing Polarizer | 28 |
-| MF Whisperin Core | 28 |
-| Polywing Polarizer | 55 |
-| HF Whisperin Core | 40 |
-| We Who Question | 26 |
-| Layered Wing Polarizer | 67 |
-| FF Whisperin Core | 57 |
-| Shell Credit | 2,030,000 |
+| [Broken Wing Polarizer](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Whisperin Core](/materials/weapon-and-skill-materials/) | 25 |
+| [Monowing Polarizer](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Whisperin Core](/materials/weapon-and-skill-materials/) | 28 |
+| [Polywing Polarizer](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Whisperin Core](/materials/weapon-and-skill-materials/) | 40 |
+| [We Who Question](/materials/skill-upgrade-materials/) | 26 |
+| [Layered Wing Polarizer](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Whisperin Core](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |
 
 ## Mechanics in detail
 

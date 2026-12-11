@@ -276,24 +276,24 @@ sources:
 
 | 階段 | 突破等級 | 新等級上限 | 材料 |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | 低頻囈語聲核 ×4、貝幣 ×5,000 |
-| 2 | 40 | 50 | 神秘密碼 ×1、金陽鳳 ×4、中頻囈語聲核 ×4、貝幣 ×10,000 |
-| 3 | 50 | 60 | 神秘密碼 ×1、金陽鳳 ×8、中頻囈語聲核 ×8、貝幣 ×15,000 |
-| 4 | 60 | 70 | 神秘密碼 ×1、金陽鳳 ×12、高頻囈語聲核 ×4、貝幣 ×20,000 |
-| 5 | 70 | 80 | 神秘密碼 ×1、金陽鳳 ×16、高頻囈語聲核 ×8、貝幣 ×40,000 |
-| 6 | 80 | 90 | 神秘密碼 ×1、金陽鳳 ×20、全頻囈語聲核 ×4、貝幣 ×80,000 |
+| 1 | 20 | 40 | [低頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×5,000 |
+| 2 | 40 | 50 | [神秘密碼](/zh-tw/materials/resonator-ascension-materials/) ×1、[金陽鳳](/zh-tw/materials/ascension-materials/) ×4、[中頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×10,000 |
+| 3 | 50 | 60 | [神秘密碼](/zh-tw/materials/resonator-ascension-materials/) ×1、[金陽鳳](/zh-tw/materials/ascension-materials/) ×8、[中頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×15,000 |
+| 4 | 60 | 70 | [神秘密碼](/zh-tw/materials/resonator-ascension-materials/) ×1、[金陽鳳](/zh-tw/materials/ascension-materials/) ×12、[高頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×20,000 |
+| 5 | 70 | 80 | [神秘密碼](/zh-tw/materials/resonator-ascension-materials/) ×1、[金陽鳳](/zh-tw/materials/ascension-materials/) ×16、[高頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×8、[貝幣](/zh-tw/materials/) ×40,000 |
+| 6 | 80 | 90 | [神秘密碼](/zh-tw/materials/resonator-ascension-materials/) ×1、[金陽鳳](/zh-tw/materials/ascension-materials/) ×20、[全頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) ×4、[貝幣](/zh-tw/materials/) ×80,000 |
 
 ## 技能升級材料總計
 
 | 材料 | 數量（技能 2–10 級、固有技能、屬性加成） |
 | --- | --- |
-| 惰性金屬液滴 | 35 |
-| 低頻囈語聲核 | 35 |
-| 活性金屬液滴 | 38 |
-| 中頻囈語聲核 | 38 |
-| 極化金屬液滴 | 71 |
-| 高頻囈語聲核 | 50 |
-| 不息壞滅 | 34 |
-| 異構金屬液滴 | 89 |
-| 全頻囈語聲核 | 75 |
-| 貝幣 | 2,590,000 |
+| [惰性金屬液滴](/zh-tw/materials/weapon-and-skill-materials/) | 35 |
+| [低頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) | 35 |
+| [活性金屬液滴](/zh-tw/materials/weapon-and-skill-materials/) | 38 |
+| [中頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) | 38 |
+| [極化金屬液滴](/zh-tw/materials/weapon-and-skill-materials/) | 71 |
+| [高頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) | 50 |
+| [不息壞滅](/zh-tw/materials/skill-upgrade-materials/) | 34 |
+| [異構金屬液滴](/zh-tw/materials/weapon-and-skill-materials/) | 89 |
+| [全頻囈語聲核](/zh-tw/materials/weapon-and-skill-materials/) | 75 |
+| [貝幣](/zh-tw/materials/) | 2,590,000 |

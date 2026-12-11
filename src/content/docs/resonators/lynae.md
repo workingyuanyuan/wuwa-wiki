@@ -400,27 +400,27 @@ Combat mechanics: [Tune Rupture - Shifting](/systems/combat/#tune-rupture---shif
 
 | Rank | At level | New level cap | Materials |
 | --- | --- | --- | --- |
-| 1 | 20 | 40 | LF Exoswarm Core ×4, Shell Credit ×5,000 |
-| 2 | 40 | 50 | Suncoveter's Reach ×3, Rimewisp ×4, MF Exoswarm Core ×4, Shell Credit ×10,000 |
-| 3 | 50 | 60 | Suncoveter's Reach ×6, Rimewisp ×8, MF Exoswarm Core ×8, Shell Credit ×15,000 |
-| 4 | 60 | 70 | Suncoveter's Reach ×9, Rimewisp ×12, HF Exoswarm Core ×4, Shell Credit ×20,000 |
-| 5 | 70 | 80 | Suncoveter's Reach ×12, Rimewisp ×16, HF Exoswarm Core ×8, Shell Credit ×40,000 |
-| 6 | 80 | 90 | Suncoveter's Reach ×16, Rimewisp ×20, FF Exoswarm Core ×4, Shell Credit ×80,000 |
+| 1 | 20 | 40 | [LF Exoswarm Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×5,000 |
+| 2 | 40 | 50 | [Suncoveter's Reach](/materials/resonator-ascension-materials/) ×3, [Rimewisp](/materials/ascension-materials/) ×4, [MF Exoswarm Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×10,000 |
+| 3 | 50 | 60 | [Suncoveter's Reach](/materials/resonator-ascension-materials/) ×6, [Rimewisp](/materials/ascension-materials/) ×8, [MF Exoswarm Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×15,000 |
+| 4 | 60 | 70 | [Suncoveter's Reach](/materials/resonator-ascension-materials/) ×9, [Rimewisp](/materials/ascension-materials/) ×12, [HF Exoswarm Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×20,000 |
+| 5 | 70 | 80 | [Suncoveter's Reach](/materials/resonator-ascension-materials/) ×12, [Rimewisp](/materials/ascension-materials/) ×16, [HF Exoswarm Core](/materials/weapon-and-skill-materials/) ×8, [Shell Credit](/materials/) ×40,000 |
+| 6 | 80 | 90 | [Suncoveter's Reach](/materials/resonator-ascension-materials/) ×16, [Rimewisp](/materials/ascension-materials/) ×20, [FF Exoswarm Core](/materials/weapon-and-skill-materials/) ×4, [Shell Credit](/materials/) ×80,000 |
 
 ## Skill upgrade materials, total
 
 | Material | Count (skills Lv. 2–10, Inherent Skills, stat bonuses) |
 | --- | --- |
-| Incomplete Combustor | 25 |
-| LF Exoswarm Core | 25 |
-| Aftertune Combustor | 28 |
-| MF Exoswarm Core | 28 |
-| Remnant Combustor | 55 |
-| HF Exoswarm Core | 40 |
-| Dreamless Feather | 26 |
-| Reverb Combustor | 67 |
-| FF Exoswarm Core | 57 |
-| Shell Credit | 2,030,000 |
+| [Incomplete Combustor](/materials/weapon-and-skill-materials/) | 25 |
+| [LF Exoswarm Core](/materials/weapon-and-skill-materials/) | 25 |
+| [Aftertune Combustor](/materials/weapon-and-skill-materials/) | 28 |
+| [MF Exoswarm Core](/materials/weapon-and-skill-materials/) | 28 |
+| [Remnant Combustor](/materials/weapon-and-skill-materials/) | 55 |
+| [HF Exoswarm Core](/materials/weapon-and-skill-materials/) | 40 |
+| [Dreamless Feather](/materials/skill-upgrade-materials/) | 26 |
+| [Reverb Combustor](/materials/weapon-and-skill-materials/) | 67 |
+| [FF Exoswarm Core](/materials/weapon-and-skill-materials/) | 57 |
+| [Shell Credit](/materials/) | 2,030,000 |
 
 ## Mechanics in detail
 
