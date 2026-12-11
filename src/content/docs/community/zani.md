@@ -23,7 +23,7 @@ sources:
 | As a main DPS, Zani warrants her signature weapon, which the creator strongly recommends pulling. |
 | Pull order: Zani first, then Phoebe; with budget left, Blazing Justice, then Phoebe's signature weapon Luminous Hymn. |
 | For Resonance Chains: Zani Resonance Chain 1 > Phoebe Resonance Chain 2 > Zani Resonance Chain 2 > Zani Resonance Chain 6. |
-| The pinned chart recommends Resonance Chain 1, Resonance Chain 2 and Resonance Chain 6 for her. |
+| 金铃子攻略组's pinned chart recommends Resonance Chain 1, Resonance Chain 2 and Resonance Chain 6 for her. |
 
 | Item | Gain (叫我棉被) | Conditions |
 | --- | --- | --- |

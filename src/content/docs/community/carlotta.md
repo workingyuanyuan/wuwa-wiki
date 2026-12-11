@@ -47,9 +47,9 @@ sources:
 | Resonance Chain 2 | +22.65% | Damage gain over Resonance Chain 1 |
 | Resonance Chain 3 | +23.37% | Damage gain over Resonance Chain 2 |
 | Resonance Chain 4 | +7.38% | Damage gain over Resonance Chain 3 |
-| Resonance Chain 5 | +3.28% | Damage gain over Resonance Chain 4 |
+| Resonance Chain 5 | +3.28% | 梦咕咕dada, pinned comment; Damage gain over Resonance Chain 4 |
 | Resonance Chain 6 | +32.33% | Damage gain over Resonance Chain 5 |
-| Resonance Chain 6 | 243.16% | Damage at Resonance Chain 6 with no Resonance Chain nodes = 100% |
+| Resonance Chain 6 | 243.16% | 梦咕咕dada, pinned comment; Damage at Resonance Chain 6 with no Resonance Chain nodes = 100% |
 
 ## Weapons and Echoes
 
@@ -104,7 +104,7 @@ sources:
 | Reason | Freezing Frost with Lampylumen Myriad reaches 95% of the new set's damage, but the creator generally advises against it: its on-field Echo crowds the rotation. |
 | Tip | The creator advises against banking Liberations to reset Sentry Construct for a second use; it costs time and clashes with the rotation. |
 | Reason | The creator finds The Last Dance a close fit: ATK, Crit. DMG and a Resonance Skill DMG boost on Intro or Liberation are all stats she needs. |
-| Reason | On the creator's chart, 3-COST ATK% + Glacio DMG Bonus gives 99.34% and ATK% ×2 96.35% of double Glacio DMG Bonus. |
+| Reason | On 梦咕咕dada's pinned chart, 3-COST ATK% + Glacio DMG Bonus gives 99.34% and ATK% ×2 96.35% of double Glacio DMG Bonus. |
 
 ## Teams and rotations
 
@@ -147,6 +147,7 @@ sources:
 |  | 梦轩dada |
 | --- | --- |
 | Members | [Carlotta](/resonators/carlotta/) + [Zhezhi](/resonators/zhezhi/) + [Shorekeeper](/resonators/shorekeeper/) or [Verina](/resonators/verina/) |
+| Note | From 梦咕咕dada's pinned comment. |
 | Rotation | Carlotta casts both Resonance Skill stages; once the Forte Circuit charges, swap to Shorekeeper: plunge, Basic Attacks, Heavy Attack with Resonance Skill. |
 | Rotation | Swap to Zhezhi for three Basic Attacks, back to Shorekeeper: Basic Attacks, Heavy Attack, Liberation, Echo. |
 | Rotation | Zhezhi: Liberation, then Resonance Skill and Basic Attack (E A E E E) until Concerto is full, Echo, swap to Carlotta. |
@@ -161,6 +162,7 @@ sources:
 |  | 梦轩dada |
 | --- | --- |
 | Members | [Carlotta](/resonators/carlotta/) + [Sanhua](/resonators/sanhua/) or [Mortefi](/resonators/mortefi/) + [Shorekeeper](/resonators/shorekeeper/) or [Verina](/resonators/verina/) |
+| Note | From 梦咕咕dada's pinned comment. |
 | Rotation | Carlotta casts both Resonance Skill stages and swaps to Shorekeeper, who fills half the Concerto with Basic Attacks, Heavy Attacks or dodge counters. |
 | Rotation | Shorekeeper casts Resonance Skill and Liberation; with Verina, three Basic Attacks, Skill, Echo, Liberation, then jump attacks to fill Concerto. |
 | Rotation | Outro into Sanhua: Resonance Skill, Liberation, Heavy Attack to fill Concerto, then Outro into Carlotta. |
@@ -211,4 +213,4 @@ sources:
 | Reason | The creator sees Resonance Chain 1 mainly as saving the opening Resonance Skill, a modest handling gain, plus a plain damage gain from Crit. Rate. |
 | Tip | With Resonance Chain 4, the creator opens with a Heavy Attack before swapping to Shorekeeper, for more uptime of its buff. |
 | Reason | The creator does not call her power creep: she uses Zhezhi's buffs fully, which Jinhsi cannot, and her AoE is weaker. |
-| Tip | The creator's chart orders skills Liberation > Resonance Skill = Forte Circuit > Normal Attack > Intro; nodes: both inherent skills > Crit. Rate > ATK. |
+| Tip | 梦咕咕dada's pinned chart orders skills Liberation > Resonance Skill = Forte Circuit > Normal Attack > Intro; nodes: both inherent skills > Crit. Rate > ATK. |

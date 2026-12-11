@@ -22,7 +22,7 @@ sources:
 | --- |
 | 叫我棉被 strongly recommends that players who pull Brant also pull one copy of Unflickering Valor and pair it with Tidebreaking Courage. |
 | Among his Resonance Chains, 叫我棉被 finds that Resonance Chain 1 to Resonance Chain 3 each give a good gain. |
-| Pull priority in the pinned chart: Brant > Unflickering Valor > Resonance Chain 1 > Resonance Chain 2 > Resonance Chain 3 > Resonance Chain 6. |
+| In the pinned chart, 金铃子攻略组 ranks pulls: Brant > Unflickering Valor > Resonance Chain 1 > Resonance Chain 2 > Resonance Chain 3 > Resonance Chain 6. |
 
 | Item | Gain (叫我棉被) | Conditions |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ sources:
 | Main Echo | Dragon of Dirge |
 | Main stats | 4-COST Crit. Rate or Crit. DMG (Crit. Rate : (Crit. DMG − 100%) = 1:2); 3-COST Energy Regen ×2; 1-COST ATK% (4-3-3-1-1) |
 | Sub-stats | Crit. Rate / Crit. DMG > Energy Regen (below 280%) > Basic Attack DMG Bonus > ATK% / flat ATK; with the signature weapon, Energy Regen anywhere from 250% to 280% |
-| Note | The guide's pinned build chart. Option: one 3-COST with Energy Regen + Fusion DMG Bonus, if sub-stats give at least 31% Energy Regen for the 5-piece effect; damage is then slightly higher |
+| Note | 金铃子攻略组's pinned build chart. Option: one 3-COST with Energy Regen + Fusion DMG Bonus, if sub-stats give at least 31% Energy Regen for the 5-piece effect; damage is then slightly higher |
 
 | Item | Gain (叫我棉被) | Conditions |
 | --- | --- | --- |
@@ -168,7 +168,7 @@ sources:
 | Reason | 叫我棉被 values the team's strong single-target damage at low cost: about 52,000 DPS on the basic rotation, 56,000 on the advanced one. |
 | Tip | The idea: bank one Enhanced Skill's energy beforehand, then after teammates' Outro buffs fire two Enhanced Skills in quick succession. |
 
-### Teammates in the pinned chart
+### Teammates in 金铃子攻略组's pinned chart
 
 |  | 叫我棉被 |
 | --- | --- |

@@ -98,7 +98,7 @@ sources:
 | Reason | 叫我棉被 values Moongazer's Sigil because most of Iuno's damage counts as Liberation damage, which its DEF ignore and Liberation bonus serve. |
 | Reason | 叫我棉被 names Verity's Handle the second choice: its near-constant Liberation bonus leaves it 6.21% behind Moongazer's Sigil. |
 | Tip | 叫我棉被 does not really recommend the weapons after Verity's Handle. |
-| Tip | 叫我棉被's pinned build chart ranks sub-stats Crit. Rate/Crit. DMG > ATK% ≈ Resonance Liberation DMG Bonus > flat ATK, Energy Regen 130%+ or 110% as main DPS. |
+| Tip | 金铃子攻略组's pinned build chart ranks sub-stats Crit. Rate/Crit. DMG > ATK% ≈ Resonance Liberation DMG Bonus > flat ATK, Energy Regen 130%+ or 110% as main DPS. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1TTpUzpEgh/) |
 | --- | --- |

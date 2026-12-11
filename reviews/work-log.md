@@ -121,3 +121,8 @@ Who wrote and checked what, with which model, and how much was checked.
 - Prose ledger: 6,313 new units read by Claude Sonnet 5.5 (`claude -p`), 86 flagged. Rewritten: two tips that described the video's screen ("画面中的", "畫面標示"). Accepted with reasons: 83 guide cells under a header that names the creator, and one community answer line written from the shared template. Seventeen ja and ko sentences with によると/によれば/에 따르면 or まだ/아직 were reworded for `check_prose.py`. The 10 changed units were read again: all passed.
 - `check-home-counts.mjs`: the home pages say 84 videos and 49 Resonators.
 - `pnpm verify` passes: 1,330 pages.
+
+## 2026-12-11: co-creators' pinned comments on the 2.x guide pages
+
+- Eleven claims on 布兰特, 赞妮, 尤诺 (金铃子攻略组) and 珂莱塔 (梦咕咕dada) cited a pinned comment that a co-creator account posted, but read as the uploader's ("作者的一圖流", "叫我棉被置頂的養成圖") or named no author. Each now names the account that posted it, as on 2026-12-11 for 1.x: in the sentence, or in `cond`, `note` or the team label where the claim has no sentence. Authors read from the saved `comments.json` of each video. The 3.x guides' comments were not saved, so their credits were not compared.
+- Prose ledger: 47 changed units read by Claude Sonnet 5.5, none flagged. `pnpm verify` passes (also with `CHECK_CACHE=0`): 1,330 pages.
