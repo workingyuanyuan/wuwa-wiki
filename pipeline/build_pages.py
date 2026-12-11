@@ -990,6 +990,67 @@ def terms_section(ids, lang):
     return '\n\n'.join(block)
 
 
+# Where the client's editions of one skill text disagree on a value a player acts on, the page says
+# so below the text (../AGENTS.md: editions are separate sources). Keyed by (resonator slug, skill
+# id); `holds` lists, per record text, the strings that make the disagreement: the build stops when
+# the record no longer holds one of them, so a new pin that changes the text gets read again.
+EDITION_NOTES = {
+    # Forte Circuit, Heavy Attack: Primordial Chi Spiral. Checked at the pinned client: the English
+    # text key Skill_1001907_SkillDescribe itself writes "3" for Outer (not a parameter).
+    ('jianxin', 1001907): {
+        'holds': [
+            ('skill', EN, 'Major Zhoutian - Inner: Gain Zhoutian Progress 3 shield'),
+            ('skill', EN, 'Major Zhoutian - Outer: Gain Zhoutian Progress 3 shield'),
+            ('skill', TW, '大周天·外：獲得運氣4層的護盾'),
+            ('skill', CN, '大周天·外：获得运气4层的护盾'),
+            ('skill', JA, '大周天・外：レベル4のシールド'),
+            ('skill', KO, '대주천 · 외: 4스택의'),
+            ('chain6', EN, 'Obtain a Zhoutian Progress 4 Shield'),
+            ('chain6', TW, '達到大周天·外階段的護盾'),
+            ('chain6', CN, '达到大周天·外阶段的护盾'),
+            ('chain6', JA, '大周天・外のシールド'),
+            ('chain6', KO, '외단계에 도달하는 실드'),
+            ('chainName', EN, 'Truth from Within'), ('chainName', TW, '向己而生'), ('chainName', CN, '向己而生'),
+            ('chainName', JA, '己がための命'), ('chainName', KO, '자신을 위하여'),
+        ],
+        'note': {
+            EN: 'In the English text, “Major Zhoutian - Outer” gives a “Zhoutian Progress 3 shield”, the same level as '
+                '“Major Zhoutian - Inner”; the Chinese, Japanese and Korean texts give it a level 4 shield. '
+                'In Resonance Chain node 6, “Truth from Within”, the English text names a “Zhoutian Progress 4 Shield” '
+                'where the other languages name the shield of Major Zhoutian - Outer.',
+            TW: '英文文字中，「Major Zhoutian - Outer」（大周天·外）獲得「Zhoutian Progress 3 shield」，與大周天·內同層；'
+                '中文、日文與韓文文字為 4 層護盾。共鳴鏈第 6 節點「向己而生」的英文文字寫「Zhoutian Progress 4 Shield」，'
+                '其他語言寫達到大周天·外階段的護盾。',
+            CN: '英文文本中，「Major Zhoutian - Outer」（大周天·外）获得「Zhoutian Progress 3 shield」，与大周天·内同层；'
+                '中文、日文与韩文文本为 4 层护盾。共鸣链第 6 节点「向己而生」的英文文本写「Zhoutian Progress 4 Shield」，'
+                '其他语言写达到大周天·外阶段的护盾。',
+            JA: '英語のテキストでは「Major Zhoutian - Outer」（大周天・外）で「Zhoutian Progress 3 shield」を獲得し、'
+                '大周天・内と同じレベルである。中国語・日本語・韓国語のテキストではレベル4のシールドである。'
+                '共鳴チェーン6「己がための命」の英語のテキストは「Zhoutian Progress 4 Shield」とし、'
+                'ほかの言語は大周天・外のシールドとしている。',
+            KO: '영어 텍스트에서는 「Major Zhoutian - Outer」(대주천 · 외)에서 「Zhoutian Progress 3 shield」를 획득하며, '
+                '대주천 · 내와 같은 단계다. 중국어·일본어·한국어 텍스트에서는 4스택 실드다. '
+                '공명 체인 6 「자신을 위하여」의 영어 텍스트는 「Zhoutian Progress 4 Shield」라고 쓰고, '
+                '다른 언어는 대주천 · 외 단계의 실드라고 쓴다.',
+        },
+    },
+}
+
+
+def edition_note(r, s, lang):
+    """The note on a skill text whose editions disagree, or None; stops the build when the record
+    no longer holds the text the note was written from."""
+    note = EDITION_NOTES.get((r['slug'], s['id']))
+    if not note:
+        return None
+    texts = {'skill': s['text'], 'chain6': r['chain'][5]['text'], 'chainName': r['chain'][5]['name']}
+    for where, lg, part in note['holds']:
+        if part not in texts[where][lg]:
+            sys.exit(f"EDITION_NOTES {r['slug']} {s['id']}: the {where} text ({lg}) no longer holds {part!r}; "
+                     'read the editions again and change or remove the note')
+    return note['note'][lang]
+
+
 def resonator_page(r, lang):
     ob = obtain(r)
     n = rname(r, lang)
@@ -1010,6 +1071,8 @@ def resonator_page(r, lang):
     parts.append(f"## {L['skills'][lang]}")
     for s in r['skills']:
         block = [f'### {cell(skill_heading(s, lang))}', quote_block(s['text'], lang)]
+        if edition_note(r, s, lang):
+            block.append(edition_note(r, s, lang))
         if s.get('coopText'):
             block.append(L['coop'][lang] + '\n\n' + quote_block(s['coopText'], lang))
         if s.get('levels'):

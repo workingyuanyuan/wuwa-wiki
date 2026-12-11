@@ -181,6 +181,8 @@ sources:
 > Chi is obtained when the Resonance Skills Chi Counter or Chi Parry hits the target.\
 > Chi is obtained when the Intro Skill Essence of Tao hits the target.
 
+In the English text, “Major Zhoutian - Outer” gives a “Zhoutian Progress 3 shield”, the same level as “Major Zhoutian - Inner”; the Chinese, Japanese and Korean texts give it a level 4 shield. In Resonance Chain node 6, “Truth from Within”, the English text names a “Zhoutian Progress 4 Shield” where the other languages name the shield of Major Zhoutian - Outer.
+
 | Item | Lv. 1 | Lv. 10 |
 | --- | --- | --- |
 | Pushing Punch Damage | 125.00% | 248.52% |
