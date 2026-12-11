@@ -177,6 +177,7 @@ CREATORS = {  # creators' names as their channels write them; zh-tw converts the
     '梦轩dada': {'zh-tw': '夢軒dada'},
     '金铃子攻略组': {'zh-tw': '金鈴子攻略組'},
     '绝不是dd': {'zh-tw': '絕不是dd'},
+    '打游戏的老二': {'zh-tw': '打遊戲的老二'},
 }
 
 # Korean particles that depend on whether the word before ends in a consonant: (after one, after a vowel).

@@ -2,7 +2,7 @@
 title: "Sonata Effects"
 description: "Wuthering Waves has 37 Sonata sets; 31 of them have a 2-piece and a 5-piece effect."
 appliesTo: "Wuthering Waves global service, version 3.8; stats and effect text from the game client 3.8.0 (resources 3.8.9)"
-caveat: "Not every set has 2-piece and 5-piece effects. 1-piece effect only: Shadow of Shattered Dreams; 3-piece effect only: Dream of the Lost, Crown of Valor, Law of Harmony, Flamewing's Shadow, Thread of Severed Fate."
+caveat: "Not every set has 2-piece and 5-piece effects: 1 set has a 1-piece effect only, 5 sets have a 3-piece effect only."
 lastVerified: 2026-12-08
 aliases:
   - "合鳴效果"

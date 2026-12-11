@@ -765,17 +765,18 @@ def sonatas_page(lang):
             CN: f'{GAME[CN]}共有 {n} 种合鸣，其中 {two_five} 种有 2 件与 5 件效果。',
             JA: f'{GAME[JA]}のハーモニーは{n}種で、うち{two_five}種に2セットと5セットの効果がある。',
             KO: f'{GAME[KO]}의 화음은 {n}종이며, 그중 {two_five}종은 2세트와 5세트 효과가 있다.'}[lang]
+    # Counts, not names: the caveat comes before the answer in the full HTML text, which has to stay within 5,000 characters.
     other_txt = []
     for shape in others:
-        names = sep(lang).join(x['names'][lang] for x, y in zip(SONATAS, shapes) if y == shape)
+        k = sum(1 for y in shapes if y == shape)
         p = ' + '.join(str(x) for x in shape)
-        other_txt.append({EN: f'{p}-piece effect only: {names}', TW: f'只有 {p} 件效果：{names}', CN: f'只有 {p} 件效果：{names}',
-                          JA: f'{p}セット効果のみ：{names}', KO: f'{p}세트 효과만: {names}'}[lang])
-    caveat = {EN: 'Not every set has 2-piece and 5-piece effects. ' + '; '.join(other_txt) + '.',
-              TW: '不是每種合鳴都有 2 件與 5 件效果。' + '；'.join(other_txt) + '。',
-              CN: '不是每种合鸣都有 2 件与 5 件效果。' + '；'.join(other_txt) + '。',
-              JA: 'すべてのハーモニーに2セットと5セットの効果があるわけではない。' + '。'.join(other_txt) + '。',
-              KO: '모든 화음에 2세트와 5세트 효과가 있는 것은 아니다. ' + '; '.join(other_txt) + '.'}[lang]
+        other_txt.append({EN: f"{k} {'set has' if k == 1 else 'sets have'} a {p}-piece effect only", TW: f'{k} 種只有 {p} 件效果',
+                          CN: f'{k} 种只有 {p} 件效果', JA: f'{k}種は{p}セット効果のみ', KO: f'{k}종은 {p}세트 효과만'}[lang])
+    caveat = {EN: 'Not every set has 2-piece and 5-piece effects: ' + ', '.join(other_txt) + '.',
+              TW: '不是每種合鳴都有 2 件與 5 件效果：' + '，'.join(other_txt) + '。',
+              CN: '不是每种合鸣都有 2 件与 5 件效果：' + '，'.join(other_txt) + '。',
+              JA: 'すべてのハーモニーに2セットと5セットの効果があるわけではない。' + '、'.join(other_txt) + '。',
+              KO: '모든 화음에 2세트와 5세트 효과가 있는 것은 아니다. ' + ', '.join(other_txt) + ' 있다.'}[lang]
     parts = []
     for s in SONATAS:
         parts.append(f"## {cell(s['names'][lang])}")

@@ -131,3 +131,10 @@ Who wrote and checked what, with which model, and how much was checked.
 
 - The 58 3.x claims that cite a comment were matched to the comment's author through Bilibili's reply detail API (18 videos). Seven cited a pinned chart that 金铃子攻略组 posted under a 叫我棉被 upload (琳奈, 莫宁, 陆·赫斯, 西格莉卡, 达妮娅) and read as the uploader's ("作者一圖流") or named no author; each now names 金铃子攻略组, as for 2.x. The 陆·赫斯 claim no longer describes the chart's signature. The other 51 cite a comment by the uploader.
 - Prose ledger: 35 changed units read by Claude Sonnet 5.5, none flagged. `pnpm verify` passes with every page check run: 1,330 pages.
+
+## 2026-12-11: community guides to 维里奈, 鉴心 and 漂泊者·衍射
+
+- The three released five-stars without a guide page. No guide of the creators already taken covers them, so the guides are the 详细攻略 of 打游戏的老二 (Bilibili mid 3546583140403261, added to `watch.json`): 维里奈 (1.1, 36 claims), 鉴心 (1.3, 42), 漂泊者·衍射 (2.1, 28). Written by three Claude Opus 5.5 agents from the video, its speech, frames and the creator's comments.
+- Checked by Vertex Gemini 3.8 Flash on clips around each cited second: 101 of 107 supported on the first pass. Two 维里奈 claims were rewritten (the rotation's two 阳光 strikes; 鸣钟之龟 gives the next character damage reduction and a damage bonus, not a shield) and supported on recheck; four flagged claims were kept after the speech or the frames showed them (the clip ended before the creator said it; 风流的寓言诗 selected at 494 s). The one comment claim was read against its comment. Dropped: the 漂泊者·衍射 Chain 6 claim, which only described the node's effect; 命座 replaced by 共鳴鏈/共鸣链.
+- Every page's sidebar lists the guides, so the three links pushed the answer line of the English Sonata Effects page past 5,000 characters of the full HTML text. Its caveat now gives the number of sets without 2- and 5-piece effects instead of their names, which the page's headings carry.
+- Prose ledger: units read by Claude Sonnet 5.5; 4 flagged cells were the dropped Chain 6 claim and an empty condition, both removed. `pnpm verify` passes with every page check run: 1,345 pages.

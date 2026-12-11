@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《鳴潮》玩家攻略：Bilibili 上 86 份攻略的強度榜與對 49 名共鳴者的建議。"
+description: "《鳴潮》玩家攻略：Bilibili 上 89 份攻略的強度榜與對 52 名共鳴者的建議。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -10,8 +10,8 @@ aliases:
   - "鳴潮攻略"
   - "鸣潮攻略"
   - "社区攻略"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、2.0 版、2.1 版、2.2 版、2.3 版、2.4 版、2.5 版、2.6 版、2.7 版、2.8 版、3.0 版、3.1 版、3.2 版、3.3 版、3.4 版、3.5 版、3.6 版、3.7 版、3.8 版，國服、國服創作體驗服；叫我棉被、金鈴子攻略組、夢軒dada、絕不是dd的 86 份攻略（Bilibili，2024-05-23 至 2026-11-12 發布，2026-12-08、2026-12-09、2026-12-10 讀取）"
-lastVerified: 2026-12-10
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、2.0 版、2.1 版、2.2 版、2.3 版、2.4 版、2.5 版、2.6 版、2.7 版、2.8 版、3.0 版、3.1 版、3.2 版、3.3 版、3.4 版、3.5 版、3.6 版、3.7 版、3.8 版，國服、國服創作體驗服；叫我棉被、金鈴子攻略組、夢軒dada、打遊戲的老二、絕不是dd的 89 份攻略（Bilibili，2024-05-23 至 2026-11-12 發布，2026-12-08、2026-12-09、2026-12-10、2026-12-11 讀取）"
+lastVerified: 2026-12-11
 caveat: "每項評價與建議都是具名創作者對其所玩版本與伺服器的看法，不是遊戲資料。"
 sources:
   - title: "【鸣潮】凌阳养成作业+队伍进阶技巧 轻松提高实战伤害！万字解析声骸词条武器共鸣链 散华维里奈技巧（Bilibili，叫我棉被，2024-06-18）"
@@ -28,6 +28,12 @@ sources:
     url: https://www.bilibili.com/video/BV1o7421o7XF/
   - title: "【鸣潮】忌炎玩法攻略！声骸武器配队全知道！共鸣链 强度 技能介绍 角色打法 伤害分布 声骸推荐 武器推荐（数据计算） 共鸣链推荐 配队推荐（Bilibili，夢軒dada，2024-05-23）"
     url: https://www.bilibili.com/video/BV1x1421i7pJ/
+  - title: "【鸣潮】功能性拉满，鉴心详细攻略（Bilibili，打遊戲的老二，2024-10-05）"
+    url: https://www.bilibili.com/video/BV1dM1SYSE8W/
+  - title: "【鸣潮】光噪效应讲解，光主详细攻略（Bilibili，打遊戲的老二，2025-02-13）"
+    url: https://www.bilibili.com/video/BV1EzKnebEKg/
+  - title: "【鸣潮】比心小妹，维里奈详细攻略（Bilibili，打遊戲的老二，2024-07-08）"
+    url: https://www.bilibili.com/video/BV1zW421R774/
   - title: "【鸣潮】平民无脑练？唯一减抗，可辅可C！湮灭大C漂泊者硬核教学攻略！开服公测萌新必看！暗主（Bilibili，夢軒dada，2024-05-24）"
     url: https://www.bilibili.com/video/BV1CU411o7pf/
   - title: "【鸣潮】暗主+丹瑾 真正玩法解锁！平民最低造价队伍 湮灭漂泊者使用指南（Bilibili，叫我棉被，2024-05-29）"
@@ -199,6 +205,9 @@ sources:
 - [卡卡羅攻略](/zh-tw/community/calcharo/)
 - [吟霖攻略](/zh-tw/community/yinlin/)
 - [忌炎攻略](/zh-tw/community/jiyan/)
+- [鑒心攻略](/zh-tw/community/jianxin/)
+- [漂泊者·衍射攻略](/zh-tw/community/rover-spectro/)
+- [維里奈攻略](/zh-tw/community/verina/)
 - [漂泊者·湮滅攻略](/zh-tw/community/rover-havoc/)
 - [今汐攻略](/zh-tw/community/jinhsi/)
 - [長離攻略](/zh-tw/community/changli/)
@@ -255,6 +264,9 @@ sources:
 | 夢軒dada | [【鸣潮】万能泛用角色？最强辅助！吟霖保姆级攻略！延奏双类型buff！回能加强？声骸词条/共鸣链/武器解析/配队推荐/实战循环操作](https://www.bilibili.com/video/BV1a7421o7FD/) | 2024-06-06 | 國服 | 1.0 版 | [吟霖](/zh-tw/resonators/yinlin/) |
 | 叫我棉被 | [【鸣潮】忌炎强度分析 公测最被低估的角色？如何最大化输出？](https://www.bilibili.com/video/BV1o7421o7XF/) | 2024-05-23 | 國服 | 1.0 版 | [忌炎](/zh-tw/resonators/jiyan/) |
 | 夢軒dada | [【鸣潮】忌炎玩法攻略！声骸武器配队全知道！共鸣链 强度 技能介绍 角色打法 伤害分布 声骸推荐 武器推荐（数据计算） 共鸣链推荐 配队推荐](https://www.bilibili.com/video/BV1x1421i7pJ/) | 2024-05-23 | 國服 | 1.0 版 | [忌炎](/zh-tw/resonators/jiyan/) |
+| 打遊戲的老二 | [【鸣潮】功能性拉满，鉴心详细攻略](https://www.bilibili.com/video/BV1dM1SYSE8W/) | 2024-10-05 | 國服 | 1.3 版 | [鑒心](/zh-tw/resonators/jianxin/) |
+| 打遊戲的老二 | [【鸣潮】光噪效应讲解，光主详细攻略](https://www.bilibili.com/video/BV1EzKnebEKg/) | 2025-02-13 | 國服 | 2.1 版 | [漂泊者·衍射](/zh-tw/resonators/rover-spectro/) |
+| 打遊戲的老二 | [【鸣潮】比心小妹，维里奈详细攻略](https://www.bilibili.com/video/BV1zW421R774/) | 2024-07-08 | 國服 | 1.1 版 | [維里奈](/zh-tw/resonators/verina/) |
 | 夢軒dada | [【鸣潮】平民无脑练？唯一减抗，可辅可C！湮灭大C漂泊者硬核教学攻略！开服公测萌新必看！暗主](https://www.bilibili.com/video/BV1CU411o7pf/) | 2024-05-24 | 國服 | 1.0 版 | [漂泊者·湮滅](/zh-tw/resonators/rover-havoc/) |
 | 叫我棉被 | [【鸣潮】暗主+丹瑾 真正玩法解锁！平民最低造价队伍 湮灭漂泊者使用指南](https://www.bilibili.com/video/BV1ay41187oT/) | 2024-05-29 | 國服 | 1.0 版 | [漂泊者·湮滅](/zh-tw/resonators/rover-havoc/) |
 | 叫我棉被 | [【鸣潮】今汐强度解析+养成作业 证道鸣潮第一C！声骸词条/共鸣链/武器分析](https://www.bilibili.com/video/BV1k1421C7EL/) | 2024-06-28 | 國服 | 1.1 版 | [今汐](/zh-tw/resonators/jinhsi/) |

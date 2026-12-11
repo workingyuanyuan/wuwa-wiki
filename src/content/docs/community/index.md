@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Wuthering Waves player guides: a tier list and advice on 49 Resonators from 86 guides on Bilibili."
+description: "Wuthering Waves player guides: a tier list and advice on 52 Resonators from 89 guides on Bilibili."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -10,8 +10,8 @@ aliases:
   - "鳴潮攻略"
   - "鸣潮攻略"
   - "社区攻略"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 2.0, Version 2.1, Version 2.2, Version 2.3, Version 2.4, Version 2.5, Version 2.6, Version 2.7, Version 2.8, Version 3.0, Version 3.1, Version 3.2, Version 3.3, Version 3.4, Version 3.5, Version 3.6, Version 3.7, Version 3.8, CN server, CN creator test server; 86 guides by 叫我棉被, 金铃子攻略组, 梦轩dada, 绝不是dd (Bilibili, published 2024-05-23 to 2026-11-12; read 2026-12-08, 2026-12-09, 2026-12-10)"
-lastVerified: 2026-12-10
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 2.0, Version 2.1, Version 2.2, Version 2.3, Version 2.4, Version 2.5, Version 2.6, Version 2.7, Version 2.8, Version 3.0, Version 3.1, Version 3.2, Version 3.3, Version 3.4, Version 3.5, Version 3.6, Version 3.7, Version 3.8, CN server, CN creator test server; 89 guides by 叫我棉被, 金铃子攻略组, 梦轩dada, 打游戏的老二, 绝不是dd (Bilibili, published 2024-05-23 to 2026-11-12; read 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11)"
+lastVerified: 2026-12-11
 caveat: "Every rating and recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
   - title: "【鸣潮】凌阳养成作业+队伍进阶技巧 轻松提高实战伤害！万字解析声骸词条武器共鸣链 散华维里奈技巧 (Bilibili, 叫我棉被, 2024-06-18)"
@@ -28,6 +28,12 @@ sources:
     url: https://www.bilibili.com/video/BV1o7421o7XF/
   - title: "【鸣潮】忌炎玩法攻略！声骸武器配队全知道！共鸣链 强度 技能介绍 角色打法 伤害分布 声骸推荐 武器推荐（数据计算） 共鸣链推荐 配队推荐 (Bilibili, 梦轩dada, 2024-05-23)"
     url: https://www.bilibili.com/video/BV1x1421i7pJ/
+  - title: "【鸣潮】功能性拉满，鉴心详细攻略 (Bilibili, 打游戏的老二, 2024-10-05)"
+    url: https://www.bilibili.com/video/BV1dM1SYSE8W/
+  - title: "【鸣潮】光噪效应讲解，光主详细攻略 (Bilibili, 打游戏的老二, 2025-02-13)"
+    url: https://www.bilibili.com/video/BV1EzKnebEKg/
+  - title: "【鸣潮】比心小妹，维里奈详细攻略 (Bilibili, 打游戏的老二, 2024-07-08)"
+    url: https://www.bilibili.com/video/BV1zW421R774/
   - title: "【鸣潮】平民无脑练？唯一减抗，可辅可C！湮灭大C漂泊者硬核教学攻略！开服公测萌新必看！暗主 (Bilibili, 梦轩dada, 2024-05-24)"
     url: https://www.bilibili.com/video/BV1CU411o7pf/
   - title: "【鸣潮】暗主+丹瑾 真正玩法解锁！平民最低造价队伍 湮灭漂泊者使用指南 (Bilibili, 叫我棉被, 2024-05-29)"
@@ -199,6 +205,9 @@ sources:
 - [Calcharo guide](/community/calcharo/)
 - [Yinlin guide](/community/yinlin/)
 - [Jiyan guide](/community/jiyan/)
+- [Jianxin guide](/community/jianxin/)
+- [Rover: Spectro guide](/community/rover-spectro/)
+- [Verina guide](/community/verina/)
 - [Rover: Havoc guide](/community/rover-havoc/)
 - [Jinhsi guide](/community/jinhsi/)
 - [Changli guide](/community/changli/)
@@ -255,6 +264,9 @@ sources:
 | 梦轩dada | [【鸣潮】万能泛用角色？最强辅助！吟霖保姆级攻略！延奏双类型buff！回能加强？声骸词条/共鸣链/武器解析/配队推荐/实战循环操作](https://www.bilibili.com/video/BV1a7421o7FD/) | 2024-06-06 | CN server | Version 1.0 | [Yinlin](/resonators/yinlin/) |
 | 叫我棉被 | [【鸣潮】忌炎强度分析 公测最被低估的角色？如何最大化输出？](https://www.bilibili.com/video/BV1o7421o7XF/) | 2024-05-23 | CN server | Version 1.0 | [Jiyan](/resonators/jiyan/) |
 | 梦轩dada | [【鸣潮】忌炎玩法攻略！声骸武器配队全知道！共鸣链 强度 技能介绍 角色打法 伤害分布 声骸推荐 武器推荐（数据计算） 共鸣链推荐 配队推荐](https://www.bilibili.com/video/BV1x1421i7pJ/) | 2024-05-23 | CN server | Version 1.0 | [Jiyan](/resonators/jiyan/) |
+| 打游戏的老二 | [【鸣潮】功能性拉满，鉴心详细攻略](https://www.bilibili.com/video/BV1dM1SYSE8W/) | 2024-10-05 | CN server | Version 1.3 | [Jianxin](/resonators/jianxin/) |
+| 打游戏的老二 | [【鸣潮】光噪效应讲解，光主详细攻略](https://www.bilibili.com/video/BV1EzKnebEKg/) | 2025-02-13 | CN server | Version 2.1 | [Rover: Spectro](/resonators/rover-spectro/) |
+| 打游戏的老二 | [【鸣潮】比心小妹，维里奈详细攻略](https://www.bilibili.com/video/BV1zW421R774/) | 2024-07-08 | CN server | Version 1.1 | [Verina](/resonators/verina/) |
 | 梦轩dada | [【鸣潮】平民无脑练？唯一减抗，可辅可C！湮灭大C漂泊者硬核教学攻略！开服公测萌新必看！暗主](https://www.bilibili.com/video/BV1CU411o7pf/) | 2024-05-24 | CN server | Version 1.0 | [Rover: Havoc](/resonators/rover-havoc/) |
 | 叫我棉被 | [【鸣潮】暗主+丹瑾 真正玩法解锁！平民最低造价队伍 湮灭漂泊者使用指南](https://www.bilibili.com/video/BV1ay41187oT/) | 2024-05-29 | CN server | Version 1.0 | [Rover: Havoc](/resonators/rover-havoc/) |
 | 叫我棉被 | [【鸣潮】今汐强度解析+养成作业 证道鸣潮第一C！声骸词条/共鸣链/武器分析](https://www.bilibili.com/video/BV1k1421C7EL/) | 2024-06-28 | CN server | Version 1.1 | [Jinhsi](/resonators/jinhsi/) |
