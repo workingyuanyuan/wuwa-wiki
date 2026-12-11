@@ -65,7 +65,7 @@ sources:
 | Reason | Thanks to her buffs and healing, most teams can use her as their sustain. |
 | Reason | The creator rates her the best-fitting support for Off-Tune teams: buffs that stay after swapping, and 50% more Off-Tune buildup. |
 | Tip | With Lynae in the team, have the main DPS do the Tune Break first, then deal damage. |
-| Tip | The guide's summary picture marks Iuno, Lynae, Mornye as the recommended team and Galbrena, Lupa, Mornye as an option. |
+| Tip | 金铃子攻略组's pinned summary picture marks Iuno, Lynae, Mornye as the recommended team and Galbrena, Lupa, Mornye as an option. |
 
 ### Iuno, Lynae, Mornye
 

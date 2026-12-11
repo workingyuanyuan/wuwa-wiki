@@ -126,3 +126,8 @@ Who wrote and checked what, with which model, and how much was checked.
 
 - Eleven claims on 布兰特, 赞妮, 尤诺 (金铃子攻略组) and 珂莱塔 (梦咕咕dada) cited a pinned comment that a co-creator account posted, but read as the uploader's ("作者的一圖流", "叫我棉被置頂的養成圖") or named no author. Each now names the account that posted it, as on 2026-12-11 for 1.x: in the sentence, or in `cond`, `note` or the team label where the claim has no sentence. Authors read from the saved `comments.json` of each video. The 3.x guides' comments were not saved, so their credits were not compared.
 - Prose ledger: 47 changed units read by Claude Sonnet 5.5, none flagged. `pnpm verify` passes (also with `CHECK_CACHE=0`): 1,330 pages.
+
+## 2026-12-11: co-creators' pinned comments on the 3.x guide pages
+
+- The 58 3.x claims that cite a comment were matched to the comment's author through Bilibili's reply detail API (18 videos). Seven cited a pinned chart that 金铃子攻略组 posted under a 叫我棉被 upload (琳奈, 莫宁, 陆·赫斯, 西格莉卡, 达妮娅) and read as the uploader's ("作者一圖流") or named no author; each now names 金铃子攻略组, as for 2.x. The 陆·赫斯 claim no longer describes the chart's signature. The other 51 cite a comment by the uploader.
+- Prose ledger: 35 changed units read by Claude Sonnet 5.5, none flagged. `pnpm verify` passes with every page check run: 1,330 pages.

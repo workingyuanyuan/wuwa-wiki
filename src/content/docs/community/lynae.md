@@ -67,7 +67,7 @@ sources:
 | Tip | At Phrolova Chain 6 she hardly needs support, so Lynae can go to Carlotta instead. |
 | Reason | The creator advises against her for Jinhsi: Lynae has no Coordinated Attack, so she cannot supply what Jinhsi builds on. |
 | Reason | Jinhsi mainly wants a support of another Attribute, and Lynae is Spectro like her. |
-| Tip | The pinned summary chart marks Augusta + Iuno + Lynae as recommended; the Iuno solo team and the Carlotta team are alternatives. |
+| Tip | In 金铃子攻略组's pinned summary chart, Augusta + Iuno + Lynae is recommended; the Iuno solo team and the Carlotta team are alternatives. |
 
 ### Team with Augusta and Iuno
 

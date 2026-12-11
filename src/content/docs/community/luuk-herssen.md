@@ -100,7 +100,7 @@ sources:
 | Reason | Swapping both teammates for Sanhua and Shorekeeper lets newer players get him working quickly. |
 | Reason | The creator measures about 63,500 average DPS over the first four rotations with this team. |
 | Tip | In this team, use Tune Break whenever it is ready. |
-| Reason | The pinned chart labels this team a transitional option rather than the recommended one. |
+| Reason | 金铃子攻略组's pinned chart labels this team a transitional option rather than the recommended one. |
 
 ### Tune Strain team (Lynae + Shorekeeper)
 
@@ -118,7 +118,7 @@ sources:
 | Rotation | Lynae by Intro: Liberation, charge at once, three jumps, a plunging attack to fill Concerto; then Luuk Herssen plays the basic flow. |
 | Reason | Shorekeeper builds most of her Off-Tune with her Enhanced Intro, so the first rotation falls short and the order changes slightly. |
 | Reason | The creator's advanced opener builds more Off-Tune in the first rotation, so Tune Break comes earlier and the buff covers more of the fight. |
-| Reason | The pinned chart (credited to the creator and 金铃子攻略组) marks Shorekeeper as a lower-ranked substitute for Mornye in the recommended team. |
+| Reason | 金铃子攻略组's pinned chart marks Shorekeeper as a lower-ranked substitute for Mornye in the recommended team. |
 
 ## Skills and play
 

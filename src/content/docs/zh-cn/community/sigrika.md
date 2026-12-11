@@ -137,7 +137,7 @@ sources:
 |  | 叫我棉被 |
 | --- | --- |
 | 成员 | [西格莉卡](/zh-cn/resonators/sigrika/) + [仇远](/zh-cn/resonators/qiuyuan/)或[坎特蕾拉](/zh-cn/resonators/cantarella/)或[夏空](/zh-cn/resonators/ciaccona/)或[散华](/zh-cn/resonators/sanhua/) + [守岸人](/zh-cn/resonators/shorekeeper/) |
-| 备注 | 推荐队伍；2 号位首选仇远 |
+| 备注 | 出自金铃子攻略组置顶的一图流：推荐队伍；2 号位首选仇远 |
 | 出招顺序 | 守岸人首发：（普攻 ×4 → 重击）×2 → 声骸 → 共鸣解放 → 共鸣技能。 |
 | 出招顺序 | 仇远（变奏）：共鸣技能（长按）→ 共鸣解放 → 普攻 ×2 → 普攻（长按，用尽能量）→ 声骸（长按）。 |
 | 出招顺序 | 西格莉卡（变奏）：声骸 + 共鸣技能 → 普攻 ×3（2 格能量）→ 长按普攻转换 → 共鸣解放 → 普攻 ×4 → 转换 → 共鸣技能（长按）。 |

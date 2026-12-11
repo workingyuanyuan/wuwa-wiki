@@ -94,7 +94,7 @@ sources:
 | Reason | In Tune Strain mode the main Echo is the 3-COST Voidwing Moth, which gives the next character 12% ATK. |
 | Tip | The creator's reference stats for a finished build: ATK 1933 (Chromatic Foam) or 2026 (Reel of Spliced Memories), Crit. Rate 81.5%, Crit. DMG 291%, Resonance Liberation DMG Bonus 17.2%, Energy Regen 115%. |
 | Reason | Forged Dwarf Star is the first choice: besides her own damage it gives the main DPS 24% ATK, and it is worth more to players with a high-chain Aemeath. |
-| Tip | The creators' summary picture lists the same weapons for both modes: Forged Dwarf Star first, then Lethean Elegy, then any other 5-star Rectifier. |
+| Tip | 金铃子攻略组's pinned summary picture lists the same weapons for both modes: Forged Dwarf Star first, then Lethean Elegy, then any other 5-star Rectifier. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV18NLx6fEMy/) |
 | --- | --- |
@@ -229,7 +229,7 @@ sources:
 | Tip | In Liberation state, dodging out of Skill stage 1 puts the Skill on cooldown, so it cannot be dodge-cancelled; it can be swap-cancelled instead, and a quick swap back still lets you follow with stage 2. |
 | Tip | In Liberation state you can swap-cancel after any Normal Attack and resume the chain on return; as her attacks are fast, the creator advises swapping at the wind-up of hits 2 and 4. |
 | Tip | The creator advises swap-cancelling only on the ground: swapped out in mid-air, she vanishes at once and her Normal Attack chain is lost. |
-| Tip | Skill level priority in the creators' summary picture: Liberation > Forte Circuit > Resonance Skill > Normal Attack > Intro. |
+| Tip | Skill level priority in 金铃子攻略组's pinned summary picture: Liberation > Forte Circuit > Resonance Skill > Normal Attack > Intro. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV18NLx6fEMy/) |
 | --- | --- |

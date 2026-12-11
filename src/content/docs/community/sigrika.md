@@ -137,7 +137,7 @@ sources:
 |  | 叫我棉被 |
 | --- | --- |
 | Members | [Sigrika](/resonators/sigrika/) + [Qiuyuan](/resonators/qiuyuan/) or [Cantarella](/resonators/cantarella/) or [Ciaccona](/resonators/ciaccona/) or [Sanhua](/resonators/sanhua/) + [Shorekeeper](/resonators/shorekeeper/) |
-| Note | The recommended team; Qiuyuan is the first pick for slot 2 |
+| Note | From 金铃子攻略组's pinned chart: the recommended team; Qiuyuan is the first pick for slot 2 |
 | Rotation | Shorekeeper first: (Normal Attack ×4 → Heavy Attack) ×2 → Echo → Liberation → Resonance Skill. |
 | Rotation | Qiuyuan (Intro): Resonance Skill (hold) → Liberation → Normal Attack ×2 → Normal Attack (hold, empties his energy) → Echo (hold). |
 | Rotation | Sigrika (Intro): Echo + Resonance Skill → Normal Attack ×3 (2 energy) → convert (hold Normal Attack) → Liberation → Normal Attack ×4 → convert → Resonance Skill (hold). |
