@@ -1,6 +1,6 @@
 ---
 title: "커뮤니티 공략"
-description: "명조 플레이어 공략: Bilibili 공략 63건의 티어표와 공명자 35명에 대한 조언."
+description: "명조 플레이어 공략: Bilibili 공략 86건의 티어표와 공명자 49명에 대한 조언."
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -10,10 +10,56 @@ aliases:
   - "鳴潮攻略"
   - "鸣潮攻略"
   - "社区攻略"
-appliesTo: "2.0 버전, 2.1 버전, 2.2 버전, 2.3 버전, 2.4 버전, 2.5 버전, 2.6 버전, 2.7 버전, 2.8 버전, 3.0 버전, 3.1 버전, 3.2 버전, 3.3 버전, 3.4 버전, 3.5 버전, 3.6 버전, 3.7 버전, 3.8 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; 叫我棉被, 梦轩dada, 金铃子攻略组, 绝不是dd의 공략 63건(Bilibili, 2025-01-02~2026-11-12 게시, 2026-12-08, 2026-12-09, 2026-12-10 확인)"
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 2.0 버전, 2.1 버전, 2.2 버전, 2.3 버전, 2.4 버전, 2.5 버전, 2.6 버전, 2.7 버전, 2.8 버전, 3.0 버전, 3.1 버전, 3.2 버전, 3.3 버전, 3.4 버전, 3.5 버전, 3.6 버전, 3.7 버전, 3.8 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; 叫我棉被, 金铃子攻略组, 梦轩dada, 绝不是dd의 공략 86건(Bilibili, 2024-05-23~2026-11-12 게시, 2026-12-08, 2026-12-09, 2026-12-10 확인)"
 lastVerified: 2026-12-10
 caveat: "모든 평가와 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 내린 판단이며 게임 데이터가 아니다."
 sources:
+  - title: "【鸣潮】凌阳养成作业+队伍进阶技巧 轻松提高实战伤害！万字解析声骸词条武器共鸣链 散华维里奈技巧 (Bilibili, 叫我棉被, 2024-06-18)"
+    url: https://www.bilibili.com/video/BV16S421d7ur/
+  - title: "【鸣潮】安可养成作业+队伍进阶技巧 轻松提高实战伤害！万字解析声骸词条武器共鸣链 散华维里奈技巧 (Bilibili, 叫我棉被, 2024-06-09)"
+    url: https://www.bilibili.com/video/BV1pZ421g7jU/
+  - title: "【鸣潮】卡卡罗吟霖队详细讲解+进阶技巧+养成作业！轻松提高实战伤害！万字解析声骸词条+武器+共鸣链 (Bilibili, 金铃子攻略组, 2024-07-07)"
+    url: https://www.bilibili.com/video/BV1vT421k7kd/
+  - title: "【鸣潮】吟霖强度解析+养成作业：声骸词条/共鸣链/武器分析 (Bilibili, 叫我棉被, 2024-06-06)"
+    url: https://www.bilibili.com/video/BV1Pr421A79R/
+  - title: "【鸣潮】万能泛用角色？最强辅助！吟霖保姆级攻略！延奏双类型buff！回能加强？声骸词条/共鸣链/武器解析/配队推荐/实战循环操作 (Bilibili, 梦轩dada, 2024-06-06)"
+    url: https://www.bilibili.com/video/BV1a7421o7FD/
+  - title: "【鸣潮】忌炎强度分析 公测最被低估的角色？如何最大化输出？ (Bilibili, 叫我棉被, 2024-05-23)"
+    url: https://www.bilibili.com/video/BV1o7421o7XF/
+  - title: "【鸣潮】忌炎玩法攻略！声骸武器配队全知道！共鸣链 强度 技能介绍 角色打法 伤害分布 声骸推荐 武器推荐（数据计算） 共鸣链推荐 配队推荐 (Bilibili, 梦轩dada, 2024-05-23)"
+    url: https://www.bilibili.com/video/BV1x1421i7pJ/
+  - title: "【鸣潮】平民无脑练？唯一减抗，可辅可C！湮灭大C漂泊者硬核教学攻略！开服公测萌新必看！暗主 (Bilibili, 梦轩dada, 2024-05-24)"
+    url: https://www.bilibili.com/video/BV1CU411o7pf/
+  - title: "【鸣潮】暗主+丹瑾 真正玩法解锁！平民最低造价队伍 湮灭漂泊者使用指南 (Bilibili, 叫我棉被, 2024-05-29)"
+    url: https://www.bilibili.com/video/BV1ay41187oT/
+  - title: "【鸣潮】今汐强度解析+养成作业 证道鸣潮第一C！声骸词条/共鸣链/武器分析 (Bilibili, 叫我棉被, 2024-06-28)"
+    url: https://www.bilibili.com/video/BV1k1421C7EL/
+  - title: "【鸣潮】今汐一炸20W？强度爆表！衍射大核！今汐保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/抽取建议 (Bilibili, 梦轩dada, 2024-06-28)"
+    url: https://www.bilibili.com/video/BV1Ew4m1e71f/
+  - title: "【鸣潮】长离强度解析+养成作业 声骸词条/共鸣链/武器分析 (Bilibili, 叫我棉被, 2024-07-22)"
+    url: https://www.bilibili.com/video/BV1nM4m1y718/
+  - title: "【鸣潮】热熔大C？强度降温？长离保姆级攻略！声骸武器配队手法全解析！ (Bilibili, 梦轩dada, 2024-07-22)"
+    url: https://www.bilibili.com/video/BV17b42177Kx/
+  - title: "【鸣潮】折枝强度解析+养成作业 声骸词条/共鸣链/武器分析 (Bilibili, 叫我棉被, 2024-08-15)"
+    url: https://www.bilibili.com/video/BV1ey411i7bw/
+  - title: "【鸣潮】今汐售后？百搭协奏辅！折枝保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/鸣潮1.2/抽取建议&手法全解析！ (Bilibili, 梦轩dada, 2024-08-15)"
+    url: https://www.bilibili.com/video/BV1mW421X7CD/
+  - title: "【鸣潮】相里要强度解析+养成作业 声骸词条/共鸣链/武器分析 (Bilibili, 叫我棉被, 2024-09-07)"
+    url: https://www.bilibili.com/video/BV18jH9e7EU9/
+  - title: "【鸣潮】限定5星免费送？！相里要值不值得练？硬核实战保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/鸣潮1.2/抽取建议&手法全解析！ (Bilibili, 梦轩dada, 2024-09-07)"
+    url: https://www.bilibili.com/video/BV1ZoHDepET6/
+  - title: "【鸣潮】釉瑚深度解析+养成作业 声骸词条/共鸣链/武器分析 (Bilibili, 叫我棉被, 2024-10-24)"
+    url: https://www.bilibili.com/video/BV1bB1AYCEUW/
+  - title: "【鸣潮】最有趣的四星？随机性拉满！釉瑚保姆级攻略！声骸/武器/配队/手法/共鸣链/1.3下半卡池全解析！ (Bilibili, 梦轩dada, 2024-10-24)"
+    url: https://www.bilibili.com/video/BV17f1cYHEhh/
+  - title: "【鸣潮】守岸人2.2复刻攻略 快速上手+养成作业+进阶干货 重置版 (Bilibili, 叫我棉被, 2025-04-17)"
+    url: https://www.bilibili.com/video/BV1cioMY6Ew7/
+  - title: "【鸣潮】灯灯养成作业 细节满满的踩奶鼠鼠！声骸 词条 武器 共鸣链 武器分析 (Bilibili, 叫我棉被, 2024-12-12)"
+    url: https://www.bilibili.com/video/BV1YhqQYPEuC/
+  - title: "【鸣潮】跑图最快？灯灯值不值得抽？速度vs燎照之骑！声骸/武器/配队/手法/共鸣链/材料全解析/保姆级攻略 (Bilibili, 梦轩dada, 2024-12-12)"
+    url: https://www.bilibili.com/video/BV1MjqDYRE8W/
+  - title: "【鸣潮】椿攻略 2.2最新重置版 复刻要不要抽？手把手教学 含双变奏技巧 (Bilibili, 金铃子攻略组, 2025-03-27)"
+    url: https://www.bilibili.com/video/BV1LRZuYgEN8/
   - title: "【鸣潮】珂莱塔攻略 2.0最强轮椅！从声骸作业到进阶技巧 由简入深讲解T0级冰C (Bilibili, 叫我棉被, 2025-01-02)"
     url: https://www.bilibili.com/video/BV1QvrcYAESJ/
   - title: "【鸣潮】强度爆炸？最容易听懂的珂莱塔攻略！鸣潮2.0声骸/武器/配队/手法/共鸣链/材料全解析！ (Bilibili, 梦轩dada, 2025-01-02)"
@@ -148,6 +194,20 @@ sources:
 
 ## 공명자
 
+- [능양 공략](/ko/community/lingyang/)
+- [앙코 공략](/ko/community/encore/)
+- [카카루 공략](/ko/community/calcharo/)
+- [음림 공략](/ko/community/yinlin/)
+- [기염 공략](/ko/community/jiyan/)
+- [방랑자 · 인멸 공략](/ko/community/rover-havoc/)
+- [금희 공략](/ko/community/jinhsi/)
+- [장리 공략](/ko/community/changli/)
+- [절지 공략](/ko/community/zhezhi/)
+- [상리요 공략](/ko/community/xiangli-yao/)
+- [유호 공략](/ko/community/youhu/)
+- [파수인 공략](/ko/community/shorekeeper/)
+- [루미 공략](/ko/community/lumi/)
+- [카멜리아 공략](/ko/community/camellya/)
 - [카를로타 공략](/ko/community/carlotta/)
 - [로코코 공략](/ko/community/roccia/)
 - [페비 공략](/ko/community/phoebe/)
@@ -188,6 +248,29 @@ sources:
 
 | 제작자 | 공략(중국어) | 게시일 | 서버 | 게임 버전 | 대상 |
 | --- | --- | --- | --- | --- | --- |
+| 叫我棉被 | [【鸣潮】凌阳养成作业+队伍进阶技巧 轻松提高实战伤害！万字解析声骸词条武器共鸣链 散华维里奈技巧](https://www.bilibili.com/video/BV16S421d7ur/) | 2024-06-18 | 중국 서버 | 1.0 버전 | [능양](/ko/resonators/lingyang/) |
+| 叫我棉被 | [【鸣潮】安可养成作业+队伍进阶技巧 轻松提高实战伤害！万字解析声骸词条武器共鸣链 散华维里奈技巧](https://www.bilibili.com/video/BV1pZ421g7jU/) | 2024-06-09 | 중국 서버 | 1.0 버전 | [앙코](/ko/resonators/encore/) |
+| 金铃子攻略组 | [【鸣潮】卡卡罗吟霖队详细讲解+进阶技巧+养成作业！轻松提高实战伤害！万字解析声骸词条+武器+共鸣链](https://www.bilibili.com/video/BV1vT421k7kd/) | 2024-07-07 | 중국 서버 | 1.1 버전 | [카카루](/ko/resonators/calcharo/) |
+| 叫我棉被 | [【鸣潮】吟霖强度解析+养成作业：声骸词条/共鸣链/武器分析](https://www.bilibili.com/video/BV1Pr421A79R/) | 2024-06-06 | 중국 서버 | 1.0 버전 | [음림](/ko/resonators/yinlin/) |
+| 梦轩dada | [【鸣潮】万能泛用角色？最强辅助！吟霖保姆级攻略！延奏双类型buff！回能加强？声骸词条/共鸣链/武器解析/配队推荐/实战循环操作](https://www.bilibili.com/video/BV1a7421o7FD/) | 2024-06-06 | 중국 서버 | 1.0 버전 | [음림](/ko/resonators/yinlin/) |
+| 叫我棉被 | [【鸣潮】忌炎强度分析 公测最被低估的角色？如何最大化输出？](https://www.bilibili.com/video/BV1o7421o7XF/) | 2024-05-23 | 중국 서버 | 1.0 버전 | [기염](/ko/resonators/jiyan/) |
+| 梦轩dada | [【鸣潮】忌炎玩法攻略！声骸武器配队全知道！共鸣链 强度 技能介绍 角色打法 伤害分布 声骸推荐 武器推荐（数据计算） 共鸣链推荐 配队推荐](https://www.bilibili.com/video/BV1x1421i7pJ/) | 2024-05-23 | 중국 서버 | 1.0 버전 | [기염](/ko/resonators/jiyan/) |
+| 梦轩dada | [【鸣潮】平民无脑练？唯一减抗，可辅可C！湮灭大C漂泊者硬核教学攻略！开服公测萌新必看！暗主](https://www.bilibili.com/video/BV1CU411o7pf/) | 2024-05-24 | 중국 서버 | 1.0 버전 | [방랑자 · 인멸](/ko/resonators/rover-havoc/) |
+| 叫我棉被 | [【鸣潮】暗主+丹瑾 真正玩法解锁！平民最低造价队伍 湮灭漂泊者使用指南](https://www.bilibili.com/video/BV1ay41187oT/) | 2024-05-29 | 중국 서버 | 1.0 버전 | [방랑자 · 인멸](/ko/resonators/rover-havoc/) |
+| 叫我棉被 | [【鸣潮】今汐强度解析+养成作业 证道鸣潮第一C！声骸词条/共鸣链/武器分析](https://www.bilibili.com/video/BV1k1421C7EL/) | 2024-06-28 | 중국 서버 | 1.1 버전 | [금희](/ko/resonators/jinhsi/) |
+| 梦轩dada | [【鸣潮】今汐一炸20W？强度爆表！衍射大核！今汐保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/抽取建议](https://www.bilibili.com/video/BV1Ew4m1e71f/) | 2024-06-28 | 중국 서버 크리에이터 체험 서버 | 1.1 버전 | [금희](/ko/resonators/jinhsi/) |
+| 叫我棉被 | [【鸣潮】长离强度解析+养成作业 声骸词条/共鸣链/武器分析](https://www.bilibili.com/video/BV1nM4m1y718/) | 2024-07-22 | 중국 서버 | 1.1 버전 | [장리](/ko/resonators/changli/) |
+| 梦轩dada | [【鸣潮】热熔大C？强度降温？长离保姆级攻略！声骸武器配队手法全解析！](https://www.bilibili.com/video/BV17b42177Kx/) | 2024-07-22 | 중국 서버 | 1.1 버전 | [장리](/ko/resonators/changli/) |
+| 叫我棉被 | [【鸣潮】折枝强度解析+养成作业 声骸词条/共鸣链/武器分析](https://www.bilibili.com/video/BV1ey411i7bw/) | 2024-08-15 | 중국 서버 | 1.2 버전 | [절지](/ko/resonators/zhezhi/) |
+| 梦轩dada | [【鸣潮】今汐售后？百搭协奏辅！折枝保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/鸣潮1.2/抽取建议&手法全解析！](https://www.bilibili.com/video/BV1mW421X7CD/) | 2024-08-15 | 중국 서버 크리에이터 체험 서버 | 1.2 버전 | [절지](/ko/resonators/zhezhi/) |
+| 叫我棉被 | [【鸣潮】相里要强度解析+养成作业 声骸词条/共鸣链/武器分析](https://www.bilibili.com/video/BV18jH9e7EU9/) | 2024-09-07 | 중국 서버 | 1.2 버전 | [상리요](/ko/resonators/xiangli-yao/) |
+| 梦轩dada | [【鸣潮】限定5星免费送？！相里要值不值得练？硬核实战保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/鸣潮1.2/抽取建议&手法全解析！](https://www.bilibili.com/video/BV1ZoHDepET6/) | 2024-09-07 | 중국 서버 | 1.2 버전 | [상리요](/ko/resonators/xiangli-yao/) |
+| 叫我棉被 | [【鸣潮】釉瑚深度解析+养成作业 声骸词条/共鸣链/武器分析](https://www.bilibili.com/video/BV1bB1AYCEUW/) | 2024-10-24 | 중국 서버 | 1.3 버전 | [유호](/ko/resonators/youhu/) |
+| 梦轩dada | [【鸣潮】最有趣的四星？随机性拉满！釉瑚保姆级攻略！声骸/武器/配队/手法/共鸣链/1.3下半卡池全解析！](https://www.bilibili.com/video/BV17f1cYHEhh/) | 2024-10-24 | 중국 서버 | 1.3 버전 | [유호](/ko/resonators/youhu/) |
+| 叫我棉被 | [【鸣潮】守岸人2.2复刻攻略 快速上手+养成作业+进阶干货 重置版](https://www.bilibili.com/video/BV1cioMY6Ew7/) | 2025-04-17 | 중국 서버 | 2.2 버전 | [파수인](/ko/resonators/shorekeeper/) |
+| 叫我棉被 | [【鸣潮】灯灯养成作业 细节满满的踩奶鼠鼠！声骸 词条 武器 共鸣链 武器分析](https://www.bilibili.com/video/BV1YhqQYPEuC/) | 2024-12-12 | 중국 서버 | 1.4 버전 | [루미](/ko/resonators/lumi/) |
+| 梦轩dada | [【鸣潮】跑图最快？灯灯值不值得抽？速度vs燎照之骑！声骸/武器/配队/手法/共鸣链/材料全解析/保姆级攻略](https://www.bilibili.com/video/BV1MjqDYRE8W/) | 2024-12-12 | 중국 서버 | 1.4 버전 | [루미](/ko/resonators/lumi/) |
+| 金铃子攻略组 | [【鸣潮】椿攻略 2.2最新重置版 复刻要不要抽？手把手教学 含双变奏技巧](https://www.bilibili.com/video/BV1LRZuYgEN8/) | 2025-03-27 | 중국 서버 | 2.2 버전 | [카멜리아](/ko/resonators/camellya/) |
 | 叫我棉被 | [【鸣潮】珂莱塔攻略 2.0最强轮椅！从声骸作业到进阶技巧 由简入深讲解T0级冰C](https://www.bilibili.com/video/BV1QvrcYAESJ/) | 2025-01-02 | 중국 서버 | 2.0 버전 | [카를로타](/ko/resonators/carlotta/) |
 | 梦轩dada | [【鸣潮】强度爆炸？最容易听懂的珂莱塔攻略！鸣潮2.0声骸/武器/配队/手法/共鸣链/材料全解析！](https://www.bilibili.com/video/BV1ra6ZYBENU/) | 2025-01-02 | 중국 서버 | 2.0 버전 | [카를로타](/ko/resonators/carlotta/) |
 | 叫我棉被 | [【鸣潮】洛可可攻略 暗主的强度还在提升？从声骸作业到进阶技巧 拒绝中译中！](https://www.bilibili.com/video/BV1X9faYAEcp/) | 2025-01-23 | 중국 서버 | 2.0 버전 | [로코코](/ko/resonators/roccia/) |
