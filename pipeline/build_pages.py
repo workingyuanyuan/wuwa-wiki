@@ -794,11 +794,11 @@ MAIN_STATS_CAVEAT = {
 }
 STAT_L = {
     'fixed': {EN: '{} (every COST {} Echo)', TW: '{}（所有 COST {} 聲骸）', CN: '{}（所有 COST {} 声骸）', JA: '{}（COST{}の音骸すべて）', KO: '{}(모든 COST {} 에코)'},
-    'growth': {EN: 'An Echo has two main stats: one stat from the table of its COST, and the stat that the table marks as on every Echo of that COST. Both grow by the same step at every level: at Lv. n they are (1 + {} × n) times their Lv. 0 value, up to the level cap of the Echo\'s quality.',
-               TW: '聲骸有兩項主要屬性：一項取自其 COST 的表格，另一項是表格中標明該 COST 所有聲骸皆有的屬性。兩者每升一級增加的幅度相同：等級 n 時為等級 0 數值的（1 + {} × n）倍，直到該品質的等級上限。',
-               CN: '声骸有两项主要属性：一项取自其 COST 的表格，另一项是表格中标明该 COST 所有声骸都有的属性。两者每升一级增加的幅度相同：等级 n 时为等级 0 数值的（1 + {} × n）倍，直到该品质的等级上限。',
-               JA: '音骸のメインステは2つで、1つはそのCOSTの表から、もう1つは表でそのCOSTの音骸すべてに付くと示したステータスである。どちらもレベルごとに同じ幅で上がり、Lv.nではLv.0の値の（1 + {} × n）倍になる。上限はその品質のレベル上限である。',
-               KO: '에코의 주요 속성은 2개로, 하나는 해당 COST 표에서, 다른 하나는 표에서 해당 COST의 모든 에코에 붙는다고 표시한 속성이다. 둘 다 레벨마다 같은 폭으로 오르며, Lv.n에서는 Lv.0 수치의 (1 + {} × n)배가 된다. 상한은 해당 품질의 레벨 상한이다.'},
+    'growth': {EN: 'Both main stats grow by the same step at every level: at Lv. n they are (1 + {} × n) times their Lv. 0 value, up to the level cap of the Echo\'s quality.',
+               TW: '兩項主要屬性每升一級增加的幅度相同：等級 n 時為等級 0 數值的（1 + {} × n）倍，直到該品質的等級上限。',
+               CN: '两项主要属性每升一级增加的幅度相同：等级 n 时为等级 0 数值的（1 + {} × n）倍，直到该品质的等级上限。',
+               JA: '2つのメインステはどちらもレベルごとに同じ幅で上がり、Lv.nではLv.0の値の（1 + {} × n）倍になる。上限はその品質のレベル上限である。',
+               KO: '두 주요 속성은 모두 레벨마다 같은 폭으로 오르며, Lv.n에서는 Lv.0 수치의 (1 + {} × n)배가 된다. 상한은 해당 품질의 레벨 상한이다.'},
     'caps': {EN: 'Level cap and {}s', TW: '等級上限與{}', CN: '等级上限与{}', JA: 'レベル上限と{}', KO: '레벨 상한과 {}'},
     'cap': {EN: 'Level cap', TW: '等級上限', CN: '等级上限', JA: 'レベル上限', KO: '레벨 상한'},
     'slots': {EN: '{} slots', TW: '{}欄位', CN: '{}栏位', JA: '{}枠', KO: '{} 슬롯'},

@@ -25,7 +25,7 @@ sources:
 
 ## Main Stats
 
-An Echo has two main stats: one stat from the table of its COST, and the stat that the table marks as on every Echo of that COST. Both grow by the same step at every level: at Lv. n they are (1 + 0.16 × n) times their Lv. 0 value, up to the level cap of the Echo's quality.
+Both main stats grow by the same step at every level: at Lv. n they are (1 + 0.16 × n) times their Lv. 0 value, up to the level cap of the Echo's quality.
 
 ### COST 4
 
