@@ -72,4 +72,4 @@ sources:
 | [战斗机制](/zh-cn/systems/combat/) | 6 种异常效应；谐度破坏；同奏 |
 | [潮汐任务](/zh-cn/story/) | 4 章，1.0 至 3.8 版本：[第一章](/zh-cn/story/chapter-1/)、[第二章](/zh-cn/story/chapter-2/)、[第三章](/zh-cn/story/chapter-3/)、[第四章](/zh-cn/story/chapter-4/) |
 | [伴星任务](/zh-cn/story/companion-stories/) | 11 个伴星任务，1.0 至 2.2 版本 |
-| [社群攻略](/zh-cn/community/) | 1 份强度榜；87 部视频对 52 名共鸣者的攻略 |
+| [社群攻略](/zh-cn/community/) | 1 份强度榜；91 部视频对 52 名共鸣者的攻略 |
