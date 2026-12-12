@@ -24,3 +24,5 @@ sources:
 | [COST 1 聲骸](/zh-tw/echoes/cost-1/) | 輕波級 | 87 |
 
 [合鳴效果](/zh-tw/sonatas/)
+
+[聲骸主要屬性](/zh-tw/echoes/main-stats/)

@@ -1,0 +1,2384 @@
+{
+ "_about": "Main stats of the released echoes by COST and quality: \"main\" lists the stats one of which an echo has, \"fixed\" the stat every echo of that COST and quality has; values at level 0 and at the quality's level cap, exact (percent stats in percent; \"ofBase\": a percent of the base stat). \"growth\" is each curve's multiplier by level; \"qualities\" gives each quality's level cap and the levels at which its substat slots open; \"labels\" the client's labels the page uses. pipeline/README.md.",
+ "labels": {
+  "mainStats": {
+   "key": "PrefabTextItem_2653003238_Text",
+   "names": {
+    "en": "Main Stats",
+    "zh-tw": "主要屬性",
+    "zh-cn": "主要属性",
+    "ja": "メインステ",
+    "ko": "주요 속성"
+   }
+  },
+  "substat": {
+   "key": "PrefabTextItem_PhantomSubAttribute_Text",
+   "names": {
+    "en": "Substat",
+    "zh-tw": "輔音屬性",
+    "zh-cn": "辅音属性",
+    "ja": "サブステータス",
+    "ko": "부음 속성"
+   }
+  }
+ },
+ "growth": [
+  {
+   "id": 1,
+   "levels": [
+    {
+     "level": 0,
+     "ratio": 1
+    },
+    {
+     "level": 1,
+     "ratio": 1.16
+    },
+    {
+     "level": 2,
+     "ratio": 1.32
+    },
+    {
+     "level": 3,
+     "ratio": 1.48
+    },
+    {
+     "level": 4,
+     "ratio": 1.64
+    },
+    {
+     "level": 5,
+     "ratio": 1.8
+    },
+    {
+     "level": 6,
+     "ratio": 1.96
+    },
+    {
+     "level": 7,
+     "ratio": 2.12
+    },
+    {
+     "level": 8,
+     "ratio": 2.28
+    },
+    {
+     "level": 9,
+     "ratio": 2.44
+    },
+    {
+     "level": 10,
+     "ratio": 2.6
+    },
+    {
+     "level": 11,
+     "ratio": 2.76
+    },
+    {
+     "level": 12,
+     "ratio": 2.92
+    },
+    {
+     "level": 13,
+     "ratio": 3.08
+    },
+    {
+     "level": 14,
+     "ratio": 3.24
+    },
+    {
+     "level": 15,
+     "ratio": 3.4
+    },
+    {
+     "level": 16,
+     "ratio": 3.56
+    },
+    {
+     "level": 17,
+     "ratio": 3.72
+    },
+    {
+     "level": 18,
+     "ratio": 3.88
+    },
+    {
+     "level": 19,
+     "ratio": 4.04
+    },
+    {
+     "level": 20,
+     "ratio": 4.2
+    },
+    {
+     "level": 21,
+     "ratio": 4.36
+    },
+    {
+     "level": 22,
+     "ratio": 4.52
+    },
+    {
+     "level": 23,
+     "ratio": 4.68
+    },
+    {
+     "level": 24,
+     "ratio": 4.84
+    },
+    {
+     "level": 25,
+     "ratio": 5
+    }
+   ]
+  }
+ ],
+ "qualities": [
+  {
+   "quality": 5,
+   "maxLevel": 25,
+   "substatSlotLevels": [
+    5,
+    10,
+    15,
+    20,
+    25
+   ]
+  },
+  {
+   "quality": 4,
+   "maxLevel": 20,
+   "substatSlotLevels": [
+    5,
+    10,
+    15,
+    20
+   ]
+  },
+  {
+   "quality": 3,
+   "maxLevel": 15,
+   "substatSlotLevels": [
+    5,
+    10,
+    15
+   ]
+  },
+  {
+   "quality": 2,
+   "maxLevel": 10,
+   "substatSlotLevels": []
+  }
+ ],
+ "costs": [
+  {
+   "cost": 4,
+   "classes": [
+    2,
+    3
+   ],
+   "qualities": [
+    {
+     "quality": 5,
+     "list": 501,
+     "main": [
+      {
+       "propertyId": 8,
+       "key": "Crit",
+       "names": {
+        "en": "Crit. Rate",
+        "zh-tw": "暴擊",
+        "zh-cn": "暴击",
+        "ja": "クリティカル",
+        "ko": "크리티컬"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.4
+        },
+        {
+         "level": 25,
+         "value": 22
+        }
+       ]
+      },
+      {
+       "propertyId": 9,
+       "key": "CritDamage",
+       "names": {
+        "en": "Crit. DMG",
+        "zh-tw": "暴擊傷害",
+        "zh-cn": "暴击伤害",
+        "ja": "クリティカルダメージ",
+        "ko": "크리티컬 피해"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 8.8
+        },
+        {
+         "level": 25,
+         "value": 44
+        }
+       ]
+      },
+      {
+       "propertyId": 10007,
+       "key": "GreenAtk",
+       "names": {
+        "en": "ATK",
+        "zh-tw": "攻擊",
+        "zh-cn": "攻击",
+        "ja": "攻撃力",
+        "ko": "공격력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 6.6
+        },
+        {
+         "level": 25,
+         "value": 33
+        }
+       ]
+      },
+      {
+       "propertyId": 10002,
+       "key": "GreenLifeMax",
+       "names": {
+        "en": "HP",
+        "zh-tw": "生命",
+        "zh-cn": "生命",
+        "ja": "HP",
+        "ko": "HP"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 6.6
+        },
+        {
+         "level": 25,
+         "value": 33
+        }
+       ]
+      },
+      {
+       "propertyId": 10010,
+       "key": "GreenDef",
+       "names": {
+        "en": "DEF",
+        "zh-tw": "防禦",
+        "zh-cn": "防御",
+        "ja": "防御力",
+        "ko": "방어력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 8.36
+        },
+        {
+         "level": 25,
+         "value": 41.8
+        }
+       ]
+      },
+      {
+       "propertyId": 35,
+       "key": "HealChange",
+       "names": {
+        "en": "Healing Bonus",
+        "zh-tw": "治療效果加成",
+        "zh-cn": "治疗效果加成",
+        "ja": "HP回復効果アップ",
+        "ko": "치료 효과 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 5.28
+        },
+        {
+         "level": 25,
+         "value": 26.4
+        }
+       ]
+      }
+     ],
+     "fixed": {
+      "propertyId": 10007,
+      "key": "GreenAtk",
+      "names": {
+       "en": "ATK",
+       "zh-tw": "攻擊",
+       "zh-cn": "攻击",
+       "ja": "攻撃力",
+       "ko": "공격력"
+      },
+      "kind": "flat",
+      "ofBase": false,
+      "growthId": 1,
+      "levels": [
+       {
+        "level": 0,
+        "value": 30
+       },
+       {
+        "level": 25,
+        "value": 150
+       }
+      ]
+     }
+    },
+    {
+     "quality": 4,
+     "list": 401,
+     "main": [
+      {
+       "propertyId": 8,
+       "key": "Crit",
+       "names": {
+        "en": "Crit. Rate",
+        "zh-tw": "暴擊",
+        "zh-cn": "暴击",
+        "ja": "クリティカル",
+        "ko": "크리티컬"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.3
+        },
+        {
+         "level": 20,
+         "value": 13.86
+        }
+       ]
+      },
+      {
+       "propertyId": 9,
+       "key": "CritDamage",
+       "names": {
+        "en": "Crit. DMG",
+        "zh-tw": "暴擊傷害",
+        "zh-cn": "暴击伤害",
+        "ja": "クリティカルダメージ",
+        "ko": "크리티컬 피해"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 6.6
+        },
+        {
+         "level": 20,
+         "value": 27.72
+        }
+       ]
+      },
+      {
+       "propertyId": 10007,
+       "key": "GreenAtk",
+       "names": {
+        "en": "ATK",
+        "zh-tw": "攻擊",
+        "zh-cn": "攻击",
+        "ja": "攻撃力",
+        "ko": "공격력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.95
+        },
+        {
+         "level": 20,
+         "value": 20.79
+        }
+       ]
+      },
+      {
+       "propertyId": 10002,
+       "key": "GreenLifeMax",
+       "names": {
+        "en": "HP",
+        "zh-tw": "生命",
+        "zh-cn": "生命",
+        "ja": "HP",
+        "ko": "HP"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.95
+        },
+        {
+         "level": 20,
+         "value": 20.79
+        }
+       ]
+      },
+      {
+       "propertyId": 10010,
+       "key": "GreenDef",
+       "names": {
+        "en": "DEF",
+        "zh-tw": "防禦",
+        "zh-cn": "防御",
+        "ja": "防御力",
+        "ko": "방어력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 6.27
+        },
+        {
+         "level": 20,
+         "value": 26.334
+        }
+       ]
+      },
+      {
+       "propertyId": 35,
+       "key": "HealChange",
+       "names": {
+        "en": "Healing Bonus",
+        "zh-tw": "治療效果加成",
+        "zh-cn": "治疗效果加成",
+        "ja": "HP回復効果アップ",
+        "ko": "치료 효과 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.96
+        },
+        {
+         "level": 20,
+         "value": 16.632
+        }
+       ]
+      }
+     ],
+     "fixed": {
+      "propertyId": 10007,
+      "key": "GreenAtk",
+      "names": {
+       "en": "ATK",
+       "zh-tw": "攻擊",
+       "zh-cn": "攻击",
+       "ja": "攻撃力",
+       "ko": "공격력"
+      },
+      "kind": "flat",
+      "ofBase": false,
+      "growthId": 1,
+      "levels": [
+       {
+        "level": 0,
+        "value": 22
+       },
+       {
+        "level": 20,
+        "value": 92.4
+       }
+      ]
+     }
+    },
+    {
+     "quality": 3,
+     "list": 301,
+     "main": [
+      {
+       "propertyId": 8,
+       "key": "Crit",
+       "names": {
+        "en": "Crit. Rate",
+        "zh-tw": "暴擊",
+        "zh-cn": "暴击",
+        "ja": "クリティカル",
+        "ko": "크리티컬"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 2.93
+        },
+        {
+         "level": 15,
+         "value": 9.962
+        }
+       ]
+      },
+      {
+       "propertyId": 9,
+       "key": "CritDamage",
+       "names": {
+        "en": "Crit. DMG",
+        "zh-tw": "暴擊傷害",
+        "zh-cn": "暴击伤害",
+        "ja": "クリティカルダメージ",
+        "ko": "크리티컬 피해"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 5.86
+        },
+        {
+         "level": 15,
+         "value": 19.924
+        }
+       ]
+      },
+      {
+       "propertyId": 10007,
+       "key": "GreenAtk",
+       "names": {
+        "en": "ATK",
+        "zh-tw": "攻擊",
+        "zh-cn": "攻击",
+        "ja": "攻撃力",
+        "ko": "공격력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.4
+        },
+        {
+         "level": 15,
+         "value": 14.96
+        }
+       ]
+      },
+      {
+       "propertyId": 10002,
+       "key": "GreenLifeMax",
+       "names": {
+        "en": "HP",
+        "zh-tw": "生命",
+        "zh-cn": "生命",
+        "ja": "HP",
+        "ko": "HP"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.4
+        },
+        {
+         "level": 15,
+         "value": 14.96
+        }
+       ]
+      },
+      {
+       "propertyId": 10010,
+       "key": "GreenDef",
+       "names": {
+        "en": "DEF",
+        "zh-tw": "防禦",
+        "zh-cn": "防御",
+        "ja": "防御力",
+        "ko": "방어력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 5.57
+        },
+        {
+         "level": 15,
+         "value": 18.938
+        }
+       ]
+      },
+      {
+       "propertyId": 35,
+       "key": "HealChange",
+       "names": {
+        "en": "Healing Bonus",
+        "zh-tw": "治療效果加成",
+        "zh-cn": "治疗效果加成",
+        "ja": "HP回復効果アップ",
+        "ko": "치료 효과 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.52
+        },
+        {
+         "level": 15,
+         "value": 11.968
+        }
+       ]
+      }
+     ],
+     "fixed": {
+      "propertyId": 10007,
+      "key": "GreenAtk",
+      "names": {
+       "en": "ATK",
+       "zh-tw": "攻擊",
+       "zh-cn": "攻击",
+       "ja": "攻撃力",
+       "ko": "공격력"
+      },
+      "kind": "flat",
+      "ofBase": false,
+      "growthId": 1,
+      "levels": [
+       {
+        "level": 0,
+        "value": 20
+       },
+       {
+        "level": 15,
+        "value": 68
+       }
+      ]
+     }
+    },
+    {
+     "quality": 2,
+     "list": 201,
+     "main": [
+      {
+       "propertyId": 8,
+       "key": "Crit",
+       "names": {
+        "en": "Crit. Rate",
+        "zh-tw": "暴擊",
+        "zh-cn": "暴击",
+        "ja": "クリティカル",
+        "ko": "크리티컬"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 2.75
+        },
+        {
+         "level": 10,
+         "value": 7.15
+        }
+       ]
+      },
+      {
+       "propertyId": 9,
+       "key": "CritDamage",
+       "names": {
+        "en": "Crit. DMG",
+        "zh-tw": "暴擊傷害",
+        "zh-cn": "暴击伤害",
+        "ja": "クリティカルダメージ",
+        "ko": "크리티컬 피해"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 5.5
+        },
+        {
+         "level": 10,
+         "value": 14.3
+        }
+       ]
+      },
+      {
+       "propertyId": 10007,
+       "key": "GreenAtk",
+       "names": {
+        "en": "ATK",
+        "zh-tw": "攻擊",
+        "zh-cn": "攻击",
+        "ja": "攻撃力",
+        "ko": "공격력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.12
+        },
+        {
+         "level": 10,
+         "value": 10.712
+        }
+       ]
+      },
+      {
+       "propertyId": 10002,
+       "key": "GreenLifeMax",
+       "names": {
+        "en": "HP",
+        "zh-tw": "生命",
+        "zh-cn": "生命",
+        "ja": "HP",
+        "ko": "HP"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.12
+        },
+        {
+         "level": 10,
+         "value": 10.712
+        }
+       ]
+      },
+      {
+       "propertyId": 10010,
+       "key": "GreenDef",
+       "names": {
+        "en": "DEF",
+        "zh-tw": "防禦",
+        "zh-cn": "防御",
+        "ja": "防御力",
+        "ko": "방어력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 5.22
+        },
+        {
+         "level": 10,
+         "value": 13.572
+        }
+       ]
+      },
+      {
+       "propertyId": 35,
+       "key": "HealChange",
+       "names": {
+        "en": "Healing Bonus",
+        "zh-tw": "治療效果加成",
+        "zh-cn": "治疗效果加成",
+        "ja": "HP回復効果アップ",
+        "ko": "치료 효과 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.3
+        },
+        {
+         "level": 10,
+         "value": 8.58
+        }
+       ]
+      }
+     ],
+     "fixed": {
+      "propertyId": 10007,
+      "key": "GreenAtk",
+      "names": {
+       "en": "ATK",
+       "zh-tw": "攻擊",
+       "zh-cn": "攻击",
+       "ja": "攻撃力",
+       "ko": "공격력"
+      },
+      "kind": "flat",
+      "ofBase": false,
+      "growthId": 1,
+      "levels": [
+       {
+        "level": 0,
+        "value": 18
+       },
+       {
+        "level": 10,
+        "value": 46.8
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "cost": 3,
+   "classes": [
+    1
+   ],
+   "qualities": [
+    {
+     "quality": 5,
+     "list": 502,
+     "main": [
+      {
+       "propertyId": 22,
+       "key": "DamageChangeElement1",
+       "names": {
+        "en": "Glacio DMG Bonus",
+        "zh-tw": "冷凝傷害加成",
+        "zh-cn": "冷凝伤害加成",
+        "ja": "凝縮ダメージアップ",
+        "ko": "응결 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 6
+        },
+        {
+         "level": 25,
+         "value": 30
+        }
+       ]
+      },
+      {
+       "propertyId": 23,
+       "key": "DamageChangeElement2",
+       "names": {
+        "en": "Fusion DMG Bonus",
+        "zh-tw": "熱熔傷害加成",
+        "zh-cn": "热熔伤害加成",
+        "ja": "焦熱ダメージアップ",
+        "ko": "용융 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 6
+        },
+        {
+         "level": 25,
+         "value": 30
+        }
+       ]
+      },
+      {
+       "propertyId": 24,
+       "key": "DamageChangeElement3",
+       "names": {
+        "en": "Electro DMG Bonus",
+        "zh-tw": "導電傷害加成",
+        "zh-cn": "导电伤害加成",
+        "ja": "電導ダメージアップ",
+        "ko": "전도 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 6
+        },
+        {
+         "level": 25,
+         "value": 30
+        }
+       ]
+      },
+      {
+       "propertyId": 25,
+       "key": "DamageChangeElement4",
+       "names": {
+        "en": "Aero DMG Bonus",
+        "zh-tw": "氣動傷害加成",
+        "zh-cn": "气动伤害加成",
+        "ja": "気動ダメージアップ",
+        "ko": "기류 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 6
+        },
+        {
+         "level": 25,
+         "value": 30
+        }
+       ]
+      },
+      {
+       "propertyId": 26,
+       "key": "DamageChangeElement5",
+       "names": {
+        "en": "Spectro DMG Bonus",
+        "zh-tw": "衍射傷害加成",
+        "zh-cn": "衍射伤害加成",
+        "ja": "回折ダメージアップ",
+        "ko": "회절 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 6
+        },
+        {
+         "level": 25,
+         "value": 30
+        }
+       ]
+      },
+      {
+       "propertyId": 27,
+       "key": "DamageChangeElement6",
+       "names": {
+        "en": "Havoc DMG Bonus",
+        "zh-tw": "湮滅傷害加成",
+        "zh-cn": "湮灭伤害加成",
+        "ja": "消滅ダメージアップ",
+        "ko": "인멸 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 6
+        },
+        {
+         "level": 25,
+         "value": 30
+        }
+       ]
+      },
+      {
+       "propertyId": 10007,
+       "key": "GreenAtk",
+       "names": {
+        "en": "ATK",
+        "zh-tw": "攻擊",
+        "zh-cn": "攻击",
+        "ja": "攻撃力",
+        "ko": "공격력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 6
+        },
+        {
+         "level": 25,
+         "value": 30
+        }
+       ]
+      },
+      {
+       "propertyId": 10002,
+       "key": "GreenLifeMax",
+       "names": {
+        "en": "HP",
+        "zh-tw": "生命",
+        "zh-cn": "生命",
+        "ja": "HP",
+        "ko": "HP"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 6
+        },
+        {
+         "level": 25,
+         "value": 30
+        }
+       ]
+      },
+      {
+       "propertyId": 10010,
+       "key": "GreenDef",
+       "names": {
+        "en": "DEF",
+        "zh-tw": "防禦",
+        "zh-cn": "防御",
+        "ja": "防御力",
+        "ko": "방어력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 7.6
+        },
+        {
+         "level": 25,
+         "value": 38
+        }
+       ]
+      },
+      {
+       "propertyId": 11,
+       "key": "EnergyEfficiency",
+       "names": {
+        "en": "Energy Regen",
+        "zh-tw": "共鳴效率",
+        "zh-cn": "共鸣效率",
+        "ja": "共鳴効率",
+        "ko": "공명 효율"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 6.4
+        },
+        {
+         "level": 25,
+         "value": 32
+        }
+       ]
+      }
+     ],
+     "fixed": {
+      "propertyId": 10007,
+      "key": "GreenAtk",
+      "names": {
+       "en": "ATK",
+       "zh-tw": "攻擊",
+       "zh-cn": "攻击",
+       "ja": "攻撃力",
+       "ko": "공격력"
+      },
+      "kind": "flat",
+      "ofBase": false,
+      "growthId": 1,
+      "levels": [
+       {
+        "level": 0,
+        "value": 20
+       },
+       {
+        "level": 25,
+        "value": 100
+       }
+      ]
+     }
+    },
+    {
+     "quality": 4,
+     "list": 402,
+     "main": [
+      {
+       "propertyId": 22,
+       "key": "DamageChangeElement1",
+       "names": {
+        "en": "Glacio DMG Bonus",
+        "zh-tw": "冷凝傷害加成",
+        "zh-cn": "冷凝伤害加成",
+        "ja": "凝縮ダメージアップ",
+        "ko": "응결 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.5
+        },
+        {
+         "level": 20,
+         "value": 18.9
+        }
+       ]
+      },
+      {
+       "propertyId": 23,
+       "key": "DamageChangeElement2",
+       "names": {
+        "en": "Fusion DMG Bonus",
+        "zh-tw": "熱熔傷害加成",
+        "zh-cn": "热熔伤害加成",
+        "ja": "焦熱ダメージアップ",
+        "ko": "용융 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.5
+        },
+        {
+         "level": 20,
+         "value": 18.9
+        }
+       ]
+      },
+      {
+       "propertyId": 24,
+       "key": "DamageChangeElement3",
+       "names": {
+        "en": "Electro DMG Bonus",
+        "zh-tw": "導電傷害加成",
+        "zh-cn": "导电伤害加成",
+        "ja": "電導ダメージアップ",
+        "ko": "전도 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.5
+        },
+        {
+         "level": 20,
+         "value": 18.9
+        }
+       ]
+      },
+      {
+       "propertyId": 25,
+       "key": "DamageChangeElement4",
+       "names": {
+        "en": "Aero DMG Bonus",
+        "zh-tw": "氣動傷害加成",
+        "zh-cn": "气动伤害加成",
+        "ja": "気動ダメージアップ",
+        "ko": "기류 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.5
+        },
+        {
+         "level": 20,
+         "value": 18.9
+        }
+       ]
+      },
+      {
+       "propertyId": 26,
+       "key": "DamageChangeElement5",
+       "names": {
+        "en": "Spectro DMG Bonus",
+        "zh-tw": "衍射傷害加成",
+        "zh-cn": "衍射伤害加成",
+        "ja": "回折ダメージアップ",
+        "ko": "회절 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.5
+        },
+        {
+         "level": 20,
+         "value": 18.9
+        }
+       ]
+      },
+      {
+       "propertyId": 27,
+       "key": "DamageChangeElement6",
+       "names": {
+        "en": "Havoc DMG Bonus",
+        "zh-tw": "湮滅傷害加成",
+        "zh-cn": "湮灭伤害加成",
+        "ja": "消滅ダメージアップ",
+        "ko": "인멸 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.5
+        },
+        {
+         "level": 20,
+         "value": 18.9
+        }
+       ]
+      },
+      {
+       "propertyId": 10007,
+       "key": "GreenAtk",
+       "names": {
+        "en": "ATK",
+        "zh-tw": "攻擊",
+        "zh-cn": "攻击",
+        "ja": "攻撃力",
+        "ko": "공격력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.5
+        },
+        {
+         "level": 20,
+         "value": 18.9
+        }
+       ]
+      },
+      {
+       "propertyId": 10002,
+       "key": "GreenLifeMax",
+       "names": {
+        "en": "HP",
+        "zh-tw": "生命",
+        "zh-cn": "生命",
+        "ja": "HP",
+        "ko": "HP"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.5
+        },
+        {
+         "level": 20,
+         "value": 18.9
+        }
+       ]
+      },
+      {
+       "propertyId": 10010,
+       "key": "GreenDef",
+       "names": {
+        "en": "DEF",
+        "zh-tw": "防禦",
+        "zh-cn": "防御",
+        "ja": "防御力",
+        "ko": "방어력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 5.7
+        },
+        {
+         "level": 20,
+         "value": 23.94
+        }
+       ]
+      },
+      {
+       "propertyId": 11,
+       "key": "EnergyEfficiency",
+       "names": {
+        "en": "Energy Regen",
+        "zh-tw": "共鳴效率",
+        "zh-cn": "共鸣效率",
+        "ja": "共鳴効率",
+        "ko": "공명 효율"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.8
+        },
+        {
+         "level": 20,
+         "value": 20.16
+        }
+       ]
+      }
+     ],
+     "fixed": {
+      "propertyId": 10007,
+      "key": "GreenAtk",
+      "names": {
+       "en": "ATK",
+       "zh-tw": "攻擊",
+       "zh-cn": "攻击",
+       "ja": "攻撃力",
+       "ko": "공격력"
+      },
+      "kind": "flat",
+      "ofBase": false,
+      "growthId": 1,
+      "levels": [
+       {
+        "level": 0,
+        "value": 15
+       },
+       {
+        "level": 20,
+        "value": 63
+       }
+      ]
+     }
+    },
+    {
+     "quality": 3,
+     "list": 302,
+     "main": [
+      {
+       "propertyId": 22,
+       "key": "DamageChangeElement1",
+       "names": {
+        "en": "Glacio DMG Bonus",
+        "zh-tw": "冷凝傷害加成",
+        "zh-cn": "冷凝伤害加成",
+        "ja": "凝縮ダメージアップ",
+        "ko": "응결 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4
+        },
+        {
+         "level": 15,
+         "value": 13.6
+        }
+       ]
+      },
+      {
+       "propertyId": 23,
+       "key": "DamageChangeElement2",
+       "names": {
+        "en": "Fusion DMG Bonus",
+        "zh-tw": "熱熔傷害加成",
+        "zh-cn": "热熔伤害加成",
+        "ja": "焦熱ダメージアップ",
+        "ko": "용융 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4
+        },
+        {
+         "level": 15,
+         "value": 13.6
+        }
+       ]
+      },
+      {
+       "propertyId": 24,
+       "key": "DamageChangeElement3",
+       "names": {
+        "en": "Electro DMG Bonus",
+        "zh-tw": "導電傷害加成",
+        "zh-cn": "导电伤害加成",
+        "ja": "電導ダメージアップ",
+        "ko": "전도 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4
+        },
+        {
+         "level": 15,
+         "value": 13.6
+        }
+       ]
+      },
+      {
+       "propertyId": 25,
+       "key": "DamageChangeElement4",
+       "names": {
+        "en": "Aero DMG Bonus",
+        "zh-tw": "氣動傷害加成",
+        "zh-cn": "气动伤害加成",
+        "ja": "気動ダメージアップ",
+        "ko": "기류 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4
+        },
+        {
+         "level": 15,
+         "value": 13.6
+        }
+       ]
+      },
+      {
+       "propertyId": 26,
+       "key": "DamageChangeElement5",
+       "names": {
+        "en": "Spectro DMG Bonus",
+        "zh-tw": "衍射傷害加成",
+        "zh-cn": "衍射伤害加成",
+        "ja": "回折ダメージアップ",
+        "ko": "회절 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4
+        },
+        {
+         "level": 15,
+         "value": 13.6
+        }
+       ]
+      },
+      {
+       "propertyId": 27,
+       "key": "DamageChangeElement6",
+       "names": {
+        "en": "Havoc DMG Bonus",
+        "zh-tw": "湮滅傷害加成",
+        "zh-cn": "湮灭伤害加成",
+        "ja": "消滅ダメージアップ",
+        "ko": "인멸 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4
+        },
+        {
+         "level": 15,
+         "value": 13.6
+        }
+       ]
+      },
+      {
+       "propertyId": 10007,
+       "key": "GreenAtk",
+       "names": {
+        "en": "ATK",
+        "zh-tw": "攻擊",
+        "zh-cn": "攻击",
+        "ja": "攻撃力",
+        "ko": "공격력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4
+        },
+        {
+         "level": 15,
+         "value": 13.6
+        }
+       ]
+      },
+      {
+       "propertyId": 10002,
+       "key": "GreenLifeMax",
+       "names": {
+        "en": "HP",
+        "zh-tw": "生命",
+        "zh-cn": "生命",
+        "ja": "HP",
+        "ko": "HP"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4
+        },
+        {
+         "level": 15,
+         "value": 13.6
+        }
+       ]
+      },
+      {
+       "propertyId": 10010,
+       "key": "GreenDef",
+       "names": {
+        "en": "DEF",
+        "zh-tw": "防禦",
+        "zh-cn": "防御",
+        "ja": "防御力",
+        "ko": "방어력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 5.06
+        },
+        {
+         "level": 15,
+         "value": 17.204
+        }
+       ]
+      },
+      {
+       "propertyId": 11,
+       "key": "EnergyEfficiency",
+       "names": {
+        "en": "Energy Regen",
+        "zh-tw": "共鳴效率",
+        "zh-cn": "共鸣效率",
+        "ja": "共鳴効率",
+        "ko": "공명 효율"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.27
+        },
+        {
+         "level": 15,
+         "value": 14.518
+        }
+       ]
+      }
+     ],
+     "fixed": {
+      "propertyId": 10007,
+      "key": "GreenAtk",
+      "names": {
+       "en": "ATK",
+       "zh-tw": "攻擊",
+       "zh-cn": "攻击",
+       "ja": "攻撃力",
+       "ko": "공격력"
+      },
+      "kind": "flat",
+      "ofBase": false,
+      "growthId": 1,
+      "levels": [
+       {
+        "level": 0,
+        "value": 13
+       },
+       {
+        "level": 15,
+        "value": 44.2
+       }
+      ]
+     }
+    },
+    {
+     "quality": 2,
+     "list": 202,
+     "main": [
+      {
+       "propertyId": 22,
+       "key": "DamageChangeElement1",
+       "names": {
+        "en": "Glacio DMG Bonus",
+        "zh-tw": "冷凝傷害加成",
+        "zh-cn": "冷凝伤害加成",
+        "ja": "凝縮ダメージアップ",
+        "ko": "응결 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.75
+        },
+        {
+         "level": 10,
+         "value": 9.75
+        }
+       ]
+      },
+      {
+       "propertyId": 23,
+       "key": "DamageChangeElement2",
+       "names": {
+        "en": "Fusion DMG Bonus",
+        "zh-tw": "熱熔傷害加成",
+        "zh-cn": "热熔伤害加成",
+        "ja": "焦熱ダメージアップ",
+        "ko": "용융 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.75
+        },
+        {
+         "level": 10,
+         "value": 9.75
+        }
+       ]
+      },
+      {
+       "propertyId": 24,
+       "key": "DamageChangeElement3",
+       "names": {
+        "en": "Electro DMG Bonus",
+        "zh-tw": "導電傷害加成",
+        "zh-cn": "导电伤害加成",
+        "ja": "電導ダメージアップ",
+        "ko": "전도 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.75
+        },
+        {
+         "level": 10,
+         "value": 9.75
+        }
+       ]
+      },
+      {
+       "propertyId": 25,
+       "key": "DamageChangeElement4",
+       "names": {
+        "en": "Aero DMG Bonus",
+        "zh-tw": "氣動傷害加成",
+        "zh-cn": "气动伤害加成",
+        "ja": "気動ダメージアップ",
+        "ko": "기류 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.75
+        },
+        {
+         "level": 10,
+         "value": 9.75
+        }
+       ]
+      },
+      {
+       "propertyId": 26,
+       "key": "DamageChangeElement5",
+       "names": {
+        "en": "Spectro DMG Bonus",
+        "zh-tw": "衍射傷害加成",
+        "zh-cn": "衍射伤害加成",
+        "ja": "回折ダメージアップ",
+        "ko": "회절 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.75
+        },
+        {
+         "level": 10,
+         "value": 9.75
+        }
+       ]
+      },
+      {
+       "propertyId": 27,
+       "key": "DamageChangeElement6",
+       "names": {
+        "en": "Havoc DMG Bonus",
+        "zh-tw": "湮滅傷害加成",
+        "zh-cn": "湮灭伤害加成",
+        "ja": "消滅ダメージアップ",
+        "ko": "인멸 피해 보너스"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.75
+        },
+        {
+         "level": 10,
+         "value": 9.75
+        }
+       ]
+      },
+      {
+       "propertyId": 10007,
+       "key": "GreenAtk",
+       "names": {
+        "en": "ATK",
+        "zh-tw": "攻擊",
+        "zh-cn": "攻击",
+        "ja": "攻撃力",
+        "ko": "공격력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.75
+        },
+        {
+         "level": 10,
+         "value": 9.75
+        }
+       ]
+      },
+      {
+       "propertyId": 10002,
+       "key": "GreenLifeMax",
+       "names": {
+        "en": "HP",
+        "zh-tw": "生命",
+        "zh-cn": "生命",
+        "ja": "HP",
+        "ko": "HP"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.75
+        },
+        {
+         "level": 10,
+         "value": 9.75
+        }
+       ]
+      },
+      {
+       "propertyId": 10010,
+       "key": "GreenDef",
+       "names": {
+        "en": "DEF",
+        "zh-tw": "防禦",
+        "zh-cn": "防御",
+        "ja": "防御力",
+        "ko": "방어력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.75
+        },
+        {
+         "level": 10,
+         "value": 12.35
+        }
+       ]
+      },
+      {
+       "propertyId": 11,
+       "key": "EnergyEfficiency",
+       "names": {
+        "en": "Energy Regen",
+        "zh-tw": "共鳴效率",
+        "zh-cn": "共鸣效率",
+        "ja": "共鳴効率",
+        "ko": "공명 효율"
+       },
+       "kind": "percent",
+       "ofBase": false,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4
+        },
+        {
+         "level": 10,
+         "value": 10.4
+        }
+       ]
+      }
+     ],
+     "fixed": {
+      "propertyId": 10007,
+      "key": "GreenAtk",
+      "names": {
+       "en": "ATK",
+       "zh-tw": "攻擊",
+       "zh-cn": "攻击",
+       "ja": "攻撃力",
+       "ko": "공격력"
+      },
+      "kind": "flat",
+      "ofBase": false,
+      "growthId": 1,
+      "levels": [
+       {
+        "level": 0,
+        "value": 12
+       },
+       {
+        "level": 10,
+        "value": 31.2
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "cost": 1,
+   "classes": [
+    0
+   ],
+   "qualities": [
+    {
+     "quality": 5,
+     "list": 503,
+     "main": [
+      {
+       "propertyId": 10007,
+       "key": "GreenAtk",
+       "names": {
+        "en": "ATK",
+        "zh-tw": "攻擊",
+        "zh-cn": "攻击",
+        "ja": "攻撃力",
+        "ko": "공격력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.6
+        },
+        {
+         "level": 25,
+         "value": 18
+        }
+       ]
+      },
+      {
+       "propertyId": 10002,
+       "key": "GreenLifeMax",
+       "names": {
+        "en": "HP",
+        "zh-tw": "生命",
+        "zh-cn": "生命",
+        "ja": "HP",
+        "ko": "HP"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 4.56
+        },
+        {
+         "level": 25,
+         "value": 22.8
+        }
+       ]
+      },
+      {
+       "propertyId": 10010,
+       "key": "GreenDef",
+       "names": {
+        "en": "DEF",
+        "zh-tw": "防禦",
+        "zh-cn": "防御",
+        "ja": "防御力",
+        "ko": "방어력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.6
+        },
+        {
+         "level": 25,
+         "value": 18
+        }
+       ]
+      }
+     ],
+     "fixed": {
+      "propertyId": 10002,
+      "key": "GreenLifeMax",
+      "names": {
+       "en": "HP",
+       "zh-tw": "生命",
+       "zh-cn": "生命",
+       "ja": "HP",
+       "ko": "HP"
+      },
+      "kind": "flat",
+      "ofBase": false,
+      "growthId": 1,
+      "levels": [
+       {
+        "level": 0,
+        "value": 456
+       },
+       {
+        "level": 25,
+        "value": 2280
+       }
+      ]
+     }
+    },
+    {
+     "quality": 4,
+     "list": 403,
+     "main": [
+      {
+       "propertyId": 10007,
+       "key": "GreenAtk",
+       "names": {
+        "en": "ATK",
+        "zh-tw": "攻擊",
+        "zh-cn": "攻击",
+        "ja": "攻撃力",
+        "ko": "공격력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 2.7
+        },
+        {
+         "level": 20,
+         "value": 11.34
+        }
+       ]
+      },
+      {
+       "propertyId": 10002,
+       "key": "GreenLifeMax",
+       "names": {
+        "en": "HP",
+        "zh-tw": "生命",
+        "zh-cn": "生命",
+        "ja": "HP",
+        "ko": "HP"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.42
+        },
+        {
+         "level": 20,
+         "value": 14.364
+        }
+       ]
+      },
+      {
+       "propertyId": 10010,
+       "key": "GreenDef",
+       "names": {
+        "en": "DEF",
+        "zh-tw": "防禦",
+        "zh-cn": "防御",
+        "ja": "防御力",
+        "ko": "방어력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 2.7
+        },
+        {
+         "level": 20,
+         "value": 11.34
+        }
+       ]
+      }
+     ],
+     "fixed": {
+      "propertyId": 10002,
+      "key": "GreenLifeMax",
+      "names": {
+       "en": "HP",
+       "zh-tw": "生命",
+       "zh-cn": "生命",
+       "ja": "HP",
+       "ko": "HP"
+      },
+      "kind": "flat",
+      "ofBase": false,
+      "growthId": 1,
+      "levels": [
+       {
+        "level": 0,
+        "value": 228
+       },
+       {
+        "level": 20,
+        "value": 957.6
+       }
+      ]
+     }
+    },
+    {
+     "quality": 3,
+     "list": 303,
+     "main": [
+      {
+       "propertyId": 10007,
+       "key": "GreenAtk",
+       "names": {
+        "en": "ATK",
+        "zh-tw": "攻擊",
+        "zh-cn": "攻击",
+        "ja": "攻撃力",
+        "ko": "공격력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 2.4
+        },
+        {
+         "level": 15,
+         "value": 8.16
+        }
+       ]
+      },
+      {
+       "propertyId": 10002,
+       "key": "GreenLifeMax",
+       "names": {
+        "en": "HP",
+        "zh-tw": "生命",
+        "zh-cn": "生命",
+        "ja": "HP",
+        "ko": "HP"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 3.04
+        },
+        {
+         "level": 15,
+         "value": 10.336
+        }
+       ]
+      },
+      {
+       "propertyId": 10010,
+       "key": "GreenDef",
+       "names": {
+        "en": "DEF",
+        "zh-tw": "防禦",
+        "zh-cn": "防御",
+        "ja": "防御力",
+        "ko": "방어력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 2.4
+        },
+        {
+         "level": 15,
+         "value": 8.16
+        }
+       ]
+      }
+     ],
+     "fixed": {
+      "propertyId": 10002,
+      "key": "GreenLifeMax",
+      "names": {
+       "en": "HP",
+       "zh-tw": "生命",
+       "zh-cn": "生命",
+       "ja": "HP",
+       "ko": "HP"
+      },
+      "kind": "flat",
+      "ofBase": false,
+      "growthId": 1,
+      "levels": [
+       {
+        "level": 0,
+        "value": 152
+       },
+       {
+        "level": 15,
+        "value": 516.8
+       }
+      ]
+     }
+    },
+    {
+     "quality": 2,
+     "list": 203,
+     "main": [
+      {
+       "propertyId": 10007,
+       "key": "GreenAtk",
+       "names": {
+        "en": "ATK",
+        "zh-tw": "攻擊",
+        "zh-cn": "攻击",
+        "ja": "攻撃力",
+        "ko": "공격력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 2.25
+        },
+        {
+         "level": 10,
+         "value": 5.85
+        }
+       ]
+      },
+      {
+       "propertyId": 10002,
+       "key": "GreenLifeMax",
+       "names": {
+        "en": "HP",
+        "zh-tw": "生命",
+        "zh-cn": "生命",
+        "ja": "HP",
+        "ko": "HP"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 2.85
+        },
+        {
+         "level": 10,
+         "value": 7.41
+        }
+       ]
+      },
+      {
+       "propertyId": 10010,
+       "key": "GreenDef",
+       "names": {
+        "en": "DEF",
+        "zh-tw": "防禦",
+        "zh-cn": "防御",
+        "ja": "防御力",
+        "ko": "방어력"
+       },
+       "kind": "percent",
+       "ofBase": true,
+       "growthId": 1,
+       "levels": [
+        {
+         "level": 0,
+         "value": 2.25
+        },
+        {
+         "level": 10,
+         "value": 5.85
+        }
+       ]
+      }
+     ],
+     "fixed": {
+      "propertyId": 10002,
+      "key": "GreenLifeMax",
+      "names": {
+       "en": "HP",
+       "zh-tw": "生命",
+       "zh-cn": "生命",
+       "ja": "HP",
+       "ko": "HP"
+      },
+      "kind": "flat",
+      "ofBase": false,
+      "growthId": 1,
+      "levels": [
+       {
+        "level": 0,
+        "value": 114
+       },
+       {
+        "level": 10,
+        "value": 296.4
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

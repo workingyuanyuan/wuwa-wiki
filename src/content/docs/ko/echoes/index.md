@@ -24,3 +24,5 @@ sources:
 | [COST 1 에코](/ko/echoes/cost-1/) | 경파급 | 87 |
 
 [화음 이펙트](/ko/sonatas/)
+
+[에코 주요 속성](/ko/echoes/main-stats/)

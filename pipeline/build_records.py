@@ -6,7 +6,7 @@ Reads cache/arikatsu/<commit>/ (fetch_data.py; commit in records/pins.json) and
 records/released.json. Writes, for released ids only (fail closed: a missing or empty
 released.json writes no entity record and removes the ones there):
   records/resonators/<slug>.json, records/weapons.json, records/echoes.json,
-  records/sonatas.json, records/glossary.json
+  records/sonatas.json, records/glossary.json, records/echo-stats.json
 and always records/terms.json (the game's labels) and cache/candidates.json (every
 entry the client holds, playable or not, for whoever fills released.json).
 
@@ -57,6 +57,10 @@ UI_TERMS = {
 	'cherishedItems': 'Text_FavorPreciousItem_Text', 'personalVoicelines': 'Text_FavorNatureVoice_Text',
 	'battleVoicelines': 'Text_FavorFightVoice_Text', 'rover': 'OccupationConfig_漂泊者_Name',
 }
+# Labels of the echo main stats page, kept in records/echo-stats.json rather than terms.json: the prose
+# ledger (scripts/prose-site.mjs) removes every terms.json string from the site's prose, and these
+# would be cut out of longer words in the community guides (メインステ in メインステータス).
+ECHO_STAT_LABELS = {'mainStats': 'PrefabTextItem_2653003238_Text', 'substat': 'PrefabTextItem_PhantomSubAttribute_Text'}
 VOICE_TYPES = {1: 'personal', 2: 'battle'}
 # The archive's profile fields in the order the profile page shows them.
 PROFILE_ORDER = ('Birthday', 'Sex', 'Country', 'Influence', 'TalentName', 'Info', 'TalentDoc', 'TalentCertification')
@@ -466,6 +470,76 @@ class Builder:
 			out.append(rec)
 		return out
 
+	def echo_stats(self, released):
+		"""The main stats of the released echoes by COST and quality, and each quality's level cap and
+		substat slots. An echo item names its main stat list in MainProp (RandGroupId, RandNum: how many
+		it gets); each row of the list (phantom/phantommainproperty) pairs one stat with the stat every
+		echo of the list has (PropGroup); phantom/phantommainpropitem gives each stat's value at level 0
+		(StandardProperty: hundredths of a percent for a percent stat and for AddType 2, a percent of the
+		base stat) and its growth curve (phantom/phantomgrowth, ten-thousandths). Every released echo of
+		one COST and quality must name the same list, with RandNum 1."""
+		rarity = {r['Rare']: r for r in table('phantom/phantomrarity')}
+		lists = defaultdict(list)
+		for r in table('phantom/phantommainproperty'):
+			lists[r['RandGroupId']].append(r)
+		items = {r['Id']: r for r in table('phantom/phantommainpropitem')}
+		growth = defaultdict(dict)
+		for g in table('phantom/phantomgrowth'):
+			growth[g['GrowthId']][g['Level']] = g['Value']
+		qualities = {q['Quality']: q for q in table('phantom/phantomquality')}
+		used, classes = defaultdict(set), defaultdict(set)
+		for mid, its in self.echo_groups().items():
+			if str(mid) not in released:
+				continue
+			for p in its:
+				cost = rarity[p['Rarity']]['Cost']
+				if p['MainProp']['RandNum'] != 1:
+					raise AssertionError(f'echo {mid} quality {p["QualityId"]}: MainProp.RandNum {p["MainProp"]["RandNum"]}')
+				used[(cost, p['QualityId'])].add(p['MainProp']['RandGroupId'])
+				classes[cost].add(p['Rarity'])
+		max_level = {q: qualities[q]['LevelLimit'] for q in sorted({q for _, q in used})}
+
+		def stat(item_id, quality, where):
+			it = items[item_id]
+			pid, add = it['PropId'], it['AddType']
+			if add not in (1, 2) or (add == 2 and self.props[pid]['IsPercent']):
+				raise AssertionError(f'{where}: stat item {item_id} AddType {add} on property {pid}')
+			pct = add == 2 or bool(self.props[pid]['IsPercent'])
+			base = Fraction(it['StandardProperty'], 100) if pct else Fraction(it['StandardProperty'])
+			curve = growth[it['GrowthId']]
+			levels = [0, max_level[quality]]
+			if any(lv not in curve for lv in levels):
+				raise AssertionError(f'{where}: growth {it["GrowthId"]} lacks level {levels}')
+			p = self.prop(pid, where)
+			return {'propertyId': pid, 'key': p['key'], 'names': p['names'], 'kind': 'percent' if pct else 'flat',
+				'ofBase': add == 2, 'growthId': it['GrowthId'],
+				'levels': [{'level': lv, 'value': num(base * curve[lv] / 10000)} for lv in levels]}
+		costs = []
+		for cost in sorted({c for c, _ in used}, reverse=True):
+			by_quality = []
+			for q in sorted({q for c, q in used if c == cost}, reverse=True):
+				ids = used[(cost, q)]
+				if len(ids) != 1:
+					raise AssertionError(f'COST {cost} quality {q}: released echoes name main stat lists {sorted(ids)}')
+				(gid,) = ids
+				where = f'echo main stats {gid}'
+				rows = lists[gid]
+				if not rows or any(len(r['PropGroup']) != 2 for r in rows) or len({r['PropGroup'][1] for r in rows}) != 1:
+					raise AssertionError(f'{where}: not one stat plus one shared stat per row')
+				by_quality.append({'quality': q, 'list': gid, 'main': [stat(r['PropGroup'][0], q, where) for r in rows],
+					'fixed': stat(rows[0]['PropGroup'][1], q, where)})
+			costs.append({'cost': cost, 'classes': sorted(classes[cost]), 'qualities': by_quality})
+		ratios = sorted(growth.items())
+		return {'_about': 'Main stats of the released echoes by COST and quality: "main" lists the stats one of which an echo has, '
+			'"fixed" the stat every echo of that COST and quality has; values at level 0 and at the quality\'s level cap, exact '
+			'(percent stats in percent; "ofBase": a percent of the base stat). "growth" is each curve\'s multiplier by level; '
+			'"qualities" gives each quality\'s level cap and the levels at which its substat slots open; "labels" the client\'s labels the page uses. pipeline/README.md.',
+			'labels': {k: {'key': key, 'names': self.name(key, f'echo stats label {k}')} for k, key in ECHO_STAT_LABELS.items()},
+			'growth': [{'id': gid, 'levels': [{'level': lv, 'ratio': num(Fraction(v, 10000))} for lv, v in sorted(c.items())]} for gid, c in ratios],
+			'qualities': [{'quality': q, 'maxLevel': qualities[q]['LevelLimit'], 'substatSlotLevels': qualities[q]['SlotUnlockLevel']}
+				for q in sorted(max_level, reverse=True)],
+			'costs': costs}
+
 	def sonatas(self, released, fetter_groups):
 		fetters = {f['Id']: f for f in table('phantom/phantomfetter')}
 		out = []
@@ -568,7 +642,7 @@ def remove_entities():
 	for p in (RECORDS / 'resonators').glob('*.json'):
 		p.unlink()
 	(RECORDS / 'glossary.json').unlink(missing_ok=True)
-	for k in ('weapons', 'echoes', 'sonatas'):
+	for k in ('weapons', 'echoes', 'sonatas', 'echo-stats'):
 		(RECORDS / f'{k}.json').unlink(missing_ok=True)
 
 
@@ -594,6 +668,7 @@ def main():
 		weapons = b.weapons(released['weapons'])
 		echoes = b.echoes(released['echoes'], released['sonatas'], fetter_groups)
 		sonatas = b.sonatas(released['sonatas'], fetter_groups)
+		echo_stats = b.echo_stats(released['echoes']) if echoes else None
 	except (TextError, AssertionError, KeyError) as e:
 		print('FAILED:', e)
 		return 1
@@ -615,6 +690,8 @@ def main():
 	for name, data in (('weapons', weapons), ('echoes', echoes), ('sonatas', sonatas)):
 		if data:
 			write_json(RECORDS / f'{name}.json', data)
+	if echo_stats:
+		write_json(RECORDS / 'echo-stats.json', echo_stats)
 	terms_linked = glossary(b, resonators, weapons, echoes, sonatas)
 	write_json(RECORDS / 'glossary.json', terms_linked)
 	held = {t['id'] for t in terms_linked}

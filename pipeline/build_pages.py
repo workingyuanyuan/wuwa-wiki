@@ -6,7 +6,8 @@ Reads records/ only (no cache, no network) and writes, below src/content/docs/ a
 under zh-tw/, zh-cn/, ja/ and ko/:
   resonators/index.md, resonators/<slug>.md, resonators/<slug>/profile.md
   weapons/index.md, weapons/<type>.md
-  echoes/index.md, echoes/cost-4.md, echoes/cost-3.md, echoes/cost-1.md
+  echoes/index.md, echoes/cost-4.md, echoes/cost-3.md, echoes/cost-1.md, echoes/main-stats.md
+  (records/echo-stats.json)
   sonatas.md
   enemies/index.md, enemies/<class>.md (records/enemies.json)
   materials/index.md, materials/<group>.md (records/materials.json)
@@ -70,6 +71,7 @@ VNOTICES = {v['version']: v for v in load('version-notices.json')['versions']}
 BANNERS = load('banners.json')
 WEAPONS = load('weapons.json')
 ECHOES = load('echoes.json')
+ECHO_STATS = load('echo-stats.json')
 SONATAS = load('sonatas.json')
 ENEMIES = load('enemies.json')
 MATERIALS = load('materials.json')
@@ -776,9 +778,76 @@ def echoes_index(lang):
     rows = [[link(lang, echo_title(c, lang), f'echoes/cost-{c}'), sep(lang).join(class_name(cl, lang) for cl in COSTS[c]), str(counts[c])] for c in COSTS]
     body = table([L['cost'][lang], L['class'][lang], L['count'][lang]], rows)
     body += '\n\n' + link(lang, SONATA_TITLE[lang], 'sonatas')
+    body += '\n\n' + link(lang, MAIN_STATS_TITLE[lang], 'echoes/main-stats')
     fm = {'title': ECHOES_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'gear'), 'caveat': ECHO_CAVEAT[lang],
           'aliases': aliases_of([ECHOES_TITLE[x] for x in LANGS] + ['Echo list'], ECHOES_TITLE[lang]), 'sources': client_sources(lang)}
     write(lang, 'echoes/index.md', fm, body)
+
+
+MAIN_STATS_TITLE = {EN: 'Echo Main Stats', TW: '聲骸主要屬性', CN: '声骸主要属性', JA: '音骸のメインステ', KO: '에코 주요 속성'}
+MAIN_STATS_CAVEAT = {
+    EN: 'The main stat values are those of a 5-Star Echo; an Echo of lower quality has lower values and a lower level cap.',
+    TW: '主要屬性的數值是五星聲骸的數值；品質較低的聲骸，數值與等級上限都較低。',
+    CN: '主要属性的数值是五星声骸的数值；品质较低的声骸，数值与等级上限都较低。',
+    JA: 'メインステの数値は星5の音骸のもので、品質の低い音骸は数値もレベル上限も低い。',
+    KO: '주요 속성 수치는 5성 에코의 수치이며, 품질이 낮은 에코는 수치와 레벨 상한이 모두 더 낮다.',
+}
+STAT_L = {
+    'fixed': {EN: '{} (every COST {} Echo)', TW: '{}（所有 COST {} 聲骸）', CN: '{}（所有 COST {} 声骸）', JA: '{}（COST{}の音骸すべて）', KO: '{}(모든 COST {} 에코)'},
+    'growth': {EN: 'An Echo has two main stats: one stat from the table of its COST, and the stat that the table marks as on every Echo of that COST. Both grow by the same step at every level: at Lv. n they are (1 + {} × n) times their Lv. 0 value, up to the level cap of the Echo\'s quality.',
+               TW: '聲骸有兩項主要屬性：一項取自其 COST 的表格，另一項是表格中標明該 COST 所有聲骸皆有的屬性。兩者每升一級增加的幅度相同：等級 n 時為等級 0 數值的（1 + {} × n）倍，直到該品質的等級上限。',
+               CN: '声骸有两项主要属性：一项取自其 COST 的表格，另一项是表格中标明该 COST 所有声骸都有的属性。两者每升一级增加的幅度相同：等级 n 时为等级 0 数值的（1 + {} × n）倍，直到该品质的等级上限。',
+               JA: '音骸のメインステは2つで、1つはそのCOSTの表から、もう1つは表でそのCOSTの音骸すべてに付くと示したステータスである。どちらもレベルごとに同じ幅で上がり、Lv.nではLv.0の値の（1 + {} × n）倍になる。上限はその品質のレベル上限である。',
+               KO: '에코의 주요 속성은 2개로, 하나는 해당 COST 표에서, 다른 하나는 표에서 해당 COST의 모든 에코에 붙는다고 표시한 속성이다. 둘 다 레벨마다 같은 폭으로 오르며, Lv.n에서는 Lv.0 수치의 (1 + {} × n)배가 된다. 상한은 해당 품질의 레벨 상한이다.'},
+    'caps': {EN: 'Level cap and {}s', TW: '等級上限與{}', CN: '等级上限与{}', JA: 'レベル上限と{}', KO: '레벨 상한과 {}'},
+    'cap': {EN: 'Level cap', TW: '等級上限', CN: '等级上限', JA: 'レベル上限', KO: '레벨 상한'},
+    'slots': {EN: '{} slots', TW: '{}欄位', CN: '{}栏位', JA: '{}枠', KO: '{} 슬롯'},
+    'opens': {EN: 'A slot opens at', TW: '欄位開啟等級', CN: '栏位开启等级', JA: '枠が開くレベル', KO: '슬롯 개방 레벨'},
+}
+
+
+def stat_value(st, level):
+    (v,) = [x['value'] for x in st['levels'] if x['level'] == level]
+    return f'{v:g}%' if st['kind'] == 'percent' else f'{v:g}'
+
+
+def main_stats_page(lang):
+    title = MAIN_STATS_TITLE[lang]
+    desc = {EN: "An Echo's main stats are one stat from its COST's list and one stat that every Echo of that COST has.",
+            TW: '聲骸的主要屬性是取自其 COST 清單的一項屬性，加上同 COST 聲骸皆有的一項屬性。',
+            CN: '声骸的主要属性是取自其 COST 列表的一项属性，加上同 COST 声骸都有的一项属性。',
+            JA: '音骸のメインステは、COSTごとの一覧から1つと、同じCOSTの音骸すべてに付く1つである。',
+            KO: '에코의 주요 속성은 COST별 목록 중 하나와, 같은 COST의 모든 에코에 붙는 속성 하나다.'}[lang]
+    (curve,) = ECHO_STATS['growth']
+    ratios = {x['level']: x['ratio'] for x in curve['levels']}
+    step = ratios[1] - ratios[0]
+    assert ratios[0] == 1 and all(abs(r - (1 + step * lv)) < 1e-9 for lv, r in ratios.items()), 'growth is not linear'
+    top = max(q['quality'] for q in ECHO_STATS['qualities'])
+    cap = next(q['maxLevel'] for q in ECHO_STATS['qualities'] if q['quality'] == top)
+    head = [ECHO_STATS['labels']['mainStats']['names'][lang]] + [rarity_name(top, lang) + (', ' if lang in (EN, KO) else '，' if lang in (TW, CN) else '、') + L['lv'][lang].format(lv)
+                                      for lv in (0, cap)]
+    parts = [f"## {ECHO_STATS['labels']['mainStats']['names'][lang]}", STAT_L['growth'][lang].format(f'{step:g}')]
+    for c in ECHO_STATS['costs']:
+        assert c['cost'] in COSTS and tuple(c['classes']) == COSTS[c['cost']], c['cost']
+        (q,) = [x for x in c['qualities'] if x['quality'] == top]
+        for st in q['main'] + [q['fixed']]:
+            assert st['kind'] == 'percent' or all(x['value'] == int(x['value']) for x in st['levels']), st  # flat values shown as given
+        rows = [[cell(st['names'][lang]), stat_value(st, 0), stat_value(st, cap)] for st in q['main']]
+        f = q['fixed']
+        rows.append([STAT_L['fixed'][lang].format(cell(f['names'][lang]), c['cost']), stat_value(f, 0), stat_value(f, cap)])
+        parts.append(f"### COST {c['cost']}")
+        parts.append(table(head, rows))
+    sub = ECHO_STATS['labels']['substat']['names'][lang]
+    parts.append(f"## {STAT_L['caps'][lang].format(sub.lower() if lang == EN else sub)}")
+    rows = [[rarity_name(q['quality'], lang), str(q['maxLevel']), str(len(q['substatSlotLevels'])),
+             sep(lang).join(L['lv'][lang].format(lv) for lv in q['substatSlotLevels']) or '—'] for q in ECHO_STATS['qualities']]
+    parts.append(table([L['rarity'][lang], STAT_L['cap'][lang], STAT_L['slots'][lang].format(sub), STAT_L['opens'][lang]], rows))
+    body = '\n\n'.join(parts)
+    extra = ['Echo main stat', 'Echo stats', '聲骸主屬性', '声骸主属性', '声骸主词条', '音骸 メインステータス', '에코 주 속성']
+    fm = {'title': title, 'description': desc, 'appliesTo': applies(lang, 'gear'), 'caveat': MAIN_STATS_CAVEAT[lang],
+          'aliases': aliases_of([MAIN_STATS_TITLE[x] for x in LANGS] + extra, title), 'sources': client_sources(lang),
+          'lastVerified': '2026-12-12'}
+    write(lang, 'echoes/main-stats.md', fm, body)
 
 
 SONATA_TITLE = {EN: 'Sonata Effects', TW: ui('sonataEffect', TW), CN: ui('sonataEffect', CN), JA: ui('sonataEffect', JA), KO: ui('sonataEffect', KO)}
@@ -2029,6 +2098,7 @@ def main():
         for c in COSTS:
             echo_page(c, lang)
         echoes_index(lang)
+        main_stats_page(lang)
         sonatas_page(lang)
         for c in ENEMY_SLUG:
             enemy_page(c, lang)
@@ -2061,7 +2131,7 @@ def main():
     write_json('resonator-order.json', [r['slug'] for r in RES])
     write_json('sidebar.json', {'versions': [vslug(v) for v in sorted(VBY, key=vkey, reverse=True)],
                                 'weaponTypes': [WEAPON_SLUG[t] for t in types],
-                                'echoPages': [f'cost-{c}' for c in COSTS],
+                                'echoPages': [f'cost-{c}' for c in COSTS] + ['main-stats'],
                                 'enemyPages': [ENEMY_SLUG[c] for c in ENEMY_SLUG],
                                 'materialPages': [g[0] for g in MAT_GROUPS],
                                 'story': [x for cid, acts in chapters() for x in [chapter_path(cid)] + [story_path(r) for r in acts]]

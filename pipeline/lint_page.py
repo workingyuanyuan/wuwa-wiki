@@ -28,7 +28,7 @@ sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
 from pagetext import LANGS, MAX_DESC, headings, lines_of, unesc  # noqa: E402
 
 # Dates on which the pages were checked against their sources.
-VERIFIED = ('2026-12-08',)
+VERIFIED = ('2026-12-08', '2026-12-12')
 REQUIRED = ['title', 'description', 'appliesTo', 'caveat', 'lastVerified', 'sources', 'aliases']
 DOCS = pathlib.Path(ROOT, 'src', 'content', 'docs')
 PREFIXES = ('zh-tw', 'zh-cn', 'ja', 'ko')

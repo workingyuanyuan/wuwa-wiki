@@ -36,6 +36,9 @@ TABLES = [
 	# echoes and Sonata sets
 	'phantom/phantomitem', 'phantom/phantomskill', 'phantom/phantomrarity',
 	'phantom/phantomfetter', 'phantom/phantomfettergroup',
+	# echo main stats (the list an echo's MainProp.RandGroupId names, the stats and the growth by
+	# level), and each quality's level cap and substat slots (build_records.py, echo_stats)
+	'phantom/phantommainproperty', 'phantom/phantommainpropitem', 'phantom/phantomgrowth', 'phantom/phantomquality',
 	# item names (materials), the groups the inventory sorts them into, and how each is obtained
 	'item/iteminfo', 'item/itemshowtype', 'accesspath/accesspath',
 	# enemies: the Data Bank's list (class, sort, variant flag, the echo it links) and each enemy's

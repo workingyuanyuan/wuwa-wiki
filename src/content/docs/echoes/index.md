@@ -24,3 +24,5 @@ sources:
 | [COST 1 Echoes](/echoes/cost-1/) | Common Class | 87 |
 
 [Sonata Effects](/sonatas/)
+
+[Echo Main Stats](/echoes/main-stats/)

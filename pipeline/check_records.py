@@ -13,7 +13,9 @@ Fails (exit 1) when
 - an id in a record (resonator ids, weapon, echo and Sonata ids, the Sonata sets an echo
   names) is not in records/released.json, or a record exists while released.json lists
   nothing;
-- two records of one kind share a slug.
+- two records of one kind share a slug;
+- records/echo-stats.json is missing while echoes are recorded, or covers other COSTs than the
+  echoes, or a COST and quality lacks its main stat list or its fixed stat.
 Prints the counts.
 """
 import json
@@ -131,6 +133,21 @@ def main():
 		terms = load(terms_path)
 		walk_texts(terms, 'terms.json')
 		check_markup({k: v for k, v in terms.items() if k != '_about'}, 'terms.json')
+
+	stats_path = RECORDS / 'echo-stats.json'
+	if stats_path.exists():
+		st = load(stats_path)
+		walk_texts(st, 'echo-stats.json')
+		check_markup({k: v for k, v in st.items() if k != '_about'}, 'echo-stats.json')
+		costs = {e.get('cost') for e in lists['echoes']}
+		if {c.get('cost') for c in st.get('costs', [])} != costs:
+			fail(f'echo-stats.json: COSTs {sorted(c.get("cost") for c in st.get("costs", []))} differ from the echoes\' {sorted(costs)}')
+		for c in st.get('costs', []):
+			for q in c.get('qualities', []):
+				if not q.get('main') or not q.get('fixed'):
+					fail(f'echo-stats.json: COST {c.get("cost")} quality {q.get("quality")} lacks its main or fixed stat')
+	elif lists['echoes']:
+		fail('echo-stats.json missing while echoes.json lists echoes')
 
 	glossary_path = RECORDS / 'glossary.json'
 	glossary = load(glossary_path) if glossary_path.exists() else []

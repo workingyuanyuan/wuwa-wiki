@@ -24,3 +24,5 @@ sources:
 | [COST1の音骸](/ja/echoes/cost-1/) | 水風級 | 87 |
 
 [ハーモニー効果](/ja/sonatas/)
+
+[音骸のメインステ](/ja/echoes/main-stats/)
