@@ -5,10 +5,12 @@ aliases:
   - "鎖暝攻略"
   - "锁暝攻略"
   - "쇄명 공략"
-appliesTo: "Version 3.7, CN server; 2 guides by 梦轩dada, 叫我棉被 (Bilibili, published 2026-10-22; read 2026-12-08)"
-lastVerified: 2026-12-08
+appliesTo: "Version 3.7, CN server; 3 guides by 金铃子攻略组, 梦轩dada, 叫我棉被 (Bilibili, published 2026-10-22 to 2026-10-31; read 2026-12-08, 2026-12-12)"
+lastVerified: 2026-12-12
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【鸣潮】锁暝单C进阶 5回路/双变奏流程详解 (Bilibili, 金铃子攻略组, 2026-10-31)"
+    url: https://www.bilibili.com/video/BV17kxC69EXH/
   - title: "【鸣潮】最强数值&机制？锁暝攻略！主副C全能+全环境通解！全部养成配队作业！锁暝抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.7攻略 (Bilibili, 梦轩dada, 2026-10-22)"
     url: https://www.bilibili.com/video/BV1Ksnk6UEaa/
   - title: "【鸣潮】锁暝攻略！心月狐最佳队友 版本最强队 还能单C爽转陀螺！细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-10-22)"
@@ -126,6 +128,27 @@ sources:
 | Tip | The other Swords on the creator's chart sit close together, about 77–81% for her and 90–91% for the team. |
 
 ## Teams and rotations
+
+### Suoming + Sanhua + Shorekeeper
+
+|  | [金铃子攻略组](https://www.bilibili.com/video/BV17kxC69EXH/) |
+| --- | --- |
+| Members | [Suoming](/resonators/suoming/) + [Sanhua](/resonators/sanhua/) + [Shorekeeper](/resonators/shorekeeper/) |
+| Note | Suoming as the only main DPS |
+| Rotation | Loop (from the chart): Shorekeeper by Intro, Basic Attack ×3 and Skill; Sanhua: Heavy Attack, Skill, Liberation; Shorekeeper: Basic Attack, Heavy Attack, Echo, Liberation; then the same Sanhua and Suoming Intro turns. |
+| Rotation | 5-circuit rotation: Shorekeeper does Basic Attack ×3 and casts Skill when the black hole appears, then hold Basic Attack to buffer a Heavy Attack and quick-swap to Sanhua for Skill and Liberation. |
+| Rotation | Sanhua holds Basic Attack through the Liberation animation, releases it when the circuit needle reaches the blue zone, and swaps back to Shorekeeper; with a quick swap Shorekeeper does not leave the field. |
+| Rotation | Shorekeeper continues with Basic Attacks 2–3 to buffer a Heavy Attack, fires it when the black hole appears to empty her Forte, dodges to cancel its recovery, then Basic Attack ×3, Heavy Attack, Echo and Liberation. |
+| Rotation | Sanhua enters by Intro for her Echo; Suoming enters by Intro: Liberation, Skill cancelled by a dodge, Basic Attacks 1–2 plus a dodge five times, enhanced Skill and spin, then Intro Shorekeeper. |
+| Rotation | Double Intro: open as before up to Shorekeeper's Echo and Liberation; then Intro Suoming first, hold Basic Attack during her Intro animation to buffer a Heavy Attack, and swap to Sanhua. |
+| Rotation | Sanhua need not land a perfect Heavy Attack: release when the UI changes, then cast her Echo and Intro Suoming. |
+| Rotation | Suoming plays as before (Liberation, Skill cancelled by a dodge, Basic Attacks 1–2 plus a dodge five times, enhanced Skill and spin), then two more Basic Attack strings to fill her Forte, and Skill the moment it lights up. |
+| Rotation | Then Intro Shorekeeper for Basic Attack ×3 and Skill, and swap to Sanhua for Heavy Attack, Skill and Liberation; the rest matches the first round. |
+| Reason | 金铃子攻略组 says that even with every buff, the 5-circuit rotation still deals somewhat less damage than the mainstream teams, so learn it as needed. |
+| Tip | Do not link Sanhua's Skill and Liberation too fast: 金铃子攻略组 waits at least until the Skill cooldown has run about 0.3 s, as otherwise the input is swallowed and Concerto falls short. |
+| Reason | 金铃子攻略组 notes that at this point Shorekeeper's Liberation is still on cooldown for a while, and uses that time in a double Intro rotation where Suoming enters by Intro twice, for higher damage. |
+| Reason | 金铃子攻略组 calls the double Intro rotation very tight on time, but says it gets the most out of Suoming's damage. |
+| Tip | In the last round the slower first round leaves no time for the fifth circuit; 金铃子攻略组 suggests the sub-DPS sequence to speed up, or two fewer Basic Attack 1–2 repeats, losing a little damage but still reaching five circuits. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1Ksnk6UEaa/) |
 | --- | --- |

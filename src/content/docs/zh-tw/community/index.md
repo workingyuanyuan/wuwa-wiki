@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《鳴潮》玩家攻略：Bilibili 上 89 份攻略的強度榜與對 52 名共鳴者的建議。"
+description: "《鳴潮》玩家攻略：Bilibili 上 93 份攻略的強度榜與對 52 名共鳴者的建議。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -10,8 +10,8 @@ aliases:
   - "鳴潮攻略"
   - "鸣潮攻略"
   - "社区攻略"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、2.0 版、2.1 版、2.2 版、2.3 版、2.4 版、2.5 版、2.6 版、2.7 版、2.8 版、3.0 版、3.1 版、3.2 版、3.3 版、3.4 版、3.5 版、3.6 版、3.7 版、3.8 版，國服、國服創作體驗服；叫我棉被、金鈴子攻略組、夢軒dada、打遊戲的老二、絕不是dd的 89 份攻略（Bilibili，2024-05-23 至 2026-11-12 發布，2026-12-08、2026-12-09、2026-12-10、2026-12-11 讀取）"
-lastVerified: 2026-12-11
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、2.0 版、2.1 版、2.2 版、2.3 版、2.4 版、2.5 版、2.6 版、2.7 版、2.8 版、3.0 版、3.1 版、3.2 版、3.3 版、3.4 版、3.5 版、3.6 版、3.7 版、3.8 版，國服、國服創作體驗服；叫我棉被、金鈴子攻略組、夢軒dada、打遊戲的老二、絕不是dd的 93 份攻略（Bilibili，2024-05-23 至 2026-11-20 發布，2026-12-08、2026-12-09、2026-12-10、2026-12-11、2026-12-12 讀取）"
+lastVerified: 2026-12-12
 caveat: "每項評價與建議都是具名創作者對其所玩版本與伺服器的看法，不是遊戲資料。"
 sources:
   - title: "【鸣潮】凌阳养成作业+队伍进阶技巧 轻松提高实战伤害！万字解析声骸词条武器共鸣链 散华维里奈技巧（Bilibili，叫我棉被，2024-06-18）"
@@ -186,10 +186,18 @@ sources:
     url: https://www.bilibili.com/video/BV1Ksnk6UEaa/
   - title: "【鸣潮】锁暝攻略！心月狐最佳队友 版本最强队 还能单C爽转陀螺！细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-10-22）"
     url: https://www.bilibili.com/video/BV1UFnC69EZv/
+  - title: "【鸣潮】锁暝单C进阶 5回路/双变奏流程详解（Bilibili，金鈴子攻略組，2026-10-31）"
+    url: https://www.bilibili.com/video/BV17kxC69EXH/
   - title: "【鸣潮】莉莉攻略！双体系增益奶！同奏完全体最后拼图！机制详解+配队心月狐锁瞑莉莉！抽取建议+技能解析+专武+声骸配装材料+共鸣链分析！鸣潮3.8攻略（Bilibili，夢軒dada，2026-11-12）"
     url: https://www.bilibili.com/video/BV1HbWm6wEaP/
   - title: "【鸣潮】莉莉攻略！同奏&声骸双体系生存位 心锁莉鸣潮最高的山？！ 细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-11-12）"
     url: https://www.bilibili.com/video/BV1nBWQ6rEvo/
+  - title: "【鸣潮3.8】莉莉详细攻略（Bilibili，打遊戲的老二，2026-11-12）"
+    url: https://www.bilibili.com/video/BV1imWQ6vE6P/
+  - title: "【鸣潮】莉莉懒人合轴！26s轮切手法教学！低练习成本打进30s！进阶合轴攻略！心/锁暝/莉莉（Bilibili，夢軒dada，2026-11-12）"
+    url: https://www.bilibili.com/video/BV1V1Wm6nEU9/
+  - title: "【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵（Bilibili，金鈴子攻略組，2026-11-20）"
+    url: https://www.bilibili.com/video/BV14vyWzkEWJ/
   - title: "鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！（Bilibili，絕不是dd，2026-11-12）"
     url: https://www.bilibili.com/video/BV1QjWQ6dEG2/
 ---
@@ -343,6 +351,10 @@ sources:
 | 夢軒dada | [【鸣潮】心月狐攻略！同奏电磁双模态！新岁主已至！全部养成配队作业！心月狐抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.7攻略](https://www.bilibili.com/video/BV1XuaW6KEep/) | 2026-09-30 | 國服創作體驗服 | 3.7 版 | [心](/zh-tw/resonators/hsin/) |
 | 夢軒dada | [【鸣潮】最强数值&机制？锁暝攻略！主副C全能+全环境通解！全部养成配队作业！锁暝抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.7攻略](https://www.bilibili.com/video/BV1Ksnk6UEaa/) | 2026-10-22 | 國服 | 3.7 版 | [鎖暝](/zh-tw/resonators/suoming/) |
 | 叫我棉被 | [【鸣潮】锁暝攻略！心月狐最佳队友 版本最强队 还能单C爽转陀螺！细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1UFnC69EZv/) | 2026-10-22 | 國服 | 3.7 版 | [鎖暝](/zh-tw/resonators/suoming/) |
+| 金鈴子攻略組 | [【鸣潮】锁暝单C进阶 5回路/双变奏流程详解](https://www.bilibili.com/video/BV17kxC69EXH/) | 2026-10-31 | 國服 | 3.7 版 | [鎖暝](/zh-tw/resonators/suoming/) |
 | 夢軒dada | [【鸣潮】莉莉攻略！双体系增益奶！同奏完全体最后拼图！机制详解+配队心月狐锁瞑莉莉！抽取建议+技能解析+专武+声骸配装材料+共鸣链分析！鸣潮3.8攻略](https://www.bilibili.com/video/BV1HbWm6wEaP/) | 2026-11-12 | 國服創作體驗服 | 3.8 版 | [莉莉](/zh-tw/resonators/lily/) |
 | 叫我棉被 | [【鸣潮】莉莉攻略！同奏&声骸双体系生存位 心锁莉鸣潮最高的山？！ 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1nBWQ6rEvo/) | 2026-11-12 | 國服創作體驗服 | 3.8 版 | [莉莉](/zh-tw/resonators/lily/) |
+| 打遊戲的老二 | [【鸣潮3.8】莉莉详细攻略](https://www.bilibili.com/video/BV1imWQ6vE6P/) | 2026-11-12 | 國服創作體驗服 | 3.8 版 | [莉莉](/zh-tw/resonators/lily/) |
+| 夢軒dada | [【鸣潮】莉莉懒人合轴！26s轮切手法教学！低练习成本打进30s！进阶合轴攻略！心/锁暝/莉莉](https://www.bilibili.com/video/BV1V1Wm6nEU9/) | 2026-11-12 | 國服創作體驗服 | 3.8 版 | [莉莉](/zh-tw/resonators/lily/) |
+| 金鈴子攻略組 | [【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵](https://www.bilibili.com/video/BV14vyWzkEWJ/) | 2026-11-20 | 國服 | 3.8 版 | [莉莉](/zh-tw/resonators/lily/) |
 | 絕不是dd | [鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！](https://www.bilibili.com/video/BV1QjWQ6dEG2/) | 2026-11-12 | 國服 | 3.8 版 | [強度榜](/zh-tw/community/tier-list/) |

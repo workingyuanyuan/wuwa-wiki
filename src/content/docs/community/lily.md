@@ -5,14 +5,20 @@ aliases:
   - "莉莉攻略"
   - "リリー攻略"
   - "릴리 공략"
-appliesTo: "Version 3.8, CN creator test server; 2 guides by 梦轩dada, 叫我棉被 (Bilibili, published 2026-11-12; read 2026-12-08)"
-lastVerified: 2026-12-08
+appliesTo: "Version 3.8, CN server, CN creator test server; 5 guides by 金铃子攻略组, 梦轩dada, 叫我棉被, 打游戏的老二 (Bilibili, published 2026-11-12 to 2026-11-20; read 2026-12-08, 2026-12-12)"
+lastVerified: 2026-12-12
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵 (Bilibili, 金铃子攻略组, 2026-11-20)"
+    url: https://www.bilibili.com/video/BV14vyWzkEWJ/
   - title: "【鸣潮】莉莉攻略！双体系增益奶！同奏完全体最后拼图！机制详解+配队心月狐锁瞑莉莉！抽取建议+技能解析+专武+声骸配装材料+共鸣链分析！鸣潮3.8攻略 (Bilibili, 梦轩dada, 2026-11-12)"
     url: https://www.bilibili.com/video/BV1HbWm6wEaP/
   - title: "【鸣潮】莉莉攻略！同奏&声骸双体系生存位 心锁莉鸣潮最高的山？！ 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-11-12)"
     url: https://www.bilibili.com/video/BV1nBWQ6rEvo/
+  - title: "【鸣潮3.8】莉莉详细攻略 (Bilibili, 打游戏的老二, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1imWQ6vE6P/
+  - title: "【鸣潮】莉莉懒人合轴！26s轮切手法教学！低练习成本打进30s！进阶合轴攻略！心/锁暝/莉莉 (Bilibili, 梦轩dada, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1V1Wm6nEU9/
 ---
 
 ## Pulls and Resonance Chain
@@ -52,6 +58,19 @@ sources:
 | Resonance Chain 4 | More healing during her Liberation: a survival node | — |
 | Resonance Chain 5 | Better grouping of enemies | — |
 | Resonance Chain 6 | 389.8% to her own damage; 3.5% for the whole team | The team figure is the creator's conversion for a team whose members are all at Chain 6 with signature weapons (6+1) |
+
+| Advice ([打游戏的老二](https://www.bilibili.com/video/BV1imWQ6vE6P/)) |
+| --- |
+| If you lack a healer or want a complete Unison team, 打游戏的老二 suggests pulling Lily herself without her weapon. |
+| If you can, 打游戏的老二 suggests adding Lullaby to raise her buffs. |
+| Later, 打游戏的老二 suggests Resonance Chain 2 to raise her buffs or Resonance Chain 3 to speed up the rotation. |
+
+| Item | Gain (打游戏的老二) | Conditions |
+| --- | --- | --- |
+| Resonance Chain 2 | Hsin's Heavy Attack rose from 360k to 410k and her closing Liberation from about 640k to 670k | Against Resonance Chain 0, in his Unison team |
+| Resonance Chain 3 | Much shorter field time: 5 s in his demonstration, with Concerto Energy still full | — |
+| Resonance Chain 4 | Liberation healing per tick rises from about 1,300 to 1,600 | — |
+| Resonance Chain 6 | One enhanced Intro hit 260k | — |
 
 ## Weapons and Echoes
 
@@ -118,7 +137,82 @@ sources:
 | Reason | The fallback is the 4-star Cadenza, which also brings her Concerto Energy and plenty of Energy Regen. |
 | Reason | With any other pistol her Energy Regen target is hard to reach, so the creator does not recommend them. |
 
+| Weapons ([打游戏的老二](https://www.bilibili.com/video/BV1imWQ6vE6P/)) | Lullaby, Cadenza |
+| --- | --- |
+| Sonata Effect | Flower of Tinged Yearning |
+| Main Echo | Formrender |
+| Main stats | 3-3-1-1-1: 3-COST Energy Regen ×2, 1-COST HP ×3; or 3-4-3-1-1 with a 4-COST Healing Bonus |
+| Sub-stats | Energy Regen to 260% or more, then HP, Crit. DMG, Crit. Rate |
+| Note | Unison team; the main Echo Formrender is a 3-COST Echo with Energy Regen |
+
+| Weapons (打游戏的老二) | Lullaby, Cadenza |
+| --- | --- |
+| Sonata Effect | Rejuvenating Glow |
+| Main Echo | Fallacy of No Return |
+| Main stats | 4-COST Healing Bonus or HP; 3-COST Energy Regen ×2; 1-COST HP ×2 (4-3-3-1-1) |
+| Sub-stats | Energy Regen to 250% or more on the panel, then HP, Crit. DMG, Crit. Rate |
+| Note | Teams without Unison |
+
+| Item | Gain (打游戏的老二) | Conditions |
+| --- | --- | --- |
+| Cadenza | Less Energy Regen on the weapon, so Echoes need more: at least 5 Energy Regen sub-stats in his example | To reach 260% Energy Regen |
+| Lullaby | Lower Energy Regen demand on Echoes (2 Energy Regen sub-stats in his example) plus some team buffs | — |
+
+|  | 打游戏的老二 |
+| --- | --- |
+| Reason | 打游戏的老二 notes that her enhanced Intro and Heavy Attack finisher scale with her HP and gain Crit from her Energy Regen, maxed at 260%. |
+| Reason | Her team buffs, up to 10% Crit Rate and 20% Crit DMG and 7% ATK per stack, reach full value only at 260% Energy Regen, 打游戏的老二 says. |
+| Reason | 打游戏的老二 recommends Lullaby and Cadenza because both have an Energy Regen main stat, which she needs. |
+| Reason | 打游戏的老二 takes Flower of Tinged Yearning in Unison teams: with Unison its ATK buff totals 25% for 30 s, which he calls fairly stable. |
+| Reason | Her two main damage skills and her healing scale with HP, so 打游戏的老二 suggests a 4-COST Healing Bonus for more healing, or 3-3-1-1-1 with HP to balance healing and damage. |
+| Reason | Formrender as the 3-COST main Echo gives 10% Energy Regen, which 打游戏的老二 says makes her easier to build. |
+| Reason | Outside Unison teams Flower of Tinged Yearning loses its extra 15% ATK, so 打游戏的老二 switches to Rejuvenating Glow (15% ATK) with Fallacy of No Return, which adds 10% ATK and 10% Energy Regen. |
+| Reason | 打游戏的老二 seeks Energy Regen sub-stats first for her damage and buffs, then HP for healing and damage, plus some Crit so her two key damage skills easily reach 100% Crit Rate. |
+| Reason | 打游戏的老二's tests favour 3-3-1-1-1: a Crit DMG 4-COST did not raise her damage and lowered her healing. |
+
+| Weapons ([梦轩dada](https://www.bilibili.com/video/BV1V1Wm6nEU9/)) | Lullaby, Cadenza |
+| --- | --- |
+| Sonata Effect | Flower of Tinged Yearning |
+| Main Echo | Formrender |
+| Main stats | Main Echo (3-COST) Energy Regen; 4-COST Healing Bonus; 3-COST Energy Regen; 1-COST HP% ×2 (3-4-3-1-1) |
+| Sub-stats | Energy Regen, HP% |
+| Note | Unison team; 梦轩dada says she needs 260% Energy Regen to give her full buffs |
+
+|  | 梦轩dada |
+| --- | --- |
+| Tip | 梦轩dada says Formrender has no effect that you trigger yourself, so in combat it does not matter whether you cast it. |
+
 ## Teams and rotations
+
+### Unison team
+
+|  | [金铃子攻略组](https://www.bilibili.com/video/BV14vyWzkEWJ/) |
+| --- | --- |
+| Members | [Hsin](/resonators/hsin/) + [Suoming](/resonators/suoming/) + [Lily](/resonators/lily/) |
+| Note | The creator's rotation labelled "5R2". |
+| Rotation | Hsin opens with a pre-input Heavy Attack, cancelled by her Resonance Skill once her Forte rises about two segments; Lily then does one Normal Attack and casts Liberation once she has gained Forte, mashing Liberation and Skill during the animation. |
+| Rotation | After Lily's Skill and two Normal Attacks, swap to Hsin on the second one for her fourth Normal Attack, pre-input a Heavy Attack and swap back so Lily's Heavy Attack fills Concerto, then her Echo. |
+| Rotation | Hsin enters by Intro for Heavy Attack and Liberation stage 1; Suoming by Intro casts Liberation; Hsin by Intro: Echo, Normal Attacks 1-2, dodge, Normal Attacks 1-3 with a Heavy Attack pre-input at the end of the second, Liberation stage 2, then Skill. |
+| Rotation | Loop: Lily by Intro, one Normal Attack, Skill as her Forte changes; quick swap to Suoming for two Normal Attacks; Hsin once the second spin hits, Normal Attacks until she gains Forte, then a Heavy Attack and swap. |
+| Rotation | Lily lands her Heavy Attack, uses her Echo and casts Liberation once her Forte is empty; Suoming by Intro needs one Normal Attack to fill her Forte, as some was banked earlier, then Skill and Heavy Attack. |
+| Rotation | From Hsin's Intro the loop matches round one: her Heavy Attack and Liberation stage 1, Suoming's Liberation and Echo, Hsin's string to Liberation stage 2 and Skill, then Lily again. |
+| Reason | All three have long start-ups, so the creator gives up the buff of the first half of Hsin's sequence in round one and starts in the order Lily, Hsin, Suoming, Hsin. |
+| Tip | The creator says Hsin gains Forte only on the field and her Heavy Attack gives it in several steps, so the timing varies with enemy position and device: if her Forte is not full after her later Intro, swap later. |
+| Tip | With Hsin at Resonance Chain 2, the creator starts directly on Lily and opens with her Liberation. |
+
+### Echo Skill team
+
+|  | 金铃子攻略组 |
+| --- | --- |
+| Members | [Sigrika](/resonators/sigrika/) + [Qiuyuan](/resonators/qiuyuan/) + [Lily](/resonators/lily/) |
+| Note | The creator's rotation labelled "5日灵". |
+| Rotation | Lily opens with Echo and Liberation; during the animation hold Normal Attack to pre-input a Heavy Attack while pressing Qiuyuan's swap key, so he comes in with a Heavy Attack. |
+| Rotation | Qiuyuan: Normal Attack cancelled by a pre-input Heavy Attack, Normal Attack, Liberation, Normal Attacks 1-2, Echo cancelled by dodge, Normal Attacks 1-2 to fill Forte, then hold Normal Attack through his Heavy Attacks. |
+| Rotation | Sigrika by Intro: Echo, Normal Attacks to two Forte segments, Heavy Attack to convert, Liberation, Normal Attacks to full Forte, Heavy Attack to convert, then Enhanced Skill. |
+| Rotation | Loop: Lily by Intro, one Normal Attack on landing, Skill as her Forte changes, then hold Normal Attack and cast Liberation once her Forte is empty. |
+| Rotation | Qiuyuan by Intro: two Normal Attacks to fill Forte, three Heavy Attacks, Liberation with Skill pre-input in the animation, Echo once Concerto is full, then Sigrika by Intro as before. |
+| Reason | To speed up the whole sequence, the creator has Lily cast only her Echo and Liberation in round one, for the buffs of her healing set and Liberation. |
+| Reason | Because of the first-round sequence, the creator notes Qiuyuan's Liberation is not charged when he returns, so in the loop it comes later. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1HbWm6wEaP/) |
 | --- | --- |
@@ -183,6 +277,49 @@ sources:
 | Rotation | Galbrena enters by Intro, casts her Echo while holding Normal Attack for two Heavy Attacks, then Enhanced Skill, Liberation, Normal Attacks until her energy is gone, and four more to Intro Lily. |
 | Reason | Lily also works in this team and brings some improvement. |
 
+|  | [打游戏的老二](https://www.bilibili.com/video/BV1imWQ6vE6P/) |
+| --- | --- |
+| Reason | 打游戏的老二 calls Lily a fairly versatile Spectro healer with some extra gains for Echo Skill teams, but says she shows her full strength in a Unison team. |
+| Reason | Outside a Unison team the other two use only two Intros, so 打游戏的老二 says her Liberation's ATK buff reaches 2 stacks (14%) instead of 4 (28%). |
+
+### Unison team
+
+|  | 打游戏的老二 |
+| --- | --- |
+| Members | [Hsin](/resonators/hsin/) + [Suoming](/resonators/suoming/) or [Jinhsi](/resonators/jinhsi/) + [Lily](/resonators/lily/) |
+| Note | Shown with all three at Chain 0 with their signature weapons; Jinhsi can replace Suoming, though it is then barely a Unison team and its buffs are not full |
+| Rotation | Opener: Hsin uses Resonance Skill and swaps to Lily (Resonance Skill, hold Normal Attack through the Heavy Attack and finisher, Liberation); then Suoming (Resonance Skill, Liberation), Hsin responding to Unison (Heavy Attack, Liberation), Suoming again, and Hsin ends with her Liberation. |
+| Rotation | From the second loop, Lily enters with her enhanced Intro, taps Normal Attack and uses Resonance Skill to fill her gauge, holds Normal Attack for the Heavy Attack and finisher, casts Liberation, then swap to Suoming, Hsin, Suoming and Hsin. |
+| Reason | In his pinned comment, 打游戏的老二 adds that the Unison buff reaches its 4 stacks (28% ATK in the video) only with Hsin at Resonance Chain 6; otherwise it stops at 3. |
+
+### Echo Skill team
+
+|  | 打游戏的老二 |
+| --- | --- |
+| Members | [Sigrika](/resonators/sigrika/) or [Galbrena](/resonators/galbrena/) + [Qiuyuan](/resonators/qiuyuan/) + [Lily](/resonators/lily/) |
+| Note | Galbrena can take Sigrika's place |
+
+### Unison team (quick-swap rotation)
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1V1Wm6nEU9/) |
+| --- | --- |
+| Members | [Hsin](/resonators/hsin/) + [Suoming](/resonators/suoming/) + [Lily](/resonators/lily/) |
+| Rotation | Opening: Lily does three Normal Attacks, uses Resonance Skill as she leaps once Forte Circuit reaches two thirds, pre-inputs the Heavy Attack, and after both Heavy Attacks casts Liberation to fill Concerto. |
+| Rotation | Suoming enters by Intro, casts her Echo at once, then Liberation to gain Unison. |
+| Rotation | Swap to Hsin: Normal Attack until her enhanced lock-on appears, hold Normal Attack to pre-input the Heavy Attack, cast Liberation when it lights up, then Resonance Skill and Intro Suoming at once. |
+| Rotation | Suoming: hold Normal Attack until Resonance Skill lights up, then keep Resonance Skill held through her whole sequence until the spin ends and Concerto is full. |
+| Rotation | Hsin enters by Intro: three Normal Attacks, dodge to cancel the recovery once the large ground effect appears, two more Normal Attacks, then hold Normal Attack to pre-input the Heavy Attack when only the leftmost lock on her gauge is unlit. |
+| Rotation | Hsin finishes with the second stage of her Liberation and one more Resonance Skill for extra damage before Lily comes in. |
+| Rotation | Loop: Lily enters by Intro and just holds Normal Attack; after the second Heavy Attack, cast Liberation and swap out. |
+| Rotation | The rest of the loop is the same as the opening: Suoming, Hsin, Suoming, Hsin, then back to Lily, holding Normal Attack. |
+| Tip | 梦轩dada says this rotation gets one cycle under 30 seconds without much practice. |
+| Tip | For this rotation 梦轩dada asks for at least 110% Energy Regen on Hsin; 120% makes it steadier and more forgiving. |
+| Tip | With Suoming at 0+1, 梦轩dada uses Heart of Sworn Vigil, Energy Regen above 115%, and Soulfrayer as main Echo for more buffs to Hsin. |
+| Tip | With Suoming at 0+0, 梦轩dada uses Moonlit Clouds with Impermanence Heron as main Echo, needs at least 104% Energy Regen, and casts the Echo only after her spin on her second time on the field. |
+| Reason | 梦轩dada says Suoming's Intro stops time and her Echo acts on its own once cast, so she can use it the moment she enters. |
+| Tip | 梦轩dada says the points to watch in the opening are Hsin's two pre-input Heavy Attacks. |
+| Tip | In the pinned comment 梦轩dada says Lily and Hsin can throw their Echoes at any point in the rotation, since both only deal damage and give no extra buff. |
+
 ## Skills and play
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1HbWm6wEaP/) |
@@ -205,3 +342,15 @@ sources:
 | Tip | On the field: Resonance Skill, hold Normal Attack until the Heavy Attack ends, then Echo and Liberation; the same after an Intro. |
 | Reason | Her survivability and her Concerto Energy sit in her Inherent Skills, so the creator recommends unlocking those first. |
 | Tip | Unlock her Inherent Skills first; then Liberation and Forte Circuit if survival is short, or Intro Skill and Forte Circuit for damage. |
+
+|  | [打游戏的老二](https://www.bilibili.com/video/BV1imWQ6vE6P/) |
+| --- | --- |
+| Tip | 打游戏的老二 calls her easy to play: for the most part you just hold Normal Attack. |
+| Tip | During her Heavy Attack, 打游戏的老二 moves her with the direction keys toward distant enemies so the attack pulls them in. |
+| Tip | Once the Heavy Attack has refilled her gauge, 打游戏的老二 taps or holds Normal Attack to bring out the finishing plunge at once instead of waiting. |
+| Tip | 打游戏的老二's basic loop: hold Normal Attack so four hits fill her gauge and the Heavy Attack and its finisher follow, then cast her Liberation and swap out once it ends. |
+| Tip | 打游戏的老二 shows that after a Resonance Skill, three Normal Attack hits are enough to fill her gauge. |
+| Tip | 打游戏的老二 says not to mind whether the Heavy Attack comes out yellow or purple: the two alternate and deal about the same damage. |
+| Tip | 打游戏的老二 warns not to swap out during her Heavy Attack: it is interrupted, and on return she must refill the gauge and cast it again, which wastes time. |
+| Tip | 打游戏的老二 uses her Echo before her Liberation: in its sleep state the Echo is unavailable, and ending the sleep early to use it wastes a lot. |
+| Tip | 打游戏的老二 levels Forte Circuit, then Liberation, for her healing, then Intro for some damage; Resonance Skill and Normal Attack have low multipliers and can stay at level 6. |
