@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Wuthering Waves player guides: a tier list and advice on 52 Resonators from 93 guides on Bilibili."
+description: "Wuthering Waves player guides: a tier list and advice on 52 Resonators from 96 guides on Bilibili."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -10,8 +10,8 @@ aliases:
   - "鳴潮攻略"
   - "鸣潮攻略"
   - "社区攻略"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 2.0, Version 2.1, Version 2.2, Version 2.3, Version 2.4, Version 2.5, Version 2.6, Version 2.7, Version 2.8, Version 3.0, Version 3.1, Version 3.2, Version 3.3, Version 3.4, Version 3.5, Version 3.6, Version 3.7, Version 3.8, CN server, CN creator test server; 93 guides by 叫我棉被, 金铃子攻略组, 梦轩dada, 打游戏的老二, 绝不是dd (Bilibili, published 2024-05-23 to 2026-11-20; read 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12)"
-lastVerified: 2026-12-12
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 2.0, Version 2.1, Version 2.2, Version 2.3, Version 2.4, Version 2.5, Version 2.6, Version 2.7, Version 2.8, Version 3.0, Version 3.1, Version 3.2, Version 3.3, Version 3.4, Version 3.5, Version 3.6, Version 3.7, Version 3.8, CN server, CN creator test server; 96 guides by 叫我棉被, 金铃子攻略组, 梦轩dada, 打游戏的老二, 卡特亚, 棉花大哥哥, 丸子, 绝不是dd (Bilibili, published 2024-05-23 to 2026-11-20; read 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-14)"
+lastVerified: 2026-12-14
 caveat: "Every rating and recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
   - title: "【鸣潮】凌阳养成作业+队伍进阶技巧 轻松提高实战伤害！万字解析声骸词条武器共鸣链 散华维里奈技巧 (Bilibili, 叫我棉被, 2024-06-18)"
@@ -196,6 +196,12 @@ sources:
     url: https://www.bilibili.com/video/BV1imWQ6vE6P/
   - title: "【鸣潮】莉莉懒人合轴！26s轮切手法教学！低练习成本打进30s！进阶合轴攻略！心/锁暝/莉莉 (Bilibili, 梦轩dada, 2026-11-12)"
     url: https://www.bilibili.com/video/BV1V1Wm6nEU9/
+  - title: "【鸣潮】莉莉综合测评：白丝奶妈！武器对比+技能解读+声骸选择+共鸣链提升！ (Bilibili, 卡特亚, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1ANWU6qEgL/
+  - title: "【鸣潮】莉莉攻略！双赛道奶妈，同奏、声骸队上限再度拔高！技能详解/操作手法/武器声骸/阵容搭配/共鸣链提升 (Bilibili, 棉花大哥哥, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1ChWQ6jE4K/
+  - title: "鸣潮莉莉攻略！同奏声骸最后拼图🔔新高峰，喝大汤！发癫评测.抽取建议.单人手法.配队实战.声骸配装.共鸣链分析. (Bilibili, 丸子, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1JrWQ6zENB/
   - title: "【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵 (Bilibili, 金铃子攻略组, 2026-11-20)"
     url: https://www.bilibili.com/video/BV14vyWzkEWJ/
   - title: "鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！ (Bilibili, 绝不是dd, 2026-11-12)"
@@ -356,5 +362,8 @@ sources:
 | 叫我棉被 | [【鸣潮】莉莉攻略！同奏&声骸双体系生存位 心锁莉鸣潮最高的山？！ 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1nBWQ6rEvo/) | 2026-11-12 | CN creator test server | Version 3.8 | [Lily](/resonators/lily/) |
 | 打游戏的老二 | [【鸣潮3.8】莉莉详细攻略](https://www.bilibili.com/video/BV1imWQ6vE6P/) | 2026-11-12 | CN creator test server | Version 3.8 | [Lily](/resonators/lily/) |
 | 梦轩dada | [【鸣潮】莉莉懒人合轴！26s轮切手法教学！低练习成本打进30s！进阶合轴攻略！心/锁暝/莉莉](https://www.bilibili.com/video/BV1V1Wm6nEU9/) | 2026-11-12 | CN creator test server | Version 3.8 | [Lily](/resonators/lily/) |
+| 卡特亚 | [【鸣潮】莉莉综合测评：白丝奶妈！武器对比+技能解读+声骸选择+共鸣链提升！](https://www.bilibili.com/video/BV1ANWU6qEgL/) | 2026-11-12 | CN creator test server | Version 3.8 | [Lily](/resonators/lily/) |
+| 棉花大哥哥 | [【鸣潮】莉莉攻略！双赛道奶妈，同奏、声骸队上限再度拔高！技能详解/操作手法/武器声骸/阵容搭配/共鸣链提升](https://www.bilibili.com/video/BV1ChWQ6jE4K/) | 2026-11-12 | CN creator test server | Version 3.8 | [Lily](/resonators/lily/) |
+| 丸子 | [鸣潮莉莉攻略！同奏声骸最后拼图🔔新高峰，喝大汤！发癫评测.抽取建议.单人手法.配队实战.声骸配装.共鸣链分析.](https://www.bilibili.com/video/BV1JrWQ6zENB/) | 2026-11-12 | CN creator test server | Version 3.8 | [Lily](/resonators/lily/) |
 | 金铃子攻略组 | [【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵](https://www.bilibili.com/video/BV14vyWzkEWJ/) | 2026-11-20 | CN server | Version 3.8 | [Lily](/resonators/lily/) |
 | 绝不是dd | [鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！](https://www.bilibili.com/video/BV1QjWQ6dEG2/) | 2026-11-12 | CN server | Version 3.8 | [Tier list](/community/tier-list/) |

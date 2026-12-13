@@ -5,8 +5,8 @@ aliases:
   - "莉莉攻略"
   - "リリー攻略"
   - "릴리 공략"
-appliesTo: "Version 3.8, CN server, CN creator test server; 5 guides by 金铃子攻略组, 梦轩dada, 叫我棉被, 打游戏的老二 (Bilibili, published 2026-11-12 to 2026-11-20; read 2026-12-08, 2026-12-12)"
-lastVerified: 2026-12-12
+appliesTo: "Version 3.8, CN server, CN creator test server; 8 guides by 金铃子攻略组, 梦轩dada, 叫我棉被, 打游戏的老二, 卡特亚, 棉花大哥哥, 丸子 (Bilibili, published 2026-11-12 to 2026-11-20; read 2026-12-08, 2026-12-12, 2026-12-14)"
+lastVerified: 2026-12-14
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵 (Bilibili, 金铃子攻略组, 2026-11-20)"
@@ -19,6 +19,12 @@ sources:
     url: https://www.bilibili.com/video/BV1imWQ6vE6P/
   - title: "【鸣潮】莉莉懒人合轴！26s轮切手法教学！低练习成本打进30s！进阶合轴攻略！心/锁暝/莉莉 (Bilibili, 梦轩dada, 2026-11-12)"
     url: https://www.bilibili.com/video/BV1V1Wm6nEU9/
+  - title: "【鸣潮】莉莉综合测评：白丝奶妈！武器对比+技能解读+声骸选择+共鸣链提升！ (Bilibili, 卡特亚, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1ANWU6qEgL/
+  - title: "【鸣潮】莉莉攻略！双赛道奶妈，同奏、声骸队上限再度拔高！技能详解/操作手法/武器声骸/阵容搭配/共鸣链提升 (Bilibili, 棉花大哥哥, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1ChWQ6jE4K/
+  - title: "鸣潮莉莉攻略！同奏声骸最后拼图🔔新高峰，喝大汤！发癫评测.抽取建议.单人手法.配队实战.声骸配装.共鸣链分析. (Bilibili, 丸子, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1JrWQ6zENB/
 ---
 
 ## Pulls and Resonance Chain
@@ -71,6 +77,44 @@ sources:
 | Resonance Chain 3 | Much shorter field time: 5 s in his demonstration, with Concerto Energy still full | — |
 | Resonance Chain 4 | Liberation healing per tick rises from about 1,300 to 1,600 | — |
 | Resonance Chain 6 | One enhanced Intro hit 260k | — |
+
+| Advice ([卡特亚](https://www.bilibili.com/video/BV1ANWU6qEgL/)) |
+| --- |
+| 卡特亚 calls Lily at 0+0 a very useful healer who lifts both Unison and Echo Skill teams, and personally recommends pulling her. |
+
+| Item | Gain (卡特亚) | Conditions |
+| --- | --- | --- |
+| Resonance Chain 1 | About 5% overall | — |
+| Resonance Chain 2 | About 12-13% in Unison teams and about 10% in Echo Skill teams | — |
+| Resonance Chain 3 | Shortens her rotation, in the opening and in every later loop | — |
+
+| Advice ([棉花大哥哥](https://www.bilibili.com/video/BV1ChWQ6jE4K/)) |
+| --- |
+| For her strong buffs and her place as a healer in two team types, 棉花大哥哥 recommends at least Lily herself (0+0) to players who have Hsin and Suoming, or Sigrika or Galbrena. |
+| If you have already put copies into a Unison team or an on-field Echo Skill team, 棉花大哥哥 also suggests Lullaby (0+1), her best-value buff. |
+| 棉花大哥哥 rates Resonance Chain 1 and Resonance Chain 2 as good value, and gives Resonance Chain 3 some pull value too: it speeds up her start, he calls it a must for what he calls 5R, and in certain cases a shorter rotation is worth as much as the same copies spent on a main damage dealer. |
+| 棉花大哥哥 leaves Resonance Chain 6 to big spenders and devoted fans. |
+
+| Item | Gain (棉花大哥哥) | Conditions |
+| --- | --- | --- |
+| Resonance Chain 1 | About 7% in the Unison team and 10% in the Echo Skill team | Whole-team damage in his chart, for his Unison team (Hsin, Suoming, Lily) and Echo Skill team (Sigrika, Lucilla, Lily) |
+| Resonance Chain 2 | About 13% in the Unison team and 14% in the Echo Skill team; he calls it the best-value copy for gains and versatility in teams with few or mid-level copies | Whole-team damage in his chart, for his Unison team (Hsin, Suoming, Lily) and Echo Skill team (Sigrika, Lucilla, Lily) |
+| Resonance Chain 3 | About 8% in the Unison team and 6% in the Echo Skill team; he says it makes her rotation much shorter | Whole-team damage in his chart, computed for what he calls 4R, in the same two teams |
+| Resonance Chain 4 | 0% in both teams; he calls it a pure healing chain | Whole-team damage in his chart, in the same two teams |
+| Resonance Chain 5 | 0% in both teams; he says it improves play without changing damage | Whole-team damage in his chart, in the same two teams |
+| Resonance Chain 6 | About 3% in the Unison team and 4% in the Echo Skill team; as she is a healer, he sees its damage gain as one for devoted fans | Whole-team damage in his chart, in the same two teams |
+
+| Advice ([丸子](https://www.bilibili.com/video/BV1JrWQ6zENB/)) |
+| --- |
+| 丸子 calls Lily a standard third-generation healer tailored to Unison and Echo Skill teams, worth pulling whether to complete a Hsin-Suoming team or to strengthen an Echo Skill team, freeing your other third-slot characters. |
+| To a new player weighing her, 丸子 replied that she is an upgrade but not a leap, and is worth pulling if you lack a healer. |
+
+| Item | Gain (丸子) | Conditions |
+| --- | --- | --- |
+| Resonance Chain 1 | Team damage 101.42% in the Unison team and 103.62% in the Echo Skill team | Against Resonance Chain 0; 25 s quick-swap loop of Hsin, Suoming, Lily or of Sigrika, Lucilla, Lily |
+| Resonance Chain 2 | Team damage 112.88% in the Unison team and 108.74% in the Echo Skill team; it adds the missing team-wide 8% Crit. Rate and 24% Crit. DMG, so "nothing is missing" | Against Resonance Chain 1; same 25 s loops |
+| Resonance Chain 3 | No damage figure, but the biggest cut to her field time: about 3 s in both the opening and the loop | — |
+| Resonance Chain 6 | Her own damage at least doubles: 231.49% in the Unison team and 271.29% in the Echo Skill team; team damage 107.55% and 108.29% | Against Resonance Chain 5; same 25 s loops |
 
 ## Weapons and Echoes
 
@@ -181,6 +225,85 @@ sources:
 |  | 梦轩dada |
 | --- | --- |
 | Tip | 梦轩dada says Formrender has no effect that you trigger yourself, so in combat it does not matter whether you cast it. |
+
+| Weapons ([卡特亚](https://www.bilibili.com/video/BV1ANWU6qEgL/)) | Lullaby, Cadenza, Static Mist |
+| --- | --- |
+| Sonata Effect | Flower of Tinged Yearning or Rejuvenating Glow |
+| Main Echo | Formrender |
+| Main stats | Main Echo (3-COST) Energy Regen; 4-COST Healing Bonus; 3-COST Energy Regen; 1-COST HP ×2 (3-4-3-1-1) |
+| Sub-stats | Energy Regen to 260%, then HP |
+| Note | Flower of Tinged Yearning for Unison teams, Rejuvenating Glow for Echo Skill teams |
+
+| Item | Gain (卡特亚) | Conditions |
+| --- | --- | --- |
+| Static Mist | 91.19% at Rank 1, 92.36% at Rank 3 and 93.37% at Rank 5 of Lullaby's buff; 95.55% at Rank 5 if she reaches 260% Energy Regen | Against Lullaby at Rank 1 (100%), with average Energy Regen sub-stats on her Echoes, which leave her 25.2%, 18.8% and 12.4% short of 260% |
+| Cadenza | 95.55% of Lullaby's buff at Rank 5, since its Energy Regen already maxes her buffs; he calls it the best substitute for the signature weapon | Against Lullaby at Rank 1 (100%) in his chart |
+| Lullaby | Top of both his charts: Rank 1 is the 100% baseline for her buff to the main damage dealer (Rank 2: 101.11%), and it is the only weapon there that raises her healing (5,081.3 against 4,716.7) | His charts of each weapon's effect on the main damage dealer's expected damage and on her healing |
+
+|  | 卡特亚 |
+| --- | --- |
+| Reason | 卡特亚 calls Energy Regen Lily's most important stat, as for other healers, and says her buffs need 260% to reach full value. |
+| Reason | Because she needs Energy Regen, 卡特亚 rules out almost every weapon that does not give it. |
+| Reason | 卡特亚 recommends Flower of Tinged Yearning for Unison teams: it raises the team's ATK, and a character who gains or responds to Unison gets 15% more ATK. |
+| Tip | For Echo Skill teams, 卡特亚 says the traditional healer set Rejuvenating Glow also works. |
+| Reason | 卡特亚 puts the 3-COST Formrender in the main slot with Flower of Tinged Yearning for some extra Energy Regen. |
+| Tip | In his pinned comment 卡特亚 adds that with Lullaby, if her Energy Regen overflows by a lot, one 3-COST Echo can take HP instead. |
+
+| Weapons ([棉花大哥哥](https://www.bilibili.com/video/BV1ChWQ6jE4K/)) | Lullaby, Cadenza |
+| --- | --- |
+| Sonata Effect | Flower of Tinged Yearning |
+| Main Echo | Formrender |
+| Main stats | 3-4-3-1-1: 4-COST Healing Bonus, 3-COST Energy Regen, 1-COST HP; the main Echo Formrender is 3-COST |
+| Sub-stats | Energy Regen to 260% > HP% > flat HP |
+| Note | Unison team; Cadenza at Rank 5 |
+
+| Weapons (棉花大哥哥) | Lullaby, Cadenza |
+| --- | --- |
+| Sonata Effect | Rejuvenating Glow |
+| Main Echo | Fallacy of No Return |
+| Main stats | 4-3-3-1-1: 4-COST Healing Bonus, 3-COST Energy Regen, 1-COST HP; the main Echo Fallacy of No Return is 4-COST |
+| Sub-stats | Energy Regen to 260% > HP% > flat HP |
+| Note | Echo Skill team; Cadenza at Rank 5 |
+
+| Item | Gain (棉花大哥哥) | Conditions |
+| --- | --- | --- |
+| Lullaby | 77% Energy Regen, enough to reach the 260% threshold for full buffs easily, plus 16% ATK or 24% Echo Skill DMG for the on-field character, matching Unison or Echo Skill teams | — |
+| Cadenza | At Rank 5 it adds Energy Regen and extra Concerto, which makes each loop more forgiving; he calls this especially important for advanced play at what he calls 5R | As the lower substitute for Lullaby; he calls the alternatives to the signature weapon fairly limited |
+
+|  | 棉花大哥哥 |
+| --- | --- |
+| Reason | Since a healer's share of the damage is low, 棉花大哥哥 finds damage sub-stats of little worth: once her Energy Regen is met, he would build for survival instead. |
+
+| Weapons ([丸子](https://www.bilibili.com/video/BV1JrWQ6zENB/)) | Lullaby, Cadenza |
+| --- | --- |
+| Sonata Effect | Flower of Tinged Yearning |
+| Main Echo | Formrender |
+| Main stats | 3-4-3-1-1: 4-COST HP (Thousand-Puppet Pavilion); 3-COST Spectro DMG Bonus + Energy Regen, or Energy Regen ×2 (her own damage 80.52%); 1-COST HP ×2 |
+| Sub-stats | Energy Regen to 260% first; then Crit. DMG > HP% > Crit. Rate (about 2) > flat HP |
+| Note | Unison team; 丸子 strongly recommends the new set here |
+
+| Weapons (丸子) | Lullaby, Cadenza |
+| --- | --- |
+| Sonata Effect | Rejuvenating Glow |
+| Main Echo | Fallacy of No Return |
+| Main stats | 4-3-3-1-1: 4-COST HP; 3-COST Spectro DMG Bonus + Energy Regen, or Energy Regen ×2 (her own damage 76.92%); 1-COST HP ×2 |
+| Sub-stats | Energy Regen to 260% first; then Crit. DMG > HP% > Crit. Rate (about 2) > flat HP |
+| Note | Echo Skill team and other teams; use Fallacy of No Return before her Liberation |
+
+| Item | Gain (丸子) | Conditions |
+| --- | --- | --- |
+| Cadenza | Team damage 94.77%, her own damage 78.92% | Against her signature Lullaby = 100% in the Hsin, Suoming, Lily team, with Energy Regen on both 3-COSTs to reach 260% |
+| Lullaby | R5: team damage 104.59% | Team damage of Hsin, Suoming and Lily |
+
+|  | 丸子 |
+| --- | --- |
+| Reason | 丸子 makes 260% Energy Regen the first goal of her build, because every buff she gives is tied to it. |
+| Reason | 丸子 prefers Flower of Tinged Yearning in Unison teams because, while both healer sets give 10% + 15% ATK, the new one is tied to Unison and lasts 30 s, while the old set's 10% sits on Fallacy of No Return, lasts 20 s and can drop. |
+| Reason | With either set, once 260% Energy Regen is secured, 丸子 finds Spectro DMG Bonus + Energy Regen 3-COSTs give the highest team damage; but since only Lullaby has a 77% Energy Regen sub-stat among pistols, without it 丸子 advises Energy Regen on both, giving up some of her own damage. |
+| Reason | 丸子 rates Lullaby highly: its large Energy Regen makes 260% easiest, it adds 16% team ATK in Unison and 24% Echo Skill DMG Bonus, the latter the only source besides Sigrika's own kit, and its extra Concerto on Liberation smooths her opening. |
+| Reason | Among cheaper options, 丸子 recommends only Cadenza: its Concerto on Resonance Skill keeps the opening smooth and its Energy Regen sub-stat, with Energy Regen on both 3-COSTs, gets as close to 260% as possible. |
+| Reason | 丸子 passes over Static Mist despite its Energy Regen: it stalls her opening, cannot reach the 260% threshold even at R5, and its Outro ATK buff rarely reaches the main damage dealer. |
+| Reason | Once Energy Regen reaches 260%, 丸子 suggests more Crit. DMG and HP, since her finisher then already has 80% Crit. Rate. |
 
 ## Teams and rotations
 
@@ -320,6 +443,81 @@ sources:
 | Tip | 梦轩dada says the points to watch in the opening are Hsin's two pre-input Heavy Attacks. |
 | Tip | In the pinned comment 梦轩dada says Lily and Hsin can throw their Echoes at any point in the rotation, since both only deal damage and give no extra buff. |
 
+### Unison team
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1ANWU6qEgL/) |
+| --- | --- |
+| Members | [Hsin](/resonators/hsin/) + [Suoming](/resonators/suoming/) + [Lily](/resonators/lily/) |
+| Rotation | Lily opens with her Echo, holds Normal Attack until her Forte is full and she lands, then casts Liberation; Suoming enters by Intro and casts Liberation for Unison. |
+| Rotation | Hsin by Intro: two Normal Attacks, Echo, enhanced Heavy Attack, Liberation, Unison; Suoming by Intro: Echo, hold Normal Attack, then hold Resonance Skill until Concerto is full; Hsin by Intro: four Normal Attacks, enhanced Heavy Attack and Liberation to finish. |
+| Reason | 卡特亚 calls Hsin, Suoming and Lily a top-tier team in Wuthering Waves. |
+| Reason | In 卡特亚's demonstration one rotation of this team took over 90% of the boss's HP, which he calls the peak of damage output. |
+
+### Echo Skill team
+
+|  | 卡特亚 |
+| --- | --- |
+| Members | [Sigrika](/resonators/sigrika/) + [Lucilla](/resonators/lucilla/) + [Lily](/resonators/lily/) |
+| Note | Shown side by side with the same team using Shorekeeper in Lily's slot |
+| Reason | 卡特亚 says Lily lifts the Sigrika team a whole tier: she gives Echo Skill teams both Crit Rate and Crit DMG, and keeps HP steady. |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1ChWQ6jE4K/) |
+| --- | --- |
+| Reason | 棉花大哥哥 sums up Lily as the dedicated third slot of Unison and Echo Skill teams, with strong buffs and very easy play. |
+
+### Unison team
+
+|  | 棉花大哥哥 |
+| --- | --- |
+| Members | [Hsin](/resonators/hsin/) + [Suoming](/resonators/suoming/) + [Lily](/resonators/lily/) |
+| Rotation | Opener: Lily uses Resonance Skill while holding Normal Attack, keeps holding through the special Heavy Attack until the circuit fills and empties again, then Echo and Liberation for full Concerto; Suoming by Intro uses Echo and Liberation; Hsin by enhanced Intro uses Normal Attack, special Heavy Attack, Echo and Liberation. |
+| Rotation | Then Suoming by enhanced Intro: Normal Attack to fill the circuit, tap her enhanced Resonance Skill, hold Normal Attack for the enhanced Heavy Attack; Hsin by Intro: Normal Attack and special Heavy Attack, ending with the second Liberation; Lily enters by Intro to start the next loop. |
+| Reason | 棉花大哥哥 notes that her post-Liberation ATK buff stacks up to 4, matching the four Intros of Hsin and Suoming in a Unison team, so swapping through the Unison rotation gives Hsin's burst the full buff. |
+| Reason | 棉花大哥哥 says her Unison-only ATK buff reaches its 4 stacks only with Hsin at Resonance Chain 6; at low chains Hsin holds 3 stacks steadily during her burst. |
+| Reason | 棉花大哥哥 calls the complete Hsin, Suoming and Lily Unison team the strongest team of version 3.8, with very high damage, a strong feel in play and great comfort. |
+
+### Echo Skill team
+
+|  | 棉花大哥哥 |
+| --- | --- |
+| Members | [Sigrika](/resonators/sigrika/) + [Lucilla](/resonators/lucilla/) or [Qiuyuan](/resonators/qiuyuan/) + [Lily](/resonators/lily/) |
+| Note | An on-field Echo Skill team; Qiuyuan, also an on-field Echo Skill support, can take Lucilla's place |
+| Rotation | Opener: Lily plays as in the Unison team (Resonance Skill while holding Normal Attack, Echo and Liberation for full Concerto); Lucilla by Intro holds Resonance Skill for a perfect focus that fills her circuit, then Echo, Liberation and a Heavy Attack to finish. |
+| Rotation | Sigrika by Intro uses Echo, Normal Attack to two runes and Heavy Attack, Liberation, Normal Attack to two runes and an enhanced Heavy Attack, and ends with a held Resonance Skill; Lily enters by Intro to start the second loop. |
+| Reason | In Sigrika's team Lily replaces the general-purpose healer Shorekeeper: 棉花大哥哥 says her buffs as an Echo Skill team healer lead the general healers across the board, so she is the best third slot and raises the team's numbers a lot. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1JrWQ6zENB/) |
+| --- | --- |
+| Reason | Asked whether she is a general third slot or one for Unison and Echo Skill teams, 丸子 replied that she leans toward those teams. |
+| Reason | 丸子 replied that Hsin, Jinhsi and Lily works, though Jinhsi gets less from her for lack of the Unison buff. |
+| Reason | Asked about teaming her with Galbrena and Phrolova, 丸子 replied that Galbrena works but Phrolova is not really recommended. |
+
+### Unison team
+
+|  | 丸子 |
+| --- | --- |
+| Members | [Hsin](/resonators/hsin/) + [Suoming](/resonators/suoming/) + [Lily](/resonators/lily/) |
+| Note | 丸子 calls Lily its last piece; for Hsin and Suoming the theoretical best is a 4-COST Crit. DMG with Electro DMG Bonus 3-COSTs, though the 3-COST choice matters little; Energy Regen 110%+ for Hsin, 120%+ for Suoming |
+| Rotation | Opening: Hsin uses one Resonance Skill and swaps to Lily for her opening sequence; Suoming enters by Intro, casts Liberation to gain Unison and uses her Echo. |
+| Rotation | Hsin enters by Intro, two Normal Attacks into her enhanced Heavy Attack and the first stage of her Liberation, a Resonance Skill, then Unison back to Suoming, who fills her Forte Circuit with three Normal Attacks and holds Resonance Skill until her spin ends. |
+| Rotation | Hsin enters by Intro straight into her enhanced state, a Normal Attack string into a Heavy Attack and the second stage of her Liberation, a Resonance Skill before leaving; then Lily enters by Intro and the loop repeats with the same inputs. |
+| Reason | Comparing Chain 0 Lily with Shorekeeper in the same Unison team, 丸子 says she trades the crit buffs for more DMG Amplification and ATK. |
+| Reason | 丸子 says she takes the 25 s quick-swap rotation of Hsin, Suoming and Lily from 110k to over 120k DPS. |
+| Reason | Asked how much she adds over a fully built Hsin, Suoming, Shorekeeper team, 丸子 replied about 8–10%. |
+| Reason | Asked whether to bring a Chain 3 Shorekeeper or a Chain 0 Lily with Hsin and Suoming, 丸子 replied that the Chain 3 Shorekeeper still wins. |
+| Reason | Against Buling in a Hsin-Suoming team, 丸子 replied that Lily buffs more, with more DMG Amplification and ATK. |
+| Reason | 丸子 also finds Lily steadier than Buling once the loop runs, as she resists interruption and holds enemies in place, while Buling needs a tightly synced rotation for stability. |
+
+### Echo Skill team
+
+|  | 丸子 |
+| --- | --- |
+| Members | [Sigrika](/resonators/sigrika/) + [Lucilla](/resonators/lucilla/) + [Lily](/resonators/lily/) |
+| Note | Lily goes back to the older healer set Rejuvenating Glow; for Sigrika the theoretical best 3-COSTs are ATK + Energy Regen, to reach the 150% Energy Regen that maxes her own gain |
+| Rotation | Lily plays the same sequence; Lucilla enters by Intro, holds Resonance Skill and releases it on the yellow circle, casts Liberation once unlocked, holds Normal Attack through a full string, uses her Echo and leaves by Outro. |
+| Rotation | Sigrika enters by Intro, uses her Echo to trigger her signature weapon, then Resonance Skill into a Normal Attack string; the highlighted Normal Attack gives two runes for an enhanced Heavy Attack and Liberation; repeat the string for two more runes and another enhanced Heavy Attack, then hold Resonance Skill and leave by Outro. |
+| Reason | In the Echo Skill team led by Sigrika, 丸子 says Lily adds no Echo Skill casts but, against Shorekeeper, trades a little crit for more DMG Bonus and Amplification, a real step up for the team. |
+
 ## Skills and play
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1HbWm6wEaP/) |
@@ -354,3 +552,30 @@ sources:
 | Tip | 打游戏的老二 warns not to swap out during her Heavy Attack: it is interrupted, and on return she must refill the gauge and cast it again, which wastes time. |
 | Tip | 打游戏的老二 uses her Echo before her Liberation: in its sleep state the Echo is unavailable, and ending the sleep early to use it wastes a lot. |
 | Tip | 打游戏的老二 levels Forte Circuit, then Liberation, for her healing, then Intro for some damage; Resonance Skill and Normal Attack have low multipliers and can stay at level 6. |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1ANWU6qEgL/) |
+| --- | --- |
+| Tip | 卡特亚's basic play: hold Normal Attack; once her Forte fills she moves on to the Heavy Attack throwing perfume bottles and then the finisher, and once she lands you cast Liberation. |
+| Tip | 卡特亚 says her damage play takes just two buttons, hold Normal Attack and Liberation; at most you also use her Echo Skill. |
+| Tip | 卡特亚 sees no need to use Resonance Skill in combat to switch her Heavy Attack form, since he finds the two forms have the same effect: just hold Normal Attack. |
+| Tip | 卡特亚 keeps her default gold form, which throws perfume bottles from the air where she is harder to hit; switching to the ground form is only for fun. |
+| Tip | 卡特亚 says to swap out as soon as Lily fills her Concerto Energy, so the teammates get her buff. |
+| Tip | 卡特亚 swaps out right after her Liberation: the swap passes on her buff, and while she sleeps, teammates' Intro Skills pull enemies together and stack her ATK buff. |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1ChWQ6jE4K/) |
+| --- | --- |
+| Tip | 棉花大哥哥's short version of her turn: on entering, hold Normal Attack without letting go, then cast her Liberation and swap out. |
+| Tip | For the simplest play, 棉花大哥哥 says you can skip her Resonance Skill altogether and fill her Forte Circuit with Normal Attack alone, at a cost of about 1 s per loop. |
+| Reason | Rather than damage reduction when hit, 棉花大哥哥 points to her grouping of enemies, which against groups he says in effect raises the team's damage output and lowers the pressure to survive. |
+| Tip | 棉花大哥哥 levels her Forte Circuit first, then her Liberation, then the rest. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1JrWQ6zENB/) |
+| --- | --- |
+| Tip | 丸子 puts her field time at about 7 s for the opening and about 5 s in the loop, with a three-button sequence (four counting the Echo). |
+| Tip | 丸子's solo sequence, the same for the opener and every loop: enter, Resonance Skill, hold Normal Attack through the whole string, then Echo and Liberation once the Heavy Attack's closing move appears. |
+| Tip | During the enhanced Heavy Attack, 丸子 advises keeping Normal Attack held so the finisher comes out as soon as possible, since left alone it keeps attacking for a while after the gauge is full. |
+| Tip | 丸子 warns not to swap back to Lily while she sleeps after her Liberation, or the ATK buff is cleared on the spot. |
+| Tip | To give both of her buffs, 丸子 finishes the Heavy Attack first, then casts Liberation, leaves with her Outro, and lets teammates' Intros stack the rest. |
+| Tip | For exploring, 丸子 notes she can Outro into Sigrika as soon as her Heavy Attack ends, without needing her Liberation. |
+| Tip | With Lullaby, 丸子 says a solo Lily can even skip the Resonance Skill and just hold Normal Attack for the Heavy Attack, a slightly slower but simpler sequence. |
+| Tip | Without the extra Concerto of Lullaby, 丸子 warns that casting Liberation right after the opening string will very likely leave Concerto short: add two Normal Attacks, or keep the Resonance Skill until after the Heavy Attack; later loops are unaffected. |
