@@ -72,8 +72,13 @@ const noticeUrl = (lang, id) => `${EDITIONS[lang].page}${id}`;
 const versionOf = (name) => (/^\d+\.\d+$/.test(name) ? name.split('.').map(Number) : null);
 const later = (a, b) => a[0] > b[0] || (a[0] === b[0] && a[1] > b[1]);
 
-/** Fetches a URL as text. Returns null for a 404, throws for any other failure; tries once more after a network error or a 5xx. */
-async function request(url, headers = HEADERS, tries = 2) {
+// The mainland CDN often does not answer the runners of GitHub Actions at the first tries (connect
+// timeouts on 2026-12-11 and 2026-12-13, an answer on 2026-12-12): it gets more tries, further apart.
+const triesFor = (url) => (url.startsWith(MAINLAND) ? 5 : 2);
+const waitBefore = (url, left) => (url.startsWith(MAINLAND) ? 15_000 * 2 ** (triesFor(url) - left) : 5_000);
+
+/** Fetches a URL as text. Returns null for a 404, throws for any other failure; tries again after a network error or a 5xx. */
+async function request(url, headers = HEADERS, tries = triesFor(url)) {
 	let res;
 	let body;
 	try {
@@ -89,7 +94,7 @@ async function request(url, headers = HEADERS, tries = 2) {
 	return body ?? '';
 }
 async function retry(url, headers, tries) {
-	await new Promise((resolve) => setTimeout(resolve, 5_000));
+	await new Promise((resolve) => setTimeout(resolve, waitBefore(url, tries)));
 	return request(url, headers, tries - 1);
 }
 

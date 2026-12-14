@@ -43,7 +43,7 @@ One line for each difference, then the held lines, then the notes, then a count.
 | `caveat date passed` | A date in a caveat was in the future when the page was verified and is past now | Update the caveat and the sentences that name it in every language |
 | `note: new notice` | Any other new notice: the update maintenance notice, previews, events, reviews, wallpapers | Nothing is due; `--write` records it as known. The run for a version's patch notes looks up its maintenance notice itself |
 
-`check not made` with exit 2 is not a report: fix the cause it names and run again. A source that cannot be reached (the mainland CDN timed out at times on 2026-12-08; GitHub's rate limit) makes the whole check exit 2.
+`check not made` with exit 2 is not a report: fix the cause it names and run again. A source that cannot be reached (the mainland CDN timed out at times on 2026-12-08, 2026-12-11 and 2026-12-13; GitHub's rate limit) makes the whole check exit 2. The script tries the mainland CDN five times, 15 s to 2 min apart, and every other address twice.
 
 ## A new version
 
