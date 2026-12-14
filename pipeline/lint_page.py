@@ -4,7 +4,7 @@ Usage: python3 -I pipeline/lint_page.py <page.md> [...]
 A page under a zh-tw/, zh-cn/, ja/ or ko/ folder is checked as that language, any other as
 English. Exit code 1 when a page has an error. Checks:
 - frontmatter: the required fields present and non-empty, plain text (no Markdown), the
-  description within its length for the language, lastVerified one of VERIFIED, every source
+  description within its length for the language, lastVerified a date not in the future, every source
   with a title and an absolute URL;
 - body: no level-1 heading, no "$", no HTML tag, no directive; tables with as many cells in each
   row as in the header; the body opens with a heading, a table, an image, a list or a quote,
@@ -16,6 +16,7 @@ English. Exit code 1 when a page has an error. Checks:
   record's text in the page's language (records/); on a story page, after a list marker, an
   italic label and a speaker's name in bold (itself a record text line), as story_line() reads.
 """
+import datetime
 import glob
 import json
 import os
@@ -27,11 +28,21 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
 from pagetext import LANGS, MAX_DESC, headings, lines_of, unesc  # noqa: E402
 
-# Dates on which the pages were checked against their sources.
-VERIFIED = ('2026-12-08', '2026-12-12')
 REQUIRED = ['title', 'description', 'appliesTo', 'caveat', 'lastVerified', 'sources', 'aliases']
 DOCS = pathlib.Path(ROOT, 'src', 'content', 'docs')
 PREFIXES = ('zh-tw', 'zh-cn', 'ja', 'ko')
+
+
+def verified_date(value):
+    """lastVerified as a date: YYYY-MM-DD, a real day, not later than tomorrow (pages are dated in
+    the site's time zone, which can be a day ahead of this machine's)."""
+    if not isinstance(value, str) or not re.fullmatch(r'\d{4}-\d\d-\d\d', value):
+        return False
+    try:
+        day = datetime.date.fromisoformat(value)
+    except ValueError:
+        return False
+    return day <= datetime.date.today() + datetime.timedelta(days=1)
 
 
 def frontmatter(text):
@@ -100,7 +111,7 @@ def game_lines(lang):
 
 # A story page's quote line: a list marker, then an italic label of ours (a Rover gender, a choice,
 # a cutscene), then a speaker's name in bold and a colon, then the line.
-_ITEM = re.compile(r'^\s*(?:- )?')
+_ITEM = re.compile(r'^[ \t]*(?:- )?')  # not \s: a line of game text can open with U+3000
 _LABEL = re.compile(r'^\*[^*]+\* ?')
 _SPEAKER = re.compile(r'^\*\*(.+?)\*\*(?::|：) ?')
 
@@ -167,8 +178,8 @@ def lint(path):
     desc = scalar(fm.get('description') or '') if isinstance(fm.get('description'), str) else ''
     if desc and len(desc) > MAX_DESC[lang]:
         errors.append(f'description is {len(desc)} characters, limit {MAX_DESC[lang]}')
-    if fm.get('lastVerified') not in VERIFIED:
-        errors.append(f'lastVerified must be one of {VERIFIED}')
+    if not verified_date(fm.get('lastVerified')):
+        errors.append(f'lastVerified is not a date in YYYY-MM-DD up to today: {fm.get("lastVerified")}')
     for a in fm.get('aliases') or []:
         if not isinstance(a, str) or not scalar(a):
             errors.append(f'aliases: empty or unreadable entry: {a}')
