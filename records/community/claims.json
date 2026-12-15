@@ -80316,6 +80316,931 @@
      "莉莉"
     ]
    ]
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "pull",
+   "at": 3,
+   "text": {
+    "en": "白衣问道 calls {res:莉莉} the best-performing healer yet.",
+    "zh-tw": "白衣问道認為{res:莉莉}是史上性能最強的奶媽。",
+    "zh-cn": "白衣问道认为{res:莉莉}是史上性能最强的奶妈。",
+    "ja": "白衣问道は{res:莉莉}を史上最も性能の高いヒーラーとする。",
+    "ko": "白衣问道는 {res:莉莉}를 역대 성능이 가장 뛰어난 힐러로 본다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "team",
+   "at": 114,
+   "key": "unison",
+   "label": {
+    "en": "Unison team",
+    "zh-tw": "同奏隊",
+    "zh-cn": "同奏队",
+    "ja": "同奏編成",
+    "ko": "합일 파티"
+   },
+   "members": [
+    [
+     "心"
+    ],
+    [
+     "锁暝"
+    ],
+    [
+     "莉莉"
+    ]
+   ]
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "team",
+   "at": 230,
+   "key": "echo",
+   "label": {
+    "en": "Echo Skill team",
+    "zh-tw": "聲骸隊",
+    "zh-cn": "声骸队",
+    "ja": "音骸スキル編成",
+    "ko": "에코 어빌리티 파티"
+   },
+   "members": [
+    [
+     "西格莉卡"
+    ],
+    [
+     "仇远"
+    ],
+    [
+     "莉莉"
+    ]
+   ]
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "tip",
+   "at": 8,
+   "topic": "play",
+   "text": {
+    "en": "白衣问道's whole sequence: open with Resonance Skill, hold Normal Attack into her Heavy Attack, and once it ends use her Echo and Resonance Liberation and swap out.",
+    "zh-tw": "白衣问道的完整手法：起手按共鳴技能，接長按普攻重擊，重擊結束後放聲骸、開大招就可以切人。",
+    "zh-cn": "白衣问道的完整手法：起手按共鸣技能，接长按普攻重击，重击结束后放声骸、开大招就可以切人。",
+    "ja": "白衣问道の操作はこれだけ：共鳴スキルから始め、通常攻撃長押しで重撃につなぎ、重撃が終わったら音骸と共鳴解放を使って交代する。",
+    "ko": "白衣问道의 조작은 이것뿐이다: 공명 스킬로 시작해 기본 공격을 길게 눌러 강공격으로 잇고, 강공격이 끝나면 에코와 공명 해방을 쓰고 교체한다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "reason",
+   "at": 54,
+   "topic": "play",
+   "text": {
+    "en": "白衣问道 says that even when her Heavy Attack is interrupted it can still be released, so the rotation goes on.",
+    "zh-tw": "白衣问道表示，就算{res:莉莉}被打斷，重擊也能直接放出去，不影響輸出流程。",
+    "zh-cn": "白衣问道表示，就算{res:莉莉}被打断，重击也能直接释放出去，不影响输出流程。",
+    "ja": "白衣问道は、{res:莉莉}が中断されても重撃はそのまま放てるので、流れに影響しないとする。",
+    "ko": "白衣问道는 {res:莉莉}가 끊겨도 강공격은 그대로 나가서 딜 사이클에 영향이 없다고 본다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "reason",
+   "at": 30,
+   "topic": "play",
+   "text": {
+    "en": "白衣问道 notes her Resonance Liberation brings a 4 s shield and 50% damage reduction, enough to stand in a fight for a minute while losing only half HP.",
+    "zh-tw": "白衣问道指出{res:莉莉}開大招後自帶 4 秒護盾和 50% 減傷，可以硬扛一分鐘只掉一半血。",
+    "zh-cn": "白衣问道指出{res:莉莉}开大招后自带 4 秒护盾和 50% 减伤，可以硬扛一分钟只掉一半血。",
+    "ja": "白衣问道は、{res:莉莉}の共鳴解放後には4秒のシールドと50%のダメージ軽減があり、1分間耐えてもHPが半分しか減らないと指摘する。",
+    "ko": "白衣问道는 {res:莉莉}가 공명 해방 후 4초 보호막과 50% 피해 감소를 얻어, 1분을 버텨도 HP가 절반만 줄어든다고 짚는다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "pull",
+   "at": 63,
+   "text": {
+    "en": "白衣问道 says players who value comfort and dislike busy rotations like {res:千咲}'s, or healers as easy to interrupt as {res:穗穗}, should not miss her.",
+    "zh-tw": "白衣问道表示，如果很注重舒適度，特別不喜歡像{res:千咲}那樣操作複雜，或像{res:穗穗}那樣容易被打斷的角色，{res:莉莉}絕對不容錯過。",
+    "zh-cn": "白衣问道表示，如果很注重舒适度，特别不喜欢像{res:千咲}那样操作复杂，或像{res:穗穗}那样容易被打断的角色，{res:莉莉}绝对不容错过。",
+    "ja": "白衣问道は、快適さを重視し、{res:千咲}のような複雑な操作や{res:穗穗}のような中断されやすさが苦手なプレイヤーには{res:莉莉}は見逃せないとする。",
+    "ko": "白衣问道는 편의성을 중시하고 {res:千咲}처럼 조작이 복잡하거나 {res:穗穗}처럼 잘 끊기는 캐릭터를 싫어한다면 {res:莉莉}를 놓쳐선 안 된다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "reason",
+   "at": 77,
+   "topic": "teams",
+   "text": {
+    "en": "白衣问道 adds the condition that you have a Unison or Echo Skill team, as her buffs fall off considerably in other teams.",
+    "zh-tw": "白衣问道補充前提是有同奏隊或聲骸隊，因為在其他隊伍裡她的增益能力會降低不少。",
+    "zh-cn": "白衣问道补充前提是有同奏队或声骸队，因为在其他队伍里她的增益能力会降低不少。",
+    "ja": "白衣问道は、同奏編成か音骸スキル編成があることが前提で、他の編成ではバフ性能がかなり落ちると補足する。",
+    "ko": "白衣问道는 합일 파티나 에코 어빌리티 파티가 있어야 한다는 전제를 달며, 다른 파티에서는 버프 성능이 꽤 떨어진다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "pull",
+   "at": 87,
+   "text": {
+    "en": "In 白衣问道's view her numbers are no qualitative step up from {res:守岸人}, nor clearly above {res:卜灵} at Resonance Chain 6 even in the Unison team, so players who have either lose almost nothing by skipping her.",
+    "zh-tw": "白衣问道認為{res:莉莉}對比{res:守岸人}在數值上沒有質的提升，即使在同奏隊也不比 6 鏈{res:卜灵}顯著，所以有其中之一的玩家不抽她基本毫無影響。",
+    "zh-cn": "白衣问道认为{res:莉莉}对比{res:守岸人}在数值上没有质的提升，即使在同奏队也不比 6 链{res:卜灵}显著，所以有其中之一的玩家不抽她基本毫无影响。",
+    "ja": "白衣问道は、{res:莉莉}は数値面で{res:守岸人}から質的な向上がなく、同奏編成でも共鳴チェーン6の{res:卜灵}を明確に上回らないため、どちらかを持つなら引かなくてもほぼ影響はないとする。",
+    "ko": "白衣问道는 {res:莉莉}가 수치상 {res:守岸人}보다 질적으로 나아지지 않았고, 합일 파티에서도 공명 체인 6 {res:卜灵}보다 뚜렷하지 않아, 둘 중 하나가 있다면 뽑지 않아도 거의 영향이 없다고 본다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "reason",
+   "at": 114,
+   "topic": "team:unison",
+   "text": {
+    "en": "In 白衣问道's Unison-team test with {res:心} and {res:锁暝} at 0+1, three key hits totalled 1,346,097 with {res:守岸人} at 2+1 or 3+1 and 1,286,331 with {res:莉莉} at 0+0, about 95.5%.",
+    "zh-tw": "白衣问道在同奏隊（0+1{res:心}、0+1{res:锁暝}）的實測中，帶 2+1 或 3+1{res:守岸人}時關鍵三段傷害總計 1346097，帶 0+0{res:莉莉}時為 1286331，約為 95.5%。",
+    "zh-cn": "白衣问道在同奏队（0+1{res:心}、0+1{res:锁暝}）的实测中，带 2+1 或 3+1{res:守岸人}时关键三段伤害总计 1346097，带 0+0{res:莉莉}时为 1286331，约为 95.5%。",
+    "ja": "白衣问道の同奏編成テスト（0+1の{res:心}と{res:锁暝}）では、主要3ヒットの合計が2+1または3+1の{res:守岸人}で1346097、0+0の{res:莉莉}で1286331、約95.5%だった。",
+    "ko": "白衣问道의 합일 파티 테스트(0+1 {res:心}, {res:锁暝})에서 핵심 3타 합계는 2+1 또는 3+1 {res:守岸人}일 때 1346097, 0+0 {res:莉莉}일 때 1286331로 약 95.5%였다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "reason",
+   "at": 170,
+   "topic": "team:unison",
+   "text": {
+    "en": "Against {res:守岸人} at 0+0, 白衣问道 puts 0+0 {res:莉莉}'s gain in {res:心}'s Unison team at about 5.5–7.5%, and since she gives no Crit. Rate while {res:守岸人} lets the team reach full Crit., calls her a straight like-for-like swap.",
+    "zh-tw": "白衣问道估算在{res:心}同奏隊中，0+0{res:莉莉}對比 0+0{res:守岸人}提升約 5.5%~7.5%；考慮到{res:莉莉}不給暴擊、帶{res:守岸人}可以滿暴，認為她就是一個純粹的平替。",
+    "zh-cn": "白衣问道估算在{res:心}同奏队中，0+0{res:莉莉}对比 0+0{res:守岸人}提升约 5.5%~7.5%；考虑到{res:莉莉}不给暴击、带{res:守岸人}可以满暴，认为她就是一个纯粹的平替。",
+    "ja": "白衣问道は、{res:心}の同奏編成で0+0の{res:莉莉}は0+0の{res:守岸人}より約5.5%~7.5%上と見積もり、{res:莉莉}はクリティカルを与えず{res:守岸人}なら満クリティカルに届くことも踏まえ、単なる同等の代替だとする。",
+    "ko": "白衣问道는 {res:心} 합일 파티에서 0+0 {res:莉莉}가 0+0 {res:守岸人}보다 약 5.5%~7.5% 높다고 추산하며, {res:莉莉}는 크리티컬을 주지 않고 {res:守岸人}는 크리티컬을 가득 채울 수 있음을 감안해 순수한 동급 대체라고 본다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "reason",
+   "at": 192,
+   "topic": "team:unison",
+   "text": {
+    "en": "白衣问道 counts that the Unison team of 0+1 {res:心} with {res:卜灵} at Resonance Chain 6 deals 94.5% of the damage it does with 0+0 {res:莉莉}, a gain of only about 5%, and in the Electro Flare team the gap is negligible.",
+    "zh-tw": "白衣问道算出 0+1{res:心}同奏隊帶 6 鏈{res:卜灵}也有帶 0+0{res:莉莉}的 94.5%，換成{res:莉莉}只提升約 5%；在電磁隊差距可以忽略不計。",
+    "zh-cn": "白衣问道算出 0+1{res:心}同奏队带 6 链{res:卜灵}也有带 0+0{res:莉莉}的 94.5%，换成{res:莉莉}只提升约 5%；在电磁队差距可以忽略不计。",
+    "ja": "白衣问道の計算では、0+1の{res:心}の同奏編成で共鳴チェーン6の{res:卜灵}を入れても0+0の{res:莉莉}の94.5%に達し、{res:莉莉}に替えても約5%の向上にとどまる。電磁編成では差は無視できる。",
+    "ko": "白衣问道의 계산으로는 0+1 {res:心} 합일 파티에 공명 체인 6 {res:卜灵}를 넣어도 0+0 {res:莉莉}의 94.5%에 이르러, {res:莉莉}로 바꿔도 약 5% 향상에 그친다. 전자 파티에서는 차이를 무시할 수 있다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "reason",
+   "at": 230,
+   "topic": "team:echo",
+   "text": {
+    "en": "白衣问道 also tested the Echo Skill team: 0+0 {res:莉莉} in place of 0+0 {res:守岸人} gains about 5%.",
+    "zh-tw": "白衣问道也測試了聲骸隊：0+0{res:莉莉}替換 0+0{res:守岸人}，最終提升也是約 5%。",
+    "zh-cn": "白衣问道也测试了声骸队：0+0{res:莉莉}替换 0+0{res:守岸人}，最终提升也是约 5%。",
+    "ja": "白衣问道は音骸スキル編成もテストし、0+0の{res:守岸人}を0+0の{res:莉莉}に替えた向上はやはり約5%だった。",
+    "ko": "白衣问道는 에코 어빌리티 파티도 테스트했으며, 0+0 {res:守岸人}를 0+0 {res:莉莉}로 바꾼 향상은 역시 약 5%였다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "pull",
+   "at": 216,
+   "text": {
+    "en": "白衣问道's conclusion: whether in the Unison or Echo Skill team, 0+0 {res:莉莉} is a like-for-like replacement for 0+0 {res:守岸人}, with conservative numbers.",
+    "zh-tw": "白衣问道的結論：0+0{res:莉莉}無論在同奏隊還是聲骸隊替換 0+0{res:守岸人}，都只是平替，數值偏保守。",
+    "zh-cn": "白衣问道的结论：0+0{res:莉莉}无论在同奏队还是声骸队替换 0+0{res:守岸人}，都只是平替，数值偏保守。",
+    "ja": "白衣问道の結論：同奏編成でも音骸スキル編成でも、0+0の{res:莉莉}は0+0の{res:守岸人}と同等の代替にすぎず、数値は控えめ。",
+    "ko": "白衣问道의 결론: 합일 파티든 에코 어빌리티 파티든 0+0 {res:莉莉}는 0+0 {res:守岸人}의 동급 대체일 뿐이며 수치는 보수적이다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "pull",
+   "at": 240,
+   "text": {
+    "en": "On numbers alone 白衣问道 finds a main DPS's Resonance Chain better value, but since a separate healer can fill two teams, pulling 0+0 {res:莉莉} pays off for players still short of a healer in Matrix.",
+    "zh-tw": "白衣问道認為單看數值不如給主 C 加共鳴鏈，但主 C 共鳴鏈只能用一次，獨立的奶媽可以用兩次，所以矩陣裡還缺奶媽的話，抽個 0+0{res:莉莉}肯定是賺的。",
+    "zh-cn": "白衣问道认为单看数值不如给主 C 加共鸣链，但主 C 共鸣链只能用一次，独立的奶妈可以用两次，所以矩阵里还缺奶妈的话，抽个 0+0{res:莉莉}肯定是赚的。",
+    "ja": "白衣问道は、数値だけならメインアタッカーの共鳴チェーンの方が得だが、それは1回しか使えず独立したヒーラーは2回使えるので、矩陣でヒーラーが足りないなら0+0の{res:莉莉}を引くのは得だとする。",
+    "ko": "白衣问道는 수치만 보면 메인 딜러의 공명 체인이 낫지만, 그건 한 번만 쓰이고 독립된 힐러는 두 번 쓰이므로, 매트릭스에서 힐러가 부족하다면 0+0 {res:莉莉}를 뽑는 것이 확실히 이득이라고 본다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "pull",
+   "at": 252,
+   "text": {
+    "en": "白衣问道 adds that her comfort and resistance to interruption improve play far more than any other healer's, above all for casual and less skilled players.",
+    "zh-tw": "白衣问道補充，{res:莉莉}的舒適度和抗打斷帶來的實戰體驗提升是其他奶媽無法相比的，對休閒玩家和手法一般的玩家尤其大。",
+    "zh-cn": "白衣问道补充，{res:莉莉}的舒适度和抗打断带来的实战体验提升是其他奶妈无法相比的，对休闲玩家和手法一般的玩家尤其大。",
+    "ja": "白衣问道は、{res:莉莉}の快適さと中断耐性による実戦体験の向上は他のヒーラーと比べものにならず、特にカジュアル層や操作が普通のプレイヤーには大きいと補足する。",
+    "ko": "白衣问道는 {res:莉莉}의 편의성과 끊기지 않는 성능이 주는 실전 체감 향상은 다른 힐러와 비교가 안 되며, 특히 캐주얼 플레이어와 조작이 평범한 플레이어에게 크다고 덧붙인다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "pull",
+   "at": 267,
+   "text": {
+    "en": "白衣问道's advice: if your {res:守岸人} need not go to another team, or you have {res:卜灵} at Resonance Chain 6, you can skip her on numbers; if you value ease of play, she is in a class of her own among healers.",
+    "zh-tw": "白衣问道的抽取建議：如果{res:守岸人}不需要去別的隊伍，或者有 6 鏈{res:卜灵}，從數值角度可以跳過；如果很注重操作舒適度和容易程度，{res:莉莉}在奶媽裡是獨一檔。",
+    "zh-cn": "白衣问道的抽取建议：如果{res:守岸人}不需要去别的队伍，或者有 6 链{res:卜灵}，从数值角度可以跳过；如果很注重操作舒适度和容易程度，{res:莉莉}在奶妈里是独一档。",
+    "ja": "白衣问道の助言：{res:守岸人}を他の編成に回す必要がないか、共鳴チェーン6の{res:卜灵}がいるなら数値面では見送ってよい。操作の快適さと手軽さを重視するなら、{res:莉莉}はヒーラーの中で別格。",
+    "ko": "白衣问道의 조언: {res:守岸人}를 다른 파티에 보낼 필요가 없거나 공명 체인 6 {res:卜灵}가 있다면 수치상 건너뛰어도 된다. 조작 편의성과 쉬움을 중시한다면 {res:莉莉}는 힐러 중 독보적이다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "pull",
+   "at": 282,
+   "text": {
+    "en": "白衣问道 gives her a recommendation rating of 4.5 stars, recommended for players who value comfort, those short of a healer in Matrix, and those who pull for characters they like.",
+    "zh-tw": "白衣问道給出推薦指數 4.5 星，推薦人群是注重舒適度和矩陣缺奶媽的玩家，以及 XP 黨。",
+    "zh-cn": "白衣问道给出推荐指数 4.5 星，推荐人群是注重舒适度和矩阵缺奶妈的玩家，以及 XP 党。",
+    "ja": "白衣问道のおすすめ度は星4.5で、快適さを重視するプレイヤー、矩陣でヒーラーが足りないプレイヤー、好みでキャラを引くプレイヤーに勧める。",
+    "ko": "白衣问道의 추천 지수는 별 4.5개이며, 편의성을 중시하는 플레이어, 매트릭스에서 힐러가 부족한 플레이어, 취향으로 캐릭터를 뽑는 플레이어에게 추천한다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "pull",
+   "at": 300,
+   "text": {
+    "en": "For players who do not much like using 4-star healers such as {res:白芷} and {res:卜灵}, 白衣问道 says pulling {res:莉莉} is no loss.",
+    "zh-tw": "白衣问道表示，如果平時不是很喜歡用{res:白芷}、{res:卜灵}這類四星奶媽，抽一個{res:莉莉}絕對不虧。",
+    "zh-cn": "白衣问道表示，如果平时不是很喜欢用{res:白芷}、{res:卜灵}这类四星奶妈，抽一个{res:莉莉}绝对不亏。",
+    "ja": "白衣问道は、{res:白芷}や{res:卜灵}のような星4ヒーラーをあまり使いたくないなら、{res:莉莉}を引いて損はないとする。",
+    "ko": "白衣问道는 {res:白芷}나 {res:卜灵} 같은 4성 힐러를 별로 쓰고 싶지 않다면 {res:莉莉}를 뽑아도 손해가 없다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "pull",
+   "at": 312,
+   "text": {
+    "en": "白衣问道 sees no need to pull healers' Resonance Chains: her {chain:2} adds only about 10% for the team, against 30–40% from a main DPS's {chain:2}.",
+    "zh-tw": "白衣问道個人認為奶媽的共鳴鏈都沒有抽取必要：{res:莉莉}二鏈全隊提升也就 10% 左右，對比主 C 二鏈 30% 甚至 40% 的提升相形見絀。",
+    "zh-cn": "白衣问道个人认为奶妈的共鸣链都没有抽取必要：{res:莉莉}二链全队提升也就 10% 左右，对比主 C 二链 30% 甚至 40% 的提升相形见绌。",
+    "ja": "白衣问道はヒーラーの共鳴チェーンを引く必要はないとする：{res:莉莉}の{chain:2}はチーム全体で約10%にとどまり、メインアタッカーの{chain:2}の30~40%に遠く及ばない。",
+    "ko": "白衣问道는 힐러의 공명 체인은 뽑을 필요가 없다고 본다: {res:莉莉}의 {chain:2}는 파티 전체 약 10%에 그쳐, 메인 딜러 {chain:2}의 30~40%에 크게 못 미친다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "gain",
+   "at": 326,
+   "item": {
+    "chain": 1
+   },
+   "value": {
+    "en": "1%–3%",
+    "zh-tw": "1%~3%",
+    "zh-cn": "1%~3%",
+    "ja": "1%~3%",
+    "ko": "1%~3%"
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "gain",
+   "at": 326,
+   "item": {
+    "chain": 2
+   },
+   "value": {
+    "en": "10% in the Echo Skill team, 12.5% in the Unison team",
+    "zh-tw": "聲骸隊 10%，同奏隊 12.5%",
+    "zh-cn": "声骸队 10%，同奏队 12.5%",
+    "ja": "音骸スキル編成で10%、同奏編成で12.5%",
+    "ko": "에코 어빌리티 파티 10%, 합일 파티 12.5%"
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "gain",
+   "at": 326,
+   "item": {
+    "chain": 3
+   },
+   "value": {
+    "en": "Faster start, like {res:莫宁}'s and {res:守岸人}'s Resonance Chain 3",
+    "zh-tw": "加速啟動，類似{res:莫宁}和{res:守岸人}的 3 鏈",
+    "zh-cn": "加速启动，类似{res:莫宁}和{res:守岸人}的 3 链",
+    "ja": "立ち上がりが速くなる。{res:莫宁}や{res:守岸人}の共鳴チェーン3に近い",
+    "ko": "시작이 빨라진다. {res:莫宁}와 {res:守岸人}의 공명 체인 3과 비슷"
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "gain",
+   "at": 326,
+   "item": {
+    "chain": 4
+   },
+   "value": {
+    "en": "More survivability",
+    "zh-tw": "加生存",
+    "zh-cn": "加生存",
+    "ja": "生存力が上がる",
+    "ko": "생존력 증가"
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "gain",
+   "at": 326,
+   "item": {
+    "chain": 5
+   },
+   "value": {
+    "en": "Better grouping of enemies",
+    "zh-tw": "加聚怪",
+    "zh-cn": "加聚怪",
+    "ja": "敵の引き寄せが強化される",
+    "ko": "적 모으기 강화"
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "gain",
+   "at": 326,
+   "item": {
+    "chain": 6
+   },
+   "value": {
+    "en": "Raises her own damage, like {res:守岸人}'s Resonance Chain 6; no practical value in 白衣问道's view",
+    "zh-tw": "增加{res:莉莉}自身輸出，等同{res:守岸人} 6 鏈，白衣问道認為無實際意義",
+    "zh-cn": "增加{res:莉莉}自身输出，等同{res:守岸人} 6 链，白衣问道认为无实际意义",
+    "ja": "{res:莉莉}自身の火力が上がる。{res:守岸人}の共鳴チェーン6と同様で、白衣问道は実質的な意味はないとする",
+    "ko": "{res:莉莉} 자신의 화력이 오른다. {res:守岸人}의 공명 체인 6과 같으며, 白衣问道는 실질적 의미가 없다고 본다"
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "pull",
+   "reply": 319943901585,
+   "text": {
+    "en": "In the pinned comment 白衣问道 advises {res:心} players without {res:守岸人} to pull her, and sums her up as unbeatable comfort with ordinary numbers: about 5.5% gain replacing {res:守岸人} in either the Unison or the Echo Skill team.",
+    "zh-tw": "白衣问道在置頂留言特別提醒，有{res:心}而沒有{res:守岸人}的玩家最好抽一個；省流是舒適度無敵但數值一般，進同奏隊和聲骸隊替換{res:守岸人}都只有 5.5% 左右的提升。",
+    "zh-cn": "白衣问道在置顶评论特别提醒，有{res:心}而没有{res:守岸人}的玩家最好抽一个；省流是舒适度无敌但数值一般，进同奏队和声骸队替换{res:守岸人}都只有 5.5% 左右的提升。",
+    "ja": "白衣问道は固定コメントで、{res:心}がいて{res:守岸人}がいないプレイヤーは引くのがよいとし、要点は快適さは無敵だが数値は普通で、同奏編成でも音骸スキル編成でも{res:守岸人}と入れ替えた向上は約5.5%だとまとめる。",
+    "ko": "白衣问道는 고정 댓글에서 {res:心}가 있고 {res:守岸人}가 없는 플레이어는 뽑는 게 좋다고 하며, 요약하면 편의성은 최강이지만 수치는 평범해 합일 파티든 에코 어빌리티 파티든 {res:守岸人}를 대체한 향상은 약 5.5%라고 정리한다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "pull",
+   "reply": 319943901585,
+   "text": {
+    "en": "白衣问道's pinned comment calls her the simplest healer so far, well ahead of {res:穗穗}, {res:莫宁} and {res:守岸人}, and best suited to less skilled players or those who dislike hassle.",
+    "zh-tw": "白衣问道在置頂留言稱{res:莉莉}是最簡單的奶媽，遠勝{res:穗穗}、{res:莫宁}、{res:守岸人}，特別適合手法一般或不喜歡麻煩的玩家。",
+    "zh-cn": "白衣问道在置顶评论称{res:莉莉}是最简单的奶妈，远胜{res:穗穗}、{res:莫宁}、{res:守岸人}，特别适合手法一般或不喜欢麻烦的玩家。",
+    "ja": "白衣问道は固定コメントで、{res:莉莉}は最も簡単なヒーラーで{res:穗穗}・{res:莫宁}・{res:守岸人}を大きく上回り、操作が普通のプレイヤーや面倒を嫌うプレイヤーに特に向くとする。",
+    "ko": "白衣问道는 고정 댓글에서 {res:莉莉}가 가장 쉬운 힐러로 {res:穗穗}, {res:莫宁}, {res:守岸人}보다 훨씬 낫고, 조작이 평범하거나 번거로운 것을 싫어하는 플레이어에게 특히 맞는다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-lily",
+   "kind": "pull",
+   "reply": 319943901585,
+   "text": {
+    "en": "白衣问道's pinned comment adds that a limited healer at 0+0 is never a loss as long as you have a team she can join.",
+    "zh-tw": "白衣问道在置頂留言補充，限定奶媽抽個 0+0，只要有隊伍可以進，怎麼算都不虧。",
+    "zh-cn": "白衣问道在置顶评论补充，限定奶妈抽个 0+0，只要有队伍可以进，怎么算都不亏。",
+    "ja": "白衣问道は固定コメントで、限定ヒーラーを0+0で引くのは、入れる編成さえあればどう考えても損はないと補足する。",
+    "ko": "白衣问道는 고정 댓글에서 한정 힐러를 0+0으로 뽑는 것은 들어갈 파티만 있다면 어떻게 따져도 손해가 아니라고 덧붙인다."
+   }
+  },
+  {
+   "source": "changfeng-lily-echo-rotation",
+   "kind": "team",
+   "at": 4,
+   "key": "echo-swap",
+   "label": {
+    "en": "Echo Skill team (25 s quick-swap)",
+    "zh-tw": "聲骸隊 25 秒輪切",
+    "zh-cn": "声骸队 25 秒轮切",
+    "ja": "音骸スキル編成（25秒クイック交代）",
+    "ko": "에코 어빌리티 파티 (25초 빠른 교대)"
+   },
+   "members": [
+    [
+     "西格莉卡"
+    ],
+    [
+     "仇远",
+     "洛瑟菈"
+    ],
+    [
+     "莉莉"
+    ]
+   ],
+   "note": {
+    "en": "长风ei calls it a 100k quick-swap rotation of 25 s, rated easy, with 4 swaps in the opener and 3 in the loop; {res:洛瑟菈} is the alternative marked in the pinned comment",
+    "zh-tw": "长风ei稱之為 10 萬輪切、一輪 25 秒，難度簡單，啟動切人 4 次、循環 3 次；{res:洛瑟菈}是置頂留言圖中標註的替代",
+    "zh-cn": "长风ei称之为 10 万轮切、一轮 25 秒，难度简单，启动切人 4 次、循环 3 次；{res:洛瑟菈}是置顶评论图中标注的替代",
+    "ja": "长风eiは10万のクイック交代ローテーション（1周25秒、難易度は簡単、交代は開始4回・ループ3回）と呼ぶ。{res:洛瑟菈}は固定コメントの図に示された代替",
+    "ko": "长风ei는 10만 빠른 교대 순환(한 바퀴 25초, 난이도 쉬움, 교대는 시작 4회·반복 3회)이라 부른다. {res:洛瑟菈}는 고정 댓글 그림에 표시된 대체"
+   }
+  },
+  {
+   "source": "changfeng-lily-echo-rotation",
+   "kind": "build",
+   "at": 23,
+   "weapons": [
+    "安魂",
+    "华彩乐段"
+   ],
+   "sonatas": [
+    "隐世回光"
+   ],
+   "echoes": [
+    "无归的谬误"
+   ],
+   "stats": {
+    "en": "4-COST HP or Healing Bonus; 3-COST Energy Regen; 3-COST Energy Regen or HP; 1-COST HP ×2",
+    "zh-tw": "4C 生命或治療；3C 效率；3C 效率或生命；1C 生命 ×2",
+    "zh-cn": "4C 生命或治疗；3C 效率；3C 效率或生命；1C 生命 ×2",
+    "ja": "4COST HPまたはHP回復効果アップ；3COST 共鳴効率；3COST 共鳴効率またはHP；1COST HP×2",
+    "ko": "4COST HP 또는 치료 효과 보너스; 3COST 공명 효율; 3COST 공명 효율 또는 HP; 1COST HP ×2"
+   },
+   "subs": {
+    "en": "Energy Regen and HP% first, then Crit. DMG and flat HP; Energy Regen 260% or more",
+    "zh-tw": "效率、生命% 優先，其次暴擊傷害、小生命；共鳴效率 260% 以上",
+    "zh-cn": "效率、生命% 优先，其次暴击伤害、小生命；共鸣效率 260% 以上",
+    "ja": "共鳴効率とHP%を優先、次にクリティカルダメージとHP実数値；共鳴効率260%以上",
+    "ko": "공명 효율과 HP%를 우선하고 그다음 크리티컬 피해와 HP 고정값; 공명 효율 260% 이상"
+   },
+   "note": {
+    "en": "For this Echo Skill team, with the 5-piece {sonata:隐世回光}",
+    "zh-tw": "此聲骸隊用，{sonata:隐世回光}五件套",
+    "zh-cn": "此声骸队用，{sonata:隐世回光}五件套",
+    "ja": "この音骸スキル編成用、{sonata:隐世回光}5セット",
+    "ko": "이 에코 어빌리티 파티용, {sonata:隐世回光} 5세트"
+   }
+  },
+  {
+   "source": "changfeng-lily-echo-rotation",
+   "kind": "tip",
+   "at": 5,
+   "topic": "team:echo-swap",
+   "text": {
+    "en": "长风ei asks for at least 120% Energy Regen on {res:西格莉卡} (150% to get her full passive), 133% or more on {res:仇远} and 260% or more on {res:莉莉}.",
+    "zh-tw": "长风ei要求{res:西格莉卡}共鳴效率最低 120%（最好 150% 吃滿被動），{res:仇远} 133% 以上，{res:莉莉} 260% 以上。",
+    "zh-cn": "长风ei要求{res:西格莉卡}共鸣效率最低 120%（最好 150% 吃满被动），{res:仇远} 133% 以上，{res:莉莉} 260% 以上。",
+    "ja": "长风eiは共鳴効率を{res:西格莉卡}は最低120%（パッシブを最大にするなら150%）、{res:仇远}は133%以上、{res:莉莉}は260%以上とする。",
+    "ko": "长风ei는 공명 효율을 {res:西格莉卡} 최소 120%(패시브를 모두 받으려면 150%), {res:仇远} 133% 이상, {res:莉莉} 260% 이상으로 맞추라고 한다."
+   }
+  },
+  {
+   "source": "changfeng-lily-echo-rotation",
+   "kind": "tip",
+   "at": 12,
+   "topic": "team:echo-swap",
+   "text": {
+    "en": "At Chain 0, 长风ei gives {res:仇远} a 3+2 Sonata split with {echo:共鸣回响·芙露德莉斯} as main Echo, whose time-slow effect the creator says greatly improves {res:仇远} in actual combat; from Chain 1 {res:仇远} is not interrupted, so the 5-piece {sonata:轻云出月} is used.",
+    "zh-tw": "长风ei讓 0 鏈{res:仇远}帶 3+2 套裝、首位 4C {echo:共鸣回响·芙露德莉斯}，認為其時緩效果能極大提升實戰體驗；1 鏈以上不怕被打斷，改用{sonata:轻云出月}五件套。",
+    "zh-cn": "长风ei让 0 链{res:仇远}带 3+2 套装、首位 4C {echo:共鸣回响·芙露德莉斯}，认为其时缓效果能极大提升实战体验；1 链以上不怕被打断，改用{sonata:轻云出月}五件套。",
+    "ja": "长风eiは共鳴チェーン0の{res:仇远}に3+2セットとメイン音骸{echo:共鸣回响·芙露德莉斯}を使わせ、その時間減速効果で実戦の使い心地が大きく上がるとする。共鳴チェーン1以上は中断されないので{sonata:轻云出月}5セットにする。",
+    "ko": "长风ei는 공명 체인 0 {res:仇远}에게 3+2 세트와 메인 에코 {echo:共鸣回响·芙露德莉斯}를 쓰게 하며, 그 시간 감속 효과가 실전 체감을 크게 높인다고 본다. 공명 체인 1 이상은 끊기지 않으므로 {sonata:轻云出月} 5세트를 쓴다."
+   }
+  },
+  {
+   "source": "changfeng-lily-echo-rotation",
+   "kind": "rotation",
+   "at": 33,
+   "team": "echo-swap",
+   "text": {
+    "en": "Opening: {res:莉莉} does two Normal Attacks and uses Resonance Skill as her second attack slides back, holds Normal Attack to fill Forte Circuit through Heavy Attacks 1 and 2, then casts Echo and Liberation.",
+    "zh-tw": "開局：{res:莉莉}普攻兩下，第二段普攻往後滑時放共鳴技能，再按住普攻打滿迴路，打完重擊 1、重擊 2 後放聲骸和大招。",
+    "zh-cn": "开局：{res:莉莉}普攻两下，第二段普攻往后滑时放共鸣技能，再按住普攻打满回路，打完重击 1、重击 2 后放声骸和大招。",
+    "ja": "開始：{res:莉莉}は通常攻撃2回、2段目で後ろに滑る時に共鳴スキル、通常攻撃長押しで共鳴回路を満たし重撃1・重撃2を出した後、音骸と共鳴解放。",
+    "ko": "시작: {res:莉莉}는 기본 공격 2회, 2타가 뒤로 미끄러질 때 공명 스킬을 쓰고, 기본 공격을 눌러 공명 회로를 채워 강공격 1·2를 낸 뒤 에코와 공명 해방."
+   }
+  },
+  {
+   "source": "changfeng-lily-echo-rotation",
+   "kind": "rotation",
+   "at": 49,
+   "team": "echo-swap",
+   "text": {
+    "en": "{res:仇远} enters by Intro: hold Resonance Skill, Liberation, two Normal Attacks, Echo and dodge, then three Heavy Attacks to fill Concerto; with {echo:共鸣回响·芙露德莉斯} as main Echo, cast it during the first Heavy Attack instead.",
+    "zh-tw": "變奏{res:仇远}：長按共鳴技能、大招，普攻兩下，放聲骸接閃避，再重擊三次打滿協奏；首位為{echo:共鸣回响·芙露德莉斯}時改在第一段重擊過程中放聲骸。",
+    "zh-cn": "变奏{res:仇远}：长按共鸣技能、大招，普攻两下，放声骸接闪避，再重击三次打满协奏；首位为{echo:共鸣回响·芙露德莉斯}时改在第一段重击过程中放声骸。",
+    "ja": "{res:仇远}が変奏で登場：共鳴スキル長押し、共鳴解放、通常攻撃2回、音骸と回避、重撃3回で協奏エネルギーを満たす。メイン音骸が{echo:共鸣回响·芙露德莉斯}なら1段目の重撃中に音骸を使う。",
+    "ko": "{res:仇远}가 변주로 등장: 공명 스킬 길게 누르기, 공명 해방, 기본 공격 2회, 에코 후 회피, 강공격 3회로 협주 에너지를 채운다. 메인 에코가 {echo:共鸣回响·芙露德莉斯}면 첫 강공격 중에 에코를 쓴다."
+   }
+  },
+  {
+   "source": "changfeng-lily-echo-rotation",
+   "kind": "rotation",
+   "at": 65,
+   "team": "echo-swap",
+   "text": {
+    "en": "{res:西格莉卡} enters by Intro: Echo and Liberation, Resonance Skill, Normal Attacks until the enhanced Normal Attack, Heavy Attack with a dodge to cancel its recovery, Normal Attacks to another enhanced one, then a Heavy Attack while holding Resonance Skill, and Intro {res:莉莉} once the damage is done.",
+    "zh-tw": "變奏{res:西格莉卡}：放聲骸和大招，共鳴技能後一直普攻打出強化普攻，放重擊並在特效出來後閃避取消後搖，再普攻打出強化 A，最後重擊同時長按共鳴技能，傷害打完後變奏{res:莉莉}。",
+    "zh-cn": "变奏{res:西格莉卡}：放声骸和大招，共鸣技能后一直普攻打出强化普攻，放重击并在特效出来后闪避取消后摇，再普攻打出强化 A，最后重击同时长按共鸣技能，伤害打完后变奏{res:莉莉}。",
+    "ja": "{res:西格莉卡}が変奏で登場：音骸と共鳴解放、共鳴スキルの後は通常攻撃で強化通常攻撃まで、重撃はエフェクトが出たら回避で後隙をキャンセル、再び通常攻撃で強化攻撃、最後に共鳴スキル長押しと同時に重撃、ダメージが出終わったら{res:莉莉}へ変奏。",
+    "ko": "{res:西格莉卡}가 변주로 등장: 에코와 공명 해방, 공명 스킬 후 기본 공격으로 강화 기본 공격까지, 강공격은 이펙트가 나오면 회피로 후딜 캔슬, 다시 기본 공격으로 강화 공격, 마지막으로 공명 스킬을 길게 누르며 강공격, 피해가 끝나면 {res:莉莉}로 변주."
+   }
+  },
+  {
+   "source": "changfeng-lily-echo-rotation",
+   "kind": "rotation",
+   "at": 89,
+   "team": "echo-swap",
+   "text": {
+    "en": "Loop: {res:莉莉} enters by Intro, uses Resonance Skill, holds Normal Attack to fill and spend Forte Circuit, then casts Echo and Liberation.",
+    "zh-tw": "循環：變奏{res:莉莉}放共鳴技能，然後一直按住普攻，打滿迴路並消耗後放聲骸和大招。",
+    "zh-cn": "循环：变奏{res:莉莉}放共鸣技能，然后一直按住普攻，打满回路并消耗后放声骸和大招。",
+    "ja": "ループ：{res:莉莉}が変奏で登場し共鳴スキル、通常攻撃を押し続けて共鳴回路を満たして消費し、音骸と共鳴解放。",
+    "ko": "반복: {res:莉莉}가 변주로 등장해 공명 스킬을 쓰고, 기본 공격을 계속 눌러 공명 회로를 채우고 소모한 뒤 에코와 공명 해방."
+   }
+  },
+  {
+   "source": "changfeng-lily-echo-rotation",
+   "kind": "rotation",
+   "at": 102,
+   "team": "echo-swap",
+   "text": {
+    "en": "{res:仇远} enters by Intro: hold Resonance Skill, Liberation, two Normal Attacks and Heavy Attacks, casting Echo during the Heavy Attack.",
+    "zh-tw": "變奏{res:仇远}：長按共鳴技能、大招，普攻兩下接重擊，重擊過程中放聲骸。",
+    "zh-cn": "变奏{res:仇远}：长按共鸣技能、大招，普攻两下接重击，重击过程中放声骸。",
+    "ja": "{res:仇远}が変奏で登場：共鳴スキル長押し、共鳴解放、通常攻撃2回から重撃、重撃中に音骸。",
+    "ko": "{res:仇远}가 변주로 등장: 공명 스킬 길게 누르기, 공명 해방, 기본 공격 2회 후 강공격, 강공격 중 에코."
+   }
+  },
+  {
+   "source": "changfeng-lily-echo-rotation",
+   "kind": "rotation",
+   "at": 113,
+   "team": "echo-swap",
+   "text": {
+    "en": "{res:西格莉卡} enters by Intro and repeats her opening sequence, ending with a Heavy Attack while holding Resonance Skill, then Intro {res:莉莉} to continue the loop.",
+    "zh-tw": "變奏{res:西格莉卡}重複開局流程，最後重擊加長按共鳴技能，接著變奏{res:莉莉}繼續循環。",
+    "zh-cn": "变奏{res:西格莉卡}重复开局流程，最后重击加长按共鸣技能，接着变奏{res:莉莉}继续循环。",
+    "ja": "{res:西格莉卡}は変奏で登場し開始時の流れを繰り返し、最後に共鳴スキル長押しと重撃、続けて{res:莉莉}へ変奏してループを続ける。",
+    "ko": "{res:西格莉卡}는 변주로 등장해 시작 때의 흐름을 반복하고, 마지막에 공명 스킬을 길게 누르며 강공격한 뒤 {res:莉莉}로 변주해 반복을 이어 간다."
+   }
+  },
+  {
+   "source": "changfeng-lily-echo-rotation",
+   "kind": "rotation",
+   "reply": 323713523936,
+   "team": "echo-swap",
+   "text": {
+    "en": "In the pinned comment 长风ei notes that the {res:仇远} and {res:洛瑟菈} versions are both quick-swap; the chart has {res:洛瑟菈} hold Resonance Skill, then Echo, dodge and Liberation, then hold Normal Attack.",
+    "zh-tw": "长风ei在置頂留言說明{res:仇远}版和{res:洛瑟菈}版都是輪切；圖中{res:洛瑟菈}的流程為長按共鳴技能，聲骸、閃避、大招，再長按普攻。",
+    "zh-cn": "长风ei在置顶评论说明{res:仇远}版和{res:洛瑟菈}版都是轮切；图中{res:洛瑟菈}的流程为长按共鸣技能，声骸、闪避、大招，再长按普攻。",
+    "ja": "长风eiは固定コメントで、{res:仇远}版も{res:洛瑟菈}版もクイック交代だと補足。図では{res:洛瑟菈}は共鳴スキル長押し、音骸・回避・共鳴解放、通常攻撃長押しの順。",
+    "ko": "长风ei는 고정 댓글에서 {res:仇远} 버전과 {res:洛瑟菈} 버전 모두 빠른 교대라고 덧붙였다. 그림에서 {res:洛瑟菈}는 공명 스킬 길게 누르기, 에코·회피·공명 해방, 기본 공격 길게 누르기 순이다."
+   }
+  },
+  {
+   "source": "changfeng-lily-echo-rotation",
+   "kind": "reason",
+   "reply": 324138332336,
+   "topic": "team:echo-swap",
+   "text": {
+    "en": "Asked why {res:仇远} holds Resonance Skill, 长风ei answers that the held version's attack carries on by itself after it is cast.",
+    "zh-tw": "被問到{res:仇远}為何長按共鳴技能，长风ei回答長按的攻擊是脫手的。",
+    "zh-cn": "被问到{res:仇远}为何长按共鸣技能，长风ei回答长按的攻击是脱手的。",
+    "ja": "{res:仇远}がなぜ共鳴スキルを長押しするのかと聞かれ、长风eiは長押し版の攻撃は手を離れて続くと答えている。",
+    "ko": "{res:仇远}가 왜 공명 스킬을 길게 누르느냐는 질문에 长风ei는 길게 누른 공격은 시전 후 저절로 이어진다고 답했다."
+   }
+  },
+  {
+   "source": "changfeng-lily-echo-rotation",
+   "kind": "tip",
+   "reply": 323934028448,
+   "topic": "team:echo-swap",
+   "text": {
+    "en": "When the team with a Chain 3 {res:莉莉} runs so fast that it waits on a Liberation cooldown, 长风ei suggests the advanced rotation, or one more enhanced Normal Attack at the end of the sequence.",
+    "zh-tw": "帶 3 鏈{res:莉莉}時打得太快、卡大招冷卻，长风ei建議改打進階軸，或在流程最後多打一次強化普攻。",
+    "zh-cn": "带 3 链{res:莉莉}时打得太快、卡大招冷却，长风ei建议改打进阶轴，或在流程最后多打一次强化普攻。",
+    "ja": "共鳴チェーン3の{res:莉莉}で速すぎて共鳴解放のクールタイム待ちになる場合、长风eiは上級ローテーションにするか、流れの最後に強化通常攻撃をもう1回入れるよう勧める。",
+    "ko": "공명 체인 3 {res:莉莉}로 너무 빨라 공명 해방 쿨타임에 걸리면, 长风ei는 심화 순환을 쓰거나 흐름 끝에 강화 기본 공격을 한 번 더 넣으라고 한다."
+   }
+  },
+  {
+   "source": "changfeng-lily-echo-rotation",
+   "kind": "pull",
+   "reply": 323742033984,
+   "text": {
+    "en": "For this team, asked to choose between {res:仇远}'s and {res:莉莉}'s signature weapons, 长风ei picks {res:莉莉}'s {weapon:安魂}: its buff is 24% Echo DMG against 20% for {res:仇远}'s.",
+    "zh-tw": "被問到這隊{res:仇远}和{res:莉莉}的專武二選一，长风ei選{res:莉莉}的{weapon:安魂}：它的拐力是 24% 聲骸增傷，{res:仇远}專武只有 20%。",
+    "zh-cn": "被问到这队{res:仇远}和{res:莉莉}的专武二选一，长风ei选{res:莉莉}的{weapon:安魂}：它的拐力是 24% 声骸增伤，{res:仇远}专武只有 20%。",
+    "ja": "この編成で{res:仇远}と{res:莉莉}の専用武器どちらかと聞かれ、长风eiは{res:莉莉}の{weapon:安魂}を選ぶ。バフが音骸ダメージ24%で、{res:仇远}の専用武器は20%だからだ。",
+    "ko": "이 파티에서 {res:仇远}와 {res:莉莉}의 전용 무기 중 무엇을 고를지 묻자, 长风ei는 {res:莉莉}의 {weapon:安魂}을 고른다. 버프가 에코 피해 24%로 {res:仇远} 전용 무기의 20%보다 높기 때문이다."
+   }
+  },
+  {
+   "source": "qingchen-lily-unison-rotation",
+   "kind": "team",
+   "at": 1,
+   "key": "unison",
+   "label": {
+    "en": "Unison team (easy rotation)",
+    "zh-tw": "同奏隊輪椅軸",
+    "zh-cn": "同奏队轮椅轴",
+    "ja": "同奏編成（簡単ローテーション）",
+    "ko": "합일 파티 (쉬운 순환)"
+   },
+   "members": [
+    [
+     "心"
+    ],
+    [
+     "锁暝"
+    ],
+    [
+     "莉莉"
+    ]
+   ],
+   "note": {
+    "en": "清晨不易 plays all three at Chain 0 and calls the inputs simple",
+    "zh-tw": "清晨不易的三名角色都是 0 鏈，並表示手法也很簡單",
+    "zh-cn": "清晨不易的三名角色都是 0 链，并表示手法也很简单",
+    "ja": "清晨不易の3人はいずれも共鳴チェーン0で、操作も簡単だとする",
+    "ko": "清晨不易의 세 캐릭터는 모두 공명 체인 0이며, 조작도 간단하다고 한다"
+   }
+  },
+  {
+   "source": "qingchen-lily-unison-rotation",
+   "kind": "rotation",
+   "at": 6,
+   "team": "unison",
+   "text": {
+    "en": "Opening: after {res:心} starts, swap to {res:莉莉}; after Normal Attack 3 use Resonance Skill and Echo, keep the left mouse button held until her special gauge is full and the Heavy Attack goes out, then cast Liberation at once.",
+    "zh-tw": "開局：{res:心}起手後切到{res:莉莉}，打出普攻第 3 段後放共鳴技能和聲骸，滑鼠左鍵全程按住，等特殊能量條蓄滿放出重擊，立刻接大招。",
+    "zh-cn": "开局：{res:心}起手后切到{res:莉莉}，打出普攻第 3 段后放共鸣技能和声骸，鼠标左键全程按住，等特殊能量条蓄满放出重击，立刻接大招。",
+    "ja": "開始：{res:心}で始動した後{res:莉莉}に交代し、通常攻撃3段目の後に共鳴スキルと音骸、左クリックを押し続けて特殊ゲージが溜まり重撃が出たら、すぐ共鳴解放。",
+    "ko": "시작: {res:心}로 시동한 뒤 {res:莉莉}로 교체해 기본 공격 3단 후 공명 스킬과 에코를 쓰고, 마우스 왼쪽 버튼을 계속 눌러 특수 게이지가 차서 강공격이 나가면 바로 공명 해방."
+   }
+  },
+  {
+   "source": "qingchen-lily-unison-rotation",
+   "kind": "tip",
+   "at": 14,
+   "topic": "team:unison",
+   "text": {
+    "en": "清晨不易 times this opening at between about 6.5 and 7.5 seconds.",
+    "zh-tw": "清晨不易算過這段啟動時間，大約在 6.5 到 7.5 秒之間。",
+    "zh-cn": "清晨不易算过这段启动时间，大约在 6.5 到 7.5 秒之间。",
+    "ja": "清晨不易の計算では、この始動はおよそ6.5〜7.5秒。",
+    "ko": "清晨不易의 계산으로는 이 시동이 약 6.5~7.5초 걸린다."
+   }
+  },
+  {
+   "source": "qingchen-lily-unison-rotation",
+   "kind": "rotation",
+   "at": 18,
+   "team": "unison",
+   "text": {
+    "en": "As her Liberation ends, swap straight to slot 2: {res:锁暝} enters and casts her Liberation.",
+    "zh-tw": "大招結束立刻切到 2 號位：{res:锁暝}進場放一個大招。",
+    "zh-cn": "大招结束立马切到 2 号位：{res:锁暝}进场放一个大招。",
+    "ja": "共鳴解放が終わったらすぐ2番に交代：{res:锁暝}が登場して共鳴解放。",
+    "ko": "공명 해방이 끝나면 바로 2번 슬롯으로 교체: {res:锁暝}가 등장해 공명 해방을 쓴다."
+   }
+  },
+  {
+   "source": "qingchen-lily-unison-rotation",
+   "kind": "rotation",
+   "at": 24,
+   "team": "unison",
+   "text": {
+    "en": "When her Liberation ends, swap to {res:心}: Echo, Normal Attacks, dodge where possible and follow a dodge with a Heavy Attack; after the first Heavy Attack stage, cast Liberation.",
+    "zh-tw": "大招結束立刻切{res:心}進場：聲骸、普攻，能閃就閃，閃了就接一個重擊；第一段重擊打出後放大招。",
+    "zh-cn": "大招结束立马切{res:心}进场：声骸、平 A，能闪就闪，闪了就接一个重击；第一段重击打出来以后放大招。",
+    "ja": "共鳴解放が終わったら{res:心}に交代：音骸、通常攻撃、回避できるなら回避し、回避後は重撃。重撃1段目の後に共鳴解放。",
+    "ko": "공명 해방이 끝나면 {res:心}로 교체: 에코, 기본 공격, 피할 수 있으면 회피하고 회피 뒤 강공격; 강공격 1단 후 공명 해방."
+   }
+  },
+  {
+   "source": "qingchen-lily-unison-rotation",
+   "kind": "rotation",
+   "at": 33,
+   "team": "unison",
+   "text": {
+    "en": "As {res:心}'s Liberation ends, swap back to {res:锁暝} by Unison and Normal Attack until her special gauge is full, then use her enhanced Resonance Skill.",
+    "zh-tw": "{res:心}大招結束時，同奏切回{res:锁暝}繼續普攻，把她的特殊能量條打滿後使用強化共鳴技能。",
+    "zh-cn": "{res:心}大招结束时，同奏切回{res:锁暝}继续平 A，把她的特殊能量条 A 满以后使用强化 E 技能。",
+    "ja": "{res:心}の共鳴解放が終わったら、同奏で{res:锁暝}に戻して通常攻撃で特殊ゲージを満たし、強化共鳴スキルを使う。",
+    "ko": "{res:心}의 공명 해방이 끝나면 합일로 {res:锁暝}에게 돌아가 기본 공격으로 특수 게이지를 채운 뒤 강화 공명 스킬을 쓴다."
+   }
+  },
+  {
+   "source": "qingchen-lily-unison-rotation",
+   "kind": "rotation",
+   "at": 42,
+   "team": "unison",
+   "text": {
+    "en": "Once {res:锁暝}'s automatic attacks are done, cast her Echo and swap to {res:心}: Normal Attack 1 to 4, a Heavy Attack, the second-stage Heavy Attack, then Liberation.",
+    "zh-tw": "{res:锁暝}的自動攻擊打完後放聲骸，切{res:心}進場：普攻一二三四段、重擊、二段重擊，再放大招。",
+    "zh-cn": "{res:锁暝}的自动攻击打完以后放声骸，切{res:心}进场：平 A 一二三四、重击、二段重击，再放大招。",
+    "ja": "{res:锁暝}の自動攻撃が終わったら音骸を使い、{res:心}に交代：通常攻撃1〜4段、重撃、2段目の重撃、そして共鳴解放。",
+    "ko": "{res:锁暝}의 자동 공격이 끝나면 에코를 쓰고 {res:心}로 교체: 기본 공격 1~4단, 강공격, 2단 강공격, 그리고 공명 해방."
+   }
+  },
+  {
+   "source": "qingchen-lily-unison-rotation",
+   "kind": "rotation",
+   "at": 60,
+   "team": "unison",
+   "text": {
+    "en": "Then {res:莉莉} enters: hold the left mouse button and Resonance Skill, she uses her derived Heavy Attack very quickly, and right after its second stage lands cast Liberation; from there the cycle repeats.",
+    "zh-tw": "接著{res:莉莉}進場：按住滑鼠左鍵放共鳴技能，她會很快打出派生重擊，第二段砸出去後立刻放大招；之後無限循環。",
+    "zh-cn": "随后{res:莉莉}进场：按住鼠标左键放 E，她会特别快就使用派生重击，第二段砸出去立马一个大招；后面就无限循环。",
+    "ja": "続いて{res:莉莉}が登場：左クリックを押したまま共鳴スキル、派生重撃がすぐ出るので、2段目を叩きつけたらすぐ共鳴解放。以後はこれを繰り返す。",
+    "ko": "이어서 {res:莉莉} 등장: 마우스 왼쪽 버튼을 누른 채 공명 스킬을 쓰면 파생 강공격이 금방 나가고, 2단이 내려꽂히면 바로 공명 해방; 이후 계속 반복한다."
+   }
+  },
+  {
+   "source": "qingchen-lily-unison-rotation",
+   "kind": "tip",
+   "at": 79,
+   "topic": "team:unison",
+   "text": {
+    "en": "清晨不易's 0+1 {res:锁暝} uses {sonata:轻云出月} with {echo:无常凶鹭}; the creator says that with her signature weapon the same Echo set as {res:心}, {sonata:衔梦照世之心}, also works.",
+    "zh-tw": "清晨不易的 0+1 {res:锁暝}帶{sonata:轻云出月}、首位{echo:无常凶鹭}；並表示有專武時，帶和{res:心}相同的聲骸套{sonata:衔梦照世之心}也可以。",
+    "zh-cn": "清晨不易的 0+1 {res:锁暝}带{sonata:轻云出月}、首位{echo:无常凶鹭}；并表示有专武时，带和{res:心}相同的声骸套{sonata:衔梦照世之心}也可以。",
+    "ja": "清晨不易の0+1の{res:锁暝}は{sonata:轻云出月}とメイン音骸{echo:无常凶鹭}。専用武器があれば{res:心}と同じ{sonata:衔梦照世之心}でもよいとする。",
+    "ko": "清晨不易의 0+1 {res:锁暝}는 {sonata:轻云出月}와 메인 에코 {echo:无常凶鹭}를 쓰며, 전용 무기가 있으면 {res:心}와 같은 {sonata:衔梦照世之心}도 된다고 한다."
+   }
+  },
+  {
+   "source": "qingchen-lily-unison-rotation",
+   "kind": "build",
+   "at": 84,
+   "weapons": [
+    "安魂"
+   ],
+   "sonatas": [
+    "茜染怀想之花"
+   ],
+   "echoes": [
+    "解形煞"
+   ],
+   "note": {
+    "en": "Unison team, at 0+1; 清晨不易 says she must use this Echo set",
+    "zh-tw": "同奏隊，0+1；清晨不易說聲骸一定要帶這一套",
+    "zh-cn": "同奏队，0+1；清晨不易说声骸一定要带这一套",
+    "ja": "同奏編成、0+1。清晨不易は音骸は必ずこのセットにするべきだとする",
+    "ko": "합일 파티, 0+1; 清晨不易는 에코는 반드시 이 세트를 써야 한다고 한다"
+   }
+  },
+  {
+   "source": "qingchen-lily-echo-rotation",
+   "kind": "team",
+   "at": 1,
+   "key": "echo",
+   "label": {
+    "en": "Easy rotation (Sigrika / Qiuyuan / Lily)",
+    "zh-tw": "輪椅軸（西-仇-莉）",
+    "zh-cn": "轮椅轴（西-仇-莉）",
+    "ja": "簡単ローテーション（西-仇-莉）",
+    "ko": "쉬운 순환 (西-仇-莉)"
+   },
+   "members": [
+    [
+     "西格莉卡"
+    ],
+    [
+     "仇远"
+    ],
+    [
+     "莉莉"
+    ]
+   ],
+   "note": {
+    "en": "清晨不易 plays {res:西格莉卡} as main DPS, {res:仇远} as sub-DPS and {res:莉莉} as the damage buffer",
+    "zh-tw": "清晨不易以{res:西格莉卡}為主C、{res:仇远}為副C、{res:莉莉}負責增傷",
+    "zh-cn": "清晨不易以{res:西格莉卡}为主C、{res:仇远}为副C、{res:莉莉}负责增伤",
+    "ja": "清晨不易は{res:西格莉卡}をメインアタッカー、{res:仇远}をサブアタッカー、{res:莉莉}をバフ役にする",
+    "ko": "清晨不易는 {res:西格莉卡}를 메인 딜러, {res:仇远}를 서브 딜러, {res:莉莉}를 피해 증가 버퍼로 쓴다"
+   }
+  },
+  {
+   "source": "qingchen-lily-echo-rotation",
+   "kind": "rotation",
+   "at": 2,
+   "team": "echo",
+   "text": {
+    "en": "Opening: swap to {res:莉莉} and keep the left mouse button held; after Normal Attack 3, Resonance Skill and Echo, she releases the Heavy Attack by herself, and after both stages comes her Resonance Liberation.",
+    "zh-tw": "開局：切到{res:莉莉}後按住滑鼠左鍵不動，打出普攻第 3 段、共鳴技能和聲骸後，她會自己放出重擊，兩段放完接大招。",
+    "zh-cn": "开局：切到{res:莉莉}后按住鼠标左键不动，打出普攻第 3 段、共鸣技能和声骸后，她会自己放出重击，两段放完接大招。",
+    "ja": "開幕：{res:莉莉}に交代して左クリックを押したままにし、通常攻撃3段目・共鳴スキル・音骸の後、重撃が自動で出て、2段とも終わったら共鳴解放。",
+    "ko": "시작: {res:莉莉}로 교체해 마우스 왼쪽 버튼을 계속 누르고, 기본 공격 3단·공명 스킬·에코 후 강공격이 자동으로 나가며, 두 단이 끝나면 공명 해방."
+   }
+  },
+  {
+   "source": "qingchen-lily-echo-rotation",
+   "kind": "tip",
+   "at": 11,
+   "topic": "team:echo",
+   "text": {
+    "en": "清晨不易 puts {res:莉莉}'s opening at about 6.5 to 7.5 seconds.",
+    "zh-tw": "清晨不易表示{res:莉莉}的啟動軸大約在 6.5 到 7.5 秒之間。",
+    "zh-cn": "清晨不易表示{res:莉莉}的启动轴大约在 6.5 到 7.5 秒之间。",
+    "ja": "清晨不易は{res:莉莉}の開幕をおよそ6.5〜7.5秒とする。",
+    "ko": "清晨不易는 {res:莉莉}의 시작 순환이 대략 6.5~7.5초라고 한다."
+   }
+  },
+  {
+   "source": "qingchen-lily-echo-rotation",
+   "kind": "rotation",
+   "at": 15,
+   "team": "echo",
+   "text": {
+    "en": "After her Liberation, swap to {res:仇远}: two more Normal Attacks, Echo and Resonance Liberation, then pre-input the left mouse button for a Heavy Attack.",
+    "zh-tw": "大招結束後切{res:仇远}進場：多普攻兩下，接聲骸和大招，再預輸入滑鼠左鍵打一個重擊。",
+    "zh-cn": "大招结束后切{res:仇远}进场：多平A两下，接声骸和大招，再预输入鼠标左键打一个重击。",
+    "ja": "共鳴解放の後{res:仇远}に交代：通常攻撃をもう2回、音骸と共鳴解放、続けて左クリックを先行入力して重撃。",
+    "ko": "공명 해방 후 {res:仇远}로 교체: 기본 공격 2회 더, 에코와 공명 해방, 이어서 마우스 왼쪽 버튼을 선입력해 강공격."
+   }
+  },
+  {
+   "source": "qingchen-lily-echo-rotation",
+   "kind": "reason",
+   "at": 21,
+   "topic": "team:echo",
+   "text": {
+    "en": "清晨不易 says pre-inputting that Heavy Attack lets {res:仇远} quickly avoid enemy damage.",
+    "zh-tw": "清晨不易表示預輸入這個重擊能讓{res:仇远}快速規避敵人傷害。",
+    "zh-cn": "清晨不易表示预输入这个重击能让{res:仇远}快速规避敌人伤害。",
+    "ja": "清晨不易は、この重撃を先行入力すると{res:仇远}が敵の攻撃を素早く避けられるとする。",
+    "ko": "清晨不易는 이 강공격을 선입력하면 {res:仇远}가 적의 피해를 빠르게 피할 수 있다고 한다."
+   }
+  },
+  {
+   "source": "qingchen-lily-echo-rotation",
+   "kind": "rotation",
+   "at": 25,
+   "team": "echo",
+   "text": {
+    "en": "Once his three hits have landed, add a Resonance Skill and swap to {res:西格莉卡}.",
+    "zh-tw": "等他三段傷害打完，補一個共鳴技能再切{res:西格莉卡}進場。",
+    "zh-cn": "等他三段伤害打完，补一个共鸣技能再切{res:西格莉卡}进场。",
+    "ja": "3段のダメージを出し切ったら共鳴スキルを1回入れて{res:西格莉卡}に交代。",
+    "ko": "3단 피해가 다 들어가면 공명 스킬을 한 번 넣고 {res:西格莉卡}로 교체."
+   }
+  },
+  {
+   "source": "qingchen-lily-echo-rotation",
+   "kind": "rotation",
+   "at": 27,
+   "team": "echo",
+   "text": {
+    "en": "{res:西格莉卡} casts her Echo the moment she enters and Normal Attacks; after the kick, a derived Heavy Attack again, then her Resonance Liberation.",
+    "zh-tw": "{res:西格莉卡}進場秒放聲骸加普攻，踢出去後再放一次派生重擊，接著開大。",
+    "zh-cn": "{res:西格莉卡}进场秒放声骸加平A，踢出去后再放一次派生重击，接着开大。",
+    "ja": "{res:西格莉卡}は登場と同時に音骸を使って通常攻撃、蹴りの後にもう一度派生重撃、続けて共鳴解放。",
+    "ko": "{res:西格莉卡}는 등장하자마자 에코를 쓰고 기본 공격, 발차기 후 파생 강공격을 한 번 더, 이어서 공명 해방."
+   }
+  },
+  {
+   "source": "qingchen-lily-echo-rotation",
+   "kind": "rotation",
+   "at": 32,
+   "team": "echo",
+   "text": {
+    "en": "After her Liberation, Normal Attack straight away, keep up Heavy Attacks, then her derived Resonance Skill; once it slams down, {res:莉莉} enters by Intro.",
+    "zh-tw": "大招結束直接普攻，繼續打重擊，再接派生共鳴技能，砸下去後切{res:莉莉}變奏進場。",
+    "zh-cn": "大招结束直接平A，继续打重击，再接派生共鸣技能，砸下去后切{res:莉莉}变奏进场。",
+    "ja": "共鳴解放の後はすぐ通常攻撃、重撃を続け、派生共鳴スキルを叩きつけたら{res:莉莉}が変奏で登場。",
+    "ko": "공명 해방 후 바로 기본 공격, 강공격을 이어 가다 파생 공명 스킬로 내리찍으면 {res:莉莉}가 변주로 등장."
+   }
+  },
+  {
+   "source": "qingchen-lily-echo-rotation",
+   "kind": "tip",
+   "at": 35,
+   "topic": "team:echo",
+   "text": {
+    "en": "清晨不易 says that if {res:西格莉卡} gets hit, one more Resonance Skill closes the distance to the enemy quickly.",
+    "zh-tw": "清晨不易表示{res:西格莉卡}若被打到，再用個共鳴技能就能快速接近敵人。",
+    "zh-cn": "清晨不易表示{res:西格莉卡}若被打到，再用个共鸣技能就能快速接近敌人。",
+    "ja": "清晨不易は、{res:西格莉卡}が攻撃を受けても共鳴スキルをもう一度使えば素早く敵に近づけるとする。",
+    "ko": "清晨不易는 {res:西格莉卡}가 공격을 맞더라도 공명 스킬을 한 번 더 쓰면 적에게 빠르게 다가갈 수 있다고 한다."
+   }
+  },
+  {
+   "source": "qingchen-lily-echo-rotation",
+   "kind": "rotation",
+   "at": 43,
+   "team": "echo",
+   "text": {
+    "en": "Loop: {res:莉莉} holds the left mouse button and casts her Echo midway; she releases the first stage of the derived Heavy Attack by herself, the second once it is full, then her Liberation, and the rotation repeats.",
+    "zh-tw": "循環：{res:莉莉}按住滑鼠左鍵不動，中途補聲骸；她會自動放出派生重擊第一段，滿了再放第二段接大招，之後無限循環。",
+    "zh-cn": "循环：{res:莉莉}按住鼠标左键不动，中途补声骸；她会自动释放派生重击第一段，满了再放第二段接大招，之后无限循环。",
+    "ja": "ループ：{res:莉莉}は左クリックを押したまま途中で音骸を入れ、派生重撃の1段目が自動で出て、溜まったら2段目、続けて共鳴解放、これを繰り返す。",
+    "ko": "반복: {res:莉莉}는 마우스 왼쪽 버튼을 누른 채 중간에 에코를 넣고, 파생 강공격 1단이 자동으로 나가며 다 차면 2단, 이어서 공명 해방 후 계속 반복한다."
+   }
   }
  ]
 }

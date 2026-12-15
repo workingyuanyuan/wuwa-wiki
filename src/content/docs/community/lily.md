@@ -5,8 +5,8 @@ aliases:
   - "莉莉攻略"
   - "リリー攻略"
   - "릴리 공략"
-appliesTo: "Version 3.8, CN server, CN creator test server; 12 guides by 金铃子攻略组, 梦轩dada, 叫我棉被, 打游戏的老二, 卡特亚, 棉花大哥哥, 丸子, 北夏咯咯, 清晨不易, 小小莎呀-, 长风ei (Bilibili, published 2026-11-12 to 2026-11-20; read 2026-12-08, 2026-12-12, 2026-12-14, 2026-12-15)"
-lastVerified: 2026-12-15
+appliesTo: "Version 3.8, CN server, CN creator test server; 16 guides by 金铃子攻略组, 梦轩dada, 叫我棉被, 打游戏的老二, 卡特亚, 棉花大哥哥, 丸子, 北夏咯咯, 清晨不易, 小小莎呀-, 长风ei, 白衣问道 (Bilibili, published 2026-11-12 to 2026-11-20; read 2026-12-08, 2026-12-12, 2026-12-14, 2026-12-15, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵 (Bilibili, 金铃子攻略组, 2026-11-20)"
@@ -33,6 +33,14 @@ sources:
     url: https://www.bilibili.com/video/BV1QVWQ6ZE7P/
   - title: "【鸣潮】莉莉-强度总结：同奏&声骸奶，提升如何，是否需要抽取？ (Bilibili, 长风ei, 2026-11-12)"
     url: https://www.bilibili.com/video/BV15mWQ6vEB6/
+  - title: "莉莉测评！史上最强性能奶妈！奶中爱弥斯，但数值偏保守！可以抽也可以—— (Bilibili, 白衣问道, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1eVW96iEXa/
+  - title: "西仇莉-25s轮切教学：10w轮切5R9Z，声骸队再补强！ (Bilibili, 长风ei, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1zoWD6zE2j/
+  - title: "【鸣潮3.8】同奏队轮椅轴手法（心-锁-莉） 主C心月狐-增伤锁暝-增伤莉莉 (Bilibili, 清晨不易, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1vuWQ6hEcr/
+  - title: "【鸣潮3.8】角色轮椅轴手法（西-仇-莉） 主C西格莉卡-副C仇远-增伤莉莉 (Bilibili, 清晨不易, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1qxWX6zEsY/
 ---
 
 ## Pulls and Resonance Chain
@@ -163,6 +171,35 @@ sources:
 | Resonance Chain 4 | 0.0% team damage in both Unison and Echo Skill teams | His chart of Resonance Chain gains in the pinned comment |
 | Resonance Chain 5 | 0.0% team damage in both Unison and Echo Skill teams | His chart of Resonance Chain gains in the pinned comment |
 | Resonance Chain 6 | About 230k more damage of her own (227k in Unison teams and 243k in Echo Skill teams in his chart) | — |
+
+| Advice ([白衣问道](https://www.bilibili.com/video/BV1eVW96iEXa/)) |
+| --- |
+| 白衣问道 calls Lily the best-performing healer yet. |
+| 白衣问道 says players who value comfort and dislike busy rotations like Chisa's, or healers as easy to interrupt as Suisui, should not miss her. |
+| In 白衣问道's view her numbers are no qualitative step up from Shorekeeper, nor clearly above Buling at Resonance Chain 6 even in the Unison team, so players who have either lose almost nothing by skipping her. |
+| 白衣问道's conclusion: whether in the Unison or Echo Skill team, 0+0 Lily is a like-for-like replacement for 0+0 Shorekeeper, with conservative numbers. |
+| On numbers alone 白衣问道 finds a main DPS's Resonance Chain better value, but since a separate healer can fill two teams, pulling 0+0 Lily pays off for players still short of a healer in Matrix. |
+| 白衣问道 adds that her comfort and resistance to interruption improve play far more than any other healer's, above all for casual and less skilled players. |
+| 白衣问道's advice: if your Shorekeeper need not go to another team, or you have Buling at Resonance Chain 6, you can skip her on numbers; if you value ease of play, she is in a class of her own among healers. |
+| 白衣问道 gives her a recommendation rating of 4.5 stars, recommended for players who value comfort, those short of a healer in Matrix, and those who pull for characters they like. |
+| For players who do not much like using 4-star healers such as Baizhi and Buling, 白衣问道 says pulling Lily is no loss. |
+| 白衣问道 sees no need to pull healers' Resonance Chains: her Resonance Chain 2 adds only about 10% for the team, against 30–40% from a main DPS's Resonance Chain 2. |
+| In the pinned comment 白衣问道 advises Hsin players without Shorekeeper to pull her, and sums her up as unbeatable comfort with ordinary numbers: about 5.5% gain replacing Shorekeeper in either the Unison or the Echo Skill team. |
+| 白衣问道's pinned comment calls her the simplest healer so far, well ahead of Suisui, Mornye and Shorekeeper, and best suited to less skilled players or those who dislike hassle. |
+| 白衣问道's pinned comment adds that a limited healer at 0+0 is never a loss as long as you have a team she can join. |
+
+| Item | Gain (白衣问道) | Conditions |
+| --- | --- | --- |
+| Resonance Chain 1 | 1%–3% | — |
+| Resonance Chain 2 | 10% in the Echo Skill team, 12.5% in the Unison team | — |
+| Resonance Chain 3 | Faster start, like Mornye's and Shorekeeper's Resonance Chain 3 | — |
+| Resonance Chain 4 | More survivability | — |
+| Resonance Chain 5 | Better grouping of enemies | — |
+| Resonance Chain 6 | Raises her own damage, like Shorekeeper's Resonance Chain 6; no practical value in 白衣问道's view | — |
+
+| Advice ([长风ei](https://www.bilibili.com/video/BV1zoWD6zE2j/)) |
+| --- |
+| For this team, asked to choose between Qiuyuan's and Lily's signature weapons, 长风ei picks Lily's Lullaby: its buff is 24% Echo DMG against 20% for Qiuyuan's. |
 
 ## Weapons and Echoes
 
@@ -435,6 +472,20 @@ sources:
 | Tip | 长风ei uses Flower of Tinged Yearning in Unison teams and Rejuvenating Glow in other teams, since the former only works for Unison teams; Rejuvenating Glow everywhere also does, to save effort. |
 | Reason | His pinned build chart puts Flower of Tinged Yearning at 0–1.4% more damage for Unison teams (1.4% with a Chain 6 Hsin), while other teams miss part of its buff. |
 | Reason | For the 4-COST main stat his chart gives HP 112.6% damage and 1,282 healing, Crit. DMG 109.5% and 1,209, Healing Bonus 100% and 1,470. |
+
+| Weapons ([长风ei](https://www.bilibili.com/video/BV1zoWD6zE2j/)) | Lullaby, Cadenza |
+| --- | --- |
+| Sonata Effect | Rejuvenating Glow |
+| Main Echo | Fallacy of No Return |
+| Main stats | 4-COST HP or Healing Bonus; 3-COST Energy Regen; 3-COST Energy Regen or HP; 1-COST HP ×2 |
+| Sub-stats | Energy Regen and HP% first, then Crit. DMG and flat HP; Energy Regen 260% or more |
+| Note | For this Echo Skill team, with the 5-piece Rejuvenating Glow |
+
+| Weapons ([清晨不易](https://www.bilibili.com/video/BV1vuWQ6hEcr/)) | Lullaby |
+| --- | --- |
+| Sonata Effect | Flower of Tinged Yearning |
+| Main Echo | Formrender |
+| Note | Unison team, at 0+1; 清晨不易 says she must use this Echo set |
 
 ## Teams and rotations
 
@@ -741,6 +792,75 @@ sources:
 | --- | --- |
 | Members | [Galbrena](/resonators/galbrena/) + [Lupa](/resonators/lupa/) + [Lily](/resonators/lily/) |
 
+|  | [白衣问道](https://www.bilibili.com/video/BV1eVW96iEXa/) |
+| --- | --- |
+| Reason | 白衣问道 adds the condition that you have a Unison or Echo Skill team, as her buffs fall off considerably in other teams. |
+
+### Unison team
+
+|  | 白衣问道 |
+| --- | --- |
+| Members | [Hsin](/resonators/hsin/) + [Suoming](/resonators/suoming/) + [Lily](/resonators/lily/) |
+| Reason | In 白衣问道's Unison-team test with Hsin and Suoming at 0+1, three key hits totalled 1,346,097 with Shorekeeper at 2+1 or 3+1 and 1,286,331 with Lily at 0+0, about 95.5%. |
+| Reason | Against Shorekeeper at 0+0, 白衣问道 puts 0+0 Lily's gain in Hsin's Unison team at about 5.5–7.5%, and since she gives no Crit. Rate while Shorekeeper lets the team reach full Crit., calls her a straight like-for-like swap. |
+| Reason | 白衣问道 counts that the Unison team of 0+1 Hsin with Buling at Resonance Chain 6 deals 94.5% of the damage it does with 0+0 Lily, a gain of only about 5%, and in the Electro Flare team the gap is negligible. |
+
+### Echo Skill team
+
+|  | 白衣问道 |
+| --- | --- |
+| Members | [Sigrika](/resonators/sigrika/) + [Qiuyuan](/resonators/qiuyuan/) + [Lily](/resonators/lily/) |
+| Reason | 白衣问道 also tested the Echo Skill team: 0+0 Lily in place of 0+0 Shorekeeper gains about 5%. |
+
+### Echo Skill team (25 s quick-swap)
+
+|  | [长风ei](https://www.bilibili.com/video/BV1zoWD6zE2j/) |
+| --- | --- |
+| Members | [Sigrika](/resonators/sigrika/) + [Qiuyuan](/resonators/qiuyuan/) or [Lucilla](/resonators/lucilla/) + [Lily](/resonators/lily/) |
+| Note | 长风ei calls it a 100k quick-swap rotation of 25 s, rated easy, with 4 swaps in the opener and 3 in the loop; Lucilla is the alternative marked in the pinned comment |
+| Rotation | Opening: Lily does two Normal Attacks and uses Resonance Skill as her second attack slides back, holds Normal Attack to fill Forte Circuit through Heavy Attacks 1 and 2, then casts Echo and Liberation. |
+| Rotation | Qiuyuan enters by Intro: hold Resonance Skill, Liberation, two Normal Attacks, Echo and dodge, then three Heavy Attacks to fill Concerto; with Reminiscence: Fleurdelys as main Echo, cast it during the first Heavy Attack instead. |
+| Rotation | Sigrika enters by Intro: Echo and Liberation, Resonance Skill, Normal Attacks until the enhanced Normal Attack, Heavy Attack with a dodge to cancel its recovery, Normal Attacks to another enhanced one, then a Heavy Attack while holding Resonance Skill, and Intro Lily once the damage is done. |
+| Rotation | Loop: Lily enters by Intro, uses Resonance Skill, holds Normal Attack to fill and spend Forte Circuit, then casts Echo and Liberation. |
+| Rotation | Qiuyuan enters by Intro: hold Resonance Skill, Liberation, two Normal Attacks and Heavy Attacks, casting Echo during the Heavy Attack. |
+| Rotation | Sigrika enters by Intro and repeats her opening sequence, ending with a Heavy Attack while holding Resonance Skill, then Intro Lily to continue the loop. |
+| Rotation | In the pinned comment 长风ei notes that the Qiuyuan and Lucilla versions are both quick-swap; the chart has Lucilla hold Resonance Skill, then Echo, dodge and Liberation, then hold Normal Attack. |
+| Tip | 长风ei asks for at least 120% Energy Regen on Sigrika (150% to get her full passive), 133% or more on Qiuyuan and 260% or more on Lily. |
+| Tip | At Chain 0, 长风ei gives Qiuyuan a 3+2 Sonata split with Reminiscence: Fleurdelys as main Echo, whose time-slow effect the creator says greatly improves Qiuyuan in actual combat; from Chain 1 Qiuyuan is not interrupted, so the 5-piece Moonlit Clouds is used. |
+| Reason | Asked why Qiuyuan holds Resonance Skill, 长风ei answers that the held version's attack carries on by itself after it is cast. |
+| Tip | When the team with a Chain 3 Lily runs so fast that it waits on a Liberation cooldown, 长风ei suggests the advanced rotation, or one more enhanced Normal Attack at the end of the sequence. |
+
+### Unison team (easy rotation)
+
+|  | [清晨不易](https://www.bilibili.com/video/BV1vuWQ6hEcr/) |
+| --- | --- |
+| Members | [Hsin](/resonators/hsin/) + [Suoming](/resonators/suoming/) + [Lily](/resonators/lily/) |
+| Note | 清晨不易 plays all three at Chain 0 and calls the inputs simple |
+| Rotation | Opening: after Hsin starts, swap to Lily; after Normal Attack 3 use Resonance Skill and Echo, keep the left mouse button held until her special gauge is full and the Heavy Attack goes out, then cast Liberation at once. |
+| Rotation | As her Liberation ends, swap straight to slot 2: Suoming enters and casts her Liberation. |
+| Rotation | When her Liberation ends, swap to Hsin: Echo, Normal Attacks, dodge where possible and follow a dodge with a Heavy Attack; after the first Heavy Attack stage, cast Liberation. |
+| Rotation | As Hsin's Liberation ends, swap back to Suoming by Unison and Normal Attack until her special gauge is full, then use her enhanced Resonance Skill. |
+| Rotation | Once Suoming's automatic attacks are done, cast her Echo and swap to Hsin: Normal Attack 1 to 4, a Heavy Attack, the second-stage Heavy Attack, then Liberation. |
+| Rotation | Then Lily enters: hold the left mouse button and Resonance Skill, she uses her derived Heavy Attack very quickly, and right after its second stage lands cast Liberation; from there the cycle repeats. |
+| Tip | 清晨不易 times this opening at between about 6.5 and 7.5 seconds. |
+| Tip | 清晨不易's 0+1 Suoming uses Moonlit Clouds with Impermanence Heron; the creator says that with her signature weapon the same Echo set as Hsin, Heart of Sworn Vigil, also works. |
+
+### Easy rotation (Sigrika / Qiuyuan / Lily)
+
+|  | [清晨不易](https://www.bilibili.com/video/BV1qxWX6zEsY/) |
+| --- | --- |
+| Members | [Sigrika](/resonators/sigrika/) + [Qiuyuan](/resonators/qiuyuan/) + [Lily](/resonators/lily/) |
+| Note | 清晨不易 plays Sigrika as main DPS, Qiuyuan as sub-DPS and Lily as the damage buffer |
+| Rotation | Opening: swap to Lily and keep the left mouse button held; after Normal Attack 3, Resonance Skill and Echo, she releases the Heavy Attack by herself, and after both stages comes her Resonance Liberation. |
+| Rotation | After her Liberation, swap to Qiuyuan: two more Normal Attacks, Echo and Resonance Liberation, then pre-input the left mouse button for a Heavy Attack. |
+| Rotation | Once his three hits have landed, add a Resonance Skill and swap to Sigrika. |
+| Rotation | Sigrika casts her Echo the moment she enters and Normal Attacks; after the kick, a derived Heavy Attack again, then her Resonance Liberation. |
+| Rotation | After her Liberation, Normal Attack straight away, keep up Heavy Attacks, then her derived Resonance Skill; once it slams down, Lily enters by Intro. |
+| Rotation | Loop: Lily holds the left mouse button and casts her Echo midway; she releases the first stage of the derived Heavy Attack by herself, the second once it is full, then her Liberation, and the rotation repeats. |
+| Tip | 清晨不易 puts Lily's opening at about 6.5 to 7.5 seconds. |
+| Reason | 清晨不易 says pre-inputting that Heavy Attack lets Qiuyuan quickly avoid enemy damage. |
+| Tip | 清晨不易 says that if Sigrika gets hit, one more Resonance Skill closes the distance to the enemy quickly. |
+
 ## Skills and play
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1HbWm6wEaP/) |
@@ -829,3 +949,9 @@ sources:
 | Tip | His opener: 2 Normal Attacks, Resonance Skill, Normal Attack, Heavy Attack 1, Heavy Attack 2, then Echo and Liberation; at Chain 3: Resonance Skill, Heavy Attacks 1 and 2, Echo and Liberation. |
 | Tip | His loop: Resonance Skill, Normal Attack, Normal Attack, Heavy Attack 1, Heavy Attack 2, Echo and Liberation; at Chain 3: Heavy Attacks 1 and 2, Echo and Liberation, with the Resonance Skill in brackets and marked for the 4-star weapon. |
 | Tip | He unlocks both Inherent Skills first, for a faster start and team survival, then levels Forte Circuit, then Liberation and Intro, and Normal Attack and Resonance Skill last. |
+
+|  | [白衣问道](https://www.bilibili.com/video/BV1eVW96iEXa/) |
+| --- | --- |
+| Tip | 白衣问道's whole sequence: open with Resonance Skill, hold Normal Attack into her Heavy Attack, and once it ends use her Echo and Resonance Liberation and swap out. |
+| Reason | 白衣问道 notes her Resonance Liberation brings a 4 s shield and 50% damage reduction, enough to stand in a fight for a minute while losing only half HP. |
+| Reason | 白衣问道 says that even when her Heavy Attack is interrupted it can still be released, so the rotation goes on. |
