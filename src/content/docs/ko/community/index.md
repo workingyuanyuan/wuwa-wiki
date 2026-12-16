@@ -1,6 +1,6 @@
 ---
 title: "커뮤니티 공략"
-description: "명조 플레이어 공략: Bilibili 공략 93건의 티어표와 공명자 52명에 대한 조언."
+description: "명조 플레이어 공략: Bilibili 공략 104건의 티어표와 공명자 52명에 대한 조언."
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -10,8 +10,8 @@ aliases:
   - "鳴潮攻略"
   - "鸣潮攻略"
   - "社区攻略"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 2.0 버전, 2.1 버전, 2.2 버전, 2.3 버전, 2.4 버전, 2.5 버전, 2.6 버전, 2.7 버전, 2.8 버전, 3.0 버전, 3.1 버전, 3.2 버전, 3.3 버전, 3.4 버전, 3.5 버전, 3.6 버전, 3.7 버전, 3.8 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; 叫我棉被, 金铃子攻略组, 梦轩dada, 打游戏的老二, 绝不是dd의 공략 93건(Bilibili, 2024-05-23~2026-11-20 게시, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12 확인)"
-lastVerified: 2026-12-12
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 2.0 버전, 2.1 버전, 2.2 버전, 2.3 버전, 2.4 버전, 2.5 버전, 2.6 버전, 2.7 버전, 2.8 버전, 3.0 버전, 3.1 버전, 3.2 버전, 3.3 버전, 3.4 버전, 3.5 버전, 3.6 버전, 3.7 버전, 3.8 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; 叫我棉被, 金铃子攻略组, 梦轩dada, 打游戏的老二, 卡特亚, 棉花大哥哥, 丸子, 北夏咯咯, 清晨不易, 小小莎呀-, 长风ei, 白衣问道, 绝不是dd의 공략 104건(Bilibili, 2024-05-23~2026-11-20 게시, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-14, 2026-12-15, 2026-12-16 확인)"
+lastVerified: 2026-12-16
 caveat: "모든 평가와 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 내린 판단이며 게임 데이터가 아니다."
 sources:
   - title: "【鸣潮】凌阳养成作业+队伍进阶技巧 轻松提高实战伤害！万字解析声骸词条武器共鸣链 散华维里奈技巧 (Bilibili, 叫我棉被, 2024-06-18)"
@@ -196,6 +196,28 @@ sources:
     url: https://www.bilibili.com/video/BV1imWQ6vE6P/
   - title: "【鸣潮】莉莉懒人合轴！26s轮切手法教学！低练习成本打进30s！进阶合轴攻略！心/锁暝/莉莉 (Bilibili, 梦轩dada, 2026-11-12)"
     url: https://www.bilibili.com/video/BV1V1Wm6nEU9/
+  - title: "【鸣潮】莉莉综合测评：白丝奶妈！武器对比+技能解读+声骸选择+共鸣链提升！ (Bilibili, 卡特亚, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1ANWU6qEgL/
+  - title: "【鸣潮】莉莉攻略！双赛道奶妈，同奏、声骸队上限再度拔高！技能详解/操作手法/武器声骸/阵容搭配/共鸣链提升 (Bilibili, 棉花大哥哥, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1ChWQ6jE4K/
+  - title: "鸣潮莉莉攻略！同奏声骸最后拼图🔔新高峰，喝大汤！发癫评测.抽取建议.单人手法.配队实战.声骸配装.共鸣链分析. (Bilibili, 丸子, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1JrWQ6zENB/
+  - title: "莉莉：当代最强体系奶辅！同奏/声骸双拐！共鸣链/配队/养成解析【鸣潮】 (Bilibili, 北夏咯咯, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1HqWQ6GE7z/
+  - title: "【鸣潮3,8】莉莉角色全方面机制解析攻略 本期包含：核心技能/机制解析，隐藏机制解析，养成攻略，配队原理解析，抽取建议 (Bilibili, 清晨不易, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1z1W96yEJc/
+  - title: "【鸣潮】这才是真实0+1的莉莉强度！莉莉/锁暝/心月狐/西格莉卡/洛瑟菈/仇远！莉莉机制/武器/声骸/队友怎么选择？莉莉攻略！ (Bilibili, 小小莎呀-, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1QVWQ6ZE7P/
+  - title: "【鸣潮】莉莉-强度总结：同奏&声骸奶，提升如何，是否需要抽取？ (Bilibili, 长风ei, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV15mWQ6vEB6/
+  - title: "莉莉测评！史上最强性能奶妈！奶中爱弥斯，但数值偏保守！可以抽也可以—— (Bilibili, 白衣问道, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1eVW96iEXa/
+  - title: "西仇莉-25s轮切教学：10w轮切5R9Z，声骸队再补强！ (Bilibili, 长风ei, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1zoWD6zE2j/
+  - title: "【鸣潮3.8】同奏队轮椅轴手法（心-锁-莉） 主C心月狐-增伤锁暝-增伤莉莉 (Bilibili, 清晨不易, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1vuWQ6hEcr/
+  - title: "【鸣潮3.8】角色轮椅轴手法（西-仇-莉） 主C西格莉卡-副C仇远-增伤莉莉 (Bilibili, 清晨不易, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1qxWX6zEsY/
   - title: "【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵 (Bilibili, 金铃子攻略组, 2026-11-20)"
     url: https://www.bilibili.com/video/BV14vyWzkEWJ/
   - title: "鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！ (Bilibili, 绝不是dd, 2026-11-12)"
@@ -356,5 +378,16 @@ sources:
 | 叫我棉被 | [【鸣潮】莉莉攻略！同奏&声骸双体系生存位 心锁莉鸣潮最高的山？！ 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1nBWQ6rEvo/) | 2026-11-12 | 중국 서버 크리에이터 체험 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
 | 打游戏的老二 | [【鸣潮3.8】莉莉详细攻略](https://www.bilibili.com/video/BV1imWQ6vE6P/) | 2026-11-12 | 중국 서버 크리에이터 체험 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
 | 梦轩dada | [【鸣潮】莉莉懒人合轴！26s轮切手法教学！低练习成本打进30s！进阶合轴攻略！心/锁暝/莉莉](https://www.bilibili.com/video/BV1V1Wm6nEU9/) | 2026-11-12 | 중국 서버 크리에이터 체험 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
+| 卡特亚 | [【鸣潮】莉莉综合测评：白丝奶妈！武器对比+技能解读+声骸选择+共鸣链提升！](https://www.bilibili.com/video/BV1ANWU6qEgL/) | 2026-11-12 | 중국 서버 크리에이터 체험 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
+| 棉花大哥哥 | [【鸣潮】莉莉攻略！双赛道奶妈，同奏、声骸队上限再度拔高！技能详解/操作手法/武器声骸/阵容搭配/共鸣链提升](https://www.bilibili.com/video/BV1ChWQ6jE4K/) | 2026-11-12 | 중국 서버 크리에이터 체험 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
+| 丸子 | [鸣潮莉莉攻略！同奏声骸最后拼图🔔新高峰，喝大汤！发癫评测.抽取建议.单人手法.配队实战.声骸配装.共鸣链分析.](https://www.bilibili.com/video/BV1JrWQ6zENB/) | 2026-11-12 | 중국 서버 크리에이터 체험 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
+| 北夏咯咯 | [莉莉：当代最强体系奶辅！同奏/声骸双拐！共鸣链/配队/养成解析【鸣潮】](https://www.bilibili.com/video/BV1HqWQ6GE7z/) | 2026-11-12 | 중국 서버 크리에이터 체험 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
+| 清晨不易 | [【鸣潮3,8】莉莉角色全方面机制解析攻略 本期包含：核心技能/机制解析，隐藏机制解析，养成攻略，配队原理解析，抽取建议](https://www.bilibili.com/video/BV1z1W96yEJc/) | 2026-11-12 | 중국 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
+| 小小莎呀- | [【鸣潮】这才是真实0+1的莉莉强度！莉莉/锁暝/心月狐/西格莉卡/洛瑟菈/仇远！莉莉机制/武器/声骸/队友怎么选择？莉莉攻略！](https://www.bilibili.com/video/BV1QVWQ6ZE7P/) | 2026-11-12 | 중국 서버 크리에이터 체험 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
+| 长风ei | [【鸣潮】莉莉-强度总结：同奏&声骸奶，提升如何，是否需要抽取？](https://www.bilibili.com/video/BV15mWQ6vEB6/) | 2026-11-12 | 중국 서버 크리에이터 체험 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
+| 白衣问道 | [莉莉测评！史上最强性能奶妈！奶中爱弥斯，但数值偏保守！可以抽也可以——](https://www.bilibili.com/video/BV1eVW96iEXa/) | 2026-11-12 | 중국 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
+| 长风ei | [西仇莉-25s轮切教学：10w轮切5R9Z，声骸队再补强！](https://www.bilibili.com/video/BV1zoWD6zE2j/) | 2026-11-12 | 중국 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
+| 清晨不易 | [【鸣潮3.8】同奏队轮椅轴手法（心-锁-莉） 主C心月狐-增伤锁暝-增伤莉莉](https://www.bilibili.com/video/BV1vuWQ6hEcr/) | 2026-11-12 | 중국 서버 크리에이터 체험 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
+| 清晨不易 | [【鸣潮3.8】角色轮椅轴手法（西-仇-莉） 主C西格莉卡-副C仇远-增伤莉莉](https://www.bilibili.com/video/BV1qxWX6zEsY/) | 2026-11-12 | 중국 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
 | 金铃子攻略组 | [【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵](https://www.bilibili.com/video/BV14vyWzkEWJ/) | 2026-11-20 | 중국 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
 | 绝不是dd | [鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！](https://www.bilibili.com/video/BV1QjWQ6dEG2/) | 2026-11-12 | 중국 서버 | 3.8 버전 | [티어표](/ko/community/tier-list/) |
