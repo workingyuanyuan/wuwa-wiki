@@ -180,7 +180,7 @@ sources:
 | 白衣问道's conclusion: whether in the Unison or Echo Skill team, 0+0 Lily is a like-for-like replacement for 0+0 Shorekeeper, with conservative numbers. |
 | On numbers alone 白衣问道 finds a main DPS's Resonance Chain better value, but since a separate healer can fill two teams, pulling 0+0 Lily pays off for players still short of a healer in Matrix. |
 | 白衣问道 adds that her comfort and resistance to interruption improve play far more than any other healer's, above all for casual and less skilled players. |
-| 白衣问道's advice: if your Shorekeeper need not go to another team, or you have Buling at Resonance Chain 6, you can skip her on numbers; if you value ease of play, she is in a class of her own among healers. |
+| 白衣问道 adds that players with Shorekeeper can skip her on numbers if their Shorekeeper need not go to another team. |
 | 白衣问道 gives her a recommendation rating of 4.5 stars, recommended for players who value comfort, those short of a healer in Matrix, and those who pull for characters they like. |
 | For players who do not much like using 4-star healers such as Baizhi and Buling, 白衣问道 says pulling Lily is no loss. |
 | 白衣问道 sees no need to pull healers' Resonance Chains: her Resonance Chain 2 adds only about 10% for the team, against 30–40% from a main DPS's Resonance Chain 2. |
