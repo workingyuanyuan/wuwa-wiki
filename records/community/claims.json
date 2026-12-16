@@ -81241,6 +81241,852 @@
     "ja": "ループ：{res:莉莉}は左クリックを押したまま途中で音骸を入れ、派生重撃の1段目が自動で出て、溜まったら2段目、続けて共鳴解放、これを繰り返す。",
     "ko": "반복: {res:莉莉}는 마우스 왼쪽 버튼을 누른 채 중간에 에코를 넣고, 파생 강공격 1단이 자동으로 나가며 다 차면 2단, 이어서 공명 해방 후 계속 반복한다."
    }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "pull",
+   "at": 12,
+   "text": {
+    "en": "白衣问道's verdict: players who own a 0+1 {res:绯雪} and want to strengthen her should without doubt pull.",
+    "zh-tw": "白衣问道的結論：已有 0+1{res:绯雪}、準備補強的玩家，毫無疑問值得抽。",
+    "zh-cn": "白衣问道的结论：已有 0+1{res:绯雪}、准备补强的玩家，毫无疑问值得抽。",
+    "ja": "白衣问道の結論：0+1の{res:绯雪}を持ち、強化するつもりのプレイヤーは迷わず引く価値がある。",
+    "ko": "白衣问道의 결론: 0+1 {res:绯雪}를 가지고 강화할 생각이라면 의심할 여지 없이 뽑을 가치가 있다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "reason",
+   "at": 18,
+   "topic": "play",
+   "text": {
+    "en": "白衣问道 credits {res:绯雪}'s strong kit, good damage rotation and excellent AoE and single-target performance, enough to clear every high-difficulty endgame mode.",
+    "zh-tw": "白衣问道認為{res:绯雪}角色機制超強、出傷輪次優秀，對群對單都極其出色，足以通殺所有高難玩法。",
+    "zh-cn": "白衣问道认为{res:绯雪}角色机制超强、出伤轮次优秀，对群对单都极其出色，足以通杀所有高难玩法。",
+    "ja": "白衣问道は、{res:绯雪}は性能の仕組みが強く、ダメージを出す流れも優秀で、対多数・対単体ともに非常に優れ、高難度コンテンツをすべて攻略できるとする。",
+    "ko": "白衣问道는 {res:绯雪}가 메커니즘이 강하고 딜 사이클이 우수하며 광역과 단일 모두 매우 뛰어나 모든 고난도 콘텐츠를 휩쓸 수 있다고 본다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "reason",
+   "at": 31,
+   "topic": "play",
+   "text": {
+    "en": "白衣问道 singles out that {res:绯雪} is the only Resonator whose own kit brings a hard-control freeze, which makes her play very well in practice.",
+    "zh-tw": "白衣问道特別指出，{res:绯雪}是全角色中唯一自帶硬控凍結效果的角色，實戰體驗非常好。",
+    "zh-cn": "白衣问道特别指出，{res:绯雪}是全角色中唯一自带硬控冻结效果的角色，实战体验非常好。",
+    "ja": "白衣问道は、{res:绯雪}は自前で硬直系の凍結効果を持つ唯一のキャラで、実戦での使い心地が非常に良いと強調する。",
+    "ko": "白衣问道는 {res:绯雪}가 하드 CC인 빙결 효과를 자체로 가진 유일한 캐릭터라 실전 체감이 매우 좋다고 짚는다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "reason",
+   "at": 37,
+   "topic": "teams",
+   "text": {
+    "en": "The one drawback 白衣问道 names is her teammates: {res:洛瑟菈} and {res:穗穗} are only average and both easily interrupted.",
+    "zh-tw": "白衣问道指出唯一的缺點是隊友性能一般：{res:洛瑟菈}和{res:穗穗}都比較怕被打斷。",
+    "zh-cn": "白衣问道指出唯一的缺点是队友性能一般：{res:洛瑟菈}和{res:穗穗}都比较怕被打断。",
+    "ja": "白衣问道が挙げる唯一の欠点はチームメイトで、{res:洛瑟菈}も{res:穗穗}も性能は普通で、どちらも中断に弱い。",
+    "ko": "白衣问道가 꼽는 유일한 단점은 팀원으로, {res:洛瑟菈}와 {res:穗穗} 모두 성능이 평범하고 끊기기 쉽다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "reason",
+   "at": 42,
+   "topic": "teams",
+   "text": {
+    "en": "白衣问道 says {res:穗穗} greatly shortens {res:绯雪}'s rotation, so for players with some skill the team is very good overall.",
+    "zh-tw": "白衣问道表示有了{res:穗穗}之後，{res:绯雪}的軸長大幅縮短，有一定操作水平的話這個隊伍整體非常優秀。",
+    "zh-cn": "白衣问道表示有了{res:穗穗}之后，{res:绯雪}的轴长大幅缩短，有一定操作水平的话这个队伍整体非常优秀。",
+    "ja": "白衣问道は、{res:穗穗}が入ると{res:绯雪}のローテーションが大幅に短くなり、ある程度操作できるならこの編成は全体として非常に優秀だとする。",
+    "ko": "白衣问道는 {res:穗穗}가 있으면 {res:绯雪}의 사이클이 크게 짧아져, 어느 정도 조작 실력이 있다면 이 파티는 전체적으로 매우 우수하다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "reason",
+   "at": 60,
+   "topic": "teams",
+   "text": {
+    "en": "In 白衣问道's comparison at 0+1 with the same 5-star setup, judged on the simplest four-rotation two-minute sequence, {res:绯雪}'s team deals about 105,000 and the {res:心} and {res:锁暝} team about 115,000, about 10% more.",
+    "zh-tw": "白衣问道在 0+1、同四金配置下，以 2 分鐘四輪輸出最簡單的輪椅軸為標準比較：{res:绯雪}隊約 10 萬 5 千，{res:心}{res:锁暝}隊約 11 萬 5 千，{res:绯雪}隊低約 10%。",
+    "zh-cn": "白衣问道在 0+1、同四金配置下，以 2 分钟四轮输出最简单的轮椅轴为标准比较：{res:绯雪}队约 10 万 5 千，{res:心}{res:锁暝}队约 11 万 5 千，{res:绯雪}队低约 10%。",
+    "ja": "白衣问道の比較（0+1、同じ星5構成、2分間4ローテーションの最も簡単な手順）では、{res:绯雪}編成が約10万5千、{res:心}と{res:锁暝}の編成が約11万5千で、{res:绯雪}編成は約10%低い。",
+    "ko": "白衣问道의 비교(0+1, 같은 5성 구성, 2분 4사이클의 가장 쉬운 사이클 기준)에서 {res:绯雪} 파티는 약 10만 5천, {res:心}·{res:锁暝} 파티는 약 11만 5천으로 {res:绯雪} 파티가 약 10% 낮다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "reason",
+   "at": 104,
+   "topic": "teams",
+   "text": {
+    "en": "白衣问道 sees the two kits as about even: {res:绯雪} has her freeze, while {res:心} keeps fighting off-field through Unison and {res:锁暝} clearly outperforms {res:洛瑟菈}; at 0+1 {res:心} simply has about 10% higher base numbers.",
+    "zh-tw": "白衣问道認為兩者角色性能差不多：{res:绯雪}有凍結，但{res:心}可以同奏掛後台，{res:锁暝}的性能也明顯優於{res:洛瑟菈}；0+1 時只是{res:心}基礎數值高約 10%。",
+    "zh-cn": "白衣问道认为两者角色性能差不多：{res:绯雪}有冻结，但{res:心}可以同奏挂后台，{res:锁暝}的性能也明显优于{res:洛瑟菈}；0+1 时只是{res:心}基础数值高约 10%。",
+    "ja": "白衣问道は両者の性能はほぼ互角とし、{res:绯雪}には凍結があるが、{res:心}は同奏で控えのまま戦い続けられ、{res:锁暝}は{res:洛瑟菈}より明らかに優れる。0+1では{res:心}の基礎数値が約10%高いだけだとする。",
+    "ko": "白衣问道는 두 캐릭터의 성능이 비슷하다고 본다: {res:绯雪}에게는 빙결이 있지만 {res:心}는 합일로 대기 중에도 계속 싸우고 {res:锁暝}가 {res:洛瑟菈}보다 확실히 낫다. 0+1에서는 {res:心}의 기초 수치가 약 10% 높을 뿐이다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "pull",
+   "at": 117,
+   "text": {
+    "en": "白衣问道 says that at 2+1 or 3+1 {res:绯雪}'s Resonance Chain makes up for her base numbers, and the two deal the same damage.",
+    "zh-tw": "白衣问道表示在 2+1 甚至 3+1 時，{res:绯雪}的基礎數值會被共鳴鏈大幅加強，兩人在 2+1 和 3+1 檔位的傷害完全持平。",
+    "zh-cn": "白衣问道表示在 2+1 甚至 3+1 时，{res:绯雪}的基础数值会被共鸣链大幅加强，两人在 2+1 和 3+1 档位的伤害完全持平。",
+    "ja": "白衣问道は、2+1や3+1なら{res:绯雪}の基礎数値は共鳴チェーンで大きく強化され、2+1と3+1では両者のダメージは完全に並ぶとする。",
+    "ko": "白衣问道는 2+1이나 3+1에서는 {res:绯雪}의 기초 수치가 공명 체인으로 크게 강화되어, 2+1과 3+1 구간에서 두 캐릭터의 피해가 완전히 같아진다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "tip",
+   "at": 127,
+   "topic": "play",
+   "text": {
+    "en": "白衣问道 adds that players who can play {res:绯雪}'s advanced rotation reliably can, in theory, have a 3+1 {res:绯雪} pull ahead of {res:心}.",
+    "zh-tw": "白衣问道補充，如果會打{res:绯雪}的進階軸並穩定完成，3+1{res:绯雪}理論上可以反超{res:心}。",
+    "zh-cn": "白衣问道补充，如果会打{res:绯雪}的进阶轴并稳定完成，3+1{res:绯雪}理论上可以反超{res:心}。",
+    "ja": "白衣问道は、{res:绯雪}の上級ローテーションを安定してこなせるなら、3+1の{res:绯雪}は理論上{res:心}を上回れると補足する。",
+    "ko": "白衣问道는 {res:绯雪}의 상급 사이클을 안정적으로 소화할 수 있다면 3+1 {res:绯雪}가 이론상 {res:心}를 앞지를 수 있다고 덧붙인다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "pull",
+   "at": 139,
+   "text": {
+    "en": "Taking it all together, 白衣问道 finds strengthening {res:绯雪} on her rerun good value, with a large gain that does not trail {res:心}.",
+    "zh-tw": "白衣问道綜合來看認為，{res:绯雪}復刻補強性價比較高，提升也非常大，不遜色於{res:心}。",
+    "zh-cn": "白衣问道综合来看认为，{res:绯雪}复刻补强性价比较高，提升也非常大，不逊色于{res:心}。",
+    "ja": "白衣问道は総合的に、{res:绯雪}の復刻での強化はコスパが高く、伸びも大きく{res:心}に見劣りしないとする。",
+    "ko": "白衣问道는 종합적으로 {res:绯雪}의 복각 강화는 가성비가 높고 향상 폭도 커서 {res:心}에 뒤지지 않는다고 본다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "pull",
+   "at": 146,
+   "text": {
+    "en": "白衣问道 does not really recommend pulling a 0+1 {res:绯雪} from scratch: her base numbers are about 10% below the new character's, a Resonance Chain node lost outright.",
+    "zh-tw": "白衣问道不太推薦從頭抽 0+1{res:绯雪}：她的基礎數值比新角色低了差不多 10%，等於純虧一個共鳴鏈。",
+    "zh-cn": "白衣问道不太推荐从头抽 0+1{res:绯雪}：她的基础数值比新角色低了差不多 10%，等于纯亏一个共鸣链。",
+    "ja": "白衣问道は0+1の{res:绯雪}をゼロから引くことはあまり勧めない：基礎数値が新キャラより約10%低く、共鳴チェーン1つ分をまるごと損するからだ。",
+    "ko": "白衣问道는 0+1 {res:绯雪}를 처음부터 뽑는 것은 그다지 추천하지 않는다: 기초 수치가 새 캐릭터보다 약 10% 낮아 공명 체인 하나를 그대로 손해 보는 셈이다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "pull",
+   "at": 155,
+   "text": {
+    "en": "白衣问道 warns that without her teammates, or with only {res:穗穗}, you must also wait for {res:洛瑟菈}'s rerun, at least 200 or so pulls for both, which would badly disrupt plans for the 4.0 characters, so he does not recommend it unless you pull for characters you like.",
+    "zh-tw": "白衣问道提醒，如果一個隊友都沒有或頂多有{res:穗穗}，還得等{res:洛瑟菈}復刻，兩個角色一起抽至少要兩百多抽，會嚴重打亂 4.0 版本的抽卡計畫，所以除非是 XP 黨，個人不推薦。",
+    "zh-cn": "白衣问道提醒，如果一个队友都没有或顶多有{res:穗穗}，还得等{res:洛瑟菈}复刻，两个角色一起抽至少要两百多抽，会严重打乱 4.0 版本的抽卡计划，所以除非是 XP 党，个人不推荐。",
+    "ja": "白衣问道は、チームメイトがいない、または{res:穗穗}だけなら{res:洛瑟菈}の復刻も待つ必要があり、2人で少なくとも200回以上かかって4.0のガチャ計画を大きく乱すため、好みで引く人以外には勧めないとする。",
+    "ko": "白衣问道는 팀원이 하나도 없거나 {res:穗穗}만 있다면 {res:洛瑟菈} 복각도 기다려야 하고 둘을 합쳐 최소 200회 이상이 들어 4.0 뽑기 계획을 크게 흐트러뜨리므로, 취향으로 뽑는 경우가 아니면 추천하지 않는다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "pull",
+   "at": 182,
+   "text": {
+    "en": "白衣问道 says players who have both {res:洛瑟菈} and {res:穗穗} and planned for {res:绯雪} should certainly pull, since otherwise the two teammates are too costly a sunk cost.",
+    "zh-tw": "白衣问道表示，如果{res:洛瑟菈}和{res:穗穗}都有了、早就準備好抽{res:绯雪}，那肯定要抽，不然兩個角色的沉沒成本過大，不抽才是虧。",
+    "zh-cn": "白衣问道表示，如果{res:洛瑟菈}和{res:穗穗}都有了、早就准备好抽{res:绯雪}，那肯定要抽，不然两个角色的沉没成本过大，不抽才是亏。",
+    "ja": "白衣问道は、{res:洛瑟菈}と{res:穗穗}を両方持ち{res:绯雪}を引く準備をしていたなら必ず引くべきで、そうでなければ2人の埋没コストが大きすぎるとする。",
+    "ko": "白衣问道는 {res:洛瑟菈}와 {res:穗穗}를 모두 갖고 {res:绯雪}를 뽑을 준비를 해 왔다면 반드시 뽑아야 하며, 그렇지 않으면 두 캐릭터의 매몰 비용이 너무 크다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "pull",
+   "at": 191,
+   "text": {
+    "en": "白衣问道's summary: adding Resonance Chain nodes to {res:绯雪} is recommended, but only up to {chain:2} or {chain:3}.",
+    "zh-tw": "白衣问道的總結：推薦補強{res:绯雪}的共鳴鏈，但只推薦加到二鏈或三鏈。",
+    "zh-cn": "白衣问道的总结：推荐补强{res:绯雪}的共鸣链，但只推荐加到二链或三链。",
+    "ja": "白衣问道のまとめ：{res:绯雪}の共鳴チェーン強化は勧めるが、{chain:2}か{chain:3}までに限る。",
+    "ko": "白衣问道의 정리: {res:绯雪}의 공명 체인 강화는 추천하지만 {chain:2}나 {chain:3}까지만이다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "pull",
+   "reply": 322112694561,
+   "text": {
+    "en": "In a reply under the video, 白衣问道 calls {res:绯雪} the most outstanding 5-star Resonator of 3.x.",
+    "zh-tw": "白衣问道在留言回覆中稱{res:绯雪}是 3.0 大版本最出色的五星角色。",
+    "zh-cn": "白衣问道在评论回复中称{res:绯雪}是 3.0 大版本最出色的五星角色。",
+    "ja": "白衣问道はコメント返信で、{res:绯雪}を3.xで最も優れた星5キャラと呼ぶ。",
+    "ko": "白衣问道는 댓글 답글에서 {res:绯雪}를 3.x 최고의 5성 캐릭터라고 부른다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "pull",
+   "reply": 323082083121,
+   "text": {
+    "en": "Asked whether a 0+1 {res:绯雪} still needs Resonance Chain nodes, 白衣问道 replies there is no need unless you pull for characters you like.",
+    "zh-tw": "被問到 0+1{res:绯雪}是否還要補共鳴鏈時，白衣问道回覆：不是 XP 黨就沒必要。",
+    "zh-cn": "被问到 0+1{res:绯雪}是否还要补共鸣链时，白衣问道回复：不是 XP 党就没必要。",
+    "ja": "0+1の{res:绯雪}に共鳴チェーンを足す必要があるかと聞かれ、白衣问道は好みで引く人でなければ必要ないと返信する。",
+    "ko": "0+1 {res:绯雪}에 공명 체인을 더해야 하냐는 질문에 白衣问道는 취향으로 뽑는 게 아니라면 필요 없다고 답한다."
+   }
+  },
+  {
+   "source": "baiyi-hiyuki-rerun",
+   "kind": "pull",
+   "reply": 323113993969,
+   "text": {
+    "en": "Asked by a new player with 170 pulls whether a 0+1 {res:绯雪} is still worth pulling, 白衣问道 replies there is no need and to pull new characters instead.",
+    "zh-tw": "新帳號有 170 抽的玩家問 0+1{res:绯雪}還要不要抽，白衣问道回覆沒必要，去抽新角色。",
+    "zh-cn": "新账号有 170 抽的玩家问 0+1{res:绯雪}还要不要抽，白衣问道回复没必要，去抽新角色。",
+    "ja": "170連分を持つ新規アカウントのプレイヤーに0+1の{res:绯雪}を引く価値があるか聞かれ、白衣问道は必要なく新キャラを引くよう返信する。",
+    "ko": "170뽑을 가진 신규 계정 플레이어가 0+1 {res:绯雪}를 뽑을 가치가 있냐고 묻자, 白衣问道는 필요 없으니 새 캐릭터를 뽑으라고 답한다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "reason",
+   "at": 8,
+   "topic": "play",
+   "text": {
+    "en": "白衣问道 says that at 0+1 {res:秧秧·玄翎}'s damage is about the same as {res:绯雪}'s, both around 105,000.",
+    "zh-tw": "白衣问道表示，0+1 的{res:秧秧·玄翎}輸出和{res:绯雪}差不多，基本都在 10.5 萬左右。",
+    "zh-cn": "白衣问道表示，0+1 的{res:秧秧·玄翎}输出和{res:绯雪}差不多，基本都在 10.5 万左右。",
+    "ja": "白衣问道は、0+1の{res:秧秧·玄翎}の火力は{res:绯雪}とほぼ同じで、どちらも約10.5万だとする。",
+    "ko": "白衣问道는 0+1 {res:秧秧·玄翎}의 딜이 {res:绯雪}와 비슷해 둘 다 약 10.5만이라고 한다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "reason",
+   "at": 16,
+   "topic": "play",
+   "text": {
+    "en": "白衣问道 says an advanced rotation reaches a little over 120,000, but 95%, perhaps 99%, of players cannot pull it off.",
+    "zh-tw": "白衣问道表示，進階軸能打到 12 萬出頭，但 95%、甚至可能 99% 的玩家做不到。",
+    "zh-cn": "白衣问道表示，进阶轴能打到 12 万出头，但 95%、甚至可能 99% 的玩家做不到。",
+    "ja": "白衣问道は、上級ローテーションなら12万を少し超えるが、95%、あるいは99%のプレイヤーには無理だとする。",
+    "ko": "白衣问道는 고급 사이클로는 12만을 조금 넘기지만, 플레이어의 95%, 어쩌면 99%는 해내지 못한다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "reason",
+   "at": 29,
+   "topic": "play",
+   "text": {
+    "en": "白衣问道 puts {res:秧秧·玄翎}, like {res:绯雪}, about 10% behind newer characters, for example about 10% less damage than {res:心}.",
+    "zh-tw": "白衣问道認為{res:秧秧·玄翎}和{res:绯雪}一樣，比新角色差 10% 左右，例如比{res:心}低約 10% 的傷害。",
+    "zh-cn": "白衣问道认为{res:秧秧·玄翎}和{res:绯雪}一样，比新角色差 10% 左右，例如比{res:心}低约 10% 的伤害。",
+    "ja": "白衣问道は、{res:秧秧·玄翎}は{res:绯雪}と同じく新キャラより10%ほど劣り、例えば{res:心}より約10%火力が低いとする。",
+    "ko": "白衣问道는 {res:秧秧·玄翎}가 {res:绯雪}처럼 신규 캐릭터보다 10% 정도 뒤처지며, 예컨대 {res:心}보다 딜이 약 10% 낮다고 본다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "gain",
+   "at": 40,
+   "item": {
+    "chain": 1
+   },
+   "value": {
+    "en": "9.45%",
+    "zh-tw": "9.45%",
+    "zh-cn": "9.45%",
+    "ja": "9.45%",
+    "ko": "9.45%"
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "gain",
+   "at": 40,
+   "item": {
+    "chain": 2
+   },
+   "value": {
+    "en": "15.26%",
+    "zh-tw": "15.26%",
+    "zh-cn": "15.26%",
+    "ja": "15.26%",
+    "ko": "15.26%"
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "gain",
+   "at": 40,
+   "item": {
+    "chain": 3
+   },
+   "value": {
+    "en": "20.84%",
+    "zh-tw": "20.84%",
+    "zh-cn": "20.84%",
+    "ja": "20.84%",
+    "ko": "20.84%"
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "gain",
+   "at": 40,
+   "item": {
+    "chain": 4
+   },
+   "value": {
+    "en": "6.61%",
+    "zh-tw": "6.61%",
+    "zh-cn": "6.61%",
+    "ja": "6.61%",
+    "ko": "6.61%"
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "gain",
+   "at": 40,
+   "item": {
+    "chain": 5
+   },
+   "value": {
+    "en": "Better survival",
+    "zh-tw": "生存提升",
+    "zh-cn": "生存提升",
+    "ja": "生存力の向上",
+    "ko": "생존력 향상"
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "gain",
+   "at": 40,
+   "item": {
+    "chain": 6
+   },
+   "value": {
+    "en": "60.04%",
+    "zh-tw": "60.04%",
+    "zh-cn": "60.04%",
+    "ja": "60.04%",
+    "ko": "60.04%"
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "reason",
+   "at": 36,
+   "topic": "gear",
+   "text": {
+    "en": "白衣问道 finds {res:秧秧·玄翎}'s Resonance Chain gains uneven, with {chain:1}, {chain:2} and {chain:3} all fairly ordinary.",
+    "zh-tw": "白衣问道認為{res:秧秧·玄翎}的共鳴鏈提升不太均衡，{chain:1}、{chain:2}、{chain:3}都比較一般。",
+    "zh-cn": "白衣问道认为{res:秧秧·玄翎}的共鸣链提升不太均衡，{chain:1}、{chain:2}、{chain:3}都比较一般。",
+    "ja": "白衣问道は、{res:秧秧·玄翎}の共鳴チェーンの伸びは均等ではなく、{chain:1}・{chain:2}・{chain:3}はどれも平凡だとする。",
+    "ko": "白衣问道는 {res:秧秧·玄翎}의 공명 체인 상승폭이 고르지 않아 {chain:1}, {chain:2}, {chain:3}이 모두 평범하다고 본다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "pull",
+   "at": 45,
+   "text": {
+    "en": "白衣问道 says a player who really loves {res:秧秧·玄翎} has to go to {chain:6} for a clear qualitative jump, since most of her gain sits there.",
+    "zh-tw": "白衣问道表示，真的很喜歡{res:秧秧·玄翎}的話，要抽到{chain:6}才有非常明顯的質變，因為她的大頭數據都在 6 鏈。",
+    "zh-cn": "白衣问道表示，真的很喜欢{res:秧秧·玄翎}的话，要抽到{chain:6}才有非常明显的质变，因为她的大头数据都在 6 链。",
+    "ja": "白衣问道は、{res:秧秧·玄翎}が本当に好きなら、伸びの大半が集まる{chain:6}まで引いて初めてはっきりした質的変化があるとする。",
+    "ko": "白衣问道는 {res:秧秧·玄翎}를 정말 좋아한다면 상승폭 대부분이 몰린 {chain:6}까지 뽑아야 뚜렷한 질적 변화가 있다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "reason",
+   "at": 53,
+   "topic": "gear",
+   "text": {
+    "en": "白衣问道 says her chains 1 to 3 add less than {res:绯雪}'s and {res:心}'s, so building her up costs more.",
+    "zh-tw": "白衣问道表示，{res:秧秧·玄翎}一到三鏈的提升不如{res:绯雪}和{res:心}，所以補強成本也比較高。",
+    "zh-cn": "白衣问道表示，{res:秧秧·玄翎}一到三链的提升不如{res:绯雪}和{res:心}，所以补强成本也比较高。",
+    "ja": "白衣问道は、{res:秧秧·玄翎}の1〜3凸の伸びは{res:绯雪}や{res:心}に及ばず、強化のコストも高いとする。",
+    "ko": "白衣问道는 {res:秧秧·玄翎}의 1~3돌 상승폭이 {res:绯雪}와 {res:心}에 못 미쳐 보강 비용도 높다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "team",
+   "at": 60,
+   "key": "main",
+   "members": [
+    [
+     "秧秧·玄翎"
+    ],
+    [
+     "千咲"
+    ],
+    [
+     "穗穗"
+    ]
+   ]
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "reason",
+   "at": 62,
+   "topic": "team:main",
+   "text": {
+    "en": "白衣问道 notes that of her two teammates, {res:穗穗} is simple but easily interrupted, and {res:千咲} demands some skill.",
+    "zh-tw": "白衣问道指出她的兩個隊友中，{res:穗穗}雖然簡單但容易被打斷，{res:千咲}則對操作門檻有一定要求。",
+    "zh-cn": "白衣问道指出她的两个队友中，{res:穗穗}虽然简单但容易被打断，{res:千咲}则对操作门槛有一定要求。",
+    "ja": "白衣问道は、2人の味方のうち{res:穗穗}は簡単だが中断されやすく、{res:千咲}はある程度の操作技術を求めると指摘する。",
+    "ko": "白衣问道는 두 팀원 중 {res:穗穗}는 쉽지만 잘 끊기고, {res:千咲}는 어느 정도 조작 실력을 요구한다고 짚는다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "reason",
+   "at": 80,
+   "topic": "play",
+   "text": {
+    "en": "白衣问道 finds her fairly good in Matrix.",
+    "zh-tw": "白衣问道認為{res:秧秧·玄翎}在矩陣倒是還挺好的。",
+    "zh-cn": "白衣问道认为{res:秧秧·玄翎}在矩阵倒是还挺好的。",
+    "ja": "白衣问道は、{res:秧秧·玄翎}は矩陣ではなかなか良いとする。",
+    "ko": "白衣问道는 {res:秧秧·玄翎}가 매트릭스에서는 꽤 괜찮다고 본다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "pull",
+   "at": 85,
+   "text": {
+    "en": "白衣问道 calls {res:秧秧·玄翎} a pull for fans and sees no particular reason to pull her otherwise.",
+    "zh-tw": "白衣问道認為{res:秧秧·玄翎}偏廚力向，沒有什麼特別的理由要去抽她。",
+    "zh-cn": "白衣问道认为{res:秧秧·玄翎}偏厨力向，没有什么特别的理由要去抽她。",
+    "ja": "白衣问道は、{res:秧秧·玄翎}は好きな人向けのキャラで、それ以外に引く特別な理由はないとする。",
+    "ko": "白衣问道는 {res:秧秧·玄翎}가 애정으로 뽑는 캐릭터에 가깝고, 그 밖에 뽑을 특별한 이유는 없다고 본다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "pull",
+   "at": 93,
+   "text": {
+    "en": "For easy play 白衣问道 points to {res:清宵} and {res:景燃}, and for strength to those two and {res:心}, or {res:绯雪}.",
+    "zh-tw": "白衣问道表示，圖簡單有{res:清宵}、{res:景燃}；圖強度的話，這兩位也都不弱，還有{res:心}，以及{res:绯雪}。",
+    "zh-cn": "白衣问道表示，图简单有{res:清宵}、{res:景燃}；图强度的话，这两位也都不弱，还有{res:心}，以及{res:绯雪}。",
+    "ja": "白衣问道は、手軽さなら{res:清宵}や{res:景燃}、強さならその2人も弱くなく、{res:心}や{res:绯雪}もいるとする。",
+    "ko": "白衣问道는 간편함을 원하면 {res:清宵}와 {res:景燃}, 강함을 원하면 그 둘도 약하지 않고 {res:心}와 {res:绯雪}도 있다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "reason",
+   "at": 102,
+   "topic": "gear",
+   "text": {
+    "en": "白衣问道 says {res:绯雪}'s chains 1 to 3 rise smoothly, over 20% at {chain:2} and over 30% at {chain:3}, so building her up feels better than {res:秧秧·玄翎}.",
+    "zh-tw": "白衣问道表示，{res:绯雪}的一到三鏈提升非常平滑，{chain:2}就有 20% 多、{chain:3}有 30% 多，補強的舒適度比{res:秧秧·玄翎}高。",
+    "zh-cn": "白衣问道表示，{res:绯雪}的一到三链提升非常平滑，{chain:2}就有 20% 多、{chain:3}有 30% 多，补强的舒适度比{res:秧秧·玄翎}高。",
+    "ja": "白衣问道は、{res:绯雪}の1〜3凸は伸びが滑らかで、{chain:2}で20%超、{chain:3}で30%超となり、{res:秧秧·玄翎}より強化の満足度が高いとする。",
+    "ko": "白衣问道는 {res:绯雪}의 1~3돌이 매끄럽게 올라 {chain:2}에서 20% 이상, {chain:3}에서 30% 이상이므로 {res:秧秧·玄翎}보다 보강 만족도가 높다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "tip",
+   "at": 126,
+   "topic": "play",
+   "text": {
+    "en": "白衣问道 says even then she has a certain skill threshold: an easy rotation works, but it is a bit too plain.",
+    "zh-tw": "白衣问道表示，即使如此她還是有一定的操作門檻；可以打輪椅軸，但輪椅軸有點過於中規中矩。",
+    "zh-cn": "白衣问道表示，即使如此她还是有一定的操作门槛；可以打轮椅轴，但轮椅轴有点过于中规中矩。",
+    "ja": "白衣问道は、それでも{res:秧秧·玄翎}にはある程度の操作難度があり、簡単なローテーションでも戦えるが少し平凡すぎるとする。",
+    "ko": "白衣问道는 그래도 {res:秧秧·玄翎}에게는 어느 정도 조작 난도가 있으며, 간단한 사이클도 되지만 다소 무난한 수준에 그친다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "pull",
+   "at": 134,
+   "text": {
+    "en": "Overall 白衣问道 does not recommend {res:秧秧·玄翎} strongly, calls her a fan's pick, and leaves the pull to each player's judgment.",
+    "zh-tw": "白衣问道總體上對{res:秧秧·玄翎}推薦力度不高，認為偏廚力黨，請大家自行斟酌抽取。",
+    "zh-cn": "白衣问道总体上对{res:秧秧·玄翎}推荐力度不高，认为偏厨力党，请大家自行斟酌抽取。",
+    "ja": "白衣问道は全体として{res:秧秧·玄翎}をあまり強くは勧めず、好きな人向けとして、引くかどうかは各自の判断に任せる。",
+    "ko": "白衣问道는 전반적으로 {res:秧秧·玄翎}를 강하게 추천하지 않으며, 애정으로 뽑는 캐릭터라 각자 판단해 뽑으라고 한다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "pull",
+   "reply": 322073453249,
+   "text": {
+    "en": "白衣问道's summary: without her teammates, skip her; with both teammates ready, a 0+1 {res:秧秧·玄翎} is worth pulling.",
+    "zh-tw": "白衣问道的總結：沒有隊友就別抽；兩個隊友都齊了，可以抽個 0+1 的{res:秧秧·玄翎}。",
+    "zh-cn": "白衣问道的总结：没有队友就别抽；两个队友都齐了，可以抽个 0+1 的{res:秧秧·玄翎}。",
+    "ja": "白衣问道のまとめ：味方がいないなら引かない。味方2人が揃っているなら0+1の{res:秧秧·玄翎}を引いてよい。",
+    "ko": "白衣问道의 요약: 팀원이 없으면 뽑지 말고, 두 팀원이 다 있으면 0+1 {res:秧秧·玄翎}를 뽑을 만하다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "pull",
+   "reply": 322073453249,
+   "text": {
+    "en": "白衣问道 finds {res:秧秧·玄翎} costly to build up: {chain:3} is unnecessary and {chain:6} too expensive.",
+    "zh-tw": "白衣问道認為{res:秧秧·玄翎}補強成本較高：{chain:3}沒必要，{chain:6}又太貴。",
+    "zh-cn": "白衣问道认为{res:秧秧·玄翎}补强成本较高：{chain:3}没必要，{chain:6}又太贵。",
+    "ja": "白衣问道は、{res:秧秧·玄翎}の強化はコストが高く、{chain:3}は不要で{chain:6}は高すぎるとする。",
+    "ko": "白衣问道는 {res:秧秧·玄翎}의 보강 비용이 높아 {chain:3}은 필요 없고 {chain:6}은 너무 비싸다고 본다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "pull",
+   "reply": 322078246513,
+   "text": {
+    "en": "To a player with 0+1 {res:秧秧·玄翎} and {res:千咲} but no {res:穗穗}, 白衣问道 says {res:穗穗} is a must.",
+    "zh-tw": "對已有 0+1{res:秧秧·玄翎}和{res:千咲}、但沒有{res:穗穗}的玩家，白衣问道表示必須補{res:穗穗}。",
+    "zh-cn": "对已有 0+1{res:秧秧·玄翎}和{res:千咲}、但没有{res:穗穗}的玩家，白衣问道表示必须补{res:穗穗}。",
+    "ja": "0+1の{res:秧秧·玄翎}と{res:千咲}を持ち{res:穗穗}がいないプレイヤーに、白衣问道は{res:穗穗}は必須だと答える。",
+    "ko": "0+1 {res:秧秧·玄翎}와 {res:千咲}는 있지만 {res:穗穗}가 없는 플레이어에게 白衣问道는 {res:穗穗}가 필수라고 답한다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "pull",
+   "reply": 322078100465,
+   "text": {
+    "en": "To a player with only {res:千咲}, 白衣问道 says a 0+1 {res:秧秧·玄翎} is worth pulling if resources are plentiful and teams are short.",
+    "zh-tw": "對只有{res:千咲}的玩家，白衣问道表示資源多、缺隊伍的話可以抽 0+1{res:秧秧·玄翎}。",
+    "zh-cn": "对只有{res:千咲}的玩家，白衣问道表示资源多、缺队伍的话可以抽 0+1{res:秧秧·玄翎}。",
+    "ja": "{res:千咲}しかいないプレイヤーに、白衣问道は資源に余裕があり編成が足りないなら0+1の{res:秧秧·玄翎}を引いてよいと答える。",
+    "ko": "{res:千咲}만 있는 플레이어에게 白衣问道는 자원이 넉넉하고 파티가 부족하다면 0+1 {res:秧秧·玄翎}를 뽑아도 된다고 답한다."
+   }
+  },
+  {
+   "source": "baiyi-yangyang-xuanling-rerun",
+   "kind": "pull",
+   "reply": 322078068369,
+   "text": {
+    "en": "白衣问道 says players with Coral can exchange it for {res:秧秧·玄翎}'s chains up to {chain:2}, but pulling for them is not worth it.",
+    "zh-tw": "白衣问道表示，有珊瑚的話可以把{res:秧秧·玄翎}換到{chain:2}，但專門去抽就沒必要了。",
+    "zh-cn": "白衣问道表示，有珊瑚的话可以把{res:秧秧·玄翎}换到{chain:2}，但专门去抽就没必要了。",
+    "ja": "白衣问道は、珊瑚があれば{res:秧秧·玄翎}を{chain:2}まで交換してよいが、そのために引く必要はないとする。",
+    "ko": "白衣问道는 산호가 있다면 {res:秧秧·玄翎}를 {chain:2}까지 교환해도 되지만, 그걸 위해 뽑을 필요는 없다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 120,
+   "item": {
+    "chain": 1
+   },
+   "value": {
+    "en": "14% more ATK for Echo Skill teams: her buff reaches 4 stacks instead of 2",
+    "zh-tw": "聲骸隊多 14% 攻擊：增益從 2 層變成能吃滿 4 層",
+    "zh-cn": "声骸队多 14% 攻击：增益从 2 层变成能吃满 4 层",
+    "ja": "音骸スキル編成で攻撃力14%増：バフが2スタックから4スタックまで届く",
+    "ko": "에코 어빌리티 파티에서 공격력 14% 증가: 버프가 2중첩에서 4중첩까지 쌓임"
+   },
+   "cond": {
+    "en": "Echo Skill team, against having no {chain:1}",
+    "zh-tw": "聲骸隊，相對於沒有{chain:1}時",
+    "zh-cn": "声骸队，相对于没有{chain:1}时",
+    "ja": "音骸スキル編成、{chain:1}なしとの比較",
+    "ko": "에코 어빌리티 파티, {chain:1}이 없을 때와 비교"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 108,
+   "item": {
+    "chain": 1
+   },
+   "value": {
+    "en": "Unison team: the buff builds faster, so {res:心}'s first Heavy Attack already has 4 stacks instead of 2",
+    "zh-tw": "同奏隊：增益疊得更快，{res:心}的第一個重擊就能吃到 4 層，而不是 2 層",
+    "zh-cn": "同奏队：增益叠得更快，{res:心}的第一个重击就能吃到 4 层，而不是 2 层",
+    "ja": "同奏編成：バフのたまりが速くなり、{res:心}の最初の重撃で2スタックではなく4スタックが乗る",
+    "ko": "합일 파티: 버프가 더 빨리 쌓여 {res:心}의 첫 강공격에 2중첩이 아니라 4중첩이 적용됨"
+   },
+   "cond": {
+    "en": "Swap order {res:莉莉} → {res:锁暝} → {res:心} by Intro Skills",
+    "zh-tw": "以變奏依序切換{res:莉莉} → {res:锁暝} → {res:心}",
+    "zh-cn": "以变奏依次切换{res:莉莉} → {res:锁暝} → {res:心}",
+    "ja": "変奏スキルで{res:莉莉} → {res:锁暝} → {res:心}の順に交代",
+    "ko": "변주 스킬로 {res:莉莉} → {res:锁暝} → {res:心} 순서로 교체"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "reason",
+   "at": 30,
+   "topic": "play",
+   "text": {
+    "en": "丷涂山红红 finds the Heavy Attack interruption immunity of {chain:1} matters little, as in his play her Heavy Attack was almost never interrupted even at 0+0 or 0+1.",
+    "zh-tw": "丷涂山红红認為{chain:1}的重擊免疫打斷作用不大，因為他實際遊玩時，即使 0+0 或 0+1，{res:莉莉}的重擊也幾乎不會被打斷。",
+    "zh-cn": "丷涂山红红认为{chain:1}的重击免疫打断作用不大，因为他实际游玩时，即使 0+0 或 0+1，{res:莉莉}的重击也几乎不会被打断。",
+    "ja": "丷涂山红红は、{chain:1}の重撃中断無効はあまり効かないとする。実際のプレイでは0+0や0+1でも{res:莉莉}の重撃はほとんど中断されなかったからだ。",
+    "ko": "丷涂山红红는 {chain:1}의 강공격 경직 면역은 효과가 크지 않다고 본다. 실제로 플레이해 보니 0+0이나 0+1에서도 {res:莉莉}의 강공격이 거의 끊기지 않았기 때문이다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "at": 126,
+   "text": {
+    "en": "丷涂山红红 rates {chain:1} as good, stronger than {res:守岸人}'s and likely {res:穗穗}'s first node, since other healers' first nodes give hardly any buff.",
+    "zh-tw": "丷涂山红红認為{chain:1}不錯，至少比{res:守岸人}的一鏈厲害，大概也比{res:穗穗}的一鏈好用，因為其他奶媽的一鏈基本給不了增益。",
+    "zh-cn": "丷涂山红红认为{chain:1}不错，至少比{res:守岸人}的一链厉害，大概也比{res:穗穗}的一链好用，因为其他奶妈的一链基本给不了增益。",
+    "ja": "丷涂山红红は{chain:1}を良いと評価し、少なくとも{res:守岸人}の共鳴チェーン1より強く、{res:穗穗}のものより使えそうだとする。他のヒーラーの共鳴チェーン1はほとんどバフを与えないからだ。",
+    "ko": "丷涂山红红는 {chain:1}이 괜찮다고 보며, 적어도 {res:守岸人}의 공명 체인 1보다 강하고 {res:穗穗}의 것보다도 쓸모 있을 것이라 한다. 다른 힐러의 공명 체인 1은 버프를 거의 주지 못하기 때문이다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "at": 504,
+   "text": {
+    "en": "丷涂山红红 sums up {chain:1} as a clear gain for Echo Skill teams, and a gain but not a key node for Unison teams.",
+    "zh-tw": "丷涂山红红總結{chain:1}對聲骸隊提升很明顯，對同奏隊也有提升，但不算特別重要的節點。",
+    "zh-cn": "丷涂山红红总结{chain:1}对声骸队提升很明显，对同奏队也有提升，但不算特别重要的节点。",
+    "ja": "丷涂山红红は、{chain:1}は音骸スキル編成には明らかな強化で、同奏編成にも効くが特に重要な凸ではないとまとめる。",
+    "ko": "丷涂山红红는 {chain:1}이 에코 어빌리티 파티에는 확실한 강화이고, 합일 파티에도 도움은 되지만 특별히 중요한 단계는 아니라고 정리한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 166,
+   "item": {
+    "chain": 2
+   },
+   "value": {
+    "en": "8% Crit. Rate and 24% Crit. DMG for the team at full stacks",
+    "zh-tw": "疊滿時全隊 8% 暴擊和 24% 暴擊傷害",
+    "zh-cn": "叠满时全队 8% 暴击和 24% 暴击伤害",
+    "ja": "スタック最大でチームにクリティカル8%とクリティカルダメージ24%",
+    "ko": "최대 중첩 시 파티에 크리티컬 8%와 크리티컬 피해 24%"
+   },
+   "cond": {
+    "en": "With {chain:1} too, which he says lets every team reach full stacks",
+    "zh-tw": "同時有{chain:1}；他表示這樣所有隊伍都能吃滿",
+    "zh-cn": "同时有{chain:1}；他表示这样所有队伍都能吃满",
+    "ja": "{chain:1}もある場合。そうすればどの編成でも最大まで乗るとする",
+    "ko": "{chain:1}도 있을 때. 그러면 모든 파티가 최대 중첩을 받는다고 함"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "at": 176,
+   "text": {
+    "en": "For a Unison team with {res:心}, once {res:莉莉} has {chain:2}, 丷涂山红红 picks a 2+1 {res:莉莉} over a 2+1 {res:守岸人} without hesitation.",
+    "zh-tw": "丷涂山红红表示，同奏的{res:心}隊伍裡，只要{res:莉莉}有{chain:2}，2+1 的{res:守岸人}和 2+1 的{res:莉莉}不用選，肯定選{res:莉莉}。",
+    "zh-cn": "丷涂山红红表示，同奏的{res:心}队伍里，只要{res:莉莉}有{chain:2}，2+1 的{res:守岸人}和 2+1 的{res:莉莉}不用选，肯定选{res:莉莉}。",
+    "ja": "丷涂山红红は、{res:心}の同奏編成では、{res:莉莉}に{chain:2}があれば2+1の{res:守岸人}と2+1の{res:莉莉}なら迷わず{res:莉莉}を選ぶとする。",
+    "ko": "丷涂山红红는 {res:心} 합일 파티에서 {res:莉莉}가 {chain:2}을 가졌다면, 2+1 {res:守岸人}과 2+1 {res:莉莉} 중 고민 없이 {res:莉莉}를 고른다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "reason",
+   "at": 212,
+   "topic": "teams",
+   "text": {
+    "en": "丷涂山红红's reason: {res:心}'s Crit. Rate is hard to stack, usually 75–77%, and her damage rests on two Heavy Attacks and a Liberation, so one non-crit hit costs a lot; with the 8% from {chain:2}, he says 77% is enough for her to always crit.",
+    "zh-tw": "丷涂山红红的理由：{res:心}的暴擊很難堆滿，一般只有 75–77%，而她靠兩個重擊和一個大招打傷害，一下不暴擊就虧很多；有了{chain:2}的 8% 暴擊，他說暴擊堆到 77% 就能百暴。",
+    "zh-cn": "丷涂山红红的理由：{res:心}的暴击很难堆满，一般只有 75–77%，而她靠两个重击和一个大招打伤害，一下不暴击就亏很多；有了{chain:2}的 8% 暴击，他说暴击堆到 77% 就能百暴。",
+    "ja": "丷涂山红红の理由：{res:心}はクリティカルを盛りにくく普通は75～77%で、ダメージは重撃2回と共鳴解放1回に頼るため、1発でもクリティカルしないと損が大きい。{chain:2}の8%があれば77%で常にクリティカルになるという。",
+    "ko": "丷涂山红红의 이유: {res:心}는 크리티컬을 올리기 어려워 보통 75~77%이고, 피해를 강공격 2회와 공명 해방 1회에 의존해 한 번만 크리티컬이 안 터져도 손해가 크다. {chain:2}의 8%가 있으면 77%로 항상 크리티컬이 터진다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "reason",
+   "at": 218,
+   "topic": "teams",
+   "text": {
+    "en": "丷涂山红红 sees no clear gap between a 0+1 {res:守岸人} and a 0+1 {res:莉莉} for {res:心}, because {res:守岸人} can give her 100% Crit. Rate while {res:莉莉} gives no Crit. Rate below {chain:2}.",
+    "zh-tw": "丷涂山红红認為對{res:心}來說，0+1 的{res:守岸人}和 0+1 的{res:莉莉}拉不開差距，因為{res:守岸人}能讓她百暴，而{chain:2}之前的{res:莉莉}不提供暴擊。",
+    "zh-cn": "丷涂山红红认为对{res:心}来说，0+1 的{res:守岸人}和 0+1 的{res:莉莉}拉不开差距，因为{res:守岸人}能让她百暴，而{chain:2}之前的{res:莉莉}不提供暴击。",
+    "ja": "丷涂山红红は、{res:心}にとって0+1の{res:守岸人}と0+1の{res:莉莉}に差はつかないとする。{res:守岸人}はクリティカル100%にできるが、{chain:2}未満の{res:莉莉}はクリティカルを与えないからだ。",
+    "ko": "丷涂山红红는 {res:心}에게 0+1 {res:守岸人}과 0+1 {res:莉莉}는 차이가 벌어지지 않는다고 본다. {res:守岸人}은 크리티컬 100%를 만들어 주지만 {chain:2} 전의 {res:莉莉}는 크리티컬을 주지 않기 때문이다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "at": 516,
+   "text": {
+    "en": "丷涂山红红 calls {chain:2} important for both Unison and Echo Skill teams: with it, {res:莉莉} ranks above {res:守岸人} in {res:西格莉卡}'s or {res:心}'s team at the same number of copies.",
+    "zh-tw": "丷涂山红红認為{chain:2}對同奏隊和聲骸隊都很重要：只要{res:莉莉}有{chain:2}，同金數下不論{res:西格莉卡}還是{res:心}的隊伍，優先級都高於{res:守岸人}。",
+    "zh-cn": "丷涂山红红认为{chain:2}对同奏队和声骸队都很重要：只要{res:莉莉}有{chain:2}，同金数下不论{res:西格莉卡}还是{res:心}的队伍，优先级都高于{res:守岸人}。",
+    "ja": "丷涂山红红は、{chain:2}は同奏編成にも音骸スキル編成にも重要だとし、{chain:2}があれば同じ投資量なら{res:西格莉卡}と{res:心}のどちらの編成でも{res:莉莉}が{res:守岸人}より優先とする。",
+    "ko": "丷涂山红红는 {chain:2}이 합일 파티와 에코 어빌리티 파티 모두에 중요하다고 보며, {chain:2}이 있으면 같은 투자량에서 {res:西格莉卡} 파티든 {res:心} 파티든 {res:莉莉}가 {res:守岸人}보다 우선이라고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 356,
+   "item": {
+    "chain": 3
+   },
+   "value": {
+    "en": "Her opening is about 3.5–4 s faster: she hands off by Intro Skill after about 3.2–3.5 s instead of just over 7 s",
+    "zh-tw": "啟動快約 3.5–4 秒：約 3.2–3.5 秒就能變奏下一位，沒有時要 7 秒出頭",
+    "zh-cn": "启动快约 3.5–4 秒：约 3.2–3.5 秒就能变奏下一位，没有时要 7 秒出头",
+    "ja": "立ち上がりが約3.5～4秒速い：約3.2～3.5秒で変奏スキルで次に交代でき、なしでは7秒余りかかる",
+    "ko": "시작이 약 3.5~4초 빨라짐: 약 3.2~3.5초 만에 변주 스킬로 다음 캐릭터에게 넘기며, 없으면 7초 남짓 걸림"
+   },
+   "cond": {
+    "en": "His timing in the Tower of Adversity against his 0+1 account: Resonance Skill, held Normal Attack into Heavy Attack, Liberation, then Intro Skill",
+    "zh-tw": "他在深境之塔與 0+1 帳號對比計時：共鳴技能、長按普攻接重擊、開大，再變奏",
+    "zh-cn": "他在深境之塔与 0+1 账号对比计时：共鸣技能、长按普攻接重击、开大，再变奏",
+    "ja": "0+1のアカウントと比べた実戦での計測：共鳴スキル、通常攻撃長押しで重撃、共鳴解放、変奏スキル",
+    "ko": "0+1 계정과 비교해 실전에서 잰 시간: 공명 스킬, 기본 공격 길게 눌러 강공격, 공명 해방, 변주 스킬"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "at": 380,
+   "text": {
+    "en": "Of all healers' third nodes, 丷涂山红红 finds {res:莉莉}'s {chain:3} the biggest improvement.",
+    "zh-tw": "丷涂山红红認為在所有奶媽的三鏈中，{res:莉莉}的{chain:3}提升最大。",
+    "zh-cn": "丷涂山红红认为在所有奶妈的三链中，{res:莉莉}的{chain:3}提升最大。",
+    "ja": "丷涂山红红は、全ヒーラーの共鳴チェーン3の中で{res:莉莉}の{chain:3}が最も伸びが大きいとする。",
+    "ko": "丷涂山红红는 모든 힐러의 공명 체인 3 중 {res:莉莉}의 {chain:3}이 상승 폭이 가장 크다고 본다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "at": 498,
+   "text": {
+    "en": "丷涂山红红 calls the gain from {chain:3} very high too, though he expects most players will not pull that far.",
+    "zh-tw": "丷涂山红红認為{chain:3}的提升也很高，但一般人不會抽到那麼多。",
+    "zh-cn": "丷涂山红红认为{chain:3}的提升也很高，但一般人不会抽到那么多。",
+    "ja": "丷涂山红红は{chain:3}の伸びも非常に大きいが、普通の人はそこまで引かないだろうとする。",
+    "ko": "丷涂山红红는 {chain:3}의 상승 폭도 매우 크지만 보통은 거기까지 뽑지 않을 것이라고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 408,
+   "item": {
+    "chain": 4
+   },
+   "value": {
+    "en": "Not worth pulling: skip it",
+    "zh-tw": "不建議抽，直接跳過",
+    "zh-cn": "不建议抽，直接跳过",
+    "ja": "引く価値なし：飛ばしてよい",
+    "ko": "뽑을 가치 없음: 건너뛸 것"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 428,
+   "item": {
+    "chain": 5
+   },
+   "value": {
+    "en": "Practically useless: he found its wider pull range for the Intro Skill did nothing in his test; skip it",
+    "zh-tw": "基本沒用：他實測擴大變奏牽引範圍沒什麼作用，直接跳過",
+    "zh-cn": "基本没用：他实测扩大变奏牵引范围没什么作用，直接跳过",
+    "ja": "ほぼ無意味：変奏スキルの引き寄せ範囲拡大は試しても効果がなかったとし、飛ばしてよい",
+    "ko": "사실상 쓸모없음: 변주 스킬의 끌어당김 범위 확대가 시험해 보니 효과가 없었다고 하며, 건너뛸 것"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 466,
+   "item": {
+    "chain": 6
+   },
+   "value": {
+    "en": "Small: the boosted Heavy Attack's multiplier is low; not recommended",
+    "zh-tw": "提升不大：增傷的重擊倍率很低，不建議抽",
+    "zh-cn": "提升不大：增伤的重击倍率很低，不建议抽",
+    "ja": "伸びは小さい：強化される重撃の倍率が低く、勧めない",
+    "ko": "상승 폭이 작음: 강화되는 강공격의 배율이 낮아 추천하지 않음"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 482,
+   "item": {
+    "weapon": "安魂"
+   },
+   "value": {
+    "en": "Rank 1 to Rank 5 doubles its team buffs, 24% to 48% and 16% to 32%; a bigger team gain than {chain:6}",
+    "zh-tw": "1 階到 5 階讓拐力翻倍，24% 變 48%、16% 變 32%；對全隊的提升比{chain:6}大",
+    "zh-cn": "1 阶到 5 阶让拐力翻倍，24% 变 48%、16% 变 32%；对全队的提升比{chain:6}大",
+    "ja": "調律1から調律5でバフが倍に：24%が48%、16%が32%。編成全体への伸びは{chain:6}より大きい",
+    "ko": "공진 1에서 공진 5로 버프가 두 배: 24%가 48%, 16%가 32%. 파티 전체 상승은 {chain:6}보다 큼"
+   },
+   "cond": {
+    "en": "For a 3+1 {res:莉莉}",
+    "zh-tw": "針對 3+1 的{res:莉莉}",
+    "zh-cn": "针对 3+1 的{res:莉莉}",
+    "ja": "3+1の{res:莉莉}の場合",
+    "ko": "3+1 {res:莉莉}의 경우"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "at": 470,
+   "text": {
+    "en": "Past {chain:3}, 丷涂山红红 advises refining {weapon:安魂} toward 3+5 rather than pulling {chain:4} to {chain:6}.",
+    "zh-tw": "丷涂山红红建議{chain:3}之後若還想補強，就去抽{weapon:安魂}做到 3+5，而不是抽{chain:4}到{chain:6}。",
+    "zh-cn": "丷涂山红红建议{chain:3}之后若还想补强，就去抽{weapon:安魂}做到 3+5，而不是抽{chain:4}到{chain:6}。",
+    "ja": "丷涂山红红は、{chain:3}以降さらに強化したいなら、{chain:4}～{chain:6}ではなく{weapon:安魂}を重ねて3+5を目指すよう勧める。",
+    "ko": "丷涂山红红는 {chain:3} 이후 더 강화하고 싶다면 {chain:4}~{chain:6}이 아니라 {weapon:安魂}를 겹쳐 3+5를 노리라고 권한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "reason",
+   "reply": 323715185568,
+   "topic": "teams",
+   "text": {
+    "en": "In his pinned comment 丷涂山红红 adds that a 0+1 {res:莉莉} in a Unison team does not pull ahead of {res:守岸人}, as {res:心} rarely reaches full Crit. Rate, while in Echo Skill teams the difference is larger, about 8–10%.",
+    "zh-tw": "丷涂山红红在置頂留言補充：0+1 的{res:莉莉}在同奏隊和{res:守岸人}拉不開差距，因為{res:心}很難滿暴擊；在聲骸隊差距較大，約 8–10%。",
+    "zh-cn": "丷涂山红红在置顶评论补充：0+1 的{res:莉莉}在同奏队和{res:守岸人}拉不开差距，因为{res:心}很难满暴击；在声骸队差距较大，约 8–10%。",
+    "ja": "丷涂山红红は固定コメントで、0+1の{res:莉莉}は同奏編成では{res:守岸人}と差がつかない（{res:心}はクリティカルを満たしにくいため）が、音骸スキル編成では差が大きく約8～10%だと補足する。",
+    "ko": "丷涂山红红는 고정 댓글에서 0+1 {res:莉莉}는 합일 파티에서 {res:守岸人}과 차이가 벌어지지 않지만({res:心}가 크리티컬을 채우기 어려워서), 에코 어빌리티 파티에서는 차이가 더 커 약 8~10%라고 덧붙인다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "reply": 323715185568,
+   "text": {
+    "en": "In his pinned comment 丷涂山红红 calls a {chain:3} {res:莉莉} the strongest healer at three nodes.",
+    "zh-tw": "丷涂山红红在置頂留言稱{chain:3}的{res:莉莉}是最強的三鏈奶媽。",
+    "zh-cn": "丷涂山红红在置顶评论称{chain:3}的{res:莉莉}是最强的三链奶妈。",
+    "ja": "丷涂山红红は固定コメントで、{chain:3}の{res:莉莉}を共鳴チェーン3のヒーラーで最強と呼ぶ。",
+    "ko": "丷涂山红红는 고정 댓글에서 {chain:3} {res:莉莉}를 공명 체인 3 힐러 중 최강이라고 부른다."
+   }
   }
  ]
 }

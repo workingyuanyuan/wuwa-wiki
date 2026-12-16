@@ -5,7 +5,7 @@ aliases:
   - "莉莉攻略"
   - "リリー攻略"
   - "릴리 공략"
-appliesTo: "Version 3.8, CN server, CN creator test server; 16 guides by 金铃子攻略组, 梦轩dada, 叫我棉被, 打游戏的老二, 卡特亚, 棉花大哥哥, 丸子, 北夏咯咯, 清晨不易, 小小莎呀-, 长风ei, 白衣问道 (Bilibili, published 2026-11-12 to 2026-11-20; read 2026-12-08, 2026-12-12, 2026-12-14, 2026-12-15, 2026-12-16)"
+appliesTo: "Version 3.8, CN server, CN creator test server; 17 guides by 金铃子攻略组, 梦轩dada, 叫我棉被, 打游戏的老二, 卡特亚, 棉花大哥哥, 丸子, 北夏咯咯, 清晨不易, 小小莎呀-, 长风ei, 白衣问道, 丷涂山红红 (Bilibili, published 2026-11-12 to 2026-11-20; read 2026-12-08, 2026-12-12, 2026-12-14, 2026-12-15, 2026-12-16)"
 lastVerified: 2026-12-16
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
@@ -41,6 +41,8 @@ sources:
     url: https://www.bilibili.com/video/BV1vuWQ6hEcr/
   - title: "【鸣潮3.8】角色轮椅轴手法（西-仇-莉） 主C西格莉卡-副C仇远-增伤莉莉 (Bilibili, 清晨不易, 2026-11-12)"
     url: https://www.bilibili.com/video/BV1qxWX6zEsY/
+  - title: "【鸣潮】莉莉共鸣链抽取建议，最强三链奶 (Bilibili, 丷涂山红红, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1LUW96kE4S/
 ---
 
 ## Pulls and Resonance Chain
@@ -200,6 +202,27 @@ sources:
 | Advice ([长风ei](https://www.bilibili.com/video/BV1zoWD6zE2j/)) |
 | --- |
 | For this team, asked to choose between Qiuyuan's and Lily's signature weapons, 长风ei picks Lily's Lullaby: its buff is 24% Echo DMG against 20% for Qiuyuan's. |
+
+| Advice ([丷涂山红红](https://www.bilibili.com/video/BV1LUW96kE4S/)) |
+| --- |
+| 丷涂山红红 rates Resonance Chain 1 as good, stronger than Shorekeeper's and likely Suisui's first node, since other healers' first nodes give hardly any buff. |
+| For a Unison team with Hsin, once Lily has Resonance Chain 2, 丷涂山红红 picks a 2+1 Lily over a 2+1 Shorekeeper without hesitation. |
+| Of all healers' third nodes, 丷涂山红红 finds Lily's Resonance Chain 3 the biggest improvement. |
+| Past Resonance Chain 3, 丷涂山红红 advises refining Lullaby toward 3+5 rather than pulling Resonance Chain 4 to Resonance Chain 6. |
+| 丷涂山红红 calls the gain from Resonance Chain 3 very high too, though he expects most players will not pull that far. |
+| 丷涂山红红 sums up Resonance Chain 1 as a clear gain for Echo Skill teams, and a gain but not a key node for Unison teams. |
+| 丷涂山红红 calls Resonance Chain 2 important for both Unison and Echo Skill teams: with it, Lily ranks above Shorekeeper in Sigrika's or Hsin's team at the same number of copies. |
+| In his pinned comment 丷涂山红红 calls a Resonance Chain 3 Lily the strongest healer at three nodes. |
+
+| Item | Gain (丷涂山红红) | Conditions |
+| --- | --- | --- |
+| Resonance Chain 1 | 14% more ATK for Echo Skill teams: her buff reaches 4 stacks instead of 2 | Echo Skill team, against having no Resonance Chain 1 |
+| Resonance Chain 1 | Unison team: the buff builds faster, so Hsin's first Heavy Attack already has 4 stacks instead of 2 | Swap order Lily → Suoming → Hsin by Intro Skills |
+| Resonance Chain 2 | 8% Crit. Rate and 24% Crit. DMG for the team at full stacks | With Resonance Chain 1 too, which he says lets every team reach full stacks |
+| Resonance Chain 3 | Her opening is about 3.5–4 s faster: she hands off by Intro Skill after about 3.2–3.5 s instead of just over 7 s | His timing in the Tower of Adversity against his 0+1 account: Resonance Skill, held Normal Attack into Heavy Attack, Liberation, then Intro Skill |
+| Resonance Chain 4 | Not worth pulling: skip it | — |
+| Resonance Chain 5 | Practically useless: he found its wider pull range for the Intro Skill did nothing in his test; skip it | — |
+| Resonance Chain 6 | Small: the boosted Heavy Attack's multiplier is low; not recommended | — |
 
 ## Weapons and Echoes
 
@@ -486,6 +509,10 @@ sources:
 | Sonata Effect | Flower of Tinged Yearning |
 | Main Echo | Formrender |
 | Note | Unison team, at 0+1; 清晨不易 says she must use this Echo set |
+
+| Item | Gain ([丷涂山红红](https://www.bilibili.com/video/BV1LUW96kE4S/)) | Conditions |
+| --- | --- | --- |
+| Lullaby | Rank 1 to Rank 5 doubles its team buffs, 24% to 48% and 16% to 32%; a bigger team gain than Resonance Chain 6 | For a 3+1 Lily |
 
 ## Teams and rotations
 
@@ -861,6 +888,12 @@ sources:
 | Reason | 清晨不易 says pre-inputting that Heavy Attack lets Qiuyuan quickly avoid enemy damage. |
 | Tip | 清晨不易 says that if Sigrika gets hit, one more Resonance Skill closes the distance to the enemy quickly. |
 
+|  | [丷涂山红红](https://www.bilibili.com/video/BV1LUW96kE4S/) |
+| --- | --- |
+| Reason | 丷涂山红红's reason: Hsin's Crit. Rate is hard to stack, usually 75–77%, and her damage rests on two Heavy Attacks and a Liberation, so one non-crit hit costs a lot; with the 8% from Resonance Chain 2, he says 77% is enough for her to always crit. |
+| Reason | 丷涂山红红 sees no clear gap between a 0+1 Shorekeeper and a 0+1 Lily for Hsin, because Shorekeeper can give her 100% Crit. Rate while Lily gives no Crit. Rate below Resonance Chain 2. |
+| Reason | In his pinned comment 丷涂山红红 adds that a 0+1 Lily in a Unison team does not pull ahead of Shorekeeper, as Hsin rarely reaches full Crit. Rate, while in Echo Skill teams the difference is larger, about 8–10%. |
+
 ## Skills and play
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1HbWm6wEaP/) |
@@ -955,3 +988,7 @@ sources:
 | Tip | 白衣问道's whole sequence: open with Resonance Skill, hold Normal Attack into her Heavy Attack, and once it ends use her Echo and Resonance Liberation and swap out. |
 | Reason | 白衣问道 notes her Resonance Liberation brings a 4 s shield and 50% damage reduction, enough to stand in a fight for a minute while losing only half HP. |
 | Reason | 白衣问道 says that even when her Heavy Attack is interrupted it can still be released, so the rotation goes on. |
+
+|  | [丷涂山红红](https://www.bilibili.com/video/BV1LUW96kE4S/) |
+| --- | --- |
+| Reason | 丷涂山红红 finds the Heavy Attack interruption immunity of Resonance Chain 1 matters little, as in his play her Heavy Attack was almost never interrupted even at 0+0 or 0+1. |

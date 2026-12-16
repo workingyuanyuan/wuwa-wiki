@@ -1,6 +1,6 @@
 ---
 title: "커뮤니티 공략"
-description: "명조 플레이어 공략: Bilibili 공략 104건의 티어표와 공명자 52명에 대한 조언."
+description: "명조 플레이어 공략: Bilibili 공략 103건의 티어표와 공명자 52명에 대한 조언."
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -10,7 +10,7 @@ aliases:
   - "鳴潮攻略"
   - "鸣潮攻略"
   - "社区攻略"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 2.0 버전, 2.1 버전, 2.2 버전, 2.3 버전, 2.4 버전, 2.5 버전, 2.6 버전, 2.7 버전, 2.8 버전, 3.0 버전, 3.1 버전, 3.2 버전, 3.3 버전, 3.4 버전, 3.5 버전, 3.6 버전, 3.7 버전, 3.8 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; 叫我棉被, 金铃子攻略组, 梦轩dada, 打游戏的老二, 卡特亚, 棉花大哥哥, 丸子, 北夏咯咯, 清晨不易, 小小莎呀-, 长风ei, 白衣问道, 绝不是dd의 공략 104건(Bilibili, 2024-05-23~2026-11-20 게시, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-14, 2026-12-15, 2026-12-16 확인)"
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 2.0 버전, 2.1 버전, 2.2 버전, 2.3 버전, 2.4 버전, 2.5 버전, 2.6 버전, 2.7 버전, 2.8 버전, 3.0 버전, 3.1 버전, 3.2 버전, 3.3 버전, 3.4 버전, 3.5 버전, 3.6 버전, 3.7 버전, 3.8 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; 叫我棉被, 金铃子攻略组, 梦轩dada, 打游戏的老二, 白衣问道, 卡特亚, 棉花大哥哥, 丸子, 北夏咯咯, 清晨不易, 小小莎呀-, 长风ei, 丷涂山红红, 绝不是dd의 공략 103건(Bilibili, 2024-05-23~2026-12-03 게시, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-14, 2026-12-15, 2026-12-16 확인)"
 lastVerified: 2026-12-16
 caveat: "모든 평가와 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 내린 판단이며 게임 데이터가 아니다."
 sources:
@@ -140,10 +140,8 @@ sources:
     url: https://www.bilibili.com/video/BV1cFwkz3Emp/
   - title: "【鸣潮】西格莉卡攻略！低金战神！气动声骸大C！符文机制详解+配队仇远守岸人！抽取建议+技能解析+配队+声骸配装材料+共鸣链分析 (Bilibili, 梦轩dada, 2026-03-19)"
     url: https://www.bilibili.com/video/BV169wqzZE5N/
-  - title: "【鸣潮】绯雪攻略 周年庆大C 6链单挑王！ 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-04-30)"
-    url: https://www.bilibili.com/video/BV16u9bB7Et5/
-  - title: "【鸣潮】绯雪攻略！周年庆角色+最强冰C！双形态+时停！抽取建议+技能解析+配队+声骸配装材料+共鸣链分析 (Bilibili, 梦轩dada, 2026-04-30)"
-    url: https://www.bilibili.com/video/BV1GF9xBoEao/
+  - title: "绯雪再复刻抽取建议！机制好，出伤快，还全能！推荐补强！ (Bilibili, 白衣问道, 2026-12-03)"
+    url: https://www.bilibili.com/video/BV1BhkkzgEBJ/
   - title: "【鸣潮】达妮娅攻略！超绝美少女队、T0级爱弥斯聚爆队最后拼图 + 集谐体系核心 双路线养成详解+进阶技巧 (Bilibili, 叫我棉被, 2026-05-21)"
     url: https://www.bilibili.com/video/BV1KiLS6dEYM/
   - title: "【鸣潮】达妮娅攻略！聚爆集谐双赛道人权辅！爱弥斯的最强售后？抽取建议+技能解析+配队+声骸养成材料+共鸣链分析+武器分析 (Bilibili, 梦轩dada, 2026-05-21)"
@@ -164,10 +162,8 @@ sources:
     url: https://www.bilibili.com/video/BV1ASNW6RE6a/
   - title: "【鸣潮】首位四属性角色！主C辅助双模组！漂泊者导电全方位攻略！雷主培养建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.5攻略 (Bilibili, 梦轩dada, 2026-07-11)"
     url: https://www.bilibili.com/video/BV1pNNJ6uEEV/
-  - title: "【鸣潮】秧秧·玄翎攻略 T0湮灭大C 全环境适配！细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-07-10)"
-    url: https://www.bilibili.com/video/BV11dNj6qEgF/
-  - title: "【鸣潮】最强六边形战士！手感数值双巅峰！秧秧·玄翎值不值得抽？秧秧玄翎抽取建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.5攻略 (Bilibili, 梦轩dada, 2026-07-10)"
-    url: https://www.bilibili.com/video/BV1jSMp62EHg/
+  - title: "秧秧首次复刻！可抽可不抽，非XP无必要，有队友可抽01。 (Bilibili, 白衣问道, 2026-12-03)"
+    url: https://www.bilibili.com/video/BV1VPkyzqECj/
   - title: "【鸣潮】穗穗攻略！效应队全新生存位 矩阵配队压力缓解 霜渐&虚湮队大补强   细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-07-30)"
     url: https://www.bilibili.com/video/BV1c13p6cEy9/
   - title: "【鸣潮】效应队泛用辅！秧秧队&绯雪队还能进一步增强！？穗穗抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.5攻略 (Bilibili, 梦轩dada, 2026-07-30)"
@@ -218,6 +214,8 @@ sources:
     url: https://www.bilibili.com/video/BV1vuWQ6hEcr/
   - title: "【鸣潮3.8】角色轮椅轴手法（西-仇-莉） 主C西格莉卡-副C仇远-增伤莉莉 (Bilibili, 清晨不易, 2026-11-12)"
     url: https://www.bilibili.com/video/BV1qxWX6zEsY/
+  - title: "【鸣潮】莉莉共鸣链抽取建议，最强三链奶 (Bilibili, 丷涂山红红, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1LUW96kE4S/
   - title: "【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵 (Bilibili, 金铃子攻略组, 2026-11-20)"
     url: https://www.bilibili.com/video/BV14vyWzkEWJ/
   - title: "鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！ (Bilibili, 绝不是dd, 2026-11-12)"
@@ -350,8 +348,7 @@ sources:
 | 叫我棉被 | [【鸣潮】陆赫斯攻略！集谐体系主C  细节养成作业+进阶技巧](https://www.bilibili.com/video/BV11ufeBnE28/) | 2026-02-26 | 중국 서버 | 3.1 버전 | [루크 · 헤르센](/ko/resonators/luuk-herssen/) |
 | 叫我棉被 | [【鸣潮】西格莉卡攻略！T0大C 能力全面 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1cFwkz3Emp/) | 2026-03-19 | 중국 서버 크리에이터 체험 서버 | 3.2 버전 | [시그리카](/ko/resonators/sigrika/) |
 | 梦轩dada | [【鸣潮】西格莉卡攻略！低金战神！气动声骸大C！符文机制详解+配队仇远守岸人！抽取建议+技能解析+配队+声骸配装材料+共鸣链分析](https://www.bilibili.com/video/BV169wqzZE5N/) | 2026-03-19 | 중국 서버 크리에이터 체험 서버 | 3.2 버전 | [시그리카](/ko/resonators/sigrika/) |
-| 叫我棉被 | [【鸣潮】绯雪攻略 周年庆大C 6链单挑王！ 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV16u9bB7Et5/) | 2026-04-30 | 중국 서버 크리에이터 체험 서버 | 3.3 버전 | [히유키](/ko/resonators/hiyuki/) |
-| 梦轩dada | [【鸣潮】绯雪攻略！周年庆角色+最强冰C！双形态+时停！抽取建议+技能解析+配队+声骸配装材料+共鸣链分析](https://www.bilibili.com/video/BV1GF9xBoEao/) | 2026-04-30 | 중국 서버 크리에이터 체험 서버 | 3.3 버전 | [히유키](/ko/resonators/hiyuki/) |
+| 白衣问道 | [绯雪再复刻抽取建议！机制好，出伤快，还全能！推荐补强！](https://www.bilibili.com/video/BV1BhkkzgEBJ/) | 2026-12-03 | 중국 서버 | 3.8 버전 | [히유키](/ko/resonators/hiyuki/) |
 | 叫我棉被 | [【鸣潮】达妮娅攻略！超绝美少女队、T0级爱弥斯聚爆队最后拼图 + 集谐体系核心 双路线养成详解+进阶技巧](https://www.bilibili.com/video/BV1KiLS6dEYM/) | 2026-05-21 | 중국 서버 | 3.3 버전 | [데니아](/ko/resonators/denia/) |
 | 梦轩dada | [【鸣潮】达妮娅攻略！聚爆集谐双赛道人权辅！爱弥斯的最强售后？抽取建议+技能解析+配队+声骸养成材料+共鸣链分析+武器分析](https://www.bilibili.com/video/BV18NLx6fEMy/) | 2026-05-21 | 중국 서버 | 3.3 버전 | [데니아](/ko/resonators/denia/) |
 | 叫我棉被 | [【鸣潮】露西&丽贝卡双角色攻略！一抽一送 性价比骇破队详解 养成推荐+彩蛋汇总](https://www.bilibili.com/video/BV1N4ET6CE1D/) | 2026-06-08 | 중국 서버 크리에이터 체험 서버 | 3.4 버전 | [레베카](/ko/resonators/rebecca/) |
@@ -362,8 +359,7 @@ sources:
 | 梦轩dada | [【鸣潮】“一人双护两个体系”？绯雪最强售后！霜渐+声骸体系最强辅！洛瑟菈抽取建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.4攻略](https://www.bilibili.com/video/BV1yxJV6hECc/) | 2026-06-13 | 중국 서버 | 3.4 버전 | [루실라](/ko/resonators/lucilla/) |
 | 金铃子攻略组 | [【鸣潮】漂泊者·导电攻略！开荒主C&效应队副C  雷主细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1ASNW6RE6a/) | 2026-07-11 | 중국 서버 | 3.5 버전 | [방랑자 · 전도](/ko/resonators/rover-electro/) |
 | 梦轩dada | [【鸣潮】首位四属性角色！主C辅助双模组！漂泊者导电全方位攻略！雷主培养建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.5攻略](https://www.bilibili.com/video/BV1pNNJ6uEEV/) | 2026-07-11 | 중국 서버 | 3.5 버전 | [방랑자 · 전도](/ko/resonators/rover-electro/) |
-| 叫我棉被 | [【鸣潮】秧秧·玄翎攻略 T0湮灭大C 全环境适配！细节养成作业+进阶技巧](https://www.bilibili.com/video/BV11dNj6qEgF/) | 2026-07-10 | 중국 서버 크리에이터 체험 서버 | 3.5 버전 | [양양 · 현령](/ko/resonators/yangyang-xuanling/) |
-| 梦轩dada | [【鸣潮】最强六边形战士！手感数值双巅峰！秧秧·玄翎值不值得抽？秧秧玄翎抽取建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.5攻略](https://www.bilibili.com/video/BV1jSMp62EHg/) | 2026-07-10 | 중국 서버 크리에이터 체험 서버 | 3.5 버전 | [양양 · 현령](/ko/resonators/yangyang-xuanling/) |
+| 白衣问道 | [秧秧首次复刻！可抽可不抽，非XP无必要，有队友可抽01。](https://www.bilibili.com/video/BV1VPkyzqECj/) | 2026-12-03 | 중국 서버 | 3.8 버전 | [양양 · 현령](/ko/resonators/yangyang-xuanling/) |
 | 叫我棉被 | [【鸣潮】穗穗攻略！效应队全新生存位 矩阵配队压力缓解 霜渐&虚湮队大补强   细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1c13p6cEy9/) | 2026-07-30 | 중국 서버 | 3.5 버전 | [수수](/ko/resonators/suisui/) |
 | 梦轩dada | [【鸣潮】效应队泛用辅！秧秧队&绯雪队还能进一步增强！？穗穗抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.5攻略](https://www.bilibili.com/video/BV1jg3n6jEgr/) | 2026-07-30 | 중국 서버 | 3.5 버전 | [수수](/ko/resonators/suisui/) |
 | 梦轩dada | [【鸣潮】景燃攻略！全环境通解+最易上手！生命热熔直伤大C！全部养成配队作业！景燃抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.6攻略](https://www.bilibili.com/video/BV1HKY46fEgT/) | 2026-09-10 | 중국 서버 | 3.6 버전 | [경연](/ko/resonators/jingran/) |
@@ -389,5 +385,6 @@ sources:
 | 长风ei | [西仇莉-25s轮切教学：10w轮切5R9Z，声骸队再补强！](https://www.bilibili.com/video/BV1zoWD6zE2j/) | 2026-11-12 | 중국 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
 | 清晨不易 | [【鸣潮3.8】同奏队轮椅轴手法（心-锁-莉） 主C心月狐-增伤锁暝-增伤莉莉](https://www.bilibili.com/video/BV1vuWQ6hEcr/) | 2026-11-12 | 중국 서버 크리에이터 체험 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
 | 清晨不易 | [【鸣潮3.8】角色轮椅轴手法（西-仇-莉） 主C西格莉卡-副C仇远-增伤莉莉](https://www.bilibili.com/video/BV1qxWX6zEsY/) | 2026-11-12 | 중국 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
+| 丷涂山红红 | [【鸣潮】莉莉共鸣链抽取建议，最强三链奶](https://www.bilibili.com/video/BV1LUW96kE4S/) | 2026-11-12 | 중국 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
 | 金铃子攻略组 | [【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵](https://www.bilibili.com/video/BV14vyWzkEWJ/) | 2026-11-20 | 중국 서버 | 3.8 버전 | [릴리](/ko/resonators/lily/) |
 | 绝不是dd | [鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！](https://www.bilibili.com/video/BV1QjWQ6dEG2/) | 2026-11-12 | 중국 서버 | 3.8 버전 | [티어표](/ko/community/tier-list/) |
