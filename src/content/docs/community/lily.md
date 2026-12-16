@@ -5,12 +5,16 @@ aliases:
   - "莉莉攻略"
   - "リリー攻略"
   - "릴리 공략"
-appliesTo: "Version 3.8, CN server, CN creator test server; 17 guides by 金铃子攻略组, 梦轩dada, 叫我棉被, 打游戏的老二, 卡特亚, 棉花大哥哥, 丸子, 北夏咯咯, 清晨不易, 小小莎呀-, 长风ei, 白衣问道, 丷涂山红红 (Bilibili, published 2026-11-12 to 2026-11-20; read 2026-12-08, 2026-12-12, 2026-12-14, 2026-12-15, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 3.8, CN server, CN creator test server; 20 guides by 金铃子攻略组, 丷涂山红红, 梦轩dada, 叫我棉被, 打游戏的老二, 卡特亚, 棉花大哥哥, 丸子, 北夏咯咯, 清晨不易, 小小莎呀-, 长风ei, 白衣问道 (Bilibili, published 2026-11-12 to 2026-11-20; read 2026-12-08, 2026-12-12, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17)"
+lastVerified: 2026-12-17
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵 (Bilibili, 金铃子攻略组, 2026-11-20)"
     url: https://www.bilibili.com/video/BV14vyWzkEWJ/
+  - title: "【鸣潮】莉莉0～6共鸣链提升 (Bilibili, 丷涂山红红, 2026-11-13)"
+    url: https://www.bilibili.com/video/BV1zxWe6dEtE/
+  - title: "【鸣潮】莉莉0+1配队实战测评 (Bilibili, 丷涂山红红, 2026-11-13)"
+    url: https://www.bilibili.com/video/BV1NvWv6zEZw/
   - title: "【鸣潮】莉莉攻略！双体系增益奶！同奏完全体最后拼图！机制详解+配队心月狐锁瞑莉莉！抽取建议+技能解析+专武+声骸配装材料+共鸣链分析！鸣潮3.8攻略 (Bilibili, 梦轩dada, 2026-11-12)"
     url: https://www.bilibili.com/video/BV1HbWm6wEaP/
   - title: "【鸣潮】莉莉攻略！同奏&声骸双体系生存位 心锁莉鸣潮最高的山？！ 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-11-12)"
@@ -43,9 +47,30 @@ sources:
     url: https://www.bilibili.com/video/BV1qxWX6zEsY/
   - title: "【鸣潮】莉莉共鸣链抽取建议，最强三链奶 (Bilibili, 丷涂山红红, 2026-11-12)"
     url: https://www.bilibili.com/video/BV1LUW96kE4S/
+  - title: "【鸣潮】0+1抽取建议,声骸队推荐抽取! (Bilibili, 丷涂山红红, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1iAWQ6vE4K/
 ---
 
 ## Pulls and Resonance Chain
+
+| Advice ([丷涂山红红](https://www.bilibili.com/video/BV1zxWe6dEtE/)) |
+| --- |
+| 丷涂山红红 likes that Resonance Chain 2 splits its buff into Crit. Rate and Crit. DMG, and rates it surely better than 40% ATK. |
+
+| Item | Gain (丷涂山红红) | Conditions |
+| --- | --- | --- |
+| Resonance Chain 1 | Hsin's first Heavy Attack rose from about 1.72M to about 1.80M; her last hit stayed at about 1.87M | The creator's Tower of Adversity test of a Unison team of Lily, Suoming and Hsin, with the creator's Lily at 0+1 and then with Resonance Chain 1 |
+| Resonance Chain 1 | The biggest hit the creator watched rose from about 1.50M to about 1.56M; the creator puts the overall gain at about 14% | The creator's Tower of Adversity test of an Echo Skill team with Sigrika and Qiuyuan, the creator's Lily at 0+1 and then with Resonance Chain 1 |
+| Resonance Chain 2 | Hsin's Heavy Attack reached about 1.92M, against about 1.87M before, and her Crit. Rate reached 100% | The same Unison team test, Lily at Resonance Chain 2 with her weapon at Rank 1 |
+| Resonance Chain 2 | The same hit rose to about 1.66M, against about 1.56M at Resonance Chain 1 | The same Echo Skill team test with Sigrika and Qiuyuan, Lily at Resonance Chain 2 with her weapon at Rank 1 |
+| Resonance Chain 6 | Her own enhanced Heavy Attack doubled, about 21K to 42K, and one hit went from 30–40K to about 210K; given that it takes pulling Resonance Chain 4 to Resonance Chain 6, not recommended | The creator's test of Lily's own damage at 3+1 and then 6+1, skills at level 10, team left aside |
+
+| Advice ([丷涂山红红](https://www.bilibili.com/video/BV1NvWv6zEZw/)) |
+| --- |
+| To open a clear gap over Shorekeeper in the Unison team, 丷涂山红红 says you have to pull her Resonance Chains. |
+| 丷涂山红红: Lily can join Galbrena if she has no Unison team or Sigrika Echo Skill team and you want Shorekeeper elsewhere, but she is not worth getting for Galbrena's sake. |
+| 丷涂山红红 calls Lily definitely worth pulling, for players who pulled Hsin and Suoming or who pulled Sigrika. |
+| 丷涂山红红 does not recommend new players pull for the Sigrika team. |
 
 | Advice ([梦轩dada](https://www.bilibili.com/video/BV1HbWm6wEaP/)) |
 | --- |
@@ -224,7 +249,31 @@ sources:
 | Resonance Chain 5 | Practically useless: he found its wider pull range for the Intro Skill did nothing in his test; skip it | — |
 | Resonance Chain 6 | Small: the boosted Heavy Attack's multiplier is low; not recommended | — |
 
+| Advice ([丷涂山红红](https://www.bilibili.com/video/BV1iAWQ6vE4K/)) |
+| --- |
+| 丷涂山红红 says players who take Lily to a Unison team and have few resources can skip Lullaby. |
+| For Echo Skill teams such as Sigrika's, 丷涂山红红 fairly recommends Lullaby: its 24% Echo Skill DMG Bonus for the team is on a par with the team buff of sub-DPS weapons such as Lucilla's and Lynae's. |
+| 丷涂山红红 finds 0+1 Lily's gain in the Unison team not that large, though real; for a Hsin that already has about 85% Crit. Rate and so reaches 100% anyway, the creator calls Lily the best choice. |
+| If your Shorekeeper is needed in another team, 丷涂山红红 says a 0+0 or 0+1 Lily to take her place is no loss, and for players short of a third-slot support the creator fairly recommends her. |
+| With Shorekeeper at 3+1, 2+1 or even 2+0, 丷涂山红红 expects a 0+1 Lily may add less to the Unison team than Shorekeeper does; if you also have few main DPS and are not short of healers, you can skip her. |
+| 丷涂山红红, testing at 0+1, recommends only two teams for Lily: Hsin, Suoming and Lily, and Sigrika, Qiuyuan and Lily. |
+| 丷涂山红红 does not advise pulling Lily for Galbrena: with Verina and a little practice her team clears 5R easily, and the gap is very small. |
+| If you want more damage from Sigrika, or plan to pull new Echo Skill team characters later, 丷涂山红红 calls pulling Lily a very good choice. |
+| 丷涂山红红's conclusion: Lily is fairly recommended for the Echo Skill team, but at low spending (0+1 or 0+0) not much for the Unison team. |
+
 ## Weapons and Echoes
+
+|  | [丷涂山红红](https://www.bilibili.com/video/BV1NvWv6zEZw/) |
+| --- | --- |
+| Sonata Effect | Rejuvenating Glow |
+| Main Echo | Fallacy of No Return |
+| Sub-stats | Energy Regen to 260%; 丷涂山红红 says about 250% is enough with this setup, giving as the reason 10% more Energy Regen for her after her Liberation |
+| Note | 丷涂山红红's own 0+1 Lily, shown at 258.6% Energy Regen |
+
+|  | 丷涂山红红 |
+| --- | --- |
+| Tip | 丷涂山红红 advises Rejuvenating Glow on Lily whether or not you have Sigrika: the extra 15% ATK of Flower of Tinged Yearning needs a Unison or Unison Response, which her team with Sigrika never gets. |
+| Reason | 丷涂山红红's reason: Rejuvenating Glow with Fallacy of No Return also gives the team 25% ATK in total, so in normal play the buff hardly drops and the gap is small. |
 
 | Weapons ([梦轩dada](https://www.bilibili.com/video/BV1HbWm6wEaP/)) | Lullaby, Cadenza, Static Mist |
 | --- | --- |
@@ -514,6 +563,10 @@ sources:
 | --- | --- | --- |
 | Lullaby | Rank 1 to Rank 5 doubles its team buffs, 24% to 48% and 16% to 32%; a bigger team gain than Resonance Chain 6 | For a 3+1 Lily |
 
+|  | [丷涂山红红](https://www.bilibili.com/video/BV1iAWQ6vE4K/) |
+| --- | --- |
+| Tip | 丷涂山红红 says 260% Energy Regen on Lily is enough for her buffs. |
+
 ## Teams and rotations
 
 ### Unison team
@@ -545,6 +598,40 @@ sources:
 | Rotation | Qiuyuan by Intro: two Normal Attacks to fill Forte, three Heavy Attacks, Liberation with Skill pre-input in the animation, Echo once Concerto is full, then Sigrika by Intro as before. |
 | Reason | To speed up the whole sequence, the creator has Lily cast only her Echo and Liberation in round one, for the buffs of her healing set and Liberation. |
 | Reason | Because of the first-round sequence, the creator notes Qiuyuan's Liberation is not charged when he returns, so in the loop it comes later. |
+
+|  | [丷涂山红红](https://www.bilibili.com/video/BV1zxWe6dEtE/) |
+| --- | --- |
+| Reason | 丷涂山红红 counts their own Sigrika at about 95% Crit. Rate with a Resonance Chain 2 Lily: 57% on her panel, 20% from her Echo, 10% from Lily even at 0+0 and 8% from Resonance Chain 2, which the creator calls practically always critting. |
+
+|  | [丷涂山红红](https://www.bilibili.com/video/BV1NvWv6zEZw/) |
+| --- | --- |
+| Reason | 丷涂山红红 says Lily in a Phrolova team is a net loss, and later that she certainly does not work there. |
+| Reason | Of her three teams (Sigrika/Qiuyuan, Hsin/Suoming, Galbrena/Qiuyuan), 丷涂山红红 says the Galbrena one is never as good as the Sigrika one, because Sigrika's damage is all Echo Skill damage. |
+
+### Unison team
+
+|  | 丷涂山红红 |
+| --- | --- |
+| Members | [Hsin](/resonators/hsin/) + [Suoming](/resonators/suoming/) + [Lily](/resonators/lily/) |
+| Note | Tested in the Tower of Adversity with 丷涂山红红's 0+1 Lily and 0+1 Hsin |
+| Tip | With the five-rotation technique 丷涂山红红 holds a 25 s loop in this team; at 0+1 a five-rotation clear is hard, while with Hsin at her second Resonance Chain it should come easily. |
+| Tip | Later in the stream, 丷涂山红红 says that for the Unison team played with the easy rotation, Flower of Tinged Yearning is the set to use after all. |
+
+### Echo Skill team
+
+|  | 丷涂山红红 |
+| --- | --- |
+| Members | [Sigrika](/resonators/sigrika/) + [Qiuyuan](/resonators/qiuyuan/) + [Lily](/resonators/lily/) |
+| Note | Tested in the Tower of Adversity with a 0+1 Sigrika |
+| Tip | When Sigrika teams with Lily, 丷涂山红红 advises Crit. DMG on Sigrika's Echoes, and says the test bore it out. |
+
+### Echo Skill team with Galbrena
+
+|  | 丷涂山红红 |
+| --- | --- |
+| Members | [Galbrena](/resonators/galbrena/) + [Qiuyuan](/resonators/qiuyuan/) + [Lily](/resonators/lily/) |
+| Reason | 丷涂山红红 finds Galbrena does not really suit Lily, and Lupa in the team suits her even less. |
+| Reason | In 丷涂山红红's test Lily did a bit more damage than Shorekeeper in this team, a gain the creator puts on par with Sigrika's as it is also an Echo Skill team; still, the creator says the team basically cannot clear in five rotations and does not really recommend it. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1HbWm6wEaP/) |
 | --- | --- |
@@ -894,7 +981,34 @@ sources:
 | Reason | 丷涂山红红 sees no clear gap between a 0+1 Shorekeeper and a 0+1 Lily for Hsin, because Shorekeeper can give her 100% Crit. Rate while Lily gives no Crit. Rate below Resonance Chain 2. |
 | Reason | In his pinned comment 丷涂山红红 adds that a 0+1 Lily in a Unison team does not pull ahead of Shorekeeper, as Hsin rarely reaches full Crit. Rate, while in Echo Skill teams the difference is larger, about 8–10%. |
 
+|  | [丷涂山红红](https://www.bilibili.com/video/BV1iAWQ6vE4K/) |
+| --- | --- |
+| Reason | 丷涂山红红 adds that the three-kick rotation of Galbrena's team is easily disrupted by enemy hits, so the creator does not advise putting Lily in her teams. |
+| Reason | In 丷涂山红红's test, Galbrena with 0+0 Qiuyuan and Lily cleared with a little over 3 s left, against barely clearing with Shorekeeper, a small gap in the creator's view. |
+
+### Unison team
+
+|  | 丷涂山红红 |
+| --- | --- |
+| Members | [Hsin](/resonators/hsin/) + [Suoming](/resonators/suoming/) + [Lily](/resonators/lily/) |
+| Reason | In 丷涂山红红's Tower of Adversity test with 0+1 Hsin and 0+1 Suoming, Hsin's Resonance Liberation hit about 650,000 with Shorekeeper and about 710,000–720,000 with 0+1 Lily. |
+| Reason | The catch, in 丷涂山红红's view: the creator's Hsin has 74% Crit. Rate, 89% with a further 15%, and Shorekeeper's 12% takes her to 100%, which a 0+1 Lily cannot do. |
+
+### Echo Skill team
+
+|  | 丷涂山红红 |
+| --- | --- |
+| Members | [Sigrika](/resonators/sigrika/) + [Qiuyuan](/resonators/qiuyuan/) + [Lily](/resonators/lily/) |
+| Reason | In the Echo Skill team 丷涂山红红 finds Sigrika's Crit. Rate about the same with either healer: 54% on the panel, plus 20% from Echoes and Lily's 10%, gives 84.7% on the creator's account, and Shorekeeper adds only 2.5% more. |
+| Reason | 丷涂山红红 counts Lily's other buffs for the Echo Skill team as much stronger than Shorekeeper's: 14% ATK from her Resonance Liberation, a 25% DMG Bonus from her Outro, and 25% ATK from the healing Sonata set. |
+| Reason | 丷涂山红红 puts the gap between a 0+1 Lily and a 0+1 Shorekeeper in the Echo Skill team at about 10%. |
+| Reason | In 丷涂山红红's Tower test a key Sigrika hit reached over 480,000 with Lily and over 440,000 with Shorekeeper, whose weapon was at Rank 2 (the gap would be smaller at Rank 1); her Liberation and enhanced Resonance Skill also differed by about 10%. |
+
 ## Skills and play
+
+|  | [丷涂山红红](https://www.bilibili.com/video/BV1NvWv6zEZw/) |
+| --- | --- |
+| Tip | 丷涂山红红 notes her opening and her loop are the same: she is a character you play by holding the left mouse button. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1HbWm6wEaP/) |
 | --- | --- |
@@ -992,3 +1106,7 @@ sources:
 |  | [丷涂山红红](https://www.bilibili.com/video/BV1LUW96kE4S/) |
 | --- | --- |
 | Reason | 丷涂山红红 finds the Heavy Attack interruption immunity of Resonance Chain 1 matters little, as in his play her Heavy Attack was almost never interrupted even at 0+0 or 0+1. |
+
+|  | [丷涂山红红](https://www.bilibili.com/video/BV1iAWQ6vE4K/) |
+| --- | --- |
+| Tip | 丷涂山红红 calls her play very simple: hold Normal Attack to fill her Forte Circuit, fill it once more to release the enhanced Heavy Attack, then cast Resonance Liberation. |

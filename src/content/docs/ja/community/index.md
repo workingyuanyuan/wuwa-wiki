@@ -1,6 +1,6 @@
 ---
 title: "コミュニティ攻略"
-description: "『鳴潮』の攻略：Bilibiliの攻略 103 件のティア表と共鳴者 52 人への助言。"
+description: "『鳴潮』の攻略：Bilibiliの攻略 106 件のティア表と共鳴者 52 人への助言。"
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -10,8 +10,8 @@ aliases:
   - "鳴潮攻略"
   - "鸣潮攻略"
   - "社区攻略"
-appliesTo: "Ver.1.0、Ver.1.1、Ver.1.2、Ver.1.3、Ver.1.4、Ver.2.0、Ver.2.1、Ver.2.2、Ver.2.3、Ver.2.4、Ver.2.5、Ver.2.6、Ver.2.7、Ver.2.8、Ver.3.0、Ver.3.1、Ver.3.2、Ver.3.3、Ver.3.4、Ver.3.5、Ver.3.6、Ver.3.7、Ver.3.8、中国サーバー、中国版クリエイター体験サーバー；叫我棉被、金铃子攻略组、梦轩dada、打游戏的老二、白衣问道、卡特亚、棉花大哥哥、丸子、北夏咯咯、清晨不易、小小莎呀-、长风ei、丷涂山红红、绝不是ddの攻略 103 件（Bilibili、2024-05-23〜2026-12-03 投稿、2026-12-08、2026-12-09、2026-12-10、2026-12-11、2026-12-12、2026-12-14、2026-12-15、2026-12-16 確認）"
-lastVerified: 2026-12-16
+appliesTo: "Ver.1.0、Ver.1.1、Ver.1.2、Ver.1.3、Ver.1.4、Ver.2.0、Ver.2.1、Ver.2.2、Ver.2.3、Ver.2.4、Ver.2.5、Ver.2.6、Ver.2.7、Ver.2.8、Ver.3.0、Ver.3.1、Ver.3.2、Ver.3.3、Ver.3.4、Ver.3.5、Ver.3.6、Ver.3.7、Ver.3.8、中国サーバー、中国版クリエイター体験サーバー；叫我棉被、金铃子攻略组、梦轩dada、打游戏的老二、白衣问道、卡特亚、棉花大哥哥、丸子、北夏咯咯、清晨不易、小小莎呀-、长风ei、丷涂山红红、绝不是ddの攻略 106 件（Bilibili、2024-05-23〜2026-12-03 投稿、2026-12-08、2026-12-09、2026-12-10、2026-12-11、2026-12-12、2026-12-14、2026-12-15、2026-12-16、2026-12-17 確認）"
+lastVerified: 2026-12-17
 caveat: "どの評価と推奨も、名前のある投稿者がプレイしたバージョンとサーバーでの見解であり、ゲームデータではない。"
 sources:
   - title: "【鸣潮】凌阳养成作业+队伍进阶技巧 轻松提高实战伤害！万字解析声骸词条武器共鸣链 散华维里奈技巧（Bilibili、叫我棉被、2024-06-18）"
@@ -216,6 +216,12 @@ sources:
     url: https://www.bilibili.com/video/BV1qxWX6zEsY/
   - title: "【鸣潮】莉莉共鸣链抽取建议，最强三链奶（Bilibili、丷涂山红红、2026-11-12）"
     url: https://www.bilibili.com/video/BV1LUW96kE4S/
+  - title: "【鸣潮】0+1抽取建议,声骸队推荐抽取!（Bilibili、丷涂山红红、2026-11-12）"
+    url: https://www.bilibili.com/video/BV1iAWQ6vE4K/
+  - title: "【鸣潮】莉莉0～6共鸣链提升（Bilibili、丷涂山红红、2026-11-13）"
+    url: https://www.bilibili.com/video/BV1zxWe6dEtE/
+  - title: "【鸣潮】莉莉0+1配队实战测评（Bilibili、丷涂山红红、2026-11-13）"
+    url: https://www.bilibili.com/video/BV1NvWv6zEZw/
   - title: "【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵（Bilibili、金铃子攻略组、2026-11-20）"
     url: https://www.bilibili.com/video/BV14vyWzkEWJ/
   - title: "鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！（Bilibili、绝不是dd、2026-11-12）"
@@ -386,5 +392,8 @@ sources:
 | 清晨不易 | [【鸣潮3.8】同奏队轮椅轴手法（心-锁-莉） 主C心月狐-增伤锁暝-增伤莉莉](https://www.bilibili.com/video/BV1vuWQ6hEcr/) | 2026-11-12 | 中国版クリエイター体験サーバー | Ver.3.8 | [リリー](/ja/resonators/lily/) |
 | 清晨不易 | [【鸣潮3.8】角色轮椅轴手法（西-仇-莉） 主C西格莉卡-副C仇远-增伤莉莉](https://www.bilibili.com/video/BV1qxWX6zEsY/) | 2026-11-12 | 中国サーバー | Ver.3.8 | [リリー](/ja/resonators/lily/) |
 | 丷涂山红红 | [【鸣潮】莉莉共鸣链抽取建议，最强三链奶](https://www.bilibili.com/video/BV1LUW96kE4S/) | 2026-11-12 | 中国サーバー | Ver.3.8 | [リリー](/ja/resonators/lily/) |
+| 丷涂山红红 | [【鸣潮】0+1抽取建议,声骸队推荐抽取!](https://www.bilibili.com/video/BV1iAWQ6vE4K/) | 2026-11-12 | 中国サーバー | Ver.3.8 | [リリー](/ja/resonators/lily/) |
+| 丷涂山红红 | [【鸣潮】莉莉0～6共鸣链提升](https://www.bilibili.com/video/BV1zxWe6dEtE/) | 2026-11-13 | 中国サーバー | Ver.3.8 | [リリー](/ja/resonators/lily/) |
+| 丷涂山红红 | [【鸣潮】莉莉0+1配队实战测评](https://www.bilibili.com/video/BV1NvWv6zEZw/) | 2026-11-13 | 中国サーバー | Ver.3.8 | [リリー](/ja/resonators/lily/) |
 | 金铃子攻略组 | [【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵](https://www.bilibili.com/video/BV14vyWzkEWJ/) | 2026-11-20 | 中国サーバー | Ver.3.8 | [リリー](/ja/resonators/lily/) |
 | 绝不是dd | [鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！](https://www.bilibili.com/video/BV1QjWQ6dEG2/) | 2026-11-12 | 中国サーバー | Ver.3.8 | [ティア表](/ja/community/tier-list/) |
