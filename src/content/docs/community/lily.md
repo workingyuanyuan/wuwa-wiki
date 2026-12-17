@@ -234,7 +234,7 @@ sources:
 | For a Unison team with Hsin, once Lily has Resonance Chain 2, 丷涂山红红 picks a 2+1 Lily over a 2+1 Shorekeeper without hesitation. |
 | Of all healers' third nodes, 丷涂山红红 finds Lily's Resonance Chain 3 the biggest improvement. |
 | Past Resonance Chain 3, 丷涂山红红 advises refining Lullaby toward 3+5 rather than pulling Resonance Chain 4 to Resonance Chain 6. |
-| 丷涂山红红 calls the gain from Resonance Chain 3 very high too, though he expects most players will not pull that far. |
+| 丷涂山红红 finds Resonance Chain 3 good value, though he says most players cannot afford to pull that far. |
 | 丷涂山红红 sums up Resonance Chain 1 as a clear gain for Echo Skill teams, and a gain but not a key node for Unison teams. |
 | 丷涂山红红 calls Resonance Chain 2 important for both Unison and Echo Skill teams: with it, Lily ranks above Shorekeeper in Sigrika's or Hsin's team at the same number of copies. |
 | In his pinned comment 丷涂山红红 calls a Resonance Chain 3 Lily the strongest healer at three nodes. |
@@ -247,7 +247,7 @@ sources:
 | Resonance Chain 3 | Her opening is about 3.5–4 s faster: she hands off by Intro Skill after about 3.2–3.5 s instead of just over 7 s | His timing in the Tower of Adversity against his 0+1 account: Resonance Skill, held Normal Attack into Heavy Attack, Liberation, then Intro Skill |
 | Resonance Chain 4 | Not worth pulling: skip it | — |
 | Resonance Chain 5 | Practically useless: he found its wider pull range for the Intro Skill did nothing in his test; skip it | — |
-| Resonance Chain 6 | Small: the boosted Heavy Attack's multiplier is low; not recommended | — |
+| Resonance Chain 6 | Small: the two boosted Heavy Attacks have a low multiplier and hit once per rotation, and the Intro Skill's 700% boost is diluted, not seven times the damage; with Resonance Chain 4 and Resonance Chain 5 this weak, not recommended | — |
 
 | Advice ([丷涂山红红](https://www.bilibili.com/video/BV1iAWQ6vE4K/)) |
 | --- |
@@ -977,7 +977,7 @@ sources:
 
 |  | [丷涂山红红](https://www.bilibili.com/video/BV1LUW96kE4S/) |
 | --- | --- |
-| Reason | 丷涂山红红's reason: Hsin's Crit. Rate is hard to stack, usually 75–77%, and her damage rests on two Heavy Attacks and a Liberation, so one non-crit hit costs a lot; with the 8% from Resonance Chain 2, he says 77% is enough for her to always crit. |
+| Reason | 丷涂山红红's reason: Hsin's Crit. Rate is hard to raise, usually 75–77%, and her damage rests on two Heavy Attacks and a Liberation, so one hit that does not crit costs a lot; Resonance Chain 2 adds 8% Crit. Rate. |
 | Reason | 丷涂山红红 sees no clear gap between a 0+1 Shorekeeper and a 0+1 Lily for Hsin, because Shorekeeper can give her 100% Crit. Rate while Lily gives no Crit. Rate below Resonance Chain 2. |
 | Reason | In his pinned comment 丷涂山红红 adds that a 0+1 Lily in a Unison team does not pull ahead of Shorekeeper, as Hsin rarely reaches full Crit. Rate, while in Echo Skill teams the difference is larger, about 8–10%. |
 

@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《鸣潮》玩家攻略：Bilibili 上 106 份攻略的强度榜与对 52 名共鸣者的建议。"
+description: "《鸣潮》玩家攻略：Bilibili 上 108 份攻略的强度榜与对 52 名共鸣者的建议。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -10,7 +10,7 @@ aliases:
   - "鳴潮攻略"
   - "鸣潮攻略"
   - "社区攻略"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、2.0 版、2.1 版、2.2 版、2.3 版、2.4 版、2.5 版、2.6 版、2.7 版、2.8 版、3.0 版、3.1 版、3.2 版、3.3 版、3.4 版、3.5 版、3.6 版、3.7 版、3.8 版，国服、国服创作体验服；叫我棉被、金铃子攻略组、梦轩dada、打游戏的老二、白衣问道、卡特亚、棉花大哥哥、丸子、北夏咯咯、清晨不易、小小莎呀-、长风ei、丷涂山红红、绝不是dd的 106 份攻略（Bilibili，2024-05-23 至 2026-12-03 发布，2026-12-08、2026-12-09、2026-12-10、2026-12-11、2026-12-12、2026-12-14、2026-12-15、2026-12-16、2026-12-17 读取）"
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、2.0 版、2.1 版、2.2 版、2.3 版、2.4 版、2.5 版、2.6 版、2.7 版、2.8 版、3.0 版、3.1 版、3.2 版、3.3 版、3.4 版、3.5 版、3.6 版、3.7 版、3.8 版，国服、国服创作体验服；叫我棉被、金铃子攻略组、梦轩dada、打游戏的老二、卡特亚、棉花大哥哥、丸子、北夏咯咯、清晨不易、小小莎呀-、长风ei、白衣问道、丷涂山红红、绝不是dd的 108 份攻略（Bilibili，2024-05-23 至 2026-11-20 发布，2026-12-08、2026-12-09、2026-12-10、2026-12-11、2026-12-12、2026-12-14、2026-12-15、2026-12-16、2026-12-17 读取）"
 lastVerified: 2026-12-17
 caveat: "每项评价与建议都是具名创作者对其所玩版本与服务器的看法，不是游戏资料。"
 sources:
@@ -140,8 +140,10 @@ sources:
     url: https://www.bilibili.com/video/BV1cFwkz3Emp/
   - title: "【鸣潮】西格莉卡攻略！低金战神！气动声骸大C！符文机制详解+配队仇远守岸人！抽取建议+技能解析+配队+声骸配装材料+共鸣链分析（Bilibili，梦轩dada，2026-03-19）"
     url: https://www.bilibili.com/video/BV169wqzZE5N/
-  - title: "绯雪再复刻抽取建议！机制好，出伤快，还全能！推荐补强！（Bilibili，白衣问道，2026-12-03）"
-    url: https://www.bilibili.com/video/BV1BhkkzgEBJ/
+  - title: "【鸣潮】绯雪攻略 周年庆大C 6链单挑王！ 细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-04-30）"
+    url: https://www.bilibili.com/video/BV16u9bB7Et5/
+  - title: "【鸣潮】绯雪攻略！周年庆角色+最强冰C！双形态+时停！抽取建议+技能解析+配队+声骸配装材料+共鸣链分析（Bilibili，梦轩dada，2026-04-30）"
+    url: https://www.bilibili.com/video/BV1GF9xBoEao/
   - title: "【鸣潮】达妮娅攻略！超绝美少女队、T0级爱弥斯聚爆队最后拼图 + 集谐体系核心 双路线养成详解+进阶技巧（Bilibili，叫我棉被，2026-05-21）"
     url: https://www.bilibili.com/video/BV1KiLS6dEYM/
   - title: "【鸣潮】达妮娅攻略！聚爆集谐双赛道人权辅！爱弥斯的最强售后？抽取建议+技能解析+配队+声骸养成材料+共鸣链分析+武器分析（Bilibili，梦轩dada，2026-05-21）"
@@ -162,8 +164,10 @@ sources:
     url: https://www.bilibili.com/video/BV1ASNW6RE6a/
   - title: "【鸣潮】首位四属性角色！主C辅助双模组！漂泊者导电全方位攻略！雷主培养建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.5攻略（Bilibili，梦轩dada，2026-07-11）"
     url: https://www.bilibili.com/video/BV1pNNJ6uEEV/
-  - title: "秧秧首次复刻！可抽可不抽，非XP无必要，有队友可抽01。（Bilibili，白衣问道，2026-12-03）"
-    url: https://www.bilibili.com/video/BV1VPkyzqECj/
+  - title: "【鸣潮】秧秧·玄翎攻略 T0湮灭大C 全环境适配！细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-07-10）"
+    url: https://www.bilibili.com/video/BV11dNj6qEgF/
+  - title: "【鸣潮】最强六边形战士！手感数值双巅峰！秧秧·玄翎值不值得抽？秧秧玄翎抽取建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.5攻略（Bilibili，梦轩dada，2026-07-10）"
+    url: https://www.bilibili.com/video/BV1jSMp62EHg/
   - title: "【鸣潮】穗穗攻略！效应队全新生存位 矩阵配队压力缓解 霜渐&虚湮队大补强   细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-07-30）"
     url: https://www.bilibili.com/video/BV1c13p6cEy9/
   - title: "【鸣潮】效应队泛用辅！秧秧队&绯雪队还能进一步增强！？穗穗抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.5攻略（Bilibili，梦轩dada，2026-07-30）"
@@ -354,7 +358,8 @@ sources:
 | 叫我棉被 | [【鸣潮】陆赫斯攻略！集谐体系主C  细节养成作业+进阶技巧](https://www.bilibili.com/video/BV11ufeBnE28/) | 2026-02-26 | 国服 | 3.1 版 | [陆·赫斯](/zh-cn/resonators/luuk-herssen/) |
 | 叫我棉被 | [【鸣潮】西格莉卡攻略！T0大C 能力全面 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1cFwkz3Emp/) | 2026-03-19 | 国服创作体验服 | 3.2 版 | [西格莉卡](/zh-cn/resonators/sigrika/) |
 | 梦轩dada | [【鸣潮】西格莉卡攻略！低金战神！气动声骸大C！符文机制详解+配队仇远守岸人！抽取建议+技能解析+配队+声骸配装材料+共鸣链分析](https://www.bilibili.com/video/BV169wqzZE5N/) | 2026-03-19 | 国服创作体验服 | 3.2 版 | [西格莉卡](/zh-cn/resonators/sigrika/) |
-| 白衣问道 | [绯雪再复刻抽取建议！机制好，出伤快，还全能！推荐补强！](https://www.bilibili.com/video/BV1BhkkzgEBJ/) | 2026-12-03 | 国服 | 3.8 版 | [绯雪](/zh-cn/resonators/hiyuki/) |
+| 叫我棉被 | [【鸣潮】绯雪攻略 周年庆大C 6链单挑王！ 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV16u9bB7Et5/) | 2026-04-30 | 国服创作体验服 | 3.3 版 | [绯雪](/zh-cn/resonators/hiyuki/) |
+| 梦轩dada | [【鸣潮】绯雪攻略！周年庆角色+最强冰C！双形态+时停！抽取建议+技能解析+配队+声骸配装材料+共鸣链分析](https://www.bilibili.com/video/BV1GF9xBoEao/) | 2026-04-30 | 国服创作体验服 | 3.3 版 | [绯雪](/zh-cn/resonators/hiyuki/) |
 | 叫我棉被 | [【鸣潮】达妮娅攻略！超绝美少女队、T0级爱弥斯聚爆队最后拼图 + 集谐体系核心 双路线养成详解+进阶技巧](https://www.bilibili.com/video/BV1KiLS6dEYM/) | 2026-05-21 | 国服 | 3.3 版 | [达妮娅](/zh-cn/resonators/denia/) |
 | 梦轩dada | [【鸣潮】达妮娅攻略！聚爆集谐双赛道人权辅！爱弥斯的最强售后？抽取建议+技能解析+配队+声骸养成材料+共鸣链分析+武器分析](https://www.bilibili.com/video/BV18NLx6fEMy/) | 2026-05-21 | 国服 | 3.3 版 | [达妮娅](/zh-cn/resonators/denia/) |
 | 叫我棉被 | [【鸣潮】露西&丽贝卡双角色攻略！一抽一送 性价比骇破队详解 养成推荐+彩蛋汇总](https://www.bilibili.com/video/BV1N4ET6CE1D/) | 2026-06-08 | 国服创作体验服 | 3.4 版 | [丽贝卡](/zh-cn/resonators/rebecca/) |
@@ -365,7 +370,8 @@ sources:
 | 梦轩dada | [【鸣潮】“一人双护两个体系”？绯雪最强售后！霜渐+声骸体系最强辅！洛瑟菈抽取建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.4攻略](https://www.bilibili.com/video/BV1yxJV6hECc/) | 2026-06-13 | 国服 | 3.4 版 | [洛瑟菈](/zh-cn/resonators/lucilla/) |
 | 金铃子攻略组 | [【鸣潮】漂泊者·导电攻略！开荒主C&效应队副C  雷主细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1ASNW6RE6a/) | 2026-07-11 | 国服 | 3.5 版 | [漂泊者·导电](/zh-cn/resonators/rover-electro/) |
 | 梦轩dada | [【鸣潮】首位四属性角色！主C辅助双模组！漂泊者导电全方位攻略！雷主培养建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.5攻略](https://www.bilibili.com/video/BV1pNNJ6uEEV/) | 2026-07-11 | 国服 | 3.5 版 | [漂泊者·导电](/zh-cn/resonators/rover-electro/) |
-| 白衣问道 | [秧秧首次复刻！可抽可不抽，非XP无必要，有队友可抽01。](https://www.bilibili.com/video/BV1VPkyzqECj/) | 2026-12-03 | 国服 | 3.8 版 | [秧秧·玄翎](/zh-cn/resonators/yangyang-xuanling/) |
+| 叫我棉被 | [【鸣潮】秧秧·玄翎攻略 T0湮灭大C 全环境适配！细节养成作业+进阶技巧](https://www.bilibili.com/video/BV11dNj6qEgF/) | 2026-07-10 | 国服创作体验服 | 3.5 版 | [秧秧·玄翎](/zh-cn/resonators/yangyang-xuanling/) |
+| 梦轩dada | [【鸣潮】最强六边形战士！手感数值双巅峰！秧秧·玄翎值不值得抽？秧秧玄翎抽取建议+技能强度+配队+声骸材料+共鸣链+武器专武！鸣潮3.5攻略](https://www.bilibili.com/video/BV1jSMp62EHg/) | 2026-07-10 | 国服创作体验服 | 3.5 版 | [秧秧·玄翎](/zh-cn/resonators/yangyang-xuanling/) |
 | 叫我棉被 | [【鸣潮】穗穗攻略！效应队全新生存位 矩阵配队压力缓解 霜渐&虚湮队大补强   细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1c13p6cEy9/) | 2026-07-30 | 国服 | 3.5 版 | [穗穗](/zh-cn/resonators/suisui/) |
 | 梦轩dada | [【鸣潮】效应队泛用辅！秧秧队&绯雪队还能进一步增强！？穗穗抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.5攻略](https://www.bilibili.com/video/BV1jg3n6jEgr/) | 2026-07-30 | 国服 | 3.5 版 | [穗穗](/zh-cn/resonators/suisui/) |
 | 梦轩dada | [【鸣潮】景燃攻略！全环境通解+最易上手！生命热熔直伤大C！全部养成配队作业！景燃抽取建议＋技能强度＋配队＋声骸材料＋共鸣链＋武器专武！鸣潮3.6攻略](https://www.bilibili.com/video/BV1HKY46fEgT/) | 2026-09-10 | 国服 | 3.6 版 | [景燃](/zh-cn/resonators/jingran/) |
