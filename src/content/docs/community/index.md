@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Wuthering Waves player guides: a tier list and advice on 52 Resonators from 104 guides on Bilibili."
+description: "Wuthering Waves player guides: a tier list and advice on 52 Resonators from 108 guides on Bilibili."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -10,8 +10,8 @@ aliases:
   - "鳴潮攻略"
   - "鸣潮攻略"
   - "社区攻略"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 2.0, Version 2.1, Version 2.2, Version 2.3, Version 2.4, Version 2.5, Version 2.6, Version 2.7, Version 2.8, Version 3.0, Version 3.1, Version 3.2, Version 3.3, Version 3.4, Version 3.5, Version 3.6, Version 3.7, Version 3.8, CN server, CN creator test server; 104 guides by 叫我棉被, 金铃子攻略组, 梦轩dada, 打游戏的老二, 卡特亚, 棉花大哥哥, 丸子, 北夏咯咯, 清晨不易, 小小莎呀-, 长风ei, 白衣问道, 绝不是dd (Bilibili, published 2024-05-23 to 2026-11-20; read 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-14, 2026-12-15, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 2.0, Version 2.1, Version 2.2, Version 2.3, Version 2.4, Version 2.5, Version 2.6, Version 2.7, Version 2.8, Version 3.0, Version 3.1, Version 3.2, Version 3.3, Version 3.4, Version 3.5, Version 3.6, Version 3.7, Version 3.8, CN server, CN creator test server; 108 guides by 叫我棉被, 金铃子攻略组, 梦轩dada, 打游戏的老二, 卡特亚, 棉花大哥哥, 丸子, 北夏咯咯, 清晨不易, 小小莎呀-, 长风ei, 白衣问道, 丷涂山红红, 绝不是dd (Bilibili, published 2024-05-23 to 2026-11-20; read 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17)"
+lastVerified: 2026-12-17
 caveat: "Every rating and recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
   - title: "【鸣潮】凌阳养成作业+队伍进阶技巧 轻松提高实战伤害！万字解析声骸词条武器共鸣链 散华维里奈技巧 (Bilibili, 叫我棉被, 2024-06-18)"
@@ -218,6 +218,14 @@ sources:
     url: https://www.bilibili.com/video/BV1vuWQ6hEcr/
   - title: "【鸣潮3.8】角色轮椅轴手法（西-仇-莉） 主C西格莉卡-副C仇远-增伤莉莉 (Bilibili, 清晨不易, 2026-11-12)"
     url: https://www.bilibili.com/video/BV1qxWX6zEsY/
+  - title: "【鸣潮】莉莉共鸣链抽取建议，最强三链奶 (Bilibili, 丷涂山红红, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1LUW96kE4S/
+  - title: "【鸣潮】0+1抽取建议,声骸队推荐抽取! (Bilibili, 丷涂山红红, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1iAWQ6vE4K/
+  - title: "【鸣潮】莉莉0～6共鸣链提升 (Bilibili, 丷涂山红红, 2026-11-13)"
+    url: https://www.bilibili.com/video/BV1zxWe6dEtE/
+  - title: "【鸣潮】莉莉0+1配队实战测评 (Bilibili, 丷涂山红红, 2026-11-13)"
+    url: https://www.bilibili.com/video/BV1NvWv6zEZw/
   - title: "【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵 (Bilibili, 金铃子攻略组, 2026-11-20)"
     url: https://www.bilibili.com/video/BV14vyWzkEWJ/
   - title: "鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！ (Bilibili, 绝不是dd, 2026-11-12)"
@@ -389,5 +397,9 @@ sources:
 | 长风ei | [西仇莉-25s轮切教学：10w轮切5R9Z，声骸队再补强！](https://www.bilibili.com/video/BV1zoWD6zE2j/) | 2026-11-12 | CN server | Version 3.8 | [Lily](/resonators/lily/) |
 | 清晨不易 | [【鸣潮3.8】同奏队轮椅轴手法（心-锁-莉） 主C心月狐-增伤锁暝-增伤莉莉](https://www.bilibili.com/video/BV1vuWQ6hEcr/) | 2026-11-12 | CN creator test server | Version 3.8 | [Lily](/resonators/lily/) |
 | 清晨不易 | [【鸣潮3.8】角色轮椅轴手法（西-仇-莉） 主C西格莉卡-副C仇远-增伤莉莉](https://www.bilibili.com/video/BV1qxWX6zEsY/) | 2026-11-12 | CN server | Version 3.8 | [Lily](/resonators/lily/) |
+| 丷涂山红红 | [【鸣潮】莉莉共鸣链抽取建议，最强三链奶](https://www.bilibili.com/video/BV1LUW96kE4S/) | 2026-11-12 | CN server | Version 3.8 | [Lily](/resonators/lily/) |
+| 丷涂山红红 | [【鸣潮】0+1抽取建议,声骸队推荐抽取!](https://www.bilibili.com/video/BV1iAWQ6vE4K/) | 2026-11-12 | CN server | Version 3.8 | [Lily](/resonators/lily/) |
+| 丷涂山红红 | [【鸣潮】莉莉0～6共鸣链提升](https://www.bilibili.com/video/BV1zxWe6dEtE/) | 2026-11-13 | CN server | Version 3.8 | [Lily](/resonators/lily/) |
+| 丷涂山红红 | [【鸣潮】莉莉0+1配队实战测评](https://www.bilibili.com/video/BV1NvWv6zEZw/) | 2026-11-13 | CN server | Version 3.8 | [Lily](/resonators/lily/) |
 | 金铃子攻略组 | [【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵](https://www.bilibili.com/video/BV14vyWzkEWJ/) | 2026-11-20 | CN server | Version 3.8 | [Lily](/resonators/lily/) |
 | 绝不是dd | [鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！](https://www.bilibili.com/video/BV1QjWQ6dEG2/) | 2026-11-12 | CN server | Version 3.8 | [Tier list](/community/tier-list/) |

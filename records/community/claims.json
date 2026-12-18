@@ -81241,6 +81241,1020 @@
     "ja": "ループ：{res:莉莉}は左クリックを押したまま途中で音骸を入れ、派生重撃の1段目が自動で出て、溜まったら2段目、続けて共鳴解放、これを繰り返す。",
     "ko": "반복: {res:莉莉}는 마우스 왼쪽 버튼을 누른 채 중간에 에코를 넣고, 파생 강공격 1단이 자동으로 나가며 다 차면 2단, 이어서 공명 해방 후 계속 반복한다."
    }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 120,
+   "item": {
+    "chain": 1
+   },
+   "value": {
+    "en": "14% more ATK for Echo Skill teams: her buff reaches 4 stacks instead of 2",
+    "zh-tw": "聲骸隊多 14% 攻擊：增益從 2 層變成能吃滿 4 層",
+    "zh-cn": "声骸队多 14% 攻击：增益从 2 层变成能吃满 4 层",
+    "ja": "音骸スキル編成で攻撃力14%増：バフが2スタックから4スタックまで届く",
+    "ko": "에코 어빌리티 파티에서 공격력 14% 증가: 버프가 2중첩에서 4중첩까지 쌓임"
+   },
+   "cond": {
+    "en": "Echo Skill team, against having no {chain:1}",
+    "zh-tw": "聲骸隊，相對於沒有{chain:1}時",
+    "zh-cn": "声骸队，相对于没有{chain:1}时",
+    "ja": "音骸スキル編成、{chain:1}なしとの比較",
+    "ko": "에코 어빌리티 파티, {chain:1}이 없을 때와 비교"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 108,
+   "item": {
+    "chain": 1
+   },
+   "value": {
+    "en": "Unison team: the buff builds faster, so {res:心}'s first Heavy Attack already has 4 stacks instead of 2",
+    "zh-tw": "同奏隊：增益疊得更快，{res:心}的第一個重擊就能吃到 4 層，而不是 2 層",
+    "zh-cn": "同奏队：增益叠得更快，{res:心}的第一个重击就能吃到 4 层，而不是 2 层",
+    "ja": "同奏編成：バフのたまりが速くなり、{res:心}の最初の重撃で2スタックではなく4スタックが乗る",
+    "ko": "합일 파티: 버프가 더 빨리 쌓여 {res:心}의 첫 강공격에 2중첩이 아니라 4중첩이 적용됨"
+   },
+   "cond": {
+    "en": "Swap order {res:莉莉} → {res:锁暝} → {res:心} by Intro Skills",
+    "zh-tw": "以變奏依序切換{res:莉莉} → {res:锁暝} → {res:心}",
+    "zh-cn": "以变奏依次切换{res:莉莉} → {res:锁暝} → {res:心}",
+    "ja": "変奏スキルで{res:莉莉} → {res:锁暝} → {res:心}の順に交代",
+    "ko": "변주 스킬로 {res:莉莉} → {res:锁暝} → {res:心} 순서로 교체"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "reason",
+   "at": 30,
+   "topic": "play",
+   "text": {
+    "en": "丷涂山红红 finds the Heavy Attack interruption immunity of {chain:1} matters little, as in his play her Heavy Attack was almost never interrupted even at 0+0 or 0+1.",
+    "zh-tw": "丷涂山红红認為{chain:1}的重擊免疫打斷作用不大，因為他實際遊玩時，即使 0+0 或 0+1，{res:莉莉}的重擊也幾乎不會被打斷。",
+    "zh-cn": "丷涂山红红认为{chain:1}的重击免疫打断作用不大，因为他实际游玩时，即使 0+0 或 0+1，{res:莉莉}的重击也几乎不会被打断。",
+    "ja": "丷涂山红红は、{chain:1}の重撃中断無効はあまり効かないとする。実際のプレイでは0+0や0+1でも{res:莉莉}の重撃はほとんど中断されなかったからだ。",
+    "ko": "丷涂山红红는 {chain:1}의 강공격 경직 면역은 효과가 크지 않다고 본다. 실제로 플레이해 보니 0+0이나 0+1에서도 {res:莉莉}의 강공격이 거의 끊기지 않았기 때문이다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "at": 126,
+   "text": {
+    "en": "丷涂山红红 rates {chain:1} as good, stronger than {res:守岸人}'s and likely {res:穗穗}'s first node, since other healers' first nodes give hardly any buff.",
+    "zh-tw": "丷涂山红红認為{chain:1}不錯，至少比{res:守岸人}的一鏈厲害，大概也比{res:穗穗}的一鏈好用，因為其他奶媽的一鏈基本給不了增益。",
+    "zh-cn": "丷涂山红红认为{chain:1}不错，至少比{res:守岸人}的一链厉害，大概也比{res:穗穗}的一链好用，因为其他奶妈的一链基本给不了增益。",
+    "ja": "丷涂山红红は{chain:1}を良いと評価し、少なくとも{res:守岸人}の共鳴チェーン1より強く、{res:穗穗}のものより使えそうだとする。他のヒーラーの共鳴チェーン1はほとんどバフを与えないからだ。",
+    "ko": "丷涂山红红는 {chain:1}이 괜찮다고 보며, 적어도 {res:守岸人}의 공명 체인 1보다 강하고 {res:穗穗}의 것보다도 쓸모 있을 것이라 한다. 다른 힐러의 공명 체인 1은 버프를 거의 주지 못하기 때문이다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "at": 504,
+   "text": {
+    "en": "丷涂山红红 sums up {chain:1} as a clear gain for Echo Skill teams, and a gain but not a key node for Unison teams.",
+    "zh-tw": "丷涂山红红總結{chain:1}對聲骸隊提升很明顯，對同奏隊也有提升，但不算特別重要的節點。",
+    "zh-cn": "丷涂山红红总结{chain:1}对声骸队提升很明显，对同奏队也有提升，但不算特别重要的节点。",
+    "ja": "丷涂山红红は、{chain:1}は音骸スキル編成には明らかな強化で、同奏編成にも効くが特に重要な凸ではないとまとめる。",
+    "ko": "丷涂山红红는 {chain:1}이 에코 어빌리티 파티에는 확실한 강화이고, 합일 파티에도 도움은 되지만 특별히 중요한 단계는 아니라고 정리한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 166,
+   "item": {
+    "chain": 2
+   },
+   "value": {
+    "en": "8% Crit. Rate and 24% Crit. DMG for the team at full stacks",
+    "zh-tw": "疊滿時全隊 8% 暴擊和 24% 暴擊傷害",
+    "zh-cn": "叠满时全队 8% 暴击和 24% 暴击伤害",
+    "ja": "スタック最大でチームにクリティカル8%とクリティカルダメージ24%",
+    "ko": "최대 중첩 시 파티에 크리티컬 8%와 크리티컬 피해 24%"
+   },
+   "cond": {
+    "en": "With {chain:1} too, which he says lets every team reach full stacks",
+    "zh-tw": "同時有{chain:1}；他表示這樣所有隊伍都能吃滿",
+    "zh-cn": "同时有{chain:1}；他表示这样所有队伍都能吃满",
+    "ja": "{chain:1}もある場合。そうすればどの編成でも最大まで乗るとする",
+    "ko": "{chain:1}도 있을 때. 그러면 모든 파티가 최대 중첩을 받는다고 함"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "at": 176,
+   "text": {
+    "en": "For a Unison team with {res:心}, once {res:莉莉} has {chain:2}, 丷涂山红红 picks a 2+1 {res:莉莉} over a 2+1 {res:守岸人} without hesitation.",
+    "zh-tw": "丷涂山红红表示，同奏的{res:心}隊伍裡，只要{res:莉莉}有{chain:2}，2+1 的{res:守岸人}和 2+1 的{res:莉莉}不用選，肯定選{res:莉莉}。",
+    "zh-cn": "丷涂山红红表示，同奏的{res:心}队伍里，只要{res:莉莉}有{chain:2}，2+1 的{res:守岸人}和 2+1 的{res:莉莉}不用选，肯定选{res:莉莉}。",
+    "ja": "丷涂山红红は、{res:心}の同奏編成では、{res:莉莉}に{chain:2}があれば2+1の{res:守岸人}と2+1の{res:莉莉}なら迷わず{res:莉莉}を選ぶとする。",
+    "ko": "丷涂山红红는 {res:心} 합일 파티에서 {res:莉莉}가 {chain:2}을 가졌다면, 2+1 {res:守岸人}과 2+1 {res:莉莉} 중 고민 없이 {res:莉莉}를 고른다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "reason",
+   "at": 212,
+   "topic": "teams",
+   "text": {
+    "en": "丷涂山红红's reason: {res:心}'s Crit. Rate is hard to raise, usually 75–77%, and her damage rests on two Heavy Attacks and a Liberation, so one hit that does not crit costs a lot; {chain:2} adds 8% Crit. Rate.",
+    "zh-tw": "丷涂山红红的理由：{res:心}的暴擊很難堆，一般只有 75–77%，而她靠兩個重擊和一個大招打傷害，一下不暴擊就虧很多；{chain:2}會額外給 8% 暴擊。",
+    "zh-cn": "丷涂山红红的理由：{res:心}的暴击很难堆，一般只有 75–77%，而她靠两个重击和一个大招打伤害，一下不暴击就亏很多；{chain:2}会额外给 8% 暴击。",
+    "ja": "丷涂山红红の理由：{res:心}はクリティカルを盛りにくく普通は75～77%で、ダメージは重撃2回と共鳴解放1回に頼るため、1発でもクリティカルしないと損が大きい。{chain:2}はクリティカルを8%追加する。",
+    "ko": "丷涂山红红의 이유: {res:心}는 크리티컬을 올리기 어려워 보통 75~77%이고, 피해를 강공격 2회와 공명 해방 1회에 의존해 한 번만 크리티컬이 안 터져도 손해가 크다. {chain:2}은 크리티컬을 8% 더해 준다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "reason",
+   "at": 218,
+   "topic": "teams",
+   "text": {
+    "en": "丷涂山红红 sees no clear gap between a 0+1 {res:守岸人} and a 0+1 {res:莉莉} for {res:心}, because {res:守岸人} can give her 100% Crit. Rate while {res:莉莉} gives no Crit. Rate below {chain:2}.",
+    "zh-tw": "丷涂山红红認為對{res:心}來說，0+1 的{res:守岸人}和 0+1 的{res:莉莉}拉不開差距，因為{res:守岸人}能讓她百暴，而{chain:2}之前的{res:莉莉}不提供暴擊。",
+    "zh-cn": "丷涂山红红认为对{res:心}来说，0+1 的{res:守岸人}和 0+1 的{res:莉莉}拉不开差距，因为{res:守岸人}能让她百暴，而{chain:2}之前的{res:莉莉}不提供暴击。",
+    "ja": "丷涂山红红は、{res:心}にとって0+1の{res:守岸人}と0+1の{res:莉莉}に差はつかないとする。{res:守岸人}はクリティカル100%にできるが、{chain:2}未満の{res:莉莉}はクリティカルを与えないからだ。",
+    "ko": "丷涂山红红는 {res:心}에게 0+1 {res:守岸人}과 0+1 {res:莉莉}는 차이가 벌어지지 않는다고 본다. {res:守岸人}은 크리티컬 100%를 만들어 주지만 {chain:2} 전의 {res:莉莉}는 크리티컬을 주지 않기 때문이다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "at": 516,
+   "text": {
+    "en": "丷涂山红红 calls {chain:2} important for both Unison and Echo Skill teams: with it, {res:莉莉} ranks above {res:守岸人} in {res:西格莉卡}'s or {res:心}'s team at the same number of copies.",
+    "zh-tw": "丷涂山红红認為{chain:2}對同奏隊和聲骸隊都很重要：只要{res:莉莉}有{chain:2}，同金數下不論{res:西格莉卡}還是{res:心}的隊伍，優先級都高於{res:守岸人}。",
+    "zh-cn": "丷涂山红红认为{chain:2}对同奏队和声骸队都很重要：只要{res:莉莉}有{chain:2}，同金数下不论{res:西格莉卡}还是{res:心}的队伍，优先级都高于{res:守岸人}。",
+    "ja": "丷涂山红红は、{chain:2}は同奏編成にも音骸スキル編成にも重要だとし、{chain:2}があれば同じ投資量なら{res:西格莉卡}と{res:心}のどちらの編成でも{res:莉莉}が{res:守岸人}より優先とする。",
+    "ko": "丷涂山红红는 {chain:2}이 합일 파티와 에코 어빌리티 파티 모두에 중요하다고 보며, {chain:2}이 있으면 같은 투자량에서 {res:西格莉卡} 파티든 {res:心} 파티든 {res:莉莉}가 {res:守岸人}보다 우선이라고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 356,
+   "item": {
+    "chain": 3
+   },
+   "value": {
+    "en": "Her opening is about 3.5–4 s faster: she hands off by Intro Skill after about 3.2–3.5 s instead of just over 7 s",
+    "zh-tw": "啟動快約 3.5–4 秒：約 3.2–3.5 秒就能變奏下一位，沒有時要 7 秒出頭",
+    "zh-cn": "启动快约 3.5–4 秒：约 3.2–3.5 秒就能变奏下一位，没有时要 7 秒出头",
+    "ja": "立ち上がりが約3.5～4秒速い：約3.2～3.5秒で変奏スキルで次に交代でき、なしでは7秒余りかかる",
+    "ko": "시작이 약 3.5~4초 빨라짐: 약 3.2~3.5초 만에 변주 스킬로 다음 캐릭터에게 넘기며, 없으면 7초 남짓 걸림"
+   },
+   "cond": {
+    "en": "His timing in the Tower of Adversity against his 0+1 account: Resonance Skill, held Normal Attack into Heavy Attack, Liberation, then Intro Skill",
+    "zh-tw": "他在深境之塔與 0+1 帳號對比計時：共鳴技能、長按普攻接重擊、開大，再變奏",
+    "zh-cn": "他在深境之塔与 0+1 账号对比计时：共鸣技能、长按普攻接重击、开大，再变奏",
+    "ja": "0+1のアカウントと比べた実戦での計測：共鳴スキル、通常攻撃長押しで重撃、共鳴解放、変奏スキル",
+    "ko": "0+1 계정과 비교해 실전에서 잰 시간: 공명 스킬, 기본 공격 길게 눌러 강공격, 공명 해방, 변주 스킬"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "at": 380,
+   "text": {
+    "en": "Of all healers' third nodes, 丷涂山红红 finds {res:莉莉}'s {chain:3} the biggest improvement.",
+    "zh-tw": "丷涂山红红認為在所有奶媽的三鏈中，{res:莉莉}的{chain:3}提升最大。",
+    "zh-cn": "丷涂山红红认为在所有奶妈的三链中，{res:莉莉}的{chain:3}提升最大。",
+    "ja": "丷涂山红红は、全ヒーラーの共鳴チェーン3の中で{res:莉莉}の{chain:3}が最も伸びが大きいとする。",
+    "ko": "丷涂山红红는 모든 힐러의 공명 체인 3 중 {res:莉莉}의 {chain:3}이 상승 폭이 가장 크다고 본다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "at": 498,
+   "text": {
+    "en": "丷涂山红红 finds {chain:3} good value, though he says most players cannot afford to pull that far.",
+    "zh-tw": "丷涂山红红認為{chain:3}性價比很高，但一般人抽不起。",
+    "zh-cn": "丷涂山红红认为{chain:3}性价比很高，但一般人抽不起。",
+    "ja": "丷涂山红红は{chain:3}をコストパフォーマンスが高いとするが、普通の人はそこまで引けないとする。",
+    "ko": "丷涂山红红는 {chain:3}이 가성비가 높다고 보지만, 보통은 거기까지 뽑을 여력이 없다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 408,
+   "item": {
+    "chain": 4
+   },
+   "value": {
+    "en": "Not worth pulling: skip it",
+    "zh-tw": "不建議抽，直接跳過",
+    "zh-cn": "不建议抽，直接跳过",
+    "ja": "引く価値なし：飛ばしてよい",
+    "ko": "뽑을 가치 없음: 건너뛸 것"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 428,
+   "item": {
+    "chain": 5
+   },
+   "value": {
+    "en": "Practically useless: he found its wider pull range for the Intro Skill did nothing in his test; skip it",
+    "zh-tw": "基本沒用：他實測擴大變奏牽引範圍沒什麼作用，直接跳過",
+    "zh-cn": "基本没用：他实测扩大变奏牵引范围没什么作用，直接跳过",
+    "ja": "ほぼ無意味：変奏スキルの引き寄せ範囲拡大は試しても効果がなかったとし、飛ばしてよい",
+    "ko": "사실상 쓸모없음: 변주 스킬의 끌어당김 범위 확대가 시험해 보니 효과가 없었다고 하며, 건너뛸 것"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 466,
+   "item": {
+    "chain": 6
+   },
+   "value": {
+    "en": "Small: the two boosted Heavy Attacks have a low multiplier and hit once per rotation, and the Intro Skill's 700% boost is diluted, not seven times the damage; with {chain:4} and {chain:5} this weak, not recommended",
+    "zh-tw": "提升不大：強化的兩個重擊倍率低、每輪只打一下，變奏技能的 700% 提升會被稀釋，不是傷害變成 7 倍；{chain:4}、{chain:5}太弱，不建議抽",
+    "zh-cn": "提升不大：强化的两个重击倍率低、每轮只打一下，变奏技能的 700% 提升会被稀释，不是伤害变成 7 倍；{chain:4}、{chain:5}太弱，不建议抽",
+    "ja": "伸びは小さい：強化される重撃2種は倍率が低く1ローテーションに1回しか当たらず、変奏スキルの700%アップも希釈されてダメージが7倍になるわけではない。{chain:4}と{chain:5}が弱すぎるので勧めない",
+    "ko": "상승 폭이 작음: 강화되는 강공격 2종은 배율이 낮고 한 사이클에 한 번만 맞으며, 변주 스킬의 700% 증가도 희석되어 피해가 7배가 되는 것은 아님. {chain:4}와 {chain:5}가 너무 약해 추천하지 않음"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "gain",
+   "at": 482,
+   "item": {
+    "weapon": "安魂"
+   },
+   "value": {
+    "en": "Rank 1 to Rank 5 doubles its team buffs, 24% to 48% and 16% to 32%; a bigger team gain than {chain:6}",
+    "zh-tw": "1 階到 5 階讓拐力翻倍，24% 變 48%、16% 變 32%；對全隊的提升比{chain:6}大",
+    "zh-cn": "1 阶到 5 阶让拐力翻倍，24% 变 48%、16% 变 32%；对全队的提升比{chain:6}大",
+    "ja": "調律1から調律5でバフが倍に：24%が48%、16%が32%。編成全体への伸びは{chain:6}より大きい",
+    "ko": "공진 1에서 공진 5로 버프가 두 배: 24%가 48%, 16%가 32%. 파티 전체 상승은 {chain:6}보다 큼"
+   },
+   "cond": {
+    "en": "For a 3+1 {res:莉莉}",
+    "zh-tw": "針對 3+1 的{res:莉莉}",
+    "zh-cn": "针对 3+1 的{res:莉莉}",
+    "ja": "3+1の{res:莉莉}の場合",
+    "ko": "3+1 {res:莉莉}의 경우"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "at": 470,
+   "text": {
+    "en": "Past {chain:3}, 丷涂山红红 advises refining {weapon:安魂} toward 3+5 rather than pulling {chain:4} to {chain:6}.",
+    "zh-tw": "丷涂山红红建議{chain:3}之後若還想補強，就去抽{weapon:安魂}做到 3+5，而不是抽{chain:4}到{chain:6}。",
+    "zh-cn": "丷涂山红红建议{chain:3}之后若还想补强，就去抽{weapon:安魂}做到 3+5，而不是抽{chain:4}到{chain:6}。",
+    "ja": "丷涂山红红は、{chain:3}以降さらに強化したいなら、{chain:4}～{chain:6}ではなく{weapon:安魂}を重ねて3+5を目指すよう勧める。",
+    "ko": "丷涂山红红는 {chain:3} 이후 더 강화하고 싶다면 {chain:4}~{chain:6}이 아니라 {weapon:安魂}를 겹쳐 3+5를 노리라고 권한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "reason",
+   "reply": 323715185568,
+   "topic": "teams",
+   "text": {
+    "en": "In his pinned comment 丷涂山红红 adds that a 0+1 {res:莉莉} in a Unison team does not pull ahead of {res:守岸人}, as {res:心} rarely reaches full Crit. Rate, while in Echo Skill teams the difference is larger, about 8–10%.",
+    "zh-tw": "丷涂山红红在置頂留言補充：0+1 的{res:莉莉}在同奏隊和{res:守岸人}拉不開差距，因為{res:心}很難滿暴擊；在聲骸隊差距較大，約 8–10%。",
+    "zh-cn": "丷涂山红红在置顶评论补充：0+1 的{res:莉莉}在同奏队和{res:守岸人}拉不开差距，因为{res:心}很难满暴击；在声骸队差距较大，约 8–10%。",
+    "ja": "丷涂山红红は固定コメントで、0+1の{res:莉莉}は同奏編成では{res:守岸人}と差がつかない（{res:心}はクリティカルを満たしにくいため）が、音骸スキル編成では差が大きく約8～10%だと補足する。",
+    "ko": "丷涂山红红는 고정 댓글에서 0+1 {res:莉莉}는 합일 파티에서 {res:守岸人}과 차이가 벌어지지 않지만({res:心}가 크리티컬을 채우기 어려워서), 에코 어빌리티 파티에서는 차이가 더 커 약 8~10%라고 덧붙인다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chains",
+   "kind": "pull",
+   "reply": 323715185568,
+   "text": {
+    "en": "In his pinned comment 丷涂山红红 calls a {chain:3} {res:莉莉} the strongest healer at three nodes.",
+    "zh-tw": "丷涂山红红在置頂留言稱{chain:3}的{res:莉莉}是最強的三鏈奶媽。",
+    "zh-cn": "丷涂山红红在置顶评论称{chain:3}的{res:莉莉}是最强的三链奶妈。",
+    "ja": "丷涂山红红は固定コメントで、{chain:3}の{res:莉莉}を共鳴チェーン3のヒーラーで最強と呼ぶ。",
+    "ko": "丷涂山红红는 고정 댓글에서 {chain:3} {res:莉莉}를 공명 체인 3 힐러 중 최강이라고 부른다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "pull",
+   "at": 31,
+   "text": {
+    "en": "丷涂山红红 says players who take {res:莉莉} to a Unison team and have few resources can skip {weapon:安魂}.",
+    "zh-tw": "丷涂山红红表示，如果{res:莉莉}是跟同奏隊走、資源又不多，可以不抽{weapon:安魂}。",
+    "zh-cn": "丷涂山红红表示，如果{res:莉莉}是跟同奏队走、资源又不多，可以不抽{weapon:安魂}。",
+    "ja": "丷涂山红红は、{res:莉莉}を同奏編成で使い、資源に余裕がないなら{weapon:安魂}は引かなくてよいとする。",
+    "ko": "丷涂山红红는 {res:莉莉}를 합일 파티에서 쓰고 자원이 많지 않다면 {weapon:安魂}은 뽑지 않아도 된다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "pull",
+   "at": 43,
+   "text": {
+    "en": "For Echo Skill teams such as {res:西格莉卡}'s, 丷涂山红红 fairly recommends {weapon:安魂}: its 24% Echo Skill DMG Bonus for the team is on a par with the team buff of sub-DPS weapons such as {res:洛瑟菈}'s and {res:琳奈}'s.",
+    "zh-tw": "丷涂山红红認為，若{res:莉莉}跟{res:西格莉卡}這類聲骸隊走，{weapon:安魂}還算比較推薦抽取：它給 24% 聲骸技能傷害，相當於{res:洛瑟菈}、{res:琳奈}等副 C 武器的提升。",
+    "zh-cn": "丷涂山红红认为，若{res:莉莉}跟{res:西格莉卡}这类声骸队走，{weapon:安魂}还算比较推荐抽取：它给 24% 声骸技能伤害，相当于{res:洛瑟菈}、{res:琳奈}等副 C 武器的提升。",
+    "ja": "丷涂山红红は、{res:西格莉卡}のような音骸スキル編成なら{weapon:安魂}は比較的おすすめだとする。チームへの音骸スキルダメージ24%アップは、{res:洛瑟菈}や{res:琳奈}などサブアタッカーの武器のバフに相当するからだ。",
+    "ko": "丷涂山红红는 {res:西格莉卡} 같은 에코 어빌리티 파티라면 {weapon:安魂}을 비교적 추천한다. 파티에 주는 에코 어빌리티 피해 24% 증가가 {res:洛瑟菈}나 {res:琳奈} 같은 서브 딜러 무기의 버프에 맞먹기 때문이다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "tip",
+   "at": 72,
+   "topic": "play",
+   "text": {
+    "en": "丷涂山红红 calls her play very simple: hold Normal Attack to fill her Forte Circuit, fill it once more to release the enhanced Heavy Attack, then cast Resonance Liberation.",
+    "zh-tw": "丷涂山红红認為{res:莉莉}手法非常簡單：按住普攻把迴路打滿一次，再打滿一次迴路打出強化重擊，然後開大招就行了。",
+    "zh-cn": "丷涂山红红认为{res:莉莉}手法非常简单：按住普攻把回路打满一次，再打满一次回路打出强化重击，然后开大招就行了。",
+    "ja": "丷涂山红红は{res:莉莉}の操作はとても簡単だとする：通常攻撃を長押しして回路を一度満たし、もう一度満たして強化重撃を放ち、共鳴解放を使えばよい。",
+    "ko": "丷涂山红红는 {res:莉莉}의 조작이 매우 쉽다고 한다: 기본 공격을 길게 눌러 회로를 한 번 채우고, 한 번 더 채워 강화 강공격을 쓴 뒤 공명 해방을 쓰면 된다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "tip",
+   "at": 152,
+   "topic": "gear",
+   "text": {
+    "en": "丷涂山红红 says 260% Energy Regen on {res:莉莉} is enough for her buffs.",
+    "zh-tw": "丷涂山红红表示，{res:莉莉}的共鳴效率堆到 260% 就夠了。",
+    "zh-cn": "丷涂山红红表示，{res:莉莉}的共鸣效率堆到 260% 就够了。",
+    "ja": "丷涂山红红は、{res:莉莉}の共鳴効率は260%まで積めば十分だとする。",
+    "ko": "丷涂山红红는 {res:莉莉}의 공명 효율은 260%까지 올리면 충분하다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "team",
+   "at": 310,
+   "key": "unison",
+   "label": {
+    "en": "Unison team",
+    "zh-tw": "同奏隊",
+    "zh-cn": "同奏队",
+    "ja": "同奏編成",
+    "ko": "합일 파티"
+   },
+   "members": [
+    [
+     "心"
+    ],
+    [
+     "锁暝"
+    ],
+    [
+     "莉莉"
+    ]
+   ]
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "team",
+   "at": 314,
+   "key": "echo",
+   "label": {
+    "en": "Echo Skill team",
+    "zh-tw": "聲骸隊",
+    "zh-cn": "声骸队",
+    "ja": "音骸スキル編成",
+    "ko": "에코 어빌리티 파티"
+   },
+   "members": [
+    [
+     "西格莉卡"
+    ],
+    [
+     "仇远"
+    ],
+    [
+     "莉莉"
+    ]
+   ]
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "pull",
+   "at": 316,
+   "text": {
+    "en": "丷涂山红红, testing at 0+1, recommends only two teams for {res:莉莉}: {res:心}, {res:锁暝} and {res:莉莉}, and {res:西格莉卡}, {res:仇远} and {res:莉莉}.",
+    "zh-tw": "丷涂山红红以 0+1 實測，只推薦{res:莉莉}兩個配隊：{res:心}、{res:锁暝}、{res:莉莉}，以及{res:西格莉卡}、{res:仇远}、{res:莉莉}。",
+    "zh-cn": "丷涂山红红以 0+1 实测，只推荐{res:莉莉}两个配队：{res:心}、{res:锁暝}、{res:莉莉}，以及{res:西格莉卡}、{res:仇远}、{res:莉莉}。",
+    "ja": "丷涂山红红が0+1で試したうえで{res:莉莉}に勧める編成は2つだけ：{res:心}・{res:锁暝}・{res:莉莉}と、{res:西格莉卡}・{res:仇远}・{res:莉莉}。",
+    "ko": "丷涂山红红가 0+1로 테스트해 {res:莉莉}에게 추천하는 파티는 두 개뿐이다: {res:心}·{res:锁暝}·{res:莉莉}, 그리고 {res:西格莉卡}·{res:仇远}·{res:莉莉}."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "reason",
+   "at": 220,
+   "topic": "team:unison",
+   "text": {
+    "en": "In 丷涂山红红's Tower of Adversity test with 0+1 {res:心} and 0+1 {res:锁暝}, {res:心}'s Resonance Liberation hit about 650,000 with {res:守岸人} and about 710,000–720,000 with 0+1 {res:莉莉}.",
+    "zh-tw": "丷涂山红红在深塔實測（0+1{res:心}、0+1{res:锁暝}）中，帶{res:守岸人}時{res:心}一個大招約 65 萬，帶 0+1{res:莉莉}約 71~72 萬。",
+    "zh-cn": "丷涂山红红在深塔实测（0+1{res:心}、0+1{res:锁暝}）中，带{res:守岸人}时{res:心}一个大招约 65 万，带 0+1{res:莉莉}约 71~72 万。",
+    "ja": "丷涂山红红の逆境深塔でのテスト（0+1の{res:心}と{res:锁暝}）では、{res:心}の共鳴解放は{res:守岸人}で約65万、0+1の{res:莉莉}で約71万~72万だった。",
+    "ko": "丷涂山红红의 역경의 탑 테스트(0+1 {res:心}, 0+1 {res:锁暝})에서 {res:心}의 공명 해방은 {res:守岸人}와 함께일 때 약 65만, 0+1 {res:莉莉}와 함께일 때 약 71만~72만이었다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "reason",
+   "at": 234,
+   "topic": "team:unison",
+   "text": {
+    "en": "The catch, in 丷涂山红红's view: the creator's {res:心} has 74% Crit. Rate, 89% with a further 15%, and {res:守岸人}'s 12% takes her to 100%, which a 0+1 {res:莉莉} cannot do.",
+    "zh-tw": "丷涂山红红指出唯一的問題：創作者的{res:心}暴擊 74%，加 15% 是 89%，再加{res:守岸人}提供的 12% 就能百暴，0+1 的{res:莉莉}做不到。",
+    "zh-cn": "丷涂山红红指出唯一的问题：创作者的{res:心}暴击 74%，加 15% 是 89%，再加{res:守岸人}提供的 12% 就能百暴，0+1 的{res:莉莉}做不到。",
+    "ja": "丷涂山红红の見る唯一の問題：自身の{res:心}はクリティカル74%、さらに15%で89%、そこに{res:守岸人}の12%で100%に届くが、0+1の{res:莉莉}ではそれができない。",
+    "ko": "丷涂山红红가 보는 유일한 문제: 본인의 {res:心}는 크리티컬 74%, 15%를 더해 89%이고 {res:守岸人}의 12%로 100%에 이르지만, 0+1 {res:莉莉}로는 그렇게 할 수 없다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "pull",
+   "at": 256,
+   "text": {
+    "en": "丷涂山红红 finds 0+1 {res:莉莉}'s gain in the Unison team not that large, though real; for a {res:心} that already has about 85% Crit. Rate and so reaches 100% anyway, the creator calls {res:莉莉} the best choice.",
+    "zh-tw": "丷涂山红红認為 0+1{res:莉莉}進同奏隊的提升沒有那麼大，但確實有提升；如果你的{res:心}本身已有 85% 左右暴擊、正常情況下已經百暴，那帶{res:莉莉}肯定是最優解。",
+    "zh-cn": "丷涂山红红认为 0+1{res:莉莉}进同奏队的提升没有那么大，但确实有提升；如果你的{res:心}本身已有 85% 左右暴击、正常情况下已经百暴，那带{res:莉莉}肯定是最优解。",
+    "ja": "丷涂山红红は、0+1の{res:莉莉}の同奏編成での向上はそれほど大きくないが確かにあるとし、{res:心}がもともとクリティカル85%ほどで普段から100%に届くなら、{res:莉莉}が最適解だとする。",
+    "ko": "丷涂山红红는 0+1 {res:莉莉}의 합일 파티 향상은 그리 크지 않지만 분명 있다고 보며, {res:心}가 원래 크리티컬 85% 정도라 평소에도 100%에 이른다면 {res:莉莉}가 최적해라고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "pull",
+   "at": 276,
+   "text": {
+    "en": "If your {res:守岸人} is needed in another team, 丷涂山红红 says a 0+0 or 0+1 {res:莉莉} to take her place is no loss, and for players short of a third-slot support the creator fairly recommends her.",
+    "zh-tw": "丷涂山红红表示，如果你的{res:守岸人}有別的去處，抽個 0+0 或 0+1 的{res:莉莉}替換一下也不虧；缺 3 號位的玩家還是比較推薦抽{res:莉莉}。",
+    "zh-cn": "丷涂山红红表示，如果你的{res:守岸人}有别的去处，抽个 0+0 或 0+1 的{res:莉莉}替换一下也不亏；缺 3 号位的玩家还是比较推荐抽{res:莉莉}。",
+    "ja": "丷涂山红红は、{res:守岸人}を他の編成に回すなら、0+0か0+1の{res:莉莉}で入れ替えても損はなく、3番手が足りないプレイヤーには比較的おすすめだとする。",
+    "ko": "丷涂山红红는 {res:守岸人}를 다른 파티에 보내야 한다면 0+0이나 0+1 {res:莉莉}로 바꿔도 손해가 아니며, 3번 자리가 부족한 플레이어에게는 비교적 추천한다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "pull",
+   "at": 290,
+   "text": {
+    "en": "With {res:守岸人} at 3+1, 2+1 or even 2+0, 丷涂山红红 expects a 0+1 {res:莉莉} may add less to the Unison team than {res:守岸人} does; if you also have few main DPS and are not short of healers, you can skip her.",
+    "zh-tw": "丷涂山红红認為，如果已有 3+1、2+1 甚至 2+0 的{res:守岸人}，0+1{res:莉莉}進同奏隊的提升可能還不如{res:守岸人}；主 C 又不多、也不怎麼缺奶的話，{res:莉莉}可以跳過。",
+    "zh-cn": "丷涂山红红认为，如果已有 3+1、2+1 甚至 2+0 的{res:守岸人}，0+1{res:莉莉}进同奏队的提升可能还不如{res:守岸人}；主 C 又不多、也不怎么缺奶的话，{res:莉莉}可以跳过。",
+    "ja": "丷涂山红红は、3+1、2+1、さらには2+0の{res:守岸人}がいるなら、0+1の{res:莉莉}の同奏編成での向上は{res:守岸人}に及ばないかもしれず、メインアタッカーも多くなくヒーラーにも困っていないなら{res:莉莉}は見送ってよいとする。",
+    "ko": "丷涂山红红는 3+1, 2+1, 심지어 2+0 {res:守岸人}가 있다면 0+1 {res:莉莉}의 합일 파티 향상이 {res:守岸人}보다 못할 수 있고, 메인 딜러도 많지 않고 힐러도 부족하지 않다면 {res:莉莉}는 건너뛰어도 된다고 본다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "pull",
+   "at": 320,
+   "text": {
+    "en": "丷涂山红红 does not advise pulling {res:莉莉} for {res:嘉贝莉娜}: with {res:维里奈} and a little practice her team clears 5R easily, and the gap is very small.",
+    "zh-tw": "丷涂山红红不建議為了{res:嘉贝莉娜}去抽{res:莉莉}：{res:嘉贝莉娜}帶個{res:维里奈}，稍微練一下手打 5R 都很簡單，差距真的很小。",
+    "zh-cn": "丷涂山红红不建议为了{res:嘉贝莉娜}去抽{res:莉莉}：{res:嘉贝莉娜}带个{res:维里奈}，稍微练一下手打 5R 都很简单，差距真的很小。",
+    "ja": "丷涂山红红は{res:嘉贝莉娜}のために{res:莉莉}を引くことは勧めない：{res:维里奈}を連れて少し練習すれば{res:嘉贝莉娜}の編成でも5Rは簡単で、差はとても小さいからだ。",
+    "ko": "丷涂山红红는 {res:嘉贝莉娜}를 위해 {res:莉莉}를 뽑는 것은 권하지 않는다: {res:维里奈}를 데리고 조금만 연습하면 {res:嘉贝莉娜} 파티로도 5R이 쉽고, 차이가 아주 작기 때문이다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "reason",
+   "at": 338,
+   "topic": "teams",
+   "text": {
+    "en": "丷涂山红红 adds that the three-kick rotation of {res:嘉贝莉娜}'s team is easily disrupted by enemy hits, so the creator does not advise putting {res:莉莉} in her teams.",
+    "zh-tw": "丷涂山红红補充，{res:嘉贝莉娜}隊伍三踢腿的軸很容易被打斷，所以不建議{res:莉莉}跟{res:嘉贝莉娜}的隊伍組隊。",
+    "zh-cn": "丷涂山红红补充，{res:嘉贝莉娜}队伍三踢腿的轴很容易被打断，所以不建议{res:莉莉}跟{res:嘉贝莉娜}的队伍组队。",
+    "ja": "丷涂山红红は、{res:嘉贝莉娜}編成の三連キックの流れは敵の攻撃で崩されやすいため、{res:莉莉}を彼女の編成に入れることは勧めないと補足する。",
+    "ko": "丷涂山红红는 {res:嘉贝莉娜} 파티의 세 번 차기 사이클이 적의 공격에 쉽게 끊기므로 {res:莉莉}를 그 파티에 넣는 것은 권하지 않는다고 덧붙인다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "reason",
+   "at": 346,
+   "topic": "teams",
+   "text": {
+    "en": "In 丷涂山红红's test, {res:嘉贝莉娜} with 0+0 {res:仇远} and {res:莉莉} cleared with a little over 3 s left, against barely clearing with {res:守岸人}, a small gap in the creator's view.",
+    "zh-tw": "丷涂山红红實測{res:嘉贝莉娜}、0+0{res:仇远}加{res:莉莉}打完還剩 3 秒多，帶{res:守岸人}則剛好過，他認為差距很小。",
+    "zh-cn": "丷涂山红红实测{res:嘉贝莉娜}、0+0{res:仇远}加{res:莉莉}打完还剩 3 秒多，带{res:守岸人}则刚好过，他认为差距很小。",
+    "ja": "丷涂山红红のテストでは、{res:嘉贝莉娜}・0+0の{res:仇远}・{res:莉莉}で3秒余り残してクリアし、{res:守岸人}ではぎりぎりのクリアだった。差は小さいとする。",
+    "ko": "丷涂山红红의 테스트에서 {res:嘉贝莉娜}, 0+0 {res:仇远}, {res:莉莉}로는 3초 남짓 남기고 클리어했고, {res:守岸人}로는 아슬아슬하게 클리어했다. 차이는 작다고 본다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "reason",
+   "at": 366,
+   "topic": "team:echo",
+   "text": {
+    "en": "In the Echo Skill team 丷涂山红红 finds {res:西格莉卡}'s Crit. Rate about the same with either healer: 54% on the panel, plus 20% from Echoes and {res:莉莉}'s 10%, gives 84.7% on the creator's account, and {res:守岸人} adds only 2.5% more.",
+    "zh-tw": "丷涂山红红指出在聲骸隊裡，帶{res:守岸人}和帶{res:莉莉}時{res:西格莉卡}的暴擊率差不多：面板 54%，加聲骸的 20% 和{res:莉莉}的 10%，創作者的是 84.7%，帶{res:守岸人}只會多 2.5%。",
+    "zh-cn": "丷涂山红红指出在声骸队里，带{res:守岸人}和带{res:莉莉}时{res:西格莉卡}的暴击率差不多：面板 54%，加声骸的 20% 和{res:莉莉}的 10%，创作者的是 84.7%，带{res:守岸人}只会多 2.5%。",
+    "ja": "丷涂山红红は、音骸スキル編成では{res:守岸人}でも{res:莉莉}でも{res:西格莉卡}のクリティカルはほぼ同じだとする：パネル54%に音骸の20%と{res:莉莉}の10%で84.7%になり、{res:守岸人}だと2.5%多いだけだ。",
+    "ko": "丷涂山红红는 에코 어빌리티 파티에서는 {res:守岸人}든 {res:莉莉}든 {res:西格莉卡}의 크리티컬이 비슷하다고 본다: 패널 54%에 에코의 20%와 {res:莉莉}의 10%를 더해 84.7%가 되며, {res:守岸人}는 2.5%만 더 준다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "reason",
+   "at": 381,
+   "topic": "team:echo",
+   "text": {
+    "en": "丷涂山红红 counts {res:莉莉}'s other buffs for the Echo Skill team as much stronger than {res:守岸人}'s: 14% ATK from her Resonance Liberation, a 25% DMG Bonus from her Outro, and 25% ATK from the healing Sonata set.",
+    "zh-tw": "丷涂山红红認為{res:莉莉}給聲骸隊的其他增益比{res:守岸人}厲害很多：大招 14% 攻擊、25% 的延奏傷害，以及奶套的 25% 攻擊。",
+    "zh-cn": "丷涂山红红认为{res:莉莉}给声骸队的其他增益比{res:守岸人}厉害很多：大招 14% 攻击、25% 的延奏伤害，以及奶套的 25% 攻击。",
+    "ja": "丷涂山红红は、{res:莉莉}が音骸スキル編成に与える他のバフは{res:守岸人}よりずっと強いとする：共鳴解放の攻撃力14%、終奏スキルによるダメージ25%アップ、回復セットの攻撃力25%。",
+    "ko": "丷涂山红红는 {res:莉莉}가 에코 어빌리티 파티에 주는 다른 버프가 {res:守岸人}보다 훨씬 강하다고 본다: 공명 해방의 공격력 14%, 협주 스킬의 피해 25% 증가, 힐 세트의 공격력 25%."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "reason",
+   "at": 394,
+   "topic": "team:echo",
+   "text": {
+    "en": "丷涂山红红 puts the gap between a 0+1 {res:莉莉} and a 0+1 {res:守岸人} in the Echo Skill team at about 10%.",
+    "zh-tw": "丷涂山红红估計 0+1{res:莉莉}和 0+1{res:守岸人}在聲骸隊裡大概差 10% 左右。",
+    "zh-cn": "丷涂山红红估计 0+1{res:莉莉}和 0+1{res:守岸人}在声骸队里大概差 10% 左右。",
+    "ja": "丷涂山红红は、音骸スキル編成での0+1の{res:莉莉}と0+1の{res:守岸人}の差は約10%と見積もる。",
+    "ko": "丷涂山红红는 에코 어빌리티 파티에서 0+1 {res:莉莉}와 0+1 {res:守岸人}의 차이를 약 10%로 본다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "reason",
+   "at": 404,
+   "topic": "team:echo",
+   "text": {
+    "en": "In 丷涂山红红's Tower test a key {res:西格莉卡} hit reached over 480,000 with {res:莉莉} and over 440,000 with {res:守岸人}, whose weapon was at Rank 2 (the gap would be smaller at Rank 1); her Liberation and enhanced Resonance Skill also differed by about 10%.",
+    "zh-tw": "丷涂山红红在深塔實測中，{res:西格莉卡}的一個關鍵傷害帶{res:莉莉}是 48 萬多，帶{res:守岸人}是 44 萬多，而且{res:守岸人}的武器是精 2，精 1 差距更小；她的大招和強化 E 也基本都差 10%。",
+    "zh-cn": "丷涂山红红在深塔实测中，{res:西格莉卡}的一个关键伤害带{res:莉莉}是 48 万多，带{res:守岸人}是 44 万多，而且{res:守岸人}的武器是精 2，精 1 差距更小；她的大招和强化 E 也基本都差 10%。",
+    "ja": "丷涂山红红の逆境深塔でのテストでは、{res:西格莉卡}の主要な一撃が{res:莉莉}で48万超、{res:守岸人}で44万超だった。{res:守岸人}の武器は凸2で、凸1なら差はさらに小さい。共鳴解放と強化共鳴スキルもおおむね10%差だった。",
+    "ko": "丷涂山红红의 역경의 탑 테스트에서 {res:西格莉卡}의 핵심 일격은 {res:莉莉}와 함께 48만 이상, {res:守岸人}와 함께 44만 이상이었다. {res:守岸人}의 무기는 2돌파였고 1돌파라면 차이가 더 작다. 공명 해방과 강화 공명 스킬도 대체로 10% 차이였다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "pull",
+   "at": 428,
+   "text": {
+    "en": "If you want more damage from {res:西格莉卡}, or plan to pull new Echo Skill team characters later, 丷涂山红红 calls pulling {res:莉莉} a very good choice.",
+    "zh-tw": "丷涂山红红表示，如果想讓{res:西格莉卡}傷害更高，或以後打算抽新的聲骸隊角色，抽一個{res:莉莉}也是非常不錯的。",
+    "zh-cn": "丷涂山红红表示，如果想让{res:西格莉卡}伤害更高，或以后打算抽新的声骸队角色，抽一个{res:莉莉}也是非常不错的。",
+    "ja": "丷涂山红红は、{res:西格莉卡}の火力をもっと上げたい、または今後新しい音骸スキル編成のキャラを引くつもりなら、{res:莉莉}を引くのはとても良い選択だとする。",
+    "ko": "丷涂山红红는 {res:西格莉卡}의 화력을 더 올리고 싶거나 앞으로 새 에코 어빌리티 파티 캐릭터를 뽑을 생각이라면 {res:莉莉}를 뽑는 것이 아주 좋은 선택이라고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-0plus1-pull",
+   "kind": "pull",
+   "at": 440,
+   "text": {
+    "en": "丷涂山红红's conclusion: {res:莉莉} is fairly recommended for the Echo Skill team, but at low spending (0+1 or 0+0) not much for the Unison team.",
+    "zh-tw": "丷涂山红红的結論：聲骸隊比較建議抽{res:莉莉}；同奏隊在低金（0+1 或 0+0）的情況下則沒那麼建議。",
+    "zh-cn": "丷涂山红红的结论：声骸队比较建议抽{res:莉莉}；同奏队在低金（0+1 或 0+0）的情况下则没那么建议。",
+    "ja": "丷涂山红红の結論：音骸スキル編成には{res:莉莉}を比較的勧めるが、0+1や0+0の低凸では同奏編成にはあまり勧めない。",
+    "ko": "丷涂山红红의 결론: 에코 어빌리티 파티에는 {res:莉莉}를 비교적 추천하지만, 0+1이나 0+0의 저돌파라면 합일 파티에는 그다지 추천하지 않는다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chain-gains",
+   "kind": "gain",
+   "at": 185,
+   "item": {
+    "chain": 1
+   },
+   "value": {
+    "en": "{res:心}'s first Heavy Attack rose from about 1.72M to about 1.80M; her last hit stayed at about 1.87M",
+    "zh-tw": "{res:心}的第一個重擊從約 172 萬升到約 180 萬；最後一擊仍是約 187 萬",
+    "zh-cn": "{res:心}的第一个重击从约 172 万升到约 180 万；最后一击仍是约 187 万",
+    "ja": "{res:心}の最初の重撃は約172万から約180万に上がり、最後の一撃は約187万のまま",
+    "ko": "{res:心}의 첫 강공격이 약 172만에서 약 180만으로 올랐고, 마지막 일격은 약 187만 그대로"
+   },
+   "cond": {
+    "en": "The creator's Tower of Adversity test of a Unison team of {res:莉莉}, {res:锁暝} and {res:心}, with the creator's {res:莉莉} at 0+1 and then with {chain:1}",
+    "zh-tw": "創作者在深境之塔測試{res:莉莉}、{res:锁暝}、{res:心}的同奏隊，{res:莉莉}先 0+1、再加{chain:1}",
+    "zh-cn": "创作者在深境之塔测试{res:莉莉}、{res:锁暝}、{res:心}的同奏队，{res:莉莉}先 0+1、再加{chain:1}",
+    "ja": "{res:莉莉}・{res:锁暝}・{res:心}の同奏編成での実戦テスト。{res:莉莉}は0+1、次に{chain:1}",
+    "ko": "{res:莉莉}, {res:锁暝}, {res:心} 합일 파티로 한 실전 테스트. {res:莉莉}는 0+1, 이어서 {chain:1}"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chain-gains",
+   "kind": "gain",
+   "at": 313,
+   "item": {
+    "chain": 2
+   },
+   "value": {
+    "en": "{res:心}'s Heavy Attack reached about 1.92M, against about 1.87M before, and her Crit. Rate reached 100%",
+    "zh-tw": "{res:心}的重擊打到約 192 萬（之前約 187 萬），暴擊也到了百暴",
+    "zh-cn": "{res:心}的重击打到约 192 万（之前约 187 万），暴击也到了百暴",
+    "ja": "{res:心}の重撃は約192万（それまでは約187万）に届き、クリティカルも100%に達した",
+    "ko": "{res:心}의 강공격이 약 192만(이전 약 187만)에 이르렀고, 크리티컬도 100%가 됨"
+   },
+   "cond": {
+    "en": "The same Unison team test, {res:莉莉} at {chain:2} with her weapon at Rank 1",
+    "zh-tw": "同一同奏隊測試，{res:莉莉} {chain:2}、專武 1 階",
+    "zh-cn": "同一同奏队测试，{res:莉莉} {chain:2}、专武 1 阶",
+    "ja": "同じ同奏編成のテスト、{res:莉莉}は{chain:2}・武器調律1",
+    "ko": "같은 합일 파티 테스트, {res:莉莉}는 {chain:2}, 무기 공진 1"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chain-gains",
+   "kind": "gain",
+   "at": 769,
+   "item": {
+    "chain": 1
+   },
+   "value": {
+    "en": "The biggest hit the creator watched rose from about 1.50M to about 1.56M; the creator puts the overall gain at about 14%",
+    "zh-tw": "畫面上最大一擊從約 150 萬升到約 156 萬；創作者估計整體提升約 14%",
+    "zh-cn": "画面上最大一击从约 150 万升到约 156 万；创作者估计整体提升约 14%",
+    "ja": "注目した最大の一撃は約150万から約156万に。全体の伸びは約14%と見る",
+    "ko": "화면상 가장 큰 일격이 약 150만에서 약 156만으로 올랐고, 전체 상승은 약 14%로 봄"
+   },
+   "cond": {
+    "en": "The creator's Tower of Adversity test of an Echo Skill team with {res:西格莉卡} and {res:仇远}, the creator's {res:莉莉} at 0+1 and then with {chain:1}",
+    "zh-tw": "創作者在深境之塔測試有{res:西格莉卡}和{res:仇远}的聲骸隊，{res:莉莉}先 0+1、再加{chain:1}",
+    "zh-cn": "创作者在深境之塔测试有{res:西格莉卡}和{res:仇远}的声骸队，{res:莉莉}先 0+1、再加{chain:1}",
+    "ja": "{res:西格莉卡}と{res:仇远}の音骸スキル編成での実戦テスト。{res:莉莉}は0+1、次に{chain:1}",
+    "ko": "{res:西格莉卡}와 {res:仇远}가 있는 에코 어빌리티 파티로 한 실전 테스트. {res:莉莉}는 0+1, 이어서 {chain:1}"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chain-gains",
+   "kind": "gain",
+   "at": 899,
+   "item": {
+    "chain": 2
+   },
+   "value": {
+    "en": "The same hit rose to about 1.66M, against about 1.56M at {chain:1}",
+    "zh-tw": "同一擊升到約 166 萬（{chain:1}時約 156 萬）",
+    "zh-cn": "同一击升到约 166 万（{chain:1}时约 156 万）",
+    "ja": "同じ一撃が約166万に（{chain:1}では約156万）",
+    "ko": "같은 일격이 약 166만으로 오름({chain:1}에서는 약 156만)"
+   },
+   "cond": {
+    "en": "The same Echo Skill team test with {res:西格莉卡} and {res:仇远}, {res:莉莉} at {chain:2} with her weapon at Rank 1",
+    "zh-tw": "同一有{res:西格莉卡}和{res:仇远}的聲骸隊測試，{res:莉莉} {chain:2}、專武 1 階",
+    "zh-cn": "同一有{res:西格莉卡}和{res:仇远}的声骸队测试，{res:莉莉} {chain:2}、专武 1 阶",
+    "ja": "{res:西格莉卡}と{res:仇远}の同じ音骸スキル編成のテスト、{res:莉莉}は{chain:2}・武器調律1",
+    "ko": "{res:西格莉卡}와 {res:仇远}가 있는 같은 에코 어빌리티 파티 테스트, {res:莉莉}는 {chain:2}, 무기 공진 1"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chain-gains",
+   "kind": "reason",
+   "at": 842,
+   "topic": "teams",
+   "text": {
+    "en": "丷涂山红红 counts their own {res:西格莉卡} at about 95% Crit. Rate with a {chain:2} {res:莉莉}: 57% on her panel, 20% from her Echo, 10% from {res:莉莉} even at 0+0 and 8% from {chain:2}, which the creator calls practically always critting.",
+    "zh-tw": "丷涂山红红算出，有{chain:2}的{res:莉莉}時自己的{res:西格莉卡}約有 95% 暴擊：面板 57%、聲骸加 20%、0+0 的{res:莉莉}就加 10%，{chain:2}再加 8%，並說基本上等於百暴。",
+    "zh-cn": "丷涂山红红算出，有{chain:2}的{res:莉莉}时自己的{res:西格莉卡}约有 95% 暴击：面板 57%、声骸加 20%、0+0 的{res:莉莉}就加 10%，{chain:2}再加 8%，并说基本上等于百暴。",
+    "ja": "丷涂山红红は、{chain:2}の{res:莉莉}がいれば自分の{res:西格莉卡}のクリティカルは約95%になると計算する。パネル57%、音骸で20%、0+0の{res:莉莉}でも10%、{chain:2}でさらに8%で、ほぼ100%と同じだという。",
+    "ko": "丷涂山红红는 {chain:2} {res:莉莉}가 있으면 자신의 {res:西格莉卡} 크리티컬이 약 95%라고 계산한다. 패널 57%, 에코로 20%, 0+0 {res:莉莉}로도 10%, {chain:2}로 8%가 더해져 사실상 100%라고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chain-gains",
+   "kind": "pull",
+   "at": 866,
+   "text": {
+    "en": "丷涂山红红 likes that {chain:2} splits its buff into Crit. Rate and Crit. DMG, and rates it surely better than 40% ATK.",
+    "zh-tw": "丷涂山红红認為{chain:2}把暴擊和暴傷分開給是優點，肯定比 40% 攻擊好。",
+    "zh-cn": "丷涂山红红认为{chain:2}把暴击和暴伤分开给是优点，肯定比 40% 攻击好。",
+    "ja": "丷涂山红红は、{chain:2}がクリティカルとクリティカルダメージを分けて与える点を評価し、攻撃力40%より確実に良いとする。",
+    "ko": "丷涂山红红는 {chain:2}이 크리티컬과 크리티컬 피해를 나눠 주는 점을 장점으로 보며, 공격력 40%보다 확실히 낫다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-chain-gains",
+   "kind": "gain",
+   "at": 1158,
+   "item": {
+    "chain": 6
+   },
+   "value": {
+    "en": "Her own enhanced Heavy Attack doubled, about 21K to 42K, and one hit went from 30–40K to about 210K; given that it takes pulling {chain:4} to {chain:6}, not recommended",
+    "zh-tw": "她自己的強化重擊翻倍，約 2.1 萬變 4.2 萬，有一段從 3 萬多到 4 萬多變成約 21 萬；但代價是要抽{chain:4}到{chain:6}，不建議抽",
+    "zh-cn": "她自己的强化重击翻倍，约 2.1 万变 4.2 万，有一段从 3 万多到 4 万多变成约 21 万；但代价是要抽{chain:4}到{chain:6}，不建议抽",
+    "ja": "彼女自身の強化重撃は約2.1万から4.2万へ倍増し、ある一撃は3万～4万台から約21万に。ただし{chain:4}～{chain:6}を引く必要があるため勧めない",
+    "ko": "본인의 강화 강공격이 약 2.1만에서 4.2만으로 두 배, 한 타는 3만~4만대에서 약 21만으로 올랐지만, {chain:4}~{chain:6}을 뽑아야 하므로 추천하지 않음"
+   },
+   "cond": {
+    "en": "The creator's test of {res:莉莉}'s own damage at 3+1 and then 6+1, skills at level 10, team left aside",
+    "zh-tw": "創作者只看{res:莉莉}自身傷害的測試，3+1 對比 6+1，技能 10 級，不管陣容",
+    "zh-cn": "创作者只看{res:莉莉}自身伤害的测试，3+1 对比 6+1，技能 10 级，不管阵容",
+    "ja": "{res:莉莉}自身のダメージだけを見たテスト、3+1と6+1の比較、スキルLv10、編成は問わない",
+    "ko": "{res:莉莉} 본인 피해만 본 테스트, 3+1과 6+1 비교, 스킬 10레벨, 파티 구성은 무관"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "build",
+   "at": 18,
+   "weapons": [],
+   "sonatas": [
+    "隐世回光"
+   ],
+   "echoes": [
+    "无归的谬误"
+   ],
+   "subs": {
+    "en": "Energy Regen to 260%; 丷涂山红红 says about 250% is enough with this setup, giving as the reason 10% more Energy Regen for her after her Liberation",
+    "zh-tw": "共鳴效率堆到 260%；丷涂山红红說這套配置堆到約 250% 就夠，理由是她開大後自身共鳴效率再加 10%",
+    "zh-cn": "共鸣效率堆到 260%；丷涂山红红说这套配置堆到约 250% 就够，理由是她开大后自身共鸣效率再加 10%",
+    "ja": "共鳴効率は260%まで。丷涂山红红はこの構成なら約250%で足りるとし、理由に共鳴解放後に自身の共鳴効率が10%上がることを挙げる",
+    "ko": "공명 효율 260%까지. 丷涂山红红는 이 구성이면 약 250%로 충분하다며, 공명 해방 후 자신의 공명 효율이 10% 오른다는 점을 이유로 든다"
+   },
+   "note": {
+    "en": "丷涂山红红's own 0+1 {res:莉莉}, shown at 258.6% Energy Regen",
+    "zh-tw": "丷涂山红红自己的 0+1 {res:莉莉}，面板共鳴效率 258.6%",
+    "zh-cn": "丷涂山红红自己的 0+1 {res:莉莉}，面板共鸣效率 258.6%",
+    "ja": "本人の0+1の{res:莉莉}、共鳴効率258.6%",
+    "ko": "본인의 0+1 {res:莉莉}, 공명 효율 258.6%"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "tip",
+   "at": 60,
+   "topic": "gear",
+   "text": {
+    "en": "丷涂山红红 advises {sonata:隐世回光} on {res:莉莉} whether or not you have {res:西格莉卡}: the extra 15% ATK of {sonata:茜染怀想之花} needs a Unison or Unison Response, which her team with {res:西格莉卡} never gets.",
+    "zh-tw": "丷涂山红红建議不管有沒有{res:西格莉卡}，{res:莉莉}都帶{sonata:隐世回光}：{sonata:茜染怀想之花}額外的 15% 攻擊要角色獲得同奏或響應同奏才有，跟{res:西格莉卡}組隊時根本吃不到。",
+    "zh-cn": "丷涂山红红建议不管有没有{res:西格莉卡}，{res:莉莉}都带{sonata:隐世回光}：{sonata:茜染怀想之花}额外的 15% 攻击要角色获得同奏或响应同奏才有，跟{res:西格莉卡}组队时根本吃不到。",
+    "ja": "丷涂山红红は、{res:西格莉卡}の有無にかかわらず{res:莉莉}には{sonata:隐世回光}を勧める。{sonata:茜染怀想之花}の追加攻撃力15%は同奏か同奏への応答が条件で、{res:西格莉卡}と組むと得られないからだ。",
+    "ko": "丷涂山红红는 {res:西格莉卡}가 있든 없든 {res:莉莉}에게 {sonata:隐世回光}를 권한다. {sonata:茜染怀想之花}의 추가 공격력 15%는 합일이나 합일 응답이 조건이라 {res:西格莉卡}와 함께하면 받을 수 없기 때문이다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "reason",
+   "at": 81,
+   "topic": "gear",
+   "text": {
+    "en": "丷涂山红红's reason: {sonata:隐世回光} with {echo:无归的谬误} also gives the team 25% ATK in total, so in normal play the buff hardly drops and the gap is small.",
+    "zh-tw": "丷涂山红红的理由：{sonata:隐世回光}配{echo:无归的谬误}合計也能提升 25% 攻擊，正常打基本不會掉增益，差距不大。",
+    "zh-cn": "丷涂山红红的理由：{sonata:隐世回光}配{echo:无归的谬误}合计也能提升 25% 攻击，正常打基本不会掉增益，差距不大。",
+    "ja": "丷涂山红红の理由：{sonata:隐世回光}と{echo:无归的谬误}でも合計25%の攻撃力アップになり、普通に戦えばバフはほぼ切れず、差は小さい。",
+    "ko": "丷涂山红红의 이유: {sonata:隐世回光}와 {echo:无归的谬误}로도 합계 공격력 25%가 올라, 평소대로 싸우면 버프가 거의 끊기지 않아 차이가 크지 않다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "tip",
+   "at": 546,
+   "topic": "team:unison",
+   "text": {
+    "en": "Later in the stream, 丷涂山红红 says that for the Unison team played with the easy rotation, {sonata:茜染怀想之花} is the set to use after all.",
+    "zh-tw": "直播後段，丷涂山红红表示，同奏隊若打輪椅軸，還是帶{sonata:茜染怀想之花}。",
+    "zh-cn": "直播后段，丷涂山红红表示，同奏队若打轮椅轴，还是带{sonata:茜染怀想之花}。",
+    "ja": "配信の後半で丷涂山红红は、同奏編成を簡単なローテーションで回すなら、やはり{sonata:茜染怀想之花}を使うとする。",
+    "ko": "방송 후반에 丷涂山红红는 합일 파티를 간단한 사이클로 운용한다면 역시 {sonata:茜染怀想之花}를 쓴다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "team",
+   "at": 102,
+   "key": "unison",
+   "label": {
+    "en": "Unison team",
+    "zh-tw": "同奏隊",
+    "zh-cn": "同奏队",
+    "ja": "同奏編成",
+    "ko": "합일 파티"
+   },
+   "members": [
+    [
+     "心"
+    ],
+    [
+     "锁暝"
+    ],
+    [
+     "莉莉"
+    ]
+   ],
+   "note": {
+    "en": "Tested in the Tower of Adversity with 丷涂山红红's 0+1 {res:莉莉} and 0+1 {res:心}",
+    "zh-tw": "在深境之塔以丷涂山红红的 0+1 {res:莉莉}與 0+1 {res:心}實測",
+    "zh-cn": "在深境之塔以丷涂山红红的 0+1 {res:莉莉}与 0+1 {res:心}实测",
+    "ja": "深境の塔で本人の0+1の{res:莉莉}と0+1の{res:心}で実戦テスト",
+    "ko": "역경의 탑에서 본인의 0+1 {res:莉莉}와 0+1 {res:心}으로 실전 테스트"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "pull",
+   "at": 351,
+   "text": {
+    "en": "To open a clear gap over {res:守岸人} in the Unison team, 丷涂山红红 says you have to pull her Resonance Chains.",
+    "zh-tw": "丷涂山红红表示，同奏隊裡想跟{res:守岸人}拉開差距，就只能抽共鳴鏈。",
+    "zh-cn": "丷涂山红红表示，同奏队里想跟{res:守岸人}拉开差距，就只能抽共鸣链。",
+    "ja": "丷涂山红红は、同奏編成で{res:守岸人}との差を広げたいなら共鳴チェーンを引くしかないとする。",
+    "ko": "丷涂山红红는 합일 파티에서 {res:守岸人}과 차이를 벌리려면 공명 체인을 뽑을 수밖에 없다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "tip",
+   "at": 495,
+   "topic": "team:unison",
+   "text": {
+    "en": "With the five-rotation technique 丷涂山红红 holds a 25 s loop in this team; at 0+1 a five-rotation clear is hard, while with {res:心} at her second Resonance Chain it should come easily.",
+    "zh-tw": "丷涂山红红按 5R 的手法，在這隊能穩住 25 秒的循環；0+1 的情況下比較難打 5R，{res:心}有二鏈的話 5R 應該很好出。",
+    "zh-cn": "丷涂山红红按 5R 的手法，在这队能稳住 25 秒的循环；0+1 的情况下比较难打 5R，{res:心}有二链的话 5R 应该很好出。",
+    "ja": "5ローテの手順なら、この編成で25秒のループを維持できる。0+1では5ローテ撃破は難しく、{res:心}が共鳴チェーン2なら容易なはずだとする。",
+    "ko": "5로테이션 조작이면 이 파티에서 25초 순환을 유지할 수 있다. 0+1에서는 5로테이션 클리어가 어렵고, {res:心}이 공명 체인 2라면 쉬울 것이라고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "tip",
+   "at": 660,
+   "topic": "play",
+   "text": {
+    "en": "丷涂山红红 notes her opening and her loop are the same: she is a character you play by holding the left mouse button.",
+    "zh-tw": "丷涂山红红指出{res:莉莉}的啟動和循環流程都一樣，說白了就是按住左鍵不鬆手的角色。",
+    "zh-cn": "丷涂山红红指出{res:莉莉}的启动和循环流程都一样，说白了就是按住左键不松手的角色。",
+    "ja": "丷涂山红红は、{res:莉莉}は立ち上がりもループも同じ手順で、要は左クリックを押し続けるキャラだとする。",
+    "ko": "丷涂山红红는 {res:莉莉}의 시작과 순환 과정이 같아서, 결국 좌클릭을 계속 누르고 있는 캐릭터라고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "reason",
+   "at": 639,
+   "topic": "teams",
+   "text": {
+    "en": "丷涂山红红 says {res:莉莉} in a {res:弗洛洛} team is a net loss, and later that she certainly does not work there.",
+    "zh-tw": "丷涂山红红表示{res:莉莉}放進{res:弗洛洛}的隊伍是負提升，之後也說百分之百不行。",
+    "zh-cn": "丷涂山红红表示{res:莉莉}放进{res:弗洛洛}的队伍是负提升，之后也说百分之百不行。",
+    "ja": "丷涂山红红は、{res:弗洛洛}の編成に{res:莉莉}を入れるとマイナスになるとし、後でも絶対に合わないと述べる。",
+    "ko": "丷涂山红红는 {res:弗洛洛} 파티에 {res:莉莉}를 넣으면 오히려 손해이며, 나중에도 절대 안 된다고 말한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "team",
+   "at": 846,
+   "key": "echo",
+   "label": {
+    "en": "Echo Skill team",
+    "zh-tw": "聲骸隊",
+    "zh-cn": "声骸队",
+    "ja": "音骸スキル編成",
+    "ko": "에코 어빌리티 파티"
+   },
+   "members": [
+    [
+     "西格莉卡"
+    ],
+    [
+     "仇远"
+    ],
+    [
+     "莉莉"
+    ]
+   ],
+   "note": {
+    "en": "Tested in the Tower of Adversity with a 0+1 {res:西格莉卡}",
+    "zh-tw": "在深境之塔以 0+1 的{res:西格莉卡}實測",
+    "zh-cn": "在深境之塔以 0+1 的{res:西格莉卡}实测",
+    "ja": "深境の塔で0+1の{res:西格莉卡}で実戦テスト",
+    "ko": "역경의 탑에서 0+1 {res:西格莉卡}로 실전 테스트"
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "tip",
+   "at": 717,
+   "topic": "team:echo",
+   "text": {
+    "en": "When {res:西格莉卡} teams with {res:莉莉}, 丷涂山红红 advises Crit. DMG on {res:西格莉卡}'s Echoes, and says the test bore it out.",
+    "zh-tw": "{res:西格莉卡}跟{res:莉莉}組隊時，丷涂山红红建議{res:西格莉卡}聲骸帶暴擊傷害，並表示實測證明是對的。",
+    "zh-cn": "{res:西格莉卡}跟{res:莉莉}组队时，丷涂山红红建议{res:西格莉卡}声骸带暴击伤害，并表示实测证明是对的。",
+    "ja": "{res:西格莉卡}が{res:莉莉}と組むなら、丷涂山红红は{res:西格莉卡}の音骸をクリティカルダメージにするよう勧め、実戦でも正しかったとする。",
+    "ko": "{res:西格莉卡}가 {res:莉莉}와 함께할 때 丷涂山红红는 {res:西格莉卡}의 에코를 크리티컬 피해로 맞추라고 권하며, 실전에서도 맞았다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "team",
+   "at": 1215,
+   "key": "echo-galbrena",
+   "label": {
+    "en": "Echo Skill team with {res:嘉贝莉娜}",
+    "zh-tw": "{res:嘉贝莉娜}聲骸隊",
+    "zh-cn": "{res:嘉贝莉娜}声骸队",
+    "ja": "{res:嘉贝莉娜}の音骸スキル編成",
+    "ko": "{res:嘉贝莉娜} 에코 어빌리티 파티"
+   },
+   "members": [
+    [
+     "嘉贝莉娜"
+    ],
+    [
+     "仇远"
+    ],
+    [
+     "莉莉"
+    ]
+   ]
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "reason",
+   "at": 1209,
+   "topic": "team:echo-galbrena",
+   "text": {
+    "en": "丷涂山红红 finds {res:嘉贝莉娜} does not really suit {res:莉莉}, and {res:露帕} in the team suits her even less.",
+    "zh-tw": "丷涂山红红認為{res:嘉贝莉娜}其實不太適配{res:莉莉}，帶{res:露帕}就更不適配了。",
+    "zh-cn": "丷涂山红红认为{res:嘉贝莉娜}其实不太适配{res:莉莉}，带{res:露帕}就更不适配了。",
+    "ja": "丷涂山红红は、{res:嘉贝莉娜}は{res:莉莉}とあまり噛み合わず、{res:露帕}を入れるとさらに合わないとする。",
+    "ko": "丷涂山红红는 {res:嘉贝莉娜}가 {res:莉莉}와 잘 맞지 않고, {res:露帕}를 넣으면 더 안 맞는다고 본다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "pull",
+   "at": 1236,
+   "text": {
+    "en": "丷涂山红红: {res:莉莉} can join {res:嘉贝莉娜} if she has no Unison team or {res:西格莉卡} Echo Skill team and you want {res:守岸人} elsewhere, but she is not worth getting for {res:嘉贝莉娜}'s sake.",
+    "zh-tw": "丷涂山红红表示，如果{res:莉莉}沒有同奏隊、也沒有{res:西格莉卡}的聲骸隊，而你想把{res:守岸人}給別的隊，{res:莉莉}可以跟{res:嘉贝莉娜}組隊，但不值得特地為{res:嘉贝莉娜}換一個{res:莉莉}。",
+    "zh-cn": "丷涂山红红表示，如果{res:莉莉}没有同奏队、也没有{res:西格莉卡}的声骸队，而你想把{res:守岸人}给别的队，{res:莉莉}可以跟{res:嘉贝莉娜}组队，但不值得特地为{res:嘉贝莉娜}换一个{res:莉莉}。",
+    "ja": "丷涂山红红は、{res:莉莉}に同奏編成も{res:西格莉卡}の音骸スキル編成もなく、{res:守岸人}を別編成に回したいなら{res:嘉贝莉娜}と組めるが、{res:嘉贝莉娜}のためにわざわざ{res:莉莉}を用意する価値はないとする。",
+    "ko": "丷涂山红红는 {res:莉莉}가 들어갈 합일 파티도 {res:西格莉卡} 에코 어빌리티 파티도 없고 {res:守岸人}을 다른 파티에 쓰고 싶다면 {res:嘉贝莉娜}와 함께할 수 있지만, {res:嘉贝莉娜}를 위해 일부러 {res:莉莉}를 마련할 가치는 없다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "reason",
+   "at": 1467,
+   "topic": "team:echo-galbrena",
+   "text": {
+    "en": "In 丷涂山红红's test {res:莉莉} did a bit more damage than {res:守岸人} in this team, a gain the creator puts on par with {res:西格莉卡}'s as it is also an Echo Skill team; still, the creator says the team basically cannot clear in five rotations and does not really recommend it.",
+    "zh-tw": "丷涂山红红實測這隊帶{res:莉莉}傷害比{res:守岸人}高一點，因為同樣是聲骸隊，提升跟{res:西格莉卡}差不多；但表示這隊基本打不出 5R，還是不太建議。",
+    "zh-cn": "丷涂山红红实测这队带{res:莉莉}伤害比{res:守岸人}高一点，因为同样是声骸队，提升跟{res:西格莉卡}差不多；但表示这队基本打不出 5R，还是不太建议。",
+    "ja": "実戦ではこの編成で{res:莉莉}は{res:守岸人}より少しダメージが高く、同じ音骸スキル編成なので伸びは{res:西格莉卡}と同程度とする。ただし5ローテ撃破はほぼ無理で、あまり勧めないという。",
+    "ko": "실전에서 이 파티는 {res:莉莉}가 {res:守岸人}보다 피해가 조금 높았고, 같은 에코 어빌리티 파티라 상승 폭은 {res:西格莉卡}와 비슷하다고 본다. 다만 5로테이션 클리어는 거의 안 되어 그다지 권하지 않는다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "reason",
+   "at": 1521,
+   "topic": "teams",
+   "text": {
+    "en": "Of her three teams ({res:西格莉卡}/{res:仇远}, {res:心}/{res:锁暝}, {res:嘉贝莉娜}/{res:仇远}), 丷涂山红红 says the {res:嘉贝莉娜} one is never as good as the {res:西格莉卡} one, because {res:西格莉卡}'s damage is all Echo Skill damage.",
+    "zh-tw": "在{res:莉莉}的三種隊伍（{res:西格莉卡}／{res:仇远}、{res:心}／{res:锁暝}、{res:嘉贝莉娜}／{res:仇远}）中，丷涂山红红表示{res:嘉贝莉娜}隊絕對沒有{res:西格莉卡}隊好，因為{res:西格莉卡}全是聲骸傷害。",
+    "zh-cn": "在{res:莉莉}的三种队伍（{res:西格莉卡}／{res:仇远}、{res:心}／{res:锁暝}、{res:嘉贝莉娜}／{res:仇远}）中，丷涂山红红表示{res:嘉贝莉娜}队绝对没有{res:西格莉卡}队好，因为{res:西格莉卡}全是声骸伤害。",
+    "ja": "{res:莉莉}の3つの編成（{res:西格莉卡}／{res:仇远}、{res:心}／{res:锁暝}、{res:嘉贝莉娜}／{res:仇远}）のうち、{res:嘉贝莉娜}の編成は{res:西格莉卡}の編成に決して及ばないとする。{res:西格莉卡}のダメージはすべて音骸スキルダメージだからだ。",
+    "ko": "{res:莉莉}의 세 파티({res:西格莉卡}/{res:仇远}, {res:心}/{res:锁暝}, {res:嘉贝莉娜}/{res:仇远}) 중 丷涂山红红는 {res:嘉贝莉娜} 파티가 {res:西格莉卡} 파티만 못하다고 한다. {res:西格莉卡}의 피해가 전부 에코 어빌리티 피해이기 때문이다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "pull",
+   "at": 1665,
+   "text": {
+    "en": "丷涂山红红 calls {res:莉莉} definitely worth pulling, for players who pulled {res:心} and {res:锁暝} or who pulled {res:西格莉卡}.",
+    "zh-tw": "丷涂山红红認為{res:莉莉}絕對可以抽，適合抽了{res:心}和{res:锁暝}、或抽了{res:西格莉卡}的人。",
+    "zh-cn": "丷涂山红红认为{res:莉莉}绝对可以抽，适合抽了{res:心}和{res:锁暝}、或抽了{res:西格莉卡}的人。",
+    "ja": "丷涂山红红は、{res:心}と{res:锁暝}、または{res:西格莉卡}を引いた人にとって{res:莉莉}は間違いなく引く価値があるとする。",
+    "ko": "丷涂山红红는 {res:心}과 {res:锁暝}, 또는 {res:西格莉卡}를 뽑은 사람이라면 {res:莉莉}는 확실히 뽑을 만하다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-lily-team-test",
+   "kind": "pull",
+   "at": 1686,
+   "text": {
+    "en": "丷涂山红红 does not recommend new players pull for the {res:西格莉卡} team.",
+    "zh-tw": "丷涂山红红不建議新手去抽{res:西格莉卡}這個隊伍。",
+    "zh-cn": "丷涂山红红不建议新手去抽{res:西格莉卡}这个队伍。",
+    "ja": "丷涂山红红は、初心者に{res:西格莉卡}の編成を引くことは勧めない。",
+    "ko": "丷涂山红红는 초보자에게 {res:西格莉卡} 파티를 뽑는 것을 권하지 않는다."
+   }
   }
  ]
 }
