@@ -15,7 +15,9 @@ ROOT = os.path.dirname(HERE)
 REC = os.path.join(ROOT, "records")
 CACHE = os.path.join(ROOT, "cache", "official")
 LANGS = {"en": "en", "zh-tw": "zh-tw", "ja": "jp", "ko": "kr", "zh-cn": "zh"}
-EXPECTED = ["1.0", "1.1", "1.2", "1.3", "1.4"] + [f"2.{n}" for n in range(9)] + [f"3.{n}" for n in range(9)]
+# The versions out when the site was written; a version that lands later follows the last one listed as
+# its next minor version (3.8 -> 3.9) or the next major's first (3.8 -> 4.0) (upstream/README.md, "A new version").
+KNOWN = ["1.0", "1.1", "1.2", "1.3", "1.4"] + [f"2.{n}" for n in range(9)] + [f"3.{n}" for n in range(9)]
 REQUIRED = ("en", "zh-tw")
 CATS = ("resonators", "weapons", "echoes", "sonatas", "stories", "areas")
 
@@ -37,6 +39,17 @@ def load(name):
 def vkey(v):
     a, b = v.split(".")
     return int(a), int(b)
+
+
+def sequence_fault(got):
+    """None when got is KNOWN followed by versions that each come right after the one before."""
+    if got[:len(KNOWN)] != KNOWN:
+        return f"does not begin with {KNOWN}"
+    for prev, v in zip(got[len(KNOWN) - 1:], got[len(KNOWN):]):
+        a, b = vkey(prev)
+        if v not in (f"{a}.{b + 1}", f"{a + 1}.0"):
+            return f"has {v} after {prev}; the next is {a}.{b + 1} or {a + 1}.0"
+    return None
 
 
 def menu_ids(ed):
@@ -71,13 +84,19 @@ def main():
         if int(i) not in menus[lang]:
             fail(f"notice {lang} {i} ({where}) is not in that edition's ArticleMenu.json")
 
-    # 1. every version 1.0-3.8 present, once, in order, in both version files
+    # 1. every version from 1.0 present, once, in order, with no gap, the same in both version files
     got = [v["version"] for v in versions]
-    if got != EXPECTED:
-        fail(f"versions.json versions {got} != {EXPECTED}")
+    fault = sequence_fault(got)
+    if fault:
+        fail(f"versions.json versions {fault}")
     got_vn = [v["version"] for v in vn["versions"]]
-    if got_vn != EXPECTED:
-        fail(f"version-notices.json versions {got_vn} != {EXPECTED}")
+    if got_vn != got:
+        fail(f"version-notices.json versions {got_vn} != versions.json versions {got}")
+
+    if FAIL:
+        for message in FAIL:
+            print("FAIL", message)
+        return 1
 
     # 2. starts strictly increasing (ISO 8601 with offset)
     prev = None
@@ -150,15 +169,23 @@ def main():
                 for lang, x in it["names"].items():
                     by_en[(lang, x)] = it["names"]
     text_cache = {}
+    uncached = {}  # CDN edition -> notice ids this check reads that are not in cache/official/
 
     def text(lang, i):
         if (lang, i) not in text_cache:
-            text_cache[(lang, i)] = notice_text.text(LANGS[lang], i)[1]
+            try:
+                text_cache[(lang, i)] = notice_text.text(LANGS[lang], i)[1]
+            except FileNotFoundError:
+                uncached.setdefault(LANGS[lang], set()).add(int(i))
+                text_cache[(lang, i)] = None
         return text_cache[(lang, i)]
 
     absent = 0
     for b in banners["featured"]:
         tag = f"banner {b['version']} phase {b['phase']} {b['kind']} {b['name']}"
+        if b["version"] not in vn_by:
+            fail(f"{tag}: version missing from version-notices.json")
+            continue
         for lang in REQUIRED:
             if (b["name"].get(lang) or "").strip():
                 if not all((x.get(lang) or "").strip() for x in b["five_star"]):
@@ -177,7 +204,10 @@ def main():
                     fail(f"{tag}: cannot name {x} in {lang} to confirm the {lang} notice is absent")
                     continue
                 ids = vn_by[b["version"]]["banners"].get(lang, [])
-                hit = [i for i in ids if want in text(lang, i)]
+                texts = {i: text(lang, i) for i in ids}
+                if None in texts.values():
+                    continue  # reported below as not cached
+                hit = [i for i, t in texts.items() if want in t]
                 if hit:
                     fail(f"{tag}: recorded as having no {lang} notice, but {lang} {hit} names {want}")
                 else:
@@ -201,14 +231,20 @@ def main():
     # 8. a banner with a fixed start begins inside its version (server time is read as UTC+8 for this
     #    bound only; the records keep the clock the notice gives)
     for b in banners["featured"]:
+        if b["version"] not in starts:
+            continue
         s = b.get("start") or {}
         if "at" in s:
             t = datetime.fromisoformat(s["at"].replace(" ", "T") + "+08:00")
-            nxt = EXPECTED[EXPECTED.index(b["version"]) + 1] if b["version"] != EXPECTED[-1] else None
-            if t < starts[b["version"]] or (nxt and t >= starts[nxt]):
+            nxt = got[got.index(b["version"]) + 1] if b["version"] != got[-1] else None
+            if t < starts[b["version"]] or (nxt in starts and t >= starts[nxt]):
                 fail(f"banner {b['version']} {b['name']}: start {s['at']} outside its version")
         elif "after_update" in s and s["after_update"] != b["version"]:
             fail(f"banner {b['version']} {b['name']}: starts after the {s['after_update']} update")
+
+    for ed, ids in sorted(uncached.items()):
+        fail(f"notices not cached, so the recorded absences that need them are not confirmed: "
+             f"python3 -I pipeline/fetch_notices.py article {ed} {' '.join(map(str, sorted(ids)))}")
 
     # standard banners: en and zh-tw names
     for sb in banners["standard"]:

@@ -12,16 +12,13 @@ import { anchorLabel } from './src/lib/anchor-label.mjs';
 
 const has = (slug) =>
 	[`${slug}.md`, `${slug}/index.md`].some((f) => existsSync(new URL(`./src/content/docs/${f}`, import.meta.url)));
-const json = (file, fallback) => {
-	const url = new URL(file, import.meta.url);
-	return existsSync(url) ? JSON.parse(readFileSync(url, 'utf-8')) : fallback;
-};
+const json = (file) => JSON.parse(readFileSync(new URL(file, import.meta.url), 'utf-8'));
 // Written by pipeline/build_pages.py: resonator slugs in release order, and the version,
 // weapon-type and echo pages the sidebar lists (versions newest first).
-const resonatorSlugs = json('./src/resonator-order.json', []);
-const lists = json('./src/sidebar.json', { versions: [], weaponTypes: [], echoPages: [] });
+const resonatorSlugs = json('./records/resonator-order.json');
+const lists = json('./records/sidebar.json');
 // The guide pages of the community section (pipeline/build_community.py writes it).
-const guideSlugs = json('./src/community-guides.json', []);
+const guideSlugs = json('./src/community-guides.json');
 /** Sidebar items for the slugs whose page exists; a group without pages is left out. */
 const items = (slugs) => slugs.filter(has).map((slug) => ({ slug }));
 const group = (label, translations, slugs, collapsed = false) => {

@@ -1,6 +1,7 @@
 """Records of resonators, weapons, echoes and Sonata sets from the pinned client data.
 
   python3 -I pipeline/build_records.py
+  python3 -I pipeline/build_records.py --candidates-only  # refresh cache before released.py, no records
 
 Reads cache/arikatsu/<commit>/ (fetch_data.py; commit in records/pins.json) and
 records/released.json. Writes, for released ids only (fail closed: a missing or empty
@@ -651,6 +652,8 @@ def main():
 	fetter_groups = {g['Id']: g for g in table('phantom/phantomfettergroup')}
 	b.load_resonator_tables()
 	write_json(ROOT / 'cache' / 'candidates.json', b.candidates(fetter_groups))
+	if '--candidates-only' in sys.argv:
+		return 0
 	released = read_released()
 	if released is None:
 		write_json(RECORDS / 'terms.json', b.terms())
