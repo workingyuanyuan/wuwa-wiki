@@ -8,9 +8,11 @@ The page a reader opens is https://wutheringwaves.kurogames.com/<site lang>/main
 (mainland: https://mc.kurogames.com/main/news/detail/<id>).
 
 Usage:
+  python3 -I pipeline/fetch_notices.py recorded         # missing articles for all of version-notices.json
   python3 -I pipeline/fetch_notices.py menus            # every edition's ArticleMenu.json
   python3 -I pipeline/fetch_notices.py article <lang> <id> [...]   # notices, skipped when cached
 """
+from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 import sys
@@ -28,8 +30,16 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read()
+    for delay in (5, 15, None):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                data = r.read()
+            json.loads(data)
+            return data
+        except (OSError, ValueError) as error:
+            if delay is None or getattr(error, "code", None) == 404:
+                raise
+            time.sleep(delay)
 
 
 def save(path, data):
@@ -41,7 +51,6 @@ def save(path, data):
 def menus():
     for ed, (base, _) in EDITIONS.items():
         data = get(f"{base}{ed}/ArticleMenu.json")
-        json.loads(data)
         save(os.path.join(CACHE, ed, "ArticleMenu.json"), data)
         print(ed, len(json.loads(data)), "notices")
 
@@ -53,15 +62,37 @@ def articles(ed, ids):
         if os.path.exists(path):
             continue
         data = get(f"{base}{ed}/article/{i}.json")
-        json.loads(data)
         save(path, data)
         time.sleep(0.5)
     print(ed, len(ids), "articles")
 
 
+def recorded_ids(versions, lang):
+    ids = set()
+    for entry in versions:
+        for field in ("launch", "standard", "maint", "notes"):
+            i = entry.get(field, {}).get(lang)
+            if i is not None:
+                ids.add(i)
+        ids.update(entry["banners"].get(lang, []))
+    return sorted(ids)
+
+
+def recorded():
+    # versions.py reconstructs even the launch banners from later notices.
+    with open(os.path.join(ROOT, "records", "version-notices.json"), encoding="utf-8") as f:
+        versions = json.load(f)["versions"]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        jobs = [pool.submit(articles, ed, recorded_ids(versions, lang)) for ed, (_, lang) in EDITIONS.items()]
+        for job in jobs:
+            job.result()
+
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["menus"]:
         menus()
+    elif sys.argv[1:] == ["recorded"]:
+        recorded()
     elif sys.argv[1:2] == ["article"] and len(sys.argv) > 3:
         articles(sys.argv[2], sys.argv[3:])
     else:

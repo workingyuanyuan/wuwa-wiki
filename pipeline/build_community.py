@@ -25,7 +25,7 @@ In Korean, a particle right after a placeholder (은/는, 이/가, 을/를, 과/
 name it becomes.
 
 The site never merges or ranks: every claim is shown under its creator's name, tiers keep the
-creator's scale, and rows follow the order of the Resonator list (src/resonator-order.json). Each
+creator's scale, and rows follow the order of the Resonator list (records/resonator-order.json). Each
 subject shows only the guides of the newest game version that covers it; older claims stay in the
 records (../COMMUNITY.md).
 """
@@ -293,7 +293,7 @@ def fill_names(names):
 
 
 def order_of_resonators():
-    return json.load(open(os.path.join(ROOT, 'src', 'resonator-order.json'), encoding='utf-8'))
+    return json.load(open(os.path.join(ROOT, 'records', 'resonator-order.json'), encoding='utf-8'))
 
 
 def check_langs(c, key):

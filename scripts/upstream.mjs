@@ -21,8 +21,8 @@
 //      records/version-notices.json, or to no version there, or that are a standing Convene
 //      Details notice: a SHA-256 of each notice's JSON, in the edition the page cites (en, zh-tw,
 //      ja, ko on the global CDN, zh-cn on the mainland CDN).
-//   3. The client data Arikatsu/WutheringWaves_Data (GitHub API): the head of its default branch,
-//      and of any branch named after a version later than the pinned game version, when it is
+//   3. The client data Arikatsu/WutheringWaves_Data (GitHub API): heads of the pinned and later versions,
+//      plus the default branch unless it is an older version, when the head is
 //      not the commit in records/pins.json.
 //   4. Dates in each page's caveat that were in the future when the page was verified and are
 //      past now. This needs no network.
@@ -63,6 +63,26 @@ const DATA_REPO = 'Arikatsu/WutheringWaves_Data';
 const LANGUAGE_DIRS = new Set(['zh-tw', 'zh-cn', 'ja', 'ko']);
 // A plain client name, without personal details (see the root AGENTS.md).
 const HEADERS = { 'user-agent': 'Mozilla/5.0 (compatible; docs-site-upstream-check)' };
+
+/** A note flush cannot acknowledge a newer version before its patch notes have been processed.
+ * An "Update Content" preview is a separate, image-only article, even when it names the version. */
+export function pendingPatch(title, newest) {
+	const v = title.match(/\bVersion (\d+\.\d+)\b/i);
+	return PATCH_TITLE.test(title) && !!v && later(versionOf(v[1]), versionOf(newest));
+}
+
+/** The default branch can lag a major release. Keep checking the pinned branch for hotfixes. */
+export function dataBranches(branches, defaultBranch, gameVersion) {
+	const pinned = versionOf(gameVersion.split('.').slice(0, 2).join('.'));
+	if (!pinned) throw new Error('invalid pinned game version');
+	if (!branches.some((b) => b.name === defaultBranch)) throw new Error(`${DATA_REPO}: default branch ${defaultBranch} not in the branch list`);
+	const watch = branches.filter(({ name }) => {
+		const v = versionOf(name);
+		return v ? !later(pinned, v) : name === defaultBranch;
+	});
+	if (!watch.length) throw new Error(`${DATA_REPO}: no branch for ${gameVersion} or later`);
+	return watch;
+}
 
 /** The key a line is held by: its kind and id, the first two fields. */
 const keyOf = (line) => line.split(': ').slice(0, 2).join(': ');
@@ -211,7 +231,7 @@ async function main() {
 		if (text === null) throw new Error('en/ArticleMenu.json: 404');
 		menu = JSON.parse(text).map((x) => ({ id: String(x.articleId), start: String(x.startTime), title: String(x.articleTitle ?? '').trim() }));
 		if (menu.length === 0) throw new Error('en/ArticleMenu.json: no notices found');
-		seen.push(...menu.filter((item) => !known.has(item.id)).sort((a, b) => b.start.localeCompare(a.start) || b.id.localeCompare(a.id)));
+		seen.push(...menu.filter((item) => !known.has(item.id) || pendingPatch(item.title, newest)).sort((a, b) => b.start.localeCompare(a.start) || b.id.localeCompare(a.id)));
 		const community = existsSync(join(ROOT, 'records/community/sources.json'));
 		for (const item of seen) {
 			const line = `${item.id}: start ${item.start} (as the list gives it), ${noticeUrl('en', item.id)}`;
@@ -253,7 +273,7 @@ async function main() {
 		}
 	});
 
-	// 3. The client data: the default branch, and branches named after a later version.
+	// 3. The client data, including a new version before the default branch changes.
 	const pin = readJson('records/pins.json').arikatsu;
 	let branches = [];
 	try {
@@ -263,9 +283,7 @@ async function main() {
 			branches.push(...list);
 			if (list.length < 100) break;
 		}
-		const pinned = versionOf(String(pin.game_version).split('.').slice(0, 2).join('.'));
-		const watch = branches.filter((b) => b.name === repo.default_branch || (versionOf(b.name) && pinned && later(versionOf(b.name), pinned)));
-		if (!watch.some((b) => b.name === repo.default_branch)) throw new Error(`${DATA_REPO}: default branch ${repo.default_branch} not in the branch list`);
+		const watch = dataBranches(branches, repo.default_branch, pin.game_version);
 		const reported = new Set();
 		for (const b of watch) {
 			const sha = b.commit?.sha;
@@ -292,7 +310,10 @@ async function main() {
 	if (write) {
 		const knownIds = new Set(oldNotices.map((n) => String(n.id)));
 		const byId = new Map(oldNotices.map((n) => [String(n.id), { id: String(n.id), start: n.start }]));
-		for (const { id, start } of menu) if (knownIds.has(id) || !heldIds.has(id)) byId.set(id, { id, start });
+		for (const { id, start, title } of menu) {
+			if (pendingPatch(title, newest)) continue;
+			if (knownIds.has(id) || !heldIds.has(id)) byId.set(id, { id, start });
+		}
 		for (const key of Object.keys(cited)) {
 			if (!heldIds.has(key)) continue;
 			if (oldCited[key]) cited[key] = oldCited[key];
@@ -309,9 +330,11 @@ async function main() {
 	return open.length ? 1 : 0;
 }
 
-try {
-	process.exitCode = await main();
-} catch (error) {
-	console.error(`check not made: ${error.message}`);
-	process.exitCode = 2;
+if (import.meta.main) {
+	try {
+		process.exitCode = await main();
+	} catch (error) {
+		console.error(`check not made: ${error.message}`);
+		process.exitCode = 2;
+	}
 }

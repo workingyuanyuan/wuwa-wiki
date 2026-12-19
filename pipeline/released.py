@@ -231,29 +231,57 @@ def enemies(released_echoes, extra):
     return out, left
 
 
+def item_keys(kind, names):
+    """Require one bilingual identity for a Resonator or weapon. Some Echoes have only one name."""
+    pair = (norm(names.get("en")), norm(names.get("zh-tw")))
+    if kind == "echoes":
+        return [name for name in pair if name]
+    return [pair] if all(pair) else []
+
+
+def notice_items(versions, candidates):
+    """Equal item counts across editions do not guarantee the same order in the notes."""
+    new = {}
+    for kind in ("resonators", "weapons", "echoes"):
+        new[kind] = {}
+        playable = {key for c in candidates[kind] if c["playable"] for key in item_keys(kind, c["names"])}
+        for v in versions:
+            for item in v["new"][kind]:
+                names = item["names"]
+                keys = item_keys(kind, names)
+                if kind != "echoes" and not playable.intersection(keys):
+                    raise SystemExit(f'{v["version"]} {kind}: no playable entry matches both '
+                                     f'{names.get("en")} and {names.get("zh-tw")}. Check the patch notes and client pin.')
+                rec = {"version": v["version"], "date": v["start"][:10], "notes": v["notes"], "names": names}
+                for key in keys:
+                    new[kind].setdefault(key, rec)
+    return new
+
+
 def main():
-    cand = load("cache/candidates.json")
+    pin = load("records/pins.json")["arikatsu"]
     versions = load("records/versions.json")
+    if pin["game_version"].split(".")[:2] != versions[-1]["version"].split("."):
+        raise SystemExit("Client and latest patch notes disagree. Check the Release pin and versions.json.")
+    try:
+        cand = load("cache/candidates.json")
+    except FileNotFoundError:
+        cand = {}
+    if cand.get("pin") != pin:
+        raise SystemExit("Missing or stale candidates. Run python3 -I pipeline/fetch_data.py then "
+                         "python3 -I pipeline/build_records.py --candidates-only")
+    new = notice_items(versions, cand)
     banners = load("records/banners.json")["featured"]
 
-    # name key -> (version, date, notice id in en/zh-tw) for every item a version lists as new
-    new = {"resonators": {}, "weapons": {}, "echoes": {}}
-    for v in versions:
-        notes = v.get("notes") or {}
-        for kind in new:
-            for item in (v.get("new") or {}).get(kind, []):
-                rec = {"version": v["version"], "date": v["start"][:10], "notes": notes, "names": item["names"]}
-                for lang in ("en", "zh-tw"):
-                    if item["names"].get(lang):
-                        new[kind].setdefault(norm(item["names"][lang]), rec)
-    # first featured banner per five-star name
+    # First featured banner in each version, in notice order. A rerun can add a translation
+    # missing from the original banner (Hiyuki, 3.3), so match both editions before choosing.
     first_banner = {}
-    for b in banners:
+    for order, b in enumerate(banners):
         for item in b.get("five_star", []):
             for lang in ("en", "zh-tw"):
                 k = norm(item.get(lang))
-                if k and k not in first_banner:
-                    first_banner[k] = b
+                if k:
+                    first_banner.setdefault((b["version"], b["kind"] + "s", k), order)
 
     launch_roles = {r["Id"] for r in launch_table(LAUNCH_FILES[0]) if r.get("RoleType") == 1 and not r.get("IsTrial")}
     launch_weapons = {w["ItemId"] for w in launch_table(LAUNCH_FILES[1])}
@@ -263,26 +291,27 @@ def main():
     left_out = {k: [] for k in ("resonators", "weapons", "echoes")}
     matched_keys = {k: set() for k in new}
 
-    def keys(c):
-        ks = {norm(c["names"].get("en")), norm(c["names"].get("zh-tw"))}
+    def banner_names(c):
+        ks = (norm(c["names"].get("en")), norm(c["names"].get("zh-tw")))
         # The client names each Rover form "Rover: Spectro"; the notes write "Rover (Electro)" or 漂泊者·導電.
-        return {k for k in ks if k}
+        return [k for k in ks if k]
 
     for kind, launch in (("resonators", launch_roles), ("weapons", launch_weapons), ("echoes", launch_echoes)):
         for c in cand[kind]:
             if not c.get("playable"):
                 continue
-            hit = next((new[kind][k] for k in keys(c) if k in new[kind]), None)
+            keys = item_keys(kind, c["names"])
+            hit = next((new[kind][k] for k in keys if k in new[kind]), None)
             if hit:
-                for k in keys(c):
-                    if k in new[kind]:
-                        matched_keys[kind].add(k)
+                matched_keys[kind].update(item_keys(kind, hit["names"]))
                 date, notice = hit["date"], hit["notes"]
-                b = next((first_banner[k] for k in keys(c) if k in first_banner), None) if kind != "echoes" else None
-                if b and b["version"] == hit["version"]:
-                    date = date_of(b.get("start"), [v for v in versions if v["version"] == hit["version"]][0]["start"])
+                matches = [first_banner.get((hit["version"], kind, k)) for k in banner_names(c)]
+                index = min((i for i in matches if i is not None), default=None)
+                b = banners[index] if index is not None else None
+                if b:
+                    date = date_of(b.get("start"), date)
                 rec = {"version": hit["version"], "date": date, "notice": NOTICE["en"].format(notice["en"]) if notice.get("en") else NOTICE["zh-tw"].format(notice["zh-tw"])}
-                if b and b["version"] == hit["version"] and b.get("notices"):
+                if b and b.get("notices"):
                     n = b["notices"]
                     rec["banner_notice"] = NOTICE["en"].format(n["en"][0]) if n.get("en") else NOTICE["zh-tw"].format(n["zh-tw"][0]) if n.get("zh-tw") else None
                 out[kind][str(c["id"])] = rec
@@ -298,9 +327,8 @@ def main():
             left_out[kind] = [x for x in left_out[kind] if not x.startswith(i + " ")]
 
     # Sonata sets: carried by a released echo
-    pin = load("records/pins.json")["arikatsu"]["commit"]
     sonata_of_echo = {}
-    for p in load(f"cache/arikatsu/{pin}/BinData/phantom/phantomitem.json"):
+    for p in load(f"cache/arikatsu/{pin['commit']}/BinData/phantom/phantomitem.json"):
         if p.get("PhantomType") == 1 and not p.get("ParentMonsterId"):
             sonata_of_echo.setdefault(str(p["MonsterId"]), set()).update(p.get("FetterGroup") or [])
     if True:
@@ -314,10 +342,11 @@ def main():
                     out["sonatas"][str(sid)] = {"version": e["version"], "date": e["date"], "notice": e["notice"], "evidence": f"carried by echo {eid}"}
 
     out["enemies"], left_out["enemies"] = enemies(out["echoes"], extra.get("enemies", {}))
-    out["story"], left_out["story"], new["story"] = story_acts(versions), [], {}
+    out["story"] = story_acts(versions)
     side = side_quests(versions)
     side_left = side.pop("_left_out")
-    unmatched = {k: sorted({json.dumps(r["names"], ensure_ascii=False) for kk, r in new[k].items() if kk not in matched_keys[k] and not any(norm(n) in matched_keys[k] for n in r["names"].values())}) for k in new if k not in ("story", "enemies")}
+    unmatched = {kind: sorted({json.dumps(r["names"], ensure_ascii=False) for key, r in items.items()
+                               if key not in matched_keys[kind]}) for kind, items in new.items()}
     left_out["story"] = out["story"].pop("_left_out") + side_left
     out["story"].update(side)
     with open(os.path.join(ROOT, "records", "released.json"), "w", encoding="utf-8") as f:

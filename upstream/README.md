@@ -15,7 +15,7 @@ It changes no page. It reads the English pages only: every language lists the sa
 | --- | --- | --- |
 | `ArticleMenu.json` of the English edition on the global CDN (`hw-media-cdn-mingchao.kurogame.com/…/G152/en/`): every notice of that edition in one file | The English notices the pages cite, those in `records/version-notices.json` and those read at the last `--write` | `manifest.json` (`notices`) |
 | `article/<id>.json` of each watched cited notice, in the edition the page cites: `en`, `zh-tw`, `ja` (CDN folder `jp`), `ko` (`kr`) on the global CDN, `zh-cn` (`zh`) on the mainland CDN. Watched: a notice of the newest version in `records/version-notices.json`, a notice that file dates to no version (the PlayStation and Xbox FAQs), and the standing Convene Details notice of each edition | A SHA-256 of the notice's title, start and end time and content, from the last `--write` | `manifest.json` (`cited`, keyed `<language>/<id>`) |
-| The head of the default branch of `Arikatsu/WutheringWaves_Data`, and of every branch named after a version later than the pinned `game_version` (the repository has one branch per version, the default being the newest) | `commit` in `records/pins.json` | `records/pins.json` |
+| Heads of the pinned and later version branches of `Arikatsu/WutheringWaves_Data`, plus the default branch unless it names an older version | `commit` in `records/pins.json` | `records/pins.json` |
 | Dates in each page's `caveat` | `lastVerified` and the present (UTC+8; a date without a time counts from the end of the day) | The pages |
 
 A line names a notice id, a commit or our pages, never a title: a title can name a resonator or weapon that is not released, and the report goes into a public issue (`AGENTS.md`).
@@ -33,7 +33,7 @@ One line for each difference, then the held lines, then the notes, then a count.
 
 | Line | Meaning | What to do |
 | --- | --- | --- |
-| `new version notice` | The patch notes of a version: the version is live | Follow "A new version" below |
+| `new version notice` | New patch notes, including those of a later version already seen in a menu | Follow "A new version" below |
 | `community section may be old` | Comes with a new version notice when `records/community/sources.json` exists | The daily watch looks for guides of the new version (`../COMMUNITY.md`) |
 | `new banner notice` | A Convene notice: a version's banners, or its second phase | Follow "New banners" below |
 | `cited notice changed` | A watched cited notice differs from the last `--write` (a corrected time, an added item, an edited FAQ) | Read it in every edition the pages cite, update the records or the pages it names in every language |
@@ -47,30 +47,50 @@ One line for each difference, then the held lines, then the notes, then a count.
 
 ## A new version
 
-A version's patch notes come out on the day its update maintenance ends; its update maintenance notice comes out some days before and its first Convene notice the day before. An entry is released only on a notice (`records/released.json`, fail closed); being in the client data is not release.
+Wait for both the official patch notes and a matching **Release** client. An “Update Content” picture preview, maintenance notice, advance Convene or new branch alone cannot date new items. If only one side arrives, hold its report lines together in `upstream/held.json` with the missing prerequisite. The other side triggers a new run. Revisit those holds when either side arrives, including advance banners. Remove the keys resolved in that run before `--write`. Do not advance the pin or version records separately.
 
-1. If the client data of the version is not pinned yet (a `new game data` line, or `game_version` in `records/pins.json` is older than the version), follow "New game data" first.
-2. `python3 -I pipeline/fetch_notices.py menus`. In each edition's `cache/official/<edition>/ArticleMenu.json`, find the version's patch notes, update maintenance notice and Convene notices, and add the version to `records/version-notices.json` (`null` or `[]` where an edition has none; the file's `about` says what each field holds).
-3. `python3 -I pipeline/fetch_notices.py article <edition> <id> ...` for those notices in each edition (CDN folders `en`, `zh-tw`, `jp`, `kr`, `zh`).
-4. `python3 -I pipeline/versions.py --report`, then `python3 -I pipeline/check_versions.py`.
-5. `python3 -I pipeline/released.py --report`, `build_records.py`, `check_records.py` (`pipeline/README.md`). For a new resonator, its art in `records/art.json` and `python3 -I pipeline/fetch_art.py <slug>`. Then `build_pages.py`.
-6. The systems pages and the home page whose facts the notice changes: `python3 -I pipeline/write_systems.py .` for `systems/`, the home pages by hand in every language.
+1. Check the commit message for `GameVer`, `ResVer` and `Release` and record the full commit, versions and date in `records/pins.json`. A branch name alone is insufficient.
+2. Run `python3 -I pipeline/fetch_notices.py menus`. In the five `cache/official/<edition>/ArticleMenu.json` lists identify the patch notes, maintenance and dated Convene notices. Add the version to `records/version-notices.json` using the file's edition keys, with `null` or `[]` for an absent edition. Compare English and Traditional Chinese for the start time and new items. A notice can precede the end of maintenance. Record the scheduled end time and the separate dates of later banner phases, without claiming an item is already available.
+3. Rebuild the notice records as below. The watch uses a fresh clone. The generator reads every version including launch, so fetching only the new articles fails. `recorded` fetches the missing articles for the ids in that file, per edition. For a changed notice in a reused cache, refresh that article first.
+
+```
+python3 -I pipeline/fetch_notices.py recorded
+python3 -I pipeline/versions.py --report
+python3 -I pipeline/check_versions.py
+```
+
+4. Compare the parsed names and counts of new Resonators and weapons with both editions. Where the editions order their lists differently, resolve the pairing against the client before proceeding. Check the banner schedules and each warning about unmatched names, missing editions or a changed format. Then follow “Rebuilding from the client”.
 
 ## New banners
 
-A Convene notice of a version that `records/version-notices.json` already has: add its ids in each edition, fetch them, and run the steps of "A new version" from step 4. A Convene notice of a version whose patch notes are not listed yet names entries that are not released: hold the line (`upstream/held.json`, "waits on the version's patch notes") and add it with the version.
+For a version already in the records, refresh menus, add the ids in each edition and repeat steps 3 and 4. For an advance notice, hold the line until the patch notes arrive. At that point read the actual banner schedules. An image overview such as English 5878 is a lead to the dated notices. Feeding a summary without rates or dates into the banner parser can create an empty banner.
 
 ## New game data
 
-Follow "Updating to a new pinned commit" in `pipeline/README.md` (`records/pins.json`, `fetch_data.py`, `build_records.py`, `check_records.py`), then `build_pages.py`. A commit of the same game version can change text and numbers of released entries; a commit of a new game version also holds entries of that version, which stay out until its patch notes. `pnpm verify` checks that no page names an entry that `records/released.json` lacks.
+For a new game version follow “A new version”, including its check for held notices. For a resource update of the same version check and update the Release pin as in step 1, then rebuild from the client. Leave the existing notice records in place unless a notice changed.
+
+## Rebuilding from the client
+
+Follow `pipeline/README.md` “Commands, in order”, including `build_records.py --candidates-only` before `released.py --report`, then `build_records.py` for the dated ids, lookups, stories and `check_records.py`. Read the list of unmatched notice items and held stories. Compare new entries to release evidence, including their banner dates, and investigate any lost ids. Run `python3 -I pipeline/audit_side_stories.py` on a new pin. A match calls for checking the order before adding story pages.
+
+Add each new Resonator's official art to `records/art.json` and run `python3 -I pipeline/fetch_art.py <slug>`. After checking the sources for the generated pages run the following commands.
+
+```
+python3 -I pipeline/build_pages.py
+python3 -I pipeline/mechanics.py write
+```
+
+Use `build_pages.py --verified-on YYYY-MM-DD` only for a full recheck. Include the generated `records/sidebar.json` and `records/resonator-order.json` when changed. The mechanics step restores the sections overwritten by the page generator. Guide pages and `src/community-guides.json` belong to the separate community stage.
+
+Update the five hand-written home pages for the version, client source, story and counts and then run `node scripts/check-home-counts.mjs`. Recheck affected hand-written system pages in all languages. `write_systems.py` contains the original 3.8 examples and dates, so running it does not update them for a new release.
 
 ## After updating
 
 1. Set `lastVerified` of each page that was read again.
-2. `pnpm upstream --write`, then `pnpm upstream` until no line is left, then `pnpm verify`.
-3. What goes live by itself is named in `../WATCH.md`: a diff that touches only `upstream/manifest.json`, or that only replaces a cited notice URL answering 404 with one on the same host. The official sites answer 200 for any notice address, so a `cited notice gone` fix here never passes that test and waits for the owner's Merge like everything else.
+2. Run `pnpm upstream --write`, then `pnpm upstream` until no open line remains. Run `pnpm build`, `node scripts/prose-review.mjs run` and `pnpm verify` with the matching candidates cache for the unreleased-name check.
+3. What goes live by itself is named in `../WATCH.md`: a diff that touches only `upstream/manifest.json`, or that only replaces a cited notice URL answering 404 with one on the same host. The official sites answer 200 for any notice address, so a `cited notice gone` fix here never passes that test and waits for the owner's Merge when it accompanies a version change. See `../WATCH.md` for the review of other pending changes.
 
-`--write` records every notice read as known and every watched cited notice as it is now: run it after the pages agree with them. It cannot hide a passed caveat date or new game data: those are read from the pages and the pin.
+`--write` skips held notices and patch notes for a version newer than the notice records. It records other notices as known and updates the watched fingerprints, so run it after the pages agree with them. It cannot hide a passed caveat date or new game data: those are read from the pages and the pin.
 
 ## Held lines
 

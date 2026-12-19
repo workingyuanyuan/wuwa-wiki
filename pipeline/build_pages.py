@@ -1,7 +1,7 @@
 """Write the pages that come from records, in English, Traditional Chinese, Simplified Chinese,
 Japanese and Korean.
 
-Usage: python3 -I pipeline/build_pages.py
+Usage: python3 -I pipeline/build_pages.py [--verified-on YYYY-MM-DD]
 Reads records/ only (no cache, no network) and writes, below src/content/docs/ and the same path
 under zh-tw/, zh-cn/, ja/ and ko/:
   resonators/index.md, resonators/<slug>.md, resonators/<slug>/profile.md
@@ -16,7 +16,7 @@ under zh-tw/, zh-cn/, ja/ and ko/:
   records/story/), and for each other story section in records/story/ (the companion stories)
   story/<section>/index.md and story/<section>/<slug>.md, <section> from the client's English name
   of the quest type (companion-stories); story/index.md links each section and its pages
-and src/resonator-order.json (slugs in release order) and src/sidebar.json (the lists the sidebar
+and records/resonator-order.json (slugs in release order) and records/sidebar.json (the lists the sidebar
 needs). Pages it wrote earlier that no record backs any more are removed. Do not edit the pages
 it writes: change the record or this script.
 
@@ -25,6 +25,8 @@ profiles, stories, cherished items, voice lines) is shown in each language's edi
 the record holds it, as block quotes (pipeline/pagetext.py); zh-cn pages take the zh-cn record
 text, not a conversion. Everything else on a page is a fact from the records in our own words.
 """
+import argparse
+from datetime import date
 import glob
 import json
 import os
@@ -37,7 +39,7 @@ from pagetext import (LANGS, PRE, MAX_DESC, AND, OBJ, SUBJ, TOPIC, cell, frontma
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, 'src', 'content', 'docs')
-TODAY = '2026-12-08'
+VERIFIED_ON = None
 EN, TW, CN, JA, KO = LANGS
 FOLDER = {EN: '', TW: 'zh-tw', CN: 'zh-cn', JA: 'ja', KO: 'ko'}
 GENERATED = ('resonators', 'weapons', 'echoes', 'enemies', 'materials', 'versions', 'sonatas.md')
@@ -587,10 +589,11 @@ def _write(lang, rel, fm, body):
     desc = fm['description']
     if len(desc) > MAX_DESC[lang]:
         raise SystemExit(f'description too long ({len(desc)} > {MAX_DESC[lang]}) in {lang}/{rel}: {desc}')
-    fm.setdefault('lastVerified', TODAY)
+    old = open(path, encoding='utf8').read() if os.path.exists(path) else None
+    previous = re.search(r'^lastVerified: (\d{4}-\d{2}-\d{2})$', old or '', re.M)
+    fm['lastVerified'] = VERIFIED_ON or (previous[1] if previous else date.today().isoformat())
     text = frontmatter(fm) + '\n' + body.strip('\n') + '\n'
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    old = open(path, encoding='utf8').read() if os.path.exists(path) else None
     if old != text:
         with open(path, 'w', encoding='utf8') as f:
             f.write(text)
@@ -610,7 +613,7 @@ def remove_stale():
 
 
 def write_json(rel, data):
-    path = os.path.join(ROOT, 'src', rel)
+    path = os.path.join(ROOT, 'records', rel)
     text = json.dumps(data, ensure_ascii=False, indent=1) + '\n'
     old = open(path, encoding='utf8').read() if os.path.exists(path) else None
     if old != text:
@@ -845,8 +848,7 @@ def main_stats_page(lang):
     body = '\n\n'.join(parts)
     extra = ['Echo main stat', 'Echo stats', '聲骸主屬性', '声骸主属性', '声骸主词条', '音骸 メインステータス', '에코 주 속성']
     fm = {'title': title, 'description': desc, 'appliesTo': applies(lang, 'gear'), 'caveat': MAIN_STATS_CAVEAT[lang],
-          'aliases': aliases_of([MAIN_STATS_TITLE[x] for x in LANGS] + extra, title), 'sources': client_sources(lang),
-          'lastVerified': '2026-12-12'}
+          'aliases': aliases_of([MAIN_STATS_TITLE[x] for x in LANGS] + extra, title), 'sources': client_sources(lang)}
     write(lang, 'echoes/main-stats.md', fm, body)
 
 
@@ -2152,4 +2154,7 @@ def main():
 
 
 if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--verified-on', type=date.fromisoformat, help='date of a full recheck of the generated pages')
+    VERIFIED_ON = parser.parse_args().verified_on
     main()

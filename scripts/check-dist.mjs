@@ -593,9 +593,46 @@ async function main() {
 			const m = /^resonators\/([a-z0-9-]+)(\/profile)?$/.exec(bareId(id));
 			if (m && m[1] !== 'index' && !(attrs.has(m[1]) && !m[2]) && !slugs.has(m[1])) fail(id, 'resonator page without a released record');
 		}
+		// A clean watch checkout has no candidates cache. Check the committed release and navigation
+		// records in both directions so a missed regeneration cannot silently drop new items.
+		const pin = rec('pins.json').arikatsu;
+		const versions = rec('versions.json').map((v) => v.version);
+		if (pin.game_version.split('.').slice(0, 2).join('.') !== versions.at(-1)) fail('records/pins.json', 'client and latest version differ');
+		if (JSON.stringify(versions) !== JSON.stringify(rec('version-notices.json').versions.map((v) => v.version))) fail('records/versions.json', 'version list differs from the notices');
+		const versionSlugs = versions.map((v) => v.replace('.', '-')).reverse();
+		if (JSON.stringify(rec('sidebar.json').versions) !== JSON.stringify(versionSlugs)) fail('records/sidebar.json', 'regenerate the versions list');
+		for (const v of versionSlugs) if (!hasPage(`versions/${v}`)) fail('versions', `missing version page ${v}`);
+		const order = rec('resonator-order.json');
+		if (order.length !== slugs.size || new Set(order).size !== slugs.size || order.some((s) => !slugs.has(s))) fail('records/resonator-order.json', 'list differs from released Resonators');
+		for (const slug of slugs) {
+			if (!hasPage(`resonators/${slug}`) || !hasPage(`resonators/${slug}/profile`)) fail('resonators', `missing page or profile for ${slug}`);
+		}
+		const weapons = rec('weapons.json');
+		for (const [kind, ids] of [['resonators', resonators.flatMap((r) => r.ids)], ['weapons', weapons.map((w) => w.id)]]) {
+			const built = new Set(ids.map(String));
+			for (const id of Object.keys(released[kind])) if (!built.has(id)) fail('records/released.json', `released ${kind} id ${id} has no record`);
+		}
+		// Weapon pages group many records. An existing page can still be missing a new weapon.
+		const types = [...new Set(weapons.map((w) => w.type.id))].sort((a, b) => a - b);
+		const weaponPages = rec('sidebar.json').weaponTypes;
+		if (types.length !== weaponPages.length) fail('records/sidebar.json', 'weapon type count differs from records');
+		for (const [i, slug] of weaponPages.entries()) {
+			const group = weapons.filter((w) => w.type.id === types[i]);
+			for (const locale of LOCALES) {
+				const id = idInLocale(`weapons/${slug}`, locale);
+				if (!ids.has(id)) {
+					fail(id, 'missing weapon type page');
+					continue;
+				}
+				const names = group.map((w) => w.names[locale.dir || 'en']).sort();
+				const shown = headings(readTwin(id)).filter((h) => h.startsWith('3 ')).map((h) => h.slice(2).replace(/\\(.)/g, '$1')).sort();
+				if (JSON.stringify(names) !== JSON.stringify(shown)) fail(id, 'weapon headings differ from records/weapons.json');
+			}
+		}
 		const candidates = new URL('../cache/candidates.json', import.meta.url);
 		if (existsSync(candidates)) {
 			const cand = JSON.parse(readFileSync(candidates, 'utf8'));
+			if (cand.pin?.commit !== pin.commit) fail('cache/candidates.json', 'stale client data, run build_records.py --candidates-only');
 			const names = (kind, keep) => cand[kind].filter(keep).flatMap((x) => Object.values(x.names ?? {})).filter((n) => n && n.length >= 2);
 			const releasedNames = new Set(['resonators', 'weapons', 'echoes'].flatMap((k) => names(k, (x) => has(k, x.id))));
 			const unreleased = [...new Set(['resonators', 'weapons', 'echoes'].flatMap((k) => names(k, (x) => !has(k, x.id))))].filter((n) => !releasedNames.has(n));
