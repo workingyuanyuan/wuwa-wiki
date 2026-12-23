@@ -2,7 +2,7 @@
 title: "Jingran"
 description: "Jingran is a 5-star Fusion Resonator who uses a Broadblade, added in Version 3.6."
 appliesTo: "Wuthering Waves global service, version 4.0; skill text and values from the game client 4.0.0 (resources 4.0.8)"
-caveat: "Jingran is obtained from featured Resonator Convene banners, which run on set dates; the Beginner's Choice Convene does not offer Jingran."
+caveat: "Each of the six Resonance Chain nodes of Jingran costs one Jingran's Waveband."
 lastVerified: 2026-12-08
 effectiveDate: 2026-08-20
 aliases:
@@ -45,7 +45,6 @@ sources:
 | Weapon | Broadblade |
 | Combat roles | Main Damage Dealer, Heavy Attack DMG |
 | Version added | [3.6](/versions/3-6/) (2026-08-20) |
-| How obtained | Featured five-star of the Convene “Where Santu Beckons”, first from 2026-08-20 |
 | Birthday | Unknown |
 | Birthplace | Huanglong |
 | Affiliation | Nethermancer |

@@ -2,7 +2,7 @@
 title: "Lily"
 description: "Lily is a 5-star Spectro Resonator who uses Pistols, added in Version 3.8."
 appliesTo: "Wuthering Waves global service, version 4.0; skill text and values from the game client 4.0.0 (resources 4.0.8)"
-caveat: "Lily is obtained from featured Resonator Convene banners, which run on set dates; the Beginner's Choice Convene does not offer Lily."
+caveat: "Each of the six Resonance Chain nodes of Lily costs one Lily's Waveband."
 lastVerified: 2026-12-08
 effectiveDate: 2026-11-12
 aliases:
@@ -44,7 +44,6 @@ sources:
 | Weapon | Pistols |
 | Combat roles | Support and Healer, Traction, DMG Amplification |
 | Version added | [3.8](/versions/3-8/) (2026-11-12) |
-| How obtained | Featured five-star of the Convene “Bloom of Yesterday's Dreamsoil”, first from 2026-11-12 |
 | Birthday | Unknown |
 | Birthplace | ~~Federated Cities~~ |
 | Affiliation | ~~Clotho Doctors Alliance~~ |

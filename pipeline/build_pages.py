@@ -336,8 +336,10 @@ def obtain(r):
             return {'kind': 'featured5', 'banner': own[0]}
         if id(r) in BEGINNER_FIVE:
             return {'kind': 'beginner'}
-        # no Convene notice yet: the patch notes name the Convene, released-extra.json dates it
-        for x in VBY[r['release']['version']]['new']['resonators']:
+        # no Convene notice yet: the patch notes name the Convene and the update content notice dates it;
+        # a Resonator dated only by its version has no known start, so the row is left out
+        dated = r['release']['notice'] == UPDATE_CONTENT.get(r['release']['version'])
+        for x in VBY[r['release']['version']]['new']['resonators'] if dated else []:
             if match('resonator', x['names']) is r and all(x.get('convene', {}).get(k) for k in LANGS):
                 return {'kind': 'featured5', 'banner': {'version': r['release']['version'], 'name': x['convene'], 'start': {'at': r['release']['date']}}}
         return None
