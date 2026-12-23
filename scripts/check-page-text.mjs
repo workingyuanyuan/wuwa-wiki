@@ -105,13 +105,27 @@ export function checkOpening(doc, id, fail) {
  * URLs; a link counts when it starts with one of them, so a timestamp may follow); its name is the
  * link text without a closing parenthesis. A table row that links another page of the section
  * (the index's list of topics) passes, and so does a list item that is nothing but such a link: the
- * judgments are on that page.
+ * judgments are on that page. The first section, when it links systems/controls and no source,
+ * holds the default keys, which are game facts and not a judgment.
  */
 export function checkCommunity(doc, id, fail, sources) {
 	const content = doc.querySelector('main .sl-markdown-content');
 	if (!content) return;
 	const own = (el) => [...el.querySelectorAll('a[href]')].filter((a) => sources.some((s) => a.getAttribute('href').startsWith(s)));
 	const section = /^\/(?:[^/]+\/)*community\/[^/]+\/$/;
+	const facts = /^\/(?:[^/]+\/)*systems\/controls\/$/;
+	// Whether the h2 section that starts here is the page's first, links the controls page and cites no source.
+	const keys = (h2) => {
+		if (h2 !== content.querySelector('h2')) return false;
+		let el = h2.closest('.sl-heading-wrapper') || h2;
+		let found = false;
+		while ((el = el.nextElementSibling) && !el.matches('h2') && !el.querySelector('h2')) {
+			if (own(el).length) return false;
+			if ([...el.querySelectorAll('a[href]')].some((a) => facts.test(a.getAttribute('href')))) found = true;
+		}
+		return found;
+	};
+	let inKeys = false;
 	// The names of the sources linked so far in the current h2 section.
 	let linked = [];
 	const names = (el) => {
@@ -122,8 +136,10 @@ export function checkCommunity(doc, id, fail, sources) {
 	for (const el of content.querySelectorAll('h2, table, li, p')) {
 		if (el.matches('h2')) {
 			linked = [];
+			inKeys = keys(el);
 			continue;
 		}
+		if (inKeys) continue;
 		if (el.closest('.facts, .answer, .agent-note') || el.matches('.answer, .agent-note')) continue;
 		if (el.matches('table')) {
 			const head = el.querySelector('thead tr');

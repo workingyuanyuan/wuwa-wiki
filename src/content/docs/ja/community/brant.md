@@ -14,7 +14,26 @@ sources:
     url: https://www.bilibili.com/video/BV1UP9fYXEzC/
   - title: "【鸣潮】能奶能C！零门槛角色？布兰特保姆级攻略！声骸/武器/配队/手法/共鸣链/材料全解析！鸣潮2.1（Bilibili、梦轩dada、2025-03-06）"
     url: https://www.bilibili.com/video/BV1c89JYYEZz/
+  - title: "Arikatsu/WutheringWaves_Data, default keys (input_settings/actionmapping), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/actionmapping.json
+  - title: "Arikatsu/WutheringWaves_Data, two-button controller keys (input_settings/combinationaction), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/combinationaction.json
+  - title: "Arikatsu/WutheringWaves_Data, tutorial, key hint and skill text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
+
+## 初期設定のキー
+
+| 機器 | 通常攻撃 | 重撃 | 共鳴スキル | 共鳴解放 | 音骸スキル | 回避 | ジャンプ | キャラ1、2、3に切替 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PC（キーボードとマウス） | 左クリック | 左クリック長押し | E | R | Q | 右クリックまたは左Shift | スペースキー | 1、2、3 |
+| PlayStation | □ | □長押し | △ | R2 | L2 | R1 | ✕ | 方向キー上、方向キー右、方向キー下 |
+| Xbox | X | X長押し | Y | RT | LT | RB | A | 方向キー上、方向キー右、方向キー下 |
+
+- 手順が別の共鳴者に移るときは、まずその共鳴者の数字キー（チーム内の位置）を押し、続けて技のキーを順に押す。
+- R には満タンの共鳴エネルギーが必要で、共鳴エネルギーを使わないフローヴァとルシラーは例外である。変奏は、協奏エネルギーが満タン（仲間のアイコンが光る）か同奏があるときに数字キーを押す。
+- 略語は 1 文字につき 1 回押す：E 共鳴スキル、Q 音骸スキル、R 共鳴解放、A 通常攻撃。EQR は E、Q、R、3A は左クリック 3 回である。
+- 敵の周りに黄色い輪が出たら、輪が重なる瞬間に左クリックを当てるとパリィになる（[操作方法](/ja/systems/controls/)）。
 
 ## 入手と共鳴チェーン
 

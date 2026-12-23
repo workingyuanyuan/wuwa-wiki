@@ -69,6 +69,7 @@ sources:
 | [バージョン](/ja/versions/) | 24 バージョン、1.0 から 4.0 |
 | [集音](/ja/systems/convene/) | 6 種類、80 回以内に★5 確定 |
 | [サーバーと時間](/ja/systems/servers-and-time/) | 5 サーバー |
+| [操作方法](/ja/systems/controls/) | 初期キー：E 共鳴スキル、R 共鳴解放、Q 音骸スキル |
 | [戦闘システム](/ja/systems/combat/) | 異常効果 6 種、協和破壊、同奏 |
 | [潮汐任務](/ja/story/) | 5 章、バージョン 1.0～4.0：[第一章](/ja/story/chapter-1/)、[第二章](/ja/story/chapter-2/)、[第三章](/ja/story/chapter-3/)、[第四章](/ja/story/chapter-4/)、[第五章](/ja/story/chapter-5/) |
 | [連星任務](/ja/story/companion-stories/) | 連星任務 11 件、バージョン1.0から2.2 |

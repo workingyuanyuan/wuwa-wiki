@@ -13,7 +13,26 @@ sources:
     url: https://www.bilibili.com/video/BV1nM4m1y718/
   - title: "【鸣潮】热熔大C？强度降温？长离保姆级攻略！声骸武器配队手法全解析！（Bilibili，夢軒dada，2024-07-22）"
     url: https://www.bilibili.com/video/BV17b42177Kx/
+  - title: "Arikatsu/WutheringWaves_Data, default keys (input_settings/actionmapping), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/actionmapping.json
+  - title: "Arikatsu/WutheringWaves_Data, two-button controller keys (input_settings/combinationaction), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/combinationaction.json
+  - title: "Arikatsu/WutheringWaves_Data, tutorial, key hint and skill text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
+
+## 預設按鍵
+
+| 裝置 | 普攻 | 重擊 | 共鳴技能 | 共鳴解放 | 聲骸技能 | 閃避 | 跳躍 | 切換隊員 1、2、3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PC 鍵盤滑鼠 | 滑鼠左鍵 | 按住滑鼠左鍵 | E | R | Q | 滑鼠右鍵或左 Shift | 空白鍵 | 1、2、3 |
+| PlayStation | □ | 按住 □ | △ | R2 | L2 | R1 | ✕ | 方向鍵上、方向鍵右、方向鍵下 |
+| Xbox | X | 按住 X | Y | RT | LT | RB | A | 方向鍵上、方向鍵右、方向鍵下 |
+
+- 步驟換到另一名共鳴者時，先按該共鳴者的數字鍵（隊伍中的位置），再依序按招式的鍵。
+- R 要共鳴能量全滿才能用，不用共鳴能量的弗洛洛與洛瑟菈除外。變奏是在協奏能量全滿（隊友頭像亮起）或擁有同奏時按數字鍵。
+- 縮寫一個字母按一次：E 共鳴技能、Q 聲骸技能、R 共鳴解放、A 普攻。EQR 是 E、Q、R；3A 是左鍵三次。
+- 敵人周圍出現黃色光圈時，在光圈重疊時以左鍵命中就是逆勢回擊（[操作方法](/zh-tw/systems/controls/)）。
 
 ## 抽取與共鳴鏈
 

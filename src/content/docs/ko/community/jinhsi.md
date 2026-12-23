@@ -12,7 +12,26 @@ sources:
     url: https://www.bilibili.com/video/BV1k1421C7EL/
   - title: "【鸣潮】今汐一炸20W？强度爆表！衍射大核！今汐保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/抽取建议 (Bilibili, 梦轩dada, 2024-06-28)"
     url: https://www.bilibili.com/video/BV1Ew4m1e71f/
+  - title: "Arikatsu/WutheringWaves_Data, default keys (input_settings/actionmapping), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/actionmapping.json
+  - title: "Arikatsu/WutheringWaves_Data, two-button controller keys (input_settings/combinationaction), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/combinationaction.json
+  - title: "Arikatsu/WutheringWaves_Data, tutorial, key hint and skill text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
+
+## 기본 키
+
+| 기기 | 일반 공격 | 강공격 | 공명 스킬 | 공명 해방 | 에코 어빌리티 | 회피 | 점프 | 1, 2, 3번 파티원 교체 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PC(키보드와 마우스) | 마우스 좌클릭 | 마우스 좌클릭 길게 누르기 | E | R | Q | 마우스 우클릭 또는 왼쪽 Shift | 스페이스 바 | 1, 2, 3 |
+| PlayStation | □ | □ 길게 누르기 | △ | R2 | L2 | R1 | ✕ | 방향키 위, 방향키 오른쪽, 방향키 아래 |
+| Xbox | X | X 길게 누르기 | Y | RT | LT | RB | A | 방향키 위, 방향키 오른쪽, 방향키 아래 |
+
+- 다른 공명자의 단계로 넘어갈 때는 먼저 그 공명자의 숫자 키(파티 안의 자리)를 누르고, 이어서 기술의 키를 차례로 누른다.
+- R은 공명 에너지가 가득 차야 쓸 수 있으며, 공명 에너지를 쓰지 않는 플로로와 루실라는 예외다. 변주는 협주 에너지가 가득 찼거나(파티원의 아이콘이 반짝임) 합일이 있을 때 숫자 키를 누르는 것이다.
+- 약어는 한 글자에 한 번 누른다: E 공명 스킬, Q 에코 어빌리티, R 공명 해방, A 일반 공격. EQR은 E, Q, R이고 3A는 좌클릭 3번이다.
+- 적 주위에 노란 고리가 나타나면 고리가 겹칠 때 좌클릭을 맞혀 패링한다([조작법](/ko/systems/controls/)).
 
 ## 획득과 공명 체인
 

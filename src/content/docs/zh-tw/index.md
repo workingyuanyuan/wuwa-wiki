@@ -69,6 +69,7 @@ sources:
 | [版本](/zh-tw/versions/) | 24 個版本，1.0 至 4.0 |
 | [喚取](/zh-tw/systems/convene/) | 6 種卡池；80 次內必得 5 星 |
 | [伺服器與時間](/zh-tw/systems/servers-and-time/) | 5 個伺服器 |
+| [操作方法](/zh-tw/systems/controls/) | 預設按鍵：E 共鳴技能、R 共鳴解放、Q 聲骸技能 |
 | [戰鬥機制](/zh-tw/systems/combat/) | 6 種異常效應；諧度破壞；同奏 |
 | [潮汐任務](/zh-tw/story/) | 5 章，1.0 至 4.0 版：[第一章](/zh-tw/story/chapter-1/)、[第二章](/zh-tw/story/chapter-2/)、[第三章](/zh-tw/story/chapter-3/)、[第四章](/zh-tw/story/chapter-4/)、[第五章](/zh-tw/story/chapter-5/) |
 | [伴星任務](/zh-tw/story/companion-stories/) | 11 個伴星任務，1.0 至 2.2 版 |

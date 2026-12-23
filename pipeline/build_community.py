@@ -36,6 +36,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import controls  # noqa: E402  (the default keys that open every guide page)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, 'src', 'content', 'docs')
 REC = os.path.join(ROOT, 'records')
@@ -179,6 +182,55 @@ CREATORS = {  # creators' names as their channels write them; zh-tw converts the
     '绝不是dd': {'zh-tw': '絕不是dd'},
     '打游戏的老二': {'zh-tw': '打遊戲的老二'},
 }
+
+# The default keys that open every guide page, so that one page is enough to go from a rotation to the
+# keys. The keys themselves are those of records/controls.json, as on systems/controls (controls.py).
+KEY_SOURCES = ('input_settings/actionmapping.json', 'input_settings/combinationaction.json', '/Textmaps')
+KEYS = {
+    'en': dict(title='Default keys', device='Device', switch='Switch to Resonator 1, 2, 3', notes=[
+        'For a step of another Resonator, press that Resonator\'s number key first (the place in the team), then the keys of the moves in order.',
+        '{liberation} needs full Resonance Energy, except for Phrolova and Lucilla, who use none. An Intro Skill is a number key pressed with full Concerto Energy (the teammates\' icons glow) or with Unison.',
+        'In abbreviations each letter is one press: E Resonance Skill, Q Echo Skill, R Resonance Liberation, A Basic Attack. EQR is E, Q, R; 3A is three left clicks.',
+        'When a yellow ring appears around an enemy, a left click that hits as the rings overlap is a Counterattack ([Controls](/systems/controls/)).']),
+    'zh-tw': dict(title='預設按鍵', device='裝置', switch='切換隊員 1、2、3', notes=[
+        '步驟換到另一名共鳴者時，先按該共鳴者的數字鍵（隊伍中的位置），再依序按招式的鍵。',
+        '{liberation} 要共鳴能量全滿才能用，不用共鳴能量的弗洛洛與洛瑟菈除外。變奏是在協奏能量全滿（隊友頭像亮起）或擁有同奏時按數字鍵。',
+        '縮寫一個字母按一次：E 共鳴技能、Q 聲骸技能、R 共鳴解放、A 普攻。EQR 是 E、Q、R；3A 是左鍵三次。',
+        '敵人周圍出現黃色光圈時，在光圈重疊時以左鍵命中就是逆勢回擊（[操作方法](/zh-tw/systems/controls/)）。']),
+    'zh-cn': dict(title='默认按键', device='设备', switch='切换队员 1、2、3', notes=[
+        '步骤换到另一名共鸣者时，先按该共鸣者的数字键（队伍中的位置），再依次按招式的键。',
+        '{liberation} 要共鸣能量全满才能用，不用共鸣能量的弗洛洛与洛瑟菈除外。变奏是在协奏能量全满（队友头像亮起）或拥有同奏时按数字键。',
+        '缩写一个字母按一次：E 共鸣技能、Q 声骸技能、R 共鸣解放、A 普攻。EQR 是 E、Q、R；3A 是左键三次。',
+        '敌人周围出现黄色光圈时，在光圈重叠时以左键命中就是逆势回击（[操作方法](/zh-cn/systems/controls/)）。']),
+    'ja': dict(title='初期設定のキー', device='機器', switch='キャラ1、2、3に切替', notes=[
+        '手順が別の共鳴者に移るときは、まずその共鳴者の数字キー（チーム内の位置）を押し、続けて技のキーを順に押す。',
+        '{liberation} には満タンの共鳴エネルギーが必要で、共鳴エネルギーを使わないフローヴァとルシラーは例外である。変奏は、協奏エネルギーが満タン（仲間のアイコンが光る）か同奏があるときに数字キーを押す。',
+        '略語は 1 文字につき 1 回押す：E 共鳴スキル、Q 音骸スキル、R 共鳴解放、A 通常攻撃。EQR は E、Q、R、3A は左クリック 3 回である。',
+        '敵の周りに黄色い輪が出たら、輪が重なる瞬間に左クリックを当てるとパリィになる（[操作方法](/ja/systems/controls/)）。']),
+    'ko': dict(title='기본 키', device='기기', switch='1, 2, 3번 파티원 교체', notes=[
+        '다른 공명자의 단계로 넘어갈 때는 먼저 그 공명자의 숫자 키(파티 안의 자리)를 누르고, 이어서 기술의 키를 차례로 누른다.',
+        '{liberation}은 공명 에너지가 가득 차야 쓸 수 있으며, 공명 에너지를 쓰지 않는 플로로와 루실라는 예외다. 변주는 협주 에너지가 가득 찼거나(파티원의 아이콘이 반짝임) 합일이 있을 때 숫자 키를 누르는 것이다.',
+        '약어는 한 글자에 한 번 누른다: E 공명 스킬, Q 에코 어빌리티, R 공명 해방, A 일반 공격. EQR은 E, Q, R이고 3A는 좌클릭 3번이다.',
+        '적 주위에 노란 고리가 나타나면 고리가 겹칠 때 좌클릭을 맞혀 패링한다([조작법](/ko/systems/controls/)).']),
+}
+
+
+def key_section(lang):
+    """The default keys of the moves a guide names, one row per device."""
+    t, k = KEYS[lang], controls.Keys(lang)
+    c = controls.TEXT[lang]
+    moves = ('attack', None, 'skill', 'liberation', 'echo', 'dodge', 'jump', ('one', 'two', 'three'))
+    rows = []
+    for device, get in ((c['pc'], k.pc), (c['ps'], lambda *r: k.pad(0, *r)), (c['xbox'], lambda *r: k.pad(1, *r))):
+        rows.append([device] + [controls.hold(get('attack'), lang) if m is None else get(*m) if isinstance(m, tuple) else get(m) for m in moves])
+    head = [t['device'], c['basic'], c['heavy'], *[k.name(x) for x in ('skill', 'liberation', 'echo')], c['dodge'], c['jump'], t['switch']]
+    return [f"## {t['title']}", '', table(head, rows), *[f"- {x.format(liberation=k.pc('liberation'))}" for x in t['notes']], '']
+
+
+def key_sources():
+    """[(title, url)] of KEY_SOURCES, as the controls page lists them."""
+    return [next((title, url) for title, url in controls.sources() if url.endswith(end)) for end in KEY_SOURCES]
+
 
 # Korean particles that depend on whether the word before ends in a consonant: (after one, after a vowel).
 KO_JOSA = {p: pair for pair in (('은', '는'), ('이', '가'), ('을', '를'), ('과', '와')) for p in pair}
@@ -447,12 +499,14 @@ def main():
                 dates=(one.format(a=dates[0]) if dates[0] == dates[-1] else two.format(a=dates[0], b=dates[-1])),
                 read=t['sep'].join(sorted({s['read'] for s in srcs})))
 
-        def front(title, desc, appl, caveat, srcs, aliases):
+        def front(title, desc, appl, caveat, srcs, aliases, more=()):
             fm = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(desc)}', 'aliases:']
             fm += [f'  - {yaml_str(a)}' for a in aliases if a != title]
             fm += [f'appliesTo: {yaml_str(appl)}', f"lastVerified: {max(s['read'] for s in srcs)}", f'caveat: {yaml_str(caveat)}', 'sources:']
             for s in srcs:
                 fm += [f"  - title: {yaml_str(t['src_title'].format(title=s['title'], platform=s['platform'], creator=who(s), date=s['published']))}", f"    url: {s['url']}"]
+            for name, url in more:
+                fm += [f'  - title: {yaml_str(name)}', f'    url: {url}']
             return fm + ['---', '']
 
         def write(rel, fm, body):
@@ -562,8 +616,8 @@ def main():
             titles = [T[x]['title'].format(name=res['names'][x]) for x in LANGS]
             titles += [T['zh-cn']['title'].format(name=n) for n in NICKNAMES.get(subj, [])]
             desc = t['desc'].format(name=name, platforms=platforms(srcs), topics=t['sep'].join(DESC_TOPIC[k][lang] for k in shown))
-            fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)))
-            write(f'{subj}.md', fm, '\n'.join(body))
+            fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)), key_sources())
+            write(f'{subj}.md', fm, '\n'.join(key_section(lang) + body))
             for s in srcs:
                 shown_srcs[s['id']] = s
             if subj not in guide_pages:

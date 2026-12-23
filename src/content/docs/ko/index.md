@@ -69,6 +69,7 @@ sources:
 | [버전](/ko/versions/) | 24개 버전, 1.0~4.0 |
 | [튜닝](/ko/systems/convene/) | 6종, 80회 이내 5성 확정 |
 | [서버와 시간](/ko/systems/servers-and-time/) | 서버 5개 |
+| [조작법](/ko/systems/controls/) | 기본 키: E 공명 스킬, R 공명 해방, Q 에코 어빌리티 |
 | [전투 시스템](/ko/systems/combat/) | 이상 효과 6종, 조화도 파괴, 합일 |
 | [조수 임무](/ko/story/) | 5장, 1.0~4.0 버전: [제1장](/ko/story/chapter-1/), [제2장](/ko/story/chapter-2/), [제3장](/ko/story/chapter-3/), [제4장](/ko/story/chapter-4/), [제5장](/ko/story/chapter-5/) |
 | [얽힌 별 임무](/ko/story/companion-stories/) | 얽힌 별 임무 11개, 1.0~2.2 버전 |

@@ -12,7 +12,26 @@ caveat: "每项数字都是创作者在该行条件下、于其所玩版本与�
 sources:
   - title: "【鸣潮】卜灵手把手教学，培养配队详解（Bilibili，金铃子攻略组，2025-12-11）"
     url: https://www.bilibili.com/video/BV1MJmKBDEZn/
+  - title: "Arikatsu/WutheringWaves_Data, default keys (input_settings/actionmapping), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/actionmapping.json
+  - title: "Arikatsu/WutheringWaves_Data, two-button controller keys (input_settings/combinationaction), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/combinationaction.json
+  - title: "Arikatsu/WutheringWaves_Data, tutorial, key hint and skill text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
+
+## 默认按键
+
+| 设备 | 普攻 | 重击 | 共鸣技能 | 共鸣解放 | 声骸技能 | 闪避 | 跳跃 | 切换队员 1、2、3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PC 键盘鼠标 | 鼠标左键 | 按住鼠标左键 | E | R | Q | 鼠标右键或左 Shift | 空格键 | 1、2、3 |
+| PlayStation | □ | 按住 □ | △ | R2 | L2 | R1 | ✕ | 方向键上、方向键右、方向键下 |
+| Xbox | X | 按住 X | Y | RT | LT | RB | A | 方向键上、方向键右、方向键下 |
+
+- 步骤换到另一名共鸣者时，先按该共鸣者的数字键（队伍中的位置），再依次按招式的键。
+- R 要共鸣能量全满才能用，不用共鸣能量的弗洛洛与洛瑟菈除外。变奏是在协奏能量全满（队友头像亮起）或拥有同奏时按数字键。
+- 缩写一个字母按一次：E 共鸣技能、Q 声骸技能、R 共鸣解放、A 普攻。EQR 是 E、Q、R；3A 是左键三次。
+- 敌人周围出现黄色光圈时，在光圈重叠时以左键命中就是逆势回击（[操作方法](/zh-cn/systems/controls/)）。
 
 ## 抽取与共鸣链
 

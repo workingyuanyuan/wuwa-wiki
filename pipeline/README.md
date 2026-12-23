@@ -52,6 +52,7 @@ All text values are `{"en", "zh-tw", "zh-cn", "ja", "ko"}` (client folders `en`,
 - `records/enemies.json` (`build_lookup.py`, whose header gives the tables and rules): one record per enemy of the Data Bank that `released.json` "enemies" lists (rows with the same five names and class joined): `id`, `ids` (handbook rows), `names`, `class` (Common to Calamity, the echo class names), `attributes` (the enemy's own, not resistances), `echoes` it drops, `materials` whose boss-challenge path names it, `release` (the evidence; pages print no date). `records/enemy-echoes.json` gives, by hand, the echo of a boss row whose `MonsterId` is 0; `released.py` and `build_lookup.py` stop on a new such row it lacks.
 - `records/materials.json` (`build_lookup.py`): every item a Resonator's or weapon's record lists as a cost: `id`, `names`, `quality`, `group` (inventory group), `usedBy` (Resonator slugs, weapon ids), `obtain` (the ways to obtain it that are known to be open: `kind`, the client's label in five languages, `enemy` for a boss challenge, `evidence` for a place).
 - `records/echo-stats.json` (`build_records.py`, `echo_stats`): the main stats of the released echoes by COST and quality: `costs` (COST, echo classes, and per quality the list id, `main` = the stats one of which an echo has, `fixed` = the stat every echo of that COST and quality has; each stat with property, names, kind, `ofBase` for a percent of the base stat, and its exact value at level 0 and at the quality's level cap), `growth` (the multiplier by level), `qualities` (level cap, substat slot levels), `labels` (the client's 主要屬性 and 輔音屬性 labels in five languages; not in `terms.json`, whose strings the prose ledger cuts out of the site's prose wherever they occur). The build stops when released echoes of one COST and quality name two lists or draw more than one stat. `build_pages.py` writes `echoes/main-stats` from it: the quality-5 values only, since lower qualities' values at their caps are not whole numbers and the game's rounding of them is not known.
+- `records/controls.json` (`controls.py`): the rows of the client's key settings that `systems/controls` shows, each with its names, keys (`pc`, `french` and `thai` where the layout differs, `pad`) and whether it is fixed (`pcFixed`, `padFixed`), and the cooldown of switching.
 - `records/terms.json`: labels the pages need, each with the text key it is read from: `ui` (Resonance Chain, Sonata Effect, archive labels …), `attributes`, `weaponTypes`, `skillTypes`, `echoClasses`, `stats`, `roleTags`, `rarity`.
 - `records/pins.json`: the pinned commit and the client's game and resource version.
 
@@ -99,6 +100,15 @@ pnpm scout watch | search <words> | read <BV> | seen | hold | release   # find a
 ```
 
 Run `mechanics.py write` after `build_pages.py`. Regenerate guides with `build_community.py` in the community stage. `records/community/sources.json` has one record per guide, `claims.json` one per rating or piece of advice (`_about` of each gives the fields). A claim's sentence is written in all five languages, `zh-cn` included; names inside it are placeholders (`{res:X}`, `{weapon:X}`, `{sonata:X}`, `{echo:X}` with the zh-cn name of a record, `{chain:n}`) that the script fills from the records in each language, and the build stops on a name the records lack. Each Resonator shows only the guides of the newest version that covers it; the tier list page shows the newest version's lists. Players' nicknames that a page should carry as aliases go in `NICKNAMES` of the script. `BILIBILI_COOKIES=~/.config/secrets/bilibili-cookies.txt` gives `scout` the creators' upload lists.
+
+## Default keys
+
+```
+python3 -I pipeline/controls.py records   # records/controls.json from the client's key tables (after fetch_data.py)
+python3 -I pipeline/controls.py pages     # systems/controls in every language, from that record and controls_text.py
+```
+
+Run both on a new pin, then `build_community.py`: guide pages open with the same keys (`key_section`). When a key moves, read the sentences of `controls_text.py`, the agent-test questions and the note in `src/lib/site.mjs` that name it. `INPUTS` lists the Resonators whose skill texts state a hold, a second press or a changed key: read a new Resonator's texts for it.
 
 ## Mechanics from guide videos
 

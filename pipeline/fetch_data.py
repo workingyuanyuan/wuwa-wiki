@@ -53,6 +53,8 @@ TABLES = [
 	# the quest types (a quest's Type): their names, as the quest menu shows them, title the story
 	# sections beyond the main story (build_story.py)
 	'questtype/questtype',
+	# the default keys, the settings screen's list of them, and the cooldown of switching (controls.py)
+	'input_settings/actionmapping', 'input_settings/axismapping', 'input_settings/combinationaction', 'menu/keysetting', 'common_param/commonparam',
 ]
 # multi_text_1sthalf holds the text of entries that multi_text marks RedirectDbIndex 1.
 TEXTMAPS = ['multi_text/MultiText', 'multi_text_1sthalf/MultiText']
