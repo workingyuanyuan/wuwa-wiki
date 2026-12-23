@@ -1,9 +1,9 @@
 ---
 title: "전투 시스템"
-description: "전투에는 6가지 이상 효과, 「부조화 수치」가 가득 찼을 때의 조화도 파괴, 그리고 합일이 있다."
+description: "전투에는 6가지 이상 효과, 「부조화 수치」가 가득 찼을 때의 조화도 파괴, 합일이 있으며 피해는 8개 항목의 곱이다."
 appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 용어 설명과 전투 역할은 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "합일 대응은 멀티플레이 상태에서는 적용되지 않으며, 합일 버프는 합일 대응할 수 있는 캐릭터만 획득한다."
-lastVerified: 2026-12-08
+lastVerified: 2026-12-23
 aliases:
   - "Combat mechanics"
   - "戰鬥機制"
@@ -25,11 +25,36 @@ aliases:
   - "Off-Tune Level"
   - "Electro Flare"
   - "Electro Rage"
+  - "Damage formula"
+  - "Damage calculation"
+  - "傷害公式"
+  - "伤害公式"
+  - "傷害乘區"
+  - "伤害乘区"
+  - "ダメージ計算式"
+  - "피해 공식"
+  - "데미지 공식"
 sources:
   - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
   - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, enemies' growth by level (property/monsterpropertygrowth), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/property/monsterpropertygrowth.json
+  - title: "Arikatsu/WutheringWaves_Data, base DEF and RES (property/baseproperty), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/property/baseproperty.json
+  - title: "Arikatsu/WutheringWaves_Data, the stat and random range of each hit (damage/damage), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/damage/damage.json
+  - title: "명조 데미지 계산식, taken from the game client (arca.live, 캐로다, 2024-06-09)"
+    url: https://arca.live/b/wutheringwaves/108274181
+  - title: "중국 테스트 기반 데미지 공식, from Chinese tests of the second closed beta (arca.live, Silmupuu, 2024-05-14)"
+    url: https://arca.live/b/wutheringwaves/106048841
+  - title: "鸣潮伤害计算 (Bilibili, 四川干部网络学院, 2024-08-07)"
+    url: https://www.bilibili.com/opus/962594792024309830
+  - title: "伤害公式计算和声骸词条优先级选择, hits measured in the game (GameKee, 小鹿搬笔, 2024-06-06)"
+    url: https://www.gamekee.com/mc/624204.html
+  - title: "关于鸣潮的爆伤，实测有发现, a hit with and without a critical hit (TapTap, 炖土豆, 2024-06-02)"
+    url: https://www.taptap.cn/moment/546243692617271469
 ---
 
 ## 이상 효과
@@ -159,3 +184,90 @@ sources:
 ### 합일 버프
 
 > 합일 대응이 가능한 캐릭터만 해당 효과를 획득할 수 있다. 「합일 버프」 1스택 당 파티 내 합일 대응이 가능한 캐릭터가 입히는 최종 피해를 3% 증가시키고, 최대 2스택 중첩이 가능하다
+
+## 피해 공식
+
+피해 = 능력치 × 스킬 배율 × 피해 보너스 × 피해 부스트 × 크리티컬 계수 × 방어 계수 × 저항 계수 × 피해 감소 계수.
+
+같은 항목의 보너스는 더하고, 서로 다른 항목은 곱한다.[^test] 공격력, HP 또는 방어력을 기준으로 하며 최종 피해 증가가 없는 스킬 타격에 적용되는 공식이다.
+
+'클라이언트 공식'은 플레이어가 게임 클라이언트에서 추출한 계산식이고, '플레이어 실측'은 게임 속 타격에서 얻어 낸 관계, '공략'은 플레이어가 실측 없이 정리한 공식이다. 셋 모두 2024년의 것이다.
+
+| 항목 | 계산 방식 | 근거 |
+| --- | --- | --- |
+| 능력치 | 공격력 = (공명자 공격력 + 무기 공격력) × (1 + 공격력 % 합계) + 고정 공격력. 대부분의 스킬은 공격력을, 일부는 HP나 방어력을 기준으로 하며 스킬 설명에 적혀 있다 | 플레이어 실측[^test]; 기준 능력치는 게임 텍스트 |
+| 스킬 배율 | 스킬 설명의 배율 × (1 + 배율 증가). 100% 배율이 120% 증가하면 220%가 된다 | 플레이어 실측[^test]; 공략[^zones] |
+| 피해 보너스 | 1 + 해당 속성 피해 보너스 + 해당 스킬 유형 피해 보너스 + 전체 피해 보너스 | 클라이언트 공식[^client]; 플레이어 실측[^measured] |
+| 피해 부스트 | 1 + 적용되는 피해 부스트. 벨리나의 반주 스킬은 15%이다 | 플레이어 실측[^test]; 공략[^zones]; 15%는 게임 텍스트 |
+| 크리티컬 계수 | 크리티컬이 아니면 1, 크리티컬이면 크리티컬 피해 수치. 여러 타격의 평균은 1 + 크리티컬 확률 × (크리티컬 피해 − 1) | 게임 텍스트; 플레이어 실측[^crit] |
+| 방어 계수 | (800 + 8 × 캐릭터 레벨) ÷ [800 + 8 × 캐릭터 레벨 + 적 방어력 × (1 − 방어력 무시)] | 클라이언트 공식[^client]; 플레이어 실측[^measured] |
+| 저항 계수 | 해당 속성에 대한 적의 저항에 따라 세 구간으로 나뉜다 | 클라이언트 공식[^client]; 저항 10%와 40%는 플레이어 실측[^measured] |
+| 피해 감소 계수 | (1 − 적의 전체 피해 감소) × (1 − 해당 속성에 대한 적의 피해 감소). 피해 감소가 없으면 1 | 클라이언트 공식[^client] |
+
+- 모든 공명자의 기본 크리티컬 확률은 5%, 기본 크리티컬 피해는 150%이다(게임 데이터).
+- 타격에는 그 속성과 스킬 유형의 보너스만 적용된다. 유형이 스킬 자체와 다르면 '해당 피해는 공명 스킬 피해로 적용된다'처럼 스킬 설명에 적혀 있다(게임 텍스트).
+- 공명자의 타격에는 무작위 편차가 없어, 조건이 같으면 피해도 같다(게임 데이터).
+
+### 방어 계수
+
+적 방어력 = 기본 방어력 × [1 + 1% × (적 레벨 − 1)]. 대부분의 적은 기본 방어력이 800이고, 일부는 1,600이다(게임 데이터). 전투에 진입하거나 '스캔'을 사용할 때 표시되는 방어 레벨이 높을수록 적의 방어력이 높다(게임 텍스트).
+
+| 적 레벨(공격자 90레벨) | 기본 방어력 800 | 기본 방어력 800, 방어력 20% 무시 | 기본 방어력 1,600 |
+| --- | --- | --- | --- |
+| 80 | 51.5% | 57.0% | 34.7% |
+| 90 | 50.1% | 55.7% | 33.5% |
+| 100 | 48.8% | 54.4% | 32.3% |
+| 120 | 46.5% | 52.0% | 30.3% |
+
+기본 방어력이 800인 적의 방어력은 792 + 8 × 적 레벨이고, 방어 계수는 (100 + 캐릭터 레벨) ÷ (199 + 캐릭터 레벨 + 적 레벨)과 같다.[^test] 四川干部网络学院의 공략은 분모 전체에 (1 − 방어력 무시)를 곱하며, 90레벨끼리 20% 무시할 때 55.7%가 아니라 62.7%가 된다.[^zones]
+
+### 저항 계수
+
+공격 속성에 대한 적의 저항에서 공격이 무시하는 저항을 뺀 값에 따라 식이 정해진다.[^client]
+
+| 차감 후 저항 | 저항 계수 | 예시 |
+| --- | --- | --- |
+| 0% 미만 | 1 − 저항 ÷ 2 | −10%: 1.05; −20%: 1.1 |
+| 0% 이상 80% 미만 | 1 − 저항 | 10%: 0.9; 20%: 0.8; 40%: 0.6; 60%: 0.4 |
+| 80% 이상 | 1 ÷ (1 + 5 × 저항) | 80%: 0.2; 100%: 0.167 |
+
+적의 속성별 저항은 대개 10%나 20%이고, 저항이 높은 속성은 대개 40%나 60%이며 최고 100%이다(게임 데이터).
+
+### 게임 내 실측
+
+60레벨 [감심](/ko/resonators/jianxin/)이 스킬 레벨 1인 기본 공격 '풍의권' 1단(34.94%)으로 적을 타격한다. 공격력 1,467, 기류 피해 보너스 40%, 일반 공격 피해 보너스 18%일 때 1,467 × 34.94% × (1 + 40% + 18%) = 809.86이며, 여기에 방어 계수와 저항 계수를 곱한다.[^measured] 적의 기본 방어력은 800, 기류 저항은 10%로 두고, 기류 저항이 높은 적은 40%로 둔다.
+
+| 적 레벨 | 기류 저항 | 방어 계수 | 계산값 | 게임 내 피해 |
+| --- | --- | --- | --- | --- |
+| 51 | 10% | 0.5161 | 376.19 | 377 |
+| 52 | 10% | 0.5145 | 374.98 | 375 |
+| 53 | 10% | 0.5128 | 373.78 | 374 |
+| 54 | 10% | 0.5112 | 372.59 | 373 |
+| 55 | 10% | 0.5096 | 371.40 | 372 |
+| 56 | 10% | 0.5079 | 370.22 | 371 |
+| 52 | 40% | 0.5145 | 249.99 | 250 |
+| 54 | 40% | 0.5112 | 248.39 | 249 |
+
+여덟 개의 피해 수치는 모두 계산값의 소수점 이하를 올림한 값과 같다.[^measured] 이 타격에는 크리티컬, 피해 부스트, 방어력 무시, 저항 무시가 없다.
+
+### 계산 예시
+
+90레벨 [기염](/ko/resonators/jiyan/)이 90레벨 [청룡의 천장](/ko/weapons/broadblades/)을 장착하고, 스킬 레벨 10인 공명 스킬 '돌진의 창'으로 90레벨 적(기본 방어력 800, 기류 저항 10%)을 한 번 타격한다. 가정한 보너스는 공격력 100%, 고정 공격력 350, 기류 피해 보너스 60%, 공명 스킬 피해 보너스 20%, 피해 부스트 15%, 크리티컬 확률 60%, 크리티컬 피해 200%이다. 아래 결과는 모두 공식으로 계산한 값이며, 게임에 표시된 피해 수치가 아니다.
+
+| 단계 | 계산 | 결과 |
+| --- | --- | --- |
+| 공격력 | (437 + 587) × (1 + 100%) + 350 | 2,398 |
+| 스킬 배율 × 공격력 | 106.36% × 2,398 | 2,550.51 |
+| 피해 보너스 | 1 + 60% + 20% | 1.8 |
+| 피해 부스트 | 1 + 15% | 1.15 |
+| 방어 계수 | 1,520 ÷ (1,520 + 1,512) | 0.501319 |
+| 저항 계수 | 1 − 10% | 0.9 |
+| 크리티컬 아님 | 2,550.51 × 1.8 × 1.15 × 0.501319 × 0.9 | 2,382.07 |
+| 크리티컬 | 2,382.07 × 200% | 4,764.14 |
+| 평균 | 2,382.07 × [1 + 60% × (200% − 1)] | 3,811.31 |
+
+[^client]: [명조 데미지 계산식, taken from the game client (arca.live, 캐로다, 2024-06-09)](https://arca.live/b/wutheringwaves/108274181)
+[^test]: [중국 테스트 기반 데미지 공식, from Chinese tests of the second closed beta (arca.live, Silmupuu, 2024-05-14)](https://arca.live/b/wutheringwaves/106048841)
+[^zones]: [鸣潮伤害计算 (Bilibili, 四川干部网络学院, 2024-08-07)](https://www.bilibili.com/opus/962594792024309830)
+[^measured]: [伤害公式计算和声骸词条优先级选择, hits measured in the game (GameKee, 小鹿搬笔, 2024-06-06)](https://www.gamekee.com/mc/624204.html)
+[^crit]: [关于鸣潮的爆伤，实测有发现, a hit with and without a critical hit (TapTap, 炖土豆, 2024-06-02)](https://www.taptap.cn/moment/546243692617271469)

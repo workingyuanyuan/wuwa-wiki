@@ -1,9 +1,9 @@
 ---
 title: "战斗机制"
-description: "战斗有 6 种异常效应、【偏谐值】满时的谐度破坏，以及同奏。"
+description: "战斗有 6 种异常效应、【偏谐值】满时的谐度破坏与同奏；伤害由 8 个乘区相乘得出。"
 appliesTo: "《鸣潮》国际服，4.0 版本；名词说明与战斗定位来自游戏客户端 4.0.0（资源 4.0.8）"
 caveat: "响应同奏在联机状态下不会生效，而且只有能响应同奏的角色才能获得同奏增益。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-23
 aliases:
   - "Combat mechanics"
   - "戰鬥機制"
@@ -25,11 +25,36 @@ aliases:
   - "Off-Tune Level"
   - "Electro Flare"
   - "Electro Rage"
+  - "Damage formula"
+  - "Damage calculation"
+  - "傷害公式"
+  - "伤害公式"
+  - "傷害乘區"
+  - "伤害乘区"
+  - "ダメージ計算式"
+  - "피해 공식"
+  - "데미지 공식"
 sources:
   - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
   - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, enemies' growth by level (property/monsterpropertygrowth), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/property/monsterpropertygrowth.json
+  - title: "Arikatsu/WutheringWaves_Data, base DEF and RES (property/baseproperty), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/property/baseproperty.json
+  - title: "Arikatsu/WutheringWaves_Data, the stat and random range of each hit (damage/damage), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/damage/damage.json
+  - title: "명조 데미지 계산식, taken from the game client (arca.live, 캐로다, 2024-06-09)"
+    url: https://arca.live/b/wutheringwaves/108274181
+  - title: "중국 테스트 기반 데미지 공식, from Chinese tests of the second closed beta (arca.live, Silmupuu, 2024-05-14)"
+    url: https://arca.live/b/wutheringwaves/106048841
+  - title: "鸣潮伤害计算 (Bilibili, 四川干部网络学院, 2024-08-07)"
+    url: https://www.bilibili.com/opus/962594792024309830
+  - title: "伤害公式计算和声骸词条优先级选择, hits measured in the game (GameKee, 小鹿搬笔, 2024-06-06)"
+    url: https://www.gamekee.com/mc/624204.html
+  - title: "关于鸣潮的爆伤，实测有发现, a hit with and without a critical hit (TapTap, 炖土豆, 2024-06-02)"
+    url: https://www.taptap.cn/moment/546243692617271469
 ---
 
 ## 异常效应
@@ -159,3 +184,90 @@ sources:
 ### 同奏增益
 
 > 仅可响应同奏的角色可以获得该效果。每层【同奏增益】使队伍中可响应同奏的角色造成的最终伤害提升3%，可叠加2层。
+
+## 伤害公式
+
+伤害 = 属性 × 技能倍率 × 伤害加成区 × 伤害加深区 × 暴击区 × 防御区 × 抗性区 × 减伤区。
+
+同一区内的加成相加，不同区相乘。[^test]公式适用于按攻击、生命或防御计算，且没有最终伤害提升的技能命中。
+
+“客户端算式”是玩家从游戏客户端取出的算式；“玩家实测”是玩家由游戏中的命中得出的关系；“攻略”是玩家整理而未附测试的算式。三者都出自 2024 年。
+
+| 乘区 | 计算方式 | 依据 |
+| --- | --- | --- |
+| 属性 | 攻击 = (共鸣者攻击 + 武器攻击) × (1 + 攻击百分比加成) + 固定攻击。多数技能按攻击计算，部分按生命或防御，技能说明会写明 | 玩家实测[^test]；技能按哪种属性为游戏文本 |
+| 技能倍率 | 技能说明的倍率 × (1 + 倍率提升)：100% 的倍率提升 120% 后为 220% | 玩家实测[^test]；攻略[^zones] |
+| 伤害加成区 | 1 + 该属性的伤害加成 + 该类技能的伤害加成 + 全伤害加成 | 客户端算式[^client]；玩家实测[^measured] |
+| 伤害加深区 | 1 + 适用的伤害加深，例如维里奈延奏技能的 15% | 玩家实测[^test]；攻略[^zones]；15% 为游戏文本 |
+| 暴击区 | 未暴击时为 1，暴击时等于暴击伤害。多次命中的平均为 1 + 暴击概率 × (暴击伤害 − 1) | 游戏文本；玩家实测[^crit] |
+| 防御区 | (800 + 8 × 角色等级) ÷ [800 + 8 × 角色等级 + 敌人防御 × (1 − 无视防御)] | 客户端算式[^client]；玩家实测[^measured] |
+| 抗性区 | 按敌人对该属性的抗性，分为三段 | 客户端算式[^client]；抗性 10% 与 40% 为玩家实测[^measured] |
+| 减伤区 | (1 − 敌人的全伤害减免) × (1 − 敌人对该属性的伤害减免)；没有减伤时为 1 | 客户端算式[^client] |
+
+- 每名共鸣者的基础暴击概率为 5%，基础暴击伤害为 150%（游戏数据）。
+- 每次命中只获得自身属性与所属技能类型的加成。类型与技能本身不同时，技能说明会写明，例如“此次伤害为共鸣技能伤害”（游戏文本）。
+- 共鸣者的命中没有随机浮动，条件相同时伤害也相同（游戏数据）。
+
+### 防御区
+
+敌人防御 = 基础防御 × [1 + 1% × (敌人等级 − 1)]。多数敌人的基础防御为 800，少数为 1,600（游戏数据）。进入战斗或使用“感知”时显示的防御等级越高，敌人的防御越高（游戏文本）。
+
+| 敌人等级（攻击者 90 级） | 基础防御 800 | 基础防御 800，无视 20% 防御 | 基础防御 1,600 |
+| --- | --- | --- | --- |
+| 80 | 51.5% | 57.0% | 34.7% |
+| 90 | 50.1% | 55.7% | 33.5% |
+| 100 | 48.8% | 54.4% | 32.3% |
+| 120 | 46.5% | 52.0% | 30.3% |
+
+基础防御为 800 时，敌人防御为 792 + 8 × 敌人等级，防御区等于 (100 + 角色等级) ÷ (199 + 角色等级 + 敌人等级)。[^test]四川干部网络学院的攻略则把整个分母乘以 (1 − 无视防御)：90 级对 90 级、无视 20% 时得到 62.7%，而非 55.7%。[^zones]
+
+### 抗性区
+
+敌人对攻击属性的抗性先扣除攻击无视的抗性，结果决定采用哪一段。[^client]
+
+| 扣除后的抗性 | 抗性区 | 例子 |
+| --- | --- | --- |
+| 低于 0% | 1 − 抗性 ÷ 2 | −10%：1.05；−20%：1.1 |
+| 0% 以上，未达 80% | 1 − 抗性 | 10%：0.9；20%：0.8；40%：0.6；60%：0.4 |
+| 80% 以上 | 1 ÷ (1 + 5 × 抗性) | 80%：0.2；100%：0.167 |
+
+敌人对各属性的抗性多为 10% 或 20%，抗性较高的属性多为 40% 或 60%，最高达 100%（游戏数据）。
+
+### 游戏中的实测
+
+60 级的[鉴心](/zh-cn/resonators/jianxin/)以 1 级常态攻击“风仪拳术”第一段（34.94%）命中敌人，攻击为 1,467、气动伤害加成 40%、普攻伤害加成 18%：1,467 × 34.94% × (1 + 40% + 18%) = 809.86，再乘以防御区与抗性区。[^measured]敌人的基础防御取 800；气动抗性取 10%，气动伤害抗性提高的敌人取 40%。
+
+| 敌人等级 | 气动抗性 | 防御区 | 算式结果 | 游戏中的伤害 |
+| --- | --- | --- | --- | --- |
+| 51 | 10% | 0.5161 | 376.19 | 377 |
+| 52 | 10% | 0.5145 | 374.98 | 375 |
+| 53 | 10% | 0.5128 | 373.78 | 374 |
+| 54 | 10% | 0.5112 | 372.59 | 373 |
+| 55 | 10% | 0.5096 | 371.40 | 372 |
+| 56 | 10% | 0.5079 | 370.22 | 371 |
+| 52 | 40% | 0.5145 | 249.99 | 250 |
+| 54 | 40% | 0.5112 | 248.39 | 249 |
+
+八个伤害数字都等于算式结果向上取整。[^measured]这些命中都没有暴击、伤害加深、无视防御或无视抗性。
+
+### 计算示例
+
+90 级的[忌炎](/zh-cn/resonators/jiyan/)装备 90 级的[苍鳞千嶂](/zh-cn/weapons/broadblades/)，以 10 级的共鸣技能“枪扫风定”命中 90 级敌人一次，敌人的基础防御为 800、气动抗性为 10%。假设的加成为攻击 100%、固定攻击 350、气动伤害加成 60%、共鸣技能伤害加成 20%、伤害加深 15%、暴击概率 60%、暴击伤害 200%。以下结果全由公式算出，不是游戏中显示的伤害数字。
+
+| 步骤 | 计算 | 结果 |
+| --- | --- | --- |
+| 攻击 | (437 + 587) × (1 + 100%) + 350 | 2,398 |
+| 技能倍率 × 攻击 | 106.36% × 2,398 | 2,550.51 |
+| 伤害加成区 | 1 + 60% + 20% | 1.8 |
+| 伤害加深区 | 1 + 15% | 1.15 |
+| 防御区 | 1,520 ÷ (1,520 + 1,512) | 0.501319 |
+| 抗性区 | 1 − 10% | 0.9 |
+| 未暴击 | 2,550.51 × 1.8 × 1.15 × 0.501319 × 0.9 | 2,382.07 |
+| 暴击 | 2,382.07 × 200% | 4,764.14 |
+| 平均 | 2,382.07 × [1 + 60% × (200% − 1)] | 3,811.31 |
+
+[^client]: [명조 데미지 계산식, taken from the game client (arca.live, 캐로다, 2024-06-09)](https://arca.live/b/wutheringwaves/108274181)
+[^test]: [중국 테스트 기반 데미지 공식, from Chinese tests of the second closed beta (arca.live, Silmupuu, 2024-05-14)](https://arca.live/b/wutheringwaves/106048841)
+[^zones]: [鸣潮伤害计算 (Bilibili, 四川干部网络学院, 2024-08-07)](https://www.bilibili.com/opus/962594792024309830)
+[^measured]: [伤害公式计算和声骸词条优先级选择, hits measured in the game (GameKee, 小鹿搬笔, 2024-06-06)](https://www.gamekee.com/mc/624204.html)
+[^crit]: [关于鸣潮的爆伤，实测有发现, a hit with and without a critical hit (TapTap, 炖土豆, 2024-06-02)](https://www.taptap.cn/moment/546243692617271469)

@@ -36,6 +36,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pagetext import (LANGS, PRE, MAX_DESC, AND, OBJ, SUBJ, TOPIC, cell, frontmatter, headings, josa,  # noqa: E402
                       quoted)
+import damage  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, 'src', 'content', 'docs')
@@ -1128,11 +1129,11 @@ def combat_page(lang):
             tags.setdefault(t['id'], (t, []))[1].append(r)
     nb, tb, un = (term_name(i, lang) for i in (850180, 100001, 131110))
     count = len(COMBAT[0][1])
-    desc = {EN: f'Combat has {count} Negative Statuses, Tune Break when the Off-Tune Level is full, and Unison.',
-            TW: f'戰鬥有 {count} 種{nb}、【偏諧值】滿時的{tb}，以及{un}。',
-            CN: f'战斗有 {count} 种{nb}、【偏谐值】满时的{tb}，以及{un}。',
-            JA: f'戦闘には{count}種の{nb}、【不協和値】が最大のときの{tb}、そして{un}がある。',
-            KO: f'전투에는 {count}가지 {nb}, 「부조화 수치」가 가득 찼을 때의 {tb}, 그리고 {josa(un, SUBJ)} 있다.'}[lang]
+    desc = {EN: f'Combat has {count} Negative Statuses, Tune Break at full Off-Tune Level and Unison; damage is 8 factors multiplied.',
+            TW: f'戰鬥有 {count} 種{nb}、【偏諧值】滿時的{tb}與{un}；傷害由 8 個乘區相乘得出。',
+            CN: f'战斗有 {count} 种{nb}、【偏谐值】满时的{tb}与{un}；伤害由 8 个乘区相乘得出。',
+            JA: f'戦闘には{count}種の{nb}、【不協和値】最大時の{tb}、{un}がある。ダメージは8項目の積で決まる。',
+            KO: f'전투에는 {count}가지 {nb}, 「부조화 수치」가 가득 찼을 때의 {tb}, {josa(un, SUBJ)} 있으며 피해는 8개 항목의 곱이다.'}[lang]
     resp, boon = term_name(131112, lang), term_name(131111, lang)
     caveat = {EN: f'{resp} does not take effect in Co-op Mode, and only Resonators who can trigger {resp} gain {boon}.',
               TW: f'{resp}在多人遊戲中不會生效，而且只有能{resp}的角色才能獲得{boon}。',
@@ -1152,10 +1153,12 @@ def combat_page(lang):
             parts.append(f'### {cell(term_name(i, lang))}')
             parts.append(quote_block(GLOSSARY[i]['text'], lang))
     names = [term_name(sec[0], x) for x in LANGS for sec in COMBAT]
-    extra = ['Negative Status', 'Tune Break', 'Off-Tune Level', 'Unison', 'Electro Flare', 'Electro Rage']
+    extra = ['Negative Status', 'Tune Break', 'Off-Tune Level', 'Unison', 'Electro Flare', 'Electro Rage',
+             'Damage formula', 'Damage calculation', '傷害公式', '伤害公式', '傷害乘區', '伤害乘区', 'ダメージ計算式', '피해 공식', '데미지 공식']
+    parts.append(damage.sections(lang))
     fm = {'title': COMBAT_TITLE[lang], 'description': desc, 'appliesTo': applies(lang, 'terms'), 'caveat': caveat,
           'aliases': aliases_of([COMBAT_TITLE[x] for x in LANGS] + names + extra, COMBAT_TITLE[lang]),
-          'sources': client_sources(lang)}
+          'sources': client_sources(lang) + damage.sources(PIN['commit'], f"{PIN['game_version']} ({PIN['res_version']})")}
     body = '\n\n'.join(parts)
     order = [i for sec in COMBAT for i in (sec[0],) + sec[2]]
     for i, h in zip(order, [h for h in headings(body) if h[0] in (2, 3)]):
