@@ -51,6 +51,10 @@ sources:
     url: https://arca.live/b/wutheringwaves/106048841
   - title: "鸣潮伤害计算 (Bilibili, 四川干部网络学院, 2024-08-07)"
     url: https://www.bilibili.com/opus/962594792024309830
+  - title: "伤害公式计算和声骸词条优先级选择, hits measured in the game (GameKee, 小鹿搬笔, 2024-06-06)"
+    url: https://www.gamekee.com/mc/624204.html
+  - title: "关于鸣潮的爆伤，实测有发现, a hit with and without a critical hit (TapTap, 炖土豆, 2024-06-02)"
+    url: https://www.taptap.cn/moment/546243692617271469
 ---
 
 ## Negative Status
@@ -187,18 +191,18 @@ Damage = stat × skill multiplier × DMG Bonus × DMG Amplification × critical 
 
 Bonuses in the same factor add up; different factors multiply.[^test] The formula holds for skill hits that scale with ATK, HP or DEF and have no increase to total DMG.
 
-"Client formula" is the calculation players took from the game client; "player test" is a relation players found from hits in the game.
+"Client formula" is the calculation players took from the game client; "player test" is a relation players found from hits in the game; "guide" is a formula a player gives without a test. All three date from 2024.
 
 | Factor | Calculation | Basis |
 | --- | --- | --- |
 | Stat | ATK = (Resonator ATK + weapon ATK) × (1 + ATK% bonuses) + flat ATK. Most skills scale with ATK, some with HP or DEF, as the skill text says | Player test[^test]; the stat a skill uses is game text |
-| Skill multiplier | Multiplier in the skill text × (1 + multiplier increase): 100% increased by 120% is 220% | Player test[^test][^zones] |
-| DMG Bonus | 1 + DMG Bonus of the attribute + DMG Bonus of the skill type + bonus to all DMG | Client formula[^client] |
-| DMG Amplification | 1 + the Amplification that applies, such as the 15% from Verina's Outro Skill | Player test[^test][^zones]; the 15% is game text |
-| Critical hit | 1 without a critical hit, Crit. DMG with one. Average over many hits: 1 + Crit. Rate × (Crit. DMG − 1) | Game text |
-| DEF | (800 + 8 × Resonator level) ÷ [800 + 8 × Resonator level + enemy DEF × (1 − DEF ignored)] | Client formula[^client] |
-| RES | One of three formulas, by the enemy's RES to the attribute | Client formula[^client] |
-| DMG reduction | 1 − the enemy's DMG reduction; 1 without any | Client formula[^client] |
+| Skill multiplier | Multiplier in the skill text × (1 + multiplier increase): 100% increased by 120% is 220% | Player test[^test]; guide[^zones] |
+| DMG Bonus | 1 + DMG Bonus of the attribute + DMG Bonus of the skill type + bonus to all DMG | Client formula[^client]; player test[^measured] |
+| DMG Amplification | 1 + the Amplification that applies, such as the 15% from Verina's Outro Skill | Player test[^test]; guide[^zones]; the 15% is game text |
+| Critical hit | 1 without a critical hit, Crit. DMG with one. Average over many hits: 1 + Crit. Rate × (Crit. DMG − 1) | Game text; player test[^crit] |
+| DEF | (800 + 8 × Resonator level) ÷ [800 + 8 × Resonator level + enemy DEF × (1 − DEF ignored)] | Client formula[^client]; player test[^measured] |
+| RES | One of three formulas, by the enemy's RES to the attribute | Client formula[^client]; at 10% and 40% RES, player test[^measured] |
+| DMG reduction | (1 − the enemy's reduction of all DMG) × (1 − its reduction of DMG of the attribute); 1 without any | Client formula[^client] |
 
 - Every Resonator has a base Crit. Rate of 5% and a base Crit. DMG of 150% (game data).
 - A hit gains only the bonuses of its own attribute and skill type. Where the type differs from the skill, the skill text names it, such as "considered Resonance Skill DMG" (game text).
@@ -206,7 +210,7 @@ Bonuses in the same factor add up; different factors multiply.[^test] The formul
 
 ### DEF factor
 
-Enemy DEF = base DEF × [1 + 1% × (enemy level − 1)]. Most enemies have a base DEF of 800; Version 4.0 also has enemies with 1,600 and with 0 (game data). The higher the Defense Level shown when combat starts or through the Sensor, the higher the DEF (game text).
+Enemy DEF = base DEF × [1 + 1% × (enemy level − 1)]. Most enemies have a base DEF of 800, a few 1,600 (game data). The higher the Defense Level shown when combat starts or through the Sensor, the higher the DEF (game text).
 
 | Enemy level, attacker at level 90 | Base DEF 800 | Base DEF 800, 20% of DEF ignored | Base DEF 1,600 |
 | --- | --- | --- | --- |
@@ -215,7 +219,7 @@ Enemy DEF = base DEF × [1 + 1% × (enemy level − 1)]. Most enemies have a bas
 | 100 | 48.8% | 54.4% | 32.3% |
 | 120 | 46.5% | 52.0% | 30.3% |
 
-Against a base DEF of 800, enemy DEF is 792 + 8 × enemy level and the factor equals (100 + Resonator level) ÷ (199 + Resonator level + enemy level).[^test]
+Against a base DEF of 800, enemy DEF is 792 + 8 × enemy level and the factor equals (100 + Resonator level) ÷ (199 + Resonator level + enemy level).[^test] 四川干部网络学院's guide multiplies the whole denominator by (1 − DEF ignored) instead, which gives 62.7% rather than 55.7% at level 90 against level 90 with 20% ignored.[^zones]
 
 ### RES factor
 
@@ -229,9 +233,26 @@ The RES an attack ignores is subtracted from the enemy's RES to its attribute, a
 
 Enemies mostly have 10% or 20% RES to each attribute, and 40% or 60% to an attribute they resist more, up to 100% (game data).
 
-### Worked example
+### Hits measured in the game
 
-[Jiyan](/resonators/jiyan/) at level 90 with [Verdant Summit](/weapons/broadblades/) at level 90 hits a level 90 enemy (base DEF 800, 10% Aero RES) once with Resonance Skill Windqueller at skill level 10. Assumed bonuses: 100% ATK, 350 flat ATK, 60% Aero DMG Bonus, 20% Resonance Skill DMG Bonus, 15% DMG Amplification, 60% Crit. Rate and 200% Crit. DMG.
+[Jianxin](/resonators/jianxin/) at level 60 hits enemies with Stage 1 of the Normal Attack Fengyiquan at skill level 1 (34.94%), with 1,467 ATK, 40% Aero DMG Bonus and 18% Basic Attack DMG Bonus: 1,467 × 34.94% × (1 + 40% + 18%) = 809.86, then × DEF × RES.[^measured] Enemy base DEF is taken as 800, and Aero RES as 10%, or 40% for enemies with increased Aero RES.
+
+| Enemy level | Aero RES | DEF | Computed | In the game |
+| --- | --- | --- | --- | --- |
+| 51 | 10% | 0.5161 | 376.19 | 377 |
+| 52 | 10% | 0.5145 | 374.98 | 375 |
+| 53 | 10% | 0.5128 | 373.78 | 374 |
+| 54 | 10% | 0.5112 | 372.59 | 373 |
+| 55 | 10% | 0.5096 | 371.40 | 372 |
+| 56 | 10% | 0.5079 | 370.22 | 371 |
+| 52 | 40% | 0.5145 | 249.99 | 250 |
+| 54 | 40% | 0.5112 | 248.39 | 249 |
+
+All eight damage numbers equal the computed value rounded up to a whole number.[^measured] None of these hits is critical, has DMG Amplification or ignores DEF or RES.
+
+### Computed example
+
+[Jiyan](/resonators/jiyan/) at level 90 with [Verdant Summit](/weapons/broadblades/) at level 90 hits a level 90 enemy (base DEF 800, 10% Aero RES) once with Resonance Skill Windqueller at skill level 10. Assumed bonuses: 100% ATK, 350 flat ATK, 60% Aero DMG Bonus, 20% Resonance Skill DMG Bonus, 15% DMG Amplification, 60% Crit. Rate and 200% Crit. DMG. Every result below is computed with the formula; none is a damage number read in the game.
 
 | Step | Calculation | Result |
 | --- | --- | --- |
@@ -248,3 +269,5 @@ Enemies mostly have 10% or 20% RES to each attribute, and 40% or 60% to an attri
 [^client]: [명조 데미지 계산식, taken from the game client (arca.live, 캐로다, 2024-06-09)](https://arca.live/b/wutheringwaves/108274181)
 [^test]: [중국 테스트 기반 데미지 공식, from Chinese tests of the second closed beta (arca.live, Silmupuu, 2024-05-14)](https://arca.live/b/wutheringwaves/106048841)
 [^zones]: [鸣潮伤害计算 (Bilibili, 四川干部网络学院, 2024-08-07)](https://www.bilibili.com/opus/962594792024309830)
+[^measured]: [伤害公式计算和声骸词条优先级选择, hits measured in the game (GameKee, 小鹿搬笔, 2024-06-06)](https://www.gamekee.com/mc/624204.html)
+[^crit]: [关于鸣潮的爆伤，实测有发现, a hit with and without a critical hit (TapTap, 炖土豆, 2024-06-02)](https://www.taptap.cn/moment/546243692617271469)

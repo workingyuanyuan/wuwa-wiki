@@ -7,10 +7,12 @@ the growth of an enemy's DEF by level (`property/monsterpropertygrowth`, CurveId
 RES to the seven kinds of damage of the enemies' rows (`property/baseproperty`, rows with the RES columns in
 use), and that no hit of a Resonator has a random range (`damage/damage`, FluctuationLower and
 FluctuationUpper). The tables hold no formula: the zones, the DEF formula and the RES bands rest on the
-players' texts in SOURCES (SOURCES.md, "The damage formula"). Every number of the example is computed here.
+players' texts in SOURCES (SOURCES.md, "The damage formula"). Every number of the example is computed here; the measured
+hits are compared with the formula each time the page is written, and a hit that no longer agrees stops it.
 """
 import collections
 import json
+import math
 import sys
 from pathlib import Path
 
@@ -53,11 +55,13 @@ def build_records():
 
 # ---------------------------------------------------------------- the example and the tables
 
-CLIENT, TEST, ZONES = '[^client]', '[^test]', '[^zones]'
+CLIENT, TEST, ZONES, MEASURED, CRIT = '[^client]', '[^test]', '[^zones]', '[^measured]', '[^crit]'
 NOTES = {
 	'client': ('명조 데미지 계산식, taken from the game client (arca.live, 캐로다, 2024-06-09)', 'https://arca.live/b/wutheringwaves/108274181'),
 	'test': ('중국 테스트 기반 데미지 공식, from Chinese tests of the second closed beta (arca.live, Silmupuu, 2024-05-14)', 'https://arca.live/b/wutheringwaves/106048841'),
 	'zones': ('鸣潮伤害计算 (Bilibili, 四川干部网络学院, 2024-08-07)', 'https://www.bilibili.com/opus/962594792024309830'),
+	'measured': ('伤害公式计算和声骸词条优先级选择, hits measured in the game (GameKee, 小鹿搬笔, 2024-06-06)', 'https://www.gamekee.com/mc/624204.html'),
+	'crit': ('关于鸣潮的爆伤，实测有发现, a hit with and without a critical hit (TapTap, 炖土豆, 2024-06-02)', 'https://www.taptap.cn/moment/546243692617271469'),
 }
 
 
@@ -92,9 +96,19 @@ ATK = (437 + 587) * 2 + 350
 HIT = 1.0636 * ATK
 DEF90 = def_zone(90, 90)
 PLAIN = HIT * 1.8 * 1.15 * DEF90 * 0.9
+# Jianxin's hits in the game (NOTES, measured): enemy level, Aero RES, damage shown.
+MHIT = 1467 * 0.3494 * 1.58
+MEASURED_HITS = [(51, .1, 377), (52, .1, 375), (53, .1, 374), (54, .1, 373), (55, .1, 372), (56, .1, 371), (52, .4, 250), (54, .4, 249)]
+MEASURED_ROWS = []
+for _level, _res, _shown in MEASURED_HITS:
+	_damage = MHIT * def_zone(60, _level) * res_zone(_res)
+	if math.ceil(_damage) != _shown:
+		raise SystemExit(f'damage.py: the formula gives {_damage:.2f} for a measured hit of {_shown}')
+	MEASURED_ROWS.append([str(_level), f'{_res * 100:.0f}%', f'{def_zone(60, _level):.4f}', f'{_damage:.2f}', str(_shown)])
 FILL = {
 	'atk': num(ATK), 'hit': num(HIT), 'def': f'{DEF90:.6f}', 'plain': num(PLAIN), 'crit': num(PLAIN * 2), 'mean': num(PLAIN * 1.6),
-	'c': CLIENT, 't': TEST, 'z': ZONES,
+	'mhit': num(MHIT), 'ignok': pct(def_zone(90, 90, ignore=0.2)), 'ign': pct(DEF90 / 0.8),
+	'c': CLIENT, 't': TEST, 'z': ZONES, 'm': MEASURED, 'k': CRIT,
 }
 # A row of the DEF table: enemy level, then the zone for base DEF 800, 800 with 20% ignored, 1600.
 DEF_ROWS = [[str(e), pct(def_zone(90, e)), pct(def_zone(90, e, ignore=0.2)), pct(def_zone(90, e, 1600))] for e in (80, 90, 100, 120)]
@@ -117,6 +131,7 @@ def sections(lang):
 		f"### {x['defTitle']}", f(x['def']), table(x['defHead'], DEF_ROWS), f(x['defAfter']),
 		f"### {x['resTitle']}", f(x['res']),
 		table(x['resHead'], [[x['resBand'][k][0], x['resBand'][k][1], examples(v)] for k, v in RES_ROWS]), f(x['resAfter']),
+		f"### {x['testTitle']}", f(x['test']), table(x['testHead'], MEASURED_ROWS), f(x['testAfter']),
 		f"### {x['exTitle']}", f(x['ex']), table(x['exHead'], [[f(c) for c in r] for r in x['exRows']]),
 		'\n'.join(f'[^{k}]: [{t}]({u})' for k, (t, u) in NOTES.items())]
 	return '\n\n'.join(parts)
