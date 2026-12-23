@@ -1,7 +1,7 @@
 ---
 title: "佩槍"
-description: "佩槍類武器共有 23 把，其中五星 9 把。"
-appliesTo: "《鳴潮》國際服，3.8 版；數值與效果文字出自遊戲客戶端 3.8.0（資源 3.8.9）"
+description: "佩槍類武器共有 24 把，其中五星 10 把。"
+appliesTo: "《鳴潮》國際服，4.0 版；數值與效果文字出自遊戲客戶端 4.0.0（資源 4.0.8）"
 caveat: "數值依遊戲的顯示方式：固定值無條件捨去，百分比只取到小數點後一位。"
 lastVerified: 2026-12-08
 aliases:
@@ -28,10 +28,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/4819
   - title: "Version 3.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.3 版本更新說明"
@@ -50,6 +52,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4788
   - title: "3.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "2.0 版本更新说明"
@@ -66,6 +70,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/4826
   - title: "3.8 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5779
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.3アップデート内容"
@@ -84,6 +90,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4821
   - title: "バージョン3.8アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.3 버전 업데이트 내용"
@@ -102,6 +110,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
   - title: "3.8 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 ## 五星
@@ -117,6 +127,7 @@ sources:
 | 蜃影 | 47 → 587 | 暴擊傷害 | 10.8% → 48.6% | 3.4 |
 | 碎骨 | 40 → 500 | 暴擊傷害 | 16.0% → 72.0% | 3.4 |
 | 安魂 | 33 → 412 | 共鳴效率 | 17.1% → 77.0% | 3.8 |
+| 喵嗚 | 33 → 412 | 共鳴效率 | 17.1% → 77.0% | 4.0 |
 
 ### 停駐之煙
 
@@ -207,6 +218,16 @@ sources:
 諧振 5 階：
 
 > 生命值提升24%。施放共鳴解放時，回復16點協奏能量，每20秒可觸發1次。重擊造成治療時，隊伍中的角色獲得【落夢歸魂】狀態，持續30秒。【落夢歸魂】持續期間，若該角色獲得同奏或響應同奏，該角色攻擊提升32%，持續30秒，【落夢歸魂】持續時間結束時移除該效果。重擊造成治療時，隊伍中的登場角色獲得48%聲骸技能傷害加成，持續30秒。同名效果之間不可疊加。
+
+### 喵嗚
+
+舊夢承光，諧振 1 階：
+
+> 生命提升12%。施放共鳴解放時，回復自身8點協奏能量，每20秒可觸發1次。每次扣除自身至少10%生命上限的生命時，使自身獲得【殘耀】，持續10秒，最多疊加3層。擁有3層【殘耀】時，消耗所有【殘耀】，使附近隊伍中所有角色攻擊提升20%，持續30秒。同名效果之間不可疊加。
+
+諧振 5 階：
+
+> 生命提升24%。施放共鳴解放時，回復自身16點協奏能量，每20秒可觸發1次。每次扣除自身至少10%生命上限的生命時，使自身獲得【殘耀】，持續10秒，最多疊加3層。擁有3層【殘耀】時，消耗所有【殘耀】，使附近隊伍中所有角色攻擊提升40%，持續30秒。同名效果之間不可疊加。
 
 ## 四星
 

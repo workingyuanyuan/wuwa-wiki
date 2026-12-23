@@ -1,7 +1,7 @@
 ---
 title: "Main Quests"
-description: "The Main Quests are the main story of Wuthering Waves, told in chapters and acts from Version 1.0 to 3.8."
-appliesTo: "Wuthering Waves global service, version 3.8; story text from the game client 3.8.0 (resources 3.8.9), in the order of the in-game story review"
+description: "The Main Quests are the main story of Wuthering Waves, told in chapters and acts from Version 1.0 to 4.0."
+appliesTo: "Wuthering Waves global service, version 4.0; story text from the game client 4.0.0 (resources 4.0.8), in the order of the in-game story review"
 caveat: "The player names the Rover; the story's lines write the name as Rover."
 lastVerified: 2026-12-08
 aliases:
@@ -59,10 +59,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
   - title: "Version 3.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -107,6 +109,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
   - title: "3.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -149,6 +153,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5569
   - title: "3.8 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5779
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -193,6 +199,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
   - title: "バージョン3.8アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -237,6 +245,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
   - title: "3.8 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | Chapter | Name | Acts | Versions | Act titles |
@@ -245,6 +255,7 @@ sources:
 | Chapter II | [Even When Divinity Remains Silent](/story/chapter-2/) | 15 | 2.0 to 2.8 | Through the Sea Thou Break, The Sacred Breeze So Often Breathes, Veils Off in Sun or Shadow, What Yesterday Wept, Today Doth Sing, The Maiden, The Defier, The Death Crier, Shadow of Glory, Flames of Heart, Dreamcatchers in the Secret Gardens, Rust, Sword and the Sun, By Sun's Burning Hand, By Moon's Fated Light, The Bygone Shall Always Return, Dawn Breaks on Dark Tides, Stagnant Dawn on Wastelands, Flowing Starlight in the Iris |
 | Chapter III | [To the Stars Yet to Shine](/story/chapter-3/) | 9 | 3.0 to 3.4 | When the Unknown Thrums, What Burns Beneath Frostlands, Ode to the Second Sunrise, The Star That Voyages Far, Gold Suspended in Shadows, Wishes in the Bell, Starlights from Yesterdays, Beneath a Melting Night Sky, We Choose the Sky |
 | Chapter IV | [Rebirth From the Depths](/story/chapter-4/) | 7 | 3.5 to 3.8 | The Wind Before the Storm, Xuanling Sings, Storm Quelled, The Chant of Unseen Ties, Song of the Heart Sword, The Nethermancer's Requiem, Simulacrum of the Heart, A Bouquet for Tomorrow |
+| Chapter V | [Old Days Rekindled at Dusk](/story/chapter-5/) | — | 4.0 | Rustbone's Plaint |
 
 ## Companion Stories
 

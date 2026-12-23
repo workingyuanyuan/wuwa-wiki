@@ -1,7 +1,7 @@
 ---
 title: "突破素材"
-description: "突破素材は37種で、共鳴者61人と武器0種が使う。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。素材とその使い道、入手経路はゲームクライアント3.8.0（リソース3.8.9）のものである"
+description: "突破素材は39種で、共鳴者63人と武器0種が使う。"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。素材とその使い道、入手経路はゲームクライアント4.0.0（リソース4.0.8）のものである"
 caveat: "ゲームクライアントは、一部の入手経路をゲーム内で開放される前から載せている。"
 lastVerified: 2026-12-08
 aliases:
@@ -55,10 +55,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
   - title: "Version 3.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -105,6 +107,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
   - title: "3.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -149,6 +153,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5569
   - title: "3.8 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5779
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -195,6 +201,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
   - title: "バージョン3.8アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -241,6 +249,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
   - title: "3.8 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | 名称 | 共鳴者 | 武器 | 入手経路 |
@@ -282,3 +292,5 @@ sources:
 | 想念華 | [心](/ja/resonators/hsin/) | — | 補給パックから獲得、群生地での採集で獲得、野外採取で獲得 |
 | 瘴痕の枯れ木 | [鎖暝](/ja/resonators/suoming/) | — | 補給パックから獲得、群生地での採集で獲得、野外採取で獲得 |
 | 夢まどろむ百合 | [リリー](/ja/resonators/lily/) | — | 補給パックから獲得、群生地での採集で獲得、野外採取で獲得 |
+| 「ブラッド・マロウ」 | [アンナ](/ja/resonators/anna/) | — | 補給パックから獲得、群生地での採集で獲得、野外採取で獲得 |
+| 「ラッキーゴールド」 | [ルシェル](/ja/resonators/lucielle/) | — | 補給パックから獲得、群生地での採集で獲得、野外採取で獲得 |

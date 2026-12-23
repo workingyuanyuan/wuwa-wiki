@@ -1,7 +1,7 @@
 ---
 title: "聲骸主要屬性"
 description: "聲骸的主要屬性是取自其 COST 清單的一項屬性，加上同 COST 聲骸皆有的一項屬性。"
-appliesTo: "《鳴潮》國際服，3.8 版；數值與效果文字出自遊戲客戶端 3.8.0（資源 3.8.9）"
+appliesTo: "《鳴潮》國際服，4.0 版；數值與效果文字出自遊戲客戶端 4.0.0（資源 4.0.8）"
 caveat: "主要屬性的數值是五星聲骸的數值；品質較低的聲骸，數值與等級上限都較低。"
 lastVerified: 2026-12-12
 aliases:
@@ -17,10 +17,10 @@ aliases:
   - "音骸 メインステータス"
   - "에코 주 속성"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 主要屬性

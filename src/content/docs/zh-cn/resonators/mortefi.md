@@ -1,7 +1,7 @@
 ---
 title: "莫特斐"
 description: "莫特斐是 4 星热熔共鸣者，使用佩枪，1.0 版本加入。"
-appliesTo: "《鸣潮》国际服，3.8 版本；技能文本与数值来自游戏客户端 3.8.0（资源 3.8.9）"
+appliesTo: "《鸣潮》国际服，4.0 版本；技能文本与数值来自游戏客户端 4.0.0（资源 4.0.8）"
 caveat: "莫特斐的共鸣链六个节点各消耗 1 个「莫特斐的回音频段」。"
 lastVerified: 2026-12-08
 effectiveDate: 2024-05-23
@@ -19,10 +19,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/748
   - title: "Convene notice: Prevail the Lasting Night"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/758
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "喚取公告：夜將寒色去"

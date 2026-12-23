@@ -1,7 +1,7 @@
 ---
 title: "COST 4 Echoes"
-description: "COST 4 Echoes are the 44 Echoes of the Overlord Class and Calamity Class."
-appliesTo: "Wuthering Waves global service, version 3.8; stats and effect text from the game client 3.8.0 (resources 3.8.9)"
+description: "COST 4 Echoes are the 46 Echoes of the Overlord Class and Calamity Class."
+appliesTo: "Wuthering Waves global service, version 4.0; stats and effect text from the game client 4.0.0 (resources 4.0.8)"
 caveat: "An Echo Skill has five levels, whose texts differ only in their numbers."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "COST4の音骸"
   - "COST 4 에코"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 | Name | Class | Sonata | Cooldown | Dropped by |
@@ -50,6 +50,8 @@ sources:
 | Reminiscence - Nightmare: Adam Smasher | Overlord Class | Shadow of Shattered Dreams | 20 s | [Nightmare: Adam Smasher](/enemies/overlord-class/) |
 | Myriad Snare: Rustfire Chassis | Overlord Class | Heart of Evil's Purge, Lamp of Nether Road | 20 s | [Myriad Snare: Rustfire Chassis](/enemies/overlord-class/) |
 | Calamity Effigy | Overlord Class | Heart of Evil's Purge, Lamp of Nether Road | 25 s | [Calamity Effigy](/enemies/overlord-class/) |
+| Ceto | Overlord Class | Vow for Tomorrow | 20 s | [Ceto](/enemies/overlord-class/) |
+| Polemos | Overlord Class | Thorns of Ambition | 20 s | [Polemos](/enemies/overlord-class/) |
 | Dreamless | Calamity Class | Havoc Eclipse | 20 s | [Dreamless](/enemies/calamity-class/) |
 | Bell-Borne Geochelone | Calamity Class | Moonlit Clouds, Rejuvenating Glow | 20 s | [Bell-Borne Geochelone](/enemies/calamity-class/) |
 | Jué | Calamity Class | Celestial Light | 20 s | [Jué](/enemies/calamity-class/) |
@@ -594,6 +596,34 @@ Echo Skill, level 5:
 > Transform into Calamity Effigy to deal 405.00% Aero DMG.\
 > The Resonator with this Echo equipped in the main slot gains 10.00% Aero DMG Bonus, and additionally gains 10.00% Aero DMG Bonus for 15s when inflicting Tune Strain - Shifting on the target.\
 > CD: 25s
+
+### Ceto
+
+Echo Skill, level 1:
+
+> Summon Ceto to attack enemies, dealing 152.00% Spectro DMG.\
+> The Resonator with this Echo equipped in their main slot gains 12.00% Spectro DMG Bonus.\
+> CD: 20s
+
+Echo Skill, level 5:
+
+> Summon Ceto to attack enemies, dealing 273.60% Spectro DMG.\
+> The Resonator with this Echo equipped in their main slot gains 12.00% Spectro DMG Bonus.\
+> CD: 20s
+
+### Polemos
+
+Echo Skill, level 1:
+
+> Summon Polemos to attack enemies from the air, dealing 1 instance of 22.80% and 6 instances of 5.06% Fusion DMG, and then dive down to deal 98.80% Fusion DMG.\
+> Casting Outro Skill within 15s after summoning Polemos increases the incoming Resonator's ATK by 10.00% for 15s.\
+> CD: 20s
+
+Echo Skill, level 5:
+
+> Summon Polemos to attack enemies from the air, dealing 1 instance of 41.04% and 6 instances of 9.12% Fusion DMG, and then dive down to deal 177.84% Fusion DMG.\
+> Casting Outro Skill within 15s after summoning Polemos increases the incoming Resonator's ATK by 10.00% for 15s.\
+> CD: 20s
 
 ## Calamity Class
 

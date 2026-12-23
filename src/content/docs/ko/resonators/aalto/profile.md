@@ -1,7 +1,7 @@
 ---
 title: "알토 프로필"
 description: "알토의 캐릭터 프로필에는 스토리 5편, 소중한 물건 3개, 음성 64개가 있다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 프로필 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 프로필 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "중국어, 일본어, 한국어, 영어 음성마다 성우가 따로 있다."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "秋水的档案"
   - "アールトのプロフィール"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 캐릭터 프로필
@@ -44,7 +44,7 @@ sources:
 > 대상은 위장 변화를 잘하지만 종종 불안정한 상태를 나타내며 안개와 유사한 특성을 가지고 있다. 테스트 결론: 성질을 단정하기가 어렵다.
 >
 > 공명 스펙트럼 테스트 그래프는 알려진 안개 주파수 변동 범위에 가깝고 테스트 시 강력한 공진 반응을 가지며 공명 기원은 안개로 확인된다.\
-> 라벨 곡선 그래프 그래프에 수렴성이 없고 주기성이 뚜렷한 것으로 보아 선천성 공명자로 판단된다.
+> 라벨 곡선 그래프 그래프에 수렴성이 없고 주기성이 뚜렷한 것으로 보아 선천형 공명자로 판단된다.
 >
 > 연구원의 메모: 위의 리포트에 언급한 바와 같이 대상의 성격이 둥글둥글하며 위장 실력이 뛰어나 자체 진술 내용의 신빙성을 따져봐야 한다.\
 > 메모 옆의 메모: 정보 상인은 정직함을 가장 중요시는 바 알토 본인의 증언과 자술 내용의 진실성 확률은 100%로 판단된다
@@ -452,7 +452,7 @@ sources:
 > 스콧 · 라벨 박사가 개발한 공명자 상태 검사법으로, 「라벨 측정법」이라고 약칭한다.\
 > 이 검사법은 안전성, 안정성, 편이성이 높아 여러 지역에서 널리 사용되고 있다
 
-### 선천성 공명자
+### 선천형 공명자
 
 > 태어날 때부터 공명 어빌리티를 지닌 공명자
 

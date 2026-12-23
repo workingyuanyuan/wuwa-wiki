@@ -1,7 +1,7 @@
 ---
 title: "怒濤級敵人"
-description: "怒濤級敵人共 32 種，每種都會掉落聲骸。"
-appliesTo: "《鳴潮》國際服，3.8 版；敵人、屬性與掉落出自遊戲客戶端 3.8.0（資源 3.8.9）"
+description: "怒濤級敵人共 34 種，每種都會掉落聲骸。"
+appliesTo: "《鳴潮》國際服，4.0 版；敵人、屬性與掉落出自遊戲客戶端 4.0.0（資源 4.0.8）"
 caveat: "屬性欄是敵人自身的屬性，不是它的抗性。"
 lastVerified: 2026-12-08
 aliases:
@@ -39,10 +39,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
   - title: "Version 3.6 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5357
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "《寰宇人類注疏：威脅集錄》——萬囮牢·朽軀"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5166
   - title: "《寰宇人類注疏：威脅集錄》——天傀劫煞"
@@ -71,6 +73,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
   - title: "3.6 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5340
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "2.0 版本更新说明"
@@ -93,6 +97,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5110
   - title: "3.6 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5354
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.3アップデート内容"
@@ -117,6 +123,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "バージョン3.6アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5356
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.3 버전 업데이트 내용"
@@ -141,6 +149,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "3.6 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5358
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | 名稱 | 屬性 | 掉落聲骸 | 合鳴 | 抗性提高（敵人公告） | 挑戰獲得材料 |
@@ -177,3 +187,5 @@ sources:
 | 夢魘亞當·碎骨 | 物理 | [共鳴迴響·夢魘亞當·碎骨](/zh-tw/echoes/cost-4/#共鳴迴響夢魘亞當碎骨) | [碎夢亡鬼之魘](/zh-tw/sonatas/#碎夢亡鬼之魘) | — | [夢魘燼樞](/zh-tw/materials/resonator-ascension-materials/) |
 | 萬囮牢·朽軀 | 熱熔 | [萬囮牢·朽軀](/zh-tw/echoes/cost-4/#萬囮牢朽軀) | [清邪蕩煞之心](/zh-tw/sonatas/#清邪蕩煞之心)、[冥途夜行之燈](/zh-tw/sonatas/#冥途夜行之燈) | 熱熔 | [孤焰酬義](/zh-tw/materials/resonator-ascension-materials/) |
 | 天傀劫煞 | 氣動 | [天傀劫煞](/zh-tw/echoes/cost-4/#天傀劫煞) | [清邪蕩煞之心](/zh-tw/sonatas/#清邪蕩煞之心)、[冥途夜行之燈](/zh-tw/sonatas/#冥途夜行之燈) | 氣動 | [贗仙的嗟嘆](/zh-tw/materials/resonator-ascension-materials/) |
+| 刻托 | 衍射 | [刻托](/zh-tw/echoes/cost-4/#刻托) | [心懷明日之誓](/zh-tw/sonatas/#心懷明日之誓) | — | [掙開牢籠的鱗蛻](/zh-tw/materials/resonator-ascension-materials/) |
+| 波萊莫斯 | 湮滅 | [波萊莫斯](/zh-tw/echoes/cost-4/#波萊莫斯) | [血棘權欲之路](/zh-tw/sonatas/#血棘權欲之路) | — | [緘默的鐵心](/zh-tw/materials/resonator-ascension-materials/) |

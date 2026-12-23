@@ -1,7 +1,7 @@
 ---
 title: "仇遠"
 description: "仇遠是 5 星氣動共鳴者，使用迅刀，2.7 版加入。"
-appliesTo: "《鳴潮》國際服，3.8 版；技能文字與數值出自遊戲客戶端 3.8.0（資源 3.8.9）"
+appliesTo: "《鳴潮》國際服，4.0 版；技能文字與數值出自遊戲客戶端 4.0.0（資源 4.0.8）"
 caveat: "仇遠在開放期間固定的活動喚取中取得；新手自選喚取不提供仇遠。"
 lastVerified: 2026-12-08
 effectiveDate: 2025-10-30
@@ -19,10 +19,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/3412
   - title: "Convene notice: Wanderer Knows No Far and Near"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/3494
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "2.7 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3407
   - title: "喚取公告：倦客不知身近遠"

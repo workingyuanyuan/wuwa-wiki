@@ -50,8 +50,10 @@ LAUNCH = '2330710a54711f6391b18d58166728a50605bf95'
 # name, or None: no Data Bank row of that name, so the path is kept only as a place is, unlinked).
 BOSS_NAMES = {
     '歲主「角」': '角',  # the Sentinel's title in front of the name
-    '傷痕': None,
-    '芬萊克·異海歸途': '芬萊克',  # the challenge's name for Fenrico (echo 共鳴迴響·芬萊克)  # the weekly challenge; the Data Bank lists only 傷痕·異生夢魘 and 傷痕·光暗逆位, which the path does not name
+    '傷痕': None,  # the weekly challenge; the Data Bank lists only 傷痕·異生夢魘 and 傷痕·光暗逆位, which the path does not name
+    '芬萊克·異海歸途': '芬萊克',  # the challenge's name for Fenrico (echo 共鳴迴響·芬萊克)
+    '迷惘之獸·刻托': '刻托',  # paths 242000, the boss challenge's name for Ceto
+    '遺恨的葬列·波萊莫斯': '波萊莫斯',  # path 241000, the boss challenge's name for Polemos
 }
 
 

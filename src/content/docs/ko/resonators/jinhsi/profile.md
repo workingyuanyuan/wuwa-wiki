@@ -1,7 +1,7 @@
 ---
 title: "금희 프로필"
 description: "금희의 캐릭터 프로필에는 스토리 5편, 소중한 물건 3개, 음성 75개가 있다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 프로필 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 프로필 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "중국어, 일본어, 한국어, 영어 음성마다 성우가 따로 있다."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "今汐的档案"
   - "今汐のプロフィール"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 캐릭터 프로필
@@ -43,7 +43,7 @@ sources:
 > 대상은 은은한 하늘빛을 모아 수호신을 닮은 빛으로 만들 수 있다. 테스트 결과 이 빛은 수호신과 비슷한 힘을 가지고 있음이 확인되었다.\
 > 관찰 결과, 대상의 공명 어빌리티는 보기 드문 성장성을 가지고 있으며, 최상의 상태로 성장하면 시간을 되돌릴 수 있다.\
 > 공명 스펙트럼 테스트 그래프는 수호신 주파수의 변동 구간에 가깝고 테스트 시 강력한 공진 반응을 나타내지만 수호신의 특수성으로 인하여 정확한 공명 기원을 파악할 수 없다.\
-> 라벨 곡선 그래프는 수렴성이 없고 주기적 특성을 보이는 것으로 보아 선천성 공명자로 판단된다
+> 라벨 곡선 그래프는 수렴성이 없고 주기적 특성을 보이는 것으로 보아 선천형 공명자로 판단된다
 
 ## 오버클럭 리포트
 
@@ -534,7 +534,7 @@ sources:
 > 스콧 · 라벨 박사가 개발한 공명자 상태 검사법으로, 「라벨 측정법」이라고 약칭한다.\
 > 이 검사법은 안전성, 안정성, 편이성이 높아 여러 지역에서 널리 사용되고 있다
 
-### 선천성 공명자
+### 선천형 공명자
 
 > 태어날 때부터 공명 어빌리티를 지닌 공명자
 

@@ -1,7 +1,7 @@
 ---
 title: "승소산에서 울렸던 경칩 소리"
 description: "승소산에서 울렸던 경칩 소리는 조수 임무 제1장 · 제7막에 해당하며, 임무 7개로 이루어져 있고 1.1 버전에 추가되었다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스토리 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이며 게임 내 스토리 회상 순서를 따른다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 스토리 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이며 게임 내 스토리 회상 순서를 따른다"
 caveat: "방랑자의 이름은 플레이어가 정하며, 대사에서는 「방랑자」로 쓴다. 일부 대사는 방랑자의 성별에 따라 다르다."
 lastVerified: 2026-12-08
 effectiveDate: 2024-06-28
@@ -18,10 +18,10 @@ aliases:
 sources:
   - title: "Version 1.1 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/996
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "1.1 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/995
   - title: "1.1 版本更新说明"
@@ -37,7 +37,7 @@ sources:
 | 장 | 과거보다 더욱 빛나는 금주 |
 | 막 | 제1장 · 제7막 |
 | 임무 | [꿈속의 파편](/ko/story/chapter-1/thaw-of-eons/#꿈속의-파편), [승소산에 가는 길](/ko/story/chapter-1/thaw-of-eons/#승소산에-가는-길), [고천관](/ko/story/chapter-1/thaw-of-eons/#고천관), [순례의 길](/ko/story/chapter-1/thaw-of-eons/#순례의-길), [용의 안식처](/ko/story/chapter-1/thaw-of-eons/#용의-안식처), [시간 흐름의 주인](/ko/story/chapter-1/thaw-of-eons/#시간-흐름의-주인), [눈보라 그칠 무렵](/ko/story/chapter-1/thaw-of-eons/#눈보라-그칠-무렵) |
-| 화자 | 아브, 방랑자, 구사, 길상, [산화](/ko/resonators/sanhua/), ??, [장리](/ko/resonators/changli/), 신이, [금희](/ko/resonators/jinhsi/), 신중한 위병, 병모, 서생, 향빈, 복 할아버지, 명진, 우찬, 1호 연기자, 「용의 별자리」, 이야기꾼, [플로로](/ko/resonators/phrolova/) |
+| 화자 | 아브, 방랑자, 구사, 길상, [산화](/ko/resonators/sanhua/), ???, [장리](/ko/resonators/changli/), 신이, [금희](/ko/resonators/jinhsi/), 신중한 위병, 병모, 서생, 향빈, 복 할아버지, 명진, 우찬, 1호 연기자, 「용의 별자리」, 이야기꾼, [플로로](/ko/resonators/phrolova/) |
 | 추가 버전 | [1.1](/ko/versions/1-1/) (2024-06-28) |
 | 이전 막 | [멀리 날아가는 군기 · 하](/ko/story/chapter-1/grand-warstorm-part-ii/) |
 | 다음 막 | [해안의 끝을 찾아서](/ko/story/chapter-1/to-the-shore-s-end/) |
@@ -365,21 +365,21 @@ sources:
 
 ### 나루터로 이동하세요
 
-> **??**: 비를 피하고 있는 건가요?
+> **???**: 비를 피하고 있는 건가요?
 
 선택지:
 
 > - 아니요, 사람을 기다리고 있어요
->   - **??**: 저도 마침 사람을 기다리고 있었어요, 방랑자
+>   - **???**: 저도 마침 사람을 기다리고 있었어요, 방랑자
 > - 고마워요
->   - **??**: 고마워할 필요 없어요. 저희는 동반자가 될 테니까요, 방랑자
+>   - **???**: 고마워할 필요 없어요. 저희는 동반자가 될 테니까요, 방랑자
 
 선택지:
 
 > - 누구?
 > - 「안내인」 인가요?
 
-> **??**: 「안내인」이죠. 장리라고 해요
+> **???**: 「안내인」이죠. 장리라고 해요
 >
 > **장리**: 이번 비는 금방 그치겠지만, 그래도 빗속을 걷겠군요
 >
@@ -881,7 +881,7 @@ sources:
 
 > **신중한 위병**: 멈춰! 어디서 온 거냐!
 >
-> **??**: 잠깐!
+> **???**: 잠깐!
 >
 > **신중한 위병**: 신이 대인...
 >

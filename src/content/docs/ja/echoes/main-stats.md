@@ -1,7 +1,7 @@
 ---
 title: "音骸のメインステ"
 description: "音骸のメインステは、COSTごとの一覧から1つと、同じCOSTの音骸すべてに付く1つである。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。数値と効果のテキストはゲームクライアント3.8.0（リソース3.8.9）のものである"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。数値と効果のテキストはゲームクライアント4.0.0（リソース4.0.8）のものである"
 caveat: "メインステの数値は星5の音骸のもので、品質の低い音骸は数値もレベル上限も低い。"
 lastVerified: 2026-12-12
 aliases:
@@ -17,10 +17,10 @@ aliases:
   - "音骸 メインステータス"
   - "에코 주 속성"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## メインステ

@@ -1,7 +1,7 @@
 ---
 title: "景燃"
 description: "景燃是 5 星熱熔共鳴者，使用長刃，3.6 版加入。"
-appliesTo: "《鳴潮》國際服，3.8 版；技能文字與數值出自遊戲客戶端 3.8.0（資源 3.8.9）"
+appliesTo: "《鳴潮》國際服，4.0 版；技能文字與數值出自遊戲客戶端 4.0.0（資源 4.0.8）"
 caveat: "景燃的共鳴鏈六個節點各消耗 1 個「景燃的回音頻段」。"
 lastVerified: 2026-12-08
 effectiveDate: 2026-08-20
@@ -16,10 +16,10 @@ art:
 sources:
   - title: "Version 3.6 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5357
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "3.6 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5340
   - title: "3.6 版本更新说明"

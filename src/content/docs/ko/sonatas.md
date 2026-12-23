@@ -1,7 +1,7 @@
 ---
 title: "화음 이펙트"
-description: "『명조: 워더링 웨이브』의 화음은 37종이며, 그중 31종은 2세트와 5세트 효과가 있다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 수치와 효과 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+description: "『명조: 워더링 웨이브』의 화음은 39종이며, 그중 33종은 2세트와 5세트 효과가 있다."
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 수치와 효과 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "모든 화음에 2세트와 5세트 효과가 있는 것은 아니다. 1종은 1세트 효과만, 5종은 3세트 효과만 있다."
 lastVerified: 2026-12-08
 aliases:
@@ -13,10 +13,10 @@ aliases:
   - "Echo sets"
 tableOfContents: false
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 야밤의 서리
@@ -445,3 +445,27 @@ sources:
 > 캐릭터가 파티원 치료 시, 파티 내 캐릭터의 공격력이 10% 증가되고, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다. 해당 효과 지속 기간 동안, 캐릭터가 합일을 획득하거나 합일에 대응할 시, 공격력이 추가로 15% 증가된다
 
 이 화음을 가진 에코: [천괴중루](/ko/echoes/cost-4/#천괴중루), [순소창위(巡霄槍衛)](/ko/echoes/cost-3/#순소창위巡霄槍衛), [해형살](/ko/echoes/cost-3/#해형살), [심월 인형 · 노(怒)](/ko/echoes/cost-1/#심월-인형--노怒), [심월 인형 · 사(思)](/ko/echoes/cost-1/#심월-인형--사思), [심월 인형 · 비(悲)](/ko/echoes/cost-1/#심월-인형--비悲), [심월 인형 · 공(恐)](/ko/echoes/cost-1/#심월-인형--공恐)
+
+## 욕망의 핏빛 가시관
+
+2세트 효과:
+
+> 용융 피해가 10% 증가된다
+
+5세트 효과:
+
+> 캐릭터가 자신에게 치료를 제공할 시, 「휴전」을 획득하고, 10초간 지속된다. 캐릭터가 적에게 「조화 유지 · 이탈」 추가 시, 자신은 「탐욕」을 획득하고, 10초간 지속된다. 자신이 「휴전」과 「탐욕」을 동시에 보유할 시, 반주 스킬을 발동한 후 「휴전」과 「탐욕」이 제거되고, 다음 변주 스킬로 등장하는 캐릭터의 공격력을 40% 증가시키고, 15초간 지속된다. 다른 캐릭터로 전환하면 해당 효과는 즉시 종료된다
+
+이 화음을 가진 에코: [폴레모스](/ko/echoes/cost-4/#폴레모스), [렉본 사이렌](/ko/echoes/cost-3/#렉본-사이렌), [렉 샤크 · 폭파](/ko/echoes/cost-3/#렉-샤크--폭파), [렉 샤크 · 질주](/ko/echoes/cost-3/#렉-샤크--질주), [아이언 로어](/ko/echoes/cost-3/#아이언-로어), [아이바르V2 · 폭파](/ko/echoes/cost-3/#아이바르v2--폭파), [미라벨 MBD-01](/ko/echoes/cost-1/#미라벨-mbd-01), [떠도는 광부 · 파손](/ko/echoes/cost-1/#떠도는-광부--파손), [R8-DIO LDR600 · 파손](/ko/echoes/cost-1/#r8-dio-ldr600--파손), [부미 주미](/ko/echoes/cost-1/#부미-주미), [미라벨 MBD-01 · 파손](/ko/echoes/cost-1/#미라벨-mbd-01--파손)
+
+## 내일을 품은 맹세
+
+2세트 효과:
+
+> 치료 효과가 10% 증가된다
+
+5세트 효과:
+
+> 캐릭터가 파티원 치료 시, 자신이 「해 질 무렵」을 획득하며, 3초간 지속된다. 자신의 HP를 차감할 때마다 「동틀 무렵」을 획득하며, 3초간 지속된다. 자신이 「해 질 무렵」과 「동틀 무렵」을 동시에 보유 시, 「해 질 무렵」과 「동틀 무렵」을 제거하고, 자신의 공명 효율 0.1% 당 근처 파티 내 캐릭터의 전체 속성 피해를 0.01% 증가시키고, 최대 25%까지 증가시키며, 30초간 지속된다
+
+이 화음을 가진 에코: [케토](/ko/echoes/cost-4/#케토), [렉본 사이렌 · 파손](/ko/echoes/cost-3/#렉본-사이렌--파손), [렉 샤크](/ko/echoes/cost-3/#렉-샤크), [아이언 로어 · 파손](/ko/echoes/cost-3/#아이언-로어--파손), [아이바르V2 · 레이저](/ko/echoes/cost-3/#아이바르v2--레이저), [스파이니 소서](/ko/echoes/cost-3/#스파이니-소서), [딥 디거](/ko/echoes/cost-1/#딥-디거), [떠도는 광부](/ko/echoes/cost-1/#떠도는-광부), [R8-DIO LDR600](/ko/echoes/cost-1/#r8-dio-ldr600), [부미 주미 · 파손](/ko/echoes/cost-1/#부미-주미--파손)

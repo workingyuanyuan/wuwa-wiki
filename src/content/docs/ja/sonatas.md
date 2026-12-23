@@ -1,7 +1,7 @@
 ---
 title: "ハーモニー効果"
-description: "『鳴潮』のハーモニーは37種で、うち31種に2セットと5セットの効果がある。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。数値と効果のテキストはゲームクライアント3.8.0（リソース3.8.9）のものである"
+description: "『鳴潮』のハーモニーは39種で、うち33種に2セットと5セットの効果がある。"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。数値と効果のテキストはゲームクライアント4.0.0（リソース4.0.8）のものである"
 caveat: "すべてのハーモニーに2セットと5セットの効果があるわけではない。1種は1セット効果のみ、5種は3セット効果のみ。"
 lastVerified: 2026-12-08
 aliases:
@@ -13,10 +13,10 @@ aliases:
   - "Echo sets"
 tableOfContents: false
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 夜にこびり付く白霜
@@ -442,3 +442,27 @@ sources:
 > キャラがチーム内キャラのHPを回復すると、チーム内キャラの攻撃力が10%アップ、30秒間持続。同名効果は重複発動できない。この効果の持続中、キャラが同奏を獲得するか、同奏にレスポンスすると、攻撃力が追加で15%アップ。
 
 このハーモニーを持つ音骸： [千傀の重楼](/ja/echoes/cost-4/#千傀の重楼)、[霄巡りの槍衛](/ja/echoes/cost-3/#霄巡りの槍衛)、[形解きの悪鬼](/ja/echoes/cost-3/#形解きの悪鬼)、[心傀・怒](/ja/echoes/cost-1/#心傀怒)、[心傀・思](/ja/echoes/cost-1/#心傀思)、[心傀・悲](/ja/echoes/cost-1/#心傀悲)、[心傀・恐](/ja/echoes/cost-1/#心傀恐)
+
+## ソーンズ・アンビション
+
+2セット効果：
+
+> 焦熱ダメージが10%アップ
+
+5セット効果：
+
+> 自身のHPを回復すると、キャラは【止戈】を獲得する（10秒間持続）。敵に【恒定協和・オフセット】を付与すると、自身は【強欲】を獲得する（10秒間持続）。自身が【止戈】と【強欲】を同時に所持している場合、終奏スキルを発動後、【止戈】と【強欲】を解除し、次に変奏スキルで登場するキャラの攻撃力が40%アップ、15秒間持続。他のキャラに切り替えると、この効果は消える。
+
+このハーモニーを持つ音骸： [ポレモス](/ja/echoes/cost-4/#ポレモス)、[船骸のセイレーン](/ja/echoes/cost-3/#船骸のセイレーン)、[無航のエアザメ・爆破](/ja/echoes/cost-3/#無航のエアザメ爆破)、[無航のエアザメ・爆速](/ja/echoes/cost-3/#無航のエアザメ爆速)、[アイアンロア](/ja/echoes/cost-3/#アイアンロア)、[アイバルV2・爆破](/ja/echoes/cost-3/#アイバルv2爆破)、[ミラベルMBD-01](/ja/echoes/cost-1/#ミラベルmbd-01)、[スカベンジング・マイナー・破損](/ja/echoes/cost-1/#スカベンジングマイナー破損)、[R8-DIO LDR600・破損](/ja/echoes/cost-1/#r8-dio-ldr600破損)、[ミサイヌ](/ja/echoes/cost-1/#ミサイヌ)、[ミラベルMBD-01・破損](/ja/echoes/cost-1/#ミラベルmbd-01破損)
+
+## トゥモローズ・ヴァウ
+
+2セット効果：
+
+> HP回復効果10%アップ
+
+5セット効果：
+
+> チーム内キャラのHPを回復すると、自身は【薄暮】を獲得する（3秒間持続）。自身のHPを減らすと、自身は【暁】を獲得する（3秒間持続）。自身が【薄暮】と【暁】を同時に所持している場合、両方を解除し、自身の共鳴効率0.1%ごとに、近くにいるチーム内キャラの全属性ダメージが0.01%アップ（最大25%）、30秒間持続。
+
+このハーモニーを持つ音骸： [ケートー](/ja/echoes/cost-4/#ケートー)、[船骸のセイレーン・破損](/ja/echoes/cost-3/#船骸のセイレーン破損)、[無航のエアザメ](/ja/echoes/cost-3/#無航のエアザメ)、[アイアンロア・破損](/ja/echoes/cost-3/#アイアンロア破損)、[アイバルV2・レーザー](/ja/echoes/cost-3/#アイバルv2レーザー)、[スパイニーソーサー](/ja/echoes/cost-3/#スパイニーソーサー)、[ディープディガー](/ja/echoes/cost-1/#ディープディガー)、[スカベンジング・マイナー](/ja/echoes/cost-1/#スカベンジングマイナー)、[R8-DIO LDR600](/ja/echoes/cost-1/#r8-dio-ldr600)、[ミサイヌ・破損](/ja/echoes/cost-1/#ミサイヌ破損)

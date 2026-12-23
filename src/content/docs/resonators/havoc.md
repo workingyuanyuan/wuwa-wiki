@@ -1,7 +1,7 @@
 ---
 title: "Havoc Resonators"
 description: "9 Resonators of Wuthering Waves have the Havoc attribute: 7 five-star and 2 four-star."
-appliesTo: "Wuthering Waves global service, version 3.8; skill text and values from the game client 3.8.0 (resources 3.8.9)"
+appliesTo: "Wuthering Waves global service, version 4.0; skill text and values from the game client 4.0.0 (resources 4.0.8)"
 caveat: "Each Rover attribute is one entry; the Rover's female and male forms share its stats and skills."
 lastVerified: 2026-12-08
 aliases:
@@ -15,10 +15,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/748
   - title: "Version 3.5 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "3.5 版本更新說明"

@@ -1,7 +1,7 @@
 ---
 title: "相里要"
 description: "相里要是 5 星導電共鳴者，使用臂鎧，1.2 版加入。"
-appliesTo: "《鳴潮》國際服，3.8 版；技能文字與數值出自遊戲客戶端 3.8.0（資源 3.8.9）"
+appliesTo: "《鳴潮》國際服，4.0 版；技能文字與數值出自遊戲客戶端 4.0.0（資源 4.0.8）"
 caveat: "相里要在開放期間固定的活動喚取中取得；新手自選喚取不提供相里要。"
 lastVerified: 2026-12-08
 effectiveDate: 2024-09-07
@@ -18,10 +18,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/1190
   - title: "Convene notice: Celestial Revelation"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/1279
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "1.2 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1188
   - title: "喚取公告：千機逐星野"

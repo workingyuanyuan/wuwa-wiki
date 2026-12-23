@@ -1,7 +1,7 @@
 ---
 title: "迅刀"
 description: "迅刀類武器共有 28 把，其中五星 13 把。"
-appliesTo: "《鳴潮》國際服，3.8 版；數值與效果文字出自遊戲客戶端 3.8.0（資源 3.8.9）"
+appliesTo: "《鳴潮》國際服，4.0 版；數值與效果文字出自遊戲客戶端 4.0.0（資源 4.0.8）"
 caveat: "數值依遊戲的顯示方式：固定值無條件捨去，百分比只取到小數點後一位。"
 lastVerified: 2026-12-08
 aliases:
@@ -40,10 +40,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5357
   - title: "Version 3.7 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"

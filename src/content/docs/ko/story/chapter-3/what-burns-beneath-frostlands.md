@@ -1,7 +1,7 @@
 ---
 title: "빙원 아래의 별빛 · 스타토치"
 description: "빙원 아래의 별빛 · 스타토치는 조수 임무 제3장 · 제1막에 해당하며, 임무 3개로 이루어져 있고 3.0 버전에 추가되었다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스토리 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이며 게임 내 스토리 회상 순서를 따른다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 스토리 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이며 게임 내 스토리 회상 순서를 따른다"
 caveat: "방랑자의 이름은 플레이어가 정하며, 대사에서는 「방랑자」로 쓴다. 일부 대사는 방랑자의 성별에 따라 다르다."
 lastVerified: 2026-12-08
 effectiveDate: 2025-12-25
@@ -16,10 +16,10 @@ aliases:
 sources:
   - title: "Version 3.0 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/3920
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "3.0 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3913
   - title: "3.0 版本更新说明"
@@ -35,7 +35,7 @@ sources:
 | 장 | 곧 반짝일 별에게 |
 | 막 | 제3장 · 제1막 |
 | 임무 | [빙원 아래의 별빛 · 스타토치](/ko/story/chapter-3/what-burns-beneath-frostlands/#빙원-아래의-별빛--스타토치), [빙원 아래의 별빛 · 스타토치](/ko/story/chapter-3/what-burns-beneath-frostlands/#빙원-아래의-별빛--스타토치-1), [빙원 아래의 별빛 · 스타토치](/ko/story/chapter-3/what-burns-beneath-frostlands/#빙원-아래의-별빛--스타토치-2) |
-| 화자 | [린네](/ko/resonators/lynae/), 방랑자, ???(통신 중), 아브, [치사](/ko/resonators/chisa/), N.A.N.A., ???, [루크 · 헤르센](/ko/resonators/luuk-herssen/), 나이 많은 교사, 젊은 당직 교사, 보스(교사), S.I.G.M.A., 1호 연기자, 2호 연기자, 바쁜 연구원, 흐릿한 메아리, [모니에](/ko/resonators/mornye/), 기록실 연구원, 걱정하는 연구원 (통신 중), 허둥대는 조교, ????, 안젤름, 워렌, 걱정하는 연구원, 조심스러운 연구원, 작업장 연구원, 「연락원」, 아카데미 교사, 시스템 방송, I.R.I.S., 교사, 기숙사 안내데스크 직원, 라디오, 모니에 (통신 중), 놀란 학생, 기자, 교무처 교사 |
+| 화자 | [린네](/ko/resonators/lynae/), 방랑자, ??? (통신 중), 아브, [치사](/ko/resonators/chisa/), N.A.N.A., ???, [루크 · 헤르센](/ko/resonators/luuk-herssen/), 나이 많은 교사, 젊은 당직 교사, 보스(교사), S.I.G.M.A., 1호 연기자, 2호 연기자, 바쁜 연구원, 흐릿한 메아리, [모니에](/ko/resonators/mornye/), 기록실 연구원, 걱정하는 연구원 (통신 중), 허둥대는 조교, 안젤름, 워렌, 걱정하는 연구원, 조심스러운 연구원, 작업장 연구원, 「연락원」, 아카데미 교사, 시스템 방송, I.R.I.S., 교사, 기숙사 안내데스크 직원, 라디오, 모니에 (통신 중), 놀란 학생, 기자, 교무처 교사 |
 | 추가 버전 | [3.0](/ko/versions/3-0/) (2025-12-25) |
 | 이전 막 | [알 수 없는 예감](/ko/story/chapter-3/when-the-unknown-thrums/) |
 | 다음 막 | [두 번째 해돋이를 맞이하며](/ko/story/chapter-3/ode-to-the-second-sunrise/) |
@@ -73,11 +73,11 @@ sources:
 
 > **린네**: ... 아, 미안, 통신이 왔네...
 >
-> **???(통신 중)**: 린네! 너 또 어디 간 거야! 연락을 몇 번이나 했는데 대답도 한마디 없고! 설마... 오늘이 무슨 날인지 까먹은 거 아니지?
+> **??? (통신 중)**: 린네! 너 또 어디 간 거야! 연락을 몇 번이나 했는데 대답도 한마디 없고! 설마... 오늘이 무슨 날인지 까먹은 거 아니지?
 >
 > **린네**: 오늘? 잠깐 메모 좀 볼게... 알레세브 교수님 조별 과제 발표... 진짜? 오늘이었어?
 >
-> **???(통신 중)**: 린—— 네——
+> **??? (통신 중)**: 린—— 네——
 >
 > **린네**: 진짜 미안해! 바로 뛰어갈게—— 아, 근데... 중추 비콘은... 보건실도 가야 되는데...
 
@@ -922,9 +922,9 @@ sources:
 >
 > **모니에**: 그래요...
 >
-> **????**: 안젤름 교수님, 어떤 마음이신지는 알겠습니다
+> **???**: 안젤름 교수님, 어떤 마음이신지는 알겠습니다
 >
-> **????**: 하지만 이 다음 시기야말로 우리에겐 절호의 기회입니다. 로야인들의 연산에 따르면 이런 기회는 몇십 년 안에는 다시 오기 힘들다고요
+> **???**: 하지만 이 다음 시기야말로 우리에겐 절호의 기회입니다. 로야인들의 연산에 따르면 이런 기회는 몇십 년 안에는 다시 오기 힘들다고요
 >
 > **안젤름**: 워렌, 그 난해한 기호가 반드시 최적의 시기를 연산해 낼 거라고 어떻게 보장할 수 있죠? 심지어 추론 과정조차 제시하지 않았는데. 이건 우리 연산기조차 범접 못 하는 카오스 시스템이라고요!
 >

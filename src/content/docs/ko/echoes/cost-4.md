@@ -1,7 +1,7 @@
 ---
 title: "COST 4 에코"
-description: "COST 4 에코는 노도급, 해일급의 44종이다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 수치와 효과 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+description: "COST 4 에코는 노도급, 해일급의 46종이다."
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 수치와 효과 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "에코 어빌리티에는 레벨이 5개 있으며, 레벨마다 텍스트는 수치만 다르다."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "COST 4 声骸"
   - "COST4の音骸"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 | 이름 | 등급 | 화음 | 쿨타임 | 드롭하는 적 |
@@ -50,6 +50,8 @@ sources:
 | 공명의 메아리 · 악몽 아담 · 스매셔 | 노도급 | 꿈을 깨뜨리는 망령의 악몽 | 20초 | [악몽 아담 · 스매셔](/ko/enemies/overlord-class/) |
 | 만와뢰 · 잔해 | 노도급 | 악을 씻어내는 마음, 황천길을 밝히는 등불 | 20초 | [만와뢰 · 잔해](/ko/enemies/overlord-class/) |
 | 하늘의 기관 인형 · 겁살 | 노도급 | 악을 씻어내는 마음, 황천길을 밝히는 등불 | 25초 | [하늘의 기관 인형 · 겁살](/ko/enemies/overlord-class/) |
+| 케토 | 노도급 | 내일을 품은 맹세 | 20초 | [케토](/ko/enemies/overlord-class/) |
+| 폴레모스 | 노도급 | 욕망의 핏빛 가시관 | 20초 | [폴레모스](/ko/enemies/overlord-class/) |
 | 무망자 | 해일급 | 빛을 삼키는 해 | 20초 | [무망자](/ko/enemies/calamity-class/) |
 | 타종 거북이 | 해일급 | 떠오르는 구름, 찬란한 광휘 | 20초 | [타종 거북이](/ko/enemies/calamity-class/) |
 | 용의 별자리 | 해일급 | 빛나는 별 | 20초 | [용의 별자리](/ko/enemies/calamity-class/) |
@@ -536,6 +538,34 @@ sources:
 > 에코 어빌리티를 사용하여 하늘의 기관 인형 · 겁살로 변신한 후, 적에게 405.00%의 기류 피해를 입힌다.\
 > 메인 슬롯에 해당 에코 어빌리티 장착 시, 자신의 기류 피해 보너스가 10.00% 증가한다. 목표에게 「조화 밀집 · 이탈」 추가 시, 자신의 기류 피해 보너스가 추가로 10.00% 증가되고, 15초간 지속된다.\
 > 스킬 쿨타임: 25초
+
+### 케토
+
+에코 어빌리티 레벨 1:
+
+> 에코 어빌리티를 사용하여 케토를 소환한 후, 적을 공격하여 152.00%의 회절 피해를 입힌다.\
+> 메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 회절 피해 보너스가 12.00% 증가된다.\
+> 스킬 쿨타임: 20초
+
+에코 어빌리티 레벨 5:
+
+> 에코 어빌리티를 사용하여 케토를 소환한 후, 적을 공격하여 273.60%의 회절 피해를 입힌다.\
+> 메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 회절 피해 보너스가 12.00% 증가된다.\
+> 스킬 쿨타임: 20초
+
+### 폴레모스
+
+에코 어빌리티 레벨 1:
+
+> 에코 어빌리티를 사용하여 폴레모스를 소환한 후, 공중에서 적에게 원거리 공격을 가하여 1단 22.80%와 6단 5.06%의 용융 피해를 입힌 다음 급강하하여 98.80%의 용융 피해를 입힌다.\
+> 이후 15초 내에 자신이 반주 스킬 발동 시，다음번 변주 스킬로 등장하는 캐릭터의 공격력을 10.00% 증가시키고, 15초간 지속된다.\
+> 스킬 쿨타임: 20초
+
+에코 어빌리티 레벨 5:
+
+> 에코 어빌리티를 사용하여 폴레모스를 소환한 후, 공중에서 적에게 원거리 공격을 가하여 1단 41.04%와 6단 9.12%의 용융 피해를 입힌 다음 급강하하여 177.84%의 용융 피해를 입힌다.\
+> 이후 15초 내에 자신이 반주 스킬 발동 시，다음번 변주 스킬로 등장하는 캐릭터의 공격력을 10.00% 증가시키고, 15초간 지속된다.\
+> 스킬 쿨타임: 20초
 
 ## 해일급
 

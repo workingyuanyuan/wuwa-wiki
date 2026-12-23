@@ -1,7 +1,7 @@
 ---
 title: "戰鬥機制"
 description: "戰鬥有 6 種異常效應、【偏諧值】滿時的諧度破壞，以及同奏。"
-appliesTo: "《鳴潮》國際服，3.8 版；名詞說明與戰鬥定位出自遊戲客戶端 3.8.0（資源 3.8.9）"
+appliesTo: "《鳴潮》國際服，4.0 版；名詞說明與戰鬥定位出自遊戲客戶端 4.0.0（資源 4.0.8）"
 caveat: "響應同奏在多人遊戲中不會生效，而且只有能響應同奏的角色才能獲得同奏增益。"
 lastVerified: 2026-12-08
 aliases:
@@ -26,10 +26,10 @@ aliases:
   - "Electro Flare"
   - "Electro Rage"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 異常效應
@@ -99,11 +99,12 @@ sources:
 
 | 戰鬥定位 | 共鳴者 |
 | --- | --- |
-| 震諧響應 | [琳奈](/zh-tw/resonators/lynae/)、[莫寧](/zh-tw/resonators/mornye/)、[愛彌斯](/zh-tw/resonators/aemeath/) |
+| 震諧響應 | [琳奈](/zh-tw/resonators/lynae/)、[莫寧](/zh-tw/resonators/mornye/)、[愛彌斯](/zh-tw/resonators/aemeath/)、[安娜](/zh-tw/resonators/anna/)、[露希爾](/zh-tw/resonators/lucielle/) |
 | 集諧響應 | [琳奈](/zh-tw/resonators/lynae/)、[莫寧](/zh-tw/resonators/mornye/)、[陸·赫斯](/zh-tw/resonators/luuk-herssen/)、[達妮婭](/zh-tw/resonators/denia/)、[清宵](/zh-tw/resonators/qingxiao/) |
+| 恆諧響應 | [安娜](/zh-tw/resonators/anna/)、[露希爾](/zh-tw/resonators/lucielle/) |
 | 駭破響應 | [蕾貝卡](/zh-tw/resonators/rebecca/)、[露西](/zh-tw/resonators/lucy/) |
-| 諧度破壞增幅 | [琳奈](/zh-tw/resonators/lynae/)、[達妮婭](/zh-tw/resonators/denia/)、[蕾貝卡](/zh-tw/resonators/rebecca/) |
-| 偏諧值累積效率 | [莫寧](/zh-tw/resonators/mornye/) |
+| 諧度破壞增幅 | [琳奈](/zh-tw/resonators/lynae/)、[達妮婭](/zh-tw/resonators/denia/)、[蕾貝卡](/zh-tw/resonators/rebecca/)、[安娜](/zh-tw/resonators/anna/) |
+| 偏諧值累積效率 | [莫寧](/zh-tw/resonators/mornye/)、[露希爾](/zh-tw/resonators/lucielle/) |
 
 ### 震諧·偏移
 
@@ -120,6 +121,18 @@ sources:
 ### 集諧·干涉
 
 > 目標處於【集諧·偏移】狀態下，被【諧度破壞】命中後進入的狀態。擁有響應【集諧·干涉】能力的角色會對該狀態下的目標造成特殊效果。【集諧·干涉】狀態持續30秒。
+
+### 恆諧·偏移
+
+> 部分角色可為目標附加【恆諧·偏移】狀態。該狀態下的目標被【諧度破壞】命中後，將移除【恆諧·偏移】並進入【恆諧·干涉】狀態。
+
+### 恆諧·干涉
+
+> 【恆諧·干涉】上限為5層；目標處於【恆諧·偏移】狀態下，被【諧度破壞】命中後，會被附加【恆諧·干涉】至層數上限。擁有響應【恆諧·干涉】能力的角色會對該狀態下的目標造成無視防禦的傷害。【恆諧·干涉】狀態持續30秒。
+
+### 恆諧傷害
+
+> 對目標造成無視防禦的傷害。
 
 ### 駭破·偏移
 

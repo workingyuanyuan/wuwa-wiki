@@ -1,7 +1,7 @@
 ---
 title: "バージョン一覧"
-description: "『鳴潮』のバージョンは23個で、2024-05-23の1.0から2026-11-12の3.8まである。"
-appliesTo: "『鳴潮』グローバル版、バージョン1.0～3.8。日程と新コンテンツは公式のお知らせによる"
+description: "『鳴潮』のバージョンは24個で、2024-05-23の1.0から2026-12-22の4.0まである。"
+appliesTo: "『鳴潮』グローバル版、バージョン1.0～4.0。日程と新コンテンツは公式のお知らせによる"
 caveat: "開始日時は各アップデートメンテナンスの終了日時（UTC+8）で、バージョン1.0は正式リリース日時である。"
 lastVerified: 2026-12-08
 aliases:
@@ -57,6 +57,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
   - title: "Version 3.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -103,6 +105,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
   - title: "3.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -147,6 +151,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5569
   - title: "3.8 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5779
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -193,6 +199,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
   - title: "バージョン3.8アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -239,10 +247,13 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
   - title: "3.8 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | バージョン | タイトル | 開始 |
 | --- | --- | --- |
+| [4.0](/ja/versions/4-0/) | 夕映えの郷、消えぬ傷跡 | 2026-12-22 11:00 (UTC+8) |
 | [3.8](/ja/versions/3-8/) | 旧夢で朽ちゆく小百合花 | 2026-11-12 11:00 (UTC+8) |
 | [3.7](/ja/versions/3-7/) | 鏡に鎖す妄世、心で照らす紅塵 | 2026-09-30 11:00 (UTC+8) |
 | [3.6](/ja/versions/3-6/) | 幻雲纏いし灯の影、俗世憂いし剣の心 | 2026-08-20 11:00 (UTC+8) |

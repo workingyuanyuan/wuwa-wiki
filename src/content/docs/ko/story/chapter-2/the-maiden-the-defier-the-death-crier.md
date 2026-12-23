@@ -1,7 +1,7 @@
 ---
 title: "성스러운 자, 거역하는 자, 죽음을 가져오는 자"
 description: "성스러운 자, 거역하는 자, 죽음을 가져오는 자는 조수 임무 제2장 · 제4막에 해당하며, 임무 1개로 이루어져 있고 2.2 버전에 추가되었다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스토리 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이며 게임 내 스토리 회상 순서를 따른다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 스토리 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이며 게임 내 스토리 회상 순서를 따른다"
 caveat: "방랑자의 이름은 플레이어가 정하며, 대사에서는 「방랑자」로 쓴다. 일부 대사는 방랑자의 성별에 따라 다르다."
 lastVerified: 2026-12-08
 effectiveDate: 2025-03-27
@@ -18,10 +18,10 @@ aliases:
 sources:
   - title: "Version 2.2 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/2381
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "2.2 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2365
   - title: "2.2 版本更新说明"
@@ -37,7 +37,7 @@ sources:
 | 장 | 신이 침묵할지라도 |
 | 막 | 제2장 · 제4막 |
 | 임무 | [성스러운 자, 거역하는 자, 죽음을 가져오는 자](/ko/story/chapter-2/the-maiden-the-defier-the-death-crier/#성스러운-자-거역하는-자-죽음을-가져오는-자) |
-| 화자 | 방랑자, 아브, ??, [샤콘](/ko/resonators/ciaccona/), [카르티시아](/ko/resonators/cartethyia/), ???, 세바스찬, [카를로타](/ko/resonators/carlotta/), ????, [칸타렐라](/ko/resonators/cantarella/), 「파옴」, 위엄있는 노인, 익숙한 소녀, 마두어신의 괴물, 맴도는 목소리, 플뢰르 드 리스, 임페라토르 |
+| 화자 | 방랑자, 아브, ???, [샤콘](/ko/resonators/ciaccona/), [카르티시아](/ko/resonators/cartethyia/), 세바스찬, [카를로타](/ko/resonators/carlotta/), [칸타렐라](/ko/resonators/cantarella/), 「파옴」, 위엄있는 노인, 익숙한 소녀, 마두어신의 괴물, 맴도는 목소리, 플뢰르 드 리스, 임페라토르 |
 | 추가 버전 | [2.2](/ko/versions/2-2/) (2025-03-27) |
 | 이전 막 | [슬펐던 내가 지금은 노래를 부르기로 한다](/ko/story/chapter-2/what-yesterday-wept-today-doth-sing/) |
 | 다음 막 | [영광 속 그림자](/ko/story/chapter-2/shadow-of-glory/) |
@@ -76,7 +76,7 @@ sources:
 
 ### 높은 곳으로 이동하기
 
-> **??**: 음악의 선율에는 감정이 없고, 의미를 부여하는 건 인간의 마음이라고들 하지. 방금 들은 노래에서 느낀 게 있을까?
+> **???**: 음악의 선율에는 감정이 없고, 의미를 부여하는 건 인간의 마음이라고들 하지. 방금 들은 노래에서 느낀 게 있을까?
 
 선택지:
 
@@ -84,7 +84,7 @@ sources:
 > - 기대하는 마음과 슬픈 감정이요
 > - 고향을 그리워하는 마음?
 
-> **??**: 오... 참고가 될 만한 답변인데! 고마워. 네 덕에 이 곡이 더 완벽해진 것 같아
+> **???**: 오... 참고가 될 만한 답변인데! 고마워. 네 덕에 이 곡이 더 완벽해진 것 같아
 >
 > **샤콘**: 반가워, 방랑자. 난 샤콘. 이곳저곳을 떠도는 음유시인이야. 만나서 정말 기뻐
 
@@ -382,11 +382,11 @@ sources:
 
 > **세바스찬**: 잠시만 기다려 주십시오. 가주님께 알리도록 하겠습니다
 >
-> **????**: 그럴 필요 없어
+> **???**: 그럴 필요 없어
 >
-> **????**: 귀한 손님을 기다리게 하는 건 예의가 아니지
+> **???**: 귀한 손님을 기다리게 하는 건 예의가 아니지
 >
-> **????**: 더군다나 내가 먼저 초대했으니 말이야
+> **???**: 더군다나 내가 먼저 초대했으니 말이야
 >
 > **칸타렐라**: 피살리아 제36대 가주—— 칸타렐라 · 피살리아라고 해
 >

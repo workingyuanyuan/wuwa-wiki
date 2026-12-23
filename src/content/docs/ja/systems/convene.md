@@ -1,9 +1,9 @@
 ---
 title: "集音"
 description: "集音は共鳴者と武器を引くガチャで、どの集音も 80 回以内に★5 が確定する。"
-appliesTo: "『鳴潮』グローバル版。「集音詳細」のお知らせ（2024-05-23）とバージョン 3.8 の集音の規則"
+appliesTo: "『鳴潮』グローバル版。「集音詳細」のお知らせ（2024-05-23）とバージョン 4.0 の集音の規則"
 caveat: "共鳴者集音（イベント）の★5 がピックアップ対象になるのは半分の確率で、外れた次の★5 は必ず対象になる。武器集音（イベント）の★5 は必ず対象武器になる。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-23
 aliases:
   - "Convene"
   - "Gacha"
@@ -18,16 +18,16 @@ aliases:
 sources:
   - title: "Convene Details"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/758
-  - title: "[Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅱ]"
-    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5830
+  - title: "[Version 4.0 Featured Resonator/Weapon Convene: Phase Ⅰ]"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6027
   - title: "喚取詳情"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/764
-  - title: "【3.8版本】[角色/武器活動喚取・第二期]"
-    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850
+  - title: "【4.0版本】[角色/武器活動喚取・第一階段]"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6010
   - title: "集音詳細"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/762
-  - title: "『鳴潮』Ver.3.8 共鳴者・武器集音（イベント）第二期"
-    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5859
+  - title: "『鳴潮』Ver.4.0 共鳴者・武器集音（イベント）第一期"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6034
   - title: "튜닝 상세정보"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/763
 ---
@@ -69,4 +69,4 @@ sources:
 
 - 各★5 共鳴者の反響の周波帯は、余波珊瑚で最大 2 個まで交換できる。
 - 対象共鳴者の集音の期間中、その反響の周波帯がショップに並び（購入上限 2）、集音終了とともに外れる。
-- バージョン 3.8 の集音の対象★5 共鳴者と武器は、集音終了後はほかの方法で入手できない。
+- バージョン 4.0 の集音の対象★5 共鳴者と武器は、集音終了後はほかの方法で入手できない。

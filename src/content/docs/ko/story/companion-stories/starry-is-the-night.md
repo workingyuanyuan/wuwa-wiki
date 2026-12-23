@@ -1,7 +1,7 @@
 ---
 title: "별이 빛나는 밤"
 description: "별이 빛나는 밤은 얽힌 별 임무 중 하나로, 임무 1개로 이루어져 있고 2.0 버전에 추가되었다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스토리 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이며 게임 내 스토리 회상 순서를 따른다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 스토리 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이며 게임 내 스토리 회상 순서를 따른다"
 caveat: "방랑자의 이름은 플레이어가 정하며, 대사에서는 「방랑자」로 쓴다. 일부 대사는 방랑자의 성별에 따라 다르다."
 lastVerified: 2026-12-08
 effectiveDate: 2025-01-02
@@ -18,10 +18,10 @@ aliases:
 sources:
   - title: "Version 2.0 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/1912
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "2.0 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1927
   - title: "2.0 版本更新说明"
@@ -37,7 +37,7 @@ sources:
 | 임무 유형 | [얽힌 별 임무](/ko/story/companion-stories/) |
 | 장 | [신이 침묵할지라도](/ko/story/chapter-2/) |
 | 임무 | [별이 빛나는 밤](/ko/story/companion-stories/starry-is-the-night/#별이-빛나는-밤) |
-| 화자 | 로코코(통신 중), 펠로(통신 중), [로코코](/ko/resonators/roccia/), 눈살을 찌푸린 청년, 펠로, 기력이 없는 노인, 정신이 돌아온 노인, 티나, 필리포, 굴리오, 루카, 방랑자, 괴물?, 로코코&펠로, 방랑자&로코코, 거대 인형, 삽 아저씨, 쓸쓸한 아가씨&미스터 매직, 쓸쓸한 아가씨 |
+| 화자 | 로코코 (통신 중), 펠로(통신 중), [로코코](/ko/resonators/roccia/), 눈살을 찌푸린 청년, 펠로, 기력이 없는 노인, 정신이 돌아온 노인, 티나, 필리포, 굴리오, 루카, 방랑자, 괴물?, 로코코&펠로, 방랑자&로코코, 거대 인형, 삽 아저씨, 쓸쓸한 아가씨&미스터 매직, 쓸쓸한 아가씨 |
 | 추가 버전 | [2.0](/ko/versions/2-0/) (2025-01-02) |
 | 이전 | [비 오는 밤이면, 어느 한 가족](/ko/story/companion-stories/if-on-a-rainy-night-a-family/) |
 | 다음 | [출항하는 날이야, 선장!](/ko/story/companion-stories/sail-day-captain/) |
@@ -46,21 +46,21 @@ sources:
 
 ### 로코코의 통신 받기
 
-> **로코코(통신 중)**: 방랑자, 안녕하세요
+> **로코코 (통신 중)**: 방랑자, 안녕하세요
 >
-> **로코코(통신 중)**: 혹시 어둠의 해변으로 와주실 수 있나요?
+> **로코코 (통신 중)**: 혹시 어둠의 해변으로 와주실 수 있나요?
 >
-> **로코코(통신 중)**: 음... 브렌트와 바도리오가 외출해서 신입 환영식을 로코코한테 맡겼거든요
+> **로코코 (통신 중)**: 음... 브렌트와 바도리오가 외출해서 신입 환영식을 로코코한테 맡겼거든요
 >
-> **로코코(통신 중)**: 긴장이 돼서, 상자에 숨어버릴까 생각하고 있었는데... 펠로까지 긴장해서 팔다리가 뻣뻣하게 굳어버리고 말았어요
+> **로코코 (통신 중)**: 긴장이 돼서, 상자에 숨어버릴까 생각하고 있었는데... 펠로까지 긴장해서 팔다리가 뻣뻣하게 굳어버리고 말았어요
 >
 > **펠로(통신 중)**: \*펠로 펠로...\*
 >
-> **로코코(통신 중)**: 로코코는 다른 사람들이랑 얘기하는 게 서툴러서... 사람들을 잘 대접해 주지 못할까 봐 걱정돼요
+> **로코코 (통신 중)**: 로코코는 다른 사람들이랑 얘기하는 게 서툴러서... 사람들을 잘 대접해 주지 못할까 봐 걱정돼요
 >
-> **로코코(통신 중)**: 「월계관을 쟁취한 사람」이 로코코 옆에 있어 주면 긴장이 조금 풀릴 것 같아요. 마음이 편해지면 행동도 자연스러워져서, 일도 잘 풀릴 거고요
+> **로코코 (통신 중)**: 「월계관을 쟁취한 사람」이 로코코 옆에 있어 주면 긴장이 조금 풀릴 것 같아요. 마음이 편해지면 행동도 자연스러워져서, 일도 잘 풀릴 거고요
 >
-> **로코코(통신 중)**: 그러니까 신예 「월계관을 쟁취한 사람」... 잘 부탁드릴게요
+> **로코코 (통신 중)**: 그러니까 신예 「월계관을 쟁취한 사람」... 잘 부탁드릴게요
 
 ### 어둠의 해변으로 이동
 

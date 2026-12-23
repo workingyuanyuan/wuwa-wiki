@@ -1,7 +1,7 @@
 ---
 title: "거랑급 적"
-description: "거랑급 적은 60종이며, 그중 57종이 에코를 드롭한다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 적과 그 속성, 드롭은 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+description: "거랑급 적은 70종이며, 그중 67종이 에코를 드롭한다."
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 적과 그 속성, 드롭은 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "속성 열은 적 자신의 속성이며, 저항이 아니다."
 lastVerified: 2026-12-08
 aliases:
@@ -44,10 +44,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
   - title: "Version 3.7 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -78,6 +80,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
   - title: "3.7 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -108,6 +112,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5110
   - title: "3.7 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5569
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -138,6 +144,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "バージョン3.7アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -168,6 +176,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "3.7 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | 이름 | 속성 | 드롭 에코 | 화음 |
@@ -232,3 +242,13 @@ sources:
 | 순소창위(巡霄槍衛) | 기류 | [순소창위(巡霄槍衛)](/ko/echoes/cost-3/#순소창위巡霄槍衛) | [거울 그림자에 번개가 스치는 찰나](/ko/sonatas/#거울-그림자에-번개가-스치는-찰나), [추억에 붉게 물든 꽃](/ko/sonatas/#추억에-붉게-물든-꽃) |
 | 해형살 | 회절 | [해형살](/ko/echoes/cost-3/#해형살) | [꿈으로 세상을 비추는 마음](/ko/sonatas/#꿈으로-세상을-비추는-마음), [추억에 붉게 물든 꽃](/ko/sonatas/#추억에-붉게-물든-꽃) |
 | 절식백 | 전도 | [절식백](/ko/echoes/cost-3/#절식백) | [꿈으로 세상을 비추는 마음](/ko/sonatas/#꿈으로-세상을-비추는-마음), [거울 그림자에 번개가 스치는 찰나](/ko/sonatas/#거울-그림자에-번개가-스치는-찰나) |
+| 렉본 사이렌 | 기류 | [렉본 사이렌](/ko/echoes/cost-3/#렉본-사이렌) | [욕망의 핏빛 가시관](/ko/sonatas/#욕망의-핏빛-가시관) |
+| 렉본 사이렌 · 파손 | 기류 | [렉본 사이렌 · 파손](/ko/echoes/cost-3/#렉본-사이렌--파손) | [내일을 품은 맹세](/ko/sonatas/#내일을-품은-맹세) |
+| 렉 샤크 | 용융 | [렉 샤크](/ko/echoes/cost-3/#렉-샤크) | [내일을 품은 맹세](/ko/sonatas/#내일을-품은-맹세) |
+| 렉 샤크 · 폭파 | 용융 | [렉 샤크 · 폭파](/ko/echoes/cost-3/#렉-샤크--폭파) | [욕망의 핏빛 가시관](/ko/sonatas/#욕망의-핏빛-가시관) |
+| 렉 샤크 · 질주 | 용융 | [렉 샤크 · 질주](/ko/echoes/cost-3/#렉-샤크--질주) | [욕망의 핏빛 가시관](/ko/sonatas/#욕망의-핏빛-가시관) |
+| 아이언 로어 | 회절 | [아이언 로어](/ko/echoes/cost-3/#아이언-로어) | [욕망의 핏빛 가시관](/ko/sonatas/#욕망의-핏빛-가시관) |
+| 아이언 로어 · 파손 | 회절 | [아이언 로어 · 파손](/ko/echoes/cost-3/#아이언-로어--파손) | [내일을 품은 맹세](/ko/sonatas/#내일을-품은-맹세) |
+| 아이바르V2 · 레이저 | 전도 | [아이바르V2 · 레이저](/ko/echoes/cost-3/#아이바르v2--레이저) | [내일을 품은 맹세](/ko/sonatas/#내일을-품은-맹세) |
+| 아이바르V2 · 폭파 | 전도 | [아이바르V2 · 폭파](/ko/echoes/cost-3/#아이바르v2--폭파) | [욕망의 핏빛 가시관](/ko/sonatas/#욕망의-핏빛-가시관) |
+| 스파이니 소서 | 회절 | [스파이니 소서](/ko/echoes/cost-3/#스파이니-소서) | [내일을 품은 맹세](/ko/sonatas/#내일을-품은-맹세) |

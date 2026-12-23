@@ -1,7 +1,7 @@
 ---
 title: "清宵"
 description: "清宵は迅刀を使う星5・気動の共鳴者で、バージョン3.6で追加された。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。スキルのテキストと数値はゲームクライアント3.8.0（リソース3.8.9）のものである"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。スキルのテキストと数値はゲームクライアント4.0.0（リソース4.0.8）のものである"
 caveat: "清宵は開催期間が決まったピックアップ集音で入手でき、初心者応援セレクト集音では選べない。"
 lastVerified: 2026-12-08
 effectiveDate: 2026-08-20
@@ -18,10 +18,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5357
   - title: "Convene notice: Wind of Transcendence"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5331
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "3.6 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5340
   - title: "3.6 版本更新说明"
@@ -45,7 +45,7 @@ sources:
 | 武器 | 迅刀 |
 | 戦闘での役割 | メインアタッカー、密集協和レスポンス |
 | 追加バージョン | [3.6](/ja/versions/3-6/)（2026-08-20） |
-| 入手方法 | 「Wind of Transcendence」の★5ピックアップ対象（初回は2026-08-20から） |
+| 入手方法 | 「仙風纏う玉影、水天を舞う」の★5ピックアップ対象（初回は2026-08-20から） |
 | 誕生日 | 不明 |
 | 出身 | 瑝瓏 |
 | 所属 | 軍策府 |

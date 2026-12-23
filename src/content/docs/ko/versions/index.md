@@ -1,7 +1,7 @@
 ---
 title: "버전 목록"
-description: "『명조: 워더링 웨이브』의 버전은 23개로, 2024-05-23의 1.0부터 2026-11-12의 3.8까지다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 1.0~3.8 버전. 일정과 신규 콘텐츠는 공식 공지 기준이다"
+description: "『명조: 워더링 웨이브』의 버전은 24개로, 2024-05-23의 1.0부터 2026-12-22의 4.0까지다."
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 1.0~4.0 버전. 일정과 신규 콘텐츠는 공식 공지 기준이다"
 caveat: "시작 시각은 각 업데이트 점검이 끝난 시각(UTC+8)이며, 1.0 버전은 정식 출시 시각이다."
 lastVerified: 2026-12-08
 aliases:
@@ -57,6 +57,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
   - title: "Version 3.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -103,6 +105,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
   - title: "3.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -147,6 +151,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5569
   - title: "3.8 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5779
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -193,6 +199,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
   - title: "バージョン3.8アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -239,10 +247,13 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
   - title: "3.8 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | 버전 | 제목 | 시작 |
 | --- | --- | --- |
+| [4.0](/ko/versions/4-0/) | 저물어 가는 고향, 아물지 않은 상처 | 2026-12-22 11:00 (UTC+8) |
 | [3.8](/ko/versions/3-8/) | 아득한 꿈속, 잔잔히 스러진 백합 | 2026-11-12 11:00 (UTC+8) |
 | [3.7](/ko/versions/3-7/) | 거울에 잠긴 허상, 마음이 비추는 인간 세상 | 2026-09-30 11:00 (UTC+8) |
 | [3.6](/ko/versions/3-6/) | 신기루 속 등불 그림자, 속세에 깃든 검의 결심 | 2026-08-20 11:00 (UTC+8) |

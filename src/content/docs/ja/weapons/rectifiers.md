@@ -1,7 +1,7 @@
 ---
 title: "増幅器"
-description: "増幅器の武器は28種で、そのうち星5は12種である。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。数値と効果のテキストはゲームクライアント3.8.0（リソース3.8.9）のものである"
+description: "増幅器の武器は29種で、そのうち星5は13種である。"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。数値と効果のテキストはゲームクライアント4.0.0（リソース4.0.8）のものである"
 caveat: "数値はゲームの表示どおりで、固定値は切り捨て、百分率は小数第1位までで切り捨てである。"
 lastVerified: 2026-12-08
 aliases:
@@ -36,10 +36,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
   - title: "Version 3.7 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.2 版本更新說明"
@@ -66,6 +68,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
   - title: "3.7 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.2 版本更新说明"
@@ -90,6 +94,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5110
   - title: "3.7 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5569
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.2アップデート内容"
@@ -116,6 +122,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "バージョン3.7アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.2 버전 업데이트 내용"
@@ -142,6 +150,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "3.7 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 ## 星5
@@ -160,6 +170,7 @@ sources:
 | フリーズフレーム | 47 → 587 | クリティカル | 5.4% → 24.3% | 3.4 |
 | 夕霞の飲露 | 33 → 412 | 共鳴効率 | 17.1% → 77.0% | 3.5 |
 | 玉殿に咲き満ちる玄華 | 47 → 587 | クリティカル | 5.4% → 24.3% | 3.7 |
+| ナイトメア・デザイアー | 47 → 587 | クリティカル | 5.4% → 24.3% | 4.0 |
 
 ### 栄枯の湖岸
 
@@ -286,6 +297,16 @@ sources:
 調律ランク5：
 
 > 全属性ダメージ24%アップ。【電磁効果】を付与した後、または同奏にレスポンスした時、共鳴スキルダメージに72%のダメージブーストが付き、共鳴スキルダメージは目標の電導ダメージ耐性を24%無視し、さらに自身がチーム内登場キャラの場合、一定範囲内の目標が受ける【電磁効果】ダメージに60%のダメージブーストを付与する。この効果は30秒間持続し、0.1秒ごとに1回発動可能。複数の同名効果が同時に発動中の場合、より数値の高い方のみ適用される。
+
+### ナイトメア・デザイアー
+
+万の欲より咲く花、調律ランク1：
+
+> 攻撃力12%アップ。共鳴スキルを発動時、自身の通常攻撃ダメージが12%アップ、8秒間持続。目標に【恒定協和・オフセット】または【震撃協和・オフセット】を付与した後、自身の焦熱ダメージが24%アップ、チーム内キャラが与えるダメージが24%アップ、30秒間持続、同名効果は重複発動できない。
+
+調律ランク5：
+
+> 攻撃力24%アップ。共鳴スキルを発動時、自身の通常攻撃ダメージが24%アップ、8秒間持続。目標に【恒定協和・オフセット】または【震撃協和・オフセット】を付与した後、自身の焦熱ダメージが48%アップ、チーム内キャラが与えるダメージが48%アップ、30秒間持続、同名効果は重複発動できない。
 
 ## 星4
 

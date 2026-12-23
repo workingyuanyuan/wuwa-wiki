@@ -1,7 +1,7 @@
 ---
 title: "린네 프로필"
 description: "린네의 캐릭터 프로필에는 스토리 5편, 소중한 물건 3개, 음성 64개가 있다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 프로필 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 프로필 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "일부 텍스트는 방랑자가 여성인지 남성인지에 따라 다르다."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "琳奈的档案"
   - "リンネーのプロフィール"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 캐릭터 프로필
@@ -40,7 +40,7 @@ sources:
 > 「공명 어빌리티 리포트 RA2906-G」\
 > 학생 이름: 린네\
 > 적격자 자격 여부: 없음\
-> 공명 어빌리티 개요: 테스트 샘플의 라벨 곡선 그래프 파동 규칙이 뚜렷한 주기성을 나타내는 것으로 보아 선천성 공명자로 판단되며, 성흔은 왼쪽 허벅지 뒤쪽에 있다.\
+> 공명 어빌리티 개요: 테스트 샘플의 라벨 곡선 그래프 파동 규칙이 뚜렷한 주기성을 나타내는 것으로 보아 선천형 공명자로 판단되며, 성흔은 왼쪽 허벅지 뒤쪽에 있다.\
 > 입학 전 제출한 기초 정보 및 학생 본인 진술에 따르면, 해당 학생은 선천적으로 가시광선에 민감하며, 복잡하고 희귀한 색상을 선호한다. 또한, 「페인트 스프레이」를 이용해 작은 범위 내 가시광선의 파장 또는 주파수를 변경하여 원하는 색상을 마음대로 「조제」할 수 있으며, 이를 주로 스프레이용 「페인트」 제작에 활용한다. 검증에 따르면 해당 페인트의 성질은 공업용 페인트와는 다르며, 비실체적인 광학 투사에 더 가깝다.\
 > 추가로, 일부 학생들이 목격한 바에 따르면, 해당 학생은 주변 가시광선의 파장을 조정하여 주파수 감지기의 정상 작동을 방해할 수 있으며, 이로 인해 시각 및 주파수 감지 차원에서 「은신」에 가까운 효과를 얻을 수 있는 것으로 확인되었다...
 >
@@ -485,7 +485,7 @@ sources:
 > 스콧 · 라벨 박사가 개발한 공명자 상태 검사법으로, 「라벨 측정법」이라고 약칭한다.\
 > 이 검사법은 안전성, 안정성, 편이성이 높아 여러 지역에서 널리 사용되고 있다
 
-### 선천성 공명자
+### 선천형 공명자
 
 > 태어날 때부터 공명 어빌리티를 지닌 공명자
 

@@ -1,9 +1,9 @@
 ---
 title: "튜닝"
 description: "튜닝은 공명자와 무기를 뽑는 배너로, 어느 배너든 80회 안에 5성이 확정된다."
-appliesTo: "《명조:워더링 웨이브》 글로벌 서비스. 「튜닝 상세정보」 공지(2024-05-23)와 버전 3.8 배너의 규칙"
+appliesTo: "《명조:워더링 웨이브》 글로벌 서비스. 「튜닝 상세정보」 공지(2024-05-23)와 버전 4.0 배너의 규칙"
 caveat: "캐릭터 이벤트 튜닝의 5성이 픽업 대상일 확률은 절반이며, 빗나간 다음 5성은 반드시 대상이다. 무기 이벤트 튜닝의 5성은 반드시 대상 무기다."
-lastVerified: 2026-12-08
+lastVerified: 2026-12-23
 aliases:
   - "Convene"
   - "Gacha"
@@ -18,16 +18,16 @@ aliases:
 sources:
   - title: "Convene Details"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/758
-  - title: "[Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅱ]"
-    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5830
+  - title: "[Version 4.0 Featured Resonator/Weapon Convene: Phase Ⅰ]"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6027
   - title: "喚取詳情"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/764
-  - title: "【3.8版本】[角色/武器活動喚取・第二期]"
-    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850
+  - title: "【4.0版本】[角色/武器活動喚取・第一階段]"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6010
   - title: "集音詳細"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/762
-  - title: "『鳴潮』Ver.3.8 共鳴者・武器集音（イベント）第二期"
-    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5859
+  - title: "『鳴潮』Ver.4.0 共鳴者・武器集音（イベント）第一期"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6034
   - title: "튜닝 상세정보"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/763
 ---
@@ -69,4 +69,4 @@ sources:
 
 - 5성 공명자마다 울림 주파수 대역을 여파의 산호로 최대 2개까지 교환할 수 있다.
 - 대상 공명자의 튜닝 기간에는 그 울림 주파수 대역이 상점에 올라오며(구매 한도 2), 튜닝이 끝나면 내려간다.
-- 버전 3.8 튜닝의 대상 5성 공명자와 무기는 튜닝이 끝난 뒤 다른 방법으로 얻을 수 없다.
+- 버전 4.0 튜닝의 대상 5성 공명자와 무기는 튜닝이 끝난 뒤 다른 방법으로 얻을 수 없다.

@@ -336,6 +336,12 @@ def obtain(r):
             return {'kind': 'featured5', 'banner': own[0]}
         if id(r) in BEGINNER_FIVE:
             return {'kind': 'beginner'}
+        # no Convene notice yet: the patch notes name the Convene and the update content notice dates it;
+        # a Resonator dated only by its version has no known start, so the row is left out
+        dated = r['release']['notice'] == UPDATE_CONTENT.get(r['release']['version'])
+        for x in VBY[r['release']['version']]['new']['resonators'] if dated else []:
+            if match('resonator', x['names']) is r and all(x.get('convene', {}).get(k) for k in LANGS):
+                return {'kind': 'featured5', 'banner': {'version': r['release']['version'], 'name': x['convene'], 'start': {'at': r['release']['date']}}}
         return None
     four = [b for b in FEATURED if b['kind'] == 'resonator' and any(x is r for x in b['four'])]
     if four:
@@ -362,6 +368,8 @@ def notice_url(lang, ids_by_lang):
     return None
 
 
+# A version's update content notice (pictures), where records/released-extra.json dates a Resonator by it.
+UPDATE_CONTENT = {'4.0': NOTICE[EN].format(6015)}
 SRC_T = {
     'notes': {EN: 'Version {} patch notes', TW: '{} 版本更新說明', CN: '{} 版本更新说明', JA: 'バージョン{}アップデート内容', KO: '{} 버전 업데이트 내용'},
     'launch': {EN: 'Pre-download notice with the release time (Version 1.0)', TW: '預先下載與公測時間公告（1.0 版）', CN: '预下载与公测时间公告（1.0 版本）',
@@ -369,6 +377,7 @@ SRC_T = {
     'maint': {EN: 'Version {} update maintenance notice', TW: '{} 版本更新維護公告', CN: '{} 版本更新维护公告', JA: 'バージョン{}アップデートメンテナンスのお知らせ', KO: '{} 버전 업데이트 점검 공지'},
     'standard': {EN: 'Convene Details (standard and Beginner\'s Choice Convene)', TW: '喚取說明（常駐與新手自選喚取）', CN: '唤取说明（常驻与新手自选唤取）',
                  JA: '集音詳細（恒常・初心者応援セレクト集音）', KO: '튜닝 상세 정보(레귤러, 초보자 자유 선택 튜닝)'},
+    'content': {EN: 'Version {} update content notice', TW: '{} 版本資訊公告', CN: '{} 版本资讯公告', JA: 'バージョン{}アップデート情報', KO: '{} 버전 업데이트 정보 공지'},
     'banner': {EN: 'Convene notice: {}', TW: '喚取公告：{}', CN: '唤取公告：{}', JA: '集音のお知らせ：{}', KO: '튜닝 공지: {}'},
     'bindata': {EN: 'Arikatsu/WutheringWaves_Data, game tables (BinData), client {}', TW: 'Arikatsu/WutheringWaves_Data 遊戲資料表（BinData），客戶端 {}',
                 CN: 'Arikatsu/WutheringWaves_Data 游戏数据表（BinData），客户端 {}', JA: 'Arikatsu/WutheringWaves_Data ゲームデータテーブル（BinData）、クライアント{}',
@@ -1097,7 +1106,7 @@ def materials_index(lang):
 # that name it, then the terms explained under it. Ids are the client's term ids (Term/termconfig).
 COMBAT = [
     (850180, (28, 29, 27, 26, 25, 24), (150811, 850008, 850012, 850011, 850010, 850013, 850009, 150806, 110809)),
-    (100001, (33, 36, 38, 34, 35), (100002, 100004, 100003, 100005, 151101, 151104)),
+    (100001, (33, 36, 40, 38, 34, 35), (100002, 100004, 100003, 100005, 100006, 100007, 121304, 151101, 151104)),
     (131110, (39,), (131112, 131111)),
 ]
 COMBAT_TITLE = {EN: 'Combat mechanics', TW: '戰鬥機制', CN: '战斗机制', JA: '戦闘システム', KO: '전투 시스템'}
@@ -1398,10 +1407,14 @@ def resonator_page(r, lang):
     sources = [version_source(r['release']['version'], lang)]
     if ob and ob.get('banner'):
         sources.append(banner_source(ob['banner'], lang))
+    if r['release']['notice'] == UPDATE_CONTENT.get(r['release']['version']):  # the release date's own source
+        sources.append({'title': SRC_T['content'][lang].format(r['release']['version']), 'url': r['release']['notice']})
     sources += client_sources(lang)
     fm = {'title': n, 'description': describe(r, lang), 'appliesTo': applies(lang, 'skills'), 'caveat': caveat_of(r, ob, lang),
           'effectiveDate': r['release']['date'], 'aliases': aliases_of(all_names, n),
           'art': [{'title': ART['title'][lang], 'url': ART['url']}] + [{'title': ART['file'][lang] + (f" ({ART['form'][e['form']][lang]})" if e.get('form') else ''), 'url': e['url']} for e in ART_FILES.get(r['slug'], [])], 'sources': dedupe(sources)}
+    if not ART_FILES.get(r['slug']):  # the official roster has no art of the Resonator: nothing to credit
+        del fm['art']
     write(lang, f"resonators/{r['slug']}.md", fm, body)
 
 
@@ -1834,7 +1847,7 @@ def branch(lines, lang, depth):
                 out += branch(o['lines'], lang, depth + 1)
         elif 'movie' in ln:
             out.append(f'> {pad}- *{L["cutscene"][lang]}*')
-            out += [f'> {pad}  - {cell(x)}' for c in ln['captions'] for _, x in text_of(c, lang)]
+            out += [f'> {pad}  - ' + (f'*{cell(label)}* ' if label else '') + cell(x) for c in ln['captions'] for label, x in text_of(c, lang)]
         else:
             for form in said(ln, lang):
                 out.append(f'> {pad}- {form[0]}')
@@ -1863,7 +1876,7 @@ def dialogue(lines, lang):
             blocks.append(L['choice'][lang] + '\n\n' + '\n'.join(items))
         elif 'movie' in ln:
             close()
-            caps = '\n>\n'.join(quoted(x) for c in ln['captions'] for _, x in text_of(c, lang))
+            caps = '\n>\n'.join('> ' + (f'*{cell(label)}* ' if label else '') + quoted(x)[2:] for c in ln['captions'] for label, x in text_of(c, lang))
             blocks.append(L['cutscene'][lang] + ('\n\n' + caps if caps else ''))
         elif not ln.get('speaker'):
             # a line nobody speaks (narration, a recap) stands alone: a long run of it in one
@@ -1952,10 +1965,13 @@ def act_page(r, k, lang):
     rows += [[L['quests'][lang], sep(lang).join(link(lang, cell(plain(q['names'], lang)), story_path(r), i) for q, i in zip(r['quests'], ids))],
              [L['speakers'][lang], sep(lang).join(speaker_cell(sp, lang) for sp in speakers)],
              [L['version'][lang], f"{link(lang, v, f'versions/{vslug(v)}')}{paren(r['release']['date'], lang)}"]]
-    if k > 0:
+    # no link across an act that is not written (PARTIAL_CHAPTERS): the two are not next to each other
+    def beside(a, b):
+        return a['chapter']['id'] == b['chapter']['id'] or b['chapter']['id'] not in PARTIAL_CHAPTERS
+    if k > 0 and beside(seq[k - 1], r):
         p = seq[k - 1]
         rows.append([(L['prevAct'] if main else SIDE_L['prev'])[lang], link(lang, cell(plain(p['names'], lang)), story_path(p))])
-    if k + 1 < len(seq):
+    if k + 1 < len(seq) and beside(r, seq[k + 1]):
         n = seq[k + 1]
         rows.append([(L['nextAct'] if main else SIDE_L['next'])[lang], link(lang, cell(plain(n['names'], lang)), story_path(n))])
     parts.append(table([L['item'][lang], L['value'][lang]], rows))
@@ -2022,6 +2038,11 @@ def chapter_path(cid):
     return f'story/chapter-{cid}'
 
 
+# Chapters with an act the version's notes name that is not written (records/released.json does not date
+# it): their pages give no number of acts. Chapter V: the notes of 4.0 name its Prologue without a title.
+PARTIAL_CHAPTERS = {5}
+
+
 def chapter_index(cid, acts, lang):
     name = plain(acts[0]['chapter']['names'], lang)
     label = chapter_label(acts, lang)
@@ -2032,6 +2053,12 @@ def chapter_index(cid, acts, lang):
             CN: f"{name}是{L['mainQuest'][CN]}{label}，共 {n} 幕，{vr} 版本推出。",
             JA: f"{name}は{L['mainQuest'][JA]}{label}で、全{n}幕、バージョン{vr}で追加された。",
             KO: f"{josa(name, TOPIC)} {L['mainQuest'][KO]} {label}이며, {n}개의 막으로 이루어져 있고 {vr} 버전에 추가되었다."}[lang]
+    if cid in PARTIAL_CHAPTERS:
+        desc = {EN: f"{name} is {L['mainQuest'][EN]} {label}, added in Version {vr}.",
+                TW: f"{name}是{L['mainQuest'][TW]}{label}，{vr} 版推出。",
+                CN: f"{name}是{L['mainQuest'][CN]}{label}，{vr} 版本推出。",
+                JA: f"{name}は{L['mainQuest'][JA]}{label}で、バージョン{vr}で追加された。",
+                KO: f"{josa(name, TOPIC)} {L['mainQuest'][KO]} {label}으로, {vr} 버전에 추가되었다."}[lang]
     rows = [[cell(plain(r['label'], lang)), link(lang, cell(plain(r['names'], lang)), story_path(r)), str(len(r['quests'])), r['release']['version']] for r in acts]
     body = table([L['act'][lang], L['title'][lang], L['quests'][lang], L['version'][lang]], rows)
     fm = {'title': name, 'description': desc, 'appliesTo': applies(lang, 'story'), 'caveat': story_caveat(lang),
@@ -2073,7 +2100,7 @@ def story_index(lang):
     rows = []
     for cid, acts in chapters():
         cvs = sorted({r['release']['version'] for r in acts}, key=vkey)
-        rows.append([chapter_label(acts, lang), link(lang, cell(plain(acts[0]['chapter']['names'], lang)), chapter_path(cid)), str(len(acts)), vrange(cvs, lang),
+        rows.append([chapter_label(acts, lang), link(lang, cell(plain(acts[0]['chapter']['names'], lang)), chapter_path(cid)), '—' if cid in PARTIAL_CHAPTERS else str(len(acts)), vrange(cvs, lang),
                      sep(lang).join(cell(plain(r['names'], lang)) for r in acts)])
     body = table([L['chapterName'][lang], L['name'][lang], L['acts'][lang], L['versionsAdded'][lang], L['actTitles'][lang]], rows)
     # the other story sections, each with its pages, so that every page is one step from this one

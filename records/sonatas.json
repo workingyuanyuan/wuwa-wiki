@@ -1227,5 +1227,75 @@
     }
    }
   ]
+ },
+ {
+  "id": 39,
+  "slug": "thorns-of-ambition",
+  "names": {
+   "en": "Thorns of Ambition",
+   "zh-tw": "血棘權欲之路",
+   "zh-cn": "血棘权欲之路",
+   "ja": "ソーンズ・アンビション",
+   "ko": "욕망의 핏빛 가시관"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 392,
+    "text": {
+     "en": "Fusion DMG + 10%",
+     "zh-tw": "熱熔傷害提升10%",
+     "zh-cn": "热熔伤害提升10%",
+     "ja": "焦熱ダメージが10%アップ",
+     "ko": "용융 피해가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 395,
+    "text": {
+     "en": "The Resonator gains Truce for 10s when they heal themselves. Inflicting Tune Concord - Shifting on an enemy grants the Resonator Compulsion for 10s. When the Resonator has both Truce and Compulsion, casting Outro Skill removes both Truce and Compulsion and increases the ATK of the incoming Resonator switched in with an Intro Skill by 40% for 15s or until they are switched out.",
+     "zh-tw": "角色為自身提供治療時，獲得【止戰】，持續10秒；角色為敵人添加【恆諧·偏移】時，自身獲得【強欲】，持續10秒。自身同時持有【止戰】和【強欲】時，施放延奏技能後，將移除【止戰】和【強欲】，使下一個變奏技能登場的角色攻擊提升40%，持續15秒，若切換至其他角色則該效果提前結束。",
+     "zh-cn": "角色为自身提供治疗时，获得【止战】，持续10秒；角色为敌人添加【恒谐·偏移】时，自身获得【强欲】，持续10秒。自身同时持有【止战】和【强欲】时，施放延奏技能后，将移除【止战】和【强欲】，使下一个变奏技能登场的角色攻击提升40%，持续15秒，若切换至其他角色则该效果提前结束。",
+     "ja": "自身のHPを回復すると、キャラは【止戈】を獲得する（10秒間持続）。敵に【恒定協和・オフセット】を付与すると、自身は【強欲】を獲得する（10秒間持続）。自身が【止戈】と【強欲】を同時に所持している場合、終奏スキルを発動後、【止戈】と【強欲】を解除し、次に変奏スキルで登場するキャラの攻撃力が40%アップ、15秒間持続。他のキャラに切り替えると、この効果は消える。",
+     "ko": "캐릭터가 자신에게 치료를 제공할 시, 「휴전」을 획득하고, 10초간 지속된다. 캐릭터가 적에게 「조화 유지 · 이탈」 추가 시, 자신은 「탐욕」을 획득하고, 10초간 지속된다. 자신이 「휴전」과 「탐욕」을 동시에 보유할 시, 반주 스킬을 발동한 후 「휴전」과 「탐욕」이 제거되고, 다음 변주 스킬로 등장하는 캐릭터의 공격력을 40% 증가시키고, 15초간 지속된다. 다른 캐릭터로 전환하면 해당 효과는 즉시 종료된다"
+    }
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "slug": "vow-for-tomorrow",
+  "names": {
+   "en": "Vow for Tomorrow",
+   "zh-tw": "心懷明日之誓",
+   "zh-cn": "心怀明日之誓",
+   "ja": "トゥモローズ・ヴァウ",
+   "ko": "내일을 품은 맹세"
+  },
+  "effects": [
+   {
+    "pieces": 2,
+    "fetterId": 402,
+    "text": {
+     "en": "Healing + 10%",
+     "zh-tw": "治療效果提升10%",
+     "zh-cn": "治疗效果提升10%",
+     "ja": "HP回復効果10%アップ",
+     "ko": "치료 효과가 10% 증가된다"
+    }
+   },
+   {
+    "pieces": 5,
+    "fetterId": 405,
+    "text": {
+     "en": "When the Resonator heals Resonators in the team, they gain Dusk for 3s. Each time they deduct their HP, they gain Dawn for 3s. When they have both Dusk and Dawn, both are removed, and all the nearby Resonators in the team gain 0.01% All-Attribute DMG Bonus for every 0.1% Energy Regen the Resonator has, up to 25%. This effect lasts for 30s.",
+     "zh-tw": "為隊伍中角色提供治療時，自身獲得【薄暮】，持續3秒；每次扣除自身生命時，自身獲得【破曉】，持續3秒。自身同時持有【薄暮】和【破曉】時，將移除【薄暮】和【破曉】，並根據自身每0.1%共鳴效率使附近隊伍中角色全屬性傷害提升0.01%，上限25%，持續30秒。",
+     "zh-cn": "为队伍中角色提供治疗时，自身获得【薄暮】，持续3秒；每次扣除自身生命时，自身获得【破晓】，持续3秒。自身同时持有【薄暮】和【破晓】时，将移除【薄暮】和【破晓】，并根据自身每0.1%共鸣效率使附近队伍中角色全属性伤害提升0.01%，上限25%，持续30秒。",
+     "ja": "チーム内キャラのHPを回復すると、自身は【薄暮】を獲得する（3秒間持続）。自身のHPを減らすと、自身は【暁】を獲得する（3秒間持続）。自身が【薄暮】と【暁】を同時に所持している場合、両方を解除し、自身の共鳴効率0.1%ごとに、近くにいるチーム内キャラの全属性ダメージが0.01%アップ（最大25%）、30秒間持続。",
+     "ko": "캐릭터가 파티원 치료 시, 자신이 「해 질 무렵」을 획득하며, 3초간 지속된다. 자신의 HP를 차감할 때마다 「동틀 무렵」을 획득하며, 3초간 지속된다. 자신이 「해 질 무렵」과 「동틀 무렵」을 동시에 보유 시, 「해 질 무렵」과 「동틀 무렵」을 제거하고, 자신의 공명 효율 0.1% 당 근처 파티 내 캐릭터의 전체 속성 피해를 0.01% 증가시키고, 최대 25%까지 증가시키며, 30초간 지속된다"
+    }
+   }
+  ]
  }
 ]

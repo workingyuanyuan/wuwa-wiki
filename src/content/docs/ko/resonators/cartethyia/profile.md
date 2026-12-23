@@ -1,7 +1,7 @@
 ---
 title: "카르티시아 프로필"
 description: "카르티시아의 캐릭터 프로필에는 스토리 5편, 소중한 물건 3개, 음성 99개가 있다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 프로필 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 프로필 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "중국어, 일본어, 한국어, 영어 음성마다 성우가 따로 있다."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "卡提希娅的档案"
   - "カルテジアのプロフィール"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 캐릭터 프로필
@@ -38,7 +38,7 @@ sources:
 
 > 「주파수 그래프 리포트 RA-X006」\
 > 명확한 공명 시간이 없으며, 수호신 임페라토르와 명식 레비아탄의 상호작용 영향으로 주파수 그래프 수치가 기준치 ▇▇▇▇▇▇▇를 초과하여 현존하는 검측 방식으로는 정확한 측정이 불가하다.\
-> 테스트 샘플의 라벨 곡선 그래프는 수렴성이 없고 주기적인 특성을 보이며 선천성 공명자로 판정된다.\
+> 테스트 샘플의 라벨 곡선 그래프는 수렴성이 없고 주기적인 특성을 보이며 선천형 공명자로 판정된다.\
 > 본 시스템은 카르티시아라는 개체가 비교적 특수하다고 판단이 되어 해당 리포트는 특별 프로젝트 팀에 배정 및 보관되었다. 접근 권한: ▇▇▇\
 > 본 시스템은 카르티시아라는 개체를 지속적으로 관찰할 것이다
 
@@ -562,7 +562,7 @@ sources:
 > 스콧 · 라벨 박사가 개발한 공명자 상태 검사법으로, 「라벨 측정법」이라고 약칭한다.\
 > 이 검사법은 안전성, 안정성, 편이성이 높아 여러 지역에서 널리 사용되고 있다
 
-### 선천성 공명자
+### 선천형 공명자
 
 > 태어날 때부터 공명 어빌리티를 지닌 공명자
 

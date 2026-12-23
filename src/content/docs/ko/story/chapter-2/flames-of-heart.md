@@ -1,7 +1,7 @@
 ---
 title: "불타는 마음"
 description: "불타는 마음은 조수 임무 제2장 · 제6막에 해당하며, 임무 1개로 이루어져 있고 2.4 버전에 추가되었다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스토리 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이며 게임 내 스토리 회상 순서를 따른다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 스토리 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이며 게임 내 스토리 회상 순서를 따른다"
 caveat: "방랑자의 이름은 플레이어가 정하며, 대사에서는 「방랑자」로 쓴다. 일부 대사는 방랑자의 성별에 따라 다르다."
 lastVerified: 2026-12-08
 effectiveDate: 2025-06-12
@@ -18,10 +18,10 @@ aliases:
 sources:
   - title: "Version 2.4 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/2801
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "2.4 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2794
   - title: "2.4 版本更新说明"
@@ -37,7 +37,7 @@ sources:
 | 장 | 신이 침묵할지라도 |
 | 막 | 제2장 · 제6막 |
 | 임무 | [불타는 마음](/ko/story/chapter-2/flames-of-heart/#불타는-마음) |
-| 화자 | [루파](/ko/resonators/lupa/), 방랑자, 미아, [카르티시아](/ko/resonators/cartethyia/), ??, 이름 없는 자, 줄리아, 크리스토포로, [플로로](/ko/resonators/phrolova/), 바다의 여인, 아브 |
+| 화자 | [루파](/ko/resonators/lupa/), 방랑자, 미아, [카르티시아](/ko/resonators/cartethyia/), ???, 이름 없는 자, 줄리아, 크리스토포로, [플로로](/ko/resonators/phrolova/), 바다의 여인, 아브 |
 | 추가 버전 | [2.4](/ko/versions/2-4/) (2025-06-12) |
 | 이전 막 | [영광 속 그림자](/ko/story/chapter-2/shadow-of-glory/) |
 | 다음 막 | [비밀 정원에서 꿈을 좇아서](/ko/story/chapter-2/dreamcatchers-in-the-secret-gardens/) |
@@ -273,9 +273,9 @@ sources:
 
 > **방랑자**: 이곳의 주파수는 임페라토르와 일치해
 
-> **??**: 당신한테서...
+> **???**: 당신한테서...
 >
-> **??**: 카르티시아의 주파수가 느껴지네요
+> **???**: 카르티시아의 주파수가 느껴지네요
 >
 > **방랑자**: 지식만이 아니라...
 >

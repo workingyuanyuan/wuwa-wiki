@@ -187,14 +187,14 @@ def main():
             fail(f"{tag}: version missing from version-notices.json")
             continue
         for lang in REQUIRED:
-            if (b["name"].get(lang) or "").strip():
-                if not all((x.get(lang) or "").strip() for x in b["five_star"]):
+            if lang not in b.get("no_notice", []):
+                if not (b["name"].get(lang) or "").strip():
+                    fail(f"{tag}: no {lang} name and no recorded absence of its {lang} notice")
+                elif not all((x.get(lang) or "").strip() for x in b["five_star"]):
                     fail(f"{tag}: a five-star item has no {lang} name")
                 continue
-            if lang not in b.get("no_notice", []):
-                fail(f"{tag}: no {lang} name and no recorded absence of its {lang} notice")
-                continue
-            # the absence is real: no notice of that edition for the version names the featured item
+            # the absence is real: no notice of that edition for the version names the featured item (the
+            # banner's own name can still come from that edition's patch notes, versions.py name_from_notes)
             for x in b["five_star"]:
                 names = None
                 for ln, y in x.items():

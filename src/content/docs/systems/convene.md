@@ -1,9 +1,9 @@
 ---
 title: "Convene"
 description: "Convene is the banner draw for resonators and weapons; each banner guarantees a 5-star within 80 Convenes."
-appliesTo: "Wuthering Waves global service; rules of the Convene Details notice (2024-05-23) and the version 3.8 banners"
+appliesTo: "Wuthering Waves global service; rules of the Convene Details notice (2024-05-23) and the version 4.0 banners"
 caveat: "Featured resonator banners give the featured 5-star only half the time; the 5-star after a miss is the featured one. Featured weapon banners always give the featured weapon."
-lastVerified: 2026-12-08
+lastVerified: 2026-12-23
 aliases:
   - "Gacha"
   - "Banner"
@@ -18,16 +18,16 @@ aliases:
 sources:
   - title: "Convene Details"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/758
-  - title: "[Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅱ]"
-    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5830
+  - title: "[Version 4.0 Featured Resonator/Weapon Convene: Phase Ⅰ]"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6027
   - title: "喚取詳情"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/764
-  - title: "【3.8版本】[角色/武器活動喚取・第二期]"
-    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850
+  - title: "【4.0版本】[角色/武器活動喚取・第一階段]"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6010
   - title: "集音詳細"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/762
-  - title: "『鳴潮』Ver.3.8 共鳴者・武器集音（イベント）第二期"
-    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5859
+  - title: "『鳴潮』Ver.4.0 共鳴者・武器集音（イベント）第一期"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6034
   - title: "튜닝 상세정보"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/763
 ---
@@ -69,4 +69,4 @@ sources:
 
 - Up to 2 Wavebands of each 5-star resonator can be bought with Afterglow Coral.
 - While a featured resonator's banner runs, that resonator's Waveband is in the store, limited to 2, and leaves it when the banner ends.
-- A featured 5-star resonator or weapon of a version 3.8 banner is not available by other means once its banner ends.
+- A featured 5-star resonator or weapon of a version 4.0 banner is not available by other means once its banner ends.
