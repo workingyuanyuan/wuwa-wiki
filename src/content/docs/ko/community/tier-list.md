@@ -1,6 +1,6 @@
 ---
 title: "티어표"
-description: "명조 3.8 버전 티어표: 绝不是dd의 공명자 60명 등급."
+description: "명조 4.0 버전 티어표: 绝不是dd의 공명자 61명 등급."
 aliases:
   - "Tier list"
   - "強度榜"
@@ -12,17 +12,17 @@ aliases:
   - "鸣潮强度榜"
   - "节奏榜"
   - "角色强度榜"
-appliesTo: "3.8 버전, 중국 서버; 绝不是dd의 공략 1건(Bilibili, 2026-11-12 게시, 2026-12-08 확인)"
-lastVerified: 2026-12-08
-caveat: "绝不是dd의 3.8 버전(중국 서버) 등급은 개인 견해이며, 대미지만이 아니라 파티 활용도와 가치 유지까지 따진다."
+appliesTo: "4.0 버전, 중국 서버 크리에이터 체험 서버; 绝不是dd의 공략 1건(Bilibili, 2026-12-22 게시, 2026-12-24 확인)"
+lastVerified: 2026-12-24
+caveat: "绝不是dd의 4.0 버전(중국 서버 크리에이터 체험 서버) 등급은 개인 견해이며, 대미지만이 아니라 파티 활용도와 가치 유지까지 따진다."
 sources:
-  - title: "鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！ (Bilibili, 绝不是dd, 2026-11-12)"
-    url: https://www.bilibili.com/video/BV1QjWQ6dEG2/
+  - title: "鸣潮4.0版本强度榜，安娜上线，恒谐体系强势崛起，爱弥斯/莫宁复刻！ (Bilibili, 绝不是dd, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1SkSKzrEvN/
 ---
 
 ## 공명자별 등급
 
-| 공명자 | 등급([绝不是dd](https://www.bilibili.com/video/BV1QjWQ6dEG2/?t=214)) |
+| 공명자 | 등급([绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160)) |
 | --- | --- |
 | [산화](/ko/resonators/sanhua/) | T2 |
 | [설지](/ko/resonators/baizhi/) | T4 |
@@ -52,11 +52,11 @@ sources:
 | [카멜리아](/ko/resonators/camellya/) | T2 |
 | [카를로타](/ko/resonators/carlotta/) | T2 |
 | [로코코](/ko/resonators/roccia/) | T3 |
-| [페비](/ko/resonators/phoebe/) | T1 |
+| [페비](/ko/resonators/phoebe/) | T2 |
 | [브렌트](/ko/resonators/brant/) | T2 |
 | [방랑자 · 기류](/ko/resonators/rover-aero/) | T3 |
 | [칸타렐라](/ko/resonators/cantarella/) | T2 |
-| [젠니](/ko/resonators/zani/) | T1 |
+| [젠니](/ko/resonators/zani/) | T2 |
 | [샤콘](/ko/resonators/ciaccona/) | T1 |
 | [카르티시아](/ko/resonators/cartethyia/) | T1 |
 | [루파](/ko/resonators/lupa/) | T1 |
@@ -84,9 +84,10 @@ sources:
 | [여우의 별자리](/ko/resonators/hsin/) | T0 |
 | [쇄명](/ko/resonators/suoming/) | T0 |
 | [릴리](/ko/resonators/lily/) | T0 |
+| [안나](/ko/resonators/anna/) | T0.5 |
 
 ## 각 표의 평가 조건
 
 | 제작자 | 조건 | 등급(높은 순) |
 | --- | --- | --- |
-| [绝不是dd](https://www.bilibili.com/video/BV1QjWQ6dEG2/?t=214) | 제작자의 3.8 버전 개인 견해. 등급은 해당 버전의 성능, 가치 유지, 들어갈 수 있는 파티의 수를 고난도 콘텐츠와 필드 탐색 모두에서 따진다: T0은 매우 강하고 가치가 오래 가며, T1은 파밍에 충분하고, T3는 그 캐릭터를 좋아하는 사람에게만 권한다. 언급된 점수는 주로 공명 체인 0에 전용 무기(0+1) 기준이다. | T0, T0.5, T1, T2, T3, T4 |
+| [绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160) | 제작자의 4.0 버전 개인 견해. 등급은 해당 버전의 성능, 가치 유지, 들어갈 수 있는 파티의 수를 고난도 콘텐츠와 필드 탐색 모두에서 따진다: T0은 매우 강하고 가치가 오래 가며, T1은 파밍에 충분하고, T3는 그 캐릭터를 좋아하는 사람에게만 육성과 뽑기를 권한다. | T0, T0.5, T1, T2, T3, T4 |

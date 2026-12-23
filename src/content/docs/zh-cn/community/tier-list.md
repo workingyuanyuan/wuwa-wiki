@@ -1,6 +1,6 @@
 ---
 title: "强度榜"
-description: "《鸣潮》3.8 版强度榜：绝不是dd为 60 名共鸣者排的梯度。"
+description: "《鸣潮》4.0 版强度榜：绝不是dd为 61 名共鸣者排的梯度。"
 aliases:
   - "Tier list"
   - "強度榜"
@@ -12,17 +12,17 @@ aliases:
   - "鸣潮强度榜"
   - "节奏榜"
   - "角色强度榜"
-appliesTo: "3.8 版，国服；绝不是dd的 1 份攻略（Bilibili，2026-11-12 发布，2026-12-08 读取）"
-lastVerified: 2026-12-08
-caveat: "绝不是dd 的 3.8 版（国服）梯度是个人理解，综合了配队就业与保值，不只看伤害。"
+appliesTo: "4.0 版，国服创作体验服；绝不是dd的 1 份攻略（Bilibili，2026-12-22 发布，2026-12-24 读取）"
+lastVerified: 2026-12-24
+caveat: "绝不是dd 的 4.0 版（国服创作体验服）梯度是个人理解，综合了配队就业与保值，不只看伤害。"
 sources:
-  - title: "鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！（Bilibili，绝不是dd，2026-11-12）"
-    url: https://www.bilibili.com/video/BV1QjWQ6dEG2/
+  - title: "鸣潮4.0版本强度榜，安娜上线，恒谐体系强势崛起，爱弥斯/莫宁复刻！（Bilibili，绝不是dd，2026-12-22）"
+    url: https://www.bilibili.com/video/BV1SkSKzrEvN/
 ---
 
 ## 各共鸣者的梯度
 
-| 共鸣者 | 梯度（[绝不是dd](https://www.bilibili.com/video/BV1QjWQ6dEG2/?t=214)） |
+| 共鸣者 | 梯度（[绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160)） |
 | --- | --- |
 | [散华](/zh-cn/resonators/sanhua/) | T2 |
 | [白芷](/zh-cn/resonators/baizhi/) | T4 |
@@ -52,11 +52,11 @@ sources:
 | [椿](/zh-cn/resonators/camellya/) | T2 |
 | [珂莱塔](/zh-cn/resonators/carlotta/) | T2 |
 | [洛可可](/zh-cn/resonators/roccia/) | T3 |
-| [菲比](/zh-cn/resonators/phoebe/) | T1 |
+| [菲比](/zh-cn/resonators/phoebe/) | T2 |
 | [布兰特](/zh-cn/resonators/brant/) | T2 |
 | [漂泊者·气动](/zh-cn/resonators/rover-aero/) | T3 |
 | [坎特蕾拉](/zh-cn/resonators/cantarella/) | T2 |
-| [赞妮](/zh-cn/resonators/zani/) | T1 |
+| [赞妮](/zh-cn/resonators/zani/) | T2 |
 | [夏空](/zh-cn/resonators/ciaccona/) | T1 |
 | [卡提希娅](/zh-cn/resonators/cartethyia/) | T1 |
 | [露帕](/zh-cn/resonators/lupa/) | T1 |
@@ -84,9 +84,10 @@ sources:
 | [心](/zh-cn/resonators/hsin/) | T0 |
 | [锁暝](/zh-cn/resonators/suoming/) | T0 |
 | [莉莉](/zh-cn/resonators/lily/) | T0 |
+| [安娜](/zh-cn/resonators/anna/) | T0.5 |
 
 ## 各榜的评估条件
 
 | 创作者 | 条件 | 梯度（高到低） |
 | --- | --- | --- |
-| [绝不是dd](https://www.bilibili.com/video/BV1QjWQ6dEG2/?t=214) | 创作者对 3.8 版本的个人理解。梯度综合当前强度、保值程度与能进多少队伍，兼看高难玩法与大世界：T0 强度极高且保值，T1 刷本够用，T3 只建议喜爱该角色的玩家培养。引用的分数多为共鸣链 0 加专武（0+1）。 | T0、T0.5、T1、T2、T3、T4 |
+| [绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160) | 创作者对 4.0 版本的个人理解。梯度综合当前强度、保值程度与能进多少队伍，兼看高难玩法与大世界：T0 强度极高且保值，T1 刷本够用，T3 只建议喜爱该角色的玩家培养和抽取。 | T0、T0.5、T1、T2、T3、T4 |

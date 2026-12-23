@@ -1,6 +1,6 @@
 ---
 title: "強度榜"
-description: "《鳴潮》3.8 版強度榜：絕不是dd為 60 名共鳴者排的梯度。"
+description: "《鳴潮》4.0 版強度榜：絕不是dd為 61 名共鳴者排的梯度。"
 aliases:
   - "Tier list"
   - "强度榜"
@@ -12,17 +12,17 @@ aliases:
   - "鸣潮强度榜"
   - "节奏榜"
   - "角色强度榜"
-appliesTo: "3.8 版，國服；絕不是dd的 1 份攻略（Bilibili，2026-11-12 發布，2026-12-08 讀取）"
-lastVerified: 2026-12-08
-caveat: "絕不是dd 的 3.8 版（國服）梯度是個人看法，綜合了配隊適用度與保值，不只看傷害。"
+appliesTo: "4.0 版，國服創作體驗服；絕不是dd的 1 份攻略（Bilibili，2026-12-22 發布，2026-12-24 讀取）"
+lastVerified: 2026-12-24
+caveat: "絕不是dd 的 4.0 版（國服創作體驗服）梯度是個人看法，綜合了配隊適用度與保值，不只看傷害。"
 sources:
-  - title: "鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！（Bilibili，絕不是dd，2026-11-12）"
-    url: https://www.bilibili.com/video/BV1QjWQ6dEG2/
+  - title: "鸣潮4.0版本强度榜，安娜上线，恒谐体系强势崛起，爱弥斯/莫宁复刻！（Bilibili，絕不是dd，2026-12-22）"
+    url: https://www.bilibili.com/video/BV1SkSKzrEvN/
 ---
 
 ## 各共鳴者的梯度
 
-| 共鳴者 | 梯度（[絕不是dd](https://www.bilibili.com/video/BV1QjWQ6dEG2/?t=214)） |
+| 共鳴者 | 梯度（[絕不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160)） |
 | --- | --- |
 | [散華](/zh-tw/resonators/sanhua/) | T2 |
 | [白芷](/zh-tw/resonators/baizhi/) | T4 |
@@ -52,11 +52,11 @@ sources:
 | [椿](/zh-tw/resonators/camellya/) | T2 |
 | [珂萊塔](/zh-tw/resonators/carlotta/) | T2 |
 | [洛可可](/zh-tw/resonators/roccia/) | T3 |
-| [菲比](/zh-tw/resonators/phoebe/) | T1 |
+| [菲比](/zh-tw/resonators/phoebe/) | T2 |
 | [布蘭特](/zh-tw/resonators/brant/) | T2 |
 | [漂泊者·氣動](/zh-tw/resonators/rover-aero/) | T3 |
 | [坎特蕾拉](/zh-tw/resonators/cantarella/) | T2 |
-| [贊妮](/zh-tw/resonators/zani/) | T1 |
+| [贊妮](/zh-tw/resonators/zani/) | T2 |
 | [夏空](/zh-tw/resonators/ciaccona/) | T1 |
 | [卡提希婭](/zh-tw/resonators/cartethyia/) | T1 |
 | [露帕](/zh-tw/resonators/lupa/) | T1 |
@@ -84,9 +84,10 @@ sources:
 | [心](/zh-tw/resonators/hsin/) | T0 |
 | [鎖暝](/zh-tw/resonators/suoming/) | T0 |
 | [莉莉](/zh-tw/resonators/lily/) | T0 |
+| [安娜](/zh-tw/resonators/anna/) | T0.5 |
 
 ## 各榜的評估條件
 
 | 創作者 | 條件 | 梯度（高到低） |
 | --- | --- | --- |
-| [絕不是dd](https://www.bilibili.com/video/BV1QjWQ6dEG2/?t=214) | 創作者對 3.8 版本的個人看法。梯度綜合當前強度、保值程度與能進多少隊伍，兼看高難玩法與大世界：T0 強度極高且保值，T1 刷本夠用，T3 只建議喜愛該角色的玩家培養。引用的分數多為共鳴鏈 0 加專武（0+1）。 | T0、T0.5、T1、T2、T3、T4 |
+| [絕不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160) | 創作者對 4.0 版本的個人看法。梯度綜合當前強度、保值程度與能進多少隊伍，兼看高難玩法與大世界：T0 強度極高且保值，T1 刷本夠用，T3 只建議喜愛該角色的玩家培養和抽取。 | T0、T0.5、T1、T2、T3、T4 |

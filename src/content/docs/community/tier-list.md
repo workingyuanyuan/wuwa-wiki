@@ -1,6 +1,6 @@
 ---
 title: "Tier list"
-description: "Wuthering Waves tier list for version 3.8: 绝不是dd rated 60 Resonators."
+description: "Wuthering Waves tier list for version 4.0: 绝不是dd rated 61 Resonators."
 aliases:
   - "強度榜"
   - "强度榜"
@@ -12,17 +12,17 @@ aliases:
   - "鸣潮强度榜"
   - "节奏榜"
   - "角色强度榜"
-appliesTo: "Version 3.8, CN server; 1 guide by 绝不是dd (Bilibili, published 2026-11-12; read 2026-12-08)"
-lastVerified: 2026-12-08
-caveat: "绝不是dd's tiers for version 3.8 on the CN server are a personal view that counts team fit and lasting value, not damage alone."
+appliesTo: "Version 4.0, CN creator test server; 1 guide by 绝不是dd (Bilibili, published 2026-12-22; read 2026-12-24)"
+lastVerified: 2026-12-24
+caveat: "绝不是dd's tiers for version 4.0 on the CN creator test server are a personal view that counts team fit and lasting value, not damage alone."
 sources:
-  - title: "鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！ (Bilibili, 绝不是dd, 2026-11-12)"
-    url: https://www.bilibili.com/video/BV1QjWQ6dEG2/
+  - title: "鸣潮4.0版本强度榜，安娜上线，恒谐体系强势崛起，爱弥斯/莫宁复刻！ (Bilibili, 绝不是dd, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1SkSKzrEvN/
 ---
 
 ## Tiers by Resonator
 
-| Resonator | Tier ([绝不是dd](https://www.bilibili.com/video/BV1QjWQ6dEG2/?t=214)) |
+| Resonator | Tier ([绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160)) |
 | --- | --- |
 | [Sanhua](/resonators/sanhua/) | T2 |
 | [Baizhi](/resonators/baizhi/) | T4 |
@@ -52,11 +52,11 @@ sources:
 | [Camellya](/resonators/camellya/) | T2 |
 | [Carlotta](/resonators/carlotta/) | T2 |
 | [Roccia](/resonators/roccia/) | T3 |
-| [Phoebe](/resonators/phoebe/) | T1 |
+| [Phoebe](/resonators/phoebe/) | T2 |
 | [Brant](/resonators/brant/) | T2 |
 | [Rover: Aero](/resonators/rover-aero/) | T3 |
 | [Cantarella](/resonators/cantarella/) | T2 |
-| [Zani](/resonators/zani/) | T1 |
+| [Zani](/resonators/zani/) | T2 |
 | [Ciaccona](/resonators/ciaccona/) | T1 |
 | [Cartethyia](/resonators/cartethyia/) | T1 |
 | [Lupa](/resonators/lupa/) | T1 |
@@ -84,9 +84,10 @@ sources:
 | [Hsin](/resonators/hsin/) | T0 |
 | [Suoming](/resonators/suoming/) | T0 |
 | [Lily](/resonators/lily/) | T0 |
+| [Anna](/resonators/anna/) | T0.5 |
 
 ## Conditions of each list
 
 | Creator | Conditions | Tiers (best first) |
 | --- | --- | --- |
-| [绝不是dd](https://www.bilibili.com/video/BV1QjWQ6dEG2/?t=214) | The creator's personal view of version 3.8. Tiers weigh current strength, lasting value and how many teams a Resonator fits, in endgame modes and the open world: T0 very strong and keeps its value, T1 enough for farming, T3 only for fans of the character. Scores quoted are mostly at Resonance Chain 0 with the signature weapon (0+1). | T0, T0.5, T1, T2, T3, T4 |
+| [绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160) | The creator's personal view of version 4.0. Tiers weigh current strength, lasting value and how many teams a Resonator fits, in endgame modes and the open world: T0 very strong and keeps its value, T1 enough for farming, T3 worth raising or pulling only for fans of the character. | T0, T0.5, T1, T2, T3, T4 |
