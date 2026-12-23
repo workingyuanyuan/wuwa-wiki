@@ -115,6 +115,56 @@
    "answer": "61 Resonators up to Version 3.8: 49 five-star and 12 four-star.",
    "qualifier": "Each Rover attribute counts as one entry; the female and male Rover share its stats and skills.",
    "page": "resonators"
+  },
+  {
+   "id": "q15",
+   "question": "Which PC key casts the ultimate in Wuthering Waves, and what does Q do?",
+   "variants": [
+    "鳴潮的大招按哪個鍵？"
+   ],
+   "answer": "R casts Resonance Liberation, the ultimate; Q casts the Echo Skill.",
+   "qualifier": "Default keys, which can be changed. On a French keyboard layout the Echo Skill is A.",
+   "page": "systems/controls"
+  },
+  {
+   "id": "q16",
+   "question": "In Wuthering Waves on an Xbox controller, which button uses the Echo Skill by default?",
+   "variants": [
+    "鳴潮 Xbox 手把的聲骸技能是哪個鍵？"
+   ],
+   "answer": "LT (L2 on PlayStation).",
+   "qualifier": "Guide sites give LB + X, which was the layout of version 1.0, when Aim Mode was on LT.",
+   "page": "systems/controls"
+  },
+  {
+   "id": "q17",
+   "question": "When should I switch characters in Wuthering Waves, and what shows it on screen?",
+   "variants": [
+    "鳴潮什麼時候該換人？"
+   ],
+   "answer": "When the Concerto Energy of the Resonator on the field is full: the other Resonators' icons glow, and pressing a teammate's number key triggers the Outro Skill of the one leaving and the Intro Skill of the one entering.",
+   "qualifier": "It spends all the Concerto Energy; Unison gives the same effect without it. Switching has a 1 second cooldown.",
+   "page": "systems/controls"
+  },
+  {
+   "id": "q18",
+   "question": "What do I press in Wuthering Waves when a yellow ring appears around an enemy?",
+   "variants": [
+    "鳴潮敵人出現黃色光圈時要按什麼？"
+   ],
+   "answer": "Left click (Basic Attack), so that the hit lands as the rings overlap: a Counterattack, which stops the attack and cuts much Vibration Strength.",
+   "qualifier": "The attack has to hit, so press a little early. A red ring is a Special Skill: dodge it, or use an Echo Skill that hits or blocks it.",
+   "page": "systems/controls"
+  },
+  {
+   "id": "q19",
+   "question": "What does EQR mean in a Wuthering Waves rotation guide?",
+   "variants": [
+    "鳴潮攻略裡的 EQR 是什麼意思？"
+   ],
+   "answer": "E, Q, R in that order: Resonance Skill, Echo Skill, Resonance Liberation.",
+   "qualifier": "R needs full Resonance Energy.",
+   "page": "systems/controls"
   }
  ]
 }

@@ -1,0 +1,1053 @@
+{
+ "_about": "The default keys (pipeline/controls.py): each row of the settings screen the controls page shows, with its name, its keys as the client names them, and whether it is fixed. A pad key with + is a button held and another pressed.",
+ "switchCooldownSeconds": 1,
+ "terms": {
+  "settings": {
+   "en": "Settings",
+   "zh-tw": "設定",
+   "zh-cn": "设置",
+   "ja": "設定",
+   "ko": "설정"
+  },
+  "controlsTab": {
+   "en": "Controls",
+   "zh-tw": "按鈕",
+   "zh-cn": "按键",
+   "ja": "入力設定",
+   "ko": "버튼"
+  },
+  "combatKeys": {
+   "en": "Combat and Exploration",
+   "zh-tw": "戰鬥和探索",
+   "zh-cn": "战斗和探索",
+   "ja": "戦闘・探索",
+   "ko": "전투 및 탐색"
+  },
+  "shortcuts": {
+   "en": "Shortcuts",
+   "zh-tw": "輔助功能",
+   "zh-cn": "辅助功能",
+   "ja": "アクセシビリティ",
+   "ko": "보조 기능"
+  },
+  "lockMode": {
+   "en": "Lock-on Mode",
+   "zh-tw": "目標選擇和切換",
+   "zh-cn": "目标选择和切换",
+   "ja": "目標選択・切替",
+   "ko": "타겟 선택 및 교체"
+  },
+  "reset": {
+   "en": "Reset",
+   "zh-tw": "重置為預設",
+   "zh-cn": "重置为默认",
+   "ja": "デフォルトにリセット",
+   "ko": "기본값으로 초기화"
+  },
+  "motorbike": {
+   "en": "Expedition Motorbike",
+   "zh-tw": "科考摩托",
+   "zh-cn": "科考摩托",
+   "ja": "エクスペディションバイク",
+   "ko": "탐사 바이크"
+  }
+ },
+ "rows": {
+  "forward": {
+   "names": {
+    "en": "Move forward",
+    "zh-tw": "向前移動",
+    "zh-cn": "向前移动",
+    "ja": "前へ",
+    "ko": "앞으로 이동"
+   },
+   "action": "MoveForward",
+   "pc": [
+    "W"
+   ],
+   "french": [
+    "Z"
+   ],
+   "pad": [
+    "Gamepad_LeftY"
+   ],
+   "pcFixed": false
+  },
+  "backward": {
+   "names": {
+    "en": "Move backward",
+    "zh-tw": "向後移動",
+    "zh-cn": "向后移动",
+    "ja": "後へ",
+    "ko": "뒤로 이동"
+   },
+   "action": "MoveForward",
+   "pc": [
+    "S"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "left": {
+   "names": {
+    "en": "Move left",
+    "zh-tw": "向左移動",
+    "zh-cn": "向左移动",
+    "ja": "左へ",
+    "ko": "좌로 이동"
+   },
+   "action": "MoveRight",
+   "pc": [
+    "A"
+   ],
+   "french": [
+    "Q"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "right": {
+   "names": {
+    "en": "Move right",
+    "zh-tw": "向右移動",
+    "zh-cn": "向右移动",
+    "ja": "右へ",
+    "ko": "우로 이동"
+   },
+   "action": "MoveRight",
+   "pc": [
+    "D"
+   ],
+   "pad": [
+    "Gamepad_LeftX"
+   ],
+   "pcFixed": false
+  },
+  "move": {
+   "names": {
+    "en": "Movement",
+    "zh-tw": "角色移動",
+    "zh-cn": "角色移动",
+    "ja": "移動",
+    "ko": "이동"
+   },
+   "action": "Ui左摇杆",
+   "pc": [],
+   "pad": [],
+   "padFixed": true
+  },
+  "walk": {
+   "names": {
+    "en": "Walk/Run (Toggle)",
+    "zh-tw": "走/跑切換",
+    "zh-cn": "走/跑切换",
+    "ja": "歩き・走り切替",
+    "ko": "걷기/달리기"
+   },
+   "action": "走跑切换",
+   "pc": [
+    "LeftControl"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "attack": {
+   "names": {
+    "en": "Normal Attack",
+    "zh-tw": "常態攻擊",
+    "zh-cn": "常态攻击",
+    "ja": "基本攻撃（押しで通常攻撃・長押しで重撃）",
+    "ko": "기본 공격"
+   },
+   "action": "攻击",
+   "pc": [
+    "LeftMouseButton"
+   ],
+   "pad": [
+    "Gamepad_FaceButton_Left"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "dodge": {
+   "names": {
+    "en": "Dash/Dodge",
+    "zh-tw": "衝刺/閃避",
+    "zh-cn": "冲刺/闪避",
+    "ja": "ダッシュ・回避",
+    "ko": "돌진/회피"
+   },
+   "action": "闪避",
+   "pc": [
+    "RightMouseButton",
+    "LeftShift"
+   ],
+   "pad": [
+    "Gamepad_RightShoulder"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "skill": {
+   "names": {
+    "en": "Resonance Skill",
+    "zh-tw": "共鳴技能",
+    "zh-cn": "共鸣技能",
+    "ja": "共鳴スキル",
+    "ko": "공명 스킬"
+   },
+   "action": "技能1",
+   "pc": [
+    "E"
+   ],
+   "pad": [
+    "Gamepad_FaceButton_Top"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "liberation": {
+   "names": {
+    "en": "Resonance Liberation",
+    "zh-tw": "共鳴解放",
+    "zh-cn": "共鸣解放",
+    "ja": "共鳴解放",
+    "ko": "공명 해방"
+   },
+   "action": "大招",
+   "pc": [
+    "R"
+   ],
+   "pad": [
+    "Gamepad_RightTrigger"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "utility": {
+   "names": {
+    "en": "Use Utility",
+    "zh-tw": "探索工具",
+    "zh-cn": "探索工具",
+    "ja": "探索モジュール",
+    "ko": "탐색 도구"
+   },
+   "action": "幻象1",
+   "pc": [
+    "T"
+   ],
+   "pad": [
+    "Gamepad_LeftShoulder+Gamepad_FaceButton_Top"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "wheel": {
+   "names": {
+    "en": "Utility Wheel",
+    "zh-tw": "探索模組輪盤",
+    "zh-cn": "探索模块轮盘",
+    "ja": "クイックアクセス",
+    "ko": "탐색 모듈 룰렛"
+   },
+   "action": "幻象探索选择界面",
+   "pc": [
+    "Tab"
+   ],
+   "pad": [
+    "Gamepad_DPad_Left"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "echo": {
+   "names": {
+    "en": "Echo Skill",
+    "zh-tw": "聲骸技能",
+    "zh-cn": "声骸技能",
+    "ja": "音骸スキル",
+    "ko": "에코 어빌리티"
+   },
+   "action": "幻象2",
+   "pc": [
+    "Q"
+   ],
+   "french": [
+    "A"
+   ],
+   "pad": [
+    "Gamepad_LeftTrigger"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "aim": {
+   "names": {
+    "en": "Switch to Aim Mode",
+    "zh-tw": "切換瞄準模式",
+    "zh-cn": "切换瞄准模式",
+    "ja": "照準モード切替",
+    "ko": "조준 모드 전환"
+   },
+   "action": "瞄准",
+   "pc": [
+    "G"
+   ],
+   "pad": [
+    "Gamepad_LeftShoulder+Gamepad_FaceButton_Left"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "jump": {
+   "names": {
+    "en": "Jump",
+    "zh-tw": "跳躍",
+    "zh-cn": "跳跃",
+    "ja": "ジャンプ",
+    "ko": "점프"
+   },
+   "action": "跳跃",
+   "pc": [
+    "SpaceBar"
+   ],
+   "pad": [
+    "Gamepad_FaceButton_Bottom"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "drop": {
+   "names": {
+    "en": "Drop Down when Climbing",
+    "zh-tw": "攀爬時落下",
+    "zh-cn": "攀爬时落下",
+    "ja": "登り時に落下",
+    "ko": "등반 중 낙하"
+   },
+   "action": "攀爬",
+   "pc": [
+    "X"
+   ],
+   "pad": [
+    "Gamepad_FaceButton_Left"
+   ],
+   "pcFixed": false,
+   "padFixed": true
+  },
+  "interact": {
+   "names": {
+    "en": "Pick Up/Interact",
+    "zh-tw": "拾取/交互",
+    "zh-cn": "拾取/交互",
+    "ja": "取得・インタラクト",
+    "ko": "줍기/상호작용"
+   },
+   "action": "通用交互",
+   "pc": [
+    "F"
+   ],
+   "pad": [
+    "Gamepad_FaceButton_Right"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "one": {
+   "names": {
+    "en": "Switch to Team Member 1",
+    "zh-tw": "切換編隊1號隊員",
+    "zh-cn": "切换编队1号队员",
+    "ja": "キャラ1に切替",
+    "ko": "1번 파티원 교체"
+   },
+   "action": "切换角色1",
+   "pc": [
+    "One"
+   ],
+   "french": [
+    "Ampersand"
+   ],
+   "pad": [
+    "Gamepad_DPad_Up"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "two": {
+   "names": {
+    "en": "Switch to Team Member 2",
+    "zh-tw": "切換編隊2號隊員",
+    "zh-cn": "切换编队2号队员",
+    "ja": "キャラ2に切替",
+    "ko": "2번 파티원 교체"
+   },
+   "action": "切换角色2",
+   "pc": [
+    "Two"
+   ],
+   "french": [
+    "E_AccentAigu"
+   ],
+   "thai": [
+    "Slash"
+   ],
+   "pad": [
+    "Gamepad_DPad_Right"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "three": {
+   "names": {
+    "en": "Switch to Team Member 3",
+    "zh-tw": "切換編隊3號隊員",
+    "zh-cn": "切换编队3号队员",
+    "ja": "キャラ3に切替",
+    "ko": "3번 파티원 교체"
+   },
+   "action": "切换角色3",
+   "pc": [
+    "Three"
+   ],
+   "french": [
+    "Quote"
+   ],
+   "thai": [
+    "Hyphen"
+   ],
+   "pad": [
+    "Gamepad_DPad_Down"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "four": {
+   "names": {
+    "en": "Switch to Team Member 4",
+    "zh-tw": "切換編隊4號隊員",
+    "zh-cn": "切换编队4号队员",
+    "ja": "キャラ4に切替",
+    "ko": "4번 파티원 교체"
+   },
+   "action": "切换角色4",
+   "pc": [
+    "Four"
+   ],
+   "french": [
+    "Apostrophe"
+   ],
+   "pad": [
+    "Gamepad_LeftShoulder+Gamepad_DPad_Down"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "track": {
+   "names": {
+    "en": "Track Quest",
+    "zh-tw": "任務追蹤",
+    "zh-cn": "任务追踪",
+    "ja": "任務追跡",
+    "ko": "임무 추적"
+   },
+   "action": "任务追踪",
+   "pc": [
+    "V"
+   ],
+   "pad": [
+    "Gamepad_LeftShoulder+Gamepad_RightThumbstick"
+   ],
+   "pcFixed": false,
+   "padFixed": true
+  },
+  "quit": {
+   "names": {
+    "en": "Quit Challenge",
+    "zh-tw": "中斷挑戰",
+    "zh-cn": "中断挑战",
+    "ja": "挑戦中止",
+    "ko": "도전 중단"
+   },
+   "action": "玩法放弃",
+   "pc": [
+    "P"
+   ],
+   "pad": [
+    "Gamepad_LeftThumbstick+Gamepad_RightThumbstick"
+   ],
+   "pcFixed": false
+  },
+  "modifier": {
+   "names": {
+    "en": "Modifier Button",
+    "zh-tw": "組合鍵主按鈕",
+    "zh-cn": "组合键主键",
+    "ja": "コンボボタン・メイン",
+    "ko": "콤보키 메인 버튼"
+   },
+   "action": "组合主键",
+   "pc": [],
+   "pad": [
+    "Gamepad_LeftShoulder"
+   ],
+   "padFixed": true
+  },
+  "camera": {
+   "names": {
+    "en": "Reset Camera",
+    "zh-tw": "重置鏡頭",
+    "zh-cn": "重置镜头",
+    "ja": "カメラリセット",
+    "ko": "카메라 재설정"
+   },
+   "action": "锁定目标",
+   "pc": [
+    "MiddleMouseButton"
+   ],
+   "pad": [
+    "Gamepad_RightThumbstick"
+   ],
+   "padFixed": true
+  },
+  "terminal": {
+   "names": {
+    "en": "Terminal",
+    "zh-tw": "功能終端",
+    "zh-cn": "功能终端",
+    "ja": "デバイス",
+    "ko": "단말기"
+   },
+   "action": "功能菜单",
+   "pc": [
+    "Escape"
+   ],
+   "pad": [
+    "Gamepad_Special_Right"
+   ],
+   "pcFixed": true,
+   "padFixed": true
+  },
+  "quick": {
+   "names": {
+    "en": "Quick Access Wheel",
+    "zh-tw": "功能入口輪盤",
+    "zh-cn": "功能入口轮盘",
+    "ja": "クイックアクセス",
+    "ko": "옵션 선택 룰렛"
+   },
+   "action": "轮盘2",
+   "pc": [
+    "CapsLock"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "mail": {
+   "names": {
+    "en": "Mail",
+    "zh-tw": "郵件",
+    "zh-cn": "邮件",
+    "ja": "メール",
+    "ko": "우편물"
+   },
+   "action": "邮件",
+   "pc": [
+    "N"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "map": {
+   "names": {
+    "en": "Map",
+    "zh-tw": "地圖",
+    "zh-cn": "地图",
+    "ja": "マップ",
+    "ko": "지도"
+   },
+   "action": "地图",
+   "pc": [
+    "M"
+   ],
+   "french": [
+    "Comma"
+   ],
+   "pad": [
+    "Gamepad_Special_Left",
+    "GenericUSBController_Button14"
+   ],
+   "pcFixed": false
+  },
+  "quests": {
+   "names": {
+    "en": "Quests",
+    "zh-tw": "任務",
+    "zh-cn": "任务",
+    "ja": "任務",
+    "ko": "임무"
+   },
+   "action": "任务",
+   "pc": [
+    "J"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "team": {
+   "names": {
+    "en": "Team",
+    "zh-tw": "編隊",
+    "zh-cn": "编队",
+    "ja": "編成",
+    "ko": "파티 편성"
+   },
+   "action": "编队",
+   "pc": [
+    "L"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "backpack": {
+   "names": {
+    "en": "Backpack",
+    "zh-tw": "背包",
+    "zh-cn": "背包",
+    "ja": "バッグ",
+    "ko": "가방"
+   },
+   "action": "背包",
+   "pc": [
+    "B"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "resonator": {
+   "names": {
+    "en": "Resonator",
+    "zh-tw": "共鳴者",
+    "zh-cn": "共鸣者",
+    "ja": "共鳴者",
+    "ko": "공명자"
+   },
+   "action": "角色选择界面",
+   "pc": [
+    "C"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "utilities": {
+   "names": {
+    "en": "Utilities",
+    "zh-tw": "探索模組",
+    "zh-cn": "探索模块",
+    "ja": "探索モジュール",
+    "ko": "탐색 모듈"
+   },
+   "action": "幻象列表界面",
+   "pc": [
+    "O"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "tutorial": {
+   "names": {
+    "en": "Tutorial",
+    "zh-tw": "教程百科",
+    "zh-cn": "教程百科",
+    "ja": "チュートリアル",
+    "ko": "튜토리얼"
+   },
+   "action": "教程",
+   "pc": [
+    "H"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "cursor": {
+   "names": {
+    "en": "Show Cursor",
+    "zh-tw": "顯示滑鼠",
+    "zh-cn": "显示鼠标",
+    "ja": "マウス表示",
+    "ko": "마우스 표시"
+   },
+   "action": "显示鼠标",
+   "pc": [
+    "LeftAlt"
+   ],
+   "pad": [],
+   "pcFixed": true
+  },
+  "chat": {
+   "names": {
+    "en": "Chat",
+    "zh-tw": "聊天",
+    "zh-cn": "聊天",
+    "ja": "チャット",
+    "ko": "채팅"
+   },
+   "action": "聊天",
+   "pc": [
+    "Enter"
+   ],
+   "pad": [
+    "Gamepad_Special_Left",
+    "GenericUSBController_Button14"
+   ],
+   "pcFixed": false,
+   "padFixed": true
+  },
+  "events": {
+   "names": {
+    "en": "Events",
+    "zh-tw": "活動",
+    "zh-cn": "活动",
+    "ja": "イベント",
+    "ko": "이벤트"
+   },
+   "action": "小活动",
+   "pc": [
+    "F1"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "guidebook": {
+   "names": {
+    "en": "Guidebook",
+    "zh-tw": "索拉指南",
+    "zh-cn": "索拉指南",
+    "ja": "ソラガイド",
+    "ko": "솔라리스 가이드"
+   },
+   "action": "拾音辑录",
+   "pc": [
+    "F2"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "convene": {
+   "names": {
+    "en": "Convene",
+    "zh-tw": "喚取",
+    "zh-cn": "唤取",
+    "ja": "集音",
+    "ko": "튜닝"
+   },
+   "action": "调谐",
+   "pc": [
+    "F3"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "podcast": {
+   "names": {
+    "en": "Pioneer Podcast",
+    "zh-tw": "先約電臺",
+    "zh-cn": "先约电台",
+    "ja": "先駆ラジオ",
+    "ko": "선약 방송국"
+   },
+   "action": "变星",
+   "pc": [
+    "F4"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "coop": {
+   "names": {
+    "en": "Co-op Mode",
+    "zh-tw": "多人遊戲",
+    "zh-cn": "多人游戏",
+    "ja": "マルチプレイ",
+    "ko": "멀티플레이"
+   },
+   "action": "联机",
+   "pc": [
+    "U"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "wavesline": {
+   "names": {
+    "en": "WavesLine",
+    "zh-tw": "飛訊",
+    "zh-cn": "飞讯",
+    "ja": "ウェーブライン",
+    "ko": "WavesLine"
+   },
+   "action": "飞讯",
+   "pc": [
+    "I"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "accelerate": {
+   "names": {
+    "en": "Accelerate/Forward",
+    "zh-tw": "加速/前進",
+    "zh-cn": "加速/前进",
+    "ja": "加速・前進",
+    "ko": "가속/전진"
+   },
+   "action": "MotorMoveForward",
+   "pc": [
+    "W"
+   ],
+   "french": [
+    "Z"
+   ],
+   "pad": [
+    "Gamepad_RightTriggerAxis"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "brake": {
+   "names": {
+    "en": "Brake/Reverse",
+    "zh-tw": "減速/後退",
+    "zh-cn": "减速/后退",
+    "ja": "ブレーキ・バック",
+    "ko": "감속/후진"
+   },
+   "action": "MotorMoveForward",
+   "pc": [
+    "S"
+   ],
+   "pad": [
+    "Gamepad_LeftTriggerAxis"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "bikeLeft": {
+   "names": {
+    "en": "Turn Left",
+    "zh-tw": "左轉彎",
+    "zh-cn": "左转弯",
+    "ja": "左に曲がる",
+    "ko": "좌회전"
+   },
+   "action": "MotorMoveRight",
+   "pc": [
+    "A"
+   ],
+   "french": [
+    "Q"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "bikeRight": {
+   "names": {
+    "en": "Turn Right",
+    "zh-tw": "右轉彎",
+    "zh-cn": "右转弯",
+    "ja": "右に曲がる",
+    "ko": "우회전"
+   },
+   "action": "MotorMoveRight",
+   "pc": [
+    "D"
+   ],
+   "pad": [
+    "Gamepad_LeftX"
+   ],
+   "pcFixed": false
+  },
+  "steer": {
+   "names": {
+    "en": "Turn Left/Right",
+    "zh-tw": "左/右轉彎",
+    "zh-cn": "左/右转弯",
+    "ja": "左/右に曲がる",
+    "ko": "좌/우 회전"
+   },
+   "action": "MotorMoveRight",
+   "pc": [],
+   "pad": [],
+   "padFixed": true
+  },
+  "drift": {
+   "names": {
+    "en": "Drift",
+    "zh-tw": "飄移",
+    "zh-cn": "漂移",
+    "ja": "ドリフト走行",
+    "ko": "드리프트"
+   },
+   "action": "载具漂移",
+   "pc": [
+    "SpaceBar"
+   ],
+   "pad": [
+    "Gamepad_FaceButton_Left"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "bounce": {
+   "names": {
+    "en": "Bounce Jump",
+    "zh-tw": "海豚跳",
+    "zh-cn": "海豚跳",
+    "ja": "バニーホップ",
+    "ko": "바니홉"
+   },
+   "action": "载具子弹跳",
+   "pc": [
+    "E"
+   ],
+   "pad": [
+    "Gamepad_FaceButton_Bottom"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "bounce2": {
+   "names": {
+    "en": "Bounce Jump",
+    "zh-tw": "海豚跳",
+    "zh-cn": "海豚跳",
+    "ja": "バニーホップ",
+    "ko": "바니홉"
+   },
+   "action": "载具子弹跳1",
+   "pc": [
+    "LeftMouseButton"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "boost": {
+   "names": {
+    "en": "Boost",
+    "zh-tw": "動能爆發",
+    "zh-cn": "动能爆发",
+    "ja": "スピードブースト",
+    "ko": "에너지 부스트"
+   },
+   "action": "载具氮气",
+   "pc": [
+    "RightMouseButton",
+    "LeftShift"
+   ],
+   "pad": [
+    "Gamepad_RightShoulder"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "dismount": {
+   "names": {
+    "en": "Dismount / (Hold) Dismount Attack",
+    "zh-tw": "下車/（長按）脫手強襲",
+    "zh-cn": "下车/（长按）脱手强袭",
+    "ja": "降りる・（長押し）離脱ストライク",
+    "ko": "하차/(길게 누름) 하차 후 기습 공격"
+   },
+   "action": "载具退场技和下车",
+   "pc": [
+    "R"
+   ],
+   "pad": [
+    "Gamepad_FaceButton_Top"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "wheelie": {
+   "names": {
+    "en": "Front Wheel Lift",
+    "zh-tw": "空中抬升車頭",
+    "zh-cn": "空中抬升车头",
+    "ja": "空中ウィリー",
+    "ko": "공중 상태에서 바이크 앞바퀴 들어 올리기"
+   },
+   "action": "载具空中抬升",
+   "pc": [
+    "LeftControl"
+   ],
+   "pad": [],
+   "pcFixed": false
+  },
+  "pov": {
+   "names": {
+    "en": "Switch POV",
+    "zh-tw": "駕駛視角切換",
+    "zh-cn": "驾驶视角切换",
+    "ja": "カメラ切り替え",
+    "ko": "운전 시점 전환"
+   },
+   "action": "载具视角切换",
+   "pc": [
+    "G"
+   ],
+   "pad": [
+    "Gamepad_LeftShoulder+Gamepad_FaceButton_Left"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "bikeUtility": {
+   "names": {
+    "en": "Use Utility",
+    "zh-tw": "探索工具",
+    "zh-cn": "探索工具",
+    "ja": "探索モジュール",
+    "ko": "탐색 도구"
+   },
+   "action": "载具探索工具",
+   "pc": [
+    "T"
+   ],
+   "pad": [
+    "Gamepad_LeftShoulder+Gamepad_FaceButton_Top"
+   ],
+   "pcFixed": false,
+   "padFixed": false
+  },
+  "lock": {
+   "action": "锁定目标",
+   "pc": [
+    "MiddleMouseButton"
+   ],
+   "pad": [
+    "Gamepad_RightThumbstick"
+   ]
+  },
+  "wheelPage": {
+   "action": "轮盘切换",
+   "pc": [],
+   "pad": [
+    "Gamepad_RightShoulder"
+   ]
+  },
+  "zoomIn": {
+   "action": "ZoomIn",
+   "pc": [],
+   "pad": [
+    "Gamepad_LeftShoulder+Gamepad_LeftTrigger"
+   ]
+  },
+  "zoomOut": {
+   "action": "ZoomOut",
+   "pc": [],
+   "pad": [
+    "Gamepad_LeftShoulder+Gamepad_RightTrigger"
+   ]
+  }
+ }
+}

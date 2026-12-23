@@ -69,6 +69,7 @@ sources:
 | [Versions](/versions/) | 24 versions, 1.0 to 4.0 |
 | [Convene](/systems/convene/) | 6 banner types; a 5-star within 80 Convenes |
 | [Servers and time](/systems/servers-and-time/) | 5 servers |
+| [Controls](/systems/controls/) | Default keys: E Resonance Skill, R Resonance Liberation, Q Echo Skill |
 | [Combat mechanics](/systems/combat/) | 6 Negative Statuses; Tune Break; Unison |
 | [Main Quests](/story/) | 5 chapters, Versions 1.0 to 4.0: [I](/story/chapter-1/), [II](/story/chapter-2/), [III](/story/chapter-3/), [IV](/story/chapter-4/), [V](/story/chapter-5/) |
 | [Companion Stories](/story/companion-stories/) | 11 Companion Stories, Versions 1.0 to 2.2 |

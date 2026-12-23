@@ -13,7 +13,26 @@ sources:
     url: https://www.bilibili.com/video/BV1V93azdEwQ/
   - title: "【鸣潮】最爽空战体系！手残党救星！露帕保姆级攻略！光环型三拐全覆盖！自动闪避＋无脑轮切？配队/声骇/武器/养成/共鸣链/材料/专武/实战循环/抽取建议/手法解析（Bilibili、梦轩dada、2025-07-03）"
     url: https://www.bilibili.com/video/BV17i3tzQE4B/
+  - title: "Arikatsu/WutheringWaves_Data, default keys (input_settings/actionmapping), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/actionmapping.json
+  - title: "Arikatsu/WutheringWaves_Data, two-button controller keys (input_settings/combinationaction), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/combinationaction.json
+  - title: "Arikatsu/WutheringWaves_Data, tutorial, key hint and skill text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
+
+## 初期設定のキー
+
+| 機器 | 通常攻撃 | 重撃 | 共鳴スキル | 共鳴解放 | 音骸スキル | 回避 | ジャンプ | キャラ1、2、3に切替 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PC（キーボードとマウス） | 左クリック | 左クリック長押し | E | R | Q | 右クリックまたは左Shift | スペースキー | 1、2、3 |
+| PlayStation | □ | □長押し | △ | R2 | L2 | R1 | ✕ | 方向キー上、方向キー右、方向キー下 |
+| Xbox | X | X長押し | Y | RT | LT | RB | A | 方向キー上、方向キー右、方向キー下 |
+
+- 手順が別の共鳴者に移るときは、まずその共鳴者の数字キー（チーム内の位置）を押し、続けて技のキーを順に押す。
+- R には満タンの共鳴エネルギーが必要で、共鳴エネルギーを使わないフローヴァとルシラーは例外である。変奏は、協奏エネルギーが満タン（仲間のアイコンが光る）か同奏があるときに数字キーを押す。
+- 略語は 1 文字につき 1 回押す：E 共鳴スキル、Q 音骸スキル、R 共鳴解放、A 通常攻撃。EQR は E、Q、R、3A は左クリック 3 回である。
+- 敵の周りに黄色い輪が出たら、輪が重なる瞬間に左クリックを当てるとパリィになる（[操作方法](/ja/systems/controls/)）。
 
 ## 入手と共鳴チェーン
 

@@ -69,6 +69,7 @@ sources:
 | [版本](/zh-cn/versions/) | 24 个版本，1.0 至 4.0 |
 | [唤取](/zh-cn/systems/convene/) | 6 种卡池；80 次内必得 5 星 |
 | [服务器与时间](/zh-cn/systems/servers-and-time/) | 5 个服务器 |
+| [操作方法](/zh-cn/systems/controls/) | 默认按键：E 共鸣技能、R 共鸣解放、Q 声骸技能 |
 | [战斗机制](/zh-cn/systems/combat/) | 6 种异常效应；谐度破坏；同奏 |
 | [潮汐任务](/zh-cn/story/) | 5 章，1.0 至 4.0 版本：[第一章](/zh-cn/story/chapter-1/)、[第二章](/zh-cn/story/chapter-2/)、[第三章](/zh-cn/story/chapter-3/)、[第四章](/zh-cn/story/chapter-4/)、[第五章](/zh-cn/story/chapter-5/) |
 | [伴星任务](/zh-cn/story/companion-stories/) | 11 个伴星任务，1.0 至 2.2 版本 |

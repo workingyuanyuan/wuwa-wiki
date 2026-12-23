@@ -13,7 +13,26 @@ sources:
     url: https://www.bilibili.com/video/BV16u9bB7Et5/
   - title: "【鸣潮】绯雪攻略！周年庆角色+最强冰C！双形态+时停！抽取建议+技能解析+配队+声骸配装材料+共鸣链分析 (Bilibili, 梦轩dada, 2026-04-30)"
     url: https://www.bilibili.com/video/BV1GF9xBoEao/
+  - title: "Arikatsu/WutheringWaves_Data, default keys (input_settings/actionmapping), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/actionmapping.json
+  - title: "Arikatsu/WutheringWaves_Data, two-button controller keys (input_settings/combinationaction), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/combinationaction.json
+  - title: "Arikatsu/WutheringWaves_Data, tutorial, key hint and skill text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
+
+## Default keys
+
+| Device | Basic Attack | Heavy Attack | Resonance Skill | Resonance Liberation | Echo Skill | Dodge | Jump | Switch to Resonator 1, 2, 3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PC keyboard and mouse | Left click | Hold left click | E | R | Q | Right click or Left Shift | Space | 1, 2, 3 |
+| PlayStation | □ | Hold □ | △ | R2 | L2 | R1 | ✕ | D-pad up, D-pad right, D-pad down |
+| Xbox | X | Hold X | Y | RT | LT | RB | A | D-pad up, D-pad right, D-pad down |
+
+- For a step of another Resonator, press that Resonator's number key first (the place in the team), then the keys of the moves in order.
+- R needs full Resonance Energy, except for Phrolova and Lucilla, who use none. An Intro Skill is a number key pressed with full Concerto Energy (the teammates' icons glow) or with Unison.
+- In abbreviations each letter is one press: E Resonance Skill, Q Echo Skill, R Resonance Liberation, A Basic Attack. EQR is E, Q, R; 3A is three left clicks.
+- When a yellow ring appears around an enemy, a left click that hits as the rings overlap is a Counterattack ([Controls](/systems/controls/)).
 
 ## Pulls and Resonance Chain
 

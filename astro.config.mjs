@@ -92,7 +92,7 @@ export default defineConfig({
 				...group(
 					'Systems',
 					{ 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' },
-					['systems/convene', 'systems/servers-and-time', 'systems/combat'],
+					['systems/controls', 'systems/combat', 'systems/convene', 'systems/servers-and-time'],
 				),
 				...group(
 					'Community guides',
