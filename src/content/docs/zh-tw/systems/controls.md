@@ -45,8 +45,12 @@ sources:
     url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/common_param/commonparam.json
   - title: "Arikatsu/WutheringWaves_Data, tutorial, key hint and skill text (Textmaps), client 4.0.0 (4.0.8)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
-  - title: "Arikatsu/WutheringWaves_Data, default keys of the launch client 1.0.0 (input_settings/actionmapping)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/2330710a54711f6391b18d58166728a50605bf95/BinData/input_settings/actionmapping.json
+  - title: "Arikatsu/WutheringWaves_Data, default keys of client 1.0.0 (1.0.16, input_settings)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/0492638f3bc5e10166b0fe237b521b0b6d2f5646/BinData/input_settings
+  - title: "Arikatsu/WutheringWaves_Data, default keys of client 1.1.0 (1.1.7, input_settings)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/884631955cf492d5d0cffb5dd5c782ae0da3cdaa/BinData/input_settings
+  - title: "Arikatsu/WutheringWaves_Data, default keys of client 1.2.0 (1.2.6, input_settings)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/14c8bf1a9f8cbe2415d6fb5ebeea9aa56c34e53f/BinData/input_settings
   - title: "Game8, List of Controls (read 2026-12-23)"
     url: https://game8.co/games/Wuthering-Waves/archives/455867
   - title: "Pro Game Guides, All keybinds and controller inputs (2024-05-23)"
@@ -91,7 +95,7 @@ sources:
 | 瞄準模式（使用佩槍的共鳴者） | G | L1 + □ | LB + X |
 
 - 數字是隊伍中的位置。第 4 個位置只在任務或玩法中有試用共鳴者臨時加入時才有。
-- 1.0 版的手把有兩個鍵相反：聲骸技能是 LB + X，瞄準模式是 LT。攻略網站寫的是這種配置，PlayStation 則為 L1 + □ 與 L2。
+- 1.0 與 1.1 版的手把有兩個鍵相反：聲骸技能是 LB + X（L1 + □），瞄準模式是 LT（L2）。1.2 版將兩者對調；有些攻略網站寫的是舊配置。
 
 ## 技能什麼時候能用
 
@@ -128,14 +132,16 @@ sources:
 | 連續點按滑鼠左鍵 | 全部 | 普攻連段，每按一次打一段 |
 | 按住 E | [熾霞](/zh-tw/resonators/chixia/)、[鑒心](/zh-tw/resonators/jianxin/)、[贊妮](/zh-tw/resonators/zani/)、[露帕](/zh-tw/resonators/lupa/)、[仇遠](/zh-tw/resonators/qiuyuan/)、[洛瑟菈](/zh-tw/resonators/lucilla/) | 與點按不同的招式 |
 | 按住 E | [淵武](/zh-tw/resonators/yuanwu/)、[菲比](/zh-tw/resonators/phoebe/)、[琳奈](/zh-tw/resonators/lynae/)、[西格莉卡](/zh-tw/resonators/sigrika/)、[緋雪](/zh-tw/resonators/hiyuki/)、[漂泊者·導電](/zh-tw/resonators/rover-electro/) | 與點按不同的招式，只在共鳴回路的能量充滿或處於特殊狀態時 |
-| 按住 E | [千咲](/zh-tw/resonators/chisa/)、[鎖暝](/zh-tw/resonators/suoming/) | 按住期間持續攻擊 |
+| 按住 E | [千咲](/zh-tw/resonators/chisa/) | 按住期間持續攻擊 |
+| 按住 E | [鎖暝](/zh-tw/resonators/suoming/) | 按住期間持續攻擊，只在共鳴回路的能量充滿時施放共鳴技能後的一小段時間內 |
 | 短時間內再按 E | [安可](/zh-tw/resonators/encore/)、[卡卡羅](/zh-tw/resonators/calcharo/)、[吟霖](/zh-tw/resonators/yinlin/)、[珂萊塔](/zh-tw/resonators/carlotta/)、[菲比](/zh-tw/resonators/phoebe/)、[卡提希婭](/zh-tw/resonators/cartethyia/)、[露帕](/zh-tw/resonators/lupa/) | 共鳴技能的下一段 |
-| 普攻後短時間內按 E | [丹瑾](/zh-tw/resonators/danjin/)、[愛彌斯](/zh-tw/resonators/aemeath/)、[秧秧·玄翎](/zh-tw/resonators/yangyang-xuanling/)、[漂泊者·導電](/zh-tw/resonators/rover-electro/) | 與一般共鳴技能不同的派生招式 |
+| 普攻後短時間內按 E | [丹瑾](/zh-tw/resonators/danjin/)、[愛彌斯](/zh-tw/resonators/aemeath/)、[秧秧·玄翎](/zh-tw/resonators/yangyang-xuanling/)、[漂泊者·導電](/zh-tw/resonators/rover-electro/) | 與一般共鳴技能不同的派生招式；丹瑾與愛彌斯要在普攻第 2 段以後，漂泊者·導電只在臨界共鳴狀態下 |
 | 按住 R | [弗洛洛](/zh-tw/resonators/phrolova/)、[奧古斯塔](/zh-tw/resonators/augusta/)、[緋雪](/zh-tw/resonators/hiyuki/)、[蕾貝卡](/zh-tw/resonators/rebecca/)、[安娜](/zh-tw/resonators/anna/) | 特殊狀態下與點按不同的效果 |
 | 狀態持續期間再按 R | [夏空](/zh-tw/resonators/ciaccona/)、[卡提希婭](/zh-tw/resonators/cartethyia/)、[弗洛洛](/zh-tw/resonators/phrolova/)、[心](/zh-tw/resonators/hsin/)、[莉莉](/zh-tw/resonators/lily/) | 提前結束該狀態，或切換形態 |
-| 攻擊動作中或在空中按滑鼠右鍵或左 Shift | [嘉貝莉娜](/zh-tw/resonators/galbrena/)、[千咲](/zh-tw/resonators/chisa/)、[緋雪](/zh-tw/resonators/hiyuki/)、[穗穗](/zh-tw/resonators/suisui/)、[景燃](/zh-tw/resonators/jingran/) | 以特殊招式取代閃避 |
+| 攻擊動作中或在空中按滑鼠右鍵或左 Shift | [嘉貝莉娜](/zh-tw/resonators/galbrena/)、[千咲](/zh-tw/resonators/chisa/)、[緋雪](/zh-tw/resonators/hiyuki/)、[漂泊者·導電](/zh-tw/resonators/rover-electro/)、[穗穗](/zh-tw/resonators/suisui/)、[清宵](/zh-tw/resonators/qingxiao/) | 以特殊招式取代閃避 |
+| 滑鼠右鍵或左 Shift | [蕾貝卡](/zh-tw/resonators/rebecca/)、[景燃](/zh-tw/resonators/jingran/) | 閃避的同時攻擊；景燃只在戰鬥中、在地面向前移動時 |
 | 按住滑鼠右鍵或左 Shift | [千咲](/zh-tw/resonators/chisa/) | 成功閃避後打出另一種閃避反擊；命弦·掠行期間滑翔 |
-| 空白鍵 | [長離](/zh-tw/resonators/changli/)、[椿](/zh-tw/resonators/camellya/)、[坎特蕾拉](/zh-tw/resonators/cantarella/)、[卡提希婭](/zh-tw/resonators/cartethyia/)、[奧古斯塔](/zh-tw/resonators/augusta/)、[陸·赫斯](/zh-tw/resonators/luuk-herssen/)、[心](/zh-tw/resonators/hsin/)、[露希爾](/zh-tw/resonators/lucielle/) | 特殊狀態下或在空中，以攻擊取代跳躍 |
+| 空白鍵 | [長離](/zh-tw/resonators/changli/)、[椿](/zh-tw/resonators/camellya/)、[坎特蕾拉](/zh-tw/resonators/cantarella/)、[卡提希婭](/zh-tw/resonators/cartethyia/)、[奧古斯塔](/zh-tw/resonators/augusta/)、[尤諾](/zh-tw/resonators/iuno/)、[琳奈](/zh-tw/resonators/lynae/)、[陸·赫斯](/zh-tw/resonators/luuk-herssen/)、[清宵](/zh-tw/resonators/qingxiao/)、[心](/zh-tw/resonators/hsin/)、[露希爾](/zh-tw/resonators/lucielle/) | 特殊狀態下或在空中，以攻擊取代跳躍 |
 
 ## 移動與探索
 
@@ -168,7 +174,7 @@ sources:
 | 轉彎 | A、D | 左搖桿 | 左搖桿 |
 | 飄移 | 空白鍵 | □ | X |
 | 海豚跳 | E 或滑鼠左鍵 | ✕ | A |
-| 動能爆發 | 滑鼠右鍵或左 Shift | R1 | RB |
+| 動能爆發 | 按住滑鼠右鍵或左 Shift | 按住 R1 | 按住 RB |
 | 下車 | R | △ | Y |
 | 脫手強襲 | 按住 R | 按住 △ | 按住 Y |
 | 空中抬升車頭 | 左 Ctrl | — | — |
@@ -207,8 +213,8 @@ sources:
 ## 更改按鍵
 
 - 按 Esc 打開功能終端，在「設定」的「按鈕」分頁更改，分為「戰鬥和探索」與「輔助功能」兩部分。部分場景內不能更改。
-- PC 上只有 Esc（功能終端）與左 Alt（顯示滑鼠）固定。鎖定有自己的項目「目標選擇和切換」。
-- 手把的左搖桿、組合鍵主按鈕 L1 (LB)、從牆上落下、任務追蹤、聊天、功能終端與右搖桿的重置鏡頭固定。
+- PC 上只有 Esc（功能終端）與左 Alt（顯示滑鼠）固定。鎖定有自己的項目「目標選擇和切換」，可以改成再按一次解除鎖定，不必按住。
+- 手把的左搖桿、組合鍵主按鈕 L1 (LB)、從牆上落下（與攻擊同一個鍵）、任務追蹤、聊天、功能終端與右搖桿的重置鏡頭固定。
 
 | 鍵盤配置 | 不同的按鍵 |
 | --- | --- |
@@ -239,7 +245,7 @@ sources:
 - 共鳴者在攻擊途中被切換下場時，會留在場上打完該動作，下一名共鳴者同時已可行動。
 - 離場的共鳴者在該動作期間不會被擊中。[^safe]
 - 共鳴解放的動畫播放期間不能這樣切換。[^lib]
-- 有些攻擊會中斷：[達妮婭](/zh-tw/resonators/denia/)在空中攻擊時切換角色，會直接消失。[^denia]
+- 有些攻擊會中斷：[達妮婭](/zh-tw/resonators/denia/)在空中時切換角色，會直接消失。[^denia]
 
 [^ring]: [Game8, How to Parry (read 2026-12-23)](https://game8.co/games/Wuthering-Waves/archives/455880)
 [^attacks]: [GameWith, How to Parry (read 2026-12-23)](https://gamewith.net/wutheringwaves/45397)

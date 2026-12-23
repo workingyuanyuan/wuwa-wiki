@@ -45,8 +45,12 @@ sources:
     url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/common_param/commonparam.json
   - title: "Arikatsu/WutheringWaves_Data, tutorial, key hint and skill text (Textmaps), client 4.0.0 (4.0.8)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
-  - title: "Arikatsu/WutheringWaves_Data, default keys of the launch client 1.0.0 (input_settings/actionmapping)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/2330710a54711f6391b18d58166728a50605bf95/BinData/input_settings/actionmapping.json
+  - title: "Arikatsu/WutheringWaves_Data, default keys of client 1.0.0 (1.0.16, input_settings)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/0492638f3bc5e10166b0fe237b521b0b6d2f5646/BinData/input_settings
+  - title: "Arikatsu/WutheringWaves_Data, default keys of client 1.1.0 (1.1.7, input_settings)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/884631955cf492d5d0cffb5dd5c782ae0da3cdaa/BinData/input_settings
+  - title: "Arikatsu/WutheringWaves_Data, default keys of client 1.2.0 (1.2.6, input_settings)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/14c8bf1a9f8cbe2415d6fb5ebeea9aa56c34e53f/BinData/input_settings
   - title: "Game8, List of Controls (read 2026-12-23)"
     url: https://game8.co/games/Wuthering-Waves/archives/455867
   - title: "Pro Game Guides, All keybinds and controller inputs (2024-05-23)"
@@ -91,7 +95,7 @@ sources:
 | 照準モード（拳銃を使う共鳴者） | G | L1 + □ | LB + X |
 
 - 数字はチーム内の位置である。4 番目の位置は、任務やコンテンツでお試しの共鳴者が一時的に加わるときだけある。
-- バージョン 1.0 のコントローラーでは 2 つが逆で、音骸スキルが LB + X、照準モードが LT だった。攻略サイトにはこの配置が載っており、PlayStation では L1 + □ と L2 になる。
+- バージョン 1.0 と 1.1 のコントローラーでは 2 つのボタンが逆で、音骸スキルが LB + X（L1 + □）、照準モードが LT（L2）だった。バージョン 1.2 で入れ替わったが、古い配置を載せている攻略サイトもある。
 
 ## スキルを使える条件
 
@@ -99,7 +103,7 @@ sources:
 | --- | --- | --- |
 | 共鳴スキル | クールタイムが終わっている | E |
 | 共鳴解放 | クールタイムが終わり、共鳴エネルギーが満タンである。共鳴エネルギーは敵にダメージを与えるか敵を倒すと溜まる。[フローヴァ](/ja/resonators/phrolova/)と[ルシラー](/ja/resonators/lucilla/)は共鳴エネルギーを使わず、フローヴァは【基音】状態、ルシラーは【写真】 3 枚が必要である | R |
-| 音骸スキル | クールタイムが終わっている。最初のスロットの音骸のスキルが出る | Q |
+| 音骸スキル | クールタイムが終わっている。メイン音骸のスキルが出る | Q |
 | 終奏スキルと変奏スキル | 出ている共鳴者の協奏エネルギーが満タンである。ダメージを与えるか回避に成功すると溜まり、満タンになるとほかの共鳴者のアイコンが光る | 1、2、3 |
 
 ## 交代するタイミング
@@ -128,14 +132,16 @@ sources:
 | 左クリックを連打 | 全員 | 通常攻撃の連続攻撃。1 回押すごとに 1 段 |
 | E長押し | [熾霞](/ja/resonators/chixia/)、[鑑心](/ja/resonators/jianxin/)、[ザンニー](/ja/resonators/zani/)、[ルパ](/ja/resonators/lupa/)、[仇遠](/ja/resonators/qiuyuan/)、[ルシラー](/ja/resonators/lucilla/) | 短押しとは別の技 |
 | E長押し | [淵武](/ja/resonators/yuanwu/)、[フィービー](/ja/resonators/phoebe/)、[リンネー](/ja/resonators/lynae/)、[シグリカ](/ja/resonators/sigrika/)、[緋雪](/ja/resonators/hiyuki/)、[漂泊者・電導](/ja/resonators/rover-electro/) | 短押しとは別の技。共鳴回路のゲージが満タンのとき、または特殊な状態のときに限る |
-| E長押し | [千咲](/ja/resonators/chisa/)、[鎖暝](/ja/resonators/suoming/) | 押している間、攻撃が続く |
+| E長押し | [千咲](/ja/resonators/chisa/) | 押している間、攻撃が続く |
+| E長押し | [鎖暝](/ja/resonators/suoming/) | 押している間、攻撃が続く。共鳴回路のゲージが満タンのときに共鳴スキルを使った直後に限る |
 | 短い間に E をもう一度 | [アンコ](/ja/resonators/encore/)、[カカロ](/ja/resonators/calcharo/)、[吟霖](/ja/resonators/yinlin/)、[カルロッタ](/ja/resonators/carlotta/)、[フィービー](/ja/resonators/phoebe/)、[カルテジア](/ja/resonators/cartethyia/)、[ルパ](/ja/resonators/lupa/) | 共鳴スキルの次の段 |
-| 通常攻撃の直後に E | [丹瑾](/ja/resonators/danjin/)、[エイメス](/ja/resonators/aemeath/)、[秧秧・玄翎](/ja/resonators/yangyang-xuanling/)、[漂泊者・電導](/ja/resonators/rover-electro/) | 普通の共鳴スキルとは別の派生技 |
+| 通常攻撃の直後に E | [丹瑾](/ja/resonators/danjin/)、[エイメス](/ja/resonators/aemeath/)、[秧秧・玄翎](/ja/resonators/yangyang-xuanling/)、[漂泊者・電導](/ja/resonators/rover-electro/) | 普通の共鳴スキルとは別の派生技。丹瑾とエイメスは通常攻撃の 2 段目以降、漂泊者・電導は臨界共鳴状態のときに限る |
 | R長押し | [フローヴァ](/ja/resonators/phrolova/)、[オーガスタ](/ja/resonators/augusta/)、[緋雪](/ja/resonators/hiyuki/)、[レベッカ](/ja/resonators/rebecca/)、[アンナ](/ja/resonators/anna/) | 特殊な状態で、短押しとは別の効果 |
 | 状態の継続中に R をもう一度 | [シャコンヌ](/ja/resonators/ciaccona/)、[カルテジア](/ja/resonators/cartethyia/)、[フローヴァ](/ja/resonators/phrolova/)、[心](/ja/resonators/hsin/)、[リリー](/ja/resonators/lily/) | その状態を早めに終えるか、形態を切り替える |
-| 攻撃中または空中で右クリックまたは左Shift | [ガルブレーナ](/ja/resonators/galbrena/)、[千咲](/ja/resonators/chisa/)、[緋雪](/ja/resonators/hiyuki/)、[穂穂](/ja/resonators/suisui/)、[景燃](/ja/resonators/jingran/) | 回避の代わりに特殊な技が出る |
+| 攻撃中または空中で右クリックまたは左Shift | [ガルブレーナ](/ja/resonators/galbrena/)、[千咲](/ja/resonators/chisa/)、[緋雪](/ja/resonators/hiyuki/)、[漂泊者・電導](/ja/resonators/rover-electro/)、[穂穂](/ja/resonators/suisui/)、[清宵](/ja/resonators/qingxiao/) | 回避の代わりに特殊な技が出る |
+| 右クリックまたは左Shift | [レベッカ](/ja/resonators/rebecca/)、[景燃](/ja/resonators/jingran/) | 回避と同時に攻撃する。景燃は戦闘中に地面で前へ移動しているときに限る |
 | 右クリックまたは左Shift長押し | [千咲](/ja/resonators/chisa/) | 回避成功後は別の回避反撃、命の弦・よぎる軌跡の間は滑空 |
-| スペースキー | [長離](/ja/resonators/changli/)、[ツバキ](/ja/resonators/camellya/)、[カンタレラ](/ja/resonators/cantarella/)、[カルテジア](/ja/resonators/cartethyia/)、[オーガスタ](/ja/resonators/augusta/)、[リューク・ヘルセン](/ja/resonators/luuk-herssen/)、[心](/ja/resonators/hsin/)、[ルシェル](/ja/resonators/lucielle/) | 特殊な状態または空中で、ジャンプの代わりに攻撃が出る |
+| スペースキー | [長離](/ja/resonators/changli/)、[ツバキ](/ja/resonators/camellya/)、[カンタレラ](/ja/resonators/cantarella/)、[カルテジア](/ja/resonators/cartethyia/)、[オーガスタ](/ja/resonators/augusta/)、[ユーノ](/ja/resonators/iuno/)、[リンネー](/ja/resonators/lynae/)、[リューク・ヘルセン](/ja/resonators/luuk-herssen/)、[清宵](/ja/resonators/qingxiao/)、[心](/ja/resonators/hsin/)、[ルシェル](/ja/resonators/lucielle/) | 特殊な状態または空中で、ジャンプの代わりに攻撃が出る |
 
 ## 移動と探索
 
@@ -168,7 +174,7 @@ sources:
 | 曲がる | A、D | 左スティック | 左スティック |
 | ドリフト走行 | スペースキー | □ | X |
 | バニーホップ | E または左クリック | ✕ | A |
-| スピードブースト | 右クリックまたは左Shift | R1 | RB |
+| スピードブースト | 右クリックまたは左Shift長押し | R1長押し | RB長押し |
 | 降りる | R | △ | Y |
 | 離脱ストライク | R長押し | △長押し | Y長押し |
 | 空中ウィリー | 左Ctrl | — | — |
@@ -207,8 +213,8 @@ sources:
 ## キーの変更
 
 - Esc でデバイスを開き、「設定」の「入力設定」で変更する。「戦闘・探索」と「アクセシビリティ」に分かれている。変更できない場面もある。
-- PC で固定なのは Esc（デバイス）と左Alt（マウス表示）だけである。ロックオンには「目標選択・切替」という別の項目がある。
-- コントローラーでは、左スティック、コンボボタン・メインの L1 (LB)、壁から降りる、任務追跡、チャット、デバイス、右スティックのカメラリセットが固定である。
+- PC で固定なのは Esc（デバイス）と左Alt（マウス表示）だけである。ロックオンには「目標選択・切替」という別の項目があり、長押しではなくもう一度押して解除する設定にもできる。
+- コントローラーでは、左スティック、コンボボタン・メインの L1 (LB)、壁から降りる（攻撃と同じボタン）、任務追跡、チャット、デバイス、右スティックのカメラリセットが固定である。
 
 | キーボード配列 | 異なるキー |
 | --- | --- |
@@ -239,7 +245,7 @@ sources:
 - 攻撃の途中で交代した共鳴者は、場に残ってその動作を最後まで行い、次の共鳴者は同時に行動できる。
 - 退場する共鳴者は、その動作の間は攻撃を受けない。[^safe]
 - 共鳴解放のアニメーション中は、この交代ができない。[^lib]
-- 途切れる攻撃もある。[ダーニャ](/ja/resonators/denia/)は空中攻撃中に交代すると、その場で消える。[^denia]
+- 途切れる攻撃もある。[ダーニャ](/ja/resonators/denia/)は空中で交代すると、その場で消える。[^denia]
 
 [^ring]: [Game8, How to Parry (read 2026-12-23)](https://game8.co/games/Wuthering-Waves/archives/455880)
 [^attacks]: [GameWith, How to Parry (read 2026-12-23)](https://gamewith.net/wutheringwaves/45397)

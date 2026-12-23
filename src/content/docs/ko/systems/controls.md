@@ -45,8 +45,12 @@ sources:
     url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/common_param/commonparam.json
   - title: "Arikatsu/WutheringWaves_Data, tutorial, key hint and skill text (Textmaps), client 4.0.0 (4.0.8)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
-  - title: "Arikatsu/WutheringWaves_Data, default keys of the launch client 1.0.0 (input_settings/actionmapping)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/2330710a54711f6391b18d58166728a50605bf95/BinData/input_settings/actionmapping.json
+  - title: "Arikatsu/WutheringWaves_Data, default keys of client 1.0.0 (1.0.16, input_settings)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/0492638f3bc5e10166b0fe237b521b0b6d2f5646/BinData/input_settings
+  - title: "Arikatsu/WutheringWaves_Data, default keys of client 1.1.0 (1.1.7, input_settings)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/884631955cf492d5d0cffb5dd5c782ae0da3cdaa/BinData/input_settings
+  - title: "Arikatsu/WutheringWaves_Data, default keys of client 1.2.0 (1.2.6, input_settings)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/14c8bf1a9f8cbe2415d6fb5ebeea9aa56c34e53f/BinData/input_settings
   - title: "Game8, List of Controls (read 2026-12-23)"
     url: https://game8.co/games/Wuthering-Waves/archives/455867
   - title: "Pro Game Guides, All keybinds and controller inputs (2024-05-23)"
@@ -91,7 +95,7 @@ sources:
 | 조준 모드(권총을 쓰는 공명자) | G | L1 + □ | LB + X |
 
 - 숫자는 파티 안의 자리다. 네 번째 자리는 임무나 콘텐츠에서 체험 공명자가 임시로 합류할 때만 있다.
-- 1.0 버전의 컨트롤러에서는 두 버튼이 반대여서 에코 어빌리티가 LB + X, 조준 모드가 LT였다. 공략 사이트에는 이 배치가 실려 있으며 PlayStation에서는 L1 + □와 L2다.
+- 1.0과 1.1 버전의 컨트롤러에서는 두 버튼이 반대여서 에코 어빌리티가 LB + X(L1 + □), 조준 모드가 LT(L2)였다. 1.2 버전에서 서로 바뀌었으며, 예전 배치를 싣고 있는 공략 사이트도 있다.
 
 ## 스킬을 쓸 수 있는 조건
 
@@ -128,14 +132,16 @@ sources:
 | 마우스 좌클릭 연타 | 모두 | 일반 공격 연속 공격. 한 번 누를 때마다 한 단 |
 | E 길게 누르기 | [치샤](/ko/resonators/chixia/), [감심](/ko/resonators/jianxin/), [젠니](/ko/resonators/zani/), [루파](/ko/resonators/lupa/), [구원](/ko/resonators/qiuyuan/), [루실라](/ko/resonators/lucilla/) | 짧게 누를 때와 다른 기술 |
 | E 길게 누르기 | [연무](/ko/resonators/yuanwu/), [페비](/ko/resonators/phoebe/), [린네](/ko/resonators/lynae/), [시그리카](/ko/resonators/sigrika/), [히유키](/ko/resonators/hiyuki/), [방랑자 · 전도](/ko/resonators/rover-electro/) | 짧게 누를 때와 다른 기술. 공명 회로 게이지가 가득 찼거나 특수 상태일 때만 |
-| E 길게 누르기 | [치사](/ko/resonators/chisa/), [쇄명](/ko/resonators/suoming/) | 누르고 있는 동안 공격이 이어진다 |
+| E 길게 누르기 | [치사](/ko/resonators/chisa/) | 누르고 있는 동안 공격이 이어진다 |
+| E 길게 누르기 | [쇄명](/ko/resonators/suoming/) | 누르고 있는 동안 공격이 이어진다. 공명 회로 게이지가 가득 찼을 때 공명 스킬을 쓴 직후에만 |
 | 짧은 시간 안에 E 다시 | [앙코](/ko/resonators/encore/), [카카루](/ko/resonators/calcharo/), [음림](/ko/resonators/yinlin/), [카를로타](/ko/resonators/carlotta/), [페비](/ko/resonators/phoebe/), [카르티시아](/ko/resonators/cartethyia/), [루파](/ko/resonators/lupa/) | 공명 스킬의 다음 단계 |
-| 일반 공격 직후 E | [단근](/ko/resonators/danjin/), [에이메스](/ko/resonators/aemeath/), [양양 · 현령](/ko/resonators/yangyang-xuanling/), [방랑자 · 전도](/ko/resonators/rover-electro/) | 보통 공명 스킬과 다른 파생 기술 |
+| 일반 공격 직후 E | [단근](/ko/resonators/danjin/), [에이메스](/ko/resonators/aemeath/), [양양 · 현령](/ko/resonators/yangyang-xuanling/), [방랑자 · 전도](/ko/resonators/rover-electro/) | 보통 공명 스킬과 다른 파생 기술. 단근과 에이메스는 일반 공격 2단부터, 방랑자 · 전도는 임계 공명 상태일 때만 |
 | R 길게 누르기 | [플로로](/ko/resonators/phrolova/), [아우구스타](/ko/resonators/augusta/), [히유키](/ko/resonators/hiyuki/), [레베카](/ko/resonators/rebecca/), [안나](/ko/resonators/anna/) | 특수 상태에서 짧게 누를 때와 다른 효과 |
 | 상태가 이어지는 동안 R 다시 | [샤콘](/ko/resonators/ciaccona/), [카르티시아](/ko/resonators/cartethyia/), [플로로](/ko/resonators/phrolova/), [여우의 별자리](/ko/resonators/hsin/), [릴리](/ko/resonators/lily/) | 그 상태를 일찍 끝내거나 형태를 바꾼다 |
-| 공격 중이나 공중에서 마우스 우클릭 또는 왼쪽 Shift | [갈브레나](/ko/resonators/galbrena/), [치사](/ko/resonators/chisa/), [히유키](/ko/resonators/hiyuki/), [수수](/ko/resonators/suisui/), [경연](/ko/resonators/jingran/) | 회피 대신 특수 기술이 나간다 |
+| 공격 중이나 공중에서 마우스 우클릭 또는 왼쪽 Shift | [갈브레나](/ko/resonators/galbrena/), [치사](/ko/resonators/chisa/), [히유키](/ko/resonators/hiyuki/), [방랑자 · 전도](/ko/resonators/rover-electro/), [수수](/ko/resonators/suisui/), [청초](/ko/resonators/qingxiao/) | 회피 대신 특수 기술이 나간다 |
+| 마우스 우클릭 또는 왼쪽 Shift | [레베카](/ko/resonators/rebecca/), [경연](/ko/resonators/jingran/) | 회피하면서 공격한다. 경연은 전투 중 지면에서 앞으로 이동할 때만 |
 | 마우스 우클릭 또는 왼쪽 Shift 길게 누르기 | [치사](/ko/resonators/chisa/) | 회피 성공 후에는 다른 회피 반격, 생명의 현 · 질주 중에는 활공 |
-| 스페이스 바 | [장리](/ko/resonators/changli/), [카멜리아](/ko/resonators/camellya/), [칸타렐라](/ko/resonators/cantarella/), [카르티시아](/ko/resonators/cartethyia/), [아우구스타](/ko/resonators/augusta/), [루크 · 헤르센](/ko/resonators/luuk-herssen/), [여우의 별자리](/ko/resonators/hsin/), [루시엘](/ko/resonators/lucielle/) | 특수 상태나 공중에서 점프 대신 공격이 나간다 |
+| 스페이스 바 | [장리](/ko/resonators/changli/), [카멜리아](/ko/resonators/camellya/), [칸타렐라](/ko/resonators/cantarella/), [카르티시아](/ko/resonators/cartethyia/), [아우구스타](/ko/resonators/augusta/), [유노](/ko/resonators/iuno/), [린네](/ko/resonators/lynae/), [루크 · 헤르센](/ko/resonators/luuk-herssen/), [청초](/ko/resonators/qingxiao/), [여우의 별자리](/ko/resonators/hsin/), [루시엘](/ko/resonators/lucielle/) | 특수 상태나 공중에서 점프 대신 공격이 나간다 |
 
 ## 이동과 탐색
 
@@ -168,7 +174,7 @@ sources:
 | 회전 | A, D | 왼쪽 스틱 | 왼쪽 스틱 |
 | 드리프트 | 스페이스 바 | □ | X |
 | 바니홉 | E 또는 마우스 좌클릭 | ✕ | A |
-| 에너지 부스트 | 마우스 우클릭 또는 왼쪽 Shift | R1 | RB |
+| 에너지 부스트 | 마우스 우클릭 또는 왼쪽 Shift 길게 누르기 | R1 길게 누르기 | RB 길게 누르기 |
 | 하차 | R | △ | Y |
 | 하차 후 기습 공격 | R 길게 누르기 | △ 길게 누르기 | Y 길게 누르기 |
 | 공중에서 앞바퀴 들기 | 왼쪽 Ctrl | — | — |
@@ -207,8 +213,8 @@ sources:
 ## 키 바꾸기
 
 - Esc로 단말기를 열고 「설정」의 「버튼」에서 바꾼다. 「전투 및 탐색」과 「보조 기능」으로 나뉜다. 바꿀 수 없는 필드도 있다.
-- PC에서 고정된 키는 Esc(단말기)와 왼쪽 Alt(마우스 표시)뿐이다. 고정에는 「타겟 선택 및 교체」라는 항목이 따로 있다.
-- 컨트롤러에서는 왼쪽 스틱, 콤보키 메인 버튼 L1 (LB), 벽에서 내려오기, 임무 추적, 채팅, 단말기, 오른쪽 스틱의 카메라 재설정이 고정이다.
+- PC에서 고정된 키는 Esc(단말기)와 왼쪽 Alt(마우스 표시)뿐이다. 적 고정에는 「타겟 선택 및 교체」라는 항목이 따로 있어, 길게 누르는 대신 다시 눌러 해제하도록 바꿀 수도 있다.
+- 컨트롤러에서는 왼쪽 스틱, 콤보키 메인 버튼 L1 (LB), 벽에서 내려오기(공격과 같은 버튼), 임무 추적, 채팅, 단말기, 오른쪽 스틱의 카메라 재설정이 고정이다.
 
 | 키보드 배열 | 다른 키 |
 | --- | --- |
@@ -239,7 +245,7 @@ sources:
 - 공격 도중에 교체된 공명자는 필드에 남아 그 동작을 끝까지 하고, 다음 공명자는 동시에 움직일 수 있다.
 - 퇴장하는 공명자는 그 동작 동안 공격을 맞지 않는다.[^safe]
 - 공명 해방 애니메이션이 재생되는 동안에는 이렇게 교체할 수 없다.[^lib]
-- 끊기는 공격도 있다. [데니아](/ko/resonators/denia/)는 공중 공격 중에 교체하면 그 자리에서 사라진다.[^denia]
+- 끊기는 공격도 있다. [데니아](/ko/resonators/denia/)는 공중에서 교체하면 그 자리에서 사라진다.[^denia]
 
 [^ring]: [Game8, How to Parry (read 2026-12-23)](https://game8.co/games/Wuthering-Waves/archives/455880)
 [^attacks]: [GameWith, How to Parry (read 2026-12-23)](https://gamewith.net/wutheringwaves/45397)

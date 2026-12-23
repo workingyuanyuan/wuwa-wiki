@@ -45,8 +45,12 @@ sources:
     url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/common_param/commonparam.json
   - title: "Arikatsu/WutheringWaves_Data, tutorial, key hint and skill text (Textmaps), client 4.0.0 (4.0.8)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
-  - title: "Arikatsu/WutheringWaves_Data, default keys of the launch client 1.0.0 (input_settings/actionmapping)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/2330710a54711f6391b18d58166728a50605bf95/BinData/input_settings/actionmapping.json
+  - title: "Arikatsu/WutheringWaves_Data, default keys of client 1.0.0 (1.0.16, input_settings)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/0492638f3bc5e10166b0fe237b521b0b6d2f5646/BinData/input_settings
+  - title: "Arikatsu/WutheringWaves_Data, default keys of client 1.1.0 (1.1.7, input_settings)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/884631955cf492d5d0cffb5dd5c782ae0da3cdaa/BinData/input_settings
+  - title: "Arikatsu/WutheringWaves_Data, default keys of client 1.2.0 (1.2.6, input_settings)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/14c8bf1a9f8cbe2415d6fb5ebeea9aa56c34e53f/BinData/input_settings
   - title: "Game8, List of Controls (read 2026-12-23)"
     url: https://game8.co/games/Wuthering-Waves/archives/455867
   - title: "Pro Game Guides, All keybinds and controller inputs (2024-05-23)"
@@ -91,7 +95,7 @@ sources:
 | Aim Mode (Pistol users) | G | L1 + □ | LB + X |
 
 - The numbers are the places in the team. A fourth place exists only while a trial Resonator joins for a quest or a mode.
-- In version 1.0 the controller had two of these the other way round: Echo Skill on LB + X and Aim Mode on LT. Guide sites give that layout, with L1 + □ and L2 on PlayStation.
+- In versions 1.0 and 1.1 two controller buttons were the other way round: Echo Skill on LB + X (L1 + □) and Aim Mode on LT (L2). Version 1.2 swapped them; some guide sites give the older layout.
 
 ## When each skill can be used
 
@@ -99,7 +103,7 @@ sources:
 | --- | --- | --- |
 | Resonance Skill | Off cooldown | E |
 | Resonance Liberation | Off cooldown, with full Resonance Energy, which comes from damaging and defeating enemies. [Phrolova](/resonators/phrolova/) and [Lucilla](/resonators/lucilla/) use no Resonance Energy: Phrolova needs the Resolving Chord state, Lucilla all 3 Photos | R |
-| Echo Skill | Off cooldown; it is the skill of the Echo in the first slot | Q |
+| Echo Skill | Off cooldown; it is the skill of the Echo in the main slot | Q |
 | Outro Skill and Intro Skill | Full Concerto Energy on the Resonator on the field, which comes from dealing damage and from successful Dodges; the other Resonators' icons glow | 1, 2 or 3 |
 
 ## When to switch
@@ -128,14 +132,16 @@ sources:
 | Left click repeatedly | All | The stages of the Basic Attack, one per press |
 | Hold E | [Chixia](/resonators/chixia/), [Jianxin](/resonators/jianxin/), [Zani](/resonators/zani/), [Lupa](/resonators/lupa/), [Qiuyuan](/resonators/qiuyuan/), [Lucilla](/resonators/lucilla/) | Another move than a tap |
 | Hold E | [Yuanwu](/resonators/yuanwu/), [Phoebe](/resonators/phoebe/), [Lynae](/resonators/lynae/), [Sigrika](/resonators/sigrika/), [Hiyuki](/resonators/hiyuki/), [Rover: Electro](/resonators/rover-electro/) | Another move than a tap, only with a full Forte gauge or in a special state |
-| Hold E | [Chisa](/resonators/chisa/), [Suoming](/resonators/suoming/) | The skill goes on attacking while the key is held |
+| Hold E | [Chisa](/resonators/chisa/) | The skill goes on attacking while the key is held |
+| Hold E | [Suoming](/resonators/suoming/) | The attack goes on while the key is held, only shortly after the Resonance Skill cast with a full Forte gauge |
 | E again shortly after | [Encore](/resonators/encore/), [Calcharo](/resonators/calcharo/), [Yinlin](/resonators/yinlin/), [Carlotta](/resonators/carlotta/), [Phoebe](/resonators/phoebe/), [Cartethyia](/resonators/cartethyia/), [Lupa](/resonators/lupa/) | The next stage of the Resonance Skill |
-| E shortly after a Basic Attack | [Danjin](/resonators/danjin/), [Aemeath](/resonators/aemeath/), [Yangyang: Xuanling](/resonators/yangyang-xuanling/), [Rover: Electro](/resonators/rover-electro/) | A follow-up that differs from the plain Resonance Skill |
+| E shortly after a Basic Attack | [Danjin](/resonators/danjin/), [Aemeath](/resonators/aemeath/), [Yangyang: Xuanling](/resonators/yangyang-xuanling/), [Rover: Electro](/resonators/rover-electro/) | A follow-up that differs from the plain Resonance Skill: for Danjin and Aemeath from the 2nd stage of the Basic Attack, for Rover: Electro only in Apex Resonance |
 | Hold R | [Phrolova](/resonators/phrolova/), [Augusta](/resonators/augusta/), [Hiyuki](/resonators/hiyuki/), [Rebecca](/resonators/rebecca/), [Anna](/resonators/anna/) | Another effect than a tap, in a special state |
 | R again while its state lasts | [Ciaccona](/resonators/ciaccona/), [Cartethyia](/resonators/cartethyia/), [Phrolova](/resonators/phrolova/), [Hsin](/resonators/hsin/), [Lily](/resonators/lily/) | Ends the state early or changes the form |
-| Right click or Left Shift during an attack or in the air | [Galbrena](/resonators/galbrena/), [Chisa](/resonators/chisa/), [Hiyuki](/resonators/hiyuki/), [Suisui](/resonators/suisui/), [Jingran](/resonators/jingran/) | A special move in place of the Dodge |
+| Right click or Left Shift during an attack or in the air | [Galbrena](/resonators/galbrena/), [Chisa](/resonators/chisa/), [Hiyuki](/resonators/hiyuki/), [Rover: Electro](/resonators/rover-electro/), [Suisui](/resonators/suisui/), [Qingxiao](/resonators/qingxiao/) | A special move in place of the Dodge |
+| Right click or Left Shift | [Rebecca](/resonators/rebecca/), [Jingran](/resonators/jingran/) | A Dodge that also attacks; for Jingran only on the ground in combat, while moving forward |
 | Hold right click or Left Shift | [Chisa](/resonators/chisa/) | After a successful Dodge, a second kind of Dodge Counter; during Lifethread - Glide, a glide |
-| Space | [Changli](/resonators/changli/), [Camellya](/resonators/camellya/), [Cantarella](/resonators/cantarella/), [Cartethyia](/resonators/cartethyia/), [Augusta](/resonators/augusta/), [Luuk Herssen](/resonators/luuk-herssen/), [Hsin](/resonators/hsin/), [Lucielle](/resonators/lucielle/) | An attack in place of a jump, in a special state or in the air |
+| Space | [Changli](/resonators/changli/), [Camellya](/resonators/camellya/), [Cantarella](/resonators/cantarella/), [Cartethyia](/resonators/cartethyia/), [Augusta](/resonators/augusta/), [Iuno](/resonators/iuno/), [Lynae](/resonators/lynae/), [Luuk Herssen](/resonators/luuk-herssen/), [Qingxiao](/resonators/qingxiao/), [Hsin](/resonators/hsin/), [Lucielle](/resonators/lucielle/) | An attack in place of a jump, in a special state or in the air |
 
 ## Movement and exploration
 
@@ -168,7 +174,7 @@ sources:
 | Steer | A, D | Left stick | Left stick |
 | Drift | Space | □ | X |
 | Bounce Jump | E or left click | ✕ | A |
-| Boost | Right click or Left Shift | R1 | RB |
+| Boost | Hold right click or Left Shift | Hold R1 | Hold RB |
 | Dismount | R | △ | Y |
 | Dismount Attack | Hold R | Hold △ | Hold Y |
 | Lift the front wheel in the air | Left Ctrl | — | — |
@@ -207,8 +213,8 @@ sources:
 ## Changing the keys
 
 - The keys are in the Esc menu under Settings, Controls, in the parts "Combat and Exploration" and "Shortcuts". Some scenes do not allow a change.
-- On PC only Esc (Terminal) and Left Alt (Show Cursor) are fixed. The lock has an entry of its own, "Lock-on Mode".
-- On a controller the left stick, the modifier button L1 (LB), letting go of a wall, tracking a quest, chat, the Terminal and the camera reset on the right stick are fixed.
+- On PC only Esc (Terminal) and Left Alt (Show Cursor) are fixed. The lock has an entry of its own, "Lock-on Mode", which can make a second tap release it instead of a hold.
+- On a controller the left stick, the modifier button L1 (LB), letting go of a wall (always the attack button), tracking a quest, chat, the Terminal and the camera reset on the right stick are fixed.
 
 | Keyboard layout | Keys that differ |
 | --- | --- |
@@ -239,7 +245,7 @@ sources:
 - A Resonator switched out in the middle of an attack finishes it on the field while the next one already acts.
 - The one who leaves cannot be hit during that attack.[^safe]
 - Switching like this is not possible during the animation of a Resonance Liberation.[^lib]
-- Some attacks do stop: [Denia](/resonators/denia/), switched out during a Mid-air Attack, vanishes at once.[^denia]
+- Some attacks do stop: [Denia](/resonators/denia/), switched out in mid-air, vanishes at once.[^denia]
 
 [^ring]: [Game8, How to Parry (read 2026-12-23)](https://game8.co/games/Wuthering-Waves/archives/455880)
 [^attacks]: [GameWith, How to Parry (read 2026-12-23)](https://gamewith.net/wutheringwaves/45397)
