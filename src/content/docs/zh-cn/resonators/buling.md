@@ -1,7 +1,7 @@
 ---
 title: "卜灵"
 description: "卜灵是 4 星导电共鸣者，使用音感仪，2.8 版本加入。"
-appliesTo: "《鸣潮》国际服，3.8 版本；技能文本与数值来自游戏客户端 3.8.0（资源 3.8.9）"
+appliesTo: "《鸣潮》国际服，4.0 版本；技能文本与数值来自游戏客户端 4.0.0（资源 4.0.8）"
 caveat: "卜灵的共鸣链六个节点各消耗 1 个「卜灵的回音频段」。"
 lastVerified: 2026-12-08
 effectiveDate: 2025-11-20
@@ -20,10 +20,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/3657
   - title: "Convene notice: Requiem Without End"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/3723
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "2.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3650
   - title: "喚取公告：輓歌永不落幕"
@@ -51,7 +51,7 @@ sources:
 | 武器 | 音感仪 |
 | 战斗定位 | 生存治疗、伤害加深、电磁 |
 | 加入版本 | [2.8](/zh-cn/versions/2-8/)（2025-11-20） |
-| 获取方式 | 「Requiem Without End」唤取的 4 星角色，首次于 2025-12-11 开始 |
+| 获取方式 | 「挽歌永不落幕」唤取的 4 星角色，首次于 2025-12-11 开始 |
 | 生日 | 未知 |
 | 出生 | 瑝珑 |
 | 势力 | 黑海岸 |

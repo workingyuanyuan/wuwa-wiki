@@ -1,7 +1,7 @@
 ---
 title: "战斗机制"
 description: "战斗有 6 种异常效应、【偏谐值】满时的谐度破坏，以及同奏。"
-appliesTo: "《鸣潮》国际服，3.8 版本；名词说明与战斗定位来自游戏客户端 3.8.0（资源 3.8.9）"
+appliesTo: "《鸣潮》国际服，4.0 版本；名词说明与战斗定位来自游戏客户端 4.0.0（资源 4.0.8）"
 caveat: "响应同奏在联机状态下不会生效，而且只有能响应同奏的角色才能获得同奏增益。"
 lastVerified: 2026-12-08
 aliases:
@@ -26,10 +26,10 @@ aliases:
   - "Electro Flare"
   - "Electro Rage"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 异常效应
@@ -99,11 +99,12 @@ sources:
 
 | 战斗定位 | 共鸣者 |
 | --- | --- |
-| 震谐响应 | [琳奈](/zh-cn/resonators/lynae/)、[莫宁](/zh-cn/resonators/mornye/)、[爱弥斯](/zh-cn/resonators/aemeath/) |
+| 震谐响应 | [琳奈](/zh-cn/resonators/lynae/)、[莫宁](/zh-cn/resonators/mornye/)、[爱弥斯](/zh-cn/resonators/aemeath/)、[安娜](/zh-cn/resonators/anna/)、[露希尔](/zh-cn/resonators/lucielle/) |
 | 集谐响应 | [琳奈](/zh-cn/resonators/lynae/)、[莫宁](/zh-cn/resonators/mornye/)、[陆·赫斯](/zh-cn/resonators/luuk-herssen/)、[达妮娅](/zh-cn/resonators/denia/)、[清宵](/zh-cn/resonators/qingxiao/) |
+| 恒谐响应 | [安娜](/zh-cn/resonators/anna/)、[露希尔](/zh-cn/resonators/lucielle/) |
 | 骇破响应 | [丽贝卡](/zh-cn/resonators/rebecca/)、[露西](/zh-cn/resonators/lucy/) |
-| 谐度破坏增幅 | [琳奈](/zh-cn/resonators/lynae/)、[达妮娅](/zh-cn/resonators/denia/)、[丽贝卡](/zh-cn/resonators/rebecca/) |
-| 偏谐值累积效率 | [莫宁](/zh-cn/resonators/mornye/) |
+| 谐度破坏增幅 | [琳奈](/zh-cn/resonators/lynae/)、[达妮娅](/zh-cn/resonators/denia/)、[丽贝卡](/zh-cn/resonators/rebecca/)、[安娜](/zh-cn/resonators/anna/) |
+| 偏谐值累积效率 | [莫宁](/zh-cn/resonators/mornye/)、[露希尔](/zh-cn/resonators/lucielle/) |
 
 ### 震谐·偏移
 
@@ -120,6 +121,18 @@ sources:
 ### 集谐·干涉
 
 > 目标处于【集谐·偏移】状态下，被【谐度破坏】命中后进入的状态。拥有响应【集谐·干涉】能力的角色会对该状态下的目标造成特殊效果。【集谐·干涉】状态持续30秒。
+
+### 恒谐·偏移
+
+> 部分角色可为目标附加【恒谐·偏移】状态。该状态下的目标被【谐度破坏】命中后，将移除【恒谐·偏移】并进入【恒谐·干涉】状态。
+
+### 恒谐·干涉
+
+> 【恒谐·干涉】上限为5层；目标处于【恒谐·偏移】状态下，被【谐度破坏】命中后，会被附加【恒谐·干涉】至层数上限。拥有响应【恒谐·干涉】能力的角色会对该状态下的目标造成无视防御的伤害。【恒谐·干涉】状态持续30秒。
+
+### 恒谐伤害
+
+> 对目标造成无视防御的伤害。
 
 ### 骇破·偏移
 

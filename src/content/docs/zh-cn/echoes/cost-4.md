@@ -1,7 +1,7 @@
 ---
 title: "COST 4 声骸"
-description: "COST 4 声骸共 44 种，属于怒涛级与海啸级。"
-appliesTo: "《鸣潮》国际服，3.8 版本；数值与效果文本来自游戏客户端 3.8.0（资源 3.8.9）"
+description: "COST 4 声骸共 46 种，属于怒涛级与海啸级。"
+appliesTo: "《鸣潮》国际服，4.0 版本；数值与效果文本来自游戏客户端 4.0.0（资源 4.0.8）"
 caveat: "声骸技能有五个等级，各等级的文本只有数值不同。"
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "COST4の音骸"
   - "COST 4 에코"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 | 名称 | 级别 | 合鸣 | 冷却 | 掉落自 |
@@ -50,6 +50,8 @@ sources:
 | 共鸣回响·梦魇亚当·重锤 | 怒涛级 | 碎梦亡鬼之魇 | 20 秒 | [梦魇亚当·重锤](/zh-cn/enemies/overlord-class/) |
 | 万囮牢·朽躯 | 怒涛级 | 清邪荡煞之心、冥途夜行之灯 | 20 秒 | [万囮牢·朽躯](/zh-cn/enemies/overlord-class/) |
 | 天傀劫煞 | 怒涛级 | 清邪荡煞之心、冥途夜行之灯 | 25 秒 | [天傀劫煞](/zh-cn/enemies/overlord-class/) |
+| 刻托 | 怒涛级 | 心怀明日之誓 | 20 秒 | [刻托](/zh-cn/enemies/overlord-class/) |
+| 波莱莫斯 | 怒涛级 | 血棘权欲之路 | 20 秒 | [波莱莫斯](/zh-cn/enemies/overlord-class/) |
 | 无妄者 | 海啸级 | 沉日劫明 | 20 秒 | [无妄者](/zh-cn/enemies/calamity-class/) |
 | 鸣钟之龟 | 海啸级 | 轻云出月、隐世回光 | 20 秒 | [鸣钟之龟](/zh-cn/enemies/calamity-class/) |
 | 角 | 海啸级 | 浮星祛暗 | 20 秒 | [角](/zh-cn/enemies/calamity-class/) |
@@ -536,6 +538,34 @@ sources:
 > 使用声骸技能，幻形为天傀劫煞，对敌人造成405.00%的气动伤害。\
 > 在首位装配该声骸技能时，自身气动伤害加成提升10.00%；为目标附加【集谐·偏移】时，自身气动伤害加成额外提升10.00%，持续15秒。\
 > 技能冷却：25秒
+
+### 刻托
+
+声骸技能 1 级：
+
+> 使用声骸技能，召唤刻托，攻击敌人造成152.00%的衍射伤害。\
+> 在首位装配该声骸技能时，自身衍射伤害加成提升12.00%。\
+> 技能冷却：20秒
+
+声骸技能 5 级：
+
+> 使用声骸技能，召唤刻托，攻击敌人造成273.60%的衍射伤害。\
+> 在首位装配该声骸技能时，自身衍射伤害加成提升12.00%。\
+> 技能冷却：20秒
+
+### 波莱莫斯
+
+声骸技能 1 级：
+
+> 使用声骸技能，召唤波莱莫斯，在空中远程攻击敌人造成一段22.80%和六段5.06%的热熔伤害，随后俯冲而下造成98.80%的热熔伤害。\
+> 在此后15秒内，若自身施放延奏技能，使下一个变奏技能登场的角色攻击提升10.00%，持续15秒。\
+> 技能冷却：20秒
+
+声骸技能 5 级：
+
+> 使用声骸技能，召唤波莱莫斯，在空中远程攻击敌人造成一段41.04%和六段9.12%的热熔伤害，随后俯冲而下造成177.84%的热熔伤害。\
+> 在此后15秒内，若自身施放延奏技能，使下一个变奏技能登场的角色攻击提升10.00%，持续15秒。\
+> 技能冷却：20秒
 
 ## 海啸级
 

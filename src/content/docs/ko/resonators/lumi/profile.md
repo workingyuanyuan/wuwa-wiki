@@ -1,7 +1,7 @@
 ---
 title: "루미 프로필"
 description: "루미의 캐릭터 프로필에는 스토리 5편, 소중한 물건 3개, 음성 50개가 있다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 프로필 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 프로필 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "일부 텍스트는 방랑자가 여성인지 남성인지에 따라 다르다."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "灯灯的档案"
   - "灯灯のプロフィール"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 캐릭터 프로필
@@ -41,7 +41,7 @@ sources:
 > 명확한 공명 시간은 없고 유년 시기에 이미 자체 발광하는 현상이 나타났으며, 빛에 대한 제어 능력을 점차 가지게 되었다.\
 > 대상의 성흔은 오른쪽 다리에 위치해 있으며, 공명 후 신체적 변화는 보이지 않았다.\
 > 공명 스펙트럼 테스트 그래프는 이미 알려진 여러 가지 광원과 가깝다. 대상이 공명 어빌리티를 사용 시, 전도 에너지로 전환이 가능하며, 전환한 에너지는 특정 물질의 에너지 공급에 사용된다.\
-> 테스트 샘플의 라벨 곡선 그래프 그래프는 수렴성이 없고, 눈에 띄게 주기적 특징을 가지고 있는 것으로 보아 선천성 공명자로 판단된다
+> 테스트 샘플의 라벨 곡선 그래프 그래프는 수렴성이 없고, 눈에 띄게 주기적 특징을 가지고 있는 것으로 보아 선천형 공명자로 판단된다
 
 ## 오버클럭 리포트
 
@@ -409,7 +409,7 @@ sources:
 > 스콧 · 라벨 박사가 개발한 공명자 상태 검사법으로, 「라벨 측정법」이라고 약칭한다.\
 > 이 검사법은 안전성, 안정성, 편이성이 높아 여러 지역에서 널리 사용되고 있다
 
-### 선천성 공명자
+### 선천형 공명자
 
 > 태어날 때부터 공명 어빌리티를 지닌 공명자
 

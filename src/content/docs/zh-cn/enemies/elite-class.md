@@ -1,7 +1,7 @@
 ---
 title: "巨浪级敌人"
-description: "巨浪级敌人共 60 种，其中 57 种会掉落声骸。"
-appliesTo: "《鸣潮》国际服，3.8 版本；敌人、属性与掉落来自游戏客户端 3.8.0（资源 3.8.9）"
+description: "巨浪级敌人共 70 种，其中 67 种会掉落声骸。"
+appliesTo: "《鸣潮》国际服，4.0 版本；敌人、属性与掉落来自游戏客户端 4.0.0（资源 4.0.8）"
 caveat: "属性栏是敌人自身的属性，不是它的抗性。"
 lastVerified: 2026-12-08
 aliases:
@@ -44,10 +44,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
   - title: "Version 3.7 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -78,6 +80,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
   - title: "3.7 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -108,6 +112,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5110
   - title: "3.7 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5569
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -138,6 +144,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "バージョン3.7アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -168,6 +176,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "3.7 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | 名称 | 属性 | 掉落声骸 | 合鸣 |
@@ -232,3 +242,13 @@ sources:
 | 巡霄枪卫 | 气动 | [巡霄枪卫](/zh-cn/echoes/cost-3/#巡霄枪卫) | [镜影流电之瞬](/zh-cn/sonatas/#镜影流电之瞬)、[茜染怀想之花](/zh-cn/sonatas/#茜染怀想之花) |
 | 解形煞 | 衍射 | [解形煞](/zh-cn/echoes/cost-3/#解形煞) | [衔梦照世之心](/zh-cn/sonatas/#衔梦照世之心)、[茜染怀想之花](/zh-cn/sonatas/#茜染怀想之花) |
 | 绝息魄 | 导电 | [绝息魄](/zh-cn/echoes/cost-3/#绝息魄) | [衔梦照世之心](/zh-cn/sonatas/#衔梦照世之心)、[镜影流电之瞬](/zh-cn/sonatas/#镜影流电之瞬) |
+| 沉舰圣女 | 气动 | [沉舰圣女](/zh-cn/echoes/cost-3/#沉舰圣女) | [血棘权欲之路](/zh-cn/sonatas/#血棘权欲之路) |
+| 沉舰圣女·破损 | 气动 | [沉舰圣女·破损](/zh-cn/echoes/cost-3/#沉舰圣女破损) | [心怀明日之誓](/zh-cn/sonatas/#心怀明日之誓) |
+| 失航机鲨 | 热熔 | [失航机鲨](/zh-cn/echoes/cost-3/#失航机鲨) | [心怀明日之誓](/zh-cn/sonatas/#心怀明日之誓) |
+| 失航机鲨·爆破 | 热熔 | [失航机鲨·爆破](/zh-cn/echoes/cost-3/#失航机鲨爆破) | [血棘权欲之路](/zh-cn/sonatas/#血棘权欲之路) |
+| 失航机鲨·疾速 | 热熔 | [失航机鲨·疾速](/zh-cn/echoes/cost-3/#失航机鲨疾速) | [血棘权欲之路](/zh-cn/sonatas/#血棘权欲之路) |
+| 铁吼 | 衍射 | [铁吼](/zh-cn/echoes/cost-3/#铁吼) | [血棘权欲之路](/zh-cn/sonatas/#血棘权欲之路) |
+| 铁吼·破损 | 衍射 | [铁吼·破损](/zh-cn/echoes/cost-3/#铁吼破损) | [心怀明日之誓](/zh-cn/sonatas/#心怀明日之誓) |
+| 埃巴尔V2·激光 | 导电 | [埃巴尔V2·激光](/zh-cn/echoes/cost-3/#埃巴尔v2激光) | [心怀明日之誓](/zh-cn/sonatas/#心怀明日之誓) |
+| 埃巴尔V2·爆破 | 导电 | [埃巴尔V2·爆破](/zh-cn/echoes/cost-3/#埃巴尔v2爆破) | [血棘权欲之路](/zh-cn/sonatas/#血棘权欲之路) |
+| 沙星棘盘 | 衍射 | [沙星棘盘](/zh-cn/echoes/cost-3/#沙星棘盘) | [心怀明日之誓](/zh-cn/sonatas/#心怀明日之誓) |

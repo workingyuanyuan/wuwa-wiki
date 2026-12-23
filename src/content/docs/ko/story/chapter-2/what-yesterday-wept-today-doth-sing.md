@@ -1,7 +1,7 @@
 ---
 title: "슬펐던 내가 지금은 노래를 부르기로 한다"
 description: "슬펐던 내가 지금은 노래를 부르기로 한다는 조수 임무 제2장 · 제3막에 해당하며, 임무 2개로 이루어져 있고 2.0 버전에 추가되었다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스토리 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이며 게임 내 스토리 회상 순서를 따른다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 스토리 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이며 게임 내 스토리 회상 순서를 따른다"
 caveat: "방랑자의 이름은 플레이어가 정하며, 대사에서는 「방랑자」로 쓴다. 일부 대사는 방랑자의 성별에 따라 다르다."
 lastVerified: 2026-12-08
 effectiveDate: 2025-01-02
@@ -18,10 +18,10 @@ aliases:
 sources:
   - title: "Version 2.0 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/1912
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "2.0 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1927
   - title: "2.0 版本更新说明"
@@ -37,7 +37,7 @@ sources:
 | 장 | 신이 침묵할지라도 |
 | 막 | 제2장 · 제3막 |
 | 임무 | [슬펐던 내가 지금은 노래를 부르기로 한다](/ko/story/chapter-2/what-yesterday-wept-today-doth-sing/#슬펐던-내가-지금은-노래를-부르기로-한다), [슬펐던 내가 지금은 노래를 부르기로 한다](/ko/story/chapter-2/what-yesterday-wept-today-doth-sing/#슬펐던-내가-지금은-노래를-부르기로-한다-1) |
-| 화자 | ???, 「펠로」, [로코코](/ko/resonators/roccia/), 방랑자, 금빛 그림자, 펠로, [브렌트](/ko/resonators/brant/), 안드레아, 독실한 신도, 아브, 소모리아, 안절부절한 극단 멤버, 「라리오」, 바도리오, 레비토, 티나, 바티르, [카를로타](/ko/resonators/carlotta/), 1호 연기자, 2호 연기자, 나이알라, 의전원, 다급한 고객, 짜증난 고객, 마거리트, 「베키」, [젠니](/ko/resonators/zani/), 구경하는 시민, 시모스, [페비](/ko/resonators/phoebe/), 풀미네, [플로로](/ko/resonators/phrolova/), 젠니(통신 중), 마왕(플로로), 헤카테(플로로), 높이 평가하는 시민, 경이로움을 나타내는 시민, 놀란 시민, 의아해하는 시민, 생각에 잠긴 시민, 완전 몰입한 시민, [카르티시아](/ko/resonators/cartethyia/), 카를로타(통신 중), 군중, 과묵한 성직자, 펜리코, 크리스토포로, 3호 연기자 |
+| 화자 | ???, 「펠로」, [로코코](/ko/resonators/roccia/), 방랑자, 금빛 그림자, 펠로, [브렌트](/ko/resonators/brant/), 안드레아, 독실한 신도, 아브, 소모리아, 안절부절한 극단 멤버, 「라리오」, 바도리오, 레비토, 티나, 바티르, [카를로타](/ko/resonators/carlotta/), 1호 연기자, 2호 연기자, 나이알라, 의전원, 다급한 고객, 짜증난 고객, 마거리트, 「베키」, [젠니](/ko/resonators/zani/), 구경하는 시민, 시모스, [페비](/ko/resonators/phoebe/), 풀미네, [플로로](/ko/resonators/phrolova/), 젠니 (통신 중), 마왕(플로로), 헤카테(플로로), 높이 평가하는 시민, 경이로움을 나타내는 시민, 놀란 시민, 의아해하는 시민, 생각에 잠긴 시민, 완전 몰입한 시민, [카르티시아](/ko/resonators/cartethyia/), 카를로타 (통신 중), 군중, 과묵한 성직자, 펜리코, 크리스토포로, 3호 연기자 |
 | 추가 버전 | [2.0](/ko/versions/2-0/) (2025-01-02) |
 | 이전 막 | [밤과 낮, 모두 베일을 벗는다](/ko/story/chapter-2/veils-off-in-sun-or-shadow/) |
 | 다음 막 | [성스러운 자, 거역하는 자, 죽음을 가져오는 자](/ko/story/chapter-2/the-maiden-the-defier-the-death-crier/) |
@@ -1509,11 +1509,11 @@ sources:
 >
 > **로코코**: 저 피안화들이 잔상을 소환하고 조종하는 수단일 거예요. 저것들을 파괴하면 잔상들도 함께 사라지겠죠
 >
-> **젠니(통신 중)**: 가문 구성원들은 이미 위치에서 대기 중입니다. 서쪽 광장은 저희에게 맡겨주십시오
+> **젠니 (통신 중)**: 가문 구성원들은 이미 위치에서 대기 중입니다. 서쪽 광장은 저희에게 맡겨주십시오
 >
-> **젠니(통신 중)**: 동쪽 광장은 페비가 질서유지를 맡고 있고요
+> **젠니 (통신 중)**: 동쪽 광장은 페비가 질서유지를 맡고 있고요
 >
-> **젠니(통신 중)**: 메인 무대쪽이, 여러분이 마음껏 공연할 주 무대입니다
+> **젠니 (통신 중)**: 메인 무대쪽이, 여러분이 마음껏 공연할 주 무대입니다
 
 선택지:
 
@@ -1845,11 +1845,11 @@ sources:
 
 ### 가문의 「접선 아지트」로 이동하기
 
-> **카를로타(통신 중)**: 방랑자, 일어났어? 어젯밤 너무 늦게 잔 건 아니지?
+> **카를로타 (통신 중)**: 방랑자, 일어났어? 어젯밤 너무 늦게 잔 건 아니지?
 >
-> **카를로타(통신 중)**: 수호신과 관련해서, 우리 쪽에서 몇 가지 새로운 단서를 정리했어. 가문의 「접선 아지트」로 와 줘. 만나서 얘기하자
+> **카를로타 (통신 중)**: 수호신과 관련해서, 우리 쪽에서 몇 가지 새로운 단서를 정리했어. 가문의 「접선 아지트」로 와 줘. 만나서 얘기하자
 >
-> **카를로타(통신 중)**: 주소는 단말기로 보냈어. 브렌트와 로코코도 함께 있고. 여기에서 널 기다리고 있을게
+> **카를로타 (통신 중)**: 주소는 단말기로 보냈어. 브렌트와 로코코도 함께 있고. 여기에서 널 기다리고 있을게
 
 > **브렌트**: 건배! 벗들이여, 다 같이 외치자!
 >

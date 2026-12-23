@@ -1,7 +1,7 @@
 ---
 title: "版本列表"
-description: "《鳴潮》共有 23 個版本，從 2024-05-23 的 1.0 版到 2026-11-12 的 3.8 版。"
-appliesTo: "《鳴潮》國際服，1.0 至 3.8 版；日期與新內容出自官方公告"
+description: "《鳴潮》共有 24 個版本，從 2024-05-23 的 1.0 版到 2026-12-22 的 4.0 版。"
+appliesTo: "《鳴潮》國際服，1.0 至 4.0 版；日期與新內容出自官方公告"
 caveat: "開始時間是各版本更新維護結束的時間（UTC+8）；1.0 版為公測時間。"
 lastVerified: 2026-12-08
 aliases:
@@ -57,6 +57,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
   - title: "Version 3.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -103,6 +105,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
   - title: "3.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -147,6 +151,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5569
   - title: "3.8 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5779
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -193,6 +199,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
   - title: "バージョン3.8アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -239,10 +247,13 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
   - title: "3.8 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | 版本 | 標題 | 開始 |
 | --- | --- | --- |
+| [4.0](/zh-tw/versions/4-0/) | 歸於暮鄉的舊痂 | 2026-12-22 11:00 (UTC+8) |
 | [3.8](/zh-tw/versions/3-8/) | 舊夢凋零的百合 | 2026-11-12 11:00 (UTC+8) |
 | [3.7](/zh-tw/versions/3-7/) | 鏡鎖妄世，心照紅塵 | 2026-09-30 11:00 (UTC+8) |
 | [3.6](/zh-tw/versions/3-6/) | 蜃雲燈影，凡塵劍心 | 2026-08-20 11:00 (UTC+8) |

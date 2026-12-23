@@ -1,7 +1,7 @@
 ---
 title: "Materials"
-description: "Wuthering Waves Resonators and weapons use 148 materials in 4 groups, besides Shell Credit."
-appliesTo: "Wuthering Waves global service, version 3.8; materials, their users and ways to obtain them from the game client 3.8.0 (resources 3.8.9)"
+description: "Wuthering Waves Resonators and weapons use 177 materials in 4 groups, besides Shell Credit."
+appliesTo: "Wuthering Waves global service, version 4.0; materials, their users and ways to obtain them from the game client 4.0.0 (resources 4.0.8)"
 caveat: "The game client lists some ways to obtain a material before they open in the game."
 lastVerified: 2026-12-08
 aliases:
@@ -15,21 +15,21 @@ aliases:
   - "育成素材"
   - "육성 재료"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 | Group | Count |
 | --- | --- |
-| [Resonator Ascension Material](/materials/resonator-ascension-materials/) | 24 |
-| [Skill Upgrade Material](/materials/skill-upgrade-materials/) | 11 |
-| [Weapon and Skill Material](/materials/weapon-and-skill-materials/) | 76 |
-| [Ascension Material](/materials/ascension-materials/) | 37 |
+| [Resonator Ascension Material](/materials/resonator-ascension-materials/) | 26 |
+| [Skill Upgrade Material](/materials/skill-upgrade-materials/) | 12 |
+| [Weapon and Skill Material](/materials/weapon-and-skill-materials/) | 100 |
+| [Ascension Material](/materials/ascension-materials/) | 39 |
 
 ## Universal Currency
 
 | Name | Used by | Ways to obtain |
 | --- | --- | --- |
-| Shell Credit | 61 of 61 Resonators, 124 of 124 weapons | Supply Pack, Quests, Exploring Solaris-3 |
+| Shell Credit | 63 of 63 Resonators, 127 of 127 weapons | Supply Pack, Quests, Exploring Solaris-3 |

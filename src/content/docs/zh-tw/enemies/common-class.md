@@ -1,7 +1,7 @@
 ---
 title: "輕波級敵人"
-description: "輕波級敵人共 92 種，其中 88 種會掉落聲骸。"
-appliesTo: "《鳴潮》國際服，3.8 版；敵人、屬性與掉落出自遊戲客戶端 3.8.0（資源 3.8.9）"
+description: "輕波級敵人共 101 種，其中 97 種會掉落聲骸。"
+appliesTo: "《鳴潮》國際服，4.0 版；敵人、屬性與掉落出自遊戲客戶端 4.0.0（資源 4.0.8）"
 caveat: "屬性欄是敵人自身的屬性，不是它的抗性。"
 lastVerified: 2026-12-08
 aliases:
@@ -43,10 +43,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
   - title: "Version 3.7 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -75,6 +77,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
   - title: "3.7 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -103,6 +107,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5110
   - title: "3.7 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5569
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -131,6 +137,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "バージョン3.7アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -159,6 +167,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "3.7 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | 名稱 | 屬性 | 掉落聲骸 | 合鳴 |
@@ -255,3 +265,12 @@ sources:
 | 不熄獵手 | 熱熔 | [不熄獵手](/zh-tw/echoes/cost-1/#不熄獵手) | [羽落空塵之歌](/zh-tw/sonatas/#羽落空塵之歌) |
 | 玉冥蛇 | 熱熔 | [玉冥蛇](/zh-tw/echoes/cost-1/#玉冥蛇) | [銜夢照世之心](/zh-tw/sonatas/#銜夢照世之心) |
 | 奇綻傀 | 冷凝 | [奇綻傀](/zh-tw/echoes/cost-1/#奇綻傀) | [銜夢照世之心](/zh-tw/sonatas/#銜夢照世之心) |
+| 深掘者 | 冷凝 | [深掘者](/zh-tw/echoes/cost-1/#深掘者) | [心懷明日之誓](/zh-tw/sonatas/#心懷明日之誓) |
+| 米拉波MBD-01 | 衍射 | [米拉波MBD-01](/zh-tw/echoes/cost-1/#米拉波mbd-01) | [血棘權欲之路](/zh-tw/sonatas/#血棘權欲之路) |
+| 米拉波MBD-01·破損 | 衍射 | [米拉波MBD-01·破損](/zh-tw/echoes/cost-1/#米拉波mbd-01破損) | [血棘權欲之路](/zh-tw/sonatas/#血棘權欲之路) |
+| 巡掘礦工 | 氣動 | [巡掘礦工](/zh-tw/echoes/cost-1/#巡掘礦工) | [心懷明日之誓](/zh-tw/sonatas/#心懷明日之誓) |
+| 巡掘礦工·破損 | 氣動 | [巡掘礦工·破損](/zh-tw/echoes/cost-1/#巡掘礦工破損) | [血棘權欲之路](/zh-tw/sonatas/#血棘權欲之路) |
+| 雷迪歐LDR600 | 導電 | [雷迪歐LDR600](/zh-tw/echoes/cost-1/#雷迪歐ldr600) | [心懷明日之誓](/zh-tw/sonatas/#心懷明日之誓) |
+| 雷迪歐LDR600·破損 | 導電 | [雷迪歐LDR600·破損](/zh-tw/echoes/cost-1/#雷迪歐ldr600破損) | [血棘權欲之路](/zh-tw/sonatas/#血棘權欲之路) |
+| 爆爆飛彈犬 | 熱熔 | [爆爆飛彈犬](/zh-tw/echoes/cost-1/#爆爆飛彈犬) | [血棘權欲之路](/zh-tw/sonatas/#血棘權欲之路) |
+| 爆爆飛彈犬·破損 | 熱熔 | [爆爆飛彈犬·破損](/zh-tw/echoes/cost-1/#爆爆飛彈犬破損) | [心懷明日之誓](/zh-tw/sonatas/#心懷明日之誓) |

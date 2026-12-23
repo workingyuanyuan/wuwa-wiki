@@ -1,7 +1,7 @@
 ---
 title: "萬象新聲·上"
 description: "萬象新聲·上是潮汐任務序幕，共 1 個任務，1.0 版加入。"
-appliesTo: "《鳴潮》國際服，3.8 版；劇情文字出自遊戲客戶端 3.8.0（資源 3.8.9），依遊戲內劇情回顧的順序"
+appliesTo: "《鳴潮》國際服，4.0 版；劇情文字出自遊戲客戶端 4.0.0（資源 4.0.8），依遊戲內劇情回顧的順序"
 caveat: "漂泊者的名字由玩家自訂，台詞中寫作「漂泊者」；部分台詞隨漂泊者的性別而不同。"
 lastVerified: 2026-12-08
 effectiveDate: 2024-05-23
@@ -18,10 +18,10 @@ aliases:
 sources:
   - title: "Pre-download notice with the release time (Version 1.0)"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/748
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "预下载与公测时间公告（1.0 版本）"

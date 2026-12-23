@@ -1,7 +1,7 @@
 ---
 title: "武器・スキル素材"
-description: "武器・スキル素材は76種で、共鳴者61人と武器124種が使う。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。素材とその使い道、入手経路はゲームクライアント3.8.0（リソース3.8.9）のものである"
+description: "武器・スキル素材は100種で、共鳴者63人と武器127種が使う。"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。素材とその使い道、入手経路はゲームクライアント4.0.0（リソース4.0.8）のものである"
 caveat: "ゲームクライアントは、一部の入手経路をゲーム内で開放される前から載せている。"
 lastVerified: 2026-12-08
 aliases:
@@ -56,10 +56,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
   - title: "Version 3.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -106,6 +108,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
   - title: "3.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -150,6 +154,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5569
   - title: "3.8 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5779
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -196,6 +202,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
   - title: "バージョン3.8アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -242,48 +250,62 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
   - title: "3.8 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 ## 敵がドロップする素材
 
 | 名称 | 共鳴者 | 武器 | 入手経路 |
 | --- | --- | --- | --- |
-| 低音・唸り音核 | [散華](/ja/resonators/sanhua/)、[凌陽](/ja/resonators/lingyang/)、[熾霞](/ja/resonators/chixia/)、[アンコ](/ja/resonators/encore/)、[モルトフィー](/ja/resonators/mortefi/)、[吟霖](/ja/resonators/yinlin/)、[鑑心](/ja/resonators/jianxin/)、[漂泊者・回折](/ja/resonators/rover-spectro/)、[漂泊者・消滅](/ja/resonators/rover-havoc/)、[相里要](/ja/resonators/xiangli-yao/)、[ショアキーパー](/ja/resonators/shorekeeper/)、[ツバキ](/ja/resonators/camellya/)、[フィービー](/ja/resonators/phoebe/)、[漂泊者・気動](/ja/resonators/rover-aero/)、[仇遠](/ja/resonators/qiuyuan/)、[卜霊](/ja/resonators/buling/)、[漂泊者・電導](/ja/resonators/rover-electro/)、[景燃](/ja/resonators/jingran/) | [長刃](/ja/weapons/broadblades/)：仙境の湖光、蒼鱗連峰、歳華調和、闘炎の爪痕、雷霆を統べし王剣、曇斬、霊感ディスコード、重破刃＃41、長夜の灯火、逆行の星、秋の名残、破滅に迫る赤方偏移、寛恕のタ・エイス・ヘアウトン、金の天穹、暗夜の長刃・玄明、本源長刃・試作壱、探索者長刃・開拓、辺守長刃・統率、原初の長刃・岩塊、稽古用長刃 | 補給パックから獲得、合成-置換、唸り種残像ドロップ、海市交換所で交換、凝素領域で獲得可能、鍛冶屋（影印作業台付近）で購入 |
+| 低音・唸り音核 | [散華](/ja/resonators/sanhua/)、[凌陽](/ja/resonators/lingyang/)、[熾霞](/ja/resonators/chixia/)、[アンコ](/ja/resonators/encore/)、[モルトフィー](/ja/resonators/mortefi/)、[吟霖](/ja/resonators/yinlin/)、[鑑心](/ja/resonators/jianxin/)、[漂泊者・回折](/ja/resonators/rover-spectro/)、[漂泊者・消滅](/ja/resonators/rover-havoc/)、[相里要](/ja/resonators/xiangli-yao/)、[ショアキーパー](/ja/resonators/shorekeeper/)、[ツバキ](/ja/resonators/camellya/)、[フィービー](/ja/resonators/phoebe/)、[漂泊者・気動](/ja/resonators/rover-aero/)、[仇遠](/ja/resonators/qiuyuan/)、[卜霊](/ja/resonators/buling/)、[漂泊者・電導](/ja/resonators/rover-electro/)、[景燃](/ja/resonators/jingran/) | [長刃](/ja/weapons/broadblades/)：仙境の湖光、蒼鱗連峰、歳華調和、闘炎の爪痕、雷霆を統べし王剣、曇斬、霊感ディスコード、重破刃＃41、長夜の灯火、逆行の星、秋の名残、破滅に迫る赤方偏移、寛恕のタ・エイス・ヘアウトン、金の天穹、暗夜の長刃・玄明、本源長刃・試作壱、探索者長刃・開拓、辺守長刃・統率、原初の長刃・岩塊、稽古用長刃 | 補給パックから獲得、合成-精錬、合成-置換、唸り種残像ドロップ、海市交換所で交換、凝素領域で獲得可能、鍛冶屋（影印作業台付近）で購入 |
 | 中音・唸り音核 | [散華](/ja/resonators/sanhua/)、[凌陽](/ja/resonators/lingyang/)、[熾霞](/ja/resonators/chixia/)、[アンコ](/ja/resonators/encore/)、[モルトフィー](/ja/resonators/mortefi/)、[吟霖](/ja/resonators/yinlin/)、[鑑心](/ja/resonators/jianxin/)、[漂泊者・回折](/ja/resonators/rover-spectro/)、[漂泊者・消滅](/ja/resonators/rover-havoc/)、[相里要](/ja/resonators/xiangli-yao/)、[ショアキーパー](/ja/resonators/shorekeeper/)、[ツバキ](/ja/resonators/camellya/)、[フィービー](/ja/resonators/phoebe/)、[漂泊者・気動](/ja/resonators/rover-aero/)、[仇遠](/ja/resonators/qiuyuan/)、[卜霊](/ja/resonators/buling/)、[漂泊者・電導](/ja/resonators/rover-electro/)、[景燃](/ja/resonators/jingran/) | [長刃](/ja/weapons/broadblades/)：仙境の湖光、蒼鱗連峰、歳華調和、闘炎の爪痕、雷霆を統べし王剣、曇斬、霊感ディスコード、重破刃＃41、長夜の灯火、逆行の星、秋の名残、破滅に迫る赤方偏移、寛恕のタ・エイス・ヘアウトン、金の天穹、暗夜の長刃・玄明、本源長刃・試作壱、探索者長刃・開拓、辺守長刃・統率、原初の長刃・岩塊、稽古用長刃 | 補給パックから獲得、合成-精錬、合成-置換、唸り種残像ドロップ、凝素領域で獲得可能、鍛冶屋（影印作業台付近）で購入 |
 | 高音・唸り音核 | [散華](/ja/resonators/sanhua/)、[凌陽](/ja/resonators/lingyang/)、[熾霞](/ja/resonators/chixia/)、[アンコ](/ja/resonators/encore/)、[モルトフィー](/ja/resonators/mortefi/)、[吟霖](/ja/resonators/yinlin/)、[鑑心](/ja/resonators/jianxin/)、[漂泊者・回折](/ja/resonators/rover-spectro/)、[漂泊者・消滅](/ja/resonators/rover-havoc/)、[相里要](/ja/resonators/xiangli-yao/)、[ショアキーパー](/ja/resonators/shorekeeper/)、[ツバキ](/ja/resonators/camellya/)、[フィービー](/ja/resonators/phoebe/)、[漂泊者・気動](/ja/resonators/rover-aero/)、[仇遠](/ja/resonators/qiuyuan/)、[卜霊](/ja/resonators/buling/)、[漂泊者・電導](/ja/resonators/rover-electro/)、[景燃](/ja/resonators/jingran/) | [長刃](/ja/weapons/broadblades/)：仙境の湖光、蒼鱗連峰、歳華調和、闘炎の爪痕、雷霆を統べし王剣、曇斬、霊感ディスコード、重破刃＃41、長夜の灯火、逆行の星、秋の名残、破滅に迫る赤方偏移、寛恕のタ・エイス・ヘアウトン、金の天穹、暗夜の長刃・玄明、本源長刃・試作壱、探索者長刃・開拓、辺守長刃・統率、原初の長刃・岩塊、稽古用長刃 | 補給パックから獲得、合成-精錬、合成-置換、唸り種残像ドロップ |
 | 広域・唸り音核 | [散華](/ja/resonators/sanhua/)、[凌陽](/ja/resonators/lingyang/)、[熾霞](/ja/resonators/chixia/)、[アンコ](/ja/resonators/encore/)、[モルトフィー](/ja/resonators/mortefi/)、[吟霖](/ja/resonators/yinlin/)、[鑑心](/ja/resonators/jianxin/)、[漂泊者・回折](/ja/resonators/rover-spectro/)、[漂泊者・消滅](/ja/resonators/rover-havoc/)、[相里要](/ja/resonators/xiangli-yao/)、[ショアキーパー](/ja/resonators/shorekeeper/)、[ツバキ](/ja/resonators/camellya/)、[フィービー](/ja/resonators/phoebe/)、[漂泊者・気動](/ja/resonators/rover-aero/)、[仇遠](/ja/resonators/qiuyuan/)、[卜霊](/ja/resonators/buling/)、[漂泊者・電導](/ja/resonators/rover-electro/)、[景燃](/ja/resonators/jingran/) | [長刃](/ja/weapons/broadblades/)：仙境の湖光、蒼鱗連峰、歳華調和、闘炎の爪痕、雷霆を統べし王剣、曇斬、霊感ディスコード、重破刃＃41、長夜の灯火、逆行の星、秋の名残、破滅に迫る赤方偏移、寛恕のタ・エイス・ヘアウトン、金の天穹、暗夜の長刃・玄明、本源長刃・試作壱、探索者長刃・開拓、辺守長刃・統率、原初の長刃・岩塊、稽古用長刃 | 補給パックから獲得、合成-精錬、合成-置換、唸り種残像ドロップ |
-| 低音・叫び音核 | [白芷](/ja/resonators/baizhi/)、[アールト](/ja/resonators/aalto/)、[忌炎](/ja/resonators/jiyan/)、[ヴェリーナ](/ja/resonators/verina/)、[桃祈](/ja/resonators/taoqi/)、[今汐](/ja/resonators/jinhsi/)、[折枝](/ja/resonators/zhezhi/)、[灯灯](/ja/resonators/lumi/)、[ルパ](/ja/resonators/lupa/)、[鎖暝](/ja/resonators/suoming/) | [迅刀](/ja/weapons/swords/)：千古の湖水、赫く燃ゆる流光、春裁ち、エンドレスボヤージュ、血の盟約、定めを覆す荊冠、破敵の鋭竹、心の錨、行進オーバーチュア、瞬斬刀＃18、決死の一人戦、倒錯の星、万象変遷、永遠を砕く重力崩壊、風刺のファブリオー、鋭利な翼、暗夜の迅刀・黒閃、本源迅刀・試作弐、探索者迅刀・旅路、辺守迅刀・鎮護、原初の迅刀・雨鳴、稽古用迅刀；[手甲](/ja/weapons/gauntlets/)：怒涛の湖音、万端の枢機、トラジコメーディア、焔光の裁き、万物を書き留める月相、狂乱マルカート、鋼影拳＃21・四番、金鉄の志、驚異の星、黄金の拳、星屑が捩れる渦巻腕、酩酊のエポス、舞い上がる大空、暗夜の手甲・夜灯、本源手甲・試作肆、探索者手甲・排除、辺守手甲・造設、原初の手甲・磐石、稽古用手甲 | 補給パックから獲得、合成-置換、叫び種残像ドロップ、海市交換所で交換、凝素領域で獲得可能、鍛冶屋（影印作業台付近）で購入 |
+| 低音・叫び音核 | [白芷](/ja/resonators/baizhi/)、[アールト](/ja/resonators/aalto/)、[忌炎](/ja/resonators/jiyan/)、[ヴェリーナ](/ja/resonators/verina/)、[桃祈](/ja/resonators/taoqi/)、[今汐](/ja/resonators/jinhsi/)、[折枝](/ja/resonators/zhezhi/)、[灯灯](/ja/resonators/lumi/)、[ルパ](/ja/resonators/lupa/)、[鎖暝](/ja/resonators/suoming/) | [迅刀](/ja/weapons/swords/)：千古の湖水、赫く燃ゆる流光、春裁ち、エンドレスボヤージュ、血の盟約、定めを覆す荊冠、破敵の鋭竹、心の錨、行進オーバーチュア、瞬斬刀＃18、決死の一人戦、倒錯の星、万象変遷、永遠を砕く重力崩壊、風刺のファブリオー、鋭利な翼、暗夜の迅刀・黒閃、本源迅刀・試作弐、探索者迅刀・旅路、辺守迅刀・鎮護、原初の迅刀・雨鳴、稽古用迅刀；[手甲](/ja/weapons/gauntlets/)：怒涛の湖音、万端の枢機、トラジコメーディア、焔光の裁き、万物を書き留める月相、狂乱マルカート、鋼影拳＃21・四番、金鉄の志、驚異の星、黄金の拳、星屑が捩れる渦巻腕、酩酊のエポス、舞い上がる大空、暗夜の手甲・夜灯、本源手甲・試作肆、探索者手甲・排除、辺守手甲・造設、原初の手甲・磐石、稽古用手甲 | 補給パックから獲得、合成-精錬、合成-置換、叫び種残像ドロップ、海市交換所で交換、凝素領域で獲得可能、鍛冶屋（影印作業台付近）で購入 |
 | 中音・叫び音核 | [白芷](/ja/resonators/baizhi/)、[アールト](/ja/resonators/aalto/)、[忌炎](/ja/resonators/jiyan/)、[ヴェリーナ](/ja/resonators/verina/)、[桃祈](/ja/resonators/taoqi/)、[今汐](/ja/resonators/jinhsi/)、[折枝](/ja/resonators/zhezhi/)、[灯灯](/ja/resonators/lumi/)、[ルパ](/ja/resonators/lupa/)、[鎖暝](/ja/resonators/suoming/) | [迅刀](/ja/weapons/swords/)：千古の湖水、赫く燃ゆる流光、春裁ち、エンドレスボヤージュ、血の盟約、定めを覆す荊冠、破敵の鋭竹、心の錨、行進オーバーチュア、瞬斬刀＃18、決死の一人戦、倒錯の星、万象変遷、永遠を砕く重力崩壊、風刺のファブリオー、鋭利な翼、暗夜の迅刀・黒閃、本源迅刀・試作弐、探索者迅刀・旅路、辺守迅刀・鎮護、原初の迅刀・雨鳴、稽古用迅刀；[手甲](/ja/weapons/gauntlets/)：怒涛の湖音、万端の枢機、トラジコメーディア、焔光の裁き、万物を書き留める月相、狂乱マルカート、鋼影拳＃21・四番、金鉄の志、驚異の星、黄金の拳、星屑が捩れる渦巻腕、酩酊のエポス、舞い上がる大空、暗夜の手甲・夜灯、本源手甲・試作肆、探索者手甲・排除、辺守手甲・造設、原初の手甲・磐石、稽古用手甲 | 補給パックから獲得、合成-精錬、合成-置換、叫び種残像ドロップ、凝素領域で獲得可能、鍛冶屋（影印作業台付近）で購入 |
 | 高音・叫び音核 | [白芷](/ja/resonators/baizhi/)、[アールト](/ja/resonators/aalto/)、[忌炎](/ja/resonators/jiyan/)、[ヴェリーナ](/ja/resonators/verina/)、[桃祈](/ja/resonators/taoqi/)、[今汐](/ja/resonators/jinhsi/)、[折枝](/ja/resonators/zhezhi/)、[灯灯](/ja/resonators/lumi/)、[ルパ](/ja/resonators/lupa/)、[鎖暝](/ja/resonators/suoming/) | [迅刀](/ja/weapons/swords/)：千古の湖水、赫く燃ゆる流光、春裁ち、エンドレスボヤージュ、血の盟約、定めを覆す荊冠、破敵の鋭竹、心の錨、行進オーバーチュア、瞬斬刀＃18、決死の一人戦、倒錯の星、万象変遷、永遠を砕く重力崩壊、風刺のファブリオー、鋭利な翼、暗夜の迅刀・黒閃、本源迅刀・試作弐、探索者迅刀・旅路、辺守迅刀・鎮護、原初の迅刀・雨鳴、稽古用迅刀；[手甲](/ja/weapons/gauntlets/)：怒涛の湖音、万端の枢機、トラジコメーディア、焔光の裁き、万物を書き留める月相、狂乱マルカート、鋼影拳＃21・四番、金鉄の志、驚異の星、黄金の拳、星屑が捩れる渦巻腕、酩酊のエポス、舞い上がる大空、暗夜の手甲・夜灯、本源手甲・試作肆、探索者手甲・排除、辺守手甲・造設、原初の手甲・磐石、稽古用手甲 | 補給パックから獲得、合成-精錬、合成-置換、叫び種残像ドロップ |
 | 広域・叫び音核 | [白芷](/ja/resonators/baizhi/)、[アールト](/ja/resonators/aalto/)、[忌炎](/ja/resonators/jiyan/)、[ヴェリーナ](/ja/resonators/verina/)、[桃祈](/ja/resonators/taoqi/)、[今汐](/ja/resonators/jinhsi/)、[折枝](/ja/resonators/zhezhi/)、[灯灯](/ja/resonators/lumi/)、[ルパ](/ja/resonators/lupa/)、[鎖暝](/ja/resonators/suoming/) | [迅刀](/ja/weapons/swords/)：千古の湖水、赫く燃ゆる流光、春裁ち、エンドレスボヤージュ、血の盟約、定めを覆す荊冠、破敵の鋭竹、心の錨、行進オーバーチュア、瞬斬刀＃18、決死の一人戦、倒錯の星、万象変遷、永遠を砕く重力崩壊、風刺のファブリオー、鋭利な翼、暗夜の迅刀・黒閃、本源迅刀・試作弐、探索者迅刀・旅路、辺守迅刀・鎮護、原初の迅刀・雨鳴、稽古用迅刀；[手甲](/ja/weapons/gauntlets/)：怒涛の湖音、万端の枢機、トラジコメーディア、焔光の裁き、万物を書き留める月相、狂乱マルカート、鋼影拳＃21・四番、金鉄の志、驚異の星、黄金の拳、星屑が捩れる渦巻腕、酩酊のエポス、舞い上がる大空、暗夜の手甲・夜灯、本源手甲・試作肆、探索者手甲・排除、辺守手甲・造設、原初の手甲・磐石、稽古用手甲 | 補給パックから獲得、合成-精錬、合成-置換、叫び種残像ドロップ |
-| 簡単な手かせ | [カカロ](/ja/resonators/calcharo/)、[淵武](/ja/resonators/yuanwu/)、[秧秧](/ja/resonators/yangyang/)、[丹瑾](/ja/resonators/danjin/)、[長離](/ja/resonators/changli/)、[釉瑚](/ja/resonators/youhu/) | [拳銃](/ja/weapons/pistols/)：不変の湖煙、ラストダンス、森のアリア、ルクス＆アンブラ、華麗カテンツァ、穿撃銃＃26、燃え尽きぬ焔、疾走の星、迸る雷霆、悖理を説く宇宙ジェット、別れのメロス、紅炎、暗夜の拳銃・闇星、本源拳銃・試作参、探索者拳銃・洞察、辺守拳銃・平定、原初の拳銃・深森、稽古用拳銃；[増幅器](/ja/weapons/rectifiers/)：栄枯の湖岸、糸繰りの奇術、氷華の雅印、星々のコンチェルト、光のハルモニア、深海の囁き、幽冥の忘憂曲、海淵のリフレイン、奇妙バリエーション、海の恩恵、鳴動機＃25、今州の衛士、変化の星、清らかな音、コアが溶融する降着円盤、虚飾のワルツ、弾む輝き、暗夜の増幅器・冥光、本源増幅器・試作伍、探索者増幅器・発見、辺守増幅器・伝承、原初の増幅器・波音、稽古用増幅器 | 補給パックから獲得、合成-置換、追放者ドロップ、海市交換所で交換、凝素領域で獲得可能、鍛冶屋（影印作業台付近）で購入 |
+| 簡単な手かせ | [カカロ](/ja/resonators/calcharo/)、[淵武](/ja/resonators/yuanwu/)、[秧秧](/ja/resonators/yangyang/)、[丹瑾](/ja/resonators/danjin/)、[長離](/ja/resonators/changli/)、[釉瑚](/ja/resonators/youhu/) | [拳銃](/ja/weapons/pistols/)：不変の湖煙、ラストダンス、森のアリア、ルクス＆アンブラ、華麗カテンツァ、穿撃銃＃26、燃え尽きぬ焔、疾走の星、迸る雷霆、悖理を説く宇宙ジェット、別れのメロス、紅炎、暗夜の拳銃・闇星、本源拳銃・試作参、探索者拳銃・洞察、辺守拳銃・平定、原初の拳銃・深森、稽古用拳銃；[増幅器](/ja/weapons/rectifiers/)：栄枯の湖岸、糸繰りの奇術、氷華の雅印、星々のコンチェルト、光のハルモニア、深海の囁き、幽冥の忘憂曲、海淵のリフレイン、奇妙バリエーション、海の恩恵、鳴動機＃25、今州の衛士、変化の星、清らかな音、コアが溶融する降着円盤、虚飾のワルツ、弾む輝き、暗夜の増幅器・冥光、本源増幅器・試作伍、探索者増幅器・発見、辺守増幅器・伝承、原初の増幅器・波音、稽古用増幅器 | 補給パックから獲得、合成-精錬、合成-置換、追放者ドロップ、海市交換所で交換、凝素領域で獲得可能、鍛冶屋（影印作業台付近）で購入 |
 | 普通の手かせ | [カカロ](/ja/resonators/calcharo/)、[淵武](/ja/resonators/yuanwu/)、[秧秧](/ja/resonators/yangyang/)、[丹瑾](/ja/resonators/danjin/)、[長離](/ja/resonators/changli/)、[釉瑚](/ja/resonators/youhu/) | [拳銃](/ja/weapons/pistols/)：不変の湖煙、ラストダンス、森のアリア、ルクス＆アンブラ、華麗カテンツァ、穿撃銃＃26、燃え尽きぬ焔、疾走の星、迸る雷霆、悖理を説く宇宙ジェット、別れのメロス、紅炎、暗夜の拳銃・闇星、本源拳銃・試作参、探索者拳銃・洞察、辺守拳銃・平定、原初の拳銃・深森、稽古用拳銃；[増幅器](/ja/weapons/rectifiers/)：栄枯の湖岸、糸繰りの奇術、氷華の雅印、星々のコンチェルト、光のハルモニア、深海の囁き、幽冥の忘憂曲、海淵のリフレイン、奇妙バリエーション、海の恩恵、鳴動機＃25、今州の衛士、変化の星、清らかな音、コアが溶融する降着円盤、虚飾のワルツ、弾む輝き、暗夜の増幅器・冥光、本源増幅器・試作伍、探索者増幅器・発見、辺守増幅器・伝承、原初の増幅器・波音、稽古用増幅器 | 補給パックから獲得、合成-精錬、合成-置換、追放者ドロップ、凝素領域で獲得可能、鍛冶屋（影印作業台付近）で購入 |
 | 改造された手かせ | [カカロ](/ja/resonators/calcharo/)、[淵武](/ja/resonators/yuanwu/)、[秧秧](/ja/resonators/yangyang/)、[丹瑾](/ja/resonators/danjin/)、[長離](/ja/resonators/changli/)、[釉瑚](/ja/resonators/youhu/) | [拳銃](/ja/weapons/pistols/)：不変の湖煙、ラストダンス、森のアリア、ルクス＆アンブラ、華麗カテンツァ、穿撃銃＃26、燃え尽きぬ焔、疾走の星、迸る雷霆、悖理を説く宇宙ジェット、別れのメロス、紅炎、暗夜の拳銃・闇星、本源拳銃・試作参、探索者拳銃・洞察、辺守拳銃・平定、原初の拳銃・深森、稽古用拳銃；[増幅器](/ja/weapons/rectifiers/)：栄枯の湖岸、糸繰りの奇術、氷華の雅印、星々のコンチェルト、光のハルモニア、深海の囁き、幽冥の忘憂曲、海淵のリフレイン、奇妙バリエーション、海の恩恵、鳴動機＃25、今州の衛士、変化の星、清らかな音、コアが溶融する降着円盤、虚飾のワルツ、弾む輝き、暗夜の増幅器・冥光、本源増幅器・試作伍、探索者増幅器・発見、辺守増幅器・伝承、原初の増幅器・波音、稽古用増幅器 | 補給パックから獲得、合成-精錬、合成-置換、追放者ドロップ |
 | 特注品の手かせ | [カカロ](/ja/resonators/calcharo/)、[淵武](/ja/resonators/yuanwu/)、[秧秧](/ja/resonators/yangyang/)、[丹瑾](/ja/resonators/danjin/)、[長離](/ja/resonators/changli/)、[釉瑚](/ja/resonators/youhu/) | [拳銃](/ja/weapons/pistols/)：不変の湖煙、ラストダンス、森のアリア、ルクス＆アンブラ、華麗カテンツァ、穿撃銃＃26、燃え尽きぬ焔、疾走の星、迸る雷霆、悖理を説く宇宙ジェット、別れのメロス、紅炎、暗夜の拳銃・闇星、本源拳銃・試作参、探索者拳銃・洞察、辺守拳銃・平定、原初の拳銃・深森、稽古用拳銃；[増幅器](/ja/weapons/rectifiers/)：栄枯の湖岸、糸繰りの奇術、氷華の雅印、星々のコンチェルト、光のハルモニア、深海の囁き、幽冥の忘憂曲、海淵のリフレイン、奇妙バリエーション、海の恩恵、鳴動機＃25、今州の衛士、変化の星、清らかな音、コアが溶融する降着円盤、虚飾のワルツ、弾む輝き、暗夜の増幅器・冥光、本源増幅器・試作伍、探索者増幅器・発見、辺守増幅器・伝承、原初の増幅器・波音、稽古用増幅器 | 補給パックから獲得、合成-精錬、合成-置換、追放者ドロップ |
-| 低音・螺旋音核 | [カルロッタ](/ja/resonators/carlotta/)、[カンタレラ](/ja/resonators/cantarella/)、[ザンニー](/ja/resonators/zani/)、[フローヴァ](/ja/resonators/phrolova/)、[ユーノ](/ja/resonators/iuno/)、[千咲](/ja/resonators/chisa/) | — | 補給パックから獲得、合成-置換、轟き種・しじま種残像ドロップ、海市交換所で交換、凝素領域で獲得可能 |
+| 低音・螺旋音核 | [カルロッタ](/ja/resonators/carlotta/)、[カンタレラ](/ja/resonators/cantarella/)、[ザンニー](/ja/resonators/zani/)、[フローヴァ](/ja/resonators/phrolova/)、[ユーノ](/ja/resonators/iuno/)、[千咲](/ja/resonators/chisa/) | — | 補給パックから獲得、合成-精錬、合成-置換、轟き種・しじま種残像ドロップ、海市交換所で交換、凝素領域で獲得可能 |
 | 中音・螺旋音核 | [カルロッタ](/ja/resonators/carlotta/)、[カンタレラ](/ja/resonators/cantarella/)、[ザンニー](/ja/resonators/zani/)、[フローヴァ](/ja/resonators/phrolova/)、[ユーノ](/ja/resonators/iuno/)、[千咲](/ja/resonators/chisa/) | — | 補給パックから獲得、合成-精錬、合成-置換、轟き種・しじま種残像ドロップ、凝素領域で獲得可能 |
 | 高音・螺旋音核 | [カルロッタ](/ja/resonators/carlotta/)、[カンタレラ](/ja/resonators/cantarella/)、[ザンニー](/ja/resonators/zani/)、[フローヴァ](/ja/resonators/phrolova/)、[ユーノ](/ja/resonators/iuno/)、[千咲](/ja/resonators/chisa/) | — | 補給パックから獲得、合成-精錬、合成-置換、轟き種・しじま種残像ドロップ |
 | 広域・螺旋音核 | [カルロッタ](/ja/resonators/carlotta/)、[カンタレラ](/ja/resonators/cantarella/)、[ザンニー](/ja/resonators/zani/)、[フローヴァ](/ja/resonators/phrolova/)、[ユーノ](/ja/resonators/iuno/)、[千咲](/ja/resonators/chisa/) | — | 補給パックから獲得、合成-精錬、合成-置換、轟き種・しじま種残像ドロップ |
-| 低音・侵食セイル | [ロココ](/ja/resonators/roccia/)、[ブラント](/ja/resonators/brant/)、[漂泊者・気動](/ja/resonators/rover-aero/)、[シャコンヌ](/ja/resonators/ciaccona/)、[カルテジア](/ja/resonators/cartethyia/)、[オーガスタ](/ja/resonators/augusta/)、[ガルブレーナ](/ja/resonators/galbrena/) | — | 補給パックから獲得、合成-置換、黒潮の影響を受けた残像ドロップ、海市交換所で交換、凝素領域で獲得可能 |
+| 低音・侵食セイル | [ロココ](/ja/resonators/roccia/)、[ブラント](/ja/resonators/brant/)、[漂泊者・気動](/ja/resonators/rover-aero/)、[シャコンヌ](/ja/resonators/ciaccona/)、[カルテジア](/ja/resonators/cartethyia/)、[オーガスタ](/ja/resonators/augusta/)、[ガルブレーナ](/ja/resonators/galbrena/) | — | 補給パックから獲得、合成-精錬、合成-置換、黒潮の影響を受けた残像ドロップ、海市交換所で交換、凝素領域で獲得可能 |
 | 中音・侵食セイル | [ロココ](/ja/resonators/roccia/)、[ブラント](/ja/resonators/brant/)、[漂泊者・気動](/ja/resonators/rover-aero/)、[シャコンヌ](/ja/resonators/ciaccona/)、[カルテジア](/ja/resonators/cartethyia/)、[オーガスタ](/ja/resonators/augusta/)、[ガルブレーナ](/ja/resonators/galbrena/) | — | 補給パックから獲得、合成-精錬、合成-置換、黒潮の影響を受けた残像ドロップ、凝素領域で獲得可能 |
 | 高音・侵食セイル | [ロココ](/ja/resonators/roccia/)、[ブラント](/ja/resonators/brant/)、[漂泊者・気動](/ja/resonators/rover-aero/)、[シャコンヌ](/ja/resonators/ciaccona/)、[カルテジア](/ja/resonators/cartethyia/)、[オーガスタ](/ja/resonators/augusta/)、[ガルブレーナ](/ja/resonators/galbrena/) | — | 補給パックから獲得、合成-精錬、合成-置換、黒潮の影響を受けた残像ドロップ |
 | 広域・侵食セイル | [ロココ](/ja/resonators/roccia/)、[ブラント](/ja/resonators/brant/)、[漂泊者・気動](/ja/resonators/rover-aero/)、[シャコンヌ](/ja/resonators/ciaccona/)、[カルテジア](/ja/resonators/cartethyia/)、[オーガスタ](/ja/resonators/augusta/)、[ガルブレーナ](/ja/resonators/galbrena/) | — | 補給パックから獲得、合成-精錬、合成-置換、黒潮の影響を受けた残像ドロップ |
-| 低音・機花音核 | [リンネー](/ja/resonators/lynae/)、[エイメス](/ja/resonators/aemeath/)、[緋雪](/ja/resonators/hiyuki/)、[ルーシー](/ja/resonators/lucy/)、[リリー](/ja/resonators/lily/) | [増幅器](/ja/weapons/rectifiers/)：ボゾンの観測器、偽物の矮星、フリーズフレーム、夕霞の飲露、玉殿に咲き満ちる玄華 | 補給パックから獲得、合成-置換、エクソスウォームドロップ、海市交換所で交換、凝素領域で獲得可能 |
+| 低音・機花音核 | [リンネー](/ja/resonators/lynae/)、[エイメス](/ja/resonators/aemeath/)、[緋雪](/ja/resonators/hiyuki/)、[ルーシー](/ja/resonators/lucy/)、[リリー](/ja/resonators/lily/) | [増幅器](/ja/weapons/rectifiers/)：ボゾンの観測器、偽物の矮星、フリーズフレーム、夕霞の飲露、玉殿に咲き満ちる玄華 | 補給パックから獲得、合成-精錬、合成-置換、エクソスウォームドロップ、海市交換所で交換、凝素領域で獲得可能 |
 | 中音・機花音核 | [リンネー](/ja/resonators/lynae/)、[エイメス](/ja/resonators/aemeath/)、[緋雪](/ja/resonators/hiyuki/)、[ルーシー](/ja/resonators/lucy/)、[リリー](/ja/resonators/lily/) | [増幅器](/ja/weapons/rectifiers/)：ボゾンの観測器、偽物の矮星、フリーズフレーム、夕霞の飲露、玉殿に咲き満ちる玄華 | 補給パックから獲得、合成-精錬、合成-置換、エクソスウォームドロップ、凝素領域で獲得可能 |
 | 高音・機花音核 | [リンネー](/ja/resonators/lynae/)、[エイメス](/ja/resonators/aemeath/)、[緋雪](/ja/resonators/hiyuki/)、[ルーシー](/ja/resonators/lucy/)、[リリー](/ja/resonators/lily/) | [増幅器](/ja/weapons/rectifiers/)：ボゾンの観測器、偽物の矮星、フリーズフレーム、夕霞の飲露、玉殿に咲き満ちる玄華 | 補給パックから獲得、合成-精錬、合成-置換、エクソスウォームドロップ |
 | 広域・機花音核 | [リンネー](/ja/resonators/lynae/)、[エイメス](/ja/resonators/aemeath/)、[緋雪](/ja/resonators/hiyuki/)、[ルーシー](/ja/resonators/lucy/)、[リリー](/ja/resonators/lily/) | [増幅器](/ja/weapons/rectifiers/)：ボゾンの観測器、偽物の矮星、フリーズフレーム、夕霞の飲露、玉殿に咲き満ちる玄華 | 補給パックから獲得、合成-精錬、合成-置換、エクソスウォームドロップ |
-| 低音・鋭稜音核 | [モーニエ](/ja/resonators/mornye/)、[ダーニャ](/ja/resonators/denia/)、[レベッカ](/ja/resonators/rebecca/)、[ルシラー](/ja/resonators/lucilla/) | [迅刀](/ja/weapons/swords/)：レーザーの鋭剣、とこしえの明星、灼霜、天つ蒼淵、雲琅、沈冥；[手甲](/ja/weapons/gauntlets/)：パルスの機腕、デイブレイカースパイン、ソル・スウォーンの注釈 | 補給パックから獲得、合成-置換、ラハイロイ轟き種残像ドロップ、海市交換所で交換、凝素領域で獲得可能 |
+| 低音・鋭稜音核 | [モーニエ](/ja/resonators/mornye/)、[ダーニャ](/ja/resonators/denia/)、[レベッカ](/ja/resonators/rebecca/)、[ルシラー](/ja/resonators/lucilla/) | [迅刀](/ja/weapons/swords/)：レーザーの鋭剣、とこしえの明星、灼霜、天つ蒼淵、雲琅、沈冥；[手甲](/ja/weapons/gauntlets/)：パルスの機腕、デイブレイカースパイン、ソル・スウォーンの注釈 | 補給パックから獲得、合成-精錬、合成-置換、ラハイロイ轟き種残像ドロップ、海市交換所で交換、凝素領域で獲得可能 |
 | 中音・鋭稜音核 | [モーニエ](/ja/resonators/mornye/)、[ダーニャ](/ja/resonators/denia/)、[レベッカ](/ja/resonators/rebecca/)、[ルシラー](/ja/resonators/lucilla/) | [迅刀](/ja/weapons/swords/)：レーザーの鋭剣、とこしえの明星、灼霜、天つ蒼淵、雲琅、沈冥；[手甲](/ja/weapons/gauntlets/)：パルスの機腕、デイブレイカースパイン、ソル・スウォーンの注釈 | 補給パックから獲得、合成-精錬、合成-置換、ラハイロイ轟き種残像ドロップ、凝素領域で獲得可能 |
 | 高音・鋭稜音核 | [モーニエ](/ja/resonators/mornye/)、[ダーニャ](/ja/resonators/denia/)、[レベッカ](/ja/resonators/rebecca/)、[ルシラー](/ja/resonators/lucilla/) | [迅刀](/ja/weapons/swords/)：レーザーの鋭剣、とこしえの明星、灼霜、天つ蒼淵、雲琅、沈冥；[手甲](/ja/weapons/gauntlets/)：パルスの機腕、デイブレイカースパイン、ソル・スウォーンの注釈 | 補給パックから獲得、合成-精錬、合成-置換、ラハイロイ轟き種残像ドロップ |
 | 広域・鋭稜音核 | [モーニエ](/ja/resonators/mornye/)、[ダーニャ](/ja/resonators/denia/)、[レベッカ](/ja/resonators/rebecca/)、[ルシラー](/ja/resonators/lucilla/) | [迅刀](/ja/weapons/swords/)：レーザーの鋭剣、とこしえの明星、灼霜、天つ蒼淵、雲琅、沈冥；[手甲](/ja/weapons/gauntlets/)：パルスの機腕、デイブレイカースパイン、ソル・スウォーンの注釈 | 補給パックから獲得、合成-精錬、合成-置換、ラハイロイ轟き種残像ドロップ |
-| 破損したメカパーツチェーン | [リューク・ヘルセン](/ja/resonators/luuk-herssen/)、[シグリカ](/ja/resonators/sigrika/) | [長刃](/ja/weapons/broadblades/)：ラディアンスの切っ先、スターキャリブレーター、幾千の導き；[拳銃](/ja/weapons/pistols/)：フェーズのさざ波、スペクトル・ブラスター、スペクトラル・トリガー、スカル・ポッパー、ララバイ | 補給パックから獲得、合成-置換、ロイ一族の流れ者の所持品、海市交換所で交換、凝素領域で獲得可能 |
+| 破損したメカパーツチェーン | [リューク・ヘルセン](/ja/resonators/luuk-herssen/)、[シグリカ](/ja/resonators/sigrika/) | [長刃](/ja/weapons/broadblades/)：ラディアンスの切っ先、スターキャリブレーター、幾千の導き；[拳銃](/ja/weapons/pistols/)：フェーズのさざ波、スペクトル・ブラスター、スペクトラル・トリガー、スカル・ポッパー、ララバイ | 補給パックから獲得、合成-精錬、合成-置換、ロイ一族の流れ者の所持品、海市交換所で交換、凝素領域で獲得可能 |
 | 古びたメカパーツチェーン | [リューク・ヘルセン](/ja/resonators/luuk-herssen/)、[シグリカ](/ja/resonators/sigrika/) | [長刃](/ja/weapons/broadblades/)：ラディアンスの切っ先、スターキャリブレーター、幾千の導き；[拳銃](/ja/weapons/pistols/)：フェーズのさざ波、スペクトル・ブラスター、スペクトラル・トリガー、スカル・ポッパー、ララバイ | 補給パックから獲得、合成-精錬、合成-置換、ロイ一族の流れ者の所持品、凝素領域で獲得可能 |
 | 微損したメカパーツチェーン | [リューク・ヘルセン](/ja/resonators/luuk-herssen/)、[シグリカ](/ja/resonators/sigrika/) | [長刃](/ja/weapons/broadblades/)：ラディアンスの切っ先、スターキャリブレーター、幾千の導き；[拳銃](/ja/weapons/pistols/)：フェーズのさざ波、スペクトル・ブラスター、スペクトラル・トリガー、スカル・ポッパー、ララバイ | 補給パックから獲得、合成-精錬、合成-置換、ロイ一族の流れ者の所持品 |
 | 完全なメカパーツチェーン | [リューク・ヘルセン](/ja/resonators/luuk-herssen/)、[シグリカ](/ja/resonators/sigrika/) | [長刃](/ja/weapons/broadblades/)：ラディアンスの切っ先、スターキャリブレーター、幾千の導き；[拳銃](/ja/weapons/pistols/)：フェーズのさざ波、スペクトル・ブラスター、スペクトラル・トリガー、スカル・ポッパー、ララバイ | 補給パックから獲得、合成-精錬、合成-置換、ロイ一族の流れ者の所持品 |
-| 低音・機傀の機心 | [秧秧・玄翎](/ja/resonators/yangyang-xuanling/)、[穂穂](/ja/resonators/suisui/)、[清宵](/ja/resonators/qingxiao/)、[心](/ja/resonators/hsin/) | — | 補給パックから獲得、合成-置換、機傀ドロップ、海市交換所で交換、凝素領域で獲得可能 |
+| 低音・機傀の機心 | [秧秧・玄翎](/ja/resonators/yangyang-xuanling/)、[穂穂](/ja/resonators/suisui/)、[清宵](/ja/resonators/qingxiao/)、[心](/ja/resonators/hsin/) | — | 補給パックから獲得、合成-精錬、合成-置換、機傀ドロップ、海市交換所で交換、凝素領域で獲得可能 |
 | 中音・機傀の機心 | [秧秧・玄翎](/ja/resonators/yangyang-xuanling/)、[穂穂](/ja/resonators/suisui/)、[清宵](/ja/resonators/qingxiao/)、[心](/ja/resonators/hsin/) | — | 補給パックから獲得、合成-精錬、合成-置換、機傀ドロップ、凝素領域で獲得可能 |
 | 高音・機傀の機心 | [秧秧・玄翎](/ja/resonators/yangyang-xuanling/)、[穂穂](/ja/resonators/suisui/)、[清宵](/ja/resonators/qingxiao/)、[心](/ja/resonators/hsin/) | — | 補給パックから獲得、合成-精錬、合成-置換、機傀ドロップ |
 | 広域・機傀の機心 | [秧秧・玄翎](/ja/resonators/yangyang-xuanling/)、[穂穂](/ja/resonators/suisui/)、[清宵](/ja/resonators/qingxiao/)、[心](/ja/resonators/hsin/) | — | 補給パックから獲得、合成-精錬、合成-置換、機傀ドロップ |
+| 低音・戦源音核 | [アンナ](/ja/resonators/anna/) | [長刃](/ja/weapons/broadblades/)：オールド・ファング | 補給パックから獲得、合成-精錬、合成-置換、戦争が生み出した残像のドロップ、海市交換所で交換、凝素領域で獲得可能 |
+| 中音・戦源音核 | [アンナ](/ja/resonators/anna/) | [長刃](/ja/weapons/broadblades/)：オールド・ファング | 補給パックから獲得、合成-精錬、合成-置換、戦争が生み出した残像のドロップ、凝素領域で獲得可能 |
+| 高音・戦源音核 | [アンナ](/ja/resonators/anna/) | [長刃](/ja/weapons/broadblades/)：オールド・ファング | 補給パックから獲得、合成-精錬、合成-置換、戦争が生み出した残像のドロップ |
+| 広域・戦源音核 | [アンナ](/ja/resonators/anna/) | [長刃](/ja/weapons/broadblades/)：オールド・ファング | 補給パックから獲得、合成-精錬、合成-置換、戦争が生み出した残像のドロップ |
+| 低音・豪雨音核 | [ルシェル](/ja/resonators/lucielle/) | — | 補給パックから獲得、合成-精錬、合成-置換、豪雨期残像・アウトローのドロップ、海市交換所で交換、凝素領域で獲得可能 |
+| 中音・豪雨音核 | [ルシェル](/ja/resonators/lucielle/) | — | 補給パックから獲得、合成-精錬、合成-置換、豪雨期残像・アウトローのドロップ、凝素領域で獲得可能 |
+| 高音・豪雨音核 | [ルシェル](/ja/resonators/lucielle/) | — | 補給パックから獲得、合成-精錬、合成-置換、豪雨期残像・アウトローのドロップ |
+| 広域・豪雨音核 | [ルシェル](/ja/resonators/lucielle/) | — | 補給パックから獲得、合成-精錬、合成-置換、豪雨期残像・アウトローのドロップ |
+| 低音・人造音核 | — | [拳銃](/ja/weapons/pistols/)：ミァウ；[増幅器](/ja/weapons/rectifiers/)：ナイトメア・デザイアー | 補給パックから獲得、合成-精錬、合成-置換、人造残像のドロップ、海市交換所で交換、凝素領域で獲得可能 |
+| 中音・人造音核 | — | [拳銃](/ja/weapons/pistols/)：ミァウ；[増幅器](/ja/weapons/rectifiers/)：ナイトメア・デザイアー | 補給パックから獲得、合成-精錬、合成-置換、人造残像のドロップ、凝素領域で獲得可能 |
+| 高音・人造音核 | — | [拳銃](/ja/weapons/pistols/)：ミァウ；[増幅器](/ja/weapons/rectifiers/)：ナイトメア・デザイアー | 補給パックから獲得、合成-精錬、合成-置換、人造残像のドロップ |
+| 広域・人造音核 | — | [拳銃](/ja/weapons/pistols/)：ミァウ；[増幅器](/ja/weapons/rectifiers/)：ナイトメア・デザイアー | 補給パックから獲得、合成-精錬、合成-置換、人造残像のドロップ |
 
 ## 敵がドロップしない素材
 
@@ -329,3 +351,15 @@ sources:
 | 中音・海蝕砕晶 | [リューク・ヘルセン](/ja/resonators/luuk-herssen/)、[シグリカ](/ja/resonators/sigrika/) | [手甲](/ja/weapons/gauntlets/)：パルスの機腕、デイブレイカースパイン、ソル・スウォーンの注釈 | 合成-精錬、合成-置換、補給パックから獲得 |
 | 高音・海蝕砕晶 | [リューク・ヘルセン](/ja/resonators/luuk-herssen/)、[シグリカ](/ja/resonators/sigrika/) | [手甲](/ja/weapons/gauntlets/)：パルスの機腕、デイブレイカースパイン、ソル・スウォーンの注釈 | 合成-精錬、合成-置換、補給パックから獲得 |
 | 広域・海蝕砕晶 | [リューク・ヘルセン](/ja/resonators/luuk-herssen/)、[シグリカ](/ja/resonators/sigrika/) | [手甲](/ja/weapons/gauntlets/)：パルスの機腕、デイブレイカースパイン、ソル・スウォーンの注釈 | 合成-精錬、合成-置換、補給パックから獲得 |
+| 欠けた殻 | [ルシェル](/ja/resonators/lucielle/) | [拳銃](/ja/weapons/pistols/)：ミァウ | 合成-置換、補給パックから獲得 |
+| 余韻の殻 | [ルシェル](/ja/resonators/lucielle/) | [拳銃](/ja/weapons/pistols/)：ミァウ | 合成-精錬、合成-置換、補給パックから獲得 |
+| 残響の殻 | [ルシェル](/ja/resonators/lucielle/) | [拳銃](/ja/weapons/pistols/)：ミァウ | 合成-精錬、合成-置換、補給パックから獲得 |
+| 反響の殻 | [ルシェル](/ja/resonators/lucielle/) | [拳銃](/ja/weapons/pistols/)：ミァウ | 合成-精錬、合成-置換、補給パックから獲得 |
+| 雨滴の浸食 | [アンナ](/ja/resonators/anna/) | [増幅器](/ja/weapons/rectifiers/)：ナイトメア・デザイアー | 合成-置換、補給パックから獲得 |
+| 小雨の浸食 | [アンナ](/ja/resonators/anna/) | [増幅器](/ja/weapons/rectifiers/)：ナイトメア・デザイアー | 合成-精錬、合成-置換、補給パックから獲得 |
+| 驟雨の浸食 | [アンナ](/ja/resonators/anna/) | [増幅器](/ja/weapons/rectifiers/)：ナイトメア・デザイアー | 合成-精錬、合成-置換、補給パックから獲得 |
+| 豪雨の浸食 | [アンナ](/ja/resonators/anna/) | [増幅器](/ja/weapons/rectifiers/)：ナイトメア・デザイアー | 合成-精錬、合成-置換、補給パックから獲得 |
+| 震える片羽 | — | [長刃](/ja/weapons/broadblades/)：オールド・ファング | 合成-置換、補給パックから獲得 |
+| 傷ついた片翼 | — | [長刃](/ja/weapons/broadblades/)：オールド・ファング | 合成-精錬、合成-置換、補給パックから獲得 |
+| はびこる羽根 | — | [長刃](/ja/weapons/broadblades/)：オールド・ファング | 合成-精錬、合成-置換、補給パックから獲得 |
+| 禍々しい骸翼 | — | [長刃](/ja/weapons/broadblades/)：オールド・ファング | 合成-精錬、合成-置換、補給パックから獲得 |

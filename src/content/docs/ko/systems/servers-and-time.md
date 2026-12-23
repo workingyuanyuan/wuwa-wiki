@@ -1,9 +1,9 @@
 ---
 title: "서버와 시간"
 description: "글로벌 서비스에는 Asia, America, Europe, SEA, HMT 다섯 서버가 있고 진행 상황은 서버마다 따로다."
-appliesTo: "《명조:워더링 웨이브》 글로벌 서비스, 버전 3.8 기준"
+appliesTo: "《명조:워더링 웨이브》 글로벌 서비스, 버전 4.0 기준"
 caveat: "버전 업데이트 점검은 UTC+8로 적혀 있고 모든 서버에서 같은 시간대지만, 서버 시간으로 표시된 시각은 각 서버의 시계를 따른다."
-lastVerified: 2026-12-08
+lastVerified: 2026-12-23
 aliases:
   - "Servers and time"
   - "Servers"
@@ -32,24 +32,24 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
   - title: "Patch Notes for Version 3.1: For You Who Walk in Snow"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/4188
-  - title: "Patch Notes for Version 3.8: Lilies in a Dying Dream"
-    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
+  - title: "Patch Notes for Version 4.0: Homebound, Into Twilight, Scars and All"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
   - title: "常見問題FAQ - PlayStation®5"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1857
   - title: "常見問題FAQ - Xbox"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5112
-  - title: "「舊夢凋零的百合」3.8版本內容說明"
-    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
+  - title: "「歸於暮鄉的舊痂」4.0版本內容說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "よくあるご質問（FAQ） - PlayStation®5"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1859
   - title: "よくあるご質問（FAQ） - Xbox"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5114
-  - title: "Ver.3.8「旧夢で朽ちゆく小百合花」 コンテンツ紹介"
-    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
+  - title: "Ver.4.0「夕映えの郷、消えぬ傷跡」 コンテンツ紹介"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "FAQ - PlayStation®5"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1860
-  - title: "「아득한 꿈속, 잔잔히 스러진 백합」 3.8 버전 업데이트 내용 안내"
-    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "「저물어 가는 고향, 아물지 않은 상처」 4.0 버전 업데이트 내용 안내"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 | 서버 | 지역 |
 | --- | --- |
@@ -63,7 +63,7 @@ sources:
 
 | 시각 | 시계 |
 | --- | --- |
-| 버전 업데이트 점검 | UTC+8, 모든 서버에서 같은 시간대(3.8: 2026-11-12 04:00~11:00) |
+| 버전 업데이트 점검 | UTC+8, 모든 서버에서 같은 시간대(4.0: 2026-12-22 04:00~11:00) |
 | 서버 시간으로 표시된 이벤트 시작과 종료 | 각 서버의 시계 |
 | 이벤트의 일일 갱신 | 서버 시간 04:00 |
 | 주간 한도(지정 융합) | 매주 월요일 서버 시간 04:00 |

@@ -4133,6 +4133,411 @@
   "materials": []
  },
  {
+  "id": 310001060,
+  "ids": [
+   310001060
+  ],
+  "names": {
+   "en": "Deep Digger",
+   "zh-tw": "深掘者",
+   "zh-cn": "深掘者",
+   "ja": "ディープディガー",
+   "ko": "딥 디거"
+  },
+  "class": {
+   "id": 0,
+   "names": {
+    "en": "Common Class",
+    "zh-tw": "輕波級",
+    "zh-cn": "轻波级",
+    "ja": "水風級",
+    "ko": "경파급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 1,
+    "names": {
+     "en": "Glacio",
+     "zh-tw": "冷凝",
+     "zh-cn": "冷凝",
+     "ja": "凝縮",
+     "ko": "응결"
+    }
+   }
+  ],
+  "echoes": [
+   6000226
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000226, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 310001070,
+  "ids": [
+   310001070
+  ],
+  "names": {
+   "en": "Mirabelle MBD-01",
+   "zh-tw": "米拉波MBD-01",
+   "zh-cn": "米拉波MBD-01",
+   "ja": "ミラベルMBD-01",
+   "ko": "미라벨 MBD-01"
+  },
+  "class": {
+   "id": 0,
+   "names": {
+    "en": "Common Class",
+    "zh-tw": "輕波級",
+    "zh-cn": "轻波级",
+    "ja": "水風級",
+    "ko": "경파급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 5,
+    "names": {
+     "en": "Spectro",
+     "zh-tw": "衍射",
+     "zh-cn": "衍射",
+     "ja": "回折",
+     "ko": "회절"
+    }
+   }
+  ],
+  "echoes": [
+   6000227
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000227, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 310001140,
+  "ids": [
+   310001140
+  ],
+  "names": {
+   "en": "Mirabelle MBD-01: Fractured",
+   "zh-tw": "米拉波MBD-01·破損",
+   "zh-cn": "米拉波MBD-01·破损",
+   "ja": "ミラベルMBD-01・破損",
+   "ko": "미라벨 MBD-01 · 파손"
+  },
+  "class": {
+   "id": 0,
+   "names": {
+    "en": "Common Class",
+    "zh-tw": "輕波級",
+    "zh-cn": "轻波级",
+    "ja": "水風級",
+    "ko": "경파급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 5,
+    "names": {
+     "en": "Spectro",
+     "zh-tw": "衍射",
+     "zh-cn": "衍射",
+     "ja": "回折",
+     "ko": "회절"
+    }
+   }
+  ],
+  "echoes": [
+   6000246
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/5899",
+   "evidence": "drops echo 6000246, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 310001080,
+  "ids": [
+   310001080
+  ],
+  "names": {
+   "en": "Scavenging Miner",
+   "zh-tw": "巡掘礦工",
+   "zh-cn": "巡掘矿工",
+   "ja": "スカベンジング・マイナー",
+   "ko": "떠도는 광부"
+  },
+  "class": {
+   "id": 0,
+   "names": {
+    "en": "Common Class",
+    "zh-tw": "輕波級",
+    "zh-cn": "轻波级",
+    "ja": "水風級",
+    "ko": "경파급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 4,
+    "names": {
+     "en": "Aero",
+     "zh-tw": "氣動",
+     "zh-cn": "气动",
+     "ja": "気動",
+     "ko": "기류"
+    }
+   }
+  ],
+  "echoes": [
+   6000228
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000228, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 310001090,
+  "ids": [
+   310001090
+  ],
+  "names": {
+   "en": "Scavenging Miner: Fractured",
+   "zh-tw": "巡掘礦工·破損",
+   "zh-cn": "巡掘矿工·破损",
+   "ja": "スカベンジング・マイナー・破損",
+   "ko": "떠도는 광부 · 파손"
+  },
+  "class": {
+   "id": 0,
+   "names": {
+    "en": "Common Class",
+    "zh-tw": "輕波級",
+    "zh-cn": "轻波级",
+    "ja": "水風級",
+    "ko": "경파급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 4,
+    "names": {
+     "en": "Aero",
+     "zh-tw": "氣動",
+     "zh-cn": "气动",
+     "ja": "気動",
+     "ko": "기류"
+    }
+   }
+  ],
+  "echoes": [
+   6000229
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/5899",
+   "evidence": "drops echo 6000229, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 310001100,
+  "ids": [
+   310001100
+  ],
+  "names": {
+   "en": "R8-DIO LDR600",
+   "zh-tw": "雷迪歐LDR600",
+   "zh-cn": "雷迪欧LDR600",
+   "ja": "R8-DIO LDR600",
+   "ko": "R8-DIO LDR600"
+  },
+  "class": {
+   "id": 0,
+   "names": {
+    "en": "Common Class",
+    "zh-tw": "輕波級",
+    "zh-cn": "轻波级",
+    "ja": "水風級",
+    "ko": "경파급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 3,
+    "names": {
+     "en": "Electro",
+     "zh-tw": "導電",
+     "zh-cn": "导电",
+     "ja": "電導",
+     "ko": "전도"
+    }
+   }
+  ],
+  "echoes": [
+   6000230
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000230, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 310001110,
+  "ids": [
+   310001110
+  ],
+  "names": {
+   "en": "R8-DIO LDR600: Fractured",
+   "zh-tw": "雷迪歐LDR600·破損",
+   "zh-cn": "雷迪欧LDR600·破损",
+   "ja": "R8-DIO LDR600・破損",
+   "ko": "R8-DIO LDR600 · 파손"
+  },
+  "class": {
+   "id": 0,
+   "names": {
+    "en": "Common Class",
+    "zh-tw": "輕波級",
+    "zh-cn": "轻波级",
+    "ja": "水風級",
+    "ko": "경파급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 3,
+    "names": {
+     "en": "Electro",
+     "zh-tw": "導電",
+     "zh-cn": "导电",
+     "ja": "電導",
+     "ko": "전도"
+    }
+   }
+  ],
+  "echoes": [
+   6000231
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/5899",
+   "evidence": "drops echo 6000231, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 310001120,
+  "ids": [
+   310001120
+  ],
+  "names": {
+   "en": "Boomie Zoomie",
+   "zh-tw": "爆爆飛彈犬",
+   "zh-cn": "爆爆飞弹犬",
+   "ja": "ミサイヌ",
+   "ko": "부미 주미"
+  },
+  "class": {
+   "id": 0,
+   "names": {
+    "en": "Common Class",
+    "zh-tw": "輕波級",
+    "zh-cn": "轻波级",
+    "ja": "水風級",
+    "ko": "경파급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 2,
+    "names": {
+     "en": "Fusion",
+     "zh-tw": "熱熔",
+     "zh-cn": "热熔",
+     "ja": "焦熱",
+     "ko": "용융"
+    }
+   }
+  ],
+  "echoes": [
+   6000232
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000232, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 310001130,
+  "ids": [
+   310001130
+  ],
+  "names": {
+   "en": "Boomie Zoomie: Fractured",
+   "zh-tw": "爆爆飛彈犬·破損",
+   "zh-cn": "爆爆飞弹犬·破损",
+   "ja": "ミサイヌ・破損",
+   "ko": "부미 주미 · 파손"
+  },
+  "class": {
+   "id": 0,
+   "names": {
+    "en": "Common Class",
+    "zh-tw": "輕波級",
+    "zh-cn": "轻波级",
+    "ja": "水風級",
+    "ko": "경파급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 2,
+    "names": {
+     "en": "Fusion",
+     "zh-tw": "熱熔",
+     "zh-cn": "热熔",
+     "ja": "焦熱",
+     "ko": "용융"
+    }
+   }
+  ],
+  "echoes": [
+   6000233
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000233, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
   "id": 320000010,
   "ids": [
    320000010
@@ -6827,6 +7232,456 @@
   "materials": []
  },
  {
+  "id": 320000720,
+  "ids": [
+   320000720
+  ],
+  "names": {
+   "en": "Wreckborn Siren",
+   "zh-tw": "沉艦聖女",
+   "zh-cn": "沉舰圣女",
+   "ja": "船骸のセイレーン",
+   "ko": "렉본 사이렌"
+  },
+  "class": {
+   "id": 1,
+   "names": {
+    "en": "Elite Class",
+    "zh-tw": "巨浪級",
+    "zh-cn": "巨浪级",
+    "ja": "巨浪級",
+    "ko": "거랑급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 4,
+    "names": {
+     "en": "Aero",
+     "zh-tw": "氣動",
+     "zh-cn": "气动",
+     "ja": "気動",
+     "ko": "기류"
+    }
+   }
+  ],
+  "echoes": [
+   6000234
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000234, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 320000730,
+  "ids": [
+   320000730
+  ],
+  "names": {
+   "en": "Wreckborn Siren: Fractured",
+   "zh-tw": "沉艦聖女·破損",
+   "zh-cn": "沉舰圣女·破损",
+   "ja": "船骸のセイレーン・破損",
+   "ko": "렉본 사이렌 · 파손"
+  },
+  "class": {
+   "id": 1,
+   "names": {
+    "en": "Elite Class",
+    "zh-tw": "巨浪級",
+    "zh-cn": "巨浪级",
+    "ja": "巨浪級",
+    "ko": "거랑급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 4,
+    "names": {
+     "en": "Aero",
+     "zh-tw": "氣動",
+     "zh-cn": "气动",
+     "ja": "気動",
+     "ko": "기류"
+    }
+   }
+  ],
+  "echoes": [
+   6000235
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000235, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 320000740,
+  "ids": [
+   320000740
+  ],
+  "names": {
+   "en": "Wreck Shark",
+   "zh-tw": "失航機鯊",
+   "zh-cn": "失航机鲨",
+   "ja": "無航のエアザメ",
+   "ko": "렉 샤크"
+  },
+  "class": {
+   "id": 1,
+   "names": {
+    "en": "Elite Class",
+    "zh-tw": "巨浪級",
+    "zh-cn": "巨浪级",
+    "ja": "巨浪級",
+    "ko": "거랑급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 2,
+    "names": {
+     "en": "Fusion",
+     "zh-tw": "熱熔",
+     "zh-cn": "热熔",
+     "ja": "焦熱",
+     "ko": "용융"
+    }
+   }
+  ],
+  "echoes": [
+   6000236
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000236, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 320000750,
+  "ids": [
+   320000750
+  ],
+  "names": {
+   "en": "Wreck Shark: Blast",
+   "zh-tw": "失航機鯊·爆破",
+   "zh-cn": "失航机鲨·爆破",
+   "ja": "無航のエアザメ・爆破",
+   "ko": "렉 샤크 · 폭파"
+  },
+  "class": {
+   "id": 1,
+   "names": {
+    "en": "Elite Class",
+    "zh-tw": "巨浪級",
+    "zh-cn": "巨浪级",
+    "ja": "巨浪級",
+    "ko": "거랑급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 2,
+    "names": {
+     "en": "Fusion",
+     "zh-tw": "熱熔",
+     "zh-cn": "热熔",
+     "ja": "焦熱",
+     "ko": "용융"
+    }
+   }
+  ],
+  "echoes": [
+   6000237
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000237, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 320000760,
+  "ids": [
+   320000760
+  ],
+  "names": {
+   "en": "Wreck Shark: Swift",
+   "zh-tw": "失航機鯊·疾速",
+   "zh-cn": "失航机鲨·疾速",
+   "ja": "無航のエアザメ・爆速",
+   "ko": "렉 샤크 · 질주"
+  },
+  "class": {
+   "id": 1,
+   "names": {
+    "en": "Elite Class",
+    "zh-tw": "巨浪級",
+    "zh-cn": "巨浪级",
+    "ja": "巨浪級",
+    "ko": "거랑급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 2,
+    "names": {
+     "en": "Fusion",
+     "zh-tw": "熱熔",
+     "zh-cn": "热熔",
+     "ja": "焦熱",
+     "ko": "용융"
+    }
+   }
+  ],
+  "echoes": [
+   6000238
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000238, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 320000770,
+  "ids": [
+   320000770
+  ],
+  "names": {
+   "en": "Iron Roar",
+   "zh-tw": "鐵吼",
+   "zh-cn": "铁吼",
+   "ja": "アイアンロア",
+   "ko": "아이언 로어"
+  },
+  "class": {
+   "id": 1,
+   "names": {
+    "en": "Elite Class",
+    "zh-tw": "巨浪級",
+    "zh-cn": "巨浪级",
+    "ja": "巨浪級",
+    "ko": "거랑급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 5,
+    "names": {
+     "en": "Spectro",
+     "zh-tw": "衍射",
+     "zh-cn": "衍射",
+     "ja": "回折",
+     "ko": "회절"
+    }
+   }
+  ],
+  "echoes": [
+   6000239
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000239, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 320000780,
+  "ids": [
+   320000780
+  ],
+  "names": {
+   "en": "Iron Roar: Fractured",
+   "zh-tw": "鐵吼·破損",
+   "zh-cn": "铁吼·破损",
+   "ja": "アイアンロア・破損",
+   "ko": "아이언 로어 · 파손"
+  },
+  "class": {
+   "id": 1,
+   "names": {
+    "en": "Elite Class",
+    "zh-tw": "巨浪級",
+    "zh-cn": "巨浪级",
+    "ja": "巨浪級",
+    "ko": "거랑급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 5,
+    "names": {
+     "en": "Spectro",
+     "zh-tw": "衍射",
+     "zh-cn": "衍射",
+     "ja": "回折",
+     "ko": "회절"
+    }
+   }
+  ],
+  "echoes": [
+   6000240
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000240, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 320000790,
+  "ids": [
+   320000790
+  ],
+  "names": {
+   "en": "Ibar V2: Laser",
+   "zh-tw": "埃巴爾V2·雷射",
+   "zh-cn": "埃巴尔V2·激光",
+   "ja": "アイバルV2・レーザー",
+   "ko": "아이바르V2 · 레이저"
+  },
+  "class": {
+   "id": 1,
+   "names": {
+    "en": "Elite Class",
+    "zh-tw": "巨浪級",
+    "zh-cn": "巨浪级",
+    "ja": "巨浪級",
+    "ko": "거랑급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 3,
+    "names": {
+     "en": "Electro",
+     "zh-tw": "導電",
+     "zh-cn": "导电",
+     "ja": "電導",
+     "ko": "전도"
+    }
+   }
+  ],
+  "echoes": [
+   6000241
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000241, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 320000800,
+  "ids": [
+   320000800
+  ],
+  "names": {
+   "en": "Ibar V2: Blast",
+   "zh-tw": "埃巴爾V2·爆破",
+   "zh-cn": "埃巴尔V2·爆破",
+   "ja": "アイバルV2・爆破",
+   "ko": "아이바르V2 · 폭파"
+  },
+  "class": {
+   "id": 1,
+   "names": {
+    "en": "Elite Class",
+    "zh-tw": "巨浪級",
+    "zh-cn": "巨浪级",
+    "ja": "巨浪級",
+    "ko": "거랑급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 3,
+    "names": {
+     "en": "Electro",
+     "zh-tw": "導電",
+     "zh-cn": "导电",
+     "ja": "電導",
+     "ko": "전도"
+    }
+   }
+  ],
+  "echoes": [
+   6000242
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000242, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
+  "id": 320000810,
+  "ids": [
+   320000810
+  ],
+  "names": {
+   "en": "Spiny Saucer",
+   "zh-tw": "沙星棘盤",
+   "zh-cn": "沙星棘盘",
+   "ja": "スパイニーソーサー",
+   "ko": "스파이니 소서"
+  },
+  "class": {
+   "id": 1,
+   "names": {
+    "en": "Elite Class",
+    "zh-tw": "巨浪級",
+    "zh-cn": "巨浪级",
+    "ja": "巨浪級",
+    "ko": "거랑급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 5,
+    "names": {
+     "en": "Spectro",
+     "zh-tw": "衍射",
+     "zh-cn": "衍射",
+     "ja": "回折",
+     "ko": "회절"
+    }
+   }
+  ],
+  "echoes": [
+   6000252
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000252, released 4.0; the enemy was released no later"
+  },
+  "materials": []
+ },
+ {
   "id": 330000010,
   "ids": [
    330000010
@@ -8366,6 +9221,100 @@
   },
   "materials": [
    41400344
+  ]
+ },
+ {
+  "id": 340000340,
+  "ids": [
+   340000340
+  ],
+  "names": {
+   "en": "Ceto",
+   "zh-tw": "刻托",
+   "zh-cn": "刻托",
+   "ja": "ケートー",
+   "ko": "케토"
+  },
+  "class": {
+   "id": 2,
+   "names": {
+    "en": "Overlord Class",
+    "zh-tw": "怒濤級",
+    "zh-cn": "怒涛级",
+    "ja": "怒涛級",
+    "ko": "노도급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 5,
+    "names": {
+     "en": "Spectro",
+     "zh-tw": "衍射",
+     "zh-cn": "衍射",
+     "ja": "回折",
+     "ko": "회절"
+    }
+   }
+  ],
+  "echoes": [
+   6000243
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000243, released 4.0; the enemy was released no later"
+  },
+  "materials": [
+   41400364
+  ]
+ },
+ {
+  "id": 340000350,
+  "ids": [
+   340000350
+  ],
+  "names": {
+   "en": "Polemos",
+   "zh-tw": "波萊莫斯",
+   "zh-cn": "波莱莫斯",
+   "ja": "ポレモス",
+   "ko": "폴레모스"
+  },
+  "class": {
+   "id": 2,
+   "names": {
+    "en": "Overlord Class",
+    "zh-tw": "怒濤級",
+    "zh-cn": "怒涛级",
+    "ja": "怒涛級",
+    "ko": "노도급"
+   }
+  },
+  "attributes": [
+   {
+    "id": 6,
+    "names": {
+     "en": "Havoc",
+     "zh-tw": "湮滅",
+     "zh-cn": "湮灭",
+     "ja": "消滅",
+     "ko": "인멸"
+    }
+   }
+  ],
+  "echoes": [
+   6000244
+  ],
+  "release": {
+   "version": "4.0",
+   "date": "2026-12-22",
+   "notice": "https://wutheringwaves.kurogames.com/en/main/news/detail/6037",
+   "evidence": "drops echo 6000244, released 4.0; the enemy was released no later"
+  },
+  "materials": [
+   41400374
   ]
  },
  {

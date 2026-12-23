@@ -77,7 +77,9 @@
     "hsin",
     "jingran",
     "suoming",
-    "lily"
+    "lily",
+    "lucielle",
+    "anna"
    ]
   }
  },
@@ -100,7 +102,9 @@
   "usedBy": {
    "resonators": [
     "lynae",
-    "aemeath"
+    "aemeath",
+    "lucielle",
+    "anna"
    ]
   }
  },
@@ -149,7 +153,9 @@
    "resonators": [
     "lynae",
     "mornye",
-    "aemeath"
+    "aemeath",
+    "lucielle",
+    "anna"
    ]
   }
  },
@@ -176,6 +182,52 @@
     "luuk-herssen",
     "denia",
     "qingxiao"
+   ]
+  }
+ },
+ {
+  "id": 100006,
+  "names": {
+   "en": "Tune Concord - Shifting",
+   "zh-tw": "【恆諧·偏移】",
+   "zh-cn": "【恒谐·偏移】",
+   "ja": "【恒定協和・オフセット】",
+   "ko": "「조화 유지 · 이탈」"
+  },
+  "text": {
+   "en": "Certain Resonators can inflict Tune Concord - Shifting on the target. During this state, if the affected target is hit by Tune Break, their Tune Concord - Shifting state is replaced with Tune Concord - Interfered.",
+   "zh-tw": "部分角色可為目標附加【恆諧·偏移】狀態。該狀態下的目標被【諧度破壞】命中後，將移除【恆諧·偏移】並進入【恆諧·干涉】狀態。",
+   "zh-cn": "部分角色可为目标附加【恒谐·偏移】状态。该状态下的目标被【谐度破坏】命中后，将移除【恒谐·偏移】并进入【恒谐·干涉】状态。",
+   "ja": "一部のキャラは目標に【恒定協和・オフセット】状態を付与できる。\nこの状態の目標に【協和破壊】が命中すると、【恒定協和・オフセット】が解除され、【恒定協和・インターフェア】状態になる。",
+   "ko": "일부 캐릭터는 목표에게 「조화 유지 · 이탈」 상태를 추가할 수 있다. 해당 상태의 목표가 「조화도 파괴」에 명중당한 후 「조화 유지 · 이탈」이 제거되고, 「조화 유지 · 간섭」 상태에 진입한다"
+  },
+  "usedBy": {
+   "resonators": [
+    "lucielle",
+    "anna"
+   ]
+  }
+ },
+ {
+  "id": 100007,
+  "names": {
+   "en": "Tune Concord - Interfered",
+   "zh-tw": "【恆諧·干涉】",
+   "zh-cn": "【恒谐·干涉】",
+   "ja": "【恒定協和・インターフェア】",
+   "ko": "「조화 유지 · 간섭」"
+  },
+  "text": {
+   "en": "Tune Concord - Interfered stacks up to 5 times. When a target in the Tune Concord - Shifting state is hit by Tune Break, Tune Concord - Interfered is inflicted up to the maximum number of stacks. Resonators with the ability to respond to Tune Concord - Interfered deal DMG that ignores DEF to targets in this state. Tune Concord - Interfered lasts for 30s.",
+   "zh-tw": "【恆諧·干涉】上限為5層；目標處於【恆諧·偏移】狀態下，被【諧度破壞】命中後，會被附加【恆諧·干涉】至層數上限。擁有響應【恆諧·干涉】能力的角色會對該狀態下的目標造成無視防禦的傷害。【恆諧·干涉】狀態持續30秒。",
+   "zh-cn": "【恒谐·干涉】上限为5层；目标处于【恒谐·偏移】状态下，被【谐度破坏】命中后，会被附加【恒谐·干涉】至层数上限。拥有响应【恒谐·干涉】能力的角色会对该状态下的目标造成无视防御的伤害。【恒谐·干涉】状态持续30秒。",
+   "ja": "【恒定協和・インターフェア】は最大5スタック。目標は【恒定協和・オフセット】状態中、【協和破壊】に命中すると、最大スタックまで【恒定協和・インターフェア】が付与される。【恒定協和・インターフェア】にレスポンスする能力を持つキャラは、この状態の目標に防御力を無視したダメージを与える。【恒定協和・インターフェア】状態は30秒間持続。",
+   "ko": "「조화 유지 · 간섭」 스택 최대치는 5스택이다. 목표가 「조화 유지 · 이탈」 상태에서 「조화도 파괴」에 명중당한 후 「조화 유지 · 간섭」이 스택 최대치까지 추가된다. 「조화 유지 · 간섭」에 대응하는 능력을 보유한 캐릭터는 해당 상태의 목표에게 방어력을 무시하는 피해를 입힐 수 있다. 「조화 유지 · 간섭」 상태는 30초간 지속된다"
+  },
+  "usedBy": {
+   "resonators": [
+    "lucielle",
+    "anna"
    ]
   }
  },
@@ -1562,6 +1614,95 @@
   "usedBy": {
    "resonators": [
     "jingran"
+   ]
+  }
+ },
+ {
+  "id": 121301,
+  "names": {
+   "en": "Gluttony",
+   "zh-tw": "欲壑",
+   "zh-cn": "欲壑",
+   "ja": "貪欲",
+   "ko": "욕망의 골짜기"
+  },
+  "text": {
+   "en": "Anna can hold up to 100 points of Gluttony.\n- Casting Intro Skill - Thornrose Bloodrite grants 70 points of Gluttony.\n- Casting Resonance Skill - Rosette Voracity grants 30 points of Gluttony.\n- Basic Attack - Thornrose Prelude, Dodge Counter - Rosed Silverthorn, and Basic Attack - Crescent Moon Waltz: Overture restore Gluttony on hit.",
+   "zh-tw": "【欲壑】上限100點。\n·施放變奏技能·荊玫血刑時，獲得70點【欲壑】。\n·施放共鳴技能·妄欲如玫時，獲得30點【欲壑】。\n·普攻·荊玫序曲、閃避反擊·瑰染銀棘、普攻·黯月輪舞·開幕命中目標時，獲得【欲壑】。",
+   "zh-cn": "【欲壑】上限100点。\n·施放变奏技能·荆玫血刑时，获得70点【欲壑】。\n·施放共鸣技能·妄欲如玫时，获得30点【欲壑】。\n·普攻·荆玫序曲、闪避反击·瑰染银棘、普攻·黯月轮舞·开幕命中目标时，获得【欲壑】。",
+   "ja": "【貪欲】は最大100Pt。\n· 変奏スキル・イバラの血刑を発動時、【貪欲】を70Pt獲得する。\n· 共鳴スキル・バラのごとき妄欲を発動時、【貪欲】を30Pt獲得する。\n· 通常攻撃・イバラの序曲、回避反撃・銀のイバラを染めたバラ、通常攻撃・暗月のロンド・開幕が目標に命中すると、【貪欲】を獲得する。",
+   "ko": "「욕망의 골짜기」 최대 누적 가능: 100pt\n· 변주 스킬 · 가시장미의 핏빛 형벌 발동 시, 70pt의 「욕망의 골짜기」를 획득한다.\n· 공명 스킬 · 장미로 피어난 탐욕 발동 시, 30pt의 「욕망의 골짜기」를 획득한다.\n· 일반 공격 · 가시장미의 서곡, 회피 반격 · 장미로 물든 은가시, 일반 공격 · 검은 달의 무곡 · 개막으로 목표 명중 시, 「욕망의 골짜기」를 획득한다"
+  },
+  "usedBy": {
+   "resonators": [
+    "anna"
+   ]
+  }
+ },
+ {
+  "id": 121302,
+  "names": {
+   "en": "Blood Frenzy",
+   "zh-tw": "血狂",
+   "zh-cn": "血狂",
+   "ja": "血狂い",
+   "ko": "피의 광란"
+  },
+  "text": {
+   "en": "Anna can hold up to 100 points of Blood Frenzy.\nCasting Resonance Skill - Voracity: Thorncage, or hitting a target with Basic Attack - Crescent Moon Waltz Stage 1, Basic Attack - Crescent Moon Waltz Stage 2, Basic Attack - Crescent Moon Waltz Stage 3, Basic Attack - Crescent Moon Waltz Stage 4, Basic Attack - Crescent Moon Waltz: Finale, or Dodge Counter - Eclipse Phantom, converts Gluttony into Blood Frenzy. When Gluttony is at 0 points, only a small amount of Blood Frenzy can be gained.",
+   "zh-tw": "【血狂】上限100點。\n施放共鳴技能·妄欲·荊牢時，或普攻·黯月輪舞第1段、普攻·黯月輪舞第2段、普攻·黯月輪舞第3段、普攻·黯月輪舞第4段、普攻·黯月輪舞·終幕、閃避反擊·赤月魅影命中目標時，會將【欲壑】轉化為【血狂】。【欲壑】為0點時，僅會獲得少量【血狂】。",
+   "zh-cn": "【血狂】上限100点。\n施放共鸣技能·妄欲·荆牢时，或普攻·黯月轮舞第1段、普攻·黯月轮舞第2段、普攻·黯月轮舞第3段、普攻·黯月轮舞第4段、普攻·黯月轮舞·终幕、闪避反击·赤月魅影命中目标时，会将【欲壑】转化为【血狂】。【欲壑】为0点时，仅会获得少量【血狂】。",
+   "ja": "【血狂い】は最大100Pt。\n共鳴スキル・妄欲・荊棘の檻の発動時、または通常攻撃・暗月のロンド1段目、通常攻撃・暗月のロンド2段目、通常攻撃・暗月のロンド3段目、通常攻撃・暗月のロンド4段目、通常攻撃・暗月のロンド・終幕、回避反撃・紅月のファントムが目標に命中すると、【貪欲】を【血狂い】に変換する。【貪欲】が0Ptの場合、【血狂い】は少量しか獲得できない。",
+   "ko": "「피의 광란」 최대 누적 가능: 100pt\n공명 스킬 · 탐욕 · 가시 감옥 발동 시 혹은 일반 공격 · 검은 달의 무곡 1단, 일반 공격 · 검은 달의 무곡 2단, 일반 공격 · 검은 달의 무곡 3단, 일반 공격 · 검은 달의 무곡 4단, 일반 공격 · 검은 달의 무곡 · 종막, 회피 반격 · 붉은 달의 그림자로 목표 명중 시, 「욕망의 골짜기」는 「피의 광란」으로 전환된다. 「욕망의 골짜기」가 0pt일 시, 소량의 「피의 광란」만 획득한다"
+  },
+  "usedBy": {
+   "resonators": [
+    "anna"
+   ]
+  }
+ },
+ {
+  "id": 121303,
+  "names": {
+   "en": "Bloodthirst",
+   "zh-tw": "嗜血",
+   "zh-cn": "嗜血",
+   "ja": "渇血",
+   "ko": "피의 탐닉"
+  },
+  "text": {
+   "en": "Anna can hold up to 100 stacks of Bloodthirst.\n- Casting Basic Attack - Crescent Moon Waltz Stage 4 consumes Bloodthirst. The first Outro Skill cast grants the incoming Resonator Bloodbathed, increasing their DMG Bonus and Tune Break Boost.\n- Casting Basic Attack - Crescent Moon Waltz: Finale does not consume Bloodthirst, allowing all stacks of Bloodthirst to be used to increase the DMG Bonus of Resonance Skill - Voracity: Eclipse.\n\nAnna gains Bloodthirst in the following ways:\n- Casting Resonance Liberation - Moonlit Kiss grants 40 stacks of Bloodthirst.\n- While in Resonance Mode - Tune Concord, after a nearby Resonator in the team responds to Tune Concord - Interfered, Anna gains 2 stacks of Bloodthirst. Each Resonator can trigger this effect once every 1s.\n- While in Resonance Mode - Tune Rupture, after a Resonator in the team responds to Tune Rupture - Interfered, Anna gains 10 stacks of Bloodthirst. Each Resonator can trigger this effect once every 8s.\n- Casting Basic Attack - Crescent Moon Waltz Stage 4 consumes up to 40 stacks of Bloodthirst. For the next 8s, the first Outro Skill cast grants the incoming Resonator Bloodbathed for 16s. Each stack of Bloodthirst consumed grants them 1% DMG Bonus, up to 40%. Bloodbathed ends immediately when the Resonator is switched out.\n- While Anna is in Resonance Mode - Tune Concord, after a Resonator with Bloodbathed inflicts Tune Concord - Shifting for the first time during Bloodbathed, their Tune Break Boost is increased by 8 points for every 10% of their Off-Tune Buildup Rate exceeding 100%, up to 40 points. This effect lasts for 30s.\n- While Anna is in Resonance Mode - Tune Rupture, after a Resonator with Bloodbathed inflicts Tune Rupture - Shifting for the first time during Bloodbathed, their Tune Break Boost is increased by 8 points for every 10% of their Off-Tune Buildup Rate exceeding 100%, up to 40 points. This effect lasts for 30s.\nWhile Bloodbathed is active, once Anna switches Resonance Mode, that Resonator can no longer gain the Tune Break Boost increase.\n- Casting Resonance Skill - Voracity: Eclipse consumes up to 100 stacks of Bloodthirst, and each stack of Bloodthirst consumed grants that skill 2% DMG Bonus. This effect is removed after casting the skill.",
+   "zh-tw": "嗜血上限100層。\n·施放普攻·黯月輪舞第4段時消耗嗜血，首次施放延奏技能後使下一位登場角色獲得浴血，提升傷害加成和諧度破壞增幅。\n·施放普攻·黯月輪舞·終幕時不會消耗嗜血，可將全部嗜血層數用於提升共鳴技能·妄欲·月蝕的傷害加成。\n\n安娜可透過以下方式獲得嗜血：\n·施放共鳴解放·吻以月色時，獲得40層嗜血。\n·處於共鳴模態·恆諧，附近隊伍中角色響應【恆諧·干涉】後，獲得2層嗜血，該效果每名角色每1秒僅可觸發1次。\n·處於共鳴模態·震諧，隊伍中角色響應【震諧·干涉】後，獲得10層嗜血，該效果每名角色每8秒僅可觸發1次。\n·施放普攻·黯月輪舞第4段時，消耗至多40層嗜血，之後8秒內，首次施放延奏技能後，下一位登場角色將獲得浴血，每層消耗的嗜血使其造成的傷害加成提升1%，最多提升40%，持續16秒，若切換至其他角色則浴血效果提前結束。\n·安娜處於共鳴模態·恆諧時，擁有浴血的角色在浴血持續期間首次附加【恆諧·偏移】後，若該角色偏諧值累積效率超過100%，每超過10%的偏諧值累積效率使該角色諧度破壞增幅提升8點，上限40點，持續30秒；\n·安娜處於共鳴模態·震諧時，擁有浴血的角色在浴血持續期間首次附加【震諧·偏移】後，若該角色偏諧值累積效率超過100%，每超過10%的偏諧值累積效率使該角色諧度破壞增幅提升8點，上限40點，持續30秒；\n浴血持續期間，安娜切換模態後，該角色無法獲得諧度破壞增幅提升效果。\n·施放共鳴技能·妄欲·月蝕時，消耗至多100層嗜血，每層消耗的嗜血使該技能造成的傷害加成提升2%，施放該技能後移除此效果。",
+   "zh-cn": "嗜血上限100层。\n·施放普攻·黯月轮舞第4段时消耗嗜血，首次施放延奏技能后使下一位登场角色获得浴血，提升伤害加成和谐度破坏增幅。\n·施放普攻·黯月轮舞·终幕时不会消耗嗜血，可将全部嗜血层数用于提升共鸣技能·妄欲·月蚀的伤害加成。\n\n安娜可通过以下方式获得嗜血：\n·施放共鸣解放·吻以月色时，获得40层嗜血。\n·处于共鸣模态·恒谐，附近队伍中角色响应【恒谐·干涉】后，获得2层嗜血，该效果每名角色每1秒仅可触发1次。\n·处于共鸣模态·震谐，队伍中角色响应【震谐·干涉】后，获得10层嗜血，该效果每名角色每8秒仅可触发1次。\n·施放普攻·黯月轮舞第4段时，消耗至多40层嗜血，之后8秒内，首次施放延奏技能后，下一位登场角色将获得浴血，每层消耗的嗜血使其造成的伤害加成提升1%，最多提升40%，持续16秒，若切换至其他角色则浴血效果提前结束。\n·安娜处于共鸣模态·恒谐时，拥有浴血的角色在浴血持续期间首次附加【恒谐·偏移】后，若该角色偏谐值累积效率超过100%，每超过10%的偏谐值累积效率使该角色谐度破坏增幅提升8点，上限40点，持续30秒；\n·安娜处于共鸣模态·震谐时，拥有浴血的角色在浴血持续期间首次附加【震谐·偏移】后，若该角色偏谐值累积效率超过100%，每超过10%的偏谐值累积效率使该角色谐度破坏增幅提升8点，上限40点，持续30秒；\n浴血持续期间，安娜切换模态后，该角色无法获得谐度破坏增幅提升效果。\n·施放共鸣技能·妄欲·月蚀时，消耗至多100层嗜血，每层消耗的嗜血使该技能造成的伤害加成提升2%，施放该技能后移除此效果。",
+   "ja": "渇血は最大100スタック。\n· 通常攻撃・暗月のロンド4段目の発動時に渇血を消費することで、初めて終奏スキルを発動後、次に登場するキャラは血浴を獲得し、ダメージと協和破壊増強がアップする。\n· 通常攻撃・暗月のロンド・終幕の発動時、渇血は消費されず、渇血の全スタックを、共鳴スキル・妄欲・月食のダメージアップに使用できる。\n\nアンナは以下の方法で渇血を獲得できる：\n· 共鳴解放・月色のキスをの発動時、渇血を40スタック獲得する。\n· 共鳴モダリティ・恒定協和状態中、近くにいるチーム内キャラが【恒定協和・インターフェア】にレスポンスした後、渇血を2スタック獲得する。この効果は各キャラにつき1秒ごとに1回まで発動可能。\n· 共鳴モダリティ・震撃協和状態中、チーム内キャラが【震撃協和・インターフェア】にレスポンスした後、渇血を10スタック獲得する。この効果は各キャラにつき8秒ごとに1回まで発動可能。\n· 通常攻撃・暗月のロンド4段目を発動時、渇血を最大40スタック消費する。その後8秒以内に初めて終奏スキルを発動後、次に登場するキャラは血浴を獲得し、消費した渇血1スタックにつき、そのキャラの与ダメージが1%アップ（最大40%）。効果は16秒間持続し、他のキャラに切り替えると、血浴の効果は終了する。\n· アンナが共鳴モダリティ・恒定協和状態中、血浴を所持しているキャラが、血浴の持続時間中に初めて【恒定協和・オフセット】を付与した後、そのキャラの不協和値蓄積効率が100%を上回る場合、超過分10%につき、そのキャラの協和破壊増強が8Ptアップし、最大40Ptまでアップする（30秒間持続）。\n· アンナが共鳴モダリティ・震撃協和状態中、血浴を所持しているキャラが、血浴の持続時間中に初めて【震撃協和・オフセット】を付与した後、そのキャラの不協和値蓄積効率が100%を上回る場合、超過分10%につき、そのキャラの協和破壊増強が8Ptアップし、最大40Ptまでアップする（30秒間持続）。\n血浴の持続時間中、アンナの共鳴モダリティを切り替えた後、そのキャラは協和破壊増強アップ効果を獲得しなくなる。\n· 共鳴スキル・妄欲・月食を発動時、渇血を最大100スタック消費する。消費した渇血1スタックにつき、このスキルのダメージが2%アップする。この効果は、このスキルを発動後に終了する。",
+   "ko": "피의 탐닉 최대 누적 가능: 100스택\n· 일반 공격 · 검은 달의 무곡 4단 발동 시, 피의 탐닉을 소모하고, 반주 스킬을 처음으로 발동 후 다음 등장 캐릭터는 피의 각성을 획득하고, 피해 보너스와 조화도 파괴 증폭을 증가시킨다.\n· 일반 공격 · 검은 달의 무곡 · 종막 발동 시, 피의 탐닉을 소모하지 않으며, 모든 피의 탐닉 스택을 공명 스킬 · 탐욕 · 월식의 피해 보너스 증가에 사용할 수 있다.\n\n안나는 다음 방식을 통해 피의 탐닉을 획득할 수 있다.\n· 공명 해방 · 달빛의 입맞춤 발동 시, 40스택의 피의 탐닉을 획득한다.\n· 공명 모드 · 조화 유지에 있을 경우, 근처 파티 내 캐릭터가 「조화 유지 · 간섭」에 대응한 후, 2스택의 피의 탐닉을 획득한다. 해당 효과는 캐릭터 당 1초마다 1회만 발생할 수 있다.\n· 공명 모드 · 조화 파동에 있을 경우, 파티 내 캐릭터가 「조화 파동 · 간섭」에 대응한 후, 10스택의 피의 탐닉을 획득한다. 해당 효과는 캐릭터 당 8초마다 1회만 발생할 수 있다.\n· 일반 공격 · 검은 달의 무곡 4단 발동 시, 최대 40스택의 피의 탐닉을 소모하고, 이후 8초 내에 반주 스킬을 처음으로 발동 후 다음 등장 캐릭터는 피의 각성을 획득한다. 소모된 피의 탐닉 1스택 당 해당 캐릭터가 입히는 피해 보너스를 1% 증가시키고, 최대 40%까지 증가시키며, 16초간 지속된다. 다른 캐릭터로 전환하면 피의 각성 효과는 즉시 종료된다.\n· 안나가 공명 모드 · 조화 유지에 있을 경우, 피의 각성을 보유한 캐릭터가 피의 각성 지속 기간 동안, 처음으로 「조화 유지 · 이탈」 추가 후, 해당 캐릭터의 부조화 수치 누적 효율이 100%를 초과할 경우, 초과한 부조화 수치 누적 효율 10% 당 해당 캐릭터의 조화도 파괴 증폭을 8pt 증가시키고, 최대 40pt까지 증가시키며, 30초간 지속된다.\n· 안나가 공명 모드 · 조화 파동에 있을 경우, 피의 각성을 보유한 캐릭터가 피의 각성 지속 기간 동안, 처음으로 「조화 파동 · 이탈」 추가 후, 해당 캐릭터의 부조화 수치 누적 효율이 100%를 초과할 경우, 초과한 부조화 수치 누적 효율 10% 당 해당 캐릭터의 조화도 파괴 증폭을 8pt 증가시키고, 최대 40pt까지 증가시키며, 30초간 지속된다.\n피의 각성 지속 기간 동안, 안나가 공명 모드를 전환한 후 해당 캐릭터는 조화도 파괴 증폭 증가 효과를 획득할 수 없다.\n· 공명 스킬 · 탐욕 · 월식 발동 시, 최대 100스택의 피의 탐닉을 소모하고, 소모된 피의 탐닉 1스택 당 해당 스킬로 입히는 피해 보너스를 2% 증가시키고, 해당 스킬 발동 후 해당 효과가 제거된다"
+  },
+  "usedBy": {
+   "resonators": [
+    "anna"
+   ]
+  }
+ },
+ {
+  "id": 121304,
+  "names": {
+   "en": "Tune Concord DMG",
+   "zh-tw": "恆諧傷害",
+   "zh-cn": "恒谐伤害",
+   "ja": "恒定協和ダメージ",
+   "ko": "조화 유지 피해"
+  },
+  "text": {
+   "en": "Deal DMG that ignores the target's DEF.",
+   "zh-tw": "對目標造成無視防禦的傷害。",
+   "zh-cn": "对目标造成无视防御的伤害。",
+   "ja": "目標に防御力を無視したダメージを与える。",
+   "ko": "목표에게 방어력을 무시하는 피해를 입힌다"
+  },
+  "usedBy": {
+   "resonators": [
+    "lucielle",
+    "anna"
    ]
   }
  },
@@ -3441,6 +3582,182 @@
   "usedBy": {
    "resonators": [
     "lily"
+   ]
+  }
+ },
+ {
+  "id": 151301,
+  "names": {
+   "en": "Rod Technique",
+   "zh-tw": "拋竿技巧",
+   "zh-cn": "抛竿技巧",
+   "ja": "キャスティングのコツ",
+   "ko": "캐스팅의 노하우"
+  },
+  "text": {
+   "en": "Lucielle starts in the Rod Technique form by default.",
+   "zh-tw": "露希爾初始處於拋竿技巧形態。",
+   "zh-cn": "露希尔初始处于抛竿技巧形态。",
+   "ja": "ルシェルは初期状態でキャスティングのコツ形態にある。",
+   "ko": "루시엘은 기본적으로 캐스팅의 노하우 형태에 처해있다"
+  },
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ]
+  }
+ },
+ {
+  "id": 151302,
+  "names": {
+   "en": "Wave Chaser",
+   "zh-tw": "逐浪同行",
+   "zh-cn": "逐浪同行",
+   "ja": "波を追う仲間",
+   "ko": "물결을 좇는 동행"
+  },
+  "text": {
+   "en": "While Lucielle's Simulated Storm Season is active and she is in the Rod Technique form, enter the Wave Chaser form in the following ways:\n- Press Jump.\n- Press or hold Resonance Skill to cast Basic Attack - Wave Chaser Stage 1.\nWhile in the Wave Chaser form:\n- Lucielle's basic movement changes.\n- Basic Attack - Rod Technique is replaced with Basic Attack - Wave Chaser.\nThe following actions send Lucielle out of the Wave Chaser form:\n- Ending Simulated Storm Season.\n- Pressing Jump to cast Basic Attack - Moby Jr.'s Shock.\n- Switching to another Resonator while not in combat.\n- Taking a hit, triggering certain environmental interactions or using Utilities.",
+   "zh-tw": "自身的「暴雨季·贗拓」生效期間，露希爾處於拋竿技巧形態時，可透過以下方式進入逐浪同行形態：\n·短按跳躍。\n·按下共鳴技能，施放普攻·逐浪同行第1段。\n逐浪同行形態期間：\n·露希爾基礎移動方式改變。\n·普攻·拋竿技巧替換為普攻·逐浪同行。\n以下情況會退出逐浪同行形態：\n·「暴雨季·贗拓」結束。\n·短按跳躍，施放普攻·小莫比的震擊。\n·處於非戰鬥狀態時切換至其他角色。\n·受擊，觸發特定場景互動或使用探索工具。",
+   "zh-cn": "自身的“暴雨季·赝拓”生效期间，露希尔处于抛竿技巧形态时，可通过以下方式进入逐浪同行形态：\n·短按跳跃。\n·按下共鸣技能，施放普攻·逐浪同行第1段。\n逐浪同行形态期间：\n·露希尔基础移动方式改变。\n·普攻·抛竿技巧替换为普攻·逐浪同行。\n以下情况会退出逐浪同行形态：\n·“暴雨季·赝拓”结束。\n·短按跳跃，施放普攻·小莫比的震击。\n·处于非战斗状态时切换至其他角色。\n·受击，触发特定场景交互或使用探索工具。",
+   "ja": "自身の「豪雨期・模造空間」が有効になっている間、ルシェルがキャスティングのコツ形態中に以下の方法で波を追う仲間形態に入ることができる：\n· ジャンプを一回押しする。\n· 共鳴スキルを押すと、通常攻撃・波を追う仲間1段目を発動する。\n波を追う仲間形態中：\n· ルシェルの基本的な移動方法が変化する。\n· 通常攻撃・キャスティングのコツは通常攻撃・波を追う仲間に代わる。\n以下の状況で波を追う仲間形態を終了する：\n· 「豪雨期・模造空間」が終了する。\n· ジャンプを一回押しすると、通常攻撃・モビーJr.の衝撃を発動する。\n· 戦闘離脱状態中に他のキャラに切り替える。\n· 攻撃を受ける、または特定のギミックや探索モジュールを使用する。",
+   "ko": "자신의 「폭우철 · 모조품」이 적용되고 있는 기간 동안, 루시엘이 캐스팅의 노하우 형태에 있을 시, 다음 방식을 통해 물결을 좇는 동행 형태에 진입할 수 있다.\n· 점프를 짧게 누른다.\n· 공명 스킬을 눌러 일반 공격 · 물결을 좇는 동행 1단을 발동한다.\n물결을 좇는 동행 형태 기간 동안:\n· 루시엘의 기본 이동 방식이 변경된다.\n· 일반 공격 · 캐스팅의 노하우는 일반 공격 · 물결을 좇는 동행으로 대체된다.\n다음 상황에서는 물결을 좇는 동행 형태가 종료된다.\n· 「폭우철 · 모조품」이 종료될 경우\n· 점프를 짧게 눌러 일반 공격 · 모비 주니어의 강타를 발동할 경우\n· 비전투 상태에 있을 시 다른 캐릭터로 전환할 경우\n· 공격을 받거나, 특정 필드 상호작용 발생 혹은 탐색 도구를 사용할 경우"
+  },
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ]
+  }
+ },
+ {
+  "id": 151303,
+  "names": {
+   "en": "Tacetite Forge Energy",
+   "zh-tw": "黑石塑能",
+   "zh-cn": "黑石塑能",
+   "ja": "黒石エナジー造形",
+   "ko": "흑석 에너지 조형"
+  },
+  "text": {
+   "en": "Can hold up to 100 points.\nWhile Lucielle's Simulated Storm Season is not active:\n- Casting Basic Attack - Rod Technique or Dodge Counter - Rod Technique restores Tacetite Forge Energy.\n- Casting Resonance Skill - Rod Technique restores 50 points of Tacetite Forge Energy.\n- Casting Intro Skill - High Noon restores 50 points of Tacetite Forge Energy.\n- While Lucielle is the active Resonator, she loses 5 points of Tacetite Forge Energy every second. For 4s after casting Basic Attack - Rod Technique, Dodge Counter - Rod Technique, Resonance Skill - Rod Technique, or Intro Skill - High Noon, the loss of Tacetite Forge Energy from this effect is disabled.\n- While Lucielle is not the active Resonator, she loses 5 points of Tacetite Forge Energy every second.\nWhile Lucielle's Simulated Storm Season is active:\n- She loses 10 points of Tacetite Forge Energy every second.\n- Restoring Heartforge sends Lucielle into the Everbright Heart state for 3s. The above energy loss is disabled during this state.",
+   "zh-tw": "上限100點。\n自身的「暴雨季·贗拓」未生效時：\n·施放普攻·拋竿技巧和閃避反擊·拋竿技巧期間，回復【黑石塑能】。\n·施放共鳴技能·拋竿技巧期間，回復50點【黑石塑能】。\n·施放變奏技能·午時已至時，回復50點【黑石塑能】。\n·露希爾是隊伍中登場角色時，每秒失去5點【黑石塑能】。施放普攻·拋竿技巧、閃避反擊·拋竿技巧、共鳴技能·拋竿技巧或變奏技能·午時已至時，4秒內不再因該效果失去【黑石塑能】。\n·露希爾不是隊伍中登場角色時，每秒失去5點【黑石塑能】。\n自身的「暴雨季·贗拓」生效期間：\n·每秒失去10點【黑石塑能】。\n·回復【塑心】時，露希爾進入此心長明狀態，持續3秒，期間上一個效果失效。",
+   "zh-cn": "上限100点。\n自身的“暴雨季·赝拓”未生效时：\n·施放普攻·抛竿技巧和闪避反击·抛竿技巧期间，回复【黑石塑能】。\n·施放共鸣技能·抛竿技巧期间，回复50点【黑石塑能】。\n·施放变奏技能·午时已至时，回复50点【黑石塑能】。\n·露希尔是队伍中登场角色时，每秒失去5点【黑石塑能】。施放普攻·抛竿技巧、闪避反击·抛竿技巧、共鸣技能·抛竿技巧或变奏技能·午时已至时，4秒内不再因该效果失去【黑石塑能】。\n·露希尔不是队伍中登场角色时，每秒失去5点【黑石塑能】。\n自身的“暴雨季·赝拓”生效期间：\n·每秒失去10点【黑石塑能】。\n·回复【塑心】时，露希尔进入此心长明状态，持续3秒，期间上一个效果失效。",
+   "ja": "最大100Pt。\n自身の「豪雨期・模造空間」が有効になっていない場合：\n· 通常攻撃・キャスティングのコツと回避反撃・キャスティングのコツの発動中、【黒石エナジー造形】を獲得する。\n· 共鳴スキル・キャスティングのコツを発動中、【黒石エナジー造形】を50Pt獲得する。\n· 変奏スキル・あたしは早いよ！を発動時、【黒石エナジー造形】を50Pt獲得する。\n· ルシェルがチーム内登場キャラの場合、1秒ごとに【黒石エナジー造形】を5Pt失う。通常攻撃・キャスティングのコツ、回避反撃・キャスティングのコツ、共鳴スキル・キャスティングのコツ、または変奏スキル・あたしは早いよ！を発動時、4秒間はこの効果によって【黒石エナジー造形】を失わない。\n· ルシェルがチーム内登場キャラでない場合、1秒ごとに【黒石エナジー造形】を5Pt失う。\n自身の「豪雨期・模造空間」が有効になっている間：\n· 1秒ごとに【黒石エナジー造形】を10Pt失う。\n· 【心臓造形】を獲得時、ルシェルは輝き続けるこの心臓状態に入る。この状態は3秒間持続し、その間は前項の効果が無効になる。",
+   "ko": "최대 누적 가능: 100pt\n자신의 「폭우철 · 모조품」이 적용되고 있지 않을 경우:\n· 일반 공격 · 캐스팅의 노하우와 회피 반격 · 캐스팅의 노하우 발동 기간 동안, 「흑석 에너지 조형」을 회복한다.\n· 공명 스킬 · 캐스팅의 노하우 발동 기간 동안, 50pt의 「흑석 에너지 조형」을 회복한다.\n· 변주 스킬 · 석양이 진다 발동 시, 50pt의 「흑석 에너지 조형」을 회복한다.\n· 루시엘이 파티 내 등장 캐릭터일 시, 1초마다 5pt의 「흑석 에너지 조형」을 잃게 된다. 일반 공격 · 캐스팅의 노하우, 회피 반격 · 캐스팅의 노하우, 공명 스킬 · 캐스팅의 노하우 혹은 변주 스킬 · 석양이 진다 발동 시, 4초 동안 해당 효과로 인해 「흑석 에너지 조형」을 잃지 않는다.\n· 루시엘이 파티 내 등장 캐릭터가 아닐 시, 1초마다 5pt의 「흑석 에너지 조형」을 잃게 된다.\n자신의 「폭우철 · 모조품」이 적용되고 있는 기간 동안:\n· 1초마다 10pt의 「흑석 에너지 조형」을 잃게 된다.\n· 「빚어낸 심장」 회복 시, 루시엘은 꺼지지 않는 마음 상태에 진입하고, 3초간 지속된다. 해당 기간 동안 이전 효과가 사라진다"
+  },
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ]
+  }
+ },
+ {
+  "id": 151304,
+  "names": {
+   "en": "Heartforge",
+   "zh-tw": "塑心",
+   "zh-cn": "塑心",
+   "ja": "心臓造形",
+   "ko": "빚어낸 심장"
+  },
+  "text": {
+   "en": "Can hold up to 4 points.\nWhen Lucielle's Basic Attack - Wave Chaser Stage 1 or Basic Attack - Wave Chaser Stage 2 hits a target, if she has fewer than 4 points of Heartforge, she restores 1 point of Heartforge, then loses 15% of her Max HP, but her HP will not drop below 1.\nBasic Attack - Wave Chaser Stage 3:\n- When the fish hit a target for the first time during the skill, if Lucielle is the active Resonator and has fewer than 4 points of Heartforge, she restores 1 point of Heartforge.\n- When the missile hits a target during the skill, if Lucielle has fewer than 4 points of Heartforge, she restores 1 point of Heartforge, then loses 15% of her Max HP, but her HP will not drop below 1.\nWhile Lucielle is not the active Resonator, she loses 1 point of Heartforge every 3s. The timer pauses when Lucielle becomes the active Resonator and resets when she is switched out.",
+   "zh-tw": "上限4點。\n露希爾普攻·逐浪同行第1、2段攻擊命中目標時，若【塑心】點數小於4點，則回復1點【塑心】，隨後扣除自身生命上限15%的生命值（最少保留1點生命值）。\n普攻·逐浪同行第3段：\n·技能期間魚群攻擊首次命中目標時，若露希爾為隊伍中登場角色，且【塑心】點數小於4點，則回復1點【塑心】。\n·技能期間飛彈命中目標時，若【塑心】點數小於4點，則回復1點【塑心】，隨後扣除自身生命上限15%的生命值（最少保留1點生命值）。\n露希爾不是隊伍中登場角色時，每3秒失去1點【塑心】；露希爾是隊伍中登場角色時，暫停計時，切換至其他角色時重置計時。",
+   "zh-cn": "上限4点。\n露希尔普攻·逐浪同行第1、2段攻击命中目标时，若【塑心】点数小于4点，则回复1点【塑心】，随后扣除自身生命上限15%的生命值（最少保留1点生命值）。\n普攻·逐浪同行第3段：\n·技能期间鱼群攻击首次命中目标时，若露希尔为队伍中登场角色，且【塑心】点数小于4点，则回复1点【塑心】。\n·技能期间导弹命中目标时，若【塑心】点数小于4点，则回复1点【塑心】，随后扣除自身生命上限15%的生命值（最少保留1点生命值）。\n露希尔不是队伍中登场角色时，每3秒失去1点【塑心】；露希尔是队伍中登场角色时，暂停计时，切换至其他角色时重置计时。",
+   "ja": "最大4Pt。\nルシェルの通常攻撃・波を追う仲間1、2段目の攻撃が目標に命中時、所持している【心臓造形】が4Pt未満の場合、【心臓造形】を1Pt獲得する。その後、自身のHP上限15%分のHPを減らす（HPは1未満にならない）。\n通常攻撃・波を追う仲間3段目：\n· スキル発動中、魚群の攻撃が初めて目標に命中時、ルシェルがチーム内登場キャラであり、かつ所持している【心臓造形】が4Pt未満の場合、【心臓造形】を1Pt獲得する。\n· スキル発動中、ミサイルの攻撃が目標に命中時、所持している【心臓造形】が4Pt未満の場合、【心臓造形】を1Pt獲得する。その後、自身のHP上限15%分のHPを減らす（HPは1未満にならない）。\nルシェルがチーム内登場キャラでない場合、3秒ごとに【心臓造形】を1Pt失う。ルシェルがチーム内登場キャラの場合、カウントは一時停止し、他のキャラに切り替える際にリセットされる。",
+   "ko": "최대 누적 가능: 4pt\n루시엘이 일반 공격 · 물결을 좇는 동행 1, 2단 공격으로 목표 명중 시, 「빚어낸 심장」이 4pt 미만일 경우, 1pt의 「빚어낸 심장」을 회복하고, 이후 자신의 HP 최대치의 15%에 해당하는 HP를 차감한다 (최소 1pt의 HP 유지).\n일반 공격 · 물결을 좇는 동행 3단:\n· 스킬 기간 동안 물고기 떼의 공격이 목표에게 처음으로 명중 시, 루시엘이 파티 내 등장 캐릭터이고, 「빚어낸 심장」이 4pt 미만일 경우, 1pt의 「빚어낸 심장」을 회복한다.\n· 스킬 기간 동안 미사일이 목표에 명중 시, 「빚어낸 심장」이 4pt 미만일 경우, 1pt의 「빚어낸 심장」을 회복하고, 이후 자신의 HP 최대치의 15%에 해당하는 HP를 차감한다 (최소 1pt의 HP 유지).\n루시엘이 파티 내 등장 캐릭터가 아닐 시, 3초마다 1pt의 「빚어낸 심장」을 잃게 된다. 루시엘이 파티 내 등장 캐릭터일 시, 카운트다운이 일시 정지되고, 다른 캐릭터로 전환 시 카운트다운이 리셋된다"
+  },
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ]
+  }
+ },
+ {
+  "id": 151305,
+  "names": {
+   "en": "Moby Jr.'s Watch",
+   "zh-tw": "小莫比的守望",
+   "zh-cn": "小莫比的守望",
+   "ja": "モビーJr.の見守り",
+   "ko": "모비 주니어의 경호"
+  },
+  "text": {
+   "en": "Moby Jr.'s Watch is capped at 31.5% of Lucielle's Max HP.\nWhen Lucielle loses HP on hit with Basic Attack - Wave Chaser because she has fewer than 4 points of Heartforge, 70% of the HP lost is converted into Moby Jr.'s Watch.\nMoby Jr.'s Watch can absorb DMG for Lucielle. If Lucielle has both a Shield and Moby Jr.'s Watch, the Shield absorbs DMG first.\nEach time Moby Jr.'s Watch absorbs DMG for Lucielle or Moby Jr. provides healing at the cost of Moby Jr.'s Watch through Moby Jr.'s Aid, 10% of the consumed Moby Jr.'s Watch is converted into healing for Lucielle, unaffected by Healing Bonus.\nWhen Lucielle deploys Simulated Storm Season, she consumes all Moby Jr.'s Watch and converts 50% of the consumed Moby Jr.'s Watch into healing for herself, unaffected by Healing Bonus.",
+   "zh-tw": "【小莫比的守望】的上限為露希爾生命上限的31.5%。\n露希爾普攻·逐浪同行命中目標，因【塑心】點數小於4點而扣除生命值時，本次扣除的生命值將按70%的比例轉化為【小莫比的守望】。\n【小莫比的守望】可替露希爾承受傷害。露希爾同時擁有護盾和【小莫比的守望】時，受到傷害時優先消耗護盾。\n每次【小莫比的守望】替露希爾承受傷害，或小莫比通過小莫比的協助消耗【小莫比的守望】提供治療時，露希爾會將消耗的【小莫比的守望】按照10%的比例轉換成對自身的治療（不受治療效果加成影響）。\n展開「暴雨季·贗拓」時，露希爾會消耗所有的【小莫比的守望】，並將消耗的【小莫比的守望】按照50%的比例轉換成對自身的治療（不受治療效果加成影響）。",
+   "zh-cn": "【小莫比的守望】的上限为露希尔生命上限的31.5%。\n露希尔普攻·逐浪同行命中目标，因【塑心】点数小于4点而扣除生命值时，本次扣除的生命值将按70%的比例转化为【小莫比的守望】。\n【小莫比的守望】可替露希尔承受伤害。露希尔同时拥有护盾和【小莫比的守望】时，受到伤害时优先消耗护盾。\n每次【小莫比的守望】替露希尔承受伤害，或小莫比通过小莫比的协助消耗【小莫比的守望】提供治疗时，露希尔会将消耗的【小莫比的守望】按照10%的比例转换成对自身的治疗（不受治疗效果加成影响）。\n展开“暴雨季·赝拓”时，露希尔会消耗所有的【小莫比的守望】，并将消耗的【小莫比的守望】按照50%的比例转换成对自身的治疗（不受治疗效果加成影响）。",
+   "ja": "【モビーJr.の見守り】の上限は、ルシェルのHP上限の31.5%となる。\nルシェルの通常攻撃・波を追う仲間が目標に命中し、【心臓造形】が4Pt未満のためHPを減らした場合、その減少量の70%分が【モビーJr.の見守り】に変換される。\n【モビーJr.の見守り】はルシェルの代わりにダメージを受けることができる。ルシェルがシールドと【モビーJr.の見守り】を同時に所持している場合、ダメージを受けるとシールドが先に消費される。\n【モビーJr.の見守り】が代わりにダメージを受けた時、またはモビーJr.の助力で【モビーJr.の見守り】を消費してHPを回復した時、ルシェルはそのたびに、消費した【モビーJr.の見守り】の10%分自身のHPを回復する（HP回復効果アップの影響を受けない）。\n「豪雨期・模造空間」を展開時、ルシェルは【モビーJr.の見守り】をすべて消費し、消費した【モビーJr.の見守り】の50%分自身のHPを回復する（HP回復効果アップの影響を受けない）。",
+   "ko": "「모비 주니어의 경호」의 최대치는 루시엘 HP 최대치의 31.5%이다.\n루시엘의 일반 공격 · 물결을 좇는 동행이 목표에 명중하고, 「빚어낸 심장」이 4pt 미만으로 인해 HP가 차감될 경우, 이번에 차감된 HP는 70%의 비율로 「모비 주니어의 경호」로 전환된다.\n「모비 주니어의 경호」는 루시엘을 대신해 피해를 받는다. 루시엘이 실드와 「모비 주니어의 경호」를 동시에 보유 시, 피해를 받을 경우 실드가 우선적으로 소모된다.\n「모비 주니어의 경호」가 루시엘을 대신해 피해를 받을 때마다 혹은 모비 주니어가 모비 주니어의 도움을 통해 「모비 주니어의 경호」를 소모하여 치료를 제공할 때마다, 루시엘은 소모된 「모비 주니어의 경호」를 10%의 비율로 자신에 대한 치료로 전환한다 (치료 효과 보너스 영향 받지 않음).\n「폭우철 · 모조품」을 펼칠 시, 루시엘은 모든 「모비 주니어의 경호」를 소모하고, 소모된 「모비 주니어의 경호」를 50%의 비율로 자신에 대한 치료로 전환한다 (치료 효과 보너스 영향 받지 않음)"
+  },
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ]
+  }
+ },
+ {
+  "id": 151306,
+  "names": {
+   "en": "Remnant Ward",
+   "zh-tw": "回音庇護",
+   "zh-cn": "回音庇护",
+   "ja": "反響の守り",
+   "ko": "울림의 가호"
+  },
+  "text": {
+   "en": "Can stack up to 1 time.\nWhen Simulated Storm Season is deployed, Lucielle gains 1 stack of Remnant Ward.\nWhen taking DMG from an enemy attack, 1 stack of Remnant Ward can be consumed to grant Lucielle immunity to interruption and reduce DMG taken by 10% for 1s. This effect can be triggered once per second.",
+   "zh-tw": "上限1層。\n展開「暴雨季·贗拓」時，露希爾獲得1層回音庇護。\n受到敵方怪物攻擊造成的傷害時，可消耗1層回音庇護，使自身免疫打斷且受到傷害降低10%，持續1秒。該效果每秒可觸發1次。",
+   "zh-cn": "上限1层。\n展开“暴雨季·赝拓”时，露希尔获得1层回音庇护。\n受到敌方怪物攻击造成的伤害时，可消耗1层回音庇护，使自身免疫打断且受到伤害降低10%，持续1秒。该效果每秒可触发1次。",
+   "ja": "最大1スタック。\n「豪雨期・模造空間」を展開時、ルシェルは反響の守りを1スタック獲得する。\n敵の攻撃によるダメージを受けた時、反響の守りを1スタック消費すると、自身は中断されなくなり、受けるダメージが10%軽減される。この効果は1秒間持続、1秒ごとに1回発動可能。",
+   "ko": "최대 누적 가능: 1스택\n「폭우철 · 모조품」을 펼칠 시, 루시엘은 1스택의 울림의 가호를 획득한다.\n적의 공격이 입히는 피해를 받을 시, 1스택의 울림의 가호를 소모하여 적의 공격에 의해 자신의 공격이 중단되지 않게 하고 받는 피해를 10% 감소시키며, 1초간 지속된다. 해당 효과는 1초마다 1회 발생할 수 있다"
+  },
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ]
+  }
+ },
+ {
+  "id": 151307,
+  "names": {
+   "en": "Heartforge - Synchrony",
+   "zh-tw": "塑心·同調",
+   "zh-cn": "塑心·同调",
+   "ja": "心臓造形・協同",
+   "ko": "빚어낸 심장 · 동조"
+  },
+  "text": {
+   "en": "When a nearby Resonator in the team inflicts Tune Rupture - Shifting or Tune Concord - Shifting on a target, Lucielle grants that Resonator Heartforge - Synchrony. If Tune Concord - Shifting is inflicted, Lucielle also grants Heartforge - Synchrony to all nearby Resonators in the team.\nHeartforge - Synchrony: Lasts for 30s. When a Resonator has Reel-In Ready, their ATK is increased by 0.1% for every 0.8% of Lucielle's Energy Regen exceeding 100%, up to 20%.",
+   "zh-tw": "附近隊伍中的角色為目標附加【震諧·偏移】或【恆諧·偏移】時，露希爾為該角色附加塑心·同調；若附加的是【恆諧·偏移】，露希爾還會為附近隊伍中所有角色附加塑心·同調。\n塑心·同調：持續30秒，當角色持有收杆準備時，該角色的攻擊提升：露希爾自身共鳴效率大於100%時，每超過0.8%的共鳴效率計算為0.1%的攻擊提升，上限20%。",
+   "zh-cn": "附近队伍中的角色为目标附加【震谐·偏移】或【恒谐·偏移】时，露希尔为该角色附加塑心·同调；若附加的是【恒谐·偏移】，露希尔还会为附近队伍中所有角色附加塑心·同调。\n塑心·同调：持续30秒，当角色持有收杆准备时，该角色的攻击提升：露希尔自身共鸣效率大于100%时，每超过0.8%的共鸣效率计算为0.1%的攻击提升，上限20%。",
+   "ja": "近くにいるチーム内キャラが目標に【震撃協和・オフセット】または【恒定協和・オフセット】を付与した時、ルシェルはそのキャラに心臓造形・協同を付与する。【恒定協和・オフセット】が付与された場合、さらに近くにいるチーム内全員に心臓造形・協同を付与する。\n心臓造形・協同：30秒間持続し、ロッドを引く準備を所持しているキャラは、ルシェル自身の共鳴効率が100%を上回る場合、超過分0.8%につき攻撃力が0.1%アップ（最大20%）。",
+   "ko": "근처 파티 내 캐릭터가 목표에게 「조화 파동 · 이탈」 혹은 「조화 유지 · 이탈」 추가 시, 루시엘은 해당 캐릭터에게 빚어낸 심장 · 동조를 부여한다. 「조화 유지 · 이탈」을 추가할 경우, 루시엘은 근처 파티 내 모든 캐릭터에게 추가로 빚어낸 심장 · 동조를 부여한다.\n빚어낸 심장 · 동조: 30초간 지속되며, 회수 채비를 보유한 캐릭터의 공격력을 증가시킨다. 루시엘 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 0.8% 당 해당 캐릭터의 공격력을 0.1% 증가시키고, 최대 20%까지 증가시킬 수 있다"
+  },
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ]
+  }
+ },
+ {
+  "id": 151308,
+  "names": {
+   "en": "Heartforge - Pursuit",
+   "zh-tw": "塑心·追緝",
+   "zh-cn": "塑心·追缉",
+   "ja": "心臓造形・ハントダウン",
+   "ko": "빚어낸 심장 · 추격"
+  },
+  "text": {
+   "en": "When a nearby Resonator in the team inflicts Tune Rupture - Shifting or Tune Concord - Shifting on a target, Lucielle grants that Resonator Heartforge - Pursuit.\nHeartforge - Pursuit: Lasts for 30s. When a Resonator has Reel-In Ready, their ATK is increased by 0.1% for every 0.8% of Lucielle's Energy Regen exceeding 100%, up to 20%.",
+   "zh-tw": "附近隊伍中的角色為目標附加【震諧·偏移】或【恆諧·偏移】時，露希爾為該角色附加塑心·追緝。\n塑心·追緝：持續30秒，當角色持有收杆準備時，該角色的攻擊提升：露希爾自身共鳴效率大於100%時，每超過0.8%的共鳴效率計算為0.1%的攻擊提升，上限20%。",
+   "zh-cn": "附近队伍中的角色为目标附加【震谐·偏移】或【恒谐·偏移】时，露希尔为该角色附加塑心·追缉。\n塑心·追缉：持续30秒，当角色持有收杆准备时，该角色的攻击提升：露希尔自身共鸣效率大于100%时，每超过0.8%的共鸣效率计算为0.1%的攻击提升，上限20%。",
+   "ja": "近くにいるチーム内キャラが目標に【震撃協和・オフセット】または【恒定協和・オフセット】を付与した時、ルシェルはそのキャラに心臓造形・ハントダウンを付与する。\n心臓造形・ハントダウン：30秒間持続し、ロッドを引く準備を所持しているキャラは、ルシェル自身の共鳴効率が100%を上回る場合、超過分0.8%につき攻撃力が0.1%アップ（最大20%）。",
+   "ko": "근처 파티 내 캐릭터가 목표에게 「조화 파동 · 이탈」 혹은 「조화 유지 · 이탈」 추가 시, 루시엘은 해당 캐릭터에게 빚어낸 심장 · 추격을 부여한다.\n빚어낸 심장 · 추격: 30초간 지속되며, 회수 채비를 보유한 캐릭터의 공격력을 증가시킨다. 루시엘 자신의 공명 효율이 100%를 초과할 경우, 초과한 공명 효율 0.8% 당 해당 캐릭터의 공격력을 0.1% 증가시키고, 최대 20%까지 증가시킬 수 있다"
+  },
+  "usedBy": {
+   "resonators": [
+    "lucielle"
    ]
   }
  },
@@ -5783,7 +6100,8 @@
     "yangyang-xuanling",
     "suisui",
     "jingran",
-    "lily"
+    "lily",
+    "lucielle"
    ]
   }
  },
@@ -5794,7 +6112,7 @@
    "zh-tw": "先天型共鳴者",
    "zh-cn": "先天型共鸣者",
    "ja": "先天型共鳴者",
-   "ko": "선천성 공명자"
+   "ko": "선천형 공명자"
   },
   "text": {
    "en": "A Resonator born with innate Forte.",
@@ -5819,7 +6137,8 @@
     "lynae",
     "sigrika",
     "denia",
-    "lily"
+    "lily",
+    "lucielle"
    ]
   }
  },
@@ -5947,7 +6266,8 @@
     "lucilla",
     "suisui",
     "jingran",
-    "lily"
+    "lily",
+    "lucielle"
    ]
   }
  },
@@ -6022,7 +6342,9 @@
     "hsin",
     "jingran",
     "suoming",
-    "lily"
+    "lily",
+    "lucielle",
+    "anna"
    ]
   }
  },
@@ -6112,7 +6434,8 @@
     "lingyang",
     "shorekeeper",
     "phoebe",
-    "ciaccona"
+    "ciaccona",
+    "lucielle"
    ]
   }
  },
@@ -6542,7 +6865,8 @@
     "sigrika",
     "yangyang-xuanling",
     "suisui",
-    "hsin"
+    "hsin",
+    "lucielle"
    ]
   }
  },
@@ -6618,7 +6942,8 @@
     "yangyang-xuanling",
     "suisui",
     "qingxiao",
-    "hsin"
+    "hsin",
+    "lucielle"
    ]
   }
  },
@@ -6699,7 +7024,8 @@
     "buling",
     "galbrena",
     "qiuyuan",
-    "qingxiao"
+    "qingxiao",
+    "lucielle"
    ]
   }
  },
@@ -7039,7 +7365,8 @@
     "galbrena",
     "chisa",
     "aemeath",
-    "yangyang-xuanling"
+    "yangyang-xuanling",
+    "anna"
    ]
   }
  },
@@ -8207,7 +8534,9 @@
     "sigrika",
     "denia",
     "lucilla",
-    "lily"
+    "lily",
+    "lucielle",
+    "anna"
    ]
   }
  },
@@ -8260,7 +8589,8 @@
     "sigrika",
     "denia",
     "lucilla",
-    "hiyuki"
+    "hiyuki",
+    "anna"
    ]
   }
  },

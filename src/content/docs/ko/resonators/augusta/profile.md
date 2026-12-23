@@ -1,7 +1,7 @@
 ---
 title: "아우구스타 프로필"
 description: "아우구스타의 캐릭터 프로필에는 스토리 5편, 소중한 물건 3개, 음성 68개가 있다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 프로필 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 프로필 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "일부 텍스트는 방랑자가 여성인지 남성인지에 따라 다르다."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "奥古斯塔的档案"
   - "オーガスタのプロフィール"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 캐릭터 프로필
@@ -40,9 +40,9 @@ sources:
 
 > 「█████ 검투 대회 참가자의 신체 보고서 단락」\
 > 이름: 아우구스타\
-> 해당 선수의 공명 기간은 긴 편으로, 선수의 나이와 비슷한 것으로 보아 선천성 공명자로 추정된다.\
+> 해당 선수의 공명 기간은 긴 편으로, 선수의 나이와 비슷한 것으로 보아 선천형 공명자로 추정된다.\
 > 해당 선수의 성흔은 왼손 손등에 위치하며 공명 후 자신의 중심으로 반경 약 10미터 내의 자기장을 생성하고 제어할 수 있다. 공명 어빌리티 숙련도에 따라, 범위 내의 철, 코발트, 니켈 등 물질을 자유롭게 조합하고, 조종할 수 있다. 하지만 선수의 진술과 테스트 데이터를 바탕으로 추산한 결과, 해당 공명 어빌리티의 발전에는 한계가 있으며 반경 10미터가 그녀가 사용할 수 있는 능력의 한계 범위인 것으로 보인다.\
-> 「보기 드문 선천성 공명자, 하지만 그녀의 공명 어빌리티는 자신의 전투를 어느 정도 도울 수 있을 뿐이다. 평범하단 말이 그녀의 능력에 대한 가장 알맞은 묘사일 것이다. 이런 선수가 검투 대회에서 두각을 나타내는 건 한밤중에 해가 뜨는 것처럼 비현실적인 일이다.」——담당 검진 의사의 평가\
+> 「보기 드문 선천형 공명자, 하지만 그녀의 공명 어빌리티는 자신의 전투를 어느 정도 도울 수 있을 뿐이다. 평범하단 말이 그녀의 능력에 대한 가장 알맞은 묘사일 것이다. 이런 선수가 검투 대회에서 두각을 나타내는 건 한밤중에 해가 뜨는 것처럼 비현실적인 일이다.」——담당 검진 의사의 평가\
 > 어린 시절부터 그녀의 손에 새겨져 있던 그 성흔은 하늘이 내린 선물이자 악랄한 장난과도 같다. 약한 공명 어빌리티는 한때 그녀 스스로를 채운 족쇄였지만, 지금의 그녀는 이미 그 족쇄를 녹여버렸다. 그녀는 자신의 발걸음으로 하늘 높이 올라갔고, 빛이 없는 먼지로 태어났을지라도 태양처럼 눈부신 찬란함을 피워낼 수 있음을 세상에 증명했다
 
 ## 오버클럭 리포트
@@ -595,7 +595,7 @@ sources:
 
 ## 해설
 
-### 선천성 공명자
+### 선천형 공명자
 
 > 태어날 때부터 공명 어빌리티를 지닌 공명자
 

@@ -1,7 +1,7 @@
 ---
 title: "合鸣效果"
-description: "《鸣潮》共有 37 种合鸣，其中 31 种有 2 件与 5 件效果。"
-appliesTo: "《鸣潮》国际服，3.8 版本；数值与效果文本来自游戏客户端 3.8.0（资源 3.8.9）"
+description: "《鸣潮》共有 39 种合鸣，其中 33 种有 2 件与 5 件效果。"
+appliesTo: "《鸣潮》国际服，4.0 版本；数值与效果文本来自游戏客户端 4.0.0（资源 4.0.8）"
 caveat: "不是每种合鸣都有 2 件与 5 件效果：1 种只有 1 件效果，5 种只有 3 件效果。"
 lastVerified: 2026-12-08
 aliases:
@@ -13,10 +13,10 @@ aliases:
   - "Echo sets"
 tableOfContents: false
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 凝夜白霜
@@ -442,3 +442,27 @@ sources:
 > 为队伍中角色提供治疗时，队伍中角色攻击提升10%，持续30秒，同名效果之间不可叠加。上述效果持续期间，若角色获得同奏、响应同奏，攻击额外提升15%。
 
 可带有此合鸣的声骸： [千傀重楼](/zh-cn/echoes/cost-4/#千傀重楼)、[巡霄枪卫](/zh-cn/echoes/cost-3/#巡霄枪卫)、[解形煞](/zh-cn/echoes/cost-3/#解形煞)、[心傀·怒](/zh-cn/echoes/cost-1/#心傀怒)、[心傀·思](/zh-cn/echoes/cost-1/#心傀思)、[心傀·悲](/zh-cn/echoes/cost-1/#心傀悲)、[心傀·恐](/zh-cn/echoes/cost-1/#心傀恐)
+
+## 血棘权欲之路
+
+2 件效果：
+
+> 热熔伤害提升10%
+
+5 件效果：
+
+> 角色为自身提供治疗时，获得【止战】，持续10秒；角色为敌人添加【恒谐·偏移】时，自身获得【强欲】，持续10秒。自身同时持有【止战】和【强欲】时，施放延奏技能后，将移除【止战】和【强欲】，使下一个变奏技能登场的角色攻击提升40%，持续15秒，若切换至其他角色则该效果提前结束。
+
+可带有此合鸣的声骸： [波莱莫斯](/zh-cn/echoes/cost-4/#波莱莫斯)、[沉舰圣女](/zh-cn/echoes/cost-3/#沉舰圣女)、[失航机鲨·爆破](/zh-cn/echoes/cost-3/#失航机鲨爆破)、[失航机鲨·疾速](/zh-cn/echoes/cost-3/#失航机鲨疾速)、[铁吼](/zh-cn/echoes/cost-3/#铁吼)、[埃巴尔V2·爆破](/zh-cn/echoes/cost-3/#埃巴尔v2爆破)、[米拉波MBD-01](/zh-cn/echoes/cost-1/#米拉波mbd-01)、[巡掘矿工·破损](/zh-cn/echoes/cost-1/#巡掘矿工破损)、[雷迪欧LDR600·破损](/zh-cn/echoes/cost-1/#雷迪欧ldr600破损)、[爆爆飞弹犬](/zh-cn/echoes/cost-1/#爆爆飞弹犬)、[米拉波MBD-01·破损](/zh-cn/echoes/cost-1/#米拉波mbd-01破损)
+
+## 心怀明日之誓
+
+2 件效果：
+
+> 治疗效果提升10%
+
+5 件效果：
+
+> 为队伍中角色提供治疗时，自身获得【薄暮】，持续3秒；每次扣除自身生命时，自身获得【破晓】，持续3秒。自身同时持有【薄暮】和【破晓】时，将移除【薄暮】和【破晓】，并根据自身每0.1%共鸣效率使附近队伍中角色全属性伤害提升0.01%，上限25%，持续30秒。
+
+可带有此合鸣的声骸： [刻托](/zh-cn/echoes/cost-4/#刻托)、[沉舰圣女·破损](/zh-cn/echoes/cost-3/#沉舰圣女破损)、[失航机鲨](/zh-cn/echoes/cost-3/#失航机鲨)、[铁吼·破损](/zh-cn/echoes/cost-3/#铁吼破损)、[埃巴尔V2·激光](/zh-cn/echoes/cost-3/#埃巴尔v2激光)、[沙星棘盘](/zh-cn/echoes/cost-3/#沙星棘盘)、[深掘者](/zh-cn/echoes/cost-1/#深掘者)、[巡掘矿工](/zh-cn/echoes/cost-1/#巡掘矿工)、[雷迪欧LDR600](/zh-cn/echoes/cost-1/#雷迪欧ldr600)、[爆爆飞弹犬·破损](/zh-cn/echoes/cost-1/#爆爆飞弹犬破损)

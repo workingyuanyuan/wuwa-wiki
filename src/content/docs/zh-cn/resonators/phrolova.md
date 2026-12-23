@@ -1,7 +1,7 @@
 ---
 title: "弗洛洛"
 description: "弗洛洛是 5 星湮灭共鸣者，使用音感仪，2.5 版本加入。"
-appliesTo: "《鸣潮》国际服，3.8 版本；技能文本与数值来自游戏客户端 3.8.0（资源 3.8.9）"
+appliesTo: "《鸣潮》国际服，4.0 版本；技能文本与数值来自游戏客户端 4.0.0（资源 4.0.8）"
 caveat: "弗洛洛在开放期间固定的活动唤取中获得；新手自选唤取不提供弗洛洛。"
 lastVerified: 2026-12-08
 effectiveDate: 2025-07-24
@@ -19,10 +19,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/2966
   - title: "Convene notice: Requiem Without End"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/2936
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "2.5 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2964
   - title: "喚取公告：輓歌永不落幕"
@@ -50,7 +50,7 @@ sources:
 | 武器 | 音感仪 |
 | 战斗定位 | 主力输出、共鸣技能伤害、湮灭伤害加深、重击伤害加深 |
 | 加入版本 | [2.5](/zh-cn/versions/2-5/)（2025-07-24） |
-| 获取方式 | 「Requiem Without End」唤取的 5 星角色，首次于 2025-07-24 开始 |
+| 获取方式 | 「挽歌永不落幕」唤取的 5 星角色，首次于 2025-07-24 开始 |
 | 生日 | 未知 |
 | 出生 | 未知 |
 | 势力 | 残星会 |

@@ -1,7 +1,7 @@
 ---
 title: "유노 프로필"
 description: "유노의 캐릭터 프로필에는 스토리 5편, 소중한 물건 3개, 음성 80개가 있다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 프로필 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 프로필 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "일부 텍스트는 방랑자가 여성인지 남성인지에 따라 다르다."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "尤诺的档案"
   - "ユーノのプロフィール"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 캐릭터 프로필
@@ -40,7 +40,7 @@ sources:
 
 > 「테트라고노 성전에 수록된 예언자 기록서」\
 > 이 기록서는 유▇라는 127번째 예언자의 기록이다.\
-> 해당 예언자는 달이 가라앉은 밤에 태어났으며, 선천성 공명자로서 두 눈으로 ▇▇▇▇.\
+> 해당 예언자는 달이 가라앉은 밤에 태어났으며, 선천형 공명자로서 두 눈으로 ▇▇▇▇.\
 > 대상의 성흔은 왼쪽 발등에 위치하며, 공명 어빌리티 사용 시 달의 형태와 유사한 ▇▇ 에너지체가 몸주위를 맴돌고, 머리카락 끝에 부분적으로 투명한 광채가 나타나며, 그 색깔과 질감이 달빛과 유사하다.\
 > 공명 스펙트럼 테스트 그래프는 자연계의 달과 매우 일치하며, 달의 형태 변화와 유사한 주기적 변화가 존재한다. 주목할 점은... 해당 예언자의 공명 어빌리티는 3년 전에 ▇▇▇ 발생 후, 사물과 연▇하고 그것을 실체▇시키는 능력을 가지고 있다. 예를 들어, 달빛을 실제 화살로 만들어 발사할 수 있으며, 명중한 대상이 흑조에 ▇▇ 수 없게 할 수 있다.
 >
@@ -647,7 +647,7 @@ sources:
 
 > 일곱 언덕 성전에는 운명을 들여다보고 예언을 하는 집단이 있다. 그들은 대가를 지불하여 운명을 듣고 답을 내린다
 
-### 선천성 공명자
+### 선천형 공명자
 
 > 태어날 때부터 공명 어빌리티를 지닌 공명자
 

@@ -1,7 +1,7 @@
 ---
 title: "전투 시스템"
 description: "전투에는 6가지 이상 효과, 「부조화 수치」가 가득 찼을 때의 조화도 파괴, 그리고 합일이 있다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 용어 설명과 전투 역할은 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 용어 설명과 전투 역할은 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "합일 대응은 멀티플레이 상태에서는 적용되지 않으며, 합일 버프는 합일 대응할 수 있는 캐릭터만 획득한다."
 lastVerified: 2026-12-08
 aliases:
@@ -26,10 +26,10 @@ aliases:
   - "Electro Flare"
   - "Electro Rage"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 이상 효과
@@ -99,11 +99,12 @@ sources:
 
 | 전투 역할 | 공명자 |
 | --- | --- |
-| 조화 파동 대응 | [린네](/ko/resonators/lynae/), [모니에](/ko/resonators/mornye/), [에이메스](/ko/resonators/aemeath/) |
+| 조화 파동 대응 | [린네](/ko/resonators/lynae/), [모니에](/ko/resonators/mornye/), [에이메스](/ko/resonators/aemeath/), [안나](/ko/resonators/anna/), [루시엘](/ko/resonators/lucielle/) |
 | 조화 밀집 대응 | [린네](/ko/resonators/lynae/), [모니에](/ko/resonators/mornye/), [루크 · 헤르센](/ko/resonators/luuk-herssen/), [데니아](/ko/resonators/denia/), [청초](/ko/resonators/qingxiao/) |
+| 조화 유지 대응 | [안나](/ko/resonators/anna/), [루시엘](/ko/resonators/lucielle/) |
 | 해킹 대응 | [레베카](/ko/resonators/rebecca/), [루시](/ko/resonators/lucy/) |
-| 조화도 파괴 증폭 | [린네](/ko/resonators/lynae/), [데니아](/ko/resonators/denia/), [레베카](/ko/resonators/rebecca/) |
-| 부조화 수치 누적 효율 | [모니에](/ko/resonators/mornye/) |
+| 조화도 파괴 증폭 | [린네](/ko/resonators/lynae/), [데니아](/ko/resonators/denia/), [레베카](/ko/resonators/rebecca/), [안나](/ko/resonators/anna/) |
+| 부조화 수치 누적 효율 | [모니에](/ko/resonators/mornye/), [루시엘](/ko/resonators/lucielle/) |
 
 ### 조화 파동 · 이탈
 
@@ -120,6 +121,18 @@ sources:
 ### 조화 밀집 · 간섭
 
 > 목표가 「조화 밀집 · 이탈」 상태에서 「조화도 파괴」에 명중된 후 진입하는 상태이다. 「조화 밀집 · 간섭」에 대응하는 능력을 보유한 캐릭터가 해당 상태에 있는 목표에게 특수 효과를 입힌다. 「조화 밀집 · 간섭」 상태는 30초간 지속된다
+
+### 조화 유지 · 이탈
+
+> 일부 캐릭터는 목표에게 「조화 유지 · 이탈」 상태를 추가할 수 있다. 해당 상태의 목표가 「조화도 파괴」에 명중당한 후 「조화 유지 · 이탈」이 제거되고, 「조화 유지 · 간섭」 상태에 진입한다
+
+### 조화 유지 · 간섭
+
+> 「조화 유지 · 간섭」 스택 최대치는 5스택이다. 목표가 「조화 유지 · 이탈」 상태에서 「조화도 파괴」에 명중당한 후 「조화 유지 · 간섭」이 스택 최대치까지 추가된다. 「조화 유지 · 간섭」에 대응하는 능력을 보유한 캐릭터는 해당 상태의 목표에게 방어력을 무시하는 피해를 입힐 수 있다. 「조화 유지 · 간섭」 상태는 30초간 지속된다
+
+### 조화 유지 피해
+
+> 목표에게 방어력을 무시하는 피해를 입힌다
 
 ### 해킹 · 이탈
 

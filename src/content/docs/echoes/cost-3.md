@@ -1,7 +1,7 @@
 ---
 title: "COST 3 Echoes"
-description: "COST 3 Echoes are the 56 Echoes of the Elite Class."
-appliesTo: "Wuthering Waves global service, version 3.8; stats and effect text from the game client 3.8.0 (resources 3.8.9)"
+description: "COST 3 Echoes are the 66 Echoes of the Elite Class."
+appliesTo: "Wuthering Waves global service, version 4.0; stats and effect text from the game client 4.0.0 (resources 4.0.8)"
 caveat: "An Echo Skill has five levels, whose texts differ only in their numbers."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "COST3の音骸"
   - "COST 3 에코"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 | Name | Class | Sonata | Cooldown | Dropped by |
@@ -74,6 +74,16 @@ sources:
 | Skywatch Lancer | Elite Class | Flash of Electric Reflection, Flower of Tinged Yearning | 15 s | [Skywatch Lancer](/enemies/elite-class/) |
 | Formrender | Elite Class | Heart of Sworn Vigil, Flower of Tinged Yearning | 20 s | [Formrender](/enemies/elite-class/) |
 | Soulfrayer | Elite Class | Heart of Sworn Vigil, Flash of Electric Reflection | 20 s | [Soulfrayer](/enemies/elite-class/) |
+| Wreckborn Siren | Elite Class | Thorns of Ambition | 20 s | [Wreckborn Siren](/enemies/elite-class/) |
+| Wreckborn Siren: Fractured | Elite Class | Vow for Tomorrow | 20 s | [Wreckborn Siren: Fractured](/enemies/elite-class/) |
+| Wreck Shark | Elite Class | Vow for Tomorrow | 20 s | [Wreck Shark](/enemies/elite-class/) |
+| Wreck Shark: Blast | Elite Class | Thorns of Ambition | 15 s | [Wreck Shark: Blast](/enemies/elite-class/) |
+| Wreck Shark: Swift | Elite Class | Thorns of Ambition | 15 s | [Wreck Shark: Swift](/enemies/elite-class/) |
+| Iron Roar | Elite Class | Thorns of Ambition | 15 s | [Iron Roar](/enemies/elite-class/) |
+| Iron Roar: Fractured | Elite Class | Vow for Tomorrow | 15 s | [Iron Roar: Fractured](/enemies/elite-class/) |
+| Ibar V2: Laser | Elite Class | Vow for Tomorrow | 20 s | [Ibar V2: Laser](/enemies/elite-class/) |
+| Ibar V2: Blast | Elite Class | Thorns of Ambition | 20 s | [Ibar V2: Blast](/enemies/elite-class/) |
+| Spiny Saucer | Elite Class | Vow for Tomorrow | 15 s | [Spiny Saucer](/enemies/elite-class/) |
 
 ## Elite Class
 
@@ -878,3 +888,127 @@ Echo Skill, level 5:
 > Use Echo Skill to summon a Soulfrayer, dealing 91.18% Electro DMG 3 times.\
 > Casting Outro Skill within 15s after summoning Soulfrayer grants 12.00% Electro DMG Bonus to the incoming Resonator for 15s.\
 > CD: 20s
+
+### Wreckborn Siren
+
+Echo Skill, level 1:
+
+> Summon a Wreckborn Siren to attack enemies, dealing 121.60% Aero DMG.\
+> The Resonator with this Echo equipped in their main slot gains 12.00% Aero DMG Bonus and 12.00% Basic Attack DMG Bonus. Entering the field with an Intro Skill also summons the Wreckborn Siren, dealing 30.40% Aero DMG to enemies.\
+> CD: 20s
+
+Echo Skill, level 5:
+
+> Summon a Wreckborn Siren to attack enemies, dealing 218.88% Aero DMG.\
+> The Resonator with this Echo equipped in their main slot gains 12.00% Aero DMG Bonus and 12.00% Basic Attack DMG Bonus. Entering the field with an Intro Skill also summons the Wreckborn Siren, dealing 54.72% Aero DMG to enemies.\
+> CD: 20s
+
+### Wreckborn Siren: Fractured
+
+Echo Skill, level 1:
+
+> Summon a Wreckborn Siren: Fractured to attack enemies, dealing 121.60% Aero DMG.\
+> The Resonator with this Echo equipped in their main slot gains 12.00% Aero DMG Bonus and 12.00% Basic Attack DMG Bonus. Entering the field with an Intro Skill also summons the Wreckborn Siren: Fractured, dealing 30.40% Aero DMG to enemies.\
+> CD: 20s
+
+Echo Skill, level 5:
+
+> Summon a Wreckborn Siren: Fractured to attack enemies, dealing 218.88% Aero DMG.\
+> The Resonator with this Echo equipped in their main slot gains 12.00% Aero DMG Bonus and 12.00% Basic Attack DMG Bonus. Entering the field with an Intro Skill also summons the Wreckborn Siren: Fractured, dealing 54.72% Aero DMG to enemies.\
+> CD: 20s
+
+### Wreck Shark
+
+Echo Skill, level 1:
+
+> Summon a Wreck Shark to attack enemies from a distance, dealing up to 8 instances of 13.37% Fusion DMG, and then dive at enemies to deal 25.01% Fusion DMG.\
+> CD: 20s
+
+Echo Skill, level 5:
+
+> Summon a Wreck Shark to attack enemies from a distance, dealing up to 8 instances of 24.06% Fusion DMG, and then dive at enemies to deal 45.01% Fusion DMG.\
+> CD: 20s
+
+### Wreck Shark: Blast
+
+Echo Skill, level 1:
+
+> Summon a Wreck Shark: Blast to attack enemies from a distance, dealing up to 8 instances of 13.37% Fusion DMG.\
+> CD: 15s
+
+Echo Skill, level 5:
+
+> Summon a Wreck Shark: Blast to attack enemies from a distance, dealing up to 8 instances of 24.06% Fusion DMG.\
+> CD: 15s
+
+### Wreck Shark: Swift
+
+Echo Skill, level 1:
+
+> Transform into a Wreck Shark: Swift to burst out of the ground, dealing 59.60% Fusion DMG, and then plunge to deal 3 instances of 29.80% Fusion DMG to enemies.\
+> CD: 15s
+
+Echo Skill, level 5:
+
+> Transform into a Wreck Shark: Swift to burst out of the ground, dealing 107.28% Fusion DMG, and then plunge to deal 3 instances of 53.64% Fusion DMG to enemies.\
+> CD: 15s
+
+### Iron Roar
+
+Echo Skill, level 1:
+
+> Summon an Iron Roar to deal 1 instance of 42.80% and 1 instance of 64.20% Spectro DMG to enemies.\
+> CD: 15s
+
+Echo Skill, level 5:
+
+> Summon an Iron Roar to deal 1 instance of 77.04% and 1 instance of 115.56% Spectro DMG to enemies.\
+> CD: 15s
+
+### Iron Roar: Fractured
+
+Echo Skill, level 1:
+
+> Transform into an Iron Roar: Fractured and slam heavily into enemies, dealing 149.00% Spectro DMG.\
+> CD: 15s
+
+Echo Skill, level 5:
+
+> Transform into an Iron Roar: Fractured and slam heavily into enemies, dealing 268.20% Spectro DMG.\
+> CD: 15s
+
+### Ibar V2: Laser
+
+Echo Skill, level 1:
+
+> Summon an Ibar V2: Laser to strafe all enemies ahead, dealing 132.00% Electro DMG.\
+> CD: 20s
+
+Echo Skill, level 5:
+
+> Summon an Ibar V2: Laser to strafe all enemies ahead, dealing 237.60% Electro DMG.\
+> CD: 20s
+
+### Ibar V2: Blast
+
+Echo Skill, level 1:
+
+> Summon an Ibar V2: Blast to slam heavily into enemies, dealing 132.00% Electro DMG.\
+> CD: 20s
+
+Echo Skill, level 5:
+
+> Summon an Ibar V2: Blast to slam heavily into enemies, dealing 237.60% Electro DMG.\
+> CD: 20s
+
+### Spiny Saucer
+
+Echo Skill, level 1:
+
+> Summon a Spiny Saucer to attack enemies, dealing 107.00% Spectro DMG.\
+> CD: 15s
+
+Echo Skill, level 5:
+
+> Summon a Spiny Saucer to attack enemies, dealing 192.60% Spectro DMG.\
+> CD: 15s

@@ -1,9 +1,9 @@
 ---
 title: "唤取"
 description: "唤取是抽取共鸣者与武器的卡池，每个卡池 80 次内必得 5 星。"
-appliesTo: "《鸣潮》国际服；规则取自「唤取详情」公告（2024-05-23）与 3.8 版卡池"
+appliesTo: "《鸣潮》国际服；规则取自「唤取详情」公告（2024-05-23）与 4.0 版卡池"
 caveat: "角色活动唤取的 5 星只有一半概率是当期 5 星，歪了之后下一个 5 星必为当期；武器活动唤取的 5 星必为当期武器。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-23
 aliases:
   - "Convene"
   - "Gacha"
@@ -18,16 +18,16 @@ aliases:
 sources:
   - title: "Convene Details"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/758
-  - title: "[Version 3.8 Featured Resonator/Weapon Convene: Phase Ⅱ]"
-    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5830
+  - title: "[Version 4.0 Featured Resonator/Weapon Convene: Phase Ⅰ]"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6027
   - title: "喚取詳情"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/764
-  - title: "【3.8版本】[角色/武器活動喚取・第二期]"
-    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5850
+  - title: "【4.0版本】[角色/武器活動喚取・第一階段]"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6010
   - title: "集音詳細"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/762
-  - title: "『鳴潮』Ver.3.8 共鳴者・武器集音（イベント）第二期"
-    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5859
+  - title: "『鳴潮』Ver.4.0 共鳴者・武器集音（イベント）第一期"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6034
   - title: "튜닝 상세정보"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/763
 ---
@@ -69,4 +69,4 @@ sources:
 
 - 每名 5 星共鸣者的回音频段最多可用余波珊瑚兑换 2 个。
 - 当期共鸣者的卡池期间，其回音频段同时在商店上架，限购 2 个，卡池结束时下架。
-- 3.8 版卡池的当期 5 星共鸣者与武器，卡池结束后无法以其他方式获得。
+- 4.0 版卡池的当期 5 星共鸣者与武器，卡池结束后无法以其他方式获得。

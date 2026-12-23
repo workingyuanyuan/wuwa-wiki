@@ -1,7 +1,7 @@
 ---
 title: "COST 1 Echoes"
-description: "COST 1 Echoes are the 87 Echoes of the Common Class."
-appliesTo: "Wuthering Waves global service, version 3.8; stats and effect text from the game client 3.8.0 (resources 3.8.9)"
+description: "COST 1 Echoes are the 96 Echoes of the Common Class."
+appliesTo: "Wuthering Waves global service, version 4.0; stats and effect text from the game client 4.0.0 (resources 4.0.8)"
 caveat: "An Echo Skill has five levels, whose texts differ only in their numbers."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "COST1の音骸"
   - "COST 1 에코"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 | Name | Class | Sonata | Cooldown | Dropped by |
@@ -105,6 +105,15 @@ sources:
 | Smolder | Common Class | Song of Feathered Trace | 15 s | [Smolder](/enemies/common-class/) |
 | Jade Nether Serpent | Common Class | Heart of Sworn Vigil | 8 s | [Jade Nether Serpent](/enemies/common-class/) |
 | Bloomburst Puppet | Common Class | Heart of Sworn Vigil | 8 s | [Bloomburst Puppet](/enemies/common-class/) |
+| Deep Digger | Common Class | Vow for Tomorrow | 8 s | [Deep Digger](/enemies/common-class/) |
+| Mirabelle MBD-01 | Common Class | Thorns of Ambition | 15 s | [Mirabelle MBD-01](/enemies/common-class/) |
+| Scavenging Miner | Common Class | Vow for Tomorrow | 8 s | [Scavenging Miner](/enemies/common-class/) |
+| Scavenging Miner: Fractured | Common Class | Thorns of Ambition | 8 s | [Scavenging Miner: Fractured](/enemies/common-class/) |
+| R8-DIO LDR600 | Common Class | Vow for Tomorrow | 8 s | [R8-DIO LDR600](/enemies/common-class/) |
+| R8-DIO LDR600: Fractured | Common Class | Thorns of Ambition | 8 s | [R8-DIO LDR600: Fractured](/enemies/common-class/) |
+| Boomie Zoomie | Common Class | Thorns of Ambition | 15 s | [Boomie Zoomie](/enemies/common-class/) |
+| Boomie Zoomie: Fractured | Common Class | Vow for Tomorrow | 15 s | [Boomie Zoomie: Fractured](/enemies/common-class/) |
+| Mirabelle MBD-01: Fractured | Common Class | Thorns of Ambition | 15 s | [Mirabelle MBD-01: Fractured](/enemies/common-class/) |
 
 ## Common Class
 
@@ -1229,3 +1238,111 @@ Echo Skill, level 5:
 
 > Summon a Bloomburst Puppet to startle the target, dealing 1 instance of 25.92% Glacio DMG, followed by 2 instances of 12.96% Glacio DMG and 1 instance of 77.76% Glacio DMG.\
 > CD: 8s
+
+### Deep Digger
+
+Echo Skill, level 1:
+
+> Transform into a Deep Digger and charge at enemies, dealing 114.00% Glacio DMG. Directions can be adjusted while charging.\
+> CD: 8s
+
+Echo Skill, level 5:
+
+> Transform into a Deep Digger and charge at enemies, dealing 205.20% Glacio DMG. Directions can be adjusted while charging.\
+> CD: 8s
+
+### Mirabelle MBD-01
+
+Echo Skill, level 1:
+
+> Summon a Mirabelle MBD-01 to continuously attack enemies, dealing up to 2 instances of 21.40% and 4 instances of 16.05% Spectro DMG.\
+> CD: 15s
+
+Echo Skill, level 5:
+
+> Summon a Mirabelle MBD-01 to continuously attack enemies, dealing up to 2 instances of 38.52% and 4 instances of 28.89% Spectro DMG.\
+> CD: 15s
+
+### Scavenging Miner
+
+Echo Skill, level 1:
+
+> Summon a Scavenging Miner to hurl objects at enemies, dealing 72.00% Aero DMG.\
+> CD: 8s
+
+Echo Skill, level 5:
+
+> Summon a Scavenging Miner to hurl objects at enemies, dealing 129.60% Aero DMG.\
+> CD: 8s
+
+### Scavenging Miner: Fractured
+
+Echo Skill, level 1:
+
+> Transform into a Scavenging Miner: Fractured and charge into enemies, dealing 1 instance of 22.80% and 1 instance of 91.20% Aero DMG.\
+> CD: 8s
+
+Echo Skill, level 5:
+
+> Transform into a Scavenging Miner: Fractured and charge into enemies, dealing 1 instance of 41.04% and 1 instance of 164.16% Aero DMG.\
+> CD: 8s
+
+### R8-DIO LDR600
+
+Echo Skill, level 1:
+
+> Transform into a R8-DIO LDR600 and ram enemies, dealing 2 instances of 57.00% Electro DMG.\
+> CD: 8s
+
+Echo Skill, level 5:
+
+> Transform into a R8-DIO LDR600 and ram enemies, dealing 2 instances of 102.60% Electro DMG.\
+> CD: 8s
+
+### R8-DIO LDR600: Fractured
+
+Echo Skill, level 1:
+
+> Summon a R8-DIO LDR600: Fractured to attack enemies, dealing 1 instance of 28.80% and 1 instance of 43.20% Electro DMG.\
+> CD: 8s
+
+Echo Skill, level 5:
+
+> Summon a R8-DIO LDR600: Fractured to attack enemies, dealing 1 instance of 51.84% and 1 instance of 77.76% Electro DMG.\
+> CD: 8s
+
+### Boomie Zoomie
+
+Echo Skill, level 1:
+
+> Summon a Boomie Zoomie to ram enemies, dealing 68.48% Fusion DMG, followed by 6 instances of 6.42% Fusion DMG.\
+> CD: 15s
+
+Echo Skill, level 5:
+
+> Summon a Boomie Zoomie to ram enemies, dealing 123.26% Fusion DMG, followed by 6 instances of 11.55% Fusion DMG.\
+> CD: 15s
+
+### Boomie Zoomie: Fractured
+
+Echo Skill, level 1:
+
+> Summon a Boomie Zoomie: Fractured to ram enemies, dealing 68.48% Fusion DMG, followed by 6 instances of 6.42% Fusion DMG.\
+> CD: 15s
+
+Echo Skill, level 5:
+
+> Summon a Boomie Zoomie: Fractured to ram enemies, dealing 123.26% Fusion DMG, followed by 6 instances of 11.55% Fusion DMG.\
+> CD: 15s
+
+### Mirabelle MBD-01: Fractured
+
+Echo Skill, level 1:
+
+> Summon a Mirabelle MBD-01: Fractured to continuously attack enemies, dealing up to 2 instances of 21.40% and 4 instances of 16.05% Spectro DMG.\
+> CD: 15s
+
+Echo Skill, level 5:
+
+> Summon a Mirabelle MBD-01: Fractured to continuously attack enemies, dealing up to 2 instances of 38.52% and 4 instances of 28.89% Spectro DMG.\
+> CD: 15s

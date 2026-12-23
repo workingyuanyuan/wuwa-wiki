@@ -1,7 +1,7 @@
 ---
 title: "레베카 프로필"
 description: "레베카의 캐릭터 프로필에는 스토리 5편, 소중한 물건 3개, 음성 69개가 있다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 프로필 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 프로필 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "중국어, 일본어, 한국어, 영어 음성마다 성우가 따로 있다."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "丽贝卡的档案"
   - "レベッカのプロフィール"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 캐릭터 프로필
@@ -40,7 +40,7 @@ sources:
 > 「██자료 수정 기록」\
 > 수정 대상: 레베카\
 > 수정 코드: RA2██-G\
-> 검측 결과, 해당 공명자는 돌연변이성 공명자로 확인되었으며, 성흔은 오른쪽 어깨에 있다.\
+> 검측 결과, 해당 공명자는 돌연변이형 공명자로 확인되었으며, 성흔은 오른쪽 어깨에 있다.\
 > 어빌리티 발현:\
 > 해당 공명자는 ██산 총기류 무기를 사용할 때, 무기의 사격 정밀도 및 파괴력을 높일 수 있다. 이를 기초로, 해당 공명자의 공격은 특정 악몽 잔상 주위의 주파수를 중화하고 파괴하여, 명중한 표적에 추가 피해를 입힌다.\
 > 총기 소환:\

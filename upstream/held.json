@@ -1,7 +1,3 @@
 {
-	"new version notice: 6037": "the Version 4.0 patch notes; waits, with the 4.0 client, on two script changes: BOSS_NAMES of pipeline/build_lookup.py lacks the challenge names of Ceto (path 242000) and Polemos (path 241000), and parse_areas of pipeline/versions.py reads the English line \"New Vehicle:\" as an area",
-	"community section may be old: 6037": "guides of 4.0 need the names of 4.0 on main; waits with the version (new version notice 6037)",
-	"new game data: fb2fb23e26d5": "the 4.0 Release client (GameVer 4.0.0, ResVer 4.0.8); waits with the version (new version notice 6037) on the script changes",
-	"new banner notice: 5878": "the 4.0 collab Convene rerun, a notice of pictures only; waits with the version, then on a dated text notice or a parser change, since pipeline/versions.py reads no picture",
-	"new banner notice: 6027": "the Version 4.0 Phase I Convene notice (zh-tw 6010, ja 6034); waits with the version (new version notice 6037) on the script changes"
+	"new banner notice: 5878": "the 4.0 collab Convene rerun (zh-tw 5884), a notice of pictures only: pipeline/versions.py reads no picture, and the dated Convene notice of Phase I (en 6027) does not list the rerun; the banners run from the 4.0 update to 2027-02-01 11:59 (server time) by picture 5 of en 6015; waits on a dated text notice or a parser change"
 }

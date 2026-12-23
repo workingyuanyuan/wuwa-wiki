@@ -1,7 +1,7 @@
 ---
 title: "여우의 별자리"
 description: "여우의 별자리는 증폭기를 사용하는 5성 전도 공명자로, 3.7 버전에 추가되었다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스킬 텍스트와 수치는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 스킬 텍스트와 수치는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "여우의 별자리는 기간이 정해진 픽업 튜닝에서 얻을 수 있으며, 초보자 자유 선택 튜닝에서는 선택할 수 없다."
 lastVerified: 2026-12-08
 effectiveDate: 2026-09-30
@@ -16,12 +16,12 @@ art:
 sources:
   - title: "Version 3.7 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
-  - title: "Convene notice: 但願長圓如此夜"
+  - title: "Convene notice: As Full as Tonight, Forever"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5528
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "3.7 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
   - title: "3.7 版本更新说明"
@@ -45,7 +45,7 @@ sources:
 | 무기 | 증폭기 |
 | 전투 역할 | 메인 딜러, 공명 스킬 피해, 합일, 전자, 협동 공격 |
 | 추가 버전 | [3.7](/ko/versions/3-7/) (2026-09-30) |
-| 획득 방법 | 「但願長圓如此夜」 튜닝의 5성 픽업 대상(첫 회 2026-09-30부터) |
+| 획득 방법 | 「부디 이 밤처럼 늘 영원하기를」 튜닝의 5성 픽업 대상(첫 회 2026-09-30부터) |
 | 생일 | 알 수 없음 |
 | 출생 | 알 수 없음 |
 | 세력 | 몽주 변정 |

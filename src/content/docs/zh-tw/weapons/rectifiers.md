@@ -1,7 +1,7 @@
 ---
 title: "音感儀"
-description: "音感儀類武器共有 28 把，其中五星 12 把。"
-appliesTo: "《鳴潮》國際服，3.8 版；數值與效果文字出自遊戲客戶端 3.8.0（資源 3.8.9）"
+description: "音感儀類武器共有 29 把，其中五星 13 把。"
+appliesTo: "《鳴潮》國際服，4.0 版；數值與效果文字出自遊戲客戶端 4.0.0（資源 4.0.8）"
 caveat: "數值依遊戲的顯示方式：固定值無條件捨去，百分比只取到小數點後一位。"
 lastVerified: 2026-12-08
 aliases:
@@ -36,10 +36,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
   - title: "Version 3.7 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.2 版本更新說明"
@@ -66,6 +68,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
   - title: "3.7 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.2 版本更新说明"
@@ -90,6 +94,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5110
   - title: "3.7 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5569
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.2アップデート内容"
@@ -116,6 +122,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "バージョン3.7アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.2 버전 업데이트 내용"
@@ -142,6 +150,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "3.7 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 ## 五星
@@ -160,6 +170,7 @@ sources:
 | 存幀 | 47 → 587 | 暴擊 | 5.4% → 24.3% | 3.4 |
 | 棲霞飲露 | 33 → 412 | 共鳴效率 | 17.1% → 77.0% | 3.5 |
 | 玉闕玄華 | 47 → 587 | 暴擊 | 5.4% → 24.3% | 3.7 |
+| 魘欲 | 47 → 587 | 暴擊 | 5.4% → 24.3% | 4.0 |
 
 ### 漪瀾浮錄
 
@@ -284,6 +295,16 @@ sources:
 諧振 5 階：
 
 > 全屬性傷害加成提升24%。附加電磁效應後或響應同奏時，共鳴技能傷害加深72%，共鳴技能傷害無視目標24%導電傷害抗性，且自身為隊伍中登場角色時，一定範圍內的目標受到電磁效應傷害加深60%，持續30秒，每0.1秒可觸發1次。同名效果之間取最高值。
+
+### 魘欲
+
+萬欲生花，諧振 1 階：
+
+> 攻擊提升12%，施放共鳴技能時使自身普攻傷害提升12%，持續8秒。為目標添加【恆諧·偏移】或【震諧·偏移】後，使自身熱熔傷害加成提升24%，使隊伍中的角色造成的傷害提升24%，持續30秒，同名效果之間不可疊加。
+
+諧振 5 階：
+
+> 攻擊提升24%，施放共鳴技能時使自身普攻傷害提升24%，持續8秒。為目標添加【恆諧·偏移】或【震諧·偏移】後，使自身熱熔傷害加成提升48%，使隊伍中的角色造成的傷害提升48%，持續30秒，同名效果之間不可疊加。
 
 ## 四星
 

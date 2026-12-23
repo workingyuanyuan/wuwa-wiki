@@ -1,7 +1,7 @@
 ---
 title: "대검"
-description: "대검 무기는 23종이며, 그중 5성은 9종이다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 수치와 효과 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+description: "대검 무기는 24종이며, 그중 5성은 9종이다."
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 수치와 효과 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "수치는 게임 표시 방식을 따른다. 고정값은 내림이고, 백분율은 소수점 첫째 자리까지만 남긴다."
 lastVerified: 2026-12-08
 aliases:
@@ -27,10 +27,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/3920
   - title: "Version 3.6 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5357
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -49,6 +51,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3913
   - title: "3.6 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5340
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -65,6 +69,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/3922
   - title: "3.6 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5354
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -83,6 +89,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3915
   - title: "バージョン3.6アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5356
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -101,6 +109,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3923
   - title: "3.6 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5358
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 ## 5성
@@ -229,6 +239,7 @@ sources:
 | 멸망의 주파수 | 37 → 462 | 공격력 | 4.0% → 18.2% | 1.3 |
 | 용서의 명상록 | 37 → 462 | 공격력 | 4.0% → 18.2% | 2.0 |
 | 금빛 하늘 | 33 → 412 | 크리티컬 피해 | 9.0% → 40.5% | 2.6 |
+| 낡은 송곳니 | 37 → 462 | 크리티컬 | 2.7% → 12.1% | 4.0 |
 
 ### 기묘한 울림
 
@@ -309,6 +320,22 @@ sources:
 공진 5단계:
 
 > 공명 해방 발동 시, 공격력이 23% 증가되고 강공격 피해 보너스가 34.5% 증가되며 15초간 지속된다
+
+### 낡은 송곳니
+
+뼈를 머금은 재갈, 공진 1단계:
+
+> 공명 해방 피해 보너스가 12% 증가된다.\
+> 장착 캐릭터가 카카루일 경우:\
+> · 공명 해방 피해를 입힌 후, 공명 해방 피해의 크리티컬 피해가 12% 증가되고, 0.5초마다 1회 적용 가능하며 최대 3스택 중첩이 가능하고, 30초간 지속된다.\
+> · 무법지대에 있을 경우, 크리티컬이 100% 증가된다
+
+공진 5단계:
+
+> 공명 해방 피해 보너스가 24% 증가된다.\
+> 장착 캐릭터가 카카루일 경우:\
+> · 공명 해방 피해를 입힌 후, 공명 해방 피해의 크리티컬 피해가 24% 증가되고, 0.5초마다 1회 적용 가능하며 최대 3스택 중첩이 가능하고, 30초간 지속된다.\
+> · 무법지대에 있을 경우, 크리티컬이 100% 증가된다
 
 ## 3성
 

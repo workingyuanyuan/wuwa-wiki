@@ -1,7 +1,7 @@
 ---
 title: "데니아 프로필"
 description: "데니아의 캐릭터 프로필에는 스토리 5편, 소중한 물건 3개, 음성 93개가 있다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 프로필 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 프로필 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "일부 텍스트는 방랑자가 여성인지 남성인지에 따라 다르다."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "达妮娅的档案"
   - "ダーニャのプロフィール"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 캐릭터 프로필
@@ -41,7 +41,7 @@ sources:
 > 「공명 어빌리티 리포트 RA2499-G」\
 > 학생 이름: 데니아\
 > 적격자 자격 여부: 없음\
-> 공명 어빌리티 개요: 테스트 샘플의 라벨 곡선 그래프 파동 규칙이 뚜렷한 주기성을 나타내는 것으로 보아 선천성 공명자로 판단되며, 성흔은 가슴에 위치해 있다.\
+> 공명 어빌리티 개요: 테스트 샘플의 라벨 곡선 그래프 파동 규칙이 뚜렷한 주기성을 나타내는 것으로 보아 선천형 공명자로 판단되며, 성흔은 가슴에 위치해 있다.\
 > 추천자가 제공한 파일에 따르면 대상은 울림 에너지가 포함된 거품을 퍼트려 방어하거나 전투를 지원한다. 필요한 상황에서는 거품의 울림 에너지를 한 번에 방출하여 폭파시킬 수도 있다.\
 > 또한 테스트에 따르면 이 거품은 독특한 유동체 구조로 되어 있으며, 기본적인 방어 외에도, 엑소스트라이더의 코팅처럼 보이드매터로부터 격리할 수 있다.
 >
@@ -610,7 +610,7 @@ sources:
 > 스콧 · 라벨 박사가 개발한 공명자 상태 검사법으로, 「라벨 측정법」이라고 약칭한다.\
 > 이 검사법은 안전성, 안정성, 편이성이 높아 여러 지역에서 널리 사용되고 있다
 
-### 선천성 공명자
+### 선천형 공명자
 
 > 태어날 때부터 공명 어빌리티를 지닌 공명자
 

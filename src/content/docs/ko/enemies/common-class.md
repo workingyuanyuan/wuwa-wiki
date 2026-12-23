@@ -1,7 +1,7 @@
 ---
 title: "경파급 적"
-description: "경파급 적은 92종이며, 그중 88종이 에코를 드롭한다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 적과 그 속성, 드롭은 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+description: "경파급 적은 101종이며, 그중 97종이 에코를 드롭한다."
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 적과 그 속성, 드롭은 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "속성 열은 적 자신의 속성이며, 저항이 아니다."
 lastVerified: 2026-12-08
 aliases:
@@ -43,10 +43,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
   - title: "Version 3.7 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -75,6 +77,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
   - title: "3.7 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -103,6 +107,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5110
   - title: "3.7 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5569
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -131,6 +137,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "バージョン3.7アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -159,6 +167,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "3.7 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | 이름 | 속성 | 드롭 에코 | 화음 |
@@ -255,3 +265,12 @@ sources:
 | 불씨의 사냥꾼 | 용융 | [불씨의 사냥꾼](/ko/echoes/cost-1/#불씨의-사냥꾼) | [내려앉은 깃털의 노래](/ko/sonatas/#내려앉은-깃털의-노래) |
 | 옥명사(玉冥蛇) | 용융 | [옥명사(玉冥蛇)](/ko/echoes/cost-1/#옥명사玉冥蛇) | [꿈으로 세상을 비추는 마음](/ko/sonatas/#꿈으로-세상을-비추는-마음) |
 | 기탄괴 | 응결 | [기탄괴](/ko/echoes/cost-1/#기탄괴) | [꿈으로 세상을 비추는 마음](/ko/sonatas/#꿈으로-세상을-비추는-마음) |
+| 딥 디거 | 응결 | [딥 디거](/ko/echoes/cost-1/#딥-디거) | [내일을 품은 맹세](/ko/sonatas/#내일을-품은-맹세) |
+| 미라벨 MBD-01 | 회절 | [미라벨 MBD-01](/ko/echoes/cost-1/#미라벨-mbd-01) | [욕망의 핏빛 가시관](/ko/sonatas/#욕망의-핏빛-가시관) |
+| 미라벨 MBD-01 · 파손 | 회절 | [미라벨 MBD-01 · 파손](/ko/echoes/cost-1/#미라벨-mbd-01--파손) | [욕망의 핏빛 가시관](/ko/sonatas/#욕망의-핏빛-가시관) |
+| 떠도는 광부 | 기류 | [떠도는 광부](/ko/echoes/cost-1/#떠도는-광부) | [내일을 품은 맹세](/ko/sonatas/#내일을-품은-맹세) |
+| 떠도는 광부 · 파손 | 기류 | [떠도는 광부 · 파손](/ko/echoes/cost-1/#떠도는-광부--파손) | [욕망의 핏빛 가시관](/ko/sonatas/#욕망의-핏빛-가시관) |
+| R8-DIO LDR600 | 전도 | [R8-DIO LDR600](/ko/echoes/cost-1/#r8-dio-ldr600) | [내일을 품은 맹세](/ko/sonatas/#내일을-품은-맹세) |
+| R8-DIO LDR600 · 파손 | 전도 | [R8-DIO LDR600 · 파손](/ko/echoes/cost-1/#r8-dio-ldr600--파손) | [욕망의 핏빛 가시관](/ko/sonatas/#욕망의-핏빛-가시관) |
+| 부미 주미 | 용융 | [부미 주미](/ko/echoes/cost-1/#부미-주미) | [욕망의 핏빛 가시관](/ko/sonatas/#욕망의-핏빛-가시관) |
+| 부미 주미 · 파손 | 용융 | [부미 주미 · 파손](/ko/echoes/cost-1/#부미-주미--파손) | [내일을 품은 맹세](/ko/sonatas/#내일을-품은-맹세) |

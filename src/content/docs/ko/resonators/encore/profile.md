@@ -1,7 +1,7 @@
 ---
 title: "앙코 프로필"
 description: "앙코의 캐릭터 프로필에는 스토리 5편, 소중한 물건 3개, 음성 66개가 있다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 프로필 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 프로필 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "중국어, 일본어, 한국어, 영어 음성마다 성우가 따로 있다."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "安可的档案"
   - "アンコのプロフィール"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 캐릭터 프로필
@@ -41,7 +41,7 @@ sources:
 > 대상의 공명 스펙트럼 테스트 결과는 해당 영역의 집단적 정서에 영향을 받으며 테스트 그래프는 유사 감정 주파수의 변동 구간에 가깝다는 점에 대해 언급할 가치가 있다.\
 > 테스트 시 강한 공진 반응을 보이지만 정확한 공명의 기원을 알 수 없다.\
 > 대상의 성흔은 등 윗부분에 위치하며 공명 후 일부 체질에 약간의 변화가 생기며, 머리카락의 끝은 양털 모양으로 푹신하고 부드러우며 감정 한계치에 직면하면 뿔이 나타날 수 있으니, 검사관은 조심스럽게 처리해야 한다.\
-> 라벨 곡선 그래프 그래프에 수렴성이 없고 주기성이 뚜렷한 것으로 보아 선천성 공명자로 판단된다
+> 라벨 곡선 그래프 그래프에 수렴성이 없고 주기성이 뚜렷한 것으로 보아 선천형 공명자로 판단된다
 
 ## 오버클럭 리포트
 
@@ -475,7 +475,7 @@ sources:
 > 스콧 · 라벨 박사가 개발한 공명자 상태 검사법으로, 「라벨 측정법」이라고 약칭한다.\
 > 이 검사법은 안전성, 안정성, 편이성이 높아 여러 지역에서 널리 사용되고 있다
 
-### 선천성 공명자
+### 선천형 공명자
 
 > 태어날 때부터 공명 어빌리티를 지닌 공명자
 

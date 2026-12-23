@@ -1,7 +1,7 @@
 ---
 title: "水風級の敵"
-description: "水風級の敵は92種で、そのうち88種が音骸をドロップする。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。敵とその属性、ドロップはゲームクライアント3.8.0（リソース3.8.9）のものである"
+description: "水風級の敵は101種で、そのうち97種が音骸をドロップする。"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。敵とその属性、ドロップはゲームクライアント4.0.0（リソース4.0.8）のものである"
 caveat: "属性の欄は敵自身の属性で、耐性ではない。"
 lastVerified: 2026-12-08
 aliases:
@@ -43,10 +43,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
   - title: "Version 3.7 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -75,6 +77,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
   - title: "3.7 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -103,6 +107,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5110
   - title: "3.7 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5569
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -131,6 +137,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "バージョン3.7アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -159,6 +167,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "3.7 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | 名称 | 属性 | ドロップする音骸 | ハーモニー |
@@ -255,3 +265,12 @@ sources:
 | 熄えぬ狩人 | 焦熱 | [熄えぬ狩人](/ja/echoes/cost-1/#熄えぬ狩人) | [羽舞う塵世の歌](/ja/sonatas/#羽舞う塵世の歌) |
 | 機玉の冥蛇 | 焦熱 | [機玉の冥蛇](/ja/echoes/cost-1/#機玉の冥蛇) | [銜夢照世の心](/ja/sonatas/#銜夢照世の心) |
 | 花咲かの奇傀 | 凝縮 | [花咲かの奇傀](/ja/echoes/cost-1/#花咲かの奇傀) | [銜夢照世の心](/ja/sonatas/#銜夢照世の心) |
+| ディープディガー | 凝縮 | [ディープディガー](/ja/echoes/cost-1/#ディープディガー) | [トゥモローズ・ヴァウ](/ja/sonatas/#トゥモローズヴァウ) |
+| ミラベルMBD-01 | 回折 | [ミラベルMBD-01](/ja/echoes/cost-1/#ミラベルmbd-01) | [ソーンズ・アンビション](/ja/sonatas/#ソーンズアンビション) |
+| ミラベルMBD-01・破損 | 回折 | [ミラベルMBD-01・破損](/ja/echoes/cost-1/#ミラベルmbd-01破損) | [ソーンズ・アンビション](/ja/sonatas/#ソーンズアンビション) |
+| スカベンジング・マイナー | 気動 | [スカベンジング・マイナー](/ja/echoes/cost-1/#スカベンジングマイナー) | [トゥモローズ・ヴァウ](/ja/sonatas/#トゥモローズヴァウ) |
+| スカベンジング・マイナー・破損 | 気動 | [スカベンジング・マイナー・破損](/ja/echoes/cost-1/#スカベンジングマイナー破損) | [ソーンズ・アンビション](/ja/sonatas/#ソーンズアンビション) |
+| R8-DIO LDR600 | 電導 | [R8-DIO LDR600](/ja/echoes/cost-1/#r8-dio-ldr600) | [トゥモローズ・ヴァウ](/ja/sonatas/#トゥモローズヴァウ) |
+| R8-DIO LDR600・破損 | 電導 | [R8-DIO LDR600・破損](/ja/echoes/cost-1/#r8-dio-ldr600破損) | [ソーンズ・アンビション](/ja/sonatas/#ソーンズアンビション) |
+| ミサイヌ | 焦熱 | [ミサイヌ](/ja/echoes/cost-1/#ミサイヌ) | [ソーンズ・アンビション](/ja/sonatas/#ソーンズアンビション) |
+| ミサイヌ・破損 | 焦熱 | [ミサイヌ・破損](/ja/echoes/cost-1/#ミサイヌ破損) | [トゥモローズ・ヴァウ](/ja/sonatas/#トゥモローズヴァウ) |

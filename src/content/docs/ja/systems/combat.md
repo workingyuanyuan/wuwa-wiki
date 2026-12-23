@@ -1,7 +1,7 @@
 ---
 title: "戦闘システム"
 description: "戦闘には6種の異常効果、【不協和値】が最大のときの協和破壊、そして同奏がある。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。用語の説明と戦闘での役割はゲームクライアント3.8.0（リソース3.8.9）のものである"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。用語の説明と戦闘での役割はゲームクライアント4.0.0（リソース4.0.8）のものである"
 caveat: "同奏へのレスポンスはマルチプレイ中は無効で、同奏増幅を得られるのは同奏へのレスポンスできるキャラだけである。"
 lastVerified: 2026-12-08
 aliases:
@@ -26,10 +26,10 @@ aliases:
   - "Electro Flare"
   - "Electro Rage"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 異常効果
@@ -99,11 +99,12 @@ sources:
 
 | 戦闘での役割 | 共鳴者 |
 | --- | --- |
-| 震撃協和レスポンス | [リンネー](/ja/resonators/lynae/)、[モーニエ](/ja/resonators/mornye/)、[エイメス](/ja/resonators/aemeath/) |
+| 震撃協和レスポンス | [リンネー](/ja/resonators/lynae/)、[モーニエ](/ja/resonators/mornye/)、[エイメス](/ja/resonators/aemeath/)、[アンナ](/ja/resonators/anna/)、[ルシェル](/ja/resonators/lucielle/) |
 | 密集協和レスポンス | [リンネー](/ja/resonators/lynae/)、[モーニエ](/ja/resonators/mornye/)、[リューク・ヘルセン](/ja/resonators/luuk-herssen/)、[ダーニャ](/ja/resonators/denia/)、[清宵](/ja/resonators/qingxiao/) |
+| 恒定協和レスポンス | [アンナ](/ja/resonators/anna/)、[ルシェル](/ja/resonators/lucielle/) |
 | ハックレスポンス | [レベッカ](/ja/resonators/rebecca/)、[ルーシー](/ja/resonators/lucy/) |
-| 協和破壊増強 | [リンネー](/ja/resonators/lynae/)、[ダーニャ](/ja/resonators/denia/)、[レベッカ](/ja/resonators/rebecca/) |
-| 不協和値蓄積効率 | [モーニエ](/ja/resonators/mornye/) |
+| 協和破壊増強 | [リンネー](/ja/resonators/lynae/)、[ダーニャ](/ja/resonators/denia/)、[レベッカ](/ja/resonators/rebecca/)、[アンナ](/ja/resonators/anna/) |
+| 不協和値蓄積効率 | [モーニエ](/ja/resonators/mornye/)、[ルシェル](/ja/resonators/lucielle/) |
 
 ### 震撃協和・オフセット
 
@@ -122,6 +123,19 @@ sources:
 ### 密集協和・インターフェア
 
 > 目標が【密集協和・オフセット】状態の時、【協和破壊】に命中した後に入る状態。【密集協和・インターフェア】にレスポンスする能力を持つキャラクターは、この状態の目標に対して特殊効果を発揮する。【密集協和・インターフェア】状態は30秒間持続する。
+
+### 恒定協和・オフセット
+
+> 一部のキャラは目標に【恒定協和・オフセット】状態を付与できる。\
+> この状態の目標に【協和破壊】が命中すると、【恒定協和・オフセット】が解除され、【恒定協和・インターフェア】状態になる。
+
+### 恒定協和・インターフェア
+
+> 【恒定協和・インターフェア】は最大5スタック。目標は【恒定協和・オフセット】状態中、【協和破壊】に命中すると、最大スタックまで【恒定協和・インターフェア】が付与される。【恒定協和・インターフェア】にレスポンスする能力を持つキャラは、この状態の目標に防御力を無視したダメージを与える。【恒定協和・インターフェア】状態は30秒間持続。
+
+### 恒定協和ダメージ
+
+> 目標に防御力を無視したダメージを与える。
 
 ### ハック・オフセット
 

@@ -1,7 +1,7 @@
 ---
 title: "心"
 description: "心は増幅器を使う星5・電導の共鳴者で、バージョン3.7で追加された。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。スキルのテキストと数値はゲームクライアント3.8.0（リソース3.8.9）のものである"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。スキルのテキストと数値はゲームクライアント4.0.0（リソース4.0.8）のものである"
 caveat: "心は開催期間が決まったピックアップ集音で入手でき、初心者応援セレクト集音では選べない。"
 lastVerified: 2026-12-08
 effectiveDate: 2026-09-30
@@ -16,12 +16,12 @@ art:
 sources:
   - title: "Version 3.7 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
-  - title: "Convene notice: 但願長圓如此夜"
+  - title: "Convene notice: As Full as Tonight, Forever"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5528
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "3.7 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
   - title: "3.7 版本更新说明"
@@ -45,7 +45,7 @@ sources:
 | 武器 | 増幅器 |
 | 戦闘での役割 | メインアタッカー、共鳴スキルダメージ、同奏、電磁効果、協同攻撃 |
 | 追加バージョン | [3.7](/ja/versions/3-7/)（2026-09-30） |
-| 入手方法 | 「但願長圓如此夜」の★5ピックアップ対象（初回は2026-09-30から） |
+| 入手方法 | 「願う未来は、今宵に浮かぶ丸い月」の★5ピックアップ対象（初回は2026-09-30から） |
 | 誕生日 | 不明 |
 | 出身 | 不明 |
 | 所属 | 夢州辺庭 |

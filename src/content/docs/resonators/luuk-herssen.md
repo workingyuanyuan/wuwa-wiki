@@ -1,7 +1,7 @@
 ---
 title: "Luuk Herssen"
 description: "Luuk Herssen is a 5-star Spectro Resonator who uses Gauntlets, added in Version 3.1."
-appliesTo: "Wuthering Waves global service, version 3.8; skill text and values from the game client 3.8.0 (resources 3.8.9)"
+appliesTo: "Wuthering Waves global service, version 4.0; skill text and values from the game client 4.0.0 (resources 4.0.8)"
 caveat: "Luuk Herssen is obtained from featured Resonator Convene banners, which run on set dates; the Beginner's Choice Convene does not offer Luuk Herssen."
 lastVerified: 2026-12-08
 effectiveDate: 2026-02-26
@@ -20,10 +20,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/4188
   - title: "Convene notice: When Winter Thaws"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/4321
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "3.1 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4187
   - title: "喚取公告：逾此長冬"

@@ -1,7 +1,7 @@
 ---
 title: "目指すは、空"
 description: "目指すは、空は潮汐任務第三章・幕間で、任務は1個、バージョン3.4で追加された。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。ストーリーのテキストはゲームクライアント3.8.0（リソース3.8.9）のもので、ゲーム内のストーリー回想の順に並ぶ"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。ストーリーのテキストはゲームクライアント4.0.0（リソース4.0.8）のもので、ゲーム内のストーリー回想の順に並ぶ"
 caveat: "漂泊者の名前はプレイヤーが決め、台詞では「漂泊者」と書く。一部の台詞は漂泊者の性別によって異なる。"
 lastVerified: 2026-12-08
 effectiveDate: 2026-06-08
@@ -18,10 +18,10 @@ aliases:
 sources:
   - title: "Version 3.4 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/4819
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "3.4 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4788
   - title: "3.4 版本更新说明"
