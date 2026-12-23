@@ -1,7 +1,7 @@
 ---
 title: "Calcharo: Profile"
 description: "Calcharo's archive holds 5 stories, 3 Cherished Items and 69 voice lines."
-appliesTo: "Wuthering Waves global service, version 3.8; archive text from the game client 3.8.0 (resources 3.8.9)"
+appliesTo: "Wuthering Waves global service, version 4.0; archive text from the game client 4.0.0 (resources 4.0.8)"
 caveat: "Each voice language has its own voice actor: Chinese, Japanese, Korean and English."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "カカロのプロフィール"
   - "카카루 프로필"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## Profile
@@ -71,7 +71,7 @@ sources:
 
 ### "Dogs of War"
 
-> Calcharo "the Vicious" was once one of the Exiles in the New Federation's Lawless Zone. He has long mastered all kinds of insidious strategies to survive. Nowadays, he has grown even more ruthless for his mercenary: Poisoning, assassination, bribery, kidnapping, bombs... He'd do whatever he found necessary to get the job done. Rumors of Calcharo's impossible feats circulated endlessly. Some spoke of him staying in the desert for 7 days without water for a planned ambush, others of him donning bombs all over his body during a past negotiation. There were even whispers of him hiring killers to fake his assassination in a scheme to garner trust.
+> Calcharo the "Underdog" was once one of the Exiles in the New Federation's Lawless Zone. He has long mastered all kinds of insidious strategies to survive. Nowadays, he has grown even more ruthless for his mercenary: Poisoning, assassination, bribery, kidnapping, bombs... He'd do whatever he found necessary to get the job done. Rumors of Calcharo's impossible feats circulated endlessly. Some spoke of him staying in the desert for 7 days without water for a planned ambush, others of him donning bombs all over his body during a past negotiation. There were even whispers of him hiring killers to fake his assassination in a scheme to garner trust.
 >
 > While potentially exaggerated, the rumors were not entirely unfathomable to those who knew Calcharo personally. However, the stories became even more outlandish as time passed...
 >

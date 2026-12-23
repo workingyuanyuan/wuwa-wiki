@@ -1,7 +1,7 @@
 ---
 title: "돌파 재료"
-description: "돌파 재료는 37종이며, 공명자 61명과 무기 0종이 사용한다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 재료와 사용처, 획득 경로는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+description: "돌파 재료는 39종이며, 공명자 63명과 무기 0종이 사용한다."
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 재료와 사용처, 획득 경로는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "게임 클라이언트는 일부 획득 경로를 게임에서 개방되기 전부터 싣고 있다."
 lastVerified: 2026-12-08
 aliases:
@@ -55,10 +55,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
   - title: "Version 3.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -105,6 +107,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
   - title: "3.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -149,6 +153,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5569
   - title: "3.8 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5779
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -195,6 +201,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
   - title: "バージョン3.8アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -241,6 +249,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
   - title: "3.8 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | 이름 | 공명자 | 무기 | 획득 경로 |
@@ -282,3 +292,5 @@ sources:
 | 염원을 기울인 꽃 | [여우의 별자리](/ko/resonators/hsin/) | — | 물자 상자 오픈으로 획득, 군생지 채집 획득, 야외 채집 획득 |
 | 악장의 흔적이 남은 그루터기 | [쇄명](/ko/resonators/suoming/) | — | 물자 상자 오픈으로 획득, 군생지 채집 획득, 야외 채집 획득 |
 | 꿈결 백합 | [릴리](/ko/resonators/lily/) | — | 물자 상자 오픈으로 획득, 군생지 채집 획득, 야외 채집 획득 |
+| 「블러드 앤 매로우」 | [안나](/ko/resonators/anna/) | — | 물자 상자 오픈으로 획득, 군생지 채집 획득, 야외 채집 획득 |
+| 「럭키 골드」 | [루시엘](/ko/resonators/lucielle/) | — | 물자 상자 오픈으로 획득, 군생지 채집 획득, 야외 채집 획득 |

@@ -1,7 +1,7 @@
 ---
 title: "릴리 프로필"
 description: "릴리의 캐릭터 프로필에는 스토리 5편, 소중한 물건 3개, 음성 73개가 있다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 프로필 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 프로필 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "중국어, 일본어, 한국어, 영어 음성마다 성우가 따로 있다."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "莉莉的档案"
   - "リリーのプロフィール"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 캐릭터 프로필
@@ -38,7 +38,7 @@ sources:
 ## 주파수 그래프 리포트
 
 > 「공명 어빌리티 리포트 RA2777-G」\
-> 공명 어빌리티 개요: 피검사자의 라벨 곡선 그래프 파동 규칙이 뚜렷한 주기성을 나타내는 것으로 보아, 선천성 공명자로 판단되며, 성흔은 가슴 부위에 위치한다.\
+> 공명 어빌리티 개요: 피검사자의 라벨 곡선 그래프 파동 규칙이 뚜렷한 주기성을 나타내는 것으로 보아, 선천형 공명자로 판단되며, 성흔은 가슴 부위에 위치한다.\
 > 후속 검사 결과와 조향사라는 직업적 특성을 종합한 결과, 피검사자는 후각이 예민하고, 특수한 향수로 타인을 환몽에 빠뜨릴 수 있는 것으로 확인되었다. 환몽의 지속 시간은 종류에 따라 다르며, 최소 15분에서 최대 60분이다.\
 > 「참으로 보기 드문 능력이군요. 클로토 의사 연맹의 정신건강의학과에 꼭 필요한 인재입니다.」\
 > 「본 보고서는 클로토 의사 연맹이 기록하였으며, 스타토치 아카데미의 확인을 거쳐 정식으로 사용 가능하다.」
@@ -210,7 +210,7 @@ sources:
 
 ### 마음의 소리 · Ⅳ
 
-> 열차에서, 많은 전사들의 마지막 소원은 집으로 돌아가는 것이었어요. 그들은 모두 「집」이 곧 행복이라고 말했죠.\
+> 열차에서, 많은 병사들의 마지막 소원은 집으로 돌아가는 것이었어요. 그들은 모두 「집」이 곧 행복이라고 말했죠.\
 > 저에게 「집」이라 부를 수 있는 곳은... 음, 마음의 영역일까요? 저는 거기에 제 방이 있고, 이야기를 나눌 상대도 있어요. 물론 속을 알 수 없는 고양이 세 마리지만요.\
 > 가끔 저는 꽃차를 우려요. 그러면 그들이 제 곁에 바짝 붙어 앉고, 저희는 함께 문 안쪽의 온갖 꿈들을 들여다보죠. 즐거운 꿈, 슬픈 꿈, 허무한 꿈... 그러면서 꽃차를 한 모금 마시면, 따뜻한 것이 마음속으로 흘러 내려가요. 이게 행복인 걸까요? 아니면, 그냥 꽃차의 온도일 뿐인 걸까요...
 
@@ -503,7 +503,7 @@ sources:
 > 스콧 · 라벨 박사가 개발한 공명자 상태 검사법으로, 「라벨 측정법」이라고 약칭한다.\
 > 이 검사법은 안전성, 안정성, 편이성이 높아 여러 지역에서 널리 사용되고 있다
 
-### 선천성 공명자
+### 선천형 공명자
 
 > 태어날 때부터 공명 어빌리티를 지닌 공명자
 

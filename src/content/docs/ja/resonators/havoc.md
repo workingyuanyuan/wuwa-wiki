@@ -1,7 +1,7 @@
 ---
 title: "消滅の共鳴者"
 description: "『鳴潮』の消滅属性の共鳴者は9人で、星5が7人、星4が2人。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。スキルのテキストと数値はゲームクライアント3.8.0（リソース3.8.9）のものである"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。スキルのテキストと数値はゲームクライアント4.0.0（リソース4.0.8）のものである"
 caveat: "漂泊者は属性ごとに1人と数え、同じ属性の女性と男性の姿はステータスとスキルが同じである。"
 lastVerified: 2026-12-08
 aliases:
@@ -15,10 +15,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/748
   - title: "Version 3.5 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "3.5 版本更新說明"

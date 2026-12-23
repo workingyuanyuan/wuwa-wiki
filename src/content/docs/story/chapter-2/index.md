@@ -1,7 +1,7 @@
 ---
 title: "Even When Divinity Remains Silent"
 description: "Even When Divinity Remains Silent is Main Quest Chapter II, with 15 acts added in Versions 2.0 to 2.8."
-appliesTo: "Wuthering Waves global service, version 3.8; story text from the game client 3.8.0 (resources 3.8.9), in the order of the in-game story review"
+appliesTo: "Wuthering Waves global service, version 4.0; story text from the game client 4.0.0 (resources 4.0.8), in the order of the in-game story review"
 caveat: "The player names the Rover; the story's lines write the name as Rover."
 lastVerified: 2026-12-08
 aliases:
@@ -29,10 +29,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/3412
   - title: "Version 2.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/3657
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "2.0 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1927
   - title: "2.2 版本更新說明"

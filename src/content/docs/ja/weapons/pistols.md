@@ -1,7 +1,7 @@
 ---
 title: "拳銃"
-description: "拳銃の武器は23種で、そのうち星5は9種である。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。数値と効果のテキストはゲームクライアント3.8.0（リソース3.8.9）のものである"
+description: "拳銃の武器は24種で、そのうち星5は10種である。"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。数値と効果のテキストはゲームクライアント4.0.0（リソース4.0.8）のものである"
 caveat: "数値はゲームの表示どおりで、固定値は切り捨て、百分率は小数第1位までで切り捨てである。"
 lastVerified: 2026-12-08
 aliases:
@@ -28,10 +28,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/4819
   - title: "Version 3.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.3 版本更新說明"
@@ -50,6 +52,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4788
   - title: "3.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "2.0 版本更新说明"
@@ -66,6 +70,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/4826
   - title: "3.8 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5779
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.3アップデート内容"
@@ -84,6 +90,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4821
   - title: "バージョン3.8アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.3 버전 업데이트 내용"
@@ -102,6 +110,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
   - title: "3.8 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 ## 星5
@@ -117,6 +127,7 @@ sources:
 | スペクトラル・トリガー | 47 → 587 | クリティカルダメージ | 10.8% → 48.6% | 3.4 |
 | スカル・ポッパー | 40 → 500 | クリティカルダメージ | 16.0% → 72.0% | 3.4 |
 | ララバイ | 33 → 412 | 共鳴効率 | 17.1% → 77.0% | 3.8 |
+| ミァウ | 33 → 412 | 共鳴効率 | 17.1% → 77.0% | 4.0 |
 
 ### 不変の湖煙
 
@@ -207,6 +218,16 @@ sources:
 調律ランク5：
 
 > HP上限24%アップ。共鳴解放を発動時、協奏エネルギーを16Pt獲得する（20秒ごとに1回獲得可能）。重撃によるHP回復効果を発動時、チーム内キャラが30秒間持続する【魂を導く夢】を獲得する。【魂を導く夢】の持続時間中、そのキャラが同奏を獲得する、または同奏にレスポンスすると、そのキャラの攻撃力が32%アップ、30秒間持続。【魂を導く夢】の持続時間が終了時、この効果は消える。重撃によるHP回復効果を発動時、チーム内登場キャラの音骸スキルダメージが48%アップ、30秒間持続。同名効果を重複発動できない。
+
+### ミァウ
+
+光を宿す旧夢、調律ランク1：
+
+> HP上限12%アップ。共鳴解放を発動時、自身は協奏エネルギーを8Pt獲得する（この効果は20秒ごとに1回発動可能）。自身のHP上限の10%以上のHPを減らすたびに、10秒間持続する【残耀】を獲得する（最大3スタック）。【残耀】が3スタックに達すると、すべての【残耀】を消費し、近くにいるチーム内全員の攻撃力が20%アップ、30秒間持続。同名効果は重複発動できない。
+
+調律ランク5：
+
+> HP上限24%アップ。共鳴解放を発動時、自身は協奏エネルギーを16Pt獲得する（この効果は20秒ごとに1回発動可能）。自身のHP上限の10%以上のHPを減らすたびに、10秒間持続する【残耀】を獲得する（最大3スタック）。【残耀】が3スタックに達すると、すべての【残耀】を消費し、近くにいるチーム内全員の攻撃力が40%アップ、30秒間持続。同名効果は重複発動できない。
 
 ## 星4
 

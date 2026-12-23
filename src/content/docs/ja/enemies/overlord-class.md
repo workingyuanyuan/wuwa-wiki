@@ -1,7 +1,7 @@
 ---
 title: "怒涛級の敵"
-description: "怒涛級の敵は32種で、どれも音骸をドロップする。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。敵とその属性、ドロップはゲームクライアント3.8.0（リソース3.8.9）のものである"
+description: "怒涛級の敵は34種で、どれも音骸をドロップする。"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。敵とその属性、ドロップはゲームクライアント4.0.0（リソース4.0.8）のものである"
 caveat: "属性の欄は敵自身の属性で、耐性ではない。"
 lastVerified: 2026-12-08
 aliases:
@@ -39,10 +39,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
   - title: "Version 3.6 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5357
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "《寰宇人類注疏：威脅集錄》——萬囮牢·朽軀"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5166
   - title: "《寰宇人類注疏：威脅集錄》——天傀劫煞"
@@ -71,6 +73,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
   - title: "3.6 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5340
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "2.0 版本更新说明"
@@ -93,6 +97,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5110
   - title: "3.6 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5354
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.3アップデート内容"
@@ -117,6 +123,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "バージョン3.6アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5356
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.3 버전 업데이트 내용"
@@ -141,6 +149,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "3.6 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5358
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | 名称 | 属性 | ドロップする音骸 | ハーモニー | 耐性上昇（敵の告知） | 挑戦で得られる素材 |
@@ -177,3 +187,5 @@ sources:
 | ナイトメア・スマッシャー | 物理 | [響き渡る共鳴・ナイトメア・スマッシャー](/ja/echoes/cost-4/#響き渡る共鳴ナイトメアスマッシャー) | [ナイトメア・スペクター](/ja/sonatas/#ナイトメアスペクター) | — | [ナイトメアエンバー](/ja/materials/resonator-ascension-materials/) |
 | 万囮の檻・朽躯 | 焦熱 | [万囮の檻・朽躯](/ja/echoes/cost-4/#万囮の檻朽躯) | [煞を祓う浄心](/ja/sonatas/#煞を祓う浄心)、[冥夜を導く灯](/ja/sonatas/#冥夜を導く灯) | 焦熱 | [孤焔に刻まれし義](/ja/materials/resonator-ascension-materials/) |
 | 天傀劫殺 | 気動 | [天傀劫殺](/ja/echoes/cost-4/#天傀劫殺) | [煞を祓う浄心](/ja/sonatas/#煞を祓う浄心)、[冥夜を導く灯](/ja/sonatas/#冥夜を導く灯) | 気動 | [偽仙の嘆き](/ja/materials/resonator-ascension-materials/) |
+| ケートー | 回折 | [ケートー](/ja/echoes/cost-4/#ケートー) | [トゥモローズ・ヴァウ](/ja/sonatas/#トゥモローズヴァウ) | — | [檻を破りし鱗殻](/ja/materials/resonator-ascension-materials/) |
+| ポレモス | 消滅 | [ポレモス](/ja/echoes/cost-4/#ポレモス) | [ソーンズ・アンビション](/ja/sonatas/#ソーンズアンビション) | — | [黙する鉄の心](/ja/materials/resonator-ascension-materials/) |

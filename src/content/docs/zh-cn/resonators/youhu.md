@@ -1,7 +1,7 @@
 ---
 title: "釉瑚"
 description: "釉瑚是 4 星冷凝共鸣者，使用臂铠，1.3 版本加入。"
-appliesTo: "《鸣潮》国际服，3.8 版本；技能文本与数值来自游戏客户端 3.8.0（资源 3.8.9）"
+appliesTo: "《鸣潮》国际服，4.0 版本；技能文本与数值来自游戏客户端 4.0.0（资源 4.0.8）"
 caveat: "釉瑚的共鸣链六个节点各消耗 1 个「釉瑚的回音频段」。"
 lastVerified: 2026-12-08
 effectiveDate: 2024-09-29
@@ -18,10 +18,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/1454
   - title: "Convene notice: Prevail the Lasting Night"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/1541
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "1.3 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1453
   - title: "喚取公告：夜將寒色去"

@@ -1,7 +1,7 @@
 ---
 title: "첫 마주치는 잔성"
 description: "첫 마주치는 잔성은 조수 임무 제1장 · 제3막에 해당하며, 임무 1개로 이루어져 있고 1.0 버전에 추가되었다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스토리 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이며 게임 내 스토리 회상 순서를 따른다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 스토리 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이며 게임 내 스토리 회상 순서를 따른다"
 caveat: "방랑자의 이름은 플레이어가 정하며, 대사에서는 「방랑자」로 쓴다. 일부 대사는 방랑자의 성별에 따라 다르다."
 lastVerified: 2026-12-08
 effectiveDate: 2024-05-23
@@ -18,10 +18,10 @@ aliases:
 sources:
   - title: "Pre-download notice with the release time (Version 1.0)"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/748
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "预下载与公测时间公告（1.0 版本）"
@@ -37,7 +37,7 @@ sources:
 | 장 | 과거보다 더욱 빛나는 금주 |
 | 막 | 제1장 · 제3막 |
 | 임무 | [첫 마주치는 잔성](/ko/story/chapter-1/ominous-star/#첫-마주치는-잔성) |
-| 화자 | [양양](/ko/resonators/yangyang/), 방랑자, 이상한 잔상, ??, 스카, 신비한 빨간 옷 여자, [산화](/ko/resonators/sanhua/) |
+| 화자 | [양양](/ko/resonators/yangyang/), 방랑자, 이상한 잔상, ???, 스카, 신비한 빨간 옷 여자, [산화](/ko/resonators/sanhua/) |
 | 추가 버전 | [1.0](/ko/versions/1-0/) (2024-05-23) |
 | 이전 막 | [퇴각의 북소리](/ko/story/chapter-1/echoing-marche/) |
 | 다음 막 | [변정에서 울리는 칼날의 소리](/ko/story/chapter-1/clashing-blades/) |
@@ -185,7 +185,7 @@ sources:
 
 ### 이상한 소리가 나는 위치 조사하기
 
-> **??**: 보아하니… 정성껏 준비한 자기소개는 안 해도 되겠네
+> **???**: 보아하니… 정성껏 준비한 자기소개는 안 해도 되겠네
 
 선택지:
 

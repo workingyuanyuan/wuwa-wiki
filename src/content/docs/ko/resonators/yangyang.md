@@ -1,7 +1,7 @@
 ---
 title: "양양"
 description: "양양은 직검을 사용하는 4성 기류 공명자로, 1.0 버전에 추가되었다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스킬 텍스트와 수치는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 스킬 텍스트와 수치는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "양양의 공명 체인은 노드 6개가 각각 「양양의 울림 주파수 대역」 1개를 소모한다."
 lastVerified: 2026-12-08
 effectiveDate: 2024-05-23
@@ -18,10 +18,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/748
   - title: "Convene notice: Thawborn Renewal"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/973
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "喚取公告：寒盡覺春生"

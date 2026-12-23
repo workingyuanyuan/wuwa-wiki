@@ -1,7 +1,7 @@
 ---
 title: "COST4の音骸"
-description: "COST4の音骸は怒涛級と津波級の44種である。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。数値と効果のテキストはゲームクライアント3.8.0（リソース3.8.9）のものである"
+description: "COST4の音骸は怒涛級と津波級の46種である。"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。数値と効果のテキストはゲームクライアント4.0.0（リソース4.0.8）のものである"
 caveat: "音骸スキルにはレベルが5つあり、テキストは数値だけが異なる。"
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "COST 4 声骸"
   - "COST 4 에코"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 | 名称 | 級別 | ハーモニー | クールタイム | ドロップする敵 |
@@ -50,6 +50,8 @@ sources:
 | 響き渡る共鳴・ナイトメア・スマッシャー | 怒涛級 | ナイトメア・スペクター | 20秒 | [ナイトメア・スマッシャー](/ja/enemies/overlord-class/) |
 | 万囮の檻・朽躯 | 怒涛級 | 煞を祓う浄心、冥夜を導く灯 | 20秒 | [万囮の檻・朽躯](/ja/enemies/overlord-class/) |
 | 天傀劫殺 | 怒涛級 | 煞を祓う浄心、冥夜を導く灯 | 25秒 | [天傀劫殺](/ja/enemies/overlord-class/) |
+| ケートー | 怒涛級 | トゥモローズ・ヴァウ | 20秒 | [ケートー](/ja/enemies/overlord-class/) |
+| ポレモス | 怒涛級 | ソーンズ・アンビション | 20秒 | [ポレモス](/ja/enemies/overlord-class/) |
 | 無妄者 | 津波級 | 二度と輝かない沈日 | 20秒 | [無妄者](/ja/enemies/calamity-class/) |
 | 鳴鐘の亀 | 津波級 | 月を窺う軽雲、喧騒に隠す回光 | 20秒 | [鳴鐘の亀](/ja/enemies/calamity-class/) |
 | 角 | 津波級 | 闇を取り払う浮星 | 20秒 | [角](/ja/enemies/calamity-class/) |
@@ -530,6 +532,34 @@ sources:
 > 音骸スキルを発動すると、天傀劫殺に変身し、敵に405.00%の気動ダメージを与える。\
 > メイン音骸スロットに装備時、自身の気動ダメージが10.00%アップ。目標に【密集協和・オフセット】を付与した時、自身の気動ダメージが追加で10.00%アップ、15秒間持続。\
 > クールタイム：25秒
+
+### ケートー
+
+音骸スキル レベル1：
+
+> 音骸スキルを発動すると、ケートーを召喚し、敵を攻撃して152.00%の回折ダメージを与える。\
+> メイン音骸スロットに装備時、自身の回折ダメージが12.00%アップ。\
+> クールタイム：20秒
+
+音骸スキル レベル5：
+
+> 音骸スキルを発動すると、ケートーを召喚し、敵を攻撃して273.60%の回折ダメージを与える。\
+> メイン音骸スロットに装備時、自身の回折ダメージが12.00%アップ。\
+> クールタイム：20秒
+
+### ポレモス
+
+音骸スキル レベル1：
+
+> 音骸スキルを発動すると、ポレモスを召喚し、空中からの遠隔攻撃で22.80%の焦熱ダメージを1段、5.06%の焦熱ダメージを6段与えた後、急降下して98.80%の焦熱ダメージを与える。\
+> その後15秒以内に自身が終奏スキルを発動すると、次に変奏スキルで登場するキャラの攻撃力が10.00%アップ、15秒間持続。\
+> クールタイム：20秒
+
+音骸スキル レベル5：
+
+> 音骸スキルを発動すると、ポレモスを召喚し、空中からの遠隔攻撃で41.04%の焦熱ダメージを1段、9.12%の焦熱ダメージを6段与えた後、急降下して177.84%の焦熱ダメージを与える。\
+> その後15秒以内に自身が終奏スキルを発動すると、次に変奏スキルで登場するキャラの攻撃力が10.00%アップ、15秒間持続。\
+> クールタイム：20秒
 
 ## 津波級
 

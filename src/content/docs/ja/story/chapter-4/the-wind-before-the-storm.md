@@ -1,7 +1,7 @@
 ---
 title: "山雨来たらんと欲して風楼に満つ"
 description: "山雨来たらんと欲して風楼に満つは潮汐任務第四章・第一幕で、任務は2個、バージョン3.5で追加された。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。ストーリーのテキストはゲームクライアント3.8.0（リソース3.8.9）のもので、ゲーム内のストーリー回想の順に並ぶ"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。ストーリーのテキストはゲームクライアント4.0.0（リソース4.0.8）のもので、ゲーム内のストーリー回想の順に並ぶ"
 caveat: "漂泊者の名前はプレイヤーが決め、台詞では「漂泊者」と書く。一部の台詞は漂泊者の性別によって異なる。"
 lastVerified: 2026-12-08
 effectiveDate: 2026-07-10
@@ -18,10 +18,10 @@ aliases:
 sources:
   - title: "Version 3.5 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "3.5 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
   - title: "3.5 版本更新说明"
@@ -300,15 +300,15 @@ sources:
 >
 > 私からすれば、ここにいる人は皆、自分の進むべき道を見つけているわ。ただ、芽吹くまでに少し時間が必要なだけよ。
 >
-> 漂泊者君！スタートーチ学園の日々は楽しかった？
+> *漂泊者が男性の場合：* 漂泊者君！スタートーチ学園の日々は楽しかった？
 >
-> 漂泊者ちゃん！スタートーチ学園の日々は楽しかった？
+> *漂泊者が女性の場合：* 漂泊者ちゃん！スタートーチ学園の日々は楽しかった？
 >
 > 短かったけど、楽しかったよ。
 >
-> みんなと知り合えたことが、一番の収穫だ。
+> *漂泊者が男性の場合：* みんなと知り合えたことが、一番の収穫だ。
 >
-> みんなと知り合えたことが、一番の収穫。
+> *漂泊者が女性の場合：* みんなと知り合えたことが、一番の収穫。
 >
 > あなたはスタートーチ学園にとって最も特別な「学生」よ。本来、学園とは人を教え育む場所。\
 > ここで過ごした日々が、これからの歩みを支える糧となることを願い――
@@ -701,9 +701,9 @@ sources:
 
 > ただ、異変が起きてるようには見えないけど……
 >
-> こういう時こそ、一番気を引き締めるべきだ。
+> *漂泊者が男性の場合：* こういう時こそ、一番気を引き締めるべきだ。
 >
-> こういう時こそ、一番気を引き締めないと。
+> *漂泊者が女性の場合：* こういう時こそ、一番気を引き締めないと。
 
 > **穂穂（スイスイ）**：ここまでは順調ね。
 >

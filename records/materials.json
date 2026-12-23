@@ -24,6 +24,7 @@
    "resonators": [
     "aalto",
     "aemeath",
+    "anna",
     "augusta",
     "baizhi",
     "brant",
@@ -50,6 +51,7 @@
     "jiyan",
     "lily",
     "lingyang",
+    "lucielle",
     "lucilla",
     "lucy",
     "lumi",
@@ -108,6 +110,7 @@
     21010084,
     21010094,
     21010104,
+    21010114,
     21020011,
     21020012,
     21020013,
@@ -157,6 +160,7 @@
     21030074,
     21030076,
     21030084,
+    21030086,
     21030094,
     21030104,
     21040011,
@@ -208,7 +212,8 @@
     21050094,
     21050096,
     21050104,
-    21050116
+    21050116,
+    21050126
    ]
   },
   "obtain": [
@@ -325,6 +330,17 @@
      "ko": "물자 상자 오픈으로 획득"
     },
     "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
    },
    {
     "id": 854002,
@@ -834,6 +850,17 @@
      "ko": "물자 상자 오픈으로 획득"
     },
     "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
    },
    {
     "id": 854002,
@@ -1380,6 +1407,17 @@
     "kind": "chest"
    },
    {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
     "id": 854002,
     "text": {
      "en": "Synthesis - Conversion",
@@ -1870,6 +1908,17 @@
     "kind": "chest"
    },
    {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
     "id": 854002,
     "text": {
      "en": "Synthesis - Conversion",
@@ -2209,6 +2258,17 @@
      "ko": "물자 상자 오픈으로 획득"
     },
     "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
    },
    {
     "id": 854002,
@@ -2557,6 +2617,17 @@
      "ko": "물자 상자 오픈으로 획득"
     },
     "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
    },
    {
     "id": 854002,
@@ -2920,6 +2991,17 @@
      "ko": "물자 상자 오픈으로 획득"
     },
     "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
    },
    {
     "id": 854002,
@@ -3291,6 +3373,17 @@
     "kind": "chest"
    },
    {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
     "id": 854002,
     "text": {
      "en": "Synthesis - Conversion",
@@ -3644,6 +3737,17 @@
     "kind": "chest"
    },
    {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
     "id": 854002,
     "text": {
      "en": "Synthesis - Conversion",
@@ -3928,6 +4032,1011 @@
      "zh-cn": "机傀掉落",
      "ja": "機傀ドロップ",
      "ko": "기관 인형 드랍"
+    },
+    "kind": "drop"
+   }
+  ]
+ },
+ {
+  "id": 41100101,
+  "names": {
+   "en": "LF Warborn Core",
+   "zh-tw": "低頻戰源聲核",
+   "zh-cn": "低频战源声核",
+   "ja": "低音・戦源音核",
+   "ko": "저주파수 전투 기원 성핵"
+  },
+  "quality": 2,
+  "group": {
+   "id": 13,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "anna"
+   ],
+   "weapons": [
+    21010114
+   ]
+  },
+  "obtain": [
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 601201,
+    "text": {
+     "en": "Tacet Discords born from war",
+     "zh-tw": "因戰爭生成的殘象掉落",
+     "zh-cn": "因战争生成的残象掉落",
+     "ja": "戦争が生み出した残像のドロップ",
+     "ko": "전쟁으로 인해 생성된 잔상 드랍"
+    },
+    "kind": "drop"
+   },
+   {
+    "id": 502001,
+    "text": {
+     "en": "Item Exchange",
+     "zh-tw": "海市兌換",
+     "zh-cn": "海市兑换",
+     "ja": "海市交換所で交換",
+     "ko": "바다 교환소"
+    },
+    "kind": "exchange"
+   },
+   {
+    "id": 303007,
+    "text": {
+     "en": "Forgery Challenge",
+     "zh-tw": "凝素領域獲得",
+     "zh-cn": "凝素领域获得",
+     "ja": "凝素領域で獲得可能",
+     "ko": "응소의 영역에서 획득"
+    },
+    "kind": "place",
+    "evidence": "launch client"
+   }
+  ]
+ },
+ {
+  "id": 41100102,
+  "names": {
+   "en": "MF Warborn Core",
+   "zh-tw": "中頻戰源聲核",
+   "zh-cn": "中频战源声核",
+   "ja": "中音・戦源音核",
+   "ko": "중주파수 전투 기원 성핵"
+  },
+  "quality": 3,
+  "group": {
+   "id": 13,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "anna"
+   ],
+   "weapons": [
+    21010114
+   ]
+  },
+  "obtain": [
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 601201,
+    "text": {
+     "en": "Tacet Discords born from war",
+     "zh-tw": "因戰爭生成的殘象掉落",
+     "zh-cn": "因战争生成的残象掉落",
+     "ja": "戦争が生み出した残像のドロップ",
+     "ko": "전쟁으로 인해 생성된 잔상 드랍"
+    },
+    "kind": "drop"
+   },
+   {
+    "id": 303007,
+    "text": {
+     "en": "Forgery Challenge",
+     "zh-tw": "凝素領域獲得",
+     "zh-cn": "凝素领域获得",
+     "ja": "凝素領域で獲得可能",
+     "ko": "응소의 영역에서 획득"
+    },
+    "kind": "place",
+    "evidence": "launch client"
+   }
+  ]
+ },
+ {
+  "id": 41100103,
+  "names": {
+   "en": "HF Warborn Core",
+   "zh-tw": "高頻戰源聲核",
+   "zh-cn": "高频战源声核",
+   "ja": "高音・戦源音核",
+   "ko": "고주파수 전투 기원 성핵"
+  },
+  "quality": 4,
+  "group": {
+   "id": 13,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "anna"
+   ],
+   "weapons": [
+    21010114
+   ]
+  },
+  "obtain": [
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 601201,
+    "text": {
+     "en": "Tacet Discords born from war",
+     "zh-tw": "因戰爭生成的殘象掉落",
+     "zh-cn": "因战争生成的残象掉落",
+     "ja": "戦争が生み出した残像のドロップ",
+     "ko": "전쟁으로 인해 생성된 잔상 드랍"
+    },
+    "kind": "drop"
+   }
+  ]
+ },
+ {
+  "id": 41100104,
+  "names": {
+   "en": "FF Warborn Core",
+   "zh-tw": "全頻戰源聲核",
+   "zh-cn": "全频战源声核",
+   "ja": "広域・戦源音核",
+   "ko": "전주파수 전투 기원 성핵"
+  },
+  "quality": 5,
+  "group": {
+   "id": 13,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "anna"
+   ],
+   "weapons": [
+    21010114
+   ]
+  },
+  "obtain": [
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 601201,
+    "text": {
+     "en": "Tacet Discords born from war",
+     "zh-tw": "因戰爭生成的殘象掉落",
+     "zh-cn": "因战争生成的残象掉落",
+     "ja": "戦争が生み出した残像のドロップ",
+     "ko": "전쟁으로 인해 생성된 잔상 드랍"
+    },
+    "kind": "drop"
+   }
+  ]
+ },
+ {
+  "id": 41100111,
+  "names": {
+   "en": "LF Storm Core",
+   "zh-tw": "低頻暴雨聲核",
+   "zh-cn": "低频暴雨声核",
+   "ja": "低音・豪雨音核",
+   "ko": "저주파수 폭우 성핵"
+  },
+  "quality": 2,
+  "group": {
+   "id": 13,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ],
+   "weapons": []
+  },
+  "obtain": [
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 601202,
+    "text": {
+     "en": "Outlaws and Tacet Discords in the Storm Season",
+     "zh-tw": "暴雨季殘象與無法者掉落",
+     "zh-cn": "暴雨季残象与无法者掉落",
+     "ja": "豪雨期残像・アウトローのドロップ",
+     "ko": "폭우철 잔상과 무법자 드랍"
+    },
+    "kind": "drop"
+   },
+   {
+    "id": 502001,
+    "text": {
+     "en": "Item Exchange",
+     "zh-tw": "海市兌換",
+     "zh-cn": "海市兑换",
+     "ja": "海市交換所で交換",
+     "ko": "바다 교환소"
+    },
+    "kind": "exchange"
+   },
+   {
+    "id": 303007,
+    "text": {
+     "en": "Forgery Challenge",
+     "zh-tw": "凝素領域獲得",
+     "zh-cn": "凝素领域获得",
+     "ja": "凝素領域で獲得可能",
+     "ko": "응소의 영역에서 획득"
+    },
+    "kind": "place",
+    "evidence": "launch client"
+   }
+  ]
+ },
+ {
+  "id": 41100112,
+  "names": {
+   "en": "MF Storm Core",
+   "zh-tw": "中頻暴雨聲核",
+   "zh-cn": "中频暴雨声核",
+   "ja": "中音・豪雨音核",
+   "ko": "중주파수 폭우 성핵"
+  },
+  "quality": 3,
+  "group": {
+   "id": 13,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ],
+   "weapons": []
+  },
+  "obtain": [
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 601202,
+    "text": {
+     "en": "Outlaws and Tacet Discords in the Storm Season",
+     "zh-tw": "暴雨季殘象與無法者掉落",
+     "zh-cn": "暴雨季残象与无法者掉落",
+     "ja": "豪雨期残像・アウトローのドロップ",
+     "ko": "폭우철 잔상과 무법자 드랍"
+    },
+    "kind": "drop"
+   },
+   {
+    "id": 303007,
+    "text": {
+     "en": "Forgery Challenge",
+     "zh-tw": "凝素領域獲得",
+     "zh-cn": "凝素领域获得",
+     "ja": "凝素領域で獲得可能",
+     "ko": "응소의 영역에서 획득"
+    },
+    "kind": "place",
+    "evidence": "launch client"
+   }
+  ]
+ },
+ {
+  "id": 41100113,
+  "names": {
+   "en": "HF Storm Core",
+   "zh-tw": "高頻暴雨聲核",
+   "zh-cn": "高频暴雨声核",
+   "ja": "高音・豪雨音核",
+   "ko": "고주파수 폭우 성핵"
+  },
+  "quality": 4,
+  "group": {
+   "id": 13,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ],
+   "weapons": []
+  },
+  "obtain": [
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 601202,
+    "text": {
+     "en": "Outlaws and Tacet Discords in the Storm Season",
+     "zh-tw": "暴雨季殘象與無法者掉落",
+     "zh-cn": "暴雨季残象与无法者掉落",
+     "ja": "豪雨期残像・アウトローのドロップ",
+     "ko": "폭우철 잔상과 무법자 드랍"
+    },
+    "kind": "drop"
+   }
+  ]
+ },
+ {
+  "id": 41100114,
+  "names": {
+   "en": "FF Storm Core",
+   "zh-tw": "全頻暴雨聲核",
+   "zh-cn": "全频暴雨声核",
+   "ja": "広域・豪雨音核",
+   "ko": "전주파수 폭우 성핵"
+  },
+  "quality": 5,
+  "group": {
+   "id": 13,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ],
+   "weapons": []
+  },
+  "obtain": [
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 601202,
+    "text": {
+     "en": "Outlaws and Tacet Discords in the Storm Season",
+     "zh-tw": "暴雨季殘象與無法者掉落",
+     "zh-cn": "暴雨季残象与无法者掉落",
+     "ja": "豪雨期残像・アウトローのドロップ",
+     "ko": "폭우철 잔상과 무법자 드랍"
+    },
+    "kind": "drop"
+   }
+  ]
+ },
+ {
+  "id": 41100121,
+  "names": {
+   "en": "LF Artificial Core",
+   "zh-tw": "低頻人造聲核",
+   "zh-cn": "低频人造声核",
+   "ja": "低音・人造音核",
+   "ko": "저주파수 인공 성핵"
+  },
+  "quality": 2,
+  "group": {
+   "id": 13,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [],
+   "weapons": [
+    21030086,
+    21050126
+   ]
+  },
+  "obtain": [
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 601203,
+    "text": {
+     "en": "Synthetic Tacet Discords",
+     "zh-tw": "人造殘象掉落",
+     "zh-cn": "人造残象掉落",
+     "ja": "人造残像のドロップ",
+     "ko": "인공 잔상 드랍"
+    },
+    "kind": "drop"
+   },
+   {
+    "id": 502001,
+    "text": {
+     "en": "Item Exchange",
+     "zh-tw": "海市兌換",
+     "zh-cn": "海市兑换",
+     "ja": "海市交換所で交換",
+     "ko": "바다 교환소"
+    },
+    "kind": "exchange"
+   },
+   {
+    "id": 303007,
+    "text": {
+     "en": "Forgery Challenge",
+     "zh-tw": "凝素領域獲得",
+     "zh-cn": "凝素领域获得",
+     "ja": "凝素領域で獲得可能",
+     "ko": "응소의 영역에서 획득"
+    },
+    "kind": "place",
+    "evidence": "launch client"
+   }
+  ]
+ },
+ {
+  "id": 41100122,
+  "names": {
+   "en": "MF Artificial Core",
+   "zh-tw": "中頻人造聲核",
+   "zh-cn": "中频人造声核",
+   "ja": "中音・人造音核",
+   "ko": "중주파수 인공 성핵"
+  },
+  "quality": 3,
+  "group": {
+   "id": 13,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [],
+   "weapons": [
+    21030086,
+    21050126
+   ]
+  },
+  "obtain": [
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 601203,
+    "text": {
+     "en": "Synthetic Tacet Discords",
+     "zh-tw": "人造殘象掉落",
+     "zh-cn": "人造残象掉落",
+     "ja": "人造残像のドロップ",
+     "ko": "인공 잔상 드랍"
+    },
+    "kind": "drop"
+   },
+   {
+    "id": 303007,
+    "text": {
+     "en": "Forgery Challenge",
+     "zh-tw": "凝素領域獲得",
+     "zh-cn": "凝素领域获得",
+     "ja": "凝素領域で獲得可能",
+     "ko": "응소의 영역에서 획득"
+    },
+    "kind": "place",
+    "evidence": "launch client"
+   }
+  ]
+ },
+ {
+  "id": 41100123,
+  "names": {
+   "en": "HF Artificial Core",
+   "zh-tw": "高頻人造聲核",
+   "zh-cn": "高频人造声核",
+   "ja": "高音・人造音核",
+   "ko": "고주파수 인공 성핵"
+  },
+  "quality": 4,
+  "group": {
+   "id": 13,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [],
+   "weapons": [
+    21030086,
+    21050126
+   ]
+  },
+  "obtain": [
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 601203,
+    "text": {
+     "en": "Synthetic Tacet Discords",
+     "zh-tw": "人造殘象掉落",
+     "zh-cn": "人造残象掉落",
+     "ja": "人造残像のドロップ",
+     "ko": "인공 잔상 드랍"
+    },
+    "kind": "drop"
+   }
+  ]
+ },
+ {
+  "id": 41100124,
+  "names": {
+   "en": "FF Artificial Core",
+   "zh-tw": "全頻人造聲核",
+   "zh-cn": "全频人造声核",
+   "ja": "広域・人造音核",
+   "ko": "전주파수 인공 성핵"
+  },
+  "quality": 5,
+  "group": {
+   "id": 13,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [],
+   "weapons": [
+    21030086,
+    21050126
+   ]
+  },
+  "obtain": [
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   },
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 601203,
+    "text": {
+     "en": "Synthetic Tacet Discords",
+     "zh-tw": "人造殘象掉落",
+     "zh-cn": "人造残象掉落",
+     "ja": "人造残像のドロップ",
+     "ko": "인공 잔상 드랍"
     },
     "kind": "drop"
    }
@@ -5620,6 +6729,132 @@
     },
     "kind": "boss",
     "enemy": 340000330
+   }
+  ]
+ },
+ {
+  "id": 41400364,
+  "names": {
+   "en": "Cagebreaker's Slough",
+   "zh-tw": "掙開牢籠的鱗蛻",
+   "zh-cn": "挣开牢笼的鳞蜕",
+   "ja": "檻を破りし鱗殻",
+   "ko": "우리를 부순 허물"
+  },
+  "quality": 4,
+  "group": {
+   "id": 7,
+   "names": {
+    "en": "Resonator Ascension Material",
+    "zh-tw": "共鳴者突破材料",
+    "zh-cn": "共鸣者突破材料",
+    "ja": "共鳴者突破素材",
+    "ko": "공명자 돌파 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "anna"
+   ],
+   "weapons": []
+  },
+  "obtain": [
+   {
+    "id": 242000,
+    "text": {
+     "en": "Ceto the Lost Beast",
+     "zh-tw": "迷惘之獸·刻托挑戰獲得",
+     "zh-cn": "迷惘之兽·刻托挑战获得",
+     "ja": "惑いし獣・ケートーの挑戦で獲得",
+     "ko": "헤매는 야수 · 케토 도전에서 획득"
+    },
+    "kind": "boss",
+    "enemy": 340000340
+   }
+  ]
+ },
+ {
+  "id": 41400374,
+  "names": {
+   "en": "Silent Iron Heart",
+   "zh-tw": "緘默的鐵心",
+   "zh-cn": "缄默的铁心",
+   "ja": "黙する鉄の心",
+   "ko": "침묵하는 철의 심장"
+  },
+  "quality": 4,
+  "group": {
+   "id": 7,
+   "names": {
+    "en": "Resonator Ascension Material",
+    "zh-tw": "共鳴者突破材料",
+    "zh-cn": "共鸣者突破材料",
+    "ja": "共鳴者突破素材",
+    "ko": "공명자 돌파 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ],
+   "weapons": []
+  },
+  "obtain": [
+   {
+    "id": 241000,
+    "text": {
+     "en": "Procession of Regrets: Polemos",
+     "zh-tw": "遺恨的葬列·波萊莫斯挑戰獲得",
+     "zh-cn": "遗恨的葬列·波莱莫斯挑战获得",
+     "ja": "悔恨の葬列・ポレモス挑戦で獲得",
+     "ko": "후회의 장송 행렬 · 폴레모스 도전에서 획득"
+    },
+    "kind": "boss",
+    "enemy": 340000350
+   }
+  ]
+ },
+ {
+  "id": 41400384,
+  "names": {
+   "en": "To Tomorrow",
+   "zh-tw": "敬明日",
+   "zh-cn": "敬明日",
+   "ja": "明日に祝杯を",
+   "ko": "내일을 위하여"
+  },
+  "quality": 4,
+  "group": {
+   "id": 8,
+   "names": {
+    "en": "Skill Upgrade Material",
+    "zh-tw": "技能升級材料",
+    "zh-cn": "技能升级材料",
+    "ja": "スキルレベルアップ素材",
+    "ko": "스킬 업그레이드 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "anna",
+    "lucielle"
+   ],
+   "weapons": []
+  },
+  "obtain": [
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
    }
   ]
  },
@@ -8459,6 +9694,134 @@
   "usedBy": {
    "resonators": [
     "lily"
+   ],
+   "weapons": []
+  },
+  "obtain": [
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   },
+   {
+    "id": 840001,
+    "text": {
+     "en": "Collection Spots",
+     "zh-tw": "富集區採集獲得",
+     "zh-cn": "富集区采集获得",
+     "ja": "群生地での採集で獲得",
+     "ko": "군생지 채집 획득"
+    },
+    "kind": "enrichment"
+   },
+   {
+    "id": 402001,
+    "text": {
+     "en": "Overworld Collection",
+     "zh-tw": "野外採集獲得",
+     "zh-cn": "野外采集获得",
+     "ja": "野外採取で獲得",
+     "ko": "야외 채집 획득"
+    },
+    "kind": "place",
+    "evidence": "launch client"
+   }
+  ]
+ },
+ {
+  "id": 42601660,
+  "names": {
+   "en": "\"Blood and Marrow\"",
+   "zh-tw": "「血與髓」",
+   "zh-cn": "“血与髓”",
+   "ja": "「ブラッド・マロウ」",
+   "ko": "「블러드 앤 매로우」"
+  },
+  "quality": 1,
+  "group": {
+   "id": 45,
+   "names": {
+    "en": "Ascension Material",
+    "zh-tw": "突破材料",
+    "zh-cn": "突破材料",
+    "ja": "突破素材",
+    "ko": "돌파 재료"
+   }
+  },
+  "sort": 0,
+  "usedBy": {
+   "resonators": [
+    "anna"
+   ],
+   "weapons": []
+  },
+  "obtain": [
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   },
+   {
+    "id": 840001,
+    "text": {
+     "en": "Collection Spots",
+     "zh-tw": "富集區採集獲得",
+     "zh-cn": "富集区采集获得",
+     "ja": "群生地での採集で獲得",
+     "ko": "군생지 채집 획득"
+    },
+    "kind": "enrichment"
+   },
+   {
+    "id": 402001,
+    "text": {
+     "en": "Overworld Collection",
+     "zh-tw": "野外採集獲得",
+     "zh-cn": "野外采集获得",
+     "ja": "野外採取で獲得",
+     "ko": "야외 채집 획득"
+    },
+    "kind": "place",
+    "evidence": "launch client"
+   }
+  ]
+ },
+ {
+  "id": 42601670,
+  "names": {
+   "en": "\"Lucky Gold\"",
+   "zh-tw": "「好運金」",
+   "zh-cn": "“好运金”",
+   "ja": "「ラッキーゴールド」",
+   "ko": "「럭키 골드」"
+  },
+  "quality": 1,
+  "group": {
+   "id": 45,
+   "names": {
+    "en": "Ascension Material",
+    "zh-tw": "突破材料",
+    "zh-cn": "突破材料",
+    "ja": "突破素材",
+    "ko": "돌파 재료"
+   }
+  },
+  "sort": 0,
+  "usedBy": {
+   "resonators": [
+    "lucielle"
    ],
    "weapons": []
   },
@@ -11971,6 +13334,745 @@
     21040045,
     21040056,
     21040066
+   ]
+  },
+  "obtain": [
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   }
+  ]
+ },
+ {
+  "id": 43022021,
+  "names": {
+   "en": "Fractured Shell",
+   "zh-tw": "缺損殼體",
+   "zh-cn": "缺损壳体",
+   "ja": "欠けた殻",
+   "ko": "파손된 껍질"
+  },
+  "quality": 2,
+  "group": {
+   "id": 42,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ],
+   "weapons": [
+    21030086
+   ]
+  },
+  "obtain": [
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   }
+  ]
+ },
+ {
+  "id": 43022022,
+  "names": {
+   "en": "Aftertune Shell",
+   "zh-tw": "餘音殼體",
+   "zh-cn": "余音壳体",
+   "ja": "余韻の殻",
+   "ko": "여음의 껍질"
+  },
+  "quality": 3,
+  "group": {
+   "id": 42,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ],
+   "weapons": [
+    21030086
+   ]
+  },
+  "obtain": [
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   }
+  ]
+ },
+ {
+  "id": 43022023,
+  "names": {
+   "en": "Remnant Shell",
+   "zh-tw": "殘響殼體",
+   "zh-cn": "残响壳体",
+   "ja": "残響の殻",
+   "ko": "잔향의 껍질"
+  },
+  "quality": 4,
+  "group": {
+   "id": 42,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ],
+   "weapons": [
+    21030086
+   ]
+  },
+  "obtain": [
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   }
+  ]
+ },
+ {
+  "id": 43022024,
+  "names": {
+   "en": "Reverb Shell",
+   "zh-tw": "回音殼體",
+   "zh-cn": "回音壳体",
+   "ja": "反響の殻",
+   "ko": "울림의 껍질"
+  },
+  "quality": 5,
+  "group": {
+   "id": 42,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "lucielle"
+   ],
+   "weapons": [
+    21030086
+   ]
+  },
+  "obtain": [
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   }
+  ]
+ },
+ {
+  "id": 43022031,
+  "names": {
+   "en": "Rain-Etched Stone",
+   "zh-tw": "雨滴蝕岩",
+   "zh-cn": "雨滴蚀岩",
+   "ja": "雨滴の浸食",
+   "ko": "빗방울 침식암"
+  },
+  "quality": 2,
+  "group": {
+   "id": 42,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "anna"
+   ],
+   "weapons": [
+    21050126
+   ]
+  },
+  "obtain": [
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   }
+  ]
+ },
+ {
+  "id": 43022032,
+  "names": {
+   "en": "Drizzle-Etched Stone",
+   "zh-tw": "細雨蝕岩",
+   "zh-cn": "细雨蚀岩",
+   "ja": "小雨の浸食",
+   "ko": "가랑비 침식암"
+  },
+  "quality": 3,
+  "group": {
+   "id": 42,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "anna"
+   ],
+   "weapons": [
+    21050126
+   ]
+  },
+  "obtain": [
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   }
+  ]
+ },
+ {
+  "id": 43022033,
+  "names": {
+   "en": "Shower-Etched Stone",
+   "zh-tw": "陣雨蝕岩",
+   "zh-cn": "阵雨蚀岩",
+   "ja": "驟雨の浸食",
+   "ko": "소나기 침식암"
+  },
+  "quality": 4,
+  "group": {
+   "id": 42,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "anna"
+   ],
+   "weapons": [
+    21050126
+   ]
+  },
+  "obtain": [
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   }
+  ]
+ },
+ {
+  "id": 43022034,
+  "names": {
+   "en": "Storm-Etched Stone",
+   "zh-tw": "暴雨蝕岩",
+   "zh-cn": "暴雨蚀岩",
+   "ja": "豪雨の浸食",
+   "ko": "폭우 침식암"
+  },
+  "quality": 5,
+  "group": {
+   "id": 42,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [
+    "anna"
+   ],
+   "weapons": [
+    21050126
+   ]
+  },
+  "obtain": [
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   }
+  ]
+ },
+ {
+  "id": 43022041,
+  "names": {
+   "en": "Quivering Feather",
+   "zh-tw": "微顫的片羽",
+   "zh-cn": "微颤的片羽",
+   "ja": "震える片羽",
+   "ko": "떨리는 깃털 조각"
+  },
+  "quality": 2,
+  "group": {
+   "id": 42,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [],
+   "weapons": [
+    21010114
+   ]
+  },
+  "obtain": [
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   }
+  ]
+ },
+ {
+  "id": 43022042,
+  "names": {
+   "en": "Tattered Wing",
+   "zh-tw": "殘存的片翼",
+   "zh-cn": "残存的片翼",
+   "ja": "傷ついた片翼",
+   "ko": "남겨진 날개 조각"
+  },
+  "quality": 3,
+  "group": {
+   "id": 42,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [],
+   "weapons": [
+    21010114
+   ]
+  },
+  "obtain": [
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   }
+  ]
+ },
+ {
+  "id": 43022043,
+  "names": {
+   "en": "Encroaching Plumes",
+   "zh-tw": "蔓延的羽簇",
+   "zh-cn": "蔓延的羽簇",
+   "ja": "はびこる羽根",
+   "ko": "퍼지는 깃털"
+  },
+  "quality": 4,
+  "group": {
+   "id": 42,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [],
+   "weapons": [
+    21010114
+   ]
+  },
+  "obtain": [
+   {
+    "id": 854001,
+    "text": {
+     "en": "Synthesis - Purification",
+     "zh-tw": "合成-純化",
+     "zh-cn": "合成-纯化",
+     "ja": "合成-精錬",
+     "ko": "합성 - 정제"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 854002,
+    "text": {
+     "en": "Synthesis - Conversion",
+     "zh-tw": "合成-置換",
+     "zh-cn": "合成-置换",
+     "ja": "合成-置換",
+     "ko": "합성 - 교체"
+    },
+    "kind": "synthesis"
+   },
+   {
+    "id": 503013,
+    "text": {
+     "en": "Supply Pack",
+     "zh-tw": "開啟物資箱獲得",
+     "zh-cn": "开启物资箱获得",
+     "ja": "補給パックから獲得",
+     "ko": "물자 상자 오픈으로 획득"
+    },
+    "kind": "chest"
+   }
+  ]
+ },
+ {
+  "id": 43022044,
+  "names": {
+   "en": "Blighted Bonewings",
+   "zh-tw": "孽生的骸翼",
+   "zh-cn": "孽生的骸翼",
+   "ja": "禍々しい骸翼",
+   "ko": "어둠의 날개"
+  },
+  "quality": 5,
+  "group": {
+   "id": 42,
+   "names": {
+    "en": "Weapon and Skill Material",
+    "zh-tw": "武器與技能素材",
+    "zh-cn": "武器与技能素材",
+    "ja": "武器・スキル素材",
+    "ko": "무기 및 스킬 재료"
+   }
+  },
+  "sort": 5,
+  "usedBy": {
+   "resonators": [],
+   "weapons": [
+    21010114
    ]
   },
   "obtain": [

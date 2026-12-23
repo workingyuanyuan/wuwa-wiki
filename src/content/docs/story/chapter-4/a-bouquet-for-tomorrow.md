@@ -1,7 +1,7 @@
 ---
 title: "A Bouquet for Tomorrow"
 description: "A Bouquet for Tomorrow is Main Quest Chapter IV Act V, with 2 quests, added in Version 3.8."
-appliesTo: "Wuthering Waves global service, version 3.8; story text from the game client 3.8.0 (resources 3.8.9), in the order of the in-game story review"
+appliesTo: "Wuthering Waves global service, version 4.0; story text from the game client 4.0.0 (resources 4.0.8), in the order of the in-game story review"
 caveat: "The player names the Rover; the lines write the name as Rover; some lines differ for a female and a male Rover."
 lastVerified: 2026-12-08
 effectiveDate: 2026-11-12
@@ -16,10 +16,10 @@ aliases:
 sources:
   - title: "Version 3.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "3.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
   - title: "3.8 版本更新说明"
@@ -35,7 +35,7 @@ sources:
 | Chapter | Rebirth From the Depths |
 | Act | Chapter IV Act V |
 | Quests | [A Bouquet for Tomorrow](/story/chapter-4/a-bouquet-for-tomorrow/#a-bouquet-for-tomorrow), [A Bouquet for Tomorrow](/story/chapter-4/a-bouquet-for-tomorrow/#a-bouquet-for-tomorrow-1) |
-| Speakers | ???, [Yangyang](/resonators/yangyang/), Jedediah, Rover, Shorekeeper, Abby, White Cat, Harsh Voice, Anguished Voice, Numb Voice, Weary Voice, Strange Kid, Liam, Announcement Intercom, [Lily](/resonators/lily/), Frenzied Soldier, Stern Officer, Boisterous Soldier, Pianist, Timid Soldier, Soft-Spoken Soldier, "Lily", Cassandra (Phone Call), Kindly Soldier, Worn-Out Soldier, Desperate Soldier, Charitable Soldier, Witty Soldier, Patient Soldier, Calm Soldier, Drunk Soldier, Strange Tacet Discord, Rover & Lily, Grimm (Inner Voice), Grimm, Kind Soldier, Aphonic Soldier, Arrogant Officer, Herriman, Paranoid Soldier, Rogett, Paul, Belina, Cassandra, Panicked Soldier, Meta, Passionate Soldier, Lily (Wartime), Black Cat, Arrogant Man, Caustic Man, Aloof Man, Anna, [Lucilla](/resonators/lucilla/) |
+| Speakers | ???, [Yangyang](/resonators/yangyang/), Jedediah, Rover, Shorekeeper, Abby, White Cat, Harsh Voice, Anguished Voice, Numb Voice, Weary Voice, Strange Kid, Liam, Announcement Intercom, [Lily](/resonators/lily/), Frenzied Soldier, Stern Officer, Boisterous Soldier, Pianist, Timid Soldier, Soft-Spoken Soldier, "Lily", Cassandra (Phone Call), Kindly Soldier, Worn-Out Soldier, Desperate Soldier, Charitable Soldier, Witty Soldier, Patient Soldier, Calm Soldier, Drunk Soldier, Strange Tacet Discord, Rover & Lily, Grimm (Inner Voice), Grimm, Kind Soldier, Aphonic Soldier, Arrogant Officer, Herriman, Paranoid Soldier, Rogett, Paul, Belina, Cassandra, Panicked Soldier, Meta, Passionate Soldier, Lily (Wartime), Black Cat, Arrogant Man, Caustic Man, Aloof Man, [Anna](/resonators/anna/), [Lucilla](/resonators/lucilla/) |
 | Version added | [3.8](/versions/3-8/) (2026-11-12) |
 | Previous act | [Simulacrum of the Heart](/story/chapter-4/simulacrum-of-the-heart/) |
 
@@ -1751,13 +1751,13 @@ Cutscene
 >
 > "Somehow, I've come to accept the help of that living soul."
 >
-> He's growing accustomed to life on the train...
+> *If the Rover is male:* He's growing accustomed to life on the train...
 >
-> She's growing accustomed to life on the train...
+> *If the Rover is female:* She's growing accustomed to life on the train...
 >
-> And putting his kindness to work.
+> *If the Rover is male:* And putting his kindness to work.
 >
-> And putting her kindness to work.
+> *If the Rover is female:* And putting her kindness to work.
 >
 > Day 15 in the Somnoire.
 >

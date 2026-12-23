@@ -1,7 +1,7 @@
 ---
 title: "Pistols"
-description: "The Pistols weapon type has 23 weapons, 9 of them five-star."
-appliesTo: "Wuthering Waves global service, version 3.8; stats and effect text from the game client 3.8.0 (resources 3.8.9)"
+description: "The Pistols weapon type has 24 weapons, 10 of them five-star."
+appliesTo: "Wuthering Waves global service, version 4.0; stats and effect text from the game client 4.0.0 (resources 4.0.8)"
 caveat: "Stats are shown as the game displays them: flat values rounded down, percentages cut to one decimal."
 lastVerified: 2026-12-08
 aliases:
@@ -28,10 +28,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/4819
   - title: "Version 3.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.3 版本更新說明"
@@ -50,6 +52,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4788
   - title: "3.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "2.0 版本更新说明"
@@ -66,6 +70,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/4826
   - title: "3.8 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5779
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.3アップデート内容"
@@ -84,6 +90,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4821
   - title: "バージョン3.8アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.3 버전 업데이트 내용"
@@ -102,6 +110,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
   - title: "3.8 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 ## 5-Star
@@ -117,6 +127,7 @@ sources:
 | Spectral Trigger | 47 → 587 | Crit. DMG | 10.8% → 48.6% | 3.4 |
 | Skull Thrasher | 40 → 500 | Crit. DMG | 16.0% → 72.0% | 3.4 |
 | Lullaby | 33 → 412 | Energy Regen | 17.1% → 77.0% | 3.8 |
+| Meow | 33 → 412 | Energy Regen | 17.1% → 77.0% | 4.0 |
 
 ### Static Mist
 
@@ -207,6 +218,16 @@ Dreamland Solace, Syntonize Rank 1:
 Syntonize Rank 5:
 
 > Increases Max HP by 24%. Casting Resonance Liberation restores 16 points of Concerto Energy, triggered once every 20s. All Resonators in the team gain Soothed Soul for 30s when the wielder provides healing with Heavy Attack. When Soothed Soul is active, if a Resonator in the team gains Unison or triggers Unison Response, that Resonator gains 32% ATK increase for 30s. This effect is removed when Soothed Soul ends. When the wielder provides healing with Heavy Attack, the active Resonator also gains 48% Echo Skill DMG Bonus for 30s. Effects of the same name do not stack.
+
+### Meow
+
+Old Dreams, New Light, Syntonize Rank 1:
+
+> Max HP is increased by 12%. Casting Resonance Liberation restores 8 points of Concerto Energy for the wielder, triggered once every 20s. Each time the wielder loses HP equal to at least 10% of their Max HP through their own skills or effects, they gain 1 stack of Final Blaze for 10s, stacking up to 3 times. At 3 stacks of Final Blaze, consume all stacks of Final Blaze to increase the ATK of all nearby Resonators in the team by 20% for 30s. Effects of the same name do not stack.
+
+Syntonize Rank 5:
+
+> Max HP is increased by 24%. Casting Resonance Liberation restores 16 points of Concerto Energy for the wielder, triggered once every 20s. Each time the wielder loses HP equal to at least 10% of their Max HP through their own skills or effects, they gain 1 stack of Final Blaze for 10s, stacking up to 3 times. At 3 stacks of Final Blaze, consume all stacks of Final Blaze to increase the ATK of all nearby Resonators in the team by 40% for 30s. Effects of the same name do not stack.
 
 ## 4-Star
 

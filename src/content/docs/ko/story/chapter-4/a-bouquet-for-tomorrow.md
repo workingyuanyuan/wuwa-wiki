@@ -1,7 +1,7 @@
 ---
 title: "내일에 부치는 꽃다발"
 description: "내일에 부치는 꽃다발은 조수 임무 제4장 · 제5막에 해당하며, 임무 2개로 이루어져 있고 3.8 버전에 추가되었다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스토리 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이며 게임 내 스토리 회상 순서를 따른다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 스토리 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이며 게임 내 스토리 회상 순서를 따른다"
 caveat: "방랑자의 이름은 플레이어가 정하며, 대사에서는 「방랑자」로 쓴다. 일부 대사는 방랑자의 성별에 따라 다르다."
 lastVerified: 2026-12-08
 effectiveDate: 2026-11-12
@@ -16,10 +16,10 @@ aliases:
 sources:
   - title: "Version 3.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "3.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
   - title: "3.8 版本更新说明"
@@ -35,7 +35,7 @@ sources:
 | 장 | 새로운 탄생, 심연에서 깨어나 |
 | 막 | 제4장 · 제5막 |
 | 임무 | [내일에 부치는 꽃다발](/ko/story/chapter-4/a-bouquet-for-tomorrow/#내일에-부치는-꽃다발), [내일에 부치는 꽃다발](/ko/story/chapter-4/a-bouquet-for-tomorrow/#내일에-부치는-꽃다발-1) |
-| 화자 | ???, [양양](/ko/resonators/yangyang/), 제더다이아, 방랑자, 파수인 (통신 중), 아브, 흰 고양이, 엄한 목소리, 고통스러운 목소리, 무감각한 목소리, 담담한 목소리, 이상한 아이, 리암, 열차 안내 방송, [릴리](/ko/resonators/lily/), 광기에 빠진 전사, 엄숙한 장교, 호방한 전사, 피아니스트, 겁이 많은 전사, 상냥한 전사, 「릴리」, 카산드라 (전화기 너머), 친절한 전사, 지친 전사, 절망에 빠진 전사, 너그러운 전사, 눈치 빠른 전사, 인내심 있는 전사, 침착한 전사, 술에 취한 전사, 이상한 잔상, 방랑자&릴리, 그림 (내면의 소리), 그림, 다정한 전사, 말을 못하는 전사, 오만한 장교, 헤리맨, 이성을 잃은 전사, 로제트, 파울, 벨라이나, 카산드라, 당황한 전사, 「메타」, 열정적인 전사, 전쟁 속의 릴리, 검은 고양이, 오만한 남자, 까다로운 남자, 차가운 남자, 안나, [루실라](/ko/resonators/lucilla/) |
+| 화자 | ???, [양양](/ko/resonators/yangyang/), 제더다이아, 방랑자, 파수인 (통신 중), 아브, 흰 고양이, 엄한 목소리, 고통스러운 목소리, 무감각한 목소리, 담담한 목소리, 이상한 아이, 리암, 열차 안내 방송, [릴리](/ko/resonators/lily/), 광기에 빠진 전사, 엄숙한 장교, 호방한 전사, 피아니스트, 겁이 많은 전사, 상냥한 전사, 「릴리」, 카산드라 (전화기 너머), 친절한 전사, 지친 전사, 절망에 빠진 전사, 너그러운 전사, 눈치 빠른 전사, 인내심 있는 전사, 침착한 전사, 술에 취한 전사, 이상한 잔상, 방랑자&릴리, 그림 (내면의 소리), 그림, 다정한 전사, 말을 못하는 전사, 오만한 장교, 헤리맨, 이성을 잃은 전사, 로제트, 파울, 벨라이나, 카산드라, 당황한 전사, 「메타」, 열정적인 전사, 전쟁 속의 릴리, 검은 고양이, 오만한 남자, 까다로운 남자, 차가운 남자, [안나](/ko/resonators/anna/), [루실라](/ko/resonators/lucilla/) |
 | 추가 버전 | [3.8](/ko/versions/3-8/) (2026-11-12) |
 | 이전 막 | [몽주의 궤적, 마음이 그리는 대로](/ko/story/chapter-4/simulacrum-of-the-heart/) |
 

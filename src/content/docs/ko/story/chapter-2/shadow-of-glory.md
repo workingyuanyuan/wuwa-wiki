@@ -1,7 +1,7 @@
 ---
 title: "영광 속 그림자"
 description: "영광 속 그림자는 조수 임무 제2장 · 제5막에 해당하며, 임무 2개로 이루어져 있고 2.4 버전에 추가되었다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스토리 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이며 게임 내 스토리 회상 순서를 따른다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 스토리 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이며 게임 내 스토리 회상 순서를 따른다"
 caveat: "방랑자의 이름은 플레이어가 정하며, 대사에서는 「방랑자」로 쓴다. 일부 대사는 방랑자의 성별에 따라 다르다."
 lastVerified: 2026-12-08
 effectiveDate: 2025-06-12
@@ -18,10 +18,10 @@ aliases:
 sources:
   - title: "Version 2.4 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/2801
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "2.4 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2794
   - title: "2.4 版本更新说明"
@@ -37,7 +37,7 @@ sources:
 | 장 | 신이 침묵할지라도 |
 | 막 | 제2장 · 제5막 |
 | 임무 | [영광 속 그림자](/ko/story/chapter-2/shadow-of-glory/#영광-속-그림자), [영광 속 그림자](/ko/story/chapter-2/shadow-of-glory/#영광-속-그림자-1) |
-| 화자 | 방랑자, 아브, [칸타렐라](/ko/resonators/cantarella/), [카르티시아](/ko/resonators/cartethyia/), 흥분한 관객, 신중한 관객, 바쁜 일곱 언덕 주민, ??, [복링](/ko/resonators/buling/), 온화한 일곱 언덕 주민, 나이 많은 일곱 언덕 주민, 에밀리오, [루파](/ko/resonators/lupa/), 보에티아, 헤르밀리아, 간절히 기대하는 관객, 당황한 관객, 예민한 관객, 카터, 발리우스, 속삭이는 관객, 근심이 가득한 관객, 멸시하는 관객, 불만스러운 관객, 이름 없는 자, 놀란 일곱 언덕 주민, 소식이 빠른 일곱 언덕 주민, 풀비아, [플로로](/ko/resonators/phrolova/), [아우구스타](/ko/resonators/augusta/), 카이우스, 줄리아, [유노](/ko/resonators/iuno/), 발랄한 관객, 까다로운 기자, 의분에 가득찬 추종자, 생각에 잠긴 시인, 의심하는 관객, 초조한 관객, 불만스러운 검투 교관, 교활한 매니저, 멸시하는 귀족, 영리한 귀족, 미아, 크리스토포로 |
+| 화자 | 방랑자, 아브, [칸타렐라](/ko/resonators/cantarella/), [카르티시아](/ko/resonators/cartethyia/), 흥분한 관객, 신중한 관객, 바쁜 일곱 언덕 주민, ???, [복링](/ko/resonators/buling/), 온화한 일곱 언덕 주민, 나이 많은 일곱 언덕 주민, 에밀리오, [루파](/ko/resonators/lupa/), 보에티아, 헤르밀리아, 간절히 기대하는 관객, 당황한 관객, 예민한 관객, 카터, 발리우스, 속삭이는 관객, 근심이 가득한 관객, 멸시하는 관객, 불만스러운 관객, 이름 없는 자, 놀란 일곱 언덕 주민, 소식이 빠른 일곱 언덕 주민, 풀비아, [플로로](/ko/resonators/phrolova/), [아우구스타](/ko/resonators/augusta/), 카이우스, 줄리아, [유노](/ko/resonators/iuno/), 발랄한 관객, 까다로운 기자, 의분에 가득찬 추종자, 생각에 잠긴 시인, 의심하는 관객, 초조한 관객, 불만스러운 검투 교관, 교활한 매니저, 멸시하는 귀족, 영리한 귀족, 미아, 크리스토포로 |
 | 추가 버전 | [2.4](/ko/versions/2-4/) (2025-06-12) |
 | 이전 막 | [성스러운 자, 거역하는 자, 죽음을 가져오는 자](/ko/story/chapter-2/the-maiden-the-defier-the-death-crier/) |
 | 다음 막 | [불타는 마음](/ko/story/chapter-2/flames-of-heart/) |
@@ -270,7 +270,7 @@ sources:
 >
 > **방랑자**: (일곱 언덕의 도시 근처인 것 같긴 한데... 구체적인 위치는 확인할 수가 없네)
 >
-> **??**: 사장님, 뭘 그렇게 열심히 보고 있어?
+> **???**: 사장님, 뭘 그렇게 열심히 보고 있어?
 >
 > **방랑자**: 당신은...?
 >
@@ -344,21 +344,21 @@ sources:
 >
 > **나이 많은 일곱 언덕 주민**: 아르시노사는... 일곱 언덕의 영광을 영원히 지켜볼 게야
 
-> **??**: 어?
+> **???**: 어?
 >
-> **??**: 제법인데!
+> **???**: 제법인데!
 >
-> **??**: 날 출전하지 못하게 하려고?
+> **???**: 날 출전하지 못하게 하려고?
 >
-> **??**: 조심해
+> **???**: 조심해
 >
-> **??**: 누가 먼저 목을 물어뜯을지는... 모르는 거잖아?
+> **???**: 누가 먼저 목을 물어뜯을지는... 모르는 거잖아?
 
 ### 루파와 팀 구성하기
 
-> **??**: 에밀리오, 당장 이 쓰레기들이랑 같이 내 앞에서 사라져. 아니면 내 손으로 직접 보내줄까?
+> **???**: 에밀리오, 당장 이 쓰레기들이랑 같이 내 앞에서 사라져. 아니면 내 손으로 직접 보내줄까?
 >
-> **??**: 경기 전에도 이런 비열한 짓을 하려다 실패했으면서, 이번엔 상관없는 사람까지 휘말리게 하다니... 부끄럽지도 않아?
+> **???**: 경기 전에도 이런 비열한 짓을 하려다 실패했으면서, 이번엔 상관없는 사람까지 휘말리게 하다니... 부끄럽지도 않아?
 >
 > **에밀리오**: 루파... 너 진짜 독불장군이구나. 정말 안 돌아갈 거야? 곧 결승전이라고!
 >
@@ -626,7 +626,7 @@ sources:
 >
 > **루파**: 그래도 지금은 전보다 많이 좋아진 거야. 지금 장관님이 취임하기 전에는...
 >
-> **??**: 박수갈채가 영원히 함께하길, 루파
+> **???**: 박수갈채가 영원히 함께하길, 루파
 >
 > **루파**: ... 날 기다리던 거야? 카터
 >
@@ -1235,7 +1235,7 @@ sources:
 >
 > **줄리아**: 반면 넌 곧 가문의 지원을 잃게 될 거다. 이런 상황에서 더 절박하게 상대를 물어뜯어야 하는 건 어느 쪽이지?
 >
-> **??**: 흥, 정말 눈 뜨고 못 봐주겠네! 무대에서 날뛰지 마라, 거짓말쟁이!
+> **???**: 흥, 정말 눈 뜨고 못 봐주겠네! 무대에서 날뛰지 마라, 거짓말쟁이!
 
 선택지:
 

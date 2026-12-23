@@ -1,7 +1,7 @@
 ---
 title: "해일급 적"
 description: "해일급 적은 13종이며, 그중 12종이 에코를 드롭한다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 적과 그 속성, 드롭은 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 적과 그 속성, 드롭은 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "속성 열은 적 자신의 속성이며, 저항이 아니다."
 lastVerified: 2026-12-08
 aliases:
@@ -35,10 +35,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
   - title: "Version 3.7 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "《寰宇人類注疏：威脅集錄》——千傀重樓"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5165
   - title: "《寰宇人類註疏：威脅集錄》——天演溯心"

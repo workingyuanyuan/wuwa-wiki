@@ -1,7 +1,7 @@
 ---
 title: "히유키"
 description: "히유키는 직검을 사용하는 5성 응결 공명자로, 3.3 버전에 추가되었다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스킬 텍스트와 수치는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 스킬 텍스트와 수치는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "히유키는 기간이 정해진 픽업 튜닝에서 얻을 수 있으며, 초보자 자유 선택 튜닝에서는 선택할 수 없다."
 lastVerified: 2026-12-08
 effectiveDate: 2026-04-30
@@ -19,10 +19,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/4613
   - title: "Convene notice: Thousand Futures Mirrored in Snow"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/4591
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "3.3 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4601
   - title: "3.3 版本更新说明"
@@ -48,7 +48,7 @@ sources:
 | 무기 | 직검 |
 | 전투 역할 | 메인 딜러, 공명 해방 피해, 서리 |
 | 추가 버전 | [3.3](/ko/versions/3-3/) (2026-04-30) |
-| 획득 방법 | 「Thousand Futures Mirrored in Snow」 튜닝의 5성 픽업 대상(첫 회 2026-04-30부터) |
+| 획득 방법 | 「눈 속에 비친 무수한 미래」 튜닝의 5성 픽업 대상(첫 회 2026-04-30부터) |
 | 생일 | 알 수 없음 |
 | 출생 | 아시노하라 |
 | 세력 | 타오르는 벚꽃의 무녀 |

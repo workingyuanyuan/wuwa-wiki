@@ -1,7 +1,7 @@
 ---
 title: "증폭기"
-description: "증폭기 무기는 28종이며, 그중 5성은 12종이다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 수치와 효과 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+description: "증폭기 무기는 29종이며, 그중 5성은 13종이다."
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 수치와 효과 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "수치는 게임 표시 방식을 따른다. 고정값은 내림이고, 백분율은 소수점 첫째 자리까지만 남긴다."
 lastVerified: 2026-12-08
 aliases:
@@ -36,10 +36,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
   - title: "Version 3.7 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.2 版本更新說明"
@@ -66,6 +68,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
   - title: "3.7 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.2 版本更新说明"
@@ -90,6 +94,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5110
   - title: "3.7 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5569
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.2アップデート内容"
@@ -116,6 +122,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "バージョン3.7アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.2 버전 업데이트 내용"
@@ -142,6 +150,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "3.7 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 ## 5성
@@ -160,6 +170,7 @@ sources:
 | 프리즈 프레임 | 47 → 587 | 크리티컬 | 5.4% → 24.3% | 3.4 |
 | 노을에 깃든 이슬 | 33 → 412 | 공명 효율 | 17.1% → 77.0% | 3.5 |
 | 옥궐에 피는 꽃 | 47 → 587 | 크리티컬 | 5.4% → 24.3% | 3.7 |
+| 악몽의 욕망 | 47 → 587 | 크리티컬 | 5.4% → 24.3% | 4.0 |
 
 ### 파도의 기록
 
@@ -284,6 +295,16 @@ sources:
 공진 5단계:
 
 > 전체 속성 피해 보너스가 24% 증가된다. 전자 효과 추가 후 혹은 합일 대응 시, 공명 스킬 피해가 72% 부스트되고, 공명 스킬 피해는 목표의 24% 전도 피해 저항을 무시하며, 자신이 파티 내 등장 캐릭터일 경우, 일정 범위 내의 목표가 받는 전자 효과 피해가 60% 부스트되고, 30초간 지속되며, 0.1초마다 1회 발생할 수 있다. 같은 이름의 효과는 더 높은 수치의 효과가 적용된다
+
+### 악몽의 욕망
+
+타오르는 욕망의 꽃, 공진 1단계:
+
+> 공격력이 12% 증가된다. 공명 스킬 발동 시, 자신의 일반 공격 피해를 12% 증가시키고, 8초간 지속된다. 목표에게 「조화 유지 · 이탈」 혹은 「조화 파동 · 이탈」 추가 후, 자신의 용융 피해 보너스를 24% 증가시키고, 파티 내 캐릭터가 입히는 피해를 24% 증가시키며, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다
+
+공진 5단계:
+
+> 공격력이 24% 증가된다. 공명 스킬 발동 시, 자신의 일반 공격 피해를 24% 증가시키고, 8초간 지속된다. 목표에게 「조화 유지 · 이탈」 혹은 「조화 파동 · 이탈」 추가 후, 자신의 용융 피해 보너스를 48% 증가시키고, 파티 내 캐릭터가 입히는 피해를 48% 증가시키며, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다
 
 ## 4성
 

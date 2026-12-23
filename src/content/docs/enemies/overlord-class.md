@@ -1,7 +1,7 @@
 ---
 title: "Overlord Class enemies"
-description: "Overlord Class enemies are 32 enemies of Wuthering Waves, each of which drops an Echo."
-appliesTo: "Wuthering Waves global service, version 3.8; enemies, their attributes and drops from the game client 3.8.0 (resources 3.8.9)"
+description: "Overlord Class enemies are 34 enemies of Wuthering Waves, each of which drops an Echo."
+appliesTo: "Wuthering Waves global service, version 4.0; enemies, their attributes and drops from the game client 4.0.0 (resources 4.0.8)"
 caveat: "The attribute column gives each enemy's own attribute, not its resistances."
 lastVerified: 2026-12-08
 aliases:
@@ -39,10 +39,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
   - title: "Version 3.6 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5357
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "《寰宇人類注疏：威脅集錄》——萬囮牢·朽軀"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5166
   - title: "《寰宇人類注疏：威脅集錄》——天傀劫煞"
@@ -71,6 +73,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
   - title: "3.6 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5340
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "2.0 版本更新说明"
@@ -93,6 +97,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5110
   - title: "3.6 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5354
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.3アップデート内容"
@@ -117,6 +123,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "バージョン3.6アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5356
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.3 버전 업데이트 내용"
@@ -141,6 +149,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "3.6 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5358
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | Name | Attribute | Echo dropped | Sonata | Raised resistance (enemy notice) | Challenge materials |
@@ -177,3 +187,5 @@ sources:
 | Nightmare: Adam Smasher | Physical | [Reminiscence - Nightmare: Adam Smasher](/echoes/cost-4/#reminiscence---nightmare-adam-smasher) | [Shadow of Shattered Dreams](/sonatas/#shadow-of-shattered-dreams) | — | [Nightmare Flashdrive](/materials/resonator-ascension-materials/) |
 | Myriad Snare: Rustfire Chassis | Fusion | [Myriad Snare: Rustfire Chassis](/echoes/cost-4/#myriad-snare-rustfire-chassis) | [Heart of Evil's Purge](/sonatas/#heart-of-evils-purge), [Lamp of Nether Road](/sonatas/#lamp-of-nether-road) | Fusion | [Solidarity's Loneflame](/materials/resonator-ascension-materials/) |
 | Calamity Effigy | Aero | [Calamity Effigy](/echoes/cost-4/#calamity-effigy) | [Heart of Evil's Purge](/sonatas/#heart-of-evils-purge), [Lamp of Nether Road](/sonatas/#lamp-of-nether-road) | Aero | [Forged Empyrean's Sigh](/materials/resonator-ascension-materials/) |
+| Ceto | Spectro | [Ceto](/echoes/cost-4/#ceto) | [Vow for Tomorrow](/sonatas/#vow-for-tomorrow) | — | [Cagebreaker's Slough](/materials/resonator-ascension-materials/) |
+| Polemos | Havoc | [Polemos](/echoes/cost-4/#polemos) | [Thorns of Ambition](/sonatas/#thorns-of-ambition) | — | [Silent Iron Heart](/materials/resonator-ascension-materials/) |

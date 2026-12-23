@@ -1,7 +1,7 @@
 ---
 title: "노도급 적"
-description: "노도급 적은 32종이며, 모두 에코를 드롭한다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 적과 그 속성, 드롭은 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+description: "노도급 적은 34종이며, 모두 에코를 드롭한다."
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 적과 그 속성, 드롭은 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "속성 열은 적 자신의 속성이며, 저항이 아니다."
 lastVerified: 2026-12-08
 aliases:
@@ -39,10 +39,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
   - title: "Version 3.6 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5357
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "《寰宇人類注疏：威脅集錄》——萬囮牢·朽軀"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5166
   - title: "《寰宇人類注疏：威脅集錄》——天傀劫煞"
@@ -71,6 +73,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
   - title: "3.6 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5340
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "2.0 版本更新说明"
@@ -93,6 +97,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5110
   - title: "3.6 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5354
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.3アップデート内容"
@@ -117,6 +123,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "バージョン3.6アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5356
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.3 버전 업데이트 내용"
@@ -141,6 +149,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "3.6 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5358
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | 이름 | 속성 | 드롭 에코 | 화음 | 저항 증가(적 공지) | 도전 획득 재료 |
@@ -177,3 +187,5 @@ sources:
 | 악몽 아담 · 스매셔 | 물리 | [공명의 메아리 · 악몽 아담 · 스매셔](/ko/echoes/cost-4/#공명의-메아리--악몽-아담--스매셔) | [꿈을 깨뜨리는 망령의 악몽](/ko/sonatas/#꿈을-깨뜨리는-망령의-악몽) | — | [악몽의 잔재](/ko/materials/resonator-ascension-materials/) |
 | 만와뢰 · 잔해 | 용융 | [만와뢰 · 잔해](/ko/echoes/cost-4/#만와뢰--잔해) | [악을 씻어내는 마음](/ko/sonatas/#악을-씻어내는-마음), [황천길을 밝히는 등불](/ko/sonatas/#황천길을-밝히는-등불) | 용융 | [화염에 새겨진 정의](/ko/materials/resonator-ascension-materials/) |
 | 하늘의 기관 인형 · 겁살 | 기류 | [하늘의 기관 인형 · 겁살](/ko/echoes/cost-4/#하늘의-기관-인형--겁살) | [악을 씻어내는 마음](/ko/sonatas/#악을-씻어내는-마음), [황천길을 밝히는 등불](/ko/sonatas/#황천길을-밝히는-등불) | 기류 | [가짜 선인의 한숨](/ko/materials/resonator-ascension-materials/) |
+| 케토 | 회절 | [케토](/ko/echoes/cost-4/#케토) | [내일을 품은 맹세](/ko/sonatas/#내일을-품은-맹세) | — | [우리를 부순 허물](/ko/materials/resonator-ascension-materials/) |
+| 폴레모스 | 인멸 | [폴레모스](/ko/echoes/cost-4/#폴레모스) | [욕망의 핏빛 가시관](/ko/sonatas/#욕망의-핏빛-가시관) | — | [침묵하는 철의 심장](/ko/materials/resonator-ascension-materials/) |

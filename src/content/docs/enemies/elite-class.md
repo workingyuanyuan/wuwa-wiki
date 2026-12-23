@@ -1,7 +1,7 @@
 ---
 title: "Elite Class enemies"
-description: "Elite Class enemies are 60 enemies of Wuthering Waves; 57 of them drop an Echo."
-appliesTo: "Wuthering Waves global service, version 3.8; enemies, their attributes and drops from the game client 3.8.0 (resources 3.8.9)"
+description: "Elite Class enemies are 70 enemies of Wuthering Waves; 67 of them drop an Echo."
+appliesTo: "Wuthering Waves global service, version 4.0; enemies, their attributes and drops from the game client 4.0.0 (resources 4.0.8)"
 caveat: "The attribute column gives each enemy's own attribute, not its resistances."
 lastVerified: 2026-12-08
 aliases:
@@ -44,10 +44,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
   - title: "Version 3.7 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -78,6 +80,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
   - title: "3.7 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -108,6 +112,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5110
   - title: "3.7 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5569
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -138,6 +144,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "バージョン3.7アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -168,6 +176,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "3.7 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | Name | Attribute | Echo dropped | Sonata |
@@ -232,3 +242,13 @@ sources:
 | Skywatch Lancer | Aero | [Skywatch Lancer](/echoes/cost-3/#skywatch-lancer) | [Flash of Electric Reflection](/sonatas/#flash-of-electric-reflection), [Flower of Tinged Yearning](/sonatas/#flower-of-tinged-yearning) |
 | Formrender | Spectro | [Formrender](/echoes/cost-3/#formrender) | [Heart of Sworn Vigil](/sonatas/#heart-of-sworn-vigil), [Flower of Tinged Yearning](/sonatas/#flower-of-tinged-yearning) |
 | Soulfrayer | Electro | [Soulfrayer](/echoes/cost-3/#soulfrayer) | [Heart of Sworn Vigil](/sonatas/#heart-of-sworn-vigil), [Flash of Electric Reflection](/sonatas/#flash-of-electric-reflection) |
+| Wreckborn Siren | Aero | [Wreckborn Siren](/echoes/cost-3/#wreckborn-siren) | [Thorns of Ambition](/sonatas/#thorns-of-ambition) |
+| Wreckborn Siren: Fractured | Aero | [Wreckborn Siren: Fractured](/echoes/cost-3/#wreckborn-siren-fractured) | [Vow for Tomorrow](/sonatas/#vow-for-tomorrow) |
+| Wreck Shark | Fusion | [Wreck Shark](/echoes/cost-3/#wreck-shark) | [Vow for Tomorrow](/sonatas/#vow-for-tomorrow) |
+| Wreck Shark: Blast | Fusion | [Wreck Shark: Blast](/echoes/cost-3/#wreck-shark-blast) | [Thorns of Ambition](/sonatas/#thorns-of-ambition) |
+| Wreck Shark: Swift | Fusion | [Wreck Shark: Swift](/echoes/cost-3/#wreck-shark-swift) | [Thorns of Ambition](/sonatas/#thorns-of-ambition) |
+| Iron Roar | Spectro | [Iron Roar](/echoes/cost-3/#iron-roar) | [Thorns of Ambition](/sonatas/#thorns-of-ambition) |
+| Iron Roar: Fractured | Spectro | [Iron Roar: Fractured](/echoes/cost-3/#iron-roar-fractured) | [Vow for Tomorrow](/sonatas/#vow-for-tomorrow) |
+| Ibar V2: Laser | Electro | [Ibar V2: Laser](/echoes/cost-3/#ibar-v2-laser) | [Vow for Tomorrow](/sonatas/#vow-for-tomorrow) |
+| Ibar V2: Blast | Electro | [Ibar V2: Blast](/echoes/cost-3/#ibar-v2-blast) | [Thorns of Ambition](/sonatas/#thorns-of-ambition) |
+| Spiny Saucer | Spectro | [Spiny Saucer](/echoes/cost-3/#spiny-saucer) | [Vow for Tomorrow](/sonatas/#vow-for-tomorrow) |

@@ -1,7 +1,7 @@
 ---
 title: "Sonata Effects"
-description: "Wuthering Waves has 37 Sonata sets; 31 of them have a 2-piece and a 5-piece effect."
-appliesTo: "Wuthering Waves global service, version 3.8; stats and effect text from the game client 3.8.0 (resources 3.8.9)"
+description: "Wuthering Waves has 39 Sonata sets; 33 of them have a 2-piece and a 5-piece effect."
+appliesTo: "Wuthering Waves global service, version 4.0; stats and effect text from the game client 4.0.0 (resources 4.0.8)"
 caveat: "Not every set has 2-piece and 5-piece effects: 1 set has a 1-piece effect only, 5 sets have a 3-piece effect only."
 lastVerified: 2026-12-08
 aliases:
@@ -13,10 +13,10 @@ aliases:
   - "Echo sets"
 tableOfContents: false
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## Freezing Frost
@@ -443,3 +443,27 @@ Echoes that carry it: [Reminiscence: Suhsin the Inevitable](/echoes/cost-4/#remi
 > Healing a Resonator in the team increases the ATK of all Resonators in the team by 10% for 30s. Effects of the same name cannot be stacked. While the effect is active, if the Resonator gains Unison or triggers Unison Response, their ATK is further increased by 15%.
 
 Echoes that carry it: [Thousand-Puppet Pavilion](/echoes/cost-4/#thousand-puppet-pavilion), [Skywatch Lancer](/echoes/cost-3/#skywatch-lancer), [Formrender](/echoes/cost-3/#formrender), [Kernel Puppet: Anger](/echoes/cost-1/#kernel-puppet-anger), [Kernel Puppet: Reflection](/echoes/cost-1/#kernel-puppet-reflection), [Kernel Puppet: Grief](/echoes/cost-1/#kernel-puppet-grief), [Kernel Puppet: Fright](/echoes/cost-1/#kernel-puppet-fright)
+
+## Thorns of Ambition
+
+2-piece effect:
+
+> Fusion DMG + 10%
+
+5-piece effect:
+
+> The Resonator gains Truce for 10s when they heal themselves. Inflicting Tune Concord - Shifting on an enemy grants the Resonator Compulsion for 10s. When the Resonator has both Truce and Compulsion, casting Outro Skill removes both Truce and Compulsion and increases the ATK of the incoming Resonator switched in with an Intro Skill by 40% for 15s or until they are switched out.
+
+Echoes that carry it: [Polemos](/echoes/cost-4/#polemos), [Wreckborn Siren](/echoes/cost-3/#wreckborn-siren), [Wreck Shark: Blast](/echoes/cost-3/#wreck-shark-blast), [Wreck Shark: Swift](/echoes/cost-3/#wreck-shark-swift), [Iron Roar](/echoes/cost-3/#iron-roar), [Ibar V2: Blast](/echoes/cost-3/#ibar-v2-blast), [Mirabelle MBD-01](/echoes/cost-1/#mirabelle-mbd-01), [Scavenging Miner: Fractured](/echoes/cost-1/#scavenging-miner-fractured), [R8-DIO LDR600: Fractured](/echoes/cost-1/#r8-dio-ldr600-fractured), [Boomie Zoomie](/echoes/cost-1/#boomie-zoomie), [Mirabelle MBD-01: Fractured](/echoes/cost-1/#mirabelle-mbd-01-fractured)
+
+## Vow for Tomorrow
+
+2-piece effect:
+
+> Healing + 10%
+
+5-piece effect:
+
+> When the Resonator heals Resonators in the team, they gain Dusk for 3s. Each time they deduct their HP, they gain Dawn for 3s. When they have both Dusk and Dawn, both are removed, and all the nearby Resonators in the team gain 0.01% All-Attribute DMG Bonus for every 0.1% Energy Regen the Resonator has, up to 25%. This effect lasts for 30s.
+
+Echoes that carry it: [Ceto](/echoes/cost-4/#ceto), [Wreckborn Siren: Fractured](/echoes/cost-3/#wreckborn-siren-fractured), [Wreck Shark](/echoes/cost-3/#wreck-shark), [Iron Roar: Fractured](/echoes/cost-3/#iron-roar-fractured), [Ibar V2: Laser](/echoes/cost-3/#ibar-v2-laser), [Spiny Saucer](/echoes/cost-3/#spiny-saucer), [Deep Digger](/echoes/cost-1/#deep-digger), [Scavenging Miner](/echoes/cost-1/#scavenging-miner), [R8-DIO LDR600](/echoes/cost-1/#r8-dio-ldr600), [Boomie Zoomie: Fractured](/echoes/cost-1/#boomie-zoomie-fractured)

@@ -1,7 +1,7 @@
 ---
 title: "권총"
-description: "권총 무기는 23종이며, 그중 5성은 9종이다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 수치와 효과 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+description: "권총 무기는 24종이며, 그중 5성은 10종이다."
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 수치와 효과 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "수치는 게임 표시 방식을 따른다. 고정값은 내림이고, 백분율은 소수점 첫째 자리까지만 남긴다."
 lastVerified: 2026-12-08
 aliases:
@@ -28,10 +28,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/4819
   - title: "Version 3.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.3 版本更新說明"
@@ -50,6 +52,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4788
   - title: "3.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "2.0 版本更新说明"
@@ -66,6 +70,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/4826
   - title: "3.8 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5779
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.3アップデート内容"
@@ -84,6 +90,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/4821
   - title: "バージョン3.8アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.3 버전 업데이트 내용"
@@ -102,6 +110,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/4814
   - title: "3.8 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 ## 5성
@@ -117,6 +127,7 @@ sources:
 | 스펙트럴 트리거 | 47 → 587 | 크리티컬 피해 | 10.8% → 48.6% | 3.4 |
 | 스컬 스래셔 | 40 → 500 | 크리티컬 피해 | 16.0% → 72.0% | 3.4 |
 | 럴러바이 | 33 → 412 | 공명 효율 | 17.1% → 77.0% | 3.8 |
+| 미야오 | 33 → 412 | 공명 효율 | 17.1% → 77.0% | 4.0 |
 
 ### 부동의 안개
 
@@ -207,6 +218,16 @@ sources:
 공진 5단계:
 
 > HP가 24% 증가된다. 공명 해방 발동 시, 16pt의 협주 에너지를 회복하고 20초마다 1회 발생할 수 있다. 강공격이 치료 효과 발동 시, 파티 내 캐릭터가 「꿈으로 돌아간 영혼」 상태를 획득하고, 30초간 지속된다. 「꿈으로 돌아간 영혼」 지속 기간 동안, 해당 캐릭터가 합일을 획득하거나 혹은 합일 대응하면, 해당 캐릭터의 공격력이 32% 증가되고, 30초간 지속된다. 「꿈으로 돌아간 영혼」 지속 시간 종료 시, 해당 효과가 제거된다. 강공격이 치료 효과 발동 시, 파티 내 등장 캐릭터는 48%의 에코 어빌리티 피해 보너스를 획득하고, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다
+
+### 미야오
+
+빛을 품은 옛 꿈, 공진 1단계:
+
+> HP가 12% 증가된다. 공명 해방 발동 시, 자신의 협주 에너지를 8pt 회복하고, 20초마다 최대 1회 발생할 수 있다. 자신 HP 최대치의 10% 이상에 해당하는 HP를 차감할 때마다 자신에게 「남겨진 찬란함」을 획득하게 하고, 10초간 지속되며, 최대 3스택 중첩이 가능하다. 「남겨진 찬란함」 3스택 보유 시, 모든 「남겨진 찬란함」을 소모하여, 근처 파티 내 모든 캐릭터의 공격력을 20% 증가시키고, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다
+
+공진 5단계:
+
+> HP가 24% 증가된다. 공명 해방 발동 시, 자신의 협주 에너지를 16pt 회복하고, 20초마다 최대 1회 발생할 수 있다. 자신 HP 최대치의 10% 이상에 해당하는 HP를 차감할 때마다 자신에게 「남겨진 찬란함」을 획득하게 하고, 10초간 지속되며, 최대 3스택 중첩이 가능하다. 「남겨진 찬란함」 3스택 보유 시, 모든 「남겨진 찬란함」을 소모하여, 근처 파티 내 모든 캐릭터의 공격력을 40% 증가시키고, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다
 
 ## 4성
 

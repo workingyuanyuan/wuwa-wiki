@@ -1,9 +1,9 @@
 ---
 title: "服务器与时间"
 description: "国际服有 Asia、America、Europe、SEA、HMT 五个服务器，进度只留在同一服务器。"
-appliesTo: "《鸣潮》国际服，3.8 版时"
+appliesTo: "《鸣潮》国际服，4.0 版时"
 caveat: "版本更新维护以 UTC+8 写成，各服务器同一时段；标为服务器时间的时刻则依各服务器自己的时钟。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-23
 aliases:
   - "Servers and time"
   - "Servers"
@@ -32,24 +32,24 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
   - title: "Patch Notes for Version 3.1: For You Who Walk in Snow"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/4188
-  - title: "Patch Notes for Version 3.8: Lilies in a Dying Dream"
-    url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
+  - title: "Patch Notes for Version 4.0: Homebound, Into Twilight, Scars and All"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
   - title: "常見問題FAQ - PlayStation®5"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1857
   - title: "常見問題FAQ - Xbox"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5112
-  - title: "「舊夢凋零的百合」3.8版本內容說明"
-    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
+  - title: "「歸於暮鄉的舊痂」4.0版本內容說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "よくあるご質問（FAQ） - PlayStation®5"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/1859
   - title: "よくあるご質問（FAQ） - Xbox"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5114
-  - title: "Ver.3.8「旧夢で朽ちゆく小百合花」 コンテンツ紹介"
-    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
+  - title: "Ver.4.0「夕映えの郷、消えぬ傷跡」 コンテンツ紹介"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "FAQ - PlayStation®5"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/1860
-  - title: "「아득한 꿈속, 잔잔히 스러진 백합」 3.8 버전 업데이트 내용 안내"
-    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "「저물어 가는 고향, 아물지 않은 상처」 4.0 버전 업데이트 내용 안내"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 | 服务器 | 地区 |
 | --- | --- |
@@ -63,7 +63,7 @@ sources:
 
 | 时刻 | 时钟 |
 | --- | --- |
-| 版本更新维护 | UTC+8，各服务器同一时段（3.8：2026-11-12 04:00 至 11:00） |
+| 版本更新维护 | UTC+8，各服务器同一时段（4.0：2026-12-22 04:00 至 11:00） |
 | 标为服务器时间的活动开始与结束 | 各服务器自己的时钟 |
 | 活动的每日刷新 | 服务器时间 04:00 |
 | 每周上限（定向融合） | 每周一服务器时间 04:00 |

@@ -1,7 +1,7 @@
 ---
 title: "쇄명"
 description: "쇄명은 직검을 사용하는 5성 전도 공명자로, 3.7 버전에 추가되었다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스킬 텍스트와 수치는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 스킬 텍스트와 수치는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "쇄명은 기간이 정해진 픽업 튜닝에서 얻을 수 있으며, 초보자 자유 선택 튜닝에서는 선택할 수 없다."
 lastVerified: 2026-12-08
 effectiveDate: 2026-10-22
@@ -17,12 +17,12 @@ art:
 sources:
   - title: "Version 3.7 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
-  - title: "Convene notice: 余心所向九死未悔"
+  - title: "Convene notice: Nine Deaths, One Unbent Heart"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5666
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "3.7 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
   - title: "3.7 版本更新说明"
@@ -48,7 +48,7 @@ sources:
 | 무기 | 직검 |
 | 전투 역할 | 빠른 협주, 일반 공격 피해, 합일, 전도 피해 부스트, 공명 스킬 피해 부스트 |
 | 추가 버전 | [3.7](/ko/versions/3-7/) (2026-10-22) |
-| 획득 방법 | 「余心所向九死未悔」 튜닝의 5성 픽업 대상(첫 회 2026-10-22부터) |
+| 획득 방법 | 「내 마음 닿는 곳, 아홉 번 죽어도 후회 없으리」 튜닝의 5성 픽업 대상(첫 회 2026-10-22부터) |
 | 생일 | 알 수 없음 |
 | 출생 | 몽주 |
 | 세력 | 금쇄십계, 몽주 · 제천감 |

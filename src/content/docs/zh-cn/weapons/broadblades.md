@@ -1,7 +1,7 @@
 ---
 title: "长刃"
-description: "长刃类武器共有 23 把，其中五星 9 把。"
-appliesTo: "《鸣潮》国际服，3.8 版本；数值与效果文本来自游戏客户端 3.8.0（资源 3.8.9）"
+description: "长刃类武器共有 24 把，其中五星 9 把。"
+appliesTo: "《鸣潮》国际服，4.0 版本；数值与效果文本来自游戏客户端 4.0.0（资源 4.0.8）"
 caveat: "数值按游戏的显示方式：固定值向下取整，百分比只取到小数点后一位。"
 lastVerified: 2026-12-08
 aliases:
@@ -27,10 +27,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/3920
   - title: "Version 3.6 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5357
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -49,6 +51,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/3913
   - title: "3.6 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5340
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -65,6 +69,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/3922
   - title: "3.6 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5354
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -83,6 +89,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/3915
   - title: "バージョン3.6アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5356
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -101,6 +109,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/3923
   - title: "3.6 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5358
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 ## 五星
@@ -227,6 +237,7 @@ sources:
 | 凋亡频移 | 37 → 462 | 攻击 | 4.0% → 18.2% | 1.3 |
 | 容赦的沉思录 | 37 → 462 | 攻击 | 4.0% → 18.2% | 2.0 |
 | 金穹 | 33 → 412 | 暴击伤害 | 9.0% → 40.5% | 2.6 |
+| 旧齿 | 37 → 462 | 暴击 | 2.7% → 12.1% | 4.0 |
 
 ### 异响空灵
 
@@ -307,6 +318,22 @@ sources:
 谐振 5 阶：
 
 > 施放共鸣解放时，攻击提升23%，重击伤害加成提升34.5%，持续15秒。
+
+### 旧齿
+
+衔骨，谐振 1 阶：
+
+> 共鸣解放伤害加成提升12%。\
+> 当装配角色为卡卡罗时：\
+> ·造成共鸣解放伤害后，共鸣解放伤害的暴击伤害提升12%，每0.5秒可生效1次，可叠加3层，持续30秒。\
+> ·若处于无法地带，暴击提升100%。
+
+谐振 5 阶：
+
+> 共鸣解放伤害加成提升24%。\
+> 当装配角色为卡卡罗时：\
+> ·造成共鸣解放伤害后，共鸣解放伤害的暴击伤害提升24%，每0.5秒可生效1次，可叠加3层，持续30秒。\
+> ·若处于无法地带，暴击提升100%。
 
 ## 三星
 

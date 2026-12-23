@@ -1,7 +1,7 @@
 ---
 title: "Combat mechanics"
 description: "Combat has 6 Negative Statuses, Tune Break when the Off-Tune Level is full, and Unison."
-appliesTo: "Wuthering Waves global service, version 3.8; term explanations and combat roles from the game client 3.8.0 (resources 3.8.9)"
+appliesTo: "Wuthering Waves global service, version 4.0; term explanations and combat roles from the game client 4.0.0 (resources 4.0.8)"
 caveat: "Unison Response does not take effect in Co-op Mode, and only Resonators who can trigger Unison Response gain Unison Boon."
 lastVerified: 2026-12-08
 aliases:
@@ -26,10 +26,10 @@ aliases:
   - "Electro Flare"
   - "Electro Rage"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## Negative Status
@@ -99,11 +99,12 @@ sources:
 
 | Combat roles | Resonators |
 | --- | --- |
-| Tune Rupture Response | [Lynae](/resonators/lynae/), [Mornye](/resonators/mornye/), [Aemeath](/resonators/aemeath/) |
+| Tune Rupture Response | [Lynae](/resonators/lynae/), [Mornye](/resonators/mornye/), [Aemeath](/resonators/aemeath/), [Anna](/resonators/anna/), [Lucielle](/resonators/lucielle/) |
 | Tune Strain Response | [Lynae](/resonators/lynae/), [Mornye](/resonators/mornye/), [Luuk Herssen](/resonators/luuk-herssen/), [Denia](/resonators/denia/), [Qingxiao](/resonators/qingxiao/) |
+| Tune Concord Response | [Anna](/resonators/anna/), [Lucielle](/resonators/lucielle/) |
 | Hack Response | [Rebecca](/resonators/rebecca/), [Lucy](/resonators/lucy/) |
-| Tune Break Boost | [Lynae](/resonators/lynae/), [Denia](/resonators/denia/), [Rebecca](/resonators/rebecca/) |
-| Off-Tune Buildup Efficiency | [Mornye](/resonators/mornye/) |
+| Tune Break Boost | [Lynae](/resonators/lynae/), [Denia](/resonators/denia/), [Rebecca](/resonators/rebecca/), [Anna](/resonators/anna/) |
+| Off-Tune Buildup Efficiency | [Mornye](/resonators/mornye/), [Lucielle](/resonators/lucielle/) |
 
 ### Tune Rupture - Shifting
 
@@ -120,6 +121,18 @@ sources:
 ### Tune Strain - Interfered
 
 > A target enters this state when they are hit by Tune Break under the Tune Strain - Shifting state. Resonators who can respond to Tune Strain - Interfered cause additional effects when attacking targets in this state. Tune Strain - Interfered lasts for 30s.
+
+### Tune Concord - Shifting
+
+> Certain Resonators can inflict Tune Concord - Shifting on the target. During this state, if the affected target is hit by Tune Break, their Tune Concord - Shifting state is replaced with Tune Concord - Interfered.
+
+### Tune Concord - Interfered
+
+> Tune Concord - Interfered stacks up to 5 times. When a target in the Tune Concord - Shifting state is hit by Tune Break, Tune Concord - Interfered is inflicted up to the maximum number of stacks. Resonators with the ability to respond to Tune Concord - Interfered deal DMG that ignores DEF to targets in this state. Tune Concord - Interfered lasts for 30s.
+
+### Tune Concord DMG
+
+> Deal DMG that ignores the target's DEF.
 
 ### Hack - Shifting
 

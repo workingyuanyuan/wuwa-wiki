@@ -1,7 +1,7 @@
 ---
 title: "川流竞渡"
 description: "川流竞渡是伴星任务之一，共 3 个任务，1.0 版本加入。"
-appliesTo: "《鸣潮》国际服，3.8 版本；剧情文本来自游戏客户端 3.8.0（资源 3.8.9），按游戏内剧情回顾的顺序"
+appliesTo: "《鸣潮》国际服，4.0 版本；剧情文本来自游戏客户端 4.0.0（资源 4.0.8），按游戏内剧情回顾的顺序"
 caveat: "漂泊者的名字由玩家自定，台词中写作「漂泊者」；部分台词随漂泊者的性别而不同。"
 lastVerified: 2026-12-08
 effectiveDate: 2024-05-23
@@ -13,10 +13,10 @@ aliases:
 sources:
   - title: "Pre-download notice with the release time (Version 1.0)"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/748
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "预下载与公测时间公告（1.0 版本）"

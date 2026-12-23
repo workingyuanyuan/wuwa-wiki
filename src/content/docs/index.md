@@ -1,9 +1,9 @@
 ---
 title: "Wuthering Waves"
 description: "Wuthering Waves is an open-world action RPG by Kuro Games, released on 2024-05-23."
-appliesTo: "Wuthering Waves, global service, version 3.8 (client 3.8.0)"
+appliesTo: "Wuthering Waves, global service, version 4.0 (client 4.0.0)"
 caveat: "Version maintenance is written in UTC+8 and is the same for every server, but times marked server time, such as event start and end times, follow each server's own clock."
-lastVerified: 2026-12-08
+lastVerified: 2026-12-23
 aliases:
   - "WuWa"
   - "鳴潮"
@@ -22,8 +22,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/1858
   - title: "FAQ – Xbox"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5113
-  - title: "Arikatsu/WutheringWaves_Data, game client 3.8.0"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563
+  - title: "Arikatsu/WutheringWaves_Data, game client 4.0.0"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344
   - title: "《鳴潮》預先下載開啟說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "常見問題FAQ - PlayStation®5"
@@ -59,17 +59,17 @@ sources:
 
 | Topic | Count |
 | --- | --- |
-| [Resonators](/resonators/) | 61 resonators (49 five-star, 12 four-star) |
+| [Resonators](/resonators/) | 63 resonators (51 five-star, 12 four-star) |
 | Resonators by attribute | [Glacio](/resonators/glacio/), [Fusion](/resonators/fusion/), [Electro](/resonators/electro/), [Aero](/resonators/aero/), [Spectro](/resonators/spectro/), [Havoc](/resonators/havoc/) |
-| [Weapons](/weapons/) | 124 weapons of 5 types |
-| [Echoes](/echoes/) | 187 echoes (COST 4, 3 and 1) |
-| [Sonata effects](/sonatas/) | 37 Sonata sets |
-| [Enemies](/enemies/) | 197 enemies in 4 classes |
-| [Materials](/materials/) | 148 materials in 4 groups |
-| [Versions](/versions/) | 23 versions, 1.0 to 3.8 |
+| [Weapons](/weapons/) | 127 weapons of 5 types |
+| [Echoes](/echoes/) | 208 echoes (COST 4, 3 and 1) |
+| [Sonata effects](/sonatas/) | 39 Sonata sets |
+| [Enemies](/enemies/) | 218 enemies in 4 classes |
+| [Materials](/materials/) | 177 materials in 4 groups |
+| [Versions](/versions/) | 24 versions, 1.0 to 4.0 |
 | [Convene](/systems/convene/) | 6 banner types; a 5-star within 80 Convenes |
 | [Servers and time](/systems/servers-and-time/) | 5 servers |
 | [Combat mechanics](/systems/combat/) | 6 Negative Statuses; Tune Break; Unison |
-| [Main Quests](/story/) | 4 chapters, Versions 1.0 to 3.8: [I](/story/chapter-1/), [II](/story/chapter-2/), [III](/story/chapter-3/), [IV](/story/chapter-4/) |
+| [Main Quests](/story/) | 5 chapters, Versions 1.0 to 4.0: [I](/story/chapter-1/), [II](/story/chapter-2/), [III](/story/chapter-3/), [IV](/story/chapter-4/), [V](/story/chapter-5/) |
 | [Companion Stories](/story/companion-stories/) | 11 Companion Stories, Versions 1.0 to 2.2 |
 | [Community guides](/community/) | 1 tier list; guides to 52 resonators from 106 videos |

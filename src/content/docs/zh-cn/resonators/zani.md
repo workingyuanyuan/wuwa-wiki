@@ -1,7 +1,7 @@
 ---
 title: "赞妮"
 description: "赞妮是 5 星衍射共鸣者，使用臂铠，2.3 版本加入。"
-appliesTo: "《鸣潮》国际服，3.8 版本；技能文本与数值来自游戏客户端 3.8.0（资源 3.8.9）"
+appliesTo: "《鸣潮》国际服，4.0 版本；技能文本与数值来自游戏客户端 4.0.0（资源 4.0.8）"
 caveat: "赞妮在开放期间固定的活动唤取中获得；新手自选唤取不提供赞妮。"
 lastVerified: 2026-12-08
 effectiveDate: 2025-04-29
@@ -20,10 +20,10 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/2561
   - title: "Convene notice: Between Light and Shadow"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/2532
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "2.3 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/2560
   - title: "喚取公告：行於光影之間"
@@ -51,7 +51,7 @@ sources:
 | 武器 | 臂铠 |
 | 战斗定位 | 主力输出、重击伤害、衍射伤害加深、光噪 |
 | 加入版本 | [2.3](/zh-cn/versions/2-3/)（2025-04-29） |
-| 获取方式 | 「Between Light and Shadow」唤取的 5 星角色，首次于 2025-04-29 开始 |
+| 获取方式 | 「行于光影之间」唤取的 5 星角色，首次于 2025-04-29 开始 |
 | 生日 | 未知 |
 | 出生 | 黎那汐塔 |
 | 势力 | 莫塔里家族 |

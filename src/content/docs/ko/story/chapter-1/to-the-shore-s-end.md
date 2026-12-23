@@ -1,7 +1,7 @@
 ---
 title: "해안의 끝을 찾아서"
 description: "해안의 끝을 찾아서는 조수 임무 제1장 · 제8막에 해당하며, 임무 1개로 이루어져 있고 1.3 버전에 추가되었다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스토리 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이며 게임 내 스토리 회상 순서를 따른다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 스토리 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이며 게임 내 스토리 회상 순서를 따른다"
 caveat: "방랑자의 이름은 플레이어가 정하며, 대사에서는 「방랑자」로 쓴다. 일부 대사는 방랑자의 성별에 따라 다르다."
 lastVerified: 2026-12-08
 effectiveDate: 2024-09-29
@@ -18,10 +18,10 @@ aliases:
 sources:
   - title: "Version 1.3 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/1454
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "1.3 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/1453
   - title: "バージョン1.3アップデート内容"
@@ -35,7 +35,7 @@ sources:
 | 장 | 과거보다 더욱 빛나는 금주 |
 | 막 | 제1장 · 제8막 |
 | 임무 | [파멸 속의 메아리](/ko/story/chapter-1/to-the-shore-s-end/#파멸-속의-메아리) |
-| 화자 | ???, [양양](/ko/resonators/yangyang/), [유호](/ko/resonators/youhu/), 검은 해안 멤버, 니아, 잔상, 흐릿한 그림자, 아브, ??, [알토](/ko/resonators/aalto/), 유호 (통신 중), 쿠 · 머니, 모니카, 양양 (통신 중), 치샤 (통신 중), 쿠 · 워터, 쿠 · 플랜트, 알토 (통신 중), 모니카 (통신 중), 진현, [치샤](/ko/resonators/chixia/), 쿠 · 키이, 오르디, [파수인](/ko/resonators/shorekeeper/), 쿠 · 나나, 쿠 · 요요, 쿠 · 미로, 쿠 · 카탄, 쿠 · 체이스, 베아트리체, 수용원, 쿠 · 로고스, 방랑자, 스텔라 매트릭스 내비게이터, 테티스 시스템, 스텔라 매트릭스 연구원, 남겨진 울림, 뭇별의 조율자 |
+| 화자 | ???, [양양](/ko/resonators/yangyang/), [유호](/ko/resonators/youhu/), 검은 해안 멤버, 니아, 잔상, 흐릿한 그림자, 아브, [알토](/ko/resonators/aalto/), 유호 (통신 중), 쿠 · 머니, 모니카, 양양 (통신 중), 치샤 (통신 중), 쿠 · 워터, 쿠 · 플랜트, 알토 (통신 중), 모니카 (통신 중), 진현, [치샤](/ko/resonators/chixia/), 쿠 · 키이, 오르디, [파수인](/ko/resonators/shorekeeper/), 쿠 · 나나, 쿠 · 요요, 쿠 · 미로, 쿠 · 카탄, 쿠 · 체이스, 베아트리체, 수용원, 쿠 · 로고스, 방랑자, 스텔라 매트릭스 내비게이터, 테티스 시스템, 스텔라 매트릭스 연구원, 남겨진 울림, 뭇별의 조율자 |
 | 추가 버전 | [1.3](/ko/versions/1-3/) (2024-09-29) |
 | 이전 막 | [승소산에서 울렸던 경칩 소리](/ko/story/chapter-1/thaw-of-eons/) |
 | 다음 막 | [망망대해를 누비는 작은 배처럼](/ko/story/chapter-2/through-the-sea-thou-break/) |
@@ -367,7 +367,7 @@ sources:
 >
 > **아브**: 근데 안개가 아직도 심하잖아? 사람 코빼기도 안 보여!
 >
-> **??**: 안개 거암이니까 당연히 다 안개지. 근데... 누가 나를 찾는 것 같은데?
+> **???**: 안개 거암이니까 당연히 다 안개지. 근데... 누가 나를 찾는 것 같은데?
 >
 > **알토**: 음... 어!? 방랑자?!
 >
@@ -864,11 +864,11 @@ sources:
 > - 이 멜로디가 왠지 익숙한 것 같은데...
 > - (건반을 터치해 본다)
 
-> **??**: 소리와 주파수 자체에 감정이 담겨야 돼요...
+> **???**: 소리와 주파수 자체에 감정이 담겨야 돼요...
 >
-> **??**: 이렇게, 내 마음을 연주에 담는 거예요
+> **???**: 이렇게, 내 마음을 연주에 담는 거예요
 >
-> **??**: 당신도 할 수 있어요. 해볼래요?
+> **???**: 당신도 할 수 있어요. 해볼래요?
 >
 > **아브**: 에, 너 왜 그래?
 

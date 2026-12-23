@@ -1,7 +1,7 @@
 ---
 title: "Common Class enemies"
-description: "Common Class enemies are 92 enemies of Wuthering Waves; 88 of them drop an Echo."
-appliesTo: "Wuthering Waves global service, version 3.8; enemies, their attributes and drops from the game client 3.8.0 (resources 3.8.9)"
+description: "Common Class enemies are 101 enemies of Wuthering Waves; 97 of them drop an Echo."
+appliesTo: "Wuthering Waves global service, version 4.0; enemies, their attributes and drops from the game client 4.0.0 (resources 4.0.8)"
 caveat: "The attribute column gives each enemy's own attribute, not its resistances."
 lastVerified: 2026-12-08
 aliases:
@@ -43,10 +43,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5091
   - title: "Version 3.7 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -75,6 +77,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5086
   - title: "3.7 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -103,6 +107,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5110
   - title: "3.7 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5569
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -131,6 +137,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5108
   - title: "バージョン3.7アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -159,6 +167,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5122
   - title: "3.7 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | Name | Attribute | Echo dropped | Sonata |
@@ -255,3 +265,12 @@ sources:
 | Smolder | Fusion | [Smolder](/echoes/cost-1/#smolder) | [Song of Feathered Trace](/sonatas/#song-of-feathered-trace) |
 | Jade Nether Serpent | Fusion | [Jade Nether Serpent](/echoes/cost-1/#jade-nether-serpent) | [Heart of Sworn Vigil](/sonatas/#heart-of-sworn-vigil) |
 | Bloomburst Puppet | Glacio | [Bloomburst Puppet](/echoes/cost-1/#bloomburst-puppet) | [Heart of Sworn Vigil](/sonatas/#heart-of-sworn-vigil) |
+| Deep Digger | Glacio | [Deep Digger](/echoes/cost-1/#deep-digger) | [Vow for Tomorrow](/sonatas/#vow-for-tomorrow) |
+| Mirabelle MBD-01 | Spectro | [Mirabelle MBD-01](/echoes/cost-1/#mirabelle-mbd-01) | [Thorns of Ambition](/sonatas/#thorns-of-ambition) |
+| Mirabelle MBD-01: Fractured | Spectro | [Mirabelle MBD-01: Fractured](/echoes/cost-1/#mirabelle-mbd-01-fractured) | [Thorns of Ambition](/sonatas/#thorns-of-ambition) |
+| Scavenging Miner | Aero | [Scavenging Miner](/echoes/cost-1/#scavenging-miner) | [Vow for Tomorrow](/sonatas/#vow-for-tomorrow) |
+| Scavenging Miner: Fractured | Aero | [Scavenging Miner: Fractured](/echoes/cost-1/#scavenging-miner-fractured) | [Thorns of Ambition](/sonatas/#thorns-of-ambition) |
+| R8-DIO LDR600 | Electro | [R8-DIO LDR600](/echoes/cost-1/#r8-dio-ldr600) | [Vow for Tomorrow](/sonatas/#vow-for-tomorrow) |
+| R8-DIO LDR600: Fractured | Electro | [R8-DIO LDR600: Fractured](/echoes/cost-1/#r8-dio-ldr600-fractured) | [Thorns of Ambition](/sonatas/#thorns-of-ambition) |
+| Boomie Zoomie | Fusion | [Boomie Zoomie](/echoes/cost-1/#boomie-zoomie) | [Thorns of Ambition](/sonatas/#thorns-of-ambition) |
+| Boomie Zoomie: Fractured | Fusion | [Boomie Zoomie: Fractured](/echoes/cost-1/#boomie-zoomie-fractured) | [Vow for Tomorrow](/sonatas/#vow-for-tomorrow) |

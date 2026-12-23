@@ -1,7 +1,7 @@
 ---
 title: "潮汐任務"
-description: "潮汐任務は『鳴潮』のメインストーリーで、章と幕に分かれ、バージョン1.0～3.8に追加された。"
-appliesTo: "『鳴潮』グローバル版、バージョン3.8。ストーリーのテキストはゲームクライアント3.8.0（リソース3.8.9）のもので、ゲーム内のストーリー回想の順に並ぶ"
+description: "潮汐任務は『鳴潮』のメインストーリーで、章と幕に分かれ、バージョン1.0～4.0に追加された。"
+appliesTo: "『鳴潮』グローバル版、バージョン4.0。ストーリーのテキストはゲームクライアント4.0.0（リソース4.0.8）のもので、ゲーム内のストーリー回想の順に並ぶ"
 caveat: "漂泊者の名前はプレイヤーが決め、ストーリーの台詞では「漂泊者」と書く。"
 lastVerified: 2026-12-08
 aliases:
@@ -59,10 +59,12 @@ sources:
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5571
   - title: "Version 3.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Version 4.0 patch notes"
+    url: https://wutheringwaves.kurogames.com/en/main/news/detail/6037
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "預先下載與公測時間公告（1.0 版）"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/747
   - title: "1.1 版本更新說明"
@@ -107,6 +109,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5562
   - title: "3.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
+  - title: "4.0 版本更新說明"
+    url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/6052
   - title: "预下载与公测时间公告（1.0 版本）"
     url: https://mc.kurogames.com/main/news/detail/749
   - title: "1.1 版本更新说明"
@@ -149,6 +153,8 @@ sources:
     url: https://mc.kurogames.com/main/news/detail/5569
   - title: "3.8 版本更新说明"
     url: https://mc.kurogames.com/main/news/detail/5779
+  - title: "4.0 版本更新说明"
+    url: https://mc.kurogames.com/main/news/detail/6045
   - title: "事前ダウンロードと正式リリース日時のお知らせ（バージョン1.0）"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/746
   - title: "バージョン1.1アップデート内容"
@@ -193,6 +199,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5570
   - title: "バージョン3.8アップデート内容"
     url: https://wutheringwaves.kurogames.com/jp/main/news/detail/5785
+  - title: "バージョン4.0アップデート内容"
+    url: https://wutheringwaves.kurogames.com/jp/main/news/detail/6064
   - title: "사전 다운로드 및 정식 런칭 일시 공지(1.0 버전)"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/753
   - title: "1.1 버전 업데이트 내용"
@@ -237,6 +245,8 @@ sources:
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5572
   - title: "3.8 버전 업데이트 내용"
     url: https://wutheringwaves.kurogames.com/kr/main/news/detail/5784
+  - title: "4.0 버전 업데이트 내용"
+    url: https://wutheringwaves.kurogames.com/kr/main/news/detail/6066
 ---
 
 | 章 | 名称 | 幕数 | バージョン | 各幕のタイトル |
@@ -245,6 +255,7 @@ sources:
 | 第二章 | [神が黙したままだとしても](/ja/story/chapter-2/) | 15 | 2.0～2.8 | 大洋を渡る小舟の如く、神聖なるそよ風は常に吹き込む、夜も昼も、ベールはお外しに、悲しき過去を背負って、今歌う、聖なる者、逆らう者、死を告げる者、影を落とす栄光、燃え上がる心、秘密の花園にて、夢を追う、鉄錆、剣と烈日、赫耀の陽に灼かれて、今宵は月の手のもとに、去りしものの帰還、暗き潮に映る夜明け、時の凍りついた街、瞳に輝く星々の光 |
 | 第三章 | [まだ灯らぬ星へ](/ja/story/chapter-3/) | 9 | 3.0～3.4 | 未知の予感、氷原の下に灯るトーチ、二度目の日の出へ、旅立つ星、影に染まることのない黄金、鈴の音に祈って、昨夜を照らす星々、溶けゆく夜空の下で、目指すは、空 |
 | 第四章 | [新生なる作品は淵より](/ja/story/chapter-4/) | 7 | 3.5～3.8 | 山雨来たらんと欲して風楼に満つ、荒波鎮めるは玄翎の声、霊響の契り、冥々の定め、心剣響けば煙雲棚引く、幽客の残り声、夢枢の有り様、心のまま生ず、明日へ捧ぐ花束 |
+| 第五章 | [夕闇に燃え返る追憶](/ja/story/chapter-5/) | — | 4.0 | 朽骨のレクイエム |
 
 ## 連星任務
 

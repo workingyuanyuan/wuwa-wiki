@@ -155,9 +155,20 @@ def first_quote(s):
     return m.group(1) if m else None
 
 
+# The line below a new Resonator in the patch notes that names its Convene:
+# "※Obtainable through the [X] Featured Resonator Convene." and its equivalents.
+NOTES_BANNER = re.compile(r"^※.*?[\[「]([^\]」]+)[\]」]\s*(?:Featured Resonator Convene|角色活動喚取|角色活动唤取|캐릭터 이벤트 튜닝)|"
+                          r"^※\s*캐릭터 이벤트 튜닝\s*\[([^\]]+)\]|"
+                          r"^※共鳴者集音（イベント）「([^」]+)」で獲得")
+
+
 def parse_resonators(lang, L):
     out = []
     for ln in L:
+        m = NOTES_BANNER.match(ln)
+        if m and out and "banner" not in out[-1]:
+            out[-1]["banner"] = next(g for g in m.groups() if g)
+            continue
         if ln.startswith(SKIP0) or len(ln) > 90 or not rarity(ln):
             continue
         if not re.search(r"Resonator|共鳴者|共鸣者|공명자|キャラ|角色|캐릭터", ln):
@@ -351,7 +362,7 @@ def parse_areas(lang, L):
             continue
         if lang == "en":
             s = ln.strip()
-            if re.match(r"^(Area includes|This region includes|This area includes)", s):
+            if re.match(r"^(Area includes|This region includes|This area includes|New Vehicle:)", s):
                 continue
             s2 = s[1:-1] if s.startswith("[") and s.endswith("]") else s
             if len(s2) < 60 and not re.search(r"[.!?。…]$", s2) and not re.search(r"[,;!?]\s|^\W", s2) and not re.search(r"\[", s2):
@@ -395,10 +406,10 @@ def align(version, cat, per_lang, build):
     return [build(i, {lang: xs[i] for lang, xs in use.items()}) for i in range(n)]
 
 
-def build_versions(vn):
+def build_versions(vn, parsed):
+    """parsed is filled with what each edition's patch notes hold: {version: {language: sections}}."""
     versions = []
     allw = {}
-    parsed = {}
     for e in vn["versions"]:
         v = e["version"]
         parsed[v] = {}
@@ -468,6 +479,8 @@ def build_versions(vn):
                     it["attribute"][lang] = a
                 if w:
                     it["weapon"][lang] = w
+                if x.get("banner"):
+                    it.setdefault("convene", {})[lang] = x["banner"]
             return it
 
         def wpn(i, by):
@@ -619,6 +632,48 @@ def phase_key(sch):
         return (9, "")
     st = sch["start"]
     return (0, "") if "after_update" in st else (1, st["at"][:10])
+
+
+def name_from_notes(banners, parsed):
+    """A Resonator banner whose record lacks its name in a language (that edition's Convene notice leaves it
+    out, or there is none) takes the name from the edition's patch notes, which name the Convene of each
+    new Resonator, or from another run of the same Convene."""
+    # a notice without the banner's name above its section (zh-tw 4920) leaves its own heading as the name
+    for b in banners:
+        for lang in [k for k, x in b["name"].items() if x.startswith("角色/武器活動喚取")]:
+            del b["name"][lang]
+            if b["kind"] == "weapon" and len(b["five_star"]) == 1 and b["five_star"][0].get(lang):
+                b["name"][lang] = b["five_star"][0][lang]
+    for b in banners:
+        if b["kind"] != "resonator" or len(b["five_star"]) != 1:
+            continue
+        P = parsed.get(b["version"], {})
+        five = b["five_star"][0]
+        at = {k for lang, x in five.items() if lang in P
+              for k, r in enumerate(P[lang]["resonators"]) if r["name"] == x}
+        if len(at) != 1:
+            continue
+        k = at.pop()
+        counts = {len(p["resonators"]) for p in P.values()}
+        names = {lang: P[lang]["resonators"][k].get("banner") for lang in P} if len(counts) == 1 else {}
+        if any(names.get(lang) != x for lang, x in b["name"].items()):
+            continue  # the patch notes do not name this banner as its own notice does
+        for lang in LANGS:
+            if names.get(lang) and lang not in b["name"]:
+                b["name"][lang] = names[lang]
+                note(f"banner {b['version']} {five}: {lang} name {names[lang]} from its patch notes")
+    # a rerun of the same Convene (same English name, and one name in the language) keeps the name another run has in the language
+    runs = {}
+    for b in banners:
+        if b["kind"] == "resonator" and b["name"].get("en") and len(b["five_star"]) == 1:
+            runs.setdefault(b["name"]["en"], []).append(b)
+    for name, bs in runs.items():
+        for lang in LANGS:
+            known = {b["name"][lang] for b in bs if b["name"].get(lang)}
+            for b in bs:
+                if len(known) == 1 and not b["name"].get(lang):
+                    b["name"][lang] = next(iter(known))
+                    note(f"banner {b['version']} {name}: {lang} name {b['name'][lang]} from another run of it")
 
 
 def build_banners(vn, versions):
@@ -887,8 +942,10 @@ def launch_featured(vn, known):
 
 def main():
     vn = json.load(open(os.path.join(REC, "version-notices.json"), encoding="utf-8"))
-    versions = build_versions(vn)
+    parsed = {}
+    versions = build_versions(vn, parsed)
     banners = build_banners(vn, versions)
+    name_from_notes(banners, parsed)
     # 1.0 phase I: the launch banners named in the Convene Details notice that no dated notice repeats
     dated = {(b["version"], b["kind"], tuple(x.get("en") for x in b["five_star"])) for b in banners}
     known = {}

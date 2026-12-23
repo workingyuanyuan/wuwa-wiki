@@ -11512,6 +11512,512 @@
   ]
  },
  {
+  "id": 21010114,
+  "slug": "old-fang",
+  "names": {
+   "en": "Old Fang",
+   "zh-tw": "舊齒",
+   "zh-cn": "旧齿",
+   "ja": "オールド・ファング",
+   "ko": "낡은 송곳니"
+  },
+  "rarity": 4,
+  "type": {
+   "id": 1,
+   "names": {
+    "en": "Broadblade",
+    "zh-tw": "長刃",
+    "zh-cn": "长刃",
+    "ja": "長刃",
+    "ko": "대검"
+   }
+  },
+  "mainStat": {
+   "propertyId": 7,
+   "key": "Atk",
+   "names": {
+    "en": "ATK",
+    "zh-tw": "攻擊",
+    "zh-cn": "攻击",
+    "ja": "攻撃力",
+    "ko": "공격력"
+   },
+   "kind": "flat",
+   "ratioOfBase": false,
+   "levels": [
+    {
+     "level": 1,
+     "rank": 0,
+     "value": 37,
+     "shown": "37"
+    },
+    {
+     "level": 20,
+     "rank": 0,
+     "value": 96.2407,
+     "shown": "96"
+    },
+    {
+     "level": 20,
+     "rank": 1,
+     "value": 120.9049,
+     "shown": "120"
+    },
+    {
+     "level": 40,
+     "rank": 1,
+     "value": 183.2647,
+     "shown": "183"
+    },
+    {
+     "level": 40,
+     "rank": 2,
+     "value": 207.9326,
+     "shown": "207"
+    },
+    {
+     "level": 50,
+     "rank": 2,
+     "value": 239.1125,
+     "shown": "239"
+    },
+    {
+     "level": 50,
+     "rank": 3,
+     "value": 263.7804,
+     "shown": "263"
+    },
+    {
+     "level": 60,
+     "rank": 3,
+     "value": 294.9603,
+     "shown": "294"
+    },
+    {
+     "level": 60,
+     "rank": 4,
+     "value": 319.6245,
+     "shown": "319"
+    },
+    {
+     "level": 70,
+     "rank": 4,
+     "value": 350.8044,
+     "shown": "350"
+    },
+    {
+     "level": 70,
+     "rank": 5,
+     "value": 375.4723,
+     "shown": "375"
+    },
+    {
+     "level": 80,
+     "rank": 5,
+     "value": 406.6522,
+     "shown": "406"
+    },
+    {
+     "level": 80,
+     "rank": 6,
+     "value": 431.3201,
+     "shown": "431"
+    },
+    {
+     "level": 90,
+     "rank": 6,
+     "value": 462.5,
+     "shown": "462"
+    }
+   ]
+  },
+  "secondaryStat": {
+   "propertyId": 8,
+   "key": "Crit",
+   "names": {
+    "en": "Crit. Rate",
+    "zh-tw": "暴擊",
+    "zh-cn": "暴击",
+    "ja": "クリティカル",
+    "ko": "크리티컬"
+   },
+   "kind": "percent",
+   "ratioOfBase": false,
+   "levels": [
+    {
+     "level": 1,
+     "rank": 0,
+     "value": 2.7,
+     "shown": "2.7%"
+    },
+    {
+     "level": 20,
+     "rank": 0,
+     "value": 4.7998,
+     "shown": "4.7%"
+    },
+    {
+     "level": 20,
+     "rank": 1,
+     "value": 4.7998,
+     "shown": "4.7%"
+    },
+    {
+     "level": 40,
+     "rank": 1,
+     "value": 6.8998,
+     "shown": "6.8%"
+    },
+    {
+     "level": 40,
+     "rank": 2,
+     "value": 6.8998,
+     "shown": "6.8%"
+    },
+    {
+     "level": 50,
+     "rank": 2,
+     "value": 7.9499,
+     "shown": "7.9%"
+    },
+    {
+     "level": 50,
+     "rank": 3,
+     "value": 7.9499,
+     "shown": "7.9%"
+    },
+    {
+     "level": 60,
+     "rank": 3,
+     "value": 8.9999,
+     "shown": "8.9%"
+    },
+    {
+     "level": 60,
+     "rank": 4,
+     "value": 8.9999,
+     "shown": "8.9%"
+    },
+    {
+     "level": 70,
+     "rank": 4,
+     "value": 10.0499,
+     "shown": "10.0%"
+    },
+    {
+     "level": 70,
+     "rank": 5,
+     "value": 10.0499,
+     "shown": "10.0%"
+    },
+    {
+     "level": 80,
+     "rank": 5,
+     "value": 11.1,
+     "shown": "11.0%"
+    },
+    {
+     "level": 80,
+     "rank": 6,
+     "value": 11.1,
+     "shown": "11.0%"
+    },
+    {
+     "level": 90,
+     "rank": 6,
+     "value": 12.15,
+     "shown": "12.1%"
+    }
+   ]
+  },
+  "passive": {
+   "name": {
+    "en": "Bone Grip",
+    "zh-tw": "銜骨",
+    "zh-cn": "衔骨",
+    "ja": "骨を銜む",
+    "ko": "뼈를 머금은 재갈"
+   },
+   "ranks": [
+    {
+     "rank": 1,
+     "text": {
+      "en": "Grants 12% Resonance Liberation DMG Bonus.\nWhen Calcharo is the wielder:\n- After he deals Resonance Liberation DMG, his Resonance Liberation Crit. DMG is increased by 12% for 30s, triggered 1 time every 0.5s, stacking up to 3 times.\n- While in the Lawless Zone, Calcharo's Crit. Rate is increased by 100%.",
+      "zh-tw": "共鳴解放傷害加成提升12%。\n當裝配角色為卡卡羅時：\n·造成共鳴解放傷害後，共鳴解放傷害的暴擊傷害提升12%，每0.5秒可生效1次，可疊加3層，持續30秒。\n·若處於無法地帶，暴擊提升100%。",
+      "zh-cn": "共鸣解放伤害加成提升12%。\n当装配角色为卡卡罗时：\n·造成共鸣解放伤害后，共鸣解放伤害的暴击伤害提升12%，每0.5秒可生效1次，可叠加3层，持续30秒。\n·若处于无法地带，暴击提升100%。",
+      "ja": "共鳴解放ダメージが12%アップ。\n装備キャラがカカロの場合：\n· 共鳴解放ダメージを与えた後、共鳴解放ダメージのクリティカルダメージが12%アップ、0.5秒ごとに1回発動可能、最大3スタック、30秒間持続。\n· 無法地帯にいる間、クリティカル率が100%アップ。",
+      "ko": "공명 해방 피해 보너스가 12% 증가된다.\n장착 캐릭터가 카카루일 경우:\n· 공명 해방 피해를 입힌 후, 공명 해방 피해의 크리티컬 피해가 12% 증가되고, 0.5초마다 1회 적용 가능하며 최대 3스택 중첩이 가능하고, 30초간 지속된다.\n· 무법지대에 있을 경우, 크리티컬이 100% 증가된다"
+     }
+    },
+    {
+     "rank": 2,
+     "text": {
+      "en": "Grants 15% Resonance Liberation DMG Bonus.\nWhen Calcharo is the wielder:\n- After he deals Resonance Liberation DMG, his Resonance Liberation Crit. DMG is increased by 15% for 30s, triggered 1 time every 0.5s, stacking up to 3 times.\n- While in the Lawless Zone, Calcharo's Crit. Rate is increased by 100%.",
+      "zh-tw": "共鳴解放傷害加成提升15%。\n當裝配角色為卡卡羅時：\n·造成共鳴解放傷害後，共鳴解放傷害的暴擊傷害提升15%，每0.5秒可生效1次，可疊加3層，持續30秒。\n·若處於無法地帶，暴擊提升100%。",
+      "zh-cn": "共鸣解放伤害加成提升15%。\n当装配角色为卡卡罗时：\n·造成共鸣解放伤害后，共鸣解放伤害的暴击伤害提升15%，每0.5秒可生效1次，可叠加3层，持续30秒。\n·若处于无法地带，暴击提升100%。",
+      "ja": "共鳴解放ダメージが15%アップ。\n装備キャラがカカロの場合：\n· 共鳴解放ダメージを与えた後、共鳴解放ダメージのクリティカルダメージが15%アップ、0.5秒ごとに1回発動可能、最大3スタック、30秒間持続。\n· 無法地帯にいる間、クリティカル率が100%アップ。",
+      "ko": "공명 해방 피해 보너스가 15% 증가된다.\n장착 캐릭터가 카카루일 경우:\n· 공명 해방 피해를 입힌 후, 공명 해방 피해의 크리티컬 피해가 15% 증가되고, 0.5초마다 1회 적용 가능하며 최대 3스택 중첩이 가능하고, 30초간 지속된다.\n· 무법지대에 있을 경우, 크리티컬이 100% 증가된다"
+     }
+    },
+    {
+     "rank": 3,
+     "text": {
+      "en": "Grants 18% Resonance Liberation DMG Bonus.\nWhen Calcharo is the wielder:\n- After he deals Resonance Liberation DMG, his Resonance Liberation Crit. DMG is increased by 18% for 30s, triggered 1 time every 0.5s, stacking up to 3 times.\n- While in the Lawless Zone, Calcharo's Crit. Rate is increased by 100%.",
+      "zh-tw": "共鳴解放傷害加成提升18%。\n當裝配角色為卡卡羅時：\n·造成共鳴解放傷害後，共鳴解放傷害的暴擊傷害提升18%，每0.5秒可生效1次，可疊加3層，持續30秒。\n·若處於無法地帶，暴擊提升100%。",
+      "zh-cn": "共鸣解放伤害加成提升18%。\n当装配角色为卡卡罗时：\n·造成共鸣解放伤害后，共鸣解放伤害的暴击伤害提升18%，每0.5秒可生效1次，可叠加3层，持续30秒。\n·若处于无法地带，暴击提升100%。",
+      "ja": "共鳴解放ダメージが18%アップ。\n装備キャラがカカロの場合：\n· 共鳴解放ダメージを与えた後、共鳴解放ダメージのクリティカルダメージが18%アップ、0.5秒ごとに1回発動可能、最大3スタック、30秒間持続。\n· 無法地帯にいる間、クリティカル率が100%アップ。",
+      "ko": "공명 해방 피해 보너스가 18% 증가된다.\n장착 캐릭터가 카카루일 경우:\n· 공명 해방 피해를 입힌 후, 공명 해방 피해의 크리티컬 피해가 18% 증가되고, 0.5초마다 1회 적용 가능하며 최대 3스택 중첩이 가능하고, 30초간 지속된다.\n· 무법지대에 있을 경우, 크리티컬이 100% 증가된다"
+     }
+    },
+    {
+     "rank": 4,
+     "text": {
+      "en": "Grants 21% Resonance Liberation DMG Bonus.\nWhen Calcharo is the wielder:\n- After he deals Resonance Liberation DMG, his Resonance Liberation Crit. DMG is increased by 21% for 30s, triggered 1 time every 0.5s, stacking up to 3 times.\n- While in the Lawless Zone, Calcharo's Crit. Rate is increased by 100%.",
+      "zh-tw": "共鳴解放傷害加成提升21%。\n當裝配角色為卡卡羅時：\n·造成共鳴解放傷害後，共鳴解放傷害的暴擊傷害提升21%，每0.5秒可生效1次，可疊加3層，持續30秒。\n·若處於無法地帶，暴擊提升100%。",
+      "zh-cn": "共鸣解放伤害加成提升21%。\n当装配角色为卡卡罗时：\n·造成共鸣解放伤害后，共鸣解放伤害的暴击伤害提升21%，每0.5秒可生效1次，可叠加3层，持续30秒。\n·若处于无法地带，暴击提升100%。",
+      "ja": "共鳴解放ダメージが21%アップ。\n装備キャラがカカロの場合：\n· 共鳴解放ダメージを与えた後、共鳴解放ダメージのクリティカルダメージが21%アップ、0.5秒ごとに1回発動可能、最大3スタック、30秒間持続。\n· 無法地帯にいる間、クリティカル率が100%アップ。",
+      "ko": "공명 해방 피해 보너스가 21% 증가된다.\n장착 캐릭터가 카카루일 경우:\n· 공명 해방 피해를 입힌 후, 공명 해방 피해의 크리티컬 피해가 21% 증가되고, 0.5초마다 1회 적용 가능하며 최대 3스택 중첩이 가능하고, 30초간 지속된다.\n· 무법지대에 있을 경우, 크리티컬이 100% 증가된다"
+     }
+    },
+    {
+     "rank": 5,
+     "text": {
+      "en": "Grants 24% Resonance Liberation DMG Bonus.\nWhen Calcharo is the wielder:\n- After he deals Resonance Liberation DMG, his Resonance Liberation Crit. DMG is increased by 24% for 30s, triggered 1 time every 0.5s, stacking up to 3 times.\n- While in the Lawless Zone, Calcharo's Crit. Rate is increased by 100%.",
+      "zh-tw": "共鳴解放傷害加成提升24%。\n當裝配角色為卡卡羅時：\n·造成共鳴解放傷害後，共鳴解放傷害的暴擊傷害提升24%，每0.5秒可生效1次，可疊加3層，持續30秒。\n·若處於無法地帶，暴擊提升100%。",
+      "zh-cn": "共鸣解放伤害加成提升24%。\n当装配角色为卡卡罗时：\n·造成共鸣解放伤害后，共鸣解放伤害的暴击伤害提升24%，每0.5秒可生效1次，可叠加3层，持续30秒。\n·若处于无法地带，暴击提升100%。",
+      "ja": "共鳴解放ダメージが24%アップ。\n装備キャラがカカロの場合：\n· 共鳴解放ダメージを与えた後、共鳴解放ダメージのクリティカルダメージが24%アップ、0.5秒ごとに1回発動可能、最大3スタック、30秒間持続。\n· 無法地帯にいる間、クリティカル率が100%アップ。",
+      "ko": "공명 해방 피해 보너스가 24% 증가된다.\n장착 캐릭터가 카카루일 경우:\n· 공명 해방 피해를 입힌 후, 공명 해방 피해의 크리티컬 피해가 24% 증가되고, 0.5초마다 1회 적용 가능하며 최대 3스택 중첩이 가능하고, 30초간 지속된다.\n· 무법지대에 있을 경우, 크리티컬이 100% 증가된다"
+     }
+    }
+   ]
+  },
+  "ascension": [
+   {
+    "rank": 1,
+    "atLevel": 20,
+    "materials": [
+     {
+      "id": 41100101,
+      "names": {
+       "en": "LF Warborn Core",
+       "zh-tw": "低頻戰源聲核",
+       "zh-cn": "低频战源声核",
+       "ja": "低音・戦源音核",
+       "ko": "저주파수 전투 기원 성핵"
+      },
+      "count": 5
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 8000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "atLevel": 40,
+    "materials": [
+     {
+      "id": 43022041,
+      "names": {
+       "en": "Quivering Feather",
+       "zh-tw": "微顫的片羽",
+       "zh-cn": "微颤的片羽",
+       "ja": "震える片羽",
+       "ko": "떨리는 깃털 조각"
+      },
+      "count": 5
+     },
+     {
+      "id": 41100102,
+      "names": {
+       "en": "MF Warborn Core",
+       "zh-tw": "中頻戰源聲核",
+       "zh-cn": "中频战源声核",
+       "ja": "中音・戦源音核",
+       "ko": "중주파수 전투 기원 성핵"
+      },
+      "count": 5
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 16000
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "atLevel": 50,
+    "materials": [
+     {
+      "id": 43022042,
+      "names": {
+       "en": "Tattered Wing",
+       "zh-tw": "殘存的片翼",
+       "zh-cn": "残存的片翼",
+       "ja": "傷ついた片翼",
+       "ko": "남겨진 날개 조각"
+      },
+      "count": 7
+     },
+     {
+      "id": 41100103,
+      "names": {
+       "en": "HF Warborn Core",
+       "zh-tw": "高頻戰源聲核",
+       "zh-cn": "高频战源声核",
+       "ja": "高音・戦源音核",
+       "ko": "고주파수 전투 기원 성핵"
+      },
+      "count": 4
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 32000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "atLevel": 60,
+    "materials": [
+     {
+      "id": 43022043,
+      "names": {
+       "en": "Encroaching Plumes",
+       "zh-tw": "蔓延的羽簇",
+       "zh-cn": "蔓延的羽簇",
+       "ja": "はびこる羽根",
+       "ko": "퍼지는 깃털"
+      },
+      "count": 5
+     },
+     {
+      "id": 41100103,
+      "names": {
+       "en": "HF Warborn Core",
+       "zh-tw": "高頻戰源聲核",
+       "zh-cn": "高频战源声核",
+       "ja": "高音・戦源音核",
+       "ko": "고주파수 전투 기원 성핵"
+      },
+      "count": 5
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 48000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "atLevel": 70,
+    "materials": [
+     {
+      "id": 43022044,
+      "names": {
+       "en": "Blighted Bonewings",
+       "zh-tw": "孽生的骸翼",
+       "zh-cn": "孽生的骸翼",
+       "ja": "禍々しい骸翼",
+       "ko": "어둠의 날개"
+      },
+      "count": 7
+     },
+     {
+      "id": 41100104,
+      "names": {
+       "en": "FF Warborn Core",
+       "zh-tw": "全頻戰源聲核",
+       "zh-cn": "全频战源声核",
+       "ja": "広域・戦源音核",
+       "ko": "전주파수 전투 기원 성핵"
+      },
+      "count": 4
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 64000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "atLevel": 80,
+    "materials": [
+     {
+      "id": 43022044,
+      "names": {
+       "en": "Blighted Bonewings",
+       "zh-tw": "孽生的骸翼",
+       "zh-cn": "孽生的骸翼",
+       "ja": "禍々しい骸翼",
+       "ko": "어둠의 날개"
+      },
+      "count": 10
+     },
+     {
+      "id": 41100104,
+      "names": {
+       "en": "FF Warborn Core",
+       "zh-tw": "全頻戰源聲核",
+       "zh-cn": "全频战源声核",
+       "ja": "広域・戦源音核",
+       "ko": "전주파수 전투 기원 성핵"
+      },
+      "count": 7
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 96000
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": 21020011,
   "slug": "training-sword",
   "names": {
@@ -36048,6 +36554,512 @@
        "ko": "클램 코인"
       },
       "count": 96000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 21030086,
+  "slug": "meow",
+  "names": {
+   "en": "Meow",
+   "zh-tw": "喵嗚",
+   "zh-cn": "喵呜",
+   "ja": "ミァウ",
+   "ko": "미야오"
+  },
+  "rarity": 5,
+  "type": {
+   "id": 3,
+   "names": {
+    "en": "Pistols",
+    "zh-tw": "佩槍",
+    "zh-cn": "佩枪",
+    "ja": "拳銃",
+    "ko": "권총"
+   }
+  },
+  "mainStat": {
+   "propertyId": 7,
+   "key": "Atk",
+   "names": {
+    "en": "ATK",
+    "zh-tw": "攻擊",
+    "zh-cn": "攻击",
+    "ja": "攻撃力",
+    "ko": "공격력"
+   },
+   "kind": "flat",
+   "ratioOfBase": false,
+   "levels": [
+    {
+     "level": 1,
+     "rank": 0,
+     "value": 33,
+     "shown": "33"
+    },
+    {
+     "level": 20,
+     "rank": 0,
+     "value": 85.8363,
+     "shown": "85"
+    },
+    {
+     "level": 20,
+     "rank": 1,
+     "value": 107.8341,
+     "shown": "107"
+    },
+    {
+     "level": 40,
+     "rank": 1,
+     "value": 163.4523,
+     "shown": "163"
+    },
+    {
+     "level": 40,
+     "rank": 2,
+     "value": 185.4534,
+     "shown": "185"
+    },
+    {
+     "level": 50,
+     "rank": 2,
+     "value": 213.2625,
+     "shown": "213"
+    },
+    {
+     "level": 50,
+     "rank": 3,
+     "value": 235.2636,
+     "shown": "235"
+    },
+    {
+     "level": 60,
+     "rank": 3,
+     "value": 263.0727,
+     "shown": "263"
+    },
+    {
+     "level": 60,
+     "rank": 4,
+     "value": 285.0705,
+     "shown": "285"
+    },
+    {
+     "level": 70,
+     "rank": 4,
+     "value": 312.8796,
+     "shown": "312"
+    },
+    {
+     "level": 70,
+     "rank": 5,
+     "value": 334.8807,
+     "shown": "334"
+    },
+    {
+     "level": 80,
+     "rank": 5,
+     "value": 362.6898,
+     "shown": "362"
+    },
+    {
+     "level": 80,
+     "rank": 6,
+     "value": 384.6909,
+     "shown": "384"
+    },
+    {
+     "level": 90,
+     "rank": 6,
+     "value": 412.5,
+     "shown": "412"
+    }
+   ]
+  },
+  "secondaryStat": {
+   "propertyId": 11,
+   "key": "EnergyEfficiency",
+   "names": {
+    "en": "Energy Regen",
+    "zh-tw": "共鳴效率",
+    "zh-cn": "共鸣效率",
+    "ja": "共鳴効率",
+    "ko": "공명 효율"
+   },
+   "kind": "percent",
+   "ratioOfBase": false,
+   "levels": [
+    {
+     "level": 1,
+     "rank": 0,
+     "value": 17.12,
+     "shown": "17.1%"
+    },
+    {
+     "level": 20,
+     "rank": 0,
+     "value": 30.4342,
+     "shown": "30.4%"
+    },
+    {
+     "level": 20,
+     "rank": 1,
+     "value": 30.4342,
+     "shown": "30.4%"
+    },
+    {
+     "level": 40,
+     "rank": 1,
+     "value": 43.7502,
+     "shown": "43.7%"
+    },
+    {
+     "level": 40,
+     "rank": 2,
+     "value": 43.7502,
+     "shown": "43.7%"
+    },
+    {
+     "level": 50,
+     "rank": 2,
+     "value": 50.4081,
+     "shown": "50.4%"
+    },
+    {
+     "level": 50,
+     "rank": 3,
+     "value": 50.4081,
+     "shown": "50.4%"
+    },
+    {
+     "level": 60,
+     "rank": 3,
+     "value": 57.0661,
+     "shown": "57.0%"
+    },
+    {
+     "level": 60,
+     "rank": 4,
+     "value": 57.0661,
+     "shown": "57.0%"
+    },
+    {
+     "level": 70,
+     "rank": 4,
+     "value": 63.7241,
+     "shown": "63.7%"
+    },
+    {
+     "level": 70,
+     "rank": 5,
+     "value": 63.7241,
+     "shown": "63.7%"
+    },
+    {
+     "level": 80,
+     "rank": 5,
+     "value": 70.382,
+     "shown": "70.3%"
+    },
+    {
+     "level": 80,
+     "rank": 6,
+     "value": 70.382,
+     "shown": "70.3%"
+    },
+    {
+     "level": 90,
+     "rank": 6,
+     "value": 77.04,
+     "shown": "77.0%"
+    }
+   ]
+  },
+  "passive": {
+   "name": {
+    "en": "Old Dreams, New Light",
+    "zh-tw": "舊夢承光",
+    "zh-cn": "旧梦承光",
+    "ja": "光を宿す旧夢",
+    "ko": "빛을 품은 옛 꿈"
+   },
+   "ranks": [
+    {
+     "rank": 1,
+     "text": {
+      "en": "Max HP is increased by 12%. Casting Resonance Liberation restores 8 points of Concerto Energy for the wielder, triggered once every 20s. Each time the wielder loses HP equal to at least 10% of their Max HP through their own skills or effects, they gain 1 stack of Final Blaze for 10s, stacking up to 3 times. At 3 stacks of Final Blaze, consume all stacks of Final Blaze to increase the ATK of all nearby Resonators in the team by 20% for 30s. Effects of the same name do not stack.",
+      "zh-tw": "生命提升12%。施放共鳴解放時，回復自身8點協奏能量，每20秒可觸發1次。每次扣除自身至少10%生命上限的生命時，使自身獲得【殘耀】，持續10秒，最多疊加3層。擁有3層【殘耀】時，消耗所有【殘耀】，使附近隊伍中所有角色攻擊提升20%，持續30秒。同名效果之間不可疊加。",
+      "zh-cn": "生命提升12%。施放共鸣解放时，回复自身8点协奏能量，每20秒可触发1次。每次扣除自身至少10%生命上限的生命时，使自身获得【残耀】，持续10秒，最多叠加3层。拥有3层【残耀】时，消耗所有【残耀】，使附近队伍中所有角色攻击提升20%，持续30秒。同名效果之间不可叠加。",
+      "ja": "HP上限12%アップ。共鳴解放を発動時、自身は協奏エネルギーを8Pt獲得する（この効果は20秒ごとに1回発動可能）。自身のHP上限の10%以上のHPを減らすたびに、10秒間持続する【残耀】を獲得する（最大3スタック）。【残耀】が3スタックに達すると、すべての【残耀】を消費し、近くにいるチーム内全員の攻撃力が20%アップ、30秒間持続。同名効果は重複発動できない。",
+      "ko": "HP가 12% 증가된다. 공명 해방 발동 시, 자신의 협주 에너지를 8pt 회복하고, 20초마다 최대 1회 발생할 수 있다. 자신 HP 최대치의 10% 이상에 해당하는 HP를 차감할 때마다 자신에게 「남겨진 찬란함」을 획득하게 하고, 10초간 지속되며, 최대 3스택 중첩이 가능하다. 「남겨진 찬란함」 3스택 보유 시, 모든 「남겨진 찬란함」을 소모하여, 근처 파티 내 모든 캐릭터의 공격력을 20% 증가시키고, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다"
+     }
+    },
+    {
+     "rank": 2,
+     "text": {
+      "en": "Max HP is increased by 15%. Casting Resonance Liberation restores 10 points of Concerto Energy for the wielder, triggered once every 20s. Each time the wielder loses HP equal to at least 10% of their Max HP through their own skills or effects, they gain 1 stack of Final Blaze for 10s, stacking up to 3 times. At 3 stacks of Final Blaze, consume all stacks of Final Blaze to increase the ATK of all nearby Resonators in the team by 25% for 30s. Effects of the same name do not stack.",
+      "zh-tw": "生命提升15%。施放共鳴解放時，回復自身10點協奏能量，每20秒可觸發1次。每次扣除自身至少10%生命上限的生命時，使自身獲得【殘耀】，持續10秒，最多疊加3層。擁有3層【殘耀】時，消耗所有【殘耀】，使附近隊伍中所有角色攻擊提升25%，持續30秒。同名效果之間不可疊加。",
+      "zh-cn": "生命提升15%。施放共鸣解放时，回复自身10点协奏能量，每20秒可触发1次。每次扣除自身至少10%生命上限的生命时，使自身获得【残耀】，持续10秒，最多叠加3层。拥有3层【残耀】时，消耗所有【残耀】，使附近队伍中所有角色攻击提升25%，持续30秒。同名效果之间不可叠加。",
+      "ja": "HP上限15%アップ。共鳴解放を発動時、自身は協奏エネルギーを10Pt獲得する（この効果は20秒ごとに1回発動可能）。自身のHP上限の10%以上のHPを減らすたびに、10秒間持続する【残耀】を獲得する（最大3スタック）。【残耀】が3スタックに達すると、すべての【残耀】を消費し、近くにいるチーム内全員の攻撃力が25%アップ、30秒間持続。同名効果は重複発動できない。",
+      "ko": "HP가 15% 증가된다. 공명 해방 발동 시, 자신의 협주 에너지를 10pt 회복하고, 20초마다 최대 1회 발생할 수 있다. 자신 HP 최대치의 10% 이상에 해당하는 HP를 차감할 때마다 자신에게 「남겨진 찬란함」을 획득하게 하고, 10초간 지속되며, 최대 3스택 중첩이 가능하다. 「남겨진 찬란함」 3스택 보유 시, 모든 「남겨진 찬란함」을 소모하여, 근처 파티 내 모든 캐릭터의 공격력을 25% 증가시키고, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다"
+     }
+    },
+    {
+     "rank": 3,
+     "text": {
+      "en": "Max HP is increased by 18%. Casting Resonance Liberation restores 12 points of Concerto Energy for the wielder, triggered once every 20s. Each time the wielder loses HP equal to at least 10% of their Max HP through their own skills or effects, they gain 1 stack of Final Blaze for 10s, stacking up to 3 times. At 3 stacks of Final Blaze, consume all stacks of Final Blaze to increase the ATK of all nearby Resonators in the team by 30% for 30s. Effects of the same name do not stack.",
+      "zh-tw": "生命提升18%。施放共鳴解放時，回復自身12點協奏能量，每20秒可觸發1次。每次扣除自身至少10%生命上限的生命時，使自身獲得【殘耀】，持續10秒，最多疊加3層。擁有3層【殘耀】時，消耗所有【殘耀】，使附近隊伍中所有角色攻擊提升30%，持續30秒。同名效果之間不可疊加。",
+      "zh-cn": "生命提升18%。施放共鸣解放时，回复自身12点协奏能量，每20秒可触发1次。每次扣除自身至少10%生命上限的生命时，使自身获得【残耀】，持续10秒，最多叠加3层。拥有3层【残耀】时，消耗所有【残耀】，使附近队伍中所有角色攻击提升30%，持续30秒。同名效果之间不可叠加。",
+      "ja": "HP上限18%アップ。共鳴解放を発動時、自身は協奏エネルギーを12Pt獲得する（この効果は20秒ごとに1回発動可能）。自身のHP上限の10%以上のHPを減らすたびに、10秒間持続する【残耀】を獲得する（最大3スタック）。【残耀】が3スタックに達すると、すべての【残耀】を消費し、近くにいるチーム内全員の攻撃力が30%アップ、30秒間持続。同名効果は重複発動できない。",
+      "ko": "HP가 18% 증가된다. 공명 해방 발동 시, 자신의 협주 에너지를 12pt 회복하고, 20초마다 최대 1회 발생할 수 있다. 자신 HP 최대치의 10% 이상에 해당하는 HP를 차감할 때마다 자신에게 「남겨진 찬란함」을 획득하게 하고, 10초간 지속되며, 최대 3스택 중첩이 가능하다. 「남겨진 찬란함」 3스택 보유 시, 모든 「남겨진 찬란함」을 소모하여, 근처 파티 내 모든 캐릭터의 공격력을 30% 증가시키고, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다"
+     }
+    },
+    {
+     "rank": 4,
+     "text": {
+      "en": "Max HP is increased by 21%. Casting Resonance Liberation restores 14 points of Concerto Energy for the wielder, triggered once every 20s. Each time the wielder loses HP equal to at least 10% of their Max HP through their own skills or effects, they gain 1 stack of Final Blaze for 10s, stacking up to 3 times. At 3 stacks of Final Blaze, consume all stacks of Final Blaze to increase the ATK of all nearby Resonators in the team by 35% for 30s. Effects of the same name do not stack.",
+      "zh-tw": "生命提升21%。施放共鳴解放時，回復自身14點協奏能量，每20秒可觸發1次。每次扣除自身至少10%生命上限的生命時，使自身獲得【殘耀】，持續10秒，最多疊加3層。擁有3層【殘耀】時，消耗所有【殘耀】，使附近隊伍中所有角色攻擊提升35%，持續30秒。同名效果之間不可疊加。",
+      "zh-cn": "生命提升21%。施放共鸣解放时，回复自身14点协奏能量，每20秒可触发1次。每次扣除自身至少10%生命上限的生命时，使自身获得【残耀】，持续10秒，最多叠加3层。拥有3层【残耀】时，消耗所有【残耀】，使附近队伍中所有角色攻击提升35%，持续30秒。同名效果之间不可叠加。",
+      "ja": "HP上限21%アップ。共鳴解放を発動時、自身は協奏エネルギーを14Pt獲得する（この効果は20秒ごとに1回発動可能）。自身のHP上限の10%以上のHPを減らすたびに、10秒間持続する【残耀】を獲得する（最大3スタック）。【残耀】が3スタックに達すると、すべての【残耀】を消費し、近くにいるチーム内全員の攻撃力が35%アップ、30秒間持続。同名効果は重複発動できない。",
+      "ko": "HP가 21% 증가된다. 공명 해방 발동 시, 자신의 협주 에너지를 14pt 회복하고, 20초마다 최대 1회 발생할 수 있다. 자신 HP 최대치의 10% 이상에 해당하는 HP를 차감할 때마다 자신에게 「남겨진 찬란함」을 획득하게 하고, 10초간 지속되며, 최대 3스택 중첩이 가능하다. 「남겨진 찬란함」 3스택 보유 시, 모든 「남겨진 찬란함」을 소모하여, 근처 파티 내 모든 캐릭터의 공격력을 35% 증가시키고, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다"
+     }
+    },
+    {
+     "rank": 5,
+     "text": {
+      "en": "Max HP is increased by 24%. Casting Resonance Liberation restores 16 points of Concerto Energy for the wielder, triggered once every 20s. Each time the wielder loses HP equal to at least 10% of their Max HP through their own skills or effects, they gain 1 stack of Final Blaze for 10s, stacking up to 3 times. At 3 stacks of Final Blaze, consume all stacks of Final Blaze to increase the ATK of all nearby Resonators in the team by 40% for 30s. Effects of the same name do not stack.",
+      "zh-tw": "生命提升24%。施放共鳴解放時，回復自身16點協奏能量，每20秒可觸發1次。每次扣除自身至少10%生命上限的生命時，使自身獲得【殘耀】，持續10秒，最多疊加3層。擁有3層【殘耀】時，消耗所有【殘耀】，使附近隊伍中所有角色攻擊提升40%，持續30秒。同名效果之間不可疊加。",
+      "zh-cn": "生命提升24%。施放共鸣解放时，回复自身16点协奏能量，每20秒可触发1次。每次扣除自身至少10%生命上限的生命时，使自身获得【残耀】，持续10秒，最多叠加3层。拥有3层【残耀】时，消耗所有【残耀】，使附近队伍中所有角色攻击提升40%，持续30秒。同名效果之间不可叠加。",
+      "ja": "HP上限24%アップ。共鳴解放を発動時、自身は協奏エネルギーを16Pt獲得する（この効果は20秒ごとに1回発動可能）。自身のHP上限の10%以上のHPを減らすたびに、10秒間持続する【残耀】を獲得する（最大3スタック）。【残耀】が3スタックに達すると、すべての【残耀】を消費し、近くにいるチーム内全員の攻撃力が40%アップ、30秒間持続。同名効果は重複発動できない。",
+      "ko": "HP가 24% 증가된다. 공명 해방 발동 시, 자신의 협주 에너지를 16pt 회복하고, 20초마다 최대 1회 발생할 수 있다. 자신 HP 최대치의 10% 이상에 해당하는 HP를 차감할 때마다 자신에게 「남겨진 찬란함」을 획득하게 하고, 10초간 지속되며, 최대 3스택 중첩이 가능하다. 「남겨진 찬란함」 3스택 보유 시, 모든 「남겨진 찬란함」을 소모하여, 근처 파티 내 모든 캐릭터의 공격력을 40% 증가시키고, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다"
+     }
+    }
+   ]
+  },
+  "ascension": [
+   {
+    "rank": 1,
+    "atLevel": 20,
+    "materials": [
+     {
+      "id": 41100121,
+      "names": {
+       "en": "LF Artificial Core",
+       "zh-tw": "低頻人造聲核",
+       "zh-cn": "低频人造声核",
+       "ja": "低音・人造音核",
+       "ko": "저주파수 인공 성핵"
+      },
+      "count": 6
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "atLevel": 40,
+    "materials": [
+     {
+      "id": 43022021,
+      "names": {
+       "en": "Fractured Shell",
+       "zh-tw": "缺損殼體",
+       "zh-cn": "缺损壳体",
+       "ja": "欠けた殻",
+       "ko": "파손된 껍질"
+      },
+      "count": 6
+     },
+     {
+      "id": 41100122,
+      "names": {
+       "en": "MF Artificial Core",
+       "zh-tw": "中頻人造聲核",
+       "zh-cn": "中频人造声核",
+       "ja": "中音・人造音核",
+       "ko": "중주파수 인공 성핵"
+      },
+      "count": 6
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 20000
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "atLevel": 50,
+    "materials": [
+     {
+      "id": 43022022,
+      "names": {
+       "en": "Aftertune Shell",
+       "zh-tw": "餘音殼體",
+       "zh-cn": "余音壳体",
+       "ja": "余韻の殻",
+       "ko": "여음의 껍질"
+      },
+      "count": 8
+     },
+     {
+      "id": 41100123,
+      "names": {
+       "en": "HF Artificial Core",
+       "zh-tw": "高頻人造聲核",
+       "zh-cn": "高频人造声核",
+       "ja": "高音・人造音核",
+       "ko": "고주파수 인공 성핵"
+      },
+      "count": 4
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 40000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "atLevel": 60,
+    "materials": [
+     {
+      "id": 43022023,
+      "names": {
+       "en": "Remnant Shell",
+       "zh-tw": "殘響殼體",
+       "zh-cn": "残响壳体",
+       "ja": "残響の殻",
+       "ko": "잔향의 껍질"
+      },
+      "count": 6
+     },
+     {
+      "id": 41100123,
+      "names": {
+       "en": "HF Artificial Core",
+       "zh-tw": "高頻人造聲核",
+       "zh-cn": "高频人造声核",
+       "ja": "高音・人造音核",
+       "ko": "고주파수 인공 성핵"
+      },
+      "count": 6
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 60000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "atLevel": 70,
+    "materials": [
+     {
+      "id": 43022024,
+      "names": {
+       "en": "Reverb Shell",
+       "zh-tw": "回音殼體",
+       "zh-cn": "回音壳体",
+       "ja": "反響の殻",
+       "ko": "울림의 껍질"
+      },
+      "count": 8
+     },
+     {
+      "id": 41100124,
+      "names": {
+       "en": "FF Artificial Core",
+       "zh-tw": "全頻人造聲核",
+       "zh-cn": "全频人造声核",
+       "ja": "広域・人造音核",
+       "ko": "전주파수 인공 성핵"
+      },
+      "count": 4
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 80000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "atLevel": 80,
+    "materials": [
+     {
+      "id": 43022024,
+      "names": {
+       "en": "Reverb Shell",
+       "zh-tw": "回音殼體",
+       "zh-cn": "回音壳体",
+       "ja": "反響の殻",
+       "ko": "울림의 껍질"
+      },
+      "count": 12
+     },
+     {
+      "id": 41100124,
+      "names": {
+       "en": "FF Artificial Core",
+       "zh-tw": "全頻人造聲核",
+       "zh-cn": "全频人造声核",
+       "ja": "広域・人造音核",
+       "ko": "전주파수 인공 성핵"
+      },
+      "count": 8
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 120000
      }
     ]
    }
@@ -62085,6 +63097,512 @@
        "zh-cn": "全频隧花声核",
        "ja": "広域・機花音核",
        "ko": "전주파수 엑소스웜 성핵"
+      },
+      "count": 8
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 120000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 21050126,
+  "slug": "nightmare-s-desire",
+  "names": {
+   "en": "Nightmare's Desire",
+   "zh-tw": "魘欲",
+   "zh-cn": "魇欲",
+   "ja": "ナイトメア・デザイアー",
+   "ko": "악몽의 욕망"
+  },
+  "rarity": 5,
+  "type": {
+   "id": 5,
+   "names": {
+    "en": "Rectifier",
+    "zh-tw": "音感儀",
+    "zh-cn": "音感仪",
+    "ja": "増幅器",
+    "ko": "증폭기"
+   }
+  },
+  "mainStat": {
+   "propertyId": 7,
+   "key": "Atk",
+   "names": {
+    "en": "ATK",
+    "zh-tw": "攻擊",
+    "zh-cn": "攻击",
+    "ja": "攻撃力",
+    "ko": "공격력"
+   },
+   "kind": "flat",
+   "ratioOfBase": false,
+   "levels": [
+    {
+     "level": 1,
+     "rank": 0,
+     "value": 47,
+     "shown": "47"
+    },
+    {
+     "level": 20,
+     "rank": 0,
+     "value": 122.2517,
+     "shown": "122"
+    },
+    {
+     "level": 20,
+     "rank": 1,
+     "value": 153.5819,
+     "shown": "153"
+    },
+    {
+     "level": 40,
+     "rank": 1,
+     "value": 232.7957,
+     "shown": "232"
+    },
+    {
+     "level": 40,
+     "rank": 2,
+     "value": 264.1306,
+     "shown": "264"
+    },
+    {
+     "level": 50,
+     "rank": 2,
+     "value": 303.7375,
+     "shown": "303"
+    },
+    {
+     "level": 50,
+     "rank": 3,
+     "value": 335.0724,
+     "shown": "335"
+    },
+    {
+     "level": 60,
+     "rank": 3,
+     "value": 374.6793,
+     "shown": "374"
+    },
+    {
+     "level": 60,
+     "rank": 4,
+     "value": 406.0095,
+     "shown": "406"
+    },
+    {
+     "level": 70,
+     "rank": 4,
+     "value": 445.6164,
+     "shown": "445"
+    },
+    {
+     "level": 70,
+     "rank": 5,
+     "value": 476.9513,
+     "shown": "476"
+    },
+    {
+     "level": 80,
+     "rank": 5,
+     "value": 516.5582,
+     "shown": "516"
+    },
+    {
+     "level": 80,
+     "rank": 6,
+     "value": 547.8931,
+     "shown": "547"
+    },
+    {
+     "level": 90,
+     "rank": 6,
+     "value": 587.5,
+     "shown": "587"
+    }
+   ]
+  },
+  "secondaryStat": {
+   "propertyId": 8,
+   "key": "Crit",
+   "names": {
+    "en": "Crit. Rate",
+    "zh-tw": "暴擊",
+    "zh-cn": "暴击",
+    "ja": "クリティカル",
+    "ko": "크리티컬"
+   },
+   "kind": "percent",
+   "ratioOfBase": false,
+   "levels": [
+    {
+     "level": 1,
+     "rank": 0,
+     "value": 5.4,
+     "shown": "5.4%"
+    },
+    {
+     "level": 20,
+     "rank": 0,
+     "value": 9.5996,
+     "shown": "9.5%"
+    },
+    {
+     "level": 20,
+     "rank": 1,
+     "value": 9.5996,
+     "shown": "9.5%"
+    },
+    {
+     "level": 40,
+     "rank": 1,
+     "value": 13.7997,
+     "shown": "13.7%"
+    },
+    {
+     "level": 40,
+     "rank": 2,
+     "value": 13.7997,
+     "shown": "13.7%"
+    },
+    {
+     "level": 50,
+     "rank": 2,
+     "value": 15.8998,
+     "shown": "15.8%"
+    },
+    {
+     "level": 50,
+     "rank": 3,
+     "value": 15.8998,
+     "shown": "15.8%"
+    },
+    {
+     "level": 60,
+     "rank": 3,
+     "value": 17.9998,
+     "shown": "17.9%"
+    },
+    {
+     "level": 60,
+     "rank": 4,
+     "value": 17.9998,
+     "shown": "17.9%"
+    },
+    {
+     "level": 70,
+     "rank": 4,
+     "value": 20.0999,
+     "shown": "20.0%"
+    },
+    {
+     "level": 70,
+     "rank": 5,
+     "value": 20.0999,
+     "shown": "20.0%"
+    },
+    {
+     "level": 80,
+     "rank": 5,
+     "value": 22.1999,
+     "shown": "22.1%"
+    },
+    {
+     "level": 80,
+     "rank": 6,
+     "value": 22.1999,
+     "shown": "22.1%"
+    },
+    {
+     "level": 90,
+     "rank": 6,
+     "value": 24.3,
+     "shown": "24.3%"
+    }
+   ]
+  },
+  "passive": {
+   "name": {
+    "en": "Blooming Desires",
+    "zh-tw": "萬欲生花",
+    "zh-cn": "万欲生花",
+    "ja": "万の欲より咲く花",
+    "ko": "타오르는 욕망의 꽃"
+   },
+   "ranks": [
+    {
+     "rank": 1,
+     "text": {
+      "en": "ATK is increased by 12%. Casting Resonance Skill grants the wielder 12% Basic Attack DMG Bonus for 8s. After the wielder inflicts Tune Concord - Shifting or Tune Rupture - Shifting on a target, they gain 24% Fusion DMG Bonus, and Resonators in the team deal 24% more DMG. Both effects last for 30s. Effects of the same name do not stack.",
+      "zh-tw": "攻擊提升12%，施放共鳴技能時使自身普攻傷害提升12%，持續8秒。為目標添加【恆諧·偏移】或【震諧·偏移】後，使自身熱熔傷害加成提升24%，使隊伍中的角色造成的傷害提升24%，持續30秒，同名效果之間不可疊加。",
+      "zh-cn": "攻击提升12%，施放共鸣技能时使自身普攻伤害提升12%，持续8秒。为目标添加【恒谐·偏移】或【震谐·偏移】后，使自身热熔伤害加成提升24%，使队伍中的角色造成的伤害提升24%，持续30秒，同名效果之间不可叠加。",
+      "ja": "攻撃力12%アップ。共鳴スキルを発動時、自身の通常攻撃ダメージが12%アップ、8秒間持続。目標に【恒定協和・オフセット】または【震撃協和・オフセット】を付与した後、自身の焦熱ダメージが24%アップ、チーム内キャラが与えるダメージが24%アップ、30秒間持続、同名効果は重複発動できない。",
+      "ko": "공격력이 12% 증가된다. 공명 스킬 발동 시, 자신의 일반 공격 피해를 12% 증가시키고, 8초간 지속된다. 목표에게 「조화 유지 · 이탈」 혹은 「조화 파동 · 이탈」 추가 후, 자신의 용융 피해 보너스를 24% 증가시키고, 파티 내 캐릭터가 입히는 피해를 24% 증가시키며, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다"
+     }
+    },
+    {
+     "rank": 2,
+     "text": {
+      "en": "ATK is increased by 15%. Casting Resonance Skill grants the wielder 15% Basic Attack DMG Bonus for 8s. After the wielder inflicts Tune Concord - Shifting or Tune Rupture - Shifting on a target, they gain 30% Fusion DMG Bonus, and Resonators in the team deal 30% more DMG. Both effects last for 30s. Effects of the same name do not stack.",
+      "zh-tw": "攻擊提升15%，施放共鳴技能時使自身普攻傷害提升15%，持續8秒。為目標添加【恆諧·偏移】或【震諧·偏移】後，使自身熱熔傷害加成提升30%，使隊伍中的角色造成的傷害提升30%，持續30秒，同名效果之間不可疊加。",
+      "zh-cn": "攻击提升15%，施放共鸣技能时使自身普攻伤害提升15%，持续8秒。为目标添加【恒谐·偏移】或【震谐·偏移】后，使自身热熔伤害加成提升30%，使队伍中的角色造成的伤害提升30%，持续30秒，同名效果之间不可叠加。",
+      "ja": "攻撃力15%アップ。共鳴スキルを発動時、自身の通常攻撃ダメージが15%アップ、8秒間持続。目標に【恒定協和・オフセット】または【震撃協和・オフセット】を付与した後、自身の焦熱ダメージが30%アップ、チーム内キャラが与えるダメージが30%アップ、30秒間持続、同名効果は重複発動できない。",
+      "ko": "공격력이 15% 증가된다. 공명 스킬 발동 시, 자신의 일반 공격 피해를 15% 증가시키고, 8초간 지속된다. 목표에게 「조화 유지 · 이탈」 혹은 「조화 파동 · 이탈」 추가 후, 자신의 용융 피해 보너스를 30% 증가시키고, 파티 내 캐릭터가 입히는 피해를 30% 증가시키며, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다"
+     }
+    },
+    {
+     "rank": 3,
+     "text": {
+      "en": "ATK is increased by 18%. Casting Resonance Skill grants the wielder 18% Basic Attack DMG Bonus for 8s. After the wielder inflicts Tune Concord - Shifting or Tune Rupture - Shifting on a target, they gain 36% Fusion DMG Bonus, and Resonators in the team deal 36% more DMG. Both effects last for 30s. Effects of the same name do not stack.",
+      "zh-tw": "攻擊提升18%，施放共鳴技能時使自身普攻傷害提升18%，持續8秒。為目標添加【恆諧·偏移】或【震諧·偏移】後，使自身熱熔傷害加成提升36%，使隊伍中的角色造成的傷害提升36%，持續30秒，同名效果之間不可疊加。",
+      "zh-cn": "攻击提升18%，施放共鸣技能时使自身普攻伤害提升18%，持续8秒。为目标添加【恒谐·偏移】或【震谐·偏移】后，使自身热熔伤害加成提升36%，使队伍中的角色造成的伤害提升36%，持续30秒，同名效果之间不可叠加。",
+      "ja": "攻撃力18%アップ。共鳴スキルを発動時、自身の通常攻撃ダメージが18%アップ、8秒間持続。目標に【恒定協和・オフセット】または【震撃協和・オフセット】を付与した後、自身の焦熱ダメージが36%アップ、チーム内キャラが与えるダメージが36%アップ、30秒間持続、同名効果は重複発動できない。",
+      "ko": "공격력이 18% 증가된다. 공명 스킬 발동 시, 자신의 일반 공격 피해를 18% 증가시키고, 8초간 지속된다. 목표에게 「조화 유지 · 이탈」 혹은 「조화 파동 · 이탈」 추가 후, 자신의 용융 피해 보너스를 36% 증가시키고, 파티 내 캐릭터가 입히는 피해를 36% 증가시키며, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다"
+     }
+    },
+    {
+     "rank": 4,
+     "text": {
+      "en": "ATK is increased by 21%. Casting Resonance Skill grants the wielder 21% Basic Attack DMG Bonus for 8s. After the wielder inflicts Tune Concord - Shifting or Tune Rupture - Shifting on a target, they gain 42% Fusion DMG Bonus, and Resonators in the team deal 42% more DMG. Both effects last for 30s. Effects of the same name do not stack.",
+      "zh-tw": "攻擊提升21%，施放共鳴技能時使自身普攻傷害提升21%，持續8秒。為目標添加【恆諧·偏移】或【震諧·偏移】後，使自身熱熔傷害加成提升42%，使隊伍中的角色造成的傷害提升42%，持續30秒，同名效果之間不可疊加。",
+      "zh-cn": "攻击提升21%，施放共鸣技能时使自身普攻伤害提升21%，持续8秒。为目标添加【恒谐·偏移】或【震谐·偏移】后，使自身热熔伤害加成提升42%，使队伍中的角色造成的伤害提升42%，持续30秒，同名效果之间不可叠加。",
+      "ja": "攻撃力21%アップ。共鳴スキルを発動時、自身の通常攻撃ダメージが21%アップ、8秒間持続。目標に【恒定協和・オフセット】または【震撃協和・オフセット】を付与した後、自身の焦熱ダメージが42%アップ、チーム内キャラが与えるダメージが42%アップ、30秒間持続、同名効果は重複発動できない。",
+      "ko": "공격력이 21% 증가된다. 공명 스킬 발동 시, 자신의 일반 공격 피해를 21% 증가시키고, 8초간 지속된다. 목표에게 「조화 유지 · 이탈」 혹은 「조화 파동 · 이탈」 추가 후, 자신의 용융 피해 보너스를 42% 증가시키고, 파티 내 캐릭터가 입히는 피해를 42% 증가시키며, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다"
+     }
+    },
+    {
+     "rank": 5,
+     "text": {
+      "en": "ATK is increased by 24%. Casting Resonance Skill grants the wielder 24% Basic Attack DMG Bonus for 8s. After the wielder inflicts Tune Concord - Shifting or Tune Rupture - Shifting on a target, they gain 48% Fusion DMG Bonus, and Resonators in the team deal 48% more DMG. Both effects last for 30s. Effects of the same name do not stack.",
+      "zh-tw": "攻擊提升24%，施放共鳴技能時使自身普攻傷害提升24%，持續8秒。為目標添加【恆諧·偏移】或【震諧·偏移】後，使自身熱熔傷害加成提升48%，使隊伍中的角色造成的傷害提升48%，持續30秒，同名效果之間不可疊加。",
+      "zh-cn": "攻击提升24%，施放共鸣技能时使自身普攻伤害提升24%，持续8秒。为目标添加【恒谐·偏移】或【震谐·偏移】后，使自身热熔伤害加成提升48%，使队伍中的角色造成的伤害提升48%，持续30秒，同名效果之间不可叠加。",
+      "ja": "攻撃力24%アップ。共鳴スキルを発動時、自身の通常攻撃ダメージが24%アップ、8秒間持続。目標に【恒定協和・オフセット】または【震撃協和・オフセット】を付与した後、自身の焦熱ダメージが48%アップ、チーム内キャラが与えるダメージが48%アップ、30秒間持続、同名効果は重複発動できない。",
+      "ko": "공격력이 24% 증가된다. 공명 스킬 발동 시, 자신의 일반 공격 피해를 24% 증가시키고, 8초간 지속된다. 목표에게 「조화 유지 · 이탈」 혹은 「조화 파동 · 이탈」 추가 후, 자신의 용융 피해 보너스를 48% 증가시키고, 파티 내 캐릭터가 입히는 피해를 48% 증가시키며, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다"
+     }
+    }
+   ]
+  },
+  "ascension": [
+   {
+    "rank": 1,
+    "atLevel": 20,
+    "materials": [
+     {
+      "id": 41100121,
+      "names": {
+       "en": "LF Artificial Core",
+       "zh-tw": "低頻人造聲核",
+       "zh-cn": "低频人造声核",
+       "ja": "低音・人造音核",
+       "ko": "저주파수 인공 성핵"
+      },
+      "count": 6
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "atLevel": 40,
+    "materials": [
+     {
+      "id": 43022031,
+      "names": {
+       "en": "Rain-Etched Stone",
+       "zh-tw": "雨滴蝕岩",
+       "zh-cn": "雨滴蚀岩",
+       "ja": "雨滴の浸食",
+       "ko": "빗방울 침식암"
+      },
+      "count": 6
+     },
+     {
+      "id": 41100122,
+      "names": {
+       "en": "MF Artificial Core",
+       "zh-tw": "中頻人造聲核",
+       "zh-cn": "中频人造声核",
+       "ja": "中音・人造音核",
+       "ko": "중주파수 인공 성핵"
+      },
+      "count": 6
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 20000
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "atLevel": 50,
+    "materials": [
+     {
+      "id": 43022032,
+      "names": {
+       "en": "Drizzle-Etched Stone",
+       "zh-tw": "細雨蝕岩",
+       "zh-cn": "细雨蚀岩",
+       "ja": "小雨の浸食",
+       "ko": "가랑비 침식암"
+      },
+      "count": 8
+     },
+     {
+      "id": 41100123,
+      "names": {
+       "en": "HF Artificial Core",
+       "zh-tw": "高頻人造聲核",
+       "zh-cn": "高频人造声核",
+       "ja": "高音・人造音核",
+       "ko": "고주파수 인공 성핵"
+      },
+      "count": 4
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 40000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "atLevel": 60,
+    "materials": [
+     {
+      "id": 43022033,
+      "names": {
+       "en": "Shower-Etched Stone",
+       "zh-tw": "陣雨蝕岩",
+       "zh-cn": "阵雨蚀岩",
+       "ja": "驟雨の浸食",
+       "ko": "소나기 침식암"
+      },
+      "count": 6
+     },
+     {
+      "id": 41100123,
+      "names": {
+       "en": "HF Artificial Core",
+       "zh-tw": "高頻人造聲核",
+       "zh-cn": "高频人造声核",
+       "ja": "高音・人造音核",
+       "ko": "고주파수 인공 성핵"
+      },
+      "count": 6
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 60000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "atLevel": 70,
+    "materials": [
+     {
+      "id": 43022034,
+      "names": {
+       "en": "Storm-Etched Stone",
+       "zh-tw": "暴雨蝕岩",
+       "zh-cn": "暴雨蚀岩",
+       "ja": "豪雨の浸食",
+       "ko": "폭우 침식암"
+      },
+      "count": 8
+     },
+     {
+      "id": 41100124,
+      "names": {
+       "en": "FF Artificial Core",
+       "zh-tw": "全頻人造聲核",
+       "zh-cn": "全频人造声核",
+       "ja": "広域・人造音核",
+       "ko": "전주파수 인공 성핵"
+      },
+      "count": 4
+     },
+     {
+      "id": 2,
+      "names": {
+       "en": "Shell Credit",
+       "zh-tw": "貝幣",
+       "zh-cn": "贝币",
+       "ja": "シェルコイン",
+       "ko": "클램 코인"
+      },
+      "count": 80000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "atLevel": 80,
+    "materials": [
+     {
+      "id": 43022034,
+      "names": {
+       "en": "Storm-Etched Stone",
+       "zh-tw": "暴雨蝕岩",
+       "zh-cn": "暴雨蚀岩",
+       "ja": "豪雨の浸食",
+       "ko": "폭우 침식암"
+      },
+      "count": 12
+     },
+     {
+      "id": 41100124,
+      "names": {
+       "en": "FF Artificial Core",
+       "zh-tw": "全頻人造聲核",
+       "zh-cn": "全频人造声核",
+       "ja": "広域・人造音核",
+       "ko": "전주파수 인공 성핵"
       },
       "count": 8
      },

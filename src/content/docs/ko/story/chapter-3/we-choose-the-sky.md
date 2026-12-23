@@ -1,7 +1,7 @@
 ---
 title: "우리의 선택은 하늘"
 description: "우리의 선택은 하늘은 조수 임무 제3장 · 에필로그에 해당하며, 임무 1개로 이루어져 있고 3.4 버전에 추가되었다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 스토리 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이며 게임 내 스토리 회상 순서를 따른다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 스토리 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이며 게임 내 스토리 회상 순서를 따른다"
 caveat: "방랑자의 이름은 플레이어가 정하며, 대사에서는 「방랑자」로 쓴다. 일부 대사는 방랑자의 성별에 따라 다르다."
 lastVerified: 2026-12-08
 effectiveDate: 2026-06-08
@@ -18,10 +18,10 @@ aliases:
 sources:
   - title: "Version 3.4 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/4819
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "3.4 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/4788
   - title: "3.4 版本更新说明"
@@ -37,7 +37,7 @@ sources:
 | 장 | 곧 반짝일 별에게 |
 | 막 | 제3장 · 에필로그 |
 | 임무 | [우리의 선택은 하늘](/ko/story/chapter-3/we-choose-the-sky/#우리의-선택은-하늘) |
-| 화자 | 방랑자, [루실라](/ko/resonators/lucilla/), [시그리카](/ko/resonators/sigrika/), [린네](/ko/resonators/lynae/), [알토](/ko/resonators/aalto/), 학생들, 트렌트, 미사, 네르바, [치사](/ko/resonators/chisa/), [모니에](/ko/resonators/mornye/), 리현, 왈레오, 소니아, TARD-E, [에이메스](/ko/resonators/aemeath/), 리항, 레니, 다친 동아리 멤버, 레니 & 신비의 소녀?, 신비의 소녀?, 단말기, 추억 속의 의사, ???, 루실라?, 「마음의 소리」, 추억의 조각, ???(통신 중), 에이미아 (통신 중), 카메렐, [히유키](/ko/resonators/hiyuki/), 1호 연기자 |
+| 화자 | 방랑자, [루실라](/ko/resonators/lucilla/), [시그리카](/ko/resonators/sigrika/), [린네](/ko/resonators/lynae/), [알토](/ko/resonators/aalto/), 학생들, 트렌트, 미사, 네르바, [치사](/ko/resonators/chisa/), [모니에](/ko/resonators/mornye/), 리현, 왈레오, 소니아, TARD-E, [에이메스](/ko/resonators/aemeath/), 리항, 레니, 다친 동아리 멤버, 레니 & 신비의 소녀?, 신비의 소녀?, 단말기, 추억 속의 의사, ???, 루실라?, 「마음의 소리」, 추억의 조각, ??? (통신 중), 에이미아 (통신 중), 카메렐, [히유키](/ko/resonators/hiyuki/), 1호 연기자 |
 | 추가 버전 | [3.4](/ko/versions/3-4/) (2026-06-08) |
 | 이전 막 | [녹아내린 밤하늘 아래](/ko/story/chapter-3/beneath-a-melting-night-sky/) |
 | 다음 막 | [산비가 내리기 전, 누각을 채운 거센 바람](/ko/story/chapter-4/the-wind-before-the-storm/) |
@@ -1190,7 +1190,7 @@ sources:
 >
 > **루실라**: 우주선이야. 내 최고의 학생을 태우고 있지
 >
-> **???(통신 중)**: 여기는 에이미아, 선더미어 관측소 응답하라. 교장 선생님, 들리세요?
+> **??? (통신 중)**: 여기는 에이미아, 선더미어 관측소 응답하라. 교장 선생님, 들리세요?
 >
 > **루실라**: 그래
 >

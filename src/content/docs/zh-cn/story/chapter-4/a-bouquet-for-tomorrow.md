@@ -1,7 +1,7 @@
 ---
 title: "予以明日的花束"
 description: "予以明日的花束是潮汐任务第四章·第五幕，共 2 个任务，3.8 版本加入。"
-appliesTo: "《鸣潮》国际服，3.8 版本；剧情文本来自游戏客户端 3.8.0（资源 3.8.9），按游戏内剧情回顾的顺序"
+appliesTo: "《鸣潮》国际服，4.0 版本；剧情文本来自游戏客户端 4.0.0（资源 4.0.8），按游戏内剧情回顾的顺序"
 caveat: "漂泊者的名字由玩家自定，台词中写作「漂泊者」；部分台词随漂泊者的性别而不同。"
 lastVerified: 2026-12-08
 effectiveDate: 2026-11-12
@@ -16,10 +16,10 @@ aliases:
 sources:
   - title: "Version 3.8 patch notes"
     url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
   - title: "3.8 版本更新說明"
     url: https://wutheringwaves.kurogames.com/zh-tw/main/news/detail/5775
   - title: "3.8 版本更新说明"
@@ -35,7 +35,7 @@ sources:
 | 章节 | 新生之作，将涌于渊 |
 | 幕 | 第四章·第五幕 |
 | 任务 | [予以明日的花束](/zh-cn/story/chapter-4/a-bouquet-for-tomorrow/#予以明日的花束)、[予以明日的花束](/zh-cn/story/chapter-4/a-bouquet-for-tomorrow/#予以明日的花束-1) |
-| 说话角色 | ？？？、[秧秧](/zh-cn/resonators/yangyang/)、杰凯德、漂泊者、守岸人（通讯中）、阿布、白猫、严厉的声音、痛苦的声音、麻木的声音、平静的声音、奇怪的小孩、利亚姆、广播播报声、[莉莉](/zh-cn/resonators/lily/)、癫狂的战士、严肃的军官、豪放的战士、钢琴家、胆怯的战士、温柔的战士、“莉莉”、卡瓦莎（电话的另一头）、亲切的战士、疲惫的战士、绝望的战士、宽厚的战士、机灵的战士、耐心的战士、沉稳的战士、酣醉的战士、奇怪的残象、漂泊者&莉莉、格姆（内心的声音）、格姆、和蔼的战士、失声的战士、傲慢的军官、赫利曼、失智的战士、罗杰特、保罗、贝琳娜、卡瓦莎、慌张的战士、「梅塔」、热情的战士、战争中的莉莉、黑猫、傲慢的男子、刻薄的男子、冷淡的男子、安娜、[洛瑟菈](/zh-cn/resonators/lucilla/) |
+| 说话角色 | ？？？、[秧秧](/zh-cn/resonators/yangyang/)、杰凯德、漂泊者、守岸人（通讯中）、阿布、白猫、严厉的声音、痛苦的声音、麻木的声音、平静的声音、奇怪的小孩、利亚姆、广播播报声、[莉莉](/zh-cn/resonators/lily/)、癫狂的战士、严肃的军官、豪放的战士、钢琴家、胆怯的战士、温柔的战士、“莉莉”、卡瓦莎（电话的另一头）、亲切的战士、疲惫的战士、绝望的战士、宽厚的战士、机灵的战士、耐心的战士、沉稳的战士、酣醉的战士、奇怪的残象、漂泊者&莉莉、格姆（内心的声音）、格姆、和蔼的战士、失声的战士、傲慢的军官、赫利曼、失智的战士、罗杰特、保罗、贝琳娜、卡瓦莎、慌张的战士、「梅塔」、热情的战士、战争中的莉莉、黑猫、傲慢的男子、刻薄的男子、冷淡的男子、[安娜](/zh-cn/resonators/anna/)、[洛瑟菈](/zh-cn/resonators/lucilla/) |
 | 加入版本 | [3.8](/zh-cn/versions/3-8/)（2026-11-12） |
 | 上一幕 | [梦枢心相由心生](/zh-cn/story/chapter-4/simulacrum-of-the-heart/) |
 
@@ -1783,13 +1783,13 @@ sources:
 >
 > 不知不觉，我开始接受那位生者的帮忙。
 >
-> 他习惯了列车上的生活。
+> *漂泊者为男性时：* 他习惯了列车上的生活。
 >
-> 她习惯了列车上的生活。
+> *漂泊者为女性时：* 她习惯了列车上的生活。
 >
-> 并将他的善意付诸行动。
+> *漂泊者为男性时：* 并将他的善意付诸行动。
 >
-> 并将她的善意付诸行动。
+> *漂泊者为女性时：* 并将她的善意付诸行动。
 >
 > 这是在心之集域的第15天。
 >

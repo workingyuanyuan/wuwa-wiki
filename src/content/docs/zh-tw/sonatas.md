@@ -1,7 +1,7 @@
 ---
 title: "合鳴效果"
-description: "《鳴潮》共有 37 種合鳴，其中 31 種有 2 件與 5 件效果。"
-appliesTo: "《鳴潮》國際服，3.8 版；數值與效果文字出自遊戲客戶端 3.8.0（資源 3.8.9）"
+description: "《鳴潮》共有 39 種合鳴，其中 33 種有 2 件與 5 件效果。"
+appliesTo: "《鳴潮》國際服，4.0 版；數值與效果文字出自遊戲客戶端 4.0.0（資源 4.0.8）"
 caveat: "不是每種合鳴都有 2 件與 5 件效果：1 種只有 1 件效果，5 種只有 3 件效果。"
 lastVerified: 2026-12-08
 aliases:
@@ -13,10 +13,10 @@ aliases:
   - "Echo sets"
 tableOfContents: false
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 凝夜白霜
@@ -442,3 +442,27 @@ sources:
 > 為隊伍中角色提供治療時，隊伍中角色攻擊提升10%，持續30秒，同名效果之間不可疊加。上述效果持續期間，若角色獲得同奏、響應同奏，攻擊額外提升15%。
 
 可帶有此合鳴的聲骸： [千傀重樓](/zh-tw/echoes/cost-4/#千傀重樓)、[巡霄槍衛](/zh-tw/echoes/cost-3/#巡霄槍衛)、[解形煞](/zh-tw/echoes/cost-3/#解形煞)、[心傀·怒](/zh-tw/echoes/cost-1/#心傀怒)、[心傀·思](/zh-tw/echoes/cost-1/#心傀思)、[心傀·悲](/zh-tw/echoes/cost-1/#心傀悲)、[心傀·恐](/zh-tw/echoes/cost-1/#心傀恐)
+
+## 血棘權欲之路
+
+2 件效果：
+
+> 熱熔傷害提升10%
+
+5 件效果：
+
+> 角色為自身提供治療時，獲得【止戰】，持續10秒；角色為敵人添加【恆諧·偏移】時，自身獲得【強欲】，持續10秒。自身同時持有【止戰】和【強欲】時，施放延奏技能後，將移除【止戰】和【強欲】，使下一個變奏技能登場的角色攻擊提升40%，持續15秒，若切換至其他角色則該效果提前結束。
+
+可帶有此合鳴的聲骸： [波萊莫斯](/zh-tw/echoes/cost-4/#波萊莫斯)、[沉艦聖女](/zh-tw/echoes/cost-3/#沉艦聖女)、[失航機鯊·爆破](/zh-tw/echoes/cost-3/#失航機鯊爆破)、[失航機鯊·疾速](/zh-tw/echoes/cost-3/#失航機鯊疾速)、[鐵吼](/zh-tw/echoes/cost-3/#鐵吼)、[埃巴爾V2·爆破](/zh-tw/echoes/cost-3/#埃巴爾v2爆破)、[米拉波MBD-01](/zh-tw/echoes/cost-1/#米拉波mbd-01)、[巡掘礦工·破損](/zh-tw/echoes/cost-1/#巡掘礦工破損)、[雷迪歐LDR600·破損](/zh-tw/echoes/cost-1/#雷迪歐ldr600破損)、[爆爆飛彈犬](/zh-tw/echoes/cost-1/#爆爆飛彈犬)、[米拉波MBD-01·破損](/zh-tw/echoes/cost-1/#米拉波mbd-01破損)
+
+## 心懷明日之誓
+
+2 件效果：
+
+> 治療效果提升10%
+
+5 件效果：
+
+> 為隊伍中角色提供治療時，自身獲得【薄暮】，持續3秒；每次扣除自身生命時，自身獲得【破曉】，持續3秒。自身同時持有【薄暮】和【破曉】時，將移除【薄暮】和【破曉】，並根據自身每0.1%共鳴效率使附近隊伍中角色全屬性傷害提升0.01%，上限25%，持續30秒。
+
+可帶有此合鳴的聲骸： [刻托](/zh-tw/echoes/cost-4/#刻托)、[沉艦聖女·破損](/zh-tw/echoes/cost-3/#沉艦聖女破損)、[失航機鯊](/zh-tw/echoes/cost-3/#失航機鯊)、[鐵吼·破損](/zh-tw/echoes/cost-3/#鐵吼破損)、[埃巴爾V2·雷射](/zh-tw/echoes/cost-3/#埃巴爾v2雷射)、[沙星棘盤](/zh-tw/echoes/cost-3/#沙星棘盤)、[深掘者](/zh-tw/echoes/cost-1/#深掘者)、[巡掘礦工](/zh-tw/echoes/cost-1/#巡掘礦工)、[雷迪歐LDR600](/zh-tw/echoes/cost-1/#雷迪歐ldr600)、[爆爆飛彈犬·破損](/zh-tw/echoes/cost-1/#爆爆飛彈犬破損)

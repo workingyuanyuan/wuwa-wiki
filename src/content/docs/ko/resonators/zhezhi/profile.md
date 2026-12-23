@@ -1,7 +1,7 @@
 ---
 title: "절지 프로필"
 description: "절지의 캐릭터 프로필에는 스토리 5편, 소중한 물건 3개, 음성 56개가 있다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 프로필 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 프로필 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "중국어, 일본어, 한국어, 영어 음성마다 성우가 따로 있다."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "折枝的档案"
   - "折枝のプロフィール"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 캐릭터 프로필
@@ -42,7 +42,7 @@ sources:
 > 테스트 결과, 대상은 자신이 그린 그림을 「활성화」할 수 있으며 보는 사람에게 영향을 미치고, 해당 그림을 보는 이들에게 판단을 방해할 수 있다(일반적인 생물 및 잔상에게 모두 효과가 있다).\
 > 「활성화」에는 두 가지 단계가 있다. 가벼운 단계에서는 2차원 평면 위에서 그려진 형상을 약간 이동시킬 수 있다. 강한 단계에서는 그려진 형상이 3차원 공간에서 입체 형태로 움직이게 할 수 있다. 두 가지 단계의 「활성화」 대상은 모두 환상이며, 일반적인 실체가 아니다. 해당 테스트에서 환상의 최대 범위는 274.5㎡에 달하였고, 최대 지속 시간은 30분 28초였으며, 안정적인 구간 값을 감지하지는 못하였다.\
 > 대상과 유사한 공명 주파수 스펙트럼 테스트 그래프는 발견되지 않았으며, 공명의 근원 또한 확인할 수 없었다.\
-> 라벨 곡선 그래프는 규칙적으로 변동하고 상당한 주기적 특성을 가지며 테스트 결과 선천성 공명자로 판단된다
+> 라벨 곡선 그래프는 규칙적으로 변동하고 상당한 주기적 특성을 가지며 테스트 결과 선천형 공명자로 판단된다
 
 ## 오버클럭 리포트
 
@@ -455,7 +455,7 @@ sources:
 > 스콧 · 라벨 박사가 개발한 공명자 상태 검사법으로, 「라벨 측정법」이라고 약칭한다.\
 > 이 검사법은 안전성, 안정성, 편이성이 높아 여러 지역에서 널리 사용되고 있다
 
-### 선천성 공명자
+### 선천형 공명자
 
 > 태어날 때부터 공명 어빌리티를 지닌 공명자
 

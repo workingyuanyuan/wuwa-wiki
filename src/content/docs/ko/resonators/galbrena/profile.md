@@ -1,7 +1,7 @@
 ---
 title: "갈브레나 프로필"
 description: "갈브레나의 캐릭터 프로필에는 스토리 5편, 소중한 물건 3개, 음성 70개가 있다."
-appliesTo: "명조: 워더링 웨이브 글로벌 서비스 3.8 버전. 프로필 텍스트는 게임 클라이언트 3.8.0(리소스 3.8.9) 기준이다"
+appliesTo: "명조: 워더링 웨이브 글로벌 서비스 4.0 버전. 프로필 텍스트는 게임 클라이언트 4.0.0(리소스 4.0.8) 기준이다"
 caveat: "일부 텍스트는 방랑자가 여성인지 남성인지에 따라 다르다."
 lastVerified: 2026-12-08
 aliases:
@@ -10,10 +10,10 @@ aliases:
   - "嘉贝莉娜的档案"
   - "ガルブレーナのプロフィール"
 sources:
-  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/BinData
-  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 3.8.0 (3.8.9)"
-    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/a96f6c6e87717d528a340de37374d9fc5a5ba563/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
+  - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
 ---
 
 ## 캐릭터 프로필
@@ -37,7 +37,7 @@ sources:
 ## 주파수 그래프 리포트
 
 > 「특별 수용 위험 평가 기록 - X666」\
-> 「... 대상 공명의 힘은 흑조에 오염된 적이 있다. 주파수 그래프의 특성은 불명확하며, 『라벨 측정법』으로는 측정할 수가 없다. 대상의 자술 및 관련 인원의 증언에 따라, 선천성 공명자로 판정한다.」\
+> 「... 대상 공명의 힘은 흑조에 오염된 적이 있다. 주파수 그래프의 특성은 불명확하며, 『라벨 측정법』으로는 측정할 수가 없다. 대상의 자술 및 관련 인원의 증언에 따라, 선천형 공명자로 판정한다.」\
 > 「... 대상 체내에서 노도급 잔상 반응이 검출되었다... 지금 바로 검증을 테티스 시스템에 이관하여 집행한다. 관계자를 제외한 인원은 즉시 안전 구역으로 대피하라!」\
 > 「... 샘플 뱅크 데이터 연결 완료. 대조 시작.」\
 > 「... 대상 체내 주파수 확인됨. 확인된 잔상은 키메라, 갈브레나, 하피, 듀라한, 발로르, 이름 없는 그림자 악마... 나머지 결과 추가 확인 중...」\
@@ -545,7 +545,7 @@ sources:
 
 > 흑조(黑潮)는 명식 레비아탄이 융합의 개념을 기반으로 펼치는 능력으로, 리나시타 지역 특유의 이상 현상이다. 하늘에 모인 검은 구름바다가 한계에 도달하면, 그것은 폭포처럼 쏟아져 내리며 주변 지역으로 빠르게 확산된다. 흑조가 도달하는 곳에는 잔상이 형성되고, 흑조의 침식이 남으며, 흑조가 폭발하는 기점에는 새로운 무음구역이 형성된다
 
-### 선천성 공명자
+### 선천형 공명자
 
 > 태어날 때부터 공명 어빌리티를 지닌 공명자
 
