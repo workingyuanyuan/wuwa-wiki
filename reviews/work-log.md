@@ -222,3 +222,10 @@ Written by a cloud session (Claude Opus 5.5) from the client data at the pinned 
 - Corrected in five languages: the layout note covered 1.0 only; the motorbike's Boost is a hold; the lock can be set to release on a second tap; Jingran's Dodge attack needs no attack or jump before it, Suoming's held E, and E after a Basic Attack for Danjin, Aemeath and Rover: Electro, had no condition; Iuno, Lynae and Qingxiao (Space), Qingxiao, Rebecca and Rover: Electro (Dodge) were missing. The exemption in `checkCommunity` now covers only a page's first section, and only when it cites no source.
 - Still on one source: the footnoted sentences, except Z for Heavy Attack, which a glossary on 17173 also gives. Nobody pressed the keys in the game.
 - Prose ledger after the check: the 44 changed units read by the session that changed them, 0 flagged.
+
+## 2026-12-23 (third run): the damage formula in `systems/combat`
+
+- Written by Claude: `pipeline/damage.py`, `damage_text.py`, `records/damage.json`, and three sections with an example at the end of `systems/combat` in five languages. What each term rests on, the disagreements and what was left out are in `SOURCES.md`, The damage formula.
+- From the client tables at the pin, by script: growth of enemy DEF, base DEF and RES of the enemies' rows, base Crit. Rate and Crit. DMG, no random range. From players' texts of 2024, read once through a fetch tool that summarises: the zones, the DEF formula, the RES bands; the lines used were asked for again as quotations and agreed.
+- Not verified against the game: no text read gives a damage number from the game with all its stats, so the example is computed. No second session has checked the sections, and no native speaker the ja and ko text.
+- Prose ledger: 175 units read by the same session that wrote them, 0 flagged; two wordings (en, ja) improved while reading.

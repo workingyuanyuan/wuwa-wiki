@@ -11,6 +11,7 @@ python3 -I pipeline/released.py         # records/released.json from records/ver
 python3 -I pipeline/build_records.py    # build from the newly dated ids, including new Resonators and weapons
 python3 -I pipeline/build_lookup.py     # records/enemies.json and records/materials.json (after released.py and build_records.py; --report: what it left out)
 python3 -I pipeline/build_story.py      # records/story/ from the cache, for the quest tree nodes in records/released.json "story" (--acts <ids> for some; --report counts)
+python3 -I pipeline/damage.py records    # records/damage.json, the client's numbers behind the damage formula
 python3 -I pipeline/check_records.py    # acceptance check of records/ (no network)
 ```
 
@@ -53,6 +54,7 @@ All text values are `{"en", "zh-tw", "zh-cn", "ja", "ko"}` (client folders `en`,
 - `records/materials.json` (`build_lookup.py`): every item a Resonator's or weapon's record lists as a cost: `id`, `names`, `quality`, `group` (inventory group), `usedBy` (Resonator slugs, weapon ids), `obtain` (the ways to obtain it that are known to be open: `kind`, the client's label in five languages, `enemy` for a boss challenge, `evidence` for a place).
 - `records/echo-stats.json` (`build_records.py`, `echo_stats`): the main stats of the released echoes by COST and quality: `costs` (COST, echo classes, and per quality the list id, `main` = the stats one of which an echo has, `fixed` = the stat every echo of that COST and quality has; each stat with property, names, kind, `ofBase` for a percent of the base stat, and its exact value at level 0 and at the quality's level cap), `growth` (the multiplier by level), `qualities` (level cap, substat slot levels), `labels` (the client's 主要屬性 and 輔音屬性 labels in five languages; not in `terms.json`, whose strings the prose ledger cuts out of the site's prose wherever they occur). The build stops when released echoes of one COST and quality name two lists or draw more than one stat. `build_pages.py` writes `echoes/main-stats` from it: the quality-5 values only, since lower qualities' values at their caps are not whole numbers and the game's rounding of them is not known.
 - `records/controls.json` (`controls.py`): the rows of the client's key settings that `systems/controls` shows, each with its names, keys (`pc`, `french` and `thai` where the layout differs, `pad`) and whether it is fixed (`pcFixed`, `padFixed`), and the cooldown of switching.
+- `records/damage.json` (`damage.py records`): what the client tables give for the damage formula in `systems/combat`: the growth of an enemy's DEF by level, the counts of base DEF and of RES among the enemies' rows, and that no hit of a Resonator has a random range (the script stops when the growth or this changes). The formula itself rests on players' texts (`../SOURCES.md`, The damage formula).
 - `records/terms.json`: labels the pages need, each with the text key it is read from: `ui` (Resonance Chain, Sonata Effect, archive labels …), `attributes`, `weaponTypes`, `skillTypes`, `echoClasses`, `stats`, `roleTags`, `rarity`.
 - `records/pins.json`: the pinned commit and the client's game and resource version.
 

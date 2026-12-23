@@ -1,0 +1,61 @@
+{
+ "pin": "fb2fb23e26d5b6ccbae1c5a871e5262ce4704344",
+ "enemyDef": {
+  "growthPerLevelPercentOfBase": 1,
+  "levels": [
+   1,
+   120
+  ],
+  "baseRows": {
+   "0": 11,
+   "800": 2691,
+   "1600": 8
+  }
+ },
+ "enemyRes": [
+  {
+   "general": 20,
+   "raised": 60,
+   "rows": 830
+  },
+  {
+   "general": 10,
+   "raised": 40,
+   "rows": 820
+  },
+  {
+   "general": 10,
+   "raised": null,
+   "rows": 383
+  },
+  {
+   "general": 20,
+   "raised": null,
+   "rows": 170
+  },
+  {
+   "general": 20,
+   "raised": 40,
+   "rows": 169
+  },
+  {
+   "general": 10,
+   "raised": 80,
+   "rows": 156
+  },
+  {
+   "general": 10,
+   "raised": 60,
+   "rows": 77
+  },
+  {
+   "general": 20,
+   "raised": 50,
+   "rows": 55
+  }
+ ],
+ "resonatorHits": {
+  "rows": 4587,
+  "withRandomRange": 0
+ }
+}

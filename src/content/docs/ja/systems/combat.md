@@ -1,9 +1,9 @@
 ---
 title: "戦闘システム"
-description: "戦闘には6種の異常効果、【不協和値】が最大のときの協和破壊、そして同奏がある。"
+description: "戦闘には6種の異常効果、【不協和値】最大時の協和破壊、同奏がある。ダメージは8項目の積で決まる。"
 appliesTo: "『鳴潮』グローバル版、バージョン4.0。用語の説明と戦闘での役割はゲームクライアント4.0.0（リソース4.0.8）のものである"
 caveat: "同奏へのレスポンスはマルチプレイ中は無効で、同奏増幅を得られるのは同奏へのレスポンスできるキャラだけである。"
-lastVerified: 2026-12-08
+lastVerified: 2026-12-23
 aliases:
   - "Combat mechanics"
   - "戰鬥機制"
@@ -25,11 +25,32 @@ aliases:
   - "Off-Tune Level"
   - "Electro Flare"
   - "Electro Rage"
+  - "Damage formula"
+  - "Damage calculation"
+  - "傷害公式"
+  - "伤害公式"
+  - "傷害乘區"
+  - "伤害乘区"
+  - "ダメージ計算式"
+  - "피해 공식"
+  - "데미지 공식"
 sources:
   - title: "Arikatsu/WutheringWaves_Data, game tables (BinData), client 4.0.0 (4.0.8)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData
   - title: "Arikatsu/WutheringWaves_Data, game text (Textmaps), client 4.0.0 (4.0.8)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/tree/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/Textmaps
+  - title: "Arikatsu/WutheringWaves_Data, enemies' growth by level (property/monsterpropertygrowth), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/property/monsterpropertygrowth.json
+  - title: "Arikatsu/WutheringWaves_Data, base DEF and RES (property/baseproperty), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/property/baseproperty.json
+  - title: "Arikatsu/WutheringWaves_Data, the stat and random range of each hit (damage/damage), client 4.0.0 (4.0.8)"
+    url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/damage/damage.json
+  - title: "명조 데미지 계산식, taken from the game client (arca.live, 캐로다, 2024-06-09)"
+    url: https://arca.live/b/wutheringwaves/108274181
+  - title: "중국 테스트 기반 데미지 공식, from Chinese tests of the second closed beta (arca.live, Silmupuu, 2024-05-14)"
+    url: https://arca.live/b/wutheringwaves/106048841
+  - title: "鸣潮伤害计算 (Bilibili, 四川干部网络学院, 2024-08-07)"
+    url: https://www.bilibili.com/opus/962594792024309830
 ---
 
 ## 異常効果
@@ -162,3 +183,71 @@ sources:
 ### 同奏増幅
 
 > 同奏にレスポンス可能なキャラのみこの効果を獲得できる。【同奏増幅】1スタックごとに、チーム内の同奏にレスポンス可能なキャラが与える最終ダメージが3%アップ、最大2スタック。
+
+## ダメージ計算式
+
+ダメージ = ステータス × スキル倍率 × ダメージアップ × ダメージブースト × クリティカル補正 × 防御補正 × 耐性補正 × ダメージ軽減補正。
+
+同じ項目の補正は加算、異なる項目は乗算である。[^test]この式は、攻撃力、HP、防御力のいずれかを参照し、最終ダメージアップを受けないスキルのヒットに当てはまる。
+
+「クライアントの計算式」はプレイヤーがゲームクライアントから取り出した計算式、「プレイヤーの検証」はゲーム内のヒットから導かれた関係を指す。
+
+| 項目 | 計算方法 | 根拠 |
+| --- | --- | --- |
+| ステータス | 攻撃力 = (共鳴者の攻撃力 + 武器の攻撃力) × (1 + 攻撃力%の合計) + 固定値の攻撃力。多くのスキルは攻撃力を、一部はHPか防御力を参照し、スキルの説明に書かれている | プレイヤーの検証[^test]。参照先はゲーム内テキスト |
+| スキル倍率 | スキルの説明にある倍率 × (1 + 倍率アップ)。100%の倍率が120%アップすると220%になる | プレイヤーの検証[^test][^zones] |
+| ダメージアップ | 1 + その属性のダメージアップ + そのスキル種別のダメージアップ + 全ダメージアップ | クライアントの計算式[^client] |
+| ダメージブースト | 1 + 適用されるダメージブースト。ヴェリーナの終奏スキルなら15% | プレイヤーの検証[^test][^zones]。15%はゲーム内テキスト |
+| クリティカル補正 | クリティカルでなければ1、クリティカルならクリティカルダメージの値。多数のヒットの平均は 1 + クリティカル率 × (クリティカルダメージ − 1) | ゲーム内テキスト |
+| 防御補正 | (800 + 8 × キャラのレベル) ÷ [800 + 8 × キャラのレベル + 敵の防御力 × (1 − 防御力無視)] | クライアントの計算式[^client] |
+| 耐性補正 | 敵のその属性への耐性により、3通りに分かれる | クライアントの計算式[^client] |
+| ダメージ軽減補正 | 1 − 敵のダメージ軽減。軽減がなければ1 | クライアントの計算式[^client] |
+
+- どの共鳴者も、基礎クリティカル率は5%、基礎クリティカルダメージは150%である（ゲームデータ）。
+- ヒットに乗るのは、その属性とスキル種別のダメージアップだけである。種別がスキル本来のものと違う場合は、「このダメージは共鳴スキルダメージと見なされる」のようにスキルの説明に書かれている（ゲーム内テキスト）。
+- 共鳴者のヒットに乱数の幅はなく、条件が同じならダメージも同じになる（ゲームデータ）。
+
+### 防御補正
+
+敵の防御力 = 基礎防御力 × [1 + 1% × (敵のレベル − 1)]。多くの敵の基礎防御力は800で、バージョン4.0には1,600の敵と0の敵もいる（ゲームデータ）。戦闘開始時や「スキャン」の使用時に表示される防御レベルが高いほど、敵の防御力は高い（ゲーム内テキスト）。
+
+| 敵のレベル（攻撃側はLv.90） | 基礎防御力800 | 基礎防御力800、防御力を20%無視 | 基礎防御力1,600 |
+| --- | --- | --- | --- |
+| 80 | 51.5% | 57.0% | 34.7% |
+| 90 | 50.1% | 55.7% | 33.5% |
+| 100 | 48.8% | 54.4% | 32.3% |
+| 120 | 46.5% | 52.0% | 30.3% |
+
+基礎防御力が800の敵の防御力は 792 + 8 × 敵のレベル で、防御補正は (100 + キャラのレベル) ÷ (199 + キャラのレベル + 敵のレベル) に等しい。[^test]
+
+### 耐性補正
+
+攻撃の属性に対する敵の耐性から、攻撃が無視する耐性を引いた値で式が決まる。[^client]
+
+| 差し引き後の耐性 | 耐性補正 | 例 |
+| --- | --- | --- |
+| 0%未満 | 1 − 耐性 ÷ 2 | −10%：1.05、−20%：1.1 |
+| 0%以上80%未満 | 1 − 耐性 | 10%：0.9、20%：0.8、40%：0.6、60%：0.4 |
+| 80%以上 | 1 ÷ (1 + 5 × 耐性) | 80%：0.2、100%：0.167 |
+
+敵の各属性への耐性は10%か20%が多く、耐性の高い属性では40%か60%が多い。最も高いものは100%である（ゲームデータ）。
+
+### 計算例
+
+Lv.90の[忌炎](/ja/resonators/jiyan/)がLv.90の[蒼鱗連峰](/ja/weapons/broadblades/)を装備し、スキルレベル10の共鳴スキル「定風」をLv.90の敵（基礎防御力800、気動耐性10%）に1ヒットさせる。補正の仮定は、攻撃力100%アップ、固定値の攻撃力350、気動ダメージアップ60%、共鳴スキルダメージアップ20%、ダメージブースト15%、クリティカル率60%、クリティカルダメージ200%である。
+
+| 手順 | 計算 | 結果 |
+| --- | --- | --- |
+| 攻撃力 | (437 + 587) × (1 + 100%) + 350 | 2,398 |
+| スキル倍率 × 攻撃力 | 106.36% × 2,398 | 2,550.51 |
+| ダメージアップ | 1 + 60% + 20% | 1.8 |
+| ダメージブースト | 1 + 15% | 1.15 |
+| 防御補正 | 1,520 ÷ (1,520 + 1,512) | 0.501319 |
+| 耐性補正 | 1 − 10% | 0.9 |
+| クリティカルなし | 2,550.51 × 1.8 × 1.15 × 0.501319 × 0.9 | 2,382.07 |
+| クリティカル | 2,382.07 × 200% | 4,764.14 |
+| 平均 | 2,382.07 × [1 + 60% × (200% − 1)] | 3,811.31 |
+
+[^client]: [명조 데미지 계산식, taken from the game client (arca.live, 캐로다, 2024-06-09)](https://arca.live/b/wutheringwaves/108274181)
+[^test]: [중국 테스트 기반 데미지 공식, from Chinese tests of the second closed beta (arca.live, Silmupuu, 2024-05-14)](https://arca.live/b/wutheringwaves/106048841)
+[^zones]: [鸣潮伤害计算 (Bilibili, 四川干部网络学院, 2024-08-07)](https://www.bilibili.com/opus/962594792024309830)
