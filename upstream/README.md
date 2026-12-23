@@ -98,4 +98,4 @@ Update the five hand-written home pages for the version, client source, story an
 
 ## Unattended runs and schedule
 
-`../site-watch.sh` runs this command every day for a site that has `upstream/unattended.json` and, when it reports a line, has an agent follow this file on a pull request (`../WATCH.md`). `.github/workflows/upstream.yml` also runs it every day and by hand (`gh workflow run upstream.yml`): a difference on the default branch opens one issue labelled `upstream`, later runs update it and close it when no difference is left. GitHub stops scheduled workflows in a public repository after 60 days without activity; `gh workflow enable upstream.yml` starts them again.
+`../site-watch.sh` runs this command every day for a site that has `upstream/unattended.json` and, when it reports a line, has an agent follow this file on a pull request (`../WATCH.md`). `.github/workflows/upstream.yml` makes the same check on GitHub, with an issue labelled `upstream`. It is disabled while the daily watch runs this site's upstream stage, which tracks the check in an issue of its own (`../WATCH.md`, The runner); leave it disabled as long as that stage exists.
