@@ -291,11 +291,6 @@ def main():
     left_out = {k: [] for k in ("resonators", "weapons", "echoes")}
     matched_keys = {k: set() for k in new}
 
-    def banner_names(c):
-        ks = (norm(c["names"].get("en")), norm(c["names"].get("zh-tw")))
-        # The client names each Rover form "Rover: Spectro"; the notes write "Rover (Electro)" or 漂泊者·導電.
-        return [k for k in ks if k]
-
     for kind, launch in (("resonators", launch_roles), ("weapons", launch_weapons), ("echoes", launch_echoes)):
         for c in cand[kind]:
             if not c.get("playable"):
@@ -305,7 +300,7 @@ def main():
             if hit:
                 matched_keys[kind].update(item_keys(kind, hit["names"]))
                 date, notice = hit["date"], hit["notes"]
-                matches = [first_banner.get((hit["version"], kind, k)) for k in banner_names(c)]
+                matches = [first_banner.get((hit["version"], kind, k)) for k in item_keys("echoes", c["names"])]
                 index = min((i for i in matches if i is not None), default=None)
                 b = banners[index] if index is not None else None
                 if b:
