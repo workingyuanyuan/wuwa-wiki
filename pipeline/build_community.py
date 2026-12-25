@@ -39,6 +39,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import controls  # noqa: E402  (the default keys that open every guide page)
+from pagetext import yaml_str  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, 'src', 'content', 'docs')
@@ -417,10 +418,6 @@ def validate(claims, sources, names, fill):
             for key in ('text', 'value', 'cond', 'note', 'label', 'stats', 'subs'):
                 if c.get(key) and kind != 'tier':
                     fill(c[key][lang], lang)
-
-
-def yaml_str(s):
-    return json.dumps(s, ensure_ascii=False)
 
 
 def table(head, rows):
