@@ -2144,7 +2144,6 @@ def main():
     for p in sorted(WRITTEN):
         rel = os.path.relpath(p, DOCS).split(os.sep)
         lang = rel[0] if rel[0] in FOLDER.values() and rel[0] else 'en'
-        kind = rel[1 if lang != 'en' else 0] if len(rel) > 1 else rel[-1]
         rest = rel[1:] if lang != 'en' else rel
         kind = rest[0] if len(rest) > 1 else rest[0]
         if kind == 'resonators' and rest[-1] == 'profile.md':
