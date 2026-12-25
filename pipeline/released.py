@@ -32,6 +32,9 @@ import unicodedata
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "pipeline"))
+from gametext import GameText  # noqa: E402
+
 LAUNCH = "2330710a54711f6391b18d58166728a50605bf95"
 LAUNCH_FILES = ["BinData/role/roleinfo.json", "BinData/weapon/weaponconf.json", "BinData/phantom/phantomitem.json",
                 "BinData/handbook/monsterhandbook.json", "BinData/accesspath/accesspath.json"]
@@ -102,15 +105,11 @@ def date_nodes(nodes, gt, hit):
     return out, left
 
 
-def story_acts(versions):
+def story_acts(versions, gt, pin):
     """Main story acts (quest tree nodes of QuestType 1), keyed by node id. An act is released in
     the version whose notes name it (the title inside 「」 of a main story item, zh-tw), else at
     launch when the launch client holds every quest of the node; a node with the same quests as
     an earlier node is the same act and left out."""
-    sys.path.insert(0, os.path.join(ROOT, "pipeline"))
-    from gametext import GameText
-    gt = GameText()
-    pin = load("records/pins.json")["arikatsu"]["commit"]
     nodes = [x for x in load(f"cache/arikatsu/{pin}/BinData/QuestTree/questtreenode.json") if x["QuestType"] == 1]
     named = {}
     for v in versions:
@@ -130,7 +129,7 @@ VARIANTS = {
 }
 
 
-def side_quests(versions):
+def side_quests(versions, gt, pin):
     """Quest tree nodes beyond the main story, keyed by node id: companion stories (QuestType 2),
     exploration quests (3) and tales quests (5). A node is released in the version whose notes name
     it: an item of kind companion (type 2) or other (3, 5) whose 【】 label starts with the client's
@@ -139,10 +138,6 @@ def side_quests(versions):
     name that the client makes a series (IncludeNodes) and the nodes it includes; a node merely named
     like the series is not dated by it. Else the node is released at launch when the launch client
     holds every quest of the node; a node with the quests of an earlier node is left out."""
-    sys.path.insert(0, os.path.join(ROOT, "pipeline"))
-    from gametext import GameText
-    gt = GameText()
-    pin = load("records/pins.json")["arikatsu"]["commit"]
     base = f"cache/arikatsu/{pin}/BinData"
     nodes = [x for x in load(f"{base}/QuestTree/questtreenode.json") if x["QuestType"] in (2, 3, 5)]
     qtype = {q["QuestId"]: q["Data"]["Type"] for q in load(f"{base}/QuestData/questdata.json")}
@@ -183,14 +178,10 @@ def side_quests(versions):
     return out
 
 
-def enemies(released_echoes, extra):
+def enemies(released_echoes, extra, gt, pin):
     """Data Bank enemies, keyed by handbook Id. An Overlord or Calamity row (Type 2 or 3) with
     MonsterId 0 that records/enemy-echoes.json does not list stops the run, unless another row of the
     same class and name links an echo: a new boss must be read by hand before its echo is joined."""
-    sys.path.insert(0, os.path.join(ROOT, "pipeline"))
-    from gametext import GameText
-    gt = GameText()
-    pin = load("records/pins.json")["arikatsu"]["commit"]
     rows = [h for h in load(f"cache/arikatsu/{pin}/BinData/handbook/monsterhandbook.json") if not h["IsSkin"]]
     info = {m["Id"]: m for m in load(f"cache/arikatsu/{pin}/BinData/monster_Info/monsterinfo.json")}
     hand = {int(k): v for k, v in load("records/enemy-echoes.json").items() if not k.startswith("_")}
@@ -321,9 +312,10 @@ def main():
             if not cur or (e["date"], e["version"]) < (cur["date"], cur["version"]):
                 out["sonatas"][str(sid)] = {"version": e["version"], "date": e["date"], "notice": e["notice"], "evidence": f"carried by echo {eid}"}
 
-    out["enemies"], left_out["enemies"] = enemies(out["echoes"], extra.get("enemies", {}))
-    out["story"] = story_acts(versions)
-    side = side_quests(versions)
+    gt = GameText()
+    out["enemies"], left_out["enemies"] = enemies(out["echoes"], extra.get("enemies", {}), gt, pin["commit"])
+    out["story"] = story_acts(versions, gt, pin["commit"])
+    side = side_quests(versions, gt, pin["commit"])
     side_left = side.pop("_left_out")
     unmatched = {kind: sorted({json.dumps(r["names"], ensure_ascii=False) for key, r in items.items()
                                if key not in matched_keys[kind]}) for kind, items in new.items()}
