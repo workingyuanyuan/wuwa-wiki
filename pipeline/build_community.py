@@ -346,10 +346,6 @@ def fill_names(names):
     return fill
 
 
-def order_of_resonators():
-    return json.load(open(os.path.join(ROOT, 'records', 'resonator-order.json'), encoding='utf-8'))
-
-
 def check_langs(c, key):
     if key in c and set(c[key]) != TEXT_LANGS:
         die(f"{key} needs exactly {sorted(TEXT_LANGS)}: {json.dumps(c, ensure_ascii=False)[:120]}")
@@ -441,7 +437,7 @@ def main():
             extra = json.load(open(sys.argv[3], encoding='utf-8'))
             sources.update({s['id']: s for s in (extra['sources'] if isinstance(extra, dict) else extra)})
     names = Names()
-    order = [s for s in order_of_resonators() if s in names.res]
+    order = [s for s in load('resonator-order.json') if s in names.res]
 
     fill = fill_names(names)
 
