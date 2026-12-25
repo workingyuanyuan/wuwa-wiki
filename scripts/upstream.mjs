@@ -230,16 +230,13 @@ async function main() {
 		menu = JSON.parse(text).map((x) => ({ id: String(x.articleId), start: String(x.startTime), title: String(x.articleTitle ?? '').trim() }));
 		if (menu.length === 0) throw new Error('en/ArticleMenu.json: no notices found');
 		seen.push(...menu.filter((item) => !known.has(item.id) || pendingPatch(item.title, newest)).sort((a, b) => b.start.localeCompare(a.start) || b.id.localeCompare(a.id)));
-		const community = existsSync(join(ROOT, 'records/community/sources.json'));
 		for (const item of seen) {
 			const line = `${item.id}: start ${item.start} (as the list gives it), ${noticeUrl('en', item.id)}`;
 			if (PATCH_TITLE.test(item.title)) {
 				differences.push(`new version notice: ${line}`);
-				if (community) {
-					// The community section holds the newest version's guides (../COMMUNITY.md): look for new ones.
-					const vs = [...new Set(readJson('records/community/sources.json').sources.map((s) => s.version))].sort();
-					differences.push(`community section may be old: ${item.id}: its guides are for ${vs.join(', ')}; look for guides of the new version (community/)`);
-				}
+				// The community section holds the newest version's guides (../COMMUNITY.md): look for new ones.
+				const vs = [...new Set(readJson('records/community/sources.json').sources.map((s) => s.version))].sort();
+				differences.push(`community section may be old: ${item.id}: its guides are for ${vs.join(', ')}; look for guides of the new version (community/)`);
 			} else if (BANNER_TITLE.test(item.title)) differences.push(`new banner notice: ${line}`);
 			else notes.push(`note: new notice: ${line}`);
 		}

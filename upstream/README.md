@@ -34,7 +34,7 @@ One line for each difference, then the held lines, then the notes, then a count.
 | Line | Meaning | What to do |
 | --- | --- | --- |
 | `new version notice` | New patch notes, including those of a later version already seen in a menu | Follow "A new version" below |
-| `community section may be old` | Comes with a new version notice when `records/community/sources.json` exists | The daily watch looks for guides of the new version (`../COMMUNITY.md`) |
+| `community section may be old` | Comes with a new version notice | The daily watch looks for guides of the new version (`../COMMUNITY.md`) |
 | `new banner notice` | A Convene notice: a version's banners, or its second phase | Follow "New banners" below |
 | `cited notice changed` | A watched cited notice differs from the last `--write` (a corrected time, an added item, an edited FAQ) | Read it in every edition the pages cite, update the records or the pages it names in every language |
 | `cited notice gone` | The CDN answers 404 for a watched cited notice | Find where it went in that edition's `ArticleMenu.json` and replace the id in the record or page that cites it, in every language |
