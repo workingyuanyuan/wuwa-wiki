@@ -123,8 +123,6 @@ body :not(:root)[lang='ko'] {
 	/* The page notes stay a pale card: white on the pale ground. */
 	--ww-note: #ffffff;
 	--ww-note-2: #eef2f5;
-	--ww-note-ink: #1c2631;
-	--ww-note-muted: #5a6876;
 	--ww-pill: rgb(255 255 255 / 0.55);
 	--ww-line: rgb(28 42 56 / 0.16);
 	--ww-hair: rgb(28 40 52 / 0.62);
@@ -149,7 +147,6 @@ body :not(:root)[lang='ko'] {
 	--sl-color-gray-7: #e6ebef;
 	--sl-color-black: #eef2f5;
 
-	--sl-color-bg-nav: transparent;
 	--sl-color-bg-sidebar: #e6ebef;
 }
 
@@ -158,7 +155,6 @@ body :not(:root)[lang='ko'] {
 		--sl-text-h1: 2.4rem;
 		--sl-text-h2: 1.5rem;
 		--sl-text-h3: 1.15rem;
-		--sl-text-h4: 1rem;
 	}
 }
 
