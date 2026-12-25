@@ -35,7 +35,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pagetext import (LANGS, PRE, MAX_DESC, AND, OBJ, SUBJ, TOPIC, cell, frontmatter, headings, josa,  # noqa: E402
-                      quoted)
+                      quoted, table)
 import damage  # noqa: E402
 from released import norm  # noqa: E402
 
@@ -477,12 +477,6 @@ def bname(b, lang):
 
 def rname(r, lang):
     return r['names'][lang]
-
-
-def table(header, rows):
-    out = ['| ' + ' | '.join(header) + ' |', '|' + ' --- |' * len(header)]
-    out += ['| ' + ' | '.join(row) + ' |' for row in rows]
-    return '\n'.join(out)
 
 
 def mats(materials, lang):

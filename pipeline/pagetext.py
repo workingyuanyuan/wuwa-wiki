@@ -73,6 +73,12 @@ def cell(s):
     return ' '.join(esc(x.strip(' \t'), start=False) for x in s.split('\n') if x.strip())
 
 
+def table(head, rows):
+    for r in rows:
+        assert len(r) == len(head), (head, r)
+    return '\n'.join(['| ' + ' | '.join(head) + ' |', '|' + ' --- |' * len(head)] + ['| ' + ' | '.join(r) + ' |' for r in rows])
+
+
 def slug(text):
     """The heading id github-slugger gives (the slugger of @astrojs/markdown-satteri): lower case,
     every character but letters, marks, numbers, connector punctuation, '-' and ' ' removed,
