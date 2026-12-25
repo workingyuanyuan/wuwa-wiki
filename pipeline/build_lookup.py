@@ -38,14 +38,13 @@ import json
 import os
 import re
 import sys
-import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
 from gametext import GameText  # noqa: E402
+from released import LAUNCH, load, norm  # noqa: E402
 
 LANGS = ('en', 'zh-tw', 'zh-cn', 'ja', 'ko')
-LAUNCH = '2330710a54711f6391b18d58166728a50605bf95'
 # A boss challenge path names its boss as the Data Bank does, except these (zh-tw path name -> zh-tw enemy
 # name, or None: no Data Bank row of that name, so the path is kept only as a place is, unlinked).
 BOSS_NAMES = {
@@ -55,16 +54,6 @@ BOSS_NAMES = {
     '迷惘之獸·刻托': '刻托',  # paths 242000, the boss challenge's name for Ceto
     '遺恨的葬列·波萊莫斯': '波萊莫斯',  # path 241000, the boss challenge's name for Polemos
 }
-
-
-def load(rel):
-    with open(os.path.join(ROOT, rel), encoding='utf-8') as f:
-        return json.load(f)
-
-
-def norm(s):
-    s = unicodedata.normalize('NFKC', s or '').lower()
-    return re.sub(r"[\s·・•‧:：\-–()（）\[\]「」]", '', s)
 
 
 class Fail(Exception):
