@@ -1739,8 +1739,6 @@ def versions_index(lang):
     write(lang, 'versions/index.md', fm, body)
 
 
-# ---------------------------------------------------------------- main
-
 # ---------------------------------------------------------------- story
 
 STORY_ALL = sorted((json.load(open(p, encoding='utf8')) for p in glob.glob(os.path.join(ROOT, 'records', 'story', '*.json'))),
