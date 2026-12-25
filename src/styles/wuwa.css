@@ -756,8 +756,7 @@ starlight-lang-select select {
 		background: transparent;
 	}
 }
-.sidebar-content .large,
-.sidebar-content summary .large {
+.sidebar-content .large {
 	font-family: var(--ww-display);
 	font-size: 0.85rem;
 	font-weight: 600;
