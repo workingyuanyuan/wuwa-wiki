@@ -82,7 +82,7 @@ python3 -I pipeline/mechanics.py write
 
 Use `build_pages.py --verified-on YYYY-MM-DD` only for a full recheck. Include the generated `records/sidebar.json` and `records/resonator-order.json` when changed. The mechanics step restores the sections overwritten by the page generator. Guide pages and `src/community-guides.json` belong to the separate community stage.
 
-Update the five hand-written home pages for the version, client source, story and counts and then run `node scripts/check-home-counts.mjs`. Recheck affected hand-written system pages in all languages. `write_systems.py` contains the original 3.8 examples and dates, so running it does not update them for a new release.
+Update the five hand-written home pages for the version, client source, story and counts and then run `node scripts/check-home-counts.mjs`. Recheck affected hand-written system pages in all languages.
 
 ## After updating
 
