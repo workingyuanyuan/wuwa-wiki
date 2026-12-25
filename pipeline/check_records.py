@@ -127,11 +127,9 @@ def main():
 		if dup:
 			fail(f'{kind}: slugs not unique: {dup}')
 
-	terms_path = RECORDS / 'terms.json'
-	if terms_path.exists():
-		terms = load(terms_path)
-		walk_texts(terms, 'terms.json')
-		check_markup({k: v for k, v in terms.items() if k != '_about'}, 'terms.json')
+	terms = load(RECORDS / 'terms.json')
+	walk_texts(terms, 'terms.json')
+	check_markup({k: v for k, v in terms.items() if k != '_about'}, 'terms.json')
 
 	stats_path = RECORDS / 'echo-stats.json'
 	if stats_path.exists():
