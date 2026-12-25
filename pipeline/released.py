@@ -162,7 +162,6 @@ def side_quests(versions):
         kind = "companion" if x["QuestType"] == 2 else "other"
         return next((r for (k, label, t), r in table.items() if k == kind and name and label.startswith(name) and t == key(title)), None)
 
-    by_id = {x["Id"]: x for x in nodes}
     in_series = {}
     for x in nodes:
         r = hit(x, gt.raw(x["Name"], "zh-tw") or "", series)
@@ -326,15 +325,14 @@ def main():
     for p in load(f"cache/arikatsu/{pin['commit']}/BinData/phantom/phantomitem.json"):
         if p.get("PhantomType") == 1 and not p.get("ParentMonsterId"):
             sonata_of_echo.setdefault(str(p["MonsterId"]), set()).update(p.get("FetterGroup") or [])
-    if True:
-        for eid, sids in sonata_of_echo.items():
-            if eid not in out["echoes"]:
-                continue
-            e = out["echoes"][eid]
-            for sid in sids:
-                cur = out["sonatas"].get(str(sid))
-                if not cur or (e["date"], e["version"]) < (cur["date"], cur["version"]):
-                    out["sonatas"][str(sid)] = {"version": e["version"], "date": e["date"], "notice": e["notice"], "evidence": f"carried by echo {eid}"}
+    for eid, sids in sonata_of_echo.items():
+        if eid not in out["echoes"]:
+            continue
+        e = out["echoes"][eid]
+        for sid in sids:
+            cur = out["sonatas"].get(str(sid))
+            if not cur or (e["date"], e["version"]) < (cur["date"], cur["version"]):
+                out["sonatas"][str(sid)] = {"version": e["version"], "date": e["date"], "notice": e["notice"], "evidence": f"carried by echo {eid}"}
 
     out["enemies"], left_out["enemies"] = enemies(out["echoes"], extra.get("enemies", {}))
     out["story"] = story_acts(versions)
