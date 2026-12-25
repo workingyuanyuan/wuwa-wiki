@@ -51,5 +51,5 @@ After a change to a record or a new pin, run the scripts in the order `pipeline/
 
 ## Skin rules
 
-- The skin is `src/styles/wuwa.css`; its header and site name are in `src/components/SiteTitle.astro`. Text drawn with CSS `content` (the footnote brackets and back-link glyph) needs a pattern in the decoration check of `scripts/check-dist.mjs`; the marks (sparkles, diamonds, arrows) are shapes with empty `content`.
+- The skin is `src/styles/wuwa.css`; its header and site name are in `src/components/SiteTitle.astro`. Text drawn with CSS `content` (the footnote brackets and back-link glyph) needs a pattern in `DECORATION` of `scripts/check-page.mjs`; the marks (sparkles, diamonds, arrows) are shapes with empty `content`.
 - The Frame block in `wuwa.css` is shared with every site (`../STACK.md`); change it there first.
