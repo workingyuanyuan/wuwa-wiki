@@ -988,8 +988,7 @@ starlight-toc a[aria-current='true'] {
 	.sidebar-content a,
 	starlight-toc a,
 	theme-buttons button,
-	.sl-markdown-content :is(th, td),
-	.sl-markdown-content td::before {
+	.sl-markdown-content :is(th, td) {
 		transition:
 			background-color 0.2s ease,
 			color 0.2s ease,
