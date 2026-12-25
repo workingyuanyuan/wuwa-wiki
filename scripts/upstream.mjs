@@ -130,7 +130,7 @@ async function github(path) {
 /** The fingerprint of one notice: a SHA-256 of its title, times and content as the CDN gives them. */
 function fingerprint(article) {
 	const text = JSON.stringify([article.articleTitle, article.startTime, article.endTime, article.articleContent]);
-	return { sha256: createHash('sha256').update(text).digest('hex'), characters: String(article.articleContent ?? '').length };
+	return { sha256: createHash('sha256').update(text).digest('hex') };
 }
 
 /** The English pages: id (`resonators/jinhsi`) and frontmatter. They cite the notices of every edition. */
