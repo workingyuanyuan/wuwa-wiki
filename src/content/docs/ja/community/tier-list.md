@@ -1,6 +1,6 @@
 ---
 title: "ティア表"
-description: "『鳴潮』Ver.3.8のティア表：绝不是ddが共鳴者 60 人に付けた段階。"
+description: "『鳴潮』Ver.4.0のティア表：绝不是ddが共鳴者 61 人に付けた段階。"
 aliases:
   - "Tier list"
   - "強度榜"
@@ -12,17 +12,17 @@ aliases:
   - "鸣潮强度榜"
   - "节奏榜"
   - "角色强度榜"
-appliesTo: "Ver.3.8、中国サーバー；绝不是ddの攻略 1 件（Bilibili、2026-11-12 投稿、2026-12-08 確認）"
-lastVerified: 2026-12-08
-caveat: "绝不是dd による Ver.3.8（中国サーバー）の段階は個人の見解で、ダメージだけでなく編成の幅と価値の持続性も含めている。"
+appliesTo: "Ver.4.0、中国版クリエイター体験サーバー；绝不是ddの攻略 1 件（Bilibili、2026-12-22 投稿、2026-12-24 確認）"
+lastVerified: 2026-12-24
+caveat: "绝不是dd による Ver.4.0（中国版クリエイター体験サーバー）の段階は個人の見解で、ダメージだけでなく編成の幅と価値の持続性も含めている。"
 sources:
-  - title: "鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！（Bilibili、绝不是dd、2026-11-12）"
-    url: https://www.bilibili.com/video/BV1QjWQ6dEG2/
+  - title: "鸣潮4.0版本强度榜，安娜上线，恒谐体系强势崛起，爱弥斯/莫宁复刻！（Bilibili、绝不是dd、2026-12-22）"
+    url: https://www.bilibili.com/video/BV1SkSKzrEvN/
 ---
 
 ## 共鳴者ごとの段階
 
-| 共鳴者 | 段階（[绝不是dd](https://www.bilibili.com/video/BV1QjWQ6dEG2/?t=214)） |
+| 共鳴者 | 段階（[绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=407)） |
 | --- | --- |
 | [散華](/ja/resonators/sanhua/) | T2 |
 | [白芷](/ja/resonators/baizhi/) | T4 |
@@ -52,11 +52,11 @@ sources:
 | [ツバキ](/ja/resonators/camellya/) | T2 |
 | [カルロッタ](/ja/resonators/carlotta/) | T2 |
 | [ロココ](/ja/resonators/roccia/) | T3 |
-| [フィービー](/ja/resonators/phoebe/) | T1 |
+| [フィービー](/ja/resonators/phoebe/) | T2 |
 | [ブラント](/ja/resonators/brant/) | T2 |
 | [漂泊者・気動](/ja/resonators/rover-aero/) | T3 |
 | [カンタレラ](/ja/resonators/cantarella/) | T2 |
-| [ザンニー](/ja/resonators/zani/) | T1 |
+| [ザンニー](/ja/resonators/zani/) | T2 |
 | [シャコンヌ](/ja/resonators/ciaccona/) | T1 |
 | [カルテジア](/ja/resonators/cartethyia/) | T1 |
 | [ルパ](/ja/resonators/lupa/) | T1 |
@@ -84,9 +84,10 @@ sources:
 | [心](/ja/resonators/hsin/) | T0 |
 | [鎖暝](/ja/resonators/suoming/) | T0 |
 | [リリー](/ja/resonators/lily/) | T0 |
+| [アンナ](/ja/resonators/anna/) | T0.5 |
 
 ## 各表の評価条件
 
 | 投稿者 | 条件 | 段階（高い順） |
 | --- | --- | --- |
-| [绝不是dd](https://www.bilibili.com/video/BV1QjWQ6dEG2/?t=214) | 投稿者による Ver.3.8 の個人的な見解。段階はそのバージョンでの強さ、価値の持続性、編成できるチームの多さを、高難度コンテンツとフィールド探索の両面から評価している：T0 は非常に強く価値が落ちにくい、T1 は周回には十分、T3 はそのキャラが好きな人向け。挙げられたスコアは主に共鳴チェーン0とモチーフ武器（0+1）での値。 | T0、T0.5、T1、T2、T3、T4 |
+| [绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=407) | 投稿者による Ver.4.0 の個人的な見解。各段階は表の凡例による：T0 は非常に強く価値が非常に落ちにくい、T0.5 はそのバージョンで強く、入れるチームも少なくない、T1 はある程度強く周回には十分、T2 は平均的な強さで選んで育成してよい、T3 はそのキャラが好きな人だけに育成や入手を勧める。 | T0、T0.5、T1、T2、T3、T4 |

@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《鳴潮》玩家攻略：Bilibili 上 108 份攻略的強度榜與對 52 名共鳴者的建議。"
+description: "《鳴潮》玩家攻略：Bilibili 上 115 份攻略的強度榜與對 53 名共鳴者的建議。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -10,8 +10,8 @@ aliases:
   - "鳴潮攻略"
   - "鸣潮攻略"
   - "社区攻略"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、2.0 版、2.1 版、2.2 版、2.3 版、2.4 版、2.5 版、2.6 版、2.7 版、2.8 版、3.0 版、3.1 版、3.2 版、3.3 版、3.4 版、3.5 版、3.6 版、3.7 版、3.8 版，國服、國服創作體驗服；叫我棉被、金鈴子攻略組、夢軒dada、打遊戲的老二、卡特亚、棉花大哥哥、丸子、北夏咯咯、清晨不易、小小莎呀-、长风ei、白衣问道、丷涂山红红、絕不是dd的 108 份攻略（Bilibili，2024-05-23 至 2026-11-20 發布，2026-12-08、2026-12-09、2026-12-10、2026-12-11、2026-12-12、2026-12-14、2026-12-15、2026-12-16、2026-12-17 讀取）"
-lastVerified: 2026-12-17
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、2.0 版、2.1 版、2.2 版、2.3 版、2.4 版、2.5 版、2.6 版、2.7 版、2.8 版、3.0 版、3.1 版、3.2 版、3.3 版、3.4 版、3.5 版、3.6 版、3.7 版、3.8 版、4.0 版，國服、國服創作體驗服；叫我棉被、金鈴子攻略組、夢軒dada、打遊戲的老二、卡特亚、棉花大哥哥、丸子、北夏咯咯、清晨不易、小小莎呀-、长风ei、白衣问道、丷涂山红红、絕不是dd的 115 份攻略（Bilibili，2024-05-23 至 2026-12-22 發布，2026-12-08、2026-12-09、2026-12-10、2026-12-11、2026-12-12、2026-12-14、2026-12-15、2026-12-16、2026-12-17、2026-12-24、2026-12-25 讀取）"
+lastVerified: 2026-12-25
 caveat: "每項評價與建議都是具名創作者對其所玩版本與伺服器的看法，不是遊戲資料。"
 sources:
   - title: "【鸣潮】凌阳养成作业+队伍进阶技巧 轻松提高实战伤害！万字解析声骸词条武器共鸣链 散华维里奈技巧（Bilibili，叫我棉被，2024-06-18）"
@@ -228,8 +228,22 @@ sources:
     url: https://www.bilibili.com/video/BV1NvWv6zEZw/
   - title: "【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵（Bilibili，金鈴子攻略組，2026-11-20）"
     url: https://www.bilibili.com/video/BV14vyWzkEWJ/
-  - title: "鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！（Bilibili，絕不是dd，2026-11-12）"
-    url: https://www.bilibili.com/video/BV1QjWQ6dEG2/
+  - title: "【鸣潮】安娜攻略！恒谐&震谐双体系副C 恒谐体系核心  爱弥斯还有队友？ 细节养成作业+进阶技巧（Bilibili，叫我棉被，2026-12-22）"
+    url: https://www.bilibili.com/video/BV1AoSKzAEFU/
+  - title: "【鸣潮】安娜综合风评：无视防御恒谐体系！武器对比+技能解读+声骸选择+共鸣链提升！（Bilibili，卡特亚，2026-12-22）"
+    url: https://www.bilibili.com/video/BV1VYSKzUEMN/
+  - title: "鸣潮安娜攻略 | 新一代魔王护Pro，恒谐新体系必备拼图！还能补强爱弥斯🌹发癫评测.抽取建议.单人手法.配队实战.声骸配装.共鸣链分析.（Bilibili，丸子，2026-12-22）"
+    url: https://www.bilibili.com/video/BV1rZSKzhECf/
+  - title: "【鸣潮】安娜攻略！新体系必抽角色？！出伤无视防御？！震谐恒谐机制一次讲清！（Bilibili，夢軒dada，2026-12-22）"
+    url: https://www.bilibili.com/video/BV1KASPzhErn/
+  - title: "【鸣潮】安娜攻略-恒谐体系核心兼泛用单体拐！4.0开篇角色 技能详解/操作手法/阵容搭配/武器声骸/共鸣链提升（Bilibili，棉花大哥哥，2026-12-22）"
+    url: https://www.bilibili.com/video/BV1DBSKz5EET/
+  - title: "安娜攻略：二代魔王护！恒谐体系核心成员？共鸣链/配队/养成解析【鸣潮】（Bilibili，北夏咯咯，2026-12-22）"
+    url: https://www.bilibili.com/video/BV1kZSKzhEvN/
+  - title: "【鸣潮4.0】安娜详细攻略，恒谐机制介绍（Bilibili，打遊戲的老二，2026-12-22）"
+    url: https://www.bilibili.com/video/BV1SkSKzrEAf/
+  - title: "鸣潮4.0版本强度榜，安娜上线，恒谐体系强势崛起，爱弥斯/莫宁复刻！（Bilibili，絕不是dd，2026-12-22）"
+    url: https://www.bilibili.com/video/BV1SkSKzrEvN/
 ---
 
 ## 主題
@@ -290,6 +304,7 @@ sources:
 - [心攻略](/zh-tw/community/hsin/)
 - [鎖暝攻略](/zh-tw/community/suoming/)
 - [莉莉攻略](/zh-tw/community/lily/)
+- [安娜攻略](/zh-tw/community/anna/)
 
 ## 來源
 
@@ -402,4 +417,11 @@ sources:
 | 丷涂山红红 | [【鸣潮】莉莉0～6共鸣链提升](https://www.bilibili.com/video/BV1zxWe6dEtE/) | 2026-11-13 | 國服 | 3.8 版 | [莉莉](/zh-tw/resonators/lily/) |
 | 丷涂山红红 | [【鸣潮】莉莉0+1配队实战测评](https://www.bilibili.com/video/BV1NvWv6zEZw/) | 2026-11-13 | 國服 | 3.8 版 | [莉莉](/zh-tw/resonators/lily/) |
 | 金鈴子攻略組 | [【鸣潮】莉莉进阶流程 同奏队5R/声骸队5日灵](https://www.bilibili.com/video/BV14vyWzkEWJ/) | 2026-11-20 | 國服 | 3.8 版 | [莉莉](/zh-tw/resonators/lily/) |
-| 絕不是dd | [鸣潮3.8版本强度榜，莉莉上线，同奏/声骸体系双双起飞！](https://www.bilibili.com/video/BV1QjWQ6dEG2/) | 2026-11-12 | 國服 | 3.8 版 | [強度榜](/zh-tw/community/tier-list/) |
+| 叫我棉被 | [【鸣潮】安娜攻略！恒谐&震谐双体系副C 恒谐体系核心  爱弥斯还有队友？ 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1AoSKzAEFU/) | 2026-12-22 | 國服創作體驗服 | 4.0 版 | [安娜](/zh-tw/resonators/anna/) |
+| 卡特亚 | [【鸣潮】安娜综合风评：无视防御恒谐体系！武器对比+技能解读+声骸选择+共鸣链提升！](https://www.bilibili.com/video/BV1VYSKzUEMN/) | 2026-12-22 | 國服創作體驗服 | 4.0 版 | [安娜](/zh-tw/resonators/anna/) |
+| 丸子 | [鸣潮安娜攻略 ／ 新一代魔王护Pro，恒谐新体系必备拼图！还能补强爱弥斯🌹发癫评测.抽取建议.单人手法.配队实战.声骸配装.共鸣链分析.](https://www.bilibili.com/video/BV1rZSKzhECf/) | 2026-12-22 | 國服創作體驗服 | 4.0 版 | [安娜](/zh-tw/resonators/anna/) |
+| 夢軒dada | [【鸣潮】安娜攻略！新体系必抽角色？！出伤无视防御？！震谐恒谐机制一次讲清！](https://www.bilibili.com/video/BV1KASPzhErn/) | 2026-12-22 | 國服創作體驗服 | 4.0 版 | [安娜](/zh-tw/resonators/anna/) |
+| 棉花大哥哥 | [【鸣潮】安娜攻略-恒谐体系核心兼泛用单体拐！4.0开篇角色 技能详解/操作手法/阵容搭配/武器声骸/共鸣链提升](https://www.bilibili.com/video/BV1DBSKz5EET/) | 2026-12-22 | 國服創作體驗服 | 4.0 版 | [安娜](/zh-tw/resonators/anna/) |
+| 北夏咯咯 | [安娜攻略：二代魔王护！恒谐体系核心成员？共鸣链/配队/养成解析【鸣潮】](https://www.bilibili.com/video/BV1kZSKzhEvN/) | 2026-12-22 | 國服創作體驗服 | 4.0 版 | [安娜](/zh-tw/resonators/anna/) |
+| 打遊戲的老二 | [【鸣潮4.0】安娜详细攻略，恒谐机制介绍](https://www.bilibili.com/video/BV1SkSKzrEAf/) | 2026-12-22 | 國服創作體驗服 | 4.0 版 | [安娜](/zh-tw/resonators/anna/) |
+| 絕不是dd | [鸣潮4.0版本强度榜，安娜上线，恒谐体系强势崛起，爱弥斯/莫宁复刻！](https://www.bilibili.com/video/BV1SkSKzrEvN/) | 2026-12-22 | 國服創作體驗服 | 4.0 版 | [強度榜](/zh-tw/community/tier-list/) |

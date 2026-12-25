@@ -73,4 +73,4 @@ sources:
 | [전투 시스템](/ko/systems/combat/) | 이상 효과 6종, 조화도 파괴, 합일 |
 | [조수 임무](/ko/story/) | 5장, 1.0~4.0 버전: [제1장](/ko/story/chapter-1/), [제2장](/ko/story/chapter-2/), [제3장](/ko/story/chapter-3/), [제4장](/ko/story/chapter-4/), [제5장](/ko/story/chapter-5/) |
 | [얽힌 별 임무](/ko/story/companion-stories/) | 얽힌 별 임무 11개, 1.0~2.2 버전 |
-| [커뮤니티 공략](/ko/community/) | 티어표 1건, 영상 106편의 공명자 52명 공략 |
+| [커뮤니티 공략](/ko/community/) | 티어표 1건, 영상 113편의 공명자 53명 공략 |
