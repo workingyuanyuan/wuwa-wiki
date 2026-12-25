@@ -174,9 +174,6 @@ class Keys:
 	def name(self, row):
 		return self.rec['rows'][row]['names'][self.lang]
 
-	def fixed(self, row):
-		return self.rec['rows'][row]['pcFixed']
-
 
 def table(head, rows):
 	for r in rows:
