@@ -41,7 +41,7 @@
 // index.json, bundles, other languages, records) run on every page every time.
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { join, relative } from 'node:path';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPath, llmsPath, withBase, inFullBundle } from '../src/lib/site.mjs';
@@ -380,17 +380,8 @@ async function main() {
 	};
 
 	// Every HTML file in dist must belong to a known page (or be the 404 page).
-	function htmlFiles(dir) {
-		return readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
-			e.isDirectory()
-				? e.name.startsWith('_') || e.name === 'pagefind'
-					? []
-					: htmlFiles(join(dir, e.name))
-				: e.name.endsWith('.html')
-					? [relative(DIST, join(dir, e.name)).replace(/\\/g, '/')]
-					: []
-		);
-	}
+	const htmlFiles = (dir) =>
+		readdirSync(dir, { recursive: true }).map((f) => f.replace(/\\/g, '/')).filter((f) => f.endsWith('.html') && !/(^|\/)(_[^/]*|pagefind)\//.test(f));
 	const expectedHtml = new Set(pages.map((p) => fileOf(p.id)));
 	/** Starlight's English fallbacks at the addresses of pending pages: file -> locale page id. */
 	const fallbackHtml = new Map(
