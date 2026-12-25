@@ -28,7 +28,6 @@ from gametext import LANGS, LEFT, strings  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 RECORDS = ROOT / 'records'
 CORE_SKILL_TYPES = {1: 'Normal Attack', 2: 'Resonance Skill', 3: 'Resonance Liberation', 5: 'Intro Skill', 6: 'Forte Circuit', 11: 'Outro Skill'}
-STRIKE_OK = '~~'
 
 errors = []
 
