@@ -128,20 +128,34 @@ def body_of(text):
     return text[m.end():] if m else text
 
 
+def patterns_in(text, allowed, jako):
+    """The patterns of each kind that match anywhere in the text. No pattern crosses a line, so only
+    these can match one of its lines; one search of the page replaces a search of every line."""
+    out = {}
+    for kind, pats in PATTERNS.items():
+        if kind not in allowed:
+            found = [p for p in pats + (PATTERNS_JAKO[kind] if jako else []) if re.search(p, text, flags=re.I)]
+            if found:
+                out[kind] = found
+    return out
+
+
 def check(path):
     norm = path.replace(os.sep, '/')
     rel = re.sub(r'^.*?src/content/docs/(zh-tw/|zh-cn/|ja/|ko/)?', '', norm)
     allowed = ALLOW.get(rel, set())
     jako = re.search(r'src/content/docs/(ja|ko)/', norm) is not None
     hits = []
+    rows = []
     for n, line in enumerate(body_of(open(path, encoding='utf8').read()).split('\n'), 1):
         if re.match(r'\[\^\w+\]:', line):
             continue
         line = own_text(line)
-        for kind, pats in PATTERNS.items():
-            if kind in allowed:
-                continue
-            for p in pats + (PATTERNS_JAKO[kind] if jako else []):
+        rows.append((n, line))
+    found = patterns_in('\n'.join(line for _, line in rows), allowed, jako)
+    for n, line in rows if found else ():
+        for kind, pats in found.items():
+            for p in pats:
                 m = re.search(p, line, flags=re.I)
                 if m:
                     m = re.search(p, without_game_text(line, m.group(0).lower()), flags=re.I)
