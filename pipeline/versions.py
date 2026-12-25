@@ -622,8 +622,6 @@ def banner_blocks(lang, i):
                          "anniversary" if "Anniversary" in h else "featured")
         m = re.search(r"\[([^\]]+)\]|「([^」]+)」|<([^>]+)>|＜([^＞]+)＞", h)
         b["name"] = next(g for g in m.groups() if g) if m else h
-        if lang == "en" and re.match(r"^\[(Version|Anniversary)", h) and h == title:
-            b["name"] = b["name"]
     return blocks
 
 
