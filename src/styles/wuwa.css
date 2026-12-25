@@ -29,9 +29,7 @@
 	--ww-row: rgb(64 80 97 / 0.50);
 	--ww-row-alt: rgb(64 80 97 / 0.36);
 	--ww-card: #e3e7eb;
-	--ww-card-2: #d3d9df;
 	--ww-card-ink: #1c2631;
-	--ww-card-muted: #5a6876;
 	--ww-note: #e3e7eb;
 	--ww-note-2: #d3d9df;
 	--ww-note-ink: #1c2631;
@@ -121,9 +119,7 @@ body :not(:root)[lang='ko'] {
 	--ww-row-alt: rgb(255 255 255 / 0.45);
 	/* The selected item inverts: a steel card with light text. */
 	--ww-card: #34424f;
-	--ww-card-2: #3e4d5b;
 	--ww-card-ink: #f2f5f7;
-	--ww-card-muted: #b9c4ce;
 	/* The page notes stay a pale card: white on the pale ground. */
 	--ww-note: #ffffff;
 	--ww-note-2: #eef2f5;
