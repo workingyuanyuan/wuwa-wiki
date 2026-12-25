@@ -173,8 +173,7 @@ def main():
         la = launch_paths.get(pid)
         if la and la['Description'] == a['Description']:
             return 'launch client'
-        hit = next((f'area {n} new in {v}' for n, v in areas if norm(n) in norm(zh)), None)
-        return hit
+        return next((f'area {n} new in {v}' for n, v in areas if norm(n) in norm(zh)), None)
 
     materials, dropped = [], collections.Counter()
     for mid in sorted(use):
