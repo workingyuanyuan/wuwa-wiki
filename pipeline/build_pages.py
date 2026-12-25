@@ -501,11 +501,7 @@ def quote_block(t, lang):
 
 
 def aliases_of(all_titles, own):
-    out = []
-    for a in all_titles:
-        if a and a != own and a not in out:
-            out.append(a)
-    return out
+    return [a for a in dict.fromkeys(all_titles) if a and a != own]
 
 
 def point(p, lang):
