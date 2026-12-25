@@ -687,8 +687,6 @@ def main():
 		return 1
 	remove_entities()
 	write_json(RECORDS / 'terms.json', b.terms({t['id'] for r in resonators for t in r['tags']}))
-	for r in resonators:
-		write_json(RECORDS / 'resonators' / f'{r["slug"]}.json', r)
 	for name, data in (('weapons', weapons), ('echoes', echoes), ('sonatas', sonatas)):
 		if data:
 			write_json(RECORDS / f'{name}.json', data)
