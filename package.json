@@ -5,11 +5,11 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro build",
+    "build": "node scripts/build.mjs",
     "preview": "node scripts/preview.mjs",
     "astro": "astro",
     "check": "node scripts/check-dist.mjs",
-    "verify": "node scripts/check-agents.mjs && python3 -I pipeline/check_prose.py && astro build && node scripts/check-dist.mjs",
+    "verify": "node scripts/check-agents.mjs && python3 -I pipeline/check_prose.py && node scripts/build.mjs --reuse && node scripts/check-dist.mjs",
     "upstream": "node scripts/upstream.mjs",
     "scout": "python3 -I pipeline/scout_guides.py"
   },
