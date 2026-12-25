@@ -180,9 +180,8 @@ class Builder:
 		return {'labels': labels, 'levels': levels}
 
 	def skill_levels(self, group_id, max_level, where):
-		rows = [d for d in self.skilldesc[group_id]]
 		out = []
-		for d in sorted(rows, key=lambda d: (d['Order'], d['Id'])):
+		for d in sorted(self.skilldesc[group_id], key=lambda d: (d['Order'], d['Id'])):
 			(arr,) = d['SkillDetailNum']
 			vals = arr['ArrayString'][:max_level]
 			if len(vals) < max_level:
@@ -688,8 +687,6 @@ def main():
 		return 1
 	remove_entities()
 	write_json(RECORDS / 'terms.json', b.terms({t['id'] for r in resonators for t in r['tags']}))
-	for r in resonators:
-		write_json(RECORDS / 'resonators' / f'{r["slug"]}.json', r)
 	for name, data in (('weapons', weapons), ('echoes', echoes), ('sonatas', sonatas)):
 		if data:
 			write_json(RECORDS / f'{name}.json', data)

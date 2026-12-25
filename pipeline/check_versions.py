@@ -148,6 +148,7 @@ def main():
 
     # 5. every new item has en and zh-tw names
     intro = {}  # (lang, name) -> version in which the item is new
+    by_en = {}
     n_items = 0
     for v in versions:
         for cat in CATS:
@@ -159,15 +160,10 @@ def main():
                 if cat in ("resonators", "weapons"):
                     for lang, x in it["names"].items():
                         intro.setdefault((lang, x), v["version"])
+                        by_en[(lang, x)] = it["names"]
 
     # 6. banners: en and zh-tw names, or a checked absence of that edition's notice
     vn_by = {v["version"]: v for v in vn["versions"]}
-    by_en = {}
-    for v in versions:
-        for cat in ("resonators", "weapons"):
-            for it in v["new"][cat]:
-                for lang, x in it["names"].items():
-                    by_en[(lang, x)] = it["names"]
     text_cache = {}
     uncached = {}  # CDN edition -> notice ids this check reads that are not in cache/official/
 

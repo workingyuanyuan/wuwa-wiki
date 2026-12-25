@@ -533,7 +533,7 @@ def body(t, k, res, lang, table, hold, lower, titles):
 
 	def row(label, name, how=lambda x: x):
 		return [label, how(k.pc(name)), how(k.pad(0, name)), how(k.pad(1, name))]
-	air = lambda x: t['in_air'].format(k=gap(lower_key(x, lang, lower), lang))
+	air = lambda x: t['in_air'].format(k=gap(x, lang))
 	held = lambda x: hold(x, lang)
 	three = ('one', 'two', 'three')
 	combat = [row(t['basic'], 'attack'), row(t['heavy'], 'attack', held), row(t['midair'], 'attack', air), row(t['skill'], 'skill'), row(t['lib'], 'liberation'), row(t['echo'], 'echo'),
@@ -595,10 +595,6 @@ GAME_TERMS['ko'] = {'resolving': '「표준음」', 'photos': '「사진」', 'g
 
 def lower_first(s, lang):
 	return s[0].lower() + s[1:] if lang == 'en' else s
-
-
-def lower_key(x, lang, lower):
-	return x
 
 
 def gap(x, lang):

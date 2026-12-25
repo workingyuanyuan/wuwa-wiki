@@ -34,7 +34,7 @@ One line for each difference, then the held lines, then the notes, then a count.
 | Line | Meaning | What to do |
 | --- | --- | --- |
 | `new version notice` | New patch notes, including those of a later version already seen in a menu | Follow "A new version" below |
-| `community section may be old` | Comes with a new version notice when `records/community/sources.json` exists | The daily watch looks for guides of the new version (`../COMMUNITY.md`) |
+| `community section may be old` | Comes with a new version notice | The daily watch looks for guides of the new version (`../COMMUNITY.md`) |
 | `new banner notice` | A Convene notice: a version's banners, or its second phase | Follow "New banners" below |
 | `cited notice changed` | A watched cited notice differs from the last `--write` (a corrected time, an added item, an edited FAQ) | Read it in every edition the pages cite, update the records or the pages it names in every language |
 | `cited notice gone` | The CDN answers 404 for a watched cited notice | Find where it went in that edition's `ArticleMenu.json` and replace the id in the record or page that cites it, in every language |
@@ -82,7 +82,7 @@ python3 -I pipeline/mechanics.py write
 
 Use `build_pages.py --verified-on YYYY-MM-DD` only for a full recheck. Include the generated `records/sidebar.json` and `records/resonator-order.json` when changed. The mechanics step restores the sections overwritten by the page generator. Guide pages and `src/community-guides.json` belong to the separate community stage.
 
-Update the five hand-written home pages for the version, client source, story and counts and then run `node scripts/check-home-counts.mjs`. Recheck affected hand-written system pages in all languages. `write_systems.py` contains the original 3.8 examples and dates, so running it does not update them for a new release.
+Update the five hand-written home pages for the version, client source, story and counts and then run `node scripts/check-home-counts.mjs`. Recheck affected hand-written system pages in all languages.
 
 ## After updating
 

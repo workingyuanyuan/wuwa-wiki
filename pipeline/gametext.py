@@ -103,9 +103,6 @@ class GameText:
 			return None
 		return v
 
-	def has(self, key):
-		return all(self.raw(key, lang) is not None for lang in LANGS)
-
 	def _render(self, s, params, lang, gender, where):
 		s = s.replace('\r\n', '\n')
 		if '{PlayerName}' in s:

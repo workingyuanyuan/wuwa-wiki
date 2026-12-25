@@ -18,6 +18,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fetch_data  # noqa: E402
+from pagetext import table  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'src' / 'content' / 'docs'
@@ -173,15 +174,6 @@ class Keys:
 
 	def name(self, row):
 		return self.rec['rows'][row]['names'][self.lang]
-
-	def fixed(self, row):
-		return self.rec['rows'][row]['pcFixed']
-
-
-def table(head, rows):
-	for r in rows:
-		assert len(r) == len(head), (head, r)
-	return '\n'.join(['| ' + ' | '.join(head) + ' |', '|' + ' --- |' * len(head)] + ['| ' + ' | '.join(r) + ' |' for r in rows])
 
 
 AND = {'en': ' and ', 'zh-tw': '與', 'zh-cn': '与', 'ja': 'と', 'ko': '와 '}

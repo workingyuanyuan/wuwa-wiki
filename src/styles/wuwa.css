@@ -29,9 +29,7 @@
 	--ww-row: rgb(64 80 97 / 0.50);
 	--ww-row-alt: rgb(64 80 97 / 0.36);
 	--ww-card: #e3e7eb;
-	--ww-card-2: #d3d9df;
 	--ww-card-ink: #1c2631;
-	--ww-card-muted: #5a6876;
 	--ww-note: #e3e7eb;
 	--ww-note-2: #d3d9df;
 	--ww-note-ink: #1c2631;
@@ -121,14 +119,10 @@ body :not(:root)[lang='ko'] {
 	--ww-row-alt: rgb(255 255 255 / 0.45);
 	/* The selected item inverts: a steel card with light text. */
 	--ww-card: #34424f;
-	--ww-card-2: #3e4d5b;
 	--ww-card-ink: #f2f5f7;
-	--ww-card-muted: #b9c4ce;
 	/* The page notes stay a pale card: white on the pale ground. */
 	--ww-note: #ffffff;
 	--ww-note-2: #eef2f5;
-	--ww-note-ink: #1c2631;
-	--ww-note-muted: #5a6876;
 	--ww-pill: rgb(255 255 255 / 0.55);
 	--ww-line: rgb(28 42 56 / 0.16);
 	--ww-hair: rgb(28 40 52 / 0.62);
@@ -153,7 +147,6 @@ body :not(:root)[lang='ko'] {
 	--sl-color-gray-7: #e6ebef;
 	--sl-color-black: #eef2f5;
 
-	--sl-color-bg-nav: transparent;
 	--sl-color-bg-sidebar: #e6ebef;
 }
 
@@ -162,7 +155,6 @@ body :not(:root)[lang='ko'] {
 		--sl-text-h1: 2.4rem;
 		--sl-text-h2: 1.5rem;
 		--sl-text-h3: 1.15rem;
-		--sl-text-h4: 1rem;
 	}
 }
 
@@ -764,8 +756,7 @@ starlight-lang-select select {
 		background: transparent;
 	}
 }
-.sidebar-content .large,
-.sidebar-content summary .large {
+.sidebar-content .large {
 	font-family: var(--ww-display);
 	font-size: 0.85rem;
 	font-weight: 600;
@@ -996,8 +987,7 @@ starlight-toc a[aria-current='true'] {
 	.sidebar-content a,
 	starlight-toc a,
 	theme-buttons button,
-	.sl-markdown-content :is(th, td),
-	.sl-markdown-content td::before {
+	.sl-markdown-content :is(th, td) {
 		transition:
 			background-color 0.2s ease,
 			color 0.2s ease,

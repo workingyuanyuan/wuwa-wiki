@@ -28,7 +28,6 @@ from gametext import LANGS, LEFT, strings  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 RECORDS = ROOT / 'records'
 CORE_SKILL_TYPES = {1: 'Normal Attack', 2: 'Resonance Skill', 3: 'Resonance Liberation', 5: 'Intro Skill', 6: 'Forte Circuit', 11: 'Outro Skill'}
-STRIKE_OK = '~~'
 
 errors = []
 
@@ -128,11 +127,9 @@ def main():
 		if dup:
 			fail(f'{kind}: slugs not unique: {dup}')
 
-	terms_path = RECORDS / 'terms.json'
-	if terms_path.exists():
-		terms = load(terms_path)
-		walk_texts(terms, 'terms.json')
-		check_markup({k: v for k, v in terms.items() if k != '_about'}, 'terms.json')
+	terms = load(RECORDS / 'terms.json')
+	walk_texts(terms, 'terms.json')
+	check_markup({k: v for k, v in terms.items() if k != '_about'}, 'terms.json')
 
 	stats_path = RECORDS / 'echo-stats.json'
 	if stats_path.exists():

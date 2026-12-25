@@ -7,11 +7,9 @@ import { sitemapOptions } from './src/lib/sitemap.mjs';
 import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { hastBase, hastFootnotes } from './src/lib/hast-base.mjs';
-import { existsSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { anchorLabel } from './src/lib/anchor-label.mjs';
 
-const has = (slug) =>
-	[`${slug}.md`, `${slug}/index.md`].some((f) => existsSync(new URL(`./src/content/docs/${f}`, import.meta.url)));
 const json = (file) => JSON.parse(readFileSync(new URL(file, import.meta.url), 'utf-8'));
 // Written by pipeline/build_pages.py: resonator slugs in release order, and the version,
 // weapon-type and echo pages the sidebar lists (versions newest first).
@@ -19,12 +17,7 @@ const resonatorSlugs = json('./records/resonator-order.json');
 const lists = json('./records/sidebar.json');
 // The guide pages of the community section (pipeline/build_community.py writes it).
 const guideSlugs = json('./src/community-guides.json');
-/** Sidebar items for the slugs whose page exists; a group without pages is left out. */
-const items = (slugs) => slugs.filter(has).map((slug) => ({ slug }));
-const group = (label, translations, slugs, collapsed = false) => {
-	const list = items(slugs);
-	return list.length ? [{ label, translations, collapsed, items: list }] : [];
-};
+const group = (label, translations, slugs, collapsed = false) => ({ label, translations, collapsed, items: slugs.map((slug) => ({ slug })) });
 
 export default defineConfig({
 	site: ORIGIN,
@@ -51,50 +44,50 @@ export default defineConfig({
 				ko: { label: '한국어', lang: 'ko' },
 			},
 			sidebar: [
-				...group(
+				group(
 					'Resonators',
 					{ 'zh-TW': '共鳴者', 'zh-CN': '共鸣者', ja: '共鳴者', ko: '공명자' },
 					['resonators', ...['glacio', 'fusion', 'electro', 'aero', 'spectro', 'havoc'].map((a) => `resonators/${a}`), ...resonatorSlugs.map((s) => `resonators/${s}`)],
 					true,
 				),
-				...group(
+				group(
 					'Weapons',
 					{ 'zh-TW': '武器', 'zh-CN': '武器', ja: '武器', ko: '무기' },
 					['weapons', ...lists.weaponTypes.map((s) => `weapons/${s}`)],
 				),
-				...group(
+				group(
 					'Echoes',
 					{ 'zh-TW': '聲骸', 'zh-CN': '声骸', ja: '音骸', ko: '에코' },
 					['echoes', ...lists.echoPages.map((s) => `echoes/${s}`), 'sonatas'],
 				),
-				...group(
+				group(
 					'Enemies',
 					{ 'zh-TW': '敵人', 'zh-CN': '敌人', ja: '敵', ko: '적' },
-					['enemies', ...(lists.enemyPages || []).map((s) => `enemies/${s}`)],
+					['enemies', ...lists.enemyPages.map((s) => `enemies/${s}`)],
 				),
-				...group(
+				group(
 					'Materials',
 					{ 'zh-TW': '材料', 'zh-CN': '材料', ja: '素材', ko: '재료' },
-					['materials', ...(lists.materialPages || []).map((s) => `materials/${s}`)],
+					['materials', ...lists.materialPages.map((s) => `materials/${s}`)],
 				),
-				...group(
+				group(
 					'Versions',
 					{ 'zh-TW': '版本', 'zh-CN': '版本', ja: 'バージョン', ko: '버전' },
 					['versions', ...lists.versions.map((s) => `versions/${s}`)],
 					true,
 				),
-				...group(
+				group(
 					'Main Quests',
 					{ 'zh-TW': '潮汐任務', 'zh-CN': '潮汐任务', ja: '潮汐任務', ko: '조수 임무' },
-					['story', ...(lists.story || [])],
+					['story', ...lists.story],
 					true,
 				),
-				...group(
+				group(
 					'Systems',
 					{ 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' },
 					['systems/controls', 'systems/combat', 'systems/convene', 'systems/servers-and-time'],
 				),
-				...group(
+				group(
 					'Community guides',
 					{ 'zh-TW': '社群攻略', 'zh-CN': '社群攻略', ja: 'コミュニティ攻略', ko: '커뮤니티 공략' },
 					['community', ...guideSlugs.map((s) => `community/${s}`)],
@@ -110,14 +103,6 @@ export default defineConfig({
 			routeMiddleware: './src/routeData.ts',
 			credits: false,
 			pagination: false,
-			expressiveCode: {
-				themes: ['night-owl', 'github-light'],
-				// `patch` gets diff colours but keeps the literal +/- in the page text.
-				// The `diff` language is not used: Expressive Code draws its +/- with CSS,
-				// so an agent reading the HTML would not see which lines were added or removed.
-				shiki: { langAlias: { patch: 'diff' } },
-				styleOverrides: { borderRadius: '0', borderWidth: '1px', frames: { shadowColor: 'transparent' } },
-			},
 			plugins: [
 				starlightLinksValidator({
 					exclude: ['/**/*.md', '/*.md', '/llms.txt', '/**/llms.txt', '/index.json', '/**/index.json', '/**/art/**'],

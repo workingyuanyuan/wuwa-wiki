@@ -204,23 +204,16 @@ def parse_weapons(lang, L):
         r = rarity(ln)
         if SERIES.search(ln):
             if lang == "en":
-                head, _, body = ln.partition(":")
-                m = re.search(r"\(([^()]*)\)", head)
-                sname = m.group(1) if m and not re.search(r"Star", m.group(1)) else None
-                if not sname:
-                    m = re.match(r"^(.+?) Series", head)
-                    sname = m.group(1) if m and not re.search(r"Star", m.group(1)) else None
+                body = ln.partition(":")[2]
                 if "—" in body.split("(")[0]:
-                    sname, body = body.split("—", 1)
-                    sname = sname.strip()
+                    body = body.split("—", 1)[1]
             else:
-                sname = first_quote(ln)
                 body = ln.split("：", 1)[1] if "：" in ln else (ln.split(":", 1)[1] if ":" in ln else "")
                 body = body if series_items(lang, body) else ""
             if not series_items(lang, body) and k + 1 < len(L):
                 body = L[k + 1]
             for n, ty in series_items(lang, body):
-                out.append({"rarity": r, "name": n, "type": ty, "series": sname})
+                out.append({"rarity": r, "name": n, "type": ty})
             continue
         if len(ln) > 90:
             continue
@@ -259,24 +252,24 @@ def parse_echoes(lang, L):
                     x = x.strip()
                     if x:
                         m = re.match(r"^(.+?)\s*\((\d)\s*-?\s*(?:pcs|pieces?|piece)[^)]*\)$", x)
-                        sonatas.append({"name": m.group(1) if m else x, "pieces": int(m.group(2)) if m else None})
+                        sonatas.append({"name": m.group(1) if m else x})
             else:
                 seen = set()
                 for m in re.finditer(r"「([^」]+)」\s*(?:[（(](\d)[^）)]*[）)])?", body):
                     if m.group(1) not in seen:
                         seen.add(m.group(1))
-                        sonatas.append({"name": m.group(1), "pieces": int(m.group(2)) if m.group(2) else None})
+                        sonatas.append({"name": m.group(1)})
             continue
         if ln.startswith(SKIP0) or ECHO_SKIP.search(ln):
             continue
         if lang == "en":
             m = re.match(r"^(Overlord|Calamity|Elite|Common) Class:\s*(.+)$", ln)
             if m:
-                echoes.append({"name": m.group(2).strip(), "class": m.group(1) + " Class"})
+                echoes.append({"name": m.group(2).strip()})
                 continue
             m = re.match(r"^(.+?)\s*\((\w+ Class)\)$", ln)
             if m:
-                echoes.append({"name": m.group(1).strip(), "class": m.group(2)})
+                echoes.append({"name": m.group(1).strip()})
                 continue
             if "," in ln and not END_P.search(ln):
                 parts = re.split(r",\s*|\s+and\s+", ln)
@@ -285,41 +278,39 @@ def parse_echoes(lang, L):
                     if re.search(r"\bnew\b.*\bEcho", x) or re.match(r"^(one|\d+) new", x):
                         partial.append(x)
                     elif x:
-                        echoes.append({"name": x, "class": None})
+                        echoes.append({"name": x})
                 continue
             m = re.match(r"^(.+?) and (one|\d+) new COST \d Echoe?s?$", ln)
             if m:
-                echoes.append({"name": m.group(1).strip(), "class": None})
+                echoes.append({"name": m.group(1).strip()})
                 partial.append(ln)
                 continue
             nxt = L[k + 1] if k + 1 < len(L) else ""
             if len(ln) < 50 and not END_P.search(ln) and (not nxt or nxt.startswith(("●", "-", "※")) or END_P.search(nxt) or len(nxt) > 60):
-                echoes.append({"name": ln, "class": None})
+                echoes.append({"name": ln})
             continue
         qs = re.findall(r"「([^」]+)」", ln)
         if CJK_SENT.search(ln):
             continue
         if len(qs) >= 2:
             for q in qs:
-                echoes.append({"name": q, "class": None})
+                echoes.append({"name": q})
             if re.search(r"COST", ln):
                 partial.append(ln)
             continue
         if len(qs) == 1 and len(ln) < 60 and not re.search(r"[。．]", ln):
-            before = ln.split("「", 1)[0].strip()
             after = ln.split("」", 1)[1].strip()
             if re.search(r"COST", after):
                 partial.append(ln)
-                echoes.append({"name": qs[0], "class": None})
+                echoes.append({"name": qs[0]})
                 continue
-            cls = before or (re.sub(r"[（）()]", "", after) or None)
-            echoes.append({"name": qs[0], "class": cls})
+            echoes.append({"name": qs[0]})
             continue
         if not qs and re.search(r"、|, ", ln):
             parts = [x.strip() for x in re.split(r"、|, ", ln) if x.strip()]
             if all(len(x) < 25 for x in parts):
                 for x in parts:
-                    echoes.append({"name": x, "class": None})
+                    echoes.append({"name": x})
     return echoes, sonatas, partial
 
 
@@ -443,17 +434,6 @@ def build_versions(vn, parsed):
             ent["start"] = f"{m.group(1)}-{m.group(2)}-{m.group(3)}T{m.group(4)}+08:00"
             ent["start_kind"] = "release time given in the pre-download notice"
             ent["start_notice"] = {"en": e["launch"]["en"]}
-            ent["release_lines"] = {}
-            for lang, i in e["launch"].items():
-                try:
-                    _, L = lines_of(lang, i)
-                except FileNotFoundError:
-                    note(f"1.0 launch notice not cached: {lang} {i}")
-                    continue
-                for x in L[:4]:
-                    if dates(x.replace("/", "-")):
-                        ent["release_lines"][lang] = x
-                        break
         else:
             ms = {lang: maintenance(lang, e["maint"].get(lang)) for lang in LANGS}
             en = ms["en"]
@@ -486,8 +466,6 @@ def build_versions(vn, parsed):
         def wpn(i, by):
             en = by["en"]
             it = {"rarity": en["rarity"], "names": {}, "type": {}}
-            if any(x.get("series") for x in by.values()):
-                it["series"] = {lang: x["series"] for lang, x in by.items() if x.get("series")}
             for lang, x in by.items():
                 it["names"][lang] = x["name"]
                 if x.get("type"):
@@ -495,18 +473,10 @@ def build_versions(vn, parsed):
             return it
 
         def echo(i, by):
-            it = {"names": {lang: x["name"] for lang, x in by.items()}}
-            cls = {lang: x["class"] for lang, x in by.items() if x["class"]}
-            if cls:
-                it["class"] = cls
-            return it
+            return {"names": {lang: x["name"] for lang, x in by.items()}}
 
         def sonata(i, by):
-            it = {"names": {lang: x["name"] for lang, x in by.items()}}
-            pcs = {x["pieces"] for x in by.values() if x["pieces"]}
-            if len(pcs) == 1:
-                it["pieces"] = pcs.pop()
-            return it
+            return {"names": {lang: x["name"] for lang, x in by.items()}}
 
         def story(i, by):
             return {"kind": by["en"]["kind"], "names": {lang: x["name"] for lang, x in by.items()}}
@@ -617,13 +587,8 @@ def banner_blocks(lang, i):
         h = b["head"]
         src = b["rate"] or h
         b["kind"] = "weapon" if re.search(r"Weapon|武器|무기", src) and not re.search(r"Resonator|共鳴者|共鸣者|角色|キャラ|캐릭터", src) else "resonator"
-        if lang == "en":
-            b["type"] = ("collab" if "Collab" in h else "reverb" if "Reverb" in h else
-                         "anniversary" if "Anniversary" in h else "featured")
         m = re.search(r"\[([^\]]+)\]|「([^」]+)」|<([^>]+)>|＜([^＞]+)＞", h)
         b["name"] = next(g for g in m.groups() if g) if m else h
-        if lang == "en" and re.match(r"^\[(Version|Anniversary)", h) and h == title:
-            b["name"] = b["name"]
     return blocks
 
 
@@ -804,7 +769,6 @@ def build_banners(vn, versions):
 def make_banner(gk, matched, ref_lang):
     ref = matched[ref_lang]
     b = {"version": gk[0], "phase": None, "_pk": gk[1], "kind": ref["kind"],
-         "type": matched["en"]["type"] if "en" in matched else None,
          "name": {lang: x["name"] for lang, x in matched.items()}}
     n5 = len(ref["five"])
     n4 = len(ref["four"])
@@ -965,7 +929,7 @@ def main():
                 if lang != "en" and lang in known.get(en, {}):
                     got[lang] = known[en][lang]
             return got
-        extra.append({"version": "1.0", "phase": 1, "kind": lb["kind"], "type": "featured", "name": lb["name"],
+        extra.append({"version": "1.0", "phase": 1, "kind": lb["kind"], "name": lb["name"],
                       "five_star": [names(x) for x in lb["five"]], "four_star": [names(x) for x in lb["four"]],
                       "names_from": "en: Convene Details notice; other languages: the item's name in that edition's later banner notices",
                       "start": None, "end": None, "schedule": {}, "notices": lb["notices"]})

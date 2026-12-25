@@ -28,8 +28,8 @@
 //      past now. This needs no network.
 
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -130,7 +130,7 @@ async function github(path) {
 /** The fingerprint of one notice: a SHA-256 of its title, times and content as the CDN gives them. */
 function fingerprint(article) {
 	const text = JSON.stringify([article.articleTitle, article.startTime, article.endTime, article.articleContent]);
-	return { sha256: createHash('sha256').update(text).digest('hex'), characters: String(article.articleContent ?? '').length };
+	return { sha256: createHash('sha256').update(text).digest('hex') };
 }
 
 /** The English pages: id (`resonators/jinhsi`) and frontmatter. They cite the notices of every edition. */
@@ -189,9 +189,7 @@ async function main() {
 	const failures = [];
 
 	// 4. Caveat dates. First, because it needs no network.
-	// UPSTREAM_NOW (an ISO date and time) stands in for the present, to test this check.
-	const now = process.env.UPSTREAM_NOW ? Date.parse(process.env.UPSTREAM_NOW) : Date.now();
-	if (Number.isNaN(now)) throw new Error('UPSTREAM_NOW is not a date');
+	const now = Date.now();
 	for (const { id, data } of pages) {
 		const verified = day(data.lastVerified);
 		for (const moment of caveatMoments(data.caveat)) {
@@ -232,16 +230,13 @@ async function main() {
 		menu = JSON.parse(text).map((x) => ({ id: String(x.articleId), start: String(x.startTime), title: String(x.articleTitle ?? '').trim() }));
 		if (menu.length === 0) throw new Error('en/ArticleMenu.json: no notices found');
 		seen.push(...menu.filter((item) => !known.has(item.id) || pendingPatch(item.title, newest)).sort((a, b) => b.start.localeCompare(a.start) || b.id.localeCompare(a.id)));
-		const community = existsSync(join(ROOT, 'records/community/sources.json'));
 		for (const item of seen) {
 			const line = `${item.id}: start ${item.start} (as the list gives it), ${noticeUrl('en', item.id)}`;
 			if (PATCH_TITLE.test(item.title)) {
 				differences.push(`new version notice: ${line}`);
-				if (community) {
-					// The community section holds the newest version's guides (../COMMUNITY.md): look for new ones.
-					const vs = [...new Set(readJson('records/community/sources.json').sources.map((s) => s.version))].sort();
-					differences.push(`community section may be old: ${item.id}: its guides are for ${vs.join(', ')}; look for guides of the new version (community/)`);
-				}
+				// The community section holds the newest version's guides (../COMMUNITY.md): look for new ones.
+				const vs = [...new Set(readJson('records/community/sources.json').sources.map((s) => s.version))].sort();
+				differences.push(`community section may be old: ${item.id}: its guides are for ${vs.join(', ')}; look for guides of the new version (community/)`);
 			} else if (BANNER_TITLE.test(item.title)) differences.push(`new banner notice: ${line}`);
 			else notes.push(`note: new notice: ${line}`);
 		}
@@ -322,7 +317,6 @@ async function main() {
 		const notices = [...byId.values()].sort((a, b) => b.start.localeCompare(a.start) || Number(b.id) - Number(a.id));
 		const sortedCited = Object.fromEntries(Object.entries(cited).sort(([a], [b]) => a.localeCompare(b)));
 		const manifest = { read: new Date().toISOString().slice(0, 10), notices, cited: sortedCited };
-		mkdirSync(dirname(MANIFEST), { recursive: true });
 		writeFileSync(MANIFEST, JSON.stringify(manifest, null, '\t') + '\n');
 		console.log('manifest updated.');
 		return 0;

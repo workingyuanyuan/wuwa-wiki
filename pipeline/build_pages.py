@@ -35,8 +35,9 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pagetext import (LANGS, PRE, MAX_DESC, AND, OBJ, SUBJ, TOPIC, cell, frontmatter, headings, josa,  # noqa: E402
-                      quoted)
+                      quoted, table)
 import damage  # noqa: E402
+from released import norm  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, 'src', 'content', 'docs')
@@ -102,13 +103,6 @@ def link(lang, text, page, anchor=''):
 
 def sep(lang):
     return ', ' if lang in (EN, KO) else '、'
-
-
-def norm(s):
-    """A name as a key (as pipeline/released.py folds it)."""
-    import unicodedata
-    s = unicodedata.normalize('NFKC', s or '').lower()
-    return re.sub(r"[\s·・•‧:：\-–()（）\[\]「」]", '', s)
 
 
 # ---------------------------------------------------------------- labels (our words)
@@ -202,7 +196,6 @@ L = {
     'type': {EN: 'Type', TW: '類型', CN: '类型', JA: 'タイプ', KO: '유형'},
     'count': {EN: 'Count', TW: '數量', CN: '数量', JA: '数', KO: '수'},
     'cost': {EN: 'COST', TW: 'COST', CN: 'COST', JA: 'COST', KO: 'COST'},
-    'page': {EN: 'Page', TW: '頁面', CN: '页面', JA: 'ページ', KO: '페이지'},
     'dates': {EN: 'Dates', TW: '日期', CN: '日期', JA: '日程', KO: '일정'},
     'start': {EN: 'Start', TW: '開始', CN: '开始', JA: '開始', KO: '시작'},
     'maint': {EN: 'Update maintenance', TW: '更新維護', CN: '更新维护', JA: 'アップデートメンテナンス', KO: '업데이트 점검'},
@@ -221,7 +214,6 @@ L = {
     'five': {EN: '5★', TW: '5★', CN: '5★', JA: '★5', KO: '5★'},
     'four': {EN: '4★', TW: '4★', CN: '4★', JA: '★4', KO: '4★'},
     'period': {EN: 'Period', TW: '期間', CN: '期间', JA: '期間', KO: '기간'},
-    'title': {EN: 'Title', TW: '標題', CN: '标题', JA: 'タイトル', KO: '제목'},
     'serverTime': {EN: 'server time', TW: '伺服器時間', CN: '服务器时间', JA: 'サーバー時間', KO: '서버 시간'},
     'afterUpdate': {EN: 'Version {} update', TW: '{} 版更新後', CN: '{} 版本更新后', JA: 'バージョン{}アップデート後', KO: '{} 버전 업데이트 이후'},
     'versionCell': {EN: 'Version {}', TW: '{} 版', CN: '{} 版本', JA: 'バージョン{}', KO: '{} 버전'},
@@ -240,7 +232,6 @@ PHASE = {EN: 'Phase {}', TW: '第 {} 期', CN: '第 {} 期', JA: 'フェーズ{}
 WEAPON_EN = {1: 'a Broadblade', 2: 'a Sword', 3: 'Pistols', 4: 'Gauntlets', 5: 'a Rectifier'}
 WEAPON_SLUG = {1: 'broadblades', 2: 'swords', 3: 'pistols', 4: 'gauntlets', 5: 'rectifiers'}
 CLOCK = {'server time': 'server', '伺服器時間': 'server', '서버 시간': 'server'}
-VNAME = {EN: 'Version {}', TW: '{} 版', CN: '{} 版本', JA: 'バージョン{}', KO: '{} 버전'}
 
 
 def fallback(names, lang):
@@ -354,13 +345,7 @@ def obtain(r):
 
 def notice_url(lang, ids_by_lang):
     """The notice in the page language's edition, else the English one."""
-    for k in (lang, EN):
-        v = ids_by_lang.get(k)
-        if isinstance(v, list):
-            v = v[0] if v else None
-        if v:
-            return NOTICE[k].format(v)
-    for k in (TW, JA, KO, CN):
+    for k in (lang, EN, TW, JA, KO, CN):
         v = ids_by_lang.get(k)
         if isinstance(v, list):
             v = v[0] if v else None
@@ -485,12 +470,6 @@ def rname(r, lang):
     return r['names'][lang]
 
 
-def table(header, rows):
-    out = ['| ' + ' | '.join(header) + ' |', '|' + ' --- |' * len(header)]
-    out += ['| ' + ' | '.join(row) + ' |' for row in rows]
-    return '\n'.join(out)
-
-
 def mats(materials, lang):
     return sep(lang).join(f"{material_cell(m, lang)} ×{m['count']:,}" for m in materials)
 
@@ -519,11 +498,7 @@ def quote_block(t, lang):
 
 
 def aliases_of(all_titles, own):
-    out = []
-    for a in all_titles:
-        if a and a != own and a not in out:
-            out.append(a)
-    return out
+    return [a for a in dict.fromkeys(all_titles) if a and a != own]
 
 
 def point(p, lang):
@@ -1583,7 +1558,7 @@ def maint_span(v):
 
 
 def vtitle(v, lang):
-    return VNAME[lang].format(v)
+    return L['versionCell'][lang].format(v)
 
 
 def new_items(v, kind, rkind, records):
@@ -1763,8 +1738,6 @@ def versions_index(lang):
           'sources': dedupe(version_sources(vs, lang))}
     write(lang, 'versions/index.md', fm, body)
 
-
-# ---------------------------------------------------------------- main
 
 # ---------------------------------------------------------------- story
 
@@ -2171,7 +2144,6 @@ def main():
     for p in sorted(WRITTEN):
         rel = os.path.relpath(p, DOCS).split(os.sep)
         lang = rel[0] if rel[0] in FOLDER.values() and rel[0] else 'en'
-        kind = rel[1 if lang != 'en' else 0] if len(rel) > 1 else rel[-1]
         rest = rel[1:] if lang != 'en' else rel
         kind = rest[0] if len(rest) > 1 else rest[0]
         if kind == 'resonators' and rest[-1] == 'profile.md':

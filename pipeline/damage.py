@@ -18,6 +18,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fetch_data  # noqa: E402
+from pagetext import table  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 REC = ROOT / 'records' / 'damage.json'
@@ -113,10 +114,6 @@ FILL = {
 # A row of the DEF table: enemy level, then the zone for base DEF 800, 800 with 20% ignored, 1600.
 DEF_ROWS = [[str(e), pct(def_zone(90, e)), pct(def_zone(90, e, ignore=0.2)), pct(def_zone(90, e, 1600))] for e in (80, 90, 100, 120)]
 RES_ROWS = [('neg', (-0.1, -0.2)), ('mid', (0.1, 0.2, 0.4, 0.6)), ('high', (0.8, 1.0))]
-
-
-def table(header, rows):
-	return '\n'.join(['| ' + ' | '.join(header) + ' |', '|' + ' --- |' * len(header)] + ['| ' + ' | '.join(r) + ' |' for r in rows])
 
 
 def sections(lang):
