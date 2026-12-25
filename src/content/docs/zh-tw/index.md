@@ -73,4 +73,4 @@ sources:
 | [戰鬥機制](/zh-tw/systems/combat/) | 6 種異常效應；諧度破壞；同奏 |
 | [潮汐任務](/zh-tw/story/) | 5 章，1.0 至 4.0 版：[第一章](/zh-tw/story/chapter-1/)、[第二章](/zh-tw/story/chapter-2/)、[第三章](/zh-tw/story/chapter-3/)、[第四章](/zh-tw/story/chapter-4/)、[第五章](/zh-tw/story/chapter-5/) |
 | [伴星任務](/zh-tw/story/companion-stories/) | 11 個伴星任務，1.0 至 2.2 版 |
-| [社群攻略](/zh-tw/community/) | 1 份強度榜；109 部影片對 53 名共鳴者的攻略 |
+| [社群攻略](/zh-tw/community/) | 1 份強度榜；113 部影片對 53 名共鳴者的攻略 |

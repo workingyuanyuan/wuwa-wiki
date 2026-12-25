@@ -73,4 +73,4 @@ sources:
 | [Combat mechanics](/systems/combat/) | 6 Negative Statuses; Tune Break; Unison |
 | [Main Quests](/story/) | 5 chapters, Versions 1.0 to 4.0: [I](/story/chapter-1/), [II](/story/chapter-2/), [III](/story/chapter-3/), [IV](/story/chapter-4/), [V](/story/chapter-5/) |
 | [Companion Stories](/story/companion-stories/) | 11 Companion Stories, Versions 1.0 to 2.2 |
-| [Community guides](/community/) | 1 tier list; guides to 53 resonators from 109 videos |
+| [Community guides](/community/) | 1 tier list; guides to 53 resonators from 113 videos |

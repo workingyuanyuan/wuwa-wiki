@@ -84529,6 +84529,1768 @@
    "kind": "tier",
    "resonator": "灯灯",
    "value": "T4"
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "pull",
+   "at": 705,
+   "text": {
+    "en": "{res:安娜} already has her full mechanics and buffs without any chain; for further pulls, take the signature weapon first.",
+    "zh-tw": "{res:安娜}本體就有完整的機制和拐力；抽完本體還想補金，建議優先補專武。",
+    "zh-cn": "{res:安娜}本体就有完整的机制和拐力；抽完本体还想补金，建议优先补专武。",
+    "ja": "{res:安娜}は本体だけで仕組みもバフも揃っている。さらに引くなら、まずモチーフ武器を勧める。",
+    "ko": "{res:安娜}는 본체만으로 메커니즘과 버프가 완성되어 있다. 더 뽑는다면 전용 무기를 먼저 권한다."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "pull",
+   "at": 717,
+   "text": {
+    "en": "{chain:1} mainly helps her clear groups on her own, and makes her more comfortable to play.",
+    "zh-tw": "{chain:1}主要提升她自己站場清雜的效率，操作也更舒適。",
+    "zh-cn": "{chain:1}主要提升她自己站场清杂的效率，操作也更舒适。",
+    "ja": "{chain:1}は主に、自身が表に立って雑魚を片付ける効率を上げ、操作も快適になる。",
+    "ko": "{chain:1}은 주로 직접 필드에 서서 잡몹을 정리하는 효율을 높이고 조작도 편해진다."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "pull",
+   "at": 752,
+   "text": {
+    "en": "{chain:2} is the pick for players who want both more buffs and good value.",
+    "zh-tw": "想兼顧拐力提升和性價比，{chain:2}是不二之選。",
+    "zh-cn": "想兼顾拐力提升和性价比，{chain:2}是不二之选。",
+    "ja": "バフの強化とコストパフォーマンスを両立したいなら{chain:2}が最適。",
+    "ko": "버프 강화와 가성비를 함께 챙기려면 {chain:2}가 최선이다."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "pull",
+   "at": 857,
+   "text": {
+    "en": "{chain:6} raises both the main DPS's buffs and her own damage.",
+    "zh-tw": "{chain:6}在為主C增傷的同時，也拉滿了她自己的輸出。",
+    "zh-cn": "{chain:6}在为主C增伤的同时，也拉满了她自己的输出。",
+    "ja": "{chain:6}はメインアタッカーへのバフと自身の火力の両方を引き上げる。",
+    "ko": "{chain:6}은 메인 딜러 버프와 본인 화력을 함께 끌어올린다."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "build",
+   "reply": 323884741185,
+   "weapons": [
+    "魇欲",
+    "琼枝冰绡",
+    "掣傀之手",
+    "漪澜浮录"
+   ],
+   "sonatas": [
+    "逆光跃彩之约"
+   ],
+   "echoes": [
+    "海维夏"
+   ],
+   "stats": {
+    "en": "4-COST Crit. Rate or Crit. DMG; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (4-3-3-1-1)",
+    "zh-tw": "4C 暴擊或暴擊傷害；3C 熱熔傷害加成 ×2；1C 攻擊 ×2（43311）",
+    "zh-cn": "4C 暴击或暴击伤害；3C 热熔伤害加成 ×2；1C 攻击 ×2（43311）",
+    "ja": "4COST クリティカルまたはクリティカルダメージ；3COST 焦熱ダメージアップ ×2；1COST 攻撃力 ×2（43311）",
+    "ko": "4COST 크리티컬 또는 크리티컬 피해; 3COST 용융 피해 보너스 ×2; 1COST 공격력 ×2(43311)"
+   },
+   "subs": {
+    "en": "Crit. Rate / Crit. DMG > ATK% > Basic Attack DMG Bonus > Energy Regen > flat ATK (chart; spoken order: Basic Attack DMG Bonus before ATK%); Energy Regen 120% or more",
+    "zh-tw": "暴擊/暴擊傷害 > 百分比攻擊 > 普攻傷害加成 > 共鳴效率 > 固定攻擊（圖表；口述順序是普攻傷害加成先於百分比攻擊）；共鳴效率 120% 以上",
+    "zh-cn": "暴击/暴击伤害 > 百分比攻击 > 普攻伤害加成 > 共鸣效率 > 固定攻击（图表；口述顺序是普攻伤害加成先于百分比攻击）；共鸣效率 120% 以上",
+    "ja": "クリティカル／クリティカルダメージ > 攻撃力% > 通常攻撃ダメージアップ > 共鳴効率 > 固定攻撃力（図の順。口頭では通常攻撃ダメージアップが攻撃力%より先）；共鳴効率は120%以上",
+    "ko": "크리티컬/크리티컬 피해 > 공격력% > 일반 공격 피해 보너스 > 공명 효율 > 고정 공격력(표 기준, 말로는 일반 공격 피해 보너스가 공격력%보다 먼저); 공명 효율 120% 이상"
+   },
+   "note": {
+    "en": "Tune Rupture mode",
+    "zh-tw": "震諧模態",
+    "zh-cn": "震谐模态",
+    "ja": "震撃協和のモダリティ",
+    "ko": "조화 파동 모드"
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "build",
+   "reply": 323884741185,
+   "weapons": [
+    "魇欲",
+    "琼枝冰绡",
+    "掣傀之手",
+    "漪澜浮录"
+   ],
+   "sonatas": [
+    "剪心辑梦之影"
+   ],
+   "echoes": [
+    "迷胧幻蛾"
+   ],
+   "stats": {
+    "en": "Main Echo (3-COST) Fusion DMG Bonus; 4-COST Crit. Rate or Crit. DMG; 3-COST Fusion DMG Bonus; 1-COST ATK ×2 (3-4-3-1-1)",
+    "zh-tw": "首位（3C）熱熔傷害加成；4C 暴擊或暴擊傷害；3C 熱熔傷害加成；1C 攻擊 ×2（34311）",
+    "zh-cn": "首位（3C）热熔伤害加成；4C 暴击或暴击伤害；3C 热熔伤害加成；1C 攻击 ×2（34311）",
+    "ja": "メイン（3COST）焦熱ダメージアップ；4COST クリティカルまたはクリティカルダメージ；3COST 焦熱ダメージアップ；1COST 攻撃力 ×2（34311）",
+    "ko": "메인(3COST) 용융 피해 보너스; 4COST 크리티컬 또는 크리티컬 피해; 3COST 용융 피해 보너스; 1COST 공격력 ×2(34311)"
+   },
+   "subs": {
+    "en": "Crit. Rate / Crit. DMG > ATK% > Basic Attack DMG Bonus > Energy Regen > flat ATK (chart; spoken order: Basic Attack DMG Bonus before ATK%); Energy Regen 120% or more",
+    "zh-tw": "暴擊/暴擊傷害 > 百分比攻擊 > 普攻傷害加成 > 共鳴效率 > 固定攻擊（圖表；口述順序是普攻傷害加成先於百分比攻擊）；共鳴效率 120% 以上",
+    "zh-cn": "暴击/暴击伤害 > 百分比攻击 > 普攻伤害加成 > 共鸣效率 > 固定攻击（图表；口述顺序是普攻伤害加成先于百分比攻击）；共鸣效率 120% 以上",
+    "ja": "クリティカル／クリティカルダメージ > 攻撃力% > 通常攻撃ダメージアップ > 共鳴効率 > 固定攻撃力（図の順。口頭では通常攻撃ダメージアップが攻撃力%より先）；共鳴効率は120%以上",
+    "ko": "크리티컬/크리티컬 피해 > 공격력% > 일반 공격 피해 보너스 > 공명 효율 > 고정 공격력(표 기준, 말로는 일반 공격 피해 보너스가 공격력%보다 먼저); 공명 효율 120% 이상"
+   },
+   "note": {
+    "en": "Tune Rupture mode",
+    "zh-tw": "震諧模態",
+    "zh-cn": "震谐模态",
+    "ja": "震撃協和のモダリティ",
+    "ko": "조화 파동 모드"
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "build",
+   "reply": 323884741185,
+   "weapons": [
+    "魇欲",
+    "琼枝冰绡",
+    "掣傀之手",
+    "漪澜浮录"
+   ],
+   "sonatas": [
+    "血棘权欲之路"
+   ],
+   "echoes": [
+    "波莱莫斯"
+   ],
+   "stats": {
+    "en": "4-COST Crit. Rate or Crit. DMG; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (4-3-3-1-1)",
+    "zh-tw": "4C 暴擊或暴擊傷害；3C 熱熔傷害加成 ×2；1C 攻擊 ×2（43311）",
+    "zh-cn": "4C 暴击或暴击伤害；3C 热熔伤害加成 ×2；1C 攻击 ×2（43311）",
+    "ja": "4COST クリティカルまたはクリティカルダメージ；3COST 焦熱ダメージアップ ×2；1COST 攻撃力 ×2（43311）",
+    "ko": "4COST 크리티컬 또는 크리티컬 피해; 3COST 용융 피해 보너스 ×2; 1COST 공격력 ×2(43311)"
+   },
+   "subs": {
+    "en": "Crit. Rate / Crit. DMG > ATK% > Basic Attack DMG Bonus > Energy Regen > flat ATK (chart; spoken order: Basic Attack DMG Bonus before ATK%); Energy Regen 120% or more",
+    "zh-tw": "暴擊/暴擊傷害 > 百分比攻擊 > 普攻傷害加成 > 共鳴效率 > 固定攻擊（圖表；口述順序是普攻傷害加成先於百分比攻擊）；共鳴效率 120% 以上",
+    "zh-cn": "暴击/暴击伤害 > 百分比攻击 > 普攻伤害加成 > 共鸣效率 > 固定攻击（图表；口述顺序是普攻伤害加成先于百分比攻击）；共鸣效率 120% 以上",
+    "ja": "クリティカル／クリティカルダメージ > 攻撃力% > 通常攻撃ダメージアップ > 共鳴効率 > 固定攻撃力（図の順。口頭では通常攻撃ダメージアップが攻撃力%より先）；共鳴効率は120%以上",
+    "ko": "크리티컬/크리티컬 피해 > 공격력% > 일반 공격 피해 보너스 > 공명 효율 > 고정 공격력(표 기준, 말로는 일반 공격 피해 보너스가 공격력%보다 먼저); 공명 효율 120% 이상"
+   },
+   "note": {
+    "en": "Tune Concord mode",
+    "zh-tw": "恆諧模態",
+    "zh-cn": "恒谐模态",
+    "ja": "恒定協和のモダリティ",
+    "ko": "조화 유지 모드"
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "reason",
+   "at": 472,
+   "topic": "gear",
+   "text": {
+    "en": "{weapon:掣傀之手} has less base ATK but more Crit. Rate than the signature weapon; it raises only her own damage and gives teammates nothing.",
+    "zh-tw": "{weapon:掣傀之手}白值比專武略低、暴擊更高，但只能提高她自己的輸出，不能給隊友增益。",
+    "zh-cn": "{weapon:掣傀之手}白值比专武略低、暴击更高，但只能提高她自己的输出，不能给队友增益。",
+    "ja": "{weapon:掣傀之手}はモチーフ武器より基礎攻撃力がやや低くクリティカルが高いが、上がるのは自身の火力だけで味方へのバフはない。",
+    "ko": "{weapon:掣傀之手}는 전용 무기보다 기초 공격력은 조금 낮고 크리티컬은 높지만, 본인 화력만 오르고 아군 버프는 없다."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "reason",
+   "at": 491,
+   "topic": "gear",
+   "text": {
+    "en": "Weighing cost, the creator ranks the signature weapon first and the standard {weapon:漪澜浮录} second; {weapon:曜光} at Rank 5 is close to the latter.",
+    "zh-tw": "考慮成本，創作者首選專武，次選老常駐{weapon:漪澜浮录}；5 階的{weapon:曜光}和後者差距不大。",
+    "zh-cn": "考虑成本，创作者首选专武，次选老常驻{weapon:漪澜浮录}；5 阶的{weapon:曜光}和后者差距不大。",
+    "ja": "コストを考えると、第一候補はモチーフ武器、次が恒常の{weapon:漪澜浮录}。調律5の{weapon:曜光}は後者と大差ない。",
+    "ko": "비용까지 따지면 1순위는 전용 무기, 2순위는 상시 무기 {weapon:漪澜浮录}다. 공진 5단계 {weapon:曜光}은 후자와 차이가 크지 않다."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "team",
+   "at": 507,
+   "key": "rupture",
+   "label": {
+    "en": "Tune Rupture team",
+    "zh-tw": "震諧隊",
+    "zh-cn": "震谐队",
+    "ja": "震撃協和編成",
+    "ko": "조화 파동 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "rotation",
+   "at": 538,
+   "team": "rupture",
+   "text": {
+    "en": "{res:莫宁} opens: three Basic Attacks, hold for the Heavy Attack, Liberation when the gauge empties, Resonance Skill, hold Basic Attack until the mid-air Heavy Attack comes out, then Echo.",
+    "zh-tw": "{res:莫宁}開局：普攻三次，長按打重擊，看到迴路清空就開大，點技能後按住普攻直到自動打出空中重擊，最後放聲骸。",
+    "zh-cn": "{res:莫宁}开局：普攻三次，长按打重击，看到回路清空就开大，点技能后按住普攻直到自动打出空中重击，最后放声骸。",
+    "ja": "{res:莫宁}から開始：通常攻撃3回、長押しで重撃、ゲージが空になったら共鳴解放、共鳴スキル、空中の重撃が出るまで通常攻撃長押し、最後に音骸。",
+    "ko": "{res:莫宁}로 시작: 일반 공격 3회, 길게 눌러 강공격, 게이지가 비면 공명 해방, 공명 스킬, 공중 강공격이 나올 때까지 일반 공격 길게 누르기, 마지막에 에코."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "rotation",
+   "at": 553,
+   "team": "rupture",
+   "text": {
+    "en": "{res:安娜} by Intro: Resonance Skill twice to transform, Liberation, Skill together with Echo, hold Basic Attack through the full string, and the finishing Skill once every petal is lit.",
+    "zh-tw": "變奏{res:安娜}：連放兩次技能變身，開大，技能和聲骸一起按，按住普攻打完一整套，玫瑰花瓣全亮後用技能收尾。",
+    "zh-cn": "变奏{res:安娜}：连放两次技能变身，开大，技能和声骸一起按，按住普攻打完一整套，玫瑰花瓣全亮后用技能收尾。",
+    "ja": "{res:安娜}へ変奏：共鳴スキル2回で変身、共鳴解放、スキルと音骸を同時に使い、通常攻撃長押しで一通り打ち切り、花びらがすべて光ったらスキルで締める。",
+    "ko": "{res:安娜}로 변주: 공명 스킬 2회로 변신, 공명 해방, 스킬과 에코를 함께 쓰고 일반 공격을 길게 눌러 한 세트를 마친 뒤 꽃잎이 모두 켜지면 스킬로 마무리."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "rotation",
+   "at": 569,
+   "team": "rupture",
+   "text": {
+    "en": "{res:爱弥斯} by Intro: two Basic Attacks with Echo, Liberation on the backstep with the sword raised, three Basic Attacks into the Tune Break, Enhanced Skill, Basic Attacks until the Skill lights up again, then hold Basic Attack and cast the second Liberation.",
+    "zh-tw": "變奏{res:爱弥斯}：普攻兩下並放聲骸，後撤步、劍立於胸前時開大，普攻三次接處決，放強化技能，繼續普攻到技能亮起再放一次，最後長按普攻、打出二段大。",
+    "zh-cn": "变奏{res:爱弥斯}：普攻两下并放声骸，后撤步、剑立于胸前时开大，普攻三次接处决，放强化技能，继续普攻到技能亮起再放一次，最后长按普攻、打出二段大。",
+    "ja": "{res:爱弥斯}へ変奏：通常攻撃2回と音骸、後退して剣を胸の前に立てたら共鳴解放、通常攻撃3回から協和破壊、強化スキル、スキルが光るまで通常攻撃してもう1回、最後に通常攻撃長押しから2段目の共鳴解放。",
+    "ko": "{res:爱弥斯}로 변주: 일반 공격 2회와 에코, 뒤로 물러나 검을 가슴 앞에 세우면 공명 해방, 일반 공격 3회 후 조화도 파괴, 강화 스킬, 스킬이 켜질 때까지 일반 공격 후 한 번 더, 마지막에 일반 공격을 길게 누르고 2단 공명 해방."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "rotation",
+   "at": 599,
+   "team": "rupture",
+   "text": {
+    "en": "{res:莫宁} returns by Intro already in mid-air: Liberation, Resonance Skill, hold Basic Attack until the Heavy Attack, then Echo; the rest repeats the opening loop.",
+    "zh-tw": "{res:莫宁}變奏回場直接在空中：開大，放技能，長按普攻到打出重擊，最後放聲骸；之後和啟動輪相同。",
+    "zh-cn": "{res:莫宁}变奏回场直接在空中：开大，放技能，长按普攻到打出重击，最后放声骸；之后和启动轮相同。",
+    "ja": "{res:莫宁}は変奏で空中から戻る：共鳴解放、共鳴スキル、重撃が出るまで通常攻撃長押し、音骸。以降は1周目と同じ。",
+    "ko": "{res:莫宁}는 변주로 공중에서 복귀: 공명 해방, 공명 스킬, 강공격이 나올 때까지 일반 공격 길게 누르기, 에코. 이후는 첫 순환과 같다."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "reason",
+   "at": 48,
+   "topic": "team:rupture",
+   "text": {
+    "en": "In the Tune Rupture mode she strengthens {res:爱弥斯}'s team and frees {res:琳奈} for other teams.",
+    "zh-tw": "震諧模態下，她既補強{res:爱弥斯}的配隊，又能讓{res:琳奈}解放出來支援其他隊伍。",
+    "zh-cn": "震谐模态下，她既补强{res:爱弥斯}的配队，又能让{res:琳奈}解放出来支援其他队伍。",
+    "ja": "震撃協和のモダリティでは{res:爱弥斯}の編成を強化し、{res:琳奈}を他の編成に回せるようにする。",
+    "ko": "조화 파동 모드에서는 {res:爱弥斯} 파티를 강화하고 {res:琳奈}를 다른 파티로 돌릴 수 있게 한다."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "team",
+   "at": 526,
+   "key": "concord",
+   "label": {
+    "en": "Tune Concord team",
+    "zh-tw": "恆諧隊",
+    "zh-cn": "恒谐队",
+    "ja": "恒定協和編成",
+    "ko": "조화 유지 파티"
+   },
+   "members": [
+    [
+     "锁暝",
+     "椿"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "reason",
+   "at": 505,
+   "topic": "team:concord",
+   "text": {
+    "en": "{res:莫宁} stands in for the third slot here until a dedicated Tune Concord Resonator can take it.",
+    "zh-tw": "{res:莫宁}在這裡是先頂替三號位，等恆諧體系的專屬隊友補上。",
+    "zh-cn": "{res:莫宁}在这里是先顶替三号位，等恒谐体系的专属队友补上。",
+    "ja": "ここでの{res:莫宁}は、恒定協和専用の3枠目が揃うまでの代役。",
+    "ko": "여기서 {res:莫宁}는 조화 유지 전용 세 번째 자리가 채워질 때까지의 대역이다."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "rotation",
+   "at": 623,
+   "team": "concord",
+   "text": {
+    "en": "{res:莫宁} and {res:安娜} play the same rotation as in the Tune Rupture team.",
+    "zh-tw": "{res:莫宁}和{res:安娜}的操作軸與震諧隊相同。",
+    "zh-cn": "{res:莫宁}和{res:安娜}的操作轴与震谐队相同。",
+    "ja": "{res:莫宁}と{res:安娜}の操作は震撃協和編成と同じ。",
+    "ko": "{res:莫宁}와 {res:安娜}의 조작은 조화 파동 파티와 같다."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "rotation",
+   "at": 655,
+   "team": "concord",
+   "text": {
+    "en": "{res:锁暝}: Liberation, E to enter her main DPS mode, Basic Attacks until the gauge is full, then hold the lit Skill until the spin ends and swap; Echo fits anywhere.",
+    "zh-tw": "{res:锁暝}：直接開大，動畫結束後放 E 進入主C模式，一直普攻打滿迴路，技能亮起就長按，轉完陀螺下場；聲骸找時間丟出即可。",
+    "zh-cn": "{res:锁暝}：直接开大，动画结束后放 E 进入主C模式，一直普攻打满回路，技能亮起就长按，转完陀螺下场；声骸找时间丢出即可。",
+    "ja": "{res:锁暝}：共鳴解放、Eでメインアタッカーのモードに入り、ゲージが満ちるまで通常攻撃、光ったスキルを長押しし、回転が終わったら交代。音骸はどこで使ってもよい。",
+    "ko": "{res:锁暝}: 공명 해방, E로 메인 딜러 모드 진입, 게이지가 찰 때까지 일반 공격, 켜진 스킬을 길게 누르고 회전이 끝나면 교체. 에코는 아무 때나 쓰면 된다."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "reason",
+   "at": 57,
+   "topic": "team:concord",
+   "text": {
+    "en": "Paired with a Resonator who deals mainly Basic Attack DMG, the creator puts the Tune Concord mode at the level of the Mengzhou versions.",
+    "zh-tw": "恆諧模態搭配以普攻傷害為主的角色，創作者認為能打出夢州版本的水準。",
+    "zh-cn": "恒谐模态搭配以普攻伤害为主的角色，创作者认为能打出梦州版本的水准。",
+    "ja": "恒定協和のモダリティは、通常攻撃ダメージ主体のキャラと組めば夢州のバージョンの水準を出せるという。",
+    "ko": "조화 유지 모드는 일반 공격 피해 위주의 캐릭터와 짜면 몽주 버전 수준이 나온다고 본다."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "tip",
+   "at": 682,
+   "topic": "team:concord",
+   "text": {
+    "en": "With only {res:安娜} responding to Tune Concord here, the Tune Break needs no exact timing: use it to interrupt an attack, and she spends the five stacks when she returns.",
+    "zh-tw": "這隊只有{res:安娜}能響應恆諧，處決時機沒有要求：可以拿來打斷敵人攻擊，等她再上場時消耗那 5 層。",
+    "zh-cn": "这队只有{res:安娜}能响应恒谐，处决时机没有要求：可以拿来打断敌人攻击，等她再上场时消耗那 5 层。",
+    "ja": "この編成で恒定協和にレスポンスできるのは{res:安娜}だけなので、協和破壊のタイミングは問わない。敵の攻撃の中断に使い、5スタックは次に{res:安娜}が出た時に消費すればよい。",
+    "ko": "이 파티에서는 {res:安娜}만 조화 유지에 대응하므로 조화도 파괴 타이밍은 상관없다. 적의 공격을 끊는 데 쓰고, 5스택은 {res:安娜}가 다시 나올 때 소모하면 된다."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "tip",
+   "at": 257,
+   "topic": "play",
+   "text": {
+    "en": "Transform first, then Liberation, one Skill and a full Basic Attack string: the fourth stage then spends exactly the 40 Bloodthirst from Liberation.",
+    "zh-tw": "建議先進強化狀態再放大招，接一次技能和一整套普攻：普攻第四段正好消耗大招給的 40 層嗜血。",
+    "zh-cn": "建议先进强化状态再放大招，接一次技能和一整套普攻：普攻第四段正好消耗大招给的 40 层嗜血。",
+    "ja": "先に変身してから共鳴解放、スキル1回、通常攻撃を一通り打つのがよい。4段目が共鳴解放で得た渇血40スタックをちょうど消費する。",
+    "ko": "먼저 변신한 뒤 공명 해방, 스킬 1회, 일반 공격 한 세트를 권한다. 4단이 공명 해방으로 얻은 피의 탐닉 40스택을 딱 맞게 소모한다."
+   }
+  },
+  {
+   "source": "mengxuan-anna",
+   "kind": "tip",
+   "at": 401,
+   "topic": "play",
+   "text": {
+    "en": "Max Forte Circuit, Liberation and Basic Attack; raise Intro Skill and Resonance Skill only as needed, since they deal little of her damage.",
+    "zh-tw": "共鳴迴路、大招和普攻點滿即可；變奏和技能傷害佔比不高，按需升級。",
+    "zh-cn": "共鸣回路、大招和普攻点满即可；变奏和技能伤害占比不高，按需升级。",
+    "ja": "共鳴回路、共鳴解放、通常攻撃を最大にする。変奏スキルと共鳴スキルはダメージの割合が低く、必要に応じて上げればよい。",
+    "ko": "공명 회로, 공명 해방, 일반 공격을 최대로 올리고, 변주 스킬과 공명 스킬은 피해 비중이 낮으니 필요한 만큼만 올린다."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "pull",
+   "at": 985,
+   "text": {
+    "en": "At least 0+1, whether for a Tune Concord team, to strengthen Tune Rupture, or to free {res:琳奈}.",
+    "zh-tw": "無論準備投資恆諧隊、補強震諧，還是解放{res:琳奈}，都推薦至少抽 0+1。",
+    "zh-cn": "无论准备投资恒谐队、补强震谐，还是解放{res:琳奈}，都推荐至少抽 0+1。",
+    "ja": "恒定協和編成への投資でも、震撃協和の強化でも、{res:琳奈}を空けるためでも、最低0+1を勧める。",
+    "ko": "조화 유지 파티에 투자하든, 조화 파동을 강화하든, {res:琳奈}를 풀어 주든 최소 0+1을 권한다."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "pull",
+   "at": 988,
+   "text": {
+    "en": "Players who only want her as a support get good value at {chain:2}.",
+    "zh-tw": "純輔助玩家補到{chain:2}，就能獲得性價比不錯的拐力。",
+    "zh-cn": "纯辅助玩家补到{chain:2}，就能获得性价比不错的拐力。",
+    "ja": "サポート専門で使うなら、{chain:2}でコストパフォーマンスのよいバフが得られる。",
+    "ko": "서포트로만 쓴다면 {chain:2}에서 가성비 좋은 버프를 얻는다."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "pull",
+   "at": 849,
+   "text": {
+    "en": "{chain:1} is the key one for feel and exploration: she clears groups faster and plays better in the open world.",
+    "zh-tw": "{chain:1}是提升手感和探索體驗的關鍵鏈，站場清雜效率更高，改善大世界體驗。",
+    "zh-cn": "{chain:1}是提升手感和探索体验的关键链，站场清杂效率更高，改善大世界体验。",
+    "ja": "{chain:1}は操作感と探索の快適さの要で、雑魚の処理が速くなり、フィールドでの使い心地が上がる。",
+    "ko": "{chain:1}은 손맛과 탐사의 핵심으로, 잡몹 정리가 빨라지고 필드에서의 사용감이 좋아진다."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "pull",
+   "at": 885,
+   "text": {
+    "en": "From {chain:2} on, the creator no longer worries about covering {res:莫宁}'s Interfered Marker and simply uses every Tune Break.",
+    "zh-tw": "從{chain:2}開始，創作者認為無需考慮{res:莫宁}干涉標記增益的覆蓋，有處決就打即可。",
+    "zh-cn": "从{chain:2}开始，创作者认为无需考虑{res:莫宁}干涉标记增益的覆盖，有处决就打即可。",
+    "ja": "{chain:2}以降は{res:莫宁}の干渉マークの維持を気にせず、協和破壊が使えるたびに使えばよいという。",
+    "ko": "{chain:2}부터는 {res:莫宁}의 간섭 표기 유지를 신경 쓰지 않고 조화도 파괴가 될 때마다 쓰면 된다고 한다."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "pull",
+   "at": 895,
+   "text": {
+    "en": "{chain:3} unlocks half of her main DPS play.",
+    "zh-tw": "{chain:3}算是解鎖了半個主C玩法。",
+    "zh-cn": "{chain:3}算是解锁了半个主C玩法。",
+    "ja": "{chain:3}でメインアタッカー運用が半分解禁される。",
+    "ko": "{chain:3}에서 메인 딜러 운용이 절반쯤 열린다."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "pull",
+   "at": 959,
+   "text": {
+    "en": "{chain:6} makes her the strongest general-purpose buffer in the creator's view, and suits fans who want her in as many teams as possible.",
+    "zh-tw": "創作者認為{chain:6}讓她成為最強通拐，很適合希望她進入盡可能多配隊的廚力玩家。",
+    "zh-cn": "创作者认为{chain:6}让她成为最强通拐，很适合希望她进入尽可能多配队的厨力玩家。",
+    "ja": "投稿者は{chain:6}で最強の汎用バッファーになると評価し、できるだけ多くの編成に入れたいファンに向くという。",
+    "ko": "제작자는 {chain:6}에서 최강의 범용 버퍼가 된다고 보며, 최대한 많은 파티에 넣고 싶은 팬에게 권한다."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "build",
+   "at": 780,
+   "weapons": [
+    "魇欲",
+    "琼枝冰绡",
+    "掣傀之手",
+    "漪澜浮录"
+   ],
+   "sonatas": [
+    "逆光跃彩之约"
+   ],
+   "echoes": [
+    "海维夏"
+   ],
+   "stats": {
+    "en": "4-COST Crit. Rate or Crit. DMG; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (4-3-3-1-1)",
+    "zh-tw": "4C 暴擊或暴擊傷害；3C 熱熔傷害加成 ×2；1C 攻擊 ×2（43311）",
+    "zh-cn": "4C 暴击或暴击伤害；3C 热熔伤害加成 ×2；1C 攻击 ×2（43311）",
+    "ja": "4COST クリティカルまたはクリティカルダメージ；3COST 焦熱ダメージアップ ×2；1COST 攻撃力 ×2（43311）",
+    "ko": "4COST 크리티컬 또는 크리티컬 피해; 3COST 용융 피해 보너스 ×2; 1COST 공격력 ×2(43311)"
+   },
+   "subs": {
+    "en": "Crit. Rate / Crit. DMG > ATK% > Basic Attack DMG Bonus > Energy Regen",
+    "zh-tw": "暴擊/暴擊傷害 > 百分比攻擊 > 普攻傷害加成 > 共鳴效率",
+    "zh-cn": "暴击/暴击伤害 > 百分比攻击 > 普攻伤害加成 > 共鸣效率",
+    "ja": "クリティカル／クリティカルダメージ > 攻撃力% > 通常攻撃ダメージアップ > 共鳴効率",
+    "ko": "크리티컬/크리티컬 피해 > 공격력% > 일반 공격 피해 보너스 > 공명 효율"
+   },
+   "note": {
+    "en": "Tune Rupture mode; {weapon:琼枝冰绡} and {weapon:掣傀之手} rank equal",
+    "zh-tw": "震諧模態；{weapon:琼枝冰绡}和{weapon:掣傀之手}並列",
+    "zh-cn": "震谐模态；{weapon:琼枝冰绡}和{weapon:掣傀之手}并列",
+    "ja": "震撃協和のモダリティ。{weapon:琼枝冰绡}と{weapon:掣傀之手}は同列",
+    "ko": "조화 파동 모드. {weapon:琼枝冰绡}와 {weapon:掣傀之手}는 동급"
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "build",
+   "at": 802,
+   "weapons": [
+    "魇欲",
+    "琼枝冰绡",
+    "掣傀之手",
+    "漪澜浮录"
+   ],
+   "sonatas": [
+    "血棘权欲之路"
+   ],
+   "echoes": [
+    "波莱莫斯"
+   ],
+   "stats": {
+    "en": "4-COST Crit. Rate or Crit. DMG; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (4-3-3-1-1)",
+    "zh-tw": "4C 暴擊或暴擊傷害；3C 熱熔傷害加成 ×2；1C 攻擊 ×2（43311）",
+    "zh-cn": "4C 暴击或暴击伤害；3C 热熔伤害加成 ×2；1C 攻击 ×2（43311）",
+    "ja": "4COST クリティカルまたはクリティカルダメージ；3COST 焦熱ダメージアップ ×2；1COST 攻撃力 ×2（43311）",
+    "ko": "4COST 크리티컬 또는 크리티컬 피해; 3COST 용융 피해 보너스 ×2; 1COST 공격력 ×2(43311)"
+   },
+   "subs": {
+    "en": "Crit. Rate / Crit. DMG > ATK% > Basic Attack DMG Bonus / Energy Regen",
+    "zh-tw": "暴擊/暴擊傷害 > 百分比攻擊 > 普攻傷害加成/共鳴效率",
+    "zh-cn": "暴击/暴击伤害 > 百分比攻击 > 普攻伤害加成/共鸣效率",
+    "ja": "クリティカル／クリティカルダメージ > 攻撃力% > 通常攻撃ダメージアップ／共鳴効率",
+    "ko": "크리티컬/크리티컬 피해 > 공격력% > 일반 공격 피해 보너스/공명 효율"
+   },
+   "note": {
+    "en": "Tune Concord mode; {weapon:琼枝冰绡} and {weapon:掣傀之手} rank equal",
+    "zh-tw": "恆諧模態；{weapon:琼枝冰绡}和{weapon:掣傀之手}並列",
+    "zh-cn": "恒谐模态；{weapon:琼枝冰绡}和{weapon:掣傀之手}并列",
+    "ja": "恒定協和のモダリティ。{weapon:琼枝冰绡}と{weapon:掣傀之手}は同列",
+    "ko": "조화 유지 모드. {weapon:琼枝冰绡}와 {weapon:掣傀之手}는 동급"
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "reason",
+   "at": 755,
+   "topic": "gear",
+   "text": {
+    "en": "The signature weapon has the highest priority after her, judged by team damage.",
+    "zh-tw": "從全隊傷害考慮，專武享有補金最高優先級。",
+    "zh-cn": "从全队伤害考虑，专武享有补金最高优先级。",
+    "ja": "チーム全体のダメージで見れば、追加で引く優先度はモチーフ武器が最も高い。",
+    "ko": "파티 전체 피해로 보면 추가로 뽑을 우선순위는 전용 무기가 가장 높다."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "reason",
+   "at": 762,
+   "topic": "gear",
+   "text": {
+    "en": "{weapon:琼枝冰绡} and {weapon:掣傀之手} waste the half of their effects that works off-field, but fit her kit and are easy to trigger.",
+    "zh-tw": "{weapon:琼枝冰绡}和{weapon:掣傀之手}虧掉一半後台效果，但勝在機制適配、好觸發。",
+    "zh-cn": "{weapon:琼枝冰绡}和{weapon:掣傀之手}亏掉一半后台效果，但胜在机制适配、好触发。",
+    "ja": "{weapon:琼枝冰绡}と{weapon:掣傀之手}は効果の半分にあたる控え時の分が無駄になるが、仕組みが合い発動しやすい。",
+    "ko": "{weapon:琼枝冰绡}와 {weapon:掣傀之手}는 효과의 절반인 비필드 부분을 살리지 못하지만 메커니즘이 맞고 발동하기 쉽다."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "team",
+   "at": 585,
+   "key": "rupture",
+   "label": {
+    "en": "Tune Rupture team",
+    "zh-tw": "震諧隊",
+    "zh-cn": "震谐队",
+    "ja": "震撃協和編成",
+    "ko": "조화 파동 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "reason",
+   "at": 594,
+   "topic": "team:rupture",
+   "text": {
+    "en": "{res:莫宁} suits the team best: her Off-Tune Buildup Rate also triggers {res:安娜}'s Tune Break Boost.",
+    "zh-tw": "{res:莫宁}最適配：她提供的偏諧值累積效率也能觸發{res:安娜}的諧度破壞增幅。",
+    "zh-cn": "{res:莫宁}最适配：她提供的偏谐值累积效率也能触发{res:安娜}的谐度破坏增幅。",
+    "ja": "{res:莫宁}が最適で、不協和値蓄積効率が{res:安娜}の協和破壊増強も発動させる。",
+    "ko": "{res:莫宁}가 가장 잘 맞는다. 부조화 수치 누적 효율이 {res:安娜}의 조화도 파괴 증폭도 발동시킨다."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "rotation",
+   "at": 680,
+   "team": "rupture",
+   "text": {
+    "en": "{res:莫宁} opens: Basic Attacks to fill the gauge, Heavy Attack into the burst state, Enhanced E and Basic Attacks to full, Enhanced Heavy Attack, then R and Q.",
+    "zh-tw": "{res:莫宁}起手：A 滿迴路，重擊進爆發，強化 E 接普攻打滿迴路，強化重擊後以 R、Q 收尾。",
+    "zh-cn": "{res:莫宁}起手：A 满回路，重击进爆发，强化 E 接普攻打满回路，强化重击后以 R、Q 收尾。",
+    "ja": "{res:莫宁}から開始：Aでゲージを満たし、重撃で爆発状態へ、強化Eと通常攻撃で再び満たし、強化重撃の後にR、Q。",
+    "ko": "{res:莫宁}로 시작: A로 게이지를 채우고 강공격으로 폭발 상태 진입, 강화 E와 일반 공격으로 다시 채운 뒤 강화 강공격, R, Q로 마무리."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "rotation",
+   "at": 694,
+   "team": "rupture",
+   "text": {
+    "en": "{res:安娜} by Intro: E, R, the transforming E, E again, Q, Basic Attacks to empty the gauge, then the finishing E.",
+    "zh-tw": "變奏{res:安娜}：E，直接開大，變身 E 接荊牢 E，放 Q，普攻清空迴路，終結 E 收尾。",
+    "zh-cn": "变奏{res:安娜}：E，直接开大，变身 E 接荆牢 E，放 Q，普攻清空回路，终结 E 收尾。",
+    "ja": "{res:安娜}へ変奏：E、R、変身のE、もう一度E、Q、通常攻撃でゲージを使い切り、フィニッシュのE。",
+    "ko": "{res:安娜}로 변주: E, R, 변신 E, 다시 E, Q, 일반 공격으로 게이지를 비우고 마무리 E."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "rotation",
+   "at": 711,
+   "team": "rupture",
+   "text": {
+    "en": "{res:爱弥斯} by Intro: Basic Attack stages 2–3 into E, stages 2–4 into the Tune Break and R, Enhanced E, stages 2–4 and another Enhanced E, then the instant Heavy Attack and the second Liberation; {res:莫宁} returns for the next loop.",
+    "zh-tw": "變奏{res:爱弥斯}：普攻二、三段後 E 切機兵合擊，接普攻二至四段、處決後直接開大，強化 E 接普攻二至四段再強化 E，瞬發重擊後二段大收尾，再變奏{res:莫宁}循環。",
+    "zh-cn": "变奏{res:爱弥斯}：普攻二、三段后 E 切机兵合击，接普攻二至四段、处决后直接开大，强化 E 接普攻二至四段再强化 E，瞬发重击后二段大收尾，再变奏{res:莫宁}循环。",
+    "ja": "{res:爱弥斯}へ変奏：通常攻撃2・3段目からE、2〜4段目から協和破壊とR、強化E、2〜4段目ともう一度強化E、即発の重撃から2段目の共鳴解放。その後{res:莫宁}へ変奏して繰り返す。",
+    "ko": "{res:爱弥斯}로 변주: 일반 공격 2·3단 후 E, 2~4단 후 조화도 파괴와 R, 강화 E, 2~4단과 다시 강화 E, 즉발 강공격 후 2단 공명 해방. 이어 {res:莫宁}로 변주해 반복한다."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "tip",
+   "at": 571,
+   "topic": "team:rupture",
+   "text": {
+    "en": "With {res:莫宁}, especially a chain-0 {res:莫宁}, time Tune Breaks so that the main DPS gets the full Interfered Marker buff, even if {res:安娜}'s finishing E loses some damage.",
+    "zh-tw": "帶{res:莫宁}時，尤其是 0 鏈{res:莫宁}，處決以主C吃滿{res:莫宁}的干涉標記增益為優先，哪怕虧一部分{res:安娜}終結 E 的傷害。",
+    "zh-cn": "带{res:莫宁}时，尤其是 0 链{res:莫宁}，处决以主C吃满{res:莫宁}的干涉标记增益为优先，哪怕亏一部分{res:安娜}终结 E 的伤害。",
+    "ja": "{res:莫宁}と組む場合、特に0凸の{res:莫宁}なら、{res:安娜}のフィニッシュのEの火力を多少捨てても、メインアタッカーが{res:莫宁}の干渉マークの効果を最大限受けられるように協和破壊を使う。",
+    "ko": "{res:莫宁}와 함께라면, 특히 0돌 {res:莫宁}일 때는 {res:安娜}의 마무리 E 피해를 일부 잃더라도 메인 딜러가 {res:莫宁}의 간섭 표기 효과를 온전히 받도록 조화도 파괴를 쓴다."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "team",
+   "at": 610,
+   "key": "fusion",
+   "label": {
+    "en": "Triple Fusion team",
+    "zh-tw": "三火隊",
+    "zh-cn": "三火队",
+    "ja": "焦熱3人編成",
+    "ko": "용융 3인 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "露帕"
+    ]
+   ]
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "reason",
+   "at": 614,
+   "topic": "team:fusion",
+   "text": {
+    "en": "A stand-in when {res:琳奈} and {res:莫宁} are in another team: it gives up some survival for {res:露帕}'s buffs.",
+    "zh-tw": "{res:琳奈}和{res:莫宁}跟了別的隊時的選擇，犧牲一定生存能力換取{res:露帕}的拐力。",
+    "zh-cn": "{res:琳奈}和{res:莫宁}跟了别的队时的选择，牺牲一定生存能力换取{res:露帕}的拐力。",
+    "ja": "{res:琳奈}と{res:莫宁}が別の編成にいる時の代わり。生存力をある程度犠牲にして{res:露帕}のバフを得る。",
+    "ko": "{res:琳奈}와 {res:莫宁}가 다른 파티에 있을 때의 대안. 생존력을 어느 정도 포기하고 {res:露帕}의 버프를 얻는다."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "team",
+   "at": 636,
+   "key": "concord",
+   "label": {
+    "en": "Tune Concord team",
+    "zh-tw": "恆諧隊",
+    "zh-cn": "恒谐队",
+    "ja": "恒定協和編成",
+    "ko": "조화 유지 파티"
+   },
+   "members": [
+    [
+     "锁暝",
+     "椿"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "reason",
+   "at": 632,
+   "topic": "team:concord",
+   "text": {
+    "en": "Her Outro and Forte Circuit buffs are general enough to lift Basic Attack main DPSs; the creator puts the {res:锁暝} team at the level of the Mengzhou versions.",
+    "zh-tw": "她的延奏和共鳴迴路是通用拐力，普攻主C也能受益；創作者認為{res:锁暝}隊達到夢州水準。",
+    "zh-cn": "她的延奏和共鸣回路是通用拐力，普攻主C也能受益；创作者认为{res:锁暝}队达到梦州水准。",
+    "ja": "終奏と共鳴回路のバフが汎用なので、通常攻撃型のメインアタッカーも恩恵を受ける。{res:锁暝}の編成は夢州のバージョンの水準に達するという。",
+    "ko": "반주와 공명 회로 버프가 범용이라 일반 공격형 메인 딜러도 이득을 본다. {res:锁暝} 파티는 몽주 버전 수준에 이른다고 한다."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "tip",
+   "at": 423,
+   "topic": "play",
+   "text": {
+    "en": "Solo flow: Intro, E to fill the gauge, R, the transforming E, E again to pull enemies in, Basic Attacks to convert the whole gauge, then the finishing E and Outro.",
+    "zh-tw": "單人流程：變奏登場，E 滿迴路，直接開大，變身 E 接荊牢 E 聚怪，普攻把迴路全部轉化，終結 E 收尾後延奏退場。",
+    "zh-cn": "单人流程：变奏登场，E 满回路，直接开大，变身 E 接荆牢 E 聚怪，普攻把回路全部转化，终结 E 收尾后延奏退场。",
+    "ja": "単体の流れ：変奏、Eでゲージを満たし、R、変身のE、もう一度Eで敵を集め、通常攻撃でゲージをすべて変換し、フィニッシュのEから終奏。",
+    "ko": "단독 흐름: 변주, E로 게이지 충전, R, 변신 E, 다시 E로 몹몰이, 일반 공격으로 게이지를 모두 전환하고 마무리 E 후 반주."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "tip",
+   "at": 557,
+   "topic": "play",
+   "text": {
+    "en": "More Tune Breaks give more Bloodthirst, which makes the finishing E stronger.",
+    "zh-tw": "多打處決能拿更多嗜血，終結 E 的自拐也就更多。",
+    "zh-cn": "多打处决能拿更多嗜血，终结 E 的自拐也就更多。",
+    "ja": "協和破壊を多く行うほど渇血が増え、フィニッシュのEが強くなる。",
+    "ko": "조화도 파괴를 많이 할수록 피의 탐닉이 늘어 마무리 E가 강해진다."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "tip",
+   "at": 821,
+   "topic": "play",
+   "text": {
+    "en": "Skill priority: Forte Circuit > Resonance Liberation = Normal Attack.",
+    "zh-tw": "技能加點：共鳴迴路 > 共鳴解放 = 常態攻擊。",
+    "zh-cn": "技能加点：共鸣回路 > 共鸣解放 = 常态攻击。",
+    "ja": "スキルの優先度：共鳴回路 > 共鳴解放 = 基本攻撃。",
+    "ko": "스킬 우선순위: 공명 회로 > 공명 해방 = 기본 공격."
+   }
+  },
+  {
+   "source": "mianhua-anna",
+   "kind": "tip",
+   "at": 896,
+   "topic": "play",
+   "text": {
+    "en": "Main DPS play at {chain:3}: after the third enhanced Basic Attack, pause and press again for Finale instead of the fourth stage. Repeating stages 1–3 and Finale stores more Bloodthirst, up to 100, for the finishing E.",
+    "zh-tw": "{chain:3}站場玩法：強化普攻第三段後停頓一下再點普攻，打終幕而不打第四段；可反覆打前三段加終幕攢嗜血，最高 100 層全給終結 E。",
+    "zh-cn": "{chain:3}站场玩法：强化普攻第三段后停顿一下再点普攻，打终幕而不打第四段；可反复打前三段加终幕攒嗜血，最高 100 层全给终结 E。",
+    "ja": "{chain:3}のメインアタッカー操作：強化通常攻撃3段目の後で少し待って押し、4段目ではなく終幕を出す。1〜3段目と終幕を繰り返して渇血を最大100スタックまでためれば、すべてフィニッシュのEに回せる。",
+    "ko": "{chain:3} 메인 딜러 조작: 강화 일반 공격 3단 뒤 잠시 멈췄다 눌러 4단 대신 종막을 쓴다. 1~3단과 종막을 반복해 피의 탐닉을 최대 100스택까지 모아 마무리 E에 쓸 수 있다."
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "pull",
+   "at": 826,
+   "text": {
+    "en": "0+0 is already complete and enough for a Tune Concord team. After that, take the signature weapon first, then aim for {chain:2}.",
+    "zh-tw": "0+0 就是完全體，已經能進恆諧體系；後續補金優先抽專武，其次奔著{chain:2}抽。",
+    "zh-cn": "0+0 就是完全体，已经能进恒谐体系；后续补金优先抽专武，其次奔着{chain:2}抽。",
+    "ja": "0+0で完成しており、恒定協和の編成にも入れる。その後はモチーフ武器を優先し、次に{chain:2}を目指す。",
+    "ko": "0+0으로 이미 완성형이라 조화 유지 체계에 들어갈 수 있다. 이후에는 전용 무기를 먼저, 다음으로 {chain:2}를 노린다."
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "pull",
+   "at": 836,
+   "text": {
+    "en": "Her full buffs need {chain:6}, which the creator calls poor value.",
+    "zh-tw": "滿額拐力要{chain:6}，創作者認為性價比不高。",
+    "zh-cn": "满额拐力要{chain:6}，创作者认为性价比不高。",
+    "ja": "バフを最大にするには{chain:6}が必要で、コストパフォーマンスは高くないという。",
+    "ko": "버프를 최대로 내려면 {chain:6}이 필요하며 가성비는 높지 않다고 한다."
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "pull",
+   "at": 839,
+   "text": {
+    "en": "For players who love the character, {chain:3} and even {chain:6} raise her own damage.",
+    "zh-tw": "非常喜歡她的話，{chain:3}乃至{chain:6}都能增加本體傷害。",
+    "zh-cn": "非常喜欢她的话，{chain:3}乃至{chain:6}都能增加本体伤害。",
+    "ja": "キャラが大好きなら、{chain:3}や{chain:6}で自身のダメージも伸ばせる。",
+    "ko": "캐릭터를 아주 좋아한다면 {chain:3}, 나아가 {chain:6}까지 본인 피해를 올려 준다."
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "gain",
+   "at": 684,
+   "item": {
+    "chain": 1
+   },
+   "value": {
+    "en": "About 2.5%",
+    "zh-tw": "約 2.5%",
+    "zh-cn": "约 2.5%",
+    "ja": "約2.5%",
+    "ko": "약 2.5%"
+   },
+   "cond": {
+    "en": "In {res:爱弥斯}'s Tune Rupture team",
+    "zh-tw": "以{res:爱弥斯}震諧隊為基準",
+    "zh-cn": "以{res:爱弥斯}震谐队为基准",
+    "ja": "{res:爱弥斯}の震撃協和編成が基準",
+    "ko": "{res:爱弥斯} 조화 파동 파티 기준"
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "gain",
+   "at": 728,
+   "item": {
+    "chain": 2
+   },
+   "value": {
+    "en": "About 6.5% for the team",
+    "zh-tw": "全隊約 6.5%",
+    "zh-cn": "全队约 6.5%",
+    "ja": "チーム全体で約6.5%",
+    "ko": "파티 전체 약 6.5%"
+   },
+   "cond": {
+    "en": "In {res:爱弥斯}'s Tune Rupture team; {res:安娜} herself and the Tune Break hits do not get the bonus, and {res:爱弥斯}'s DMG Bonuses dilute each other",
+    "zh-tw": "以{res:爱弥斯}震諧隊為基準；{res:安娜}本體和震諧處決吃不到這個加成，{res:爱弥斯}的增傷又相互稀釋",
+    "zh-cn": "以{res:爱弥斯}震谐队为基准；{res:安娜}本体和震谐处决吃不到这个加成，{res:爱弥斯}的增伤又相互稀释",
+    "ja": "{res:爱弥斯}の震撃協和編成が基準。{res:安娜}自身と協和破壊のダメージには乗らず、{res:爱弥斯}のダメージアップ同士も薄め合う",
+    "ko": "{res:爱弥斯} 조화 파동 파티 기준. {res:安娜} 본인과 조화도 파괴 피해에는 적용되지 않고 {res:爱弥斯}의 피해 증가끼리도 서로 희석된다"
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "gain",
+   "at": 790,
+   "item": {
+    "chain": 6
+   },
+   "value": {
+    "en": "About 28% for the team; up to 80% for herself",
+    "zh-tw": "全隊約 28%；自身最高 80%",
+    "zh-cn": "全队约 28%；自身最高 80%",
+    "ja": "チーム全体で約28%、自身は最大80%",
+    "ko": "파티 전체 약 28%, 본인 최대 80%"
+   },
+   "cond": {
+    "en": "In {res:爱弥斯}'s Tune Rupture team; her own gain is over {chain:3}",
+    "zh-tw": "以{res:爱弥斯}震諧隊為基準；自身提升是和{chain:3}相比",
+    "zh-cn": "以{res:爱弥斯}震谐队为基准；自身提升是和{chain:3}相比",
+    "ja": "{res:爱弥斯}の震撃協和編成が基準。自身の伸びは{chain:3}との比較",
+    "ko": "{res:爱弥斯} 조화 파동 파티 기준. 본인 상승분은 {chain:3} 대비"
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "gain",
+   "at": 273,
+   "item": {
+    "weapon": "掣傀之手"
+   },
+   "value": {
+    "en": "93.1% of the signature weapon",
+    "zh-tw": "專武的 93.1%",
+    "zh-cn": "专武的 93.1%",
+    "ja": "モチーフ武器の93.1%",
+    "ko": "전용 무기의 93.1%"
+   },
+   "cond": {
+    "en": "Team result with {res:爱弥斯} in Tune Rupture, Rank 1",
+    "zh-tw": "{res:爱弥斯}震諧隊的隊伍收益，1 階",
+    "zh-cn": "{res:爱弥斯}震谐队的队伍收益，1 阶",
+    "ja": "{res:爱弥斯}の震撃協和編成でのチーム全体の値、調律1",
+    "ko": "{res:爱弥斯} 조화 파동 파티 전체 기준, 공진 1단계"
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "gain",
+   "at": 270,
+   "item": {
+    "weapon": "琼枝冰绡"
+   },
+   "value": {
+    "en": "92.5% of the signature weapon",
+    "zh-tw": "專武的 92.5%",
+    "zh-cn": "专武的 92.5%",
+    "ja": "モチーフ武器の92.5%",
+    "ko": "전용 무기의 92.5%"
+   },
+   "cond": {
+    "en": "Team result with {res:爱弥斯} in Tune Rupture, Rank 1",
+    "zh-tw": "{res:爱弥斯}震諧隊的隊伍收益，1 階",
+    "zh-cn": "{res:爱弥斯}震谐队的队伍收益，1 阶",
+    "ja": "{res:爱弥斯}の震撃協和編成でのチーム全体の値、調律1",
+    "ko": "{res:爱弥斯} 조화 파동 파티 전체 기준, 공진 1단계"
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "gain",
+   "at": 276,
+   "item": {
+    "weapon": "漪澜浮录"
+   },
+   "value": {
+    "en": "88.1% of the signature weapon",
+    "zh-tw": "專武的 88.1%",
+    "zh-cn": "专武的 88.1%",
+    "ja": "モチーフ武器の88.1%",
+    "ko": "전용 무기의 88.1%"
+   },
+   "cond": {
+    "en": "Team result with {res:爱弥斯} in Tune Rupture, Rank 1",
+    "zh-tw": "{res:爱弥斯}震諧隊的隊伍收益，1 階",
+    "zh-cn": "{res:爱弥斯}震谐队的队伍收益，1 阶",
+    "ja": "{res:爱弥斯}の震撃協和編成でのチーム全体の値、調律1",
+    "ko": "{res:爱弥斯} 조화 파동 파티 전체 기준, 공진 1단계"
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "gain",
+   "at": 280,
+   "item": {
+    "weapon": "玻色星仪"
+   },
+   "value": {
+    "en": "86.6% of the signature weapon",
+    "zh-tw": "專武的 86.6%",
+    "zh-cn": "专武的 86.6%",
+    "ja": "モチーフ武器の86.6%",
+    "ko": "전용 무기의 86.6%"
+   },
+   "cond": {
+    "en": "Team result with {res:爱弥斯} in Tune Rupture, Rank 1",
+    "zh-tw": "{res:爱弥斯}震諧隊的隊伍收益，1 階",
+    "zh-cn": "{res:爱弥斯}震谐队的队伍收益，1 阶",
+    "ja": "{res:爱弥斯}の震撃協和編成でのチーム全体の値、調律1",
+    "ko": "{res:爱弥斯} 조화 파동 파티 전체 기준, 공진 1단계"
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "gain",
+   "at": 284,
+   "item": {
+    "weapon": "曜光"
+   },
+   "value": {
+    "en": "85.4% of the signature weapon",
+    "zh-tw": "專武的 85.4%",
+    "zh-cn": "专武的 85.4%",
+    "ja": "モチーフ武器の85.4%",
+    "ko": "전용 무기의 85.4%"
+   },
+   "cond": {
+    "en": "Team result with {res:爱弥斯} in Tune Rupture, Rank 5",
+    "zh-tw": "{res:爱弥斯}震諧隊的隊伍收益，5 階",
+    "zh-cn": "{res:爱弥斯}震谐队的队伍收益，5 阶",
+    "ja": "{res:爱弥斯}の震撃協和編成でのチーム全体の値、調律5",
+    "ko": "{res:爱弥斯} 조화 파동 파티 전체 기준, 공진 5단계"
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "gain",
+   "at": 286,
+   "item": {
+    "weapon": "奇幻变奏"
+   },
+   "value": {
+    "en": "74.8% of the signature weapon",
+    "zh-tw": "專武的 74.8%",
+    "zh-cn": "专武的 74.8%",
+    "ja": "モチーフ武器の74.8%",
+    "ko": "전용 무기의 74.8%"
+   },
+   "cond": {
+    "en": "Team result with {res:爱弥斯} in Tune Rupture, Rank 5",
+    "zh-tw": "{res:爱弥斯}震諧隊的隊伍收益，5 階",
+    "zh-cn": "{res:爱弥斯}震谐队的队伍收益，5 阶",
+    "ja": "{res:爱弥斯}の震撃協和編成でのチーム全体の値、調律5",
+    "ko": "{res:爱弥斯} 조화 파동 파티 전체 기준, 공진 5단계"
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "build",
+   "at": 183,
+   "weapons": [
+    "魇欲"
+   ],
+   "sonatas": [
+    "血棘权欲之路"
+   ],
+   "echoes": [
+    "波莱莫斯"
+   ],
+   "stats": {
+    "en": "4-COST Crit. DMG with the signature weapon; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2",
+    "zh-tw": "帶專武時 4C 暴擊傷害；3C 熱熔傷害加成 ×2；1C 攻擊 ×2",
+    "zh-cn": "带专武时 4C 暴击伤害；3C 热熔伤害加成 ×2；1C 攻击 ×2",
+    "ja": "モチーフ武器なら4COST クリティカルダメージ；3COST 焦熱ダメージアップ ×2；1COST 攻撃力 ×2",
+    "ko": "전용 무기라면 4COST 크리티컬 피해; 3COST 용융 피해 보너스 ×2; 1COST 공격력 ×2"
+   },
+   "subs": {
+    "en": "Crit. Rate / Crit. DMG > ATK% > Basic Attack DMG Bonus > flat ATK; Energy Regen around 130%",
+    "zh-tw": "暴擊/暴擊傷害 > 百分比攻擊 > 普攻傷害加成 > 固定攻擊；共鳴效率 130% 左右",
+    "zh-cn": "暴击/暴击伤害 > 百分比攻击 > 普攻伤害加成 > 固定攻击；共鸣效率 130% 左右",
+    "ja": "クリティカル／クリティカルダメージ > 攻撃力% > 通常攻撃ダメージアップ > 固定攻撃力；共鳴効率は130%前後",
+    "ko": "크리티컬/크리티컬 피해 > 공격력% > 일반 공격 피해 보너스 > 고정 공격력; 공명 효율 130% 안팎"
+   },
+   "note": {
+    "en": "Tune Concord mode (4-3-3-1-1)",
+    "zh-tw": "恆諧模態（43311）",
+    "zh-cn": "恒谐模态（43311）",
+    "ja": "恒定協和のモダリティ（43311）",
+    "ko": "조화 유지 모드(43311)"
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "build",
+   "at": 205,
+   "weapons": [
+    "魇欲"
+   ],
+   "sonatas": [
+    "剪心辑梦之影"
+   ],
+   "echoes": [
+    "迷胧幻蛾"
+   ],
+   "stats": {
+    "en": "4-COST Crit. DMG with the signature weapon; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2",
+    "zh-tw": "帶專武時 4C 暴擊傷害；3C 熱熔傷害加成 ×2；1C 攻擊 ×2",
+    "zh-cn": "带专武时 4C 暴击伤害；3C 热熔伤害加成 ×2；1C 攻击 ×2",
+    "ja": "モチーフ武器なら4COST クリティカルダメージ；3COST 焦熱ダメージアップ ×2；1COST 攻撃力 ×2",
+    "ko": "전용 무기라면 4COST 크리티컬 피해; 3COST 용융 피해 보너스 ×2; 1COST 공격력 ×2"
+   },
+   "subs": {
+    "en": "Crit. Rate / Crit. DMG > ATK% > Basic Attack DMG Bonus > flat ATK; Energy Regen around 130%",
+    "zh-tw": "暴擊/暴擊傷害 > 百分比攻擊 > 普攻傷害加成 > 固定攻擊；共鳴效率 130% 左右",
+    "zh-cn": "暴击/暴击伤害 > 百分比攻击 > 普攻伤害加成 > 固定攻击；共鸣效率 130% 左右",
+    "ja": "クリティカル／クリティカルダメージ > 攻撃力% > 通常攻撃ダメージアップ > 固定攻撃力；共鳴効率は130%前後",
+    "ko": "크리티컬/크리티컬 피해 > 공격력% > 일반 공격 피해 보너스 > 고정 공격력; 공명 효율 130% 안팎"
+   },
+   "note": {
+    "en": "Tune Rupture mode (3-4-3-1-1)",
+    "zh-tw": "震諧模態（34311）",
+    "zh-cn": "震谐模态（34311）",
+    "ja": "震撃協和のモダリティ（34311）",
+    "ko": "조화 파동 모드(34311)"
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "reason",
+   "at": 214,
+   "topic": "gear",
+   "text": {
+    "en": "For Tune Rupture the creator picks {sonata:剪心辑梦之影} because its 2-piece ATK bonus at least helps {res:安娜} herself, while the 2-piece effects of {sonata:逆光跃彩之约} and {sonata:轻云出月} do nothing for her.",
+    "zh-tw": "震諧模態選{sonata:剪心辑梦之影}，是因為它 2 件套的攻擊能給{res:安娜}自己加傷；{sonata:逆光跃彩之约}和{sonata:轻云出月}的 2 件套對她都是無效加成。",
+    "zh-cn": "震谐模态选{sonata:剪心辑梦之影}，是因为它 2 件套的攻击能给{res:安娜}自己加伤；{sonata:逆光跃彩之约}和{sonata:轻云出月}的 2 件套对她都是无效加成。",
+    "ja": "震撃協和で{sonata:剪心辑梦之影}を選ぶのは、2セットの攻撃力アップが{res:安娜}自身の火力になるため。{sonata:逆光跃彩之约}と{sonata:轻云出月}の2セットは{res:安娜}には無意味だという。",
+    "ko": "조화 파동에서 {sonata:剪心辑梦之影}를 고르는 이유는 2세트 공격력이 {res:安娜} 본인 피해에 도움이 되기 때문이다. {sonata:逆光跃彩之约}와 {sonata:轻云出月}의 2세트 효과는 {res:安娜}에게 쓸모가 없다고 한다."
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "reason",
+   "at": 262,
+   "topic": "gear",
+   "text": {
+    "en": "{weapon:琼枝冰绡} and {weapon:掣傀之手} lose the part of their bonuses that works off-field, and the alternatives lack team buffs.",
+    "zh-tw": "{weapon:琼枝冰绡}和{weapon:掣傀之手}的後台加成吃不到，其他武器也都缺少拐力。",
+    "zh-cn": "{weapon:琼枝冰绡}和{weapon:掣傀之手}的后台加成吃不到，其他武器也都缺少拐力。",
+    "ja": "{weapon:琼枝冰绡}と{weapon:掣傀之手}は控え時の効果が無駄になり、代わりの武器はどれも味方へのバフがない。",
+    "ko": "{weapon:琼枝冰绡}와 {weapon:掣傀之手}는 비필드 효과를 살리지 못하고, 대체 무기는 모두 파티 버프가 부족하다."
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "team",
+   "at": 301,
+   "key": "rupture",
+   "label": {
+    "en": "Tune Rupture team",
+    "zh-tw": "震諧隊",
+    "zh-cn": "震谐队",
+    "ja": "震撃協和編成",
+    "ko": "조화 파동 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "reason",
+   "at": 301,
+   "topic": "team:rupture",
+   "text": {
+    "en": "The most complete team for her in version 4.0, and it frees {res:琳奈}.",
+    "zh-tw": "4.0 最成型的隊伍，還能把{res:琳奈}解放出來。",
+    "zh-cn": "4.0 最成型的队伍，还能把{res:琳奈}解放出来。",
+    "ja": "Ver.4.0で最も完成度の高い編成で、{res:琳奈}も空けられる。",
+    "ko": "4.0 버전에서 가장 완성된 파티이며 {res:琳奈}도 풀어 준다."
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "reason",
+   "at": 317,
+   "topic": "team:rupture",
+   "text": {
+    "en": "Replacing {res:琳奈} with {res:安娜} gains about 4%. With both at 0+1 and in the same Echo set, {res:爱弥斯}'s final hit went from 525,499 to 556,073.",
+    "zh-tw": "用{res:安娜}替換{res:琳奈}有提升但不多，約 4%；兩人都是 0+1、同一套聲骸時，{res:爱弥斯}最後一下從 525499 變成 556073。",
+    "zh-cn": "用{res:安娜}替换{res:琳奈}有提升但不多，约 4%；两人都是 0+1、同一套声骸时，{res:爱弥斯}最后一下从 525499 变成 556073。",
+    "ja": "{res:琳奈}を{res:安娜}に替えると約4%伸びる。どちらも0+1で同じ音骸セットの場合、{res:爱弥斯}の最後の一撃は525,499から556,073になった。",
+    "ko": "{res:琳奈}를 {res:安娜}로 바꾸면 약 4% 오른다. 둘 다 0+1에 같은 에코 세트일 때 {res:爱弥斯}의 마지막 일격이 525,499에서 556,073이 되었다."
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "tip",
+   "at": 331,
+   "topic": "team:rupture",
+   "text": {
+    "en": "{res:露帕} can replace {res:莫宁} for a pure Fusion team, but without the 50% Off-Tune Buildup Rate {res:安娜}'s buffs shrink and total damage is lower.",
+    "zh-tw": "{res:莫宁}換成{res:露帕}走純火也可以，但少了 50% 偏諧效率，{res:安娜}的拐會打折扣，整體傷害更低。",
+    "zh-cn": "{res:莫宁}换成{res:露帕}走纯火也可以，但少了 50% 偏谐效率，{res:安娜}的拐会打折扣，整体伤害更低。",
+    "ja": "{res:莫宁}を{res:露帕}に替えて焦熱で揃えてもよいが、不協和値蓄積効率50%がなくなり、{res:安娜}のバフが弱まって総ダメージは下がる。",
+    "ko": "{res:莫宁}를 {res:露帕}로 바꿔 순수 용융 파티로 가도 되지만, 부조화 수치 누적 효율 50%가 빠져 {res:安娜}의 버프가 약해지고 총 피해는 낮아진다."
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "team",
+   "at": 345,
+   "key": "concord",
+   "label": {
+    "en": "Tune Concord team",
+    "zh-tw": "恆諧隊",
+    "zh-cn": "恒谐队",
+    "ja": "恒定協和編成",
+    "ko": "조화 유지 파티"
+   },
+   "members": [
+    [
+     "锁暝",
+     "椿"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "reason",
+   "at": 347,
+   "topic": "team:concord",
+   "text": {
+    "en": "With {res:锁暝}, the creator puts this at no more than the entry level of the Mengzhou versions.",
+    "zh-tw": "創作者認為{res:锁暝}隊最高也只有夢州的守門強度。",
+    "zh-cn": "创作者认为{res:锁暝}队最高也只有梦州的守门强度。",
+    "ja": "{res:锁暝}と組んでも、最高で夢州のバージョンの最低ライン程度の強さだという。",
+    "ko": "{res:锁暝}와 짜도 최고가 몽주 버전의 문턱 수준이라고 본다."
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "reason",
+   "at": 352,
+   "topic": "team:concord",
+   "text": {
+    "en": "The point of the Tune Concord mode here is the extra Basic Attack bonus in her Outro.",
+    "zh-tw": "切恆諧主要是為了讓延奏提供更多普攻加成。",
+    "zh-cn": "切恒谐主要是为了让延奏提供更多普攻加成。",
+    "ja": "恒定協和にするのは主に、終奏の通常攻撃バフを増やすため。",
+    "ko": "조화 유지로 바꾸는 주된 이유는 반주의 일반 공격 버프를 늘리기 위해서다."
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "team",
+   "at": 356,
+   "key": "solo",
+   "label": {
+    "en": "{res:安娜} as main DPS",
+    "zh-tw": "{res:安娜}主C隊",
+    "zh-cn": "{res:安娜}主C队",
+    "ja": "{res:安娜}メインアタッカー編成",
+    "ko": "{res:安娜} 메인 딜러 파티"
+   },
+   "members": [
+    [
+     "安娜"
+    ],
+    [
+     "散华"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "reason",
+   "at": 356,
+   "topic": "team:solo",
+   "text": {
+    "en": "A temporary role until a Tune Concord main DPS exists; {res:散华} adds Basic Attack buffs.",
+    "zh-tw": "恆諧主C出來之前，她可以臨時當主C用，搭配普攻拐{res:散华}。",
+    "zh-cn": "恒谐主C出来之前，她可以临时当主C用，搭配普攻拐{res:散华}。",
+    "ja": "恒定協和のメインアタッカーが出るまでの代役としての使い方。{res:散华}が通常攻撃バフを担う。",
+    "ko": "조화 유지 메인 딜러가 나오기 전까지의 임시 운용. {res:散华}가 일반 공격 버프를 맡는다."
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "tip",
+   "at": 141,
+   "topic": "play",
+   "text": {
+    "en": "To pass on the buff: Liberation, transform, play the full Basic Attack string, then Outro to the main DPS within 8 s.",
+    "zh-tw": "上拐核心：先開大，變身打出完整普攻，再在 8 秒內延奏給主C。",
+    "zh-cn": "上拐核心：先开大，变身打出完整普攻，再在 8 秒内延奏给主C。",
+    "ja": "バフを渡す要点：共鳴解放、変身して通常攻撃を最後まで打ち、8秒以内にメインアタッカーへ終奏する。",
+    "ko": "버프를 넘기는 핵심: 공명 해방, 변신 후 일반 공격을 끝까지 치고 8초 안에 메인 딜러에게 반주한다."
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "tip",
+   "at": 622,
+   "topic": "play",
+   "text": {
+    "en": "In terms of strength she is best as the second-slot support of an off-tune team, not as a main DPS.",
+    "zh-tw": "強度角度還是當偏諧隊的二號位輔助最好，而不是主C。",
+    "zh-cn": "强度角度还是当偏谐队的二号位辅助最好，而不是主C。",
+    "ja": "強さで見れば、メインアタッカーより偏諧編成の2番手サポートが最適。",
+    "ko": "성능 면에서는 메인 딜러보다 부조화 계열 파티의 두 번째 자리 서포터가 가장 좋다."
+   }
+  },
+  {
+   "source": "beixia-anna",
+   "kind": "tip",
+   "reply": 323887485057,
+   "topic": "play",
+   "text": {
+    "en": "Her main DPS sequence works without any chain; the chains begin to strengthen it from {chain:3}.",
+    "zh-tw": "本體就有主C手法，共鳴鏈從{chain:3}開始增幅主C。",
+    "zh-cn": "本体就有主C手法，共鸣链从{chain:3}开始增幅主C。",
+    "ja": "メインアタッカーの操作は本体だけで使え、共鳴チェーンで強化されるのは{chain:3}から。",
+    "ko": "메인 딜러 조작은 본체만으로도 가능하며, 체인으로 강화되는 것은 {chain:3}부터다."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "pull",
+   "at": 1824,
+   "text": {
+    "en": "Free players can take 0+0 for general buffs and the new Tune Concord system.",
+    "zh-tw": "0 氪黨可以抽 0+0，拿通用拐力、體驗新體系。",
+    "zh-cn": "0 氪党可以抽 0+0，拿通用拐力、体验新体系。",
+    "ja": "無課金なら0+0で、汎用バフと新しい恒定協和の体系を楽しめる。",
+    "ko": "무과금이라면 0+0으로 범용 버프와 새로운 조화 유지 체계를 누릴 수 있다."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "pull",
+   "at": 1826,
+   "text": {
+    "en": "Light spenders can add the signature weapon for more damage and buffs.",
+    "zh-tw": "微氪黨可以補專武，提高傷害和拐力。",
+    "zh-cn": "微氪党可以补专武，提高伤害和拐力。",
+    "ja": "微課金ならモチーフ武器を足して火力とバフを伸ばす。",
+    "ko": "소과금이라면 전용 무기를 더해 피해와 버프를 높인다."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "pull",
+   "at": 1829,
+   "text": {
+    "en": "Beyond that, {chain:2}, {chain:3} and {chain:6} are worth taking: they raise her buffs and open up the main DPS play.",
+    "zh-tw": "再往後可以補{chain:2}、{chain:3}、{chain:6}，提高拐力、解鎖主C玩法。",
+    "zh-cn": "再往后可以补{chain:2}、{chain:3}、{chain:6}，提高拐力、解锁主C玩法。",
+    "ja": "その先は{chain:2}、{chain:3}、{chain:6}。バフを強化し、メインアタッカー運用を解禁する。",
+    "ko": "그다음은 {chain:2}, {chain:3}, {chain:6}이다. 버프를 높이고 메인 딜러 운용을 연다."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "build",
+   "at": 27,
+   "weapons": [
+    "魇欲",
+    "海的呢喃",
+    "幽冥的忘忧章",
+    "漪澜浮录",
+    "清音",
+    "曜光"
+   ],
+   "sonatas": [
+    "逆光跃彩之约",
+    "轻云出月"
+   ],
+   "echoes": [
+    "海维夏"
+   ],
+   "stats": {
+    "en": "4-COST Crit. Rate or Crit. DMG; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (4-3-3-1-1)",
+    "zh-tw": "4C 暴擊或暴擊傷害；3C 熱熔傷害加成 ×2；1C 攻擊 ×2（43311）",
+    "zh-cn": "4C 暴击或暴击伤害；3C 热熔伤害加成 ×2；1C 攻击 ×2（43311）",
+    "ja": "4COST クリティカルまたはクリティカルダメージ；3COST 焦熱ダメージアップ ×2；1COST 攻撃力 ×2（43311）",
+    "ko": "4COST 크리티컬 또는 크리티컬 피해; 3COST 용융 피해 보너스 ×2; 1COST 공격력 ×2(43311)"
+   },
+   "subs": {
+    "en": "Crit. Rate, Crit. DMG, ATK, Basic Attack DMG Bonus, Energy Regen; Energy Regen 120%",
+    "zh-tw": "暴擊、暴擊傷害、攻擊、普攻傷害加成、共鳴效率；共鳴效率 120%",
+    "zh-cn": "暴击、暴击伤害、攻击、普攻伤害加成、共鸣效率；共鸣效率 120%",
+    "ja": "クリティカル、クリティカルダメージ、攻撃力、通常攻撃ダメージアップ、共鳴効率；共鳴効率は120%",
+    "ko": "크리티컬, 크리티컬 피해, 공격력, 일반 공격 피해 보너스, 공명 효율; 공명 효율 120%"
+   },
+   "note": {
+    "en": "Support, Tune Rupture mode",
+    "zh-tw": "輔助玩法，震諧模態",
+    "zh-cn": "辅助玩法，震谐模态",
+    "ja": "サポート、震撃協和のモダリティ",
+    "ko": "서포트, 조화 파동 모드"
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "build",
+   "at": 30,
+   "weapons": [
+    "魇欲",
+    "海的呢喃",
+    "幽冥的忘忧章",
+    "漪澜浮录",
+    "清音",
+    "曜光"
+   ],
+   "sonatas": [
+    "血棘权欲之路"
+   ],
+   "echoes": [
+    "波莱莫斯"
+   ],
+   "stats": {
+    "en": "4-COST Crit. Rate or Crit. DMG; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (4-3-3-1-1)",
+    "zh-tw": "4C 暴擊或暴擊傷害；3C 熱熔傷害加成 ×2；1C 攻擊 ×2（43311）",
+    "zh-cn": "4C 暴击或暴击伤害；3C 热熔伤害加成 ×2；1C 攻击 ×2（43311）",
+    "ja": "4COST クリティカルまたはクリティカルダメージ；3COST 焦熱ダメージアップ ×2；1COST 攻撃力 ×2（43311）",
+    "ko": "4COST 크리티컬 또는 크리티컬 피해; 3COST 용융 피해 보너스 ×2; 1COST 공격력 ×2(43311)"
+   },
+   "subs": {
+    "en": "Crit. Rate, Crit. DMG, ATK, Basic Attack DMG Bonus, Energy Regen; Energy Regen 115%–120%",
+    "zh-tw": "暴擊、暴擊傷害、攻擊、普攻傷害加成、共鳴效率；共鳴效率 115%–120%",
+    "zh-cn": "暴击、暴击伤害、攻击、普攻伤害加成、共鸣效率；共鸣效率 115%–120%",
+    "ja": "クリティカル、クリティカルダメージ、攻撃力、通常攻撃ダメージアップ、共鳴効率；共鳴効率は115%–120%",
+    "ko": "크리티컬, 크리티컬 피해, 공격력, 일반 공격 피해 보너스, 공명 효율; 공명 효율 115%–120%"
+   },
+   "note": {
+    "en": "Support, Tune Concord mode",
+    "zh-tw": "輔助玩法，恆諧模態",
+    "zh-cn": "辅助玩法，恒谐模态",
+    "ja": "サポート、恒定協和のモダリティ",
+    "ko": "서포트, 조화 유지 모드"
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "build",
+   "at": 32,
+   "weapons": [
+    "魇欲",
+    "海的呢喃",
+    "幽冥的忘忧章",
+    "漪澜浮录",
+    "清音",
+    "曜光"
+   ],
+   "sonatas": [
+    "熔山裂谷"
+   ],
+   "echoes": [
+    "燎照之骑"
+   ],
+   "stats": {
+    "en": "4-COST Crit. Rate or Crit. DMG; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (4-3-3-1-1)",
+    "zh-tw": "4C 暴擊或暴擊傷害；3C 熱熔傷害加成 ×2；1C 攻擊 ×2（43311）",
+    "zh-cn": "4C 暴击或暴击伤害；3C 热熔伤害加成 ×2；1C 攻击 ×2（43311）",
+    "ja": "4COST クリティカルまたはクリティカルダメージ；3COST 焦熱ダメージアップ ×2；1COST 攻撃力 ×2（43311）",
+    "ko": "4COST 크리티컬 또는 크리티컬 피해; 3COST 용융 피해 보너스 ×2; 1COST 공격력 ×2(43311)"
+   },
+   "subs": {
+    "en": "Crit. Rate, Crit. DMG, ATK, Basic Attack DMG Bonus, Energy Regen; Energy Regen 115%–120%",
+    "zh-tw": "暴擊、暴擊傷害、攻擊、普攻傷害加成、共鳴效率；共鳴效率 115%–120%",
+    "zh-cn": "暴击、暴击伤害、攻击、普攻伤害加成、共鸣效率；共鸣效率 115%–120%",
+    "ja": "クリティカル、クリティカルダメージ、攻撃力、通常攻撃ダメージアップ、共鳴効率；共鳴効率は115%–120%",
+    "ko": "크리티컬, 크리티컬 피해, 공격력, 일반 공격 피해 보너스, 공명 효율; 공명 효율 115%–120%"
+   },
+   "note": {
+    "en": "Main DPS",
+    "zh-tw": "主C玩法",
+    "zh-cn": "主C玩法",
+    "ja": "メインアタッカー",
+    "ko": "메인 딜러"
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "tip",
+   "at": 1431,
+   "topic": "gear",
+   "text": {
+    "en": "With a Crit. Rate weapon, use a Crit. DMG 4-COST Echo; with a Crit. DMG or ATK weapon, a Crit. Rate one.",
+    "zh-tw": "武器主詞條是暴擊時，4C 選暴擊傷害；武器是暴擊傷害或攻擊時，4C 選暴擊。",
+    "zh-cn": "武器主词条是暴击时，4C 选暴击伤害；武器是暴击伤害或攻击时，4C 选暴击。",
+    "ja": "武器のメインがクリティカルなら4COSTはクリティカルダメージ、クリティカルダメージか攻撃力ならクリティカルにする。",
+    "ko": "무기 주옵션이 크리티컬이면 4COST는 크리티컬 피해, 크리티컬 피해나 공격력이면 크리티컬을 쓴다."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "reason",
+   "at": 1450,
+   "topic": "gear",
+   "text": {
+    "en": "Tested on her Liberation and finishing Skill in the {res:爱弥斯}, {res:安娜}, {res:莫宁} team: the signature weapon hits hardest, {weapon:海的呢喃} comes second, and the other 5-star weapons are close together.",
+    "zh-tw": "以{res:爱弥斯}、{res:安娜}、{res:莫宁}隊實測大招和收尾技能的傷害：專武最好，其次是{weapon:海的呢喃}，後面的五星武器差距不大。",
+    "zh-cn": "以{res:爱弥斯}、{res:安娜}、{res:莫宁}队实测大招和收尾技能的伤害：专武最好，其次是{weapon:海的呢喃}，后面的五星武器差距不大。",
+    "ja": "{res:爱弥斯}・{res:安娜}・{res:莫宁}編成で共鳴解放とフィニッシュのスキルを測った結果、最も高いのはモチーフ武器、次が{weapon:海的呢喃}で、残りの星5武器に大差はない。",
+    "ko": "{res:爱弥斯}·{res:安娜}·{res:莫宁} 파티에서 공명 해방과 마무리 스킬을 재 본 결과 전용 무기가 가장 높고 {weapon:海的呢喃}가 다음이며, 나머지 5성 무기는 차이가 크지 않다."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "reason",
+   "at": 1483,
+   "topic": "gear",
+   "text": {
+    "en": "With {res:爱弥斯}, over six or more runs per set, {sonata:剪心辑梦之影} did less damage, while {sonata:逆光跃彩之约} and {sonata:轻云出月} were about equal.",
+    "zh-tw": "和{res:爱弥斯}組隊時每套都打了六遍以上：{sonata:剪心辑梦之影}傷害差一些，{sonata:逆光跃彩之约}和{sonata:轻云出月}差不多。",
+    "zh-cn": "和{res:爱弥斯}组队时每套都打了六遍以上：{sonata:剪心辑梦之影}伤害差一些，{sonata:逆光跃彩之约}和{sonata:轻云出月}差不多。",
+    "ja": "{res:爱弥斯}との編成で各セット6回以上試した結果、{sonata:剪心辑梦之影}はやや低く、{sonata:逆光跃彩之约}と{sonata:轻云出月}はほぼ同じ。",
+    "ko": "{res:爱弥斯}와의 파티에서 세트마다 6회 이상 시험한 결과 {sonata:剪心辑梦之影}는 조금 낮고 {sonata:逆光跃彩之约}와 {sonata:轻云出月}는 비슷했다."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "reason",
+   "at": 1502,
+   "topic": "gear",
+   "text": {
+    "en": "With {res:锁暝}, {sonata:血棘权欲之路} was clearly ahead, and about 116% Energy Regen was enough to keep the loop going.",
+    "zh-tw": "輔助{res:锁暝}時，{sonata:血棘权欲之路}優勢比較大，實測共鳴效率 116% 左右也能保證循環。",
+    "zh-cn": "辅助{res:锁暝}时，{sonata:血棘权欲之路}优势比较大，实测共鸣效率 116% 左右也能保证循环。",
+    "ja": "{res:锁暝}の補助では{sonata:血棘权欲之路}がはっきり優位で、共鳴効率は116%前後でもローテが回った。",
+    "ko": "{res:锁暝}를 지원할 때는 {sonata:血棘权欲之路}가 확실히 앞섰고, 공명 효율은 116% 정도로도 순환이 유지됐다."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "reason",
+   "at": 1527,
+   "topic": "gear",
+   "text": {
+    "en": "As main DPS, {sonata:熔山裂谷} does slightly more damage and needs 115% Energy Regen; {sonata:长路启航之星} adds 20% Crit. Rate for steadier damage and needs about 120%.",
+    "zh-tw": "主C玩法：{sonata:熔山裂谷}傷害高一點，共鳴效率 115% 即可；{sonata:长路启航之星}加 20% 暴擊、傷害更穩定，要 120% 左右。",
+    "zh-cn": "主C玩法：{sonata:熔山裂谷}伤害高一点，共鸣效率 115% 即可；{sonata:长路启航之星}加 20% 暴击、伤害更稳定，要 120% 左右。",
+    "ja": "メインアタッカーでは{sonata:熔山裂谷}の方がややダメージが高く、共鳴効率は115%でよい。{sonata:长路启航之星}はクリティカル20%で安定し、120%前後が必要。",
+    "ko": "메인 딜러에서는 {sonata:熔山裂谷}가 피해가 조금 더 높고 공명 효율 115%면 된다. {sonata:长路启航之星}은 크리티컬 20%로 더 안정적이며 120% 정도가 필요하다."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "gain",
+   "at": 1611,
+   "item": {
+    "chain": 2
+   },
+   "value": {
+    "en": "{res:爱弥斯}'s Liberation hit rises from about 600,000 to 670,000",
+    "zh-tw": "{res:爱弥斯}大招的一擊從約 60 萬變成 67 萬",
+    "zh-cn": "{res:爱弥斯}大招的一击从约 60 万变成 67 万",
+    "ja": "{res:爱弥斯}の共鳴解放の一撃が約60万から67万に上がる",
+    "ko": "{res:爱弥斯}의 공명 해방 일격이 약 60만에서 67만으로 오른다"
+   },
+   "cond": {
+    "en": "Tune Rupture mode",
+    "zh-tw": "震諧模態",
+    "zh-cn": "震谐模态",
+    "ja": "震撃協和のモダリティ",
+    "ko": "조화 파동 모드"
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "team",
+   "at": 1178,
+   "key": "rupture",
+   "label": {
+    "en": "Tune Rupture team",
+    "zh-tw": "震諧隊",
+    "zh-cn": "震谐队",
+    "ja": "震撃協和編成",
+    "ko": "조화 파동 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "rotation",
+   "at": 1181,
+   "team": "rupture",
+   "text": {
+    "en": "{res:爱弥斯} opens with one Basic Attack string to store gauge. {res:莫宁}: fill the gauge, hold Basic Attack to rise, Skill, hold Basic Attack until the Heavy Attack, Liberation, Echo.",
+    "zh-tw": "{res:爱弥斯}開場先打一套普攻攢能量；{res:莫宁}打滿能量條，長按普攻升空，放技能，按住普攻到打出重擊，開大，放聲骸。",
+    "zh-cn": "{res:爱弥斯}开场先打一套普攻攒能量；{res:莫宁}打满能量条，长按普攻升空，放技能，按住普攻到打出重击，开大，放声骸。",
+    "ja": "{res:爱弥斯}がまず通常攻撃を一通り打ってゲージをためる。{res:莫宁}はゲージを満たし、長押しで浮上、スキル、重撃が出るまで通常攻撃長押し、共鳴解放、音骸。",
+    "ko": "{res:爱弥斯}가 먼저 일반 공격 한 세트로 게이지를 모은다. {res:莫宁}는 게이지를 채우고 길게 눌러 떠오른 뒤 스킬, 강공격이 나올 때까지 일반 공격 길게 누르기, 공명 해방, 에코."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "rotation",
+   "at": 1200,
+   "team": "rupture",
+   "text": {
+    "en": "{res:安娜} by Intro: Skill, a short swap to {res:爱弥斯} for the fourth Basic Attack to store gauge, back to {res:安娜} for Liberation, Enhanced Skill, Skill, hold Basic Attack through the fourth stage, then the finishing Skill.",
+    "zh-tw": "變奏{res:安娜}放技能，切{res:爱弥斯}打出第四段普攻提前攢能量，再切回{res:安娜}開大，強化技能變身，再放技能，長按普攻打完第四段，用技能收尾。",
+    "zh-cn": "变奏{res:安娜}放技能，切{res:爱弥斯}打出第四段普攻提前攒能量，再切回{res:安娜}开大，强化技能变身，再放技能，长按普攻打完第四段，用技能收尾。",
+    "ja": "{res:安娜}へ変奏してスキル、一度{res:爱弥斯}に替えて通常攻撃4段目でゲージをため、{res:安娜}に戻って共鳴解放、強化スキル、スキル、通常攻撃長押しで4段目まで打ち、フィニッシュのスキル。",
+    "ko": "{res:安娜}로 변주해 스킬, 잠시 {res:爱弥斯}로 바꿔 일반 공격 4단으로 게이지를 모으고, {res:安娜}로 돌아와 공명 해방, 강화 스킬, 스킬, 일반 공격을 길게 눌러 4단까지 친 뒤 마무리 스킬."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "rotation",
+   "at": 1250,
+   "team": "rupture",
+   "text": {
+    "en": "{res:爱弥斯} by Intro: Echo, Basic Attacks to the fourth stage, Tune Break, Liberation, Skill, another Basic Attack string, Skill, hold Basic Attack for the Heavy Attack, then the second Liberation.",
+    "zh-tw": "變奏{res:爱弥斯}：放聲骸，普攻打出第四段，處決後開大，接技能，再一套普攻和技能，長按普攻放重擊，最後開二段大。",
+    "zh-cn": "变奏{res:爱弥斯}：放声骸，普攻打出第四段，处决后开大，接技能，再一套普攻和技能，长按普攻放重击，最后开二段大。",
+    "ja": "{res:爱弥斯}へ変奏：音骸、通常攻撃を4段目まで、協和破壊、共鳴解放、スキル、通常攻撃をもう一通りとスキル、長押しで重撃、最後に2段目の共鳴解放。",
+    "ko": "{res:爱弥斯}로 변주: 에코, 일반 공격 4단까지, 조화도 파괴, 공명 해방, 스킬, 일반 공격 한 세트와 스킬, 길게 눌러 강공격, 마지막에 2단 공명 해방."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "team",
+   "at": 1299,
+   "key": "solo",
+   "label": {
+    "en": "{res:安娜} as main DPS",
+    "zh-tw": "{res:安娜}主C隊",
+    "zh-cn": "{res:安娜}主C队",
+    "ja": "{res:安娜}メインアタッカー編成",
+    "ko": "{res:安娜} 메인 딜러 파티"
+   },
+   "members": [
+    [
+     "安娜"
+    ],
+    [
+     "露帕"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "rotation",
+   "at": 1308,
+   "team": "solo",
+   "text": {
+    "en": "{res:莫宁} first fills the gauge, rises, then Skill, Heavy Attack, Liberation and Echo. {res:露帕} by Intro: Liberation, Skill, Echo, Basic Attacks to full gauge, then Skill.",
+    "zh-tw": "{res:莫宁}先打滿能量升空，放技能、重擊、開大，離場前放聲骸；變奏{res:露帕}：開大，放技能和聲骸，普攻打滿能量條，再放技能。",
+    "zh-cn": "{res:莫宁}先打满能量升空，放技能、重击、开大，离场前放声骸；变奏{res:露帕}：开大，放技能和声骸，普攻打满能量条，再放技能。",
+    "ja": "{res:莫宁}がゲージを満たして浮上し、スキル、重撃、共鳴解放、交代前に音骸。{res:露帕}へ変奏：共鳴解放、スキルと音骸、ゲージが満ちるまで通常攻撃、もう一度スキル。",
+    "ko": "{res:莫宁}가 게이지를 채워 떠오른 뒤 스킬, 강공격, 공명 해방, 교체 전 에코. {res:露帕}로 변주: 공명 해방, 스킬과 에코, 게이지가 찰 때까지 일반 공격, 다시 스킬."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "rotation",
+   "at": 1340,
+   "team": "solo",
+   "text": {
+    "en": "{res:安娜} by Intro: Skill, three hits of the motorbike Echo ({sonata:熔山裂谷}), Tune Break, Liberation, Enhanced Skill, Skill, two Basic Attacks and the third stage, press again on the white flash for Finale, then the finishing Skill.",
+    "zh-tw": "變奏{res:安娜}：放技能，帶{sonata:熔山裂谷}時打三段摩托車攻擊，處決後開大，強化技能變身，再放技能，普攻打到第三段，等身上冒白光再點普攻打終幕，最後放收尾技能。",
+    "zh-cn": "变奏{res:安娜}：放技能，带{sonata:熔山裂谷}时打三段摩托车攻击，处决后开大，强化技能变身，再放技能，普攻打到第三段，等身上冒白光再点普攻打终幕，最后放收尾技能。",
+    "ja": "{res:安娜}へ変奏：スキル、{sonata:熔山裂谷}ならバイクの音骸で3回攻撃、協和破壊、共鳴解放、強化スキル、スキル、通常攻撃を3段目まで打ち、白く光ったら押して終幕、フィニッシュのスキル。",
+    "ko": "{res:安娜}로 변주: 스킬, {sonata:熔山裂谷}라면 오토바이 에코로 3회 공격, 조화도 파괴, 공명 해방, 강화 스킬, 스킬, 일반 공격을 3단까지 치고 흰빛이 번쩍이면 눌러 종막, 마무리 스킬."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "reason",
+   "at": 1302,
+   "topic": "team:solo",
+   "text": {
+    "en": "The creator's simple rotation leaves the stacking buff in {res:露帕}'s Liberation one short, worth 6% ATK.",
+    "zh-tw": "創作者用的是最簡單的輪切手法，{res:露帕}大招的疊層增益會差一層，少 6% 攻擊力。",
+    "zh-cn": "创作者用的是最简单的轮切手法，{res:露帕}大招的叠层增益会差一层，少 6% 攻击力。",
+    "ja": "投稿者の簡単なローテでは、{res:露帕}の共鳴解放のスタックバフが1つ足りず、攻撃力6%分を逃す。",
+    "ko": "제작자가 쓴 간단한 순환에서는 {res:露帕} 공명 해방의 중첩 버프가 1스택 모자라 공격력 6%를 놓친다."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "team",
+   "at": 1847,
+   "key": "concord",
+   "label": {
+    "en": "Tune Concord team",
+    "zh-tw": "恆諧隊",
+    "zh-cn": "恒谐队",
+    "ja": "恒定協和編成",
+    "ko": "조화 유지 파티"
+   },
+   "members": [
+    [
+     "锁暝",
+     "椿"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁",
+     "守岸人"
+    ]
+   ]
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "reason",
+   "at": 1841,
+   "topic": "team:concord",
+   "text": {
+    "en": "The Tune Concord mode raises the next Resonator's Basic Attack DMG, so it goes with a Basic Attack main DPS.",
+    "zh-tw": "恆諧模態可以提高下一位角色的普攻傷害，所以搭配普攻主C。",
+    "zh-cn": "恒谐模态可以提高下一位角色的普攻伤害，所以搭配普攻主C。",
+    "ja": "恒定協和のモダリティは次のキャラの通常攻撃ダメージを上げるため、通常攻撃型のメインアタッカーと組む。",
+    "ko": "조화 유지 모드는 다음 캐릭터의 일반 공격 피해를 올리므로 일반 공격형 메인 딜러와 짠다."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "team",
+   "at": 1860,
+   "key": "budget",
+   "label": {
+    "en": "Budget main DPS team",
+    "zh-tw": "低配主C隊",
+    "zh-cn": "低配主C队",
+    "ja": "低コストのメインアタッカー編成",
+    "ko": "저비용 메인 딜러 파티"
+   },
+   "members": [
+    [
+     "安娜"
+    ],
+    [
+     "散华"
+    ],
+    [
+     "守岸人"
+    ]
+   ]
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "tip",
+   "at": 1415,
+   "topic": "play",
+   "text": {
+    "en": "Unlock both Inherent Skills first, then raise Forte Circuit > Resonance Liberation > Normal Attack > Resonance Skill > Intro Skill, whichever way she is played.",
+    "zh-tw": "無論哪種玩法都先點兩個固有技能，再依共鳴迴路 > 共鳴解放 > 常態攻擊 > 共鳴技能 > 變奏技能升級。",
+    "zh-cn": "无论哪种玩法都先点两个固有技能，再依共鸣回路 > 共鸣解放 > 常态攻击 > 共鸣技能 > 变奏技能升级。",
+    "ja": "どの運用でもまず固有スキル2つを解放し、共鳴回路 > 共鳴解放 > 基本攻撃 > 共鳴スキル > 変奏スキルの順に上げる。",
+    "ko": "어떤 운용이든 고유 스킬 2개를 먼저 해금하고 공명 회로 > 공명 해방 > 기본 공격 > 공명 스킬 > 변주 스킬 순으로 올린다."
+   }
+  },
+  {
+   "source": "laoer-anna",
+   "kind": "tip",
+   "at": 274,
+   "topic": "play",
+   "text": {
+    "en": "Easier main DPS input: hold Basic Attack through three enhanced stages, release during the third, and press once on the white flash for Finale.",
+    "zh-tw": "主C連招的簡化打法：長按普攻打三段強化普攻，第三段打出時鬆手，看到身上冒白光再點一下，就會打出終幕。",
+    "zh-cn": "主C连招的简化打法：长按普攻打三段强化普攻，第三段打出时松手，看到身上冒白光再点一下，就会打出终幕。",
+    "ja": "メインアタッカーの簡単な操作：通常攻撃長押しで強化3段まで打ち、3段目の間に離し、白く光ったら1回押すと終幕が出る。",
+    "ko": "메인 딜러의 간단한 조작: 일반 공격을 길게 눌러 강화 3단까지 치고 3단 도중 손을 뗀 뒤 흰빛이 번쩍이면 한 번 눌러 종막을 쓴다."
+   }
   }
  ]
 }
