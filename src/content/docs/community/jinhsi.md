@@ -30,7 +30,7 @@ sources:
 
 - A step of another Resonator starts with the switch to that Resonator's place in the team (1, 2 or 3), followed by the keys of the moves in order.
 - Resonance Liberation needs full Resonance Energy, except for Phrolova and Lucilla, who use none. An Intro Skill is a switch made with full Concerto Energy (the teammates' icons glow) or with Unison.
-- The letters of an abbreviation come from the PC keys and stand for one press of a move each: E Resonance Skill, Q Echo Skill, R Resonance Liberation, A Basic Attack. EQR is Resonance Skill, Echo Skill, Resonance Liberation; 3A is three Basic Attacks.
+- In abbreviations each letter is one press of a move: E, Q and R are the PC keys of Resonance Skill, Echo Skill and Resonance Liberation; A means Basic Attack, not the A key. EQR is Resonance Skill, Echo Skill, Resonance Liberation; 3A is three Basic Attacks.
 - When a yellow ring appears around an enemy, a Basic Attack that hits as the rings overlap is a Counterattack ([Controls](/systems/controls/)).
 
 ## Pulls and Resonance Chain

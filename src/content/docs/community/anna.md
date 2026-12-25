@@ -41,7 +41,7 @@ sources:
 
 - A step of another Resonator starts with the switch to that Resonator's place in the team (1, 2 or 3), followed by the keys of the moves in order.
 - Resonance Liberation needs full Resonance Energy, except for Phrolova and Lucilla, who use none. An Intro Skill is a switch made with full Concerto Energy (the teammates' icons glow) or with Unison.
-- The letters of an abbreviation come from the PC keys and stand for one press of a move each: E Resonance Skill, Q Echo Skill, R Resonance Liberation, A Basic Attack. EQR is Resonance Skill, Echo Skill, Resonance Liberation; 3A is three Basic Attacks.
+- In abbreviations each letter is one press of a move: E, Q and R are the PC keys of Resonance Skill, Echo Skill and Resonance Liberation; A means Basic Attack, not the A key. EQR is Resonance Skill, Echo Skill, Resonance Liberation; 3A is three Basic Attacks.
 - When a yellow ring appears around an enemy, a Basic Attack that hits as the rings overlap is a Counterattack ([Controls](/systems/controls/)).
 
 ## Pulls and Resonance Chain
@@ -360,7 +360,7 @@ sources:
 | Reason | The creator puts this team's damage close to the first tier. |
 | Tip | Set Anna to the Tune Concord mode for this team. |
 | Tip | Leave every Tune Break in this team to Anna. |
-| Reason | A Chain 0 Mornye fits this team poorly, because the DMG bonus of her Interfered Marker only applies with Tune Rupture or Tune Strain. |
+| Reason | A Chain 0 Mornye fits this team poorly, because the DMG bonus of her Interfered Marker only applies to targets under Tune Rupture - Interfered or Tune Strain - Interfered. |
 
 ### Anna as main DPS
 
@@ -503,7 +503,7 @@ sources:
 | --- | --- |
 | Members | [Anna](/resonators/anna/) + [Lupa](/resonators/lupa/) + [Mornye](/resonators/mornye/) |
 | Rotation | Mornye first fills the gauge, rises, then Skill, Heavy Attack, Liberation and Echo. Lupa by Intro: Liberation, Skill, Echo, Basic Attacks to full gauge, then Skill. |
-| Rotation | Anna by Intro: Skill, three hits of the motorbike Echo (Molten Rift), Tune Break, Liberation, Enhanced Skill, Skill, Basic Attacks up to the third stage, press again on the white flash for Finale, then the finishing Skill. |
+| Rotation | Anna by Intro: Skill, three hits of the motorbike Echo when using Molten Rift, Tune Break (land a Basic Attack first if it has not triggered), Liberation, Enhanced Skill, Skill, two Basic Attack taps and release, press again on the white flash during the third stage for Finale, then the finishing Skill. |
 | Reason | The creator's simple rotation leaves the stacking buff in Lupa's Liberation one short, worth 6% ATK. |
 
 ### Tune Concord team
