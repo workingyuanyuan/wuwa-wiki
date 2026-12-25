@@ -152,7 +152,8 @@ def check(path):
             continue
         line = own_text(line)
         rows.append((n, line))
-    found = patterns_in('\n'.join(line for _, line in rows), allowed, jako)
+    # '\0' between the lines: a pattern with \s must not look past the end of its line.
+    found = patterns_in('\n\0\n'.join(line for _, line in rows), allowed, jako)
     for n, line in rows if found else ():
         for kind, pats in found.items():
             for p in pats:
