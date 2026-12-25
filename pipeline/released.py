@@ -77,6 +77,31 @@ def date_of(start, version_start):
     return start["at"][:10]
 
 
+def date_nodes(nodes, gt, hit):
+    """Dates quest tree nodes; hit(node, title) gives the (version, item) of the notice that names the node, or None."""
+    launch_quests = {q["QuestId"] for q in launch_table("BinData/QuestData/questdata.json")}
+    out, left, seen = {}, [], {}
+    for x in nodes:
+        title = gt.raw(x["Name"], "zh-tw") or ""
+        quests = tuple(sorted(x["QuestArray"]))
+        if quests in seen:
+            left.append(f'{x["Id"]} {title}: the quests of node {seen[quests]}')
+            continue
+        seen[quests] = x["Id"]
+        r = hit(x, title)
+        if r:
+            v, item = r
+            notes = v.get("notes") or {}
+            out[str(x["Id"])] = {"version": v["version"], "date": v["start"][:10],
+                                 "notice": NOTICE["en"].format(notes["en"]) if notes.get("en") else NOTICE["zh-tw"].format(notes["zh-tw"]),
+                                 "evidence": item["names"].get("zh-tw")}
+        elif all(q in launch_quests for q in quests):
+            out[str(x["Id"])] = {"version": "1.0", "date": LAUNCH_DATE, "notice": NOTICE["en"].format(748), "evidence": f"launch client {LAUNCH[:8]}"}
+        else:
+            left.append(f'{x["Id"]} {title}' + ('' if x["QuestType"] == 1 else f' (quest tree type {x["QuestType"]})'))
+    return out, left
+
+
 def story_acts(versions):
     """Main story acts (quest tree nodes of QuestType 1), keyed by node id. An act is released in
     the version whose notes name it (the title inside 「」 of a main story item, zh-tw), else at
@@ -93,26 +118,7 @@ def story_acts(versions):
             m = re.search(r"「(.+?)」", item["names"].get("zh-tw") or "")
             if item["kind"] == "main" and m:
                 named.setdefault(norm(m.group(1)), (v, item))
-    launch_quests = {q["QuestId"] for q in launch_table("BinData/QuestData/questdata.json")}
-    out, left, seen = {}, [], {}
-    for x in nodes:
-        title = gt.raw(x["Name"], "zh-tw") or ""
-        quests = tuple(sorted(x["QuestArray"]))
-        if quests in seen:
-            left.append(f'{x["Id"]} {title}: the quests of node {seen[quests]}')
-            continue
-        seen[quests] = x["Id"]
-        hit = named.get(norm(title))
-        if hit:
-            v = hit[0]
-            notes = v.get("notes") or {}
-            out[str(x["Id"])] = {"version": v["version"], "date": v["start"][:10],
-                                 "notice": NOTICE["en"].format(notes["en"]) if notes.get("en") else NOTICE["zh-tw"].format(notes["zh-tw"]),
-                                 "evidence": hit[1]["names"].get("zh-tw")}
-        elif all(q in launch_quests for q in quests):
-            out[str(x["Id"])] = {"version": "1.0", "date": LAUNCH_DATE, "notice": NOTICE["en"].format(748), "evidence": f"launch client {LAUNCH[:8]}"}
-        else:
-            left.append(f'{x["Id"]} {title}')
+    out, left = date_nodes(nodes, gt, lambda x, title: named.get(norm(title)))
     out["_left_out"] = left
     return out
 
@@ -154,7 +160,6 @@ def side_quests(versions):
                 continue
             label, title, rest = m.groups()
             (series if "系列任務" in rest else named).setdefault((item["kind"], label, key(title)), (v, item))
-    launch_quests = {q["QuestId"] for q in launch_table("BinData/QuestData/questdata.json")}
 
     def hit(x, title, table):
         kinds = {qtype.get(q) for q in x["QuestArray"]}
@@ -168,25 +173,7 @@ def side_quests(versions):
         if r and x["IncludeNodes"]:
             for i in [x["Id"]] + x["IncludeNodes"]:
                 in_series[i] = r
-    out, left, seen = {}, [], {}
-    for x in nodes:
-        title = gt.raw(x["Name"], "zh-tw") or ""
-        quests = tuple(sorted(x["QuestArray"]))
-        if quests in seen:
-            left.append(f'{x["Id"]} {title}: the quests of node {seen[quests]}')
-            continue
-        seen[quests] = x["Id"]
-        r = hit(x, title, named) or in_series.get(x["Id"])
-        if r:
-            v, item = r
-            notes = v.get("notes") or {}
-            out[str(x["Id"])] = {"version": v["version"], "date": v["start"][:10],
-                                 "notice": NOTICE["en"].format(notes["en"]) if notes.get("en") else NOTICE["zh-tw"].format(notes["zh-tw"]),
-                                 "evidence": item["names"].get("zh-tw")}
-        elif all(q in launch_quests for q in quests):
-            out[str(x["Id"])] = {"version": "1.0", "date": LAUNCH_DATE, "notice": NOTICE["en"].format(748), "evidence": f"launch client {LAUNCH[:8]}"}
-        else:
-            left.append(f'{x["Id"]} {title} (quest tree type {x["QuestType"]})')
+    out, left = date_nodes(nodes, gt, lambda x, title: hit(x, title, named) or in_series.get(x["Id"]))
     used = {e["evidence"] for e in out.values()}
     for table in (named, series):
         for (kind, label, t), (v, item) in table.items():
