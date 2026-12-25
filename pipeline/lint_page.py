@@ -30,7 +30,6 @@ from pagetext import LANGS, MAX_DESC, headings, lines_of, unesc  # noqa: E402
 
 REQUIRED = ['title', 'description', 'appliesTo', 'caveat', 'lastVerified', 'sources', 'aliases']
 DOCS = pathlib.Path(ROOT, 'src', 'content', 'docs')
-PREFIXES = ('zh-tw', 'zh-cn', 'ja', 'ko')
 
 
 def verified_date(value):
