@@ -63,7 +63,6 @@ ALLOW = {
 }
 
 
-ALL_PAGES = False
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 GAME = None
 
@@ -168,7 +167,6 @@ def check(path):
 
 if __name__ == '__main__':
     bad = False
-    ALL_PAGES = not sys.argv[1:]
     paths = sys.argv[1:] or sorted(str(f) for f in pathlib.Path('src/content/docs').rglob('*.md'))
     for path in paths:
         hits = check(path)
