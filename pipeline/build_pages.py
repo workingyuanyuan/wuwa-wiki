@@ -348,13 +348,7 @@ def obtain(r):
 
 def notice_url(lang, ids_by_lang):
     """The notice in the page language's edition, else the English one."""
-    for k in (lang, EN):
-        v = ids_by_lang.get(k)
-        if isinstance(v, list):
-            v = v[0] if v else None
-        if v:
-            return NOTICE[k].format(v)
-    for k in (TW, JA, KO, CN):
+    for k in (lang, EN, TW, JA, KO, CN):
         v = ids_by_lang.get(k)
         if isinstance(v, list):
             v = v[0] if v else None
