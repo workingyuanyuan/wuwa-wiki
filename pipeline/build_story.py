@@ -173,19 +173,6 @@ class Story:
 					else:
 						self.notes['line without text'] += 1
 				opts = t.get('Options')
-				if opts and t.get('Type') == 'QTE':
-					# a quick-time event: its options are the event's outcomes (success, failure), whose
-					# labels the client does not show (zh-Hans marks them dnt/, do not translate; en
-					# leaves them empty); the dialogue goes on where every outcome leads
-					targets = [jump(o.get('Actions'), k) for o in opts]
-					reached = [reach(x, {k}) for x in targets]
-					common = [x for x in reached[0] if all(x in r for r in reached[1:])] if all(reached) else []
-					join = common[0] if common else None
-					if any(seq(x, stop | {k, join} - {None}) for x in targets if x != join):
-						raise Held(f'{w}: the outcomes of a quick-time event lead to different lines')
-					self.notes['quick-time event, outcomes not shown'] += 1
-					k = join
-					continue
 				if not opts:
 					k = jump(t.get('Actions'), k)
 					continue
@@ -193,6 +180,15 @@ class Story:
 				reached = [reach(x, {k}) for x in targets]
 				common = [x for x in reached[0] if all(x in r for r in reached[1:])] if all(reached) else []
 				join = common[0] if common else None
+				if t.get('Type') == 'QTE':
+					# a quick-time event: its options are the event's outcomes (success, failure), whose
+					# labels the client does not show (zh-Hans marks them dnt/, do not translate; en
+					# leaves them empty); the dialogue goes on where every outcome leads
+					if any(seq(x, stop | {k, join} - {None}) for x in targets if x != join):
+						raise Held(f'{w}: the outcomes of a quick-time event lead to different lines')
+					self.notes['quick-time event, outcomes not shown'] += 1
+					k = join
+					continue
 				self.notes['choice joins' if join is not None else 'choice ends'] += 1
 				branches = []
 				for n, (o, x) in enumerate(zip(opts, targets)):
