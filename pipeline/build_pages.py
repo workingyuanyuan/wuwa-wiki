@@ -37,6 +37,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pagetext import (LANGS, PRE, MAX_DESC, AND, OBJ, SUBJ, TOPIC, cell, frontmatter, headings, josa,  # noqa: E402
                       quoted)
 import damage  # noqa: E402
+from released import norm  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, 'src', 'content', 'docs')
@@ -102,13 +103,6 @@ def link(lang, text, page, anchor=''):
 
 def sep(lang):
     return ', ' if lang in (EN, KO) else '、'
-
-
-def norm(s):
-    """A name as a key (as pipeline/released.py folds it)."""
-    import unicodedata
-    s = unicodedata.normalize('NFKC', s or '').lower()
-    return re.sub(r"[\s·・•‧:：\-–()（）\[\]「」]", '', s)
 
 
 # ---------------------------------------------------------------- labels (our words)
