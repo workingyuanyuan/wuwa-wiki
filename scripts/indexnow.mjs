@@ -47,6 +47,7 @@ const hashes = Object.fromEntries(
 	})
 );
 writeFileSync(join(DIST, 'indexnow.json'), JSON.stringify(hashes) + '\n');
+
 let changed;
 try {
 	const res = await fetch(`${SITE}/indexnow.json`, { signal: AbortSignal.timeout(30000) });
