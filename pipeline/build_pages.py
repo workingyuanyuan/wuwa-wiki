@@ -232,7 +232,6 @@ PHASE = {EN: 'Phase {}', TW: '第 {} 期', CN: '第 {} 期', JA: 'フェーズ{}
 WEAPON_EN = {1: 'a Broadblade', 2: 'a Sword', 3: 'Pistols', 4: 'Gauntlets', 5: 'a Rectifier'}
 WEAPON_SLUG = {1: 'broadblades', 2: 'swords', 3: 'pistols', 4: 'gauntlets', 5: 'rectifiers'}
 CLOCK = {'server time': 'server', '伺服器時間': 'server', '서버 시간': 'server'}
-VNAME = {EN: 'Version {}', TW: '{} 版', CN: '{} 版本', JA: 'バージョン{}', KO: '{} 버전'}
 
 
 def fallback(names, lang):
@@ -1559,7 +1558,7 @@ def maint_span(v):
 
 
 def vtitle(v, lang):
-    return VNAME[lang].format(v)
+    return L['versionCell'][lang].format(v)
 
 
 def new_items(v, kind, rkind, records):
