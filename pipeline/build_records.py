@@ -180,9 +180,8 @@ class Builder:
 		return {'labels': labels, 'levels': levels}
 
 	def skill_levels(self, group_id, max_level, where):
-		rows = [d for d in self.skilldesc[group_id]]
 		out = []
-		for d in sorted(rows, key=lambda d: (d['Order'], d['Id'])):
+		for d in sorted(self.skilldesc[group_id], key=lambda d: (d['Order'], d['Id'])):
 			(arr,) = d['SkillDetailNum']
 			vals = arr['ArrayString'][:max_level]
 			if len(vals) < max_level:
