@@ -39,7 +39,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import controls  # noqa: E402  (the default keys that open every guide page)
-from pagetext import yaml_str  # noqa: E402
+from pagetext import josa, yaml_str  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, 'src', 'content', 'docs')
@@ -235,7 +235,7 @@ def key_sources():
 
 
 # Korean particles that depend on whether the word before ends in a consonant: (after one, after a vowel).
-KO_JOSA = {p: pair for pair in (('은', '는'), ('이', '가'), ('을', '를'), ('과', '와')) for p in pair}
+KO_JOSA = {p: pair for pair in (('은', '는'), ('이', '가'), ('을', '를'), ('과', '와'), ('으로', '로')) for p in pair}
 
 
 def creator(name, lang):
@@ -321,21 +321,10 @@ def fill_names(names):
             return CHAIN[lang].format(n=arg)
         pat = r'\{(res|weapon|sonata|echo|chain):([^}]+)\}'
         if lang == 'ko':  # a particle right after a name follows the Korean name's last syllable
-            def josa(m):
-                name = one(m)
-                p = m.group(3)
-                last = name.rstrip(')）]」』\'" ')[-1:]
-                if '0' <= last <= '9':  # a number read in Korean: 0 영, 1 일, 3 삼, 6 육, 7 칠, 8 팔 end in a consonant
-                    jong = 0 if last in '2459' else 1
-                elif '가' <= last <= '힣':
-                    jong = (ord(last) - 0xAC00) % 28
-                else:
-                    return name + p
-                if p in ('로', '으로'):
-                    return name + ('로' if jong in (0, 8) else '으로')  # 8: ㄹ
-                pair = KO_JOSA[p]
-                return name + (pair[0] if jong else pair[1])
-            text = re.sub(pat + r'(은|는|이|가|을|를|과|와|으로|로)(?![가-힣])', josa, text)
+            def particle(m):  # a name that ends in neither Hangul nor a digit keeps the particle as the claim writes it
+                name, p = one(m), m.group(3)
+                return josa(name, KO_JOSA[p]) if re.search(r'[가-힣0-9][)）」』 ]*$', name) else name + p
+            text = re.sub(pat + r'(은|는|이|가|을|를|과|와|으로|로)(?![가-힣])', particle, text)
         out = re.sub(pat, one, text)
         if lang in ('zh-tw', 'zh-cn'):  # a space between a node's number and the Chinese word after it
             out = re.sub(r'((?:共鳴鏈|共鸣链) \d)(?=[\u4e00-\u9fff])', r'\1 ', out)
