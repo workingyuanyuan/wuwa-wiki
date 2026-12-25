@@ -22,7 +22,7 @@ sources:
 
 ## 공명자별 등급
 
-| 공명자 | 등급([绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160)) |
+| 공명자 | 등급([绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=407)) |
 | --- | --- |
 | [산화](/ko/resonators/sanhua/) | T2 |
 | [설지](/ko/resonators/baizhi/) | T4 |
@@ -90,4 +90,4 @@ sources:
 
 | 제작자 | 조건 | 등급(높은 순) |
 | --- | --- | --- |
-| [绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160) | 제작자의 4.0 버전 개인 견해. 등급은 해당 버전의 성능, 가치 유지, 들어갈 수 있는 파티의 수를 고난도 콘텐츠와 필드 탐색 모두에서 따진다: T0은 매우 강하고 가치가 오래 가며, T1은 파밍에 충분하고, T3는 그 캐릭터를 좋아하는 사람에게만 육성과 뽑기를 권한다. | T0, T0.5, T1, T2, T3, T4 |
+| [绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=407) | 제작자의 4.0 버전 개인 견해. 각 등급은 표의 범례에 따른다: T0은 매우 강하고 가치가 매우 오래 간다. T0.5는 해당 버전에서 강하고 들어갈 파티도 적지 않다. T1은 어느 정도 강해 파밍에 충분하다. T2는 평균적인 성능으로 골라서 육성할 만하다. T3는 그 캐릭터를 좋아하는 사람에게만 육성과 뽑기를 권한다. | T0, T0.5, T1, T2, T3, T4 |

@@ -22,7 +22,7 @@ sources:
 
 ## Tiers by Resonator
 
-| Resonator | Tier ([绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160)) |
+| Resonator | Tier ([绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=407)) |
 | --- | --- |
 | [Sanhua](/resonators/sanhua/) | T2 |
 | [Baizhi](/resonators/baizhi/) | T4 |
@@ -90,4 +90,4 @@ sources:
 
 | Creator | Conditions | Tiers (best first) |
 | --- | --- | --- |
-| [绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160) | The creator's personal view of version 4.0. Tiers weigh current strength, lasting value and how many teams a Resonator fits, in endgame modes and the open world: T0 very strong and keeps its value, T1 enough for farming, T3 worth raising or pulling only for fans of the character. | T0, T0.5, T1, T2, T3, T4 |
+| [绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=407) | The creator's personal view of version 4.0, with the tiers as the chart's legend explains them: T0 very strong and keeps its value very well; T0.5 strong in this version, with a decent number of teams; T1 fairly strong, enough for farming; T2 average, raise selectively; T3 not worth raising or pulling except for fans of the character. | T0, T0.5, T1, T2, T3, T4 |

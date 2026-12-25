@@ -13,7 +13,8 @@ title and address as published, publication and reading dates, the video's lengt
 (`seconds`: a claim's `at` must fall inside it, or the build stops), the game version and server
 the creator played, and the subject: the Resonator the guide is about (its slug), or `tier-list`. A
 tier list also carries its scale (the creator's tiers, best first), its conditions and its caveat in
-each language. records/community/claims.json holds one record per rating or piece of advice, with
+each language, and `chartAt`, the second at which the whole chart and its legend are on screen (the
+tier page links it there). records/community/claims.json holds one record per rating or piece of advice, with
 the second of the video it rests on (`at`) or the id of the creator's comment (`reply`, the pinned
 comment included); a page links each source once per section, the anchors stay in the records.
 Kinds and fields: `_about` of claims.json.
@@ -188,30 +189,30 @@ CREATORS = {  # creators' names as their channels write them; zh-tw converts the
 KEY_SOURCES = ('input_settings/actionmapping.json', 'input_settings/combinationaction.json', '/Textmaps')
 KEYS = {
     'en': dict(title='Default keys', device='Device', switch='Switch to Resonator 1, 2, 3', notes=[
-        'For a step of another Resonator, press that Resonator\'s number key first (the place in the team), then the keys of the moves in order.',
-        '{liberation} needs full Resonance Energy, except for Phrolova and Lucilla, who use none. An Intro Skill is a number key pressed with full Concerto Energy (the teammates\' icons glow) or with Unison.',
-        'In abbreviations each letter is one press: E Resonance Skill, Q Echo Skill, R Resonance Liberation, A Basic Attack. EQR is E, Q, R; 3A is three left clicks.',
-        'When a yellow ring appears around an enemy, a left click that hits as the rings overlap is a Counterattack ([Controls](/systems/controls/)).']),
+        'A step of another Resonator starts with the switch to that Resonator\'s place in the team (1, 2 or 3), followed by the keys of the moves in order.',
+        '{liberation} needs full Resonance Energy, except for Phrolova and Lucilla, who use none. An Intro Skill is a switch made with full Concerto Energy (the teammates\' icons glow) or with Unison.',
+        'The letters of an abbreviation come from the PC keys and stand for one press of a move each: E Resonance Skill, Q Echo Skill, R Resonance Liberation, A Basic Attack. EQR is Resonance Skill, Echo Skill, Resonance Liberation; 3A is three Basic Attacks.',
+        'When a yellow ring appears around an enemy, a Basic Attack that hits as the rings overlap is a Counterattack ([Controls](/systems/controls/)).']),
     'zh-tw': dict(title='預設按鍵', device='裝置', switch='切換隊員 1、2、3', notes=[
-        '步驟換到另一名共鳴者時，先按該共鳴者的數字鍵（隊伍中的位置），再依序按招式的鍵。',
-        '{liberation} 要共鳴能量全滿才能用，不用共鳴能量的弗洛洛與洛瑟菈除外。變奏是在協奏能量全滿（隊友頭像亮起）或擁有同奏時按數字鍵。',
-        '縮寫一個字母按一次：E 共鳴技能、Q 聲骸技能、R 共鳴解放、A 普攻。EQR 是 E、Q、R；3A 是左鍵三次。',
-        '敵人周圍出現黃色光圈時，在光圈重疊時以左鍵命中就是逆勢回擊（[操作方法](/zh-tw/systems/controls/)）。']),
+        '換到另一名共鳴者的步驟，以切換到其隊伍位置（1、2 或 3）開頭，之後依序是各招式的按鍵。',
+        '{liberation}要共鳴能量全滿才能用，不用共鳴能量的弗洛洛與洛瑟菈除外。變奏是在協奏能量全滿（隊友頭像亮起）或擁有同奏時切換隊員。',
+        '縮寫的字母取自 PC 按鍵，一個字母代表招式按一次：E 共鳴技能、Q 聲骸技能、R 共鳴解放、A 普攻。EQR 是共鳴技能、聲骸技能、共鳴解放；3A 是普攻三次。',
+        '敵人周圍出現黃色光圈時，在光圈重疊時以普攻命中就是逆勢回擊（[操作方法](/zh-tw/systems/controls/)）。']),
     'zh-cn': dict(title='默认按键', device='设备', switch='切换队员 1、2、3', notes=[
-        '步骤换到另一名共鸣者时，先按该共鸣者的数字键（队伍中的位置），再依次按招式的键。',
-        '{liberation} 要共鸣能量全满才能用，不用共鸣能量的弗洛洛与洛瑟菈除外。变奏是在协奏能量全满（队友头像亮起）或拥有同奏时按数字键。',
-        '缩写一个字母按一次：E 共鸣技能、Q 声骸技能、R 共鸣解放、A 普攻。EQR 是 E、Q、R；3A 是左键三次。',
-        '敌人周围出现黄色光圈时，在光圈重叠时以左键命中就是逆势回击（[操作方法](/zh-cn/systems/controls/)）。']),
+        '换到另一名共鸣者的步骤，以切换到其队伍位置（1、2 或 3）开头，之后依次是各招式的按键。',
+        '{liberation}要共鸣能量全满才能用，不用共鸣能量的弗洛洛与洛瑟菈除外。变奏是在协奏能量全满（队友头像亮起）或拥有同奏时切换队员。',
+        '缩写的字母取自 PC 按键，一个字母代表招式按一次：E 共鸣技能、Q 声骸技能、R 共鸣解放、A 普攻。EQR 是共鸣技能、声骸技能、共鸣解放；3A 是普攻三次。',
+        '敌人周围出现黄色光圈时，在光圈重叠时以普攻命中就是逆势回击（[操作方法](/zh-cn/systems/controls/)）。']),
     'ja': dict(title='初期設定のキー', device='機器', switch='キャラ1、2、3に切替', notes=[
-        '手順が別の共鳴者に移るときは、まずその共鳴者の数字キー（チーム内の位置）を押し、続けて技のキーを順に押す。',
-        '{liberation} には満タンの共鳴エネルギーが必要で、共鳴エネルギーを使わないフローヴァとルシラーは例外である。変奏は、協奏エネルギーが満タン（仲間のアイコンが光る）か同奏があるときに数字キーを押す。',
-        '略語は 1 文字につき 1 回押す：E 共鳴スキル、Q 音骸スキル、R 共鳴解放、A 通常攻撃。EQR は E、Q、R、3A は左クリック 3 回である。',
-        '敵の周りに黄色い輪が出たら、輪が重なる瞬間に左クリックを当てるとパリィになる（[操作方法](/ja/systems/controls/)）。']),
+        '別の共鳴者に移る手順は、チーム内のその位置（1、2、3）への切り替えから始まり、続いて技のキーが順に並ぶ。',
+        '{liberation}には満タンの共鳴エネルギーが必要で、共鳴エネルギーを使わないフローヴァとルシラーは例外である。変奏は、協奏エネルギーが満タン（仲間のアイコンが光る）か同奏があるときの切り替えである。',
+        '略語の文字は PC のキーに由来し、1 文字が技 1 回を表す：E 共鳴スキル、Q 音骸スキル、R 共鳴解放、A 通常攻撃。EQR は共鳴スキル、音骸スキル、共鳴解放、3A は通常攻撃 3 回である。',
+        '敵の周りに黄色い輪が出たら、輪が重なる瞬間に通常攻撃を当てるとパリィになる（[操作方法](/ja/systems/controls/)）。']),
     'ko': dict(title='기본 키', device='기기', switch='1, 2, 3번 파티원 교체', notes=[
-        '다른 공명자의 단계로 넘어갈 때는 먼저 그 공명자의 숫자 키(파티 안의 자리)를 누르고, 이어서 기술의 키를 차례로 누른다.',
-        '{liberation}은 공명 에너지가 가득 차야 쓸 수 있으며, 공명 에너지를 쓰지 않는 플로로와 루실라는 예외다. 변주는 협주 에너지가 가득 찼거나(파티원의 아이콘이 반짝임) 합일이 있을 때 숫자 키를 누르는 것이다.',
-        '약어는 한 글자에 한 번 누른다: E 공명 스킬, Q 에코 어빌리티, R 공명 해방, A 일반 공격. EQR은 E, Q, R이고 3A는 좌클릭 3번이다.',
-        '적 주위에 노란 고리가 나타나면 고리가 겹칠 때 좌클릭을 맞혀 패링한다([조작법](/ko/systems/controls/)).']),
+        '다른 공명자의 단계는 파티 안의 그 자리(1, 2, 3)로 교체하는 것에서 시작하고, 이어서 기술의 키가 차례로 나온다.',
+        '{liberation}은 공명 에너지가 가득 차야 쓸 수 있으며, 공명 에너지를 쓰지 않는 플로로와 루실라는 예외다. 변주는 협주 에너지가 가득 찼거나(파티원의 아이콘이 반짝임) 합일이 있을 때 교체하는 것이다.',
+        '약어의 글자는 PC 키에서 온 것이며 한 글자가 기술 한 번을 뜻한다: E 공명 스킬, Q 에코 어빌리티, R 공명 해방, A 일반 공격. EQR은 공명 스킬, 에코 어빌리티, 공명 해방이고 3A는 일반 공격 3번이다.',
+        '적 주위에 노란 고리가 나타나면 고리가 겹칠 때 일반 공격을 맞히면 패링이 된다([조작법](/ko/systems/controls/)).']),
 }
 
 
@@ -224,7 +225,7 @@ def key_section(lang):
     for device, get in ((c['pc'], k.pc), (c['ps'], lambda *r: k.pad(0, *r)), (c['xbox'], lambda *r: k.pad(1, *r))):
         rows.append([device] + [controls.hold(get('attack'), lang) if m is None else get(*m) if isinstance(m, tuple) else get(m) for m in moves])
     head = [t['device'], c['basic'], c['heavy'], *[k.name(x) for x in ('skill', 'liberation', 'echo')], c['dodge'], c['jump'], t['switch']]
-    return [f"## {t['title']}", '', table(head, rows), *[f"- {x.format(liberation=k.pc('liberation'))}" for x in t['notes']], '']
+    return [f"## {t['title']}", '', table(head, rows), *[f"- {x.format(liberation=k.name('liberation'))}" for x in t['notes']], '']
 
 
 def key_sources():
@@ -450,6 +451,8 @@ def main():
     for x in sources.values():
         if x.get('server') not in ('cn', 'cn_creator'):
             die(f"{x['id']}: server is cn or cn_creator, not {x.get('server')!r}")
+        if 'chartAt' in x and not (isinstance(x['chartAt'], int) and 0 <= x['chartAt'] < x['seconds']):
+            die(f"{x['id']}: chartAt {x['chartAt']!r} is not a second of the video")
     validate(claims, sources, names, fill)
     if check:
         print(f'claims valid: {len(claims)} in {sys.argv[2]}')
@@ -519,6 +522,12 @@ def main():
             if 'reply' in c:
                 return f"{s['url']}#reply{c['reply']}"
             return f"{s['url']}?t={c['at']}"
+
+        def chart(s, tiers):
+            """Where a tier list is shown: the second of its whole chart, else its first claim's."""
+            if 'chartAt' in s:
+                return f"{s['url']}?t={s['chartAt']}"
+            return anchor(s, next(c for c in tiers if c['source'] == s['id']))
 
         # ---- the guide pages of the Resonators
         for subj in [x for x in subjects if x not in TOPIC_PAGES]:
@@ -634,8 +643,7 @@ def main():
             heads = []
             with_roles = {s['id'] for s in tier_srcs if any(c.get('role') for c in tiers if c['source'] == s['id'])}
             for s in tier_srcs:
-                first = next(c for c in tiers if c['source'] == s['id'])
-                heads += [t['tier'].format(who=f"[{who(s)}]({anchor(s, first)})")]
+                heads += [t['tier'].format(who=f"[{who(s)}]({chart(s, tiers)})")]
                 if s['id'] in with_roles:
                     heads += [t['column'].format(who=who(s))]
             rows = []
@@ -647,7 +655,7 @@ def main():
                     if s['id'] in with_roles:
                         row += [t['sep'].join(paren(ROLES[c['role']][lang], c['value']) if len({x['value'] for x in mine}) > 1 else ROLES[c['role']][lang] for c in mine if c.get('role')) or '—']
                 rows.append(row)
-            cond_rows = [[f"[{who(s)}]({anchor(s, next(c for c in tiers if c['source'] == s['id']))})", s['conditions'][lang], t['sep'].join(s['scale'])] for s in tier_srcs]
+            cond_rows = [[f"[{who(s)}]({chart(s, tiers)})", s['conditions'][lang], t['sep'].join(s['scale'])] for s in tier_srcs]
             body = [f"## {t['tiers']}", '', table([t['resonator'], *heads], rows),
                     f"## {t['conditions']}", '', table([t['creator'], t['cond'], t['scale']], cond_rows)]
             v = max(s['version'] for s in tier_srcs)

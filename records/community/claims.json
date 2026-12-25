@@ -82276,8 +82276,7 @@
      "安娜"
     ],
     [
-     "莫宁",
-     "露希尔"
+     "莫宁"
     ]
    ]
   },
@@ -82519,11 +82518,11 @@
    "at": 471,
    "topic": "team:concord",
    "text": {
-    "en": "A Chain 0 {res:莫宁} fits this team poorly, because her DMG bonus only applies with Tune Rupture or Tune Strain.",
-    "zh-tw": "0 鏈{res:莫宁}不太適配這隊，因為她的增傷只能在震諧或集諧狀態下吃到。",
-    "zh-cn": "0 链{res:莫宁}不太适配这队，因为她的增伤只能在震谐或集谐状态下吃到。",
-    "ja": "共鳴チェーン0の{res:莫宁}はこの編成にあまり合わない。彼女のダメージアップは震撃協和か密集協和でしか乗らないためである。",
-    "ko": "공명 체인 0의 {res:莫宁}는 이 파티에 잘 맞지 않는다. 피해 증가가 조화 파동이나 조화 밀집에서만 적용되기 때문이다."
+    "en": "A Chain 0 {res:莫宁} fits this team poorly, because the DMG bonus of her Interfered Marker only applies with Tune Rupture or Tune Strain.",
+    "zh-tw": "0 鏈{res:莫宁}不太適配這隊，因為她干涉標記的增傷只能在震諧或集諧狀態下吃到。",
+    "zh-cn": "0 链{res:莫宁}不太适配这队，因为她干涉标记的增伤只能在震谐或集谐状态下吃到。",
+    "ja": "共鳴チェーン0の{res:莫宁}はこの編成にあまり合わない。彼女の干渉マークのダメージアップは震撃協和か密集協和でしか乗らないためである。",
+    "ko": "공명 체인 0의 {res:莫宁}는 이 파티에 잘 맞지 않는다. 간섭 표기의 피해 증가가 조화 파동이나 조화 밀집에서만 적용되기 때문이다."
    }
   },
   {
@@ -82754,11 +82753,11 @@
     "ko": "파티 전체 약 9.35%"
    },
    "cond": {
-    "en": "From its 24% DMG Bonus for the team",
-    "zh-tw": "來自它給全隊的 24% 傷害加成",
-    "zh-cn": "来自它给全队的 24% 伤害加成",
-    "ja": "チーム全体への24%ダメージアップによる",
-    "ko": "파티 전체에 주는 24% 피해 보너스에서"
+    "en": "From the 24% DMG increase (Rank 1) it gives the team after the wielder inflicts Tune Concord - Shifting or Tune Rupture - Shifting",
+    "zh-tw": "來自 1 階時，為目標添加恆諧·偏移或震諧·偏移後給全隊的 24% 傷害加成",
+    "zh-cn": "来自 1 阶时，为目标添加恒谐·偏移或震谐·偏移后给全队的 24% 伤害加成",
+    "ja": "調律1で、目標に恒定協和・オフセットか震撃協和・オフセットを付与した後のチーム全体24%ダメージアップによる",
+    "ko": "공진 1단계에서 목표에게 조화 유지 · 이탈이나 조화 파동 · 이탈을 추가한 뒤 파티 전체에 주는 24% 피해 증가에서"
    }
   },
   {
@@ -83060,11 +83059,11 @@
     "ko": "아군 약 +11.03%"
    },
    "cond": {
-    "en": "From the 25% All DMG Amplification for the next Resonator",
-    "zh-tw": "來自下一位角色的 25% 全傷害加深",
-    "zh-cn": "来自下一位角色的 25% 全伤害加深",
-    "ja": "次のキャラへの25%全ダメージブーストによる",
-    "ko": "다음 캐릭터에게 주는 전체 피해 25% 부스트 기준"
+    "en": "From the 25% All DMG Amplification for the next Resonator when the Outro grants Bloodbathed",
+    "zh-tw": "來自延奏讓下一位角色獲得浴血時的 25% 全傷害加深",
+    "zh-cn": "来自延奏让下一位角色获得浴血时的 25% 全伤害加深",
+    "ja": "終奏で次のキャラに血浴を付与した時の25%全ダメージブーストによる",
+    "ko": "반주로 다음 캐릭터가 피의 각성을 얻을 때의 전체 피해 25% 부스트 기준"
    }
   },
   {
@@ -83424,14 +83423,14 @@
   {
    "source": "kateya-anna",
    "kind": "tip",
-   "at": 395,
+   "at": 388,
    "topic": "play",
    "text": {
-    "en": "The next Resonator gets the DMG Bonus of her Forte Circuit (up to 40%) only if her Outro Skill follows within 8 s of consuming Bloodthirst, so swap out soon after the gauge is spent. Players on the normal loop need not worry about it.",
-    "zh-tw": "消耗嗜血後要在 8 秒內放延奏，下一位角色才能得到共鳴迴路的增傷（最高 40%），所以打空迴路後記得早點切人。正常循環的一般玩家可以不管這條。",
-    "zh-cn": "消耗嗜血后要在 8 秒内放延奏，下一位角色才能得到共鸣回路的增伤（最高 40%），所以打空回路后记得早点切人。正常循环的一般玩家可以不管这条。",
-    "ja": "渇血を消費してから8秒以内に終奏スキルを使わないと、次のキャラは共鳴回路のダメージアップ（最大40%）を得られない。ゲージを使い切ったら早めに交代する。普通に回すプレイヤーは気にしなくてよい。",
-    "ko": "피의 탐닉을 소모한 뒤 8초 안에 반주 스킬을 써야 다음 캐릭터가 공명 회로의 피해 보너스(최대 40%)를 얻으므로, 게이지를 다 쓰면 빨리 교체한다. 평범하게 순환하는 플레이어는 신경 쓰지 않아도 된다."
+    "en": "The next Resonator gets the DMG Bonus of her Forte Circuit (up to 40%) only if her Outro Skill follows within 8 s of her fourth enhanced Basic Attack consuming Bloodthirst, so swap out soon after the gauge is spent. Players on the normal loop need not worry about it.",
+    "zh-tw": "強化普攻第四段消耗嗜血後，要在 8 秒內放延奏，下一位角色才能得到共鳴迴路的增傷（最高 40%），所以打空迴路後記得早點切人。正常循環的一般玩家可以不管這條。",
+    "zh-cn": "强化普攻第四段消耗嗜血后，要在 8 秒内放延奏，下一位角色才能得到共鸣回路的增伤（最高 40%），所以打空回路后记得早点切人。正常循环的一般玩家可以不管这条。",
+    "ja": "強化通常攻撃4段目で渇血を消費してから8秒以内に終奏スキルを使わないと、次のキャラは共鳴回路のダメージアップ（最大40%）を得られない。ゲージを使い切ったら早めに交代する。普通に回すプレイヤーは気にしなくてよい。",
+    "ko": "강화 기본 공격 4단으로 피의 탐닉을 소모한 뒤 8초 안에 반주 스킬을 써야 다음 캐릭터가 공명 회로의 피해 보너스(최대 40%)를 얻으므로, 게이지를 다 쓰면 빨리 교체한다. 평범하게 순환하는 플레이어는 신경 쓰지 않아도 된다."
    }
   },
   {
@@ -83848,14 +83847,14 @@
   {
    "source": "wanzi-anna",
    "kind": "reason",
-   "at": 898,
+   "at": 901,
    "topic": "gear",
    "text": {
-    "en": "What no substitute replaces is the 24% DMG Bonus {weapon:魇欲} gives the whole team for 30 s.",
-    "zh-tw": "{weapon:魇欲}最大的優勢是全隊 24% 增傷、持續 30 秒，沒有下位能替代。",
-    "zh-cn": "{weapon:魇欲}最大的优势是全队 24% 增伤、持续 30 秒，没有下位能替代。",
-    "ja": "{weapon:魇欲}の最大の強みは、30秒続くチーム全体24%ダメージアップで、代わりになる武器はない。",
-    "ko": "{weapon:魇欲}의 가장 큰 장점은 30초 지속되는 파티 전체 24% 피해 보너스이며 대신할 무기가 없다."
+    "en": "What no substitute replaces is the 24% DMG increase (Rank 1) {weapon:魇欲} gives the whole team for 30 s after the wielder inflicts Tune Concord - Shifting or Tune Rupture - Shifting.",
+    "zh-tw": "{weapon:魇欲}最大的優勢是全隊增傷：1 階時，為目標添加恆諧·偏移或震諧·偏移後給全隊 24%、持續 30 秒，沒有下位能替代。",
+    "zh-cn": "{weapon:魇欲}最大的优势是全队增伤：1 阶时，为目标添加恒谐·偏移或震谐·偏移后给全队 24%、持续 30 秒，没有下位能替代。",
+    "ja": "{weapon:魇欲}の最大の強みは、目標に恒定協和・オフセットか震撃協和・オフセットを付与した後に30秒続くチーム全体24%ダメージアップ（調律1）で、代わりになる武器はない。",
+    "ko": "{weapon:魇欲}의 가장 큰 장점은 목표에게 조화 유지 · 이탈이나 조화 파동 · 이탈을 추가한 뒤 30초 지속되는 파티 전체 24% 피해 증가(공진 1단계)이며 대신할 무기가 없다."
    }
   },
   {
@@ -84031,11 +84030,11 @@
    "kind": "pull",
    "at": 1010,
    "text": {
-    "en": "{chain:6} adds a 25% All DMG Amplification for the next Resonator, which 丸子 calls a rare universal buff: it works in either mode, as long as she is played as a sub-DPS.",
-    "zh-tw": "{chain:6}為下一位角色新增 25% 全傷害加深，丸子稱是稀缺的通用拐力：無論什麼模態，只要打副C手法就能給出。",
-    "zh-cn": "{chain:6}为下一位角色新增 25% 全伤害加深，丸子称是稀缺的通用拐力：无论什么模态，只要打副C手法就能给出。",
-    "ja": "{chain:6}は次のキャラへの25%の全ダメージブーストを加える。丸子は、サブアタッカーの操作ならどちらのモダリティでも渡せる貴重な汎用バフだとする。",
-    "ko": "{chain:6}은 다음 캐릭터에게 주는 전체 피해 25% 부스트를 더한다. 丸子는 서브 딜러로 운용하면 어느 모드에서든 줄 수 있는 귀한 범용 버프라고 한다."
+    "en": "{chain:6} adds a 25% All DMG Amplification for the next Resonator when her Outro grants Bloodbathed. 丸子 calls it a rare universal buff that the sub-DPS sequence provides in either mode.",
+    "zh-tw": "{chain:6}在延奏讓下一位角色獲得浴血時，再給該角色 25% 全傷害加深。丸子稱是稀缺的通用拐力，兩種模態都能用副C手法給出。",
+    "zh-cn": "{chain:6}在延奏让下一位角色获得浴血时，再给该角色 25% 全伤害加深。丸子称是稀缺的通用拐力，两种模态都能用副C手法给出。",
+    "ja": "{chain:6}は、終奏で次のキャラに血浴を付与した時、そのキャラに25%の全ダメージブーストも与える。丸子は、どちらのモダリティでもサブアタッカーの操作で渡せる貴重な汎用バフだとする。",
+    "ko": "{chain:6}은 반주로 다음 캐릭터가 피의 각성을 얻을 때 그 캐릭터의 전체 피해도 25% 부스트한다. 丸子는 어느 모드에서든 서브 딜러 운용으로 줄 수 있는 귀한 범용 버프라고 한다."
    }
   },
   {
@@ -85797,14 +85796,14 @@
   {
    "source": "beixia-anna",
    "kind": "tip",
-   "at": 141,
+   "at": 132,
    "topic": "play",
    "text": {
-    "en": "To pass on the buff: Liberation, transform, play the full Basic Attack string, then Outro to the main DPS within 8 s.",
-    "zh-tw": "上拐核心：先開大，變身打出完整普攻，再在 8 秒內延奏給主C。",
-    "zh-cn": "上拐核心：先开大，变身打出完整普攻，再在 8 秒内延奏给主C。",
-    "ja": "バフを渡す要点：共鳴解放、変身して通常攻撃を最後まで打ち、8秒以内にメインアタッカーへ終奏する。",
-    "ko": "버프를 넘기는 핵심: 공명 해방, 변신 후 일반 공격을 끝까지 치고 8초 안에 메인 딜러에게 반주한다."
+    "en": "To pass on the buff: Liberation for 40 Bloodthirst, transform and play the full Basic Attack string so that the fourth stage consumes it, then Outro to the main DPS within 8 s.",
+    "zh-tw": "上拐核心：先開大拿 40 層嗜血，變身打出完整普攻，由第四段消耗嗜血，再在 8 秒內延奏給主C。",
+    "zh-cn": "上拐核心：先开大拿 40 层嗜血，变身打出完整普攻，由第四段消耗嗜血，再在 8 秒内延奏给主C。",
+    "ja": "バフを渡す要点：共鳴解放で渇血40スタックを得て、変身して通常攻撃を最後まで打ち、4段目で渇血を消費してから8秒以内にメインアタッカーへ終奏する。",
+    "ko": "버프를 넘기는 핵심: 공명 해방으로 피의 탐닉 40스택을 얻고, 변신 후 일반 공격을 끝까지 쳐 4단으로 소모한 뒤 8초 안에 메인 딜러에게 반주한다."
    }
   },
   {
@@ -86183,7 +86182,7 @@
    "at": 1340,
    "team": "solo",
    "text": {
-    "en": "{res:安娜} by Intro: Skill, three hits of the motorbike Echo ({sonata:熔山裂谷}), Tune Break, Liberation, Enhanced Skill, Skill, two Basic Attacks and the third stage, press again on the white flash for Finale, then the finishing Skill.",
+    "en": "{res:安娜} by Intro: Skill, three hits of the motorbike Echo ({sonata:熔山裂谷}), Tune Break, Liberation, Enhanced Skill, Skill, Basic Attacks up to the third stage, press again on the white flash for Finale, then the finishing Skill.",
     "zh-tw": "變奏{res:安娜}：放技能，帶{sonata:熔山裂谷}時打三段摩托車攻擊，處決後開大，強化技能變身，再放技能，普攻打到第三段，等身上冒白光再點普攻打終幕，最後放收尾技能。",
     "zh-cn": "变奏{res:安娜}：放技能，带{sonata:熔山裂谷}时打三段摩托车攻击，处决后开大，强化技能变身，再放技能，普攻打到第三段，等身上冒白光再点普攻打终幕，最后放收尾技能。",
     "ja": "{res:安娜}へ変奏：スキル、{sonata:熔山裂谷}ならバイクの音骸で3回攻撃、協和破壊、共鳴解放、強化スキル、スキル、通常攻撃を3段目まで打ち、白く光ったら押して終幕、フィニッシュのスキル。",

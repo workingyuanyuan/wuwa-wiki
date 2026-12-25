@@ -22,7 +22,7 @@ sources:
 
 ## 共鳴者ごとの段階
 
-| 共鳴者 | 段階（[绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160)） |
+| 共鳴者 | 段階（[绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=407)） |
 | --- | --- |
 | [散華](/ja/resonators/sanhua/) | T2 |
 | [白芷](/ja/resonators/baizhi/) | T4 |
@@ -90,4 +90,4 @@ sources:
 
 | 投稿者 | 条件 | 段階（高い順） |
 | --- | --- | --- |
-| [绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160) | 投稿者による Ver.4.0 の個人的な見解。段階はそのバージョンでの強さ、価値の持続性、編成できるチームの多さを、高難度コンテンツとフィールド探索の両面から評価している：T0 は非常に強く価値が落ちにくい、T1 は周回には十分、T3 はそのキャラが好きな人だけに育成や入手を勧める。 | T0、T0.5、T1、T2、T3、T4 |
+| [绝不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=407) | 投稿者による Ver.4.0 の個人的な見解。各段階は表の凡例による：T0 は非常に強く価値が非常に落ちにくい、T0.5 はそのバージョンで強く、入れるチームも少なくない、T1 はある程度強く周回には十分、T2 は平均的な強さで選んで育成してよい、T3 はそのキャラが好きな人だけに育成や入手を勧める。 | T0、T0.5、T1、T2、T3、T4 |

@@ -22,7 +22,7 @@ sources:
 
 ## 各共鳴者的梯度
 
-| 共鳴者 | 梯度（[絕不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160)） |
+| 共鳴者 | 梯度（[絕不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=407)） |
 | --- | --- |
 | [散華](/zh-tw/resonators/sanhua/) | T2 |
 | [白芷](/zh-tw/resonators/baizhi/) | T4 |
@@ -90,4 +90,4 @@ sources:
 
 | 創作者 | 條件 | 梯度（高到低） |
 | --- | --- | --- |
-| [絕不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=160) | 創作者對 4.0 版本的個人看法。梯度綜合當前強度、保值程度與能進多少隊伍，兼看高難玩法與大世界：T0 強度極高且保值，T1 刷本夠用，T3 只建議喜愛該角色的玩家培養和抽取。 | T0、T0.5、T1、T2、T3、T4 |
+| [絕不是dd](https://www.bilibili.com/video/BV1SkSKzrEvN/?t=407) | 創作者對 4.0 版本的個人看法，各梯度依圖表的圖例：T0 強度極高且非常保值；T0.5 在該版本強勢，能進的隊伍不少；T1 有一定強度，刷本夠用；T2 強度中等，可以選擇性培養；T3 只建議喜愛該角色的玩家培養和抽取。 | T0、T0.5、T1、T2、T3、T4 |

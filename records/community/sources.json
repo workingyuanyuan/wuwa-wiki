@@ -1,5 +1,5 @@
 {
- "_about": "One record per guide of the community section (社群攻略): a Bilibili video. Fields: `id`; creator (the Bilibili channel), platform, title and address as published, publication date (UTC+8), reading date, the video's length in seconds (`seconds`, from the Bilibili view API; pipeline/build_community.py stops when a claim's `at` falls outside it), the game version the creator played (the version the guide is about, live or about to go live on the publication date, records/versions.json; the global and mainland China services update together), the server (`cn`: the mainland China server, where the creators play; `cn_creator`: the creator test server 创作体验服, for a guide published before its version's launch time or whose watermark names that server), and the subject: the slug of the Resonator the guide is about, or `tier-list`. A tier list also has `scale`, the creator's tiers best first, `conditions`, what the creator says the list weighs, and `caveat`, the qualifier the tier page carries while it shows one list, each in en, zh-tw, zh-cn, ja and ko. No transcript, frame or picture is kept.",
+ "_about": "One record per guide of the community section (社群攻略): a Bilibili video. Fields: `id`; creator (the Bilibili channel), platform, title and address as published, publication date (UTC+8), reading date, the video's length in seconds (`seconds`, from the Bilibili view API; pipeline/build_community.py stops when a claim's `at` falls outside it), the game version the creator played (the version the guide is about, live or about to go live on the publication date, records/versions.json; the global and mainland China services update together), the server (`cn`: the mainland China server, where the creators play; `cn_creator`: the creator test server 创作体验服, for a guide published before its version's launch time or whose watermark names that server), and the subject: the slug of the Resonator the guide is about, or `tier-list`. A tier list also has `scale`, the creator's tiers best first, `conditions`, what the creator says the list weighs, and `caveat`, the qualifier the tier page carries while it shows one list, each in en, zh-tw, zh-cn, ja and ko. `chartAt`, optional, is the second at which the whole chart and its legend are on screen: the tier page links the list and its conditions there. No transcript, frame or picture is kept.",
  "sources": [
   {
    "id": "jbsdd-tier-3.8",
@@ -1486,12 +1486,13 @@
     "T3",
     "T4"
    ],
+   "chartAt": 407,
    "conditions": {
-    "en": "The creator's personal view of version 4.0. Tiers weigh current strength, lasting value and how many teams a Resonator fits, in endgame modes and the open world: T0 very strong and keeps its value, T1 enough for farming, T3 worth raising or pulling only for fans of the character.",
-    "zh-tw": "創作者對 4.0 版本的個人看法。梯度綜合當前強度、保值程度與能進多少隊伍，兼看高難玩法與大世界：T0 強度極高且保值，T1 刷本夠用，T3 只建議喜愛該角色的玩家培養和抽取。",
-    "zh-cn": "创作者对 4.0 版本的个人理解。梯度综合当前强度、保值程度与能进多少队伍，兼看高难玩法与大世界：T0 强度极高且保值，T1 刷本够用，T3 只建议喜爱该角色的玩家培养和抽取。",
-    "ja": "投稿者による Ver.4.0 の個人的な見解。段階はそのバージョンでの強さ、価値の持続性、編成できるチームの多さを、高難度コンテンツとフィールド探索の両面から評価している：T0 は非常に強く価値が落ちにくい、T1 は周回には十分、T3 はそのキャラが好きな人だけに育成や入手を勧める。",
-    "ko": "제작자의 4.0 버전 개인 견해. 등급은 해당 버전의 성능, 가치 유지, 들어갈 수 있는 파티의 수를 고난도 콘텐츠와 필드 탐색 모두에서 따진다: T0은 매우 강하고 가치가 오래 가며, T1은 파밍에 충분하고, T3는 그 캐릭터를 좋아하는 사람에게만 육성과 뽑기를 권한다."
+    "en": "The creator's personal view of version 4.0, with the tiers as the chart's legend explains them: T0 very strong and keeps its value very well; T0.5 strong in this version, with a decent number of teams; T1 fairly strong, enough for farming; T2 average, raise selectively; T3 not worth raising or pulling except for fans of the character.",
+    "zh-tw": "創作者對 4.0 版本的個人看法，各梯度依圖表的圖例：T0 強度極高且非常保值；T0.5 在該版本強勢，能進的隊伍不少；T1 有一定強度，刷本夠用；T2 強度中等，可以選擇性培養；T3 只建議喜愛該角色的玩家培養和抽取。",
+    "zh-cn": "创作者对 4.0 版本的个人理解，各梯度依图表的图例：T0 强度极高且非常保值；T0.5 在该版本强势，能进的队伍不少；T1 有一定强度，刷本够用；T2 强度中等，可以选择性培养；T3 只建议喜爱该角色的玩家培养和抽取。",
+    "ja": "投稿者による Ver.4.0 の個人的な見解。各段階は表の凡例による：T0 は非常に強く価値が非常に落ちにくい、T0.5 はそのバージョンで強く、入れるチームも少なくない、T1 はある程度強く周回には十分、T2 は平均的な強さで選んで育成してよい、T3 はそのキャラが好きな人だけに育成や入手を勧める。",
+    "ko": "제작자의 4.0 버전 개인 견해. 각 등급은 표의 범례에 따른다: T0은 매우 강하고 가치가 매우 오래 간다. T0.5는 해당 버전에서 강하고 들어갈 파티도 적지 않다. T1은 어느 정도 강해 파밍에 충분하다. T2는 평균적인 성능으로 골라서 육성할 만하다. T3는 그 캐릭터를 좋아하는 사람에게만 육성과 뽑기를 권한다."
    },
    "caveat": {
     "en": "绝不是dd's tiers for version 4.0 on the CN creator test server are a personal view that counts team fit and lasting value, not damage alone.",

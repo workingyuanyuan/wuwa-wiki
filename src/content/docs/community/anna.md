@@ -39,10 +39,10 @@ sources:
 | PlayStation | □ | Hold □ | △ | R2 | L2 | R1 | ✕ | D-pad up, D-pad right, D-pad down |
 | Xbox | X | Hold X | Y | RT | LT | RB | A | D-pad up, D-pad right, D-pad down |
 
-- For a step of another Resonator, press that Resonator's number key first (the place in the team), then the keys of the moves in order.
-- R needs full Resonance Energy, except for Phrolova and Lucilla, who use none. An Intro Skill is a number key pressed with full Concerto Energy (the teammates' icons glow) or with Unison.
-- In abbreviations each letter is one press: E Resonance Skill, Q Echo Skill, R Resonance Liberation, A Basic Attack. EQR is E, Q, R; 3A is three left clicks.
-- When a yellow ring appears around an enemy, a left click that hits as the rings overlap is a Counterattack ([Controls](/systems/controls/)).
+- A step of another Resonator starts with the switch to that Resonator's place in the team (1, 2 or 3), followed by the keys of the moves in order.
+- Resonance Liberation needs full Resonance Energy, except for Phrolova and Lucilla, who use none. An Intro Skill is a switch made with full Concerto Energy (the teammates' icons glow) or with Unison.
+- The letters of an abbreviation come from the PC keys and stand for one press of a move each: E Resonance Skill, Q Echo Skill, R Resonance Liberation, A Basic Attack. EQR is Resonance Skill, Echo Skill, Resonance Liberation; 3A is three Basic Attacks.
+- When a yellow ring appears around an enemy, a Basic Attack that hits as the rings overlap is a Counterattack ([Controls](/systems/controls/)).
 
 ## Pulls and Resonance Chain
 
@@ -71,14 +71,14 @@ sources:
 | --- | --- | --- |
 | Resonance Chain 1 | 7.63% to her own damage | — |
 | Resonance Chain 2 | About 10% to the main DPS's damage | Tune Rupture mode, from up to 40% extra DMG Bonus; with no Tune Concord main DPS in 4.0, 卡特亚 is unsure of the gain there and guesses it is about the same |
-| Resonance Chain 6 | About 11.03% for teammates | From the 25% All DMG Amplification for the next Resonator |
+| Resonance Chain 6 | About 11.03% for teammates | From the 25% All DMG Amplification for the next Resonator when the Outro grants Bloodbathed |
 
 | Advice ([丸子](https://www.bilibili.com/video/BV1rZSKzhECf/)) |
 | --- |
 | 丸子 calls Resonance Chain 1 a nicety, since Anna already performs well without it. |
 | 丸子 calls Resonance Chain 2 the core of her support. In Tune Rupture it asks nothing of the main DPS; in Tune Concord she gains least from it in 4.0. |
 | Resonance Chain 3 is a large gain for playing her as the main DPS; Resonance Chain 4 and Resonance Chain 5 are stepping stones. |
-| Resonance Chain 6 adds a 25% All DMG Amplification for the next Resonator, which 丸子 calls a rare universal buff: it works in either mode, as long as she is played as a sub-DPS. |
+| Resonance Chain 6 adds a 25% All DMG Amplification for the next Resonator when her Outro grants Bloodbathed. 丸子 calls it a rare universal buff that the sub-DPS sequence provides in either mode. |
 
 | Item | Gain (丸子) | Conditions |
 | --- | --- | --- |
@@ -155,7 +155,7 @@ sources:
 
 | Item | Gain (叫我棉被) | Conditions |
 | --- | --- | --- |
-| Nightmare's Desire | About 9.35% for the whole team | From its 24% DMG Bonus for the team |
+| Nightmare's Desire | About 9.35% for the whole team | From the 24% DMG increase (Rank 1) it gives the team after the wielder inflicts Tune Concord - Shifting or Tune Rupture - Shifting |
 
 |  | 叫我棉被 |
 | --- | --- |
@@ -216,7 +216,7 @@ sources:
 |  | 丸子 |
 | --- | --- |
 | Tip | Reel of Spliced Memories is a fallback when she supports Aemeath; beginners, or anyone after a general-purpose set, can start with Moonlit Clouds. |
-| Reason | What no substitute replaces is the 24% DMG Bonus Nightmare's Desire gives the whole team for 30 s. |
+| Reason | What no substitute replaces is the 24% DMG increase (Rank 1) Nightmare's Desire gives the whole team for 30 s after the wielder inflicts Tune Concord - Shifting or Tune Rupture - Shifting. |
 
 | Weapons ([梦轩dada](https://www.bilibili.com/video/BV1KASPzhErn/)) | Nightmare's Desire, Rime-Draped Sprouts, Stringmaster, Cosmic Ripples |
 | --- | --- |
@@ -336,7 +336,7 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1AoSKzAEFU/) |
 | --- | --- |
-| Members | [Aemeath](/resonators/aemeath/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) or [Lucielle](/resonators/lucielle/) |
+| Members | [Aemeath](/resonators/aemeath/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
 | Rotation | Mornye opens: three Basic Attacks, a Heavy Attack to rise, Resonance Skill, Basic Attacks to full energy, Enhanced Heavy Attack and Liberation, then Echo; Intro Anna. |
 | Rotation | Anna: Resonance Skill and Liberation, Enhanced Skill to transform, then Skill and Basic Attacks until the rose is full, Echo and finisher; Intro Aemeath. |
 | Rotation | Aemeath: two Basic Attacks, Liberation, three Basic Attacks with the Tune Break, Enhanced Skill, three Basic Attacks and a Skill again, hold Basic Attack for the Heavy Attack while casting Echo, then the second Liberation. |
@@ -360,7 +360,7 @@ sources:
 | Reason | The creator puts this team's damage close to the first tier. |
 | Tip | Set Anna to the Tune Concord mode for this team. |
 | Tip | Leave every Tune Break in this team to Anna. |
-| Reason | A Chain 0 Mornye fits this team poorly, because her DMG bonus only applies with Tune Rupture or Tune Strain. |
+| Reason | A Chain 0 Mornye fits this team poorly, because the DMG bonus of her Interfered Marker only applies with Tune Rupture or Tune Strain. |
 
 ### Anna as main DPS
 
@@ -503,7 +503,7 @@ sources:
 | --- | --- |
 | Members | [Anna](/resonators/anna/) + [Lupa](/resonators/lupa/) + [Mornye](/resonators/mornye/) |
 | Rotation | Mornye first fills the gauge, rises, then Skill, Heavy Attack, Liberation and Echo. Lupa by Intro: Liberation, Skill, Echo, Basic Attacks to full gauge, then Skill. |
-| Rotation | Anna by Intro: Skill, three hits of the motorbike Echo (Molten Rift), Tune Break, Liberation, Enhanced Skill, Skill, two Basic Attacks and the third stage, press again on the white flash for Finale, then the finishing Skill. |
+| Rotation | Anna by Intro: Skill, three hits of the motorbike Echo (Molten Rift), Tune Break, Liberation, Enhanced Skill, Skill, Basic Attacks up to the third stage, press again on the white flash for Finale, then the finishing Skill. |
 | Reason | The creator's simple rotation leaves the stacking buff in Lupa's Liberation one short, worth 6% ATK. |
 
 ### Tune Concord team
@@ -531,7 +531,7 @@ sources:
 |  | [卡特亚](https://www.bilibili.com/video/BV1VYSKzUEMN/) |
 | --- | --- |
 | Tip | Both modes use the same inputs, so there is only one sequence to learn. |
-| Tip | The next Resonator gets the DMG Bonus of her Forte Circuit (up to 40%) only if her Outro Skill follows within 8 s of consuming Bloodthirst, so swap out soon after the gauge is spent. Players on the normal loop need not worry about it. |
+| Tip | The next Resonator gets the DMG Bonus of her Forte Circuit (up to 40%) only if her Outro Skill follows within 8 s of her fourth enhanced Basic Attack consuming Bloodthirst, so swap out soon after the gauge is spent. Players on the normal loop need not worry about it. |
 | Tip | Sequence: Intro, E, R, E, then E and hold Basic Attack until the gauge is full, then E. |
 
 |  | [丸子](https://www.bilibili.com/video/BV1rZSKzhECf/) |
@@ -556,7 +556,7 @@ sources:
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV1kZSKzhEvN/) |
 | --- | --- |
-| Tip | To pass on the buff: Liberation, transform, play the full Basic Attack string, then Outro to the main DPS within 8 s. |
+| Tip | To pass on the buff: Liberation for 40 Bloodthirst, transform and play the full Basic Attack string so that the fourth stage consumes it, then Outro to the main DPS within 8 s. |
 | Tip | In terms of strength she is best as the second-slot support of an off-tune team, not as a main DPS. |
 | Tip | Her main DPS sequence works without any chain; the chains begin to strengthen it from Resonance Chain 3. |
 
