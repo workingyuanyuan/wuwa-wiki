@@ -465,7 +465,7 @@ async function main() {
 		// name: the reader is on that game's wiki (root AGENTS.md, Content contract).
 		{
 			const loc = localeOf(id);
-			const bare = loc.dir && id.startsWith(loc.dir + '/') ? id.slice(loc.dir.length + 1) : id;
+			const bare = bareId(id);
 			const home = byId.get(loc.dir || 'index')?.data;
 			// An attribute's list of resonators is an index page and keeps the name.
 			if (home && /^(resonators|weapons|echoes|versions)\/./.test(bare) && !/^resonators\/(glacio|fusion|electro|aero|spectro|havoc)$/.test(bare)) {
