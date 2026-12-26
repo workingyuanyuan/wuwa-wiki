@@ -86290,6 +86290,1081 @@
     "ja": "メインアタッカーの簡単な操作：通常攻撃長押しで強化3段まで打ち、3段目の間に離し、白く光ったら1回押すと終幕が出る。",
     "ko": "메인 딜러의 간단한 조작: 일반 공격을 길게 눌러 강화 3단까지 치고 3단 도중 손을 뗀 뒤 흰빛이 번쩍이면 한 번 눌러 종막을 쓴다."
    }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "pull",
+   "at": 137,
+   "text": {
+    "en": "Anyone who plays {res:锁暝} as the main DPS should pull {res:安娜}, at 0+0 or 0+1.",
+    "zh-tw": "用{res:锁暝}當主C的玩家必抽{res:安娜}，推薦 0+0 或 0+1。",
+    "zh-cn": "用{res:锁暝}当主C的玩家必抽{res:安娜}，推荐 0+0 或 0+1。",
+    "ja": "{res:锁暝}をメインアタッカーで使う人には{res:安娜}が必須で、0+0か0+1を勧める。",
+    "ko": "{res:锁暝}를 메인 딜러로 쓰는 사람에게 {res:安娜}는 필수이며 0+0이나 0+1을 권한다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "pull",
+   "at": 143,
+   "text": {
+    "en": "For a Tune Rupture {res:爱弥斯} without {res:琳奈}, pull {res:安娜} or get {res:琳奈} later; in play the two feel about the same.",
+    "zh-tw": "震諧{res:爱弥斯}若沒有{res:琳奈}，可以抽{res:安娜}，或後面再補{res:琳奈}；兩者實戰體驗基本一樣。",
+    "zh-cn": "震谐{res:爱弥斯}若没有{res:琳奈}，可以抽{res:安娜}，或后面再补{res:琳奈}；两者实战体验基本一样。",
+    "ja": "震撃協和の{res:爱弥斯}で{res:琳奈}がいないなら、{res:安娜}を引くか、後で{res:琳奈}を迎える。実戦の使用感はほぼ同じ。",
+    "ko": "조화 파동 {res:爱弥斯}에 {res:琳奈}가 없다면 {res:安娜}를 뽑거나 나중에 {res:琳奈}를 들인다. 실전 체감은 거의 같다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "pull",
+   "at": 151,
+   "text": {
+    "en": "Settling on her as the final teammate for {res:爱弥斯} may mean giving up a later Tune Concord main DPS.",
+    "zh-tw": "若選她當{res:爱弥斯}的最終隊友，可能就要放棄之後的恆諧主C。",
+    "zh-cn": "若选她当{res:爱弥斯}的最终队友，可能就要放弃之后的恒谐主C。",
+    "ja": "{res:爱弥斯}の最終的な相方に据えるなら、後の恒定協和メインアタッカーを諦めることになるかもしれないという。",
+    "ko": "{res:爱弥斯}의 최종 파트너로 삼는다면 이후의 조화 유지 메인 딜러를 포기해야 할 수도 있다고 한다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "pull",
+   "at": 156,
+   "text": {
+    "en": "For other players, pulling her is mostly preparation for a Tune Concord main DPS.",
+    "zh-tw": "其他玩家抽她，基本上是為恆諧主C做準備。",
+    "zh-cn": "其他玩家抽她，基本上是为恒谐主C做准备。",
+    "ja": "それ以外の人にとっては、恒定協和のメインアタッカーに備えて引く意味合いが強い。",
+    "ko": "그 밖의 사람에게는 조화 유지 메인 딜러를 대비해 뽑는 성격이 강하다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "pull",
+   "at": 382,
+   "text": {
+    "en": "Her key nodes are {chain:2} and {chain:6}: Chain 0 is enough to support {res:锁暝}; consider the two for supporting {res:爱弥斯}.",
+    "zh-tw": "關鍵共鳴鏈是{chain:2}和{chain:6}：輔助{res:锁暝}時 0 鏈即可，輔助{res:爱弥斯}時再考慮這兩個。",
+    "zh-cn": "关键共鸣链是{chain:2}和{chain:6}：辅助{res:锁暝}时 0 链即可，辅助{res:爱弥斯}时再考虑这两个。",
+    "ja": "重要なのは{chain:2}と{chain:6}。{res:锁暝}の補助なら共鳴チェーン0で足り、{res:爱弥斯}の補助ならこの2つを検討する。",
+    "ko": "핵심은 {chain:2}와 {chain:6}이다. {res:锁暝} 지원에는 공명 체인 0으로 충분하고, {res:爱弥斯}를 지원할 때 이 둘을 고려한다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "pull",
+   "reply": 327764649552,
+   "text": {
+    "en": "For strength alone, the creator would think about a sub-DPS's signature weapon only once the main DPS has {chain:3}.",
+    "zh-tw": "只看強度，創作者認為主C有{chain:3}以後，再考慮副C專武。",
+    "zh-cn": "只看强度，创作者认为主C有{chain:3}以后，再考虑副C专武。",
+    "ja": "強さだけで言えば、サブアタッカーのモチーフ武器はメインアタッカーが{chain:3}に達してから考えればよいという。",
+    "ko": "강함만 보면 메인 딜러가 {chain:3}을 갖춘 뒤에 서브 딜러의 전용 무기를 고려하라고 한다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "gain",
+   "reply": 327761900976,
+   "item": {
+    "chain": 1
+   },
+   "value": {
+    "en": "8.0% to her own damage",
+    "zh-tw": "個人提升 8.0%",
+    "zh-cn": "个人提升 8.0%",
+    "ja": "自身のダメージ 8.0%",
+    "ko": "본인 피해 8.0%"
+   },
+   "cond": {
+    "en": "Computed with {res:爱弥斯} at 6+1, {res:安娜} and the third member at 0+1",
+    "zh-tw": "以 6+1 {res:爱弥斯}、0+1 {res:安娜}與 0+1 第三名隊員計算",
+    "zh-cn": "以 6+1 {res:爱弥斯}、0+1 {res:安娜}与 0+1 第三名队员计算",
+    "ja": "6+1の{res:爱弥斯}、0+1の{res:安娜}と3人目で計算",
+    "ko": "6+1 {res:爱弥斯}, 0+1 {res:安娜}, 0+1 세 번째 멤버 기준"
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "gain",
+   "reply": 327761900976,
+   "item": {
+    "chain": 2
+   },
+   "value": {
+    "en": "6.9% for the team",
+    "zh-tw": "全隊提升 6.9%",
+    "zh-cn": "全队提升 6.9%",
+    "ja": "チーム全体 6.9%",
+    "ko": "파티 전체 6.9%"
+   },
+   "cond": {
+    "en": "Computed with {res:爱弥斯} at 6+1, {res:安娜} and the third member at 0+1",
+    "zh-tw": "以 6+1 {res:爱弥斯}、0+1 {res:安娜}與 0+1 第三名隊員計算",
+    "zh-cn": "以 6+1 {res:爱弥斯}、0+1 {res:安娜}与 0+1 第三名队员计算",
+    "ja": "6+1の{res:爱弥斯}、0+1の{res:安娜}と3人目で計算",
+    "ko": "6+1 {res:爱弥斯}, 0+1 {res:安娜}, 0+1 세 번째 멤버 기준"
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "gain",
+   "reply": 327761900976,
+   "item": {
+    "chain": 3
+   },
+   "value": {
+    "en": "23.3% to her own damage",
+    "zh-tw": "個人提升 23.3%",
+    "zh-cn": "个人提升 23.3%",
+    "ja": "自身のダメージ 23.3%",
+    "ko": "본인 피해 23.3%"
+   },
+   "cond": {
+    "en": "Computed with {res:爱弥斯} at 6+1, {res:安娜} and the third member at 0+1",
+    "zh-tw": "以 6+1 {res:爱弥斯}、0+1 {res:安娜}與 0+1 第三名隊員計算",
+    "zh-cn": "以 6+1 {res:爱弥斯}、0+1 {res:安娜}与 0+1 第三名队员计算",
+    "ja": "6+1の{res:爱弥斯}、0+1の{res:安娜}と3人目で計算",
+    "ko": "6+1 {res:爱弥斯}, 0+1 {res:安娜}, 0+1 세 번째 멤버 기준"
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "gain",
+   "reply": 327761900976,
+   "item": {
+    "chain": 4
+   },
+   "value": {
+    "en": "5.3% to her own damage",
+    "zh-tw": "個人提升 5.3%",
+    "zh-cn": "个人提升 5.3%",
+    "ja": "自身のダメージ 5.3%",
+    "ko": "본인 피해 5.3%"
+   },
+   "cond": {
+    "en": "Computed with {res:爱弥斯} at 6+1, {res:安娜} and the third member at 0+1",
+    "zh-tw": "以 6+1 {res:爱弥斯}、0+1 {res:安娜}與 0+1 第三名隊員計算",
+    "zh-cn": "以 6+1 {res:爱弥斯}、0+1 {res:安娜}与 0+1 第三名队员计算",
+    "ja": "6+1の{res:爱弥斯}、0+1の{res:安娜}と3人目で計算",
+    "ko": "6+1 {res:爱弥斯}, 0+1 {res:安娜}, 0+1 세 번째 멤버 기준"
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "gain",
+   "reply": 327761900976,
+   "item": {
+    "chain": 5
+   },
+   "value": {
+    "en": "6.4% to her own damage",
+    "zh-tw": "個人提升 6.4%",
+    "zh-cn": "个人提升 6.4%",
+    "ja": "自身のダメージ 6.4%",
+    "ko": "본인 피해 6.4%"
+   },
+   "cond": {
+    "en": "Computed with {res:爱弥斯} at 6+1, {res:安娜} and the third member at 0+1",
+    "zh-tw": "以 6+1 {res:爱弥斯}、0+1 {res:安娜}與 0+1 第三名隊員計算",
+    "zh-cn": "以 6+1 {res:爱弥斯}、0+1 {res:安娜}与 0+1 第三名队员计算",
+    "ja": "6+1の{res:爱弥斯}、0+1の{res:安娜}と3人目で計算",
+    "ko": "6+1 {res:爱弥斯}, 0+1 {res:安娜}, 0+1 세 번째 멤버 기준"
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "gain",
+   "reply": 327761900976,
+   "item": {
+    "chain": 6
+   },
+   "value": {
+    "en": "59.1% to her own damage; 14.0% for the team",
+    "zh-tw": "個人提升 59.1%；全隊提升 14.0%",
+    "zh-cn": "个人提升 59.1%；全队提升 14.0%",
+    "ja": "自身のダメージ 59.1%、チーム全体 14.0%",
+    "ko": "본인 피해 59.1%, 파티 전체 14.0%"
+   },
+   "cond": {
+    "en": "Computed with {res:爱弥斯} at 6+1, {res:安娜} and the third member at 0+1",
+    "zh-tw": "以 6+1 {res:爱弥斯}、0+1 {res:安娜}與 0+1 第三名隊員計算",
+    "zh-cn": "以 6+1 {res:爱弥斯}、0+1 {res:安娜}与 0+1 第三名队员计算",
+    "ja": "6+1の{res:爱弥斯}、0+1の{res:安娜}と3人目で計算",
+    "ko": "6+1 {res:爱弥斯}, 0+1 {res:安娜}, 0+1 세 번째 멤버 기준"
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "build",
+   "at": 342,
+   "weapons": [
+    "魇欲",
+    "海的呢喃",
+    "掣傀之手",
+    "漪澜浮录",
+    "清音"
+   ],
+   "sonatas": [
+    "血棘权欲之路"
+   ],
+   "echoes": [
+    "波莱莫斯"
+   ],
+   "stats": {
+    "en": "4-COST Crit. Rate or Crit. DMG; 3-COST Fusion DMG Bonus ×2, or one Fusion DMG Bonus and one ATK; 1-COST ATK ×2 (4-3-3-1-1)",
+    "zh-tw": "4C 暴擊或暴擊傷害；3C 熱熔傷害加成 ×2，或熱熔傷害加成與攻擊各一；1C 攻擊 ×2（43311）",
+    "zh-cn": "4C 暴击或暴击伤害；3C 热熔伤害加成 ×2，或热熔伤害加成与攻击各一；1C 攻击 ×2（43311）",
+    "ja": "4COST クリティカルまたはクリティカルダメージ；3COST 焦熱ダメージアップ ×2、または焦熱ダメージアップと攻撃力を1つずつ；1COST 攻撃力 ×2（43311）",
+    "ko": "4COST 크리티컬 또는 크리티컬 피해; 3COST 용융 피해 보너스 ×2, 또는 용융 피해 보너스와 공격력 하나씩; 1COST 공격력 ×2(43311)"
+   },
+   "subs": {
+    "en": "Crit. Rate / Crit. DMG > ATK% > Energy Regen > Basic Attack DMG Bonus > flat ATK; aim for Crit. Rate 75%, Crit. DMG 269% and Energy Regen 120% or more",
+    "zh-tw": "暴擊/暴擊傷害 > 百分比攻擊 > 共鳴效率 > 普攻傷害加成 > 固定攻擊；目標暴擊 75%、暴擊傷害 269%、共鳴效率 120% 以上",
+    "zh-cn": "暴击/暴击伤害 > 百分比攻击 > 共鸣效率 > 普攻伤害加成 > 固定攻击；目标暴击 75%、暴击伤害 269%、共鸣效率 120% 以上",
+    "ja": "クリティカル／クリティカルダメージ > 攻撃力% > 共鳴効率 > 通常攻撃ダメージアップ > 固定攻撃力；目標はクリティカル75%、クリティカルダメージ269%、共鳴効率120%以上",
+    "ko": "크리티컬/크리티컬 피해 > 공격력% > 공명 효율 > 일반 공격 피해 보너스 > 고정 공격력; 목표는 크리티컬 75%, 크리티컬 피해 269%, 공명 효율 120% 이상"
+   },
+   "note": {
+    "en": "Tune Concord mode",
+    "zh-tw": "恆諧模態",
+    "zh-cn": "恒谐模态",
+    "ja": "恒定協和のモダリティ",
+    "ko": "조화 유지 모드"
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "build",
+   "at": 347,
+   "weapons": [
+    "魇欲",
+    "海的呢喃",
+    "掣傀之手",
+    "漪澜浮录",
+    "清音"
+   ],
+   "sonatas": [
+    "逆光跃彩之约"
+   ],
+   "echoes": [
+    "海维夏"
+   ],
+   "stats": {
+    "en": "4-COST Crit. Rate or Crit. DMG; 3-COST Fusion DMG Bonus ×2, or one Fusion DMG Bonus and one ATK; 1-COST ATK ×2 (4-3-3-1-1)",
+    "zh-tw": "4C 暴擊或暴擊傷害；3C 熱熔傷害加成 ×2，或熱熔傷害加成與攻擊各一；1C 攻擊 ×2（43311）",
+    "zh-cn": "4C 暴击或暴击伤害；3C 热熔伤害加成 ×2，或热熔伤害加成与攻击各一；1C 攻击 ×2（43311）",
+    "ja": "4COST クリティカルまたはクリティカルダメージ；3COST 焦熱ダメージアップ ×2、または焦熱ダメージアップと攻撃力を1つずつ；1COST 攻撃力 ×2（43311）",
+    "ko": "4COST 크리티컬 또는 크리티컬 피해; 3COST 용융 피해 보너스 ×2, 또는 용융 피해 보너스와 공격력 하나씩; 1COST 공격력 ×2(43311)"
+   },
+   "subs": {
+    "en": "Crit. Rate / Crit. DMG > ATK% > Energy Regen > Basic Attack DMG Bonus > flat ATK; aim for Crit. Rate 75%, Crit. DMG 269% and Energy Regen 120% or more",
+    "zh-tw": "暴擊/暴擊傷害 > 百分比攻擊 > 共鳴效率 > 普攻傷害加成 > 固定攻擊；目標暴擊 75%、暴擊傷害 269%、共鳴效率 120% 以上",
+    "zh-cn": "暴击/暴击伤害 > 百分比攻击 > 共鸣效率 > 普攻伤害加成 > 固定攻击；目标暴击 75%、暴击伤害 269%、共鸣效率 120% 以上",
+    "ja": "クリティカル／クリティカルダメージ > 攻撃力% > 共鳴効率 > 通常攻撃ダメージアップ > 固定攻撃力；目標はクリティカル75%、クリティカルダメージ269%、共鳴効率120%以上",
+    "ko": "크리티컬/크리티컬 피해 > 공격력% > 공명 효율 > 일반 공격 피해 보너스 > 고정 공격력; 목표는 크리티컬 75%, 크리티컬 피해 269%, 공명 효율 120% 이상"
+   },
+   "note": {
+    "en": "Tune Rupture mode",
+    "zh-tw": "震諧模態",
+    "zh-cn": "震谐模态",
+    "ja": "震撃協和のモダリティ",
+    "ko": "조화 파동 모드"
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "gain",
+   "at": 292,
+   "item": {
+    "weapon": "魇欲"
+   },
+   "value": {
+    "en": "119.9% own damage; 107.9% team damage",
+    "zh-tw": "個人 119.9%；全隊 107.9%",
+    "zh-cn": "个人 119.9%；全队 107.9%",
+    "ja": "自身 119.9%、チーム 107.9%",
+    "ko": "본인 119.9%, 파티 107.9%"
+   },
+   "cond": {
+    "en": "Relative to {weapon:漪澜浮录}, Rank 1; {res:爱弥斯} at 3+1, {res:安娜} at Chain 0, third member at 0+0",
+    "zh-tw": "相對{weapon:漪澜浮录}，1 階；3+1 {res:爱弥斯}、0 鏈{res:安娜}、0+0 第三名隊員",
+    "zh-cn": "相对{weapon:漪澜浮录}，1 阶；3+1 {res:爱弥斯}、0 链{res:安娜}、0+0 第三名队员",
+    "ja": "{weapon:漪澜浮录}との比較、調律1。{res:爱弥斯}は3+1、{res:安娜}は共鳴チェーン0、3人目は0+0",
+    "ko": "{weapon:漪澜浮录} 대비, 공진 1단계. {res:爱弥斯} 3+1, {res:安娜} 공명 체인 0, 세 번째 멤버 0+0"
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "gain",
+   "at": 292,
+   "item": {
+    "weapon": "海的呢喃"
+   },
+   "value": {
+    "en": "110.2% own damage; 101.1% team damage",
+    "zh-tw": "個人 110.2%；全隊 101.1%",
+    "zh-cn": "个人 110.2%；全队 101.1%",
+    "ja": "自身 110.2%、チーム 101.1%",
+    "ko": "본인 110.2%, 파티 101.1%"
+   },
+   "cond": {
+    "en": "Relative to {weapon:漪澜浮录}, Rank 1; {res:爱弥斯} at 3+1, {res:安娜} at Chain 0, third member at 0+0",
+    "zh-tw": "相對{weapon:漪澜浮录}，1 階；3+1 {res:爱弥斯}、0 鏈{res:安娜}、0+0 第三名隊員",
+    "zh-cn": "相对{weapon:漪澜浮录}，1 阶；3+1 {res:爱弥斯}、0 链{res:安娜}、0+0 第三名队员",
+    "ja": "{weapon:漪澜浮录}との比較、調律1。{res:爱弥斯}は3+1、{res:安娜}は共鳴チェーン0、3人目は0+0",
+    "ko": "{weapon:漪澜浮录} 대비, 공진 1단계. {res:爱弥斯} 3+1, {res:安娜} 공명 체인 0, 세 번째 멤버 0+0"
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "gain",
+   "at": 292,
+   "item": {
+    "weapon": "掣傀之手"
+   },
+   "value": {
+    "en": "109.7% own damage; 101.1% team damage",
+    "zh-tw": "個人 109.7%；全隊 101.1%",
+    "zh-cn": "个人 109.7%；全队 101.1%",
+    "ja": "自身 109.7%、チーム 101.1%",
+    "ko": "본인 109.7%, 파티 101.1%"
+   },
+   "cond": {
+    "en": "Relative to {weapon:漪澜浮录}, Rank 1; {res:爱弥斯} at 3+1, {res:安娜} at Chain 0, third member at 0+0",
+    "zh-tw": "相對{weapon:漪澜浮录}，1 階；3+1 {res:爱弥斯}、0 鏈{res:安娜}、0+0 第三名隊員",
+    "zh-cn": "相对{weapon:漪澜浮录}，1 阶；3+1 {res:爱弥斯}、0 链{res:安娜}、0+0 第三名队员",
+    "ja": "{weapon:漪澜浮录}との比較、調律1。{res:爱弥斯}は3+1、{res:安娜}は共鳴チェーン0、3人目は0+0",
+    "ko": "{weapon:漪澜浮录} 대비, 공진 1단계. {res:爱弥斯} 3+1, {res:安娜} 공명 체인 0, 세 번째 멤버 0+0"
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "gain",
+   "at": 292,
+   "item": {
+    "weapon": "清音"
+   },
+   "value": {
+    "en": "91.6% own damage; 99.1% team damage",
+    "zh-tw": "個人 91.6%；全隊 99.1%",
+    "zh-cn": "个人 91.6%；全队 99.1%",
+    "ja": "自身 91.6%、チーム 99.1%",
+    "ko": "본인 91.6%, 파티 99.1%"
+   },
+   "cond": {
+    "en": "Relative to {weapon:漪澜浮录}, Rank 1; {res:爱弥斯} at 3+1, {res:安娜} at Chain 0, third member at 0+0",
+    "zh-tw": "相對{weapon:漪澜浮录}，1 階；3+1 {res:爱弥斯}、0 鏈{res:安娜}、0+0 第三名隊員",
+    "zh-cn": "相对{weapon:漪澜浮录}，1 阶；3+1 {res:爱弥斯}、0 链{res:安娜}、0+0 第三名队员",
+    "ja": "{weapon:漪澜浮录}との比較、調律1。{res:爱弥斯}は3+1、{res:安娜}は共鳴チェーン0、3人目は0+0",
+    "ko": "{weapon:漪澜浮录} 대비, 공진 1단계. {res:爱弥斯} 3+1, {res:安娜} 공명 체인 0, 세 번째 멤버 0+0"
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "tip",
+   "reply": 327761900976,
+   "topic": "gear",
+   "text": {
+    "en": "3-COST main stats, against two Fusion DMG Bonus at 100%: one ATK and one Fusion gives 97.6% at 0+0 and 100.1% at 0+1; two ATK gives 93.7% and 98.5%.",
+    "zh-tw": "3C 主詞條以雙熱熔為 100%：一攻擊一熱熔在 0+0 時 97.6%、0+1 時 100.1%；雙攻擊為 93.7%、98.5%。",
+    "zh-cn": "3C 主词条以双热熔为 100%：一攻击一热熔在 0+0 时 97.6%、0+1 时 100.1%；双攻击为 93.7%、98.5%。",
+    "ja": "3COSTのメインは焦熱2つを100%とすると、攻撃力と焦熱が0+0で97.6%、0+1で100.1%、攻撃力2つが93.7%と98.5%。",
+    "ko": "3COST 메인 스탯은 용융 2개를 100%로 볼 때 공격력과 용융 하나씩이 0+0에서 97.6%, 0+1에서 100.1%, 공격력 2개는 93.7%와 98.5%다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "tip",
+   "reply": 327764022000,
+   "topic": "teams",
+   "text": {
+    "en": "In 4.0 {res:锁暝} gains the most from her, then {res:爱弥斯}; the creator finds {res:椿}'s rotation too long to suit her.",
+    "zh-tw": "4.0 主要受益的是{res:锁暝}，其次{res:爱弥斯}；創作者認為{res:椿}的軸有些長，不太搭配。",
+    "zh-cn": "4.0 主要受益的是{res:锁暝}，其次{res:爱弥斯}；创作者认为{res:椿}的轴有些长，不太搭配。",
+    "ja": "Ver.4.0で恩恵が大きいのは{res:锁暝}、次に{res:爱弥斯}。{res:椿}はローテがやや長く、あまり合わないという。",
+    "ko": "4.0 버전에서 가장 이득을 보는 것은 {res:锁暝}, 그다음은 {res:爱弥斯}다. {res:椿}은 사이클이 다소 길어 잘 맞지 않는다고 한다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "team",
+   "at": 78,
+   "key": "concord",
+   "label": {
+    "en": "Tune Concord team",
+    "zh-tw": "恆諧隊",
+    "zh-cn": "恒谐队",
+    "ja": "恒定協和編成",
+    "ko": "조화 유지 파티"
+   },
+   "members": [
+    [
+     "锁暝"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "守岸人"
+    ]
+   ]
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "reason",
+   "at": 84,
+   "topic": "team:concord",
+   "text": {
+    "en": "With everyone at 0+1, swapping {res:散华} for {res:安娜} brings the quick-swap rotation to 96.3k DPS, which the creator calls third-generation main DPS level; no one gains more from her than {res:锁暝}.",
+    "zh-tw": "全員 0+1 時，把{res:散华}換成{res:安娜}，輪切 DPS 達 9.63 萬，創作者稱相當於三代主C水準；{res:锁暝}是用她收益最高的角色。",
+    "zh-cn": "全员 0+1 时，把{res:散华}换成{res:安娜}，轮切 DPS 达 9.63 万，创作者称相当于三代主C水准；{res:锁暝}是用她收益最高的角色。",
+    "ja": "全員0+1で{res:散华}を{res:安娜}に替えると、交代ローテのDPSは9.63万になり、投稿者は第3世代メインアタッカー級とする。{res:安娜}の恩恵が最も大きいのは{res:锁暝}だという。",
+    "ko": "전원 0+1에서 {res:散华}를 {res:安娜}로 바꾸면 교체 순환 DPS가 9.63만이 되며 제작자는 3세대 메인 딜러 수준이라고 한다. {res:安娜}로 가장 큰 이득을 보는 캐릭터는 {res:锁暝}다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "tip",
+   "reply": 327761510608,
+   "topic": "team:concord",
+   "text": {
+    "en": "{res:莫宁} also works in a Tune Concord team: she cannot trigger Tune Concord damage, but her other buffs all apply.",
+    "zh-tw": "恆諧隊也可以帶{res:莫宁}：她無法觸發恆諧傷害，其他拐力都有。",
+    "zh-cn": "恒谐队也可以带{res:莫宁}：她无法触发恒谐伤害，其他拐力都有。",
+    "ja": "恒定協和編成には{res:莫宁}も使える。恒定協和のダメージは発生させられないが、ほかのバフはすべて有効だという。",
+    "ko": "조화 유지 파티에 {res:莫宁}도 쓸 수 있다. 조화 유지 피해는 발동하지 못하지만 다른 버프는 모두 적용된다고 한다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "team",
+   "at": 93,
+   "key": "rupture",
+   "label": {
+    "en": "Tune Rupture team",
+    "zh-tw": "震諧隊",
+    "zh-cn": "震谐队",
+    "ja": "震撃協和編成",
+    "ko": "조화 파동 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "reason",
+   "at": 97,
+   "topic": "team:rupture",
+   "text": {
+    "en": "With {res:爱弥斯} and {res:莫宁} at 0+1, the creator puts the team at about 3,000 more DPS (3.16%) with a 0+1 {res:安娜} than with {res:琳奈}, but only about 400 more (0.48%) with a 0+0 one, since {res:琳奈} can then take the standard 5-star pistols for 10% more ATK.",
+    "zh-tw": "{res:爱弥斯}、{res:莫宁}均 0+1 時，和{res:琳奈}相比，0+1 的{res:安娜}讓隊伍提高約 3000 DPS（3.16%）；0+0 時只高約 400（0.48%），因為{res:琳奈}能帶五星常駐佩槍，多 10% 攻擊拐力。",
+    "zh-cn": "{res:爱弥斯}、{res:莫宁}均 0+1 时，和{res:琳奈}相比，0+1 的{res:安娜}让队伍提高约 3000 DPS（3.16%）；0+0 时只高约 400（0.48%），因为{res:琳奈}能带五星常驻佩枪，多 10% 攻击拐力。",
+    "ja": "{res:爱弥斯}と{res:莫宁}が0+1の場合、{res:琳奈}と比べて{res:安娜}は0+1でチームのDPSが約3000（3.16%）高い。0+0では約400（0.48%）の差にとどまる。{res:琳奈}は恒常の星5拳銃で攻撃力10%のバフを足せるためである。",
+    "ko": "{res:爱弥斯}와 {res:莫宁}가 0+1일 때 {res:琳奈}와 비교하면 {res:安娜}는 0+1에서 파티 DPS가 약 3000(3.16%) 높다. 0+0에서는 약 400(0.48%) 차이에 그치는데, {res:琳奈}가 상시 5성 권총으로 공격력 10% 버프를 더할 수 있기 때문이다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "reason",
+   "at": 114,
+   "topic": "team:rupture",
+   "text": {
+    "en": "At low Chains the creator sees her as an even swap for {res:琳奈}; only at high Chains, with 40% more DMG Bonus from the nodes, does she pull clearly ahead.",
+    "zh-tw": "創作者認為低鏈{res:安娜}相當於{res:琳奈}的平替，到高鏈、共鳴鏈拐力多出 40% 增傷時才有較明顯的提升。",
+    "zh-cn": "创作者认为低链{res:安娜}相当于{res:琳奈}的平替，到高链、共鸣链拐力多出 40% 增伤时才有较明显的提升。",
+    "ja": "共鳴チェーンが低いうちは{res:琳奈}の同等の代わりで、チェーンのバフが{res:琳奈}より40%多くなる高い段階で初めてはっきり差が出るという。",
+    "ko": "공명 체인이 낮을 때는 {res:琳奈}의 동급 대체이며, 체인 버프가 40% 더 많아지는 높은 단계에서야 뚜렷한 차이가 난다고 본다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "team",
+   "reply": 327761900976,
+   "key": "strain",
+   "label": {
+    "en": "Tune Strain team",
+    "zh-tw": "集諧隊",
+    "zh-cn": "集谐队",
+    "ja": "密集協和編成",
+    "ko": "조화 밀집 파티"
+   },
+   "members": [
+    [
+     "陆·赫斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ],
+   "note": {
+    "en": "长风ei calls this a lesser option for a Tune Strain team",
+    "zh-tw": "长风ei 列為集諧的下位選擇",
+    "zh-cn": "长风ei 列为集谐的下位选择",
+    "ja": "长风eiは密集協和の下位の選択肢とする",
+    "ko": "长风ei는 조화 밀집의 하위 선택지로 꼽는다"
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "reason",
+   "at": 126,
+   "topic": "play",
+   "text": {
+    "en": "The creator rates her handling T0, level with {res:琳奈}: few inputs, no worry about interruption, and a 7.2 s rotation against 6.6 s.",
+    "zh-tw": "創作者把她的實戰性能評為 T0，與{res:琳奈}同級：操作量少，不用擔心被打斷，啟動 7.2 秒（{res:琳奈} 6.6 秒）。",
+    "zh-cn": "创作者把她的实战性能评为 T0，与{res:琳奈}同级：操作量少，不用担心被打断，启动 7.2 秒（{res:琳奈} 6.6 秒）。",
+    "ja": "実戦での扱いやすさはT0で{res:琳奈}と同格とする。操作が少なく、中断の心配もなく、一連の動作は7.2秒（{res:琳奈}は6.6秒）。",
+    "ko": "실전 성능을 T0로 평가하며 {res:琳奈}와 같은 급으로 본다. 조작이 적고 끊길 걱정이 없으며, 가동 시간은 7.2초({res:琳奈}는 6.6초)다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "tip",
+   "at": 222,
+   "topic": "play",
+   "text": {
+    "en": "Sequence: Intro, E, R, Enhanced E, Echo, then E into Basic Attack stages 2 to 4, Enhanced E and Outro.",
+    "zh-tw": "流程：變奏→E→R→強化 E→聲骸→E 接普攻第二至四段→強化 E→延奏離場。",
+    "zh-cn": "流程：变奏→E→R→强化 E→声骸→E 接普攻第二至四段→强化 E→延奏离场。",
+    "ja": "手順：変奏→E→R→強化E→音骸→Eから通常攻撃2～4段目→強化E→終奏で交代。",
+    "ko": "순서: 변주→E→R→강화 E→에코→E 후 일반 공격 2~4단→강화 E→반주로 퇴장."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "reason",
+   "at": 239,
+   "topic": "play",
+   "text": {
+    "en": "E goes before the Basic Attacks because stages 1 and 2 are easily interrupted: after E she starts from stage 2, and E's brief time stop covers it.",
+    "zh-tw": "先放 E 再普攻，是因為前兩段普攻抗打斷較弱：E 之後從第二段開始，而 E 後的短暫時停剛好蓋過這一段。",
+    "zh-cn": "先放 E 再普攻，是因为前两段普攻抗打断较弱：E 之后从第二段开始，而 E 后的短暂时停刚好盖过这一段。",
+    "ja": "通常攻撃の前にEを使うのは、1・2段目が中断されやすいため。Eの後は2段目から始まり、E直後の短い時間停止がその段を覆う。",
+    "ko": "일반 공격 전에 E를 쓰는 이유는 1·2단이 쉽게 끊기기 때문이다. E 뒤에는 2단부터 시작하고, E 직후의 짧은 시간 정지가 그 단을 덮어 준다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "tip",
+   "at": 260,
+   "topic": "play",
+   "text": {
+    "en": "Stages 3 and 4 can miss enemies high in the air, which slows her rotation; the creator sees this seldom.",
+    "zh-tw": "普攻第三、四段可能打不到飛得較高的敵人，啟動時間會變長；創作者說這種情況較少。",
+    "zh-cn": "普攻第三、四段可能打不到飞得较高的敌人，启动时间会变长；创作者说这种情况较少。",
+    "ja": "通常攻撃3・4段目は高く飛ぶ敵に当たらないことがあり、その分時間がかかる。ただし、あまり起こらないという。",
+    "ko": "일반 공격 3·4단은 높이 나는 적에게 맞지 않을 수 있어 시간이 더 걸린다. 다만 드문 경우라고 한다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "tip",
+   "at": 274,
+   "topic": "play",
+   "text": {
+    "en": "As a support, follow stage 3 with stage 4 at once: after a pause it becomes Finale, and the 40% DMG Bonus for the main DPS turns into a bonus for her own second Enhanced E.",
+    "zh-tw": "輔助玩法打完第三段要馬上接第四段：停頓後會變成終幕，給主C的 40% 增傷就變成她自己第二次強化 E 的增傷。",
+    "zh-cn": "辅助玩法打完第三段要马上接第四段：停顿后会变成终幕，给主C的 40% 增伤就变成她自己第二次强化 E 的增伤。",
+    "ja": "サポート運用では3段目の後すぐ4段目を打つ。間を空けると終幕に変わり、メインアタッカーへの40%ダメージアップが自身の2回目の強化Eのダメージアップになる。",
+    "ko": "서포트로 쓸 때는 3단 뒤 바로 4단을 친다. 멈추면 종막으로 바뀌어, 메인 딜러에게 주는 40% 피해 보너스가 자신의 두 번째 강화 E 피해 보너스로 바뀐다."
+   }
+  },
+  {
+   "source": "changfeng-anna",
+   "kind": "tip",
+   "at": 371,
+   "topic": "play",
+   "text": {
+    "en": "Unlock both Inherent Skills first, then raise the Forte Circuit, next Basic Attack and Liberation, and Resonance Skill and Intro Skill last.",
+    "zh-tw": "先解鎖兩個固有技能，再優先升共鳴迴路，其次普攻和大招，最後共鳴技能和變奏技能。",
+    "zh-cn": "先解锁两个固有技能，再优先升共鸣回路，其次普攻和大招，最后共鸣技能和变奏技能。",
+    "ja": "まず固有スキル2つを解放し、共鳴回路を優先、次に通常攻撃と共鳴解放、最後に共鳴スキルと変奏スキルを上げる。",
+    "ko": "먼저 고유 스킬 2개를 해금하고 공명 회로를 우선, 다음은 일반 공격과 공명 해방, 마지막으로 공명 스킬과 변주 스킬을 올린다."
+   }
+  },
+  {
+   "source": "mengxuan-anna-rotation",
+   "kind": "tip",
+   "at": 68,
+   "topic": "gear",
+   "text": {
+    "en": "{sonata:血棘权欲之路} is the first choice for players who plan a Tune Concord team; for the Tune Rupture team the creator recommends {sonata:逆光跃彩之约}.",
+    "zh-tw": "打算組恆諧隊的玩家首選{sonata:血棘权欲之路}；打震諧隊則更推薦{sonata:逆光跃彩之约}。",
+    "zh-cn": "打算组恒谐队的玩家首选{sonata:血棘权欲之路}；打震谐队则更推荐{sonata:逆光跃彩之约}。",
+    "ja": "恒定協和編成を組む予定なら{sonata:血棘权欲之路}が第一候補。震撃協和編成には{sonata:逆光跃彩之约}を勧める。",
+    "ko": "조화 유지 파티를 짤 계획이라면 {sonata:血棘权欲之路}가 1순위이고, 조화 파동 파티에는 {sonata:逆光跃彩之约}를 권한다."
+   }
+  },
+  {
+   "source": "mengxuan-anna-rotation",
+   "kind": "reason",
+   "at": 92,
+   "topic": "gear",
+   "text": {
+    "en": "{sonata:剪心辑梦之影} loses to {sonata:逆光跃彩之约} because Tune Rupture DMG is a small share of the {res:爱弥斯} team's damage, unless {res:爱弥斯} has {chain:2} or {chain:6}.",
+    "zh-tw": "{sonata:剪心辑梦之影}不如{sonata:逆光跃彩之约}，因為{res:爱弥斯}隊的震諧傷害佔比不高，除非{res:爱弥斯}有{chain:2}或{chain:6}。",
+    "zh-cn": "{sonata:剪心辑梦之影}不如{sonata:逆光跃彩之约}，因为{res:爱弥斯}队的震谐伤害占比不高，除非{res:爱弥斯}有{chain:2}或{chain:6}。",
+    "ja": "{sonata:剪心辑梦之影}が{sonata:逆光跃彩之约}に劣るのは、{res:爱弥斯}編成では震撃協和ダメージの割合が低いため。{res:爱弥斯}が{chain:2}か{chain:6}なら別である。",
+    "ko": "{sonata:剪心辑梦之影}가 {sonata:逆光跃彩之约}보다 못한 이유는 {res:爱弥斯} 파티에서 조화 파동 피해 비중이 낮기 때문이다. {res:爱弥斯}가 {chain:2}나 {chain:6}이면 예외다."
+   }
+  },
+  {
+   "source": "mengxuan-anna-rotation",
+   "kind": "team",
+   "at": 30,
+   "key": "rupture",
+   "label": {
+    "en": "Tune Rupture team",
+    "zh-tw": "震諧隊",
+    "zh-cn": "震谐队",
+    "ja": "震撃協和編成",
+    "ko": "조화 파동 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "mengxuan-anna-rotation",
+   "kind": "reason",
+   "at": 30,
+   "topic": "team:rupture",
+   "text": {
+    "en": "The creator says this team still performs at the level of version 3.0, and recommends practising {res:安娜}'s quick swaps in it, since they carry over to Tune Concord teams.",
+    "zh-tw": "創作者認為這隊仍有 3.0 時代的水準，並建議先練{res:安娜}的合軸，之後可以銜接恆諧隊。",
+    "zh-cn": "创作者认为这队仍有 3.0 时代的水准，并建议先练{res:安娜}的合轴，之后可以衔接恒谐队。",
+    "ja": "この編成は今もVer.3.0の頃の水準を保つといい、ここで{res:安娜}の合軸を練習しておけば恒定協和編成にもつながるとする。",
+    "ko": "이 파티는 여전히 3.0 버전 시절의 수준을 유지한다고 보며, {res:安娜}의 합축을 미리 연습해 두면 조화 유지 파티로도 이어진다고 한다."
+   }
+  },
+  {
+   "source": "mengxuan-anna-rotation",
+   "kind": "tip",
+   "at": 55,
+   "topic": "team:rupture",
+   "text": {
+    "en": "Energy Regen: at least 115% on {res:爱弥斯}, with more room for error at 120%, and a firm 260% on {res:莫宁}.",
+    "zh-tw": "共鳴效率：{res:爱弥斯}最低 115%，到 120% 容錯更高；{res:莫宁}剛需 260%。",
+    "zh-cn": "共鸣效率：{res:爱弥斯}最低 115%，到 120% 容错更高；{res:莫宁}刚需 260%。",
+    "ja": "共鳴効率は、{res:爱弥斯}が最低115%で120%あればより余裕があり、{res:莫宁}は260%が必須。",
+    "ko": "공명 효율은 {res:爱弥斯}가 최소 115%, 120%면 더 여유롭고, {res:莫宁}는 260%가 필수다."
+   }
+  },
+  {
+   "source": "mengxuan-anna-rotation",
+   "kind": "rotation",
+   "at": 125,
+   "team": "rupture",
+   "text": {
+    "en": "{res:莫宁} opens: three Basic Attacks, hold for the Heavy Attack once the gauge is full, Liberation as the gauge turns from red to purple, three mid-air Basic Attacks, Skill and Heavy Attack when her left hand goes up, then Echo.",
+    "zh-tw": "{res:莫宁}開局：普攻三下，迴路滿後長按重擊，迴路條由紅變紫就開大，空中普攻三下，看到左手高舉過頭就放技能接重擊，最後放聲骸。",
+    "zh-cn": "{res:莫宁}开局：普攻三下，回路满后长按重击，回路条由红变紫就开大，空中普攻三下，看到左手高举过头就放技能接重击，最后放声骸。",
+    "ja": "{res:莫宁}から開始：通常攻撃3回、ゲージが満ちたら長押しで重撃、ゲージが赤から紫に変わったら共鳴解放、空中で通常攻撃3回、左手を頭上に掲げたらスキルと重撃、最後に音骸。",
+    "ko": "{res:莫宁}로 시작: 일반 공격 3회, 게이지가 차면 길게 눌러 강공격, 게이지가 빨강에서 보라로 바뀌면 공명 해방, 공중 일반 공격 3회, 왼손을 머리 위로 들면 스킬과 강공격, 마지막에 에코."
+   }
+  },
+  {
+   "source": "mengxuan-anna-rotation",
+   "kind": "rotation",
+   "at": 146,
+   "team": "rupture",
+   "text": {
+    "en": "{res:安娜} by Intro: Skill, then swap at once to {res:爱弥斯} for two Basic Attacks and, on the backstep with the sword raised, E to transform; return to {res:安娜} for the lit Skill, mashing Liberation during its animation.",
+    "zh-tw": "變奏{res:安娜}：放技能後立刻切{res:爱弥斯}，普攻兩下，後撤步、劍立於胸前時放 E 變身；再切回{res:安娜}放亮起的技能，動畫期間一直按大招。",
+    "zh-cn": "变奏{res:安娜}：放技能后立刻切{res:爱弥斯}，普攻两下，后撤步、剑立于胸前时放 E 变身；再切回{res:安娜}放亮起的技能，动画期间一直按大招。",
+    "ja": "{res:安娜}へ変奏：スキルの直後に{res:爱弥斯}へ替えて通常攻撃2回、後退して剣を胸の前に立てたらEで変身。{res:安娜}に戻って光ったスキルを使い、その動作中に共鳴解放を連打する。",
+    "ko": "{res:安娜}로 변주: 스킬 직후 {res:爱弥斯}로 바꿔 일반 공격 2회, 뒤로 물러나 검을 가슴 앞에 세우면 E로 변신. {res:安娜}로 돌아와 켜진 스킬을 쓰고 그 동작 중에 공명 해방을 계속 누른다."
+   }
+  },
+  {
+   "source": "mengxuan-anna-rotation",
+   "kind": "reason",
+   "at": 150,
+   "topic": "team:rupture",
+   "text": {
+    "en": "The early swap works because, the creator says, {res:安娜}'s Skill refills her gauge whether or not it hits.",
+    "zh-tw": "能這麼早切人，是因為創作者說{res:安娜}的技能只要打出就能回滿迴路，不管是否命中。",
+    "zh-cn": "能这么早切人，是因为创作者说{res:安娜}的技能只要打出就能回满回路，不管是否命中。",
+    "ja": "すぐ交代できるのは、{res:安娜}のスキルが命中に関係なく、出すだけでゲージを満たすためだという。",
+    "ko": "이렇게 빨리 교체할 수 있는 이유는 {res:安娜}의 스킬이 적중 여부와 상관없이 쓰기만 하면 게이지를 채우기 때문이라고 한다."
+   }
+  },
+  {
+   "source": "mengxuan-anna-rotation",
+   "kind": "tip",
+   "at": 170,
+   "topic": "team:rupture",
+   "text": {
+    "en": "Once {res:安娜} has cast Liberation in her enhanced state, do not swap until her sequence ends: swapping drops her 40% Basic Attack DMG Bonus.",
+    "zh-tw": "強化狀態下的{res:安娜}開大後，打完流程前不要換人：切人會失去她自己的 40% 普攻傷害加成。",
+    "zh-cn": "强化状态下的{res:安娜}开大后，打完流程前不要换人：切人会失去她自己的 40% 普攻伤害加成。",
+    "ja": "強化状態の{res:安娜}が共鳴解放を使ったら、一連の動作が終わるまで交代しない。交代すると自身の通常攻撃ダメージ40%アップが消える。",
+    "ko": "강화 상태의 {res:安娜}가 공명 해방을 쓴 뒤에는 순서가 끝날 때까지 교체하지 않는다. 교체하면 자신의 일반 공격 피해 보너스 40%가 사라진다."
+   }
+  },
+  {
+   "source": "mengxuan-anna-rotation",
+   "kind": "rotation",
+   "at": 179,
+   "team": "rupture",
+   "text": {
+    "en": "{res:安娜}, as Liberation ends: Skill and Echo together, Basic Attacks until the counter above her gauge disappears, then mash E for the finisher.",
+    "zh-tw": "{res:安娜}大招結束時：技能和聲骸一起按，接著一直普攻，迴路上方的計數圖示消失後狂按 E，打出收尾的次元斬。",
+    "zh-cn": "{res:安娜}大招结束时：技能和声骸一起按，接着一直普攻，回路上方的计数图标消失后狂按 E，打出收尾的次元斩。",
+    "ja": "{res:安娜}の共鳴解放が終わる時：スキルと音骸を同時に押し、通常攻撃を続け、ゲージ上のカウント表示が消えたらEを連打してフィニッシュの一撃を出す。",
+    "ko": "{res:安娜}의 공명 해방이 끝날 때: 스킬과 에코를 함께 누르고 일반 공격을 이어 가다가, 게이지 위 카운트 표시가 사라지면 E를 연타해 마무리 일격을 쓴다."
+   }
+  },
+  {
+   "source": "mengxuan-anna-rotation",
+   "kind": "rotation",
+   "at": 196,
+   "team": "rupture",
+   "text": {
+    "en": "{res:爱弥斯} by Intro: Echo, two Basic Attacks, Tune Break once the sweep hits, first Liberation, Skill, Basic Attacks until the Skill lights up again, Skill, Heavy Attack, and the second Liberation only after its damage number appears, so that no damage is lost.",
+    "zh-tw": "變奏{res:爱弥斯}：放聲骸，普攻兩下，橫掃出傷後處決，開一段大，放技能，普攻到技能再次亮起，放技能接重擊，看到傷害數字後才開二段大，以免吞傷害。",
+    "zh-cn": "变奏{res:爱弥斯}：放声骸，普攻两下，横扫出伤后处决，开一段大，放技能，普攻到技能再次亮起，放技能接重击，看到伤害数字后才开二段大，以免吞伤害。",
+    "ja": "{res:爱弥斯}へ変奏：音骸、通常攻撃2回、横薙ぎが当たったら協和破壊、1段目の共鳴解放、スキル、再びスキルが光るまで通常攻撃、スキル、重撃。ダメージが消えないよう、数字が出てから2段目の共鳴解放を使う。",
+    "ko": "{res:爱弥斯}로 변주: 에코, 일반 공격 2회, 횡베기가 맞으면 조화도 파괴, 1단 공명 해방, 스킬, 스킬이 다시 켜질 때까지 일반 공격, 스킬, 강공격. 피해가 사라지지 않도록 숫자가 뜬 뒤에 2단 공명 해방을 쓴다."
+   }
+  },
+  {
+   "source": "mengxuan-anna-rotation",
+   "kind": "rotation",
+   "at": 223,
+   "team": "rupture",
+   "text": {
+    "en": "Before leaving, {res:爱弥斯} uses E to become the mech, two Basic Attacks, and E again on the backward flight; then swap to {res:莫宁} to start the loop.",
+    "zh-tw": "{res:爱弥斯}下場前：先放 E 變機兵，普攻兩下，看到後飛動作再放 E，然後切回{res:莫宁}進入循環。",
+    "zh-cn": "{res:爱弥斯}下场前：先放 E 变机兵，普攻两下，看到后飞动作再放 E，然后切回{res:莫宁}进入循环。",
+    "ja": "{res:爱弥斯}は交代前にEで機兵に変わり、通常攻撃2回、後ろへ飛んだらもう一度E。その後{res:莫宁}に戻ってループに入る。",
+    "ko": "{res:爱弥斯}는 교체 전에 E로 기병으로 변해 일반 공격 2회, 뒤로 날아오르면 다시 E를 쓴 뒤 {res:莫宁}로 돌아가 순환에 들어간다."
+   }
+  },
+  {
+   "source": "mengxuan-anna-rotation",
+   "kind": "rotation",
+   "at": 233,
+   "team": "rupture",
+   "text": {
+    "en": "Later loops: {res:莫宁} returns by Intro with Liberation first, then three Basic Attacks, Skill, Heavy Attack and Echo; the others repeat the opening loop. Mash the swap to {res:爱弥斯} while {res:安娜}'s finisher plays.",
+    "zh-tw": "後續循環：{res:莫宁}變奏入場先開大，再普攻三下接技能、重擊、聲骸；其餘同啟動輪，{res:安娜}打出次元斬途中就狂按{res:爱弥斯}的頭像。",
+    "zh-cn": "后续循环：{res:莫宁}变奏入场先开大，再普攻三下接技能、重击、声骸；其余同启动轮，{res:安娜}打出次元斩途中就狂按{res:爱弥斯}的头像。",
+    "ja": "2周目以降：{res:莫宁}は変奏後すぐ共鳴解放、通常攻撃3回、スキル、重撃、音骸。ほかは1周目と同じで、{res:安娜}のフィニッシュ中に{res:爱弥斯}への交代を連打する。",
+    "ko": "이후 순환: {res:莫宁}는 변주 직후 공명 해방, 일반 공격 3회, 스킬, 강공격, 에코. 나머지는 첫 순환과 같으며 {res:安娜}의 마무리 일격 도중 {res:爱弥斯} 교체를 연타한다."
+   }
+  },
+  {
+   "source": "xiaoxiaosha-anna",
+   "kind": "tip",
+   "at": 80,
+   "topic": "gear",
+   "text": {
+    "en": "Weapons: {weapon:魇欲} first, then {weapon:琼枝冰绡} or {weapon:掣傀之手}, with {weapon:漪澜浮录} as the fallback.",
+    "zh-tw": "武器：{weapon:魇欲}優先，其次{weapon:琼枝冰绡}或{weapon:掣傀之手}，實在不行也可以帶{weapon:漪澜浮录}。",
+    "zh-cn": "武器：{weapon:魇欲}优先，其次{weapon:琼枝冰绡}或{weapon:掣傀之手}，实在不行也可以带{weapon:漪澜浮录}。",
+    "ja": "武器は{weapon:魇欲}が最優先、次に{weapon:琼枝冰绡}か{weapon:掣傀之手}、なければ{weapon:漪澜浮录}でもよい。",
+    "ko": "무기는 {weapon:魇欲}가 우선, 다음은 {weapon:琼枝冰绡}나 {weapon:掣傀之手}, 정 없으면 {weapon:漪澜浮录}도 된다."
+   }
+  },
+  {
+   "source": "xiaoxiaosha-anna",
+   "kind": "tip",
+   "at": 87,
+   "topic": "gear",
+   "text": {
+    "en": "Sets: {sonata:逆光跃彩之约} for Tune Rupture, {sonata:血棘权欲之路} for Tune Concord.",
+    "zh-tw": "聲骸：震諧體系帶{sonata:逆光跃彩之约}，恆諧體系帶{sonata:血棘权欲之路}。",
+    "zh-cn": "声骸：震谐体系带{sonata:逆光跃彩之约}，恒谐体系带{sonata:血棘权欲之路}。",
+    "ja": "音骸は震撃協和なら{sonata:逆光跃彩之约}、恒定協和なら{sonata:血棘权欲之路}。",
+    "ko": "에코는 조화 파동이면 {sonata:逆光跃彩之约}, 조화 유지면 {sonata:血棘权欲之路}를 쓴다."
+   }
+  },
+  {
+   "source": "xiaoxiaosha-anna",
+   "kind": "team",
+   "at": 93,
+   "key": "rupture",
+   "label": {
+    "en": "Tune Rupture team",
+    "zh-tw": "震諧隊",
+    "zh-cn": "震谐队",
+    "ja": "震撃協和編成",
+    "ko": "조화 파동 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "xiaoxiaosha-anna",
+   "kind": "team",
+   "at": 98,
+   "key": "concord",
+   "label": {
+    "en": "Tune Concord team",
+    "zh-tw": "恆諧隊",
+    "zh-cn": "恒谐队",
+    "ja": "恒定協和編成",
+    "ko": "조화 유지 파티"
+   },
+   "members": [
+    [
+     "锁暝"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "xiaoxiaosha-anna",
+   "kind": "reason",
+   "at": 103,
+   "topic": "team:concord",
+   "text": {
+    "en": "With {res:锁暝} as the main DPS, the creator puts the team at the top level of the Mengzhou versions.",
+    "zh-tw": "以{res:锁暝}為主C，創作者認為這隊達到夢州版本的頭部水準。",
+    "zh-cn": "以{res:锁暝}为主C，创作者认为这队达到梦州版本的头部水准。",
+    "ja": "{res:锁暝}をメインアタッカーにしたこの編成は、夢州のバージョンのトップ水準に達するという。",
+    "ko": "{res:锁暝}를 메인 딜러로 한 이 파티는 몽주 버전의 최상위 수준에 이른다고 한다."
+   }
+  },
+  {
+   "source": "xiaoxiaosha-anna",
+   "kind": "reason",
+   "at": 163,
+   "topic": "team:concord",
+   "text": {
+    "en": "In the creator's Tower of Adversity test, this team with everyone at 0+1 finished in 59 s in total.",
+    "zh-tw": "創作者的深塔實測中，這隊全員 0+1，總用時 59 秒。",
+    "zh-cn": "创作者的深塔实测中，这队全员 0+1，总用时 59 秒。",
+    "ja": "投稿者の逆境深塔でのテストでは、全員0+1のこの編成が合計59秒で終えた。",
+    "ko": "제작자의 역경의 탑 테스트에서 전원 0+1인 이 파티는 총 59초에 끝냈다."
+   }
+  },
+  {
+   "source": "xiaoxiaosha-anna",
+   "kind": "tip",
+   "at": 33,
+   "topic": "play",
+   "text": {
+    "en": "Sequence: Intro, Liberation at once for 40 Bloodthirst, fill the gauge with Basic Attacks and Skill, Enhanced Skill into her second form, then finish its attacks and leave by Outro within 8 s of the fourth Basic Attack consuming the Bloodthirst.",
+    "zh-tw": "流程：變奏入場立刻開大拿 40 點嗜血，普攻和技能打滿能量，強化技能進第二形態；第四段普攻消耗嗜血後，8 秒內打完輸出並延奏退場。",
+    "zh-cn": "流程：变奏入场立刻开大拿 40 点嗜血，普攻和技能打满能量，强化技能进第二形态；第四段普攻消耗嗜血后，8 秒内打完输出并延奏退场。",
+    "ja": "手順：変奏で入ってすぐ共鳴解放で渇血40を得て、通常攻撃とスキルでゲージを満たし、強化スキルで第2形態へ。4段目の通常攻撃で渇血を消費したら、8秒以内に攻撃を終えて終奏で交代する。",
+    "ko": "순서: 변주로 들어와 바로 공명 해방으로 피의 탐닉 40을 얻고, 일반 공격과 스킬로 게이지를 채워 강화 스킬로 두 번째 형태에 들어간다. 일반 공격 4단이 피의 탐닉을 소모하면 8초 안에 공격을 마치고 반주로 퇴장한다."
+   }
+  },
+  {
+   "source": "baiyi-anna",
+   "kind": "pull",
+   "at": 350,
+   "text": {
+    "en": "The creator recommends her at 4 stars, calls the signature weapon optional and does not recommend her Resonance Chain.",
+    "zh-tw": "創作者的推薦等級是 4 星；專武可抽可不抽，共鳴鏈不推薦。",
+    "zh-cn": "创作者的推荐等级是 4 星；专武可抽可不抽，共鸣链不推荐。",
+    "ja": "投稿者の推奨度は星4。モチーフ武器は引いても引かなくてもよく、共鳴チェーンは勧めない。",
+    "ko": "제작자의 추천도는 4성이다. 전용 무기는 뽑아도 안 뽑아도 되고 공명 체인은 권하지 않는다."
+   }
+  },
+  {
+   "source": "baiyi-anna",
+   "kind": "pull",
+   "reply": 323917913905,
+   "text": {
+    "en": "Tune Concord adds half a star: 4.0 gives enemies defense levels that lower damage, and Tune Concord DMG ignores them, which the creator thinks helps new players most.",
+    "zh-tw": "恆諧再加半星：4.0 敵人新增會降低傷害的防禦等級，恆諧傷害可以無視，創作者認為對新人幫助尤其大。",
+    "zh-cn": "恒谐再加半星：4.0 敌人新增会降低伤害的防御等级，恒谐伤害可以无视，创作者认为对新人帮助尤其大。",
+    "ja": "恒定協和でさらに星半分。Ver.4.0の敵にはダメージを下げる防御等級があり、恒定協和ダメージはそれを無視するため、特に初心者の助けになるという。",
+    "ko": "조화 유지로 별 반 개를 더한다. 4.0 버전의 적에게는 피해를 낮추는 방어 등급이 있는데 조화 유지 피해는 이를 무시하므로 특히 초보자에게 도움이 된다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-anna",
+   "kind": "pull",
+   "at": 202,
+   "text": {
+    "en": "The creator advises against pulling her for {res:爱弥斯}: {res:安娜} has 16% more DMG Bonus, {res:琳奈} gives the whole team 40 more points of Tune Break Boost, and the two come out about even, while {res:琳奈} overlaps swaps better and resists interruption.",
+    "zh-tw": "創作者不建議為了{res:爱弥斯}抽{res:安娜}：{res:安娜}多 16% 增傷，{res:琳奈}則多給全隊 40 點諧度破壞增幅，兩人幾乎打平，而{res:琳奈}的合軸更舒服，也更能抗打斷。",
+    "zh-cn": "创作者不建议为了{res:爱弥斯}抽{res:安娜}：{res:安娜}多 16% 增伤，{res:琳奈}则多给全队 40 点谐度破坏增幅，两人几乎打平，而{res:琳奈}的合轴更舒服，也更能抗打断。",
+    "ja": "{res:爱弥斯}のために{res:安娜}を引くことは勧めない。ダメージアップは{res:安娜}が16%多く、{res:琳奈}はチーム全体の協和破壊増強が40Pt多いため、ほぼ互角。合軸のしやすさと中断耐性では{res:琳奈}が上だという。",
+    "ko": "{res:爱弥斯}를 위해 {res:安娜}를 뽑는 것은 권하지 않는다. {res:安娜}는 피해 보너스가 16% 더 많고 {res:琳奈}는 파티 전체에 조화도 파괴 증폭 40pt를 더 주어 거의 비슷하며, 합축과 경직 저항은 {res:琳奈}가 더 낫다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-anna",
+   "kind": "tip",
+   "at": 97,
+   "topic": "gear",
+   "text": {
+    "en": "Weapons: {weapon:魇欲} > {weapon:漪澜浮录} > {weapon:清音} or the newer standard weapon. Low spenders do not need the signature weapon, says the creator, who especially recommends {weapon:漪澜浮录} for its ATK and Energy Regen.",
+    "zh-tw": "武器：{weapon:魇欲} > {weapon:漪澜浮录} > {weapon:清音}或新常駐武器。平民玩家沒必要抽專武，創作者特別推薦{weapon:漪澜浮录}，看重它的攻擊和共鳴效率。",
+    "zh-cn": "武器：{weapon:魇欲} > {weapon:漪澜浮录} > {weapon:清音}或新常驻武器。平民玩家没必要抽专武，创作者特别推荐{weapon:漪澜浮录}，看重它的攻击和共鸣效率。",
+    "ja": "武器：{weapon:魇欲} > {weapon:漪澜浮录} > {weapon:清音}か新しい恒常武器。微課金ならモチーフ武器は不要で、攻撃力と共鳴効率が得られる{weapon:漪澜浮录}を特に勧めている。",
+    "ko": "무기: {weapon:魇欲} > {weapon:漪澜浮录} > {weapon:清音} 또는 새 상시 무기. 소과금이라면 전용 무기는 필요 없으며, 공격력과 공명 효율을 주는 {weapon:漪澜浮录}를 특히 권한다."
+   }
+  },
+  {
+   "source": "baiyi-anna",
+   "kind": "tip",
+   "at": 106,
+   "topic": "gear",
+   "text": {
+    "en": "She needs at least 120% Energy Regen in practice; Rank 5 {weapon:清音} roughly matches {weapon:漪澜浮录} in damage but asks for better Echoes.",
+    "zh-tw": "實戰至少要 120% 共鳴效率；5 階{weapon:清音}的輸出和{weapon:漪澜浮录}基本持平，但對聲骸練度要求較高。",
+    "zh-cn": "实战至少要 120% 共鸣效率；5 阶{weapon:清音}的输出和{weapon:漪澜浮录}基本持平，但对声骸练度要求较高。",
+    "ja": "実戦では共鳴効率が最低120%必要。調律5の{weapon:清音}は{weapon:漪澜浮录}とほぼ同じ火力だが、音骸の厳選がより求められる。",
+    "ko": "실전에서는 공명 효율이 최소 120% 필요하다. 공진 5단계 {weapon:清音}은 {weapon:漪澜浮录}와 화력이 거의 같지만 더 좋은 에코가 필요하다."
+   }
+  },
+  {
+   "source": "baiyi-anna",
+   "kind": "tip",
+   "at": 324,
+   "topic": "gear",
+   "text": {
+    "en": "Sets: {sonata:逆光跃彩之约} in a Tune Rupture team, {sonata:血棘权欲之路} in a Tune Concord team.",
+    "zh-tw": "聲骸：震諧隊穿{sonata:逆光跃彩之约}，恆諧隊穿{sonata:血棘权欲之路}。",
+    "zh-cn": "声骸：震谐队穿{sonata:逆光跃彩之约}，恒谐队穿{sonata:血棘权欲之路}。",
+    "ja": "音骸は震撃協和編成なら{sonata:逆光跃彩之约}、恒定協和編成なら{sonata:血棘权欲之路}。",
+    "ko": "에코는 조화 파동 파티면 {sonata:逆光跃彩之约}, 조화 유지 파티면 {sonata:血棘权欲之路}를 쓴다."
+   }
+  },
+  {
+   "source": "baiyi-anna",
+   "kind": "team",
+   "at": 125,
+   "key": "rupture",
+   "label": {
+    "en": "Tune Rupture team",
+    "zh-tw": "震諧隊",
+    "zh-cn": "震谐队",
+    "ja": "震撃協和編成",
+    "ko": "조화 파동 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "baiyi-anna",
+   "kind": "reason",
+   "at": 149,
+   "topic": "team:rupture",
+   "text": {
+    "en": "Her long sequence leaves the main DPS only 10 to 12 s and little room for error; {res:爱弥斯} copes because a quick player needs only 8 s for her burst.",
+    "zh-tw": "她的啟動偏長，切到主C時只剩 10 到 12 秒，容錯較低；{res:爱弥斯}的爆發手快只要 8 秒，才接得上。",
+    "zh-cn": "她的启动偏长，切到主C时只剩 10 到 12 秒，容错较低；{res:爱弥斯}的爆发手快只要 8 秒，才接得上。",
+    "ja": "一連の動作が長く、メインアタッカーに残るのは10～12秒ほどで余裕が少ない。{res:爱弥斯}は手が速ければ8秒でバーストを終えられるので間に合う。",
+    "ko": "가동 시간이 길어 메인 딜러에게 남는 시간은 10~12초뿐이고 여유가 적다. {res:爱弥斯}는 손이 빠르면 8초에 폭딜을 끝낼 수 있어 맞출 수 있다."
+   }
+  },
+  {
+   "source": "baiyi-anna",
+   "kind": "reason",
+   "at": 268,
+   "topic": "team:rupture",
+   "text": {
+    "en": "In Tune Rupture mode the creator estimates a fully built {res:安娜}'s own damage per rotation at about 410,000 at 0+0 and about 500,000 with the signature weapon.",
+    "zh-tw": "震諧模態下，創作者估算養成到位的{res:安娜}單輪個人輸出 0+0 約 41 萬，帶專武約 50 萬。",
+    "zh-cn": "震谐模态下，创作者估算养成到位的{res:安娜}单轮个人输出 0+0 约 41 万，带专武约 50 万。",
+    "ja": "震撃協和のモダリティで、育成を終えた{res:安娜}自身の1ローテのダメージは、0+0で約41万、モチーフ武器ありで約50万と見積もる。",
+    "ko": "조화 파동 모드에서 육성을 마친 {res:安娜} 본인의 한 순환 피해를 0+0에서 약 41만, 전용 무기로 약 50만으로 추정한다."
+   }
+  },
+  {
+   "source": "baiyi-anna",
+   "kind": "reason",
+   "at": 137,
+   "topic": "play",
+   "text": {
+    "en": "She leaves almost no room for quick swaps: the creator says you cannot swap out during her transforming Skill, which has no time stop and can be interrupted.",
+    "zh-tw": "她幾乎沒有合軸空間：變身技能期間不能切人，沒有時停，還可能被打斷。",
+    "zh-cn": "她几乎没有合轴空间：变身技能期间不能切人，没有时停，还可能被打断。",
+    "ja": "合軸の余地はほとんどない。変身スキルの間は交代できず、時間停止もなく、中断されることもあるという。",
+    "ko": "합축할 여지가 거의 없다. 변신 스킬 중에는 교체할 수 없고 시간 정지도 없으며 끊길 수도 있다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-anna",
+   "kind": "reason",
+   "at": 170,
+   "topic": "play",
+   "text": {
+    "en": "Everything but the final Enhanced E can be interrupted, so without {chain:1} she is under some pressure in hard fights unless played well; the creator likens her difficulty to {res:洛瑟菈}'s.",
+    "zh-tw": "除了最後的強化 E，輸出的任何階段都可能被打斷，沒有{chain:1}時在高壓環境會有些壓力，手法好則另說；創作者認為難度和{res:洛瑟菈}差不多。",
+    "zh-cn": "除了最后的强化 E，输出的任何阶段都可能被打断，没有{chain:1}时在高压环境会有些压力，手法好则另说；创作者认为难度和{res:洛瑟菈}差不多。",
+    "ja": "最後の強化E以外はどの段階でも中断されうるため、{chain:1}がない場合、操作に慣れていないと激しい戦闘ではやや負担がある。扱いの難しさは{res:洛瑟菈}と同程度だという。",
+    "ko": "마지막 강화 E를 빼면 어느 단계에서든 끊길 수 있어 {chain:1}이 없고 조작도 능숙하지 않으면 거센 전투에서 다소 부담이 있다. 난도는 {res:洛瑟菈}와 비슷하다고 한다."
+   }
+  },
+  {
+   "source": "baiyi-anna",
+   "kind": "tip",
+   "at": 290,
+   "topic": "play",
+   "text": {
+    "en": "Sequence: Intro, E, R, E, E, hold Basic Attack, then E and Echo before leaving.",
+    "zh-tw": "流程：變奏→E→R→E→E→長按普攻→E 加聲骸→走人。",
+    "zh-cn": "流程：变奏→E→R→E→E→长按普攻→E 加声骸→走人。",
+    "ja": "手順：変奏→E→R→E→E→通常攻撃長押し→Eと音骸→交代。",
+    "ko": "순서: 변주→E→R→E→E→일반 공격 길게 누르기→E와 에코→교체."
+   }
+  },
+  {
+   "source": "baiyi-anna",
+   "kind": "tip",
+   "at": 328,
+   "topic": "play",
+   "text": {
+    "en": "Skill priority: Forte Circuit > Resonance Liberation > Basic Attack; unlock all the side nodes and leave the other skills.",
+    "zh-tw": "技能加點：迴路 > 大招 > 普攻，其他技能不用點，枝幹天賦要點滿。",
+    "zh-cn": "技能加点：回路 > 大招 > 普攻，其他技能不用点，枝干天赋要点满。",
+    "ja": "スキルの優先度：共鳴回路 > 共鳴解放 > 通常攻撃。ほかのスキルは上げなくてよく、枝のノードはすべて解放する。",
+    "ko": "스킬 우선순위: 공명 회로 > 공명 해방 > 일반 공격. 다른 스킬은 올리지 않아도 되고 가지 노드는 모두 해금한다."
+   }
   }
  ]
 }

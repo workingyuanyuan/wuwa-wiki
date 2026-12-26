@@ -5,8 +5,8 @@ aliases:
   - "安娜攻略"
   - "アンナ攻略"
   - "안나 공략"
-appliesTo: "Version 4.0, CN creator test server; 7 guides by 叫我棉被, 卡特亚, 丸子, 梦轩dada, 棉花大哥哥, 北夏咯咯, 打游戏的老二 (Bilibili, published 2026-12-22; read 2026-12-24, 2026-12-25)"
-lastVerified: 2026-12-25
+appliesTo: "Version 4.0, CN server, CN creator test server; 11 guides by 叫我棉被, 卡特亚, 丸子, 梦轩dada, 棉花大哥哥, 北夏咯咯, 打游戏的老二, 长风ei, 小小莎呀-, 白衣问道 (Bilibili, published 2026-12-22; read 2026-12-24, 2026-12-25, 2026-12-26)"
+lastVerified: 2026-12-26
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【鸣潮】安娜攻略！恒谐&震谐双体系副C 恒谐体系核心  爱弥斯还有队友？ 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-12-22)"
@@ -23,6 +23,14 @@ sources:
     url: https://www.bilibili.com/video/BV1kZSKzhEvN/
   - title: "【鸣潮4.0】安娜详细攻略，恒谐机制介绍 (Bilibili, 打游戏的老二, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1SkSKzrEAf/
+  - title: "【鸣潮】安娜-强度总结：普攻通用辅助？到底要不要抽？谁提升最大！ (Bilibili, 长风ei, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV12KSKzTEym/
+  - title: "【鸣潮】安娜轮椅合轴教学！简单易懂轻松上手 提前备战恒谐手法！安娜/爱弥斯/莫宁 (Bilibili, 梦轩dada, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1ofSFziEKP/
+  - title: "【鸣潮】这才是真实0+1的安娜强度！别被骗了！安娜/爱弥斯/莫宁/露希尔！恒谐/震谐双模态怎么选！声骸/武器/队友怎么选！安娜攻略！ (Bilibili, 小小莎呀-, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV16VUrzsEeA/
+  - title: "鸣潮【安娜】角色测评！数值高，机制新，性能普！推荐指数：4星（半） (Bilibili, 白衣问道, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1dAU6zVEKD/
   - title: "Arikatsu/WutheringWaves_Data, default keys (input_settings/actionmapping), client 4.0.0 (4.0.8)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/actionmapping.json
   - title: "Arikatsu/WutheringWaves_Data, two-button controller keys (input_settings/combinationaction), client 4.0.0 (4.0.8)"
@@ -126,6 +134,30 @@ sources:
 | Item | Gain (打游戏的老二) | Conditions |
 | --- | --- | --- |
 | Resonance Chain 2 | Aemeath's Liberation hit rises from about 600,000 to 670,000 | Tune Rupture mode |
+
+| Advice ([长风ei](https://www.bilibili.com/video/BV12KSKzTEym/)) |
+| --- |
+| Anyone who plays Suoming as the main DPS should pull Anna, at 0+0 or 0+1. |
+| For a Tune Rupture Aemeath without Lynae, pull Anna or get Lynae later; in play the two feel about the same. |
+| Settling on her as the final teammate for Aemeath may mean giving up a later Tune Concord main DPS. |
+| For other players, pulling her is mostly preparation for a Tune Concord main DPS. |
+| Her key nodes are Resonance Chain 2 and Resonance Chain 6: Chain 0 is enough to support Suoming; consider the two for supporting Aemeath. |
+| For strength alone, the creator would think about a sub-DPS's signature weapon only once the main DPS has Resonance Chain 3. |
+
+| Item | Gain (长风ei) | Conditions |
+| --- | --- | --- |
+| Resonance Chain 1 | 8.0% to her own damage | Computed with Aemeath at 6+1, Anna and the third member at 0+1 |
+| Resonance Chain 2 | 6.9% for the team | Computed with Aemeath at 6+1, Anna and the third member at 0+1 |
+| Resonance Chain 3 | 23.3% to her own damage | Computed with Aemeath at 6+1, Anna and the third member at 0+1 |
+| Resonance Chain 4 | 5.3% to her own damage | Computed with Aemeath at 6+1, Anna and the third member at 0+1 |
+| Resonance Chain 5 | 6.4% to her own damage | Computed with Aemeath at 6+1, Anna and the third member at 0+1 |
+| Resonance Chain 6 | 59.1% to her own damage; 14.0% for the team | Computed with Aemeath at 6+1, Anna and the third member at 0+1 |
+
+| Advice ([白衣问道](https://www.bilibili.com/video/BV1dAU6zVEKD/)) |
+| --- |
+| The creator advises against pulling her for Aemeath: Anna has 16% more DMG Bonus, Lynae gives the whole team 40 more points of Tune Break Boost, and the two come out about even, while Lynae overlaps swaps better and resists interruption. |
+| The creator recommends her at 4 stars, calls the signature weapon optional and does not recommend her Resonance Chain. |
+| Tune Concord adds half a star: 4.0 gives enemies defense levels that lower damage, and Tune Concord DMG ignores them, which the creator thinks helps new players most. |
 
 ## Weapons and Echoes
 
@@ -330,6 +362,49 @@ sources:
 | Reason | With Suoming, Thorns of Ambition was clearly ahead, and about 116% Energy Regen was enough to keep the loop going. |
 | Reason | As main DPS, Molten Rift does slightly more damage and needs 115% Energy Regen; Trailblazing Star adds 20% Crit. Rate for steadier damage and needs about 120%. |
 
+| Weapons ([长风ei](https://www.bilibili.com/video/BV12KSKzTEym/)) | Nightmare's Desire, Whispers of Sirens, Stringmaster, Cosmic Ripples, Augment |
+| --- | --- |
+| Sonata Effect | Thorns of Ambition |
+| Main Echo | Polemos |
+| Main stats | 4-COST Crit. Rate or Crit. DMG; 3-COST Fusion DMG Bonus ×2, or one Fusion DMG Bonus and one ATK; 1-COST ATK ×2 (4-3-3-1-1) |
+| Sub-stats | Crit. Rate / Crit. DMG > ATK% > Energy Regen > Basic Attack DMG Bonus > flat ATK; aim for Crit. Rate 75%, Crit. DMG 269% and Energy Regen 120% or more |
+| Note | Tune Concord mode |
+
+| Weapons (长风ei) | Nightmare's Desire, Whispers of Sirens, Stringmaster, Cosmic Ripples, Augment |
+| --- | --- |
+| Sonata Effect | Pact of Neonlight Leap |
+| Main Echo | Hyvatia |
+| Main stats | 4-COST Crit. Rate or Crit. DMG; 3-COST Fusion DMG Bonus ×2, or one Fusion DMG Bonus and one ATK; 1-COST ATK ×2 (4-3-3-1-1) |
+| Sub-stats | Crit. Rate / Crit. DMG > ATK% > Energy Regen > Basic Attack DMG Bonus > flat ATK; aim for Crit. Rate 75%, Crit. DMG 269% and Energy Regen 120% or more |
+| Note | Tune Rupture mode |
+
+| Item | Gain (长风ei) | Conditions |
+| --- | --- | --- |
+| Nightmare's Desire | 119.9% own damage; 107.9% team damage | Relative to Cosmic Ripples, Rank 1; Aemeath at 3+1, Anna at Chain 0, third member at 0+0 |
+| Whispers of Sirens | 110.2% own damage; 101.1% team damage | Relative to Cosmic Ripples, Rank 1; Aemeath at 3+1, Anna at Chain 0, third member at 0+0 |
+| Stringmaster | 109.7% own damage; 101.1% team damage | Relative to Cosmic Ripples, Rank 1; Aemeath at 3+1, Anna at Chain 0, third member at 0+0 |
+| Augment | 91.6% own damage; 99.1% team damage | Relative to Cosmic Ripples, Rank 1; Aemeath at 3+1, Anna at Chain 0, third member at 0+0 |
+
+|  | 长风ei |
+| --- | --- |
+| Tip | 3-COST main stats, against two Fusion DMG Bonus at 100%: one ATK and one Fusion gives 97.6% at 0+0 and 100.1% at 0+1; two ATK gives 93.7% and 98.5%. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1ofSFziEKP/) |
+| --- | --- |
+| Tip | Thorns of Ambition is the first choice for players who plan a Tune Concord team; for the Tune Rupture team the creator recommends Pact of Neonlight Leap. |
+| Reason | Reel of Spliced Memories loses to Pact of Neonlight Leap because Tune Rupture DMG is a small share of the Aemeath team's damage, unless Aemeath has Resonance Chain 2 or Resonance Chain 6. |
+
+|  | [小小莎呀-](https://www.bilibili.com/video/BV16VUrzsEeA/) |
+| --- | --- |
+| Tip | Weapons: Nightmare's Desire first, then Rime-Draped Sprouts or Stringmaster, with Cosmic Ripples as the fallback. |
+| Tip | Sets: Pact of Neonlight Leap for Tune Rupture, Thorns of Ambition for Tune Concord. |
+
+|  | [白衣问道](https://www.bilibili.com/video/BV1dAU6zVEKD/) |
+| --- | --- |
+| Tip | Weapons: Nightmare's Desire > Cosmic Ripples > Augment or the newer standard weapon. Low spenders do not need the signature weapon, says the creator, who especially recommends Cosmic Ripples for its ATK and Energy Regen. |
+| Tip | She needs at least 120% Energy Regen in practice; Rank 5 Augment roughly matches Cosmic Ripples in damage but asks for better Echoes. |
+| Tip | Sets: Pact of Neonlight Leap in a Tune Rupture team, Thorns of Ambition in a Tune Concord team. |
+
 ## Teams and rotations
 
 ### Tune Rupture team
@@ -519,6 +594,71 @@ sources:
 | --- | --- |
 | Members | [Anna](/resonators/anna/) + [Sanhua](/resonators/sanhua/) + [Shorekeeper](/resonators/shorekeeper/) |
 
+|  | [长风ei](https://www.bilibili.com/video/BV12KSKzTEym/) |
+| --- | --- |
+| Tip | In 4.0 Suoming gains the most from her, then Aemeath; the creator finds Camellya's rotation too long to suit her. |
+
+### Tune Concord team
+
+|  | 长风ei |
+| --- | --- |
+| Members | [Suoming](/resonators/suoming/) + [Anna](/resonators/anna/) + [Shorekeeper](/resonators/shorekeeper/) |
+| Reason | With everyone at 0+1, swapping Sanhua for Anna brings the quick-swap rotation to 96.3k DPS, which the creator calls third-generation main DPS level; no one gains more from her than Suoming. |
+| Tip | Mornye also works in a Tune Concord team: she cannot trigger Tune Concord damage, but her other buffs all apply. |
+
+### Tune Rupture team
+
+|  | 长风ei |
+| --- | --- |
+| Members | [Aemeath](/resonators/aemeath/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
+| Reason | With Aemeath and Mornye at 0+1, the creator puts the team at about 3,000 more DPS (3.16%) with a 0+1 Anna than with Lynae, but only about 400 more (0.48%) with a 0+0 one, since Lynae can then take the standard 5-star pistols for 10% more ATK. |
+| Reason | At low Chains the creator sees her as an even swap for Lynae; only at high Chains, with 40% more DMG Bonus from the nodes, does she pull clearly ahead. |
+
+### Tune Strain team
+
+|  | 长风ei |
+| --- | --- |
+| Members | [Luuk Herssen](/resonators/luuk-herssen/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
+| Note | 长风ei calls this a lesser option for a Tune Strain team |
+
+### Tune Rupture team
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1ofSFziEKP/) |
+| --- | --- |
+| Members | [Aemeath](/resonators/aemeath/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
+| Rotation | Mornye opens: three Basic Attacks, hold for the Heavy Attack once the gauge is full, Liberation as the gauge turns from red to purple, three mid-air Basic Attacks, Skill and Heavy Attack when her left hand goes up, then Echo. |
+| Rotation | Anna by Intro: Skill, then swap at once to Aemeath for two Basic Attacks and, on the backstep with the sword raised, E to transform; return to Anna for the lit Skill, mashing Liberation during its animation. |
+| Rotation | Anna, as Liberation ends: Skill and Echo together, Basic Attacks until the counter above her gauge disappears, then mash E for the finisher. |
+| Rotation | Aemeath by Intro: Echo, two Basic Attacks, Tune Break once the sweep hits, first Liberation, Skill, Basic Attacks until the Skill lights up again, Skill, Heavy Attack, and the second Liberation only after its damage number appears, so that no damage is lost. |
+| Rotation | Before leaving, Aemeath uses E to become the mech, two Basic Attacks, and E again on the backward flight; then swap to Mornye to start the loop. |
+| Rotation | Later loops: Mornye returns by Intro with Liberation first, then three Basic Attacks, Skill, Heavy Attack and Echo; the others repeat the opening loop. Mash the swap to Aemeath while Anna's finisher plays. |
+| Reason | The creator says this team still performs at the level of version 3.0, and recommends practising Anna's quick swaps in it, since they carry over to Tune Concord teams. |
+| Tip | Energy Regen: at least 115% on Aemeath, with more room for error at 120%, and a firm 260% on Mornye. |
+| Reason | The early swap works because, the creator says, Anna's Skill refills her gauge whether or not it hits. |
+| Tip | Once Anna has cast Liberation in her enhanced state, do not swap until her sequence ends: swapping drops her 40% Basic Attack DMG Bonus. |
+
+### Tune Rupture team
+
+|  | [小小莎呀-](https://www.bilibili.com/video/BV16VUrzsEeA/) |
+| --- | --- |
+| Members | [Aemeath](/resonators/aemeath/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
+
+### Tune Concord team
+
+|  | 小小莎呀- |
+| --- | --- |
+| Members | [Suoming](/resonators/suoming/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
+| Reason | With Suoming as the main DPS, the creator puts the team at the top level of the Mengzhou versions. |
+| Reason | In the creator's Tower of Adversity test, this team with everyone at 0+1 finished in 59 s in total. |
+
+### Tune Rupture team
+
+|  | [白衣问道](https://www.bilibili.com/video/BV1dAU6zVEKD/) |
+| --- | --- |
+| Members | [Aemeath](/resonators/aemeath/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
+| Reason | Her long sequence leaves the main DPS only 10 to 12 s and little room for error; Aemeath copes because a quick player needs only 8 s for her burst. |
+| Reason | In Tune Rupture mode the creator estimates a fully built Anna's own damage per rotation at about 410,000 at 0+0 and about 500,000 with the signature weapon. |
+
 ## Skills and play
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1AoSKzAEFU/) |
@@ -564,3 +704,23 @@ sources:
 | --- | --- |
 | Tip | Easier main DPS input: hold Basic Attack through three enhanced stages, release during the third, and press once on the white flash for Finale. |
 | Tip | Unlock both Inherent Skills first, then raise Forte Circuit > Resonance Liberation > Normal Attack > Resonance Skill > Intro Skill, whichever way she is played. |
+
+|  | [长风ei](https://www.bilibili.com/video/BV12KSKzTEym/) |
+| --- | --- |
+| Reason | The creator rates her handling T0, level with Lynae: few inputs, no worry about interruption, and a 7.2 s rotation against 6.6 s. |
+| Tip | Sequence: Intro, E, R, Enhanced E, Echo, then E into Basic Attack stages 2 to 4, Enhanced E and Outro. |
+| Reason | E goes before the Basic Attacks because stages 1 and 2 are easily interrupted: after E she starts from stage 2, and E's brief time stop covers it. |
+| Tip | Stages 3 and 4 can miss enemies high in the air, which slows her rotation; the creator sees this seldom. |
+| Tip | As a support, follow stage 3 with stage 4 at once: after a pause it becomes Finale, and the 40% DMG Bonus for the main DPS turns into a bonus for her own second Enhanced E. |
+| Tip | Unlock both Inherent Skills first, then raise the Forte Circuit, next Basic Attack and Liberation, and Resonance Skill and Intro Skill last. |
+
+|  | [小小莎呀-](https://www.bilibili.com/video/BV16VUrzsEeA/) |
+| --- | --- |
+| Tip | Sequence: Intro, Liberation at once for 40 Bloodthirst, fill the gauge with Basic Attacks and Skill, Enhanced Skill into her second form, then finish its attacks and leave by Outro within 8 s of the fourth Basic Attack consuming the Bloodthirst. |
+
+|  | [白衣问道](https://www.bilibili.com/video/BV1dAU6zVEKD/) |
+| --- | --- |
+| Reason | She leaves almost no room for quick swaps: the creator says you cannot swap out during her transforming Skill, which has no time stop and can be interrupted. |
+| Reason | Everything but the final Enhanced E can be interrupted, so without Resonance Chain 1 she is under some pressure in hard fights unless played well; the creator likens her difficulty to Lucilla's. |
+| Tip | Sequence: Intro, E, R, E, E, hold Basic Attack, then E and Echo before leaving. |
+| Tip | Skill priority: Forte Circuit > Resonance Liberation > Basic Attack; unlock all the side nodes and leave the other skills. |
