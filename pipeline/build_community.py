@@ -66,7 +66,7 @@ T = {
     'en': dict(
         section='Community guides', resonators='Resonators', topics='Topics', sources='Sources',
         creator='Creator', video='Guide', published='Published', server='Server', version='Version', subject='Subject',
-        cn='CN server', cn_creator='CN creator test server', sep=', ', or_=' or ', paren='{a} ({b})',
+        cn='CN server', cn_creator='CN creator test server', unconfirmed='Server unconfirmed', sep=', ', or_=' or ', paren='{a} ({b})',
         idx_desc='Wuthering Waves player guides: {tier}advice on {n} Resonator{s} from {v} guide{vs} on {platforms}.',
         idx_tier='a tier list and ',
         idx_caveat='Every rating and recommendation is a named creator\'s, for the game version and server the creator played, not game data.',
@@ -86,7 +86,7 @@ T = {
     'zh-tw': dict(
         section='社群攻略', resonators='共鳴者', topics='主題', sources='來源',
         creator='創作者', video='攻略', published='發布日期', server='伺服器', version='遊戲版本', subject='對象',
-        cn='國服', cn_creator='國服創作體驗服', sep='、', or_='或', paren='{a}（{b}）',
+        cn='國服', cn_creator='國服創作體驗服', unconfirmed='伺服器未確認', sep='、', or_='或', paren='{a}（{b}）',
         idx_desc='《鳴潮》玩家攻略：{platforms} 上 {v} 份攻略的{tier}對 {n} 名共鳴者的建議。',
         idx_tier='強度榜與',
         idx_caveat='每項評價與建議都是具名創作者對其所玩版本與伺服器的看法，不是遊戲資料。',
@@ -106,7 +106,7 @@ T = {
     'zh-cn': dict(
         section='社群攻略', resonators='共鸣者', topics='主题', sources='来源',
         creator='创作者', video='攻略', published='发布日期', server='服务器', version='游戏版本', subject='对象',
-        cn='国服', cn_creator='国服创作体验服', sep='、', or_='或', paren='{a}（{b}）',
+        cn='国服', cn_creator='国服创作体验服', unconfirmed='服务器未确认', sep='、', or_='或', paren='{a}（{b}）',
         idx_desc='《鸣潮》玩家攻略：{platforms} 上 {v} 份攻略的{tier}对 {n} 名共鸣者的建议。',
         idx_tier='强度榜与',
         idx_caveat='每项评价与建议都是具名创作者对其所玩版本与服务器的看法，不是游戏资料。',
@@ -126,7 +126,7 @@ T = {
     'ja': dict(
         section='コミュニティ攻略', resonators='共鳴者', topics='トピック', sources='出典',
         creator='投稿者', video='攻略（中国語）', published='投稿日', server='サーバー', version='ゲームバージョン', subject='対象',
-        cn='中国サーバー', cn_creator='中国版クリエイター体験サーバー', sep='、', or_='または', paren='{a}（{b}）',
+        cn='中国サーバー', cn_creator='中国版クリエイター体験サーバー', unconfirmed='収録サーバーの確認なし', sep='、', or_='または', paren='{a}（{b}）',
         idx_desc='『鳴潮』の攻略：{platforms}の攻略 {v} 件の{tier}共鳴者 {n} 人への助言。',
         idx_tier='ティア表と',
         idx_caveat='どの評価と推奨も、名前のある投稿者がプレイしたバージョンとサーバーでの見解であり、ゲームデータではない。',
@@ -146,7 +146,7 @@ T = {
     'ko': dict(
         section='커뮤니티 공략', resonators='공명자', topics='주제', sources='출처',
         creator='제작자', video='공략(중국어)', published='게시일', server='서버', version='게임 버전', subject='대상',
-        cn='중국 서버', cn_creator='중국 서버 크리에이터 체험 서버', sep=', ', or_=' 또는 ', paren='{a}({b})',
+        cn='중국 서버', cn_creator='중국 서버 크리에이터 체험 서버', unconfirmed='서버 미확인', sep=', ', or_=' 또는 ', paren='{a}({b})',
         idx_desc='명조 플레이어 공략: {platforms} 공략 {v}건의 {tier}공명자 {n}명에 대한 조언.',
         idx_tier='티어표와 ',
         idx_caveat='모든 평가와 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 내린 판단이며 게임 데이터가 아니다.',
@@ -431,8 +431,8 @@ def main():
     fill = fill_names(names)
 
     for x in sources.values():
-        if x.get('server') not in ('cn', 'cn_creator'):
-            die(f"{x['id']}: server is cn or cn_creator, not {x.get('server')!r}")
+        if x.get('server') not in ('cn', 'cn_creator', 'unconfirmed'):
+            die(f"{x['id']}: server must be cn, cn_creator or unconfirmed, not {x.get('server')!r}")
         if 'chartAt' in x and not (type(x['chartAt']) is type(x.get('seconds')) is int and 0 <= x['chartAt'] < x['seconds']):  # no booleans
             die(f"{x['id']}: chartAt {x['chartAt']!r} is not a whole second of the video (seconds: {x.get('seconds')!r})")
     validate(claims, sources, names, fill)
@@ -472,12 +472,13 @@ def main():
             ps = sorted({x['platform'] for x in srcs})
             return ' and '.join(ps) if lang == 'en' and len(ps) == 2 else t['sep'].join(ps)
 
-        def applies(srcs):
+        def applies(srcs, *, index=False):
             vs = sorted({s['version'] for s in srcs}, key=lambda v: tuple(map(int, v.split('.'))))
             dates = sorted(s['published'] for s in srcs)
             one, two = DATES[lang]
             return t['applies'].format(
-                versions=t['sep'].join(VERSION_WORD[lang].format(v=v) for v in vs),
+                versions=('Versions ' + ', '.join(vs) if index and lang == 'en' and len(vs) > 1
+                          else t['sep'].join(VERSION_WORD[lang].format(v=v) for v in vs)),
                 server=t['sep'].join(t[x] for x in sorted({s['server'] for s in srcs})),
                 n=len(srcs), s='' if len(srcs) == 1 else 's', platforms=platforms(srcs),
                 creators=t['sep'].join(dict.fromkeys(who(s) for s in srcs)),
@@ -671,7 +672,7 @@ def main():
         desc = t['idx_desc'].format(n=n, s='' if n == 1 else 's', v=len(srcs), vs='' if len(srcs) == 1 else 's', platforms=platforms(srcs),
                                     tier=t['idx_tier'] if tier_srcs else '')
         titles = [T[x]['section'] for x in LANGS] + INDEX_ALIASES
-        fm = front(t['section'], desc, applies(srcs), t['idx_caveat'], srcs, list(dict.fromkeys(titles)))
+        fm = front(t['section'], desc, applies(srcs, index=True), t['idx_caveat'], srcs, list(dict.fromkeys(titles)))
         write('index.md', fm, '\n'.join(body))
     # The sidebar lists the pages after the index (astro.config.mjs reads this file): the tier list, then the Resonators.
     sidebar = [x for x in guide_pages if x in TOPIC_PAGES] + [x for x in guide_pages if x not in TOPIC_PAGES]

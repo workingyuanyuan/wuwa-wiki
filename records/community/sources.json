@@ -1,5 +1,5 @@
 {
- "_about": "One record per guide of the community section (社群攻略): a Bilibili video. Fields: `id`; creator (the Bilibili channel), platform, title and address as published, publication date (UTC+8), reading date, the video's length in seconds (`seconds`, from the Bilibili view API; pipeline/build_community.py stops when a claim's `at` falls outside it), the game version the creator played (the version the guide is about, live or about to go live on the publication date, records/versions.json; the global and mainland China services update together), the server (`cn`: the mainland China server, where the creators play; `cn_creator`: the creator test server 创作体验服, for a guide published before its version's launch time or whose watermark names that server), and the subject: the slug of the Resonator the guide is about, or `tier-list`. A tier list also has `scale`, the creator's tiers best first, `conditions`, what the creator says the list weighs, and `caveat`, the qualifier the tier page carries while it shows one list, each in en, zh-tw, zh-cn, ja and ko. `chartAt`, optional, is the second at which the whole chart and its legend are on screen: the tier page links the list and its conditions there. No transcript, frame or picture is kept.",
+ "_about": "One record per guide of the community section (社群攻略): a Bilibili video. Fields: `id`; creator (the Bilibili channel), platform, title and address as published, publication date (UTC+8), reading date, the video's length in seconds (`seconds`, from the Bilibili view API; pipeline/build_community.py stops when a claim's `at` falls outside it), the game version the creator played (the version the guide is about, live or about to go live on the publication date, records/versions.json; the global and mainland China services update together), the server (`cn`: the mainland China server, where the creators play; `cn_creator`: the creator test server 创作体验服, for a guide published before its version's launch time or whose watermark names that server; `unconfirmed`: the recording server could not be verified), and the subject: the slug of the Resonator the guide is about, or `tier-list`. A tier list also has `scale`, the creator's tiers best first, `conditions`, what the creator says the list weighs, and `caveat`, the qualifier the tier page carries while it shows one list, each in en, zh-tw, zh-cn, ja and ko. `chartAt`, optional, is the second at which the whole chart and its legend are on screen: the tier page links the list and its conditions there. No transcript, frame or picture is kept.",
  "sources": [
   {
    "id": "jbsdd-tier-3.8",
@@ -1552,6 +1552,58 @@
    "seconds": 1866,
    "version": "4.0",
    "server": "cn_creator",
+   "subject": "anna"
+  },
+  {
+   "id": "changfeng-anna",
+   "creator": "长风ei",
+   "platform": "Bilibili",
+   "title": "【鸣潮】安娜-强度总结：普攻通用辅助？到底要不要抽？谁提升最大！",
+   "url": "https://www.bilibili.com/video/BV12KSKzTEym/",
+   "published": "2026-12-22",
+   "read": "2026-12-26",
+   "seconds": 484,
+   "version": "4.0",
+   "server": "cn_creator",
+   "subject": "anna"
+  },
+  {
+   "id": "mengxuan-anna-rotation",
+   "creator": "梦轩dada",
+   "platform": "Bilibili",
+   "title": "【鸣潮】安娜轮椅合轴教学！简单易懂轻松上手 提前备战恒谐手法！安娜/爱弥斯/莫宁",
+   "url": "https://www.bilibili.com/video/BV1ofSFziEKP/",
+   "published": "2026-12-22",
+   "read": "2026-12-26",
+   "seconds": 304,
+   "version": "4.0",
+   "server": "unconfirmed",
+   "subject": "anna"
+  },
+  {
+   "id": "xiaoxiaosha-anna",
+   "creator": "小小莎呀-",
+   "platform": "Bilibili",
+   "title": "【鸣潮】这才是真实0+1的安娜强度！别被骗了！安娜/爱弥斯/莫宁/露希尔！恒谐/震谐双模态怎么选！声骸/武器/队友怎么选！安娜攻略！",
+   "url": "https://www.bilibili.com/video/BV16VUrzsEeA/",
+   "published": "2026-12-22",
+   "read": "2026-12-26",
+   "seconds": 173,
+   "version": "4.0",
+   "server": "unconfirmed",
+   "subject": "anna"
+  },
+  {
+   "id": "baiyi-anna",
+   "creator": "白衣问道",
+   "platform": "Bilibili",
+   "title": "鸣潮【安娜】角色测评！数值高，机制新，性能普！推荐指数：4星（半）",
+   "url": "https://www.bilibili.com/video/BV1dAU6zVEKD/",
+   "published": "2026-12-22",
+   "read": "2026-12-26",
+   "seconds": 370,
+   "version": "4.0",
+   "server": "unconfirmed",
    "subject": "anna"
   }
  ]
