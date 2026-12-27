@@ -5,7 +5,7 @@ aliases:
   - "安娜攻略"
   - "アンナ攻略"
   - "안나 공략"
-appliesTo: "Version 4.0, CN server, CN creator test server; 11 guides by 叫我棉被, 卡特亚, 丸子, 梦轩dada, 棉花大哥哥, 北夏咯咯, 打游戏的老二, 长风ei, 小小莎呀-, 白衣问道 (Bilibili, published 2026-12-22; read 2026-12-24, 2026-12-25, 2026-12-26)"
+appliesTo: "Version 4.0, CN creator test server, Server unconfirmed; 11 guides by 叫我棉被, 卡特亚, 丸子, 梦轩dada, 棉花大哥哥, 北夏咯咯, 打游戏的老二, 长风ei, 小小莎呀-, 白衣问道 (Bilibili, published 2026-12-22; read 2026-12-24, 2026-12-25, 2026-12-26)"
 lastVerified: 2026-12-26
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
@@ -137,7 +137,7 @@ sources:
 
 | Advice ([长风ei](https://www.bilibili.com/video/BV12KSKzTEym/)) |
 | --- |
-| Anyone who plays Suoming as the main DPS should pull Anna, at 0+0 or 0+1. |
+| 长风ei considers Anna essential for Suoming as main DPS and recommends 0+0 or 0+1. |
 | For a Tune Rupture Aemeath without Lynae, pull Anna or get Lynae later; in play the two feel about the same. |
 | Settling on her as the final teammate for Aemeath may mean giving up a later Tune Concord main DPS. |
 | For other players, pulling her is mostly preparation for a Tune Concord main DPS. |
@@ -155,9 +155,10 @@ sources:
 
 | Advice ([白衣问道](https://www.bilibili.com/video/BV1dAU6zVEKD/)) |
 | --- |
+| 白衣问道 values Tune Concord because its damage ignores the defense levels that reduce damage against New Federation enemies in 4.0. |
 | The creator advises against pulling her for Aemeath: Anna has 16% more DMG Bonus, Lynae gives the whole team 40 more points of Tune Break Boost, and the two come out about even, while Lynae overlaps swaps better and resists interruption. |
 | The creator recommends her at 4 stars, calls the signature weapon optional and does not recommend her Resonance Chain. |
-| Tune Concord adds half a star: 4.0 gives enemies defense levels that lower damage, and Tune Concord DMG ignores them, which the creator thinks helps new players most. |
+| The creator adds half a star for Tune Concord and thinks it helps new players especially. |
 
 ## Weapons and Echoes
 
@@ -603,7 +604,7 @@ sources:
 |  | 长风ei |
 | --- | --- |
 | Members | [Suoming](/resonators/suoming/) + [Anna](/resonators/anna/) + [Shorekeeper](/resonators/shorekeeper/) |
-| Reason | With everyone at 0+1, swapping Sanhua for Anna brings the quick-swap rotation to 96.3k DPS, which the creator calls third-generation main DPS level; no one gains more from her than Suoming. |
+| Reason | Replacing 6+0 Sanhua with Anna puts all three at 0+1 and brings the quick-swap rotation to 96.3k DPS (4A2), which the creator calls third-generation main DPS level; no one gains more from her than Suoming. |
 | Tip | Mornye also works in a Tune Concord team: she cannot trigger Tune Concord damage, but her other buffs all apply. |
 
 ### Tune Rupture team
@@ -635,7 +636,7 @@ sources:
 | Reason | The creator says this team still performs at the level of version 3.0, and recommends practising Anna's quick swaps in it, since they carry over to Tune Concord teams. |
 | Tip | Energy Regen: at least 115% on Aemeath, with more room for error at 120%, and a firm 260% on Mornye. |
 | Reason | The early swap works because, the creator says, Anna's Skill refills her gauge whether or not it hits. |
-| Tip | Once Anna has cast Liberation in her enhanced state, do not swap until her sequence ends: swapping drops her 40% Basic Attack DMG Bonus. |
+| Tip | 梦轩dada recommends keeping Anna on field until her sequence ends after Liberation in her enhanced state. Swapping ends her 40% Basic Attack DMG Bonus. |
 
 ### Tune Rupture team
 
@@ -707,11 +708,11 @@ sources:
 
 |  | [长风ei](https://www.bilibili.com/video/BV12KSKzTEym/) |
 | --- | --- |
-| Reason | The creator rates her handling T0, level with Lynae: few inputs, no worry about interruption, and a 7.2 s rotation against 6.6 s. |
+| Reason | 长风ei rates her handling T0 alongside Lynae. She needs few inputs, and the creator sees little risk of interruption during startup, which takes 7.2 s versus 6.6 s for Lynae. |
 | Tip | Sequence: Intro, E, R, Enhanced E, Echo, then E into Basic Attack stages 2 to 4, Enhanced E and Outro. |
 | Reason | E goes before the Basic Attacks because stages 1 and 2 are easily interrupted: after E she starts from stage 2, and E's brief time stop covers it. |
 | Tip | Stages 3 and 4 can miss enemies high in the air, which slows her rotation; the creator sees this seldom. |
-| Tip | As a support, follow stage 3 with stage 4 at once: after a pause it becomes Finale, and the 40% DMG Bonus for the main DPS turns into a bonus for her own second Enhanced E. |
+| Tip | For support, 长风ei recommends following Basic Attack 3 immediately with 4 to spend Bloodthirst. The first Outro within 8 s then buffs the incoming Resonator. Pausing after 3 and pressing attack at the right time instead triggers Finale, saving the stacks for Voracity: Eclipse. |
 | Tip | Unlock both Inherent Skills first, then raise the Forte Circuit, next Basic Attack and Liberation, and Resonance Skill and Intro Skill last. |
 
 |  | [小小莎呀-](https://www.bilibili.com/video/BV16VUrzsEeA/) |
