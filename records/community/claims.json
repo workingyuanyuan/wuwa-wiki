@@ -87377,6 +87377,1237 @@
     "ja": "スキルの優先度：共鳴回路 > 共鳴解放 > 通常攻撃。ほかのスキルは上げなくてよく、枝のノードはすべて解放する。",
     "ko": "스킬 우선순위: 공명 회로 > 공명 해방 > 일반 공격. 다른 스킬은 올리지 않아도 되고 가지 노드는 모두 해금한다."
    }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "pull",
+   "at": 782,
+   "text": {
+    "en": "{chain:1} is mainly a functional node: the creator finds it a great help for a stable sequence, and as main DPS she is no longer interrupted while waiting for the flash after the third enhanced Basic Attack.",
+    "zh-tw": "{chain:1}主要是功能鏈：創作者認為它大幅提升流程穩定性，打主C時等強化普攻第三段後的閃光也不會被打斷。",
+    "zh-cn": "{chain:1}主要是功能链：创作者认为它大幅提升流程稳定性，打主C时等强化普攻第三段后的闪光也不会被打断。",
+    "ja": "{chain:1}は主に機能面の強化。投稿者は一連の動作の安定性が大きく上がるとし、メインアタッカーとして強化通常攻撃3段目の後、武器が光るのを待つ間も中断されなくなるという。",
+    "ko": "{chain:1}은 주로 기능성 노드다. 제작자는 조작 흐름의 안정성이 크게 오른다고 보며, 메인 딜러로 쓸 때 강화 일반 공격 3단 뒤의 번쩍임을 기다리는 동안에도 끊기지 않는다고 한다."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "pull",
+   "at": 842,
+   "text": {
+    "en": "The creator calls {chain:2} a very good choice, whether to strengthen a Tune Rupture team or to use her as a general support.",
+    "zh-tw": "無論補強震諧體系還是當通用拐，創作者都認為{chain:2}是非常不錯的選擇。",
+    "zh-cn": "无论补强震谐体系还是当通用拐，创作者都认为{chain:2}是非常不错的选择。",
+    "ja": "震撃協和編成の強化にも汎用サポートとしての起用にも、投稿者は{chain:2}をとても良い選択とする。",
+    "ko": "조화 파동 파티를 강화하든 범용 서포터로 쓰든, 제작자는 {chain:2}를 아주 좋은 선택으로 본다."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "pull",
+   "at": 950,
+   "text": {
+    "en": "The creator considers her worth pulling both as a main DPS and as a sub-DPS.",
+    "zh-tw": "創作者認為，無論當主C還是副C，她都值得抽取。",
+    "zh-cn": "创作者认为，无论当主C还是副C，她都值得抽取。",
+    "ja": "投稿者は、メインアタッカーとしてもサブアタッカーとしても引く価値があるとする。",
+    "ko": "제작자는 메인 딜러로든 서브 딜러로든 뽑을 가치가 있다고 본다."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "gain",
+   "at": 840,
+   "item": {
+    "chain": 2
+   },
+   "value": {
+    "en": "{res:爱弥斯}'s second Liberation went from 606,617 to 677,775",
+    "zh-tw": "{res:爱弥斯}的二段大從 606617 變成 677775",
+    "zh-cn": "{res:爱弥斯}的二段大从 606617 变成 677775",
+    "ja": "{res:爱弥斯}の2段目の共鳴解放が606,617から677,775に",
+    "ko": "{res:爱弥斯}의 2단 공명 해방이 606,617에서 677,775로"
+   },
+   "cond": {
+    "en": "Tune Rupture mode; {res:安娜} without Resonance Chain against {chain:2}, one hit on screen",
+    "zh-tw": "震諧模態；0 鏈{res:安娜}與{chain:2}對比，畫面上的單次傷害",
+    "zh-cn": "震谐模态；0 链{res:安娜}与{chain:2}对比，画面上的单次伤害",
+    "ja": "震撃協和のモダリティ。0凸の{res:安娜}と{chain:2}の比較、画面上の一撃",
+    "ko": "조화 파동 모드. 공명 체인 없는 {res:安娜}와 {chain:2} 비교, 화면상의 한 타"
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "gain",
+   "at": 872,
+   "item": {
+    "chain": 3
+   },
+   "value": {
+    "en": "Her Enhanced E went from 128,677 to 249,249",
+    "zh-tw": "強化 E 從 128677 變成 249249",
+    "zh-cn": "强化 E 从 128677 变成 249249",
+    "ja": "強化Eが128,677から249,249に",
+    "ko": "강화 E가 128,677에서 249,249로"
+   },
+   "cond": {
+    "en": "Main DPS play; without Resonance Chain against {chain:3}, one hit on screen",
+    "zh-tw": "主C玩法；0 鏈與{chain:3}對比，畫面上的單次傷害",
+    "zh-cn": "主C玩法；0 链与{chain:3}对比，画面上的单次伤害",
+    "ja": "メインアタッカーの操作。0凸と{chain:3}の比較、画面上の一撃",
+    "ko": "메인 딜러 조작. 공명 체인 없음과 {chain:3} 비교, 화면상의 한 타"
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "gain",
+   "at": 886,
+   "item": {
+    "chain": 5
+   },
+   "value": {
+    "en": "Her Liberation went from 102,216 to 163,936",
+    "zh-tw": "她的大招從 102216 變成 163936",
+    "zh-cn": "她的大招从 102216 变成 163936",
+    "ja": "自身の共鳴解放が102,216から163,936に",
+    "ko": "본인의 공명 해방이 102,216에서 163,936으로"
+   },
+   "cond": {
+    "en": "Main DPS play; without Resonance Chain against {chain:5}, one hit on screen",
+    "zh-tw": "主C玩法；0 鏈與{chain:5}對比，畫面上的單次傷害",
+    "zh-cn": "主C玩法；0 链与{chain:5}对比，画面上的单次伤害",
+    "ja": "メインアタッカーの操作。0凸と{chain:5}の比較、画面上の一撃",
+    "ko": "메인 딜러 조작. 공명 체인 없음과 {chain:5} 비교, 화면상의 한 타"
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "gain",
+   "at": 905,
+   "item": {
+    "chain": 6
+   },
+   "value": {
+    "en": "{res:爱弥斯}'s second Liberation went from 606,617 to 766,956",
+    "zh-tw": "{res:爱弥斯}的二段大從 606617 變成 766956",
+    "zh-cn": "{res:爱弥斯}的二段大从 606617 变成 766956",
+    "ja": "{res:爱弥斯}の2段目の共鳴解放が606,617から766,956に",
+    "ko": "{res:爱弥斯}의 2단 공명 해방이 606,617에서 766,956으로"
+   },
+   "cond": {
+    "en": "{res:安娜} without Resonance Chain against {chain:6}, one hit on screen",
+    "zh-tw": "0 鏈{res:安娜}與{chain:6}對比，畫面上的單次傷害",
+    "zh-cn": "0 链{res:安娜}与{chain:6}对比，画面上的单次伤害",
+    "ja": "0凸の{res:安娜}と{chain:6}の比較、画面上の一撃",
+    "ko": "공명 체인 없는 {res:安娜}와 {chain:6} 비교, 화면상의 한 타"
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "build",
+   "at": 659,
+   "weapons": [
+    "魇欲",
+    "掣傀之手",
+    "琼枝冰绡",
+    "漪澜浮录",
+    "清音"
+   ],
+   "sonatas": [
+    "血棘权欲之路"
+   ],
+   "echoes": [
+    "波莱莫斯"
+   ],
+   "stats": {
+    "en": "4-COST Crit. DMG; 3-COST one Fusion DMG Bonus and one ATK; 1-COST ATK ×2 (4-3-3-1-1)",
+    "zh-tw": "4C 暴擊傷害；3C 一熱熔傷害加成一攻擊；1C 攻擊 ×2（43311）",
+    "zh-cn": "4C 暴击伤害；3C 一热熔伤害加成一攻击；1C 攻击 ×2（43311）",
+    "ja": "4COST クリティカルダメージ；3COST 焦熱ダメージアップと攻撃力を1つずつ；1COST 攻撃力 ×2（43311）",
+    "ko": "4COST 크리티컬 피해; 3COST 용융 피해 보너스 1개와 공격력 1개; 1COST 공격력 ×2(43311)"
+   },
+   "subs": {
+    "en": "Crit. Rate / Crit. DMG > ATK% > Basic Attack DMG Bonus > Energy Regen > flat ATK; 125% Energy Regen",
+    "zh-tw": "暴擊/暴擊傷害 > 百分比攻擊 > 普攻傷害加成 > 共鳴效率 > 固定攻擊；共鳴效率 125%",
+    "zh-cn": "暴击/暴击伤害 > 百分比攻击 > 普攻伤害加成 > 共鸣效率 > 固定攻击；共鸣效率 125%",
+    "ja": "クリティカル／クリティカルダメージ > 攻撃力% > 通常攻撃ダメージアップ > 共鳴効率 > 固定攻撃力。共鳴効率は125%",
+    "ko": "크리티컬/크리티컬 피해 > 공격력% > 일반 공격 피해 보너스 > 공명 효율 > 고정 공격력. 공명 효율 125%"
+   },
+   "note": {
+    "en": "Tune Concord mode, the creator's usual pick for a sub-DPS {res:安娜}",
+    "zh-tw": "恆諧模態，創作者對副C{res:安娜}的優先選擇",
+    "zh-cn": "恒谐模态，创作者对副C{res:安娜}的优先选择",
+    "ja": "恒定協和のモダリティ。サブアタッカーの{res:安娜}で投稿者が優先する選択",
+    "ko": "조화 유지 모드. 서브 딜러 {res:安娜}에게 제작자가 우선하는 선택"
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "build",
+   "at": 701,
+   "weapons": [
+    "魇欲",
+    "掣傀之手",
+    "琼枝冰绡",
+    "漪澜浮录",
+    "清音"
+   ],
+   "sonatas": [
+    "逆光跃彩之约"
+   ],
+   "echoes": [
+    "海维夏"
+   ],
+   "note": {
+    "en": "Tune Rupture mode, only when supporting {res:爱弥斯}",
+    "zh-tw": "震諧模態，只在輔助{res:爱弥斯}時",
+    "zh-cn": "震谐模态，只在辅助{res:爱弥斯}时",
+    "ja": "震撃協和のモダリティ。{res:爱弥斯}を支援する時だけ",
+    "ko": "조화 파동 모드. {res:爱弥斯}를 지원할 때만"
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "reason",
+   "at": 663,
+   "topic": "gear",
+   "text": {
+    "en": "In Tune Concord mode the creator prefers {sonata:血棘权欲之路} to {sonata:轻云出月}: with its 4-COST main Echo it gives the main DPS 50% ATK in all.",
+    "zh-tw": "恆諧模態下，創作者認為{sonata:血棘权欲之路}優於{sonata:轻云出月}：加上 4C 首位聲骸，一共給主C 50% 攻擊。",
+    "zh-cn": "恒谐模态下，创作者认为{sonata:血棘权欲之路}优于{sonata:轻云出月}：加上 4C 首位声骸，一共给主C 50% 攻击。",
+    "ja": "恒定協和のモダリティでは、投稿者は{sonata:轻云出月}より{sonata:血棘权欲之路}を勧める。4COSTのメイン音骸と合わせ、メインアタッカーの攻撃力を計50%上げるためである。",
+    "ko": "조화 유지 모드에서 제작자는 {sonata:轻云出月}보다 {sonata:血棘权欲之路}를 권한다. 4COST 메인 에코와 합쳐 메인 딜러의 공격력을 총 50% 올려 주기 때문이다."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "tip",
+   "at": 710,
+   "topic": "gear",
+   "text": {
+    "en": "If she stays in Tune Rupture mode for a main DPS outside Tune Rupture, use {sonata:轻云出月}.",
+    "zh-tw": "震諧模態下拐非震諧的常規主C時，選{sonata:轻云出月}。",
+    "zh-cn": "震谐模态下拐非震谐的常规主C时，选{sonata:轻云出月}。",
+    "ja": "震撃協和のモダリティのまま震撃協和以外のメインアタッカーを支援するなら、{sonata:轻云出月}を選ぶ。",
+    "ko": "조화 파동 모드로 조화 파동이 아닌 메인 딜러를 지원할 때는 {sonata:轻云出月}를 고른다."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "tip",
+   "at": 717,
+   "topic": "gear",
+   "text": {
+    "en": "As main DPS: {sonata:长路启航之星} (4-3-3-1-1), which needs Tune Rupture mode; {sonata:熔山裂谷} is an option for players who have not opened the Startorch Academy map.",
+    "zh-tw": "主C玩法：帶{sonata:长路启航之星}（43311），需要震諧模態；還沒開到星炬學院地圖的玩家可以選{sonata:熔山裂谷}。",
+    "zh-cn": "主C玩法：带{sonata:长路启航之星}（43311），需要震谐模态；还没开到星炬学院地图的玩家可以选{sonata:熔山裂谷}。",
+    "ja": "メインアタッカーなら{sonata:长路启航之星}（43311）。震撃協和のモダリティが必要。スタートーチ学園のマップが未開放なら{sonata:熔山裂谷}でもよい。",
+    "ko": "메인 딜러라면 {sonata:长路启航之星}(43311). 조화 파동 모드가 필요하다. 스타토치 아카데미 지도를 열지 못했다면 {sonata:熔山裂谷}도 된다."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "reason",
+   "at": 743,
+   "topic": "gear",
+   "text": {
+    "en": "The creator rates the signature weapon as strong for both roles: more damage of her own, and 24% more DMG for the team in every rotation.",
+    "zh-tw": "創作者認為專武輸出輔助兩不誤：既提升個人輸出，又能每輪給隊友 24% 傷害提升。",
+    "zh-cn": "创作者认为专武输出辅助两不误：既提升个人输出，又能每轮给队友 24% 伤害提升。",
+    "ja": "投稿者はモチーフ武器を火力と支援の両立と評価する。自身のダメージを伸ばし、毎ローテ味方のダメージも24%上げる。",
+    "ko": "제작자는 전용 무기가 화력과 지원을 모두 잡는다고 본다. 본인 피해를 올리고 매 순환 파티원의 피해도 24% 올린다."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "team",
+   "at": 575,
+   "key": "rupture",
+   "label": {
+    "en": "Tune Rupture team",
+    "zh-tw": "震諧隊",
+    "zh-cn": "震谐队",
+    "ja": "震撃協和編成",
+    "ko": "조화 파동 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "team",
+   "at": 583,
+   "key": "fusion",
+   "label": {
+    "en": "Triple Fusion team",
+    "zh-tw": "三火隊",
+    "zh-cn": "三火队",
+    "ja": "焦熱3人編成",
+    "ko": "용융 3인 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "露帕"
+    ]
+   ]
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "reason",
+   "at": 587,
+   "topic": "team:fusion",
+   "text": {
+    "en": "With no healer slot, the creator says this team asks more of the player.",
+    "zh-tw": "這隊沒有奶位，創作者認為對技術要求較高。",
+    "zh-cn": "这队没有奶位，创作者认为对技术要求较高。",
+    "ja": "回復役がいないため、投稿者はプレイヤーの腕がより求められるとする。",
+    "ko": "힐러 자리가 없어 제작자는 플레이어의 실력이 더 필요하다고 한다."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "team",
+   "at": 600,
+   "key": "basic",
+   "label": {
+    "en": "Basic Attack team (Tune Concord mode)",
+    "zh-tw": "普攻隊（恆諧模態）",
+    "zh-cn": "普攻队（恒谐模态）",
+    "ja": "通常攻撃編成（恒定協和のモダリティ）",
+    "ko": "일반 공격 파티(조화 유지 모드)"
+   },
+   "members": [
+    [
+     "锁暝",
+     "陆·赫斯",
+     "椿"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "守岸人"
+    ]
+   ]
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "reason",
+   "at": 594,
+   "topic": "team:basic",
+   "text": {
+    "en": "In Tune Concord mode her Outro raises Basic Attack DMG, so the creator uses her as a general second slot for Basic Attack main DPS and finds all three perform very well.",
+    "zh-tw": "恆諧模態的延奏提供普攻加深，創作者把她當普攻主C的通用二號位，認為這三位搭配表現都很優異。",
+    "zh-cn": "恒谐模态的延奏提供普攻加深，创作者把她当普攻主C的通用二号位，认为这三位搭配表现都很优异。",
+    "ja": "恒定協和のモダリティの終奏は通常攻撃ダメージを高めるため、投稿者は通常攻撃メインアタッカーの汎用2枠目として使い、3人とも優秀だとする。",
+    "ko": "조화 유지 모드의 반주가 일반 공격 피해를 높이므로, 제작자는 일반 공격 메인 딜러의 범용 2번 자리로 쓰며 세 명 모두 성능이 뛰어나다고 한다."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "team",
+   "at": 621,
+   "key": "solo",
+   "label": {
+    "en": "{res:安娜} as main DPS",
+    "zh-tw": "{res:安娜}主C隊",
+    "zh-cn": "{res:安娜}主C队",
+    "ja": "{res:安娜}メインアタッカー編成",
+    "ko": "{res:安娜} 메인 딜러 파티"
+   },
+   "members": [
+    [
+     "安娜"
+    ],
+    [
+     "琳奈"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "reason",
+   "at": 624,
+   "topic": "team:solo",
+   "text": {
+    "en": "Her own Tune Rupture mode lets these three form a small Tune Rupture team.",
+    "zh-tw": "她本身有震諧模態，剛好能和兩人組成小震諧隊。",
+    "zh-cn": "她本身有震谐模态，刚好能和两人组成小震谐队。",
+    "ja": "自身に震撃協和のモダリティがあり、2人と小さな震撃協和編成を組める。",
+    "ko": "본인에게 조화 파동 모드가 있어 두 사람과 작은 조화 파동 파티를 이룬다."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "team",
+   "at": 629,
+   "key": "budget",
+   "label": {
+    "en": "Budget main DPS team",
+    "zh-tw": "低配主C隊",
+    "zh-cn": "低配主C队",
+    "ja": "低コストのメインアタッカー編成",
+    "ko": "저비용 메인 딜러 파티"
+   },
+   "members": [
+    [
+     "安娜"
+    ],
+    [
+     "散华"
+    ],
+    [
+     "维里奈"
+    ]
+   ]
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "reason",
+   "at": 634,
+   "topic": "team:budget",
+   "text": {
+    "en": "Most of her damage is Basic Attack DMG, which suits {res:散华}.",
+    "zh-tw": "她的傷害大頭是普攻傷害，很適合搭配{res:散华}。",
+    "zh-cn": "她的伤害大头是普攻伤害，很适合搭配{res:散华}。",
+    "ja": "ダメージの大半が通常攻撃ダメージで、{res:散华}と相性が良い。",
+    "ko": "피해 대부분이 일반 공격 피해라 {res:散华}와 잘 맞는다."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "reason",
+   "at": 61,
+   "topic": "team:budget",
+   "text": {
+    "en": "The creator finds this very low-cost pairing with {res:散华} comfortable for beginners making their early progress.",
+    "zh-tw": "創作者認為搭配{res:散华}的超低金隊伍，讓萌新開荒體驗很舒適。",
+    "zh-cn": "创作者认为搭配{res:散华}的超低金队伍，让萌新开荒体验很舒适。",
+    "ja": "{res:散华}と組むこの低コスト編成なら、初心者の序盤攻略も快適だと投稿者は言う。",
+    "ko": "{res:散华}와 짝지은 이 저비용 파티는 초보자가 초반을 진행하기에 편하다고 제작자는 말한다."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "tip",
+   "at": 556,
+   "topic": "teams",
+   "text": {
+    "en": "In Tune Rupture mode she can pair with {res:莫宁}, and the creator finds the duo does well with any main DPS.",
+    "zh-tw": "震諧模態下她可以和{res:莫宁}搭檔，創作者認為配任意主C表現都不錯。",
+    "zh-cn": "震谐模态下她可以和{res:莫宁}搭档，创作者认为配任意主C表现都不错。",
+    "ja": "震撃協和のモダリティでは{res:莫宁}と組める。投稿者は、この2人ならどのメインアタッカーとでも良い働きをするとする。",
+    "ko": "조화 파동 모드에서는 {res:莫宁}와 짝을 이룰 수 있고, 제작자는 이 둘이면 어떤 메인 딜러와도 괜찮다고 한다."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "tip",
+   "at": 130,
+   "topic": "play",
+   "text": {
+    "en": "Sub-DPS sequence: Intro → E → R → E → E → AAAA → E, then swap out once Concerto Energy is full.",
+    "zh-tw": "副C流程：變奏入場→E→R→E→E→AAAA→E，協奏攢滿後切人。",
+    "zh-cn": "副C流程：变奏入场→E→R→E→E→AAAA→E，协奏攒满后切人。",
+    "ja": "サブアタッカーの手順：変奏→E→R→E→E→AAAA→E、協奏エネルギーが満ちたら交代。",
+    "ko": "서브 딜러 순서: 변주→E→R→E→E→AAAA→E, 협주 에너지가 차면 교체."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "tip",
+   "at": 260,
+   "topic": "play",
+   "text": {
+    "en": "Cast Liberation early: with her first Inherent Skill unlocked, its buff still applies if she transforms within 8 s, and it starts recharging sooner, so she needs less Energy Regen.",
+    "zh-tw": "大招放在流程前段：點亮固有 1 後，變身前放、8 秒內變身仍能吃到增益，還能早點攢下一個大招，對共鳴效率的要求也寬鬆一些。",
+    "zh-cn": "大招放在流程前段：点亮固有 1 后，变身前放、8 秒内变身仍能吃到增益，还能早点攒下一个大招，对共鸣效率的要求也宽松一些。",
+    "ja": "共鳴解放は手順の前半で使う。1つ目の固有スキルを解放していれば、変身前に使っても8秒以内の変身でバフが乗り、早く次がたまり始め、必要な共鳴効率も緩くなる。",
+    "ko": "공명 해방은 순서 앞쪽에서 쓴다. 첫 번째 고유 스킬을 해금했다면 변신 전에 써도 8초 안에 변신할 때 버프가 적용되고, 다음 해방이 더 일찍 차기 시작해 공명 효율 요구도 낮아진다."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "tip",
+   "at": 160,
+   "topic": "play",
+   "text": {
+    "en": "Main DPS play is mostly the same: press Basic Attack on the weapon flash after the third enhanced Basic Attack, so that Bloodthirst is kept for the final Enhanced E.",
+    "zh-tw": "主C玩法大多與副C相同：強化普攻第三段後看到武器閃光時點按普攻，把嗜血留給最後的強化 E。",
+    "zh-cn": "主C玩法大多与副C相同：强化普攻第三段后看到武器闪光时点按普攻，把嗜血留给最后的强化 E。",
+    "ja": "メインアタッカーの操作も大半は同じ。強化通常攻撃3段目の後、武器が光ったら通常攻撃を押し、渇血を最後の強化Eに残す。",
+    "ko": "메인 딜러 조작도 대부분 같다. 강화 일반 공격 3단 뒤 무기가 번쩍일 때 일반 공격을 눌러 피의 탐닉을 마지막 강화 E에 남긴다."
+   }
+  },
+  {
+   "source": "sillymu-anna",
+   "kind": "tip",
+   "at": 733,
+   "topic": "play",
+   "text": {
+    "en": "Skill priority: both Inherent Skills first, then Forte Circuit > Resonance Liberation = Basic Attack > Resonance Skill > Intro Skill.",
+    "zh-tw": "技能加點：先點兩個固有技能，再依共鳴迴路 > 共鳴解放 = 常態攻擊 > 共鳴技能 > 變奏技能。",
+    "zh-cn": "技能加点：先点两个固有技能，再依共鸣回路 > 共鸣解放 = 常态攻击 > 共鸣技能 > 变奏技能。",
+    "ja": "スキルの優先度：まず固有スキル2つ、次に共鳴回路 > 共鳴解放 = 通常攻撃 > 共鳴スキル > 変奏スキル。",
+    "ko": "스킬 우선순위: 고유 스킬 2개 먼저, 이어서 공명 회로 > 공명 해방 = 일반 공격 > 공명 스킬 > 변주 스킬."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "pull",
+   "at": 11,
+   "text": {
+    "en": "On cost and value, the creator advises {res:安娜} only for players preparing for a future Tune Concord main DPS, starting with a copy of her alone.",
+    "zh-tw": "從成本和性價比出發，創作者只建議準備玩未來恆諧主C的玩家抽，先拿{res:安娜}本體起步。",
+    "zh-cn": "从成本和性价比出发，创作者只建议准备玩未来恒谐主C的玩家抽，先拿{res:安娜}本体起步。",
+    "ja": "コストと費用対効果から、投稿者は今後の恒定協和メインアタッカーを使う予定の人にだけ勧め、まず{res:安娜}本体のみで始めるとする。",
+    "ko": "비용과 효율을 따져 제작자는 앞으로 나올 조화 유지 메인 딜러를 준비하는 사람에게만 권하며, {res:安娜} 본체로 시작하라고 한다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "pull",
+   "at": 14,
+   "text": {
+    "en": "Big spenders devoted to {res:爱弥斯} can consider her too, though the creator calls the gain small.",
+    "zh-tw": "不差錢的{res:爱弥斯}廚也可以考慮，但創作者認為補強不多。",
+    "zh-cn": "不差钱的{res:爱弥斯}厨也可以考虑，但创作者认为补强不多。",
+    "ja": "課金を惜しまない{res:爱弥斯}ファンなら検討してもよいが、投稿者は強化幅は小さいとする。",
+    "ko": "과금에 여유가 있는 {res:爱弥斯} 팬이라면 고려할 만하지만, 제작자는 강화 폭이 크지 않다고 한다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "pull",
+   "at": 329,
+   "text": {
+    "en": "She can fill an empty second slot in a pinch; otherwise the creator advises players with complete teams against one more general support.",
+    "zh-tw": "配隊缺二號位時可以拿她救急；除此之外，創作者不建議已有完整配隊的玩家再拿一個通拐。",
+    "zh-cn": "配队缺二号位时可以拿她救急；除此之外，创作者不建议已有完整配队的玩家再拿一个通拐。",
+    "ja": "2枠目が足りない時の応急策にはなる。それ以外では、編成がそろっている人が汎用サポートをもう1人取ることは勧めない。",
+    "ko": "2번 자리가 비었을 때 급한 대로 쓸 수 있다. 그 밖에는 파티가 갖춰진 플레이어가 범용 서포터를 하나 더 뽑는 것을 권하지 않는다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "pull",
+   "at": 335,
+   "text": {
+    "en": "Order: {res:安娜} first, then her weapon; next the main DPS's Resonance Chain, and only then hers, where {chain:2}, {chain:3} and {chain:6} are recommended.",
+    "zh-tw": "順序：先本體，再專武；之後優先主C的共鳴鏈，最後才考慮{res:安娜}的，推薦{chain:2}、{chain:3}和{chain:6}。",
+    "zh-cn": "顺序：先本体，再专武；之后优先主C的共鸣链，最后才考虑{res:安娜}的，推荐{chain:2}、{chain:3}和{chain:6}。",
+    "ja": "順番は本体、モチーフ武器、次にメインアタッカーの共鳴チェーン、最後に{res:安娜}の共鳴チェーンで、{chain:2}・{chain:3}・{chain:6}を勧める。",
+    "ko": "순서는 본체, 전용 무기, 그다음 메인 딜러의 공명 체인, 마지막이 {res:安娜}의 공명 체인이며 {chain:2}, {chain:3}, {chain:6}을 권한다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "pull",
+   "at": 344,
+   "text": {
+    "en": "Pulling her to free up {res:琳奈} makes sense to the creator only if you will not play a Tune Concord main DPS, since {res:安娜} would then go back to that team.",
+    "zh-tw": "創作者認為，只有不玩恆諧主C，抽她來解放{res:琳奈}才說得通；否則{res:安娜}之後還是要調回恆諧隊。",
+    "zh-cn": "创作者认为，只有不玩恒谐主C，抽她来解放{res:琳奈}才说得通；否则{res:安娜}之后还是要调回恒谐队。",
+    "ja": "投稿者は、{res:琳奈}を空けるために引くのは恒定協和のメインアタッカーを使わない場合だけ筋が通るとする。使うなら{res:安娜}はその編成に戻るからである。",
+    "ko": "제작자는 {res:琳奈}를 풀어 주려고 뽑는 것은 조화 유지 메인 딜러를 쓰지 않을 때만 말이 된다고 본다. 쓴다면 {res:安娜}가 그 파티로 돌아가야 하기 때문이다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "pull",
+   "at": 393,
+   "text": {
+    "en": "When neither the main DPS nor {res:安娜} has a signature weapon, get the main DPS's first.",
+    "zh-tw": "主C和{res:安娜}都沒有專武時，先補主C的專武。",
+    "zh-cn": "主C和{res:安娜}都没有专武时，先补主C的专武。",
+    "ja": "メインアタッカーも{res:安娜}もモチーフ武器がないなら、メインアタッカーの武器を先に取る。",
+    "ko": "메인 딜러와 {res:安娜} 모두 전용 무기가 없다면 메인 딜러의 무기를 먼저 얻는다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "pull",
+   "at": 412,
+   "text": {
+    "en": "If you want {chain:2} or {chain:3} for the {res:爱弥斯} you own and have plenty left after {res:安娜}, the creator puts those before {res:安娜}'s weapon.",
+    "zh-tw": "已有{res:爱弥斯}、想補{res:爱弥斯}的共鳴鏈 2 或 3，抽完{res:安娜}又還有很多資源時，創作者建議先補鏈，再說{res:安娜}的專武。",
+    "zh-cn": "已有{res:爱弥斯}、想补{res:爱弥斯}的共鸣链 2 或 3，抽完{res:安娜}又还有很多资源时，创作者建议先补链，再说{res:安娜}的专武。",
+    "ja": "手持ちの{res:爱弥斯}の共鳴チェーン2や3を狙い、{res:安娜}の後も資源が多く残るなら、投稿者は{res:安娜}の武器よりそちらを先に勧める。",
+    "ko": "보유한 {res:爱弥斯}의 공명 체인 2나 3을 노리고 {res:安娜}를 뽑은 뒤에도 재화가 많이 남았다면, 제작자는 {res:安娜}의 무기보다 그쪽을 먼저 권한다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "pull",
+   "at": 422,
+   "text": {
+    "en": "With {res:爱弥斯} at full Resonance Chain, give {res:安娜} her weapon: without it the creator would rather field {res:琳奈}.",
+    "zh-tw": "{res:爱弥斯}已經滿鏈時，就給{res:安娜}補專武：創作者認為沒專武還不如帶{res:琳奈}。",
+    "zh-cn": "{res:爱弥斯}已经满链时，就给{res:安娜}补专武：创作者认为没专武还不如带{res:琳奈}。",
+    "ja": "{res:爱弥斯}が完凸なら{res:安娜}にモチーフ武器を取る。なければ{res:琳奈}の方がよいと投稿者は言う。",
+    "ko": "{res:爱弥斯}가 풀체인이라면 {res:安娜}에게 전용 무기를 준다. 없다면 차라리 {res:琳奈}를 쓰는 편이 낫다고 한다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "pull",
+   "at": 447,
+   "text": {
+    "en": "For a Tune Concord team, free and monthly-card players: main DPS 0+1, {res:安娜} 0+0 and the third slot 0+0, with anything left going to the main DPS's chains 2 and 3.",
+    "zh-tw": "組恆諧隊時，零氪和月卡玩家：主C 0+1、{res:安娜} 0+0、三號位 0+0，剩餘資源優先攢主C的共鳴鏈 2、3。",
+    "zh-cn": "组恒谐队时，零氪和月卡玩家：主C 0+1、{res:安娜} 0+0、三号位 0+0，剩余资源优先攒主C的共鸣链 2、3。",
+    "ja": "恒定協和編成を組む場合、無課金・月パスならメインアタッカー0+1、{res:安娜}0+0、3枠目0+0とし、余りはメインアタッカーの共鳴チェーン2・3に回す。",
+    "ko": "조화 유지 파티를 짤 때 무과금·월정액 플레이어는 메인 딜러 0+1, {res:安娜} 0+0, 세 번째 자리 0+0으로 하고, 남는 재화는 메인 딜러의 공명 체인 2·3에 모은다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "pull",
+   "at": 455,
+   "text": {
+    "en": "For that team, her signature weapon is worth it to the creator if you can afford a 3+1 main DPS, {res:安娜} 0+1 and a 0+1 third slot.",
+    "zh-tw": "同一支隊伍，若抽得起主C 3+1、{res:安娜} 0+1、三號位 0+1，創作者認為她的專武值得抽。",
+    "zh-cn": "同一支队伍，若抽得起主C 3+1、{res:安娜} 0+1、三号位 0+1，创作者认为她的专武值得抽。",
+    "ja": "同じ編成でメインアタッカー3+1、{res:安娜}0+1、3枠目0+1まで引けるなら、投稿者は{res:安娜}のモチーフ武器も引く価値があるとする。",
+    "ko": "같은 파티에서 메인 딜러 3+1, {res:安娜} 0+1, 세 번째 자리 0+1까지 뽑을 여력이 된다면 전용 무기도 뽑을 가치가 있다고 한다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "pull",
+   "at": 580,
+   "text": {
+    "en": "Veteran free or monthly-card players who lack no team: save for three or a full six chains and spend it on a main DPS you like.",
+    "zh-tw": "不缺配隊的零氪或月卡老玩家：直接攢滿鏈或 3 鏈的資源，等喜歡的主C再抽。",
+    "zh-cn": "不缺配队的零氪或月卡老玩家：直接攒满链或 3 链的资源，等喜欢的主C再抽。",
+    "ja": "編成に困らない無課金・月パスの古参は、完凸か3凸分の資源をため、好きなメインアタッカーに使う。",
+    "ko": "파티가 부족하지 않은 무과금·월정액 기존 플레이어는 풀체인이나 3체인 분량의 재화를 모아 마음에 드는 메인 딜러에게 쓴다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "pull",
+   "reply": 327999557184,
+   "text": {
+    "en": "Asked about {chain:2}, the creator replies that it is only for players who will take their main DPS to full Resonance Chain.",
+    "zh-tw": "被問到推不推薦{chain:2}，創作者回覆：以後主C要抽滿鏈的玩家才拿。",
+    "zh-cn": "被问到推不推荐{chain:2}，创作者回复：以后主C要抽满链的玩家才拿。",
+    "ja": "{chain:2}を勧めるかと聞かれ、投稿者はメインアタッカーを完凸にする人だけが取ればよいと返信している。",
+    "ko": "{chain:2}를 추천하느냐는 질문에 제작자는 메인 딜러를 풀체인까지 뽑을 사람만 얻으면 된다고 답했다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "build",
+   "at": 167,
+   "weapons": [
+    "魇欲",
+    "掣傀之手",
+    "琼枝冰绡",
+    "玻色星仪",
+    "漪澜浮录",
+    "清音"
+   ],
+   "sonatas": [
+    "逆光跃彩之约"
+   ],
+   "echoes": [
+    "海维夏"
+   ],
+   "stats": {
+    "en": "4-COST Crit. Rate or Crit. DMG, whichever the weapon does not give; 3-COST one ATK and one Fusion DMG Bonus, else Fusion ×2; 1-COST ATK",
+    "zh-tw": "4C 暴擊或暴擊傷害，和武器相反；3C 優先一攻擊一熱熔傷害加成，其次雙熱熔；1C 攻擊",
+    "zh-cn": "4C 暴击或暴击伤害，和武器相反；3C 优先一攻击一热熔伤害加成，其次双热熔；1C 攻击",
+    "ja": "4COST クリティカルかクリティカルダメージのうち武器にない方；3COST 攻撃力と焦熱ダメージアップを1つずつ、次点で焦熱 ×2；1COST 攻撃力",
+    "ko": "4COST 크리티컬 또는 크리티컬 피해 중 무기에 없는 쪽; 3COST 공격력 1개와 용융 피해 보너스 1개, 차선은 용융 2개; 1COST 공격력"
+   },
+   "subs": {
+    "en": "Crit. Rate / Crit. DMG, ATK%, Basic Attack DMG Bonus, flat ATK; two Energy Regen rolls are enough",
+    "zh-tw": "暴擊/暴擊傷害、百分比攻擊、普攻傷害加成、固定攻擊；共鳴效率有兩條就夠",
+    "zh-cn": "暴击/暴击伤害、百分比攻击、普攻伤害加成、固定攻击；共鸣效率有两条就够",
+    "ja": "クリティカル／クリティカルダメージ、攻撃力%、通常攻撃ダメージアップ、固定攻撃力。共鳴効率は2つあれば十分",
+    "ko": "크리티컬/크리티컬 피해, 공격력%, 일반 공격 피해 보너스, 고정 공격력. 공명 효율은 두 개면 충분"
+   },
+   "note": {
+    "en": "{res:爱弥斯}'s Tune Rupture team",
+    "zh-tw": "{res:爱弥斯}震諧隊",
+    "zh-cn": "{res:爱弥斯}震谐队",
+    "ja": "{res:爱弥斯}の震撃協和編成",
+    "ko": "{res:爱弥斯}의 조화 파동 파티"
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "build",
+   "at": 170,
+   "weapons": [
+    "魇欲",
+    "掣傀之手",
+    "琼枝冰绡",
+    "玻色星仪",
+    "漪澜浮录",
+    "清音"
+   ],
+   "sonatas": [
+    "血棘权欲之路"
+   ],
+   "echoes": [
+    "波莱莫斯"
+   ],
+   "stats": {
+    "en": "4-COST Crit. Rate or Crit. DMG, whichever the weapon does not give; 3-COST one ATK and one Fusion DMG Bonus, else Fusion ×2; 1-COST ATK",
+    "zh-tw": "4C 暴擊或暴擊傷害，和武器相反；3C 優先一攻擊一熱熔傷害加成，其次雙熱熔；1C 攻擊",
+    "zh-cn": "4C 暴击或暴击伤害，和武器相反；3C 优先一攻击一热熔伤害加成，其次双热熔；1C 攻击",
+    "ja": "4COST クリティカルかクリティカルダメージのうち武器にない方；3COST 攻撃力と焦熱ダメージアップを1つずつ、次点で焦熱 ×2；1COST 攻撃力",
+    "ko": "4COST 크리티컬 또는 크리티컬 피해 중 무기에 없는 쪽; 3COST 공격력 1개와 용융 피해 보너스 1개, 차선은 용융 2개; 1COST 공격력"
+   },
+   "subs": {
+    "en": "Crit. Rate / Crit. DMG, ATK%, Basic Attack DMG Bonus, flat ATK; two Energy Regen rolls are enough",
+    "zh-tw": "暴擊/暴擊傷害、百分比攻擊、普攻傷害加成、固定攻擊；共鳴效率有兩條就夠",
+    "zh-cn": "暴击/暴击伤害、百分比攻击、普攻伤害加成、固定攻击；共鸣效率有两条就够",
+    "ja": "クリティカル／クリティカルダメージ、攻撃力%、通常攻撃ダメージアップ、固定攻撃力。共鳴効率は2つあれば十分",
+    "ko": "크리티컬/크리티컬 피해, 공격력%, 일반 공격 피해 보너스, 고정 공격력. 공명 효율은 두 개면 충분"
+   },
+   "note": {
+    "en": "Tune Concord mode, or with a Basic Attack main DPS",
+    "zh-tw": "恆諧模態，或搭配普攻主C",
+    "zh-cn": "恒谐模态，或搭配普攻主C",
+    "ja": "恒定協和のモダリティ、または通常攻撃メインアタッカーとの編成",
+    "ko": "조화 유지 모드 또는 일반 공격 메인 딜러와 함께"
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "team",
+   "at": 533,
+   "key": "rupture",
+   "label": {
+    "en": "Tune Rupture team",
+    "zh-tw": "震諧隊",
+    "zh-cn": "震谐队",
+    "ja": "震撃協和編成",
+    "ko": "조화 파동 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "reason",
+   "at": 539,
+   "topic": "team:rupture",
+   "text": {
+    "en": "If your {res:爱弥斯} has {res:莫宁} but no {res:琳奈}, and you have no attachment to {res:琳奈}, the creator says to take {res:安娜} as the second slot.",
+    "zh-tw": "{res:爱弥斯}有{res:莫宁}沒{res:琳奈}，又對{res:琳奈}沒有執念的話，創作者建議直接抽{res:安娜}當二號位。",
+    "zh-cn": "{res:爱弥斯}有{res:莫宁}没{res:琳奈}，又对{res:琳奈}没有执念的话，创作者建议直接抽{res:安娜}当二号位。",
+    "ja": "{res:爱弥斯}に{res:莫宁}はいるが{res:琳奈}がおらず、{res:琳奈}にこだわりもないなら、投稿者は{res:安娜}を2枠目に取るよう勧める。",
+    "ko": "{res:爱弥斯}에게 {res:莫宁}는 있지만 {res:琳奈}가 없고 {res:琳奈}에 애착도 없다면, 제작자는 {res:安娜}를 2번 자리로 뽑으라고 한다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "reason",
+   "at": 125,
+   "topic": "team:rupture",
+   "text": {
+    "en": "Compared with {res:琳奈}, at 0+0 the creator sees 24% DMG for the team traded for 40% for one Resonator: a slight gain for {res:爱弥斯}, so those with {res:琳奈} and {res:莫宁} need not switch.",
+    "zh-tw": "單講本體，創作者認為她和{res:琳奈}的區別是 24% 隊伍增傷換成 40% 單體增傷，對{res:爱弥斯}只強一點；已有{res:琳奈}和{res:莫宁}就不用換。",
+    "zh-cn": "单讲本体，创作者认为她和{res:琳奈}的区别是 24% 队伍增伤换成 40% 单体增伤，对{res:爱弥斯}只强一点；已有{res:琳奈}和{res:莫宁}就不用换。",
+    "ja": "本体同士なら、{res:琳奈}との違いはチーム24%のダメージアップが1人への40%に変わることで、{res:爱弥斯}には少し強い程度と投稿者は見る。{res:琳奈}と{res:莫宁}がいれば替えなくてよい。",
+    "ko": "본체만 보면 {res:琳奈}와의 차이는 파티 24% 피해 증가가 한 명의 40%로 바뀌는 것이며, {res:爱弥斯}에게는 조금 강한 정도라고 한다. {res:琳奈}와 {res:莫宁}가 있다면 바꾸지 않아도 된다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "team",
+   "at": 221,
+   "key": "basic",
+   "label": {
+    "en": "Basic Attack support team",
+    "zh-tw": "普攻拐隊",
+    "zh-cn": "普攻拐队",
+    "ja": "通常攻撃を支援する編成",
+    "ko": "일반 공격 지원 파티"
+   },
+   "members": [
+    [
+     "锁暝"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "守岸人"
+    ]
+   ]
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "team",
+   "at": 260,
+   "key": "solo",
+   "label": {
+    "en": "{res:安娜} as main DPS",
+    "zh-tw": "{res:安娜}主C隊",
+    "zh-cn": "{res:安娜}主C队",
+    "ja": "{res:安娜}メインアタッカー編成",
+    "ko": "{res:安娜} 메인 딜러 파티"
+   },
+   "members": [
+    [
+     "安娜"
+    ],
+    [
+     "露帕"
+    ],
+    [
+     "莫宁"
+    ]
+   ],
+   "note": {
+    "en": "Only worth considering with {res:安娜} at a high Resonance Chain",
+    "zh-tw": "僅在{res:安娜}高鏈時考慮",
+    "zh-cn": "仅在{res:安娜}高链时考虑",
+    "ja": "{res:安娜}の共鳴チェーンが高い場合だけ検討",
+    "ko": "{res:安娜}의 공명 체인이 높을 때만 고려"
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "tip",
+   "at": 224,
+   "topic": "teams",
+   "text": {
+    "en": "Other Basic Attack main DPS such as {res:布兰特} or a main DPS {res:坎特蕾拉} can use her too.",
+    "zh-tw": "{res:布兰特}、主C{res:坎特蕾拉}等普攻主C也可以帶她。",
+    "zh-cn": "{res:布兰特}、主C{res:坎特蕾拉}等普攻主C也可以带她。",
+    "ja": "{res:布兰特}やメインアタッカー運用の{res:坎特蕾拉}など、ほかの通常攻撃メインアタッカーも{res:安娜}と組める。",
+    "ko": "{res:布兰特}나 메인 딜러 {res:坎特蕾拉} 같은 다른 일반 공격 메인 딜러도 {res:安娜}와 쓸 수 있다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "reason",
+   "at": 230,
+   "topic": "teams",
+   "text": {
+    "en": "The creator advises against her with {res:椿}: {res:椿} needs two Intros and stays on the field for long, which clashes with the Intro {res:安娜} needs, while {res:散华} has a shorter rotation and is free.",
+    "zh-tw": "創作者不太建議{res:椿}帶她：{res:椿}要雙變奏、站場也長，{res:安娜}也需要變奏，彼此衝突；{res:散华}的軸更短，而且免費。",
+    "zh-cn": "创作者不太建议{res:椿}带她：{res:椿}要双变奏、站场也长，{res:安娜}也需要变奏，彼此冲突；{res:散华}的轴更短，而且免费。",
+    "ja": "投稿者は{res:椿}との編成をあまり勧めない。{res:椿}は変奏2回が必要で出場時間も長く、変奏が要る{res:安娜}とかみ合わない。{res:散华}の方がローテが短く、無料で手に入る。",
+    "ko": "제작자는 {res:椿}와의 조합을 별로 권하지 않는다. {res:椿}는 변주가 두 번 필요하고 필드 시간도 길어 변주가 필요한 {res:安娜}와 충돌한다. {res:散华}는 순환이 더 짧고 무료다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "reason",
+   "at": 241,
+   "topic": "teams",
+   "text": {
+    "en": "{res:陆·赫斯} is not worth it either in the creator's view: {res:安娜} has no Tune Strain mode, so {res:陆·赫斯} would give up the self-buff to use hers.",
+    "zh-tw": "創作者認為{res:陆·赫斯}也不值得帶她：{res:安娜}沒有集諧模態，{res:陆·赫斯}得放棄自拐才能硬吃她的增益。",
+    "zh-cn": "创作者认为{res:陆·赫斯}也不值得带她：{res:安娜}没有集谐模态，{res:陆·赫斯}得放弃自拐才能硬吃她的增益。",
+    "ja": "{res:陆·赫斯}との編成も見合わないと投稿者は言う。{res:安娜}には密集協和のモダリティがなく、そのバフを受けるには{res:陆·赫斯}が自己バフを捨てることになる。",
+    "ko": "{res:陆·赫斯}와의 조합도 아깝다고 본다. {res:安娜}에게는 조화 밀집 모드가 없어, 그 버프를 받으려면 {res:陆·赫斯}가 자가 버프를 포기해야 한다."
+   }
+  },
+  {
+   "source": "zaixiaquancifang-anna",
+   "kind": "tip",
+   "at": 200,
+   "topic": "play",
+   "text": {
+    "en": "Sequence: Intro → E → R → Enhanced E → EAAA → Enhanced E.",
+    "zh-tw": "流程：變奏入場→E→R→強化 E→EAAA→強化 E。",
+    "zh-cn": "流程：变奏入场→E→R→强化 E→EAAA→强化 E。",
+    "ja": "手順：変奏→E→R→強化E→EAAA→強化E。",
+    "ko": "순서: 변주→E→R→강화 E→EAAA→강화 E."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-pull",
+   "kind": "pull",
+   "at": 217,
+   "text": {
+    "en": "If you want to play a Tune Concord main DPS, the creator considers her basically a must-pull, because the 5-piece effect of {sonata:血棘权欲之路} works only in Tune Concord mode.",
+    "zh-tw": "想玩恆諧主C的話，創作者認為她基本必抽，因為{sonata:血棘权欲之路}的五件套效果只有恆諧模態才能觸發。",
+    "zh-cn": "想玩恒谐主C的话，创作者认为她基本必抽，因为{sonata:血棘权欲之路}的五件套效果只有恒谐模态才能触发。",
+    "ja": "恒定協和のメインアタッカーを使いたいなら、投稿者はほぼ必須とする。{sonata:血棘权欲之路}の5セット効果が恒定協和のモダリティでしか発動しないためである。",
+    "ko": "조화 유지 메인 딜러를 쓰고 싶다면 제작자는 사실상 필수로 본다. {sonata:血棘权欲之路}의 5세트 효과가 조화 유지 모드에서만 발동하기 때문이다."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-pull",
+   "kind": "pull",
+   "at": 286,
+   "text": {
+    "en": "The creator finds {chain:1} of little use and suggests not considering it.",
+    "zh-tw": "創作者認為{chain:1}確實沒什麼用，建議儘量不要考慮。",
+    "zh-cn": "创作者认为{chain:1}确实没什么用，建议尽量不要考虑。",
+    "ja": "投稿者は{chain:1}をほとんど役に立たないとし、なるべく検討しないよう勧める。",
+    "ko": "제작자는 {chain:1}이 별 쓸모가 없다며 되도록 고려하지 말라고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-pull",
+   "kind": "pull",
+   "at": 424,
+   "text": {
+    "en": "If you really like her and want a later Tune Concord main DPS to hit harder, the creator suggests stopping at {chain:2}.",
+    "zh-tw": "真的很喜歡她、又想讓之後的恆諧主C傷害更高，創作者建議抽到{chain:2}就好。",
+    "zh-cn": "真的很喜欢她、又想让之后的恒谐主C伤害更高，创作者建议抽到{chain:2}就好。",
+    "ja": "本当に好きで、今後の恒定協和メインアタッカーの火力も上げたいなら、投稿者は{chain:2}で止めるよう勧める。",
+    "ko": "정말 좋아하고 이후의 조화 유지 메인 딜러 피해도 높이고 싶다면, 제작자는 {chain:2}에서 멈추라고 권한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-pull",
+   "kind": "pull",
+   "at": 348,
+   "text": {
+    "en": "The creator advises against pulling {chain:3} just to play her as main DPS.",
+    "zh-tw": "特意抽{chain:3}去當主C玩，創作者不建議，直接勸退。",
+    "zh-cn": "特意抽{chain:3}去当主C玩，创作者不建议，直接劝退。",
+    "ja": "メインアタッカーにするためだけに{chain:3}を引くことは勧めないという。",
+    "ko": "메인 딜러로 쓰려고 일부러 {chain:3}까지 뽑는 것은 권하지 않는다."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-pull",
+   "kind": "pull",
+   "at": 431,
+   "text": {
+    "en": "{chain:6} suits only those who want her support at its maximum; the creator thinks chains or weapon ranks for the main DPS may gain more.",
+    "zh-tw": "{chain:6}只適合想把輔助能力拉滿的人；創作者認為把資源給主C補共鳴鏈或精煉專武，提升可能更高。",
+    "zh-cn": "{chain:6}只适合想把辅助能力拉满的人；创作者认为把资源给主C补共鸣链或精炼专武，提升可能更高。",
+    "ja": "{chain:6}は支援能力を最大にしたい人向け。投稿者は、メインアタッカーの共鳴チェーンや武器の調律に回す方が伸びるかもしれないとする。",
+    "ko": "{chain:6}은 지원 능력을 최대로 올리고 싶은 사람에게만 맞는다. 제작자는 메인 딜러의 공명 체인이나 무기 공진에 쓰는 편이 더 오를 수 있다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-pull",
+   "kind": "pull",
+   "at": 411,
+   "text": {
+    "en": "Do not go for 6+5, the creator says.",
+    "zh-tw": "創作者表示千萬不要抽 6+5。",
+    "zh-cn": "创作者表示千万不要抽 6+5。",
+    "ja": "投稿者は、6+5は絶対に狙わないようにと言う。",
+    "ko": "제작자는 6+5는 절대 뽑지 말라고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-pull",
+   "kind": "team",
+   "at": 230,
+   "key": "rupture",
+   "label": {
+    "en": "Tune Rupture team",
+    "zh-tw": "震諧隊",
+    "zh-cn": "震谐队",
+    "ja": "震撃協和編成",
+    "ko": "조화 파동 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "tushanhonghong-anna-pull",
+   "kind": "reason",
+   "at": 214,
+   "topic": "team:rupture",
+   "text": {
+    "en": "With a 3+1 {res:爱弥斯} and supports at 0+1, the second Liberation hit about 1.338 million with {res:安娜} and about 1.278 million with {res:琳奈}, so the creator rates {res:安娜}'s support a little higher.",
+    "zh-tw": "3+1 {res:爱弥斯}、輔助均 0+1 時，二段大帶{res:安娜}約 133.8 萬，帶{res:琳奈}約 127.8 萬，創作者認為{res:安娜}的拐力高一點。",
+    "zh-cn": "3+1 {res:爱弥斯}、辅助均 0+1 时，二段大带{res:安娜}约 133.8 万，带{res:琳奈}约 127.8 万，创作者认为{res:安娜}的拐力高一点。",
+    "ja": "3+1の{res:爱弥斯}、サポートが0+1の時、2段目の共鳴解放は{res:安娜}で約133.8万、{res:琳奈}で約127.8万。投稿者は{res:安娜}の支援力を少し上と見る。",
+    "ko": "3+1 {res:爱弥斯}에 서포터가 0+1일 때 2단 공명 해방은 {res:安娜}와 약 133.8만, {res:琳奈}와 약 127.8만으로, 제작자는 {res:安娜}의 지원력이 조금 더 높다고 본다."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-pull",
+   "kind": "reason",
+   "at": 187,
+   "topic": "team:rupture",
+   "text": {
+    "en": "By the creator's feel, {res:琳奈} finishes her setup about 1.5 s faster than {res:安娜}.",
+    "zh-tw": "創作者的個人感覺是，{res:琳奈}的啟動大概比{res:安娜}快 1.5 秒。",
+    "zh-cn": "创作者的个人感觉是，{res:琳奈}的启动大概比{res:安娜}快 1.5 秒。",
+    "ja": "投稿者の体感では、{res:琳奈}の準備は{res:安娜}より約1.5秒早く終わる。",
+    "ko": "제작자의 체감으로는 {res:琳奈}의 가동이 {res:安娜}보다 약 1.5초 빠르다."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-pull",
+   "kind": "reason",
+   "at": 252,
+   "topic": "teams",
+   "text": {
+    "en": "With {res:锁暝} the creator finds the damage high too, but the rotation takes about 25 s or more.",
+    "zh-tw": "搭配{res:锁暝}時，創作者認為傷害也很高，但軸長大概要 25 秒甚至更久。",
+    "zh-cn": "搭配{res:锁暝}时，创作者认为伤害也很高，但轴长大概要 25 秒甚至更久。",
+    "ja": "{res:锁暝}との編成もダメージは高いが、1ローテに約25秒かそれ以上かかるという。",
+    "ko": "{res:锁暝}와 함께해도 피해는 높지만 한 순환이 약 25초나 그 이상 걸린다고 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-pull",
+   "kind": "reason",
+   "at": 138,
+   "topic": "play",
+   "text": {
+    "en": "At 0+0 or 0+1 in the Tower of Adversity, the creator dislikes that she can be knocked away mid-string: her buff for the next Resonator needs her fourth enhanced Basic Attack, so the string must start over.",
+    "zh-tw": "在逆境深塔用 0+0 或 0+1 時，創作者不滿她普攻途中會被打飛：給下一位角色的增傷一定要打出強化普攻第四段，被打飛就得從頭打。",
+    "zh-cn": "在逆境深塔用 0+0 或 0+1 时，创作者不满她普攻途中会被打飞：给下一位角色的增伤一定要打出强化普攻第四段，被打飞就得从头打。",
+    "ja": "逆境深塔で0+0や0+1の場合、投稿者は通常攻撃の途中で吹き飛ばされる点を欠点に挙げる。次のキャラへのバフには強化通常攻撃4段目が必要で、飛ばされると最初からやり直しになる。",
+    "ko": "역경의 탑에서 0+0이나 0+1일 때, 제작자는 일반 공격 도중 날아가는 점을 단점으로 꼽는다. 다음 캐릭터에게 주는 버프에는 강화 일반 공격 4단이 필요해 날아가면 처음부터 다시 쳐야 한다."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-pull",
+   "kind": "reason",
+   "at": 171,
+   "topic": "play",
+   "text": {
+    "en": "The creator also finds her weak against airborne enemies.",
+    "zh-tw": "創作者也認為她對空能力不強，打不太到天上的怪。",
+    "zh-cn": "创作者也认为她对空能力不强，打不太到天上的怪。",
+    "ja": "空中の敵に攻撃が届きにくい点も、投稿者は弱みに挙げる。",
+    "ko": "공중의 적을 잘 맞히지 못하는 점도 제작자는 약점으로 꼽는다."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-chain-test",
+   "kind": "gain",
+   "at": 340,
+   "item": {
+    "chain": 1
+   },
+   "value": {
+    "en": "The fight took three rotations instead of four",
+    "zh-tw": "三套打死，原本要四套",
+    "zh-cn": "三套打死，原本要四套",
+    "ja": "4ローテかかった敵を3ローテで撃破",
+    "ko": "네 순환 걸리던 적을 세 순환에 처치"
+   },
+   "cond": {
+    "en": "Main DPS play in Tune Rupture mode with {res:散华} and {res:维里奈} against {echo:无常凶鹭} in the Tower of Adversity; 1+1 against 0+1",
+    "zh-tw": "主C玩法、震諧模態，搭配{res:散华}和{res:维里奈}，在逆境深塔打{echo:无常凶鹭}；1+1 對比 0+1",
+    "zh-cn": "主C玩法、震谐模态，搭配{res:散华}和{res:维里奈}，在逆境深塔打{echo:无常凶鹭}；1+1 对比 0+1",
+    "ja": "メインアタッカー運用、震撃協和のモダリティ、{res:散华}・{res:维里奈}と逆境深塔の{echo:无常凶鹭}戦。1+1と0+1の比較",
+    "ko": "메인 딜러 조작, 조화 파동 모드, {res:散华}·{res:维里奈}와 역경의 탑 {echo:无常凶鹭} 상대. 1+1과 0+1 비교"
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-chain-test",
+   "kind": "gain",
+   "at": 380,
+   "item": {
+    "chain": 2
+   },
+   "value": {
+    "en": "Nothing for her own damage",
+    "zh-tw": "對她自己的傷害沒有提升",
+    "zh-cn": "对她自己的伤害没有提升",
+    "ja": "自身のダメージは伸びない",
+    "ko": "본인 피해는 오르지 않음"
+   },
+   "cond": {
+    "en": "A support node; judged by the creator, not measured",
+    "zh-tw": "輔助共鳴鏈；這是創作者的判斷，不是實測",
+    "zh-cn": "辅助共鸣链；这是创作者的判断，不是实测",
+    "ja": "支援用のノード。実測ではなく投稿者の判断",
+    "ko": "지원용 노드. 실측이 아닌 제작자의 판단"
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-chain-test",
+   "kind": "gain",
+   "at": 485,
+   "item": {
+    "chain": 3
+   },
+   "value": {
+    "en": "Her final Enhanced E hit about 357,000 with 60 stacks of Bloodthirst and about 375,000 with 70, against about 178,000 to 188,000 before",
+    "zh-tw": "最後的強化 E：60 層嗜血約 35.7 萬、70 層約 37.5 萬，先前約 17.8 萬到 18.8 萬",
+    "zh-cn": "最后的强化 E：60 层嗜血约 35.7 万、70 层约 37.5 万，先前约 17.8 万到 18.8 万",
+    "ja": "最後の強化Eが渇血60スタックで約35.7万、70スタックで約37.5万。以前は約17.8万～18.8万",
+    "ko": "마지막 강화 E가 피의 탐닉 60스택에서 약 35.7만, 70스택에서 약 37.5만. 이전에는 약 17.8만~18.8만"
+   },
+   "cond": {
+    "en": "Main DPS play in Tune Rupture mode with {res:散华} and {res:维里奈} against {echo:无常凶鹭} in the Tower of Adversity; 3+1 against 0+1",
+    "zh-tw": "主C玩法、震諧模態，搭配{res:散华}和{res:维里奈}，在逆境深塔打{echo:无常凶鹭}；3+1 對比 0+1",
+    "zh-cn": "主C玩法、震谐模态，搭配{res:散华}和{res:维里奈}，在逆境深塔打{echo:无常凶鹭}；3+1 对比 0+1",
+    "ja": "メインアタッカー運用、震撃協和のモダリティ、{res:散华}・{res:维里奈}と逆境深塔の{echo:无常凶鹭}戦。3+1と0+1の比較",
+    "ko": "메인 딜러 조작, 조화 파동 모드, {res:散华}·{res:维里奈}와 역경의 탑 {echo:无常凶鹭} 상대. 3+1과 0+1 비교"
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-chain-test",
+   "kind": "gain",
+   "at": 617,
+   "item": {
+    "chain": 6
+   },
+   "value": {
+    "en": "Her final Enhanced E hit about 1.004 million",
+    "zh-tw": "最後的強化 E 約 100.4 萬",
+    "zh-cn": "最后的强化 E 约 100.4 万",
+    "ja": "最後の強化Eが約100.4万",
+    "ko": "마지막 강화 E가 약 100.4만"
+   },
+   "cond": {
+    "en": "Main DPS play in Tune Rupture mode with {res:散华} and {res:维里奈} against {echo:无常凶鹭} in the Tower of Adversity; 6+1",
+    "zh-tw": "主C玩法、震諧模態，搭配{res:散华}和{res:维里奈}，在逆境深塔打{echo:无常凶鹭}；6+1",
+    "zh-cn": "主C玩法、震谐模态，搭配{res:散华}和{res:维里奈}，在逆境深塔打{echo:无常凶鹭}；6+1",
+    "ja": "メインアタッカー運用、震撃協和のモダリティ、{res:散华}・{res:维里奈}と逆境深塔の{echo:无常凶鹭}戦。6+1",
+    "ko": "메인 딜러 조작, 조화 파동 모드, {res:散华}·{res:维里奈}와 역경의 탑 {echo:无常凶鹭} 상대. 6+1"
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-chain-test",
+   "kind": "gain",
+   "at": 700,
+   "item": {
+    "weapon": "魇欲"
+   },
+   "value": {
+    "en": "Rank 5 took her final Enhanced E from about 1 million to about 1.15 million, which the creator counts as 15%",
+    "zh-tw": "5 階讓最後的強化 E 從約 100 萬變成約 115 萬，創作者算作提升 15%",
+    "zh-cn": "5 阶让最后的强化 E 从约 100 万变成约 115 万，创作者算作提升 15%",
+    "ja": "調律5で最後の強化Eが約100万から約115万に。投稿者は15%の伸びとする",
+    "ko": "공진 5단계에서 마지막 강화 E가 약 100만에서 약 115만으로. 제작자는 15% 상승으로 계산"
+   },
+   "cond": {
+    "en": "Main DPS play in Tune Rupture mode with {res:散华} and {res:维里奈} against {echo:无常凶鹭} in the Tower of Adversity; 6+5 against 6+1",
+    "zh-tw": "主C玩法、震諧模態，搭配{res:散华}和{res:维里奈}，在逆境深塔打{echo:无常凶鹭}；6+5 對比 6+1",
+    "zh-cn": "主C玩法、震谐模态，搭配{res:散华}和{res:维里奈}，在逆境深塔打{echo:无常凶鹭}；6+5 对比 6+1",
+    "ja": "メインアタッカー運用、震撃協和のモダリティ、{res:散华}・{res:维里奈}と逆境深塔の{echo:无常凶鹭}戦。6+5と6+1の比較",
+    "ko": "메인 딜러 조작, 조화 파동 모드, {res:散华}·{res:维里奈}와 역경의 탑 {echo:无常凶鹭} 상대. 6+5와 6+1 비교"
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-chain-test",
+   "kind": "pull",
+   "at": 637,
+   "text": {
+    "en": "{chain:6} raises her own damage a lot over {chain:3}, but as main DPS the creator recommends it only to her devoted fans.",
+    "zh-tw": "和{chain:3}相比，{chain:6}對她自己的傷害提升很高，但創作者認為除了真愛黨，基本不建議抽。",
+    "zh-cn": "和{chain:3}相比，{chain:6}对她自己的伤害提升很高，但创作者认为除了真爱党，基本不建议抽。",
+    "ja": "{chain:6}は{chain:3}より自身のダメージを大きく伸ばすが、投稿者は熱心なファン以外には基本的に勧めない。",
+    "ko": "{chain:6}은 {chain:3}보다 본인 피해를 크게 올리지만, 제작자는 열성 팬이 아니라면 기본적으로 권하지 않는다."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-chain-test",
+   "kind": "pull",
+   "at": 518,
+   "text": {
+    "en": "{chain:3} is some improvement, yet as main DPS she still feels average to the creator.",
+    "zh-tw": "{chain:3}也算有提升，但主C體驗給創作者的感覺還是很一般。",
+    "zh-cn": "{chain:3}也算有提升，但主C体验给创作者的感觉还是很一般。",
+    "ja": "{chain:3}で多少は伸びるが、メインアタッカーとしての使用感は依然として平凡だという。",
+    "ko": "{chain:3}에서 어느 정도 오르지만, 메인 딜러로서는 여전히 평범하다고 제작자는 느낀다."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-chain-test",
+   "kind": "tip",
+   "at": 33,
+   "topic": "gear",
+   "text": {
+    "en": "As main DPS the creator wears {sonata:长路启航之星} in Tune Rupture mode, because she gets all of its effects.",
+    "zh-tw": "主C玩法創作者用震諧模態帶{sonata:长路启航之星}，因為套裝效果她能完全吃到。",
+    "zh-cn": "主C玩法创作者用震谐模态带{sonata:长路启航之星}，因为套装效果她能完全吃到。",
+    "ja": "メインアタッカーなら、投稿者は震撃協和のモダリティで{sonata:长路启航之星}を使う。効果をすべて生かせるためである。",
+    "ko": "메인 딜러로 쓸 때 제작자는 조화 파동 모드에서 {sonata:长路启航之星}를 쓴다. 효과를 모두 받을 수 있기 때문이다."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-chain-test",
+   "kind": "team",
+   "at": 17,
+   "key": "test",
+   "label": {
+    "en": "Main DPS test team",
+    "zh-tw": "主C測試隊",
+    "zh-cn": "主C测试队",
+    "ja": "メインアタッカーのテスト編成",
+    "ko": "메인 딜러 테스트 파티"
+   },
+   "members": [
+    [
+     "安娜"
+    ],
+    [
+     "散华"
+    ],
+    [
+     "维里奈"
+    ]
+   ]
+  },
+  {
+   "source": "tushanhonghong-anna-chain-test",
+   "kind": "tip",
+   "at": 93,
+   "topic": "team:test",
+   "text": {
+    "en": "{res:散华} and {res:维里奈} finish very quickly, so the creator keeps {res:安娜} on the field for longer.",
+    "zh-tw": "{res:散华}和{res:维里奈}速度太快，所以創作者讓{res:安娜}多站場一會兒。",
+    "zh-cn": "{res:散华}和{res:维里奈}速度太快，所以创作者让{res:安娜}多站场一会儿。",
+    "ja": "{res:散华}と{res:维里奈}の動作がとても速く終わるため、投稿者は{res:安娜}を長めに場に出している。",
+    "ko": "{res:散华}와 {res:维里奈}가 아주 빨리 끝나므로 제작자는 {res:安娜}를 필드에 더 오래 둔다."
+   }
+  },
+  {
+   "source": "tushanhonghong-anna-chain-test",
+   "kind": "tip",
+   "at": 50,
+   "topic": "play",
+   "text": {
+    "en": "Main DPS play and support play differ: spend Bloodthirst on the final Enhanced E, not on the fourth enhanced Basic Attack.",
+    "zh-tw": "主C手法和輔助手法不同：要讓最後的強化 E 消耗嗜血，而不是強化普攻第四段。",
+    "zh-cn": "主C手法和辅助手法不同：要让最后的强化 E 消耗嗜血，而不是强化普攻第四段。",
+    "ja": "メインアタッカーと支援役では操作が違う。渇血は強化通常攻撃4段目ではなく、最後の強化Eで消費する。",
+    "ko": "메인 딜러 조작과 지원 조작은 다르다. 피의 탐닉은 강화 일반 공격 4단이 아니라 마지막 강화 E로 소모한다."
+   }
   }
  ]
 }

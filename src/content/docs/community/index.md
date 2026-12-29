@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Wuthering Waves player guides: a tier list and advice on 53 Resonators from 119 guides on Bilibili."
+description: "Wuthering Waves player guides: a tier list and advice on 53 Resonators from 123 guides on Bilibili."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -10,8 +10,8 @@ aliases:
   - "鳴潮攻略"
   - "鸣潮攻略"
   - "社区攻略"
-appliesTo: "Versions 1.0, 1.1, 1.2, 1.3, 1.4, 2.0, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 3.0, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 4.0, CN server, CN creator test server, Server unconfirmed; 119 guides by 叫我棉被, 金铃子攻略组, 梦轩dada, 打游戏的老二, 卡特亚, 棉花大哥哥, 丸子, 北夏咯咯, 清晨不易, 小小莎呀-, 长风ei, 白衣问道, 丷涂山红红, 绝不是dd (Bilibili, published 2024-05-23 to 2026-12-22; read 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-24, 2026-12-25, 2026-12-26)"
-lastVerified: 2026-12-26
+appliesTo: "Versions 1.0, 1.1, 1.2, 1.3, 1.4, 2.0, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 3.0, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 4.0, CN server, CN creator test server, Server unconfirmed; 123 guides by 叫我棉被, 金铃子攻略组, 梦轩dada, 打游戏的老二, 卡特亚, 棉花大哥哥, 丸子, 北夏咯咯, 清晨不易, 小小莎呀-, 长风ei, 白衣问道, 丷涂山红红, silly沐, 在下泉此方, 绝不是dd (Bilibili, published 2024-05-23 to 2026-12-22; read 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every rating and recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
   - title: "【鸣潮】凌阳养成作业+队伍进阶技巧 轻松提高实战伤害！万字解析声骸词条武器共鸣链 散华维里奈技巧 (Bilibili, 叫我棉被, 2024-06-18)"
@@ -250,6 +250,14 @@ sources:
     url: https://www.bilibili.com/video/BV16VUrzsEeA/
   - title: "鸣潮【安娜】角色测评！数值高，机制新，性能普！推荐指数：4星（半） (Bilibili, 白衣问道, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1dAU6zVEKD/
+  - title: "拒绝小作文！安娜轻松上手教学！声骸推荐丨深度解析丨配队教学【鸣潮】 (Bilibili, silly沐, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1zdSwzjEWx/
+  - title: "【鸣潮】新魔王护安娜抽取建议及配队养成攻略！恒谐体系必备拼图！不同玩家群体到底如何抉择？ (Bilibili, 在下泉此方, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1jkUkzsErv/
+  - title: "【鸣潮】安娜抽取建议，带共鸣链 (Bilibili, 丷涂山红红, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1pDUrzFEjQ/
+  - title: "【鸣潮】安娜0～6共鸣链提升实战测评 (Bilibili, 丷涂山红红, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1dSUyz4E4N/
   - title: "鸣潮4.0版本强度榜，安娜上线，恒谐体系强势崛起，爱弥斯/莫宁复刻！ (Bilibili, 绝不是dd, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1SkSKzrEvN/
 ---
@@ -436,4 +444,8 @@ sources:
 | 梦轩dada | [【鸣潮】安娜轮椅合轴教学！简单易懂轻松上手 提前备战恒谐手法！安娜/爱弥斯/莫宁](https://www.bilibili.com/video/BV1ofSFziEKP/) | 2026-12-22 | Server unconfirmed | Version 4.0 | [Anna](/resonators/anna/) |
 | 小小莎呀- | [【鸣潮】这才是真实0+1的安娜强度！别被骗了！安娜/爱弥斯/莫宁/露希尔！恒谐/震谐双模态怎么选！声骸/武器/队友怎么选！安娜攻略！](https://www.bilibili.com/video/BV16VUrzsEeA/) | 2026-12-22 | Server unconfirmed | Version 4.0 | [Anna](/resonators/anna/) |
 | 白衣问道 | [鸣潮【安娜】角色测评！数值高，机制新，性能普！推荐指数：4星（半）](https://www.bilibili.com/video/BV1dAU6zVEKD/) | 2026-12-22 | Server unconfirmed | Version 4.0 | [Anna](/resonators/anna/) |
+| silly沐 | [拒绝小作文！安娜轻松上手教学！声骸推荐丨深度解析丨配队教学【鸣潮】](https://www.bilibili.com/video/BV1zdSwzjEWx/) | 2026-12-22 | CN creator test server | Version 4.0 | [Anna](/resonators/anna/) |
+| 在下泉此方 | [【鸣潮】新魔王护安娜抽取建议及配队养成攻略！恒谐体系必备拼图！不同玩家群体到底如何抉择？](https://www.bilibili.com/video/BV1jkUkzsErv/) | 2026-12-22 | Server unconfirmed | Version 4.0 | [Anna](/resonators/anna/) |
+| 丷涂山红红 | [【鸣潮】安娜抽取建议，带共鸣链](https://www.bilibili.com/video/BV1pDUrzFEjQ/) | 2026-12-22 | Server unconfirmed | Version 4.0 | [Anna](/resonators/anna/) |
+| 丷涂山红红 | [【鸣潮】安娜0～6共鸣链提升实战测评](https://www.bilibili.com/video/BV1dSUyz4E4N/) | 2026-12-22 | Server unconfirmed | Version 4.0 | [Anna](/resonators/anna/) |
 | 绝不是dd | [鸣潮4.0版本强度榜，安娜上线，恒谐体系强势崛起，爱弥斯/莫宁复刻！](https://www.bilibili.com/video/BV1SkSKzrEvN/) | 2026-12-22 | CN creator test server | Version 4.0 | [Tier list](/community/tier-list/) |

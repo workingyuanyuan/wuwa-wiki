@@ -5,8 +5,8 @@ aliases:
   - "安娜攻略"
   - "アンナ攻略"
   - "안나 공략"
-appliesTo: "Version 4.0, CN creator test server, Server unconfirmed; 11 guides by 叫我棉被, 卡特亚, 丸子, 梦轩dada, 棉花大哥哥, 北夏咯咯, 打游戏的老二, 长风ei, 小小莎呀-, 白衣问道 (Bilibili, published 2026-12-22; read 2026-12-24, 2026-12-25, 2026-12-26)"
-lastVerified: 2026-12-26
+appliesTo: "Version 4.0, CN creator test server, Server unconfirmed; 15 guides by 叫我棉被, 卡特亚, 丸子, 梦轩dada, 棉花大哥哥, 北夏咯咯, 打游戏的老二, 长风ei, 小小莎呀-, 白衣问道, silly沐, 在下泉此方, 丷涂山红红 (Bilibili, published 2026-12-22; read 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【鸣潮】安娜攻略！恒谐&震谐双体系副C 恒谐体系核心  爱弥斯还有队友？ 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-12-22)"
@@ -31,6 +31,14 @@ sources:
     url: https://www.bilibili.com/video/BV16VUrzsEeA/
   - title: "鸣潮【安娜】角色测评！数值高，机制新，性能普！推荐指数：4星（半） (Bilibili, 白衣问道, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1dAU6zVEKD/
+  - title: "拒绝小作文！安娜轻松上手教学！声骸推荐丨深度解析丨配队教学【鸣潮】 (Bilibili, silly沐, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1zdSwzjEWx/
+  - title: "【鸣潮】新魔王护安娜抽取建议及配队养成攻略！恒谐体系必备拼图！不同玩家群体到底如何抉择？ (Bilibili, 在下泉此方, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1jkUkzsErv/
+  - title: "【鸣潮】安娜抽取建议，带共鸣链 (Bilibili, 丷涂山红红, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1pDUrzFEjQ/
+  - title: "【鸣潮】安娜0～6共鸣链提升实战测评 (Bilibili, 丷涂山红红, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1dSUyz4E4N/
   - title: "Arikatsu/WutheringWaves_Data, default keys (input_settings/actionmapping), client 4.0.0 (4.0.8)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/actionmapping.json
   - title: "Arikatsu/WutheringWaves_Data, two-button controller keys (input_settings/combinationaction), client 4.0.0 (4.0.8)"
@@ -159,6 +167,55 @@ sources:
 | The creator advises against pulling her for Aemeath: Anna has 16% more DMG Bonus, Lynae gives the whole team 40 more points of Tune Break Boost, and the two come out about even, while Lynae overlaps swaps better and resists interruption. |
 | The creator recommends her at 4 stars, calls the signature weapon optional and does not recommend her Resonance Chain. |
 | The creator adds half a star for Tune Concord and thinks it helps new players especially. |
+
+| Advice ([silly沐](https://www.bilibili.com/video/BV1zdSwzjEWx/)) |
+| --- |
+| Resonance Chain 1 is mainly a functional node: the creator finds it a great help for a stable sequence, and as main DPS she is no longer interrupted while waiting for the flash after the third enhanced Basic Attack. |
+| The creator calls Resonance Chain 2 a very good choice, whether to strengthen a Tune Rupture team or to use her as a general support. |
+| The creator considers her worth pulling both as a main DPS and as a sub-DPS. |
+
+| Item | Gain (silly沐) | Conditions |
+| --- | --- | --- |
+| Resonance Chain 2 | Aemeath's second Liberation went from 606,617 to 677,775 | Tune Rupture mode; Anna without Resonance Chain against Resonance Chain 2, one hit on screen |
+| Resonance Chain 3 | Her Enhanced E went from 128,677 to 249,249 | Main DPS play; without Resonance Chain against Resonance Chain 3, one hit on screen |
+| Resonance Chain 5 | Her Liberation went from 102,216 to 163,936 | Main DPS play; without Resonance Chain against Resonance Chain 5, one hit on screen |
+| Resonance Chain 6 | Aemeath's second Liberation went from 606,617 to 766,956 | Anna without Resonance Chain against Resonance Chain 6, one hit on screen |
+
+| Advice ([在下泉此方](https://www.bilibili.com/video/BV1jkUkzsErv/)) |
+| --- |
+| On cost and value, the creator advises Anna only for players preparing for a future Tune Concord main DPS, starting with a copy of her alone. |
+| Big spenders devoted to Aemeath can consider her too, though the creator calls the gain small. |
+| She can fill an empty second slot in a pinch; otherwise the creator advises players with complete teams against one more general support. |
+| Order: Anna first, then her weapon; next the main DPS's Resonance Chain, and only then hers, where Resonance Chain 2, Resonance Chain 3 and Resonance Chain 6 are recommended. |
+| Pulling her to free up Lynae makes sense to the creator only if you will not play a Tune Concord main DPS, since Anna would then go back to that team. |
+| When neither the main DPS nor Anna has a signature weapon, get the main DPS's first. |
+| If you want Resonance Chain 2 or Resonance Chain 3 for the Aemeath you own and have plenty left after Anna, the creator puts those before Anna's weapon. |
+| With Aemeath at full Resonance Chain, give Anna her weapon: without it the creator would rather field Lynae. |
+| For a Tune Concord team, free and monthly-card players: main DPS 0+1, Anna 0+0 and the third slot 0+0, with anything left going to the main DPS's chains 2 and 3. |
+| For that team, her signature weapon is worth it to the creator if you can afford a 3+1 main DPS, Anna 0+1 and a 0+1 third slot. |
+| Veteran free or monthly-card players who lack no team: save for three or a full six chains and spend it on a main DPS you like. |
+| Asked about Resonance Chain 2, the creator replies that it is only for players who will take their main DPS to full Resonance Chain. |
+
+| Advice ([丷涂山红红](https://www.bilibili.com/video/BV1pDUrzFEjQ/)) |
+| --- |
+| If you want to play a Tune Concord main DPS, the creator considers her basically a must-pull, because the 5-piece effect of Thorns of Ambition works only in Tune Concord mode. |
+| The creator finds Resonance Chain 1 of little use and suggests not considering it. |
+| The creator advises against pulling Resonance Chain 3 just to play her as main DPS. |
+| Do not go for 6+5, the creator says. |
+| If you really like her and want a later Tune Concord main DPS to hit harder, the creator suggests stopping at Resonance Chain 2. |
+| Resonance Chain 6 suits only those who want her support at its maximum; the creator thinks chains or weapon ranks for the main DPS may gain more. |
+
+| Advice ([丷涂山红红](https://www.bilibili.com/video/BV1dSUyz4E4N/)) |
+| --- |
+| Resonance Chain 3 is some improvement, yet as main DPS she still feels average to the creator. |
+| Resonance Chain 6 raises her own damage a lot over Resonance Chain 3, but as main DPS the creator recommends it only to her devoted fans. |
+
+| Item | Gain (丷涂山红红) | Conditions |
+| --- | --- | --- |
+| Resonance Chain 1 | The fight took three rotations instead of four | Main DPS play in Tune Rupture mode with Sanhua and Verina against Impermanence Heron in the Tower of Adversity; 1+1 against 0+1 |
+| Resonance Chain 2 | Nothing for her own damage | A support node; judged by the creator, not measured |
+| Resonance Chain 3 | Her final Enhanced E hit about 357,000 with 60 stacks of Bloodthirst and about 375,000 with 70, against about 178,000 to 188,000 before | Main DPS play in Tune Rupture mode with Sanhua and Verina against Impermanence Heron in the Tower of Adversity; 3+1 against 0+1 |
+| Resonance Chain 6 | Her final Enhanced E hit about 1.004 million | Main DPS play in Tune Rupture mode with Sanhua and Verina against Impermanence Heron in the Tower of Adversity; 6+1 |
 
 ## Weapons and Echoes
 
@@ -405,6 +462,51 @@ sources:
 | Tip | Weapons: Nightmare's Desire > Cosmic Ripples > Augment or the newer standard weapon. Low spenders do not need the signature weapon, says the creator, who especially recommends Cosmic Ripples for its ATK and Energy Regen. |
 | Tip | She needs at least 120% Energy Regen in practice; Rank 5 Augment roughly matches Cosmic Ripples in damage but asks for better Echoes. |
 | Tip | Sets: Pact of Neonlight Leap in a Tune Rupture team, Thorns of Ambition in a Tune Concord team. |
+
+| Weapons ([silly沐](https://www.bilibili.com/video/BV1zdSwzjEWx/)) | Nightmare's Desire, Stringmaster, Rime-Draped Sprouts, Cosmic Ripples, Augment |
+| --- | --- |
+| Sonata Effect | Thorns of Ambition |
+| Main Echo | Polemos |
+| Main stats | 4-COST Crit. DMG; 3-COST one Fusion DMG Bonus and one ATK; 1-COST ATK ×2 (4-3-3-1-1) |
+| Sub-stats | Crit. Rate / Crit. DMG > ATK% > Basic Attack DMG Bonus > Energy Regen > flat ATK; 125% Energy Regen |
+| Note | Tune Concord mode, the creator's usual pick for a sub-DPS Anna |
+
+| Weapons (silly沐) | Nightmare's Desire, Stringmaster, Rime-Draped Sprouts, Cosmic Ripples, Augment |
+| --- | --- |
+| Sonata Effect | Pact of Neonlight Leap |
+| Main Echo | Hyvatia |
+| Note | Tune Rupture mode, only when supporting Aemeath |
+
+|  | silly沐 |
+| --- | --- |
+| Reason | In Tune Concord mode the creator prefers Thorns of Ambition to Moonlit Clouds: with its 4-COST main Echo it gives the main DPS 50% ATK in all. |
+| Tip | If she stays in Tune Rupture mode for a main DPS outside Tune Rupture, use Moonlit Clouds. |
+| Tip | As main DPS: Trailblazing Star (4-3-3-1-1), which needs Tune Rupture mode; Molten Rift is an option for players who have not opened the Startorch Academy map. |
+| Reason | The creator rates the signature weapon as strong for both roles: more damage of her own, and 24% more DMG for the team in every rotation. |
+
+| Weapons ([在下泉此方](https://www.bilibili.com/video/BV1jkUkzsErv/)) | Nightmare's Desire, Stringmaster, Rime-Draped Sprouts, Boson Astrolabe, Cosmic Ripples, Augment |
+| --- | --- |
+| Sonata Effect | Pact of Neonlight Leap |
+| Main Echo | Hyvatia |
+| Main stats | 4-COST Crit. Rate or Crit. DMG, whichever the weapon does not give; 3-COST one ATK and one Fusion DMG Bonus, else Fusion ×2; 1-COST ATK |
+| Sub-stats | Crit. Rate / Crit. DMG, ATK%, Basic Attack DMG Bonus, flat ATK; two Energy Regen rolls are enough |
+| Note | Aemeath's Tune Rupture team |
+
+| Weapons (在下泉此方) | Nightmare's Desire, Stringmaster, Rime-Draped Sprouts, Boson Astrolabe, Cosmic Ripples, Augment |
+| --- | --- |
+| Sonata Effect | Thorns of Ambition |
+| Main Echo | Polemos |
+| Main stats | 4-COST Crit. Rate or Crit. DMG, whichever the weapon does not give; 3-COST one ATK and one Fusion DMG Bonus, else Fusion ×2; 1-COST ATK |
+| Sub-stats | Crit. Rate / Crit. DMG, ATK%, Basic Attack DMG Bonus, flat ATK; two Energy Regen rolls are enough |
+| Note | Tune Concord mode, or with a Basic Attack main DPS |
+
+| Item | Gain ([丷涂山红红](https://www.bilibili.com/video/BV1dSUyz4E4N/)) | Conditions |
+| --- | --- | --- |
+| Nightmare's Desire | Rank 5 took her final Enhanced E from about 1 million to about 1.15 million, which the creator counts as 15% | Main DPS play in Tune Rupture mode with Sanhua and Verina against Impermanence Heron in the Tower of Adversity; 6+5 against 6+1 |
+
+|  | 丷涂山红红 |
+| --- | --- |
+| Tip | As main DPS the creator wears Trailblazing Star in Tune Rupture mode, because she gets all of its effects. |
 
 ## Teams and rotations
 
@@ -660,6 +762,91 @@ sources:
 | Reason | Her long sequence leaves the main DPS only 10 to 12 s and little room for error; Aemeath copes because a quick player needs only 8 s for her burst. |
 | Reason | In Tune Rupture mode the creator estimates a fully built Anna's own damage per rotation at about 410,000 at 0+0 and about 500,000 with the signature weapon. |
 
+|  | [silly沐](https://www.bilibili.com/video/BV1zdSwzjEWx/) |
+| --- | --- |
+| Tip | In Tune Rupture mode she can pair with Mornye, and the creator finds the duo does well with any main DPS. |
+
+### Tune Rupture team
+
+|  | silly沐 |
+| --- | --- |
+| Members | [Aemeath](/resonators/aemeath/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
+
+### Triple Fusion team
+
+|  | silly沐 |
+| --- | --- |
+| Members | [Aemeath](/resonators/aemeath/) + [Anna](/resonators/anna/) + [Lupa](/resonators/lupa/) |
+| Reason | With no healer slot, the creator says this team asks more of the player. |
+
+### Basic Attack team (Tune Concord mode)
+
+|  | silly沐 |
+| --- | --- |
+| Members | [Suoming](/resonators/suoming/) or [Luuk Herssen](/resonators/luuk-herssen/) or [Camellya](/resonators/camellya/) + [Anna](/resonators/anna/) + [Shorekeeper](/resonators/shorekeeper/) |
+| Reason | In Tune Concord mode her Outro raises Basic Attack DMG, so the creator uses her as a general second slot for Basic Attack main DPS and finds all three perform very well. |
+
+### Anna as main DPS
+
+|  | silly沐 |
+| --- | --- |
+| Members | [Anna](/resonators/anna/) + [Lynae](/resonators/lynae/) + [Mornye](/resonators/mornye/) |
+| Reason | Her own Tune Rupture mode lets these three form a small Tune Rupture team. |
+
+### Budget main DPS team
+
+|  | silly沐 |
+| --- | --- |
+| Members | [Anna](/resonators/anna/) + [Sanhua](/resonators/sanhua/) + [Verina](/resonators/verina/) |
+| Reason | The creator finds this very low-cost pairing with Sanhua comfortable for beginners making their early progress. |
+| Reason | Most of her damage is Basic Attack DMG, which suits Sanhua. |
+
+|  | [在下泉此方](https://www.bilibili.com/video/BV1jkUkzsErv/) |
+| --- | --- |
+| Tip | Other Basic Attack main DPS such as Brant or a main DPS Cantarella can use her too. |
+| Reason | The creator advises against her with Camellya: Camellya needs two Intros and stays on the field for long, which clashes with the Intro Anna needs, while Sanhua has a shorter rotation and is free. |
+| Reason | Luuk Herssen is not worth it either in the creator's view: Anna has no Tune Strain mode, so Luuk Herssen would give up the self-buff to use hers. |
+
+### Basic Attack support team
+
+|  | 在下泉此方 |
+| --- | --- |
+| Members | [Suoming](/resonators/suoming/) + [Anna](/resonators/anna/) + [Shorekeeper](/resonators/shorekeeper/) |
+
+### Anna as main DPS
+
+|  | 在下泉此方 |
+| --- | --- |
+| Members | [Anna](/resonators/anna/) + [Lupa](/resonators/lupa/) + [Mornye](/resonators/mornye/) |
+| Note | Only worth considering with Anna at a high Resonance Chain |
+
+### Tune Rupture team
+
+|  | 在下泉此方 |
+| --- | --- |
+| Members | [Aemeath](/resonators/aemeath/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
+| Reason | Compared with Lynae, at 0+0 the creator sees 24% DMG for the team traded for 40% for one Resonator: a slight gain for Aemeath, so those with Lynae and Mornye need not switch. |
+| Reason | If your Aemeath has Mornye but no Lynae, and you have no attachment to Lynae, the creator says to take Anna as the second slot. |
+
+|  | [丷涂山红红](https://www.bilibili.com/video/BV1pDUrzFEjQ/) |
+| --- | --- |
+| Reason | With Suoming the creator finds the damage high too, but the rotation takes about 25 s or more. |
+
+### Tune Rupture team
+
+|  | 丷涂山红红 |
+| --- | --- |
+| Members | [Aemeath](/resonators/aemeath/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
+| Reason | By the creator's feel, Lynae finishes her setup about 1.5 s faster than Anna. |
+| Reason | With a 3+1 Aemeath and supports at 0+1, the second Liberation hit about 1.338 million with Anna and about 1.278 million with Lynae, so the creator rates Anna's support a little higher. |
+
+### Main DPS test team
+
+|  | [丷涂山红红](https://www.bilibili.com/video/BV1dSUyz4E4N/) |
+| --- | --- |
+| Members | [Anna](/resonators/anna/) + [Sanhua](/resonators/sanhua/) + [Verina](/resonators/verina/) |
+| Tip | Sanhua and Verina finish very quickly, so the creator keeps Anna on the field for longer. |
+
 ## Skills and play
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1AoSKzAEFU/) |
@@ -725,3 +912,23 @@ sources:
 | Reason | Everything but the final Enhanced E can be interrupted, so without Resonance Chain 1 she is under some pressure in hard fights unless played well; the creator likens her difficulty to Lucilla's. |
 | Tip | Sequence: Intro, E, R, E, E, hold Basic Attack, then E and Echo before leaving. |
 | Tip | Skill priority: Forte Circuit > Resonance Liberation > Basic Attack; unlock all the side nodes and leave the other skills. |
+
+|  | [silly沐](https://www.bilibili.com/video/BV1zdSwzjEWx/) |
+| --- | --- |
+| Tip | Sub-DPS sequence: Intro → E → R → E → E → AAAA → E, then swap out once Concerto Energy is full. |
+| Tip | Main DPS play is mostly the same: press Basic Attack on the weapon flash after the third enhanced Basic Attack, so that Bloodthirst is kept for the final Enhanced E. |
+| Tip | Cast Liberation early: with her first Inherent Skill unlocked, its buff still applies if she transforms within 8 s, and it starts recharging sooner, so she needs less Energy Regen. |
+| Tip | Skill priority: both Inherent Skills first, then Forte Circuit > Resonance Liberation = Basic Attack > Resonance Skill > Intro Skill. |
+
+|  | [在下泉此方](https://www.bilibili.com/video/BV1jkUkzsErv/) |
+| --- | --- |
+| Tip | Sequence: Intro → E → R → Enhanced E → EAAA → Enhanced E. |
+
+|  | [丷涂山红红](https://www.bilibili.com/video/BV1pDUrzFEjQ/) |
+| --- | --- |
+| Reason | At 0+0 or 0+1 in the Tower of Adversity, the creator dislikes that she can be knocked away mid-string: her buff for the next Resonator needs her fourth enhanced Basic Attack, so the string must start over. |
+| Reason | The creator also finds her weak against airborne enemies. |
+
+|  | [丷涂山红红](https://www.bilibili.com/video/BV1dSUyz4E4N/) |
+| --- | --- |
+| Tip | Main DPS play and support play differ: spend Bloodthirst on the final Enhanced E, not on the fourth enhanced Basic Attack. |
