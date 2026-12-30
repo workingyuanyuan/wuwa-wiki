@@ -551,7 +551,7 @@ sources:
 | --- | --- |
 | Tip | Without a Rank 5 signature weapon, about 2,400 ATK is enough. |
 | Tip | The creator wants 120% Energy Regen on her, so that her Liberation is ready in time. |
-| Tip | Echo sets: Pact of Neonlight Leap as a Tune Rupture sub-DPS, Thorns of Ambition as a Tune Concord sub-DPS; Moonlit Clouds is the stopgap if you have neither. |
+| Tip | The creator recommends Pact of Neonlight Leap for a Tune Rupture sub-DPS and Thorns of Ambition for a Tune Concord sub-DPS. |
 | Tip | Without her signature weapon, use Stringmaster or one of the battle pass weapons; the creator sees little difference between the substitutes. |
 | Tip | Variation is unnecessary, since one sequence already gives just enough Concerto Energy; it is fine if you want its Energy Regen. |
 
