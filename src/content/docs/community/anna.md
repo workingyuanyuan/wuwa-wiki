@@ -193,7 +193,7 @@ sources:
 | Big spenders devoted to Aemeath can consider her too, though the creator calls the gain small. |
 | She can fill an empty second slot in a pinch; otherwise the creator advises players with complete teams against one more general support. |
 | Order: Anna first, then her weapon; next the main DPS's Resonance Chain, and only then hers, where Resonance Chain 2, Resonance Chain 3 and Resonance Chain 6 are recommended. |
-| Pulling her to free up Lynae makes sense to the creator only if you will not play a Tune Concord main DPS, since Anna would then go back to that team. |
+| Pulling her to free up Lynae makes sense to the creator only if you will not play a Tune Concord main DPS. If you do play one, Anna would return to that team. |
 | When neither the main DPS nor Anna has a signature weapon, get the main DPS's first. |
 | If you want Resonance Chain 2 or Resonance Chain 3 for the Aemeath you own and have plenty left after Anna, the creator puts those before Anna's weapon. |
 | With Aemeath at full Resonance Chain, give Anna her weapon: without it the creator would rather field Lynae. |
@@ -204,7 +204,7 @@ sources:
 
 | Advice ([丷涂山红红](https://www.bilibili.com/video/BV1pDUrzFEjQ/)) |
 | --- |
-| If you want to play a Tune Concord main DPS, the creator considers her basically a must-pull, because the 5-piece effect of Thorns of Ambition works only in Tune Concord mode. |
+| For a Tune Concord main DPS team, the creator considers Anna close to a must-pull. |
 | The creator finds Resonance Chain 1 of little use and suggests not considering it. |
 | The creator advises against pulling Resonance Chain 3 just to play her as main DPS. |
 | Do not go for 6+5, the creator says. |
@@ -218,10 +218,9 @@ sources:
 
 | Item | Gain (丷涂山红红) | Conditions |
 | --- | --- | --- |
-| Resonance Chain 1 | The fight took three rotations instead of four | Main DPS play in Tune Rupture mode with Sanhua and Verina against Impermanence Heron in the Tower of Adversity; 1+1 against 0+1 |
-| Resonance Chain 2 | Nothing for her own damage | A support node; judged by the creator, not measured |
-| Resonance Chain 3 | Her final Enhanced E hit about 357,000 with 60 stacks of Bloodthirst and about 375,000 with 70, against about 178,000 to 188,000 before | Main DPS play in Tune Rupture mode with Sanhua and Verina against Impermanence Heron in the Tower of Adversity; 3+1 against 0+1 |
-| Resonance Chain 6 | Her final Enhanced E hit about 1.004 million | Main DPS play in Tune Rupture mode with Sanhua and Verina against Impermanence Heron in the Tower of Adversity; 6+1 |
+| Resonance Chain 1 | The fight took three rotations instead of four | Main DPS play with Sanhua and Verina against Impermanence Heron in the Tower of Adversity; 1+1 against 0+1 |
+| Resonance Chain 3 | Her final Enhanced E hit about 357,000 with 60 stacks of Bloodthirst and about 375,000 with 70, against about 178,000 to 188,000 before | Main DPS play with Sanhua and Verina against Impermanence Heron in the Tower of Adversity; 3+1 against 0+1 |
+| Resonance Chain 6 | Her final Enhanced E hit about 1.004 million | Main DPS play with Sanhua and Verina against Impermanence Heron in the Tower of Adversity; 6+1 |
 
 | Advice ([巡游天国FM](https://www.bilibili.com/video/BV1bESNzuEDh/)) |
 | --- |
@@ -490,10 +489,10 @@ sources:
 
 |  | silly沐 |
 | --- | --- |
-| Reason | In Tune Concord mode the creator prefers Thorns of Ambition to Moonlit Clouds: with its 4-COST main Echo it gives the main DPS 50% ATK in all. |
+| Reason | In Tune Concord mode, the creator prefers Thorns of Ambition to Moonlit Clouds. |
 | Tip | If she stays in Tune Rupture mode for a main DPS outside Tune Rupture, use Moonlit Clouds. |
 | Tip | As main DPS: Trailblazing Star (4-3-3-1-1), which needs Tune Rupture mode; Molten Rift is an option for players who have not opened the Startorch Academy map. |
-| Reason | The creator rates the signature weapon as strong for both roles: more damage of her own, and 24% more DMG for the team in every rotation. |
+| Reason | The creator values Nightmare's Desire for damage and support. At Rank 1, the wielder applying Tune Concord – Shifting or Tune Rupture – Shifting gives the team 24% more DMG for 30 seconds. |
 
 | Weapons ([在下泉此方](https://www.bilibili.com/video/BV1jkUkzsErv/)) | Nightmare's Desire, Stringmaster, Rime-Draped Sprouts, Boson Astrolabe, Cosmic Ripples, Augment |
 | --- | --- |
@@ -513,7 +512,7 @@ sources:
 
 | Item | Gain ([丷涂山红红](https://www.bilibili.com/video/BV1dSUyz4E4N/)) | Conditions |
 | --- | --- | --- |
-| Nightmare's Desire | Rank 5 took her final Enhanced E from about 1 million to about 1.15 million, which the creator counts as 15% | Main DPS play in Tune Rupture mode with Sanhua and Verina against Impermanence Heron in the Tower of Adversity; 6+5 against 6+1 |
+| Nightmare's Desire | Rank 5 took her final Enhanced E from about 1 million to about 1.15 million, which the creator counts as 15% | Main DPS play with Sanhua and Verina against Impermanence Heron in the Tower of Adversity; 6+5 against 6+1 |
 
 |  | 丷涂山红红 |
 | --- | --- |
@@ -524,7 +523,7 @@ sources:
 | Sonata Effect | Thorns of Ambition |
 | Main Echo | Polemos |
 | Main stats | 4-COST Crit. DMG, or Crit. Rate; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (43311) |
-| Sub-stats | Energy Regen above 125% first; then Crit. Rate = Crit. DMG > ATK% > Basic Attack DMG Bonus > flat ATK. Target: Crit. Rate 70%, Crit. DMG 260%, Energy Regen 125% |
+| Sub-stats | Energy Regen first; then Crit. Rate = Crit. DMG > ATK% > Basic Attack DMG Bonus > flat ATK. Target: Crit. Rate 70%, Crit. DMG 260%, Energy Regen 125% |
 | Note | Support, Tune Concord mode |
 
 | Weapons (巡游天国FM) | Nightmare's Desire, Cosmic Ripples, Rime-Draped Sprouts, Stringmaster |
@@ -532,7 +531,7 @@ sources:
 | Sonata Effect | Pact of Neonlight Leap |
 | Main Echo | Hyvatia |
 | Main stats | 4-COST Crit. DMG, or Crit. Rate; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (43311) |
-| Sub-stats | Energy Regen above 125% first; then Crit. Rate = Crit. DMG > ATK% > Basic Attack DMG Bonus > flat ATK. Target: Crit. Rate 70%, Crit. DMG 260%, Energy Regen 125% |
+| Sub-stats | Energy Regen first; then Crit. Rate = Crit. DMG > ATK% > Basic Attack DMG Bonus > flat ATK. Target: Crit. Rate 70%, Crit. DMG 260%, Energy Regen 125% |
 | Note | Support, Tune Rupture mode |
 
 | Weapons (巡游天国FM) | Nightmare's Desire, Cosmic Ripples, Rime-Draped Sprouts, Stringmaster |
@@ -540,7 +539,7 @@ sources:
 | Sonata Effect | Trailblazing Star |
 | Main Echo | Twin Nova: Collapsar Blade |
 | Main stats | 4-COST Crit. DMG, or Crit. Rate; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (34311) |
-| Sub-stats | Energy Regen above 125% first; then Crit. Rate = Crit. DMG > ATK% > Basic Attack DMG Bonus > flat ATK. Target: Crit. Rate 70%, Crit. DMG 260%, Energy Regen 125% |
+| Sub-stats | Energy Regen first; then Crit. Rate = Crit. DMG > ATK% > Basic Attack DMG Bonus > flat ATK. Target: Crit. Rate 70%, Crit. DMG 260%, Energy Regen 125% |
 | Note | Main DPS, Tune Rupture mode |
 
 |  | 巡游天国FM |
@@ -551,8 +550,8 @@ sources:
 |  | [清晨不易](https://www.bilibili.com/video/BV1BcUkzpEGB/) |
 | --- | --- |
 | Tip | Without a Rank 5 signature weapon, about 2,400 ATK is enough. |
-| Tip | Energy Regen must reach 120%, or her Liberation will not be ready in time. |
-| Tip | Echo sets: Pact of Neonlight Leap as a Tune Rupture sub-DPS, Thorns of Ambition as a Tune Concord sub-DPS, Molten Rift as a high-chain main DPS; Moonlit Clouds is the stopgap if you have none of them. |
+| Tip | The creator wants 120% Energy Regen on her, so that her Liberation is ready in time. |
+| Tip | Echo sets: Pact of Neonlight Leap as a Tune Rupture sub-DPS, Thorns of Ambition as a Tune Concord sub-DPS; Moonlit Clouds is the stopgap if you have neither. |
 | Tip | Without her signature weapon, use Stringmaster or one of the battle pass weapons; the creator sees little difference between the substitutes. |
 | Tip | Variation is unnecessary, since one sequence already gives just enough Concerto Energy; it is fine if you want its Energy Regen. |
 
@@ -896,7 +895,7 @@ sources:
 |  | 在下泉此方 |
 | --- | --- |
 | Members | [Aemeath](/resonators/aemeath/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
-| Reason | Compared with Lynae, at 0+0 the creator sees 24% DMG for the team traded for 40% for one Resonator: a slight gain for Aemeath, so those with Lynae and Mornye need not switch. |
+| Reason | At 0+0, the creator sees a small gain for Aemeath and advises players who already have Lynae and Mornye to keep that team. |
 | Reason | If your Aemeath has Mornye but no Lynae, and you have no attachment to Lynae, the creator says to take Anna as the second slot. |
 
 |  | [丷涂山红红](https://www.bilibili.com/video/BV1pDUrzFEjQ/) |
@@ -920,7 +919,7 @@ sources:
 
 |  | [巡游天国FM](https://www.bilibili.com/video/BV1bESNzuEDh/) |
 | --- | --- |
-| Tip | Bring a teammate who gives Off-Tune Buildup Rate, such as Mornye, so that the next Resonator gains Tune Break Boost from her. |
+| Tip | The creator recommends Mornye as a teammate who can raise the incoming Resonator's Off-Tune Buildup Rate. |
 | Tip | Once you know the two support teams, Aemeath and Suoming can be replaced by most other main DPS Resonators. |
 | Reason | The creator rates her on a par with Lynae at general and Tune Rupture support: Lynae's general buffs lean toward the whole team, hers toward the Resonator she hands over to. |
 
@@ -1048,7 +1047,7 @@ sources:
 
 |  | [丷涂山红红](https://www.bilibili.com/video/BV1pDUrzFEjQ/) |
 | --- | --- |
-| Reason | At 0+0 or 0+1 in the Tower of Adversity, the creator dislikes that she can be knocked away mid-string: her buff for the next Resonator needs her fourth enhanced Basic Attack, so the string must start over. |
+| Reason | At 0+0 or 0+1 in the Tower of Adversity, the creator finds that being knocked away mid-string forces Anna to restart the combo. |
 | Reason | The creator also finds her weak against airborne enemies. |
 
 |  | [丷涂山红红](https://www.bilibili.com/video/BV1dSUyz4E4N/) |
