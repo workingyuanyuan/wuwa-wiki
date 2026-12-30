@@ -88608,6 +88608,952 @@
     "ja": "メインアタッカーと支援役では操作が違う。渇血は強化通常攻撃4段目ではなく、最後の強化Eで消費する。",
     "ko": "메인 딜러 조작과 지원 조작은 다르다. 피의 탐닉은 강화 일반 공격 4단이 아니라 마지막 강화 E로 소모한다."
    }
+  },
+  {
+   "source": "jinlingzi-anna-advanced",
+   "kind": "team",
+   "at": 20,
+   "key": "rupture5r",
+   "label": {
+    "en": "Tune Rupture team (5R rotation)",
+    "zh-tw": "震諧隊（5R 軸）",
+    "zh-cn": "震谐队（5R 轴）",
+    "ja": "震撃協和編成（5Rローテ）",
+    "ko": "조화 파동 파티(5R 순환)"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "jinlingzi-anna-advanced",
+   "kind": "reason",
+   "at": 25,
+   "topic": "team:rupture5r",
+   "text": {
+    "en": "The opening is tuned so that {res:安娜} starts without an Intro, while {res:莫宁} only puts up her field for part of her buffs and {res:爱弥斯} warms up in between.",
+    "zh-tw": "首輪特別調整過：讓{res:安娜}不靠變奏就啟動，{res:莫宁}只展開力場提供部分增益，中間再插入{res:爱弥斯}的暖機。",
+    "zh-cn": "首轮特别调整过：让{res:安娜}不靠变奏就启动，{res:莫宁}只展开力场提供部分增益，中间再插入{res:爱弥斯}的暖机。",
+    "ja": "1周目は専用の手順で、{res:安娜}は変奏なしで始動し、{res:莫宁}はフィールドを張って一部のバフだけを与え、その間に{res:爱弥斯}の準備を挟む。",
+    "ko": "첫 순환은 따로 다듬었다. {res:安娜}는 변주 없이 시작하고, {res:莫宁}는 필드만 펼쳐 버프 일부를 주며, 그 사이에 {res:爱弥斯}의 예열을 끼워 넣는다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-advanced",
+   "kind": "rotation",
+   "at": 31,
+   "team": "rupture5r",
+   "text": {
+    "en": "Opening swaps: {res:安娜} Basic Attack stages 1–2, {res:莫宁} 1–2, {res:爱弥斯} 2–3, {res:安娜} 3, then {res:莫宁} 3 into R with a Heavy Attack buffered during the animation, and at once {res:爱弥斯} 4.",
+    "zh-tw": "啟動輪連切：{res:安娜}普攻第 1、2 段，{res:莫宁}第 1、2 段，{res:爱弥斯}第 2、3 段，{res:安娜}第 3 段，{res:莫宁}第 3 段接 R 並在動畫中預輸入重擊，同時連切{res:爱弥斯}打第 4 段。",
+    "zh-cn": "启动轮连切：{res:安娜}普攻第 1、2 段，{res:莫宁}第 1、2 段，{res:爱弥斯}第 2、3 段，{res:安娜}第 3 段，{res:莫宁}第 3 段接 R 并在动画中预输入重击，同时连切{res:爱弥斯}打第 4 段。",
+    "ja": "開幕の連続交代：{res:安娜}の通常攻撃1・2段目、{res:莫宁}の1・2段目、{res:爱弥斯}の2・3段目、{res:安娜}の3段目、{res:莫宁}の3段目からRで、演出中に重撃を先行入力し、すぐ{res:爱弥斯}に替えて4段目。",
+    "ko": "첫 순환의 연속 교체: {res:安娜} 일반 공격 1·2단, {res:莫宁} 1·2단, {res:爱弥斯} 2·3단, {res:安娜} 3단, {res:莫宁} 3단 후 R을 쓰고 연출 중 강공격을 선입력하며, 곧바로 {res:爱弥斯}로 바꿔 4단."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-advanced",
+   "kind": "rotation",
+   "at": 49,
+   "team": "rupture5r",
+   "text": {
+    "en": "Back to {res:安娜}: stage 4, E cancelled by R, Enhanced E, E; {res:爱弥斯} stages 2–3; {res:安娜} stages 2–4 until the moon appears; {res:爱弥斯} stages 2–4; {res:安娜} finisher.",
+    "zh-tw": "切回{res:安娜}：普攻第 4 段接 E，用 R 打斷，強化 E 再 E；{res:爱弥斯}第 2、3 段；{res:安娜}第 2 至 4 段打出月亮；{res:爱弥斯}第 2 至 4 段；切回{res:安娜}放終結技能。",
+    "zh-cn": "切回{res:安娜}：普攻第 4 段接 E，用 R 打断，强化 E 再 E；{res:爱弥斯}第 2、3 段；{res:安娜}第 2 至 4 段打出月亮；{res:爱弥斯}第 2 至 4 段；切回{res:安娜}放终结技能。",
+    "ja": "{res:安娜}に戻って通常攻撃4段目からE、Rでキャンセルし、強化E、E。{res:爱弥斯}の2・3段目、{res:安娜}の2〜4段目で月を出し、{res:爱弥斯}の2〜4段目、{res:安娜}に戻ってフィニッシュのスキル。",
+    "ko": "{res:安娜}로 돌아와 일반 공격 4단 후 E, R로 끊고 강화 E, E. {res:爱弥斯} 2·3단, {res:安娜} 2~4단으로 달을 띄우고, {res:爱弥斯} 2~4단, 다시 {res:安娜}로 마무리 스킬."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-advanced",
+   "kind": "rotation",
+   "at": 62,
+   "team": "rupture5r",
+   "text": {
+    "en": "Intro {res:爱弥斯}: Basic Attack stage 3, R at once, Enhanced E into the Tune Break, stages 3–4, a second Enhanced E, then Heavy Attack and the second Liberation.",
+    "zh-tw": "變奏{res:爱弥斯}：普攻第 3 段，立刻 R，強化 E 接處決，普攻第 3、4 段，第二次強化 E，之後重擊接二段大。",
+    "zh-cn": "变奏{res:爱弥斯}：普攻第 3 段，立刻 R，强化 E 接处决，普攻第 3、4 段，第二次强化 E，之后重击接二段大。",
+    "ja": "{res:爱弥斯}へ変奏：通常攻撃3段目からすぐR、強化Eから協和破壊、3・4段目、2回目の強化E、続けて重撃と2段目の共鳴解放。",
+    "ko": "{res:爱弥斯}로 변주: 일반 공격 3단 후 바로 R, 강화 E에 이어 조화도 파괴, 3·4단, 두 번째 강화 E, 이어서 강공격과 2단 공명 해방."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-advanced",
+   "kind": "rotation",
+   "at": 72,
+   "team": "rupture5r",
+   "text": {
+    "en": "Loop: {res:爱弥斯} switches form with E, three Basic Attacks, E; Intro {res:莫宁} for three Basic Attacks, E, Heavy Attack and Echo; Intro {res:安娜} for E, then swap to {res:莫宁} for her R.",
+    "zh-tw": "循環：{res:爱弥斯}用 E 切形態，普攻三下再 E；變奏{res:莫宁}，普攻三下、E、重擊、聲骸；變奏{res:安娜}放 E，再切{res:莫宁}補上 R。",
+    "zh-cn": "循环：{res:爱弥斯}用 E 切形态，普攻三下再 E；变奏{res:莫宁}，普攻三下、E、重击、声骸；变奏{res:安娜}放 E，再切{res:莫宁}补上 R。",
+    "ja": "ループ：{res:爱弥斯}はEで形態を切り替え、通常攻撃3回とE。{res:莫宁}へ変奏して通常攻撃3回、E、重撃、音骸。{res:安娜}へ変奏してE、{res:莫宁}に替えてR。",
+    "ko": "순환: {res:爱弥斯}는 E로 형태를 바꾸고 일반 공격 3회 후 E. {res:莫宁}로 변주해 일반 공격 3회, E, 강공격, 에코. {res:安娜}로 변주해 E를 쓴 뒤 {res:莫宁}로 바꿔 R."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-advanced",
+   "kind": "rotation",
+   "at": 83,
+   "team": "rupture5r",
+   "text": {
+    "en": "Loop, continued: {res:爱弥斯} Basic Attack stages 2–3; {res:安娜} R, Enhanced E, E, stages 2–4 until the moon, finisher; then Intro {res:爱弥斯} for her usual set.",
+    "zh-tw": "循環續：{res:爱弥斯}普攻第 2、3 段；切回{res:安娜} R、強化 E、E，普攻第 2 至 4 段打出月亮，放終結技能；變奏{res:爱弥斯}正常打一套。",
+    "zh-cn": "循环续：{res:爱弥斯}普攻第 2、3 段；切回{res:安娜} R、强化 E、E，普攻第 2 至 4 段打出月亮，放终结技能；变奏{res:爱弥斯}正常打一套。",
+    "ja": "ループの続き：{res:爱弥斯}の通常攻撃2・3段目。{res:安娜}に戻ってR、強化E、E、2〜4段目で月を出してフィニッシュのスキル。{res:爱弥斯}へ変奏し、いつもの一連を打つ。",
+    "ko": "순환 계속: {res:爱弥斯} 일반 공격 2·3단. {res:安娜}로 돌아와 R, 강화 E, E, 2~4단으로 달을 띄우고 마무리 스킬. {res:爱弥斯}로 변주해 평소대로 한 세트를 친다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-advanced",
+   "kind": "team",
+   "at": 95,
+   "key": "solo",
+   "label": {
+    "en": "Anna main DPS team",
+    "zh-tw": "安娜主C隊",
+    "zh-cn": "安娜主C队",
+    "ja": "アンナのメインアタッカー編成",
+    "ko": "안나 메인 딜러 파티"
+   },
+   "members": [
+    [
+     "安娜"
+    ],
+    [
+     "露帕"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "jinlingzi-anna-advanced",
+   "kind": "tip",
+   "at": 9,
+   "topic": "team:solo",
+   "text": {
+    "en": "At 0+1 this team is not strong, so the creator presents it only as extra knowledge.",
+    "zh-tw": "0+1 時這隊強度並不高，創作者只當作額外知識介紹。",
+    "zh-cn": "0+1 时这队强度并不高，创作者只当作额外知识介绍。",
+    "ja": "0+1ではこの編成は強くないため、投稿者は補足知識として紹介するにとどめる。",
+    "ko": "0+1에서는 이 파티가 강하지 않아 제작자는 참고 지식으로만 소개한다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-advanced",
+   "kind": "reason",
+   "at": 95,
+   "topic": "team:solo",
+   "text": {
+    "en": "{res:露帕} and {res:莫宁} overlap their openings to leave the time to {res:安娜}.",
+    "zh-tw": "讓{res:露帕}和{res:莫宁}合軸啟動，把時間留給{res:安娜}。",
+    "zh-cn": "让{res:露帕}和{res:莫宁}合轴启动，把时间留给{res:安娜}。",
+    "ja": "{res:露帕}と{res:莫宁}の始動を合軸で重ね、時間を{res:安娜}に回す。",
+    "ko": "{res:露帕}와 {res:莫宁}의 시작을 합축으로 겹쳐 {res:安娜}에게 시간을 남긴다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-advanced",
+   "kind": "rotation",
+   "at": 99,
+   "team": "solo",
+   "text": {
+    "en": "Opening: {res:露帕} R and one Basic Attack, {res:莫宁} two Basic Attacks, {res:露帕} three in mid-air, {res:莫宁} plunge, full gauge, R and a buffered Heavy Attack; {res:露帕} then uses two Heavy Attacks for two marks, Enhanced E and E twice.",
+    "zh-tw": "啟動：{res:露帕}開 R 後普攻出手，切{res:莫宁}普攻兩下，切{res:露帕}空中普攻三下，切{res:莫宁}下落，打滿迴路開 R 並預輸入重擊；切回{res:露帕}重擊兩下打出兩個印記，放強化 E，再放兩下 E。",
+    "zh-cn": "启动：{res:露帕}开 R 后普攻出手，切{res:莫宁}普攻两下，切{res:露帕}空中普攻三下，切{res:莫宁}下落，打满回路开 R 并预输入重击；切回{res:露帕}重击两下打出两个印记，放强化 E，再放两下 E。",
+    "ja": "開幕：{res:露帕}のRと通常攻撃1回、{res:莫宁}の通常攻撃2回、{res:露帕}の空中で通常攻撃3回、{res:莫宁}の落下からゲージを満たしてR、重撃を先行入力。{res:露帕}に戻って重撃2回で印を2つ作り、強化E、E2回。",
+    "ko": "시작: {res:露帕} R과 일반 공격 1회, {res:莫宁} 일반 공격 2회, {res:露帕} 공중 일반 공격 3회, {res:莫宁} 낙하 후 게이지를 채워 R, 강공격 선입력. {res:露帕}로 돌아와 강공격 2회로 표식 2개를 만들고 강화 E, E 2회."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-advanced",
+   "kind": "rotation",
+   "at": 115,
+   "team": "solo",
+   "text": {
+    "en": "Intro {res:安娜}: E cancelled at once by a dodge, Enhanced E, R, E, two Basic Attacks, a pause in the third stage for its follow-up, finisher, then one more Basic Attack set before Intro {res:莫宁}.",
+    "zh-tw": "變奏{res:安娜}：放 E 後立刻閃避打斷，強化 E、R、再 E，普攻兩下，第三段停頓一下打出特殊派生，放終結技能，再打一套普攻，變奏{res:莫宁}。",
+    "zh-cn": "变奏{res:安娜}：放 E 后立刻闪避打断，强化 E、R、再 E，普攻两下，第三段停顿一下打出特殊派生，放终结技能，再打一套普攻，变奏{res:莫宁}。",
+    "ja": "{res:安娜}へ変奏：Eをすぐ回避でキャンセル、強化E、R、E、通常攻撃2回、3段目で一拍おいて派生攻撃、フィニッシュのスキル、通常攻撃をもう一連打って{res:莫宁}へ変奏。",
+    "ko": "{res:安娜}로 변주: E를 바로 회피로 끊고 강화 E, R, E, 일반 공격 2회, 3단에서 잠시 멈춰 파생 공격, 마무리 스킬, 일반 공격 한 세트를 더 친 뒤 {res:莫宁}로 변주."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-advanced",
+   "kind": "rotation",
+   "at": 129,
+   "team": "solo",
+   "text": {
+    "en": "Loop: {res:莫宁} three Basic Attacks, E, Heavy Attack, Echo; Intro {res:露帕} for R, three Basic Attacks, two Heavy Attacks for two marks and Enhanced E; {res:安娜} as before. {res:莫宁}'s R is still on cooldown here: fit it in during {res:露帕}'s turn or save it for the next loop.",
+    "zh-tw": "循環：{res:莫宁}普攻三下、E、重擊、聲骸；變奏{res:露帕}，R、普攻三下、重擊兩下打出兩個印記、強化 E；{res:安娜}同前。此時{res:莫宁}的 R 還在冷卻，可以插進{res:露帕}的流程，或留到下一輪再放。",
+    "zh-cn": "循环：{res:莫宁}普攻三下、E、重击、声骸；变奏{res:露帕}，R、普攻三下、重击两下打出两个印记、强化 E；{res:安娜}同前。此时{res:莫宁}的 R 还在冷却，可以插进{res:露帕}的流程，或留到下一轮再放。",
+    "ja": "ループ：{res:莫宁}は通常攻撃3回、E、重撃、音骸。{res:露帕}へ変奏してR、通常攻撃3回、重撃2回で印を2つ、強化E。{res:安娜}は同じ。このとき{res:莫宁}のRはクールタイム中なので、{res:露帕}の手順に挟むか次の周に回す。",
+    "ko": "순환: {res:莫宁}는 일반 공격 3회, E, 강공격, 에코. {res:露帕}로 변주해 R, 일반 공격 3회, 강공격 2회로 표식 2개, 강화 E. {res:安娜}는 동일. 이때 {res:莫宁}의 R은 쿨타임 중이므로 {res:露帕} 차례에 끼워 넣거나 다음 순환에 쓴다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "pull",
+   "at": 335,
+   "text": {
+    "en": "For support play the creator recommends {chain:2} and {chain:6}.",
+    "zh-tw": "輔助玩法推薦{chain:2}和{chain:6}。",
+    "zh-cn": "辅助玩法推荐{chain:2}和{chain:6}。",
+    "ja": "サポート運用では{chain:2}と{chain:6}を勧める。",
+    "ko": "서포트 플레이에는 {chain:2}와 {chain:6}을 추천한다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "pull",
+   "at": 354,
+   "text": {
+    "en": "For main DPS play the creator recommends {chain:3} and {chain:6}.",
+    "zh-tw": "主C玩法推薦{chain:3}和{chain:6}。",
+    "zh-cn": "主C玩法推荐{chain:3}和{chain:6}。",
+    "ja": "メインアタッカー運用では{chain:3}と{chain:6}を勧める。",
+    "ko": "메인 딜러 플레이에는 {chain:3}과 {chain:6}을 추천한다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "build",
+   "reply": 328159211392,
+   "weapons": [
+    "魇欲",
+    "漪澜浮录",
+    "琼枝冰绡",
+    "掣傀之手"
+   ],
+   "sonatas": [
+    "血棘权欲之路"
+   ],
+   "echoes": [
+    "波莱莫斯"
+   ],
+   "stats": {
+    "en": "4-COST Crit. DMG, or Crit. Rate; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (43311)",
+    "zh-tw": "4C 暴擊傷害，或暴擊；3C 熱熔傷害加成 ×2；1C 攻擊 ×2（43311）",
+    "zh-cn": "4C 暴击伤害，或暴击；3C 热熔伤害加成 ×2；1C 攻击 ×2（43311）",
+    "ja": "4COST クリティカルダメージ、またはクリティカル；3COST 焦熱ダメージアップ ×2；1COST 攻撃力 ×2（43311）",
+    "ko": "4COST 크리티컬 피해 또는 크리티컬; 3COST 용융 피해 보너스 ×2; 1COST 공격력 ×2(43311)"
+   },
+   "subs": {
+    "en": "Energy Regen above 125% first; then Crit. Rate = Crit. DMG > ATK% > Basic Attack DMG Bonus > flat ATK. Target: Crit. Rate 70%, Crit. DMG 260%, Energy Regen 125%",
+    "zh-tw": "優先讓共鳴效率高於 125%；其次暴擊 = 暴擊傷害 > 百分比攻擊 > 普攻傷害加成 > 固定攻擊。推薦暴擊 70%、暴擊傷害 260%、共鳴效率 125%",
+    "zh-cn": "优先让共鸣效率高于 125%；其次暴击 = 暴击伤害 > 百分比攻击 > 普攻伤害加成 > 固定攻击。推荐暴击 70%、暴击伤害 260%、共鸣效率 125%",
+    "ja": "まず共鳴効率125%超。次にクリティカル＝クリティカルダメージ > 攻撃力% > 通常攻撃ダメージアップ > 固定攻撃力。目安はクリティカル70%、クリティカルダメージ260%、共鳴効率125%",
+    "ko": "먼저 공명 효율 125% 초과. 다음은 크리티컬 = 크리티컬 피해 > 공격력% > 일반 공격 피해 보너스 > 고정 공격력. 추천 수치는 크리티컬 70%, 크리티컬 피해 260%, 공명 효율 125%"
+   },
+   "note": {
+    "en": "Support, Tune Concord mode",
+    "zh-tw": "輔助，恆諧模態",
+    "zh-cn": "辅助，恒谐模态",
+    "ja": "サポート、恒定協和のモダリティ",
+    "ko": "서포트, 조화 유지 모드"
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "build",
+   "reply": 328159211392,
+   "weapons": [
+    "魇欲",
+    "漪澜浮录",
+    "琼枝冰绡",
+    "掣傀之手"
+   ],
+   "sonatas": [
+    "逆光跃彩之约"
+   ],
+   "echoes": [
+    "海维夏"
+   ],
+   "stats": {
+    "en": "4-COST Crit. DMG, or Crit. Rate; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (43311)",
+    "zh-tw": "4C 暴擊傷害，或暴擊；3C 熱熔傷害加成 ×2；1C 攻擊 ×2（43311）",
+    "zh-cn": "4C 暴击伤害，或暴击；3C 热熔伤害加成 ×2；1C 攻击 ×2（43311）",
+    "ja": "4COST クリティカルダメージ、またはクリティカル；3COST 焦熱ダメージアップ ×2；1COST 攻撃力 ×2（43311）",
+    "ko": "4COST 크리티컬 피해 또는 크리티컬; 3COST 용융 피해 보너스 ×2; 1COST 공격력 ×2(43311)"
+   },
+   "subs": {
+    "en": "Energy Regen above 125% first; then Crit. Rate = Crit. DMG > ATK% > Basic Attack DMG Bonus > flat ATK. Target: Crit. Rate 70%, Crit. DMG 260%, Energy Regen 125%",
+    "zh-tw": "優先讓共鳴效率高於 125%；其次暴擊 = 暴擊傷害 > 百分比攻擊 > 普攻傷害加成 > 固定攻擊。推薦暴擊 70%、暴擊傷害 260%、共鳴效率 125%",
+    "zh-cn": "优先让共鸣效率高于 125%；其次暴击 = 暴击伤害 > 百分比攻击 > 普攻伤害加成 > 固定攻击。推荐暴击 70%、暴击伤害 260%、共鸣效率 125%",
+    "ja": "まず共鳴効率125%超。次にクリティカル＝クリティカルダメージ > 攻撃力% > 通常攻撃ダメージアップ > 固定攻撃力。目安はクリティカル70%、クリティカルダメージ260%、共鳴効率125%",
+    "ko": "먼저 공명 효율 125% 초과. 다음은 크리티컬 = 크리티컬 피해 > 공격력% > 일반 공격 피해 보너스 > 고정 공격력. 추천 수치는 크리티컬 70%, 크리티컬 피해 260%, 공명 효율 125%"
+   },
+   "note": {
+    "en": "Support, Tune Rupture mode",
+    "zh-tw": "輔助，震諧模態",
+    "zh-cn": "辅助，震谐模态",
+    "ja": "サポート、震撃協和のモダリティ",
+    "ko": "서포트, 조화 파동 모드"
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "build",
+   "reply": 328159211392,
+   "weapons": [
+    "魇欲",
+    "漪澜浮录",
+    "琼枝冰绡",
+    "掣傀之手"
+   ],
+   "sonatas": [
+    "长路启航之星"
+   ],
+   "echoes": [
+    "双极·渊陨重锋"
+   ],
+   "stats": {
+    "en": "4-COST Crit. DMG, or Crit. Rate; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (34311)",
+    "zh-tw": "4C 暴擊傷害，或暴擊；3C 熱熔傷害加成 ×2；1C 攻擊 ×2（34311）",
+    "zh-cn": "4C 暴击伤害，或暴击；3C 热熔伤害加成 ×2；1C 攻击 ×2（34311）",
+    "ja": "4COST クリティカルダメージ、またはクリティカル；3COST 焦熱ダメージアップ ×2；1COST 攻撃力 ×2（34311）",
+    "ko": "4COST 크리티컬 피해 또는 크리티컬; 3COST 용융 피해 보너스 ×2; 1COST 공격력 ×2(34311)"
+   },
+   "subs": {
+    "en": "Energy Regen above 125% first; then Crit. Rate = Crit. DMG > ATK% > Basic Attack DMG Bonus > flat ATK. Target: Crit. Rate 70%, Crit. DMG 260%, Energy Regen 125%",
+    "zh-tw": "優先讓共鳴效率高於 125%；其次暴擊 = 暴擊傷害 > 百分比攻擊 > 普攻傷害加成 > 固定攻擊。推薦暴擊 70%、暴擊傷害 260%、共鳴效率 125%",
+    "zh-cn": "优先让共鸣效率高于 125%；其次暴击 = 暴击伤害 > 百分比攻击 > 普攻伤害加成 > 固定攻击。推荐暴击 70%、暴击伤害 260%、共鸣效率 125%",
+    "ja": "まず共鳴効率125%超。次にクリティカル＝クリティカルダメージ > 攻撃力% > 通常攻撃ダメージアップ > 固定攻撃力。目安はクリティカル70%、クリティカルダメージ260%、共鳴効率125%",
+    "ko": "먼저 공명 효율 125% 초과. 다음은 크리티컬 = 크리티컬 피해 > 공격력% > 일반 공격 피해 보너스 > 고정 공격력. 추천 수치는 크리티컬 70%, 크리티컬 피해 260%, 공명 효율 125%"
+   },
+   "note": {
+    "en": "Main DPS, Tune Rupture mode",
+    "zh-tw": "主C輸出，震諧模態",
+    "zh-cn": "主C输出，震谐模态",
+    "ja": "メインアタッカー、震撃協和のモダリティ",
+    "ko": "메인 딜러, 조화 파동 모드"
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "reason",
+   "at": 324,
+   "topic": "gear",
+   "text": {
+    "en": "{weapon:魇欲} suits her because applying Tune Concord - Shifting or Tune Rupture - Shifting raises the DMG the team deals.",
+    "zh-tw": "{weapon:魇欲}非常契合：為目標添加恆諧·偏移或震諧·偏移時，可提高隊伍中角色造成的傷害。",
+    "zh-cn": "{weapon:魇欲}非常契合：为目标添加恒谐·偏移或震谐·偏移时，可提高队伍中角色造成的伤害。",
+    "ja": "{weapon:魇欲}が合う理由は、恒定協和・オフセットか震撃協和・オフセットを付与すると、チームの与えるダメージが上がるため。",
+    "ko": "{weapon:魇欲}이 잘 맞는 이유는 조화 유지 · 이탈이나 조화 파동 · 이탈을 부여할 때 파티가 주는 피해가 올라가기 때문이다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "reply": 328159211392,
+   "topic": "gear",
+   "text": {
+    "en": "Without her signature weapon and short on Energy Regen, consider {weapon:漪澜浮录} or the 4-star {weapon:核熔星盘} first.",
+    "zh-tw": "實在湊不夠共鳴效率、又沒有專武時，優先考慮{weapon:漪澜浮录}和四星的{weapon:核熔星盘}。",
+    "zh-cn": "实在凑不够共鸣效率、又没有专武时，优先考虑{weapon:漪澜浮录}和四星的{weapon:核熔星盘}。",
+    "ja": "専用武器がなく共鳴効率がどうしても足りないなら、{weapon:漪澜浮录}か★4の{weapon:核熔星盘}を優先して検討する。",
+    "ko": "전용 무기가 없고 공명 효율이 도저히 모자라면 {weapon:漪澜浮录}이나 4성 {weapon:核熔星盘}을 먼저 고려한다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "reply": 328159211392,
+   "topic": "play",
+   "text": {
+    "en": "Choose Tune Rupture mode only when she supports a Tune Rupture main DPS or is the main DPS herself; otherwise choose Tune Concord.",
+    "zh-tw": "只有輔助震諧 1 號位，或自己當主C時選震諧模態，其餘情況都選恆諧模態。",
+    "zh-cn": "只有辅助震谐 1 号位，或自己当主C时选震谐模态，其余情况都选恒谐模态。",
+    "ja": "震撃協和のモダリティは、震撃協和のメインアタッカーを支えるときか自身がメインアタッカーのときだけ。それ以外は恒定協和を選ぶ。",
+    "ko": "조화 파동 모드는 조화 파동 메인 딜러를 지원하거나 본인이 메인 딜러일 때만 고르고, 그 밖에는 조화 유지 모드를 고른다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "at": 68,
+   "topic": "play",
+   "text": {
+    "en": "Rule of thumb for support: press Resonance Skill whenever it is available, Liberation right after the first Skill, and otherwise just hold Basic Attack.",
+    "zh-tw": "快速協奏口訣：有共鳴技能就先按共鳴技能，共鳴解放跟在第一次共鳴技能之後，其餘時間按住普攻不鬆手。",
+    "zh-cn": "快速协奏口诀：有共鸣技能就先按共鸣技能，共鸣解放跟在第一次共鸣技能之后，其余时间按住普攻不松手。",
+    "ja": "サポート時の目安：共鳴スキルが使えるなら先に押し、共鳴解放は最初のスキルの直後、それ以外は通常攻撃を押し続ける。",
+    "ko": "서포트 요령: 공명 스킬이 있으면 먼저 누르고, 공명 해방은 첫 스킬 바로 뒤에, 나머지는 일반 공격을 계속 누른다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "at": 78,
+   "topic": "play",
+   "text": {
+    "en": "Cancel the first Skill with Liberation once she leaps; cancelling too early leaves her slightly short of Concerto Energy.",
+    "zh-tw": "看到她躍起後再用共鳴解放打斷第一次技能；打斷過早會缺少一點點協奏能量。",
+    "zh-cn": "看到她跃起后再用共鸣解放打断第一次技能；打断过早会缺少一点点协奏能量。",
+    "ja": "最初のスキルは、跳び上がったのを見てから共鳴解放でキャンセルする。早すぎると協奏エネルギーがわずかに足りなくなる。",
+    "ko": "첫 스킬은 뛰어오르는 것을 본 뒤 공명 해방으로 끊는다. 너무 일찍 끊으면 협주 에너지가 조금 모자란다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "at": 91,
+   "topic": "play",
+   "text": {
+    "en": "In the fourth enhanced Basic Attack, once she rises and the blood moon appears behind her, press Resonance Skill early for the finisher.",
+    "zh-tw": "等強化普攻第四段她騰空而起、身後浮現血月時，就可以提前點按共鳴技能放終結技。",
+    "zh-cn": "等强化普攻第四段她腾空而起、身后浮现血月时，就可以提前点按共鸣技能放终结技。",
+    "ja": "強化通常攻撃4段目で宙に舞い、背後に血月が現れたら、早めに共鳴スキルを押してフィニッシュのスキルを出せる。",
+    "ko": "강화 일반 공격 4단에서 떠올라 뒤에 핏빛 달이 나타나면 공명 스킬을 미리 눌러 마무리 스킬을 쓸 수 있다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "at": 99,
+   "topic": "play",
+   "text": {
+    "en": "Her Echo Skill can go anywhere in her time on the field.",
+    "zh-tw": "聲骸技能在她站場的任意時候放都可以。",
+    "zh-cn": "声骸技能在她站场的任意时候放都可以。",
+    "ja": "音骸スキルは、出場中のどのタイミングで使ってもよい。",
+    "ko": "에코 스킬은 필드에 있는 동안 아무 때나 써도 된다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "at": 123,
+   "topic": "play",
+   "text": {
+    "en": "Do not store her gauge before an Intro as with {res:琳奈}: her Intro Skill empties it and returns her to the normal form.",
+    "zh-tw": "不能像{res:琳奈}那樣提前攢迴路：她變奏入場會清空原有迴路並回到常態。",
+    "zh-cn": "不能像{res:琳奈}那样提前攒回路：她变奏入场会清空原有回路并回到常态。",
+    "ja": "{res:琳奈}のように事前にゲージをためることはできない。変奏で登場するとゲージが空になり、通常形態に戻る。",
+    "ko": "{res:琳奈}처럼 게이지를 미리 모아 둘 수 없다. 변주로 등장하면 기존 게이지가 비워지고 일반 형태로 돌아간다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "at": 283,
+   "topic": "play",
+   "text": {
+    "en": "Support: hold Basic Attack straight through, with no risk of an accidental Finale. Main DPS: wait for the flash after the third enhanced Basic Attack, then press for Finale.",
+    "zh-tw": "走輔助就直接長按普攻，不用擔心誤出終幕；走主C則等強化普攻第三段閃光後按出終幕。",
+    "zh-cn": "走辅助就直接长按普攻，不用担心误出终幕；走主C则等强化普攻第三段闪光后按出终幕。",
+    "ja": "サポートなら通常攻撃を長押しするだけで、終幕が誤って出る心配はない。メインアタッカーなら強化3段目の光を待って押し、終幕を出す。",
+    "ko": "서포트는 일반 공격을 길게 누르기만 하면 되고 종막이 잘못 나갈 걱정이 없다. 메인 딜러는 강화 3단의 섬광 뒤에 눌러 종막을 쓴다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "at": 316,
+   "topic": "play",
+   "text": {
+    "en": "Skill priority: Forte Circuit first, then Normal Attack and Resonance Liberation; level 6 is enough for the rest.",
+    "zh-tw": "技能加點：優先點滿共鳴迴路，其次常態攻擊和共鳴解放，其餘點到 6 級即可。",
+    "zh-cn": "技能加点：优先点满共鸣回路，其次常态攻击和共鸣解放，其余点到 6 级即可。",
+    "ja": "スキルの優先度：まず共鳴回路を最大に、次に基本攻撃と共鳴解放。残りはLv.6で十分。",
+    "ko": "스킬 우선순위: 공명 회로를 먼저 최대로, 다음은 기본 공격과 공명 해방. 나머지는 6레벨이면 충분하다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "at": 516,
+   "topic": "play",
+   "text": {
+    "en": "Many of her moves allow a swap, but in real fights the creator recommends only two: her normal-form E, better still cancelled with R, and the fourth enhanced Basic Attack.",
+    "zh-tw": "可合軸的動作很多，但實戰中只推薦兩處：常態 E（更建議用 R 打斷）和強化普攻第四段。",
+    "zh-cn": "可合轴的动作很多，但实战中只推荐两处：常态 E（更建议用 R 打断）和强化普攻第四段。",
+    "ja": "合軸できる動作は多いが、実戦で勧めるのは2か所だけ。通常形態のE（Rでのキャンセルをより推奨）と強化通常攻撃4段目である。",
+    "ko": "합축할 수 있는 동작은 많지만 실전에서는 두 곳만 추천한다. 일반 형태의 E(R로 끊는 쪽을 더 권함)와 강화 일반 공격 4단이다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "reason",
+   "at": 546,
+   "topic": "play",
+   "text": {
+    "en": "The creator advises against swapping on enhanced stages 2 and 3: on return the timing yields Overture or Finale, and since Finale takes the place of stage 4, that buff is lost and she must start again from stage 1.",
+    "zh-tw": "不推薦在強化普攻第二、三段合軸：切回時剛好會打出開幕或終幕，而終幕和帶增益的第四段二選一，得重新從第一段打起。",
+    "zh-cn": "不推荐在强化普攻第二、三段合轴：切回时刚好会打出开幕或终幕，而终幕和带增益的第四段二选一，得重新从第一段打起。",
+    "ja": "強化2・3段目での合軸は勧めない。戻った瞬間がちょうど開幕・終幕の入力になり、終幕を出すとバフ付きの4段目は出せず、1段目からやり直しになる。",
+    "ko": "강화 2·3단에서의 합축은 추천하지 않는다. 돌아오는 순간이 개막·종막 타이밍과 맞물리고, 종막을 쓰면 버프가 붙은 4단을 못 써 1단부터 다시 쳐야 한다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "reply": 328159211392,
+   "topic": "play",
+   "text": {
+    "en": "At the end of a sequence, after the finisher, hold Resonance Liberation to add Thornrose Prelude: Efflorescent at no loss.",
+    "zh-tw": "流程結尾放完終結技能後，可長按共鳴解放，無損打出普攻·荊玫序曲·怒放。",
+    "zh-cn": "流程结尾放完终结技能后，可长按共鸣解放，无损打出普攻·荆玫序曲·怒放。",
+    "ja": "手順の最後、フィニッシュのスキルの後に共鳴解放を長押しすると、損なくイバラの序曲・満開を出せる。",
+    "ko": "순서 끝에 마무리 스킬을 쓴 뒤 공명 해방을 길게 누르면 손해 없이 가시장미의 서곡 · 만개를 쓸 수 있다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "reply": 328159211392,
+   "topic": "play",
+   "text": {
+    "en": "Solo loop in the enhanced form: stages 1–2, Overture, stage 3, Finale, the same again, then the finisher.",
+    "zh-tw": "強化形態單人循環：強化普攻第 1、2 段、開幕、第 3 段、終幕，重複一遍，再放終結技能。",
+    "zh-cn": "强化形态单人循环：强化普攻第 1、2 段、开幕、第 3 段、终幕，重复一遍，再放终结技能。",
+    "ja": "強化形態の単独ループ：1・2段目、開幕、3段目、終幕の一連を2回行い、フィニッシュのスキル。",
+    "ko": "강화 형태 단독 순환: 1·2단, 개막, 3단, 종막까지의 순서를 두 번 한 뒤 마무리 스킬."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "at": 260,
+   "topic": "teams",
+   "text": {
+    "en": "Bring a teammate who gives Off-Tune Buildup Rate, such as {res:莫宁}, so that the next Resonator gains Tune Break Boost from her.",
+    "zh-tw": "實戰帶上{res:莫宁}這類能提供偏諧值累積效率的角色，延奏隊友才能從她那裡獲得諧度破壞增幅。",
+    "zh-cn": "实战带上{res:莫宁}这类能提供偏谐值累积效率的角色，延奏队友才能从她那里获得谐度破坏增幅。",
+    "ja": "実戦では{res:莫宁}のように不協和値蓄積効率を与える仲間を入れると、交代先が彼女から協和破壊増強を得られる。",
+    "ko": "실전에서는 {res:莫宁}처럼 부조화 수치 누적 효율을 주는 동료를 넣어야 다음 캐릭터가 그녀에게서 조화도 파괴 증폭을 얻는다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "reason",
+   "at": 711,
+   "topic": "teams",
+   "text": {
+    "en": "The creator rates her on a par with {res:琳奈} at general and Tune Rupture support: {res:琳奈}'s general buffs lean toward the whole team, hers toward the Resonator she hands over to.",
+    "zh-tw": "在通用和震諧輔助能力上，創作者認為她和{res:琳奈}不分伯仲：{res:琳奈}的通用增益偏向全隊，她的偏向延奏的隊友。",
+    "zh-cn": "在通用和震谐辅助能力上，创作者认为她和{res:琳奈}不分伯仲：{res:琳奈}的通用增益偏向全队，她的偏向延奏的队友。",
+    "ja": "汎用・震撃協和のサポート力は{res:琳奈}と互角だという。{res:琳奈}の汎用バフはチーム全体寄り、彼女のバフは交代先寄り。",
+    "ko": "범용 및 조화 파동 서포트 능력은 {res:琳奈}와 우열을 가리기 어렵다고 한다. {res:琳奈}의 범용 버프는 파티 전체 쪽, 그녀의 버프는 다음 캐릭터 쪽이다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "at": 633,
+   "topic": "teams",
+   "text": {
+    "en": "Once you know the two support teams, {res:爱弥斯} and {res:锁暝} can be replaced by most other main DPS Resonators.",
+    "zh-tw": "學會兩套輔助隊後，可以把{res:爱弥斯}和{res:锁暝}換成大部分 1 號位輸出角色。",
+    "zh-cn": "学会两套辅助队后，可以把{res:爱弥斯}和{res:锁暝}换成大部分 1 号位输出角色。",
+    "ja": "2つのサポート編成を覚えたら、{res:爱弥斯}と{res:锁暝}はほとんどのメインアタッカーに替えられる。",
+    "ko": "두 서포트 파티를 익히면 {res:爱弥斯}와 {res:锁暝}를 대부분의 메인 딜러로 바꿀 수 있다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "team",
+   "at": 438,
+   "key": "rupture",
+   "label": {
+    "en": "Tune Rupture team",
+    "zh-tw": "震諧隊",
+    "zh-cn": "震谐队",
+    "ja": "震撃協和編成",
+    "ko": "조화 파동 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "rotation",
+   "at": 441,
+   "team": "rupture",
+   "text": {
+    "en": "{res:爱弥斯} opens: E into the mech, Basic Attacks up to stage 4, and swap once the landing slash leaves its mark. {res:莫宁}: three Basic Attacks into the rising Heavy Attack, R when the gauge turns blue, three in mid-air, E as her glowing left hand rises, hold for the Heavy Attack, Echo.",
+    "zh-tw": "{res:爱弥斯}首發：E 切機兵，普攻到第四段，落地橫斬出刀痕時切人。{res:莫宁}：普攻三段接重擊升空，迴路變藍開 R，空中普攻三下，抬起發光左手時放 E，長按普攻預輸入重擊，放聲骸。",
+    "zh-cn": "{res:爱弥斯}首发：E 切机兵，普攻到第四段，落地横斩出刀痕时切人。{res:莫宁}：普攻三段接重击升空，回路变蓝开 R，空中普攻三下，抬起发光左手时放 E，长按普攻预输入重击，放声骸。",
+    "ja": "{res:爱弥斯}から開始：Eで機兵になり、通常攻撃を4段目まで、着地の横斬りの跡が見えたら交代。{res:莫宁}：通常攻撃3段から重撃で浮上、ゲージが青くなったらR、空中で3回、光る左手を上げたらE、長押しで重撃を先行入力、音骸。",
+    "ko": "{res:爱弥斯}로 시작: E로 기병이 되어 일반 공격 4단까지, 착지 가로베기 자국이 보이면 교체. {res:莫宁}: 일반 공격 3단 후 강공격으로 떠오르고, 게이지가 파래지면 R, 공중 3회, 빛나는 왼손을 들면 E, 길게 눌러 강공격 선입력, 에코."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "rotation",
+   "at": 463,
+   "team": "rupture",
+   "text": {
+    "en": "Intro {res:安娜}: E, R once she leaps, Enhanced E, E, then hold Basic Attack until the blood moon and press E for the finisher.",
+    "zh-tw": "變奏{res:安娜}：E，躍起後開 R，強化 E、E，長按普攻到浮現血月，點按 E 放終結技。",
+    "zh-cn": "变奏{res:安娜}：E，跃起后开 R，强化 E、E，长按普攻到浮现血月，点按 E 放终结技。",
+    "ja": "{res:安娜}へ変奏：E、跳び上がったらR、強化E、E、血月が出るまで通常攻撃長押し、Eでフィニッシュのスキル。",
+    "ko": "{res:安娜}로 변주: E, 뛰어오르면 R, 강화 E, E, 핏빛 달이 나올 때까지 일반 공격을 길게 누르고 E로 마무리 스킬."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "rotation",
+   "at": 476,
+   "team": "rupture",
+   "text": {
+    "en": "Intro {res:爱弥斯}: Basic Attacks to stage 4, Tune Break, R, Enhanced E, stage 4 again, Enhanced E, Enhanced Heavy Attack and the second Liberation; last E, stage 4 again, and Intro {res:莫宁} on the dive.",
+    "zh-tw": "變奏{res:爱弥斯}：普攻到第四段，處決，R，強化 E，再普攻到第四段，強化 E、強化重擊、二段大；最後 E、普攻到第四段，向下俯衝時變奏{res:莫宁}。",
+    "zh-cn": "变奏{res:爱弥斯}：普攻到第四段，处决，R，强化 E，再普攻到第四段，强化 E、强化重击、二段大；最后 E、普攻到第四段，向下俯冲时变奏{res:莫宁}。",
+    "ja": "{res:爱弥斯}へ変奏：通常攻撃4段目まで、協和破壊、R、強化E、再び4段目まで、強化E、強化重撃、2段目の共鳴解放。最後にEと4段目まで打ち、急降下したら{res:莫宁}へ変奏。",
+    "ko": "{res:爱弥斯}로 변주: 일반 공격 4단까지, 조화도 파괴, R, 강화 E, 다시 4단까지, 강화 E, 강화 강공격, 2단 공명 해방. 마지막에 E와 4단까지 치고 급강하할 때 {res:莫宁}로 변주."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "at": 526,
+   "topic": "team:rupture",
+   "text": {
+    "en": "Swap variant: leave {res:安娜} just as she lifts off in the fourth enhanced Basic Attack, switch to {res:爱弥斯} for Basic Attack stage 4, then return for the finisher. The finisher weakens slightly without the 40% Basic Attack DMG Bonus, but {res:爱弥斯}'s burst becomes tighter.",
+    "zh-tw": "合軸版：{res:安娜}強化普攻第四段剛躍起時切{res:爱弥斯}打出普攻第四段，再切回放終結技。會丟掉 40% 普攻傷害加成，終結技傷害略降，但{res:爱弥斯}的爆發更緊湊。",
+    "zh-cn": "合轴版：{res:安娜}强化普攻第四段刚跃起时切{res:爱弥斯}打出普攻第四段，再切回放终结技。会丢掉 40% 普攻伤害加成，终结技伤害略降，但{res:爱弥斯}的爆发更紧凑。",
+    "ja": "合軸版：{res:安娜}が強化通常攻撃4段目で跳び上がった瞬間に{res:爱弥斯}へ替えて通常攻撃4段目を当て、戻ってフィニッシュ。通常攻撃ダメージアップ40%を失い威力は少し下がるが、{res:爱弥斯}のバーストが詰まる。",
+    "ko": "합축 버전: {res:安娜}가 강화 일반 공격 4단에서 막 뛰어오를 때 {res:爱弥斯}로 바꿔 일반 공격 4단을 치고 돌아와 마무리 스킬. 일반 공격 피해 보너스 40%를 잃어 위력이 조금 줄지만 {res:爱弥斯}의 폭딜이 더 촘촘해진다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "team",
+   "at": 572,
+   "key": "concord",
+   "label": {
+    "en": "Tune Concord team",
+    "zh-tw": "恆諧隊",
+    "zh-cn": "恒谐队",
+    "ja": "恒定協和編成",
+    "ko": "조화 유지 파티"
+   },
+   "members": [
+    [
+     "锁暝"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "守岸人"
+    ]
+   ]
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "reason",
+   "at": 576,
+   "topic": "team:concord",
+   "text": {
+    "en": "High theoretical damage, but {res:锁暝}'s attack range matters in practice, so pick suitable enemies.",
+    "zh-tw": "理論輸出比較高，但實戰需考慮{res:锁暝}的攻擊範圍，要選擇合適的對手。",
+    "zh-cn": "理论输出比较高，但实战需考虑{res:锁暝}的攻击范围，要选择合适的对手。",
+    "ja": "理論火力は高めだが、実戦では{res:锁暝}の攻撃範囲を考え、相手を選ぶ必要がある。",
+    "ko": "이론 화력은 높은 편이지만 실전에서는 {res:锁暝}의 공격 범위를 고려해 알맞은 상대를 골라야 한다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "rotation",
+   "at": 581,
+   "team": "concord",
+   "text": {
+    "en": "{res:守岸人} opens: three Basic Attacks, E on the star ring, stage 3 again, Enhanced Heavy Attack cancelled by a dodge, stage 3 again, Enhanced Heavy Attack, R and Echo; one more Basic Attack before Intro {res:安娜}, whose sequence is unchanged.",
+    "zh-tw": "{res:守岸人}首發：普攻三下，見星環放 E，再普攻到第三段放強化重擊並閃避打斷，再普攻到第三段，強化重擊、R、聲骸；先普攻一下再變奏{res:安娜}，她的流程不變。",
+    "zh-cn": "{res:守岸人}首发：普攻三下，见星环放 E，再普攻到第三段放强化重击并闪避打断，再普攻到第三段，强化重击、R、声骸；先普攻一下再变奏{res:安娜}，她的流程不变。",
+    "ja": "{res:守岸人}から開始：通常攻撃3回、星の輪が出たらE、3段目まで打って強化重撃を回避でキャンセル、再び3段目まで打ち、強化重撃、R、音骸。通常攻撃を1回挟んで{res:安娜}へ変奏し、手順は同じ。",
+    "ko": "{res:守岸人}로 시작: 일반 공격 3회, 별 고리가 나오면 E, 3단까지 친 뒤 강화 강공격을 회피로 끊고, 다시 3단까지 친 뒤 강화 강공격, R, 에코. 일반 공격 1회 후 {res:安娜}로 변주하며 순서는 같다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "rotation",
+   "at": 600,
+   "team": "concord",
+   "text": {
+    "en": "{res:锁暝}: R, then E to enter her attack mode, a dodge to cancel its recovery, enhanced stages 1–2 five times with a dodge on each circle, then hold E for the finisher. If the dodging is a hassle, plain Basic Attacks to a full gauge lose little damage.",
+    "zh-tw": "{res:锁暝}：R 後點按 E 進入輸出模式，閃避打斷後搖，重複 5 次強化普攻一二段，看到圓圈就閃避打斷，最後長按 E 打終結技。嫌麻煩可一直普攻到滿迴路，傷害不會低太多。",
+    "zh-cn": "{res:锁暝}：R 后点按 E 进入输出模式，闪避打断后摇，重复 5 次强化普攻一二段，看到圆圈就闪避打断，最后长按 E 打终结技。嫌麻烦可一直普攻到满回路，伤害不会低太多。",
+    "ja": "{res:锁暝}：Rの後Eで攻撃モードに入り、回避で硬直を消す。強化1・2段目を5回、円が見えたら回避でキャンセルし、最後にE長押しでフィニッシュ。面倒ならゲージが満ちるまで通常攻撃だけでも、火力は大きく落ちない。",
+    "ko": "{res:锁暝}: R 후 E로 공격 모드에 들어가 회피로 후딜을 끊고, 강화 1·2단을 5회 반복하며 원이 보이면 회피로 끊은 뒤, 마지막에 E를 길게 눌러 마무리. 번거로우면 게이지가 찰 때까지 일반 공격만 해도 화력이 크게 떨어지지 않는다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "rotation",
+   "at": 617,
+   "team": "concord",
+   "text": {
+    "en": "Later loops: {res:守岸人} attacks to stage 3 and the star ring, E and one Basic Attack, then Enhanced Heavy Attack, R and Echo; again one Basic Attack before Intro {res:安娜}.",
+    "zh-tw": "循環輪：{res:守岸人}普攻到第三段見星環，E 加普攻第一段，依次放強化重擊、R、聲骸；切人前同樣先普攻一下再變奏{res:安娜}。",
+    "zh-cn": "循环轮：{res:守岸人}普攻到第三段见星环，E 加普攻第一段，依次放强化重击、R、声骸；切人前同样先普攻一下再变奏{res:安娜}。",
+    "ja": "2周目以降：{res:守岸人}は3段目で星の輪を出し、Eと通常攻撃1段目、強化重撃、R、音骸。ここでも通常攻撃を1回挟んで{res:安娜}へ変奏。",
+    "ko": "이후 순환: {res:守岸人}는 3단에서 별 고리를 보고 E와 일반 공격 1단, 이어 강화 강공격, R, 에코. 이때도 일반 공격 1회 후 {res:安娜}로 변주."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "team",
+   "reply": 328159211392,
+   "key": "carry",
+   "label": {
+    "en": "Anna main DPS team",
+    "zh-tw": "安娜主C隊",
+    "zh-cn": "安娜主C队",
+    "ja": "アンナのメインアタッカー編成",
+    "ko": "안나 메인 딜러 파티"
+   },
+   "members": [
+    [
+     "安娜"
+    ],
+    [
+     "露帕",
+     "散华"
+    ],
+    [
+     "莫宁",
+     "维里奈"
+    ]
+   ]
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "reason",
+   "at": 645,
+   "topic": "team:carry",
+   "text": {
+    "en": "{res:露帕} and {res:莫宁} suit her because she deals Fusion Basic Attack DMG and can apply Tune Rupture - Shifting; use Tune Rupture mode here.",
+    "zh-tw": "她是熱熔普攻傷害，又能掛震諧·偏移，自然適合帶{res:露帕}和{res:莫宁}；這隊選震諧模態。",
+    "zh-cn": "她是热熔普攻伤害，又能挂震谐·偏移，自然适合带{res:露帕}和{res:莫宁}；这队选震谐模态。",
+    "ja": "焦熱の通常攻撃ダメージが主体で震撃協和・オフセットも付与できるため、{res:露帕}と{res:莫宁}が合う。ここでは震撃協和のモダリティを選ぶ。",
+    "ko": "용융 일반 공격 피해를 주고 조화 파동 · 이탈도 부여하므로 {res:露帕}와 {res:莫宁}가 잘 맞는다. 이 파티에서는 조화 파동 모드를 고른다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "rotation",
+   "at": 662,
+   "team": "carry",
+   "text": {
+    "en": "{res:露帕} opens with R and Basic Attacks down to the ground; on her spear lift swap to {res:莫宁} for three stages, on {res:莫宁}'s forward thrust return to {res:露帕} for the finishing Skill and hold Basic Attack, then {res:莫宁} rises and fills her Concerto Energy; Intro {res:露帕}, then Intro {res:安娜}.",
+    "zh-tw": "{res:露帕}首發：R 後普攻到落地，挑槍時切{res:莫宁}普攻三段，{res:莫宁}向前突擊時切回{res:露帕}放終結技能並長按普攻，再切{res:莫宁}升空打滿協奏，變奏{res:露帕}，再變奏{res:安娜}。",
+    "zh-cn": "{res:露帕}首发：R 后普攻到落地，挑枪时切{res:莫宁}普攻三段，{res:莫宁}向前突击时切回{res:露帕}放终结技能并长按普攻，再切{res:莫宁}升空打满协奏，变奏{res:露帕}，再变奏{res:安娜}。",
+    "ja": "{res:露帕}から開始：Rの後、着地まで通常攻撃。槍を振り上げたら{res:莫宁}に替えて3段、{res:莫宁}が前へ突進したら{res:露帕}に戻りフィニッシュのスキルと通常攻撃長押し。再び{res:莫宁}で浮上して協奏エネルギーを満たし、{res:露帕}へ変奏、続けて{res:安娜}へ変奏。",
+    "ko": "{res:露帕}로 시작: R 후 착지까지 일반 공격. 창을 쳐올릴 때 {res:莫宁}로 바꿔 3단, {res:莫宁}가 앞으로 돌진할 때 {res:露帕}로 돌아와 마무리 스킬과 일반 공격 길게 누르기. 다시 {res:莫宁}로 떠올라 협주 에너지를 채우고 {res:露帕}로 변주, 이어 {res:安娜}로 변주."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "rotation",
+   "at": 679,
+   "team": "carry",
+   "text": {
+    "en": "{res:安娜}: E, R, Enhanced E, then E together with the Tune Break, enhanced stages up to 3, a pause until the flash, Finale, finisher. The demo adds a second Finale with its spare time; shorten this second set as needed, as long as stage 4 never comes out. Then Intro {res:露帕}.",
+    "zh-tw": "{res:安娜}：E、R、強化 E，放 E 的同時處決，強化普攻到第三段，停頓見閃光後打出終幕，放終結技能。演示因時間富餘多打了一次終幕；可視情況減少第二套普攻的段數，只要不打出第四段。最後變奏{res:露帕}。",
+    "zh-cn": "{res:安娜}：E、R、强化 E，放 E 的同时处决，强化普攻到第三段，停顿见闪光后打出终幕，放终结技能。演示因时间富余多打了一次终幕；可视情况减少第二套普攻的段数，只要不打出第四段。最后变奏{res:露帕}。",
+    "ja": "{res:安娜}：E、R、強化E、Eと同時に協和破壊、強化3段目まで打ち、光るまで待って終幕、フィニッシュのスキル。実演では時間が余るため終幕をもう一度出す。2セット目の段数は、4段目さえ出さなければ減らしてよい。最後に{res:露帕}へ変奏。",
+    "ko": "{res:安娜}: E, R, 강화 E, E와 동시에 조화도 파괴, 강화 3단까지 친 뒤 섬광을 기다려 종막, 마무리 스킬. 시연에서는 시간이 남아 종막을 한 번 더 쓴다. 두 번째 세트는 4단만 피하면 단수를 줄여도 된다. 마지막에 {res:露帕}로 변주."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-anna",
+   "kind": "tip",
+   "at": 657,
+   "topic": "team:carry",
+   "text": {
+    "en": "To avoid the quick swaps, simply rotate {res:莫宁}, {res:露帕}, {res:安娜}, {res:莫宁}.",
+    "zh-tw": "嫌合軸麻煩的話，直接按{res:莫宁}、{res:露帕}、{res:安娜}、{res:莫宁}的順序純輪切就好。",
+    "zh-cn": "嫌合轴麻烦的话，直接按{res:莫宁}、{res:露帕}、{res:安娜}、{res:莫宁}的顺序纯轮切就好。",
+    "ja": "合軸が面倒なら、{res:莫宁}、{res:露帕}、{res:安娜}、{res:莫宁}の順に交代するだけでよい。",
+    "ko": "합축이 번거로우면 {res:莫宁}, {res:露帕}, {res:安娜}, {res:莫宁} 순서로 그냥 교대하면 된다."
+   }
+  },
+  {
+   "source": "qingchen-anna",
+   "kind": "tip",
+   "at": 5,
+   "topic": "play",
+   "text": {
+    "en": "Sub-DPS sequence: Intro, E, R, the new E to transform, E again, hold Basic Attack until her special gauge is used up, final E, then swap.",
+    "zh-tw": "副C流程：變奏入場，E，R，派生 E 變身，再 E，按住普攻直到特殊能量條打空，放終極派生 E，然後切人。",
+    "zh-cn": "副C流程：变奏入场，E，R，派生 E 变身，再 E，按住普攻直到特殊能量条打空，放终极派生 E，然后切人。",
+    "ja": "サブアタッカーの手順：変奏、E、R、派生Eで変身、もう一度E、特殊ゲージを使い切るまで通常攻撃長押し、最後の派生E、交代。",
+    "ko": "서브 딜러 순서: 변주, E, R, 파생 E로 변신, 다시 E, 특수 게이지를 다 쓸 때까지 일반 공격 길게 누르기, 마지막 파생 E, 교체."
+   }
+  },
+  {
+   "source": "qingchen-anna",
+   "kind": "tip",
+   "at": 144,
+   "topic": "play",
+   "text": {
+    "en": "With a high-chain {res:安娜}, use the other pattern: after the third enhanced Basic Attack, press on the flash for the derived Finale, so that Bloodthirst is kept and all of it raises her final E.",
+    "zh-tw": "高鏈{res:安娜}有另一套打法：強化普攻第三段後看到閃光時打出派生普攻終幕，不消耗嗜血，把層數全部留給最後的派生 E 增傷。",
+    "zh-cn": "高链{res:安娜}有另一套打法：强化普攻第三段后看到闪光时打出派生普攻终幕，不消耗嗜血，把层数全部留给最后的派生 E 增伤。",
+    "ja": "共鳴チェーンの進んだ{res:安娜}には別の打ち方がある。強化通常攻撃3段目の後、光った瞬間に派生の終幕を出して渇血を温存し、すべて最後の派生Eの強化に回す。",
+    "ko": "공명 체인이 높은 {res:安娜}는 다른 방식을 쓴다. 강화 일반 공격 3단 뒤 섬광에 맞춰 파생 공격인 종막을 써서 피의 탐닉을 아끼고, 전부 마지막 파생 E 강화에 쓴다."
+   }
+  },
+  {
+   "source": "qingchen-anna",
+   "kind": "tip",
+   "at": 273,
+   "topic": "gear",
+   "text": {
+    "en": "Without a Rank 5 signature weapon, about 2,400 ATK is enough.",
+    "zh-tw": "沒有 5 階專武的話，攻擊力在 2,400 左右就差不多了。",
+    "zh-cn": "没有 5 阶专武的话，攻击力在 2,400 左右就差不多了。",
+    "ja": "調律5の専用武器がなければ、攻撃力は2,400前後で十分。",
+    "ko": "공진 5단계 전용 무기가 없다면 공격력은 2,400 정도면 충분하다."
+   }
+  },
+  {
+   "source": "qingchen-anna",
+   "kind": "tip",
+   "at": 276,
+   "topic": "gear",
+   "text": {
+    "en": "Energy Regen must reach 120%, or her Liberation will not be ready in time.",
+    "zh-tw": "共鳴效率一定要到 120%，否則大招會卡手。",
+    "zh-cn": "共鸣效率一定要到 120%，否则大招会卡手。",
+    "ja": "共鳴効率は必ず120%にする。足りないと共鳴解放が間に合わない。",
+    "ko": "공명 효율은 반드시 120%가 되어야 한다. 모자라면 공명 해방이 제때 차지 않는다."
+   }
+  },
+  {
+   "source": "qingchen-anna",
+   "kind": "tip",
+   "at": 283,
+   "topic": "gear",
+   "text": {
+    "en": "Echo sets: {sonata:逆光跃彩之约} as a Tune Rupture sub-DPS, {sonata:血棘权欲之路} as a Tune Concord sub-DPS, {sonata:熔山裂谷} as a high-chain main DPS; {sonata:轻云出月} is the stopgap if you have none of them.",
+    "zh-tw": "聲骸：震諧副C帶{sonata:逆光跃彩之约}，恆諧副C帶{sonata:血棘权欲之路}，高鏈自己當主C帶{sonata:熔山裂谷}；三套都沒有就用{sonata:轻云出月}過渡。",
+    "zh-cn": "声骸：震谐副C带{sonata:逆光跃彩之约}，恒谐副C带{sonata:血棘权欲之路}，高链自己当主C带{sonata:熔山裂谷}；三套都没有就用{sonata:轻云出月}过渡。",
+    "ja": "音骸：震撃協和のサブは{sonata:逆光跃彩之约}、恒定協和のサブは{sonata:血棘权欲之路}、チェーンの進んだメインアタッカーは{sonata:熔山裂谷}。どれもなければ{sonata:轻云出月}でつなぐ。",
+    "ko": "에코: 조화 파동 서브 딜러는 {sonata:逆光跃彩之约}, 조화 유지 서브 딜러는 {sonata:血棘权欲之路}, 고체인 메인 딜러는 {sonata:熔山裂谷}. 셋 다 없으면 {sonata:轻云出月}로 임시 대체한다."
+   }
+  },
+  {
+   "source": "qingchen-anna",
+   "kind": "tip",
+   "at": 303,
+   "topic": "gear",
+   "text": {
+    "en": "Without her signature weapon, use {weapon:掣傀之手} or one of the battle pass weapons; the creator sees little difference between the substitutes.",
+    "zh-tw": "沒有專武就帶{weapon:掣傀之手}，或大月卡的武器；創作者認為沒有專武時帶哪把都差不多。",
+    "zh-cn": "没有专武就带{weapon:掣傀之手}，或大月卡的武器；创作者认为没有专武时带哪把都差不多。",
+    "ja": "専用武器がなければ{weapon:掣傀之手}かバトルパスの武器を使う。投稿者は、代用ならどれも大差ないとする。",
+    "ko": "전용 무기가 없으면 {weapon:掣傀之手}나 배틀패스 무기를 쓴다. 제작자는 대체 무기끼리는 큰 차이가 없다고 본다."
+   }
+  },
+  {
+   "source": "qingchen-anna",
+   "kind": "tip",
+   "at": 324,
+   "topic": "gear",
+   "text": {
+    "en": "{weapon:奇幻变奏} is unnecessary, since one sequence already gives just enough Concerto Energy; it is fine if you want its Energy Regen.",
+    "zh-tw": "{weapon:奇幻变奏}沒必要帶，因為她一套剛好打滿協奏能量；若是為了共鳴效率，也可以帶。",
+    "zh-cn": "{weapon:奇幻变奏}没必要带，因为她一套刚好打满协奏能量；若是为了共鸣效率，也可以带。",
+    "ja": "{weapon:奇幻变奏}は不要。一連の手順でちょうど協奏エネルギーが満ちるため。共鳴効率が目的なら使ってもよい。",
+    "ko": "{weapon:奇幻变奏}는 필요 없다. 한 사이클로 협주 에너지가 딱 차기 때문이다. 공명 효율이 목적이라면 써도 된다."
+   }
+  },
+  {
+   "source": "qingchen-anna",
+   "kind": "team",
+   "at": 339,
+   "key": "aemeath",
+   "label": {
+    "en": "Aemeath team",
+    "zh-tw": "愛彌斯隊",
+    "zh-cn": "爱弥斯队",
+    "ja": "エイメス編成",
+    "ko": "에이메스 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ],
+   "note": {
+    "en": "The creator calls it a transitional team for the first half of 4.0",
+    "zh-tw": "創作者稱為 4.0 上半的過渡隊伍",
+    "zh-cn": "创作者称为 4.0 上半的过渡队伍",
+    "ja": "投稿者は4.0前半の「つなぎの編成」とする",
+    "ko": "제작자는 4.0 전반의 과도기 파티라고 한다"
+   }
+  },
+  {
+   "source": "qingchen-anna",
+   "kind": "team",
+   "at": 341,
+   "key": "suoming",
+   "label": {
+    "en": "Suoming team",
+    "zh-tw": "鎖暝隊",
+    "zh-cn": "锁暝队",
+    "ja": "鎖暝編成",
+    "ko": "쇄명 파티"
+   },
+   "members": [
+    [
+     "锁暝"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ],
+   "note": {
+    "en": "The creator calls it a transitional team for the first half of 4.0",
+    "zh-tw": "創作者稱為 4.0 上半的過渡隊伍",
+    "zh-cn": "创作者称为 4.0 上半的过渡队伍",
+    "ja": "投稿者は4.0前半の「つなぎの編成」とする",
+    "ko": "제작자는 4.0 전반의 과도기 파티라고 한다"
+   }
+  },
+  {
+   "source": "qingchen-anna",
+   "kind": "tip",
+   "at": 344,
+   "topic": "team:suoming",
+   "text": {
+    "en": "{res:锁暝} needs a high Resonance Chain to be the main DPS you rely on for damage.",
+    "zh-tw": "指望{res:锁暝}打傷害的話，她要有高鏈來當主C。",
+    "zh-cn": "指望{res:锁暝}打伤害的话，她要有高链来当主C。",
+    "ja": "{res:锁暝}に火力を任せるなら、メインアタッカーとして高い共鳴チェーンが必要。",
+    "ko": "{res:锁暝}에게 화력을 맡기려면 메인 딜러로서 높은 공명 체인이 필요하다."
+   }
   }
  ]
 }

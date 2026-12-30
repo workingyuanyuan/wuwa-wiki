@@ -5,10 +5,12 @@ aliases:
   - "安娜攻略"
   - "アンナ攻略"
   - "안나 공략"
-appliesTo: "Version 4.0, CN creator test server, Server unconfirmed; 15 guides by 叫我棉被, 卡特亚, 丸子, 梦轩dada, 棉花大哥哥, 北夏咯咯, 打游戏的老二, 长风ei, 小小莎呀-, 白衣问道, silly沐, 在下泉此方, 丷涂山红红 (Bilibili, published 2026-12-22; read 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 4.0, CN creator test server, Server unconfirmed; 18 guides by 金铃子攻略组, 叫我棉被, 卡特亚, 丸子, 梦轩dada, 棉花大哥哥, 北夏咯咯, 打游戏的老二, 长风ei, 小小莎呀-, 白衣问道, silly沐, 在下泉此方, 丷涂山红红, 巡游天国FM, 清晨不易 (Bilibili, published 2026-12-22 to 2026-12-28; read 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【鸣潮】安娜震谐/单C队进阶流程 5R轴详细教学 (Bilibili, 金铃子攻略组, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV1DZ1ZzmEL5/
   - title: "【鸣潮】安娜攻略！恒谐&震谐双体系副C 恒谐体系核心  爱弥斯还有队友？ 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1AoSKzAEFU/
   - title: "【鸣潮】安娜综合风评：无视防御恒谐体系！武器对比+技能解读+声骸选择+共鸣链提升！ (Bilibili, 卡特亚, 2026-12-22)"
@@ -39,6 +41,10 @@ sources:
     url: https://www.bilibili.com/video/BV1pDUrzFEjQ/
   - title: "【鸣潮】安娜0～6共鸣链提升实战测评 (Bilibili, 丷涂山红红, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1dSUyz4E4N/
+  - title: "【鸣潮】安娜攻略：双模态辅助，上手简单还能目押派生，机制/养成/配队合轴一次讲清 (Bilibili, 巡游天国FM, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1bESNzuEDh/
+  - title: "【鸣潮4.0】安娜角色机制全解析攻略 震谐/恒谐双模态，堆料豪华，拐力拉满，手法可快速且简单 (Bilibili, 清晨不易, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1BcUkzpEGB/
   - title: "Arikatsu/WutheringWaves_Data, default keys (input_settings/actionmapping), client 4.0.0 (4.0.8)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/actionmapping.json
   - title: "Arikatsu/WutheringWaves_Data, two-button controller keys (input_settings/combinationaction), client 4.0.0 (4.0.8)"
@@ -216,6 +222,11 @@ sources:
 | Resonance Chain 2 | Nothing for her own damage | A support node; judged by the creator, not measured |
 | Resonance Chain 3 | Her final Enhanced E hit about 357,000 with 60 stacks of Bloodthirst and about 375,000 with 70, against about 178,000 to 188,000 before | Main DPS play in Tune Rupture mode with Sanhua and Verina against Impermanence Heron in the Tower of Adversity; 3+1 against 0+1 |
 | Resonance Chain 6 | Her final Enhanced E hit about 1.004 million | Main DPS play in Tune Rupture mode with Sanhua and Verina against Impermanence Heron in the Tower of Adversity; 6+1 |
+
+| Advice ([巡游天国FM](https://www.bilibili.com/video/BV1bESNzuEDh/)) |
+| --- |
+| For support play the creator recommends Resonance Chain 2 and Resonance Chain 6. |
+| For main DPS play the creator recommends Resonance Chain 3 and Resonance Chain 6. |
 
 ## Weapons and Echoes
 
@@ -508,7 +519,67 @@ sources:
 | --- | --- |
 | Tip | As main DPS the creator wears Trailblazing Star in Tune Rupture mode, because she gets all of its effects. |
 
+| Weapons ([巡游天国FM](https://www.bilibili.com/video/BV1bESNzuEDh/)) | Nightmare's Desire, Cosmic Ripples, Rime-Draped Sprouts, Stringmaster |
+| --- | --- |
+| Sonata Effect | Thorns of Ambition |
+| Main Echo | Polemos |
+| Main stats | 4-COST Crit. DMG, or Crit. Rate; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (43311) |
+| Sub-stats | Energy Regen above 125% first; then Crit. Rate = Crit. DMG > ATK% > Basic Attack DMG Bonus > flat ATK. Target: Crit. Rate 70%, Crit. DMG 260%, Energy Regen 125% |
+| Note | Support, Tune Concord mode |
+
+| Weapons (巡游天国FM) | Nightmare's Desire, Cosmic Ripples, Rime-Draped Sprouts, Stringmaster |
+| --- | --- |
+| Sonata Effect | Pact of Neonlight Leap |
+| Main Echo | Hyvatia |
+| Main stats | 4-COST Crit. DMG, or Crit. Rate; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (43311) |
+| Sub-stats | Energy Regen above 125% first; then Crit. Rate = Crit. DMG > ATK% > Basic Attack DMG Bonus > flat ATK. Target: Crit. Rate 70%, Crit. DMG 260%, Energy Regen 125% |
+| Note | Support, Tune Rupture mode |
+
+| Weapons (巡游天国FM) | Nightmare's Desire, Cosmic Ripples, Rime-Draped Sprouts, Stringmaster |
+| --- | --- |
+| Sonata Effect | Trailblazing Star |
+| Main Echo | Twin Nova: Collapsar Blade |
+| Main stats | 4-COST Crit. DMG, or Crit. Rate; 3-COST Fusion DMG Bonus ×2; 1-COST ATK ×2 (34311) |
+| Sub-stats | Energy Regen above 125% first; then Crit. Rate = Crit. DMG > ATK% > Basic Attack DMG Bonus > flat ATK. Target: Crit. Rate 70%, Crit. DMG 260%, Energy Regen 125% |
+| Note | Main DPS, Tune Rupture mode |
+
+|  | 巡游天国FM |
+| --- | --- |
+| Reason | Nightmare's Desire suits her because applying Tune Concord - Shifting or Tune Rupture - Shifting raises the DMG the team deals. |
+| Tip | Without her signature weapon and short on Energy Regen, consider Cosmic Ripples or the 4-star Fusion Accretion first. |
+
+|  | [清晨不易](https://www.bilibili.com/video/BV1BcUkzpEGB/) |
+| --- | --- |
+| Tip | Without a Rank 5 signature weapon, about 2,400 ATK is enough. |
+| Tip | Energy Regen must reach 120%, or her Liberation will not be ready in time. |
+| Tip | Echo sets: Pact of Neonlight Leap as a Tune Rupture sub-DPS, Thorns of Ambition as a Tune Concord sub-DPS, Molten Rift as a high-chain main DPS; Moonlit Clouds is the stopgap if you have none of them. |
+| Tip | Without her signature weapon, use Stringmaster or one of the battle pass weapons; the creator sees little difference between the substitutes. |
+| Tip | Variation is unnecessary, since one sequence already gives just enough Concerto Energy; it is fine if you want its Energy Regen. |
+
 ## Teams and rotations
+
+### Tune Rupture team (5R rotation)
+
+|  | [金铃子攻略组](https://www.bilibili.com/video/BV1DZ1ZzmEL5/) |
+| --- | --- |
+| Members | [Aemeath](/resonators/aemeath/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
+| Rotation | Opening swaps: Anna Basic Attack stages 1–2, Mornye 1–2, Aemeath 2–3, Anna 3, then Mornye 3 into R with a Heavy Attack buffered during the animation, and at once Aemeath 4. |
+| Rotation | Back to Anna: stage 4, E cancelled by R, Enhanced E, E; Aemeath stages 2–3; Anna stages 2–4 until the moon appears; Aemeath stages 2–4; Anna finisher. |
+| Rotation | Intro Aemeath: Basic Attack stage 3, R at once, Enhanced E into the Tune Break, stages 3–4, a second Enhanced E, then Heavy Attack and the second Liberation. |
+| Rotation | Loop: Aemeath switches form with E, three Basic Attacks, E; Intro Mornye for three Basic Attacks, E, Heavy Attack and Echo; Intro Anna for E, then swap to Mornye for her R. |
+| Rotation | Loop, continued: Aemeath Basic Attack stages 2–3; Anna R, Enhanced E, E, stages 2–4 until the moon, finisher; then Intro Aemeath for her usual set. |
+| Reason | The opening is tuned so that Anna starts without an Intro, while Mornye only puts up her field for part of her buffs and Aemeath warms up in between. |
+
+### Anna main DPS team
+
+|  | 金铃子攻略组 |
+| --- | --- |
+| Members | [Anna](/resonators/anna/) + [Lupa](/resonators/lupa/) + [Mornye](/resonators/mornye/) |
+| Rotation | Opening: Lupa R and one Basic Attack, Mornye two Basic Attacks, Lupa three in mid-air, Mornye plunge, full gauge, R and a buffered Heavy Attack; Lupa then uses two Heavy Attacks for two marks, Enhanced E and E twice. |
+| Rotation | Intro Anna: E cancelled at once by a dodge, Enhanced E, R, E, two Basic Attacks, a pause in the third stage for its follow-up, finisher, then one more Basic Attack set before Intro Mornye. |
+| Rotation | Loop: Mornye three Basic Attacks, E, Heavy Attack, Echo; Intro Lupa for R, three Basic Attacks, two Heavy Attacks for two marks and Enhanced E; Anna as before. Mornye's R is still on cooldown here: fit it in during Lupa's turn or save it for the next loop. |
+| Tip | At 0+1 this team is not strong, so the creator presents it only as extra knowledge. |
+| Reason | Lupa and Mornye overlap their openings to leave the time to Anna. |
 
 ### Tune Rupture team
 
@@ -847,6 +918,57 @@ sources:
 | Members | [Anna](/resonators/anna/) + [Sanhua](/resonators/sanhua/) + [Verina](/resonators/verina/) |
 | Tip | Sanhua and Verina finish very quickly, so the creator keeps Anna on the field for longer. |
 
+|  | [巡游天国FM](https://www.bilibili.com/video/BV1bESNzuEDh/) |
+| --- | --- |
+| Tip | Bring a teammate who gives Off-Tune Buildup Rate, such as Mornye, so that the next Resonator gains Tune Break Boost from her. |
+| Tip | Once you know the two support teams, Aemeath and Suoming can be replaced by most other main DPS Resonators. |
+| Reason | The creator rates her on a par with Lynae at general and Tune Rupture support: Lynae's general buffs lean toward the whole team, hers toward the Resonator she hands over to. |
+
+### Tune Rupture team
+
+|  | 巡游天国FM |
+| --- | --- |
+| Members | [Aemeath](/resonators/aemeath/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
+| Rotation | Aemeath opens: E into the mech, Basic Attacks up to stage 4, and swap once the landing slash leaves its mark. Mornye: three Basic Attacks into the rising Heavy Attack, R when the gauge turns blue, three in mid-air, E as her glowing left hand rises, hold for the Heavy Attack, Echo. |
+| Rotation | Intro Anna: E, R once she leaps, Enhanced E, E, then hold Basic Attack until the blood moon and press E for the finisher. |
+| Rotation | Intro Aemeath: Basic Attacks to stage 4, Tune Break, R, Enhanced E, stage 4 again, Enhanced E, Enhanced Heavy Attack and the second Liberation; last E, stage 4 again, and Intro Mornye on the dive. |
+| Tip | Swap variant: leave Anna just as she lifts off in the fourth enhanced Basic Attack, switch to Aemeath for Basic Attack stage 4, then return for the finisher. The finisher weakens slightly without the 40% Basic Attack DMG Bonus, but Aemeath's burst becomes tighter. |
+
+### Tune Concord team
+
+|  | 巡游天国FM |
+| --- | --- |
+| Members | [Suoming](/resonators/suoming/) + [Anna](/resonators/anna/) + [Shorekeeper](/resonators/shorekeeper/) |
+| Rotation | Shorekeeper opens: three Basic Attacks, E on the star ring, stage 3 again, Enhanced Heavy Attack cancelled by a dodge, stage 3 again, Enhanced Heavy Attack, R and Echo; one more Basic Attack before Intro Anna, whose sequence is unchanged. |
+| Rotation | Suoming: R, then E to enter her attack mode, a dodge to cancel its recovery, enhanced stages 1–2 five times with a dodge on each circle, then hold E for the finisher. If the dodging is a hassle, plain Basic Attacks to a full gauge lose little damage. |
+| Rotation | Later loops: Shorekeeper attacks to stage 3 and the star ring, E and one Basic Attack, then Enhanced Heavy Attack, R and Echo; again one Basic Attack before Intro Anna. |
+| Reason | High theoretical damage, but Suoming's attack range matters in practice, so pick suitable enemies. |
+
+### Anna main DPS team
+
+|  | 巡游天国FM |
+| --- | --- |
+| Members | [Anna](/resonators/anna/) + [Lupa](/resonators/lupa/) or [Sanhua](/resonators/sanhua/) + [Mornye](/resonators/mornye/) or [Verina](/resonators/verina/) |
+| Rotation | Lupa opens with R and Basic Attacks down to the ground; on her spear lift swap to Mornye for three stages, on Mornye's forward thrust return to Lupa for the finishing Skill and hold Basic Attack, then Mornye rises and fills her Concerto Energy; Intro Lupa, then Intro Anna. |
+| Rotation | Anna: E, R, Enhanced E, then E together with the Tune Break, enhanced stages up to 3, a pause until the flash, Finale, finisher. The demo adds a second Finale with its spare time; shorten this second set as needed, as long as stage 4 never comes out. Then Intro Lupa. |
+| Reason | Lupa and Mornye suit her because she deals Fusion Basic Attack DMG and can apply Tune Rupture - Shifting; use Tune Rupture mode here. |
+| Tip | To avoid the quick swaps, simply rotate Mornye, Lupa, Anna, Mornye. |
+
+### Aemeath team
+
+|  | [清晨不易](https://www.bilibili.com/video/BV1BcUkzpEGB/) |
+| --- | --- |
+| Members | [Aemeath](/resonators/aemeath/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
+| Note | The creator calls it a transitional team for the first half of 4.0 |
+
+### Suoming team
+
+|  | 清晨不易 |
+| --- | --- |
+| Members | [Suoming](/resonators/suoming/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
+| Note | The creator calls it a transitional team for the first half of 4.0 |
+| Tip | Suoming needs a high Resonance Chain to be the main DPS you rely on for damage. |
+
 ## Skills and play
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1AoSKzAEFU/) |
@@ -932,3 +1054,23 @@ sources:
 |  | [丷涂山红红](https://www.bilibili.com/video/BV1dSUyz4E4N/) |
 | --- | --- |
 | Tip | Main DPS play and support play differ: spend Bloodthirst on the final Enhanced E, not on the fourth enhanced Basic Attack. |
+
+|  | [巡游天国FM](https://www.bilibili.com/video/BV1bESNzuEDh/) |
+| --- | --- |
+| Tip | Rule of thumb for support: press Resonance Skill whenever it is available, Liberation right after the first Skill, and otherwise just hold Basic Attack. |
+| Tip | Cancel the first Skill with Liberation once she leaps; cancelling too early leaves her slightly short of Concerto Energy. |
+| Tip | In the fourth enhanced Basic Attack, once she rises and the blood moon appears behind her, press Resonance Skill early for the finisher. |
+| Tip | Her Echo Skill can go anywhere in her time on the field. |
+| Tip | Do not store her gauge before an Intro as with Lynae: her Intro Skill empties it and returns her to the normal form. |
+| Tip | Support: hold Basic Attack straight through, with no risk of an accidental Finale. Main DPS: wait for the flash after the third enhanced Basic Attack, then press for Finale. |
+| Tip | Skill priority: Forte Circuit first, then Normal Attack and Resonance Liberation; level 6 is enough for the rest. |
+| Tip | Many of her moves allow a swap, but in real fights the creator recommends only two: her normal-form E, better still cancelled with R, and the fourth enhanced Basic Attack. |
+| Reason | The creator advises against swapping on enhanced stages 2 and 3: on return the timing yields Overture or Finale, and since Finale takes the place of stage 4, that buff is lost and she must start again from stage 1. |
+| Tip | Choose Tune Rupture mode only when she supports a Tune Rupture main DPS or is the main DPS herself; otherwise choose Tune Concord. |
+| Tip | At the end of a sequence, after the finisher, hold Resonance Liberation to add Thornrose Prelude: Efflorescent at no loss. |
+| Tip | Solo loop in the enhanced form: stages 1–2, Overture, stage 3, Finale, the same again, then the finisher. |
+
+|  | [清晨不易](https://www.bilibili.com/video/BV1BcUkzpEGB/) |
+| --- | --- |
+| Tip | Sub-DPS sequence: Intro, E, R, the new E to transform, E again, hold Basic Attack until her special gauge is used up, final E, then swap. |
+| Tip | With a high-chain Anna, use the other pattern: after the third enhanced Basic Attack, press on the flash for the derived Finale, so that Bloodthirst is kept and all of it raises her final E. |
