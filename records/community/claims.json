@@ -89532,6 +89532,719 @@
     "ja": "{res:锁暝}に火力を任せるなら、メインアタッカーとして高い共鳴チェーンが必要。",
     "ko": "{res:锁暝}에게 화력을 맡기려면 메인 딜러로서 높은 공명 체인이 필요하다."
    }
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "pull",
+   "at": 69,
+   "text": {
+    "en": "For a Tune Concord team, the creator finds {res:安娜} worth pulling even if you already have {res:琳奈}.",
+    "zh-tw": "打算組恆諧隊的話，創作者認為即使已經有{res:琳奈}，{res:安娜}也值得抽。",
+    "zh-cn": "打算组恒谐队的话，创作者认为即使已经有{res:琳奈}，{res:安娜}也值得抽。",
+    "ja": "恒定協和編成を組むつもりなら、{res:琳奈}がいても{res:安娜}は引く価値があると投稿者は見る。",
+    "ko": "조화 유지 파티를 짤 생각이라면 이미 {res:琳奈}가 있어도 {res:安娜}는 뽑을 가치가 있다고 본다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "pull",
+   "at": 71,
+   "text": {
+    "en": "If you have {res:爱弥斯} and {res:莫宁} but lack {res:琳奈}, {res:安娜} can complete the Tune Rupture team first.",
+    "zh-tw": "有{res:爱弥斯}和{res:莫宁}、剛好缺{res:琳奈}的話，可以抽{res:安娜}先補齊震諧隊。",
+    "zh-cn": "有{res:爱弥斯}和{res:莫宁}、刚好缺{res:琳奈}的话，可以抽{res:安娜}先补齐震谐队。",
+    "ja": "{res:爱弥斯}と{res:莫宁}がいて{res:琳奈}だけいないなら、{res:安娜}を引いてまず震撃協和編成を揃えるのもよい。",
+    "ko": "{res:爱弥斯}와 {res:莫宁}는 있는데 {res:琳奈}만 없다면 {res:安娜}를 뽑아 조화 파동 파티를 먼저 완성해도 된다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "pull",
+   "at": 75,
+   "text": {
+    "en": "On a limited budget 0+0 is enough; with more to spend, the creator suggests 0+1 first and Resonance Chains after that.",
+    "zh-tw": "預算有限，抽到 0+0 就夠；預算充足，創作者建議優先抽到 0+1，再考慮共鳴鏈。",
+    "zh-cn": "预算有限，抽到 0+0 就够；预算充足，创作者建议优先抽到 0+1，再考虑共鸣链。",
+    "ja": "予算が限られるなら0+0で十分。余裕があれば、まず0+1、共鳴チェーンはその後と勧める。",
+    "ko": "예산이 적으면 0+0으로 충분하고, 넉넉하면 0+1을 먼저 뽑은 뒤 공명 체인을 고려하라고 권한다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "reason",
+   "at": 82,
+   "topic": "gear",
+   "text": {
+    "en": "The creator puts {weapon:魇欲} before Chains because {res:安娜} triggers its 24% team DMG increase by herself, whoever her teammates are, and because the weapon banner always gives the featured weapon.",
+    "zh-tw": "創作者把{weapon:魇欲}排在共鳴鏈之前：全隊 24% 的傷害提升由{res:安娜}自己就能觸發，不挑隊友，而且專武池不會歪，抽取成本較可控。",
+    "zh-cn": "创作者把{weapon:魇欲}排在共鸣链之前：全队 24% 的伤害提升由{res:安娜}自己就能触发，不挑队友，而且专武池不会歪，抽取成本较可控。",
+    "ja": "{weapon:魇欲}をチェーンより優先する理由は、チーム全体の与ダメージ24%アップを{res:安娜}だけで発動でき仲間を選ばないことと、武器ガチャはすり抜けがなく費用を見積もりやすいこと。",
+    "ko": "{weapon:魇欲}를 체인보다 앞에 두는 이유는 파티 전체 피해 24% 증가를 {res:安娜} 혼자 발동할 수 있어 팀원을 가리지 않고, 무기 튜닝은 픽뚫이 없어 비용을 가늠하기 쉽기 때문이다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "gain",
+   "reply": 328540221808,
+   "item": {
+    "weapon": "魇欲"
+   },
+   "value": {
+    "en": "About 9.35% for the whole team",
+    "zh-tw": "全隊提升約 9.35%",
+    "zh-cn": "全队提升约 9.35%",
+    "ja": "チーム全体で約9.35%",
+    "ko": "파티 전체 약 9.35%"
+   },
+   "cond": {
+    "en": "In an {res:爱弥斯} team; it varies by team with how much DMG Bonus is already there",
+    "zh-tw": "{res:爱弥斯}隊；提升率視增傷區的稀釋程度而定，不同隊伍會有差別",
+    "zh-cn": "{res:爱弥斯}队；提升率视增伤区的稀释程度而定，不同队伍会有差别",
+    "ja": "{res:爱弥斯}編成。既存のダメージアップ量による希釈で、編成ごとに変わる",
+    "ko": "{res:爱弥斯} 파티 기준. 이미 있는 피해 보너스에 따른 희석 정도로 파티마다 다르다"
+   }
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "team",
+   "at": 89,
+   "key": "rupture",
+   "label": {
+    "en": "Tune Rupture team",
+    "zh-tw": "震諧隊",
+    "zh-cn": "震谐队",
+    "ja": "震撃協和編成",
+    "ko": "조화 파동 파티"
+   },
+   "members": [
+    [
+     "爱弥斯"
+    ],
+    [
+     "安娜"
+    ],
+    [
+     "莫宁"
+    ]
+   ]
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "reason",
+   "at": 29,
+   "topic": "team:rupture",
+   "text": {
+    "en": "In Tune Rupture mode, 0+0 {res:安娜} already amplifies the main DPS's damage by up to 40%, but only a Tune Rupture main DPS gets all of it and others get 15%, so the creator names {res:爱弥斯} as her best partner in 4.0.",
+    "zh-tw": "震諧模態下，0+0 的{res:安娜}就能給主C最高 40% 的傷害加深，但只有震諧主C能吃滿，其他主C只有 15%，所以創作者認為 4.0 最適合搭配她的是{res:爱弥斯}。",
+    "zh-cn": "震谐模态下，0+0 的{res:安娜}就能给主C最高 40% 的伤害加深，但只有震谐主C能吃满，其他主C只有 15%，所以创作者认为 4.0 最适合搭配她的是{res:爱弥斯}。",
+    "ja": "震撃協和のモダリティでは、0+0の{res:安娜}でもメインアタッカーのダメージを最大40%ブーストするが、満額を得るのは震撃協和のメインアタッカーだけで、他は15%。そのためVer.4.0で最も合う相手は{res:爱弥斯}だという。",
+    "ko": "조화 파동 모드에서는 0+0 {res:安娜}만으로도 메인 딜러의 피해를 최대 40% 부스트하지만, 전부 받는 것은 조화 파동 메인 딜러뿐이고 나머지는 15%다. 그래서 4.0에서 가장 잘 맞는 상대로 {res:爱弥斯}를 꼽는다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "reason",
+   "at": 23,
+   "topic": "team:rupture",
+   "text": {
+    "en": "The same 0+0 {res:安娜}, the creator says, also gives a teammate 40% more DMG and 40 points of Tune Break Boost.",
+    "zh-tw": "創作者指出，同樣是 0+0 的{res:安娜}，還能為隊友提供 40% 的傷害提升和 40 點諧度破壞增幅。",
+    "zh-cn": "创作者指出，同样是 0+0 的{res:安娜}，还能为队友提供 40% 的伤害提升和 40 点谐度破坏增幅。",
+    "ja": "同じ0+0の{res:安娜}は、味方に与ダメージ40%アップと協和破壊増強40Ptも付与できると投稿者は述べる。",
+    "ko": "제작자는 같은 0+0 {res:安娜}가 팀원에게 피해 40% 증가와 조화도 파괴 증폭 40pt도 제공한다고 말한다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "rotation",
+   "at": 91,
+   "team": "rupture",
+   "text": {
+    "en": "{res:莫宁} fills her Concerto Energy, then Intro {res:安娜}: tap E repeatedly during the Intro, and once the gauge at the bottom is full, use R to cancel the Skill's recovery.",
+    "zh-tw": "{res:莫宁}打滿協奏後變奏{res:安娜}：變奏入場期間連續短按 E，看到下方迴路條滿了就開 R，打斷技能後搖。",
+    "zh-cn": "{res:莫宁}打满协奏后变奏{res:安娜}：变奏入场期间连续短按 E，看到下方回路条满了就开 R，打断技能后摇。",
+    "ja": "{res:莫宁}の協奏エネルギーを満たして{res:安娜}へ変奏。登場中にEを連打し、画面下のゲージが満ちたらRでスキルの硬直を消す。",
+    "ko": "{res:莫宁}의 협주 에너지를 채우고 {res:安娜}로 변주. 등장 중 E를 연타하고, 아래쪽 게이지가 가득 차면 R로 스킬 후딜을 끊는다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "rotation",
+   "at": 98,
+   "team": "rupture",
+   "text": {
+    "en": "Hold Basic Attack from the R animation on without letting go: Enhanced E to transform, tap E repeatedly as the transformation ends, and the enhanced Basic Attacks come out by themselves.",
+    "zh-tw": "從 R 動畫開始一直按住普攻不放：動畫結束後按強化 E 變身，變身動畫快結束時連續短按 E，之後會自動打出強化形態的普攻。",
+    "zh-cn": "从 R 动画开始一直按住普攻不放：动画结束后按强化 E 变身，变身动画快结束时连续短按 E，之后会自动打出强化形态的普攻。",
+    "ja": "Rの演出中から通常攻撃を押したままにする。演出後に強化Eで変身し、変身が終わる直前にEを連打すると、強化形態の通常攻撃が自動で続く。",
+    "ko": "R 연출 때부터 일반 공격을 계속 누르고 있는다. 연출 뒤 강화 E로 변신하고, 변신이 끝날 무렵 E를 연타하면 강화 형태의 일반 공격이 자동으로 이어진다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "rotation",
+   "at": 110,
+   "team": "rupture",
+   "text": {
+    "en": "When {res:安娜} turns into the blood moon and lands, tap E for the finisher, which fills her Concerto Energy, then swap to {res:爱弥斯}.",
+    "zh-tw": "看到{res:安娜}化作血月落地時短按 E 放終結技能，打滿協奏能量，接著切出{res:爱弥斯}。",
+    "zh-cn": "看到{res:安娜}化作血月落地时短按 E 放终结技能，打满协奏能量，接着切出{res:爱弥斯}。",
+    "ja": "{res:安娜}が血月となって着地したらEでフィニッシュのスキルを出し、協奏エネルギーを満たして{res:爱弥斯}に替える。",
+    "ko": "{res:安娜}가 핏빛 달이 되어 착지하면 E로 마무리 스킬을 써 협주 에너지를 채우고 {res:爱弥斯}로 교체한다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "tip",
+   "reply": 328539968608,
+   "topic": "play",
+   "text": {
+    "en": "If {res:安娜} comes in without an Intro, hold R during the Enhanced Skill animation; with an Intro it is optional.",
+    "zh-tw": "不給{res:安娜}吃變奏時，可以在強化技能動畫期間長按 R；有吃變奏的話，可按可不按。",
+    "zh-cn": "不给{res:安娜}吃变奏时，可以在强化技能动画期间长按 R；有吃变奏的话，可按可不按。",
+    "ja": "{res:安娜}を変奏なしで出す場合は、強化スキルの演出中にRを長押しするとよい。変奏で出すなら、してもしなくてもよい。",
+    "ko": "{res:安娜}를 변주 없이 내보낼 때는 강화 스킬 연출 중 R을 길게 누르면 된다. 변주로 나왔다면 눌러도 안 눌러도 된다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "reason",
+   "reply": 328539758320,
+   "topic": "team:rupture",
+   "text": {
+    "en": "Played the simple way, {res:安娜} and {res:琳奈} set up at about the same speed; with overlapped swaps {res:琳奈} is a little faster.",
+    "zh-tw": "無腦打法下{res:安娜}和{res:琳奈}的啟動速度差不多；合軸的話還是{res:琳奈}快一點。",
+    "zh-cn": "无脑打法下{res:安娜}和{res:琳奈}的启动速度差不多；合轴的话还是{res:琳奈}快一点。",
+    "ja": "簡単な回し方なら{res:安娜}と{res:琳奈}の準備の速さはほぼ同じ。合軸では{res:琳奈}の方が少し速い。",
+    "ko": "단순하게 굴리면 {res:安娜}와 {res:琳奈}의 가동 속도는 비슷하고, 합축을 쓰면 {res:琳奈}가 조금 더 빠르다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "tip",
+   "reply": 328539927664,
+   "topic": "gear",
+   "text": {
+    "en": "In a Tune Rupture team the creator still uses {sonata:逆光跃彩之约}, and likes its 4-COST Echo because it can be cast right before swapping out.",
+    "zh-tw": "震諧隊依舊用{sonata:逆光跃彩之约}，創作者認為它可脫手的 4C 聲骸很好用。",
+    "zh-cn": "震谐队依旧用{sonata:逆光跃彩之约}，创作者认为它可脱手的 4C 声骸很好用。",
+    "ja": "震撃協和編成では引き続き{sonata:逆光跃彩之约}。発動してすぐ交代できる4COST音骸が使いやすいという。",
+    "ko": "조화 파동 파티에서는 여전히 {sonata:逆光跃彩之约}를 쓰며, 발동 직후 교체할 수 있는 4COST 에코가 쓰기 좋다고 한다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "tip",
+   "at": 45,
+   "topic": "teams",
+   "text": {
+    "en": "In Tune Concord mode, the creator suggests Basic Attack main DPS such as {res:锁暝} or {res:椿} for now, until a Tune Concord main DPS can be considered.",
+    "zh-tw": "恆諧模態下，創作者建議主C先搭配{res:锁暝}、{res:椿}這類普攻型角色，後續再考慮恆諧主C。",
+    "zh-cn": "恒谐模态下，创作者建议主C先搭配{res:锁暝}、{res:椿}这类普攻型角色，后续再考虑恒谐主C。",
+    "ja": "恒定協和のモダリティでは、まず{res:锁暝}や{res:椿}のような通常攻撃型をメインアタッカーにし、恒定協和のメインアタッカーは後で検討するよう勧める。",
+    "ko": "조화 유지 모드에서는 우선 {res:锁暝}, {res:椿} 같은 일반 공격형을 메인 딜러로 쓰고, 조화 유지 메인 딜러는 나중에 고려하라고 권한다."
+   }
+  },
+  {
+   "source": "jinlingzi-anna-quickstart",
+   "kind": "reason",
+   "at": 59,
+   "topic": "teams",
+   "text": {
+    "en": "The creator sees an edge for Tune Concord teams against high-DEF enemies: Tune Concord DMG ignores DEF, so it does not drop when the enemy's defense level goes from 2 to 3.",
+    "zh-tw": "創作者認為恆諧隊面對高防敵人有優勢：恆諧傷害無視防禦，敵人的防禦等級從 2 級升到 3 級，這部分傷害也不會降低。",
+    "zh-cn": "创作者认为恒谐队面对高防敌人有优势：恒谐伤害无视防御，敌人的防御等级从 2 级升到 3 级，这部分伤害也不会降低。",
+    "ja": "投稿者は、恒定協和編成は防御の高い敵に有利と見る。恒定協和ダメージは防御を無視し、敵の防御等級が2から3に上がってもこの分は下がらないため。",
+    "ko": "조화 유지 파티는 방어가 높은 적에게 유리하다고 본다. 조화 유지 피해는 방어를 무시하므로 적의 방어 등급이 2에서 3으로 올라도 이 피해는 줄지 않는다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "build",
+   "reply": 324242512832,
+   "weapons": [
+    "时和岁稔",
+    "昙切"
+   ],
+   "sonatas": [
+    "浮星祛暗"
+   ],
+   "echoes": [
+    "角"
+   ],
+   "stats": {
+    "en": "4-COST Crit. Rate or Crit. DMG; 3-COST ATK and Spectro DMG Bonus; 1-COST ATK ×2 (43311)",
+    "zh-tw": "4C 暴擊或暴擊傷害；3C 攻擊＋衍射傷害加成；1C 攻擊 ×2（43311）",
+    "zh-cn": "4C 暴击或暴击伤害；3C 攻击＋衍射伤害加成；1C 攻击 ×2（43311）",
+    "ja": "4COST クリティカルまたはクリティカルダメージ；3COST 攻撃力と回折ダメージアップ；1COST 攻撃力 ×2（43311）",
+    "ko": "4COST 크리티컬 또는 크리티컬 피해; 3COST 공격력과 회절 피해 보너스; 1COST 공격력 ×2(43311)"
+   },
+   "subs": {
+    "en": "Crit. Rate = Crit. DMG > ATK% > Resonance Skill DMG Bonus > flat ATK. Target: Crit. Rate 75%, Crit. DMG 260–270%",
+    "zh-tw": "暴擊 = 暴擊傷害 > 百分比攻擊 > 共鳴技能傷害加成 > 固定攻擊。推薦暴擊 75%、暴擊傷害 260–270%",
+    "zh-cn": "暴击 = 暴击伤害 > 百分比攻击 > 共鸣技能伤害加成 > 固定攻击。推荐暴击 75%、暴击伤害 260–270%",
+    "ja": "クリティカル＝クリティカルダメージ > 攻撃力% > 共鳴スキルダメージアップ > 固定攻撃力。目安はクリティカル75%、クリティカルダメージ260–270%",
+    "ko": "크리티컬 = 크리티컬 피해 > 공격력% > 공명 스킬 피해 보너스 > 고정 공격력. 추천 수치는 크리티컬 75%, 크리티컬 피해 260–270%"
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "reply": 324242512832,
+   "topic": "gear",
+   "text": {
+    "en": "A 44111 alternative takes one Crit. Rate and one Crit. DMG 4-COST Echo and three ATK 1-COST Echoes, aiming for 90% Crit. Rate (ideally 100%) and 260–270% Crit. DMG. Damage is steadier, but slightly below the default build before {chain:1}.",
+    "zh-tw": "也可以用 44111：4C 一暴擊一暴擊傷害，1C 攻擊 ×3，目標暴擊 90%（最好 100%）、暴擊傷害 260–270%。傷害比較穩定，但{chain:1}以前會略低於預設配置。",
+    "zh-cn": "也可以用 44111：4C 一暴击一暴击伤害，1C 攻击 ×3，目标暴击 90%（最好 100%）、暴击伤害 260–270%。伤害比较稳定，但{chain:1}以前会略低于默认配置。",
+    "ja": "44111も選べる。4COSTはクリティカルとクリティカルダメージを1つずつ、1COSTは攻撃力×3、目標はクリティカル90%（できれば100%）、クリティカルダメージ260–270%。安定するが、{chain:1}より前は標準構成をわずかに下回る。",
+    "ko": "44111도 가능하다. 4COST는 크리티컬과 크리티컬 피해 하나씩, 1COST는 공격력 ×3, 목표는 크리티컬 90%(가능하면 100%), 크리티컬 피해 260–270%. 피해는 안정적이지만 {chain:1} 전에는 기본 구성보다 조금 낮다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "reply": 324242512832,
+   "topic": "gear",
+   "text": {
+    "en": "With enough Crit. Rate her damage is steadier, and two Crit. DMG 4-COST Echoes can then make up damage.",
+    "zh-tw": "暴擊率足夠高時，{res:今汐}的傷害更穩定，同時可以帶雙暴擊傷害 4C 來彌補傷害。",
+    "zh-cn": "暴击率足够高时，{res:今汐}的伤害更稳定，同时可以带双暴击伤害 4C 来弥补伤害。",
+    "ja": "クリティカルが十分高ければダメージが安定し、4COSTを2つともクリティカルダメージにして火力を補える。",
+    "ko": "크리티컬이 충분히 높으면 피해가 더 안정되고, 4COST 두 개를 모두 크리티컬 피해로 맞춰 화력을 보충할 수 있다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "reason",
+   "reply": 324242512832,
+   "topic": "gear",
+   "text": {
+    "en": "She need not build Energy Regen: nearly all her bonuses are for Resonance Skill DMG, which her Liberation does not get, so the creator uses it when it is ready and does not force it.",
+    "zh-tw": "不需要特地堆共鳴效率：{res:今汐}的加成幾乎都在共鳴技能傷害上，共鳴解放吃不到，創作者的用法是有就用、沒有也不強求。",
+    "zh-cn": "不需要特地堆共鸣效率：{res:今汐}的加成几乎都在共鸣技能伤害上，共鸣解放吃不到，创作者的用法是有就用、没有也不强求。",
+    "ja": "共鳴効率を積む必要はない。強化のほとんどが共鳴スキルダメージ向けで共鳴解放には乗らないため、溜まっていれば使う程度でよいという。",
+    "ko": "공명 효율을 따로 챙길 필요는 없다. 보너스가 거의 공명 스킬 피해에 몰려 있어 공명 해방에는 적용되지 않으므로, 차 있으면 쓰고 없으면 굳이 맞추지 않는다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "team",
+   "reply": 324242512832,
+   "key": "coord",
+   "label": {
+    "en": "Coordinated Attack team",
+    "zh-tw": "協同隊",
+    "zh-cn": "协同队",
+    "ja": "協同攻撃編成",
+    "ko": "협동 공격 파티"
+   },
+   "members": [
+    [
+     "今汐"
+    ],
+    [
+     "折枝",
+     "吟霖",
+     "坎特蕾拉",
+     "莫特斐",
+     "渊武"
+    ],
+    [
+     "维里奈",
+     "守岸人",
+     "卜灵"
+    ]
+   ],
+   "note": {
+    "en": "The classic team, built around {res:今汐}'s Forte Circuit",
+    "zh-tw": "以{res:今汐}的共鳴回路為核心的經典配隊",
+    "zh-cn": "以{res:今汐}的共鸣回路为核心的经典配队",
+    "ja": "{res:今汐}の共鳴回路を軸にした定番編成",
+    "ko": "{res:今汐}의 공명 회로를 중심으로 한 정석 파티"
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "team",
+   "reply": 324242512832,
+   "key": "unison",
+   "label": {
+    "en": "Unison team",
+    "zh-tw": "同奏隊",
+    "zh-cn": "同奏队",
+    "ja": "同奏編成",
+    "ko": "합일 파티"
+   },
+   "members": [
+    [
+     "今汐"
+    ],
+    [
+     "心"
+    ],
+    [
+     "莉莉",
+     "守岸人",
+     "卜灵"
+    ]
+   ],
+   "note": {
+    "en": "The creator rates it {res:今汐}'s strongest team in 3.8, with kits that fit each other very well",
+    "zh-tw": "創作者認為是 3.8 版{res:今汐}的最強配隊，角色之間的機制適配度極高",
+    "zh-cn": "创作者认为是 3.8 版{res:今汐}的最强配队，角色之间的机制适配度极高",
+    "ja": "投稿者はVer.3.8での{res:今汐}最強の編成とし、キャラ同士の噛み合いが非常に良いとする",
+    "ko": "제작자는 3.8 버전 {res:今汐}의 가장 강한 파티로 꼽으며 캐릭터 간 메커니즘이 매우 잘 맞는다고 한다"
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "team",
+   "reply": 324242512832,
+   "key": "swap",
+   "label": {
+    "en": "Swap-overlap team",
+    "zh-tw": "合軸隊",
+    "zh-cn": "合轴队",
+    "ja": "合軸編成",
+    "ko": "합축 파티"
+   },
+   "members": [
+    [
+     "今汐"
+    ],
+    [
+     "长离",
+     "布兰特"
+    ],
+    [
+     "守岸人"
+    ]
+   ],
+   "note": {
+    "en": "The last slot takes any healer, such as {res:守岸人}",
+    "zh-tw": "第三位可用任意治療角色，例如{res:守岸人}",
+    "zh-cn": "第三位可用任意治疗角色，例如{res:守岸人}",
+    "ja": "3人目は{res:守岸人}など、回復役なら誰でもよい",
+    "ko": "세 번째 자리는 {res:守岸人} 등 어떤 힐러든 된다"
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "reason",
+   "reply": 324242512832,
+   "topic": "team:swap",
+   "text": {
+    "en": "With {res:长离}, fit {res:今汐}'s four Incarnation Basic Attacks into the gaps of {res:长离}'s E and Basic Attack stages 3 and 4: {res:长离} stores Enflamement early and her hits give {res:今汐} more Incandescence.",
+    "zh-tw": "搭配{res:长离}時，用{res:长离}的 E、普攻第 3、4 段等合軸點把{res:今汐}的四段凌霄普攻打出去：{res:长离}提前積攢離火，她的傷害也為{res:今汐}提供更多韶光。",
+    "zh-cn": "搭配{res:长离}时，用{res:长离}的 E、普攻第 3、4 段等合轴点把{res:今汐}的四段凌霄普攻打出去：{res:长离}提前积攒离火，她的伤害也为{res:今汐}提供更多韶光。",
+    "ja": "{res:长离}と組むなら、{res:长离}のEや通常攻撃3・4段目の隙に{res:今汐}の天舞・通常攻撃4段を差し込む。{res:长离}は離火を先に溜め、その攻撃が{res:今汐}の韶光も増やす。",
+    "ko": "{res:长离}와 함께라면 {res:长离}의 E, 일반 공격 3·4단 사이에 {res:今汐}의 하늘로 향해 · 일반 공격 4단을 끼워 넣는다. {res:长离}는 이화를 미리 쌓고, 그 공격이 {res:今汐}에게 봄의 빛도 더 준다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "reason",
+   "reply": 324242512832,
+   "topic": "team:coord",
+   "text": {
+    "en": "The creator says the low-cost team with {res:渊武} and {res:维里奈} still holds up because teammates' attacks can be packed into her 10 s of Incarnation.",
+    "zh-tw": "創作者認為，帶{res:渊武}、{res:维里奈}的低配隊至今仍能活躍，是因為可以在 10 秒的乘歲凌霄狀態裡塞入更多隊友的攻擊。",
+    "zh-cn": "创作者认为，带{res:渊武}、{res:维里奈}的低配队至今仍能活跃，是因为可以在 10 秒的乘岁凌霄状态里塞入更多队友的攻击。",
+    "ja": "{res:渊武}と{res:维里奈}の低コスト編成が今も通用するのは、10秒の龍憑の天舞状態に仲間の攻撃を多く詰め込めるからだという。",
+    "ko": "{res:渊武}와 {res:维里奈}를 쓰는 저비용 파티가 여전히 통하는 것은 10초의 용을 타고 하늘로 향해 상태에 팀원의 공격을 더 많이 넣을 수 있기 때문이라고 한다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "at": 37,
+   "topic": "play",
+   "text": {
+    "en": "Basic loop: Intro, Overflowing Radiance, Incarnation Basic Attack stages 1–3, Crescent Divinity, stage 4, Illuminous Epiphany.",
+    "zh-tw": "常用流程：變奏入場，神霓飛芒，凌霄普攻第 1 至 3 段，逐天取月，第 4 段，驚龍破空。",
+    "zh-cn": "常用流程：变奏入场，神霓飞芒，凌霄普攻第 1 至 3 段，逐天取月，第 4 段，惊龙破空。",
+    "ja": "基本の流れ：変奏で登場、遍く照らす神光、天舞・通常攻撃1〜3段目、月と戯れる天仙、4段目、天幕を突き破る驚龍。",
+    "ko": "기본 순서: 변주 등장, 창공의 무지개, 하늘로 향해 · 일반 공격 1~3단, 달을 품은 용녀, 4단, 승천하는 용."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "reply": 324242512832,
+   "topic": "play",
+   "text": {
+    "en": "The basic loop suits any teammates: after Illuminous Epiphany, Intro the second member, then Intro {res:今汐} again and repeat, using R and Echo whenever they are ready.",
+    "zh-tw": "這套流程搭配任何角色都適用：驚龍破空後變奏二號位，再次變奏{res:今汐}重複上一輪，有 R 放 R、有聲骸放聲骸。",
+    "zh-cn": "这套流程搭配任何角色都适用：惊龙破空后变奏二号位，再次变奏{res:今汐}重复上一轮，有 R 放 R、有声骸放声骸。",
+    "ja": "この流れは誰と組んでも使える。天幕を突き破る驚龍の後に2番手へ変奏し、再び{res:今汐}へ変奏して繰り返す。Rと音骸は使える時に使う。",
+    "ko": "이 순서는 누구와 함께해도 쓸 수 있다. 승천하는 용 뒤 두 번째 캐릭터로 변주하고, 다시 {res:今汐}로 변주해 반복한다. R과 에코는 준비되는 대로 쓴다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "reply": 324242512832,
+   "topic": "play",
+   "text": {
+    "en": "The goal of her play is to gather as much Incandescence as possible during Incarnation, but Illuminous Epiphany must come out before it ends, so watch the time left.",
+    "zh-tw": "操作的核心是在乘歲凌霄狀態內盡量多積攢韶光，但驚龍破空要在狀態結束前放出，所以也要留意剩餘時間。",
+    "zh-cn": "操作的核心是在乘岁凌霄状态内尽量多积攒韶光，但惊龙破空要在状态结束前放出，所以也要留意剩余时间。",
+    "ja": "操作の要は、龍憑の天舞状態中に韶光をできるだけ溜めること。ただし天幕を突き破る驚龍は状態が終わる前に出す必要があり、残り時間にも気を配る。",
+    "ko": "핵심은 용을 타고 하늘로 향해 상태 동안 봄의 빛을 최대한 모으는 것이다. 다만 승천하는 용은 상태가 끝나기 전에 써야 하므로 남은 시간도 살핀다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "reply": 324242512832,
+   "topic": "play",
+   "text": {
+    "en": "In combat, avoid the plain Trailing Lights of Eons: it shares its cooldown with Overflowing Radiance and can delay it.",
+    "zh-tw": "進入戰鬥後盡量避免使用流光夕影：它與神霓飛芒共用冷卻，會讓神霓飛芒無法及時放出。",
+    "zh-cn": "进入战斗后尽量避免使用流光夕影：它与神霓飞芒共用冷却，会让神霓飞芒无法及时放出。",
+    "ja": "戦闘中は光の中の夕影をなるべく使わない。遍く照らす神光とクールタイムを共有し、必要な時に出せなくなる。",
+    "ko": "전투 중에는 달빛의 석양을 되도록 쓰지 않는다. 창공의 무지개와 쿨타임을 공유해 제때 쓰지 못하게 된다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "at": 61,
+   "topic": "play",
+   "text": {
+    "en": "Crescent Divinity has a long recovery, which makes it the most common point to swap out and overlap a teammate.",
+    "zh-tw": "逐天取月的後搖很長，是最常用的合軸點。",
+    "zh-cn": "逐天取月的后摇很长，是最常用的合轴点。",
+    "ja": "月と戯れる天仙は硬直が長く、交代して仲間の動きを重ねる合軸で最もよく使われる。",
+    "ko": "달을 품은 용녀는 후딜이 길어 합축에 가장 자주 쓰이는 교체 지점이다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "reason",
+   "reply": 324242512832,
+   "topic": "play",
+   "text": {
+    "en": "Her damage loop is built around the 12 s cooldown of Overflowing Radiance; teammates change how she gathers Incandescence within it.",
+    "zh-tw": "她的輸出循環圍繞神霓飛芒的 12 秒冷卻構建，不同隊友會影響這段時間內積攢韶光的思路。",
+    "zh-cn": "她的输出循环围绕神霓飞芒的 12 秒冷却构建，不同队友会影响这段时间内积攒韶光的思路。",
+    "ja": "攻撃のローテは遍く照らす神光のクールタイム12秒を軸に組む。その間の韶光の溜め方は仲間によって変わる。",
+    "ko": "딜 순환은 창공의 무지개의 쿨타임 12초를 중심으로 짜며, 그동안 봄의 빛을 모으는 방법은 팀원에 따라 달라진다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "reply": 324242512832,
+   "topic": "play",
+   "text": {
+    "en": "Use Crescent Divinity as often as you can, since its cooldown is its own. Up close it carries her behind the enemy, which helps with positioning, avoiding frontal attacks and chasing.",
+    "zh-tw": "逐天取月是獨立冷卻，實戰中應盡量多用。近身時會穿梭到敵人身後，可以調整站位、躲開正面攻擊，也能用來追擊。",
+    "zh-cn": "逐天取月是独立冷却，实战中应尽量多用。近身时会穿梭到敌人身后，可以调整站位、躲开正面攻击，也能用来追击。",
+    "ja": "月と戯れる天仙はクールタイムが独立しているので、実戦ではできるだけ多く使う。近距離では敵の背後に抜け、位置取り、正面攻撃の回避、追撃に役立つ。",
+    "ko": "달을 품은 용녀는 쿨타임이 독립적이므로 실전에서 되도록 많이 쓴다. 가까이에서는 적의 뒤로 빠져나가 위치 조정, 정면 공격 회피, 추격에 도움이 된다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "reply": 324242512832,
+   "topic": "play",
+   "text": {
+    "en": "Outside Incarnation, a Dodge Counter goes straight to Basic Attack stage 3 and on to stage 4, which saves the first two stages and speeds up the setup.",
+    "zh-tw": "常態下觸發閃避反擊會直接打出普攻第 3 段，隨後可接第 4 段，省去前兩段的時間，加快啟動。",
+    "zh-cn": "常态下触发闪避反击会直接打出普攻第 3 段，随后可接第 4 段，省去前两段的时间，加快启动。",
+    "ja": "通常時の回避反撃は通常攻撃3段目になり、そのまま4段目につながる。最初の2段を省けるので準備が早くなる。",
+    "ko": "평상시 회피 반격은 곧바로 일반 공격 3단으로 나가고 4단으로 이어진다. 앞의 두 단을 건너뛰어 가동이 빨라진다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "reply": 324242512832,
+   "topic": "play",
+   "text": {
+    "en": "She seldom needs her normal Basic Attacks; with {res:折枝} or {res:渊武}, or in rotations that aim higher, they fill gaps or start the loop.",
+    "zh-tw": "大部分情況下{res:今汐}很少需要主動普攻；搭配{res:折枝}、{res:渊武}，或在追求更高上限的排軸中，才用普攻填補空檔或啟動循環。",
+    "zh-cn": "大部分情况下{res:今汐}很少需要主动普攻；搭配{res:折枝}、{res:渊武}，或在追求更高上限的排轴中，才用普攻填补空档或启动循环。",
+    "ja": "通常時の通常攻撃を自分から使う場面は少ない。{res:折枝}や{res:渊武}と組む時や、より高い火力を狙うローテで、隙間を埋めたりループを始めたりするのに使う。",
+    "ko": "평상시 일반 공격을 직접 쓸 일은 드물다. {res:折枝}나 {res:渊武}와 함께할 때, 또는 더 높은 한계를 노리는 순환에서 빈틈을 메우거나 순환을 시작하는 데 쓴다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "at": 55,
+   "topic": "play",
+   "text": {
+    "en": "Overflowing Radiance can also be cast and left: {res:今汐} stays on the field briefly, so you can swap out and back in.",
+    "zh-tw": "神霓飛芒也可以脫手施放：{res:今汐}放完會短暫留場，期間可以切出再切回。",
+    "zh-cn": "神霓飞芒也可以脱手施放：{res:今汐}放完会短暂留场，期间可以切出再切回。",
+    "ja": "遍く照らす神光も出してすぐ交代できる。{res:今汐}は少しの間その場に残るため、その間に替えて戻れる。",
+    "ko": "창공의 무지개도 쓰고 바로 교체할 수 있다. {res:今汐}가 잠시 필드에 남아 있으므로 그사이 나갔다 돌아올 수 있다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "at": 67,
+   "topic": "play",
+   "text": {
+    "en": "Stage 3 of her Basic Attack is long both in and out of Incarnation, so a teammate's short skill fits into it.",
+    "zh-tw": "常態與凌霄狀態的普攻第 3 段動作都較長，可以穿插其他角色的短技能。",
+    "zh-cn": "常态与凌霄状态的普攻第 3 段动作都较长，可以穿插其他角色的短技能。",
+    "ja": "通常時も龍憑の天舞状態でも、通常攻撃3段目は動作が長く、仲間の短いスキルを挟める。",
+    "ko": "평상시와 용을 타고 하늘로 향해 상태 모두 일반 공격 3단의 동작이 길어 팀원의 짧은 스킬을 끼워 넣을 수 있다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "reply": 324242512832,
+   "topic": "play",
+   "text": {
+    "en": "All four Incarnation Basic Attacks work as swap points: the count does not reset and the current stage comes out on its own as she swaps out, so you can slot them one by one into teammates' gaps.",
+    "zh-tw": "凌霄普攻四段都可以當合軸點：段數不會重置，切出時還會自動打出當下這一段，只要切人就能把四段逐一嵌進隊友的輸出空隙。",
+    "zh-cn": "凌霄普攻四段都可以当合轴点：段数不会重置，切出时还会自动打出当下这一段，只要切人就能把四段逐一嵌进队友的输出空隙。",
+    "ja": "天舞・通常攻撃は4段すべてが交代の起点になる。段数は途切れず、交代時に今の段が自動で出るため、仲間の隙に1段ずつ差し込める。",
+    "ko": "하늘로 향해 · 일반 공격은 4단 모두 교체 지점이 된다. 단수가 초기화되지 않고 교체할 때 그 단이 자동으로 나가므로, 팀원의 빈틈에 한 단씩 끼워 넣을 수 있다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "at": 127,
+   "topic": "play",
+   "text": {
+    "en": "After Illuminous Epiphany {res:今汐} is in mid-air and a Basic Attack would be a plunge; if a Tune Break is available, it puts her straight back on the ground.",
+    "zh-tw": "驚龍破空後{res:今汐}處於空中，直接攻擊會先打出下落攻擊；若此時能用諧度破壞，可以直接回到地面。",
+    "zh-cn": "惊龙破空后{res:今汐}处于空中，直接攻击会先打出下落攻击；若此时能用谐度破坏，可以直接回到地面。",
+    "ja": "天幕を突き破る驚龍の後の{res:今汐}は空中にいて、そのまま攻撃すると落下攻撃になる。協和破壊が使える状態なら、すぐ地上に戻れる。",
+    "ko": "승천하는 용 뒤 {res:今汐}는 공중에 있어 바로 공격하면 낙하 공격이 나간다. 조화도 파괴를 쓸 수 있으면 곧바로 지상으로 돌아온다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "team",
+   "at": 78,
+   "key": "double",
+   "label": {
+    "en": "Double-burst rotation team",
+    "zh-tw": "雙噴軸隊伍",
+    "zh-cn": "双喷轴队伍",
+    "ja": "2連バースト編成",
+    "ko": "2연속 폭딜 파티"
+   },
+   "members": [
+    [
+     "今汐"
+    ],
+    [
+     "折枝",
+     "坎特蕾拉"
+    ],
+    [
+     "守岸人"
+    ]
+   ],
+   "note": {
+    "en": "Two Illuminous Epiphany casts in one turn on the field",
+    "zh-tw": "一次上場放兩次驚龍破空",
+    "zh-cn": "一次上场放两次惊龙破空",
+    "ja": "1回の出番で天幕を突き破る驚龍を2回撃つ",
+    "ko": "한 번 등장해 승천하는 용을 두 번 쓴다"
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "reply": 324242512832,
+   "topic": "team:double",
+   "text": {
+    "en": "This rotation only suits {res:折枝} or {res:坎特蕾拉} as second member; {res:折枝}, for example, needs her damage resources full beforehand. The hard part is timing Incarnation against the cooldown of Overflowing Radiance and keeping the second burst within 14 s.",
+    "zh-tw": "雙噴軸只適合搭配{res:折枝}或{res:坎特蕾拉}，以{res:折枝}為例要提前把輸出資源打滿。難點在於卡乘歲凌霄的時間與神霓飛芒的冷卻，並把第二輪輸出控制在 14 秒以內。",
+    "zh-cn": "双喷轴只适合搭配{res:折枝}或{res:坎特蕾拉}，以{res:折枝}为例要提前把输出资源打满。难点在于卡乘岁凌霄的时间与神霓飞芒的冷却，并把第二轮输出控制在 14 秒以内。",
+    "ja": "このローテは2番手が{res:折枝}か{res:坎特蕾拉}の時だけ向き、{res:折枝}なら火力用のリソースを先に満たしておく。難所は龍憑の天舞の時間と遍く照らす神光のクールタイムを合わせ、2回目の攻撃パートを14秒以内に収めること。",
+    "ko": "이 순환은 두 번째 캐릭터가 {res:折枝}나 {res:坎特蕾拉}일 때만 맞으며, {res:折枝}라면 딜 자원을 미리 채워야 한다. 어려운 점은 용을 타고 하늘로 향해 시간과 창공의 무지개 쿨타임을 맞추고 두 번째 딜을 14초 안에 끝내는 것이다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "rotation",
+   "at": 78,
+   "team": "double",
+   "text": {
+    "en": "{res:今汐}: four Basic Attacks, Overflowing Radiance, Incarnation stages 1–2, Crescent Divinity. {res:折枝}: three Basic Attacks. {res:守岸人}: four Basic Attacks, the Forte Heavy Attack, E. {res:今汐}: stages 3–4, Illuminous Epiphany, and out with Unison.",
+    "zh-tw": "{res:今汐}：普攻四段、神霓飛芒、凌霄普攻第 1、2 段、逐天取月。{res:折枝}：普攻三段。{res:守岸人}：普攻四段、迴路重擊、E。{res:今汐}：凌霄普攻第 3、4 段、驚龍破空，以同奏退場。",
+    "zh-cn": "{res:今汐}：普攻四段、神霓飞芒、凌霄普攻第 1、2 段、逐天取月。{res:折枝}：普攻三段。{res:守岸人}：普攻四段、回路重击、E。{res:今汐}：凌霄普攻第 3、4 段、惊龙破空，以同奏退场。",
+    "ja": "{res:今汐}：通常攻撃4段、遍く照らす神光、天舞・通常攻撃1・2段目、月と戯れる天仙。{res:折枝}：通常攻撃3段。{res:守岸人}：通常攻撃4段、共鳴回路の重撃、E。{res:今汐}：天舞3・4段目、天幕を突き破る驚龍、同奏で退場。",
+    "ko": "{res:今汐}: 일반 공격 4단, 창공의 무지개, 하늘로 향해 · 일반 공격 1·2단, 달을 품은 용녀. {res:折枝}: 일반 공격 3단. {res:守岸人}: 일반 공격 4단, 공명 회로 강공격, E. {res:今汐}: 하늘로 향해 3·4단, 승천하는 용, 합일로 퇴장."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "rotation",
+   "at": 98,
+   "team": "double",
+   "text": {
+    "en": "Intro {res:折枝}: R, E, Heavy Attack. {res:守岸人}: Basic Attack stages 1–4, the Forte Heavy Attack, R. Intro {res:今汐}: Overflowing Radiance, Incarnation stages 1–2, Crescent Divinity. {res:折枝}: enhanced E three times with a jump between each, then her Outro.",
+    "zh-tw": "變奏{res:折枝}：R、E、重擊。{res:守岸人}：普攻第 1 至 4 段、迴路重擊、R。變奏{res:今汐}：神霓飛芒、凌霄普攻第 1、2 段、逐天取月。{res:折枝}：強化 E 三次，每次之間跳躍，之後延奏退場。",
+    "zh-cn": "变奏{res:折枝}：R、E、重击。{res:守岸人}：普攻第 1 至 4 段、回路重击、R。变奏{res:今汐}：神霓飞芒、凌霄普攻第 1、2 段、逐天取月。{res:折枝}：强化 E 三次，每次之间跳跃，之后延奏退场。",
+    "ja": "{res:折枝}へ変奏：R、E、重撃。{res:守岸人}：通常攻撃1〜4段目、共鳴回路の重撃、R。{res:今汐}へ変奏：遍く照らす神光、天舞1・2段目、月と戯れる天仙。{res:折枝}：強化Eを3回、間にジャンプを挟み、終奏で退場。",
+    "ko": "{res:折枝}로 변주: R, E, 강공격. {res:守岸人}: 일반 공격 1~4단, 공명 회로 강공격, R. {res:今汐}로 변주: 창공의 무지개, 하늘로 향해 1·2단, 달을 품은 용녀. {res:折枝}: 강화 E 3회, 사이마다 점프, 이후 반주로 퇴장."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "rotation",
+   "at": 120,
+   "team": "double",
+   "text": {
+    "en": "{res:今汐}, double burst: Incarnation stages 3–4, R, Illuminous Epiphany; Tune Break, four Basic Attacks, Overflowing Radiance, stages 1–3, Crescent Divinity, stage 4, second Illuminous Epiphany.",
+    "zh-tw": "{res:今汐}雙噴：凌霄普攻第 3、4 段、R、驚龍破空；諧度破壞、普攻四段、神霓飛芒、凌霄普攻第 1 至 3 段、逐天取月、第 4 段、第二次驚龍破空。",
+    "zh-cn": "{res:今汐}双喷：凌霄普攻第 3、4 段、R、惊龙破空；谐度破坏、普攻四段、神霓飞芒、凌霄普攻第 1 至 3 段、逐天取月、第 4 段、第二次惊龙破空。",
+    "ja": "{res:今汐}の2連バースト：天舞3・4段目、R、天幕を突き破る驚龍。協和破壊、通常攻撃4段、遍く照らす神光、天舞1〜3段目、月と戯れる天仙、4段目、2回目の天幕を突き破る驚龍。",
+    "ko": "{res:今汐} 2연속 폭딜: 하늘로 향해 3·4단, R, 승천하는 용. 조화도 파괴, 일반 공격 4단, 창공의 무지개, 하늘로 향해 1~3단, 달을 품은 용녀, 4단, 두 번째 승천하는 용."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "rotation",
+   "at": 146,
+   "team": "double",
+   "text": {
+    "en": "Next loop: {res:今汐}'s Unison goes to {res:守岸人} first (once her Stellarealm is at its third stage: Discernment, four Basic Attacks, the Forte Heavy Attack, E); {res:今汐} returns for one Basic Attack and uses her full Concerto Energy to Intro {res:折枝} for three Basic Attacks. It then continues with {res:守岸人}'s Basic Attack stages 1–4, Forte Heavy Attack and R, followed by {res:今汐} and {res:折枝} as before up to the double burst, for four loops in all.",
+    "zh-tw": "次輪：{res:今汐}的同奏先給{res:守岸人}（星域到第三層時切入：洞悉入場、普攻四段、迴路重擊、E），再切回{res:今汐}普攻一下，用滿協奏變奏{res:折枝}普攻三段。之後接{res:守岸人}普攻第 1 至 4 段、迴路重擊、R，再照前面{res:今汐}、{res:折枝}的段落打到雙噴，一共循環 4 輪。",
+    "zh-cn": "次轮：{res:今汐}的同奏先给{res:守岸人}（星域到第三层时切入：洞悉入场、普攻四段、回路重击、E），再切回{res:今汐}普攻一下，用满协奏变奏{res:折枝}普攻三段。之后接{res:守岸人}普攻第 1 至 4 段、回路重击、R，再照前面{res:今汐}、{res:折枝}的段落打到双喷，一共循环 4 轮。",
+    "ja": "2周目：{res:今汐}の同奏はまず{res:守岸人}に使う（星域が3段階目になってから：慧眼で登場、通常攻撃4段、共鳴回路の重撃、E）。{res:今汐}に戻って通常攻撃1回、満タンの協奏エネルギーで{res:折枝}へ変奏し通常攻撃3段。続いて{res:守岸人}の通常攻撃1〜4段目、共鳴回路の重撃、R。その後は{res:今汐}と{res:折枝}が前と同じ流れで2連バーストまで進み、計4周回す。",
+    "ko": "다음 순환: {res:今汐}의 합일은 먼저 {res:守岸人}에게 쓴다(별의 영역이 3단계일 때: 통찰로 등장, 일반 공격 4단, 공명 회로 강공격, E). {res:今汐}로 돌아와 일반 공격 1회 후 가득 찬 협주 에너지로 {res:折枝}에게 변주해 일반 공격 3단. 이어서 {res:守岸人}의 일반 공격 1~4단, 공명 회로 강공격, R을 쓰고, {res:今汐}와 {res:折枝}는 앞과 같은 순서로 2연속 폭딜까지 진행해 모두 4회 돌린다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "reply": 324242512832,
+   "topic": "team:double",
+   "text": {
+    "en": "In the double burst, Unison is still on cooldown at the first Illuminous Epiphany and only comes with the second.",
+    "zh-tw": "雙噴時，第一次驚龍破空同奏還在冷卻，第二次驚龍破空才有同奏。",
+    "zh-cn": "双喷时，第一次惊龙破空同奏还在冷却，第二次惊龙破空才有同奏。",
+    "ja": "2連バーストでは、1回目の天幕を突き破る驚龍では同奏がクールタイム中で、2回目でようやく得られる。",
+    "ko": "2연속 폭딜에서 첫 번째 승천하는 용 때는 합일이 쿨타임이고, 두 번째에서야 합일을 얻는다."
+   }
+  },
+  {
+   "source": "xunyoutianguofm-jinhsi",
+   "kind": "tip",
+   "at": 172,
+   "topic": "team:double",
+   "text": {
+    "en": "The timing of {res:折枝}'s R in this rotation is free and depends only on her energy.",
+    "zh-tw": "這個軸裡{res:折枝}的 R 時機很隨意，完全看充能。",
+    "zh-cn": "这个轴里{res:折枝}的 R 时机很随意，完全看充能。",
+    "ja": "このローテでの{res:折枝}のRはいつ使ってもよく、エネルギーの溜まり具合次第。",
+    "ko": "이 순환에서 {res:折枝}의 R은 언제 써도 되며 에너지가 찼는지에 달렸다."
+   }
   }
  ]
 }

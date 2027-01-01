@@ -10,8 +10,8 @@ aliases:
   - "鳴潮攻略"
   - "鸣潮攻略"
   - "社区攻略"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、2.0 版、2.1 版、2.2 版、2.3 版、2.4 版、2.5 版、2.6 版、2.7 版、2.8 版、3.0 版、3.1 版、3.2 版、3.3 版、3.4 版、3.5 版、3.6 版、3.7 版、3.8 版、4.0 版，國服、國服創作體驗服、伺服器未確認；叫我棉被、金鈴子攻略組、夢軒dada、打遊戲的老二、卡特亚、棉花大哥哥、丸子、北夏咯咯、清晨不易、小小莎呀-、长风ei、白衣问道、丷涂山红红、silly沐、在下泉此方、巡游天国FM、絕不是dd的 126 份攻略（Bilibili，2024-05-23 至 2026-12-28 發布，2026-12-08、2026-12-09、2026-12-10、2026-12-11、2026-12-12、2026-12-14、2026-12-15、2026-12-16、2026-12-17、2026-12-24、2026-12-25、2026-12-26、2026-12-29、2026-12-30 讀取）"
-lastVerified: 2026-12-30
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、2.0 版、2.1 版、2.2 版、2.3 版、2.4 版、2.5 版、2.6 版、2.7 版、2.8 版、3.0 版、3.1 版、3.2 版、3.3 版、3.4 版、3.5 版、3.6 版、3.7 版、3.8 版、4.0 版，國服、國服創作體驗服、伺服器未確認；叫我棉被、金鈴子攻略組、夢軒dada、打遊戲的老二、巡游天国FM、卡特亚、棉花大哥哥、丸子、北夏咯咯、清晨不易、小小莎呀-、长风ei、白衣问道、丷涂山红红、silly沐、在下泉此方、絕不是dd的 126 份攻略（Bilibili，2024-05-23 至 2026-12-30 發布，2026-12-08、2026-12-09、2026-12-10、2026-12-11、2026-12-12、2026-12-14、2026-12-15、2026-12-16、2026-12-17、2026-12-24、2026-12-25、2026-12-26、2026-12-29、2026-12-30、2027-01-01 讀取）"
+lastVerified: 2027-01-01
 caveat: "每項評價與建議都是具名創作者對其所玩版本與伺服器的看法，不是遊戲資料。"
 sources:
   - title: "【鸣潮】凌阳养成作业+队伍进阶技巧 轻松提高实战伤害！万字解析声骸词条武器共鸣链 散华维里奈技巧（Bilibili，叫我棉被，2024-06-18）"
@@ -38,10 +38,8 @@ sources:
     url: https://www.bilibili.com/video/BV1CU411o7pf/
   - title: "【鸣潮】暗主+丹瑾 真正玩法解锁！平民最低造价队伍 湮灭漂泊者使用指南（Bilibili，叫我棉被，2024-05-29）"
     url: https://www.bilibili.com/video/BV1ay41187oT/
-  - title: "【鸣潮】今汐强度解析+养成作业 证道鸣潮第一C！声骸词条/共鸣链/武器分析（Bilibili，叫我棉被，2024-06-28）"
-    url: https://www.bilibili.com/video/BV1k1421C7EL/
-  - title: "【鸣潮】今汐一炸20W？强度爆表！衍射大核！今汐保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/抽取建议（Bilibili，夢軒dada，2024-06-28）"
-    url: https://www.bilibili.com/video/BV1Ew4m1e71f/
+  - title: "【鸣潮】今汐实用玩法教学，附一图流（Bilibili，巡游天国FM，2026-11-17）"
+    url: https://www.bilibili.com/video/BV1pPs36iEBU/
   - title: "【鸣潮】长离强度解析+养成作业 声骸词条/共鸣链/武器分析（Bilibili，叫我棉被，2024-07-22）"
     url: https://www.bilibili.com/video/BV1nM4m1y718/
   - title: "【鸣潮】热熔大C？强度降温？长离保姆级攻略！声骸武器配队手法全解析！（Bilibili，夢軒dada，2024-07-22）"
@@ -264,6 +262,8 @@ sources:
     url: https://www.bilibili.com/video/BV1BcUkzpEGB/
   - title: "【鸣潮】安娜震谐/单C队进阶流程 5R轴详细教学（Bilibili，金鈴子攻略組，2026-12-28）"
     url: https://www.bilibili.com/video/BV1DZ1ZzmEL5/
+  - title: "【鸣潮】安娜强度如何？一分钟快速上手教学（Bilibili，金鈴子攻略組，2026-12-30）"
+    url: https://www.bilibili.com/video/BV1gB2kzgEv6/
   - title: "鸣潮4.0版本强度榜，安娜上线，恒谐体系强势崛起，爱弥斯/莫宁复刻！（Bilibili，絕不是dd，2026-12-22）"
     url: https://www.bilibili.com/video/BV1SkSKzrEvN/
 ---
@@ -344,8 +344,7 @@ sources:
 | 打遊戲的老二 | [【鸣潮】比心小妹，维里奈详细攻略](https://www.bilibili.com/video/BV1zW421R774/) | 2024-07-08 | 國服 | 1.1 版 | [維里奈](/zh-tw/resonators/verina/) |
 | 夢軒dada | [【鸣潮】平民无脑练？唯一减抗，可辅可C！湮灭大C漂泊者硬核教学攻略！开服公测萌新必看！暗主](https://www.bilibili.com/video/BV1CU411o7pf/) | 2024-05-24 | 國服 | 1.0 版 | [漂泊者·湮滅](/zh-tw/resonators/rover-havoc/) |
 | 叫我棉被 | [【鸣潮】暗主+丹瑾 真正玩法解锁！平民最低造价队伍 湮灭漂泊者使用指南](https://www.bilibili.com/video/BV1ay41187oT/) | 2024-05-29 | 國服 | 1.0 版 | [漂泊者·湮滅](/zh-tw/resonators/rover-havoc/) |
-| 叫我棉被 | [【鸣潮】今汐强度解析+养成作业 证道鸣潮第一C！声骸词条/共鸣链/武器分析](https://www.bilibili.com/video/BV1k1421C7EL/) | 2024-06-28 | 國服 | 1.1 版 | [今汐](/zh-tw/resonators/jinhsi/) |
-| 夢軒dada | [【鸣潮】今汐一炸20W？强度爆表！衍射大核！今汐保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/抽取建议](https://www.bilibili.com/video/BV1Ew4m1e71f/) | 2024-06-28 | 國服創作體驗服 | 1.1 版 | [今汐](/zh-tw/resonators/jinhsi/) |
+| 巡游天国FM | [【鸣潮】今汐实用玩法教学，附一图流](https://www.bilibili.com/video/BV1pPs36iEBU/) | 2026-11-17 | 伺服器未確認 | 3.8 版 | [今汐](/zh-tw/resonators/jinhsi/) |
 | 叫我棉被 | [【鸣潮】长离强度解析+养成作业 声骸词条/共鸣链/武器分析](https://www.bilibili.com/video/BV1nM4m1y718/) | 2024-07-22 | 國服 | 1.1 版 | [長離](/zh-tw/resonators/changli/) |
 | 夢軒dada | [【鸣潮】热熔大C？强度降温？长离保姆级攻略！声骸武器配队手法全解析！](https://www.bilibili.com/video/BV17b42177Kx/) | 2024-07-22 | 國服 | 1.1 版 | [長離](/zh-tw/resonators/changli/) |
 | 叫我棉被 | [【鸣潮】折枝强度解析+养成作业 声骸词条/共鸣链/武器分析](https://www.bilibili.com/video/BV1ey411i7bw/) | 2024-08-15 | 國服 | 1.2 版 | [折枝](/zh-tw/resonators/zhezhi/) |
@@ -457,4 +456,5 @@ sources:
 | 巡游天国FM | [【鸣潮】安娜攻略：双模态辅助，上手简单还能目押派生，机制/养成/配队合轴一次讲清](https://www.bilibili.com/video/BV1bESNzuEDh/) | 2026-12-22 | 國服創作體驗服 | 4.0 版 | [安娜](/zh-tw/resonators/anna/) |
 | 清晨不易 | [【鸣潮4.0】安娜角色机制全解析攻略 震谐/恒谐双模态，堆料豪华，拐力拉满，手法可快速且简单](https://www.bilibili.com/video/BV1BcUkzpEGB/) | 2026-12-22 | 伺服器未確認 | 4.0 版 | [安娜](/zh-tw/resonators/anna/) |
 | 金鈴子攻略組 | [【鸣潮】安娜震谐/单C队进阶流程 5R轴详细教学](https://www.bilibili.com/video/BV1DZ1ZzmEL5/) | 2026-12-28 | 伺服器未確認 | 4.0 版 | [安娜](/zh-tw/resonators/anna/) |
+| 金鈴子攻略組 | [【鸣潮】安娜强度如何？一分钟快速上手教学](https://www.bilibili.com/video/BV1gB2kzgEv6/) | 2026-12-30 | 伺服器未確認 | 4.0 版 | [安娜](/zh-tw/resonators/anna/) |
 | 絕不是dd | [鸣潮4.0版本强度榜，安娜上线，恒谐体系强势崛起，爱弥斯/莫宁复刻！](https://www.bilibili.com/video/BV1SkSKzrEvN/) | 2026-12-22 | 國服創作體驗服 | 4.0 版 | [強度榜](/zh-tw/community/tier-list/) |
