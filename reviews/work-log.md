@@ -300,3 +300,9 @@ Claude Opus 5.6 corrected the batch from its records, the client text and two re
 - Those three were corrected with the third agent's wording (one sentence recast in ja and ko, since check_prose.py refused it) and not read again by a checker; nor was the note on the third member of 今汐's swap team, reworded after the prose review.
 - Left out: everything on 露希尔, who is released on 2027-01-14, the count of five Tune Concord hits in her team included.
 - Prose ledger: read by Claude Sonnet (`claude -p`); the note above was reworded in zh-tw and zh-cn, and the description of 今汐's page accepted in five languages (the template of every guide page). No native speaker has read the ja and ko text. `pnpm verify` passes.
+
+## 2027-01-02: community watch, no guide taken
+
+- None of the 10 new candidates of `pnpm scout watch` was taken; no claim, source or page changed. Nine declined with reasons in `records/community/seen.json`: six on the announcement or preview footage of Resonators of 4.1, two on one season of the Matrix, and one comic story. One held: 在下泉此方's 4.0 pull advice (`BV1FR24z5Ews`), whose parts on six rerun Resonators would replace the fuller 3.0 to 3.6 guides on their pages.
+- Decided by Claude Opus 5.6 from subtitles or ASR of eight videos and from the title, length, description and comments of the two short clips of preview footage. No frame was read, and no second model checked the decisions, since there is no new claim.
+- Prose ledger: no unit to read. `pnpm verify` passes.
