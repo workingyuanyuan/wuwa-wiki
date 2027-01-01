@@ -5,10 +5,12 @@ aliases:
   - "安娜攻略"
   - "アンナ攻略"
   - "안나 공략"
-appliesTo: "Version 4.0, CN creator test server, Server unconfirmed; 18 guides by 金铃子攻略组, 叫我棉被, 卡特亚, 丸子, 梦轩dada, 棉花大哥哥, 北夏咯咯, 打游戏的老二, 长风ei, 小小莎呀-, 白衣问道, silly沐, 在下泉此方, 丷涂山红红, 巡游天国FM, 清晨不易 (Bilibili, published 2026-12-22 to 2026-12-28; read 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-29, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 4.0, CN creator test server, Server unconfirmed; 19 guides by 金铃子攻略组, 叫我棉被, 卡特亚, 丸子, 梦轩dada, 棉花大哥哥, 北夏咯咯, 打游戏的老二, 长风ei, 小小莎呀-, 白衣问道, silly沐, 在下泉此方, 丷涂山红红, 巡游天国FM, 清晨不易 (Bilibili, published 2026-12-22 to 2026-12-30; read 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-29, 2026-12-30, 2027-01-01)"
+lastVerified: 2027-01-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【鸣潮】安娜强度如何？一分钟快速上手教学 (Bilibili, 金铃子攻略组, 2026-12-30)"
+    url: https://www.bilibili.com/video/BV1gB2kzgEv6/
   - title: "【鸣潮】安娜震谐/单C队进阶流程 5R轴详细教学 (Bilibili, 金铃子攻略组, 2026-12-28)"
     url: https://www.bilibili.com/video/BV1DZ1ZzmEL5/
   - title: "【鸣潮】安娜攻略！恒谐&震谐双体系副C 恒谐体系核心  爱弥斯还有队友？ 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 2026-12-22)"
@@ -67,6 +69,12 @@ sources:
 - When a yellow ring appears around an enemy, a Basic Attack that hits as the rings overlap is a Counterattack ([Controls](/systems/controls/)).
 
 ## Pulls and Resonance Chain
+
+| Advice ([金铃子攻略组](https://www.bilibili.com/video/BV1gB2kzgEv6/)) |
+| --- |
+| For a Tune Concord team, the creator finds Anna worth pulling even if you already have Lynae. |
+| If you have Aemeath and Mornye but lack Lynae, Anna can complete the Tune Rupture team first. |
+| On a limited budget 0+0 is enough; with more to spend, the creator suggests 0+1 first and Resonance Chains after that. |
 
 | Advice ([叫我棉被](https://www.bilibili.com/video/BV1AoSKzAEFU/)) |
 | --- |
@@ -228,6 +236,15 @@ sources:
 | For main DPS play the creator recommends Resonance Chain 3 and Resonance Chain 6. |
 
 ## Weapons and Echoes
+
+| Item | Gain ([金铃子攻略组](https://www.bilibili.com/video/BV1gB2kzgEv6/)) | Conditions |
+| --- | --- | --- |
+| Nightmare's Desire | About 9.35% for the whole team | In an Aemeath team; it varies by team with how much DMG Bonus is already there |
+
+|  | 金铃子攻略组 |
+| --- | --- |
+| Reason | The creator puts Nightmare's Desire before Chains because Anna triggers its 24% team DMG increase by herself, whoever her teammates are, and because the weapon banner always gives the featured weapon. |
+| Tip | In a Tune Rupture team the creator still uses Pact of Neonlight Leap, and likes its 4-COST Echo because it can be cast right before swapping out. |
 
 | Weapons ([叫我棉被](https://www.bilibili.com/video/BV1AoSKzAEFU/)) | Nightmare's Desire, Stringmaster, Rime-Draped Sprouts |
 | --- | --- |
@@ -556,6 +573,23 @@ sources:
 | Tip | Variation is unnecessary, since one sequence already gives just enough Concerto Energy; it is fine if you want its Energy Regen. |
 
 ## Teams and rotations
+
+|  | [金铃子攻略组](https://www.bilibili.com/video/BV1gB2kzgEv6/) |
+| --- | --- |
+| Tip | In Tune Concord mode, the creator suggests Basic Attack main DPS such as Suoming or Camellya for now, until a Tune Concord main DPS can be considered. |
+| Reason | The creator sees an edge for Tune Concord teams against high-DEF enemies: Tune Concord DMG ignores DEF, so it does not drop when the enemy's defense level goes from 2 to 3. |
+
+### Tune Rupture team
+
+|  | 金铃子攻略组 |
+| --- | --- |
+| Members | [Aemeath](/resonators/aemeath/) + [Anna](/resonators/anna/) + [Mornye](/resonators/mornye/) |
+| Rotation | Mornye fills her Concerto Energy, then Intro Anna: tap E repeatedly during the Intro, and once the gauge at the bottom is full, use R to cancel the Skill's recovery. |
+| Rotation | Hold Basic Attack from the R animation on without letting go: Enhanced E to transform, tap E repeatedly as the transformation ends, and the enhanced Basic Attacks come out by themselves. |
+| Rotation | When Anna turns into the blood moon and lands, tap E for the finisher, which fills her Concerto Energy, then swap to Aemeath. |
+| Reason | The same 0+0 Anna, the creator says, also gives a teammate 40% more DMG and 40 points of Tune Break Boost. |
+| Reason | In Tune Rupture mode, 0+0 Anna already amplifies the main DPS's damage by up to 40%, but only a Tune Rupture main DPS gets all of it and others get 15%, so the creator names Aemeath as her best partner in 4.0. |
+| Reason | Played the simple way, Anna and Lynae set up at about the same speed; with overlapped swaps Lynae is a little faster. |
 
 ### Tune Rupture team (5R rotation)
 
@@ -969,6 +1003,10 @@ sources:
 | Tip | Suoming needs a high Resonance Chain to be the main DPS you rely on for damage. |
 
 ## Skills and play
+
+|  | [金铃子攻略组](https://www.bilibili.com/video/BV1gB2kzgEv6/) |
+| --- | --- |
+| Tip | If Anna comes in without an Intro, hold R during the Enhanced Skill animation; with an Intro it is optional. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1AoSKzAEFU/) |
 | --- | --- |

@@ -1,17 +1,15 @@
 ---
 title: "Jinhsi guide"
-description: "Bilibili creators' advice on Jinhsi: pulls and Resonance Chains, weapons and Echoes, teams, play."
+description: "Bilibili creators' advice on Jinhsi: weapons and Echoes, teams, play."
 aliases:
   - "今汐攻略"
   - "금희 공략"
-appliesTo: "Version 1.1, CN server, CN creator test server; 2 guides by 叫我棉被, 梦轩dada (Bilibili, published 2024-06-28; read 2026-12-10)"
-lastVerified: 2026-12-10
+appliesTo: "Version 3.8, Server unconfirmed; 1 guide by 巡游天国FM (Bilibili, published 2026-11-17; read 2027-01-01)"
+lastVerified: 2027-01-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
-  - title: "【鸣潮】今汐强度解析+养成作业 证道鸣潮第一C！声骸词条/共鸣链/武器分析 (Bilibili, 叫我棉被, 2024-06-28)"
-    url: https://www.bilibili.com/video/BV1k1421C7EL/
-  - title: "【鸣潮】今汐一炸20W？强度爆表！衍射大核！今汐保姆级攻略！声骸词条/共鸣链/武器解析/配队推荐/实战循环操作/抽取建议 (Bilibili, 梦轩dada, 2024-06-28)"
-    url: https://www.bilibili.com/video/BV1Ew4m1e71f/
+  - title: "【鸣潮】今汐实用玩法教学，附一图流 (Bilibili, 巡游天国FM, 2026-11-17)"
+    url: https://www.bilibili.com/video/BV1pPs36iEBU/
   - title: "Arikatsu/WutheringWaves_Data, default keys (input_settings/actionmapping), client 4.0.0 (4.0.8)"
     url: https://github.com/Arikatsu/WutheringWaves_Data/blob/fb2fb23e26d5b6ccbae1c5a871e5262ce4704344/BinData/input_settings/actionmapping.json
   - title: "Arikatsu/WutheringWaves_Data, two-button controller keys (input_settings/combinationaction), client 4.0.0 (4.0.8)"
@@ -33,192 +31,74 @@ sources:
 - In abbreviations each letter is one press of a move: E, Q and R are the PC keys of Resonance Skill, Echo Skill and Resonance Liberation; A means Basic Attack, not the A key. EQR is Resonance Skill, Echo Skill, Resonance Liberation; 3A is three Basic Attacks.
 - When a yellow ring appears around an enemy, a Basic Attack that hits as the rings overlap is a Counterattack ([Controls](/systems/controls/)).
 
-## Pulls and Resonance Chain
-
-| Advice ([叫我棉被](https://www.bilibili.com/video/BV1k1421C7EL/)) |
-| --- |
-| The creator considers Ages of Harvest worth extra spending to pull one copy; it raises her damage by more than 10%. |
-| The creator finds Jinhsi already very strong with no Chain nodes; further nodes only raise her numbers, none is essential, so stay within your budget. |
-| The creator calls her Chain gains fairly even: every node helps, but none changes how she plays, and she is complete with no nodes. |
-
-| Item | Gain (叫我棉被) | Conditions |
-| --- | --- | --- |
-| Resonance Chain 1 | 12.70% (recommended) | Gain over the previous node; Energy a node gives is not counted |
-| Resonance Chain 2 | 10.86% | Gain over the previous node, counted over two rotations; Energy a node gives is not counted |
-| Resonance Chain 3 | 15.85% (an option for players who want more from her) | Gain over the previous node; Energy a node gives is not counted |
-| Resonance Chain 4 | 5.94% to her own damage (consider case by case) | Gain over the previous node; the node also gives the whole team 20% DMG Bonus to all Attributes |
-| Resonance Chain 5 | 17% (recommended) | Gain over the previous node; Energy a node gives is not counted |
-| Resonance Chain 6 | 22.38%, the largest of her nodes (recommended) | Gain over the previous node; Energy a node gives is not counted |
-
-| Advice ([梦轩dada](https://www.bilibili.com/video/BV1Ew4m1e71f/)) |
-| --- |
-| The creator finds Resonance Chain 2 very pleasant in the open world: one combo clears most enemy groups. |
-| The creator recommends Jinhsi with her signature weapon Ages of Harvest (0+1), then Resonance Chain 3 and Resonance Chain 6. |
-| For a better open-world experience, the creator suggests considering Resonance Chain 2. |
-| The creator rates Jinhsi T0+ and calls getting her a pure gain. |
-| The creator recommends 0, 3 or 6 nodes, as those stops give relatively good value as steps; Resonance Chain 2 also does well in co-op open-world farming. |
-| Resonance Chain 1, Resonance Chain 2 and Resonance Chain 3 each add a good amount; the creator finds stopping at any of them acceptable. |
-| The creator finds Resonance Chain 2 good both in the open world and in the opening burst of hard content. |
-
-| Item | Gain (梦轩dada) | Conditions |
-| --- | --- | --- |
-| Resonance Chain 1 | About +13.4% | Gain to her damage from this node |
-| Resonance Chain 2 | About +18.9% | Damage over Resonance Chain 1 |
-| Resonance Chain 2 | About +5% | Averaged over four or more casts of Illuminous Epiphany; the gain shrinks as a fight goes on |
-| Resonance Chain 3 | About +18.8% | Over Resonance Chain 2 |
-| Resonance Chain 4 | About +6.3% | Gain to her damage from this node |
-| Resonance Chain 5 | About +15.4% | Gain to her damage from this node |
-| Resonance Chain 6 | About +22.3% | Gain to her damage from this node |
-
 ## Weapons and Echoes
 
-| Weapons ([叫我棉被](https://www.bilibili.com/video/BV1k1421C7EL/)) | Ages of Harvest, Verdant Summit, Lustrous Razor, Helios Cleaver, Autumntrace |
-| --- | --- |
-
-|  | 叫我棉被 |
+| Weapons ([巡游天国FM](https://www.bilibili.com/video/BV1pPs36iEBU/)) | Ages of Harvest, Kumokiri |
 | --- | --- |
 | Sonata Effect | Celestial Light |
 | Main Echo | Jué |
-| Main stats | 4-COST Crit. Rate/Crit. DMG (aim for Crit. Rate : (Crit. DMG − 1) = 1:2); 3-COST Spectro DMG Bonus ≈ ATK% (one of each 100% > two Spectro DMG Bonus 99% > two ATK% 98%); 1-COST ATK% (43311) |
-| Sub-stats | Crit. Rate/Crit. DMG > ATK% > Resonance Skill DMG Bonus > flat ATK > Resonance Liberation DMG Bonus |
-| Note | Alternative 44111: Jué and Mourning Aix at 4-COST plus three 1-COST Echoes, all Celestial Light |
+| Main stats | 4-COST Crit. Rate or Crit. DMG; 3-COST ATK and Spectro DMG Bonus; 1-COST ATK ×2 (43311) |
+| Sub-stats | Crit. Rate = Crit. DMG > ATK% > Resonance Skill DMG Bonus > flat ATK. Target: Crit. Rate 75%, Crit. DMG 260–270% |
 
-| Item | Gain (叫我棉被) | Conditions |
-| --- | --- | --- |
-| Ages of Harvest | R5: 113.57% | R1 Ages of Harvest = 100% |
-| Verdant Summit | R1: 87.85% | R1 Ages of Harvest = 100% |
-| Lustrous Razor | R1: 82.33% | R1 Ages of Harvest = 100% |
-| Helios Cleaver | R1: 69.12%; R5: 71% | R1 Ages of Harvest = 100% |
-| Autumntrace | R1: 69.21%; R5: 69.21% | R1 Ages of Harvest = 100% |
-
-|  | 叫我棉被 |
+|  | 巡游天国FM |
 | --- | --- |
-| Tip | For two Liberations in the opening rotation she needs about 120%–130% Energy Regen. |
-| Tip | If you already own Verdant Summit or don't want to spend much on weapons, it or a standard 5-star weapon can stand in. |
-| Reason | Autumntrace's passive needs Normal Attack damage, which she rarely deals, so the creator finds it weak; Helios Cleaver matches or beats it. |
-| Tip | With no 5-star weapon at all, the 4-star Helios Cleaver serves as a stopgap. |
-| Reason | The creator picks Jué for its 16% Resonance Skill DMG Bonus and its damage every second for 15 s, which builds Incandescence. |
-| Reason | As a summon-type Echo, Jué can be cast without locking her in place, which the creator also values. |
-| Tip | With Yinlin and Verina as teammates, 44111 reaches about 97.25% of 43311 with no Chain nodes, 98.61% at Resonance Chain 1 and 100.07% at Resonance Chain 6. |
-| Tip | If your 1-COST Echoes have good, non-overlapping sub-stats but your 3-COSTs are weak, go 44111; with very good 3-COSTs, go 43311. |
-| Tip | For 3-COST main stats with Ages of Harvest and no Chain nodes, one Spectro DMG Bonus and one ATK%; two of either differ by under 1%. |
-| Tip | At Resonance Chain 6 with R5 Ages of Harvest, two ATK% 3-COST Echoes are an option. |
-| Tip | Without Ages of Harvest, two Spectro DMG Bonus 3-COST Echoes come first. |
-| Tip | The gaps are small enough that one useful sub-stat outweighs them, so farm 3-COSTs without favouring Spectro or ATK% and keep the better sub-stats. |
-| Tip | In the pinned comment, 金铃子攻略组 adds: 44111 edges ahead at Resonance Chain 4, 43311 is best at Resonance Chain 5; the two stay close, so either works. |
-
-|  | [梦轩dada](https://www.bilibili.com/video/BV1Ew4m1e71f/) |
-| --- | --- |
-| Sonata Effect | Celestial Light |
-| Main Echo | Jué |
-| Main stats | 4-COST Crit. Rate or Crit. DMG; 3-COST ATK% + Spectro DMG Bonus, ahead of 2× Spectro DMG Bonus; 1-COST ATK% (4-3-3-1-1) |
-| Sub-stats | Crit. Rate/Crit. DMG > ATK% > Resonance Skill DMG Bonus > flat ATK > Energy Regen ≈ Resonance Liberation DMG Bonus |
-
-| Weapons (梦轩dada) | Ages of Harvest, Verdant Summit, Lustrous Razor, Helios Cleaver, Autumntrace |
-| --- | --- |
-
-| Item | Gain (梦轩dada) | Conditions |
-| --- | --- | --- |
-| Verdant Summit | R1: 86.8% | Jinhsi with no Resonance Chain nodes; R1 Ages of Harvest = 100% |
-| Lustrous Razor | R1: 81.9% | Jinhsi with no Resonance Chain nodes; R1 Ages of Harvest = 100% |
-| Helios Cleaver | R1: 68.9%; R5: 70.8% | Jinhsi with no Resonance Chain nodes; R1 Ages of Harvest = 100% |
-| Autumntrace | R1: 68.1%; R5: 68.1% | Jinhsi with no Resonance Chain nodes; R1 Ages of Harvest = 100% |
-
-|  | 梦轩dada |
-| --- | --- |
-| Reason | The creator finds Jué a strong fit: after it is cast she gets 16% Resonance Skill DMG Bonus for 15 s. |
-| Reason | The creator notes that Jué acts on its own, so it can be cast at any point of her damage phase. |
-| Reason | The creator adds that the damage over time from Jué keeps supplying Incandescence while she is off the field. |
-| Tip | On 3-COST, ATK% + Spectro beats double Spectro by about 1–3% expected damage; the gap is small, so choose by sub-stats. |
-| Reason | Because her DMG bonus sources dilute each other heavily, the creator also accepts a 4-4-1-1-1 layout. |
-| Tip | At 0+1: 4-3-3-1-1 with ATK% + Spectro > 4-3-3-1-1 with double Spectro > 4-4-1-1-1. |
-| Tip | Below 4+1: 4-3-3-1-1 with ATK% + Spectro > 4-4-1-1-1 > 4-3-3-1-1 with double Spectro. |
-| Tip | At 4+1 and above: 4-4-1-1-1 > 4-3-3-1-1 with ATK% + Spectro > 4-3-3-1-1 with double Spectro. |
-| Reason | Her Liberation costs 150 energy and has a sizeable multiplier, so the creator finds Energy Regen rolls no loss. |
-| Tip | Among 4-star weapons the creator recommends Helios Cleaver. |
-| Reason | The creator rates Autumntrace like a forged weapon: she deals almost no Basic or Heavy Attack damage, so its effect does not trigger. |
-| Tip | The pinned summary orders the weapons Ages of Harvest > Verdant Summit > Lustrous Razor > Autumntrace > Helios Cleaver. |
+| Tip | A 44111 alternative takes one Crit. Rate and one Crit. DMG 4-COST Echo and three ATK 1-COST Echoes, aiming for 90% Crit. Rate (ideally 100%) and 260–270% Crit. DMG. Damage is steadier, but slightly below the default build before Resonance Chain 1. |
+| Tip | With enough Crit. Rate her damage is steadier, and two Crit. DMG 4-COST Echoes can then make up damage. |
+| Reason | She need not build Energy Regen: nearly all her bonuses are for Resonance Skill DMG, which her Liberation does not get, so the creator uses it when it is ready and does not force it. |
 
 ## Teams and rotations
 
-|  | [叫我棉被](https://www.bilibili.com/video/BV1k1421C7EL/) |
+### Double-burst rotation team
+
+|  | [巡游天国FM](https://www.bilibili.com/video/BV1pPs36iEBU/) |
 | --- | --- |
-| Reason | Teammates with coordinated attacks, such as Verina, Baizhi, Yinlin, Yuanwu and Mortefi, build her Incandescence fast. |
-| Reason | The creator finds Spectro teammates like Rover: Spectro a poor fit unless they add stacks or other major gains, since her own Spectro tag is near saturated. |
-| Tip | Her Incarnation state lasts longer than her damage sequence needs; the creator uses the spare time for swap-cancels with teammates. |
-| Reason | The creator finds her strong in any pairing; teams with Mortefi, Rover: Havoc or Calcharo all reach top-tier (T0) numbers. |
+| Members | [Jinhsi](/resonators/jinhsi/) + [Zhezhi](/resonators/zhezhi/) or [Cantarella](/resonators/cantarella/) + [Shorekeeper](/resonators/shorekeeper/) |
+| Note | Two Illuminous Epiphany casts in one turn on the field |
+| Rotation | Jinhsi: four Basic Attacks, Overflowing Radiance, Incarnation stages 1–2, Crescent Divinity. Zhezhi: three Basic Attacks. Shorekeeper: four Basic Attacks, the Forte Heavy Attack, E. Jinhsi: stages 3–4, Illuminous Epiphany, and out with Unison. |
+| Rotation | Intro Zhezhi: R, E, Heavy Attack. Shorekeeper: Basic Attack stages 1–4, the Forte Heavy Attack, R. Intro Jinhsi: Overflowing Radiance, Incarnation stages 1–2, Crescent Divinity. Zhezhi: enhanced E three times with a jump between each, then her Outro. |
+| Rotation | Jinhsi, double burst: Incarnation stages 3–4, R, Illuminous Epiphany; Tune Break, four Basic Attacks, Overflowing Radiance, stages 1–3, Crescent Divinity, stage 4, second Illuminous Epiphany. |
+| Rotation | Next loop: Jinhsi's Unison goes to Shorekeeper first (once her Stellarealm is at its third stage: Discernment, four Basic Attacks, the Forte Heavy Attack, E); Jinhsi returns for one Basic Attack and uses her full Concerto Energy to Intro Zhezhi for three Basic Attacks. It then continues with Shorekeeper's Basic Attack stages 1–4, Forte Heavy Attack and R, followed by Jinhsi and Zhezhi as before up to the double burst, for four loops in all. |
+| Tip | The timing of Zhezhi's R in this rotation is free and depends only on her energy. |
+| Tip | This rotation only suits Zhezhi or Cantarella as second member; Zhezhi, for example, needs her damage resources full beforehand. The hard part is timing Incarnation against the cooldown of Overflowing Radiance and keeping the second burst within 14 s. |
+| Tip | In the double burst, Unison is still on cooldown at the first Illuminous Epiphany and only comes with the second. |
 
-### Coordinated-stacking team
+### Coordinated Attack team
 
-|  | 叫我棉被 |
+|  | 巡游天国FM |
 | --- | --- |
-| Members | [Jinhsi](/resonators/jinhsi/) + [Yinlin](/resonators/yinlin/) or [Mortefi](/resonators/mortefi/) or [Yuanwu](/resonators/yuanwu/) |
-| Note | Teammates with coordinated attacks; Yinlin is the creator's representative pick |
-| Reason | With Yinlin, Jinhsi's Incandescence is near full every rotation, so she keeps dealing high damage. |
-| Reason | Coordinated-attack teammates usually deal little damage themselves, so this team is close to two supports around one damage dealer. |
+| Members | [Jinhsi](/resonators/jinhsi/) + [Zhezhi](/resonators/zhezhi/) or [Yinlin](/resonators/yinlin/) or [Cantarella](/resonators/cantarella/) or [Mortefi](/resonators/mortefi/) or [Yuanwu](/resonators/yuanwu/) + [Verina](/resonators/verina/) or [Shorekeeper](/resonators/shorekeeper/) or [Buling](/resonators/buling/) |
+| Note | The classic team, built around Jinhsi's Forte Circuit |
+| Reason | The creator says the low-cost team with Yuanwu and Verina still holds up because teammates' attacks can be packed into her 10 s of Incarnation. |
 
-### Dual-DPS swap team
+### Unison team
 
-|  | 叫我棉被 |
+|  | 巡游天国FM |
 | --- | --- |
-| Members | [Jinhsi](/resonators/jinhsi/) + [Rover: Havoc](/resonators/rover-havoc/) or [Calcharo](/resonators/calcharo/) or [Encore](/resonators/encore/) |
-| Note | A second damage dealer suited to swapping in; Rover: Havoc is the creator's representative pick |
-| Reason | Her rotation has gaps such as E2 and E3 that suit swap-cancels with Rover: Havoc's instant damage, and his own damage shares her load. |
-| Reason | In dual-DPS teams her Incandescence builds slowly, and her damage is clearly lower than with a coordinated-stacking teammate. |
+| Members | [Jinhsi](/resonators/jinhsi/) + [Hsin](/resonators/hsin/) + [Lily](/resonators/lily/) or [Shorekeeper](/resonators/shorekeeper/) or [Buling](/resonators/buling/) |
+| Note | The creator rates it Jinhsi's strongest team in 3.8, with kits that fit each other very well |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1Ew4m1e71f/) |
+### Swap-overlap team
+
+|  | 巡游天国FM |
 | --- | --- |
-| Reason | The creator finds that her unusual kit opens up a great deal of freedom in team building. |
-
-### Coordinated-attack team
-
-|  | 梦轩dada |
-| --- | --- |
-| Members | [Jinhsi](/resonators/jinhsi/) + [Yinlin](/resonators/yinlin/) or [Mortefi](/resonators/mortefi/) or [Yuanwu](/resonators/yuanwu/) + [Verina](/resonators/verina/) |
-| Note | By damage Yinlin > Mortefi > Yuanwu; take Yuanwu for the easiest play |
-| Rotation | Jinhsi: four Basic Attacks or an Intro, Overflowing Radiance, Crescent Divinity, four Incarnation Basic Attacks, then Illuminous Epiphany. |
-| Tip | Plan the team rotation so that Jinhsi at Resonance Chain 3 keeps her 50% ATK bonus up at all times. |
-| Reason | Given how her damage works, the creator sees teammates with Coordinated Attacks as the best choice. |
-| Reason | Yinlin gives an 18 s multi-target Coordinated Attack state with higher multipliers, but needs the most field time and is fiddlier to play. |
-| Reason | At his Resonance Chain 4, Mortefi matches Yinlin's Coordinated Attack duration, but on a single target only. |
-| Reason | The creator rates Mortefi's field time and damage as medium; at his sixth node he gives the team 20% ATK. |
-| Reason | Yuanwu supplies Incandescence at far lower cost than the other two, needing almost no field time, but deals the least damage. |
-| Tip | Against groups Yinlin stands out; on one target, Yinlin with no nodes ≈ Mortefi at his sixth node > Yuanwu. |
-| Tip | At Resonance Chain 3 she needs far more Concerto Energy gain from teammates; as its buff lasts 20 s, the creator prefers sixth-node Mortefi on one target. |
-| Reason | Yuanwu makes stacking easier and gives Incandescence close to a fourth-node Mortefi, with slightly less damage; sixth-node Mortefi's 20% ATK beats him. |
+| Members | [Jinhsi](/resonators/jinhsi/) + [Changli](/resonators/changli/) or [Brant](/resonators/brant/) + [Shorekeeper](/resonators/shorekeeper/) |
+| Note | The last slot takes any healer, such as Shorekeeper |
+| Reason | With Changli, fit Jinhsi's four Incarnation Basic Attacks into the gaps of Changli's E and Basic Attack stages 3 and 4: Changli stores Enflamement early and her hits give Jinhsi more Incandescence. |
 
 ## Skills and play
 
-|  | [叫我棉被](https://www.bilibili.com/video/BV1k1421C7EL/) |
+|  | [巡游天国FM](https://www.bilibili.com/video/BV1pPs36iEBU/) |
 | --- | --- |
-| Reason | The creator presents Jinhsi as a main damage dealer who also works as a burst damage dealer. |
-| Tip | Simplest combo: Normal Attack ×4, Overflowing Radiance, Crescent Divinity, four mid-air Normal Attacks, Illuminous Epiphany, then Liberation if ready. |
-| Tip | The creator often cancels the fourth Normal Attack with Overflowing Radiance. |
-| Tip | Open with the short-cooldown dash of Trailing Lights of Eons to start stacking Ages of Harvest's passive. |
-| Tip | Overflowing Radiance can be cancelled with a dodge or Liberation; without affecting her entry into Incarnation. |
-| Tip | Illuminous Epiphany can follow the fourth Incarnation attack at once, but spending a little longer to stack more raises her kill threshold. |
-| Tip | If this cast gets a Moonlit Clouds and Impermanence Heron buff and the next won't, stack more before this one. |
-| Tip | When Incandescence is overflowing or the kill threshold is reached, chain cancels to cast Illuminous Epiphany within 2 seconds. |
-| Tip | To keep her near the ground for swaps, trigger Overflowing Radiance from grounded Normal Attacks and cancel it before she takes off. |
-| Tip | Against a large boss she may stay high after Overflowing Radiance; Liberation brings her back close to the ground. |
-| Tip | Liberation fits anywhere in her sequence; the creator usually uses it after Illuminous Epiphany as the finisher. |
-| Tip | Played as main damage dealer, she runs two core sequences per Liberation cooldown, letting a teammate enter by Intro after each. |
-| Reason | The creator values Resonance Chain 2 for filling Incandescence out of combat, so she starts each fight at full stacks. |
-| Tip | Skill levels: Forte Circuit > Liberation > Intro Skill > Resonance Skill > Normal Attack; the creator recommends raising only the first two. |
-| Tip | Minor nodes: Inherent Skill 1 > Crit. Rate > ATK > Inherent Skill 2. |
-
-|  | [梦轩dada](https://www.bilibili.com/video/BV1Ew4m1e71f/) |
-| --- | --- |
-| Tip | Use Crescent Divinity before the fourth Incarnation Basic Attack, or its multiplier is wasted. |
-| Tip | With quick hands, swap out during the third Basic Attack to gain a little energy, then swap back for the fourth. |
-| Tip | A Dodge Counter (her third Basic Attack) or an Intro reaches Overflowing Radiance quickly. |
-| Tip | To swap quickly to a teammate without aerial moves, dodge after the first half of Overflowing Radiance; the multiplier lost is minor. |
-| Tip | The fourth Incarnation Basic Attack has a long windup, a good window for a quick swap. |
-| Tip | Illuminous Epiphany can be cast without waiting for the fourth Incarnation Basic Attack to finish: a shorter rotation for a small multiplier loss. |
-| Tip | Once her buffs are stacked, cast the Liberation as soon as it is full; it does not break her flow. |
-| Reason | The creator's calculation at 0+1: Resonance Skill 74.6% of her damage, Liberation 18.2%, Intro and some Echo skills 7.2%. |
-| Tip | Skill upgrade order: Forte Circuit > Resonance Liberation > Resonance Skill > Intro Skill > Normal Attack. |
-| Tip | So that Illuminous Epiphany does not miss small enemies, cast it right after the fourth Incarnation Basic Attack; on slopes it can miss. |
-| Reason | Against bosses the creator finds 0+1 Jinhsi better than Jiyan, the more so the more the boss moves around. |
-| Reason | In theory on a dummy, a Jiyan team with Mortefi edges out a 0+1 Jinhsi coordinated-attack team; the creator adds that real fights differ. |
-| Reason | A drawback the creator notes: her damage sits in her Resonance Skill, so mobile elites with small enemies need extra cleanup and grouping. |
+| Tip | Basic loop: Intro, Overflowing Radiance, Incarnation Basic Attack stages 1–3, Crescent Divinity, stage 4, Illuminous Epiphany. |
+| Tip | Overflowing Radiance can also be cast and left: Jinhsi stays on the field briefly, so you can swap out and back in. |
+| Tip | Crescent Divinity has a long recovery, which makes it the most common point to swap out and overlap a teammate. |
+| Tip | Stage 3 of her Basic Attack is long both in and out of Incarnation, so a teammate's short skill fits into it. |
+| Tip | After Illuminous Epiphany Jinhsi is in mid-air and a Basic Attack would be a plunge; if a Tune Break is available, it puts her straight back on the ground. |
+| Tip | The basic loop suits any teammates: after Illuminous Epiphany, Intro the second member, then Intro Jinhsi again and repeat, using R and Echo whenever they are ready. |
+| Tip | The goal of her play is to gather as much Incandescence as possible during Incarnation, but Illuminous Epiphany must come out before it ends, so watch the time left. |
+| Tip | In combat, avoid the plain Trailing Lights of Eons: it shares its cooldown with Overflowing Radiance and can delay it. |
+| Reason | Her damage loop is built around the 12 s cooldown of Overflowing Radiance; teammates change how she gathers Incandescence within it. |
+| Tip | Use Crescent Divinity as often as you can, since its cooldown is its own. Up close it carries her behind the enemy, which helps with positioning, avoiding frontal attacks and chasing. |
+| Tip | Outside Incarnation, a Dodge Counter goes straight to Basic Attack stage 3 and on to stage 4, which saves the first two stages and speeds up the setup. |
+| Tip | She seldom needs her normal Basic Attacks; with Zhezhi or Yuanwu, or in rotations that aim higher, they fill gaps or start the loop. |
+| Tip | All four Incarnation Basic Attacks work as swap points: the count does not reset and the current stage comes out on its own as she swaps out, so you can slot them one by one into teammates' gaps. |
